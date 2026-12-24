@@ -14,12 +14,14 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Fontovi",
         "quote": "Veličina fonta: 12 pt",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "recommendedFixerId": "font-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-diplomski--font",
@@ -35,12 +37,14 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Fontovi",
         "quote": "Vrsta fonta: Times New Roman, Arial ili sl.",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "recommendedFixerId": "font-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-diplomski--line-spacing",
@@ -53,12 +57,14 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Fontovi",
         "quote": "Prored (Line spacing): 1,5 lines",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "recommendedFixerId": "line-spacing-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-diplomski--margins",
@@ -76,12 +82,13 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Obrojcavanje stranica, margine",
         "quote": "Margine: lijeva 2,5 cm, ostale 2 cm.",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
-        "note": "Mjere Katedre za preradu polimera. Za cijeli rad mjerodavan je odgovarajući predložak FSB-a po sekcijama."
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a.",
+        "scored": false
       },
       {
         "ruleId": "fsb-diplomski--page-numbers",
@@ -94,11 +101,13 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Obrojcavanje stranica, margine",
         "quote": "Stranice se mogu obrojčavati prema želji, a uobičajeno je na  dnu  stranice,",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-diplomski--citation-style",
@@ -306,6 +315,197 @@
         "scored": false,
         "verifiedBy": null,
         "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice, ne iz zasebne odredbe. Provjera 2026-12-20: ostaje nacrt (Izvor su upute Katedre za preradu polimera (FSB), ne opće FSB upute; opseg je preširok za profil cijelog fakulteta ili općeg rada.)."
+      },
+      {
+        "ruleId": "fsb-diplomski--font-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "font",
+        "value": [
+          "Times New Roman"
+        ],
+        "category": "format",
+        "label": "Vrsta slova",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-diplomski-2026",
+        "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml: docDefaults rFonts ascii i hAnsi \"Times New Roman\"; stil TEKST (bez basedOn) ne zadaje drugi font.",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "font-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-diplomskog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta). Odlomci osnovnog teksta u predlošku nemaju izravno zadan font."
+      },
+      {
+        "ruleId": "fsb-diplomski--font-size-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "font-size",
+        "value": [
+          12
+        ],
+        "category": "format",
+        "label": "Veličina slova",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-diplomski-2026",
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml, stil TEKST: sz 24 (24 polutočke = 12 pt).",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "font-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-diplomskog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta)."
+      },
+      {
+        "ruleId": "fsb-diplomski--line-spacing-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "line-spacing",
+        "value": 1.5,
+        "category": "format",
+        "label": "Prored",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-diplomski-2026",
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml, stil TEKST: spacing line 360, lineRule auto (1,5 redak).",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "line-spacing-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-diplomskog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta)."
+      },
+      {
+        "ruleId": "fsb-diplomski--justify-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "justify",
+        "value": true,
+        "category": "format",
+        "label": "Obostrano poravnanje",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-diplomski-2026",
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml, stil TEKST: jc both (obostrano poravnanje).",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "alignment-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-diplomskog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta)."
+      },
+      {
+        "ruleId": "fsb-diplomski--margins-predlozak-2026",
+        "modality": "recommendation",
+        "scope": "whole",
+        "modalitySource": "human",
+        "checkId": "margins",
+        "value": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5
+        },
+        "category": "format",
+        "label": "Margine teksta rada",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-diplomski-2026",
+        "sourcePage": "word/document.xml, sectPr",
+        "quote": "Obvezni predložak, word/document.xml, sekcije s tekstom rada: pgMar 1418 twipa sa svih strana (2,5 cm).",
+        "status": "advisory",
+        "scored": false,
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-diplomskog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta). DVOJBENO, zato bez bodova: predložak ima više različitih margina (dvije početne stranice 3 cm, stranica sa zadatkom oko 1 cm ili 2,5/1 cm, tekst 2,5 cm), a provjera uspoređuje sve sekcije s jednom vrijednošću pa bi kaznila rad pisan u samom predlošku."
+      },
+      {
+        "ruleId": "fsb-diplomski--page-numbers-predlozak-2026",
+        "modality": "recommendation",
+        "scope": "whole",
+        "modalitySource": "human",
+        "checkId": "page-numbers",
+        "value": true,
+        "category": "format",
+        "label": "Brojevi stranica",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-diplomski-2026",
+        "sourcePage": "word/footer1.xml; word/document.xml, pgNumType",
+        "quote": "Obvezni predložak: footer1.xml sadrži polje PAGE; pgNumType upperRoman start 1 prije teksta i start 1 na početku teksta.",
+        "status": "advisory",
+        "scored": false,
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-diplomskog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta). Nije vrijednost stila, zato savjet bez bodova."
       }
     ],
     "fsb-zavrsni": [
@@ -322,12 +522,14 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Fontovi",
         "quote": "Veličina fonta: 12 pt",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "recommendedFixerId": "font-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-zavrsni--font",
@@ -343,12 +545,14 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Fontovi",
         "quote": "Vrsta fonta: Times New Roman, Arial ili sl.",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "recommendedFixerId": "font-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-zavrsni--line-spacing",
@@ -361,12 +565,14 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Fontovi",
         "quote": "Prored (Line spacing): 1,5 lines",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "recommendedFixerId": "line-spacing-fixer",
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-zavrsni--margins",
@@ -384,12 +590,13 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Obrojcavanje stranica, margine",
         "quote": "Margine: lijeva 2,5 cm, ostale 2 cm.",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
         "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
-        "note": "Mjere Katedre za preradu polimera. Za cijeli rad mjerodavan je odgovarajući predložak FSB-a po sekcijama."
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a.",
+        "scored": false
       },
       {
         "ruleId": "fsb-zavrsni--page-numbers",
@@ -402,11 +609,13 @@
         "sourceId": "fsb-upute-radovi-2020",
         "sourcePage": "odjeljak Obrojcavanje stranica, margine",
         "quote": "Stranice se mogu obrojčavati prema želji, a uobičajeno je na  dnu  stranice,",
-        "status": "advisory",
+        "status": "retired",
         "lastVerified": "2026-07-02",
         "verifiedBy": "owner-bulk-approval",
         "reviewedBy": null,
-        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e"
+        "verifiedHash": "4f819abbde5b58cb7d1bec3dc7bded339c406ee93bb83bdbf8aafb2a4937f31e",
+        "scored": false,
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"): unos iz uputa jedne katedre zamijenjen je vrijednošću iz obveznog predloška FSB-a."
       },
       {
         "ruleId": "fsb-zavrsni--citation-style",
@@ -591,6 +800,197 @@
         "scored": false,
         "verifiedBy": null,
         "note": "nacrt pravila za pisanje, val 2, 2026-12-19; čeka potpis vlasnika. TUMACENJE: zahtjev proizlazi iz primjera navoda internetske stranice, ne iz zasebne odredbe. Provjera 2026-12-20: ostaje nacrt (Izvor su upute Katedre za preradu polimera (FSB), ne opće FSB upute; opseg je preširok za profil cijelog fakulteta ili općeg rada.)."
+      },
+      {
+        "ruleId": "fsb-zavrsni--font-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "font",
+        "value": [
+          "Times New Roman"
+        ],
+        "category": "format",
+        "label": "Vrsta slova",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-zavrsni-2026",
+        "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml: docDefaults rFonts ascii i hAnsi \"Times New Roman\"; stil TEKST (bez basedOn) ne zadaje drugi font.",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "font-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-zavrsnog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta). Odlomci osnovnog teksta u predlošku nemaju izravno zadan font."
+      },
+      {
+        "ruleId": "fsb-zavrsni--font-size-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "font-size",
+        "value": [
+          12
+        ],
+        "category": "format",
+        "label": "Veličina slova",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-zavrsni-2026",
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml, stil TEKST: sz 24 (24 polutočke = 12 pt).",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "font-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-zavrsnog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta)."
+      },
+      {
+        "ruleId": "fsb-zavrsni--line-spacing-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "line-spacing",
+        "value": 1.5,
+        "category": "format",
+        "label": "Prored",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-zavrsni-2026",
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml, stil TEKST: spacing line 360, lineRule auto (1,5 redak).",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "line-spacing-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-zavrsnog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta)."
+      },
+      {
+        "ruleId": "fsb-zavrsni--justify-predlozak-2026",
+        "modality": "obligation",
+        "scope": "body",
+        "modalitySource": "human",
+        "checkId": "justify",
+        "value": true,
+        "category": "format",
+        "label": "Obostrano poravnanje",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-zavrsni-2026",
+        "sourcePage": "word/styles.xml, stil TEKST",
+        "quote": "Obvezni predložak, word/styles.xml, stil TEKST: jc both (obostrano poravnanje).",
+        "status": "verified",
+        "scored": true,
+        "autoFixable": true,
+        "fixerId": "alignment-fixer",
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-zavrsnog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta)."
+      },
+      {
+        "ruleId": "fsb-zavrsni--margins-predlozak-2026",
+        "modality": "recommendation",
+        "scope": "whole",
+        "modalitySource": "human",
+        "checkId": "margins",
+        "value": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5
+        },
+        "category": "format",
+        "label": "Margine teksta rada",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-zavrsni-2026",
+        "sourcePage": "word/document.xml, sectPr",
+        "quote": "Obvezni predložak, word/document.xml, sekcije s tekstom rada: pgMar 1418 twipa sa svih strana (2,5 cm).",
+        "status": "advisory",
+        "scored": false,
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-zavrsnog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta). DVOJBENO, zato bez bodova: predložak ima više različitih margina (dvije početne stranice 3 cm, stranica sa zadatkom oko 1 cm ili 2,5/1 cm, tekst 2,5 cm), a provjera uspoređuje sve sekcije s jednom vrijednošću pa bi kaznila rad pisan u samom predlošku."
+      },
+      {
+        "ruleId": "fsb-zavrsni--page-numbers-predlozak-2026",
+        "modality": "recommendation",
+        "scope": "whole",
+        "modalitySource": "human",
+        "checkId": "page-numbers",
+        "value": true,
+        "category": "format",
+        "label": "Brojevi stranica",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "fsb-predlozak-zavrsni-2026",
+        "sourcePage": "word/footer1.xml; word/document.xml, pgNumType",
+        "quote": "Obvezni predložak: footer1.xml sadrži polje PAGE; pgNumType upperRoman start 1 prije teksta i start 1 na početku teksta.",
+        "status": "advisory",
+        "scored": false,
+        "additionalSources": [
+          {
+            "sourceId": "fsb-upute-izrada-zavrsnog",
+            "sourcePage": "PDF str. 2",
+            "quote": "Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici."
+          }
+        ],
+        "verifiedHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"može, promijeni bodovanje, a FER ostavi na savjetima\"); vlasnik je odobrio promjenu, nije pojedinačno čitao predložak. Citat opisuje XML predloška (nije tekst dokumenta). Nije vrijednost stila, zato savjet bez bodova."
       }
     ]
   },

@@ -5313,6 +5313,19 @@
     "note": "Tekstni PDF, 2 str., nedatiran. Fakultetske (ne katedarske) upute objavljene uz Pravilnik o zavrsnim i diplomskim radovima (2018, cl. predlozak s uputama kao sastavni dio). \"Za pisanje Zavrsnog rada obvezno koristiti predlozak\"; vrijednosti fonta, margina i prored nisu u tekstu nego u predlosku (Predlozak_zavrsni.docx), pa se ne drafta. Sadrzi popis obveznih cjelina i numericko citiranje po redu pojavljivanja. authority general."
   },
   {
+    "id": "fsb-predlozak-zavrsni-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje završnog rada (FSB, 2026)",
+    "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_zavrsni.docx",
+    "publisher": "Fakultet strojarstva i brodogradnje Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/fsb/fsb-predlozak-zavrsni-2026.docx",
+    "snapshotHash": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Preuzeto sa stranice Planovi obrane završnih i diplomskih ispita (fsb.unizg.hr, alias=diplomski_ispiti). Dokument je zadnji put mijenjan 2026-05-22. Predložak je obvezan prema izvoru fsb-upute-izrada-zavrsnog: \"Za pisanje Završnog rada obvezno koristiti predložak koji se može naći na stranici.\""
+  },
+  {
     "id": "fsb-upute-izrada-diplomskog",
     "kind": "guidelines",
     "title": "Upute za izradu Diplomskog rada (FSB, Planovi obrane zavrsnih i diplomskih ispita)",
@@ -5324,6 +5337,19 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "Tekstni PDF, 2 str., nedatiran. Kao upute za zavrsni rad, uz \"Diplomski rad mora sadrzavati najmanje 50 stranica\". Predlozak: Predlozak_za_diplomski.docx na istoj stranici. authority general."
+  },
+  {
+    "id": "fsb-predlozak-diplomski-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje diplomskog rada (FSB, 2026)",
+    "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Predlozak_za_diplomski.docx",
+    "publisher": "Fakultet strojarstva i brodogradnje Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/fsb/fsb-predlozak-diplomski-2026.docx",
+    "snapshotHash": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Preuzeto sa stranice Planovi obrane završnih i diplomskih ispita (fsb.unizg.hr, alias=diplomski_ispiti). Dokument je zadnji put mijenjan 2026-05-22. Predložak je obvezan prema izvoru fsb-upute-izrada-diplomskog: \"Za pisanje Diplomskog rada obvezno koristiti predložak koji se može naći na stranici.\" Upute za izradu diplomskog rada vode na drugu kopiju predloška (597/2026/Obrane_diplomskih_web/Predlozak_diplomski.docx, sha256 6747c9fd...9526); stilovi, zadane postavke i margine svih sekcija u obje su kopije isti (usporedba 2026-12-24)."
   },
   {
     "id": "vuka-pravilnik-zavrsni-diplomski-2025",

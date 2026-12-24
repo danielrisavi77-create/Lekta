@@ -95,9 +95,9 @@ describe('sažeci', () => {
 describe('slike, tablice i izvori', () => {
   const figures = 'Naslovi slika i grafikona';
   it.each<[string, ParaSpec[], string]>([
-    ['potpis i obrazac ispred uvoda', [...COVER, image, p('Potpis studenta'), h('1. Uvod'), p(TEXT), image, p('Slika 1. Otok')], '1 grafičkih elemenata · 1 '],
-    ['dvije slike, jedan natpis', [h('1. Uvod'), image, image, p('Slika 1 i 2. Otok'), p(TEXT), image, p('Slika 3. Brod')], '2 grafičkih elemenata · 2 '],
-    ['prelomljena stavka popisa slika nije natpis', [h('1. Uvod'), image, p('Slika 1. Otok'), h('Popis slika'), p('Slika 1. Otok s vrlo dugim'), p('nazivom ..... 3'), p('Slika 2. Brod ..... 4')], '1 grafičkih elemenata · 1 '],
+    ['potpis i obrazac ispred uvoda', [...COVER, image, p('Potpis studenta'), h('1. Uvod'), p(TEXT), image, p('Slika 1. Otok')], '1 grafički element · 1 '],
+    ['dvije slike, jedan natpis', [h('1. Uvod'), image, image, p('Slika 1 i 2. Otok'), p(TEXT), image, p('Slika 3. Brod')], '2 grafička elementa · 2 '],
+    ['prelomljena stavka popisa slika nije natpis', [h('1. Uvod'), image, p('Slika 1. Otok'), h('Popis slika'), p('Slika 1. Otok s vrlo dugim'), p('nazivom ..... 3'), p('Slika 2. Brod ..... 4')], '1 grafički element · 1 '],
   ])('%s', async (_name, body, detail) => {
     const check = (await run(body))(figures);
     expect(check).toMatchObject({ status: 'pass' });
@@ -117,7 +117,7 @@ describe('slike, tablice i izvori', () => {
       expect(await sources(image, p(caption), p(TEXT)), caption).toMatchObject({ status: 'pass' });
     }
     expect(await sources(p('Tablica 1. Snage (izrada autora)'), table, p(TEXT), image, p('Slika 1. Otok'), p(TEXT)))
-      .toMatchObject({ status: 'warn', detail: '1 oznaka Izvor/Source za 2 elemenata', issue: { paragraphs: [5] } });
+      .toMatchObject({ status: 'warn', detail: '1 oznaka Izvor/Source za 2 elementa', issue: { paragraphs: [5] } });
     expect(await sources(image, p('Slika 1. Izvor energije na otoku'), p(TEXT))).toMatchObject({ status: 'warn' });
   });
   it('natpis s izvorom i redak ispod njega jedan su izvor', () => {

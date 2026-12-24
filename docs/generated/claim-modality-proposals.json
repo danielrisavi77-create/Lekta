@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4010,
-  "units": 2743,
+  "rules": 4018,
+  "units": 2751,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -34656,6 +34656,246 @@
         "count": 1,
         "sources": [
           "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-diplomski-2026",
+      "checkId": "font",
+      "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Obvezni predložak, word/styles.xml: docDefaults rFonts ascii i hAnsi \"Times New Roman\"; stil TEKST (bez basedOn) ne zadaje drugi font.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-diplomski"
+      ],
+      "ruleIds": [
+        "fsb-diplomski--font-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-diplomski-2026",
+      "checkId": "font-size",
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "value": [
+        12
+      ],
+      "quote": "Obvezni predložak, word/styles.xml, stil TEKST: sz 24 (24 polutočke = 12 pt).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-diplomski"
+      ],
+      "ruleIds": [
+        "fsb-diplomski--font-size-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-diplomski-2026",
+      "checkId": "justify",
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "value": true,
+      "quote": "Obvezni predložak, word/styles.xml, stil TEKST: jc both (obostrano poravnanje).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-diplomski"
+      ],
+      "ruleIds": [
+        "fsb-diplomski--justify-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-diplomski-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "value": 1.5,
+      "quote": "Obvezni predložak, word/styles.xml, stil TEKST: spacing line 360, lineRule auto (1,5 redak).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-diplomski"
+      ],
+      "ruleIds": [
+        "fsb-diplomski--line-spacing-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-zavrsni-2026",
+      "checkId": "font",
+      "sourcePage": "word/styles.xml, docDefaults i stil TEKST",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Obvezni predložak, word/styles.xml: docDefaults rFonts ascii i hAnsi \"Times New Roman\"; stil TEKST (bez basedOn) ne zadaje drugi font.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-zavrsni"
+      ],
+      "ruleIds": [
+        "fsb-zavrsni--font-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-zavrsni-2026",
+      "checkId": "font-size",
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "value": [
+        12
+      ],
+      "quote": "Obvezni predložak, word/styles.xml, stil TEKST: sz 24 (24 polutočke = 12 pt).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-zavrsni"
+      ],
+      "ruleIds": [
+        "fsb-zavrsni--font-size-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-zavrsni-2026",
+      "checkId": "justify",
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "value": true,
+      "quote": "Obvezni predložak, word/styles.xml, stil TEKST: jc both (obostrano poravnanje).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-zavrsni"
+      ],
+      "ruleIds": [
+        "fsb-zavrsni--justify-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fsb-predlozak-zavrsni-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "word/styles.xml, stil TEKST",
+      "value": 1.5,
+      "quote": "Obvezni predložak, word/styles.xml, stil TEKST: spacing line 360, lineRule auto (1,5 redak).",
+      "ruleCount": 1,
+      "profileIds": [
+        "fsb-zavrsni"
+      ],
+      "ruleIds": [
+        "fsb-zavrsni--line-spacing-predlozak-2026"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
