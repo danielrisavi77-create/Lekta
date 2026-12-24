@@ -17,6 +17,7 @@ import { atParagraphs, issue, MAX_ISSUE_PARAGRAPHS, type Issue } from '../src/sc
 import { buildReportRequest } from '../src/report/report';
 import { sanitizeAnalyticsEventData } from '../src/analytics/event-sanitizer';
 import { toSharedLektaResult } from '../src/integration/lekta-result-adapter';
+import { buildFindingViewModels } from '../src/ui/finding-view-model';
 
 interface Shown { index: number; text: string; cell?: unknown; markers?: Array<{ id: number }>; images?: unknown }
 
@@ -203,6 +204,13 @@ describe('mjesto nalaza je odlomak s kvarom', () => {
     expect(paragraphs).toEqual([...new Set(paragraphs)].sort((a, b) => a - b));
     // Popis nalaza nosi isto polje kao provjera (isti nalaz, dva puta do korisnika).
     expect(result.issues.find((i: Issue) => i.title === check.issue.title)?.paragraphs).toEqual(paragraphs);
+    // Skok sa sucelja: kartica vodi na odlomak cijeli TEKST kojeg nosi kvar, uz broj ostalih.
+    const scope = buildFindingViewModels(result).find((f) => f.title === check.issue.title)!.scope;
+    expect(scope.kind).toBe('anchor');
+    if (scope.kind === 'anchor' && scope.footnoteId == null) {
+      expect(c.defect(shown[scope.paragraphIndex - 1], shown)).toBe(true);
+      expect(1 + (scope.others ?? 0)).toBe(paragraphs!.length);
+    }
     // Negativna kontrola: osnova pomaknuta za jedan, u oba smjera.
     for (const shift of [-1, 1]) expect(problems(paragraphs!.map((n) => n + shift), shown, c.defect)).not.toEqual([]);
   });

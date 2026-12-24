@@ -21,9 +21,10 @@ import { stableCheckId } from '../scoring/check-id-registry';
 import {
   collectPreviewFlags,
   collectIssueAnchors,
+  REF_SOURCE_BY_CHECK_ID,
+  withoutCovered,
   collectFootnoteAnchors,
   type PreviewFlag,
-  type PreviewFlagSource,
 } from '../preview/preview-anchors';
 
 export type { Fixability };
@@ -67,13 +68,6 @@ export interface TriageModel {
   counts: TriageCounts;
 }
 
-/** Stabilni checkId -> izvor strukturiranih preview flagova (za precizne lokacije). */
-const REF_SOURCE_BY_CHECK_ID: Record<string, PreviewFlagSource> = {
-  'citation.author-year.missing-reference': 'reference-missing',
-  'reference.uncited': 'reference-uncited',
-  'reference.completeness': 'reference-incomplete',
-};
-
 const DIACRITICS: Record<string, string> = { č: 'c', ć: 'c', š: 's', ž: 'z', đ: 'd', Č: 'c', Ć: 'c', Š: 's', Ž: 'z', Đ: 'd' };
 function slug(s: string): string {
   return (s || '')
@@ -114,12 +108,13 @@ function isFinding(check: Check): boolean {
 /** Skupi lokacije za jedan nalaz: iz vlastitog issue opisa (odlomak/bilj.) + strukturirani ref flagovi. */
 function locationsFor(check: Check, detailFlags: PreviewFlag[]): TriageLocation[] {
   const flags: PreviewFlag[] = [];
+  const refSource = REF_SOURCE_BY_CHECK_ID[check.id ?? stableCheckId(check.title) ?? ''];
+  const structured = refSource ? detailFlags.filter((f) => f.source === refSource) : [];
   if (check.issue) {
-    flags.push(...collectIssueAnchors([check.issue]));
+    flags.push(...withoutCovered(collectIssueAnchors([check.issue]), structured));
     flags.push(...collectFootnoteAnchors([check.issue]));
   }
-  const refSource = REF_SOURCE_BY_CHECK_ID[check.id ?? stableCheckId(check.title) ?? ''];
-  if (refSource) flags.push(...detailFlags.filter((f) => f.source === refSource));
+  flags.push(...structured);
 
   const seen = new Set<string>();
   const out: TriageLocation[] = [];

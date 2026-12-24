@@ -22,6 +22,7 @@ import {
   KIND_HOMOGLIF_CIRILICA,
   KIND_LABELS_HR as TYPO_LABELS,
 } from '../tools/typo-lint';
+import { paragraphList } from '../scoring/checks';
 import {
   KIND_DUGA_RECENICA,
   KIND_OD_STRANE,
@@ -332,26 +333,32 @@ function normSeverity(s: unknown): PreviewSeverity {
   return s === 'error' || s === 'warning' || s === 'info' ? s : 'warning';
 }
 
+/** Parovi (odlomak, isjecak) koje opis nalaza imenuje kao "odlomak N" ili "odlomak N: <tekst>". */
+function anchorsInDetail(detail: string): Array<[number, string]> {
+  return [...detail.matchAll(ISSUE_ANCHOR_RE)]
+    .map((m): [number, string] => [Number(m[1]), trimExcerpt(m[2] ?? '')])
+    .filter(([p]) => Number.isInteger(p) && p >= 1);
+}
+
 /**
- * Usidri nalaze (Issue) koji vec nose redni broj odlomka u opisu ("odlomak N" ili
- * "odlomak N: <tekst>"): preskakanja naslova, numeriranje i oblikovanje naslova, rucno
- * oblikovani naslovi, dubina numeriranja, izravni citati bez lokatora, mrezni izvori bez
- * datuma pristupa, neispravne poveznice. Kategorija 'formatting' se NAMJERNO preskace:
- * font, margine, prored i razmaci su svojstva cijelog dokumenta i prikazuju se u globalnoj
- * legendi (renderPreviewSide), ne kao inline oznaka na jednom mjestu.
+ * Usidri nalaze (Issue) na odlomke. Izvor je strukturirano polje `issue.paragraphs` (DAN-1653);
+ * opis se tada cita samo za isjecak uz ISTI odlomak. Nalaz bez polja cita se iz opisa kao prije,
+ * a kategorija 'formatting' se ondje NAMJERNO preskace: bez popisa mjesta font, margine i prored
+ * su svojstva cijelog dokumenta (renderPreviewSide), ne oznaka na jednom mjestu.
  */
 export function collectIssueAnchors(issues: any[]): PreviewFlag[] {
   const flags: PreviewFlag[] = [];
   for (const it of issues ?? []) {
-    if (!it || typeof it.detail !== 'string' || it.category === 'formatting') continue;
-    ISSUE_ANCHOR_RE.lastIndex = 0;
-    let m: RegExpExecArray | null;
-    while ((m = ISSUE_ANCHOR_RE.exec(it.detail))) {
-      const p = Number(m[1]);
-      if (!Number.isInteger(p) || p < 1) continue;
+    if (!it) continue;
+    const named = anchorsInDetail(typeof it.detail === 'string' ? it.detail : '');
+    const listed = paragraphList(Array.isArray(it.paragraphs) ? it.paragraphs : []);
+    const places: Array<[number, string]> = listed.length
+      ? listed.map((p) => [p, named.find(([n, ex]) => n === p && ex)?.[1] ?? ''])
+      : it.category === 'formatting' ? [] : named;
+    for (const [paragraphIndex, excerpt] of places) {
       flags.push({
-        paragraphIndex: p,
-        excerpt: trimExcerpt(m[2] ?? ''),
+        paragraphIndex,
+        excerpt,
         severity: normSeverity(it.severity),
         kind: String(it.category ?? 'nalaz'),
         title: String(it.title ?? 'Nalaz'),
@@ -360,6 +367,22 @@ export function collectIssueAnchors(issues: any[]): PreviewFlag[] {
     }
   }
   return flags;
+}
+
+/** Stabilni checkId -> izvor strukturiranih preview flagova (za precizne lokacije). */
+export const REF_SOURCE_BY_CHECK_ID: Readonly<Record<string, PreviewFlagSource>> = {
+  'citation.author-year.missing-reference': 'reference-missing',
+  'reference.uncited': 'reference-uncited',
+  'reference.completeness': 'reference-incomplete',
+};
+
+/**
+ * Isti odlomak i isti nalaz jednom: oznaka iz opisa bez isjecka otpada kad strukturirani izvor
+ * iste provjere vec oznacava taj odlomak (i nosi isjecak).
+ */
+export function withoutCovered(anchors: readonly PreviewFlag[], structured: readonly PreviewFlag[]): PreviewFlag[] {
+  const covered = new Set(structured.map((f) => f.paragraphIndex));
+  return anchors.filter((f) => f.footnoteId != null || f.excerpt !== '' || !covered.has(f.paragraphIndex));
 }
 
 // "bilj. N" (oznaka fusnote u opisu nalaza pravnog enginea i oblikovanja oznaka fusnota).
@@ -465,9 +488,18 @@ export function collectAllPreviewFlags(
   result: any,
   existence?: ExistenceVerdictInput[] | null,
 ): PreviewFlag[] {
+  const structured = collectPreviewFlags(result?.details);
+  const sourceByTitle = new Map<string, PreviewFlagSource>();
+  for (const c of result?.checks ?? []) {
+    const source = REF_SOURCE_BY_CHECK_ID[c?.id];
+    if (source && c.issue) sourceByTitle.set(c.issue.title, source);
+  }
   const merged = [
-    ...collectPreviewFlags(result?.details),
-    ...collectIssueAnchors(result?.issues),
+    ...structured,
+    ...(result?.issues ?? []).flatMap((it: any) => {
+      const source = sourceByTitle.get(it?.title);
+      return withoutCovered(collectIssueAnchors([it]), source ? structured.filter((f) => f.source === source) : []);
+    }),
     ...collectFootnoteAnchors(result?.issues),
     ...collectExistenceFlags(existence),
   ];
