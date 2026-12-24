@@ -275,15 +275,19 @@ u kojima je svaki dio izostavljen, ispred uvoda ili iza literature:
                                  prije nego neki od njih dobije `required-section-rules`.
     fixture, vlastiti profil     0
 
-**Prednji dijelovi idu ispred uvoda i kad ih izvor trazi na kraju (mehanizam gotov 2026-12-24; FPZG podatak
-OTVOREN):** u radu koji ima samo uvod to je bilo 26 ponuda u 14 profila, protivno citatu vlastitog pravila. Stranu
+**Prednji dijelovi idu ispred uvoda i kad ih izvor trazi na kraju (mehanizam i podatak gotovi 2026-12-24):** u
+radu koji ima samo uvod to je bilo 26 ponuda u 14 profila, protivno citatu vlastitog pravila. Stranu
 sada daje neobavezan `place` u vrijednosti pravila `required-section-rules`: `end` (kraj rada) ili
 `before-references` (izmedju zakljucka i literature; bez istovrsnog susjeda ondje se ne nudi, uz razlog). Bez
 zapisa vrijedi uvod, kao dosad. Susjed vrijedi samo s istim zapisom i sa svoje strane uvoda, pa dio s kraja ne ide
 ni ispred literature uz "Popis slika" (dotad je isao, i to je ranije pogresno zapisano kao dobro mjesto).
 Podatak imaju `ffzg-arheologija-graduate`, `ffzg-povijest-umjetnosti-diplomski`, `ffzg-sociologija-diplomski` i
-`unizd-tko-diplomski`. Deset FPZG profila (20 ponuda) ceka unos: "Na samom kraju rada potrebno je napisati njegov
-sazetak", dakle `end` za `summary-hr`, `keywords-hr`, `abstract` i `keywords-en`. Na zivom posluzitelju vrijedi tek
+`unizd-tko-diplomski` te, uz dopustenje vlasnika 2026-12-24, deset FPZG profila (`end` za `summary-hr`,
+`keywords-hr`, `abstract` i `keywords-en`; profil sazetak i kljucne rijeci drzi pod zadnja dva kljuca). Dokaz su Upute,
+str. 9 (redoslijed "8. Popis literature", "9. Prilozi (ako postoje)", "10. Sažetak i ključne riječi", izricito za
+diplomski i zavrsni specijalisticki rad) i str. 19 ("Na samom kraju rada potrebno je napisati njegov sažetak"). Za
+dva zavrsna profila vrijedi str. 19 uz opcu klauzulu str. 6. Pravilnik za politologiju iz 2022. (cl. 9) sazetak uopce ne
+navodi, pa o mjestu ne govori nista. Na zivom posluzitelju vrijedi tek
 nakon deploya `data/generated/profile-rules-server.json`. Gard: `tests/section-places.test.ts`, mutacije u
 `tests/gate-mutations-repair-strana-umetanja.test.ts`, strana po profilu u `tests/repair-closed-loop.test.ts`. U Wordu
 NIJE provjereno.

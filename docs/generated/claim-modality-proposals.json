@@ -33669,6 +33669,12 @@
       "checkId": "required-section-rules",
       "sourcePage": "str. 9, 16, 19 (STRUKTURA RADA, izjava o autorstvu, sazetak i kljucne rijeci)",
       "value": {
+        "place": {
+          "summary-hr": "end",
+          "keywords-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "originality-statement",
           "summary-hr",
@@ -33723,6 +33729,12 @@
       "checkId": "required-section-rules",
       "sourcePage": "str. 6 (opca klauzula: svih vrsta proze, sve razine studija) i str. 9, 16, 19 (STRUKTURA RADA, izjava o autorstvu, sazetak i kljucne rijeci)",
       "value": {
+        "place": {
+          "summary-hr": "end",
+          "keywords-hr": "end",
+          "abstract": "end",
+          "keywords-en": "end"
+        },
         "order": [
           "originality-statement",
           "summary-hr",

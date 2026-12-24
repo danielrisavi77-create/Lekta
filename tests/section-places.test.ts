@@ -61,9 +61,42 @@ describe('Strana umetanja obveznog dijela', () => {
     expect(await delivered(CORE, { ...resolveProfile(id), ...sectionInsertRules(id) }, id)).toEqual({ after: [...CORE, ...atEnd], withheld });
   });
 
+  // Upute FPZG, str. 9: "8. Popis literature", "9. Prilozi (ako postoje)", "10. Sažetak i ključne riječi"; str. 19: "Na samom
+  // kraju rada potrebno je napisati njegov sažetak". Profil te dijelove drzi pod kljucevima `abstract` i `keywords`.
+  it.each([
+    'politologija-zavrsni', 'politologija-diplomski', 'novinarstvo-zavrsni-tekst', 'novinarstvo-diplomski', 'nacionalna-sigurnost-diplomski',
+    'specijalisticki-odnosi-s-javnoscu', 'specijalisticki-prilagodba-eu', 'specijalisticki-sigurnosna-politika-rh',
+    'specijalisticki-vanjska-politika-diplomacija', 'mes-master-thesis',
+  ])('fpzg-%s: sazetak i kljucne rijeci idu na kraj rada, iza literature i priloga', async (name) => {
+    const id = `fpzg-${name}`;
+    const profile = { ...resolveProfile(id), ...sectionInsertRules(id) };
+    const back = ['sažetak / abstract', 'ključne riječi / keywords'];
+    expect(await delivered(CORE, profile, id)).toEqual({ after: [...CORE, ...back], withheld: [] });
+    const appended = [...CORE, 'Prilozi', T];
+    expect(await delivered(appended, profile, id)).toEqual({ after: [...appended, ...back], withheld: [] });
+    // Rad koji dijelove vec ima, sprijeda ili na kraju, ne dobiva ponudu.
+    const own = ['Sažetak', T, 'Ključne riječi', T];
+    for (const texts of [[...CORE, ...own], ['Izmisljeni rad', ...own, ...CORE.slice(1)]]) expect(await delivered(texts, profile, id)).toEqual({ after: texts, withheld: [] });
+    // Negativna kontrola: isti profil bez zapisa o mjestu i dalje umece ispred uvoda.
+    expect((await delivered(CORE, { ...profile, sectionPlaces: undefined }, id)).after).toEqual(['Izmisljeni rad', ...back, ...CORE.slice(1)]);
+  });
+
+  it('FPZG profil bez zapisa o mjestu ostaje kako je bio', async () => {
+    const id = 'fpzg-doktorski-politologija';
+    expect(sectionInsertRules(id).sectionPlaces).toBeUndefined();
+    expect((await delivered(CORE, { ...resolveProfile(id), ...sectionInsertRules(id) }, id)).after).toEqual(['Izmisljeni rad', 'sažetak / abstract', 'ključne riječi / keywords', ...CORE.slice(1)]);
+  });
+
   it('svaki zapis o mjestu dokazuje citat istog pravila', () => {
     const fold = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
     const stems: Record<string, string> = { 'summary-hr': 'saz|summary', abstract: 'abstract|summary|stranom jeziku', 'keywords-hr': 'kljucn', 'keywords-en': 'key words', 'figure-list': 'popis slik', 'abbreviation-list': 'popis kratic' };
+    // Profil smije hrvatski dio drzati pod engleskim kljucem ("sažetak / abstract"); tada ga dokazuje i hrvatski naziv.
+    const shared: Record<string, [key: string, term: string, stem: string]> = { abstract: ['abstract', 'sazetak', 'saz'], 'keywords-en': ['keywords', 'kljucne rijeci', 'kljucn'] };
+    const stemOf = (entries: typeof VERIFIED_PROFILES_WITH_DRAFTS[number]['ruleEntries'], kind: string) => {
+      const [key, term, stem] = shared[kind] ?? [];
+      const sections = (entries ?? []).filter((e) => e.checkId === 'required-sections').flatMap((e) => e.value as Array<{ key: string; terms?: string[] }>);
+      return [stems[kind] ?? '$^', ...(stem && sections.some((s) => s.key === key && s.terms?.includes(term!)) ? [stem] : [])].join('|');
+    };
     const problems: string[] = [];
     let checked = 0;
     for (const profile of VERIFIED_PROFILES_WITH_DRAFTS) for (const entry of profile.ruleEntries ?? []) {
@@ -71,7 +104,7 @@ describe('Strana umetanja obveznog dijela', () => {
       for (const [kind, where] of Object.entries(place ?? {})) {
         checked += 1;
         const quote = fold(entry.quote ?? '');
-        const at = [...quote.matchAll(new RegExp(stems[kind] ?? '$^', 'g'))].map((m) => m.index);
+        const at = [...quote.matchAll(new RegExp(stemOf(profile.ruleEntries, kind), 'g'))].map((m) => m.index);
         const refs = quote.lastIndexOf('literatur');
         const stated = /na (?:samom )?kraju rada/.exec(quote)?.index ?? -1;
         const proven = where === 'end'
@@ -80,7 +113,7 @@ describe('Strana umetanja obveznog dijela', () => {
         if (!proven) problems.push(`${profile.id}: ${kind} ${where}`);
       }
     }
-    expect(checked).toBeGreaterThanOrEqual(12);
+    expect(checked).toBeGreaterThanOrEqual(52);
     expect(problems).toEqual([]);
   });
 
