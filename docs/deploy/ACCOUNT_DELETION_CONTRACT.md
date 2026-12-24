@@ -46,6 +46,7 @@ uspjeha vraca pohranjeni ishod (`replayed: true`). Pozivi istog korisnika serija
 | entitlements, manual_orders, checkout_consents | arhivirano u finalize; redak brise kaskada iz auth.users u koraku d) |
 | guarantee_claims | arhivirano (bez evidence_path); otvoren (pending) zahtjev blokira brisanje; redak brise kaskada iz auth.users |
 | katedra_pass_refunds, withdrawal_requests, katedra_withdrawal_reservations (0221 do 0223) | povrat koji nije `succeeded` blokira (billing_unreconciled), nerijesen raskid blokira (manual_review_required); povrati i rijeseni raskidi arhivirani bez e-maila, razloga i reference, pa obrisano u finalize |
+| agent_payload_manifests, agent_payload_upload_intents, agent_material_run_lineage, agent_provider_executions (0224, 0228) | finalize prvo provjeri da u Storageu nema datoteka, zatim potvrdi preostale retke i sve obrise |
 | admin_users, partner_accounts | blokira (manual_review_required): ODLUKA VLASNIKA |
 | repair_inflight, repair_attempt_log | bili MISSING (nemaju FK na auth.users): sada izravno brisanje u finalize |
 | document_slots, report_generations, coupon_grants, rulebook_submissions, referral_codes, preflight_checks, repair_jobs, repair_local_jobs, integrity_checks, bonus_outbox, corpus_contributions, deadline_subscriptions, user_notification_preferences | kaskada iz auth.users (on delete cascade) u koraku d); complete provjerava iz kataloga da nista ne ostane |

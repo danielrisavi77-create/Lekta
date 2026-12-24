@@ -155,7 +155,8 @@ nastali.
 Izmjereno 2026-09-19: repozitorij je imao `0104_repair_local_claims`,
 `0105_repair_local_lifecycle` i `0106_repair_local_claim_recovery`, a staging verzije `0104`
 do `0114` (`agent_snapshot_privacy_and_cleanup` ... `agent_provider_execution_recovery`),
-dakle sudar na sve tri. Produkcija `zrrjttizjyfcxmcpgzml` nema nijednu od tih sest, pa je
+dakle sudar na sve tri. Tvrdnja da ih produkcija `zrrjttizjyfcxmcpgzml` nema vise ne vrijedi:
+2026-12-24 ima svih jedanaest Katedrinih (odjeljak o 0218 do 0228 na kraju). Tada je
 prenumeriranje u `0200`, `0201` i `0202` provedeno kao cisti rename u repozitoriju, bez
 ijedne promjene SQL sadrzaja i bez diranja zive baze.
 
@@ -176,7 +177,8 @@ raspon 0086 do 0103, sto je ukupno 21 verzija. Staging uz to ima 11 verzija koji
 repozitoriju uopce nema: 0104 do 0114, sto su migracije Katedra agent i billing sustava iz
 drugog repozitorija. Produkcija ima svih 103 verzije iz ovog repozitorija, plus jos 4 s
 timestamp identitetom (20260830005406, 20260830195311, 20260830195452, 20260830195905), sto
-je takodjer Katedra sprint.
+je takodjer Katedra sprint. (Stanje iz 2026-09-13; produkcija od tada ima i 0104 do 0114 te 0200 do 0214.
+Cetiri datumske migracije stvaraju `sprint_*` i `stavka_*` objekte, koje Katedrini RPC-i ne koriste.)
 
 Napomena o imenu: produkcija nosi verzije 0058 do 0060, 0063 i 0066 pod imenima koja pocinju s
 "Lekta: ...", jer su povijesno primijenjene kroz `apply_migration`. Zbog toga usporedba po
@@ -318,3 +320,74 @@ i o tome javi `notice`.
 Neovisno o tome: kljuc koji je bio tvrdo upisan u 0059 ostaje u povijesti repozitorija i treba ga
 smatrati kompromitiranim. Rotacija `REMINDER_CRON_SECRET` (Edge tajna + vault tajna u istom potezu)
 je posao vlasnika i nije dio ove izmjene.
+
+## Primjena 0215 do 0228 na produkciju (mjereno 2026-12-24, samo citanje)
+
+**Stanje produkcije `zrrjttizjyfcxmcpgzml`:** 131 verzija, zadnja iz repozitorija je `0214`. Samo u bazi postoje
+`0104` do `0114` (Katedrin agent i naplata, PR #57; tekst u dnevniku jednak je tekstu iz grane) i
+`20260830005406`, `20260830195311`, `20260830195452`, `20260830195905`. Nedostaju `0215`, `0216`, `0217` i `0218` do
+`0228`. Statistika tablica pokazuje 0 redaka u `agent_*`, `entitlements`, `katedra_billing_attempts`,
+`katedra_request_reservations`, `katedra_project_locks` i `katedra_pass_refunds`.
+
+`0218` do `0228` polaze od obaju stanja, s migracijama `0104` do `0114` i bez njih, i zavrsavaju na istom
+katalogu. Dokaz su `tests/katedra-rpc-sql.test.ts` i `db-smoke.yml`; tekst iz #57 je u
+`tests/fixtures/katedra-produkcija/` i sluzi samo testu. **Ne kopiraj ga u `supabase/migrations/`.**
+
+### Prije
+
+1. Procitaj stanje (samo SELECT). Ocekuje se `0214 | 131`, i `t` u trecem stupcu. Drugaciji odgovor znaci da se
+   produkcija promijenila nakon ovog mjerenja: stani i izmjeri ponovno.
+
+       select max(version) filter (where length(version) = 4), count(*),
+              to_regclass('public.agent_provider_executions') is not null
+       from supabase_migrations.schema_migrations;
+
+2. Naplata u tijeku. Oba broja trebaju biti 0; ako nisu, zapisi ih i usporedi nakon primjene.
+
+       select (select count(*) from public.katedra_billing_attempts where status <> 'settled'),
+              (select count(*) from public.katedra_request_reservations where status = 'reserved');
+
+3. Napravi sigurnosnu kopiju baze. Povrat nize racuna na nju.
+
+### Primjena (pokrece samo vlasnik)
+
+Iz cistog stabla spojenog mastera, s CLI-jem povezanim na produkciju:
+
+    for v in 0104 0105 0106 0107 0108 0109 0110 0111 0112 0113 0114 \
+             20260830005406 20260830195311 20260830195452 20260830195905; do
+      : > "supabase/migrations/${v}_privremeno_samo_u_bazi.sql"
+    done
+    supabase db push --include-all --dry-run
+
+Popis mora imati tocno 14 datoteka, `0215` do `0228`, i nijednu `privremeno_samo_u_bazi`. Ako je
+drugaciji, stani. Zatim:
+
+    supabase db push --include-all
+    rm supabase/migrations/*_privremeno_samo_u_bazi.sql
+
+Bez praznih datoteka CLI odbija push i predlaze `migration repair --status reverted`. Ne pokreci to: brise retke
+iz dnevnika. Bez `--include-all` push se takoder zaustavlja jer su datumske verzije novije.
+
+Upozorenje `SET LOCAL can only be used in transaction blocks` je ocekivano i bezopasno: cekanje na brave je svejedno
+ograniceno, a migracija koja padne ne ostavlja nista (oboje provjereno lokalno).
+
+### Kako prepoznati uspjeh
+
+- `supabase db push --include-all --dry-run` (s praznim datotekama) javlja da je baza azurna.
+- Prvi upit iznad vraca `0228 | 145 | t`.
+- Ovaj upit vraca `1 | t | f`:
+
+      select (select count(*) from cron.job where jobname = 'katedra-close-stale-pending'),
+             to_regprocedure('public.reserve_material_payload(uuid,uuid,uuid,uuid,text)') is not null,
+             has_function_privilege('anon', 'public.reconcile_katedra_billing(text)', 'execute');
+
+Nakon toga jos treba objaviti Edge funkciju `cleanup-katedra-payloads` i zakazati je prema zaglavlju `0225`. Do tada
+se istekle i povucene kopije ne brisu fizicki, iako im je pristup zatvoren.
+
+### Ako nesto pode po zlu
+
+- **Pad usred niza:** migracija koja je pala ponistena je cijela, ranije ostaju. Procitaj gresku, popravi uzrok i
+  ponovi isti push; svaka od `0218` do `0228` smije se ponoviti. Greska `lock timeout` znaci da je netko drzao
+  tablicu: samo ponovi.
+- **Povrat nakon uspjeha:** nema povratnih migracija. Ispravak ide novom migracijom, a potpuni povrat samo iz
+  sigurnosne kopije. Brisanje redaka iz `schema_migrations` ne vraca shemu.
