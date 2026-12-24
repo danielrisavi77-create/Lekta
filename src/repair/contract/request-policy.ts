@@ -402,7 +402,8 @@ function validateSimpleParams(fixerId: ContractFixerId, params: DataObject): Req
     case 'page-numbering-fixer':
       return Array.isArray(params.targets) && params.targets.every(sectionNumberingTarget) ? null : 'invalid-param';
     case 'section-insert-fixer':
-      return objectShape(params.target, ['introParagraphIndex', 'align', 'frontFmt'], ['introParagraphIndex'])
+      return objectShape(params.target, ['introParagraphIndex', 'align', 'frontFmt', 'continuous'], ['introParagraphIndex'])
+        && optionalBoolean(params.target.continuous)
         && integerIn(params.target.introParagraphIndex, 0, 2_000_000)
         && (params.target.align === undefined || (typeof params.target.align === 'string' && ['left', 'center', 'right'].includes(params.target.align)))
         && (params.target.frontFmt === undefined || (typeof params.target.frontFmt === 'string' && ['lowerRoman', 'upperRoman'].includes(params.target.frontFmt)))

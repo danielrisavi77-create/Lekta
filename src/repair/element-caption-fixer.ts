@@ -1,6 +1,7 @@
 import { anchorFingerprintForXml, type ElementKind } from '../analysis/element-structure.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
-import { captionStyleInfo, headingStyleInfo } from './xml-patch.ts';
+import { insertCaptionList, type CaptionListStyles } from './element-caption-list.ts';
+import { captionStyleInfo, headingStyleInfo, withUpdateFieldsOnOpen } from './xml-patch.ts';
 
 export interface ElementCaptionFixElement {
   id: string;
@@ -150,41 +151,36 @@ function sourceXml(source: string): string {
   return `<w:p><w:pPr><w:pStyle w:val="Source"/></w:pPr><w:r><w:t xml:space="preserve">Izvor: ${escapeXml(source.trim())}</w:t></w:r></w:p>`;
 }
 
-function listXml(label: string, title: string, headingStyleId: string): string {
-  const safe = escapeXml(label);
-  return `<w:p><w:pPr><w:pStyle w:val="${escapeXml(headingStyleId)}"/></w:pPr><w:r><w:t>${escapeXml(title)}</w:t></w:r></w:p><w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \\h \\z \\c "${safe}"</w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t xml:space="preserve">Popis se ažurira u Wordu.</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>`;
-}
-
 function replaceBookmarkIds(xml: string, id: number): string {
   return xml.replace(/BOOKMARK_ID/g, String(id));
 }
 
-function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'], labels: Record<ElementKind, string>, headingStyleId: string): { xml: string; changed: boolean } {
-  if (!lists?.length) return { xml: documentXml, changed: false };
-  let xml = documentXml;
-  let changed = false;
-  for (const entry of lists) {
-    const label = labels[entry.kind];
-    if (new RegExp(`TOC[^<]*\\\\c\\s+"${label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`, 'i').test(xml)) continue;
-    const body = bodyChildren(xml);
-    if (!body) continue;
-    const index = entry.placement === 'before-intro'
-      ? body.children.findIndex((child) => child.tag === 'p' && /^(?:\s*\d+[.)]?\s*)?(?:uvod|introduction)\b/i.test(paragraphText(child.xml)))
-      : body.children.findIndex((child) => child.tag === 'p' && /^(?:sadr[zž]aj|contents|table of contents)\b/i.test(paragraphText(child.xml)));
-    if (index < 0) continue;
-    const insertAt = entry.placement === 'before-intro' ? index : index + 1;
-    const insertion = listXml(label, entry.title, headingStyleId);
-    const offset = body.children[insertAt]?.start ?? body.children[index].end;
-    const absolute = body.before.length + offset;
-    xml = xml.slice(0, absolute) + insertion + xml.slice(absolute);
-    changed = true;
+function listStyles(stylesXml: string): CaptionListStyles {
+  const heading = headingStyleInfo(stylesXml, 1).styleId;
+  const entry = [...stylesXml.matchAll(/<w:style\b[^>]*w:type="paragraph"[^>]*>[\s\S]*?<\/w:style>/g)].map((match) => match[0]).find((style) => /<w:name\b[^>]*w:val="table of figures"/i.test(style));
+  return {
+    headingStyleId: stylesXml.includes(`w:styleId="${heading}"`) ? heading : null,
+    entryStyleId: entry?.match(/w:styleId="([^"]*)"/)?.[1] ?? null,
+  };
+}
+
+/** Popisi idu redom iz zahtjeva; `blocked` znaci da barem jedan nije umetnut iako natpisi postoje. */
+function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'], stylesXml: string): { xml: string; titles: string[]; blocked: boolean; exists: boolean } {
+  const styles = listStyles(stylesXml);
+  const out = { xml: documentXml, titles: [] as string[], blocked: false, exists: false };
+  for (const entry of lists ?? []) {
+    const result = insertCaptionList(out.xml, entry, (xml) => { const body = bodyChildren(xml); return body && { offset: body.before.length, children: body.children }; }, styles);
+    if (result.state === 'inserted') { out.xml = result.xml; out.titles.push(entry.title); }
+    out.blocked ||= result.state === 'unsupported';
+    out.exists ||= result.state === 'exists';
   }
-  return { xml, changed };
+  return out;
 }
 
 function replaceReferences(documentXml: string, references: ElementCaptionFixParams['references'], elements: ElementCaptionFixElement[]): { xml: string; changed: boolean } {
   if (!references?.length) return { xml: documentXml, changed: false };
-  const byId = new Map(elements.map((element) => [element.id, bookmarkName(element.id)]));
+  // Natpis koji je vec Wordovo SEQ polje ostaje kakav jest i nema nase sidro; REF bi tada javio gresku.
+  const byId = new Map(elements.map((element) => [element.id, bookmarkName(element.id)] as const).filter(([, name]) => documentXml.includes(`w:name="${name}"`)));
   let paragraphIndex = 0;
   let changed = false;
   const xml = documentXml.replace(/<w:p\b[\s\S]*?<\/w:p>/gi, (paragraph) => {
@@ -305,8 +301,10 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   const after = new Map<number, string>();
   let bookmarkId = nextBookmarkId(parts.documentXml);
   const captionLook = captionStyleInfo(parts.stylesXml);
-  for (const [ordinalIndex, locatedTarget] of located.sort((a, b) => a.index - b.index).entries()) {
-    const { target, index } = locatedTarget;
+  const ordinals: Record<ElementKind, number> = { table: 0, figure: 0, chart: 0 };
+  for (const { target, index } of located.sort((a, b) => a.index - b.index)) {
+    // Tablice i slike broje se svaka za sebe: Tablica 1, Slika 1, a ne Slika 2.
+    const ordinal = ++ordinals[target.kind];
     const above = body.children[index - 1];
     const below = body.children[index + 1];
     const captionIndex = above && captionKind(paragraphText(above.xml)) === target.kind ? index - 1 : below && captionKind(paragraphText(below.xml)) === target.kind ? index + 1 : -1;
@@ -320,7 +318,7 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
     const bookmark = bookmarkName(target.id);
     // Rucni natpis bez stila i boje ostaje crn i kad stil natpisa ima svoju boju (Wordov zadani je plav).
     const keepColor = captionLook.colored && captionIndex >= 0 && !/<w:(?:pStyle|color)\b/.test(body.children[captionIndex].xml);
-    const caption = replaceBookmarkIds(fieldXml(target.label || labels[target.kind], ordinalIndex + 1, bookmark, target.description, params.numbering, params.captionStyle, { styleId: captionLook.styleId, keepColor }), bookmarkId++);
+    const caption = replaceBookmarkIds(fieldXml(target.label || labels[target.kind], ordinal, bookmark, target.description, params.numbering, params.captionStyle, { styleId: captionLook.styleId, keepColor }), bookmarkId++);
     if (captionIndex >= 0) remove.add(captionIndex);
     if (target.position === 'above') before.set(index, caption); else after.set(index, caption);
     // Isti izvor ostaje autorov odlomak, s njegovim oblikovanjem i poveznicama.
@@ -329,13 +327,28 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
       after.set(index, `${after.get(index) ?? ''}${sourceXml(target.source)}`);
     }
   }
-  let documentXml = body.before + body.children.map((child, index) => `${remove.has(index) ? '' : `${before.get(index) ?? ''}${child.xml}${after.get(index) ?? ''}`}`).join('') + body.after;
+  // Izmedju odlomaka mogu stajati sidra i oznake komentara; ostaju na svojem mjestu.
+  const inner = parts.documentXml.slice(body.before.length, parts.documentXml.length - body.after.length);
+  const gap = (index: number) => inner.slice(index ? body.children[index - 1].end : 0, body.children[index]?.start);
+  let documentXml = body.before + body.children.map((child, index) => `${gap(index)}${remove.has(index) ? '' : `${before.get(index) ?? ''}${child.xml}${after.get(index) ?? ''}`}`).join('') + gap(body.children.length) + body.after;
   const refs = replaceReferences(documentXml, params.references, params.elements);
   documentXml = refs.xml;
-  const lists = insertLists(documentXml, params.lists, labels, headingStyleInfo(parts.stylesXml, 1).styleId);
+  const lists = insertLists(documentXml, params.lists, parts.stylesXml);
   documentXml = lists.xml;
-  const changed = documentXml !== parts.documentXml || refs.changed || lists.changed;
-  if (!changed) return noOp(parts, 'already-ok');
-  const style = ensureCaptionStyle(parts.stylesXml);
-  return { parts: { ...parts, documentXml, stylesXml: style.xml }, applied: true, beforeLabel: 'postojeći natpisi ili sidra', afterLabel: 'Word natpisi, izvori i potvrđeni popisi', };
+  if (documentXml === parts.documentXml) return noOp(parts, lists.blocked ? 'unsupported-structure' : params.lists?.length && !located.length && !lists.exists ? 'no-target' : 'already-ok');
+  const captionsChanged = before.size + after.size > 0;
+  const stylesXml = captionsChanged ? ensureCaptionStyle(parts.stylesXml).xml : parts.stylesXml;
+  // Kao kod sadrzaja: bez ove postavke Word brojeve stranica u popisu ne upise sam pri otvaranju.
+  const settings = parts.packageXmlParts?.['word/settings.xml'];
+  const nextSettings = lists.titles.length && settings !== undefined ? withUpdateFieldsOnOpen(settings) : null;
+  const packageXmlParts = nextSettings !== null && nextSettings !== settings ? { ...parts.packageXmlParts, 'word/settings.xml': nextSettings } : parts.packageXmlParts;
+  const titles = lists.titles.join(', ');
+  const onlyLists = titles !== '' && !captionsChanged && !refs.changed;
+  return {
+    parts: { ...parts, documentXml, stylesXml, ...(packageXmlParts ? { packageXmlParts } : {}) },
+    applied: true,
+    beforeLabel: onlyLists ? `nema popisa: ${titles}` : 'postojeći natpisi ili sidra',
+    afterLabel: onlyLists ? `${titles}: umetnuto iza sadržaja; brojeve stranica Word upiše pri otvaranju` : titles ? `Word natpisi i izvori; umetnuto: ${titles}` : 'Word natpisi, izvori i potvrđeni popisi',
+    ...(lists.blocked ? { skippedActions: ['popis nije umetnut: natpisi ili mjesto iza sadržaja nisu jednoznačni'] } : {}),
+  };
 }

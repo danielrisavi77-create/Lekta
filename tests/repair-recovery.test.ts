@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { recoveryFor } from '../src/repair/recovery-policy';
+import { uploadRepair } from '../src/report/repair-client';
 import { renderRepairRecovery } from '../src/ui/repair-recovery-view';
 import { verifiedOutcomeFrom } from '../src/repair/repair-outcome-verified';
 import { repairOutcomeHtml } from '../src/ui/results/repair-outcome-view';
@@ -39,6 +40,26 @@ describe('recoveryFor', () => {
     const uputa = 'Odabir popravka nije potvrđen. Osvježi stranicu i ponovi analizu.';
     expect(recoveryFor({ kind: 'error', status: 409, message: uputa }, 'after-send').message).toBe(uputa);
     expect(recoveryFor({ kind: 'error', status: 503, code: 'unavailable', message: 'privremeno' }, 'after-send').message).toBe('privremeno');
+  });
+
+  /** Pun put klijent -> politika: korisna uputa nijednog ishoda vrste `error` ne smije se izgubiti u genericnoj poruci. */
+  it.each([
+    [409, { error: 'nesto' }, /Osvježi stranicu i ponovi analizu/],
+    [400, { error: 'consent_required' }, /ponovno potvrdi privolu/],
+    [503, { error: 'disabled' }, /ispraviti sam u Wordu/],
+    [503, { error: 'busy' }, /Pokušaj ponovno za minutu/],
+    [503, { error: 'unavailable' }, /Popravak nije pokrenut, a tvoj dokument nije mijenjan/],
+  ])('uputa za %s %j stize do studenta', async (status, tijelo, uputa) => {
+    const impl = (async () => new Response(JSON.stringify(tijelo), { status })) as unknown as typeof fetch;
+    const out = await uploadRepair({ endpoint: 'https://edge/repair-docx' }, 'jwt', new Uint8Array([1]), { workType: 'final', requests: [] } as never, impl);
+    expect(out.kind).toBe('error');
+    expect(recoveryFor(out, 'after-send').message).toMatch(uputa);
+  });
+
+  it('prevelik zahtjev ima vlastitu vrstu ishoda s uputom, pa genericna poruka na njega ne djeluje', async () => {
+    const impl = (async () => new Response(JSON.stringify({ reason: 'meta_too_large' }), { status: 413 })) as unknown as typeof fetch;
+    const out = await uploadRepair({ endpoint: 'https://edge/repair-docx' }, 'jwt', new Uint8Array([1]), { workType: 'final', requests: [] } as never, impl);
+    expect(out).toMatchObject({ kind: 'request_too_large', message: expect.stringMatching(/Odznači dio/) });
   });
 
   it('bez pristupa: prije slanja ponovni pokusaj, a uz nepoznat ishod ranijeg slanja prvo provjera posla', () => {
