@@ -1,5 +1,6 @@
-import { anchorFingerprintForXml, type ElementKind } from '../analysis/element-structure.ts';
+import { anchorFingerprintForXml, referenceRegex, type ElementKind } from '../analysis/element-structure.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
 import { captionStyleInfo, headingStyleInfo } from './xml-patch.ts';
 
 export interface ElementCaptionFixElement {
@@ -24,6 +25,7 @@ export interface ElementCaptionFixParams {
   references?: Array<{ paragraphIndex: number; start: number; end: number; elementId: string }>;
 }
 
+type ElementReference = NonNullable<ElementCaptionFixParams['references']>[number];
 interface BodyChild { tag: string; start: number; end: number; xml: string; }
 interface LocatedTarget { target: ElementCaptionFixElement; index: number; child: BodyChild; }
 
@@ -182,52 +184,80 @@ function insertLists(documentXml: string, lists: ElementCaptionFixParams['lists'
   return { xml, changed };
 }
 
-function replaceReferences(documentXml: string, references: ElementCaptionFixParams['references'], elements: ElementCaptionFixElement[]): { xml: string; changed: boolean } {
-  if (!references?.length) return { xml: documentXml, changed: false };
-  const byId = new Map(elements.map((element) => [element.id, bookmarkName(element.id)]));
-  let paragraphIndex = 0;
-  let changed = false;
-  const xml = documentXml.replace(/<w:p\b[\s\S]*?<\/w:p>/gi, (paragraph) => {
-    paragraphIndex += 1;
-    const matches = references.filter((reference) => reference.paragraphIndex === paragraphIndex);
-    if (!matches.length) return paragraph;
-    const text = paragraphText(paragraph);
-    let result = paragraph;
-    for (const reference of matches.sort((a, b) => b.start - a.start)) {
-      const bookmark = byId.get(reference.elementId);
-      const raw = text.slice(reference.start, reference.end);
-      if (!bookmark || !raw || raw.length !== reference.end - reference.start) continue;
-      // RE-58: raspon je sada SAMO BROJ, pa se ciljani run vise ne smije traziti prvim `indexOf`
-      // nad tekstom runa: broj "1" se u odlomku ("1. Uvod ... u Tablici 1") lako pojavi ranije i
-      // polje bi zavrsilo na krivom mjestu. Trazi se run koji STVARNO pokriva offset iz analize.
-      const runMatches = [...result.matchAll(/<w:r\b[^>]*>\s*(?:<w:rPr>[\s\S]*?<\/w:rPr>)?\s*<w:t\b[^>]*>([\s\S]*?)<\/w:t>\s*<\/w:r>/gi)];
-      let consumed = 0;
-      let run: RegExpMatchArray | undefined;
-      let at = -1;
-      for (const candidate of runMatches) {
-        const runText = decodeXml(candidate[1]);
-        if (reference.start >= consumed && reference.end <= consumed + runText.length) {
-          run = candidate;
-          at = reference.start - consumed;
-          break;
-        }
-        consumed += runText.length;
-      }
-      if (!run || at < 0) continue;
-      const original = decodeXml(run[1]);
-      if (original.slice(at, at + raw.length) !== raw) continue;
-      const rPr = run[0].match(/<w:rPr\b[\s\S]*?<\/w:rPr>/i)?.[0] || '';
-      // RE-57 (isti uzrok, drugo mjesto): kad se broj izdvoji u polje, ostatak runa je "…u Tablici "
-      // s KRAJNJIM razmakom. Bez xml:space="preserve" ga XML normalizacija odbaci, pa Word prikaze
-      // "u Tablici1". Izmjereno Wordom nakon osvjezavanja polja.
-      const plainRun = (text: string) => text ? `<w:r>${rPr}<w:t xml:space="preserve">${escapeXml(text)}</w:t></w:r>` : '';
-      const field = `<w:hyperlink w:anchor="${escapeXml(bookmark)}"><w:r>${rPr}<w:fldChar w:fldCharType="begin"/></w:r><w:r>${rPr}<w:instrText xml:space="preserve"> REF ${escapeXml(bookmark)} \\h </w:instrText></w:r><w:r>${rPr}<w:fldChar w:fldCharType="separate"/></w:r><w:r>${rPr}<w:t>${escapeXml(raw)}</w:t></w:r><w:r>${rPr}<w:fldChar w:fldCharType="end"/></w:r></w:hyperlink>`;
-      result = result.replace(run[0], `${plainRun(original.slice(0, at))}${field}${plainRun(original.slice(at + raw.length))}`);
-      changed = true;
+const REFERENCE_SKIPPED = 'Unakrsna uputa nije povezana jer na mjestu iz analize nije pronađen isti broj uz oznaku elementa.';
+const SIMPLE_RUN = /<w:r\b[^>]*>\s*(?:<w:rPr>(?:(?!<\/w:rPr>)[\s\S])*<\/w:rPr>)?\s*<w:t\b[^>]*>([^<]*)<\/w:t>\s*<\/w:r>/gi;
+
+/** Je li `offset` unutar polja ili poveznice: takav broj je vec uputa i ne umata se ponovno. */
+function insideLink(paragraph: string, offset: number): boolean {
+  const before = paragraph.slice(0, offset);
+  const count = (pattern: RegExp) => before.match(pattern)?.length ?? 0;
+  return count(/<w:fldChar\b[^>]*"begin"/g) > count(/<w:fldChar\b[^>]*"end"/g) || count(/<w:hyperlink\b/g) > count(/<\/w:hyperlink>/g);
+}
+
+/**
+ * Broj jedne upute ("u Tablici 1") postaje polje REF; `null` kad se uputa ne da dokazati.
+ *
+ * RE-58: raspon je SAMO BROJ, pa se run ne trazi prvim `indexOf` (broj "1" je cesto i ranije u odlomku),
+ * nego se trazi run koji pokriva odmak iz analize, i to samo ako isti izraz kojim je analiza nasla uputu
+ * nadje broj na tocno tom rasponu.
+ */
+function linkReference(paragraph: string, reference: ElementReference, element: ElementCaptionFixElement): string | null {
+  if (/<w:txbxContent\b/.test(paragraph)) return null;
+  const runs = [...paragraph.matchAll(SIMPLE_RUN)];
+  const text = runs.map((run) => decodeXml(run[1])).join('').replace(/\u00a0/g, ' ');
+  // Analiza biljezi odmake u tekstu bez vodecih razmaka.
+  const lead = text.length - text.trimStart().length;
+  const start = reference.start + lead;
+  const end = reference.end + lead;
+  if (![...text.matchAll(referenceRegex(element.kind))].some((match) => match.indices?.[1]?.[0] === start && match.indices[1][1] === end)) return null;
+  let consumed = 0;
+  for (const run of runs) {
+    const runText = decodeXml(run[1]);
+    const at = start - consumed;
+    consumed += runText.length;
+    if (end > consumed) continue;
+    if (at < 0) return null;
+    if (insideLink(paragraph, run.index)) return paragraph;
+    const bookmark = escapeXml(bookmarkName(element.id));
+    const rPr = run[0].match(/<w:rPr\b[\s\S]*?<\/w:rPr>/i)?.[0] || '';
+    // RE-57 (isti uzrok, drugo mjesto): kad se broj izdvoji u polje, ostatak runa je "…u Tablici "
+    // s KRAJNJIM razmakom. Bez xml:space="preserve" ga XML normalizacija odbaci, pa Word prikaze
+    // "u Tablici1". Izmjereno Wordom nakon osvjezavanja polja.
+    const plainRun = (value: string) => value ? `<w:r>${rPr}<w:t xml:space="preserve">${escapeXml(value)}</w:t></w:r>` : '';
+    const number = runText.slice(at, at + reference.end - reference.start);
+    const field = `<w:hyperlink w:anchor="${bookmark}"><w:r>${rPr}<w:fldChar w:fldCharType="begin"/></w:r><w:r>${rPr}<w:instrText xml:space="preserve"> REF ${bookmark} \\h </w:instrText></w:r><w:r>${rPr}<w:fldChar w:fldCharType="separate"/></w:r><w:r>${rPr}<w:t>${escapeXml(number)}</w:t></w:r><w:r>${rPr}<w:fldChar w:fldCharType="end"/></w:r></w:hyperlink>`;
+    return paragraph.slice(0, run.index) + plainRun(runText.slice(0, at)) + field + plainRun(runText.slice(at + number.length)) + paragraph.slice(run.index + run[0].length);
+  }
+  return null;
+}
+
+/**
+ * Upute se upisuju u IZVORNI dokument, prije umetanja natpisa: indeks iz analize vrijedi samo ondje.
+ *
+ * Do 2026-12-24 indeks se trazio nakon umetanja natpisa i plosnim brojanjem oznaka, a sadrzaj raspona se
+ * nije provjeravao. Iza okvira ili umetnutog natpisa polje je zavrsavalo usred rijeci drugog odlomka
+ * ("s br[o]jem 8"), a Word bi to slovo pri osvjezavanju polja zamijenio brojem tablice.
+ */
+function replaceReferences(documentXml: string, references: ElementCaptionFixParams['references'], elements: ElementCaptionFixElement[]): { xml: string; skipped: boolean } {
+  if (!references?.length) return { xml: documentXml, skipped: false };
+  const byId = new Map(elements.map((element) => [element.id, element]));
+  const paragraphs = enumerateAnalysisParagraphs(documentXml);
+  const byParagraph = new Map<number, ElementReference[]>();
+  for (const reference of references) byParagraph.set(reference.paragraphIndex, [...(byParagraph.get(reference.paragraphIndex) ?? []), reference]);
+  let xml = documentXml;
+  let skipped = false;
+  for (const [index, group] of [...byParagraph].sort(([a], [b]) => b - a)) {
+    const range = paragraphs[index - 1];
+    if (!range) { skipped = true; continue; }
+    let block = documentXml.slice(range.start, range.end);
+    for (const reference of group.sort((a, b) => b.start - a.start)) {
+      const linked = linkReference(block, reference, byId.get(reference.elementId)!);
+      if (linked === null) skipped = true;
+      else block = linked;
     }
-    return result;
-  });
-  return { xml, changed };
+    xml = xml.slice(0, range.start) + block + xml.slice(range.end);
+  }
+  return { xml, skipped };
 }
 
 function validate(params: ElementCaptionFixParams): boolean {
@@ -329,13 +359,15 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
       after.set(index, `${after.get(index) ?? ''}${sourceXml(target.source)}`);
     }
   }
-  let documentXml = body.before + body.children.map((child, index) => `${remove.has(index) ? '' : `${before.get(index) ?? ''}${child.xml}${after.get(index) ?? ''}`}`).join('') + body.after;
-  const refs = replaceReferences(documentXml, params.references, params.elements);
-  documentXml = refs.xml;
+  const refs = replaceReferences(parts.documentXml, params.references, params.elements);
+  // Upute mijenjaju samo unutrasnjost odlomaka, pa je redoslijed djece tijela isti.
+  const linkedBody = refs.xml === parts.documentXml ? body : bodyChildren(refs.xml);
+  if (linkedBody?.children.length !== body.children.length) return noOp(parts, 'unsupported-structure');
+  let documentXml = linkedBody.before + linkedBody.children.map((child, index) => `${remove.has(index) ? '' : `${before.get(index) ?? ''}${child.xml}${after.get(index) ?? ''}`}`).join('') + linkedBody.after;
   const lists = insertLists(documentXml, params.lists, labels, headingStyleInfo(parts.stylesXml, 1).styleId);
   documentXml = lists.xml;
-  const changed = documentXml !== parts.documentXml || refs.changed || lists.changed;
-  if (!changed) return noOp(parts, 'already-ok');
+  const changed = documentXml !== parts.documentXml || lists.changed;
+  if (!changed) return noOp(parts, refs.skipped ? 'stale-anchor' : 'already-ok');
   const style = ensureCaptionStyle(parts.stylesXml);
-  return { parts: { ...parts, documentXml, stylesXml: style.xml }, applied: true, beforeLabel: 'postojeći natpisi ili sidra', afterLabel: 'Word natpisi, izvori i potvrđeni popisi', };
+  return { parts: { ...parts, documentXml, stylesXml: style.xml }, applied: true, beforeLabel: 'postojeći natpisi ili sidra', afterLabel: 'Word natpisi, izvori i potvrđeni popisi', ...(refs.skipped ? { skippedActions: [REFERENCE_SKIPPED] } : {}) };
 }

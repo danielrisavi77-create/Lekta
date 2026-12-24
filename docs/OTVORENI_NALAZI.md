@@ -254,10 +254,19 @@ politologiju") uzima se kao uvod, pa dio zavrsi ispred naslovnice. Oboje bez upo
 `medium` i predodabir. Mjesto: `analyzeRequiredSectionsStructure`, izbor `intro` i zadnja mogucnost u
 `findAnchor`.
 
-**Isti korijen na drugim mjestima (OTVORENO, izmjereno istom sondom, nitko ne drzi):**
+**Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
 
-    citation-bibliography-sync  ista enumeracija u kodu (`paragraphRanges`); nije izmjereno.
-    element-caption, legal-footnote  vlastito, plosno brojanje odlomaka; nije izmjereno.
+    citation-bibliography-sync  jedan okvir gasio je cijelu stavku (`invalid-params`); krivog umetanja nije
+                                bilo, otisak je drzao.
+    legal-footnote-repair       plosno brojanje: okvir s dva ili vise odlomaka gasio je stavku
+                                (`invalid-params`), a prazni odlomci isto (`unsupported-structure`).
+    element-caption             TIHO KRIVO MJESTO, i bez okvira. Unakrsna uputa trazila se nakon umetanja
+                                natpisa i bez provjere sadrzaja, pa je polje REF obuhvatilo slovo usred rijeci
+                                ("s br[o]jem 8") u drugom odlomku. Ponovljen zahtjev umotao je uputu dvaput.
+
+Uputa se sada upisuje u izvorni dokument prije natpisa, i to samo kad isti izraz kojim ju je analiza nasla
+nadje broj na istom rasponu; inace se preskace uz razlog. Gard: `tests/repair-box-fixers.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`. U Wordu NIJE provjereno.
 
 **Poveznice (corpus-0008 i 0011): drugi korijen, zaseban zadatak.** `link-doi` na obje strane broji samo
 izravnu djecu `w:body` (`extractBodyParagraphs`), pa ga okvir ne pomice (izmjereno: isti rad s okvirom i
