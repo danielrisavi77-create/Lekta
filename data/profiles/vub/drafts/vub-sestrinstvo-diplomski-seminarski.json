@@ -277,6 +277,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "vub-sestrinstvo-diplomski-seminarski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vub-sestrinstvo-diplomski-upute-seminarski-2024",
+      "sourcePage": "Točka 11.",
+      "quote": "Sažetak i Ključne riječi na engleskom jeziku (Summary/keywords).",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "433158752390621de450b0526f1de65f1d7bf4441edd61a9c13e31116efc6bd3",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "vub-sestrinstvo-diplomski-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

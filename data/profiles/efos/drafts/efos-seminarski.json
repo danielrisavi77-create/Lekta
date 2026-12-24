@@ -325,6 +325,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "efos-seminarski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "work",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
+      "sourcePage": "Seminarski rad, popis obveznih dijelova",
+      "quote": "Sažetak (200-250 riječi) i ključne riječi (3-5 riječi) na jeziku na kojem je rad napisan",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Isti popis obveznih dijelova za završni, diplomski, specijalistički i doktorski rad izrijekom traži i engleske ključne riječi, a za seminarski ne.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "1f107aa41b7ada99964f2163c486a0e455d15c3059ce4fbeb6b8392a5b2f4493",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "efos-seminarski--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

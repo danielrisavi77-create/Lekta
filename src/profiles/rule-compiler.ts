@@ -51,6 +51,7 @@ export const COMPILED_CHECK_IDS = [
   'element-caption-rules',
   'char-count',
   'keywords',
+  'keyword-languages',
   'abstract-length',
   'access-date',
   'quote-locator',
@@ -231,6 +232,7 @@ function applyEntry(eff: EffectiveRules, entry: RuleEntry): boolean {
         if (value.max != null) eff.keywordMax = value.max;
       }
       return true;
+    case 'keyword-languages': eff.keywordLanguages = value; return true;
     case 'abstract-length':
       if (value && typeof value === 'object') {
         if (value.hrMax != null) eff.abstractMaxWordsHr = value.hrMax;

@@ -264,6 +264,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "pmf-biologija-graduate--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "pmf-biol-upute-diplomski-2026",
+      "sourcePage": "PDF str. 9",
+      "quote": "BASIC DOCUMENTATION CARD - sadrži iste podatke kao Temeljna dokumentacijska kartica, ali na engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Ključne riječi su dio kartice.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "pmf-biologija-graduate--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

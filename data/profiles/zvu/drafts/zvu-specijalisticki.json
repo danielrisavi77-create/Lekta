@@ -263,6 +263,21 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "zvu-specijalisticki--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "work",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "sourcePage": "Članak 12., PDF str. 4",
+      "quote": "Završni / Diplomski se rad sastoji od sljedećih dijelova: naslovnica, sadržaj, sažetak, ključne riječi, uvod, središnji dio rada, zaključak, popis literature, prilozi.",
+      "status": "draft",
+      "scored": false,
+      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy). Popis dijelova ne sadrži ključne riječi na engleskom, a rad se piše na hrvatskome. Izvor je sken bez tekstnog sloja: citat je prepisan vizualno iz rendera stranice (agent), prijepis nije potvrdio čovjek (nema ocrTranscript)."
+    },
+    {
       "ruleId": "zvu-specijalisticki--heading-rules",
       "checkId": "heading-rules",
       "value": {
