@@ -1102,14 +1102,10 @@ describe('Z15 brojke mobilnog lista dolaze IZ IZVORA', () => {
     expect(siteChromeLowestPrice()).not.toBe('od 4,99 €');
   });
 
-  it('broj alata se IZVODI iz javnog direktorija, bez samog rasadnika', () => {
-    expect(siteChromeToolCount()).toBeGreaterThan(0);
-    const direktorij = JSON.parse(read('src/routes/shared/public-route-directory.json')) as {
-      groups: Array<{ id: string; destinations: Array<{ id: string; release: string }> }>;
-    };
-    const skupina = direktorij.groups.find((g) => g.id === 'free-tools')!;
-    const ocekivano = skupina.destinations.filter((d) => d.release === 'core' && d.id !== 'tools').length;
-    expect(siteChromeToolCount()).toBe(ocekivano);
+  it('broj alata je jednak broju kartica na stranici alata', () => {
+    const kartica = [...read('alati.html').matchAll(/<a class="tool-card" href=/g)].length;
+    expect(kartica).toBeGreaterThan(0);
+    expect(siteChromeToolCount()).toBe(kartica);
   });
 
   it('montaza puni napomene lista, i nijedna ne ostaje prazna bez razloga', () => {
@@ -1314,9 +1310,10 @@ describe('Z15 drugi krug: puno podnozje', () => {
     expect(baked.sourcesCheckedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
 
-  it('retci "Stanja stola": zadnji rad s ocjenom, verzija pravila s profilima, datum izvora', () => {
+  it('retci "Stanja stola": zadnji rad BEZ ocjene, verzija pravila s profilima, datum izvora', () => {
     expect(deskLastWork([{ fileName: 'diplomski-rad-final-v3.docx', score: 70.6 }, { fileName: 'stari.docx', score: 12 }]))
-      .toBe('diplomski-rad-final-v3.docx · 71');
+      // Zapis ne kaze ima li profil sluzbena pravila, pa broj ovdje ne smije stajati ni zaokruzen ni sirov.
+      .toBe('diplomski-rad-final-v3.docx');
     expect(deskLastWork([{ fileName: 'bez-ocjene.docx' }])).toBe('bez-ocjene.docx');
     expect(deskRules({ profiles: 407, rulesVersion: '8ce3bee', sourcesCheckedAt: null })).toBe('407 profila');
     expect(deskRulesVersion({ profiles: 407, rulesVersion: '8ce3bee', sourcesCheckedAt: null })).toBe('v8ce3bee');
@@ -1369,7 +1366,7 @@ describe('Z15 drugi krug: puno podnozje', () => {
     const drugi = dom(foot);
     const f2 = drugi.querySelector<HTMLElement>('[data-site-footer="full"]')!;
     fillDeskState(f2, JSON.parse(localStorage.getItem('lekta.history.v2')!));
-    expect(f2.querySelector('[data-site-footer-stat="rad"]')!.textContent).toBe('zavrsni.docx · 83');
+    expect(f2.querySelector('[data-site-footer-stat="rad"]')!.textContent).toBe('zavrsni.docx');
     localStorage.clear();
   });
 

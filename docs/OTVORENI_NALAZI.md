@@ -211,20 +211,85 @@ na istom commitu s kontrolom bez izmjena: 94 od 95 dokumenata identicni po ishod
 fixera; jedini razlicit je local-01 (+heading-style-fixer, isti dobitak); stale-anchor istom sondom
 kontrola 4 -> 3.
 
-### B7. Tri stale-anchora na NOVOJ populaciji (IMENOVANO, nitko ne drzi)
+### B7. Tri stale-anchora na NOVOJ populaciji  (NASLOVI ZATVORENI u kodu 2026-12-24, ostalo otvoreno)
 
-Zateceni na 88 radova i neovisni o B6 (kontrola bez B6 ih ima jednako):
+Zateceni na 88 radova i neovisni o B6 (kontrola bez B6 ih ima jednako): `corpus-0052-91298a`
+(naslovi), `corpus-0008-dd3c34` i `corpus-0011-19124f` (poveznice).
 
-    corpus-0052-91298a   heading-structure-universal   sidro "FINAL THESIS" je jedinstveno ali stoji na p100,
-                                                       a zahtjev kaze p65: 70 od prvih 100 <w:p su u tablicama
-                                                       ili okvirima, analiza ih preskace, fixer broji sve.
-                                                       Isti razred kao B6 prva klasa (dvije osnove indeksa);
-                                                       re-anchoring je izricito odbacen, pa se resenje mora
-                                                       traziti u zajednickoj enumeraciji, ne u praceenju teksta.
-    corpus-0008-dd3c34   link-doi-repair-assisted      sam daje `unsupported-structure`, stale-anchor tek u
-                                                       bateriji: neki fixer prije njega prepise sidreni odlomak.
-    corpus-0011-19124f   link-doi-repair-assisted      sam prolazi (sidra nadjena, ali na indeksu +2), stale
-                                                       tek u bateriji; isti obrazac kao 0008.
+**Naslovi (corpus-0052): zatvoreno.** Raniji opis je krivio tablice i okvire opcenito. Reprodukcija na
+izmisljenim radovima to ispravlja: tablica, content control i prazni odlomci broje se jednako na obje
+strane i nikad nisu smetali. Uzrok je Wordov tekstualni okvir, koji se pise DVAPUT (`mc:Choice` i
+`mc:Fallback`). Analiza (`bodyParagraphs`) cita jedan zapis, a `paragraphTextsForAnchors` i
+`patchHeadingParagraphs` brojali su oba, pa je svaki odlomak okvira pomaknuo sve indekse iza sebe.
+Razlika p65 naspram p100 odgovara 35 udvojenih odlomaka od 70 izbrojenih. Isti je ishod imao i naslov
+koji sam sidri okvir, jer se tekst iza okvira pripisivao odlomku u okviru.
+
+Popravak je zajednicka enumeracija `src/repair/paragraph-enumeration.ts`: `apply-fixers.ts` provjeri
+sidro na indeksu analize, pa taj isti odlomak prevede u brojanje fixera. Tekst se i dalje ne prati.
+Krivo sidro i dalje obara cijeli zahtjev. Zahtjev starijeg klijenta bez sidra odbija se ako cilja
+odlomak iza udvojenog okvira, jer se ne zna kojim je brojanjem nastao. Gard:
+`tests/repair-heading-enumeration.test.ts`, mutacije u
+`tests/gate-mutations-repair-naslovi-enumeracija.test.ts`. Na samom corpus-0052 i u Wordu NIJE
+provjereno (rad nije dostupan u oblaku). Nijedna fixtura u `tests/fixtures/docx` nema `mc:Fallback`.
+
+**Obvezni dijelovi (`required-section-fixer`): zatvoreno u kodu 2026-12-24.** Bilo je TIHO KRIVO MJESTO:
+uz jedan okvir ispred zahvale "Sazetak" se umetao ispred zahvale umjesto ispred "Uvod", bez upozorenja,
+jer se sidro racunalo iz istog krivog odlomka i samo se potvrdilo. Sada `rangesByParagraphIndex` broji
+zajednickom enumeracijom, a sidro nastaje samo kad se tekst odlomka u XML-u slaze s tekstom koji je vidjela
+analiza. Uvod koji nije dokaziv (u content controlu ili samo u okviru) vise se ne zamjenjuje "prvim
+sljedecim odlomkom": ne nudi se nista, uz upozorenje "nije pronadeno sigurno body-level sidro". Popravak
+otisak prihvaca samo za odlomak s tekstom i bez istovjetnog blizanca, pa i zahtjev starijeg klijenta pada
+kao `stale-anchor`. Gard: `tests/repair-required-section-box.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-umetanje.test.ts`. U Wordu i na stvarnim radovima NIJE provjereno.
+
+**Literatura (`bibliography-repair-fixer`): zatvoreno u kodu 2026-12-24.** Jedan okvir ispred literature
+davao je `stale-anchor` i cijeli je popravak izostao. Sada broji zajednickom enumeracijom; isti rad s
+okvirom daje bajtovno isti popravak kao bez njega. Gard: `tests/repair-box-fixers.test.ts`, mutacija u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`.
+
+**Umetanje obveznog dijela bez okvira, drugi korijen: ZATVORENO u kodu 2026-12-24.** Rad bez uvoda dobivao
+je "Abstract" ispred zadnjeg zapisa literature, a naslov rada "Uvod u izmisljenu politologiju" uzimao se kao
+uvod. Sada je uvod samo naslov kojem je to cijeli tekst, ili prvi naslov prve razine "Uvod u ..." iza jedinog
+sadrzaja; bez uvoda i bez susjednog obveznog dijela ne nudi se nista osim priloga na kraju rada, a razlog je u
+upozorenju kandidata. Na commitanim fixturama ostalo je 17 od 23 ponude, a svih 6 izgubljenih bilo je na
+proizvoljnom mjestu. Gard: `tests/required-section-safe-place.test.ts`, mutacije u
+`tests/gate-mutations-repair-sigurno-mjesto.test.ts`, umetanje u `tests/repair-closed-loop.test.ts`.
+
+**Razlog se ne vidi kad nijedan dio nema mjesto: ZATVORENO u kodu 2026-12-24.** `hasRepairTarget` tada izbaci
+cijelu stavku, pa je korisnik vidio samo rucni nalaz bez objasnjenja. Razlog sada pise u opisu nalaza
+"Dijelovi verificiranog profila", pa ga nose i kartica i popis rucnih stavki; bodovi su isti. Dodaje se samo
+kad profil nudi umetanje, a nijedan dio nema mjesto. Izvor: `src/analysis/required-section-reason.ts`. Gard:
+`tests/required-section-reason.test.ts`, mutacije u `tests/gate-mutations-repair-razlog-umetanja.test.ts`.
+
+**Popis na kraju rada kao susjed (OTVORENO, izmjereno 2026-12-24, nitko ne drzi):** susjed po redu profila ima
+prednost pred uvodom. Kad je "Popis slika" iza tijela rada, "Keywords" se nudi ispred njega, na kraju rada
+(npr. `fpzg--final--prijediplomski--uskladjen`, odlomak 161). Vidjeno samo kad se trazi svih 9 dijelova, ne u
+vlastitim profilima fixtura. Mjesto: `orderNeighbor` u `src/analysis/required-sections-structure.ts`.
+
+**Ostali fixeri s istim brojanjem: izmjereno pa zatvoreno u kodu 2026-12-24.**
+
+    citation-bibliography-sync  jedan okvir gasio je cijelu stavku (`invalid-params`); krivog umetanja nije
+                                bilo, otisak je drzao.
+    legal-footnote-repair       plosno brojanje: okvir s dva ili vise odlomaka gasio je stavku
+                                (`invalid-params`), a prazni odlomci isto (`unsupported-structure`).
+    element-caption             TIHO KRIVO MJESTO, i bez okvira. Unakrsna uputa trazila se nakon umetanja
+                                natpisa i bez provjere sadrzaja, pa je polje REF obuhvatilo slovo usred rijeci
+                                ("s br[o]jem 8") u drugom odlomku. Ponovljen zahtjev umotao je uputu dvaput.
+
+Uputa se sada upisuje u izvorni dokument prije natpisa, i to samo kad isti izraz kojim ju je analiza nasla
+nadje broj na istom rasponu; inace se preskace uz razlog. Gard: `tests/repair-box-fixers.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-fixeri.test.ts`. U Wordu NIJE provjereno.
+
+**Poveznice (corpus-0008 i 0011): drugi korijen, zaseban zadatak.** `link-doi` na obje strane broji samo
+izravnu djecu `w:body` (`extractBodyParagraphs`), pa ga okvir ne pomice (izmjereno: isti rad s okvirom i
+bez njega prolazi). Oba rada padaju tek u bateriji: raniji fixer prepise sidreni odlomak (0008) ili
+umetne odlomke ispred njega (0011, sidro na indeksu +2). `link-doi-fixer` nije u `ANCHOR_SENSITIVE_FIXERS`,
+a `element-caption-fixer` umece odlomke u istoj fazi; koji je fixer krivac na ta dva rada nije
+utvrdjeno, jer radovi ovdje nisu dostupni.
+
+**Formula u naslovu (OTVORENO, procitano iz parnosti, nije izmjereno kroz popravak):** analiza u tekst
+odlomka uzima i `m:t`, a `anchorTextOfXml` ne (`synthetic-formula-omath.docx`, odlomak 4). Naslov s
+formulom bi zato mogao dati `stale-anchor`.
 
 Uz njih: 15 `fail` s `droppedEntryCount: 1` na novim radovima nije regresija (final-document-inspector
 uredno uklanja prazan `word/comments.xml`); popravak harnessa je `ea15e9ce` na grani druge sesije.

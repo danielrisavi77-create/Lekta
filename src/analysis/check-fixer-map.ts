@@ -23,7 +23,8 @@ import { stableCheckId, isPaperSizeCheckId } from '../scoring/check-id-registry'
  * Dimenzija popravka -> stabilni checkId-jevi koje ta dimenzija pokriva.
  *
  * `paper-size` NIJE ovdje: njegov naslov (a time i ID) ovisi o `profile.paperSizes`, pa se
- * prepoznaje preko `isPaperSizeCheckId` (svi ID-jevi u `page.size.*`).
+ * prepoznaje preko `isPaperSizeCheckId` (svi ID-jevi u `page.size.*`). Stavka popravka zato naslov
+ * uzima iz same provjere (`matchKeysFor` u `src/ui/repair-items.ts`), ne iz `CHECK_TITLES`.
  */
 export const CHECK_IDS_BY_DIMENSION: Record<string, readonly string[]> = {
   margins: ['page.margins'],
@@ -39,6 +40,8 @@ export const CHECK_IDS_BY_DIMENSION: Record<string, readonly string[]> = {
   // Oblikovanje naslova i tipografija fusnota dobili su popravak 2026-07-20. Oba idu kroz
   // stilove (HeadingN, FootnoteText), pa ih analiza vidi jer razrjesava nasljedjivanje stila.
   'heading-format': ['structure.heading.format'],
+  'heading-align': ['structure.heading.align'],
+  toc: ['toc.present'],
   'footnote-typography': ['footnote.format'],
   'croatian-typography': ['format.typography.consistency'],
   'empty-paragraphs': ['element.empty-paragraphs'],
@@ -63,6 +66,8 @@ export const CHECK_TITLES: Record<string, string> = {
   'footnote-spacing': 'Razmak prije i poslije fusnota',
   'page-number-alignment': 'Položaj broja stranice',
   'heading-format': 'Oblikovanje naslova po razinama',
+  'heading-align': 'Poravnanje naslova slijeva',
+  toc: 'Sadržaj dokumenta',
   'footnote-typography': 'Oblikovanje fusnota',
   'croatian-typography': 'Tehničko-tipografska dosljednost',
 };
@@ -149,7 +154,7 @@ const STRUCTURAL_CHECK_RULES: StructuralCheckRule[] = [
   // AUTO_CHECK_FIXER (namjerno: mijenjaju strukturu pa nisu 'auto') i odavde (previd). Time su
   // padale na 'manual' fallback, pa je repairCeiling lazno ostajao ispod 100 i sucelje je
   // tvrdilo da nalaz trazi rucni rad iako ga alat popravlja.
-  { checkIds: ['structure.heading.format'], groupKey: 'heading.format', fixId: 'heading-format-fixer' },
+  { checkIds: ['structure.heading.format', 'structure.heading.align'], groupKey: 'heading.format', fixId: 'heading-format-fixer' },
   { checkIds: ['footnote.format'], groupKey: 'footnote.typography', fixId: 'footnote-typography-fixer' },
 ];
 

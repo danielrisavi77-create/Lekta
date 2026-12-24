@@ -96,4 +96,18 @@ describe('heading style XML fixer', () => {
     expect(result.parts.documentXml).toContain('<w:numPr>');
     expect(result.afterLabel).toContain('višerazinsko numeriranje');
   });
+
+  it('hrvatski Word: naslov dobiva stvarni stil dokumenta, a crni rucni naslov ne poplavi', () => {
+    const hr = `<w:styles ${NS}><w:style w:type="paragraph" w:styleId="Naslov1"><w:name w:val="heading 1"/><w:rPr><w:b/><w:color w:val="2E74B5"/></w:rPr></w:style></w:styles>`;
+    const target = [{ paragraphIndex: 1, level: 1 }];
+    const first = headingStyleFixer({ documentXml, stylesXml: hr }, target);
+    expect(first.parts.documentXml).toContain('<w:pStyle w:val="Naslov1"/>');
+    expect(first.parts.documentXml).toContain('<w:rFonts w:ascii="Arial"/><w:color w:val="auto"/><w:sz w:val="20"/>');
+    expect(headingStyleFixer(first.parts, target).applied).toBe(false);
+
+    // Vlastita boja autora i naslov koji vec nosi stil ostaju kakvi jesu.
+    const crveni = documentXml.replace('<w:sz w:val="20"/>', '<w:color w:val="FF0000"/><w:sz w:val="20"/>');
+    expect(headingStyleFixer({ documentXml: crveni, stylesXml: hr }, target).parts.documentXml).not.toContain('w:val="auto"');
+    expect(headingStyleFixer({ documentXml, stylesXml: hr.replace('2E74B5', 'auto') }, target).parts.documentXml).not.toContain('w:color');
+  });
 });

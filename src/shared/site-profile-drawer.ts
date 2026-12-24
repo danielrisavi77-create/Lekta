@@ -4,6 +4,7 @@ import rawWorkTypeLabels from '../../data/work-type-labels.json';
 import { safeStorageGet, safeStorageSet, STORAGE_KEYS } from './browser-storage';
 
 import { programSelection } from '../catalog/program-selection';
+import { displayName } from '../catalog/display-names.mjs';
 
 type Preferences = Record<string, unknown>;
 
@@ -88,8 +89,8 @@ export function openSiteProfileDrawer(
   const note = dialog.querySelector<HTMLElement>('[data-profile-note]')!;
   const institutions = [...ZAGREB_CATALOG].sort((a, b) => a.name.localeCompare(b.name, 'hr'));
   const saved = preferences();
-  const url = new URL(doc.defaultView?.location.href ?? 'https://lekta.invalid/');
-  const query = url.searchParams;
+  const adresa = () => new URL(doc.defaultView?.location.href ?? 'https://lekta.invalid/');
+  const query = adresa().searchParams;
   const requested = text(query.get('unit')).trim();
   const savedUnit = institutions.some((inst) => inst.units.some((u) => u.id === requested)) ? requested : text(saved.unit);
   const linkedWork = workTypeFromSlug(text(query.get('work')).trim());
@@ -136,7 +137,7 @@ export function openSiteProfileDrawer(
     const pickedUnit = selectedInstitution()?.units.find((item) => item.id === unit.value);
     selection = programSelection(pickedUnit);
     const values = selection.programs;
-    program.replaceChildren(option(program, '', values.length ? 'Odaberi studij' : 'Odaberi fakultet za popis studija'), ...values.map((value) => option(program, value, value)));
+    program.replaceChildren(option(program, '', values.length ? 'Odaberi studij' : 'Odaberi fakultet za popis studija'), ...values.map((value) => option(program, value, displayName(value))));
     program.value = values.includes(preferred) ? preferred : values.length === 1 ? values[0] : '';
     program.disabled = !pickedUnit || values.length === 0;
   };
@@ -158,8 +159,7 @@ export function openSiteProfileDrawer(
 
   institution.addEventListener('change', () => { fillUnits(''); fillPrograms(''); fillWorkTypes(explicitWork); });
   unit.addEventListener('change', () => {
-    const owner = institutions.find((item) => item.units.some((entry) => entry.id === unit.value));
-    if (owner) institution.value = owner.id;
+    institution.value = institutionForUnit(unit.value) || institution.value;
     fillPrograms(''); fillWorkTypes(explicitWork);
   });
   program.addEventListener('change', () => { fillWorkTypes(explicitWork); });
@@ -167,6 +167,14 @@ export function openSiteProfileDrawer(
     searchValue = normalizeSearch(search.value.trim());
     fillUnits(''); fillPrograms(''); fillWorkTypes(explicitWork);
   });
+
+  /** Odabir je spremljen ili uklonjen, pa poveznica `?unit=` vise ne smije nadglasati pohranu. */
+  const ocistiAdresu = (): void => {
+    const url = adresa();
+    url.searchParams.delete('unit');
+    url.searchParams.delete('work');
+    doc.defaultView?.history.replaceState(doc.defaultView.history.state, '', `${url.pathname}${url.search}${url.hash}`);
+  };
 
   const zatvori = (): void => dialog.close();
   dialog.querySelector<HTMLButtonElement>('[data-profile-close]')!.addEventListener('click', zatvori);
@@ -197,9 +205,7 @@ export function openSiteProfileDrawer(
       note.textContent = 'Preglednik ne dopušta trajno spremanje. Profil nije spremljen; možeš nastaviti bez njega ili zatvoriti ovaj izbor.';
       return;
     }
-    query.delete('unit');
-    query.delete('work');
-    doc.defaultView?.history.replaceState(doc.defaultView.history.state, '', `${url.pathname}${url.search}${url.hash}`);
+    ocistiAdresu();
     onSaved({ unit: unit.value, program: program.value, workType: workType.value });
     zatvori();
   });
@@ -214,10 +220,7 @@ export function openSiteProfileDrawer(
       note.textContent = 'Preglednik nije dopustio trajno uklanjanje. Raniji profil ostaje spremljen; pokušaj ponovno nakon oslobađanja prostora.';
       return;
     }
-    const url = new URL(doc.defaultView?.location.href ?? 'https://lekta.invalid/');
-    url.searchParams.delete('unit');
-    url.searchParams.delete('work');
-    doc.defaultView?.history.replaceState(doc.defaultView.history.state, '', `${url.pathname}${url.search}${url.hash}`);
+    ocistiAdresu();
     onSaved(null);
     zatvori();
   });

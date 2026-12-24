@@ -51,12 +51,14 @@ export const CHECK_ID_BY_TITLE: Record<string, string> = {
   'Oblikovanje naslova po razinama': 'structure.heading.format',
   'Numeriranje naslova': 'structure.heading.numbering',
   'Poravnanje naslova slijeva': 'structure.heading.align',
+  'Naslov nesigurnog položaja': 'structure.heading.uncertain',
   'Uporaba Word stilova naslova': 'structure.heading.word-styles',
   'Osnovni dijelovi rada': 'structure.sections.basic',
   'Dijelovi verificiranog profila': 'structure.sections.profile',
   'Broj glavnih poglavlja': 'structure.chapters.count',
   'Sažeci u samom radu': 'structure.abstract',
   'Ključne riječi u samom radu': 'structure.keywords',
+  'Najave u uvodu': 'structure.announcements',
 
   // --- TOC (sadrzaj) --------------------------------------------------------------------
   'Sadržaj dokumenta': 'toc.present',

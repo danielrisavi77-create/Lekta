@@ -14,6 +14,8 @@ interface SectionParagraph {
 const TOC_STYLE = /^(?:toc|sadrzaj|contents|tableofcontents)[1-9]$/;
 const MANUAL_PAGE = /(?:[.\u00b7]{2}|\u2026)\s*\d{1,5}\s*$|(?:\t|[.\u00b7]{2}|\u2026)\s*[ivxlcdm]{1,10}\s*$/iu;
 const BASIC = ['intro', 'conclusion', 'refs'] as const;
+/** Naziv osnovnog dijela za korisnika; kljucevi su interni. */
+export const BASIC_SECTION_LABEL: Record<(typeof BASIC)[number], string> = { intro: 'uvod', conclusion: 'zaključak', refs: 'popis literature' };
 
 /**
  * sectionName spaja rijeci. Kod duljeg naslova zahtijevamo kraj cijele rijeci

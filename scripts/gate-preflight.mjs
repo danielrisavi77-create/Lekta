@@ -305,6 +305,9 @@ const pathSegments = (p) => p.split(/[\\/]+/).filter(Boolean);
  * IZUZETAK: `playwright ... test-server` je mirujuci posluzitelj VS Code prosirenja. Ne vrti
  * testove dok ga netko ne pokrene, a zivi koliko i editor, pa bi trajno zakljucao gate. Kad
  * stvarno vrti testove, njegovi radnici (node procesi iz playwright paketa) su vidljivi i broje se.
+ * IZUZETAK 2: `@playwright/mcp` je mirujuci MCP posluzitelj (izmjereno 2026-12-24: 8 procesa
+ * drzalo je gate zakljucanim bez ijednog testa). Segment `@playwright` ga je lazno brojao.
+ * Kad MCP stvarno vozi preglednik, radnici iz playwright paketa i dalje se broje.
  */
 export function isTestRunnerCommand(commandLine) {
   if (typeof commandLine !== 'string' || !commandLine.trim()) return false;
@@ -321,6 +324,12 @@ export function isTestRunnerCommand(commandLine) {
     const sub = firstPositional(tokens, scriptIdx + 1);
     if (sub >= 0 && /^(exec|x)$/i.test(tokens[sub])) runnerIdx = firstPositional(tokens, sub + 1);
   }
+
+  const isMcpServer = (value) => {
+    const segs = pathSegments(value).map((s) => s.toLowerCase());
+    return segs.some((s, i) => s === '@playwright' && /^mcp(@.*)?$/.test(segs[i + 1] ?? ''));
+  };
+  if (isMcpServer(script) || (runnerIdx >= 0 && isMcpServer(tokens[runnerIdx]))) return false;
 
   let isRunner;
   if (runnerIdx >= 0) {

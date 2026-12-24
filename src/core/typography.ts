@@ -51,6 +51,11 @@ export function riskyText(text: string): boolean {
   return /(?:https?:\/\/|www\.|doi\.org|\bdoi:\s*10\.|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|```|<[!?/]?[A-Za-z])/i.test(text);
 }
 
+/** Tekst je rizican samo zbog poveznice, DOI-ja ili e-poste (ne koda ili oznaka): razmaci izvan njih su sigurni. */
+export function onlyLinkRisk(text: string): boolean {
+  return riskyText(text) && !riskyText(text.replace(/\S*(?:https?:\/\/|www\.|doi\.org|\bdoi:|@)\s*\S*/gi, ' '));
+}
+
 /** Cijeli razmakom omeden token oko pozicije. */
 function tokenAt(text: string, index: number): string {
   let start = index;
@@ -80,6 +85,8 @@ export function categoryForSafe(text: string, add: (category: TypographyCategory
   for (const match of text.matchAll(/\s+([,.;:!?])/gu)) {
     const end = (match.index ?? 0) + match[0].length;
     if (/^[\p{L}\p{N}]/u.test(text.slice(end) + following)) continue;
+    // Trotocka i tockice rucnog sadrzaja (`Uvod ....... 3`): razmak ispred niza tocaka nije greska.
+    if (match[1] === '.' && /^\./.test(text.slice(end) + following)) continue;
     add('punctuation-spacing', match.index ?? 0, end, match[1], 'high', ['razmak neposredno prije interpunkcije']);
   }
   for (const match of text.matchAll(/([,;!?])(?=[\p{L}\p{N}])/gu)) {

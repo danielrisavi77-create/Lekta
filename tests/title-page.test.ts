@@ -41,6 +41,7 @@ describe('buildTitlePage', () => {
 
   it('mjesto i godina se spajaju, godina dobiva tocku', () => {
     expect(buildTitlePage({ place: 'Zagreb', year: '2026' }).lines[0].text).toBe('Zagreb, 2026.');
+    expect(buildTitlePage({ place: 'Zagreb, rujan', year: '2026' }).lines[0].text).toBe('Zagreb, rujan 2026.');
     expect(buildTitlePage({ year: '2026' }).lines[0].text).toBe('2026.');
     expect(buildTitlePage({ place: 'Split' }).lines[0].text).toBe('Split');
   });

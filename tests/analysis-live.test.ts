@@ -496,6 +496,24 @@ describe('Z33 prikaz', () => {
       expect(document.activeElement?.id).toBe('cockpitVerdictTitle');
     });
 
+    it('"Preskoči" uz fokus parkiran na #resultView: presuda ga ipak dobiva', async () => {
+      // `keepFocus` (app.ts) parkira fokus na samom prikazu rezultata dok se kokpit crta;
+      // to nije korisnikov izbor kontrole, pa spremnost rezultata fokus mora odnijeti na presudu.
+      const { v, rv } = viewSRezultatom();
+      const h = mountAnalysisLive(v);
+      h.start(null);
+      vi.useFakeTimers();
+      const p = h.reveal(sampleResult());
+      v.querySelector<HTMLButtonElement>('[data-z33="skip"]')!.click();
+      await p;
+      vi.useRealTimers();
+      rv.tabIndex = -1;
+      rv.focus();
+      expect(document.activeElement).toBe(rv);
+      await objaviSpremnost(rv);
+      expect(document.activeElement?.id).toBe('cockpitVerdictTitle');
+    });
+
     it('fokus na "Preskoči" kad otkrivanje zavrsi samo od sebe: ne pada na body, ide na presudu', async () => {
       const { v, rv } = viewSRezultatom();
       const h = mountAnalysisLive(v);

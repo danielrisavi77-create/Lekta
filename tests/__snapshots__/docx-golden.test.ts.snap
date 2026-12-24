@@ -22,7 +22,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -30,7 +30,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: left 2.50 cm",
+        "detail": "1. sekcija: lijevo 2,50 cm",
         "earned": 4.5,
         "max": 6,
         "status": "warn",
@@ -167,7 +167,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: left 2.50 cm",
+        "detail": "1. sekcija: lijevo 2,50 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -181,7 +181,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.50, a očekuje se 1.2.",
+        "detail": "Dominantni prored je 1,50, a očekuje se 1,2.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -244,7 +244,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.08",
+        "detail": "1,08",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -410,7 +410,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.08, a očekuje se 1.2.",
+        "detail": "Dominantni prored je 1,08, a očekuje se 1,2.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -466,7 +466,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -474,7 +474,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: left 2.50 cm",
+        "detail": "1. sekcija: lijevo 2,50 cm",
         "earned": 4.5,
         "max": 6,
         "status": "warn",
@@ -611,7 +611,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: left 2.50 cm",
+        "detail": "1. sekcija: lijevo 2,50 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -625,7 +625,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.50, a očekuje se 1.2.",
+        "detail": "Dominantni prored je 1,50, a očekuje se 1,2.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -688,7 +688,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 6,
         "max": 6,
         "status": "pass",
@@ -704,7 +704,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
+        "detail": "obostrano",
         "earned": 4,
         "max": 4,
         "status": "pass",
@@ -910,7 +910,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.08",
+        "detail": "1,08",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -926,7 +926,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "left",
+        "detail": "lijevo",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -1204,7 +1204,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.08, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,08, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -1345,7 +1345,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 4.00 cm · 1. sekcija: right 4.00 cm · 1. sekcija: bottom 4.00 cm · 1. sekcija: left 4.00 cm",
+        "detail": "1. sekcija: gore 4,00 cm · 1. sekcija: desno 4,00 cm · 1. sekcija: dolje 4,00 cm · 1. sekcija: lijevo 4,00 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -1393,7 +1393,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: intro, conclusion, refs",
+        "detail": "Nije prepoznato: uvod, zaključak, popis literature",
         "earned": 1,
         "max": 6,
         "status": "warn",
@@ -1482,7 +1482,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 4.00 cm; 1. sekcija: right 4.00 cm; 1. sekcija: bottom 4.00 cm; 1. sekcija: left 4.00 cm",
+        "detail": "1. sekcija: gore 4,00 cm; 1. sekcija: desno 4,00 cm; 1. sekcija: dolje 4,00 cm; 1. sekcija: lijevo 4,00 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -1531,7 +1531,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: intro, conclusion, refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: uvod, zaključak, popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -1587,7 +1587,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -1603,7 +1603,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -1873,7 +1873,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -1887,7 +1887,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Provjeri Page Size / Veličina papira u Wordu.",
+        "detail": "U Wordu u postavkama stranice provjeri veličinu papira.",
         "severity": "warning",
         "title": "Format stranice možda nije A4",
         "where": "",
@@ -1985,7 +1985,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 6,
         "max": 6,
         "status": "pass",
@@ -2001,7 +2001,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
+        "detail": "obostrano",
         "earned": 4,
         "max": 4,
         "status": "pass",
@@ -2944,7 +2944,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.08",
+        "detail": "1,08",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -2960,7 +2960,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "center",
+        "detail": "centrirano",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -2976,7 +2976,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "font Calibri · 9 pt · prored 1.15 · poravnanje default",
+        "detail": "font Calibri · 9 pt · prored 1,15 · poravnanje nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 6,
         "status": "warn",
@@ -3287,7 +3287,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.08, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,08, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -3406,7 +3406,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.08",
+        "detail": "1,08",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -3414,7 +3414,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 2.50 cm · 1. sekcija: right 2.50 cm · 1. sekcija: bottom 2.50 cm · 1. sekcija: left 3.00 cm",
+        "detail": "1. sekcija: gore 2,50 cm · 1. sekcija: desno 2,50 cm · 1. sekcija: dolje 2,50 cm · 1. sekcija: lijevo 3,00 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -3422,7 +3422,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Nije moguće utvrditi: Najzastupljenija vrijednost (poravnanje: both) pokriva samo 44% izmjerenog teksta, a za potvrdu mora pokriti više od 50%.",
+        "detail": "Nije moguće utvrditi: Najzastupljenija vrijednost (poravnanje: obostrano) pokriva samo 44% izmjerenog teksta, a za potvrdu mora pokriti više od 50%.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -3438,7 +3438,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "font Calibri · 9 pt · prored 1.15 · poravnanje default",
+        "detail": "font Calibri · 9 pt · prored 1,15 · poravnanje nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 6,
         "status": "warn",
@@ -3704,7 +3704,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "issues": [
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 2.50 cm; 1. sekcija: right 2.50 cm; 1. sekcija: bottom 2.50 cm; 1. sekcija: left 3.00 cm",
+        "detail": "1. sekcija: gore 2,50 cm; 1. sekcija: desno 2,50 cm; 1. sekcija: dolje 2,50 cm; 1. sekcija: lijevo 3,00 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -3739,7 +3739,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.08, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,08, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -3872,7 +3872,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -3880,7 +3880,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.50 cm · 1. sekcija: right 1.50 cm · 1. sekcija: bottom 1.50 cm · 1. sekcija: left 1.50 cm",
+        "detail": "1. sekcija: gore 1,50 cm · 1. sekcija: desno 1,50 cm · 1. sekcija: dolje 1,50 cm · 1. sekcija: lijevo 1,50 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -3888,7 +3888,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -3936,7 +3936,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: refs",
+        "detail": "Nije prepoznato: popis literature",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -4018,7 +4018,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "issues": [
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.50 cm; 1. sekcija: right 1.50 cm; 1. sekcija: bottom 1.50 cm; 1. sekcija: left 1.50 cm",
+        "detail": "1. sekcija: gore 1,50 cm; 1. sekcija: desno 1,50 cm; 1. sekcija: dolje 1,50 cm; 1. sekcija: lijevo 1,50 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -4046,7 +4046,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -4060,7 +4060,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Provjeri Page Size / Veličina papira u Wordu.",
+        "detail": "U Wordu u postavkama stranice provjeri veličinu papira.",
         "severity": "warning",
         "title": "Format stranice možda nije A4",
         "where": "",
@@ -4074,7 +4074,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -4130,7 +4130,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "2.00",
+        "detail": "2,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -4138,7 +4138,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.50 cm · 1. sekcija: right 1.50 cm · 1. sekcija: bottom 1.50 cm · 1. sekcija: left 1.50 cm",
+        "detail": "1. sekcija: gore 1,50 cm · 1. sekcija: desno 1,50 cm · 1. sekcija: dolje 1,50 cm · 1. sekcija: lijevo 1,50 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -4146,7 +4146,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -4186,7 +4186,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: refs",
+        "detail": "Nije prepoznato: popis literature",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -4291,7 +4291,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.50 cm; 1. sekcija: right 1.50 cm; 1. sekcija: bottom 1.50 cm; 1. sekcija: left 1.50 cm",
+        "detail": "1. sekcija: gore 1,50 cm; 1. sekcija: desno 1,50 cm; 1. sekcija: dolje 1,50 cm; 1. sekcija: lijevo 1,50 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -4319,7 +4319,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 2.00, a očekuje se 1.15.",
+        "detail": "Dominantni prored je 2,00, a očekuje se 1,15.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -4340,7 +4340,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -4410,7 +4410,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -4418,7 +4418,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 2.00 cm · 1. sekcija: right 2.00 cm · 1. sekcija: bottom 2.00 cm · 1. sekcija: left 2.00 cm",
+        "detail": "1. sekcija: gore 2,00 cm · 1. sekcija: desno 2,00 cm · 1. sekcija: dolje 2,00 cm · 1. sekcija: lijevo 2,00 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -4426,7 +4426,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -4466,7 +4466,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: refs",
+        "detail": "Nije prepoznato: popis literature",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -4611,7 +4611,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 2.00 cm; 1. sekcija: right 2.00 cm; 1. sekcija: bottom 2.00 cm; 1. sekcija: left 2.00 cm",
+        "detail": "1. sekcija: gore 2,00 cm; 1. sekcija: desno 2,00 cm; 1. sekcija: dolje 2,00 cm; 1. sekcija: lijevo 2,00 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -4639,7 +4639,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -4660,7 +4660,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -4744,7 +4744,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -4752,7 +4752,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.00 cm · 1. sekcija: right 1.50 cm · 1. sekcija: bottom 1.00 cm · 1. sekcija: left 2.50 cm",
+        "detail": "1. sekcija: gore 1,00 cm · 1. sekcija: desno 1,50 cm · 1. sekcija: dolje 1,00 cm · 1. sekcija: lijevo 2,50 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -4760,7 +4760,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -4800,7 +4800,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: refs",
+        "detail": "Nije prepoznato: popis literature",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -4889,7 +4889,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.00 cm; 1. sekcija: right 1.50 cm; 1. sekcija: bottom 1.00 cm; 1. sekcija: left 2.50 cm",
+        "detail": "1. sekcija: gore 1,00 cm; 1. sekcija: desno 1,50 cm; 1. sekcija: dolje 1,00 cm; 1. sekcija: lijevo 2,50 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -4917,7 +4917,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -4952,7 +4952,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -5008,7 +5008,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -5016,7 +5016,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.50 cm · 1. sekcija: right 1.50 cm · 1. sekcija: bottom 1.50 cm · 1. sekcija: left 1.50 cm",
+        "detail": "1. sekcija: gore 1,50 cm · 1. sekcija: desno 1,50 cm · 1. sekcija: dolje 1,50 cm · 1. sekcija: lijevo 1,50 cm",
         "earned": 0,
         "max": 6,
         "status": "fail",
@@ -5024,7 +5024,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -5072,7 +5072,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: refs",
+        "detail": "Nije prepoznato: popis literature",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -5177,7 +5177,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: top 1.50 cm; 1. sekcija: right 1.50 cm; 1. sekcija: bottom 1.50 cm; 1. sekcija: left 1.50 cm",
+        "detail": "1. sekcija: gore 1,50 cm; 1. sekcija: desno 1,50 cm; 1. sekcija: dolje 1,50 cm; 1. sekcija: lijevo 1,50 cm",
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
@@ -5205,7 +5205,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -5226,7 +5226,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -5352,7 +5352,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: intro, conclusion, refs",
+        "detail": "Nije prepoznato: uvod, zaključak, popis literature",
         "earned": 1,
         "max": 6,
         "status": "warn",
@@ -5455,7 +5455,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: intro, conclusion, refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: uvod, zaključak, popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -5518,7 +5518,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 6,
         "max": 6,
         "status": "pass",
@@ -5534,7 +5534,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
+        "detail": "obostrano",
         "earned": 4,
         "max": 4,
         "status": "pass",
@@ -5881,7 +5881,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 6,
         "max": 6,
         "status": "pass",
@@ -5897,7 +5897,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
+        "detail": "obostrano",
         "earned": 4,
         "max": 4,
         "status": "pass",
@@ -6001,7 +6001,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: conclusion, refs",
+        "detail": "Nije prepoznato: zaključak, popis literature",
         "earned": 2,
         "max": 6,
         "status": "warn",
@@ -6237,7 +6237,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: conclusion, refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: zaključak, popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -6321,7 +6321,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -6337,7 +6337,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "left",
+        "detail": "lijevo",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -6393,7 +6393,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: conclusion, refs",
+        "detail": "Nije prepoznato: zaključak, popis literature",
         "earned": 2,
         "max": 6,
         "status": "warn",
@@ -6599,7 +6599,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -6634,7 +6634,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: conclusion, refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: zaključak, popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -6725,7 +6725,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -6741,7 +6741,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -7011,7 +7011,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -7025,7 +7025,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Provjeri Page Size / Veličina papira u Wordu.",
+        "detail": "U Wordu u postavkama stranice provjeri veličinu papira.",
         "severity": "warning",
         "title": "Format stranice možda nije A4",
         "where": "",
@@ -7123,7 +7123,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.50",
+        "detail": "1,50",
         "earned": 6,
         "max": 6,
         "status": "pass",
@@ -7139,7 +7139,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "both",
+        "detail": "obostrano",
         "earned": 4,
         "max": 4,
         "status": "pass",
@@ -7338,7 +7338,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.15",
+        "detail": "1,15",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -7354,7 +7354,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -7410,7 +7410,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: conclusion",
+        "detail": "Nije prepoznato: zaključak",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -7578,7 +7578,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "typography",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 3 nalaza, 2 sigurnih, 1 traže potvrdu",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 4 nalaza, 3 sigurnih, 1 traže potvrdu",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -7616,7 +7616,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.15, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,15, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -7630,7 +7630,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Provjeri Page Size / Veličina papira u Wordu.",
+        "detail": "U Wordu u postavkama stranice provjeri veličinu papira.",
         "severity": "warning",
         "title": "Format stranice možda nije A4",
         "where": "",
@@ -7658,7 +7658,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: conclusion.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: zaključak.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",
@@ -7763,7 +7763,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1.00",
+        "detail": "1,00",
         "earned": 1,
         "max": 6,
         "status": "fail",
@@ -7779,7 +7779,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "default",
+        "detail": "nije zadano (Word tada poravnava lijevo)",
         "earned": 2,
         "max": 4,
         "status": "warn",
@@ -7835,7 +7835,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nije prepoznato: refs",
+        "detail": "Nije prepoznato: popis literature",
         "earned": 4,
         "max": 6,
         "status": "warn",
@@ -8057,7 +8057,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Dominantni prored je 1.00, a očekuje se 1.5.",
+        "detail": "Dominantni prored je 1,00, a očekuje se 1,5.",
         "severity": "error",
         "title": "Prored nije usklađen s profilom",
         "where": "",
@@ -8071,7 +8071,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Provjeri Page Size / Veličina papira u Wordu.",
+        "detail": "U Wordu u postavkama stranice provjeri veličinu papira.",
         "severity": "warning",
         "title": "Format stranice možda nije A4",
         "where": "",
@@ -8092,7 +8092,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "Nedostaje ili nije jasno naslovljeno: refs.",
+        "detail": "Nedostaje ili nije jasno naslovljeno: popis literature.",
         "severity": "warning",
         "title": "Nisu prepoznati svi osnovni dijelovi rada",
         "where": "",

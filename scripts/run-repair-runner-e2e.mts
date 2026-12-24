@@ -108,9 +108,12 @@ function gitBytes(root: string, args: string[]): Buffer {
     maxBuffer: MAX_CAPTURED_CHILD_OUTPUT,
   });
   if (completed.status !== 0) {
-    throw new Error(
-      `git ${args.join(' ')} failed in ${root}: ${completed.stderr.toString('utf8').trim()}`,
-    );
+    // Spawn greska (npr. cwd ne postoji) daje status null i stderr undefined:
+    // poruka mora imenovati uzrok, ne pasti na citanju undefined.
+    const detail = completed.error?.message
+      ?? completed.stderr?.toString('utf8').trim()
+      ?? `exit status ${completed.status}`;
+    throw new Error(`git ${args.join(' ')} failed in ${root}: ${detail}`);
   }
   return completed.stdout;
 }

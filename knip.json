@@ -1,5 +1,22 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
-  "ignore": ["tests/**", "scripts/autonomy/**", "data/**", "dist/**"],
+  "entry": [
+    "{index,cli,main}.{js,cjs,mjs,jsx,ts,cts,mts,tsx}",
+    "src/{index,cli,main}.{js,cjs,mjs,jsx,ts,cts,mts,tsx}",
+    "ops/agent-control-plane/function/index.ts",
+    "src/citations/citation-web.ts"
+  ],
+  "ignoreDependencies": [
+    "jsr",
+    "npm",
+    "postgres",
+    "word-extractor"
+  ],
+  "ignore": [
+    "tests/**",
+    "scripts/autonomy/**",
+    "data/**",
+    "dist/**"
+  ],
   "ignoreWorkspaces": []
 }

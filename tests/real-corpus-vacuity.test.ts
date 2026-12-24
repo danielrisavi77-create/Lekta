@@ -110,24 +110,20 @@ describe('commitani korpus: praznina mora biti glasna', () => {
  * Svjedoke generira radna stanica s Wordom (`scripts/corpus-gen/word/make-violation-witnesses.ps1`).
  * Izmjereno 2026-10-04 (T68 dio 2): 5 svjedoka (apuri-zavrsni, hks-diplomski, effectus-diplomski,
  * efri-diplomski, grf-zavrsni), 25 ciljanih provjera, 25 rijeseno, 0 regresija, drugi prolaz 5 od 5 no-op.
+ * 2026-12-22: 30 ciljanih, 30 rijeseno, otkad i format papira ima vezu na svoju provjeru.
  * Ratchet se dize u ISTOM commitu u kojem svjedoci i regenerirani `docs/generated/repair-real-corpus.json`
  * ulaze u stablo.
  */
-const WITNESS_CILJANIH_RATCHET = 25;
+const WITNESS_CILJANIH_RATCHET = 30;
 
 const izvjestajSvjedoka = baked as unknown as RealCorpusReport;
 
 /**
- * POZNATI JAZ MJERENJA, imenovan umjesto prikriven. Izmjereno 2026-10-04 prvim Word-free svjedokom
- * (dolje): Letter umjesto A4 analiza vidi kao pad i `paper-size-fixer` ga popravlja (`statusChanges`
- * nosi `page.size.a4:warn->pass`), ali stavka formata papira nema `matchKeys`, jer `CHECK_TITLES` u
- * `src/analysis/check-fixer-map.ts` nema kljuc `paper-size` (naslov je dinamican). Zato je
- * `summarizeRepairOutcome` nikad ne broji kao ciljanu provjeru, ni ovdje ni u sucelju. Isto se vidi na
- * postojecim sintetickim fixturama (`lo-fpzg-zavrsni-neuskladjen`: format papira prelazi u `pass`, a
- * ciljane su samo cetiri druge osi). Ispravak je u kodu popravka i zaseban je zadatak; kad bude gotov,
- * ovaj popis se prazni i test dolje pada dok se to ne ucini.
+ * Namjerni prekrsaji koje ishod popravka ne broji kao ciljane. PRAZNO od 2026-12-22: jedini clan je bio
+ * `paper-size` (stavka nije nosila naslov svoje provjere, pa je izvjestaj popravljeni A4 vodio kao rucni
+ * posao). Novi clan znaci novi nesklad izmedju popravka i izvjestaja i mora biti obrazlozen.
  */
-const POZNATI_NECILJANI_PREKRSAJI: readonly string[] = ['paper-size'];
+const POZNATI_NECILJANI_PREKRSAJI: readonly string[] = [];
 
 /**
  * Invarijante skupa svjedoka, kao imenovani problemi. Isti izracun vrijedi za commitani artefakt i za
@@ -189,9 +185,9 @@ describe('svjedoci (T68): commitani artefakt', () => {
     expect(witnessRatchetProblems(sa(25, [5, 5, 5, 5, 4]), 25).some((p) => p.includes('!= zbroj'))).toBe(true);
   });
 
-  it('ugovor prijelaza: tocno 20 fail->pass i 5 warn->pass, bez neslaganja', () => {
+  it('ugovor prijelaza: tocno 20 fail->pass i 10 warn->pass, bez neslaganja', () => {
     const s = izvjestajSvjedoka.witnessSummary;
-    expect({ failToPass: s.failToPass, warnToPass: s.warnToPass, transitionMismatches: s.transitionMismatches }).toEqual({ failToPass: 20, warnToPass: 5, transitionMismatches: 0 });
+    expect({ failToPass: s.failToPass, warnToPass: s.warnToPass, transitionMismatches: s.transitionMismatches }).toEqual({ failToPass: 20, warnToPass: 10, transitionMismatches: 0 });
     expect(s.failToPass + s.warnToPass).toBe(s.targetedCheckCount);
   });
 
@@ -339,8 +335,7 @@ describe('svjedoci (T68): Word-free mjerenje sintetickog svjedoka', () => {
     const [w] = report.witnessResults;
     expect(w.error).toBeNull();
     expect(w.intendedChecks).toEqual(ocekivani);
-    // Format papira je poznati jaz mjerenja (POZNATI_NECILJANI_PREKRSAJI): fixer ga popravlja, ali ishod
-    // ga ne broji. Oba dijela se tvrde, da jaz ne nestane ni ne naraste tiho.
+    // Format papira ima dinamican naslov: tvrdi se i da je popravljen i da je ciljan.
     expect(w.intendedUntargeted).toEqual([...POZNATI_NECILJANI_PREKRSAJI]);
     expect(w.statusChanges.some((c) => /^page\.size\.[^:]+:\w+->pass$/.test(c)), w.statusChanges.join(' ')).toBe(true);
     expect(w.targetedCheckCount).toBeGreaterThanOrEqual(ocekivani.length - POZNATI_NECILJANI_PREKRSAJI.length);

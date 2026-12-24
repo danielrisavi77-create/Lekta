@@ -19,7 +19,7 @@
  * ovdje broje provjere, a adapter u sucelju vezuje zahvate na provjere koje trebaju rijesiti.
  */
 
-import { checksById, isFailingCheck, summarizeRepairOutcome, type OutcomeCheckLike, type OutcomeItemLike } from './repair-outcome';
+import { checksById, isFailingCheck, isResolvedCheck, summarizeRepairOutcome, type OutcomeCheckLike, type OutcomeItemLike } from './repair-outcome';
 import { stableCheckId } from '../scoring/check-id-registry';
 import { unfilledTemplatesOf } from '../analysis/repair-regression';
 
@@ -95,7 +95,7 @@ export function buildRepairOutcome(input: RepairOutcomeInput): VerifiedRepairOut
 /**
  * ADAPTER NA POSTOJECE OBLIKE (T10). Ulaz su iste provjere `before`/`after` i iste odabrane stavke koje vec koristi
  * `summarizeRepairOutcome`; ovdje se samo prevode u ugovor `RepairOutcomeInput`:
- *  - provjera je `pass` kad je razrijesena (earned >= max), `fail` kad je bodovana i pada, `unmeasurable` kad to sama
+ *  - provjera je `pass` kad je razrijesena (earned >= max; poslije popravka uz max > 0), `fail` kad je bodovana i pada, `unmeasurable` kad to sama
  *    kaze (`status === 'unmeasurable'`) ili je nema u novoj analizi;
  *  - `selectedCheckIds` su CILJANE provjere (padale prije i meta su odabranog zahvata), ne broj zahvata;
  *  - `skippedCheckIds` su provjere koje gadja zahvat koji je motor PRESKOCIO (`result.skipped` po `ruleId`).
@@ -114,13 +114,19 @@ export function verifiedCheckOf(check: OutcomeCheckLike | undefined, id: string)
   return { id, status: isFailingCheck(check) ? 'fail' : 'pass' };
 }
 
+/** Stanje POSLIJE popravka: 0/0 nije mjerenje, pa ni dokaz rjesenja (isto pravilo kao `isResolvedCheck`). */
+function measuredAfter(check: OutcomeCheckLike | undefined, id: string): VerifiedCheck {
+  const measured = verifiedCheckOf(check, id);
+  return measured.status === 'pass' && !isResolvedCheck(check) ? { id, status: 'unmeasurable' } : measured;
+}
+
 export function verifiedOutcomeFrom(src: VerifiedOutcomeSource): VerifiedRepairOutcome {
   const beforeById = checksById(src.before);
   const afterById = src.after ? checksById(src.after) : new Map<string, OutcomeCheckLike>();
   const ids = new Set([...beforeById.keys(), ...afterById.keys()]);
   const before = [...ids].map((id) => verifiedCheckOf(beforeById.get(id), id));
   // Bez nove analize nista nije IZMJERENO: sve je `unmeasurable`, pa nista ne moze biti "rijeseno".
-  const after = src.after ? [...ids].map((id) => verifiedCheckOf(afterById.get(id), id)) : [...ids].map((id) => ({ id, status: 'unmeasurable' as const }));
+  const after = src.after ? [...ids].map((id) => measuredAfter(afterById.get(id), id)) : [...ids].map((id) => ({ id, status: 'unmeasurable' as const }));
   const targeted = summarizeRepairOutcome({ before: src.before, after: src.after ?? [], selected: src.selected }).targeted;
   const skipped = new Set(src.skippedRuleIds);
   const skippedCheckIds: string[] = [];

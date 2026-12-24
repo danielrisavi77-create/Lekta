@@ -25,15 +25,6 @@
       "fromUpisnik": false
     },
     {
-      "programId": "fpzg-ba-vvu",
-      "componentId": "fpzg",
-      "name": "Sveučilišni prijediplomski studij Vojno vođenje i upravljanje",
-      "state": "unsupported",
-      "profileIds": [],
-      "unsupportedReason": "external-institution",
-      "fromUpisnik": false
-    },
-    {
       "programId": "fpzg-joint-se",
       "componentId": "fpzg",
       "name": "Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi",
@@ -3583,7 +3574,7 @@
     "zvu"
   ],
   "summary": {
-    "programCount": 35,
+    "programCount": 34,
     "profileCount": 503,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
@@ -3592,7 +3583,7 @@
     "byProgramState": {
       "linked": 32,
       "needs-profile": 0,
-      "unsupported": 3
+      "unsupported": 2
     },
     "byProfileState": {
       "linked": 20,
@@ -3601,7 +3592,7 @@
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-09T05:01:17.456Z",
-  "generatedFromCommit": "950c71be551395c62ba47234a61fb51f294219af",
+  "generatedAt": "2026-12-24T13:56:12.027Z",
+  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
   "generator": "npm run reconcile-programs"
 }

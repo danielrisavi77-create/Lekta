@@ -160,7 +160,7 @@ function parseChapter(rem: string, fields: Partial<CitationInput>): void {
 
 // Propis: "Naziv propisa. Narodne novine, 42/18" -> naziv=title, NN=container, broj=issue.
 function parsePropis(original: string, fields: Partial<CitationInput>): void {
-  const nn = original.match(/(.+?)[.,]?\s*(?:narodne novine|\bnn\b)\.?\s*,?\s*(\d+\/\d+)/i);
+  const nn = original.match(/^(.+?)[.,]?\s*(?:narodne novine|\bnn\b)\.?\s*,?\s*(\d+\/\d+)/i);
   if (!nn) return;
   const title = nn[1].replace(/\(\d{4}[a-z]?\)\.?/g, '').replace(/[.,\s]+$/, '').trim();
   if (title) fields.title = title;

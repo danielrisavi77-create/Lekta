@@ -17,14 +17,14 @@ const svjez = izracunajStatus() as unknown as typeof artefakt;
 
 /**
  * Ratchet nad anomalijama, u korist dokaza. Zatecено 2026-09-03, prvo mjerenje:
- *   3 rute bez profila     fpzg-ba-vvu, fpzg-joint-se, pravo-joint-repic
+ *   2 rute bez profila     fpzg-joint-se, pravo-joint-repic
  *                          (student ih moze odabrati, a odabir ne vodi nikamo)
  *   3 profila bez jedinice radno-socijalno-pravo, sociologija, trgovacko-pravo
  *                          (imaju verificirana pravila, ali nisu dostizni kroz odabir)
  * Brojevi smiju samo padati. Rast znaci da je netko dodao rutu bez profila ili profil koji nitko
  * ne moze odabrati, i to je nalaz, ne detalj.
  */
-const MAX_RUTA_BEZ_PROFILA = 3;
+const MAX_RUTA_BEZ_PROFILA = 2;
 const MAX_PROFILA_BEZ_JEDINICE = 3;
 
 describe('STATUS.json: jedan izvor nazivnika', () => {

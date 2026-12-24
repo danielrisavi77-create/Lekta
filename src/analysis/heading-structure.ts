@@ -4,6 +4,7 @@ import { analyzeParagraphFormatting } from './paragraph-structure';
 import { normalizeAnchorText } from '../repair/anchor-text';
 import { headingNumberPrefix } from '../core/text.ts';
 import { headingStyleRejects } from '../repair/heading-style-fixer-guard';
+import { hasTocEntryTail } from '../repair/page-tail';
 
 /**
  * Lokalna, deterministička procjena naslova koji nemaju Word Heading stil.
@@ -131,9 +132,6 @@ function runStats(paragraph: HeadingStructureParagraph): { boldShare: number; ma
  * Zato se ovaj uzorak testira nad SIROVIM tekstom, prije normalizacije.
  * paragraphText pretvara <w:tab/> u \t, pa isto vrijedi i za prave Wordove sadrzaje.
  */
-/** Rep stavke sadrzaja: tabulator, tocke, pa broj stranice. Izvezen radi `src/corpus/docx-shapes.ts`. */
-export const TOC_ENTRY_TAIL = /\t[.\s…]*\d+\s*$/;
-
 /**
  * Numeriran ZAPIS LITERATURE nije naslov.
  *
@@ -194,7 +192,7 @@ function isExcluded(paragraph: HeadingStructureParagraph): boolean {
   if (REF_SECTION.test(text)) return true;
   if (looksLikeBibliographyEntry(text)) return true;
   if (looksLikeTitlePageLabel(text)) return true;
-  if (TOC_ENTRY_TAIL.test(raw)) return true;
+  if (hasTocEntryTail(raw)) return true;
   /**
    * NASLOV ZALIJEPLJEN S TIJELOM preko rucnog prijeloma retka nije kandidat.
    *
@@ -419,6 +417,8 @@ function warningsFor(candidates: HeadingCandidate[], existing: HeadingCandidate[
 export function detectHeadingStructure(
   paragraphs: HeadingStructureParagraph[],
   rules: HeadingStructureRules = {},
+  /** Odlomci naslovnice: naslov rada nije poglavlje, pa nije ni kandidat. */
+  titlePage: ReadonlySet<number> = new Set(),
 ): HeadingStructureResult {
   /**
    * Osnovna velicina teksta, tezinski po DULJINI TEKSTA (isti kriterij kojim analiza racuna
@@ -471,7 +471,7 @@ export function detectHeadingStructure(
    */
   const styleRejects = headingStyleRejects(paragraphs);
   const candidates = paragraphs
-    .filter((paragraph) => !styleRejects.has(paragraph.index))
+    .filter((paragraph) => !styleRejects.has(paragraph.index) && !titlePage.has(paragraph.index))
     .map((paragraph) => candidateFor(paragraph, { ...rules, maxLevel }, bodySize))
     .filter((candidate): candidate is HeadingCandidate => candidate != null);
   inferUnnumberedLevels(candidates, paragraphs, maxLevel);
@@ -520,7 +520,7 @@ export function attachHeadingStructure(result: any, rules: HeadingStructureRules
     },
     cell: paragraph.cell ?? null,
   }));
-  const structure = detectHeadingStructure(paragraphs, rules);
+  const structure = detectHeadingStructure(paragraphs, rules, new Set<number>(result?.details?.titlePageIndices ?? []));
   const headingNumberingPlan = buildHeadingNumberingPlan(
     structure,
     rules.numbering,

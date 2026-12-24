@@ -7,10 +7,10 @@ import {
   isGeneralRepairEntry,
   renderResultsCockpit,
   resultAnalysisKey,
-  resultRendererFor,
   type ResultsCockpitAction,
   type ResultsCockpitOptions,
 } from '../src/ui/results/results-cockpit';
+import { resultRendererFor } from '../src/ui/results/result-renderer';
 import type { RepairOutlookModel } from '../src/ui/results/repair-outlook';
 
 const cssRoot = join(dirname(fileURLToPath(import.meta.url)), '..');

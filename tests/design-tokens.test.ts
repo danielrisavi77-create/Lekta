@@ -415,7 +415,7 @@ describe('Z7: tokeni glasa i tezina na serifu', () => {
    *
    * NAGLASAK U SERIFU mjeri ono sto `tezineIznad400` po konstrukciji ne moze: element koji tezinu
    * dobiva od golog `strong` (a vlastito pravilo nema). Tocno taj oblik je 2026-09-20 prosao kroz
-   * prvi krug: `.pcard-path` je serif, `src/ui/app.ts` u njega renderira `<strong>`, pa je vrijedilo
+   * prvi krug: `.pcard-path` je serif, `src/ui/profile-note.ts` u njega renderira `<strong>`, pa je vrijedilo
    * globalnih 600 na pismu koje rez 600 nema. Obitelj potomka se RAZRJESAVA, ne pretpostavlja:
    * `.result-readiness strong` ima vlastito mono pravilo, pa njegovih 800 nije nalaz (prvi prolaz
    * je to pretpostavljao i dao cetiri lazna nalaza).

@@ -37,6 +37,17 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "text": "Anonymus",
+    "types": [
+      "mrezni"
+    ],
+    "provenance": {
+      "kind": "rule-text",
+      "quoteRaw": "Prezime i inicijali imena autora stranice/institucije (ako nisu poznati staviti naziv Anonymus)",
+      "sourcePage": "str. 5"
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",
@@ -87,7 +98,7 @@
       "example": {
         "input": {
           "type": "poglavlje",
-          "authors": "Gaines, G.; Elbr�chter, M.",
+          "authors": "Gaines, G.; Elbrächter, M.",
           "year": "1987",
           "title": "Heterotrophic nutrition",
           "editor": "Taylor, F. J. R.",
@@ -96,7 +107,7 @@
           "publisher": "Blackwell Scientific Publications",
           "pages": "224-268"
         },
-        "expected": "Gaines, G., Elbr�chter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of the dinoflagellates. Oxford, Blackwell Scientific Publications, str. 224-268."
+        "expected": "Gaines, G., Elbrächter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of the dinoflagellates. Oxford, Blackwell Scientific Publications, str. 224-268."
       }
     },
     {

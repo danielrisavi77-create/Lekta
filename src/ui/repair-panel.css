@@ -316,6 +316,9 @@
 .lekta-repair-panel__title-page-fields input { width: 100%; box-sizing: border-box; padding: 0.4rem 0.5rem; border: 1px solid var(--line); border-radius: 0.35rem; color: inherit; background: var(--panel); }
 .lekta-repair-panel__title-page-warnings { margin-top: 0.65rem; color: #92400e; font-size: 0.8rem; }
 .lekta-repair-panel__title-page-warnings p { margin: 0.25rem 0; }
+.lekta-repair-panel__title-page-compare { display: grid; gap: 0.5rem 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 0.65rem 0; font-size: 0.8rem; }
+.lekta-repair-panel__title-page-compare p { margin: 0.2rem 0; overflow-wrap: anywhere; }
+.lekta-repair-panel__title-page-problem { grid-column: 1 / -1; color: #92400e; }
 
 .lekta-repair-panel__confirm-box p {
   margin: 0 0 0.5rem;

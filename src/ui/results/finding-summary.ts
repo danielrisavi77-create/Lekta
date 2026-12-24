@@ -29,6 +29,7 @@ import type { VisualReadinessSignals, VisualScoreModel } from './visual-result-m
 // Ista izvedba mnozine kao ostatak kokpita. Vlastita kopija bi bila drugo pravilo za isti jezik,
 // a dvije izvedbe istog pravila se prije ili kasnije raziđu.
 import { pluralHr } from './plural-hr';
+import { NEMA_SLUZBENIH_PRAVILA } from '../official-score';
 
 export interface SummaryRazina {
   /** Koliko ih je. Redak s nulom se ne crta: nula nije nalaz nego odsutnost nalaza. */
@@ -58,6 +59,8 @@ export interface FindingSummary {
   readonly zanemareno?: { readonly broj: number; readonly pogresaka: number };
   /** Profil nema nijedno sluzbeno bodovano pravilo; nalazi su iz opce provjere, a ocjene nema. */
   readonly bezSluzbenihPravila?: true;
+  /** Natpis umjesto ocjene, prepisan iz modela (nema pravila ili ih odreduje mentor). */
+  readonly natpisBezOcjene?: string;
   readonly autoritativno: boolean;
 }
 
@@ -95,7 +98,7 @@ export function findingSummary(
     provjerenoPravila: Math.max(0, signals.totalChecks),
     autoritativno,
     ...(signals.ignored ? { zanemareno: { broj: signals.ignored, pogresaka: signals.ignoredBlockers ?? 0 } } : {}),
-    ...(score.kind === 'unscored' && score.noOfficialRules ? { bezSluzbenihPravila: true as const } : {}),
+    ...(score.kind === 'unscored' && score.noOfficialRules ? { bezSluzbenihPravila: true as const, natpisBezOcjene: score.label } : {}),
   };
 }
 
@@ -178,7 +181,7 @@ export function findingSummaryHtml(
   const ocjenaTile = s.ocjena === null
     ? `<div class="fsum-ocjena fsum-ocjena--nema" data-cockpit-score="none"><b>${s.provjerenoPravila}</b>`
       + `<span>Provjereno ${s.provjerenoPravila} ${pluralHr(s.provjerenoPravila, ['pravilo', 'pravila', 'pravila'])}</span>`
-      + `<small>${s.bezSluzbenihPravila ? 'nema službenih pravila za ocjenu' : 'ovaj profil ne boduje'}</small></div>`
+      + `<small>${s.bezSluzbenihPravila ? esc((s.natpisBezOcjene ?? NEMA_SLUZBENIH_PRAVILA).replace(/^./, (z) => z.toLowerCase())) : 'ovaj profil ne boduje'}</small></div>`
     : `<div class="fsum-ocjena" data-cockpit-score="scored"><b>${s.ocjena.vrijednost}</b><span>/ ${s.ocjena.od}</span><small>tehnička ocjena</small></div>`;
   const ocjena = prikaz.ocjena === false ? '' : ocjenaTile;
   // NASLOV SAZETKA JE H2, ne H3: od Z8 presuda iznad njega je H1, pa bi H3 preskocio razinu i

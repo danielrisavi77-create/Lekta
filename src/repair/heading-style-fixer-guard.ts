@@ -9,7 +9,7 @@
  *      `looksLikeBibliographyEntry` (src/analysis/heading-structure.ts) trazi inicijale, DOI, URL
  *      ili "(2019)", cega oblik "Prezime, Ime." nema. Posljedica: `reference.min-count` gubi zapis
  *      (3 dokumenta), `structure.heading.word-styles` pada (2 dokumenta), bod 98 -> 96.
- *   2. STAVKA RUCNOG SADRZAJA. "1. Uvod<tab>3" iskljucuje `TOC_ENTRY_TAIL`, ali tek dok tabulator
+ *   2. STAVKA RUCNOG SADRZAJA. "1. Uvod<tab>3" iskljucuje `hasTocEntryTail`, ali tek dok tabulator
  *      postoji. Kad ga prvi prolaz popravka pretvori u razmak, drugi prolaz nakon ponovne analize
  *      vidi "1. Uvod 3" i upisuje ga kao Heading1 (izmjereno na 11 dokumenata: drugi prolaz nije
  *      bio no-op). Isto vrijedi za vodilice od tocaka ("2.1. Naslov ......... 3").
@@ -18,6 +18,7 @@
  *
  * Modul ne cita XML i ne mijenja dokument; radi nad vec razrijesenim odlomcima analize.
  */
+import { hasTocLeader, matchPageTail, runPageNumber } from './page-tail.ts';
 
 /** Naslov popisa literature, nakon skidanja vodece numeracije i zavrsne interpunkcije. */
 const REFERENCE_HEADING = /^(?:literatura|izvori|izvori i literatura|literatura i izvori|bibliografija|references|bibliography|popis literature|popis izvora|popis literature i izvora|works cited)$/;
@@ -32,9 +33,6 @@ const BACK_MATTER_HEADING = /^(?:prilozi|prilog(?:\s+\S+)?|popis (?:slika|tablic
  */
 const AUTHOR_FIRST_ENTRY = /^\s*\d{1,3}[.)]\s+\p{Lu}[\p{L}'’-]*,\s+\p{Lu}[\p{L}'’-]*(?:[.,]|(?:\s+\p{Lu}\.)+)/u;
 const YEAR = /(?<!\d)(?:1[5-9]|20)\d{2}(?!\d)/;
-
-/** Vodilica sadrzaja: tri ili vise tocaka ili trotocki, pa najvise broj stranice do kraja. */
-const TOC_LEADER = /[.…]{3,}[\s.…]*\d{0,4}\s*$/u;
 
 /** Godina na mjestu broja poglavlja ("1995. Acta ..."). */
 const YEAR_PREFIX = /^\s*(?:1[5-9]|20)\d{2}\.\s/;
@@ -82,9 +80,6 @@ function bibliographySectionIndices(paragraphs: readonly GuardParagraph[]): Set<
   return inside;
 }
 
-/** "Naslov 3": tekst sa slovom, razmak (ili tabulator) i broj stranice na kraju. */
-const PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
-
 /**
  * Stavka rucnog sadrzaja (razred 2):
  *   - vodilica od tocaka;
@@ -102,21 +97,18 @@ function tocEntryIndices(paragraphs: readonly GuardParagraph[]): Set<number> {
   const out = new Set<number>();
   for (const paragraph of paragraphs) {
     const text = String(paragraph.text ?? '');
-    if (TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
-    const tail = text.match(PAGE_TAIL);
+    if (hasTocLeader(text)) { out.add(paragraph.index); continue; }
+    const tail = matchPageTail(text);
     if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);
   }
   for (const index of tocRunIndices(paragraphs)) out.add(index);
   return out;
 }
 
-/** "Naslov 3" s brojem stranice do 999 (godina "2030" nije broj stranice). */
-const RUN_PAGE_TAIL = /\p{L}.*?\s+(\d{1,3})\s*$/u;
-
 /**
  * Niz od barem dva UZASTOPNA odlomka koji zavrsavaju brojem stranice, s brojevima koji ne padaju:
  * oblik rucnog sadrzaja i kad ga od naslova "Sadrzaj" dijele umetnuti odlomci (TOC polje, obvezni
- * dijelovi iz prvog prolaza popravka).
+ * dijelovi iz prvog prolaza popravka). Broj stranice je do 999: godina "2030" to nije.
  */
 function tocRunIndices(paragraphs: readonly GuardParagraph[]): number[] {
   const sorted = [...paragraphs].sort((a, b) => a.index - b.index);
@@ -124,14 +116,14 @@ function tocRunIndices(paragraphs: readonly GuardParagraph[]): number[] {
   let run: Array<{ index: number; page: number }> = [];
   const flush = () => { if (run.length >= 2) out.push(...run.map((r) => r.index)); run = []; };
   for (const paragraph of sorted) {
-    const page = String(paragraph.text ?? '').match(RUN_PAGE_TAIL);
+    const page = runPageNumber(String(paragraph.text ?? ''));
     const last = run[run.length - 1];
-    if (page && (!last || (paragraph.index === last.index + 1 && Number(page[1]) >= last.page))) {
-      run.push({ index: paragraph.index, page: Number(page[1]) });
+    if (page !== null && (!last || (paragraph.index === last.index + 1 && page >= last.page))) {
+      run.push({ index: paragraph.index, page });
       continue;
     }
     flush();
-    if (page) run.push({ index: paragraph.index, page: Number(page[1]) });
+    if (page !== null) run.push({ index: paragraph.index, page });
   }
   flush();
   return out;

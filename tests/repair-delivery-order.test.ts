@@ -71,7 +71,7 @@ describe('serverski put: isporuka tek nakon provjere regresija', () => {
   });
 
   it('prvi sazetak ne nosi gumb za preuzimanje, nego mjesto koje isporuka kasnije popuni', () => {
-    expect(APP).toMatch(/Popravljeno na serveru[^\n]*\$\{SERVER_DELIVERY_PENDING_HTML\}/);
+    expect(APP).toMatch(/Popravljeno na serveru[^\n]*\$\{RP\.SERVER_DELIVERY_PENDING_HTML\}/);
     expect(SERVER_DELIVERY_PENDING_HTML).toContain('data-repair-delivery');
     expect(SERVER_DELIVERY_PENDING_HTML).not.toContain('data-repair-download');
   });
@@ -85,7 +85,7 @@ describe('serverski put: isporuka tek nakon provjere regresija', () => {
     // Isti izracun (splitTemplateFillRegressions) i na serverskom putu, inace bi se panel i app razisli:
     // jedan bi za predlozak istog popravka preporucio izvornik, a drugi ne.
     // Spajanje s masterom (T72 isporuka nakon provjere): bez obje analize regresije su null (NE ZNAM), ne prazan popis.
-    expect(APP).toContain('const fillSplit=(r.checks&&res.checks)?splitTemplateFillRegressions(dropStaleFieldRegressions(detectPassRegressions(r.checks,res.checks),res),res.checks):null;');
+    expect(APP).toContain('const fillSplit=(r.checks&&res.checks)?RP.splitTemplateFillRegressions(RP.dropStaleFieldRegressions(RP.detectPassRegressions(r.checks,res.checks),res),res.checks):null;');
     expect(APP).toContain('const regressions=fillSplit?fillSplit.regressions:null;');
     expect(APP).toContain('+outcomeHtml+fillHtml+regressionHtml+');
     expect(PANEL).toContain('const split = splitTemplateFillRegressions(');

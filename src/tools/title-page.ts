@@ -9,6 +9,7 @@ import type { TitlePageTemplate, TemplateElement } from '../title-pages/template
 export interface TitlePageInput {
   university?: string; // npr. Sveučilište u Zagrebu
   faculty?: string;    // npr. Fakultet političkih znanosti
+  noFaculty?: boolean; // ustanova nema sastavnica (npr. samostalno veleučilište): fakultet ne postoji
   study?: string;      // studij, odsjek ili smjer (opcionalno)
   author?: string;
   studentId?: string;  // JMBAG / maticni broj studenta (opcionalno; trazi ga ~30 predlozaka)
@@ -49,6 +50,8 @@ export interface TitleLine {
 export interface TitlePageModel {
   lines: TitleLine[];
   missing: string[]; // preporucena/obvezna, a prazna polja (za suptilan hint)
+  /** Upisani podaci kojih na naslovnici nema (predlozak ih ne predvida); korisnik to mora vidjeti. */
+  omitted: string[];
   templateId?: string; // id predloska kad je koristen
 }
 
@@ -74,7 +77,8 @@ function formatYear(year: string): string {
 
 function placeYear(place: string, year: string): string {
   const y = year ? formatYear(year) : '';
-  if (place && y) return `${place}, ${y}`;
+  // "Zagreb, rujan" vec ima zarez ispred datuma: "Zagreb, rujan 2026.".
+  if (place && y) return place.includes(',') ? `${place} ${y}` : `${place}, ${y}`;
   return place || y;
 }
 
@@ -102,6 +106,18 @@ const ROLE_LABELS_HR: Record<TitleRole, string> = {
   comentor: 'komentor',
   placeyear: 'mjesto i godina',
 };
+
+/** Upisano, a nije ni u jednom retku. Usporedba po tekstu, ne po ulozi: predlozak smije isti podatak
+ *  nositi kao fiksni redak ("SVEUČILIŠTE U ZAGREBU"). */
+function omittedFields(f: CleanFields, lines: TitleLine[]): string[] {
+  const shown = lines.map((l) => l.text).join('\n').toLocaleLowerCase('hr-HR');
+  const labels: Array<[keyof CleanFields, string]> = [
+    ['university', 'sveučilište'], ['faculty', 'fakultet'], ['study', 'studij'], ['author', 'ime i prezime'],
+    ['title', 'naslov rada'], ['subtitle', 'podnaslov'], ['workType', 'vrsta rada'], ['mentor', 'mentor'],
+    ['comentor', 'komentor'], ['place', 'mjesto'], ['year', 'godina'],
+  ];
+  return labels.filter(([key]) => f[key] && !shown.includes(f[key].toLocaleLowerCase('hr-HR'))).map(([, label]) => label);
+}
 
 type CleanFields = {
   university: string; faculty: string; study: string; author: string; studentId: string;
@@ -210,7 +226,7 @@ export function buildTitlePage(input: TitlePageInput, template?: TitlePageTempla
         : clean(el.fixedText);
       if (text) {
         lines.push({ role: el.role, text, style: styleForElement(el, template), group: el.group });
-      } else if (el.required) {
+      } else if (el.required && !(el.role === 'faculty' && input.noFaculty)) {
         // Generickog ROLE_LABELS_HR ne moze razlikovati "Naziv studija" od "Smjer studija":
         // za ponovljenu ulogu missing hint koristi vlastiti el.label kad postoji.
         const isDuplicateRole = (roleOccurrences.get(el.role) ?? 0) > 1;
@@ -226,7 +242,7 @@ export function buildTitlePage(input: TitlePageInput, template?: TitlePageTempla
     if (f.course) {
       insertAfterRole(lines, ['study', 'faculty'], { role: 'course', text: textForRole('course', f, input), style: injectedStyle });
     }
-    return { lines, missing, templateId: template.id };
+    return { lines, missing, omitted: omittedFields(f, lines), templateId: template.id };
   }
 
   const lines: TitleLine[] = [];
@@ -247,10 +263,11 @@ export function buildTitlePage(input: TitlePageInput, template?: TitlePageTempla
 
   const missing = RECOMMENDED
     .filter(([key]) => key !== 'mentor' || mentorRecommended(f.workType))
+    .filter(([key]) => key !== 'faculty' || !input.noFaculty)
     .filter(([key]) => !(f as Record<string, string>)[key])
     .map(([, label]) => label);
 
-  return { lines, missing };
+  return { lines, missing, omitted: [] };
 }
 
 // Cisti tekst naslovnice za kopiranje: logicke skupine odvojene praznim retkom.

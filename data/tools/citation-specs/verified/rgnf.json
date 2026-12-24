@@ -36,6 +36,22 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "types": [
+      "knjiga",
+      "poglavlje",
+      "clanak",
+      "mrezni",
+      "zavrsni"
+    ],
+    "inText": "anon.",
+    "provenance": {
+      "kind": "rule-text",
+      "quoteRaw": "U slučaju nepoznatog autora piše se kratica anon.",
+      "sourcePage": "str. 1",
+      "note": "Odnosi se na navod u tekstu: '(anon., 2002)'. Oblik u popisu literature izvor ne propisuje."
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",

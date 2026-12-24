@@ -45,10 +45,10 @@ NAPOMENA: Izvor za online izvore trazi naziv stranice, link (ne duzi od tri reda
 ## zavrsni  [str. 13] (worked-example)
 Otvori PDF: `data/sources/vuv/vuv.pdf#page=13`
 ```
-TEMPLATE: {authors} ({year}). {title}, {institution}, neobjavljeni zavrsni rad[[, str. {pages}]].
+TEMPLATE: {authors} ({year}). {title}, {institution}, neobjavljeni završni rad[[, str. {pages}]].
 QUOTE   : Ravlić, Ž. (2010). Položaj žena u rukovodećim strukturama službi jedinica lokalne i područne   [grep: OK]
 IZVOR   : Ravli, Z. (2010). Polozaj zena u rukovodeim strukturama sluzbi jedinica lokalne i podrucne (regionalne) samouprave na primjeru Viroviticko podravske zupanije, visoka skola za menadzment u turizmu i informatici u Virovitici, neobjavljeni zavrsni rad, str. 34.
-RENDER  : Ravli, Z. (2010). Polozaj zena u rukovodeim strukturama sluzbi jedinica lokalne i podrucne (regionalne) samouprave na primjeru Viroviticko podravske zupanije, visoka skola za menadzment u turizmu i informatici u Virovitici, neobjavljeni zavrsni rad, str. 34.
+RENDER  : Ravli, Z. (2010). Polozaj zena u rukovodeim strukturama sluzbi jedinica lokalne i podrucne (regionalne) samouprave na primjeru Viroviticko podravske zupanije, visoka skola za menadzment u turizmu i informatici u Virovitici, neobjavljeni završni rad, str. 34.
 VERDIKT : MATCH (uz dijakriticku normalizaciju)
 NAPOMENA: Primjer izvora ispod tablice (str. 13, prelomljen preko tri retka): 'Ravli, Z. (2010). Polozaj zena ... na primjeru Viroviticko podravske zupanije, visoka skola za menadzment u turizmu i informatici u Virovitici, neobjavljeni zavrsni rad, str. 34'. Ustanova ide u polje institution; oznaka 'neobjavljeni zavrsni rad' je doslovni tekst. str. je opcionalna (koristi se za konkretan lokator, npr. u izvoru tablice).
 ```

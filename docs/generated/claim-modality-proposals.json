@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "rules": 4007,
+  "rules": 4010,
   "units": 2743,
   "proposals": [
     {
@@ -32945,8 +32945,9 @@
         "authorYearSuffixes": true
       },
       "quote": "Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
-      "ruleCount": 8,
+      "ruleCount": 9,
       "profileIds": [
+        "fpzg-doktorski-politologija",
         "fpzg-mes-master-thesis",
         "fpzg-nacionalna-sigurnost-diplomski",
         "fpzg-novinarstvo-diplomski",
@@ -32957,6 +32958,7 @@
         "fpzg-specijalisticki-vanjska-politika-diplomacija"
       ],
       "ruleIds": [
+        "fpzg-doktorski-politologija--bibliography-rules",
         "fpzg-mes-master-thesis--bibliography-rules",
         "fpzg-nacionalna-sigurnost-diplomski--bibliography-rules",
         "fpzg-novinarstvo-diplomski--bibliography-rules",
@@ -32976,7 +32978,7 @@
         "bibliography"
       ],
       "writtenModality": {
-        "count": 8,
+        "count": 9,
         "sources": [
           "human"
         ]
@@ -32998,13 +33000,15 @@
         "authorYearSuffixes": true
       },
       "quote": "Upute donose temeljne naputke za izradu svih vrsta akademske proze; studente svih razina studija upucuju se da ih prouce. Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
-      "ruleCount": 3,
+      "ruleCount": 4,
       "profileIds": [
+        "fpzg-novinarstvo-zavrsni-av",
         "fpzg-novinarstvo-zavrsni-tekst",
         "fpzg-opci-akademski-rad",
         "fpzg-politologija-zavrsni"
       ],
       "ruleIds": [
+        "fpzg-novinarstvo-zavrsni-av--bibliography-rules",
         "fpzg-novinarstvo-zavrsni-tekst--bibliography-rules",
         "fpzg-opci-akademski-rad--bibliography-rules",
         "fpzg-politologija-zavrsni--bibliography-rules"
@@ -33019,7 +33023,7 @@
         "bibliography"
       ],
       "writtenModality": {
-        "count": 3,
+        "count": 4,
         "sources": [
           "human"
         ]
@@ -81971,10 +81975,11 @@
       "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
       "value": true,
       "quote": "Broje se sve stranice od Uvoda do kraja rada.",
-      "ruleCount": 6,
+      "ruleCount": 7,
       "profileIds": [
         "ffzg-doktorski",
         "fpz-doktorski",
+        "fpzg-doktorski-politologija",
         "geoteh-doktorski",
         "pmf-doktorski",
         "rgnf-doktorski",
@@ -81983,6 +81988,7 @@
       "ruleIds": [
         "ffzg-doktorski--page-number-start-at-intro",
         "fpz-doktorski--page-number-start-at-intro",
+        "fpzg-doktorski-politologija--page-number-start-at-intro",
         "geoteh-doktorski--page-number-start-at-intro",
         "pmf-doktorski--page-number-start-at-intro",
         "rgnf-doktorski--page-number-start-at-intro",
@@ -81995,7 +82001,7 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 6,
+        "count": 7,
         "sources": [
           "agent-read"
         ]

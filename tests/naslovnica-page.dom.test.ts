@@ -98,11 +98,47 @@ describe('naslovnica-page: kaskada ustanova/fakultet/studij ne ostavlja zastarje
     expect($('#tp-study').value).toBe('Gluma');
   });
 
+  it('studij se na naslovnicu upisuje s kvacicama, a izbor zadrzava kljuc kataloga', () => {
+    fireChange('#tp-institution', 'vsite');
+    fireChange('#tp-unit', 'vsite');
+    fireChange('#tp-program', 'Prijediplomski strucni studiji VSITE (zavrsni rad)');
+    expect($('#tp-program').value).toBe('Prijediplomski strucni studiji VSITE (zavrsni rad)');
+    expect($('#tp-program').selectedOptions[0].textContent).toBe('Prijediplomski stručni studiji VSITE (završni rad)');
+    expect($('#tp-study').value).toBe('Prijediplomski stručni studiji VSITE');
+    expect($('#tp-sheet').textContent).not.toContain('strucni');
+    fireChange('#tp-institution', 'unizg');
+    fireChange('#tp-unit', 'adu');
+    fireChange('#tp-program', 'Gluma');
+    fireChange('#tp-worktype', 'graduate');
+  });
+
   it('B4: success-cta ceka stvarno popunjenu naslovnicu i nosi ?unit=', () => {
     expect($('#tp-success-cta').classList.contains('is-visible')).toBe(false);
     for (const [id, value] of Object.entries({author: 'Ana Primjer', title: 'Sintetički naslov', mentor: 'Ivo Mentor', place: 'Zagreb', year: '2026', course: 'Primjer', studentid: '0000000000'})) setVal('#tp-' + id, value);
     expect($('#tp-success-cta').classList.contains('is-visible')).toBe(true);
     expect($('#tp-success-cta-link').getAttribute('href')).toBe('/?unit=adu');
+  });
+
+  it('upisani mentor kojeg predlozak ne prikazuje je imenovan u poruci, bez tvrdnje da je sve ispunjeno', async () => {
+    fireChange('#tp-unit', 'fer');
+    setVal('#tp-mentor', 'Ivo Mentor');
+    await vi.waitFor(() => expect($('#tp-hint').textContent).toContain('Ovaj predložak ne prikazuje: mentor'), 2000);
+    expect($('#tp-hint').textContent).not.toContain('Sva preporučena polja su ispunjena');
+    expect($('#tp-hint').className).toContain('warn');
+  });
+
+  it('samostalna ustanova bez predloska ne trazi fakultet koji ne postoji', async () => {
+    fireChange('#tp-institution', [...$('#tp-institution').options].map((o: any) => o.value).find((id) => {
+      fireChange('#tp-institution', id);
+      return [...$('#tp-unit').options].some((o: any) => o.value === 'ebus');
+    })!);
+    fireChange('#tp-unit', 'ebus');
+    await vi.waitFor(() => expect($('#tp-hint').textContent).toMatch(/ispunjena|dodati/), 2000);
+    await new Promise((r) => setTimeout(r, 700));
+    expect($('#tp-hint').textContent).not.toContain('fakultet');
+    fireChange('#tp-institution', 'unizg');
+    fireChange('#tp-unit', 'adu');
+    fireChange('#tp-program', 'Gluma');
   });
 
   it('BUG: promjena fakulteta na drugi (bez odabira studija) vise NE ostavlja studij s prethodnog fakulteta', () => {

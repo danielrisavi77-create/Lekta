@@ -9447,8 +9447,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 15,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 1,
+        "realCorpusPassCount": 1,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 15,
@@ -9549,7 +9549,7 @@
           "realDocxSampleCount": 1,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -9568,7 +9568,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 1
+            "pass": 1
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -12826,10 +12826,10 @@
         "uncoveredCount": 294,
         "resolvedCount": 70,
         "byReason": {
-          "profil-ne-propisuje-os": 158,
+          "profil-ne-propisuje-os": 153,
           "univerzalna-higijena-bez-dokaza": 52,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 32,
+          "nema-dokaza": 37,
           "ceka-ljudski-odabir": 26,
           "trazi-ulaz-izvan-dokumenta": 26
         }
@@ -12971,10 +12971,10 @@
             "uncoveredCount": 27,
             "resolvedCount": 1,
             "byReason": {
-              "profil-ne-propisuje-os": 19,
+              "profil-ne-propisuje-os": 18,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 1,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -13341,10 +13341,10 @@
             "uncoveredCount": 23,
             "resolvedCount": 5,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
+              "profil-ne-propisuje-os": 11,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 4,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -19471,8 +19471,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 1,
+        "realCorpusPassCount": 1,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
@@ -19575,7 +19575,7 @@
           "realDocxSampleCount": 1,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -19594,7 +19594,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 1
+            "pass": 1
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -22288,8 +22288,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 10,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 2,
+        "realCorpusPassCount": 2,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 10,
@@ -22501,7 +22501,7 @@
           "realDocxSampleCount": 2,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -22520,7 +22520,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 2
+            "pass": 2
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -27149,8 +27149,8 @@
       "automaticTestSummary": {
         "profileCoveragePassCount": 5,
         "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 1,
+        "realCorpusPassCount": 1,
+        "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 5,
@@ -27206,7 +27206,7 @@
           "realDocxSampleCount": 1,
           "automaticTests": {
             "profileCoverage": "pass",
-            "realCorpus": "review",
+            "realCorpus": "pass",
             "syntheticClosedLoop": "pass"
           },
           "closedLoopAxesRemaining": [],
@@ -27225,7 +27225,7 @@
             }
           },
           "realCorpusOutcomes": {
-            "review": 1
+            "pass": 1
           },
           "manualReviewReasons": [
             "stvarni-docx-trazi-rucni-pregled"
@@ -35905,8 +35905,8 @@
     "facultiesWithoutRealDocx": 132,
     "profilesWithoutRealDocx": 495,
     "profileCoverageFailCount": 0,
-    "realCorpusPassCount": 0,
-    "realCorpusReviewCount": 5,
+    "realCorpusPassCount": 5,
+    "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 457,
@@ -35922,10 +35922,10 @@
     "uncoveredCount": 11700,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7467,
+      "profil-ne-propisuje-os": 7462,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 231,
+      "nema-dokaza": 236,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }

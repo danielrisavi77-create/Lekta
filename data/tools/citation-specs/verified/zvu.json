@@ -130,7 +130,7 @@
     },
     {
       "type": "zavrsni",
-      "template": "{authors}. {title} [zavrsni rad].[[ {place}:]] {institution}; {year}.",
+      "template": "{authors}. {title} [završni rad].[[ {place}:]] {institution}; {year}.",
       "requiredFields": [
         "authors",
         "title",

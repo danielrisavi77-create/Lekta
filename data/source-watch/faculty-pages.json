@@ -1,0 +1,1817 @@
+{
+  "version": 1,
+  "note": "Stranice koje godišnji pregled prati (docs/GODISNJI_PREGLED.md). status: kandidat = našao alat, potvrdjeno ili odbaceno = odlučio čovjek.",
+  "faculties": {
+    "adu": {
+      "homepage": "https://www.adu.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "agr": {
+      "homepage": "https://www.agr.unizg.hr/",
+      "homepageBasis": "domaćin izvora agr-upute-diplomski-2019",
+      "pages": [
+        {
+          "url": "https://www.agr.unizg.hr/hr/group/129/Zavr%C5%A1ni+rad+-+Hodogram+aktivnosti",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.agr.unizg.hr/"
+        },
+        {
+          "url": "https://www.agr.unizg.hr/hr/group/135/Diplomski+rad+-+Hodogram+aktivnosti",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.agr.unizg.hr/"
+        }
+      ]
+    },
+    "agromed": {
+      "homepage": null,
+      "homepageBasis": "Domaćin izvora (marjan.unist.hr) nije početna stranica fakulteta; službena stranica nije potvrđena.",
+      "pages": []
+    },
+    "algebra": {
+      "homepage": "https://www.algebra.hr/",
+      "homepageBasis": "domaćin izvora algebra-pravilnik-radovi-2026",
+      "pages": []
+    },
+    "alu": {
+      "homepage": "https://www.alu.unizg.hr/",
+      "homepageBasis": "domaćin izvora alu-pravilnik-diplomski-2014",
+      "pages": [
+        {
+          "url": "https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.alu.unizg.hr/"
+        },
+        {
+          "url": "https://www.alu.unizg.hr/studenti/nastava",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.alu.unizg.hr/"
+        }
+      ]
+    },
+    "apuri": {
+      "homepage": "https://apuri.uniri.hr/",
+      "homepageBasis": "domaćin izvora apuri-pravilnik-diplomski-2025",
+      "pages": []
+    },
+    "arca": {
+      "homepage": "https://velarca.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "arh": {
+      "homepage": "https://www.arhitekt.unizg.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.arhitekt.unizg.hr/hr/o-fakultetu/org/diplomska-radionica,43.html",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.arhitekt.unizg.hr/"
+        }
+      ]
+    },
+    "aspira": {
+      "homepage": "https://www.aspira.hr/",
+      "homepageBasis": "domaćin izvora aspira-pravilnik-izgled-2023",
+      "pages": []
+    },
+    "bak": {
+      "homepage": "https://www.bak.hr/",
+      "homepageBasis": "domaćin izvora bak-uputa-2025",
+      "pages": [
+        {
+          "url": "https://www.bak.hr/studenti/referada/zavrsni-i-diplomski-radovi/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.bak.hr/"
+        }
+      ]
+    },
+    "biolos": {
+      "homepage": "https://www.biologija.unios.hr/",
+      "homepageBasis": "domaćin izvora biolos-pravilnik-diplomski-2023",
+      "pages": []
+    },
+    "biotech": {
+      "homepage": "https://biotech.uniri.hr/",
+      "homepageBasis": "domaćin izvora biotech-upute-radovi",
+      "pages": []
+    },
+    "btho": {
+      "homepage": "https://www.unisb.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "cps": {
+      "homepage": null,
+      "homepageBasis": "Izvor je na stranicama FKIT-a; vlastita početna stranica nije potvrđena.",
+      "pages": []
+    },
+    "ebus": {
+      "homepage": "http://ebus.hr/",
+      "homepageBasis": "domaćin izvora ebus-pravilnik-zavrsni-2016",
+      "pages": []
+    },
+    "effectus": {
+      "homepage": "https://effectus.com.hr/",
+      "homepageBasis": "domaćin izvora effectus-pravilnik-2023",
+      "pages": [
+        {
+          "url": "https://effectus.com.hr/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://effectus.com.hr/"
+        }
+      ]
+    },
+    "efos": {
+      "homepage": "https://www.efos.unios.hr/",
+      "homepageBasis": "domaćin izvora efos-upute-studentski-2023",
+      "pages": []
+    },
+    "efri": {
+      "homepage": "https://efri.uniri.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "efst": {
+      "homepage": "https://www.efst.unist.hr/",
+      "homepageBasis": "domaćin izvora efst-upute-studentski-radovi-2013",
+      "pages": [
+        {
+          "url": "https://www.efst.unist.hr/za-studente/nastava-i-ispiti/rasporedi-i-kalendar-nastave/rasporedi",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.efst.unist.hr/za-studente"
+        }
+      ]
+    },
+    "efzg": {
+      "homepage": "https://www.efzg.unizg.hr/",
+      "homepageBasis": "domaćin izvora efzg-postupak-zavrsni",
+      "pages": []
+    },
+    "erf": {
+      "homepage": "https://www.erf.unizg.hr/",
+      "homepageBasis": "domaćin izvora erf-upute-diplomski",
+      "pages": [
+        {
+          "url": "https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.erf.unizg.hr/"
+        },
+        {
+          "url": "https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/akademski_kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.erf.unizg.hr/"
+        }
+      ]
+    },
+    "evtos": {
+      "homepage": "https://www.etvos.hr/",
+      "homepageBasis": "domaćin izvora evtos-pravilnik-zavrsni-diplomski",
+      "pages": [
+        {
+          "url": "https://www.etvos.hr/nastavni-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.etvos.hr/"
+        }
+      ]
+    },
+    "fazos": {
+      "homepage": "https://www.fazos.unios.hr/",
+      "homepageBasis": "domaćin izvora fazos-upute-zavrsni-2024",
+      "pages": [
+        {
+          "url": "https://www.fazos.unios.hr/kalendar-nastave-i-ispita",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fazos.unios.hr/"
+        },
+        {
+          "url": "https://www.fazos.unios.hr/studij/diplomski-radovi",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.fazos.unios.hr/"
+        },
+        {
+          "url": "https://www.fazos.unios.hr/upute-za-izradu-zavrsnog-i-diplomskog-rada",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.fazos.unios.hr/"
+        }
+      ]
+    },
+    "fbf": {
+      "homepage": "https://fbf.pharma.hr/",
+      "homepageBasis": "domaćin izvora fbf-upute-spec-2014",
+      "pages": []
+    },
+    "fdmri": {
+      "homepage": "https://fdmri.uniri.hr/",
+      "homepageBasis": "domaćin izvora fdmri-naputak-zavrsni-2024",
+      "pages": [
+        {
+          "url": "https://fdmri.uniri.hr/studiji/diplomski-rad-i-zavrsni-rad/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://fdmri.uniri.hr/"
+        },
+        {
+          "url": "https://fdmri.uniri.hr/studiji/dentalna-medicina/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fdmri.uniri.hr/"
+        },
+        {
+          "url": "https://fdmri.uniri.hr/studiji/dentalna-higijena/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fdmri.uniri.hr/"
+        }
+      ]
+    },
+    "fdmz": {
+      "homepage": "https://www.fdmz.hr/",
+      "homepageBasis": "domaćin izvora fdmz-upute-2025",
+      "pages": []
+    },
+    "fer": {
+      "homepage": "https://www.fer.unizg.hr/",
+      "homepageBasis": "domaćin izvora fer-formalno-oblikovanje-doktorski-2012",
+      "pages": [
+        {
+          "url": "https://www.fer.unizg.hr/studiji/informacije_i_usluge_za_studente/akademski_kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fer.unizg.hr/"
+        }
+      ]
+    },
+    "ferit": {
+      "homepage": "https://www.ferit.unios.hr/",
+      "homepageBasis": "domaćin izvora ferit-upute-zavrsni-2010",
+      "pages": [
+        {
+          "url": "https://www.ferit.unios.hr/studenti/diplomski-zavrsni-radovi",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.ferit.unios.hr/"
+        }
+      ]
+    },
+    "fesb": {
+      "homepage": "https://www.fesb.unist.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.fesb.unist.hr/studenti/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fesb.unist.hr/"
+        }
+      ]
+    },
+    "fetpu": {
+      "homepage": "https://fet.unipu.hr/",
+      "homepageBasis": "domaćin izvora fet-naputak-seminarski-2016",
+      "pages": []
+    },
+    "ffos": {
+      "homepage": "https://www.ffos.unios.hr/",
+      "homepageBasis": "domaćin izvora ffos-upute-diplomski",
+      "pages": [
+        {
+          "url": "https://www.ffos.unios.hr/studiji-i-nastava/nastavni-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.ffos.unios.hr/"
+        }
+      ]
+    },
+    "ffpu": {
+      "homepage": "https://ffpu.unipu.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "ffri": {
+      "homepage": "https://ffri.uniri.hr/",
+      "homepageBasis": "domaćin izvora ffri-pravilnik-zavrsni-2023",
+      "pages": [
+        {
+          "url": "https://ffri.uniri.hr/studiranje/postojeci-studenti/nastava/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://ffri.uniri.hr/"
+        }
+      ]
+    },
+    "ffrz": {
+      "homepage": "https://www.ffrz.unizg.hr/",
+      "homepageBasis": "domaćin izvora ffrz-oblikovanje-diplomski-2021",
+      "pages": []
+    },
+    "ffst": {
+      "homepage": "https://www.ffst.unist.hr/",
+      "homepageBasis": "domaćin izvora ffst-pravilnik-zavrsni-diplomski-2024",
+      "pages": [
+        {
+          "url": "https://www.ffst.unist.hr/za_studente/studentska_sluzba",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.ffst.unist.hr/"
+        }
+      ]
+    },
+    "ffzg": {
+      "homepage": "https://www.ffzg.unizg.hr/",
+      "homepageBasis": "domaćin izvora ffzg-inf-diplomski-2024",
+      "pages": [
+        {
+          "url": "https://www.ffzg.unizg.hr/hr/akademski-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.ffzg.unizg.hr/hr"
+        }
+      ]
+    },
+    "fgag": {
+      "homepage": "https://gradst.unist.hr/",
+      "homepageBasis": "domaćin izvora fgag-predlozak-zavrsni-2026",
+      "pages": [
+        {
+          "url": "https://gradst.unist.hr/ustroj-fakulteta/referada",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://gradst.unist.hr/"
+        },
+        {
+          "url": "https://gradst.unist.hr/ustroj-fakulteta/referada/kalendar-nastavne-djelatnosti",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://gradst.unist.hr/"
+        },
+        {
+          "url": "https://gradst.unist.hr/ustroj-fakulteta/referada/zavrsni-i-diplomski-rad",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://gradst.unist.hr/"
+        }
+      ]
+    },
+    "fhs": {
+      "homepage": "https://www.fhs.unizg.hr/",
+      "homepageBasis": "domaćin izvora fhs-povijest-upute-seminarski-2013",
+      "pages": [
+        {
+          "url": "https://www.fhs.unizg.hr/studiji/akademski_kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fhs.unizg.hr/"
+        }
+      ]
+    },
+    "fipu": {
+      "homepage": "https://fipu.unipu.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "fizos": {
+      "homepage": "https://www.fizika.unios.hr/",
+      "homepageBasis": "domaćin izvora fizos-opce-upute-diplomski",
+      "pages": [
+        {
+          "url": "https://www.fizika.unios.hr/index.php/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fizika.unios.hr/"
+        }
+      ]
+    },
+    "fizri": {
+      "homepage": "https://phy.uniri.hr/",
+      "homepageBasis": "domaćin izvora fizri-pravilnik-radovi-2023",
+      "pages": [
+        {
+          "url": "https://phy.uniri.hr/nastava/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://phy.uniri.hr/"
+        },
+        {
+          "url": "https://phy.uniri.hr/nastava/raspored-sati/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://phy.uniri.hr/"
+        },
+        {
+          "url": "https://phy.uniri.hr/nastava/zavrsni-i-diplomski-radovi/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://phy.uniri.hr/"
+        }
+      ]
+    },
+    "fkit": {
+      "homepage": "https://www.fkit.unizg.hr/",
+      "homepageBasis": "domaćin izvora fkit-pravilnik-2023",
+      "pages": [
+        {
+          "url": "https://www.fkit.unizg.hr/studenti",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fkit.unizg.hr/"
+        }
+      ]
+    },
+    "fmtu": {
+      "homepage": "https://fthm.uniri.hr/",
+      "homepageBasis": "domaćin izvora fmtu-upute-zavrsni-2025",
+      "pages": [
+        {
+          "url": "https://fthm.uniri.hr/studenti/sveucilisni-prijediplomski-studij/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fthm.uniri.hr/"
+        },
+        {
+          "url": "https://fthm.uniri.hr/studenti/sveucilisni-diplomski-studij/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fthm.uniri.hr/"
+        }
+      ]
+    },
+    "foi": {
+      "homepage": "https://www.foi.unizg.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.foi.unizg.hr/hr/studenti/osnovno",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.foi.unizg.hr/"
+        },
+        {
+          "url": "https://www.foi.unizg.hr/studenti/osnovno",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.foi.unizg.hr/"
+        }
+      ]
+    },
+    "foozos": {
+      "homepage": "https://www.foozos.hr/",
+      "homepageBasis": "domaćin izvora foozos-upute-doktorski-2026",
+      "pages": [
+        {
+          "url": "https://www.foozos.hr/hr/nastavni-kalendar/nastavni-materijali/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.foozos.hr/hr/foozos_hr/"
+        },
+        {
+          "url": "https://www.foozos.hr/hr/nastavni-kalendar/diplomski-i-zavrsni-radovi-upute/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.foozos.hr/hr/foozos_hr/"
+        }
+      ]
+    },
+    "foozpu": {
+      "homepage": "https://fooz.unipu.hr/",
+      "homepageBasis": "domaćin izvora fooz-upute-seminarski-2023",
+      "pages": []
+    },
+    "forenzika": {
+      "homepage": "https://forenzika.unist.hr/",
+      "homepageBasis": "domaćin izvora forenzika-pravilnik-diplomski",
+      "pages": [
+        {
+          "url": "https://forenzika.unist.hr/studenti/upute-za-obranu-diplomskih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://forenzika.unist.hr/"
+        }
+      ]
+    },
+    "fpz": {
+      "homepage": "https://www.fpz.unizg.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.fpz.unizg.hr/hr/studiranje-na-fpz/zavrsni-rad/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.fpz.unizg.hr/hr/naslovna/novosti"
+        },
+        {
+          "url": "https://www.fpz.unizg.hr/hr/studiranje-na-fpz/diplomski-rad/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.fpz.unizg.hr/hr/naslovna/novosti"
+        },
+        {
+          "url": "https://www.fpz.unizg.hr/hr/naslovna/novost/akademski-kalendar-fakulteta-za-akademsku-godinu-20262027-9680",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fpz.unizg.hr/hr/naslovna/novosti"
+        }
+      ]
+    },
+    "fpzg": {
+      "homepage": "https://www.fpzg.unizg.hr/",
+      "homepageBasis": "domaćin izvora fpzg-upute-akademski-radovi",
+      "pages": [
+        {
+          "url": "https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova",
+          "kind": "rokovi",
+          "status": "potvrdjeno",
+          "foundOn": "data/submission/fpzg-calendar.json"
+        }
+      ]
+    },
+    "fpzpu": {
+      "homepage": "https://www.unipu.hr/",
+      "homepageBasis": "domaćin izvora fpzpu-pravilnik-zavrsni-2019-procisceni",
+      "pages": [
+        {
+          "url": "https://www.unipu.hr/akademski_kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unipu.hr/"
+        }
+      ]
+    },
+    "fsb": {
+      "homepage": "https://www.fsb.unizg.hr/",
+      "homepageBasis": "domaćin izvora fsb-upute-radovi-2020",
+      "pages": [
+        {
+          "url": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
+          "kind": "rokovi",
+          "status": "potvrdjeno",
+          "foundOn": "data/submission/academic-deadlines.json"
+        }
+      ]
+    },
+    "ftrr": {
+      "homepage": "https://www.ftrr.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.ftrr.hr/studenti/zavrsni-i-diplomski-radovi",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.ftrr.hr/"
+        },
+        {
+          "url": "https://www.ftrr.hr/component/gridbox/propisi/pravilnik-o-zavrsnom-diplomskom-radu?Itemid=101",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.ftrr.hr/studenti/zavrsni-i-diplomski-radovi"
+        }
+      ]
+    },
+    "fzsri": {
+      "homepage": "https://www.fzsri.uniri.hr/",
+      "homepageBasis": "domaćin izvora fzsri-upute-radovi-2022",
+      "pages": [
+        {
+          "url": "https://fzsri.uniri.hr/studenti/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fzsri.uniri.hr/"
+        }
+      ]
+    },
+    "geof": {
+      "homepage": "https://www.geof.unizg.hr/",
+      "homepageBasis": "domaćin izvora geof-naputak-ocjenski-2000",
+      "pages": [
+        {
+          "url": "https://www.geof.unizg.hr/diplomski-radovi/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.geof.unizg.hr/"
+        }
+      ]
+    },
+    "geoteh": {
+      "homepage": "https://www.gfv.unizg.hr/",
+      "homepageBasis": "domaćin izvora geoteh-pravilnik-doktorski-io-2021",
+      "pages": [
+        {
+          "url": "https://www.gfv.unizg.hr/static/akademski-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.gfv.unizg.hr/"
+        },
+        {
+          "url": "https://www.gfv.unizg.hr/static/diplomski-studij-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.gfv.unizg.hr/static/diplomski-studij-o-studiju"
+        }
+      ]
+    },
+    "grad": {
+      "homepage": "https://www.grad.unizg.hr/",
+      "homepageBasis": "domaćin izvora grad-predlozak-2024",
+      "pages": []
+    },
+    "gradri": {
+      "homepage": "https://gradri.uniri.hr/",
+      "homepageBasis": "domaćin izvora gradri-upute-2022",
+      "pages": [
+        {
+          "url": "https://gradri.uniri.hr/student-info/zavrsni-diplomski-radovi/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://gradri.uniri.hr/"
+        },
+        {
+          "url": "https://gradri.uniri.hr/student-info/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://gradri.uniri.hr/"
+        }
+      ]
+    },
+    "grafos": {
+      "homepage": "https://www.gfos.unios.hr/",
+      "homepageBasis": "domaćin izvora grafos-smjernice-2022",
+      "pages": [
+        {
+          "url": "https://www.gfos.unios.hr/diplomski-radovi",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.gfos.unios.hr/"
+        },
+        {
+          "url": "https://www.gfos.unios.hr/zavrsni-radovi",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.gfos.unios.hr/"
+        }
+      ]
+    },
+    "grf": {
+      "homepage": "https://www.grf.unizg.hr/",
+      "homepageBasis": "domaćin izvora grf-upute-zavrsni",
+      "pages": [
+        {
+          "url": "https://www.grf.unizg.hr/category/referada/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.grf.unizg.hr/"
+        },
+        {
+          "url": "https://www.grf.unizg.hr/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.grf.unizg.hr/"
+        }
+      ]
+    },
+    "hig": {
+      "homepage": null,
+      "homepageBasis": "Nema izvora u registru ni potvrđene početne stranice.",
+      "pages": []
+    },
+    "hks": {
+      "homepage": "https://www.unicath.hr/",
+      "homepageBasis": "domaćin izvora hks-opce-upute-diplomski-2023",
+      "pages": [
+        {
+          "url": "https://www.unicath.hr/aktivnosti-profesora",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unicath.hr/"
+        },
+        {
+          "url": "https://www.unicath.hr/o-sveucilistu/dokumenti/strateski-dokumenti-sveucilista",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unicath.hr/"
+        }
+      ]
+    },
+    "inf": {
+      "homepage": "https://www.inf.uniri.hr/",
+      "homepageBasis": "domaćin izvora inf-pravilnik-zavrsni-2024",
+      "pages": [
+        {
+          "url": "https://www.inf.uniri.hr/nastava/kalendar-nastave",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.inf.uniri.hr/"
+        },
+        {
+          "url": "https://www.inf.uniri.hr/nastava/zavrsni-i-diplomski-radovi",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.inf.uniri.hr/"
+        },
+        {
+          "url": "https://www.inf.uniri.hr/studiji/doktorski-studij/pravilnik-i-program",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.inf.uniri.hr/"
+        }
+      ]
+    },
+    "iv": {
+      "homepage": "https://www.iv.hr/",
+      "homepageBasis": "domaćin izvora iv-pravilnik-2025",
+      "pages": [
+        {
+          "url": "https://www.iv.hr/nastava/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.iv.hr/"
+        }
+      ]
+    },
+    "kbf": {
+      "homepage": "https://www.kbf.unizg.hr/",
+      "homepageBasis": "domaćin izvora kbf-upute-zavrsni-diplomski-2017",
+      "pages": [
+        {
+          "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.kbf.unizg.hr/"
+        },
+        {
+          "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/zavrsetak-studija/"
+        },
+        {
+          "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/kalendar-nastave-ispita/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.kbf.unizg.hr/"
+        },
+        {
+          "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/fts-diplomski-rad-i-diplomski-ispit/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/zavrsetak-studija/"
+        },
+        {
+          "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/rpk3-zavrsni-rad-2/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/zavrsetak-studija/"
+        }
+      ]
+    },
+    "kbfdj": {
+      "homepage": "https://www.djkbf.unios.hr/",
+      "homepageBasis": "domaćin izvora kbfdj-pravilnik-diplomski-2025",
+      "pages": []
+    },
+    "kbfst": {
+      "homepage": "https://www.kbf.unist.hr/",
+      "homepageBasis": "domaćin izvora kbfst-tehnicke-postavke",
+      "pages": []
+    },
+    "kemos": {
+      "homepage": "https://www.kemija.unios.hr/",
+      "homepageBasis": "domaćin izvora kemos-upute-radovi-2024",
+      "pages": [
+        {
+          "url": "https://www.kemija.unios.hr/zavrsetak-studija/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.kemija.unios.hr/"
+        },
+        {
+          "url": "https://www.kemija.unios.hr/odbor-za-zavrsne-i-diplomske-ispite/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.kemija.unios.hr/"
+        },
+        {
+          "url": "https://www.kemija.unios.hr/sveucilisni-diplomski-studij-kemija-smjer-nastavnicki/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.kemija.unios.hr/"
+        }
+      ]
+    },
+    "kif": {
+      "homepage": "https://www.kif.unizg.hr/",
+      "homepageBasis": "domaćin izvora kif-upute-diplomski-2023",
+      "pages": [
+        {
+          "url": "https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.kif.unizg.hr/studiji"
+        },
+        {
+          "url": "https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/izvanredni_preddiplomski_strucni_studij/zavrsni_ispit",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/izvanredni_preddiplomski_strucni_studij/ispitni_rokovi__raspored_predavanja"
+        },
+        {
+          "url": "https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/redoviti_preddiplomski_strucni_studij/zavrsni_ispit",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.kif.unizg.hr/scit/studiji/preddiplomski_studij/izvanredni_preddiplomski_strucni_studij/ispitni_rokovi__raspored_predavanja"
+        }
+      ]
+    },
+    "kifos": {
+      "homepage": "https://www.kifos.hr/",
+      "homepageBasis": "domaćin izvora kifos-upute-2024",
+      "pages": [
+        {
+          "url": "https://www.kifos.hr/studenti/nastavni-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.kifos.hr/"
+        },
+        {
+          "url": "https://www.kifos.hr/studenti/upute-za-prijavu-zavrsnih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.kifos.hr/"
+        },
+        {
+          "url": "https://www.kifos.hr/studenti/upute-za-prijavu-diplomskih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.kifos.hr/"
+        }
+      ]
+    },
+    "kifst": {
+      "homepage": "https://web.kifst.unist.hr/",
+      "homepageBasis": "domaćin izvora kifst-upute-diplomski-2022",
+      "pages": [
+        {
+          "url": "https://web.kifst.unist.hr/studenti/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://web.kifst.unist.hr/"
+        }
+      ]
+    },
+    "ktfst": {
+      "homepage": "https://www.ktf.unist.hr/",
+      "homepageBasis": "domaćin izvora ktf-prilog3-zavrsni",
+      "pages": [
+        {
+          "url": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.ktf.unist.hr/"
+        },
+        {
+          "url": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova"
+        }
+      ]
+    },
+    "libertas": {
+      "homepage": "https://www.libertas.hr/",
+      "homepageBasis": "domaćin izvora libertas-pravilnik-zavrsni-2024",
+      "pages": []
+    },
+    "logri": {
+      "homepage": "https://logri.uniri.hr/",
+      "homepageBasis": "domaćin izvora logri-smjernice-radovi",
+      "pages": [
+        {
+          "url": "https://logri.uniri.hr/studenti/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://logri.uniri.hr/"
+        },
+        {
+          "url": "https://logri.uniri.hr/studenti/diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://logri.uniri.hr/"
+        },
+        {
+          "url": "https://logri.uniri.hr/obrana-diplomskog-rada/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://logri.uniri.hr/"
+        }
+      ]
+    },
+    "mapu": {
+      "homepage": "https://mapu.unipu.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "matematika": {
+      "homepage": "https://math.uniri.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://math.uniri.hr/studiranje/nastava/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://math.uniri.hr/"
+        }
+      ]
+    },
+    "mathos": {
+      "homepage": "https://www.mathos.unios.hr/",
+      "homepageBasis": "domaćin izvora mathos-predlozak-diplomski",
+      "pages": []
+    },
+    "medri": {
+      "homepage": "https://medri.uniri.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "mef": {
+      "homepage": "https://mef.unizg.hr/",
+      "homepageBasis": "domaćin izvora mef-pravilnik-diplomski-2023",
+      "pages": []
+    },
+    "mefos": {
+      "homepage": "https://www.mefos.unios.hr/",
+      "homepageBasis": "domaćin izvora mefos-upute-radovi-2025",
+      "pages": [
+        {
+          "url": "https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.mefos.unios.hr/index.php/hr/"
+        },
+        {
+          "url": "https://www.mefos.unios.hr/index.php/hr/studijski-programi/akademski-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.mefos.unios.hr/index.php/hr/"
+        }
+      ]
+    },
+    "mefst": {
+      "homepage": "https://neuron.mefst.hr/",
+      "homepageBasis": "domaćin izvora mefst-uputa-diplomski-2021",
+      "pages": []
+    },
+    "mev": {
+      "homepage": "https://www.mev.hr/",
+      "homepageBasis": "domaćin izvora mev-upute-zavrsni",
+      "pages": [
+        {
+          "url": "https://www.mev.hr/studenti/zavrsni-rad/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.mev.hr/"
+        },
+        {
+          "url": "https://www.mev.hr/studenti/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.mev.hr/"
+        }
+      ]
+    },
+    "mfpu": {
+      "homepage": "https://mfpu.unipu.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "more": {
+      "homepage": null,
+      "homepageBasis": "Domaćin izvora (marjan.unist.hr) nije početna stranica fakulteta; službena stranica nije potvrđena.",
+      "pages": []
+    },
+    "muza": {
+      "homepage": "https://www.muza.unizg.hr/",
+      "homepageBasis": "domaćin izvora muza-pravilnik-zavrsetak-2025",
+      "pages": []
+    },
+    "mvi": {
+      "homepage": "https://mvi.unizg.hr/",
+      "homepageBasis": "domaćin izvora mvi-upute-pismeni-radovi-2025",
+      "pages": []
+    },
+    "odhz": {
+      "homepage": "https://www.unisb.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "oss": {
+      "homepage": "https://www.oss.unist.hr/",
+      "homepageBasis": "domaćin izvora oss-upute-drustveni",
+      "pages": [
+        {
+          "url": "https://www.oss.unist.hr/odjel/kalendar-nastavne-aktivnosti",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.oss.unist.hr/"
+        },
+        {
+          "url": "https://www.oss.unist.hr/studenti/dokumenti/pravilnici-za-zavrsne-diplomske-radove-i-praksu",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.oss.unist.hr/"
+        }
+      ]
+    },
+    "ozs": {
+      "homepage": "https://fzz.unist.hr/",
+      "homepageBasis": "domaćin izvora ozs-tpl-zavrsni-istrazivacki",
+      "pages": [
+        {
+          "url": "https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad/odluka-o-terminima-ispitnih-rokova-za-pristup-obrani-zavrsnih-i-diplomskih-radova-u-akademskoj-godini-2026-2027",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://fzz.unist.hr/"
+        },
+        {
+          "url": "https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://fzz.unist.hr/"
+        },
+        {
+          "url": "https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fzz.unist.hr/"
+        },
+        {
+          "url": "https://fzz.unist.hr/nastavnici-i-nastava/organizacija-nastave/kalendar-nastave/kalendar-nastavne-djelatnosti",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://fzz.unist.hr/"
+        }
+      ]
+    },
+    "par": {
+      "homepage": "https://par.hr/",
+      "homepageBasis": "domaćin izvora par-pravilnik-2023",
+      "pages": []
+    },
+    "pbf": {
+      "homepage": "https://www.pbf.unizg.hr/",
+      "homepageBasis": "domaćin izvora pbf-upute-diplomski-2018",
+      "pages": [
+        {
+          "url": "https://www.pbf.unizg.hr/studiji/rasporedi/akademski-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.pbf.unizg.hr/"
+        }
+      ]
+    },
+    "pfri": {
+      "homepage": "https://www.pfri.uniri.hr/",
+      "homepageBasis": "domaćin izvora pfri-upute-zavrsni-2025",
+      "pages": []
+    },
+    "pfst": {
+      "homepage": "https://www.pfst.unist.hr/",
+      "homepageBasis": "domaćin izvora pfst-upute-ocjenski-2022",
+      "pages": []
+    },
+    "pmf": {
+      "homepage": "https://www.pmf.unizg.hr/",
+      "homepageBasis": "domaćin izvora pmf-geog-upute-diplomski-2026",
+      "pages": []
+    },
+    "pmfst": {
+      "homepage": "https://www.pmfst.unist.hr/",
+      "homepageBasis": "domaćin izvora pmfst-upute-zavrsni",
+      "pages": [
+        {
+          "url": "https://www.pmfst.unist.hr/kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.pmfst.unist.hr/"
+        },
+        {
+          "url": "https://www.pmfst.unist.hr/obrane-diplomskih-i-zavrsnih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.pmfst.unist.hr/"
+        }
+      ]
+    },
+    "pravo": {
+      "homepage": "https://www.pravo.unizg.hr/",
+      "homepageBasis": "domaćin izvora pravo-upute-oblikovanje-2024",
+      "pages": [
+        {
+          "url": "https://www.pravo.unizg.hr/fakultet/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.pravo.unizg.hr/"
+        },
+        {
+          "url": "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.pravo.unizg.hr/"
+        }
+      ]
+    },
+    "pravos": {
+      "homepage": "https://www.pravos.unios.hr/",
+      "homepageBasis": "domaćin izvora pravos-upute-radovi",
+      "pages": []
+    },
+    "pravri": {
+      "homepage": "https://pravri.uniri.hr/",
+      "homepageBasis": "domaćin izvora pravri-upute-radovi-2023",
+      "pages": [
+        {
+          "url": "https://pravri.uniri.hr/studiji/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://pravri.uniri.hr/"
+        },
+        {
+          "url": "https://pravri.uniri.hr/studiji/knjiznica/repozitorij-diplomskih-i-zavrsnih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://pravri.uniri.hr/"
+        }
+      ]
+    },
+    "pravst": {
+      "homepage": "https://www.pravst.unist.hr/",
+      "homepageBasis": "domaćin izvora pravst-pravilnik-doktorski-sken",
+      "pages": []
+    },
+    "ptfos": {
+      "homepage": "https://www.ptfos.unios.hr/",
+      "homepageBasis": "domaćin izvora ptfos-upute-diplomski-2020",
+      "pages": [
+        {
+          "url": "https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.ptfos.unios.hr/"
+        }
+      ]
+    },
+    "pvzg": {
+      "homepage": "https://pvzg.hr/",
+      "homepageBasis": "domaćin izvora pvzg-pravilnik-zavrsni-2018",
+      "pages": [
+        {
+          "url": "https://pvzg.hr/za-studente/raspored-i-nastavni-plan/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://pvzg.hr/"
+        },
+        {
+          "url": "https://pvzg.hr/za-studente/zavrsni-rad-diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://pvzg.hr/"
+        }
+      ]
+    },
+    "rgnf": {
+      "homepage": "https://www.rgn.unizg.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.rgn.unizg.hr/hr/naslovnica/rgnf/kalendar-akademski-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.rgn.unizg.hr/hr/"
+        },
+        {
+          "url": "https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.rgn.unizg.hr/hr/"
+        },
+        {
+          "url": "https://www.rgn.unizg.hr/hr/studiji/studenti-i-nastavnici/studentska-referada/upute-pravilnici-i-odluke",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.rgn.unizg.hr/hr/"
+        }
+      ]
+    },
+    "rit": {
+      "homepage": "https://www.rit.edu/croatia/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "riteh": {
+      "homepage": "https://riteh.uniri.hr/",
+      "homepageBasis": "domaćin izvora riteh-upute-radovi-2025",
+      "pages": []
+    },
+    "rrif": {
+      "homepage": "https://rvs.hr/",
+      "homepageBasis": "domaćin izvora rrif-upute-zavrsni",
+      "pages": [
+        {
+          "url": "https://rvs.hr/hr/studij/prijediplomski-studij/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://rvs.hr/hr/naslovna/"
+        },
+        {
+          "url": "https://rvs.hr/hr/studij/diplomski-studij/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://rvs.hr/hr/naslovna/"
+        },
+        {
+          "url": "https://rvs.hr/hr/studij/prijediplomski-studij/zavrsni-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://rvs.hr/hr/naslovna/"
+        },
+        {
+          "url": "https://rvs.hr/hr/studij/diplomski-studij/diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://rvs.hr/hr/naslovna/"
+        }
+      ]
+    },
+    "securus": {
+      "homepage": "https://www.vs-securus.hr/",
+      "homepageBasis": "domaćin izvora securus-pravilnik-zavrsni-2023",
+      "pages": []
+    },
+    "sfsb": {
+      "homepage": "https://sfsb.unisb.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://sfsb.unisb.hr/zavrsni-i-diplomski-radovi/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://sfsb.unisb.hr/"
+        },
+        {
+          "url": "https://sfsb.unisb.hr/upute-za-odabir-usmjerenja-diplomskog-studija-strojarstvo-za-redovite-i-izvanredne-studente/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://sfsb.unisb.hr/category/nastava/"
+        }
+      ]
+    },
+    "sfzg": {
+      "homepage": "https://www.sfzg.unizg.hr/",
+      "homepageBasis": "domaćin izvora sfzg-naputak-diplomski-2024",
+      "pages": [
+        {
+          "url": "https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.sfzg.unizg.hr/"
+        },
+        {
+          "url": "https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.sfzg.unizg.hr/studenti/akademski_kalendar"
+        },
+        {
+          "url": "https://www.sfzg.unizg.hr/studenti/akademski_kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.sfzg.unizg.hr/"
+        }
+      ]
+    },
+    "simet": {
+      "homepage": "https://www.simet.unizg.hr/",
+      "homepageBasis": "poslužitelj odgovara, ali 22. 12. 2026. vraća 403",
+      "pages": [
+        {
+          "url": "https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-metalurgija/kalendar-nastave-i-ispita-pds-metalurgija",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.simet.unizg.hr/"
+        },
+        {
+          "url": "https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-sigurnost-zdravlje-na-radu-i-radni-okolis/kalendar-nastave-i",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.simet.unizg.hr/"
+        }
+      ]
+    },
+    "sois-ft": {
+      "homepage": "https://www.sois-ft.hr/",
+      "homepageBasis": "domaćin izvora sois-ft-upute-zavrsni-diplomski-2025",
+      "pages": []
+    },
+    "sumfak": {
+      "homepage": "https://www.sumfak.unizg.hr/",
+      "homepageBasis": "domaćin izvora sumfak-upute-zavrsni-diplomski-2024",
+      "pages": [
+        {
+          "url": "https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/preddiplomski/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.sumfak.unizg.hr/"
+        },
+        {
+          "url": "https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/diplomski-smjer-uzgajanje-i-uredjivanje-suma-s-lovnim-gospodarenjem/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.sumfak.unizg.hr/"
+        }
+      ]
+    },
+    "teho": {
+      "homepage": "https://www.unisb.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "tfpu": {
+      "homepage": "https://tfpu.unipu.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "ttf": {
+      "homepage": "https://www.ttf.unizg.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "tvz": {
+      "homepage": "https://www.tvz.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.tvz.hr/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.tvz.hr/"
+        },
+        {
+          "url": "https://www.tvz.hr/bs/akademski-kalendar-bs/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.tvz.hr/akademski-kalendar/"
+        }
+      ]
+    },
+    "uaos": {
+      "homepage": "https://www.uaos.unios.hr/",
+      "homepageBasis": "domaćin izvora uaos-pravilnik-2026",
+      "pages": [
+        {
+          "url": "http://www.uaos.unios.hr/nastavnicki-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.uaos.unios.hr/studenti-potrebno/"
+        },
+        {
+          "url": "http://www.uaos.unios.hr/zavrsni-i-diplomski-radovi/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.uaos.unios.hr/studenti-potrebno/"
+        }
+      ]
+    },
+    "ufri": {
+      "homepage": "https://www.ufri.uniri.hr/",
+      "homepageBasis": "domaćin izvora ufri-upute-diplomski-2024",
+      "pages": [
+        {
+          "url": "https://ufri.uniri.hr/studiranje/studenti/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://ufri.uniri.hr/"
+        },
+        {
+          "url": "https://ufri.uniri.hr/studiranje/nastava/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://ufri.uniri.hr/"
+        }
+      ]
+    },
+    "ufzg": {
+      "homepage": "https://www.ufzg.unizg.hr/",
+      "homepageBasis": "domaćin izvora ufzg-upute-zavrsni-diplomski-2026",
+      "pages": [
+        {
+          "url": "https://www.ufzg.unizg.hr/savjetovaliste-za-studente/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.ufzg.unizg.hr/"
+        },
+        {
+          "url": "https://www.ufzg.unizg.hr/studenti-s-invaliditetom/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.ufzg.unizg.hr/"
+        },
+        {
+          "url": "https://www.ufzg.unizg.hr/nadolazece-obrane-zavrsnih-i-diplomskih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.ufzg.unizg.hr/"
+        }
+      ]
+    },
+    "umas": {
+      "homepage": "https://www.umas.unist.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.umas.unist.hr/"
+        },
+        {
+          "url": "https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti/Rasporedi-odrzavanja-nastave-2026-2027",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.umas.unist.hr/Referada/Referada/Kalendar-rada-i-nastavnih-aktivnosti"
+        }
+      ]
+    },
+    "unidu": {
+      "homepage": "https://www.unidu.hr/",
+      "homepageBasis": "domaćin izvora unidu-povijest-upute",
+      "pages": []
+    },
+    "unin": {
+      "homepage": "https://www.unin.hr/",
+      "homepageBasis": "domaćin izvora unin-upute-radovi-2026",
+      "pages": [
+        {
+          "url": "https://www.unin.hr/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unin.hr/"
+        },
+        {
+          "url": "https://www.unin.hr/kalendar-nastave-diplomski-studiji/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unin.hr/"
+        },
+        {
+          "url": "https://www.unin.hr/2020/06/diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.unin.hr/"
+        },
+        {
+          "url": "https://www.unin.hr/category/diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.unin.hr/"
+        }
+      ]
+    },
+    "unizd": {
+      "homepage": "https://www.unizd.hr/",
+      "homepageBasis": "domaćin izvora unizd-turizam-upute",
+      "pages": [
+        {
+          "url": "https://www.unizd.hr/studiji-i-studenti/akademski-kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unizd.hr/"
+        },
+        {
+          "url": "https://www.unizd.hr/studiji-i-studenti/akademski-kalendar/kalendar-nastavnih-aktivnosti",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.unizd.hr/studiji-i-studenti/akademski-kalendar"
+        }
+      ]
+    },
+    "vef": {
+      "homepage": "https://www.vef.unizg.hr/",
+      "homepageBasis": "domaćin izvora vef-naputak-diplomski-2024",
+      "pages": [
+        {
+          "url": "https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/diplomski-rad/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.vef.unizg.hr/"
+        },
+        {
+          "url": "https://www.vef.unizg.hr/referada/ispitni-rokovi/rokovi-zavrsnog-ispita-u-zimskom-semestru-akademske-godine-2026-2027-za-sveucilisni-integrirani-prijediplomski-i-diplomski-studij-veterinarska-medicina/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.vef.unizg.hr/kategorija/referada/ispitni-rokovi/"
+        },
+        {
+          "url": "https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.vef.unizg.hr/"
+        }
+      ]
+    },
+    "veleknin": {
+      "homepage": "https://www.veleknin.hr/",
+      "homepageBasis": "domaćin izvora veleknin-upute-zavrsni-2020",
+      "pages": []
+    },
+    "veleri": {
+      "homepage": "https://www.veleri.hr/",
+      "homepageBasis": "domaćin izvora veleri-upute-formalni-izgled",
+      "pages": [
+        {
+          "url": "https://www.veleri.hr/hr/zavrsni-diplomski-rad",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.veleri.hr/hr"
+        }
+      ]
+    },
+    "vern": {
+      "homepage": "https://vern.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://vern.hr/prijediplomski/odnosi-s-javnoscu-i-studij-medija/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://vern.hr/prijediplomski/"
+        }
+      ]
+    },
+    "vevu": {
+      "homepage": "https://www.vevu.hr/",
+      "homepageBasis": "domaćin izvora vevu-upute-zavrsni",
+      "pages": [
+        {
+          "url": "https://www.vevu.hr/studij-trgovine/zavrsni-rad/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.vevu.hr/"
+        },
+        {
+          "url": "https://www.vevu.hr/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.vevu.hr/"
+        },
+        {
+          "url": "https://www.vevu.hr/studij-fizioterapije/zavrsni-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vevu.hr/"
+        },
+        {
+          "url": "https://www.vevu.hr/studij-preventivne-fizioterapije/diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vevu.hr/"
+        }
+      ]
+    },
+    "vguk": {
+      "homepage": "https://www.vguk.hr/",
+      "homepageBasis": "domaćin izvora vguk-smjernice-2026",
+      "pages": [
+        {
+          "url": "https://www.vguk.hr/hr/1919/Zavr%C5%A1ni+rad+-+ispitni+rokovi",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.vguk.hr/hr/group/113/Zavr%C5%A1ni+rad"
+        },
+        {
+          "url": "https://www.vguk.hr/hr/1921/Diplomski+rad+-+ispitni+rokovi",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://www.vguk.hr/hr/group/72/Diplomski+rad"
+        },
+        {
+          "url": "https://www.vguk.hr/hr/group/113/Zavr%C5%A1ni+rad",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vguk.hr/"
+        },
+        {
+          "url": "https://www.vguk.hr/hr/group/72/Diplomski+rad",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vguk.hr/"
+        }
+      ]
+    },
+    "vhzk": {
+      "homepage": "https://www.vhzk.hr/",
+      "homepageBasis": "domaćin izvora vhzk-pravilnik-zavrsni-2022",
+      "pages": [
+        {
+          "url": "https://www.vhzk.hr/Static.aspx?categoryId=76&staticId=82",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.vhzk.hr/"
+        }
+      ]
+    },
+    "vkjs": {
+      "homepage": "https://policijska-akademija.gov.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": []
+    },
+    "vnt": {
+      "homepage": "https://www.velegs-nikolatesla.hr/",
+      "homepageBasis": "domaćin izvora vnt-pravilnik-zavrsni-2025",
+      "pages": [
+        {
+          "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-poslovni-odjel-poduzetnistvo-u-turizmu/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://velegs-nikolatesla.hr/"
+        },
+        {
+          "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-upravni-odjel-4/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://velegs-nikolatesla.hr/"
+        },
+        {
+          "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://velegs-nikolatesla.hr/"
+        },
+        {
+          "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-lipnju-poslovni-odjel-strucni-prijediplomski-studij/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-upravni-odjel-4/"
+        }
+      ]
+    },
+    "vsig": {
+      "homepage": "https://vsig.hr/",
+      "homepageBasis": "domaćin izvora vsig-pravilnik-2023",
+      "pages": [
+        {
+          "url": "https://vsig.hr/web/zavrsni-ili-diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://vsig.hr/web/"
+        }
+      ]
+    },
+    "vsite": {
+      "homepage": "https://www.vsite.hr/",
+      "homepageBasis": "domaćin izvora vsite-pravilnik-2014",
+      "pages": []
+    },
+    "vss": {
+      "homepage": "https://www.vss.hr/",
+      "homepageBasis": "naslov stranice pročitan 2026-12-22",
+      "pages": [
+        {
+          "url": "https://www.vss.hr/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-i-diplomskom-radu-procisceno-2026-1.html",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vss.hr/dokumenti/"
+        }
+      ]
+    },
+    "vub": {
+      "homepage": "https://vub.hr/",
+      "homepageBasis": "domaćin izvora vub-upute-diplomski-2025",
+      "pages": [
+        {
+          "url": "https://vub.hr/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://vub.hr/"
+        },
+        {
+          "url": "https://vub.hr/mehatronika-zavrsni-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://vub.hr/"
+        },
+        {
+          "url": "https://vub.hr/sestrinstvo-zavrsni-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://vub.hr/"
+        }
+      ]
+    },
+    "vuka": {
+      "homepage": "https://www.vuka.hr/",
+      "homepageBasis": "domaćin izvora vuka-poslovni-upute",
+      "pages": [
+        {
+          "url": "https://www.vuka.hr/veleuciliste/studij/akademski_kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.vuka.hr/"
+        },
+        {
+          "url": "https://www.vuka.hr/za_studenti/studiranje/zavrsni_radovi",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vuka.hr/"
+        }
+      ]
+    },
+    "vus": {
+      "homepage": "https://www.vus.hr/",
+      "homepageBasis": "domaćin izvora vus-pravilnik-zavrsni-diplomski-2023",
+      "pages": [
+        {
+          "url": "https://www.vus.hr/zivotvus/kalendar",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.vus.hr/"
+        },
+        {
+          "url": "https://www.vus.hr/predmet/zavrad_b",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.vus.hr/studiji/prijediplomski/poslovna_informatika"
+        }
+      ]
+    },
+    "vuv": {
+      "homepage": "https://vuv.hr/",
+      "homepageBasis": "domaćin izvora vuv-upute-radovi-2025",
+      "pages": [
+        {
+          "url": "https://vuv.hr/nastava/zavrsni-rad/rokovi-za-zavrsne-radove/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://vuv.hr/"
+        },
+        {
+          "url": "https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://vuv.hr/"
+        },
+        {
+          "url": "https://vuv.hr/nastava/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://vuv.hr/"
+        },
+        {
+          "url": "https://vuv.hr/nastava/zavrsni-rad/upute-i-pravilnik-o-zavrsnom-radu/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://vuv.hr/"
+        },
+        {
+          "url": "https://vuv.hr/nastava/zavrsni-rad/mentori-na-zavrsnom-radu/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://vuv.hr/"
+        }
+      ]
+    },
+    "vvg": {
+      "homepage": "https://vvg.hr/",
+      "homepageBasis": "domaćin izvora vvg-upute-radovi-2013",
+      "pages": []
+    },
+    "zsem": {
+      "homepage": "https://zsem.hr/",
+      "homepageBasis": "domaćin izvora zsem-pravilnik-zavrsni-2023",
+      "pages": [
+        {
+          "url": "https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/",
+          "kind": "rokovi",
+          "status": "kandidat",
+          "foundOn": "https://zsem.hr/"
+        }
+      ]
+    },
+    "zvu": {
+      "homepage": "https://www.zvu.hr/",
+      "homepageBasis": "domaćin izvora zvu-pravilnik-zavrsni-2015",
+      "pages": []
+    }
+  }
+}

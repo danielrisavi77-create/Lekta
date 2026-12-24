@@ -110,6 +110,7 @@ export function upgradeResultCockpit(args: UpgradeResultCockpitArgs): void {
         preview: live.preview,
         storedPages: live.storedPages,
         checks: live.checks,
+        bezNaplate: live.bezNaplate,
         kljuc: key,
         stanje: stanjeZaZ34(),
         esc: escapeHtml,
@@ -134,7 +135,24 @@ export function upgradeResultCockpit(args: UpgradeResultCockpitArgs): void {
     }
   };
 
+  /** Nacrta okvir Z34 (bez DNA i kategorija, koje stol nosi sam) i zadrzi fokus. */
+  const preuzmiOkvir = (): void => {
+    const direction = smjerFokusa();
+    const focus = fokusKokpita();
+    args.rerender();
+    if (focus) {
+      fokusirajCilj(mount, focus);
+    } else if (direction) {
+      const other = direction === 'next' ? 'prev' : 'next';
+      (mount.querySelector<HTMLElement>('.desk-nav__btn--' + direction + ':not([disabled])')
+        ?? mount.querySelector<HTMLElement>('.desk-nav__btn--' + other + ':not([disabled])'))?.focus();
+    }
+  };
+
   if (args.loadedMount) {
+    // Modul je stigao nakon sto je okvir vec nacrtan kao Z8 (dva crtanja zaredom). Montaza u taj okvir
+    // udvostrucila bi DNA i kategorije, a rok bi poslije istekao nad vec montiranim stolom.
+    if (!domacin.hasAttribute('data-rl-host')) { preuzmiOkvir(); return; }
     mountLive(args.loadedMount);
     return;
   }
@@ -146,15 +164,6 @@ export function upgradeResultCockpit(args: UpgradeResultCockpitArgs): void {
     args.setLoadedMount(mod.mountResultLive);
     if (odustao || !args.isCurrent()) return;
     mount.ownerDocument.defaultView?.clearTimeout(rok);
-    const direction = smjerFokusa();
-    const focus = fokusKokpita();
-    args.rerender();
-    if (focus) {
-      fokusirajCilj(mount, focus);
-    } else if (direction) {
-      const other = direction === 'next' ? 'prev' : 'next';
-      (mount.querySelector<HTMLElement>('.desk-nav__btn--' + direction + ':not([disabled])')
-        ?? mount.querySelector<HTMLElement>('.desk-nav__btn--' + other + ':not([disabled])'))?.focus();
-    }
+    preuzmiOkvir();
   }, () => fallback('uvoz', false));
 }

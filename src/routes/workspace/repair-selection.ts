@@ -24,7 +24,7 @@
  */
 import type { RepairPanelReady } from '../../ui/analyzer-document-events';
 import type { RepairPanelHandle, RepairableItem } from '../../ui/repair-panel';
-import { advancedFormFor } from '../../ui/repair-panel';
+import { hasAdvancedForm } from '../../ui/advanced-form-kind';
 import {
   applyRepairSelectionSnapshot, buildRepairSelectionSnapshot, repairSelectionKey,
   type RepairSelectionRestore,
@@ -43,7 +43,7 @@ export interface RepairSelectionMemoryDeps {
   /** Tajmeri pisaca, injektirani radi testova bez cekanja. */
   setTimeoutImpl?: (fn: () => void, ms: number) => unknown;
   clearTimeoutImpl?: (handle: unknown) => void;
-  /** Ima li stavka naprednu formu; zadano `advancedFormFor(item) !== null`. Injektirano radi testova. */
+  /** Ima li stavka naprednu formu; zadano `hasAdvancedForm(item)`. Injektirano radi testova. */
   isAdvanced?: (item: RepairableItem) => boolean;
   /** Indikator spremanja (C7), isti ugovor kao u `confirmed-profile.ts`: `queued` pri predaji pisacu, `outcome` na ishod. */
   onSaveEvent?: (event: SaveEvent) => void;
@@ -83,7 +83,7 @@ export const NOTICE_SELECTION_ADVANCED =
 
 export function createRepairSelectionMemory(deps: RepairSelectionMemoryDeps) {
   const now = deps.now ?? (() => Date.now());
-  const isAdvanced = deps.isAdvanced ?? ((item: RepairableItem) => item.requiresConfirmation === true || advancedFormFor(item) !== null);
+  const isAdvanced = deps.isAdvanced ?? ((item: RepairableItem) => item.requiresConfirmation === true || hasAdvancedForm(item));
   const state: RepairSelectionMemoryState = {
     panels: 0, changes: 0, writes: 0, pendingRestore: null, restored: 'none', lastRestore: null,
     claimedSaved: false, lastOutcome: null,

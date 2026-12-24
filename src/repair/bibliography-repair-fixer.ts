@@ -1,6 +1,7 @@
 import { bibliographyAnchorFingerprint } from '../analysis/bibliography-structure.ts';
 import { parseReference } from '../citations/parse-reference.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
+import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
 import { directChildOpeningTag, upsertChildInSchemaOrder } from './ooxml-child-order.ts';
 
 export interface BibliographyRepairEntryTarget {
@@ -43,21 +44,12 @@ function encodeXml(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
-function paragraphRanges(xml: string): Range[] {
-  const masked = xml.replace(/<!--[\s\S]*?-->|<!\[CDATA\[[\s\S]*?\]\]>|<\?[\s\S]*?\?>/g, (m) => ' '.repeat(m.length));
-  const tokenRe = /<w:p(?=[\s/>])[^>]*\/?>|<\/w:p\s*>/g;
-  const stack: number[] = [];
-  const ranges: Range[] = [];
-  let token: RegExpExecArray | null;
-  while ((token = tokenRe.exec(masked))) {
-    if (/^<\/w:p/.test(token[0])) {
-      const start = stack.pop();
-      if (start !== undefined) ranges.push({ start, end: token.index + token[0].length, index: ranges.length + 1 });
-    } else if (/\/\s*>$/.test(token[0])) {
-      ranges.push({ start: token.index, end: token.index + token[0].length, index: ranges.length + 1 });
-    } else stack.push(token.index);
-  }
-  return ranges.sort((a, b) => a.start - b.start).map((range, index) => ({ ...range, index: index + 1 }));
+/**
+ * Rasponi odlomaka s indeksom iz ANALIZE. Do 2026-12-24 brojao se svaki `<w:p`, i udvojeni zapis okvira
+ * u `mc:Fallback`, pa je jedan okvir ispred literature obarao cijeli popravak (`stale-anchor`).
+ */
+function analysisRanges(xml: string): Range[] {
+  return enumerateAnalysisParagraphs(xml).map(({ start, end }, i) => ({ start, end, index: i + 1 }));
 }
 
 function paragraphText(block: string): string {
@@ -292,7 +284,7 @@ function transformBlock(block: string, target: BibliographyRepairEntryTarget, op
 export function bibliographyRepairFixer(parts: DocxXmlParts, params: BibliographyRepairParams): FixerOutput {
   if (params.version !== 1 || !Array.isArray(params.entries) || params.entries.length === 0) return NO_OP(parts, 'invalid-params');
   if (params.entries.length > 500 || new Set(params.entries.map((entry) => entry.id)).size !== params.entries.length) return NO_OP(parts, 'invalid-params');
-  const ranges = paragraphRanges(parts.documentXml);
+  const ranges = analysisRanges(parts.documentXml);
   const byId = new Map<string, { target: BibliographyRepairEntryTarget; range: Range; block: string }>();
   const usedParagraphIndices = new Set<number>();
   for (const target of params.entries) {
@@ -343,7 +335,7 @@ export function bibliographyRepairFixer(parts: DocxXmlParts, params: Bibliograph
   const footnoteXml = parts.footnotesXml ?? '';
   const outsideTexts = [
     ...ranges.filter((range) => !targetIndices.has(range.index)).map((range) => paragraphText(parts.documentXml.slice(range.start, range.end))),
-    ...paragraphRanges(footnoteXml).map((range) => paragraphText(footnoteXml.slice(range.start, range.end))),
+    ...analysisRanges(footnoteXml).map((range) => paragraphText(footnoteXml.slice(range.start, range.end))),
   ];
   const plan = planSuffixes(params, byId, outsideTexts);
 

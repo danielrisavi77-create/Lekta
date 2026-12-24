@@ -123,14 +123,16 @@ describe('profil bez sluzbenih bodovanih pravila', () => {
     expect(e.tekst('.fsum-naslov')).toBe('Nema otvorenih nalaza');
   });
 
-  it('CIJELI popis: ocjena izostaje tocno za razinu E, a natpis statusa mijenja se samo ondje', () => {
+  it('CIJELI popis: ocjena izostaje tocno za razinu E i za format po mentoru, a natpis statusa mijenja se samo ondje', () => {
     const svi = Object.entries(poRazini);
     expect(svi.filter(([, c]) => c === 'E').length).toBeGreaterThan(0);
     expect(svi.filter(([, c]) => c !== 'E').length).toBeGreaterThan(0);
+    const poMentoru = ['fpzg-novinarstvo-zavrsni-av'];
     for (const [id, razina] of svi) {
-      expect(ocjenaZaPrikaz(87, id), id).toBe(razina === 'E' ? null : 87);
+      const bez = razina === 'E' || poMentoru.includes(id);
+      expect(ocjenaZaPrikaz(87, id), id).toBe(bez ? null : 87);
       expect(natpisStatusa('Službene tehničke provjere', 'partial', id), id)
-        .toBe(razina === 'E' ? 'Opća tehnička provjera' : 'Službene tehničke provjere');
+        .toBe(bez ? 'Opća tehnička provjera' : 'Službene tehničke provjere');
       expect(natpisStatusa('Pravila potvrđena', 'verified', id)).toBe('Pravila potvrđena');
     }
   });

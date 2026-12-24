@@ -54,9 +54,13 @@ const ARTIFACT = claims as unknown as {
   proofNotes?: Record<string, string>;
   inheritedA?: string[];
   inheritedFrom?: Record<string, string[]>;
+  formatByMentor?: string[];
 };
 
 const INHERITED_A = new Set(ARTIFACT.inheritedA ?? []);
+
+/** Format rada po ovom profilu odreduje mentor, pa ocjena forme nema prema cemu vrijediti. */
+export const formatOdredujeMentor = (profileId: string | null | undefined): boolean => !!profileId && (ARTIFACT.formatByMentor ?? []).includes(profileId);
 
 /**
  * Razina dokaza za profil, ili `null` kad profila nema (opca provjera, nepoznat id).

@@ -34,9 +34,15 @@ export interface ProfileCardData {
   readonly conflict?: string;
   /** Dohvat pravila fakulteta je pao; provjera ide po općim pravilima (`profileRulesFailed`). */
   readonly pravilaNedostupna?: boolean;
+  /** Uz `pravilaNedostupna`: posluzitelj vec nosi pravila druge objave (`rules_version_mismatch`). */
+  readonly pravilaSeAzuriraju?: boolean;
+  /** Program bez pravila fakulteta (`program-notes.ts`): sto se provjerava i gdje potvrditi pravila. */
+  readonly napomena?: string | null;
   /** Sto nije ni iz dokumenta ni od korisnika; potvrduje se istim klikom kao i profil. */
   readonly pretpostavke?: Assumptions;
 }
+
+export const PRAVILA_SE_AZURIRAJU = 'Pravila se upravo ažuriraju. Osvježi stranicu za nekoliko minuta.';
 
 export function profileAction(reading: boolean, missingStudy: boolean, conflict: boolean, confirmed: boolean, repeat: boolean, missingFaculty = false): string {
   if (reading) return 'Čitam profil…';
@@ -83,9 +89,10 @@ export function renderProfileCard(data: ProfileCardData, escapeHtml: Escape): st
     + '</div>'
     // Redak "Pravila provjerena" je gore samo za potvrdjen profil: za djelomican ili neprovjeren bi
     // tvrdio provjeru izvora, a sazetak uz njega kaze da pravila nisu potvrdjena.
+    + (data.napomena ? `<p class="ap-upozorenje" role="status">${escapeHtml(data.napomena)}</p>` : '')
     + (data.pravilaNedostupna
-      ? '<p class="ap-upozorenje" role="status">Pravila ovog fakulteta trenutno nisu učitana, pa će provjera'
-        + ' ići po općim pravilima, ne po pravilima tvog fakulteta. Pokušaj ponovno kasnije.</p>'
+      ? `<p class="ap-upozorenje" role="status">${data.pravilaSeAzuriraju ? `${PRAVILA_SE_AZURIRAJU} Do tada` : 'Pravila ovog fakulteta trenutno nisu učitana, pa'} će provjera`
+        + ` ići po općim pravilima, ne po pravilima tvog fakulteta.${data.pravilaSeAzuriraju ? '' : ' Pokušaj ponovno kasnije.'}</p>`
       : '')
     + (data.conflict
       ? `<p class="ap-upozorenje" role="status">${escapeHtml(data.conflict)} Pregledaj profil i potvrdi odabir.</p>`

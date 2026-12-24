@@ -7,6 +7,7 @@ import {
   documentProgress,
   summarizeProgress,
   activeDocumentProgress,
+  currentProgress,
   describeProgress,
   type HistoryEntry,
 } from '../src/history/progress';
@@ -138,6 +139,17 @@ describe('summarizeProgress i activeDocumentProgress', () => {
   it('prazna povijest daje null', () => {
     expect(activeDocumentProgress([])).toBeNull();
     expect(summarizeProgress([])).toEqual([]);
+  });
+});
+
+describe('currentProgress', () => {
+  const cur = entry('current', '2026-01-05T10:00:00Z', 64, fp('teza'));
+  it('vec spremljena ista provjera nije druga provjera', () => {
+    expect(currentProgress(cur, [{ ...cur, id: 'spremljena' }])).toBeNull();
+  });
+  it('NEGATIVNA KONTROLA: ranija provjera istog rada i dalje se broji', () => {
+    expect(currentProgress(cur, [{ ...cur, id: 'spremljena' }, entry('r1', '2026-01-01T10:00:00Z', 50, fp('teza'))]))
+      .toMatchObject({ revisions: 2, delta: 14 });
   });
 });
 

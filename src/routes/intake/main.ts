@@ -6,6 +6,7 @@ import { mountIntakeLive } from './intake-live';
 import { prikaziUlazniListBroj } from './list-number';
 import { playIntakeEntry } from './intake-motion';
 import { mountPromoVideo } from './promo-video';
+import { mountReadingProgress } from '../../ui/reading-progress';
 import '../../shared/ui-boot';
 // ULAZ NOSI TOCNO DVA GLASA, i to je odluka vlasnika, ne propust. Z7 papir ima mete koje
 // `design/README.md` drzi podatkovnim glasom (broj lista, oznake zaglavlja, pecat, brojevi
@@ -126,6 +127,7 @@ function start(): void {
   void offerContinuation(document, store);
   // Promo ispod ulaza je neovisan o kontroleru; montira se zadnji jer nista od ulaza ne ceka na njega.
   mountPromoVideo(document);
+  mountReadingProgress();
   // Isti marker kao na `/rad/` i u alatu za citate: slusaci su vezani, odabrana datoteka se ne gubi.
   document.documentElement.setAttribute('data-lekta-ready', '1');
 }

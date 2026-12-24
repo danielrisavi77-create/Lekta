@@ -20,8 +20,8 @@ import {
   headingNumberPrefix,
   looksLikeBibliographyEntry,
   looksLikeTitlePageLabel,
-  TOC_ENTRY_TAIL,
 } from '../analysis/heading-structure';
+import { hasTocEntryTail } from '../repair/page-tail';
 
 /**
  * Imenovani oblici. Popis je zatvoren i namjerno nabraja nalaze iz STVARNOG korpusa (2026-08 i
@@ -172,7 +172,7 @@ function isHeadingLike(block: string, text: string): boolean {
   const trimmed = text.trim();
   if (!trimmed || trimmed.length > 180) return false;
   if (looksLikeBibliographyEntry(trimmed)) return false;
-  if (TOC_ENTRY_TAIL.test(text)) return false;
+  if (hasTocEntryTail(text)) return false;
   return headingNumberPrefix(trimmed) !== null;
 }
 

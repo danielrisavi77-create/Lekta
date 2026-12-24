@@ -6,13 +6,28 @@
  * mjerio. Izracun i spremljeni podaci ostaju isti; ovaj modul odlucuje samo o PRIKAZU, i to na
  * jednom mjestu za rezultat, povijest i izvoz. Uvjet je razina dokaza, nikad popis fakulteta.
  */
-import { profileClaimFor } from './profile-claim';
+import { formatOdredujeMentor, profileClaimFor } from './profile-claim';
 import { eligibleDefinitionsFor, resolveDefinition, type RoutableProfile } from './work-selection';
 
 export const NEMA_SLUZBENIH_PRAVILA = 'Nema službenih pravila za ocjenu';
+/** Audiovizualni zavrsni: izvor za prateci tekst upucuje na mentora (odluka vlasnika 2026-12-24). */
+export const PREMA_MENTORU = 'Oblikovanje prema uputama mentora';
+/** Pravila odabranog profila nisu se ucitala, pa je motor racunao broj po opcim pravilima. */
+export const OPCA_PROVJERA = 'Opća provjera, bez službene ocjene';
 
 export function imaSluzbenaPravila(profileId: string | null | undefined): boolean {
-  return profileClaimFor(profileId)?.claim !== 'E';
+  return profileClaimFor(profileId)?.claim !== 'E' && !formatOdredujeMentor(profileId);
+}
+
+/** Natpis umjesto ocjene za profil koji je ne prikazuje. */
+export function natpisBezOcjene(profileId: string | null | undefined): string {
+  return formatOdredujeMentor(profileId) ? PREMA_MENTORU : NEMA_SLUZBENIH_PRAVILA;
+}
+
+export function objasnjenjeBezOcjene(profileId: string | null | undefined): string {
+  return formatOdredujeMentor(profileId)
+    ? 'Format i opseg teksta uz audiovizualni rad određuje mentor, pa Lekta ne daje ocjenu. Nalazi su samo preporuka.'
+    : 'Za ovaj profil nema bodovanih pravila iz službenog izvora, pa nalazi dolaze iz opće provjere.';
 }
 
 /** Ocjena za prikaz: broj, ili `null` kad je nema ili je profil ne moze potkrijepiti. */
@@ -32,4 +47,55 @@ export function profilIzOdabira(
 ): string | null {
   if (!ids?.unit || !ids.program || !ids.workType) return null;
   return resolveDefinition(eligibleDefinitionsFor(registar, ids.unit, ids.program, ids.workType), ids.variant ?? 'default')?.id ?? null;
+}
+
+interface OcijenjenRezultat {
+  score?: unknown;
+  details?: { profileDefinitionId?: string | null } | null;
+  settings?: { rulesUnavailable?: boolean } | null;
+}
+
+/** Rezultat analize po profilu koji nema nijedno bodovano pravilo iz sluzbenog izvora. */
+export function bezSluzbenihPravila(r: OcijenjenRezultat | null | undefined): boolean {
+  return !imaSluzbenaPravila(r?.details?.profileDefinitionId);
+}
+
+/** Ocjena rezultata za prikaz na stranici rezultata; `r.score` se ispisuje samo kroz ovo. */
+export function ocjenaRezultata(r: OcijenjenRezultat | null | undefined): number | null {
+  return ocjenaZaPrikaz(r?.score, r?.details?.profileDefinitionId);
+}
+
+/** Zasto broj ne smije napustiti stranicu rezultata (povijest, izvoz, dijeljenje); `null` kad smije. */
+export function razlogBezOcjene(r: OcijenjenRezultat | null | undefined): string | null {
+  return r?.settings?.rulesUnavailable ? OPCA_PROVJERA : bezSluzbenihPravila(r) ? natpisBezOcjene(r?.details?.profileDefinitionId) : null;
+}
+
+/** Ocjena koja se dijeli, izvozi i usporeduje s ranijim provjerama. */
+export function sluzbenaOcjena(r: OcijenjenRezultat | null | undefined): number | null {
+  return razlogBezOcjene(r) ? null : ocjenaRezultata(r);
+}
+
+/**
+ * Ocjena spremljenog zapisa povijesti. Zapis se ne mijenja; odabir bez profila nema sluzbenih pravila,
+ * a `opcaProvjera` nosi provjera kojoj se pravila nisu ucitala. Stariji zapisi oznaku nemaju.
+ */
+export function ocjenaZapisa(
+  registar: RoutableProfile[], x: { score?: unknown; opcaProvjera?: boolean; selectionIds?: Parameters<typeof profilIzOdabira>[1] },
+): number | null {
+  const id = profilIzOdabira(registar, x.selectionIds);
+  return id === null || x.opcaProvjera ? null : ocjenaZaPrikaz(x.score, id);
+}
+
+/** Kopija za preuzimanje: broj koji sucelje ne pokazuje ne smije stajati ni u datoteci. Mijenja predani objekt. */
+export function ocjenaZaIzvoz<T extends object>(kopija: T, r: OcijenjenRezultat): T {
+  const razlog = razlogBezOcjene(r);
+  return razlog ? Object.assign(kopija, { score: null, scoreLabel: razlog }) : kopija;
+}
+
+/** Oznaka prstena kad ocjene nema: profil je ne moze potkrijepiti ili ne boduje. */
+export function metaBezOcjene(r: OcijenjenRezultat | null | undefined): { label: string; color: string; text: string } {
+  const id = r?.details?.profileDefinitionId;
+  return bezSluzbenihPravila(r)
+    ? { label: natpisBezOcjene(id), color: 'var(--muted)', text: objasnjenjeBezOcjene(id) }
+    : { label: 'Nije bodovano', color: 'var(--muted)', text: 'Ovaj profil ne daje bodovnu ocjenu; prikazane provjere su informativne.' };
 }

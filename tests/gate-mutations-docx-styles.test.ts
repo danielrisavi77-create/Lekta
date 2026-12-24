@@ -171,7 +171,7 @@ describe('DAN-1612, očitanje rubova stranice', () => {
 
   it('nula je izmjereno odstupanje, a četiri nule daju pad', async () => {
     const one = await measure({ id: marginProfile, marginXml: zero });
-    expect(one.margins).toMatchObject({ status: 'warn', earned: 4.5, max: 6, detail: '1. sekcija: top 0.00 cm' });
+    expect(one.margins).toMatchObject({ status: 'warn', earned: 4.5, max: 6, detail: '1. sekcija: gore 0,00 cm' });
     const all = await measure({ id: marginProfile, marginXml: '<w:pgMar w:top="0" w:right="0" w:bottom="0" w:left="0"/>' });
     expect(all.margins).toMatchObject({ status: 'fail', earned: 0, max: 6 });
   });

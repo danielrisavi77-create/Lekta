@@ -8619,6 +8619,7 @@
     "left": 2.5
    },
    "justify": true,
+   "pageNumbering": "od-uvoda",
    "sections": [
     "sažetak / abstract",
     "ključne riječi / keywords",
@@ -8706,6 +8707,7 @@
     "quoteLocator": true,
     "accessDate": true,
     "displaySources": true,
+    "language": "en",
     "footnotesInWordCount": true
    },
    "facts": [
@@ -8728,6 +8730,10 @@
    ],
    "sources": [
     {
+     "t": "FPZG – Master of European Studies (program se u cijelosti izvodi na engleskom)",
+     "u": "https://www.fpzg.unizg.hr/en/study/graduate_study/master_of_european_studies"
+    },
+    {
      "t": "FPZG – Studijski programi i službeni dokumenti",
      "u": "https://www.fpzg.unizg.hr/studiji"
     },
@@ -8742,10 +8748,6 @@
     {
      "t": "Pravila navođenja bibliografskih jedinica i citatnica na FPZG-u",
      "u": "https://www.fpzg.unizg.hr/images/50442907/Pravila_navodenja_bibliografskih_jedinica_i_citatnica_na_Fakultetu_politickih_znanosti.pdf"
-    },
-    {
-     "t": "Ocjena kvalitete akademskog pisanja – smjernice za nastavnike i studente",
-     "u": "https://www.fpzg.unizg.hr/images/50442907/Akademsko%20pisanje__smjernice%20za%20nastavnike%20i%20studente.pdf"
     }
    ]
   },

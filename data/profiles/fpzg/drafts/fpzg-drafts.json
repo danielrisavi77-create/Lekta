@@ -3224,6 +3224,53 @@
         "note": "Odluka vlasnika 2026-12-09 (odluke 1 i 8): izvor prebacen sa starije kopije DR.SC.-08 (hash a38f06...) na novi DR.08 (unizg-dr08-doktorski-2025, 25-02-06); vrijednost ista, citat doslovno potvrdjen u snimci."
       },
       {
+        "ruleId": "fpzg-doktorski-politologija--page-number-start-at-intro",
+        "modality": "directive",
+        "scope": "whole",
+        "modalitySource": "agent-read",
+        "checkId": "page-number-start-at-intro",
+        "value": true,
+        "category": "format",
+        "label": "Numeriranje počinje od Uvoda",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "unizg-dr08-doktorski-2025",
+        "sourcePage": "uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06)",
+        "quote": "Broje se sve stranice od Uvoda do kraja rada.",
+        "status": "verified",
+        "scored": true,
+        "verifiedHash": "2bbd3be0b660b49e4dfd5ef35a2438b338c4708b395946a8934cff9c4f8344a0",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24: isto pravilo i isti izvor (DR.08, 25-02-06) kao kod ostalih doktorskih profila Sveucilista; citat je dio vec potvrdjenog citata o numeriranju."
+      },
+      {
+        "ruleId": "fpzg-doktorski-politologija--bibliography-rules",
+        "modality": "directive",
+        "scope": "bibliography",
+        "modalitySource": "human",
+        "checkId": "bibliography-rules",
+        "value": {
+          "sort": "alphabetical",
+          "authorYearSuffixes": true
+        },
+        "category": "citation",
+        "label": "Popis literature",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fpzg-upute-akademski-radovi",
+        "sourcePage": "str. 18, odjeljak 'Popis literature'",
+        "quote": "Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
+        "status": "verified",
+        "verifiedBy": "Daniel Risavi",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "lastVerified": "2026-12-24",
+        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c",
+        "note": "Odluka vlasnika 2026-12-24: opca odredba FPZG Uputa o abecednom popisu literature vrijedi i za doktorski rad."
+      },
+      {
         "ruleId": "fpzg-doktorski-politologija--citation-style",
         "modality": "directive",
         "scope": "whole",
@@ -4062,6 +4109,31 @@
         "confirmedVia": "ai-1pass-batch",
         "lastVerified": "2026-07-02",
         "verifiedHash": "56df35ca9ab16a3650f6599ca481928dfdc7a2d081321529ba3219a34fe9be9b"
+      },
+      {
+        "ruleId": "fpzg-novinarstvo-zavrsni-av--bibliography-rules",
+        "modality": "directive",
+        "scope": "bibliography",
+        "modalitySource": "human",
+        "checkId": "bibliography-rules",
+        "value": {
+          "sort": "alphabetical",
+          "authorYearSuffixes": true
+        },
+        "category": "citation",
+        "label": "Popis literature",
+        "machineCheckable": true,
+        "authority": "general",
+        "sourceId": "fpzg-upute-akademski-radovi",
+        "sourcePage": "str. 6 (opca klauzula: svih vrsta proze, sve razine studija) i str. 18 (Popis literature)",
+        "quote": "Upute donose temeljne naputke za izradu svih vrsta akademske proze; studente svih razina studija upucuju se da ih prouce. Popis literature gradi se tako da se izvori redaju abecedno prema prezimenu autora i kronoloskim redom za radove istog autora. Ako se navodi vise radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c itd) iza godine izdanja.",
+        "status": "verified",
+        "verifiedBy": "Daniel Risavi",
+        "reviewedBy": "Daniel Risavi",
+        "confirmedVia": "ai-1pass-batch",
+        "lastVerified": "2026-12-24",
+        "verifiedHash": "8d003172c9ca69b2491816848e17affe2522ea4c8f94f7abfd5678322fc26c0c",
+        "note": "Odluka vlasnika 2026-12-24: opca odredba FPZG Uputa o abecednom popisu literature vrijedi i za audiovizualni zavrsni rad (pisano obrazlozenje)."
       }
     ],
     "fpzg-mes-master-thesis": [

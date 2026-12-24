@@ -119,6 +119,8 @@
     "verify:claims": "python scripts/verify_rule_claims.py",
     "verify:claims:selftest": "python scripts/verify_rule_claims.py --selftest",
     "verify:source-hashes": "node scripts/verify-source-hashes.mjs",
+    "source-watch": "node scripts/source-watch/pregled.mjs",
+    "source-watch:decide": "node scripts/source-watch/potvrdi.mjs",
     "completion-ledger": "vite-node scripts/generate-completion-ledger.mts",
     "gen-profile-claims": "vite-node scripts/gen-profile-claims.mts",
     "citation-claim-coverage": "vite-node scripts/gen-citation-claim-coverage.mts",
@@ -188,7 +190,7 @@
     "unpdf": "1.7.0",
     "vite": "^8.4.1",
     "vite-node": "^6.0.0",
-    "vitest": "^4.1.11",
+    "vitest": "^4.1.12",
     "word-extractor": "1.0.4"
   },
   "dependencies": {
@@ -201,20 +203,7 @@
     "canvas-confetti": "^1.9.4",
     "hunspell-asm": "^4.0.2",
     "lucide": "^1.86.0",
-    "motion": "^14.0.0",
+    "motion": "^15.0.2",
     "open-props": "^1.7.23"
-  },
-  "knip": {
-    "entry": [
-      "{index,cli,main}.{js,cjs,mjs,jsx,ts,cts,mts,tsx}",
-      "src/{index,cli,main}.{js,cjs,mjs,jsx,ts,cts,mts,tsx}",
-      "ops/agent-control-plane/function/index.ts"
-    ],
-    "ignoreDependencies": [
-      "jsr",
-      "npm",
-      "postgres",
-      "word-extractor"
-    ]
   }
 }

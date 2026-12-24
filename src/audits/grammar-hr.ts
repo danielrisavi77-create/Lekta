@@ -10,8 +10,8 @@
  *    NE okidaju pravilo (npr. "nemogu" ne hvata "nemoguce", "talas" ne hvata "talasoterapija").
  *  - dio provjera je case-sensitive (samo mala slova) da vlastita imena i kratice (Netreba, Ostrvo,
  *    JEL) ne okidaju; posljedica je da se recenicno-inicijalne (velikim slovom) greske propustaju.
- *  - rizicne kategorije su namjerno SUZENE na lingvisticki cvrst podskup (npr. s/sa samo "sa+samoglasnik"
- *    i "s mnom"; da+prezent samo 1. lice modalni glagol + da + glagol na -m/-mo, tj. isti subjekt).
+ *  - rizicne kategorije su namjerno SUZENE na lingvisticki cvrst podskup (npr. s/sa samo kad nema
+ *    suglasnickog skupa o kojem bi se moglo raspravljati; da+prezent samo 1. lice modalni glagol + da + glagol na -m/-mo, tj. isti subjekt).
  *
  * Pravila potjecu iz adversarijalno verificiranog skupa (workflow), pa su rucno kurirana: spojena,
  * suzena i procisceni su ocito pogresni prijedlozi (npr. "izvjestaj" JEST hrvatski standard).
@@ -39,6 +39,7 @@ import {
   KIND_IJE_JE,
   KIND_ZAREZ,
   KIND_ANGLIZAM,
+  KIND_SROCNOST,
 } from './grammar-hr-labels';
 
 const EXCERPT_RADIUS = 24;
@@ -80,8 +81,8 @@ interface PhraseOpts {
   /** Preskoci ako izrazu neposredno prethodi samostalno „s”/„sa” (npr. „obzirom” unutar ispravnog
    *  „s obzirom”). Bez lookbehinda: provjerava tekst prije poklapanja. */
   skipIfPrecededByS?: boolean;
-  /** Preskoci ako izrazu neposredno slijedi broj (npr. „od strane 12” = „s 12. stranice”, ne pasiv). */
-  skipIfFollowedByNumber?: boolean;
+  /** Iznimka ovisna o kontekstu: `before` je tekst odlomka prije pogotka, `after` poslije njega. */
+  skip?: (before: string, hit: string, after: string) => boolean;
 }
 
 /** Generic runner: za svaki izraz iz mape prijedlog je pridruzena vrijednost. */
@@ -102,7 +103,7 @@ function runPhraseMap(
         if (/^\s+li(?:$|[^\p{L}\p{N}])/u.test(after)) continue;
       }
       if (opts.skipIfPrecededByS && /(?:^|[^\p{L}\p{N}])(?:s|sa)\s+$/iu.test(p.slice(0, hit.at))) continue;
-      if (opts.skipIfFollowedByNumber && /^\s*\d/.test(p.slice(hit.at + hit.m.length))) continue;
+      if (opts.skip && opts.skip(p.slice(0, hit.at), hit.m, p.slice(hit.at + hit.m.length))) continue;
       const s = sugg.get(hit.m.toLowerCase());
       if (s === undefined) continue;
       out.push({ paragraphIndex: pi, kind, excerpt: excerptAt(p, hit.at, hit.m.length), suggestion: s });
@@ -141,14 +142,57 @@ const KONDICIONAL: Array<[string, string]> = [
   ['vi bi', 'vi biste'], ['vi bih', 'vi biste'], ['vi bismo', 'vi biste'],
 ];
 
+/** „VI bi” je rimski broj (poglavlje VI), a „kad mi bi jasno” aorist od „biti”: nije kondicional. */
+function kondicionalIznimka(before: string, hit: string): boolean {
+  const zamjenica = hit.split(' ')[0];
+  if (zamjenica.length > 1 && zamjenica === zamjenica.toUpperCase() && hit.endsWith('bi')) return true;
+  return /(?:^|[^\p{L}])(?:kad|kada|čim|tad|tada)\s+$/iu.test(before.slice(-12));
+}
+
 function checkKondicional(paragraphs: string[], out: GrammarFinding[]): void {
   const entries = KONDICIONAL.map(([t, c]) => [t, `slaganje kondicionala s licem: „${t}” → „${c}”`] as [string, string]);
-  runPhraseMap(paragraphs, out, KIND_KONDICIONAL, entries, { skipIfLi: true });
+  runPhraseMap(paragraphs, out, KIND_KONDICIONAL, entries, { skipIfLi: true, skip: kondicionalIznimka });
+  checkKondicionalMi(paragraphs, out);
+}
+
+// 2b. Izostavljena zamjenica, a pisac nedvosmisleno govori o sebi: "S obzirom na nase rezultate, mogli
+//     bi zakljuciti da..." -> "mogli bismo". "mogli bi" je ispravno za 3. lice, zato se traze SVI uvjeti:
+//     recenica pocinje okvirom 1. lica mnozine, glagolski sklop stoji odmah iza njega (bez mjesta za
+//     drugi subjekt), infinitiv je autorski cin (zakljuciti, reci...) i slijedi "da"/"kako".
+//     Oblici (mi bismo radili): https://matura.ihjj.hr/morfologija.html
+const KOND_PRILOG = '(?:(?:stoga|dakle|tako|zato|pa|no|također|ipak)\\s+)?';
+const KOND_PARTICIP = '(?:mogli|mogle|trebali|trebale)';
+const KOND_CIN =
+  '(?:zaključiti|reći|ustvrditi|tvrditi|pretpostaviti|istaknuti|konstatirati|kazati|dodati|primijetiti|naglasiti)' +
+  '(?=\\s+(?:da|kako)(?!\\p{L}))';
+const KOND_MI_OKVIR = [
+  // "S obzirom na nase rezultate, mogli bi ..." / "..., stoga bi mogli ..."
+  `(?:s obzirom na|na temelju|prema|iz)\\s+naš\\p{L}*[^,;:]{0,60},\\s*(?:${KOND_PRILOG}${KOND_PARTICIP}\\s+bi|(?:stoga|dakle|tako|zato)\\s+bi\\s+${KOND_PARTICIP})`,
+  // "Smatramo da bi mogli ..."
+  `(?:smatramo|vjerujemo|mislimo)\\s+(?:da|kako)\\s+bi\\s+${KOND_PARTICIP}`,
+];
+
+function checkKondicionalMi(paragraphs: string[], out: GrammarFinding[]): void {
+  const re = new RegExp(`(^|[.!?]\\s+)((?:${KOND_MI_OKVIR.join('|')})\\s+${KOND_CIN})`, 'giu');
+  paragraphs.forEach((p, pi) => {
+    for (const m of p.matchAll(re)) {
+      const at = (m.index ?? 0) + m[1].length;
+      const sklop = m[2].search(/(?:mogl|trebal|bi\s+(?:mogl|trebal))[ie]/iu);
+      out.push({
+        paragraphIndex: pi,
+        kind: KIND_KONDICIONAL,
+        excerpt: excerptAt(p, at + Math.max(sklop, 0), m[2].length - Math.max(sklop, 0)),
+        suggestion: 'govorite li o sebi (1. lice množine), piše se „bismo”: „mogli bismo”, a ne „mogli bi”',
+      });
+    }
+  });
 }
 
 // ---------------------------------------------------------------------------------------------
 // 3. "da" + prezent umjesto infinitiva (srbizam) uz ISTI subjekt: modalni/fazni glagol ILI futurski
-//    pomocni glagol u 1. licu (jd. ili mn.) + "da" + glagol koji zavrsava na -m/-mo (1. lice). Time je
+//    pomocni glagol u 1. licu (jd. ili mn.) + "da" + glagol u 1. licu. Zavrsetak -m/-mo sam NIJE
+//    dovoljan ("zelim da tim ostane", "moram da svim sudionicima...", "da problem bude"), pa se priznaju
+//    samo poznati oblici i nastavci koje imaju iskljucivo glagoli (-iram, -ujem, -avam, -ivam). Time je
 //    subjekt implicitno isti (razlicit subjekt npr. "moram da dodjes" -> zavrsava na -s, ne okida).
 //    Futur: "ću/ćemo da radim(o)" -> "radit ću / radit ćemo". 3. lice (mora/moze, kolizija s "more/sea"
 //    i epistemickim "mora da je"; ce da) je NAMJERNO izostavljeno.
@@ -160,6 +204,19 @@ const DA_MODALI_1 = [
   'ću', 'ćemo', // futurski pomocni glagol 1. lica ("ću da napišem" -> "napisat ću")
 ];
 
+const DA_GLAGOLI_1 = new Set(('idem odem dođem pođem uđem nađem prođem izađem krenem stignem ostanem budem ' +
+  'vidim napišem pišem čitam pročitam znam saznam radim napravim uradim učinim kažem dam dodam predam prodam ' +
+  'uzmem počnem završim dovršim riješim objasnim istaknem naglasim opišem prikažem pokažem dokažem potvrdim ' +
+  'provjerim odredim utvrdim usporedim izračunam izmjerim ispitam provedem predstavim iznesem navedem uvedem ' +
+  'odgovorim postavim pokušam uspijem vratim pomognem naučim upišem položim pripremim prikupim obradim ' +
+  'primijenim razumijem prihvatim odlučim izaberem odaberem koristim upotrijebim pogledam promotrim ' +
+  'razmotrim govorim razgovaram mislim pretpostavim zaključim odustanem nastavim spavam gledam').split(' '));
+
+function jeGlagol1Lica(rijec: string): boolean {
+  const jednina = rijec.toLowerCase().replace(/mo$/u, 'm');
+  return DA_GLAGOLI_1.has(jednina) || /(?:iram|ujem|avam|ivam)$/u.test(jednina);
+}
+
 function checkDaPrezent(paragraphs: string[], out: GrammarFinding[]): void {
   const alt = DA_MODALI_1.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
   const re = new RegExp(`(^|[^\\p{L}\\p{N}])((?:${alt}) da (\\p{L}+m(?:o)?))(?=$|[^\\p{L}\\p{N}])`, 'giu');
@@ -167,6 +224,7 @@ function checkDaPrezent(paragraphs: string[], out: GrammarFinding[]): void {
     re.lastIndex = 0;
     let m: RegExpExecArray | null;
     while ((m = re.exec(p)) !== null) {
+      if (!jeGlagol1Lica(m[3])) continue;
       const at = m.index + m[1].length;
       out.push({
         paragraphIndex: pi,
@@ -197,6 +255,8 @@ const VEZNIK: Array<[string, string]> = [
   ['u svezi toga', 'u vezi s tim'], ['u svezi navedenog', 'u vezi s navedenim'],
   ['vezano za navedeno', 'u vezi s navedenim'], ['vezano uz navedeno', 'u vezi s navedenim'],
   ['vezano na navedeno', 'u vezi s navedenim'], ['vezano za to da', 'u vezi s tim da'],
+  // pleonazam veznika: https://matura.ihjj.hr/sintaksa.html
+  ['zbog toga jer', 'zbog toga što” ili samo „jer'],
 ];
 
 function checkVeznik(paragraphs: string[], out: GrammarFinding[]): void {
@@ -225,10 +285,29 @@ function checkJeLi(paragraphs: string[], out: GrammarFinding[]): void {
   runPhraseMap(paragraphs, out, KIND_JE_LI, entries, { skipAllCaps: true });
 }
 
+// 6d. "sa" stoji ispred s, š, z, ž, teskih skupova (ks, ps...) i "mnom", inace "s"
+//     (https://matura.ihjj.hr/sintaksa.html). Skupovi su sporni, pa se "sa -> s" predlaze samo kad iza
+//     prvog glasa (ukljucujuci lj, nj, dz) odmah dolazi samoglasnik, a "s -> sa" samo ispred s/š/z/ž
+//     rijeci s nastavkom instrumentala (inace je "s" sekunda ili varijabla: "30 s zatim").
+function checkSSaSuglasnik(p: string, pi: number, out: GrammarFinding[]): void {
+  const push = (at: number, length: number, suggestion: string) =>
+    out.push({ paragraphIndex: pi, kind: KIND_S_SA, excerpt: excerptAt(p, at, length), suggestion });
+  const reSa = /(^|[^\p{L}\p{N}])sa\s+(?=(?:lj|nj|dž|[bcčćdđfghjklmnprtv])[aeiou])(?!(?:da|ne)(?!\p{L}))/gu;
+  for (const m of p.matchAll(reSa)) {
+    push((m.index ?? 0) + m[1].length, 2, 'ovdje se piše „s”; „sa” stoji ispred s, š, z, ž, teških skupova i „mnom”');
+  }
+  const reS = /(^|[^\p{L}\p{N}'’])s\s+(?=[sšzž]\p{L}{1,}(?:om|em|im|ima|ama)(?!\p{L}))(?!(?:zatim|sasvim|sobom)(?!\p{L}))/gu;
+  for (const m of p.matchAll(reS)) {
+    const at = (m.index ?? 0) + m[1].length;
+    if (/\d\s*$/u.test(p.slice(Math.max(0, at - 4), at))) continue;
+    push(at, 1, 'ispred riječi na s, š, z, ž piše se „sa” (npr. „sa sestrom”, „sa zahvalnošću”)');
+  }
+}
+
 // ---------------------------------------------------------------------------------------------
 // 6. Prijedlog s/sa (SUZENO na lingvisticki cvrste slucajeve): "sa" + rijec na samoglasnik uvijek je
-//    "s" (sa autom -> s autom); ispred "mnom" uvijek "sa" (s mnom -> sa mnom). Opci "sa + suglasnik"
-//    (klasteri) je NAMJERNO izostavljen (visok FP).
+//    "s" (sa autom -> s autom); ispred "mnom" i "sobom" uvijek "sa". Suglasnici su u 6d gore; skupovi
+//    suglasnika su NAMJERNO izostavljeni (visok FP).
 // ---------------------------------------------------------------------------------------------
 function checkSSa(paragraphs: string[], out: GrammarFinding[]): void {
   // 6a. "sa" + rijec koja pocinje samoglasnikom -> "s". Preskace set-fraze "sa i bez" / "sa ili".
@@ -249,6 +328,7 @@ function checkSSa(paragraphs: string[], out: GrammarFinding[]): void {
       });
       if (m.index === reVok.lastIndex) reVok.lastIndex++;
     }
+    checkSSaSuglasnik(p, pi, out);
     for (const hit of boundedFind(p, ['s mnom'], false)) {
       out.push({
         paragraphIndex: pi,
@@ -329,7 +409,6 @@ const PLEONAZMI: Array<[string, string]> = [
   ['vratio se natrag', 'dovoljno je „vratio se”'], ['vratili se natrag', 'dovoljno je „vratili se”'],
   ['vratili natrag', 'dovoljno je „vratili se”'], ['vrati se natrag', 'dovoljno je „vrati se”'],
   ['mala sitnica', 'dovoljno je „sitnica”'], ['male sitnice', 'dovoljno je „sitnice”'],
-  ['kako-tako', 'preciznije: „djelomično” ili „osrednje”'], ['kako–tako', 'preciznije: „djelomično” ili „osrednje”'],
 ];
 
 function checkPleonazmi(paragraphs: string[], out: GrammarFinding[]): void {
@@ -360,8 +439,9 @@ function checkDvostrukiSuperlativ(paragraphs: string[], out: GrammarFinding[]): 
 
 // ---------------------------------------------------------------------------------------------
 // 9. Administrativizmi i germanizmi (stil): kancelarijski sklopovi i "za + infinitiv" kalk. Case-
-//    insensitive (nisu vlastita imena), cjelorijecno. "od strane 12" (= s 12. stranice) se preskace
-//    (skipIfFollowedByNumber) da se ne pobrka s pasivnim "od strane <vrsitelja>".
+//    insensitive (nisu vlastita imena), cjelorijecno. "od strane 12" (= s 12. stranice), "od strane do
+//    strane" i "od strane literature/drzave/valute" (strana = tudja) se preskacu, kao i "po pitanju" u
+//    smislu "po pojedinom pitanju ankete".
 // ---------------------------------------------------------------------------------------------
 const ADMINISTRATIVIZMI: Array<[string, string]> = [
   ['od strane', 'razmislite o aktivnoj rečenici: umjesto „ispitano od strane komisije” bolje „komisija je ispitala”'],
@@ -378,8 +458,18 @@ const ADMINISTRATIVIZMI: Array<[string, string]> = [
   ['za zaključiti', 'germanizam „za + infinitiv”: umjesto „za zaključiti” koristite „može se zaključiti”'],
 ];
 
+function administrativizamIznimka(before: string, hit: string, after: string): boolean {
+  const izraz = hit.toLowerCase();
+  if (izraz === 'od strane') return /^\s*(?:\d|do(?!\p{L})|(?:literatur|držav|valut)\p{L}*)/u.test(after);
+  if (izraz !== 'po pitanju') return false;
+  if (/^\s*(?:$|[.,;:)]|\d|(?:i|te|ili|u|iz|na)(?!\p{L}))/u.test(after)) return true;
+  const blizu = before.slice(-160);
+  const recenica = blizu.slice(Math.max(blizu.lastIndexOf('. '), 0));
+  return /(?:odgovor|ocjen|bodov|grupir|razvrst|prikaz|raspodjel)/iu.test(recenica);
+}
+
 function checkAdministrativizmi(paragraphs: string[], out: GrammarFinding[]): void {
-  runPhraseMap(paragraphs, out, KIND_ADMINISTRATIVIZAM, ADMINISTRATIVIZMI, { skipIfFollowedByNumber: true });
+  runPhraseMap(paragraphs, out, KIND_ADMINISTRATIVIZAM, ADMINISTRATIVIZMI, { skip: administrativizamIznimka });
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -444,6 +534,8 @@ function checkSljedeci(paragraphs: string[], out: GrammarFinding[]): void {
     let m: RegExpExecArray | null;
     while ((m = re.exec(p)) !== null) {
       const at = m.index + m[1].length;
+      // "Slijedeći primjer mentorice, studentica..." = glagolski prilog (dok slijedi), ne "iduci".
+      if (/^slijedeći\s+(?:primjer|put|način)/iu.test(m[2]) && /^[^.!?]*,/u.test(p.slice(at + m[2].length))) continue;
       const tocno = m[2].replace(/slijedeć/giu, (s) => (s[0] === 'S' ? 'Sljedeć' : 'sljedeć'));
       out.push({
         paragraphIndex: pi,
@@ -476,6 +568,8 @@ function checkZarez(paragraphs: string[], out: GrammarFinding[]): void {
     let m: RegExpExecArray | null;
     while ((m = re.exec(p)) !== null) {
       const at = m.index + m[0].length - 3; // pocetak rijeci "ali"
+      // "jedno ali u toj tezi": "ali" je imenica, ne veznik.
+      if (/(?:^|[^\p{L}])(?:jedno|jedan|neko|neki|veliko|veliki)\s+$/iu.test(p.slice(Math.max(0, at - 12), at))) continue;
       out.push({
         paragraphIndex: pi,
         kind: KIND_ZAREZ,
@@ -483,6 +577,27 @@ function checkZarez(paragraphs: string[], out: GrammarFinding[]): void {
         suggestion: 'ispred suprotnog veznika „ali” piše se zarez (npr. „rezultat je točan, ali nepotpun”)',
       });
       if (m.index === re.lastIndex) re.lastIndex++;
+    }
+  });
+}
+
+// ---------------------------------------------------------------------------------------------
+// 11b. Zbirne imenice "djeca" i "braca" traze mnozinu: "djeca su isla", ne "djeca je isla"
+//      (mnozinski predikat: https://matura.ihjj.hr/leksik.html, "Kad djeca zaspu"). Samo na pocetku
+//      surecenice i uz particip na -la odmah iza "je": "Djeca je vole" (je = nju), "Broj djece je"
+//      i "uloga koju imaju djeca je velika" ostaju netaknuti.
+// ---------------------------------------------------------------------------------------------
+function checkSrocnost(paragraphs: string[], out: GrammarFinding[]): void {
+  const re = /(^\s*|[.!?,;:]\s+|(?:^|\s)(?:da|jer|dok|kad|kada|ali|a)\s+)((?:(?:sva|naša|njihova|ova|ta|moja)\s+)?(?:djeca|braća)\s+je\s+\p{L}+la)(?!\p{L})/giu;
+  paragraphs.forEach((p, pi) => {
+    for (const m of p.matchAll(re)) {
+      const at = (m.index ?? 0) + m[1].length;
+      out.push({
+        paragraphIndex: pi,
+        kind: KIND_SROCNOST,
+        excerpt: excerptAt(p, at, m[2].length),
+        suggestion: 'uz „djeca” i „braća” glagol stoji u množini: „djeca su išla”, „braća su došla”',
+      });
     }
   });
 }
@@ -507,10 +622,23 @@ const ANGLIZMI: Array<[string, string]> = [
   ['na tjednoj bazi', 'kalk prema „on a weekly basis”: dovoljno je „tjedno”'],
   ['na mjesečnoj bazi', 'kalk prema „on a monthly basis”: dovoljno je „mjesečno”'],
   ['na godišnjoj bazi', 'kalk prema „on a yearly basis”: dovoljno je „godišnje”'],
+  ...['impakt', 'impakta', 'impaktu', 'impaktom', 'impakti', 'impakte', 'impaktima'].map(
+    (f): [string, string] => [f, 'anglizam „impakt”: razmislite o „utjecaj” ili „učinak”'],
+  ),
 ];
 
 function checkAnglizmi(paragraphs: string[], out: GrammarFinding[]): void {
-  runPhraseMap(paragraphs, out, KIND_ANGLIZAM, ANGLIZMI);
+  // "na mjesecnoj bazi podataka" je stvarna baza podataka, ne kalk. "Impakt faktor/test/krater" su
+  // ustaljeni strucni nazivi.
+  runPhraseMap(paragraphs, out, KIND_ANGLIZAM, ANGLIZMI, {
+    skip: (before, hit, after) => {
+      const izraz = hit.toLowerCase();
+      if (izraz.startsWith('impakt')) {
+        return /^[\s-]+(?:faktor|test|krater)/iu.test(after) || /faktor\p{L}*\s+$/iu.test(before.slice(-20));
+      }
+      return izraz.endsWith('bazi') && /^\s+podataka/iu.test(after);
+    },
+  });
 }
 
 /** Pokrece sve gramaticke/stilske provjere nad odlomcima; nalazi sortirani po indeksu odlomka. */
@@ -529,6 +657,7 @@ export function grammarLint(paragraphs: string[]): GrammarFinding[] {
   checkAdministrativizmi(ps, out);
   checkIjeJe(ps, out);
   checkZarez(ps, out);
+  checkSrocnost(ps, out);
   checkAnglizmi(ps, out);
   out.sort((a, b) => a.paragraphIndex - b.paragraphIndex);
   return out;

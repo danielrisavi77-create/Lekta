@@ -139,7 +139,7 @@ export const PRICING_COPY = {
   ctaPopravi: 'Popravi za',
   ctaBesplatno: 'Provjeri rad besplatno',
   ctaUskoro: 'Uskoro',
-  ctaUskoroNapomena: 'Naplata još nije aktivna. Besplatna lokalna provjera radi već sada.',
+  ctaUskoroNapomena: 'Naplata još nije aktivna. Besplatna lokalna provjera radi već sada, a tijekom bete ni automatski popravak se ne naplaćuje.',
 
   /**
    * RETENCIJA SE NE SMIJE POGADJATI. Predlozak je ovdje pisao "briše se nakon preuzimanja", a to je

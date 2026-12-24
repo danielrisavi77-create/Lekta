@@ -9,6 +9,8 @@ import {
   footnoteSpacingRepairableItem,
   pageNumberAlignmentRepairableItem,
   introSectionItem,
+  pageNumberInsertItem,
+  sectionSurgeryRepairableItem,
   crossFileSubmissionRepairableItem,
   elementCaptionRepairableItem,
   asRecommendation,
@@ -112,7 +114,7 @@ describe('buildRepairableItems (Opcija A: samo prekrseno)', () => {
       PROFILE,
       [entry({ ruleId: 'ps', checkId: 'paper-size', fixerId: 'paper-size-fixer', label: 'Format' })],
     );
-    expect(items).toEqual([{ ruleId: 'ps', fixerId: 'paper-size-fixer', label: 'Format', params: { w: 21, h: 29.7 }, violated: true, authority: 'faculty-rule' }]);
+    expect(items).toEqual([{ ruleId: 'ps', fixerId: 'paper-size-fixer', label: 'Format', params: { w: 21, h: 29.7 }, violated: true, authority: 'faculty-rule', matchKeys: ['Format stranice (A4/A3)'] }]);
   });
 
   it('includeNonViolated (Feature B): vraca i neprekrsene s violated:false', () => {
@@ -373,9 +375,36 @@ describe('introSectionItem (numeriranje od Uvoda: umetni prijelom sekcije)', () 
     expect(introSectionItem(RESULT(3, [{}]), { pageNumberAlignment: 'right' })).toEqual([]);
   });
 
-  it('prazno kad je dokument visesekcijski (K6 v1 opseg: samo jednosekcijski)', () => {
+  it('shema numeriranja bez zasebnog pravila o Uvodu nudi zahvat samo kad brojeva nema', () => {
+    const profile = { requirePageNumbers: true, checkPageNumberScheme: true };
+    const provjera = (status: string) => [{ title: 'Brojevi stranica', status }] as AnalyzedCheck[];
+    const [stavka] = introSectionItem(RESULT(3, [{}], provjera('fail')), profile);
+    expect(stavka).toMatchObject({ violated: true, requiresConfirmation: true });
+    expect(stavka.matchKeys).toContain('Brojevi stranica');
+    expect(introSectionItem(RESULT(3, [{}], provjera('pass')), profile)[0].violated).toBe(false);
+    expect(introSectionItem(RESULT(3, [{}], provjera('fail')), { requirePageNumbers: true })).toEqual([]);
+  });
+
+  it('nudi se samo ono sto fixer moze izvesti (introNumbering iz analize)', () => {
     const profile = { checkPageNumberStartAtIntro: true, pageNumberAlignment: 'right' };
     expect(introSectionItem(RESULT(3, [{}, {}]), profile)).toEqual([]);
+    const bezBrojeva = RESULT(3, [{}, {}], [{ title: 'Brojevi stranica', status: 'fail' }] as AnalyzedCheck[]);
+    expect(introSectionItem(bezBrojeva, profile)).toHaveLength(1);
+    const uz = (introNumbering: string) => introSectionItem({ ...bezBrojeva, details: { ...bezBrojeva.details, sectionStructure: { introNumbering } } }, profile);
+    expect([uz('ready').length, uz('blocked').length, uz('done').length]).toEqual([1, 0, 0]);
+  });
+
+  it('popravak sekcija ne vraca brojanje na 1 na vodoravnoj stranici ni ne daje rimske brojeve cijelom radu', () => {
+    const value = { frontMatter: { numbering: 'roman' }, mainMatter: { numbering: 'decimal', startAt: 1 } };
+    const profile = { ruleEntries: [{ checkId: 'section-surgery-rules', status: 'verified', sourceId: 's', sourcePage: '1', quote: 'q', value }] };
+    const brojevi = (krajevi: number[]) => {
+      const sections = krajevi.map((paragraphIndex, ordinal) => ({ id: `s${ordinal}`, ordinal, anchorFingerprint: 'a', paragraphIndex }));
+      const [stavka] = sectionSurgeryRepairableItem({ details: { introParagraphIndex: 3, sections, sectionStructure: { sections } } }, profile);
+      return ((stavka?.params as { operations?: { numbering: unknown }[] })?.operations ?? []).map((o) => o.numbering);
+    };
+    expect(brojevi([2, 8, 9])).toEqual([{ format: 'lowerRoman', start: 1 }, { format: 'decimal', start: 1 }, { format: 'decimal' }]);
+    expect(brojevi([9])).toEqual([]);
+    expect(brojevi([5, 9])).toEqual([]);
   });
 
   it('align u params.target dolazi IZ PROFILA (pageNumberAlignment "right"), ne hardkodiran "center"', () => {
@@ -830,5 +859,27 @@ describe('tableFigureRescueRepairableItem: istinit tekst i onemogucen equalColum
       // Siroka tablica bez landscapea: tekst izricito kaze da ostaje siroka.
       expect(String(item.confirmationText)).toContain('široka tablica zadržava svoju širinu');
     }
+  });
+});
+
+describe('dodavanje brojeva stranica bez propisanog rasporeda', () => {
+  const result = (status: string, stanje = 'ready') => ({
+    checks: [{ title: 'Brojevi stranica', status }],
+    details: { introParagraphIndex: 9, sections: [{}], sectionStructure: { introNumbering: 'ready', pageNumberInsert: stanje } },
+  });
+
+  it('nudi se kad profil trazi brojeve a rad ih nema', () => {
+    expect(pageNumberInsertItem(result('fail'), { requirePageNumbers: true })[0]).toMatchObject({
+      fixerId: 'section-insert-fixer', requiresConfirmation: true, params: { target: { continuous: true } }, matchKeys: ['Brojevi stranica'],
+    });
+  });
+
+  it.each([
+    ['brojevi postoje', result('pass'), { requirePageNumbers: true }],
+    ['profil ih ne trazi', result('fail'), {}],
+    ['popravak nije izvediv', result('fail', 'blocked'), { requirePageNumbers: true }],
+    ['profil propisuje raspored od Uvoda', result('fail'), { requirePageNumbers: true, checkPageNumberStartAtIntro: true }],
+  ])('ne nudi se kad %s', (_ime, r, profile) => {
+    expect(pageNumberInsertItem(r, profile)).toEqual([]);
   });
 });

@@ -50,7 +50,13 @@ function sortKey(text: string): string {
   return head.toLowerCase().trim();
 }
 
-// Sekundarni kljuc unutar istog autora: godina objave, od starije prema novijoj (FAQ i vodic
+// Ime iza prezimena ("Anić, A. (2020)" -> "a."): isto prezime razdvaja ime, tek onda godina.
+function givenKey(text: string): string {
+  const m = stripLeadingMarker(text).match(/^[^,]*,\s*(.*?)(?=\s+(?:i|and)\s|[,;(&]|(?<!\p{Lu})\.|\.\s+(?!\p{Lu}\.)|$)/u);
+  return m ? m[1].toLowerCase().trim() : '';
+}
+
+// Treci kljuc unutar istog autora: godina objave, od starije prema novijoj (FAQ i vodic
 // to izricito obecavaju). Trazi SAMO prije URL-a, isti razlog kao u detectIssues (portal
 // putanje imaju 4-znamenkaste segmente koji nisu prava godina). Bez prepoznate godine ide
 // na kraj unutar iste autorske skupine (Number.POSITIVE_INFINITY), ne na pocetak nasumice.
@@ -150,7 +156,11 @@ export function organizeBibliography(raw: string, opts?: { sort?: BibSortMode })
   if (sortMode === 'alphabetical') {
     unique.sort((a, b) => {
       const byAuthor = sortKey(a).localeCompare(sortKey(b), 'hr');
-      return byAuthor !== 0 ? byAuthor : sortYear(a) - sortYear(b);
+      if (byAuthor) return byAuthor;
+      const byGiven = givenKey(a).localeCompare(givenKey(b), 'hr');
+      if (byGiven) return byGiven;
+      const ya = sortYear(a), yb = sortYear(b);
+      return ya === yb ? a.localeCompare(b, 'hr') : ya - yb; // Infinity - Infinity je NaN
     });
   }
 

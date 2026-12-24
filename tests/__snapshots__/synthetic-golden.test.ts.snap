@@ -21,7 +21,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -37,7 +37,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "both",
+      "detail": "obostrano",
       "earned": 4,
       "max": 4,
       "status": "pass",
@@ -437,7 +437,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -453,7 +453,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "both",
+      "detail": "obostrano",
       "earned": 4,
       "max": 4,
       "status": "pass",
@@ -853,7 +853,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -869,7 +869,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "both",
+      "detail": "obostrano",
       "earned": 4,
       "max": 4,
       "status": "pass",
@@ -1240,7 +1240,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -1552,7 +1552,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "left",
+      "detail": "lijevo",
       "earned": 2,
       "max": 4,
       "status": "warn",
@@ -1608,7 +1608,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "structure",
-      "detail": "Nije prepoznato: intro, conclusion, refs",
+      "detail": "Nije prepoznato: uvod, zaključak, popis literature",
       "earned": 1,
       "max": 6,
       "status": "warn",
@@ -1814,6 +1814,13 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
+      "detail": "1. sekcija: gore 4,00 cm; 1. sekcija: desno 4,00 cm; 1. sekcija: dolje 4,00 cm; 1. sekcija: lijevo 4,00 cm · za ovaj profil nema potvrđene brojčane vrijednosti, pa provjeri upute svog studija",
+      "severity": "info",
+      "title": "Informativno: Margine su neuobičajene",
+      "where": "Postavke stranice",
+    },
+    {
+      "category": "formatting",
       "detail": "Odabrani profil očekuje obostrano poravnanje odlomaka.",
       "severity": "warning",
       "title": "Osnovni tekst nije dominantno obostrano poravnat",
@@ -1821,7 +1828,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "Provjeri Page Size / Veličina papira u Wordu.",
+      "detail": "U Wordu u postavkama stranice provjeri veličinu papira.",
       "severity": "warning",
       "title": "Format stranice možda nije A4",
       "where": "",
@@ -1849,7 +1856,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "structure",
-      "detail": "Nedostaje ili nije jasno naslovljeno: intro, conclusion, refs.",
+      "detail": "Nedostaje ili nije jasno naslovljeno: uvod, zaključak, popis literature.",
       "severity": "warning",
       "title": "Nisu prepoznati svi osnovni dijelovi rada",
       "where": "",
@@ -1936,7 +1943,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -1952,7 +1959,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "both",
+      "detail": "obostrano",
       "earned": 4,
       "max": 4,
       "status": "pass",
@@ -2301,7 +2308,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -2317,7 +2324,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "both",
+      "detail": "obostrano",
       "earned": 4,
       "max": 4,
       "status": "pass",
@@ -2333,7 +2340,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "font Times New Roman · 12 pt · prored ? · poravnanje default · nije izmjereno: prored",
+      "detail": "font Times New Roman · 12 pt · prored ? · poravnanje nije zadano (Word tada poravnava lijevo) · nije izmjereno: prored",
       "earned": 1.5,
       "max": 4.5,
       "status": "warn",
@@ -2724,7 +2731,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "1.50",
+      "detail": "1,50",
       "earned": 6,
       "max": 6,
       "status": "pass",
@@ -2740,7 +2747,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "formatting",
-      "detail": "both",
+      "detail": "obostrano",
       "earned": 4,
       "max": 4,
       "status": "pass",

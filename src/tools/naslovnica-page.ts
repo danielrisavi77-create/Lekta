@@ -4,6 +4,7 @@
 // (data/title-pages); tekstualna polja ostaju editabilna (kaskada ih samo auto-popunjava).
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { buildTitlePage, titlePageText, type TitlePageModel } from './title-page';
 import { titlePageDoc, docxBlob } from '../docx/docx-writer';
@@ -16,6 +17,7 @@ import { workTypeLabel } from '../config/config-loader';
 import { parseTitlePageParams, serializeTitlePageParams } from '../title-pages/title-page-params';
 import { readFacultyContext, saveFacultyContext, offerWorkspaceProfile } from './faculty-context';
 import { programSelection } from '../catalog/program-selection';
+import { displayName } from '../catalog/display-names.mjs';
 import type { WorkType } from '../profiles/profile-schema';
 import { renderTemplateSheet } from '../title-pages/render-sheet';
 
@@ -138,16 +140,25 @@ function renderTemplateNotes(sel: TemplateSelection) {
 // na istu vrijednost i dalje mijenja text node pa SR zna ponoviti najavu). Isti obrazac kao
 // scheduleSrSummary u kartice-page.ts; vizualni pregled naslovnice ostaje trenutan.
 let _hintTimer: any = 0;
-function scheduleHint(missing: string[], state: string, ready: boolean) {
+function scheduleHint(missing: string[], omitted: string[], state: string, ready: boolean) {
   const hint = $('#tp-hint');
   if (!hint) return;
   clearTimeout(_hintTimer);
   _hintTimer = setTimeout(() => {
-    const cls = ready ? 'out-hint ok' : 'out-hint warn';
-    const text = `${state}. ` + (missing.length ? `Preporučeno dodati: ${missing.join(', ')}.` : 'Sva preporučena polja su ispunjena.');
+    const cls = ready && !omitted.length ? 'out-hint ok' : 'out-hint warn';
+    // Predlozak smije nemati polje za mentora ili studij, ali upisani podatak ne nestaje presutno.
+    const left = omitted.length
+      ? `Ovaj predložak ne prikazuje: ${omitted.join(', ')}. Provjeri upute fakulteta i po potrebi dodaj u preuzetom dokumentu.` : '';
+    const add = missing.length ? `Preporučeno dodati: ${missing.join(', ')}.` : left ? '' : 'Sva preporučena polja su ispunjena.';
+    const text = [`${state}.`, add, left].filter(Boolean).join(' ');
     if (hint.className !== cls) hint.className = cls;
     if (hint.textContent !== text) hint.textContent = text;
   }, 600);
+}
+
+/** Samostalna ustanova u katalogu ima jedinicu vlastitog imena; fakultet kao polje ondje ne postoji. */
+function unitIsInstitution(unitId: string): boolean {
+  return ZAGREB_CATALOG.some((inst) => inst.units.some((u) => u.id === unitId && u.name === inst.name));
 }
 
 // Rezultat zadnjeg render()-a, ponovno koristen u copy/docx handlerima umjesto da svaki
@@ -171,7 +182,7 @@ async function render(): Promise<void> {
     if (share0) share0.disabled = true;
     await ensureTemplatesHeavy();
   }
-  const input = readInput();
+  const input = { ...readInput(), noFaculty: unitIsInstitution(unitId) };
   const sel = currentSelection();
   const model = buildTitlePage(input, sel.template ?? undefined);
   lastModel = model;
@@ -193,7 +204,10 @@ async function render(): Promise<void> {
   const state = ready ? 'Naslovnica je popunjena' : input.author?.trim() || input.title?.trim() ? 'Nacrt naslovnice' : 'Prikaz predloška';
   sheet?.setAttribute('aria-label', state);
   sheet?.setAttribute('role', 'region');
-  scheduleHint(model.missing, state, ready);
+  // Sveuciliste i fakultet upisuje izbornik, pa njihov izostanak nije korisnikov izgubljeni unos.
+  const omitted = model.omitted.filter((label) =>
+    !(label === 'sveučilište' && universityAuto) && !(label === 'fakultet' && facultyAuto));
+  scheduleHint(model.missing, omitted, state, ready);
 
   const hasContent = model.lines.length > 0;
   const copy = $('#tp-copy'), print = $('#tp-print'), docx = $('#tp-docx');
@@ -216,7 +230,7 @@ const hrSort = (a: { name: string }, b: { name: string }) => a.name.localeCompar
 function fillSelect(el: any, placeholder: string, items: Array<{ id?: string; name: string }>, useName = false) {
   if (!el) return;
   el.innerHTML = `<option value="">${escapeHtml(placeholder)}</option>` + items
-    .map((it) => `<option value="${escapeHtml(useName ? it.name : it.id || '')}">${escapeHtml(it.name)}</option>`)
+    .map((it) => `<option value="${escapeHtml(useName ? it.name : it.id || '')}">${escapeHtml(displayName(it.name))}</option>`)
     .join('');
 }
 
@@ -343,9 +357,9 @@ function onUnitChange() {
 }
 
 /** Kataloski nazivi programa znaju nositi sufiks u zagradama ("(zavrsni rad, ...)");
- *  za redak studija na naslovnici sufiks se skida (prezentacijski, katalog ostaje). */
+ *  za redak studija na naslovnici sufiks se skida i vraca se dijakritika (ispis, katalog ostaje). */
 function studyTextForProgram(program: string): string {
-  return program.replace(/\s*\([^)]*\)\s*$/, '').trim();
+  return displayName(program.replace(/\s*\([^)]*\)\s*$/, '').trim());
 }
 
 function onProgramChange() {

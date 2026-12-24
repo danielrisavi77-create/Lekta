@@ -3,31 +3,29 @@
 // (prepoznavanje zalijepljene literature); ovdje samo vezanje na formu i ispis. Bez mreze.
 import '../shared/ui-boot';
 import '../shared/premium.css'; // premium vizualizacije vise ne dolaze kroz ui-boot
+import '../config/network-browser';
 import './tool-analytics';
 import { readFacultyContext, saveFacultyContext, offerWorkspaceProfile } from './faculty-context';
-import { formatCitation, parseAuthors } from './citation';
+import { asInstitution, formatCitation, markInstitutions, parseAuthors } from './citation';
 import { bindCopyButton } from './tool-ui';
 import { buildFacultyOptions, formatForFaculty, ensureFacultySpecsLoaded, type FacultyStyle } from '../citations/faculty-styles';
-import { splitReferences, parseReference, type BulkStyle } from '../citations/parse-reference';
+import { splitReferences, type BulkStyle } from '../citations/parse-reference';
+import { parseForReview } from '../citations/parse-for-review';
+import { compareReferences, resultHint, visibleFields } from '../citations/card-model';
+import { crossrefText } from '../citations/crossref-text';
+import { WORK_KINDS } from '../citations/spec-render';
 import { parseReferenceFile } from '../citations/import-references';
 import { verifyReferences } from '../citations/verify-existence';
 import { RETRACTION_BADGE, VERDICT_BADGE, clearVerifyBadges, retractionNoticeUrl, summarizeVerification, restoreVerificationFocus } from '../citations/verify-badges';
-import { SOURCE_TYPES } from '../citations/citation-web';
+import { SOURCE_TYPES, fieldLabel } from '../citations/citation-web';
 
 const $ = (s: string): any => document.querySelector(s);
 function esc(s: string): string {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-// Koja polja su relevantna za koji tip izvora (jedan izvor: ostala se sakriju da forma ostane cista).
-// Izvedeno iz SOURCE_TYPES (citation-web.ts), koji sam cita kanonski SOURCE_TYPE_FIELDS
-// (citation.ts) - isti popis kao bulk-kartica i "preporuceno dodati", bez odvojenog rucnog popisa.
-const FIELDS_BY_TYPE: Record<string, string[]> = Object.fromEntries(
-  SOURCE_TYPES.map((s) => [s.type, s.fields.map((f) => f.key)]),
-);
-
 // Sva opcionalna tekstualna polja (za readForm/clear/sample petlje).
-const TEXT_FIELDS = ['authors', 'title', 'container', 'editor', 'year', 'publisher', 'place', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'institution'];
+const TEXT_FIELDS = ['authors', 'title', 'container', 'editor', 'year', 'publisher', 'place', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'published', 'institution', 'workKind'];
 
 // Genericki izbor stila (kad fakultet nije odabran). Cuva se da se moze vratiti iz faculty-modea.
 const GENERIC_STYLE_HTML = `<option value="autor-godina">Autor-godina (društvene znanosti)</option>
@@ -48,18 +46,30 @@ function formatWithCurrent(inp: any) {
   return fs ? formatForFaculty(fs, inp) : formatCitation(inp, $('#f-style').value);
 }
 
+// Polja koja obrazac trenutno nudi: vrsta izvora + ono sto odabrani stil obvezno ispisuje.
+function formFields(): Set<string> {
+  return new Set<string>(visibleFields($('#f-type').value, activeSpec()));
+}
+
+function activeSpec() {
+  const fs = activeFacultyStyle();
+  return fs && !fs.pin ? fs.spec : null;
+}
+
+// Skriveno polje (npr. DOI ostao od clanka nakon prelaska na knjigu) ne smije u citat.
 function readInp(): any {
   const inp: any = { type: $('#f-type').value };
+  const shown = formFields();
   for (const key of TEXT_FIELDS) {
     const el = $('#f-' + key);
-    if (el) inp[key] = el.value.trim();
+    if (el && shown.has(key)) inp[key] = el.value.trim();
   }
+  if (inp.authors && $('#f-authors-org')?.checked) inp.authors = markInstitutions(inp.authors, true);
   return inp;
 }
 
 function syncVisibleFields() {
-  const type = $('#f-type').value;
-  const allowed = new Set(FIELDS_BY_TYPE[type] || []);
+  const allowed = formFields();
   document.querySelectorAll('#panel-single [data-field]').forEach((row: any) => {
     row.style.display = allowed.has(row.getAttribute('data-field')) ? '' : 'none';
   });
@@ -109,10 +119,11 @@ function renderAuthorsPreview(raw: string): void {
 }
 
 function render() {
-  renderAuthorsPreview($('#f-authors')?.value || '');
   const input = readInp();
-  const { citation, inText, missing } = formatWithCurrent(input);
-  const hasInput = (FIELDS_BY_TYPE[input.type] || []).some((key: string) => !!input[key]?.trim());
+  renderAuthorsPreview(input.authors || '');
+  const result = formatWithCurrent(input);
+  const { citation, inText, missing } = result;
+  const hasInput = TEXT_FIELDS.some((key) => !!input[key]?.trim());
   const out = $('#out');
   const hint = $('#out-hint');
   const addBtn = $('#c-add-to-bulk');
@@ -132,8 +143,9 @@ function render() {
   if (addBtn) addBtn.disabled = false;
   $('#c-success-cta')?.classList.toggle('is-visible', missing.length === 0);
   renderInText(inText);
-  hint.textContent = missing.length ? 'Nacrt citata. Provjeri podatke. Preporučeno dodati: ' + missing.join(', ') + '.' : 'Unesena su sva preporučena polja.';
-  hint.className = missing.length ? 'out-hint warn' : 'out-hint ok';
+  const message = resultHint(result);
+  hint.textContent = message.text;
+  hint.className = message.complete ? 'out-hint ok' : 'out-hint warn';
 }
 
 // --- Izbornik fakulteta -----------------------------------------------------
@@ -182,30 +194,31 @@ function onFacultyChange() {
   saveFacultyContext({ unitId: facSel.value });
   syncCtaAnalyzerLink();
   updateStyleInfo();
+  syncVisibleFields();
   render();
 }
 
 // --- Cijela literatura (bulk): zalijepi -> prepoznaj -> UREDI po unosu -> formatiraj + sortiraj ---
 
-function typeDef(t: string) {
-  return SOURCE_TYPES.find((s) => s.type === t) || SOURCE_TYPES[0];
-}
-
-// Editabilna kartica po referenci: <select vrste> + polja te vrste (accessed se sakrije ako stil ne trazi datum).
+// Editabilna kartica po referenci: <select vrste> + polja te vrste i svaki vec prepoznati podatak.
 function renderBulkCard(card: any, values: any) {
   values = values || {};
   const type = values.type || card.getAttribute('data-type') || SOURCE_TYPES[0].type;
   card.setAttribute('data-type', type);
-  const accessOk = (activeFacultyStyle()?.spec?.accessDate) !== false;
   const opts = SOURCE_TYPES.map((s) => `<option value="${s.type}"${s.type === type ? ' selected' : ''}>${esc(s.label)}</option>`).join('');
-  const fieldsHtml = typeDef(type).fields
-    .filter((f) => !(f.key === 'accessed' && !accessOk))
-    .map((f) => {
-      const v = values[f.key] != null ? values[f.key] : '';
-      return `<label>${esc(f.label)}<input type="text" data-key="${esc(f.key)}" value="${esc(v)}"></label>`;
-    }).join('');
+  const fieldsHtml = visibleFields(type, activeSpec(), values).map((key) => {
+    const v = values[key] != null ? values[key] : '';
+    const label = esc(fieldLabel(type, key));
+    if (key === 'workKind') return `<label>${label}<select data-key="workKind">${workKindOptions(v)}</select></label>`;
+    return `<label>${label}<input type="text" data-key="${esc(key)}" value="${esc(v)}"></label>`;
+  }).join('');
   card.innerHTML = `<label>Vrsta izvora<select class="card-type">${opts}</select></label>${fieldsHtml}`;
   card.querySelector('.card-type').addEventListener('change', () => renderBulkCard(card, readBulkCard(card)));
+}
+
+function workKindOptions(selected: string): string {
+  return ['', ...WORK_KINDS].map((kind) =>
+    `<option value="${esc(kind)}"${kind === selected ? ' selected' : ''}>${esc(kind || 'Nije odabrano')}</option>`).join('');
 }
 
 function readBulkCard(card: any): any {
@@ -213,13 +226,8 @@ function readBulkCard(card: any): any {
   if (!sel) return { type: SOURCE_TYPES[0].type };
   const out: any = { type: sel.value };
   card.setAttribute('data-type', out.type);
-  card.querySelectorAll('input[data-key]').forEach((i: any) => { out[i.getAttribute('data-key')] = i.value; });
+  card.querySelectorAll('[data-key]').forEach((i: any) => { out[i.getAttribute('data-key')] = i.value; });
   return out;
-}
-
-function sortKeyOf(inp: any): string {
-  const a = parseAuthors(inp.authors || '');
-  return ((a.length ? a[0].last : (inp.title || '')) || '').toLowerCase();
 }
 
 function bulkStyle(): BulkStyle {
@@ -273,6 +281,13 @@ function updateBulkTabCount(): void {
   tab.textContent = n ? `${_tabBulkBase} (${n})` : _tabBulkBase;
 }
 
+function addCardWarning(card: HTMLElement, text: string): void {
+  const line = document.createElement('p');
+  line.className = 'bulk-card-rest out-hint warn';
+  line.textContent = text;
+  card.appendChild(line);
+}
+
 function parseBulk() {
   const refs = splitReferences($('#bulk-input').value);
   const box = $('#bulk-entries');
@@ -292,8 +307,10 @@ function parseBulk() {
     return;
   }
   const style = bulkStyle();
+  let unresolved = 0;
   refs.forEach((raw: string, i: number) => {
-    const p = parseReference(raw, style);
+    const p = parseForReview(raw, style);
+    if (p.unparsed.length) unresolved++;
     const card = document.createElement('div');
     card.className = 'bulk-card' + (p.lowConfidence ? ' low-conf' : '');
     const head = document.createElement('div');
@@ -307,13 +324,17 @@ function parseBulk() {
     const values: any = { type: p.type };
     Object.keys(p.fields).forEach((k) => { values[k] = (p.fields as any)[k]; });
     renderBulkCard(fields, values);
+    if (p.unparsed.length) {
+      addCardWarning(card, `Nije raspoređeno: ${p.unparsed.join(' · ')}. Ako pripada citatu, upiši u odgovarajuće polje.`);
+    }
   });
   reattachManualCards(box, kept, refs.length);
   $('#bulk-generate').hidden = false;
   { const v = $('#bulk-verify'); if (v) v.hidden = false; }
   updateBulkTabCount();
   const keptNote = kept.length ? ` Ručno dodanih zadržano: ${kept.length}.` : '';
-  announceBulk(`Prepoznato referenci: ${refs.length}.${keptNote} Provjeri i dopuni polja po unosu, pa generiraj literaturu.`);
+  const restNote = unresolved ? ` S neraspoređenim dijelovima: ${unresolved}.` : '';
+  announceBulk(`Prepoznato referenci: ${refs.length}.${keptNote}${restNote} Provjeri i dopuni polja po unosu, pa generiraj literaturu.`);
 }
 
 // --- Uvoz iz upravitelja referenci (Zotero/Mendeley): .bib / .ris / .json (CSL-JSON) ---
@@ -367,6 +388,8 @@ async function importReferencesFromFile(file: File): Promise<void> {
     const values: any = { type: ref.type };
     Object.keys(ref.fields).forEach((k) => { values[k] = (ref.fields as any)[k]; });
     renderBulkCard(fields, values);
+    if (ref.check.length) addCardWarning(card, `Provjeri autora: ${ref.check.map((n) => `„${n}”`).join(', ')}. Iz datoteke nije jasno je li osoba ili ustanova.`);
+    if (ref.incomplete) addCardWarning(card, `Datoteka ne navodi sve ${ref.incomplete.join(' ni ')} (piše „and others”). Dopuni popis prema izvoru.`);
   });
   reattachManualCards(box, kept, refs.length);
   updateBulkTabCount();
@@ -434,21 +457,24 @@ async function verifyBulk(): Promise<void> {
 }
 
 function generateBulk() {
-  const items: { key: string; text: string }[] = [];
-  $('#bulk-entries').querySelectorAll('.bulk-card-fields').forEach((card: any) => {
+  const items: { inp: any; text: string }[] = [];
+  const warnings: string[] = [];
+  $('#bulk-entries').querySelectorAll('.bulk-card-fields').forEach((card: any, i: number) => {
     const inp = readBulkCard(card);
     const res = formatWithCurrent(inp);
-    if (res.citation) items.push({ key: sortKeyOf(inp), text: res.citation });
+    if (res.citation) items.push({ inp: { ...inp, sortAs: res.sortAs }, text: res.citation });
+    if (res.notes.length) warnings.push(`Referenca ${i + 1}: ${res.notes.join(' ')}`);
   });
   // Redoslijed literature: abecedno, osim ako verificirani fakultetski spec propisuje pojavljivanje.
   const fs = activeFacultyStyle();
   const byAppearance = !!(fs && fs.spec && fs.spec.bibliography && fs.spec.bibliography.sort === 'appearance');
-  if (!byAppearance) items.sort((a, b) => a.key.localeCompare(b.key, 'hr'));
+  if (!byAppearance) items.sort((a, b) => compareReferences(a.inp, b.inp));
   const listText = items.map((x) => x.text).join('\n');
   const label = byAppearance ? 'redoslijedom pojavljivanja' : 'abecedno';
   $('#bulk-output').innerHTML =
     `<label for="bulk-result">Literatura (${label}, ${items.length})</label>` +
-    `<textarea id="bulk-result" rows="${Math.min(20, Math.max(4, items.length + 1))}"></textarea>`;
+    `<textarea id="bulk-result" rows="${Math.min(20, Math.max(4, items.length + 1))}"></textarea>` +
+    (warnings.length ? `<ul class="bulk-notes out-hint warn">${warnings.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : '');
   $('#bulk-result').value = listText;
   $('#bulk-copy').hidden = items.length === 0;
   announceBulk(items.length
@@ -545,9 +571,9 @@ function authorsFromCrossref(list: any): string {
   if (!Array.isArray(list)) return '';
   return list
     .map((a: any) => {
-      const family = String(a?.family || '').trim();
-      const given = String(a?.given || '').trim();
-      if (!family && !given) return '';
+      const family = crossrefText(a?.family);
+      const given = crossrefText(a?.given);
+      if (!family && !given) return asInstitution(crossrefText(a?.name)); // ustanova kao autor
       return given ? `${family}, ${given}` : family;
     })
     .filter(Boolean)
@@ -576,19 +602,25 @@ async function fillFromDoi(): Promise<void> {
     const data = await res.json();
     const msg = data && data.message;
     if (!msg) throw new Error('Dohvat nije uspio.');
-    const set = (id: string, v: string) => { if (!v) return; const el = $(id); if (el) el.value = v; };
+    // Novi DOI je novi izvor: podatak starog izvora ne smije ostati ondje gdje ga novi nema.
+    for (const key of TEXT_FIELDS) { const el = $('#f-' + key); if (el) el.value = ''; }
+    if ($('#f-authors-org')) $('#f-authors-org').checked = false;
+    const set = (id: string, v: unknown) => { const el = $(id); if (el) el.value = crossrefText(v); };
     const mappedType = CROSSREF_TYPE_MAP[msg.type];
     if (mappedType && $('#f-type')) { $('#f-type').value = mappedType; syncVisibleFields(); }
-    set('#f-authors', authorsFromCrossref(msg.author));
-    set('#f-title', (Array.isArray(msg.title) && msg.title[0]) || '');
-    set('#f-container', (Array.isArray(msg['container-title']) && msg['container-title'][0]) || '');
+    if ($('#f-authors')) $('#f-authors').value = authorsFromCrossref(msg.author);
+    set('#f-title', msg.title);
+    set('#f-container', msg['container-title']);
+    set('#f-editor', authorsFromCrossref(msg.editor).replace(/[{}]/g, ''));
+    set('#f-place', msg['publisher-location']);
+    if (msg.type === 'dissertation') set('#f-institution', msg.publisher);
     set('#f-year', yearFromCrossref(msg));
-    set('#f-publisher', msg.publisher || '');
-    set('#f-volume', msg.volume || '');
-    set('#f-issue', msg.issue || '');
-    set('#f-pages', msg.page || '');
+    set('#f-publisher', msg.publisher);
+    set('#f-volume', msg.volume);
+    set('#f-issue', msg.issue);
+    set('#f-pages', msg.page);
     input.value = doi;
-    if (status) status.textContent = 'Polja popunjena iz Crossref metapodataka. Provjeri prije korištenja.';
+    if (status) status.textContent = 'Polja popunjena iz Crossref metapodataka, prijašnji podaci su zamijenjeni. Provjeri prije korištenja.';
     render();
   } catch (err: any) {
     if (status) status.textContent = err?.message || 'Dohvat nije uspio, popuni polja ručno.';
@@ -615,9 +647,9 @@ function init() {
     saveFacultyContext(ctx);
     onFacultyChange();
   });
-  $('#f-style').addEventListener('change', updateStyleInfo);
+  $('#f-style').addEventListener('change', () => { updateStyleInfo(); syncVisibleFields(); });
   // Genericki listener veze SAMO staticka polja (bulk kartice nastaju kasnije i ne diraju #out).
-  document.querySelectorAll('#panel-single input, #f-style, #f-faculty, #f-type, #bulk-input').forEach((el: any) => {
+  document.querySelectorAll('#panel-single input, #panel-single textarea, #f-workKind, #f-style, #f-faculty, #f-type, #bulk-input').forEach((el: any) => {
     el.addEventListener('input', render);
     el.addEventListener('change', render);
   });
@@ -658,7 +690,8 @@ function init() {
     set('#f-authors', 'Ivić, Ivan; Horvat, Ana');
     set('#f-title', 'Ustavno pravo Republike Hrvatske');
     set('#f-year', '2020'); set('#f-place', 'Zagreb'); set('#f-publisher', 'Narodne novine');
-    for (const key of ['container', 'editor', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'institution']) set('#f-' + key, '');
+    for (const key of ['container', 'editor', 'volume', 'issue', 'pages', 'url', 'doi', 'accessed', 'published', 'institution', 'workKind']) set('#f-' + key, '');
+    if ($('#f-authors-org')) $('#f-authors-org').checked = false;
     syncVisibleFields();
     render();
     $('#f-authors')?.focus();
@@ -673,6 +706,7 @@ function init() {
     for (const key of TEXT_FIELDS) {
       const el = $('#f-' + key); if (el) el.value = '';
     }
+    if ($('#f-authors-org')) $('#f-authors-org').checked = false;
     syncVisibleFields();
     render();
     $('#f-authors')?.focus();
@@ -688,7 +722,7 @@ function init() {
   // Puni specovi (custom-spec formatFromSpec) su lijeno ucitani (faculty-styles.ts, perf);
   // pokreni dohvat ODMAH (fire-and-forget, ne blokira init) i korigiraj prikaz cim stignu -
   // dotad je vec render()irano s obiteljskim motorom kao privremenom aproksimacijom.
-  void ensureFacultySpecsLoaded().then(() => render());
+  void ensureFacultySpecsLoaded().then(() => { syncVisibleFields(); render(); });
   // Uvoz je spreman tek nakon vezanja svih dogadjaja, ne nakon popunjavanja izbornika.
   document.documentElement.setAttribute('data-lekta-ready', '1');
 }

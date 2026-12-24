@@ -1,7 +1,7 @@
 /** Vrh, Detalji, Povijest i izvoz broje iste nalaze; ogranicenja analize stoje zasebno. */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { buildStandaloneReport } from '../src/ui/app';
+import { buildStandaloneReport } from '../src/ui/standalone-report';
 import { buildFindingViewModels } from '../src/ui/finding-view-model';
 import { buildVisualResultModel } from '../src/ui/results/visual-result-model';
 import { splitIssues } from '../src/ui/readiness-scope';
@@ -23,7 +23,15 @@ describe('isti broj nalaza svugdje', () => {
     expect(s.document.map((x) => x.title)).toEqual(['Font odstupa', 'Nema sadržaja']);
     expect(s.document.length + s.limitations.length).toBe(issues.length);
     expect(buildVisualResultModel(r as never).findings.document).toHaveLength(s.document.length);
-    expect(splitIssues(undefined, [])).toEqual({ document: [], limitations: [] });
+    expect(splitIssues(undefined, [])).toEqual({ document: [], ignored: [], limitations: [] });
+  });
+
+  it('zanemaren nalaz ne broji se kao otvoren, a nije ni ogranicenje analize', () => {
+    const prvi = buildFindingViewModels(r as never).find((f) => f.title === 'Font odstupa')!;
+    const s = splitIssues(issues, buildFindingViewModels(r as never, new Map([[prvi.id, { status: 'ignored', ignoredReason: 'x' }]])));
+    expect(s.document.map((x) => x.title)).toEqual(['Nema sadržaja']);
+    expect(s.ignored.map((x) => x.title)).toEqual(['Font odstupa']);
+    expect(s.limitations).toHaveLength(2);
   });
 
   it('HTML izvjestaj broji nalaze o radu, a ogranicenja ispisuje pod vlastitim naslovom', () => {

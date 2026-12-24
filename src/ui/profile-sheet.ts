@@ -15,21 +15,60 @@ function setProfileSheet(open: boolean): void {
   const sheet = document.querySelector<HTMLElement>('#profileSheet');
   profileTrigger()?.setAttribute('aria-expanded', String(open));
   sheet?.classList.toggle('hidden', !open);
+  clearMissingNote();
   if (open) trapModal(sheet);
   else releaseModal(sheet);
 }
 
-/** Fokus na izbornik koji jos trazi odabir; `false` kad je profil potpun. */
+/** Poruka uz polje po id-ju izbornika: ista dva polja koja vraca `missingProfileField`. */
+const MISSING_TEXT: Record<string, string> = { unitSelect: 'Odaberi fakultet', programSelect: 'Odaberi studij' };
+
+let marked: HTMLSelectElement | null = null;
+
+function describedBy(field: Element, id: string, add: boolean): void {
+  const ids = (field.getAttribute('aria-describedby') ?? '').split(' ').filter((other) => other && other !== id);
+  if (add) ids.push(id);
+  if (ids.length) field.setAttribute('aria-describedby', ids.join(' '));
+  else field.removeAttribute('aria-describedby');
+}
+
+function clearMissingNote(): void {
+  if (!marked) return;
+  const id = `${marked.id}Error`;
+  document.getElementById(id)?.remove();
+  describedBy(marked, id, false);
+  marked.removeAttribute('aria-invalid');
+  marked = null;
+}
+
+// Izbornikov vlastiti `onchange` (app.ts) izvrsi se prije ovoga, pa je stanje polja vec novo.
+function dropStaleNote(): void {
+  if (marked && marked !== missingProfileField()) clearMissingNote();
+}
+
+/** Fokus na izbornik koji jos trazi odabir, uz poruku sto nedostaje; `false` kad je profil potpun. */
 export function focusMissingProfileField(): boolean {
+  clearMissingNote();
   const field = missingProfileField();
-  field?.focus();
-  return !!field;
+  if (!field) return false;
+  const note = document.createElement('p');
+  note.id = `${field.id}Error`;
+  note.className = 'field-error';
+  note.textContent = MISSING_TEXT[field.id] ?? '';
+  field.after(note);
+  field.setAttribute('aria-invalid', 'true');
+  describedBy(field, note.id, true);
+  marked = field;
+  document.querySelector('#profileSheet')?.addEventListener('change', dropStaleNote);
+  field.focus();
+  return true;
 }
 
 export function openProfileSheet(): void {
   setProfileSheet(true);
   // `trapModal` za 30 ms fokusira gumb za zatvaranje; isti rok zadan poslije njega dolazi iza.
-  setTimeout(focusMissingProfileField, 30);
+  // Otvaranje samo fokusira: poruka dolazi tek na "Gotovo".
+  setTimeout(() => missingProfileField()?.focus(), 30);
 }
 
 export function closeProfileSheet(): void {

@@ -49,7 +49,7 @@ NAPOMENA: Izvor ne obraduje poglavlje u zborniku; predlozak je izveden iz oblika
 ## zavrsni  [str. 15] (derived)
 Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
 ```
-TEMPLATE: {authors}, ({year}), {title} (neobjavljen zavrsni rad), {place}: {institution}.
+TEMPLATE: {authors}, ({year}), {title} (neobjavljen završni rad), {place}: {institution}.
 QUOTE   : Knjige: prezime, ime, (godina), naslov, mjesto izdavanja: ime izdavača. Ukoliko su dva   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Ni diplomski ni zavrsni pravilnik ZSEM ne obraduje citiranje zavrsnih/diplomskih radova; predlozak je izveden iz oblika za knjigu (izdavac -> ustanova). Potvrditi ili oboriti pri verifikaciji.

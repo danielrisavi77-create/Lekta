@@ -716,6 +716,7 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
   gap: 8px 14px;
   margin-top: 14px;
 }
+.rad-doc-new-version { margin-left: .5rem; }
 /* Na mobitelu dokumentov red je zbijen (mobilni audit 2026-09-28, PR 2; odluka vlasnika 2026-10-03): zaglavlje je
    imalo cetiri retka i list je na 390 px pocinjao na 174 px. "Spremljeno" i znacka "Lokalno" su sitniji i staju u
    jedan redak, a gumb nove verzije je vizualno nizak (28 px) uz dodirnu metu od 44 px: `::after` siri podrucje
@@ -761,9 +762,9 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
 /* Na dodirnom ekranu pravne poveznice su mete za prst: 44 x 44 px (bilo 24 px visine na svakoj stranici,
    mobilni audit 2026-09-28; kratka "Uvjeti" bez najmanje sirine ima oko 40 px, Codex 310-2). Razmak izmedju
    redaka se smanjuje da podnozje ne naraste dvostruko. */
-@media (max-width: 720px) {
+@media (max-width: 720px), (pointer: coarse) {
   .site-footer__pravno { row-gap: 0; }
-  .site-footer__pravno a { min-height: 44px; min-width: 44px; justify-content: center; }
+  .site-footer__pravno button, .site-footer__pravno a { min-height: 44px; min-width: 44px; justify-content: center; }
 }
 .site-footer__nota {
   margin: 0;

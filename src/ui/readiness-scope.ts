@@ -10,7 +10,7 @@
  * ZANEMARENI ostaju u skupu, ali OZNACENI (`ignored`): kartice i filtri ih vise ne broje, pa ih ni
  * spremnost ne smije brojati kao otvorene, a ne smije ih ni precutati kao da su rijeseni.
  */
-export interface ScopedIssues<T> { document: T[]; limitations: T[] }
+export interface ScopedIssues<T> { document: T[]; ignored: T[]; limitations: T[] }
 
 export interface KindedFinding {
   readonly kind: string;
@@ -26,13 +26,16 @@ export function documentIssuesOf<T extends object>(issues: readonly T[], finding
 }
 
 /**
- * Isti rez za Detalje, Povijest i izvoz: nalazi o radu se broje, ogranicenja alata stoje zasebno.
- * Do 2026-12-22 su ta tri mjesta brojila `issues.length`, pa je isti rad na vrhu imao manje nalaza
- * nego u povijesti i preuzetom izvjestaju.
+ * Isti rez za Detalje, Povijest i izvoz: `document` su OTVORENI nalazi o radu i samo se oni broje,
+ * zanemareni i ogranicenja alata stoje zasebno. Do 2026-12-22 su ta mjesta brojila `issues.length`,
+ * pa je isti rad na vrhu imao manje nalaza nego u povijesti i preuzetom izvjestaju.
  */
-export function splitIssues<T extends object>(issues: readonly T[] | null | undefined, findings: readonly KindedFinding[]): ScopedIssues<T> {
-  const all = issues ?? [];
-  const document = documentIssuesOf(all, findings);
-  const dokument = new Set(document);
-  return { document, limitations: all.filter((x) => !dokument.has(x)) };
+export function splitIssues<T>(issues: readonly T[] | null | undefined, findings: readonly KindedFinding[]): ScopedIssues<T> {
+  const poRedu = new Map(findings.map((f) => [f.originalIndex, f]));
+  const rez: ScopedIssues<T> = { document: [], ignored: [], limitations: [] };
+  (issues ?? []).forEach((issue, index) => {
+    const f = poRedu.get(index);
+    (f?.kind !== 'document' ? rez.limitations : f.status === 'ignored' ? rez.ignored : rez.document).push(issue);
+  });
+  return rez;
 }

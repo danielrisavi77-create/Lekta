@@ -36,6 +36,18 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "types": [
+      "knjiga"
+    ],
+    "titleEnd": ".",
+    "provenance": {
+      "kind": "worked-example",
+      "quoteRaw": "Publication Manual of the American Psychological Association. (2003). Washington, DC: American Psychological Association.",
+      "sourcePage": "str. 1",
+      "note": "Primjer za knjigu s nepoznatim autorom."
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",

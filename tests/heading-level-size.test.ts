@@ -90,4 +90,13 @@ describe('auditHeadingRules: velicina po razini', () => {
     });
     expect(c.status).toBe('pass');
   });
+
+  it('naslov na naslovnici se ne mjeri, a sam ne donosi bodove', () => {
+    const cover = { ...heading(1, 'NASLOV RADA', 20), index: 2 };
+    const chapter = { ...heading(1, 'Uvod', 14), index: 9 };
+    const measure = (hs: any[], covered: number[]) => auditHeadingRules(hs, { size: 14 }, new Set(covered))[0];
+    expect(measure([cover, chapter], [2])).toMatchObject({ status: 'pass', earned: 6, max: 6 });
+    expect(measure([cover, chapter], [])).toMatchObject({ status: 'warn', earned: 5, max: 6 });
+    expect(measure([cover], [2])).toMatchObject({ earned: 0, max: 0 });
+  });
 });

@@ -98,11 +98,8 @@ function uintBase128(b: Uint8Array, pos: number): [number, number] {
 
 export interface Metrike { upm: number; ascender: number; descender: number; lineGap: number }
 
-/**
- * `head.unitsPerEm` i `hhea` ascender/descender/lineGap iz WOFF2 datoteke. Tablice head i hhea
- * WOFF2 nikad ne transformira, pa ih je dovoljno pronaci u dekomprimiranom toku.
- */
-export function woff2Metrike(bajtovi: Uint8Array): Metrike {
+/** Dekomprimiran tok WOFF2 tablica i pomak svake tablice u njemu. */
+function woff2Tablice(bajtovi: Uint8Array): { tdv: DataView; pomak: Map<string, number> } {
   const dv = new DataView(bajtovi.buffer, bajtovi.byteOffset, bajtovi.byteLength);
   if (String.fromCharCode(...bajtovi.subarray(0, 4)) !== 'wOF2') throw new Error('nije WOFF2');
   const brojTablica = dv.getUint16(12);
@@ -127,6 +124,38 @@ export function woff2Metrike(bajtovi: Uint8Array): Metrike {
   const pomak = new Map<string, number>();
   let o = 0;
   for (const { tag, duljina } of tablice) { pomak.set(tag, o); o += duljina; }
+  return { tdv, pomak };
+}
+
+/** Ima li rez glif za znak: cita `cmap` format 4 (Unicode BMP), koji svi nasi rezovi nose. */
+export function woff2ImaZnak(bajtovi: Uint8Array, znak: number): boolean {
+  const { tdv, pomak } = woff2Tablice(bajtovi);
+  const cmap = pomak.get('cmap');
+  if (cmap === undefined) throw new Error('WOFF2 bez cmap tablice');
+  for (let t = 0; t < tdv.getUint16(cmap + 2); t += 1) {
+    const f = cmap + tdv.getUint32(cmap + 4 + t * 8 + 4);
+    if (tdv.getUint16(f) !== 4) continue;
+    const x2 = tdv.getUint16(f + 6);
+    for (let i = 0; i < x2; i += 2) {
+      if (tdv.getUint16(f + 14 + i) < znak) continue;
+      const pocetak = tdv.getUint16(f + 16 + x2 + i);
+      if (pocetak > znak) return false;
+      const delta = tdv.getUint16(f + 16 + 2 * x2 + i);
+      const r = f + 16 + 3 * x2 + i;
+      const rang = tdv.getUint16(r);
+      const glif = rang ? tdv.getUint16(r + rang + (znak - pocetak) * 2) : znak;
+      return glif !== 0 && ((glif + delta) & 0xffff) !== 0;
+    }
+  }
+  return false;
+}
+
+/**
+ * `head.unitsPerEm` i `hhea` ascender/descender/lineGap iz WOFF2 datoteke. Tablice head i hhea
+ * WOFF2 nikad ne transformira, pa ih je dovoljno pronaci u dekomprimiranom toku.
+ */
+export function woff2Metrike(bajtovi: Uint8Array): Metrike {
+  const { tdv, pomak } = woff2Tablice(bajtovi);
   const head = pomak.get('head');
   const hhea = pomak.get('hhea');
   if (head === undefined || hhea === undefined) throw new Error('WOFF2 bez head ili hhea tablice');
@@ -143,6 +172,10 @@ export function woff2Metrike(bajtovi: Uint8Array): Metrike {
 export const LATIN = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD';
 export const LATIN_EXT = 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF';
 
+/** Deset hrvatskih slova izvan osnovne latinice; vlastita mala datoteka, da ne vuku cijeli latin-ext. */
+export const LATIN_HR = 'U+0106-0107,U+010C-010D,U+0110-0111,U+0160-0161,U+017D-017E';
+const HRVATSKA_SLOVA = 'ĆćČčĐđŠšŽž';
+
 const postotak = (v: string | undefined): number | null => {
   const m = (v ?? '').match(/^([\d.]+)%$/);
   return m ? Number(m[1]) : null;
@@ -154,7 +187,8 @@ const postotak = (v: string | undefined): number | null => {
  * `datoteke` je sadrzaj mape (ime -> bajtovi), da se provjeri i da svaki `url()` postoji i da nijedan
  * woff2 u mapi ne visi bez `@font-face`. Pravila:
  *   webfont   obitelj je jedan od dva glasa; `font-display: swap`; `unicode-range` je doslovno
- *             latin ili latin-ext; ime datoteke nosi isti podskup; Instrument Serif samo rez 400.
+ *             latin, latin-ext ili latin-hr; latin-hr stoji IZA latin-ext istog reza (inace ga
+ *             preglednik nikad ne odabere) i nosi svih deset hrvatskih slova; ime datoteke nosi isti podskup; Instrument Serif samo rez 400.
  *   zamjenski obitelj "<glas> Fallback..."; izvor samo `local()`; nosi size-adjust i sva tri
  *             override svojstva, a override je metrika webfonta podijeljena sa size-adjustom
  *             (tolerancija 0,05 postotnog boda, jer su vrijednosti zaokruzene na dvije decimale).
@@ -163,6 +197,7 @@ export function problemiFontova(css: string, datoteke: ReadonlyMap<string, Uint8
   const problemi: string[] = [];
   const blokovi = fontFaceBlokovi(css);
   const koristene = new Set<string>();
+  const deklariraniExt = new Set<string>();
   const metrikeGlasa = new Map<string, Metrike>();
   for (const b of blokovi) {
     const obitelj = imeObitelji(b['font-family']);
@@ -172,8 +207,11 @@ export function problemiFontova(css: string, datoteke: ReadonlyMap<string, Uint8
     if (!(GLASOVI as readonly string[]).includes(obitelj)) problemi.push(`${oznaka}: obitelj nije glas proizvoda`);
     if (b['font-display'] !== 'swap') problemi.push(`${oznaka}: font-display nije swap`);
     const raspon = (b['unicode-range'] ?? '').replace(/\s+/g, '');
-    const podskup = raspon === LATIN ? 'latin' : raspon === LATIN_EXT ? 'latin-ext' : null;
-    if (podskup === null) problemi.push(`${oznaka}: unicode-range nije latin ni latin-ext`);
+    const podskup = raspon === LATIN ? 'latin' : raspon === LATIN_EXT ? 'latin-ext' : raspon === LATIN_HR ? 'latin-hr' : null;
+    const rez = `${obitelj} ${b['font-style']}`;
+    if (podskup === 'latin-ext') deklariraniExt.add(rez);
+    if (podskup === 'latin-hr' && !deklariraniExt.has(rez)) problemi.push(`${oznaka}: latin-hr mora stajati iza latin-ext istog reza`);
+    if (podskup === null) problemi.push(`${oznaka}: unicode-range nije latin, latin-ext ni latin-hr`);
     if (obitelj === 'Instrument Serif' && b['font-weight'] !== '400') problemi.push(`${oznaka}: Instrument Serif ima samo rez 400`);
     for (const m of src.matchAll(/url\(\s*["']?\.\/([^"')]+)["']?\s*\)/g)) {
       const ime = m[1];
@@ -181,8 +219,12 @@ export function problemiFontova(css: string, datoteke: ReadonlyMap<string, Uint8
       const bajtovi = datoteke.get(ime);
       if (!bajtovi) { problemi.push(`${oznaka}: datoteka ${ime} ne postoji`); continue; }
       if (!ime.endsWith('.woff2')) problemi.push(`${oznaka}: ${ime} nije woff2`);
-      const podskupIzImena = /-latin-ext-/.test(ime) ? 'latin-ext' : /-latin-/.test(ime) ? 'latin' : null;
+      const podskupIzImena = /-latin-ext-/.test(ime) ? 'latin-ext' : /-latin-hr-/.test(ime) ? 'latin-hr' : /-latin-/.test(ime) ? 'latin' : null;
       if (podskup !== null && podskupIzImena !== podskup) problemi.push(`${oznaka}: ${ime} nije podskup ${podskup}`);
+      if (podskup === 'latin-hr') {
+        const nema = Array.from(HRVATSKA_SLOVA).filter((z) => !woff2ImaZnak(bajtovi, z.codePointAt(0)!));
+        if (nema.length) problemi.push(`${oznaka}: ${ime} nema slova ${nema.join('')}`);
+      }
       if (!metrikeGlasa.has(obitelj)) metrikeGlasa.set(obitelj, woff2Metrike(bajtovi));
     }
   }

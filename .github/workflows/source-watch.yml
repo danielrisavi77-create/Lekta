@@ -1,0 +1,136 @@
+# Tjedni pregled sluzbenih izvora i prijedlozi rokova za novu akademsku godinu. Upute za vlasnika:
+# docs/GODISNJI_PREGLED.md. Nista ne spaja: rezultat je jedan nacrt PR-a (ili jedan issue).
+#
+# Tri posla namjerno: `pregled` cita tudje stranice i ima samo citanje repoa; `objava` i `odluka` pisu u repo
+# i ne diraju tudje stranice ni npm pakete. Odluka ne ceka u redu iza pregleda (GitHub u redu cuva samo jedan
+# posao, pa bi potvrda mogla nestati); utrku na grani rjesava ponovni pokusaj u objavi.mjs.
+name: source-watch
+
+on:
+  schedule:
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      potvrdi:
+        description: 'Potvrdi rokove: oznake iz izvjestaja odvojene zarezom (prazno = novi pregled)'
+        type: string
+        default: ''
+      odbij:
+        description: 'Odbij rokove: oznake odvojene zarezom'
+        type: string
+        default: ''
+      program:
+        description: 'Samo ako rok vrijedi za jedan program: tocan naziv iz kataloga'
+        type: string
+        default: ''
+
+permissions: {}
+
+jobs:
+  pregled:
+    if: github.repository == 'danielrisavi77-create/Lekta' && !inputs.potvrdi && !inputs.odbij && (github.event_name == 'schedule' || github.triggering_actor == github.repository_owner)
+    concurrency:
+      group: source-watch-pregled
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          cache: npm
+      # Namjerno mimo setup-deps: posao cita tudje datoteke pa ne smije puniti dijeljeni node_modules kes.
+      - run: npm ci --ignore-scripts
+
+      # Stanje otvorene grane (potvrde, odbijanja, oznake stranica) spojeno s masterom. Ako se grana ne
+      # moze procitati, posao pada: krug bez tih odluka bi ih kasnije prepisao.
+      - name: Polaziste
+        env:
+          REZULTAT: ${{ runner.temp }}/rezultat
+        run: node scripts/source-watch/grana.mjs "$REZULTAT/polaz"
+
+      - name: Pregled
+        env:
+          REZULTAT: ${{ runner.temp }}/rezultat
+          # unizd.hr ne salje medjucertifikat; provjera certifikata ostaje ukljucena.
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/scripts/source-watch/geant-tls-rsa-1.pem
+        run: |
+          node scripts/source-watch/pregled.mjs --polaz "$REZULTAT/polaz"
+          mkdir -p "$REZULTAT/novo/data"
+          cp -r data/source-watch "$REZULTAT/novo/data/"
+
+      - name: Izvjestaj u sazetku runa
+        run: head -c 900000 data/source-watch/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: rezultat
+          path: ${{ runner.temp }}/rezultat
+          if-no-files-found: error
+          retention-days: 14
+
+  objava:
+    needs: pregled
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: rezultat
+          path: ${{ runner.temp }}/rezultat
+      - name: Grana i nacrt PR-a
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          REZULTAT: ${{ runner.temp }}/rezultat
+        run: node scripts/source-watch/objavi.mjs "$REZULTAT"
+
+  odluka:
+    # Potvrda roka je vlasnikova odluka, pa je pokrece samo vlasnik repoa.
+    if: github.repository == 'danielrisavi77-create/Lekta' && github.event_name == 'workflow_dispatch' && (inputs.potvrdi || inputs.odbij) && github.triggering_actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Odluka vlasnika
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          POTVRDI: ${{ inputs.potvrdi }}
+          ODBIJ: ${{ inputs.odbij }}
+          PROGRAM: ${{ inputs.program }}
+        run: node scripts/source-watch/objavi.mjs --odluka

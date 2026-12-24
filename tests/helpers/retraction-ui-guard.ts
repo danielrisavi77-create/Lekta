@@ -5,7 +5,7 @@ import { escapeHtml } from '../../src/utils/helpers';
 import { clearVerifyBadges, existenceCellHtml, existenceEventProps, retractionNoticeUrl, RETRACTION_BADGE, summarizeVerification, VERDICT_BADGE, restoreVerificationFocus } from '../../src/citations/verify-badges';
 
 export const citatSource = () => readFileSync('src/tools/citat-page.ts', 'utf8').replace(/\r/g, '');
-export const analyzerSource = () => readFileSync('src/ui/app.ts', 'utf8').replace(/\r/g, '');
+export const analyzerSource = () => readFileSync('src/ui/results/language-panels.ts', 'utf8').replace(/\r/g, '');
 type Mutate = (s: string) => string;
 
 /** Izvrsava stvarne dvije UI funkcije s injektiranim mreznim rezultatom; ne kopira renderere. */
@@ -49,19 +49,22 @@ export async function retractionUiProblems(citat: Mutate = (s) => s, analyzer: M
     const end = source.indexOf('\n', start);
     if (start < 0 || end < 0) throw new Error('runExistenceCheck source boundary missing');
     const actual = source.slice(start, end)
-      .replace("import('../citations/parse-reference')", 'Promise.resolve({parseReference: parseReferenceStub})')
-      .replace("import('../citations/verify-existence')", 'Promise.resolve({verifyReferences: verifyReferencesStub})');
+      .replace("import('../../citations/parse-reference')", 'Promise.resolve({parseReference: parseReferenceStub})')
+      .replace("import('../../citations/verify-existence')", 'Promise.resolve({verifyReferences: verifyReferencesStub})');
     const renderStart = source.indexOf('function renderReferencesExistence(');
     const renderEnd = source.indexOf('\n', renderStart);
     if (renderStart < 0 || renderEnd < 0) throw new Error('actual analyzer render missing');
     const js = transformSync(source.slice(renderStart, renderEnd) + '\n' + actual, { loader: 'ts', target: 'es2022' }).code;
     let event: unknown;
-    const args = { $, document, VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus, escapeHtml,
-      productionConfig: {}, parseReferenceStub: () => ({ fields: {} }), verifyReferencesStub: verifyReferences,
-      currentResult: {}, trackEvent: async (_: string, payload: unknown) => { event = payload; } };
+    // Kao u aplikaciji: panel se crta za rezultat koji je upravo prikazan.
+    const prikazan = { details: { references: [{ raw: 'synthetic reference', p: 1 }] } };
+    const args = { $, document, escapeHtml,
+      VERDICT_BADGE, existenceCellHtml, existenceEventProps, summarizeVerification, restoreVerificationFocus,
+      contactEmail: () => undefined, parseReferenceStub: () => ({ fields: {} }), verifyReferencesStub: verifyReferences,
+      currentResult: () => prikazan, trackEvent: async (_: string, payload: unknown) => { event = payload; } };
     const render = new Function(...Object.keys(args), 'let _existCheckRunning=false,_existenceVerdicts;\n' + js + '\nreturn renderReferencesExistence;')(...Object.values(args)) as (r: unknown) => void;
     document.body.innerHTML = '<div id="referencesExistence"></div>';
-    render({ details: { references: [{ raw: 'synthetic reference', p: 1 }] } });
+    render(prikazan);
     const beforeCalls = calls;
     document.querySelector<HTMLButtonElement>('#verifyExistence')!.click(); await flush();
     mechanisms.analyzerClick = calls - beforeCalls;

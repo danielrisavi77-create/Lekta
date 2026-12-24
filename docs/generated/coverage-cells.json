@@ -12,10 +12,10 @@
     "uncoveredCount": 11700,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7467,
+      "profil-ne-propisuje-os": 7462,
       "univerzalna-higijena-bez-dokaza": 2002,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 231,
+      "nema-dokaza": 236,
       "ceka-ljudski-odabir": 1000,
       "trazi-ulaz-izvan-dokumenta": 1000
     }
@@ -634,7 +634,7 @@
       "profileId": "fpzg-novinarstvo-zavrsni-av",
       "fixerId": "bibliography-repair-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpzg-novinarstvo-zavrsni-av",
@@ -2215,19 +2215,19 @@
       "profileId": "fpzg-doktorski-politologija",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpzg-doktorski-politologija",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpzg-doktorski-politologija",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpzg-doktorski-politologija",
@@ -2308,7 +2308,7 @@
       "profileId": "fpzg-doktorski-politologija",
       "fixerId": "bibliography-repair-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fpzg-doktorski-politologija",

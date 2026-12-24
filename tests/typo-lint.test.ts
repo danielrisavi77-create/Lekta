@@ -184,7 +184,7 @@ describe('typoLint: decimalni separator (globalno)', () => {
 
 describe('typoLint: KIND_DOCUMENT_WIDE (cjelodokumentske provjere)', () => {
   it('sadrzi tocno navodnike i decimalni separator: jedine dvije provjere koje javljaju NAJVISE 1 nalaz za cijeli dokument', () => {
-    // app.ts renderTypoLint koristi ovaj popis da NE prikaze brojcani chip "· 1" za ove dvije
+    // language-panels.ts renderTypoLint koristi ovaj popis da NE prikaze brojcani chip "· 1" za ove dvije
     // (misljivo kao "jedno mjesto za popraviti") iako je problem po definiciji rasprostranjen.
     expect(KIND_DOCUMENT_WIDE.has(KIND_NAVODNICI_NEDOSLJEDNI)).toBe(true);
     expect(KIND_DOCUMENT_WIDE.has(KIND_DECIMALNI_SEPARATOR)).toBe(true);

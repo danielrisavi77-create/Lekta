@@ -220,6 +220,7 @@ import { applyRepairSelectionSnapshot, buildRepairSelectionSnapshot, repairItems
 import { buildRepairPanelHandle, classifyRepairReport, renderTableFigureRescueControls } from '../src/ui/repair-panel';
 import { citationBibliographySyncRepairableItem, citationEntryInsertionAllowed, tableFigureRescueRepairableItem } from '../src/ui/repair-items';
 import * as citationSyncModul from '../src/analysis/citation-bibliography-sync';
+import * as paragraphEnumerationModul from '../src/repair/paragraph-enumeration';
 import * as bibliographyStructureModul from '../src/analysis/bibliography-structure';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
@@ -1247,6 +1248,7 @@ const z36Fixer = (od?: string, u?: string, analiza: Record<string, unknown> = ci
   '../analysis/citation-bibliography-sync.ts': analiza,
   '../analysis/bibliography-structure.ts': bibliographyStructureModul,
   '../citations/author-year.ts': authorYearModul,
+  './paragraph-enumeration.ts': paragraphEnumerationModul,
 }, od, u).citationBibliographySyncFixer as typeof citationBibliographySyncFixer;
 
 /** Fixer s brojacem poziva `analyzeBibliographyStructure` (pregled drugog providera: popis jednom po sidru). */
@@ -1258,6 +1260,7 @@ function z36FixerSBrojacem(od?: string, u?: string): { fixer: typeof citationBib
     '../analysis/citation-bibliography-sync.ts': citationSyncModul,
     '../analysis/bibliography-structure.ts': counted,
     '../citations/author-year.ts': authorYearModul,
+    './paragraph-enumeration.ts': paragraphEnumerationModul,
   }, od, u).citationBibliographySyncFixer as typeof citationBibliographySyncFixer;
   return { fixer, calls: () => count };
 }
@@ -6083,7 +6086,7 @@ const MUTATIONS: Mutation[] = [
     imitates:
       'Vite promijeni obrazac imena asseta (hash ispred imena): obrasci generatora ne pogadjaju nista, ' +
       'a stari generator je tada tiho pisao pravne stranice bez ijednog glasa proizvoda.',
-    caught: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => `Ab12Cd34-${n}`)).problemi.length === 4,
+    caught: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => `Ab12Cd34-${n}`)).problemi.length === 6,
     cleanBefore: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => n.replace(/\.woff2$/, '-Ab12Cd34.woff2'))).problemi.length === 0,
   },
   {
@@ -9565,6 +9568,7 @@ describe('mutacijsko testiranje: garda stvarno grizu', () => {
    * Jedna brojka umjesto rucnog pregleda. Kad se doda gard, doda se i mutacija; kad broj padne,
    * netko je uklonio mutaciju umjesto da popravi gard.
    */
+  // 93 s samo na mirnom stroju (izmjereno 2026-12-24); 120 s pada pod opterecenjem.
   it('N od N mutacija uhvaceno, i broj mutacija ne smije pasti', () => {
     const caught = MUTATIONS.filter((m) => m.cleanBefore() && m.caught());
     expect(caught).toHaveLength(MUTATIONS.length);
@@ -9572,7 +9576,7 @@ describe('mutacijsko testiranje: garda stvarno grizu', () => {
   // Zbirni prolaz ponovno izvrsava stotine mutacija. Vitest 4 provjerava i
   // sinkroni timeout; izmjereno 16 s bez opterecenja, 30 s uz diskovni rad.
   // Pojedinacne mutacije zadrzavaju zadani rok i sve negativne kontrole.
-  }, 120_000);
+  }, 300_000);
 
   /**
    * Anti-regresija na najgori nacin da ovaj test oslabi: da sve mutacije vjezbaju JEDNU os. Prva
@@ -11596,7 +11600,7 @@ describe('Opportunity Report V3 gardovi (Codex V3-04 na #163)', () => {
       'repair-panel.ts: pozivatelj bez ctx.opportunityContext',
     ]);
 
-    const server = src.app.replace('trackRepairResultOk(trackEvent,out.skippedReasons,opportunityContextFor(r))', 'trackRepairResultOk(trackEvent,out.skippedReasons,{})');
+    const server = src.app.replace('RP.trackRepairResultOk(trackEvent,out.skippedReasons,RP.opportunityContextFor(r))', 'RP.trackRepairResultOk(trackEvent,out.skippedReasons,{})');
     expect(server).not.toBe(src.app);
     expect(opportunityWiringProblems({ ...src, app: server }))
       .toEqual(['app.ts: serverski repair ne salje profileId/workType rezultata']);

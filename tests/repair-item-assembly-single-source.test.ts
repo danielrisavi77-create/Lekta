@@ -88,8 +88,12 @@ describe('jedan sastavljac ponude popravaka', () => {
     const izvor = citaj(APP);
     const pozivi = izravniPoziviGraditelja(izvor);
     expect(pozivi, `app.ts izravno zove: ${pozivi.join(', ')}; ponudu slaze samo ${MODUL}`).toEqual([]);
-    expect(izvor).toMatch(/import \{[^}]*\bbuildAllRepairableItems\b[^}]*\} from '\.\/repair-item-assembly'/);
-    expect(izvor).toMatch(/import \{[^}]*\bsplitSeparateConsentItems\b[^}]*\} from '\.\/repair-item-assembly'/);
+    // Sastavljac dolazi kroz lijeni dio rute: uvoz je u `result-parts.ts`, poziv u `app.ts`.
+    const dijelovi = citaj('src/ui/result-parts.ts');
+    for (const ime of ['buildAllRepairableItems', 'splitSeparateConsentItems']) {
+      expect(izvor).toContain(`RP.${ime}(`);
+      expect(dijelovi).toMatch(new RegExp(`import \\{[^}]*\\b${ime}\\b[^}]*\\} from '\\./repair-item-assembly'`));
+    }
   });
 
   it('harness uvozi ISTI modul kao sucelje', () => {

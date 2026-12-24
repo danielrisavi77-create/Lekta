@@ -90,6 +90,8 @@ export interface RealCorpusResult {
    * napuhale artefakt.
    */
   statusChanges: string[];
+  /** Palo pa rijeseno, a nijedna odabrana stavka to nije ciljala: veza stavke na provjeru nedostaje (mora biti prazno). */
+  untargetedResolvedChecks: string[];
   after: { checkCount: number; passCount: number; score: number | null } | null;
   beforeEntryCount: number;
   afterEntryCount: number;
@@ -501,6 +503,16 @@ function statusChangesOf(
   return out.sort();
 }
 
+/**
+ * Provjere koje je popravak rijesio, a ishod ih ne pripisuje nijednoj stavci. Sucelje bi takvu provjeru
+ * vodilo kao rucni posao, iako ju je alat upravo popravio.
+ */
+export function untargetedResolvedChecks(statusChanges: readonly string[], targeted: readonly string[]): string[] {
+  return statusChanges
+    .map((change) => /^(.+):(?:fail|warn)->pass$/.exec(change)?.[1])
+    .filter((id): id is string => id !== undefined && !targeted.includes(id));
+}
+
 function checkPassCount(checks: Array<{ status?: string }>): number {
   return checks.filter((check) => check.status === 'pass').length;
 }
@@ -576,6 +588,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
     awaitingConfirmationCount: 0,
     manualOnlyCount: 0,
     unmappedMatchKeys: [] as string[],
+    untargetedResolvedChecks: [] as string[],
     passRegressionCount: 0,
     passRegressionChecks: [] as string[],
     outputReadable: false,
@@ -725,6 +738,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
               : 'no-op',
       before: { checkCount: before.checks?.length ?? 0, passCount: checkPassCount(before.checks ?? []), score: scoreOf(before) },
       statusChanges: statusChangesOf(before.checks ?? [], after.checks ?? []),
+      untargetedResolvedChecks: untargetedResolvedChecks(statusChangesOf(before.checks ?? [], after.checks ?? []), [...outcome.targeted, ...outcome.awaitingConfirmation]),
       after: { checkCount: after.checks?.length ?? 0, passCount: checkPassCount(after.checks ?? []), score: scoreOf(after) },
       beforeEntryCount: beforeEntries.length,
       afterEntryCount: afterEntries.length,

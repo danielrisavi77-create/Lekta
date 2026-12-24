@@ -43,7 +43,7 @@ NAPOMENA: Izvor (u isjecku) NE navodi zaseban oblik za mrezni izvor niti pristup
 ## zavrsni  [str. 11] (derived)
 Otvori PDF: `data/sources/vevu/vevu.pdf#page=11`
 ```
-TEMPLATE: {authors} ({year}) {title} (zavrsni rad). {place}: {institution}.
+TEMPLATE: {authors} ({year}) {title} (završni rad). {place}: {institution}.
 QUOTE   : Prezime, inicijal(i) autora. (godina izdavanja) Naslov: podnaslov. Podatak o izdanju.   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Izvor (u isjecku) NE navodi oblik za citiranje zavrsnih/diplomskih radova iako je sam izvor 'Upute za zavrsni rad'. Predlozak izveden iz oblika za knjigu (nakladnik -> ustanova) + oznaka vrste rada '(zavrsni rad)'. Potvrditi protiv punog dokumenta.

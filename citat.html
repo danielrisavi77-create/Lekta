@@ -51,6 +51,9 @@
 .out.empty{color:var(--muted);font-style:italic;text-indent:0;padding-left:0}
 .out-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
 .out-hint{font-size:13px;margin:12px 0 0}
+.field label.check{display:flex;align-items:center;gap:8px;min-height:44px;margin:4px 0 0;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer}
+.field label.check input{width:18px;height:18px;margin:0;flex:none}
+.bulk-notes{padding-left:18px}
 .out-hint.warn{color:var(--warn)}.out-hint.ok{color:var(--ok)}
 .out-intext{margin:12px 0 0;font-size:14px;color:var(--text)}
 .out-intext-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-right:6px}
@@ -74,8 +77,8 @@
 .verify-badge.verify-info{color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,var(--panel));border-color:color-mix(in srgb,var(--brand) 30%,var(--line))}
 .verify-badge.verify-muted{color:var(--muted);background:var(--panel)}
 .bulk-card-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
-.bulk-card-fields label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
-.bulk-card-fields input,.bulk-card-fields select{padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg,var(--panel));color:var(--text);font:inherit;font-size:13px}
+.bulk-card-fields label{min-width:0;display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+.bulk-card-fields input,.bulk-card-fields select{width:100%;min-width:0;box-sizing:border-box;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg,var(--panel));color:var(--text);font:inherit;font-size:13px}
 #bulk-result{width:100%;font-family:var(--ink-serif);font-size:14px;line-height:1.6;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--brand-soft);color:var(--text);margin-top:8px;resize:vertical}
 #bulk-output label{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 @media(max-width:560px){.row2,.bulk-card-fields{grid-template-columns:1fr}.fact-list>div,.cite-ex>div{grid-template-columns:1fr;gap:2px}}
@@ -239,6 +242,7 @@
       <div class="field" data-field="authors">
         <label for="f-authors">Autor(i)</label>
         <textarea id="f-authors" placeholder="Ivić, Ivan; Horvat, Ana (jedan po retku ili odvojeno ;)"></textarea>
+        <label class="check" for="f-authors-org"><input id="f-authors-org" type="checkbox"> Autor je ustanova ili organizacija</label>
         <p class="sub" id="f-authors-preview" aria-live="polite" hidden></p>
       </div>
       <div class="field" data-field="title">
@@ -250,7 +254,7 @@
         <input id="f-container" type="text" placeholder="npr. Zbornik PFZ ili Narodne novine">
       </div>
       <div class="field" data-field="editor" style="display:none">
-        <label for="f-editor">Urednik (za poglavlje)</label>
+        <label for="f-editor">Urednik</label>
         <input id="f-editor" type="text" placeholder="npr. I. Urednik">
       </div>
       <div class="row2">
@@ -283,6 +287,18 @@
           <input id="f-publisher" type="text" placeholder="Narodne novine">
         </div>
       </div>
+      <div class="field" data-field="workKind" style="display:none">
+        <label for="f-workKind">Vrsta rada</label>
+        <select id="f-workKind">
+          <option value="">Nije odabrano</option>
+          <option value="završni rad">završni rad</option>
+          <option value="diplomski rad">diplomski rad</option>
+          <option value="specijalistički rad">specijalistički rad</option>
+          <option value="magistarski rad">magistarski rad</option>
+          <option value="doktorski rad">doktorski rad</option>
+          <option value="doktorska disertacija">doktorska disertacija</option>
+        </select>
+      </div>
       <div class="field" data-field="institution" style="display:none">
         <label for="f-institution">Ustanova (za završni rad)</label>
         <input id="f-institution" type="text" placeholder="Fakultet političkih znanosti, Zagreb">
@@ -299,6 +315,10 @@
         </div>
         <p class="sub" id="f-doi-note">Popunjavanje iz DOI-ja šalje samo taj DOI javnom Crossref servisu, ništa iz tvog rada.</p>
         <p class="sub" id="f-doi-status" aria-live="polite"></p>
+      </div>
+      <div class="field" data-field="published" style="display:none">
+        <label for="f-published">Datum objave</label>
+        <input id="f-published" type="text" placeholder="3. 5. 2019.">
       </div>
       <div class="field" data-field="accessed" style="display:none">
         <label for="f-accessed">Datum pristupa</label>

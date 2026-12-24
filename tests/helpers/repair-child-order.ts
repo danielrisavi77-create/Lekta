@@ -76,7 +76,7 @@ export const ORDER_SCENARIOS: readonly Scenario[] = [
   },
   {
     id: 'title-page: naslovnica bez broja nad Wordovom sekcijom',
-    run: (f) => f.titlePageFixer({ documentXml: doc(`<w:p><w:r><w:t>Stari naslov</w:t></w:r></w:p><w:p><w:r><w:t>Uvod</w:t></w:r></w:p>${WORD_SECT_PR}`), stylesXml: '' }, { paragraphCount: 1, lines: [{ text: 'Novi naslov', style: { bold: true, sizePt: 16, align: 'center' } }] }),
+    run: (f) => f.titlePageFixer({ documentXml: doc(`<w:p><w:r><w:t>Stari naslov</w:t></w:r></w:p><w:p><w:r><w:t>Uvod</w:t></w:r></w:p>${WORD_SECT_PR}`), stylesXml: '' }, { paragraphCount: 1, lines: [{ text: 'Stari naslov', style: { bold: true, sizePt: 16, align: 'center' } }] }),
   },
   {
     id: 'table-figure-rescue: profilna tipografija u celiji s jc i rStyle',

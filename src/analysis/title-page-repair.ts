@@ -1,4 +1,5 @@
-import { firstPageParagraphs } from '../audits/structure';
+import { isCoverLine, titlePageParagraphs } from '../shared/cover-section';
+import { normalize } from '../utils/helpers';
 import { buildTitlePage, type TitlePageInput, type TitlePageModel } from '../tools/title-page';
 import type { TitlePageTemplate } from '../title-pages/template-schema';
 
@@ -10,6 +11,8 @@ export interface TitlePageRepairValues extends TitlePageInput {
 
 export interface TitlePageRepairPlan {
   paragraphCount: number;
+  /** Tekst koji je sada na naslovnici, redak po redak. */
+  currentLines: string[];
   values: TitlePageRepairValues;
   model: TitlePageModel;
   warnings: string[];
@@ -27,10 +30,11 @@ function clean(value: unknown): string {
   return typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '';
 }
 
-function lineText(lines: string[], pattern: RegExp): string {
-  const line = lines.find((value) => pattern.test(value));
-  if (!line) return '';
-  return clean(line.replace(pattern, '$1'));
+/** Osoba uz oznaku ("Mentorica: Ime"), s oznakom kako je zapisana; prazna oznaka bez imena nije podatak. */
+function labelled(lines: string[], label: string): { label: string; value: string } | null {
+  const pattern = new RegExp(`^(${label})(?![\\p{L}])\\s*[:\\-]?\\s*(.*[\\p{L}\\p{N}].*)$`, 'iu');
+  const match = lines.map((line) => line.match(pattern)).find(Boolean);
+  return match ? { label: match[1], value: match[2] } : null;
 }
 
 function yearFrom(lines: string[]): string {
@@ -41,38 +45,48 @@ function yearFrom(lines: string[]): string {
 function placeFrom(lines: string[], year: string): string {
   const candidate = lines.find((line) => year && line.includes(year)) ?? '';
   if (!candidate) return '';
-  return clean(candidate.replace(year, '').replace(/[,.\-]+$/g, ''));
+  return clean(candidate.replace(year, '').replace(/[\s,.\-]+$/, ''));
 }
 
-function inferValues(result: any, profile: any): TitlePageRepairValues {
-  const front = firstPageParagraphs(result?.preview?.paragraphs ?? [])
-    .filter((paragraph: any) => paragraph && typeof paragraph.text === 'string' && paragraph.text.trim())
-    .map((paragraph: any) => clean(paragraph.text));
-  const joined = front.join(' ');
-  const year = yearFrom(front);
+/**
+ * Naslov i autor uzimaju se samo iz teksta naslovnice. Metapodatak datoteke (`dc:title`, `dc:creator`) smije
+ * samo potvrditi redak koji ondje vec stoji: autor datoteke je cesto ime racunala. Nepoznato ostaje prazno.
+ */
+function inferValues(front: any[], result: any, profile: any): TitlePageRepairValues {
+  const lines = front.map((paragraph) => clean(paragraph.text));
+  const matching = (value: unknown): string => {
+    const wanted = normalize(value);
+    return wanted ? lines.find((line) => normalize(line) === wanted) ?? '' : '';
+  };
+  const year = yearFrom(lines);
   const terms = Array.isArray(profile?.titlePageRequirements) ? profile.titlePageRequirements : [];
   const placeTerm = terms.find((entry: any) => /mjesto|zagreb|grad/i.test(String(entry?.label ?? '')));
   const placeHint = Array.isArray(placeTerm?.terms) ? clean(placeTerm.terms[0]) : '';
-  const place = placeFrom(front, year) || (placeHint && new RegExp(placeHint, 'i').test(joined) ? placeHint : '');
-  const workType = clean(profile?.titleWorkTerms?.[0]) || clean(result?.details?.titlePageWorkType);
-  const title = clean(result?.documentStructure?.title);
-  const author = clean(result?.documentStructure?.author);
-  const mentor = lineText(front, /^\s*(?:mentor(?:ica)?|supervisor)\s*[:\-]?\s*(.+)$/i);
-  const comentor = lineText(front, /^\s*(?:komentor(?:ica)?|co[- ]?mentor)\s*[:\-]?\s*(.+)$/i);
-  const studentId = lineText(front, /^\s*(?:jmbag|mati(?:č|c)ni\s+broj)\s*[:\-]?\s*(.+)$/i);
+  const place = placeFrom(lines, year) || (placeHint && new RegExp(placeHint, 'i').test(lines.join(' ')) ? placeHint : '');
+  const workTerms: unknown[] = Array.isArray(profile?.titleWorkTerms) ? profile.titleWorkTerms : [];
+  const workType = workTerms.map(matching).find(Boolean) || clean(workTerms[0]) || clean(result?.details?.titlePageWorkType);
+  const headings = front.filter((paragraph) => paragraph.headingLevel != null && !isCoverLine(paragraph));
+  const title = matching(result?.documentStructure?.title) || (headings.length === 1 ? clean(headings[0].text) : '');
+  const student = labelled(lines, 'student(?:ica)?|autor(?:ica)?|kandidat(?:kinja)?|ime i prezime');
+  const author = matching(result?.documentStructure?.author)
+    || (student ? lines.find((line) => line.startsWith(student.label) && line.endsWith(student.value)) ?? '' : '');
+  const mentor = labelled(lines, 'mentor(?:ica)?|supervisor');
+  const comentor = labelled(lines, 'komentor(?:ica)?|co[- ]?mentor');
 
   return {
     university: '',
     faculty: '',
-    study: clean(result?.selection?.program),
+    study: lines.find((line) => /\bstudij/i.test(line) && !/fakultet|sveučilište u/i.test(line)) ?? clean(result?.selection?.program),
     author,
     title,
     workType,
-    mentor,
-    comentor,
+    mentor: mentor?.value ?? '',
+    ...(mentor ? { mentorLabel: mentor.label } : {}),
+    comentor: comentor?.value ?? '',
+    ...(comentor ? { comentorLabel: comentor.label } : {}),
     place,
     year,
-    studentId,
+    studentId: labelled(lines, 'jmbag|mati[čc]ni broj')?.value ?? '',
   };
 }
 
@@ -89,12 +103,12 @@ export function buildTitlePageRepairPlan(
   if (!template || template.status !== 'verified' || template.provenance.status !== 'official') return null;
   if (profile?.checkTitlePage !== true) return null;
 
-  const paragraphs = firstPageParagraphs(result?.preview?.paragraphs ?? []);
+  const paragraphs = titlePageParagraphs<any>(result?.preview?.paragraphs ?? []);
   const textParagraphs = paragraphs.filter((paragraph: any) => paragraph && typeof paragraph.text === 'string' && paragraph.text.trim());
   if (!paragraphs.length || !textParagraphs.length || !paragraphs.confident) return null;
   if (paragraphs.some((paragraph: any) => paragraph?.cell)) return null;
 
-  const values = inferValues(result, profile);
+  const values = inferValues(textParagraphs, result, profile);
   const model = buildModel(values, template);
   const warnings: string[] = [];
   if (template.level !== null && template.level !== (result?.settings?.workType ?? result?.selection?.workType)) {
@@ -115,6 +129,7 @@ export function buildTitlePageRepairPlan(
 
   return {
     paragraphCount: paragraphs.length,
+    currentLines: textParagraphs.map((paragraph: any) => clean(paragraph.text)),
     values,
     model,
     warnings,

@@ -4,7 +4,7 @@ import {
   grammarLint, grammarLintSummary,
   KIND_NE_SPOJENO, KIND_KONDICIONAL, KIND_DA_PREZENT, KIND_VEZNIK,
   KIND_JE_LI, KIND_S_SA, KIND_SRBIZAM, KIND_PLEONAZAM, KIND_ADMINISTRATIVIZAM,
-  KIND_IJE_JE, KIND_ZAREZ, KIND_ANGLIZAM,
+  KIND_IJE_JE, KIND_ZAREZ, KIND_ANGLIZAM, KIND_SROCNOST,
 } from '../src/audits/grammar-hr';
 
 function kindsOf(text: string): string[] {
@@ -365,6 +365,13 @@ describe('grammar-hr: precizija na cistom akademskom tekstu', () => {
     const nalazi = grammarLint(CISTI_KORPUS);
     const opis = nalazi.map((f) => `${f.kind}: „${f.excerpt}” -> ${f.suggestion}`).join('\n');
     expect(nalazi.length, `ocekivano nula nalaza, dobiveno ${nalazi.length}:\n${opis}`).toBe(0);
+  });
+});
+
+describe('grammar-hr: sročnost zbirnih imenica', () => {
+  it('„djeca je išla” predlaže množinu, a „djeca je vole” ostaje', () => {
+    expect(suggestionFor('Djeca je išla u školu.', KIND_SROCNOST)).toContain('djeca su išla');
+    expect(has('Djeca je vole.', KIND_SROCNOST)).toBe(false);
   });
 });
 

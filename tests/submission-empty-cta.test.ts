@@ -11,12 +11,13 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const app = readFileSync(join(root, 'src', 'ui', 'app.ts'), 'utf8');
+const spremnost = readFileSync(join(root, 'src', 'ui', 'submission-readiness.ts'), 'utf8');
 
 describe('prazan tab Spremnost za predaju: CTA', () => {
   it('prazno stanje "Samo dokument" ima gumb data-open-phase (nije vise slijepa poruka)', () => {
     // fallback za prazan groups mora sadrzavati CTA gumb
-    expect(app).toMatch(/groups\|\|'[^']*data-open-phase[^']*'/);
-    expect(app).toMatch(/data-open-phase>Odaberi fazu/);
+    expect(spremnost).toMatch(/groups\|\|'[^']*data-open-phase[^']*'/);
+    expect(spremnost).toMatch(/data-open-phase>Odaberi fazu/);
   });
 
   it('klik na CTA vraca u carobnjak, otvara napredne opcije i fokusira fazu', () => {

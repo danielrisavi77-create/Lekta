@@ -157,7 +157,18 @@ function bajtova(rel: string): number {
 // (odluke o nalazima, povijest preglednika, izvjestaj popravljenog rada, jednak broj nalaza).
 // Na kraju niza spusteno na izmjereno: prikaz spremnosti i provjere profila iz app.ts u
 // src/ui/submission-gate-view.ts i src/ui/profile-validation-view.ts, dakle 348837 -> 346649.
-const BUDZET_APP = 346649;
+// 346649 -> 334595 (2026-12-22): primjeri rezultata u src/ui/demo-results.ts, -12054 B, izmjereno (bez CR).
+// 334595 -> 328392: preuzeti izvjestaj u src/ui/standalone-report.ts, -6203 B.
+// 328392 -> 331214: ocjena samo uz sluzbena pravila, nazivi s kvacicama, zanemareni nalazi i poruka o
+// azuriranju pravila, +2822 B.
+// Oznaka opce provjere u povijesti (logika u official-score.ts) i prazna faza popravka (repair-empty.ts).
+// 329885 -> 265534 (2026-12-22), -64351 B, izmjereno (bez CR): jezik i citati (results/language-panels.ts),
+// spremnost za predaju (submission-readiness.ts), kartica profila (profile-note.ts), QA i postavke
+// (registry-diagnostics.ts, setup-form.ts).
+// 265347 -> 265324: ishod istoga rada u src/ui/same-paper-outcome.ts, literatura u server-repair-request.ts.
+// 265324 -> 265258: poruke o neuspjeloj provjeri prijave iz app.ts u src/repair/recovery-policy.ts.
+// 265258 -> 263545: radnje u Mojim popravcima u src/ui/repair-history-actions.ts.
+const BUDZET_APP = 263545;
 // UKUPNI BUDZET `src/ui` JE UKINUT 2026-09-09, odlukom vlasnika. Ovo je zapis zasto, jer bi bez
 // njega sljedeca sesija guard vratila.
 //

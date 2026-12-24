@@ -19,11 +19,11 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = join(root, 'src/analysis/required-sections-structure.ts');
 const IZVOR = readFileSync(SRC, 'utf8').replace(/\r\n/g, '\n');
 
-const PRAZAN_SKUP = '  return out;\n}\n\nfunction findAnchor';
-const UVOD_FILTER = 'paragraphs.find((p) => !tocEntries.has(p.index) && /\\b(?:uvod|introduction)\\b/i';
-const UVOD_BEZ_FILTERA = 'paragraphs.find((p) => /\\b(?:uvod|introduction)\\b/i';
-const FALLBACK_FILTER = '=> !tocEntries.has(candidate.index) && anchorTextOfXml(';
-const FALLBACK_BEZ_FILTERA = '=> anchorTextOfXml(';
+const PRAZAN_SKUP = '  return out;\n}\n\ninterface NamedPlace';
+const UVOD_FILTER = 'const body = paragraphs.filter((p) => !tocEntries.has(p.index));';
+const UVOD_BEZ_FILTERA = 'const body = paragraphs;';
+const FALLBACK_FILTER = '=> !tocEntries.has(candidate.index) && anchorAt(';
+const FALLBACK_BEZ_FILTERA = '=> anchorAt(';
 
 async function withMutant(mutate: (src: string) => string): Promise<string[]> {
   const dir = mkdtempSync(join(tmpdir(), 'lekta-sidro-mut-'));
@@ -33,6 +33,8 @@ async function withMutant(mutate: (src: string) => string): Promise<string[]> {
     const src = mutate(IZVOR)
       .replace("'./typography-structure.ts'", abs('./typography-structure.ts'))
       .replace("'../repair/anchor-text.ts'", abs('../repair/anchor-text.ts'))
+      .replace("'../repair/paragraph-enumeration.ts'", abs('../repair/paragraph-enumeration.ts'))
+      .replace("'../repair/page-tail.ts'", abs('../repair/page-tail.ts'))
       .replace("'./heading-structure.ts'", abs('./heading-structure.ts'))
       // L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri.
       .replace("'../core/text.ts'", abs('../core/text.ts'));
@@ -57,26 +59,23 @@ describe('mutacija: sidro obveznog dijela na stavci sadrzaja', () => {
   });
 
   it('bez prepoznavanja stavki sadrzaja sidro pada na sadrzaj, a postojeci dio postaje dvojben', async () => {
-    expect(await withMutant((s) => s.replace(PRAZAN_SKUP, '  return new Set<number>();\n}\n\nfunction findAnchor'))).toEqual([
-      'rucni sadrzaj s tabulatorom: sidro 2 "1 uvod 1" before, ocekivano 4 "1 uvod" before',
-      'rucni sadrzaj nakon zamjene tabulatora razmakom: sidro 2 "1 uvod 1" before, ocekivano 4 "1 uvod" before',
-      'vodilica od tocaka: sidro 1 "uvod 1" before, ocekivano 2 "uvod" before',
-      'Wordov stil stavke sadrzaja: sidro 1 "uvod" before, ocekivano 2 "uvod" before',
+    expect(await withMutant((s) => s.replace(PRAZAN_SKUP, '  return new Set<number>();\n}\n\ninterface NamedPlace'))).toEqual([
       'stavka sadrzaja ne udvostrucuje postojeci dio: summary-hr present=false confidence=low',
+      'prilozi ne idu iza stavke popisa na kraju: sidro 2 "slika prva 3" after, ocekivano 1 "tijelo rada dovoljne duljine da nije naslov sa zavrsnom tockom" after',
+      'stavka sadrzaja uz uvod bez stila naslova: sidro bez sidra, ocekivano 2 "uvod" before',
     ]);
   });
 
-  /**
-   * Filtar u trazenju uvoda i filtar u zadnjoj mogucnosti `findAnchor` stite ISTU klasu jedan za
-   * drugoga: bez samo jednog od njih scenariji ostaju cisti (izmjereno 2026-12-09). Mutant zato
-   * gasi oba odjednom, ostavljajuci prepoznavanje stavki netaknuto za naslove.
-   */
-  it('bez oba filtra sidra (uvod i zadnja mogucnost) sidro opet pada na sadrzaj', async () => {
-    expect(await withMutant((s) => s.replace(UVOD_FILTER, UVOD_BEZ_FILTERA).replace(FALLBACK_FILTER, FALLBACK_BEZ_FILTERA))).toEqual([
-      'rucni sadrzaj s tabulatorom: sidro 2 "1 uvod 1" before, ocekivano 4 "1 uvod" before',
-      'rucni sadrzaj nakon zamjene tabulatora razmakom: sidro 2 "1 uvod 1" before, ocekivano 4 "1 uvod" before',
-      'vodilica od tocaka: sidro 1 "uvod 1" before, ocekivano 2 "uvod" before',
-      'Wordov stil stavke sadrzaja: sidro 1 "uvod" before, ocekivano 2 "uvod" before',
+  /** Stavka s brojem stranice od 2026-12-24 ionako nije cijeli tekst uvoda; filter cuva onu bez broja. */
+  it('bez filtra uvoda sidro opet pada na sadrzaj', async () => {
+    expect(await withMutant((s) => s.replace(UVOD_FILTER, UVOD_BEZ_FILTERA))).toEqual([
+      'stavka sadrzaja uz uvod bez stila naslova: sidro bez sidra, ocekivano 2 "uvod" before',
+    ]);
+  });
+
+  it('bez filtra u zadnjoj mogucnosti sidro pada na stavku popisa', async () => {
+    expect(await withMutant((s) => s.replace(FALLBACK_FILTER, FALLBACK_BEZ_FILTERA))).toEqual([
+      'prilozi ne idu iza stavke popisa na kraju: sidro 2 "slika prva 3" after, ocekivano 1 "tijelo rada dovoljne duljine da nije naslov sa zavrsnom tockom" after',
     ]);
   });
 });

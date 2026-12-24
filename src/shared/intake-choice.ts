@@ -42,6 +42,7 @@
  */
 
 import PLATE_INDEX from '../../data/coverage/unit-kratice.json';
+import { displayName } from '../catalog/display-names.mjs';
 import { workTypeFromSlug } from '../title-pages/level-slugs';
 import { safeStorageGet, safeStorageSet, STORAGE_KEYS } from './browser-storage';
 import { danaDoRoka, normalizirajRok, ROK_PRAZAN, type RokStanje } from '../routes/intake/deadline-stamp';
@@ -242,7 +243,7 @@ function sastavi(unit: string, program: string | null, workType: string | null, 
   const kratica = UNITS[unit] as string;
   const razina = workType ? RAZINE[workType] : undefined;
   const kratko = razina ? `${kratica} · ${razina}` : kratica;
-  const natpis = [kratica, program, razina].filter((x): x is string => typeof x === 'string' && x !== '').join(' · ');
+  const natpis = [kratica, program && displayName(program), razina].filter((x): x is string => typeof x === 'string' && x !== '').join(' · ');
   return { unit, program, workType, izvor, natpis, kratko };
 }
 

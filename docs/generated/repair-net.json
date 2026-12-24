@@ -3,7 +3,7 @@
   "note": "Mreza nad fixerima: koji je fixer zatrazen, koji je nesto promijenio, i zasto nije kad nije. Na sintetičkim ulazima test uključuje i pojedinačno odobrene zahvate. Ovo nije korisnički predodabir. Ulaz su `authored` fixture (synthetic: true), pa ovaj artefakt NE dira ljestvicu dokaza.",
   "summary": {
     "documentCount": 24,
-    "fixerCount": 13,
+    "fixerCount": 12,
     "deadCount": 2,
     "dead": [
       "citation-bibliography-sync-fixer",
@@ -172,13 +172,6 @@
       ]
     },
     {
-      "fixerId": "section-surgery-fixer",
-      "requested": 5,
-      "changed": 5,
-      "reasons": {},
-      "deadOn": []
-    },
-    {
       "fixerId": "toc-field-fixer",
       "requested": 1,
       "changed": 1,
@@ -195,7 +188,6 @@
         "reference.uncited",
         "scope.words",
         "structure.heading.hierarchy",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "zatrazeno": [
@@ -226,7 +218,6 @@
         "reference.uncited",
         "scope.words",
         "structure.heading.hierarchy",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "regresije": [],
@@ -277,8 +268,7 @@
       "dokument": "algebra--specialist--poslijediplomski--neuredan.docx",
       "profileId": "algebra-specijalisticki",
       "paloPrije": [
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -305,8 +295,7 @@
       ],
       "rijeseno": [],
       "nerijeseno": [
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "regresije": [],
       "integrityFailure": null
@@ -344,8 +333,7 @@
       "paloPrije": [
         "footnote.format",
         "page.margins",
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -378,8 +366,7 @@
         "page.margins"
       ],
       "nerijeseno": [
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "regresije": [],
       "integrityFailure": null
@@ -428,8 +415,7 @@
       "profileId": "arh-doktorski",
       "paloPrije": [
         "page.margins",
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -457,8 +443,7 @@
         "page.margins"
       ],
       "nerijeseno": [
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "regresije": [],
       "integrityFailure": null
@@ -503,8 +488,7 @@
       "profileId": "effectus-seminarski",
       "paloPrije": [
         "page.margins",
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -537,8 +521,7 @@
         "page.margins"
       ],
       "nerijeseno": [
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "regresije": [],
       "integrityFailure": null
@@ -630,7 +613,6 @@
         "reference.uncited",
         "scope.words",
         "structure.heading.hierarchy",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "zatrazeno": [
@@ -659,7 +641,6 @@
         "reference.uncited",
         "scope.words",
         "structure.heading.hierarchy",
-        "structure.heading.word-styles",
         "title.elements"
       ],
       "regresije": [],
@@ -742,8 +723,7 @@
       "paloPrije": [
         "reference.alphabetical",
         "reference.uncited",
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "zatrazeno": [
         "bibliography-repair-fixer",
@@ -754,7 +734,6 @@
         "final-document-inspector-fixer",
         "link-doi-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "toc-field-fixer"
       ],
       "promijenili": [
@@ -762,7 +741,6 @@
         "empty-paragraph-fixer",
         "field-integrity-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "toc-field-fixer"
       ],
       "bezUcinka": [
@@ -788,8 +766,7 @@
       ],
       "nerijeseno": [
         "reference.uncited",
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "regresije": [],
       "integrityFailure": null
@@ -805,14 +782,12 @@
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
-        "required-section-fixer",
-        "section-surgery-fixer"
+        "required-section-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
         "field-integrity-fixer",
-        "required-section-fixer",
-        "section-surgery-fixer"
+        "required-section-fixer"
       ],
       "bezUcinka": [
         {
@@ -848,14 +823,12 @@
         "field-integrity-fixer",
         "final-document-inspector-fixer",
         "link-doi-fixer",
-        "required-section-fixer",
-        "section-surgery-fixer"
+        "required-section-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
         "field-integrity-fixer",
-        "final-document-inspector-fixer",
-        "section-surgery-fixer"
+        "final-document-inspector-fixer"
       ],
       "bezUcinka": [
         {
@@ -893,13 +866,11 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "link-doi-fixer",
-        "section-surgery-fixer"
+        "link-doi-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "field-integrity-fixer",
-        "section-surgery-fixer"
+        "field-integrity-fixer"
       ],
       "bezUcinka": [
         {
@@ -938,13 +909,11 @@
         "consistency-fixer",
         "field-integrity-fixer",
         "final-document-inspector-fixer",
-        "link-doi-fixer",
-        "section-surgery-fixer"
+        "link-doi-fixer"
       ],
       "promijenili": [
         "bibliography-repair-fixer",
-        "field-integrity-fixer",
-        "section-surgery-fixer"
+        "field-integrity-fixer"
       ],
       "bezUcinka": [
         {
@@ -1043,8 +1012,7 @@
       "profileId": "fzsri-zavrsni",
       "paloPrije": [
         "page.margins",
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "zatrazeno": [
         "consistency-fixer",
@@ -1077,8 +1045,7 @@
         "page.margins"
       ],
       "nerijeseno": [
-        "structure.heading.hierarchy",
-        "structure.heading.word-styles"
+        "structure.heading.hierarchy"
       ],
       "regresije": [],
       "integrityFailure": null
@@ -1146,7 +1113,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-20T02:00:05.202Z",
-  "generatedFromCommit": "7fd2b5bc25a3b61df0df85de9236a67e095f43b3",
+  "generatedAt": "2026-12-24T14:01:05.874Z",
+  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
   "generator": "npm run repair-net -- --write"
 }

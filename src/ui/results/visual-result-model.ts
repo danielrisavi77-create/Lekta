@@ -12,7 +12,7 @@ import {
 } from '../finding-view-model';
 import { resultReadiness, type ReadinessAuthority, type ResultReadiness } from '../result-readiness';
 import { profileClaimFor, type ProfileClaim } from '../profile-claim';
-import { imaSluzbenaPravila, NEMA_SLUZBENIH_PRAVILA } from '../official-score';
+import { imaSluzbenaPravila, natpisBezOcjene, objasnjenjeBezOcjene } from '../official-score';
 import { documentIssuesOf } from '../readiness-scope';
 import type { InspectionAnalyzer, InspectionCoverage, InspectionStructureKind } from '../../analysis/inspection-coverage';
 
@@ -285,9 +285,10 @@ function scoreModel(result: VisualResultInput, authority: VisualAuthorityKind): 
     return { kind: 'unscored', label: 'Nije bodovano', reason: 'Rezultat nema bodovanu tehničku ocjenu.' };
   }
   if (!imaSluzbenaPravila(result.details?.profileDefinitionId)) {
+    const id = result.details?.profileDefinitionId;
     return {
-      kind: 'unscored', label: NEMA_SLUZBENIH_PRAVILA, noOfficialRules: true,
-      reason: 'Za ovaj profil nema bodovanih pravila iz službenog izvora, pa nalazi dolaze iz opće provjere.',
+      kind: 'unscored', label: natpisBezOcjene(id), noOfficialRules: true,
+      reason: objasnjenjeBezOcjene(id),
     };
   }
   const scoredChecks = scoredCheckCount(result);

@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
 /**
  * DEMO VIDEO NA /saznaj-vise/ MORA KRENUTI NA KLIK.
@@ -6,6 +6,22 @@ import { expect, test } from '@playwright/test';
  * Gumb je bio vidljiv, a rukovatelj je zivio u modulu koji nijedna stranica nije ucitavala. Mjeri se
  * ishod klika u pregledniku, jer je i HTML i modul za sebe izgledao ispravno.
  */
+/**
+ * Stranica glatko klizi do gumba. Klik usred klizanja Playwright ponavlja uz drugo poravnanje, pa video
+ * ode iz vidokruga, sam se pauzira i isti klik ga pokrene umjesto da ga zaustavi.
+ */
+async function scrollSettled(page: Page): Promise<void> {
+  await page.evaluate(() => new Promise<void>((resolve) => {
+    let last = window.scrollY, still = 0;
+    const tick = () => {
+      still = window.scrollY === last ? still + 1 : 0;
+      last = window.scrollY;
+      if (still >= 10) resolve(); else requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }));
+}
+
 test('klik na gumb pokrece demo i otkriva kontrole', async ({ page }) => {
   await page.goto('/saznaj-vise/');
   const video = page.locator('.ks-video');
@@ -16,6 +32,7 @@ test('klik na gumb pokrece demo i otkriva kontrole', async ({ page }) => {
   await expect(play).toBeHidden();
   await expect(page.locator('#ksVctrl')).toBeVisible();
   await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.currentTime), { timeout: 15_000 }).toBeGreaterThan(0);
+  await scrollSettled(page);
   await page.locator('[data-vc=play]').click();
   await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.paused)).toBe(true);
 });

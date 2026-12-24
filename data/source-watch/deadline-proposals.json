@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-22",
+  "proposals": [
+    {
+      "id": "fsb-diplomski-2027-01-28-cabcd6",
+      "facultyId": "fsb",
+      "programId": null,
+      "workType": "diplomski",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-01-28",
+      "quote": "Datum predaje diplomskog rada | 28. 1. 2027.",
+      "locator": "tablica 3, redak 3, stupac 4",
+      "sourceUrl": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
+      "sourceSha256": "b45ed003a22aea4a46fab17ee405093672a17a72131b63cb911f5c22c39b417e",
+      "fetchedAt": "2026-12-22",
+      "confirmed": false,
+      "notes": [
+        "uvjet u izvoru: isključivo na dan, do 13 h"
+      ]
+    },
+    {
+      "id": "fsb-diplomski-2027-05-13-cabcd6",
+      "facultyId": "fsb",
+      "programId": null,
+      "workType": "diplomski",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-05-13",
+      "quote": "Datum predaje diplomskog rada | 13. 5. 2027.",
+      "locator": "tablica 3, redak 4, stupac 4",
+      "sourceUrl": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
+      "sourceSha256": "b45ed003a22aea4a46fab17ee405093672a17a72131b63cb911f5c22c39b417e",
+      "fetchedAt": "2026-12-22",
+      "confirmed": false,
+      "notes": [
+        "uvjet u izvoru: isključivo na dan, do 13 h"
+      ]
+    },
+    {
+      "id": "fsb-diplomski-2027-07-15-cabcd6",
+      "facultyId": "fsb",
+      "programId": null,
+      "workType": "diplomski",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-07-15",
+      "quote": "Datum predaje diplomskog rada | 15. 7. 2027.",
+      "locator": "tablica 3, redak 5, stupac 4",
+      "sourceUrl": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
+      "sourceSha256": "b45ed003a22aea4a46fab17ee405093672a17a72131b63cb911f5c22c39b417e",
+      "fetchedAt": "2026-12-22",
+      "confirmed": false,
+      "notes": [
+        "uvjet u izvoru: isključivo na dan, do 13 h"
+      ]
+    }
+  ],
+  "manual": [
+    {
+      "facultyId": "algebra",
+      "url": "https://www.algebra.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (HTTP 403)"
+      ]
+    },
+    {
+      "facultyId": "alu",
+      "url": "https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ebus",
+      "url": "http://ebus.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (HTTP 500)"
+      ]
+    },
+    {
+      "facultyId": "efzg",
+      "url": "https://www.efzg.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "erf",
+      "url": "https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fbf",
+      "url": "https://fbf.pharma.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (prazan odgovor)"
+      ]
+    },
+    {
+      "facultyId": "fdmri",
+      "url": "https://fdmri.uniri.hr/studiji/diplomski-rad-i-zavrsni-rad/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ffst",
+      "url": "https://www.ffst.unist.hr/za_studente/studentska_sluzba",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ffzg",
+      "url": "https://www.ffzg.unizg.hr/api/downloads/2a50a5cf-8bf9-4ca5-a569-3ed4216181b1?filename=FF_kalendar_2026-2027.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (robots.txt ne dopušta)"
+      ]
+    },
+    {
+      "facultyId": "ffzg",
+      "url": "https://www.ffzg.unizg.hr/api/downloads/69eb6ec1-2d0d-40ce-a202-6aeefe936a7d?filename=odluka%20-%20akademski%20kalendar%202026-27.pdf",
+      "reasons": [
+        "dokument nije dohvaćen (robots.txt ne dopušta)"
+      ]
+    },
+    {
+      "facultyId": "fgag",
+      "url": "https://gradst.unist.hr/ustroj-fakulteta/referada",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fhs",
+      "url": "https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "fpz",
+      "url": "https://www.fpz.unizg.hr/hr/studiranje-na-fpz/zavrsni-rad/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fpz",
+      "url": "https://www.fpz.unizg.hr/hr/studiranje-na-fpz/diplomski-rad/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fpzg",
+      "url": "https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fpzg",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "fpzg",
+      "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "fsb",
+      "url": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
+      "reasons": [
+        "više datuma, raspon ili datum bez godine"
+      ]
+    },
+    {
+      "facultyId": "fsb",
+      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/4_-_odl._FV_-_plan_obrane_zavrsnih_radova_prijediplomskih_studija_ak.god._2026.2027..pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fsb",
+      "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/2026/5_-_odl._FV_-_plan_obrane_diplomskih_radova.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ftrr",
+      "url": "https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "gradri",
+      "url": "https://gradri.uniri.hr/student-info/zavrsni-diplomski-radovi/",
+      "reasons": [
+        "odlomak možda sadrži osobne podatke"
+      ]
+    },
+    {
+      "facultyId": "gradri",
+      "url": "https://gradri.uniri.hr/student-info/kalendar-nastave/",
+      "reasons": [
+        "odlomak možda sadrži osobne podatke",
+        "stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev)"
+      ]
+    },
+    {
+      "facultyId": "grafos",
+      "url": "https://www.gfos.unios.hr/diplomski-radovi",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "grafos",
+      "url": "https://www.gfos.unios.hr/download/termini-obrana-rujan.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "grf",
+      "url": "https://www.grf.unizg.hr/category/referada/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "inf",
+      "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "kbf",
+      "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "kbf",
+      "url": "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "kemos",
+      "url": "https://www.kemija.unios.hr/zavrsetak-studija/",
+      "reasons": [
+        "stupac uz predaju rada spominje i drugi korak (prijava, obrana, zahtjev)"
+      ]
+    },
+    {
+      "facultyId": "kif",
+      "url": "https://www.kif.unizg.hr/studiji/sveucilisni_studiji/diplomski_rad",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "kifos",
+      "url": "https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "ktfst",
+      "url": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ktfst",
+      "url": "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "mefos",
+      "url": "https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "mefos",
+      "url": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "mefst",
+      "url": "https://neuron.mefst.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (prazan odgovor)"
+      ]
+    },
+    {
+      "facultyId": "mev",
+      "url": "https://www.mev.hr/studenti/zavrsni-rad/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "muza",
+      "url": "https://www.muza.unizg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+      ]
+    },
+    {
+      "facultyId": "ozs",
+      "url": "https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad/odluka-o-terminima-ispitnih-rokova-za-pristup-obrani-zavrsnih-i-diplomskih-radova-u-akademskoj-godini-2026-2027",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ozs",
+      "url": "https://fzz.unist.hr/studiji-i-studenti/zavrsni-i-diplomski-rad",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ozs",
+      "url": "https://fzz.unist.hr/Portals/0/adam/Documents/82aXxsd2R0qLvnHzJ4Yohg/Files/Odluka%20o%20ispitnim%20rokovima%20za%20zavr%C5%A1ne%20i%20diplomske%20radove%202026_2027.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "pravri",
+      "url": "https://pravri.uniri.hr/wp-content/uploads/2026/06/Akalendar26.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "ptfos",
+      "url": "https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ptfos",
+      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Odluke/odluka-o-nastavnom-kalendaru-za-ak-g--2026-2027.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "pvzg",
+      "url": "https://pvzg.hr/za-studente/raspored-i-nastavni-plan/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "securus",
+      "url": "https://www.vs-securus.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (HTTP 503)"
+      ]
+    },
+    {
+      "facultyId": "sfzg",
+      "url": "https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "sfzg",
+      "url": "https://www.sfzg.unizg.hr/studenti/referada/diplomski_rad",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "simet",
+      "url": "https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "uaos",
+      "url": "https://www.uaos.unios.hr/wp-content/uploads/2026/07/Odluka-o-nastavnom-kalendaru-2026_2027.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "ufri",
+      "url": "https://ufri.uniri.hr/studiranje/studenti/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "unizd",
+      "url": "https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "vef",
+      "url": "https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/diplomski-rad/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vef",
+      "url": "https://www.vef.unizg.hr/referada/ispitni-rokovi/rokovi-zavrsnog-ispita-u-zimskom-semestru-akademske-godine-2026-2027-za-sveucilisni-integrirani-prijediplomski-i-diplomski-studij-veterinarska-medicina/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "veleri",
+      "url": "https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vern",
+      "url": "https://vern.hr/prijediplomski/odnosi-s-javnoscu-i-studij-medija/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vern",
+      "url": "https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf",
+      "reasons": [
+        "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vevu",
+      "url": "https://www.vevu.hr/studij-trgovine/zavrsni-rad/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vguk",
+      "url": "https://www.vguk.hr/hr/1919/Zavr%C5%A1ni+rad+-+ispitni+rokovi",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vguk",
+      "url": "https://www.vguk.hr/hr/1921/Diplomski+rad+-+ispitni+rokovi",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vnt",
+      "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-poslovni-odjel-poduzetnistvo-u-turizmu/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vnt",
+      "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-upravni-odjel-4/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vus",
+      "url": "https://www.vus.hr/_download/repository/ODLUKA%20O%20AKADEMSKOM%20KALENDARU%20ZA%20AKADEMSKU%20GODINU%202026.-2027..pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/nastava/zavrsni-rad/rokovi-za-zavrsne-radove/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/",
+      "reasons": [
+        "odlomak možda sadrži osobne podatke",
+        "više datuma, raspon ili datum bez godine",
+        "nije jasno na koju se vrstu rada rok odnosi"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "reasons": [
+        "odlomak možda sadrži osobne podatke"
+      ]
+    },
+    {
+      "facultyId": "vuv",
+      "url": "https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf",
+      "reasons": [
+        "skenirani dokument bez teksta"
+      ]
+    },
+    {
+      "facultyId": "vvg",
+      "url": "https://vvg.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (HTTP 403)"
+      ]
+    },
+    {
+      "facultyId": "zsem",
+      "url": "https://zsem.hr/katedre/termini-obrana-zavrsnih-i-diplomskih-radova/",
+      "reasons": [
+        "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "zvu",
+      "url": "https://www.zvu.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (prazan odgovor)"
+      ]
+    }
+  ],
+  "rejectedIds": []
+}

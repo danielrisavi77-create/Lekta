@@ -54,10 +54,19 @@ function poSpremnostiRezultata(cin: () => void): () => void {
   return odustani;
 }
 
+/**
+ * Smije li se fokus pomaknuti na rezultat: korisnik ga nije odnio na neku kontrolu. Parkiran
+ * fokus na samom `#resultView` (`keepFocus` u `app.ts`, `tabindex=-1`, samo programski) nije
+ * korisnikov izbor nego cuvanje fokusa dok se kokpit crta, pa ne smije blokirati presudu.
+ */
+function fokusJeSlobodan(): boolean {
+  const a = document.activeElement;
+  return !a || a === document.body || a.id === 'resultView' || !!a.closest('#progressView');
+}
+
 /** Fokus na presudu rezultata, ali samo ako ga korisnik vec nije odnio drugamo. */
 function fokusNaPresudu(): void {
-  const a = document.activeElement;
-  if (a && a !== document.body && !a.closest('#progressView')) return;
+  if (!fokusJeSlobodan()) return;
   const h = document.getElementById('cockpitVerdictTitle');
   if (!h) return;
   if (!h.hasAttribute('tabindex')) h.setAttribute('tabindex', '-1');
@@ -78,8 +87,7 @@ function otvoriPlan(): void {
  * otkrivanje zavrsilo samo od sebe, pa ga dobiva gumb s istom radnjom na ekranu rezultata.
  */
 function fokusNaPlan(): void {
-  const a = document.activeElement;
-  if (a && a !== document.body && !a.closest('#progressView')) return;
+  if (!fokusJeSlobodan()) return;
   const gumb = document.querySelector<HTMLButtonElement>(ULAZ_U_POPRAVAK);
   if (gumb && !gumb.disabled) gumb.focus({ preventScroll: true });
   else fokusNaPresudu();

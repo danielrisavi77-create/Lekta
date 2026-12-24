@@ -263,9 +263,9 @@ export const ATOMIC_CASES: ErrorCase[] = [
     id: 'atomic.structure.heading.word-styles',
     title: 'Ručno numerirani kratki odlomci bez Word stila naslova',
     category: 'structure', oracle: 'atomic-fail', profileId: PID, detectableNow: true,
-    // cleanBuild uklanja vodece brojeve iz TOC-stavki (unicode-safe: `\w` bi pao na "Zaključak").
-    cleanBuild: () => { const s = cloneSpec(baselineSpec()); s.paragraphs = s.paragraphs.map((p) => /^\d+\.\s/.test(p.text) && p.text.includes('\t') ? { ...p, text: p.text.replace(/^\d+\.\s*/, '') } : p); return s; },
-    build: () => baselineSpec(),
+    // Retci rucnog sadrzaja ("1. Uvod<tab>1") nisu naslovi; mutacija dodaje pravi naslov bez stila.
+    cleanBuild: () => baselineSpec(),
+    build: () => { const s = cloneSpec(baselineSpec()); insAfter(s, /1\. Uvod/, line('2. Naslov bez stila', { bold: true })); return s; },
     expect: { checkId: 'structure.heading.word-styles', title: 'Uporaba Word stilova naslova', kind: 'status', outcome: 'not-pass' },
   },
   {

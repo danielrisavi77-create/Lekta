@@ -32,7 +32,6 @@ export function resultAnalysisKey(result: unknown): string {
   return key;
 }
 
-export type ResultsRenderer = 'legacy' | 'cockpit';
 export type ResultsCockpitAction =
   | { kind: 'preview'; findingId: string }
   | { kind: 'repair'; findingId: string }
@@ -74,7 +73,7 @@ export interface ResultsCockpitDesk {
    * zamjenjuje lijeni modul `../result-live/result-live` (jezicci, stranica rada, hrpa kartica,
    * traka stranica, ladica plana). Bez njega (testovi, stari pozivatelji) stol ostaje Z8.
    */
-  readonly live?: { readonly preview: unknown; readonly storedPages: unknown; readonly checks?: unknown; readonly analysisKey?: string };
+  readonly live?: { readonly preview: unknown; readonly storedPages: unknown; readonly checks?: unknown; readonly analysisKey?: string; readonly bezNaplate?: boolean };
 }
 
 export interface ResultsCockpitOptions {
@@ -297,12 +296,13 @@ function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = '', auth
   const udio = ocjena ? Math.max(0, Math.min(100, Math.round((ocjena.vrijednost / ocjena.od) * 100))) : 0;
   // Bez sluzbenih pravila u prstenu nema NIJEDNOG broja: i broj provjera bi se citao kao ocjena.
   const bez = sazetak.bezSluzbenihPravila === true;
+  const bezNatpis = sazetak.natpisBezOcjene ?? NEMA_SLUZBENIH_PRAVILA;
   const broj = ocjena ? ocjena.vrijednost : bez ? 'bez ocjene' : sazetak.provjerenoPravila;
   const pravila = `${sazetak.provjerenoPravila} ${pluralHr(sazetak.provjerenoPravila, ['pravilo', 'pravila', 'pravila'])}`;
   const opis = ocjena
     ? `Tehnička ocjena ${ocjena.vrijednost} od ${ocjena.od}`
-    : bez ? NEMA_SLUZBENIH_PRAVILA : `Provjereno ${pravila}, ovaj profil ne boduje`;
-  const natpis = ocjena ? 'tehnička ocjena / 100' : bez ? NEMA_SLUZBENIH_PRAVILA : `Provjereno ${pravila} · ovaj profil ne boduje`;
+    : bez ? bezNatpis : `Provjereno ${pravila}, ovaj profil ne boduje`;
+  const natpis = ocjena ? 'tehnička ocjena / 100' : bez ? bezNatpis : `Provjereno ${pravila} · ovaj profil ne boduje`;
   // PECAT SE NE CRTA KAD PREDLOZAK NEMA NATPIS ZA OVAJ TON: izmisljen natpis je gori od
   // izostanka pecata, jer H1 vec izrice presudu punim tekstom.
   const pecatNatpis = authoritative ? PECAT[tone] : undefined;
@@ -318,15 +318,6 @@ function verdictRingHtml(sazetak: FindingSummary, tone: string, marks = '', auth
     + pecat
     + marks
     + '</div>';
-}
-
-export function resultRendererFor(doc: Document): ResultsRenderer {
-  const search = doc.defaultView?.location.search ?? '';
-  const requested = new URLSearchParams(search).get('resultRenderer');
-  if (requested === 'legacy') return 'legacy';
-  const root = doc.documentElement.dataset.resultRenderer ?? doc.body?.dataset.resultRenderer;
-  if (root === 'cockpit' || root === 'v1') return 'cockpit';
-  return root === 'legacy' ? 'legacy' : 'cockpit';
 }
 
 export function renderResultsCockpit(mount: HTMLElement, model: VisualResultModel, options: ResultsCockpitOptions): void {

@@ -5,6 +5,7 @@ import type { RequiredSectionKind } from '../analysis/required-sections-structur
 import {
   ensureHeadingNumbering,
   ensureHeadingStyles,
+  headingStyleInfo,
   markTocFieldsDirty,
 } from './xml-patch.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
@@ -151,7 +152,7 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
     if (hasExistingLabel(parts.documentXml, section.label)) return { section, range: undefined };
     /**
      * ISTI indeksni prostor koji koristi analiza. `ranges` sadrzi samo body-level odlomke, a
-     * `paragraphIndex` broji SVE `<w:p>` (i celije tablica), pa je izravno indeksiranje od prve
+     * `paragraphIndex` broji i celije tablica i okvire, pa je izravno indeksiranje od prve
      * tablice nadalje gadjalo drugi odlomak. Vidi `rangesByParagraphIndex`.
      */
     const range = byIndex.get(section.insertionAnchor.paragraphIndex);
@@ -179,8 +180,12 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
     const anchorTextUnique = typeof anchorText === 'string' && anchorText.length > 0
       && textOccurrencesOf(normalizeAnchorText(anchorText)) === 1;
     if (!range) return { section, range: undefined, error: 'stale-anchor' as const };
-    const fingerprintOk = range.fingerprint === section.insertionAnchor.anchorFingerprint;
-    const textOk = anchorTextUnique && anchorTextOf(range.xml) === normalizeAnchorText(anchorText ?? '');
+    // Stariji klijent je brojao i udvojene okvire, pa iza okvira isti broj moze znaciti drugi odlomak. Otisak
+    // tada razlikuje samo odlomak bez istovjetnog blizanca; bez okvira dvojbe nema. Prazan nije sidro nikad.
+    const ownText = anchorTextOf(range.ownXml);
+    const fingerprintOk = ownText !== '' && range.fingerprint === section.insertionAnchor.anchorFingerprint
+      && (!range.shifted || ranges.filter((candidate) => candidate.fingerprint === range.fingerprint).length === 1);
+    const textOk = anchorTextUnique && ownText === normalizeAnchorText(anchorText ?? '');
     if (!fingerprintOk && !textOk) return { section, range: undefined, error: 'stale-anchor' as const };
     if (PROTECTED.test(range.xml)) return { section, range, error: 'unsupported-structure' as const };
     return { section, range };
@@ -221,7 +226,8 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
   for (const { target, offset } of placed.sort((a, b) => b.offset - a.offset || b.order - a.order)) {
     const s = target.section;
     if (s.commentText) { commentId += 1; commentNodes.push(commentXml(commentId, s.commentText)); }
-    let title = s.commentText ? commentRange(s.label, commentId, s.styleId ?? `Heading${s.headingLevel}`, true) : paragraph(s.label, s.styleId ?? `Heading${s.headingLevel}`, true);
+    const titleStyle = s.styleId ?? headingStyleInfo(parts.stylesXml, s.headingLevel).styleId;
+    let title = s.commentText ? commentRange(s.label, commentId, titleStyle, true) : paragraph(s.label, titleStyle, true);
     if (s.numbered) title = withNumbering(title, s.headingLevel, numId);
     const blocks = [title];
     if (s.statementText) blocks.push(paragraph(s.statementText));

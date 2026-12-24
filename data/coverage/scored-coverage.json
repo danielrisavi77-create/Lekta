@@ -1742,13 +1742,13 @@
     },
     {
       "profileId": "fpzg-doktorski-politologija",
-      "scoredMachineCheckable": 6,
-      "scoredTotal": 6,
-      "machineCheckable": 7,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 9,
       "advisory": 1,
-      "ratio": 0.8571428571428571,
+      "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fpzg-mes-master-thesis",
@@ -1782,13 +1782,13 @@
     },
     {
       "profileId": "fpzg-novinarstvo-zavrsni-av",
-      "scoredMachineCheckable": 1,
-      "scoredTotal": 1,
-      "machineCheckable": 1,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-07-02"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fpzg-novinarstvo-zavrsni-tekst",
@@ -5031,8 +5031,8 @@
       "lastVerified": "2026-12-20"
     }
   ],
-  "scoredMachineCheckable": 3910,
-  "scoredTotal": 4007,
+  "scoredMachineCheckable": 3913,
+  "scoredTotal": 4010,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

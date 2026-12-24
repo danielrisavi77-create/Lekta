@@ -49,7 +49,7 @@ NAPOMENA: Cijeli Primjer 5 (spojeni redci): Toki, M.; Proklin, M. Znacajke racun
 ## zavrsni  [str. 7] (derived)
 Otvori PDF: `data/sources/mev/mev.pdf#page=7`
 ```
-TEMPLATE: {authors} ({year}). {title}. Zavrsni rad. {place}, {institution}.
+TEMPLATE: {authors} ({year}). {title}. Završni rad. {place}, {institution}.
 QUOTE   : Dodatak 1.D Navođenje popisa literature   [grep: OK]
 IZVOR   : (nema worked-examplea; provjeri template rucno protiv pravila u PDF-u)
 NAPOMENA: Upute ne obraduju citiranje zavrsnih ili diplomskih radova. Predlozak je izveden iz oblika za knjigu: izdavac zamijenjen ustanovom, dodana oznaka vrste rada 'Zavrsni rad.'. Potvrditi ili oboriti pri verifikaciji.

@@ -2,19 +2,12 @@
   "schemaVersion": 1,
   "nazivnici": {
     "registriranihProfila": 500,
-    "ledgerRedaka": 529,
+    "ledgerRedaka": 528,
     "ledgerJedinstvenihProfila": 503,
     "objasnjenje": "Redaka je vise od profila jer profil s vise vrsta rada nosi po redak za svaku. Jedinstvenih profila u ledgeru je vise nego u registru jer ledger biljezi i retke koji nisu registrirani profili; oni su izdvojeni u `anomalije`."
   },
   "anomalije": {
     "rutaBezProfila": [
-      {
-        "unitId": "fpzg",
-        "workType": "final",
-        "programIds": [
-          "fpzg-ba-vvu"
-        ]
-      },
       {
         "unitId": "fpzg",
         "workType": "graduate",
@@ -41,7 +34,7 @@
       "trgovacko-pravo"
     ]
   },
-  "generatedAt": "2026-12-09T08:15:22.867Z",
-  "generatedFromCommit": "26f86d100de24d9c20b48e170597b4dc0af438aa",
+  "generatedAt": "2026-12-24T13:15:35.767Z",
+  "generatedFromCommit": "b4ea227db856119ed045ac450f8a8918071ff41d",
   "generator": "npm run status"
 }

@@ -17,7 +17,9 @@ describe('fakultetska matrica Repair Enginea', () => {
   it('stvarne DOCX uzorke ne prikazuje kao dokaz 100/100', () => {
     const report = buildFacultyMatrixReport();
     expect(report.summary.realDocxSampleCount).toBeGreaterThan(0);
-    expect(report.summary.realCorpusReviewCount).toBeGreaterThan(0);
+    // Do 2026-12-22 su svi bili `review`, jer umetnuti sadrzaj nije imao vezu na svoju provjeru pa nista
+    // nije bilo ciljano. `pass` je ishod jednog dokumenta, ne tvrdnja 100/100 (zadnja tvrdnja dolje).
+    expect(report.summary.realCorpusPassCount + report.summary.realCorpusReviewCount).toBeGreaterThan(0);
     // Do 2026-08-29 je ovdje stajalo `toBe(profileCount)`, cime je test PRIKOVAO kvar: matrica je
     // polje `syntheticClosedLoop` drzala na 'not-run' za svih 407 profila iako
     // `docs/generated/closed-loop.json` ima redak za svakoga. Sada se trazi obratno.

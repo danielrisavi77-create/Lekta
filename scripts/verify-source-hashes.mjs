@@ -35,7 +35,7 @@ function draftEntries() {
       const groups = data.profiles
         ? Object.entries(data.profiles)
         : [[data.profileId, data.entries ?? []]];
-      for (const [, entries] of groups) for (const e of entries ?? []) out.push(e);
+      for (const [profileId, entries] of groups) for (const e of entries ?? []) out.push({ ...e, profileId });
     }
   }
   return out;
@@ -63,13 +63,23 @@ function ruleIsScored(e) {
 
 /** Izvori koje BODOVANA pravila citaju; oni odlucuju o ocjeni pa se provjeravaju uvijek. */
 export function scoredSourceIds() {
-  const ids = new Set();
+  return new Set(scoredRulesBySource().keys());
+}
+
+/** Bodovana pravila po izvoru na kojem pocivaju; godisnji pregled iz ovoga javlja sto promjena pogadja. */
+export function scoredRulesBySource() {
+  const bySource = new Map();
   for (const e of draftEntries()) {
     if (!ruleIsScored(e)) continue;
-    if (e.sourceId) ids.add(e.sourceId);
-    for (const add of e.additionalSources ?? []) if (add.sourceId) ids.add(add.sourceId);
+    const uses = [{ sourceId: e.sourceId, quote: e.quote }, ...(e.additionalSources ?? [])];
+    for (const { sourceId, quote } of uses) {
+      if (!sourceId) continue;
+      const rules = bySource.get(sourceId) ?? [];
+      rules.push({ profileId: e.profileId, ruleId: e.ruleId, quote });
+      bySource.set(sourceId, rules);
+    }
   }
-  return ids;
+  return bySource;
 }
 
 /**

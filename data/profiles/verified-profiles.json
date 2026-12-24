@@ -518,6 +518,7 @@
       "productDecision": "Sintetički uzorci služe samo regresijskoj provjeri parsera i audita; ne dokazuju stvarni rad. Neću izmišljati PDF-audit brojače za smjer bez dostupnog stvarnog javnog uzorka."
     },
     "rules": {
+      "formatByMentor": true,
       "font": [
         "Times New Roman"
       ],
@@ -2096,6 +2097,7 @@
       "productDecision": "PDF preflight je plitak (A4 + razina iz naslovnice + dc:type). Radovi služe samo provjeri parsera i formata, nikada kao izvor pravila (CLAUDE.md). PDF-ovi se ne commitaju. sha256 NIJE reproducibilan: nsk.hr repozitoriji utiskuju jedinstveni watermark (~63 bajta u repu PDF-a) po preuzimanju, pa ponovni dohvat istog PID-a daje drukčiji hash. Zabilježeni sha256 je otisak konkretne preuzete kopije; stabilni identitet izvora je PID."
     },
     "rules": {
+      "checkPageNumberStartAtIntro": true,
       "font": [
         "Times New Roman"
       ],
@@ -51340,6 +51342,7 @@
       "requireToc": true,
       "requirePageNumbers": true,
       "requireA4": true,
+      "documentLanguage": "en",
       "recommendedCitation": "fpzg",
       "accessDate": true,
       "requiredSections": [
@@ -51433,6 +51436,10 @@
     ],
     "note": "Potvrđeni profil diplomskog (master) rada: tehničko oblikovanje, struktura, sadržaj i citiranje prema općim FPZG Uputama za pisanje akademskih radova, koje vrijede za sve akademske radove fakulteta, jednako kao i za ostale diplomske profile. Program potvrđuje Master’s Thesis i 18 ECTS. Točan opseg i jezik sažetka potvrditi u aktualnom MES syllabusu.",
     "sources": [
+      {
+        "title": "FPZG – Master of European Studies (program se u cijelosti izvodi na engleskom)",
+        "url": "https://www.fpzg.unizg.hr/en/study/graduate_study/master_of_european_studies"
+      },
       {
         "title": "FPZG – Studijski programi i službeni dokumenti",
         "url": "https://www.fpzg.unizg.hr/studiji"

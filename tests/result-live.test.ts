@@ -97,7 +97,7 @@ const OUTLOOK: RepairOutlookModel = {
 
 interface Montaza { mount: HTMLElement; akcije: Array<{ action: ResultsCockpitAction }> }
 
-async function montiraj(opts: { live?: boolean; stavke?: LiveStavka[]; r?: Record<string, unknown>; mount?: HTMLElement } = {}): Promise<Montaza> {
+async function montiraj(opts: { live?: boolean; bezNaplate?: boolean; stavke?: LiveStavka[]; r?: Record<string, unknown>; mount?: HTMLElement } = {}): Promise<Montaza> {
   const model = buildVisualResultModel(result(opts.r ?? {}));
   const mount = opts.mount ?? document.createElement('section');
   if (!mount.isConnected) document.body.append(mount);
@@ -110,7 +110,7 @@ async function montiraj(opts: { live?: boolean; stavke?: LiveStavka[]; r?: Recor
       items: deskItems(model.findings.document, []),
       planItems: opts.stavke ?? [STAVKA_MARGINE],
       mountDocument: async () => null,
-      ...(opts.live === false ? {} : { live: { preview: preview(), storedPages: 4 } }),
+      ...(opts.live === false ? {} : { live: { preview: preview(), storedPages: 4, bezNaplate: opts.bezNaplate } }),
     },
   });
   if (opts.live !== false) await vi.waitFor(() => expect(mount.dataset.rlReady).toBe('true'));
@@ -413,6 +413,12 @@ describe('Z34 prikaz: rezultat sve u jednom', () => {
     }
   });
 
+  it('beta bez naplate ne spominje cijenu u ladici', async () => {
+    await montiraj({ bezNaplate: true });
+    expect(ladicaEl().querySelector('[data-rl-tray-n]')?.textContent).toBe('1 zahvat');
+    expect(ladicaEl().textContent).not.toMatch(/cijen/i);
+  });
+
   it('ukljucivanje zahvata mijenja ladicu, ali ne ocjenu ni zeleni luk', async () => {
     document.documentElement.dataset.motion = 'reduce';
     const { mount } = await montiraj();
@@ -630,7 +636,7 @@ describe('Z34 Codex runda: kartica, mjesto i traka govore istinu', () => {
     ...extra,
   });
 
-  async function montirajRundu(extra: Record<string, unknown> = {}): Promise<HTMLElement> {
+  async function montirajRundu(extra: Record<string, unknown> = {}, stavka: LiveStavka = STAVKA_MARGINE): Promise<HTMLElement> {
     document.documentElement.dataset.motion = 'reduce';
     const r = runda(extra);
     const prvi = buildVisualResultModel(r);
@@ -645,7 +651,7 @@ describe('Z34 Codex runda: kartica, mjesto i traka govore istinu', () => {
     renderResultsCockpit(mount, model, {
       repairAvailable: true,
       repairOutlook: OUTLOOK,
-      desk: { items: deskItems(model.findings.document, []), planItems: [STAVKA_MARGINE], mountDocument: async () => null, live: { preview: preview(), storedPages: 4, checks } },
+      desk: { items: deskItems(model.findings.document, []), planItems: [stavka], mountDocument: async () => null, live: { preview: preview(), storedPages: 4, checks } },
     });
     await vi.waitFor(() => expect(mount.dataset.rlReady).toBe('true'));
     return mount;
@@ -679,12 +685,18 @@ describe('Z34 Codex runda: kartica, mjesto i traka govore istinu', () => {
     expect(s.querySelector('[data-rl-tab="Predaja"]')?.textContent).toBe('Predaja✓');
   });
 
+  it('zahvat koji trazi potvrdu ne obecava da automatika dopisuje sadrzaj', async () => {
+    const m = await montirajRundu({}, { ...STAVKA_MARGINE, requiresConfirmation: true });
+    idiNa(m, NASLOV_MARGINE);
+    expect(m.querySelector('[data-rl-uputa]')?.textContent).toContain('dopuni ovaj dio sam');
+  });
+
   it('R3: izmjereno bez ocekivanog ostaje vidljivo; kartica nosi citat pravila, izvor i uputu', async () => {
     const m = await montirajRundu();
     idiNa(m, '(Novak, 2022) nema zapis u literaturi');
     const novak = m.querySelector('[data-rl-card]')!;
     expect(novak.querySelector('[data-rl-izmjereno]'), 'Novak nema izmjereno').toBeNull();
-    expect(novak.querySelector('[data-rl-uputa]')?.textContent).toBe('Što napravitiOtvorite označeno mjesto i provjerite ga prema uputama.');
+    expect(novak.querySelector('[data-rl-uputa]')?.textContent).toBe('Što napravitiOtvori označeno mjesto i provjeri ga prema uputama.');
     idiNa(m, NASLOV_MARGINE);
     const k = m.querySelector('[data-rl-card]')!;
     expect(k.querySelector('[data-rl-izmjereno]')?.textContent).toContain('Desna margina 2,0 cm');
@@ -692,7 +704,7 @@ describe('Z34 Codex runda: kartica, mjesto i traka govore istinu', () => {
     expect(k.querySelector('.cockpit-finding__evidence p')?.textContent).toBe(CITAT);
     expect(k.querySelector('.cockpit-finding__evidence small')?.textContent).toBe('Pravilnik o završnom radu, str. 4');
     expect(k.querySelector<HTMLAnchorElement>('.cockpit-finding__source')?.getAttribute('href')).toBe('https://www.fpzg.unizg.hr/pravilnik.pdf');
-    expect(k.querySelector('[data-rl-uputa]')?.textContent).toBe('Što napravitiPokrenite automatski popravak, zatim ponovno provjerite dokument.');
+    expect(k.querySelector('[data-rl-uputa]')?.textContent).toBe('Što napravitiPokreni automatski popravak, zatim ponovno provjeri dokument.');
     document.body.innerHTML = '';
     // Izmjereno BEZ ocekivanog (nema citata): mjera se ne skriva.
     const bez = document.createElement('section');

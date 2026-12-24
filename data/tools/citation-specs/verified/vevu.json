@@ -38,6 +38,40 @@
   "bibliography": {
     "sort": "alphabetical"
   },
+  "noAuthor": {
+    "forms": {
+      "knjiga": {
+        "template": "{title}. ({year})[[ urednik: {editor}.]] {place}: {publisher}.",
+        "provenance": {
+          "kind": "rule-text",
+          "quoteRaw": "Naslov. (godina izdavanja) urednik: Prezime i ime. Mjesto izdavanja: Nakladnik.",
+          "sourcePage": "str. 12"
+        }
+      },
+      "clanak": {
+        "template": "{container} ({year}) {title}. {publisher}[[, {published}]][[, str. {pages}]].",
+        "provenance": {
+          "kind": "rule-text",
+          "quoteRaw": "Naslov novina (godina izdavanja) Naslov napisa: podnaslov. Nakladnik, datum, str. od-do.",
+          "sourcePage": "str. 12"
+        }
+      },
+      "mrezni": {
+        "template": "{title} ({year}). Dostupno na: {url} [{accessed}]",
+        "provenance": {
+          "kind": "rule-text",
+          "quoteRaw": "Naslov: podnaslov (godina izdanja). Dostupno na: URL [datum posjeta stranici]",
+          "sourcePage": "str. 13",
+          "note": "Bez godine isti predlozak daje oblik za mreznu stranicu: 'Naslov stranice. Dostupno na: URL adresa [datum posjeta stranici]'."
+        }
+      }
+    },
+    "provenance": {
+      "kind": "rule-text",
+      "quoteRaw": "kod knjiga koje nemaju podatak o autoru navodi se: Naslov. (godina izdavanja)",
+      "sourcePage": "str. 12"
+    }
+  },
   "sourceTypes": [
     {
       "type": "knjiga",
@@ -116,7 +150,7 @@
     },
     {
       "type": "zavrsni",
-      "template": "{authors} ({year}) {title} (zavrsni rad). {place}: {institution}.",
+      "template": "{authors} ({year}) {title} (završni rad). {place}: {institution}.",
       "requiredFields": [
         "authors",
         "title",

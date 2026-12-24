@@ -1,11 +1,9 @@
 import { extractBodyParagraphs } from './typography-structure.ts';
-import { anchorTextOfXml } from '../repair/anchor-text.ts';
+import { anchorTextOfXml, normalizeAnchorText } from '../repair/anchor-text.ts';
+import { enumerateAnalysisParagraphs } from '../repair/paragraph-enumeration.ts';
+import { hasTocEntryTail, hasTocLeader, matchPageTail } from '../repair/page-tail.ts';
 // L1 (DAN-1629): normalizacija i matcher aliasa zive u zajednickoj jezgri, jedan izvor za .docx analizu i jezgru.
 import { matchesAlias, normalize, normalizedWithoutLeadingNumber } from '../core/text.ts';
-
-// Lokalna kopija iz heading-structure.ts: taj modul uvozi bez .ts nastavka pa ga Edge (Deno)
-// funkcija repair-docx ne moze ucitati (build-gate check:edge, TS2307).
-const TOC_ENTRY_TAIL = /\t[.\s…]*\d+\s*$/;
 
 export type RequiredSectionKind =
   | 'summary-hr'
@@ -210,6 +208,14 @@ function labelAliases(kind: RequiredSectionKind, rules?: RequiredSectionRules, p
  * `stale-anchor`, dok je SAM primjenjivao 5 od 7. Tekst oba ta zahvata prezivi, pa je pouzdaniji
  * pokazatelj "je li ovo jos uvijek isti odlomak".
  */
+type BodyRange = ReturnType<typeof extractBodyParagraphs>[number];
+interface IndexedRange extends BodyRange {
+  /** XML odlomka bez okvira koje sidri: tekst koji analiza za taj odlomak cita. */
+  ownXml: string;
+  /** Stoji li ispred udvojeni okvir: tada starije brojanje istim brojem oznacava drugi odlomak. */
+  shifted: boolean;
+}
+
 /**
  * `paragraphIndex` iz analize -> raspon odlomka. JEDAN indeksni prostor umjesto dva.
  *
@@ -227,27 +233,20 @@ function labelAliases(kind: RequiredSectionKind, rules?: RequiredSectionRules, p
  * krivi raspon, pa se obvezni naslov umetne na krivo mjesto BEZ ijednog upozorenja. To je umetanje
  * vidljivog teksta u studentov rad, dakle najosjetljivija granica alata.
  *
- * Indeks se izvodi iz same pozicije: raspon nosi `start`, pa je njegov redni broj medju svim
- * `<w:p>` tocno onaj koji analiza koristi. Pozivatelj se ne mijenja.
+ * Indeks se izvodi iz same pozicije: raspon nosi `start`, a broji ga zajednicka enumeracija analize i
+ * popravka. Do 2026-12-24 su se ovdje brojale SVE oznake `<w:p`, i one iz `mc:Fallback` koje analiza
+ * preskace, pa je tekstualni okvir pomicao sidro: "Sazetak" se tiho umetao ispred zahvale umjesto
+ * ispred uvoda.
  */
-export function rangesByParagraphIndex(
-  documentXml: string,
-  ranges: ReturnType<typeof extractBodyParagraphs>,
-): Map<number, ReturnType<typeof extractBodyParagraphs>[number]> {
-  const opens = [...documentXml.matchAll(/<w:p\b[^>]*>/g)].map((match) => match.index ?? 0);
-  const byIndex = new Map<number, ReturnType<typeof extractBodyParagraphs>[number]>();
-  let cursor = 0;
-  for (const range of ranges) {
-    while (cursor < opens.length && opens[cursor] < range.start) cursor += 1;
-    byIndex.set(cursor + 1, range);
-  }
+export function rangesByParagraphIndex(documentXml: string, ranges: readonly BodyRange[]): Map<number, IndexedRange> {
+  const byStart = new Map(ranges.map((range) => [range.start, range]));
+  const byIndex = new Map<number, IndexedRange>();
+  enumerateAnalysisParagraphs(documentXml).forEach((paragraph, i) => {
+    const range = byStart.get(paragraph.start);
+    if (range) byIndex.set(i + 1, { ...range, ownXml: paragraph.ownXml, shifted: paragraph.rawIndex !== i + 1 });
+  });
   return byIndex;
 }
-
-/** Vodilica sadrzaja: tri ili vise tocaka ili trotocki, pa najvise broj stranice do kraja. */
-const TOC_LEADER = /[.…]{3,}[\s.…]*\d{0,4}\s*$/u;
-/** "Naslov 3": tekst sa slovom, razmak i broj stranice na kraju (oblik nakon zamjene tabulatora). */
-const TOC_PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
 
 /**
  * Indeksi odlomaka koji su STAVKE SADRZAJA, rucnog ili Wordova polja. Takav odlomak nije naslov
@@ -261,7 +260,7 @@ const TOC_PAGE_TAIL = /^(.*\p{L}.*?)\s+\d{1,4}\s*$/u;
  *
  * Razredi:
  *   - Wordov stil stavke sadrzaja (`TOC1` ... `TOC9`);
- *   - tabulator pa broj stranice (`TOC_ENTRY_TAIL`; parser emitira `\t` za `<w:tab/>`);
+ *   - tabulator pa broj stranice (`hasTocEntryTail`; parser emitira `\t` za `<w:tab/>`);
  *   - vodilica od tocaka;
  *   - "Naslov 3" kad isti naslov (bez vodece numeracije) postoji kao zaseban odlomak. To je oblik
  *     nakon sto `croatian-typography-fixer` tabulator pretvori u razmak, pa bez ovoga drugi prolaz
@@ -277,20 +276,34 @@ export function tocEntryParagraphIndices(paragraphs: readonly ParagraphLike[], x
   const out = new Set<number>();
   for (const paragraph of paragraphs) {
     const text = paragraph.text;
-    if (/<w:pStyle\b[^>]*w:val=["']TOC[1-9]["']/i.test(xmlOf(paragraph.index)) || TOC_ENTRY_TAIL.test(text) || TOC_LEADER.test(text)) { out.add(paragraph.index); continue; }
+    if (/<w:pStyle\b[^>]*w:val=["']TOC[1-9]["']/i.test(xmlOf(paragraph.index)) || hasTocEntryTail(text) || hasTocLeader(text)) { out.add(paragraph.index); continue; }
     // Odlomak s razinom ili stilom naslova je naslov, ne stavka: "Sažetak" i "Sažetak 3" kao dva
     // naslova moraju ostati DVOJBA (test "pregazena oznaka ne smije ugasiti zastitu ...").
     if (typeof paragraph.headingLevel === 'number' && paragraph.headingLevel >= 1) continue;
     if (/<w:pStyle\b[^>]*w:val=["'](?:Heading|Naslov)[1-9]["']/i.test(xmlOf(paragraph.index))) continue;
-    const tail = text.match(TOC_PAGE_TAIL);
+    const tail = matchPageTail(text);
     if (tail && keys.has(normalizedWithoutLeadingNumber(tail[1]))) out.add(paragraph.index);
   }
   return out;
 }
 
-function findAnchor(neighbor: { index: number; position: 'before' | 'after' } | undefined, index: number, paragraphs: ParagraphLike[], byIndex: Map<number, ReturnType<typeof extractBodyParagraphs>[number]>, tocEntries: ReadonlySet<number>, atEnd: boolean): RequiredSectionCandidate['insertionAnchor'] | undefined {
-  const neighborRange = neighbor === undefined ? undefined : byIndex.get(neighbor.index);
-  if (neighbor !== undefined && neighborRange) return { paragraphIndex: neighbor.index, anchorFingerprint: neighborRange.fingerprint, anchorText: anchorTextOfXml(neighborRange.xml), position: neighbor.position };
+interface NamedPlace { index: number; position: 'before' | 'after' }
+
+function findAnchor(named: readonly NamedPlace[], paragraphs: ParagraphLike[], byIndex: ReadonlyMap<number, IndexedRange>, tocEntries: ReadonlySet<number>, atEnd: boolean): RequiredSectionCandidate['insertionAnchor'] | undefined {
+  /**
+   * Sidro ne smije potvrdjivati samo sebe: otisak i tekst citaju se iz XML-a, a mjesto je odabrano po
+   * tekstu koji je vidjela ANALIZA. Kad se ta dva teksta razilaze, raspon nije taj odlomak.
+   */
+  const anchorAt = (paragraph: ParagraphLike | undefined, position: 'before' | 'after') => {
+    const range = paragraph && byIndex.get(paragraph.index);
+    if (!range) return undefined;
+    const anchorText = anchorTextOfXml(range.ownXml);
+    if (!anchorText || anchorText !== normalizeAnchorText(paragraph.text)) return undefined;
+    return { paragraphIndex: paragraph.index, anchorFingerprint: range.fingerprint, anchorText, position };
+  };
+  // Imenovano mjesto (susjed po redu profila, pa uvod) mijenja samo drugo imenovano mjesto. Kad nijedno
+  // nije dokazano (npr. uvod u content controlu), "prvi sljedeci odlomak" umetnuo bi dio usred uvoda.
+  if (named.length) return named.map((place) => anchorAt(paragraphs.find((p) => p.index === place.index), place.position)).find((anchor) => anchor);
   /**
    * Sidro bez teksta se NE proizvodi.
    *
@@ -304,13 +317,40 @@ function findAnchor(neighbor: { index: number; position: 'before' | 'after' } | 
    * slucaja `anchorText: ""`.
    */
   // Stavka sadrzaja nije sidro ni kao zadnja mogucnost (vidi `tocEntryParagraphIndices`).
-  const hasText = (candidate: ParagraphLike): boolean => !tocEntries.has(candidate.index) && anchorTextOfXml(byIndex.get(candidate.index)?.xml ?? '').length > 0;
-  const backward = [...paragraphs].reverse().find((p) => hasText(p));
-  // Kraj rada: iza zadnjeg odlomka s tekstom. "Ispred zadnjeg" je umetao priloge ispred zadnjeg zapisa literature.
-  const forward = atEnd ? undefined : paragraphs.find((p) => p.index >= index && hasText(p));
-  const fallback = forward ?? backward;
-  const range = fallback ? byIndex.get(fallback.index) : undefined;
-  return range ? { paragraphIndex: fallback!.index, anchorFingerprint: range.fingerprint, anchorText: anchorTextOfXml(range.xml), position: forward ? 'before' : 'after' } : undefined;
+  const hasText = (candidate: ParagraphLike): boolean => !tocEntries.has(candidate.index) && anchorAt(candidate, 'before') !== undefined;
+  // Zadnja mogucnost postoji samo za priloge: idu na kraj rada, iza zadnjeg odlomka s tekstom. Ostalim je
+  // dijelovima do 2026-12-24 sidro bio "zadnji odlomak", pa je "Abstract" u radu bez uvoda isao ispred
+  // zadnjeg zapisa literature. Bez imenovanog mjesta ne umece se nista.
+  return atEnd ? anchorAt([...paragraphs].reverse().find((p) => hasText(p)), 'after') : undefined;
+}
+
+/** Cijeli tekst naslova uvoda: "Uvod", "1. UVOD", "I. Uvod", "Introduction". "2.1. Uvod" je potpoglavlje. */
+const INTRO_TITLE = /^(?:(?:poglavlje|chapter|dio|part) )?(?:(?:\d+|[ivxlcdm]+|[a-z]) )?(?:uvod|introduction)$/;
+const TOC_TITLE = /^(?:sadrzaj|contents|table of contents)$/;
+export const NO_PLACE = 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
+export const MANY_INTROS = 'u radu je više naslova „Uvod”, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno';
+
+/**
+ * Naslov ispred kojeg smiju doci prednji dijelovi rada, ili razlog zasto ga nema.
+ *
+ * Do 2026-12-24 uvod je bio prvi odlomak s rijeci "uvod" bilo gdje u tekstu: naslov rada "Uvod u
+ * politologiju", recenica ili zapis literature. Sada vrijedi samo naslov kojem je to CIJELI tekst.
+ * "Uvod u problematiku" dokazuje polozaj: jedini takav naslov prve razine, ispred kojeg iza jedinog
+ * "Sadrzaja" stoje najvise vec pronadjeni obvezni dijelovi, a isti tekst ne stoji i na naslovnici.
+ */
+function introPlace(paragraphs: readonly ParagraphLike[], tocEntries: ReadonlySet<number>, levelOf: (p: ParagraphLike) => number | null, found: ReadonlySet<number>): { index: number } | { reason: string } {
+  const body = paragraphs.filter((p) => !tocEntries.has(p.index));
+  const titles = body.filter((p) => INTRO_TITLE.test(normalize(p.text)));
+  const levels = titles.map((p) => levelOf(p) ?? Infinity);
+  const top = titles.filter((_, i) => levels[i] === Math.min(...levels));
+  if (top.length === 1) return { index: top[0].index };
+  if (top.length > 1) return { reason: MANY_INTROS };
+  const contents = body.filter((p) => TOC_TITLE.test(normalizedWithoutLeadingNumber(p.text)));
+  if (contents.length !== 1) return { reason: NO_PLACE };
+  const first = body.find((p) => p.index > contents[0].index && levelOf(p) !== null && !found.has(p.index));
+  const opens = first !== undefined && levelOf(first) === 1 && /^(?:uvod|introduction) /.test(normalizedWithoutLeadingNumber(first.text))
+    && body.filter((p) => normalizedWithoutLeadingNumber(p.text) === normalizedWithoutLeadingNumber(first.text)).length === 1;
+  return opens ? { index: first.index } : { reason: NO_PLACE };
 }
 
 /**
@@ -380,8 +420,8 @@ export function analyzeRequiredSectionsStructure(input: {
   const profileMap = new Map((input.profileRequiredSections ?? []).map((x) => [kindForKey(x.key ?? x.label) ?? kindForKey(x.label), x]));
   const order = input.rules?.order?.length ? input.rules.order : defaultOrder(input.profileRequiredSections);
   const byIndex = rangesByParagraphIndex(input.documentXml, ranges);
-  const tocEntries = tocEntryParagraphIndices(paragraphs, (index) => byIndex.get(index)?.xml ?? '');
-  const headings = paragraphs.filter((p) => !tocEntries.has(p.index) && isHeading(byIndex.get(p.index)?.xml ?? '', p));
+  const tocEntries = tocEntryParagraphIndices(paragraphs, (index) => byIndex.get(index)?.ownXml ?? '');
+  const headings = paragraphs.filter((p) => !tocEntries.has(p.index) && isHeading(byIndex.get(p.index)?.ownXml ?? '', p));
   const foundKinds = new Map<RequiredSectionKind, number>();
   const warnings: string[] = [];
   const skipped: RequiredSectionsStructure['skipped'] = [];
@@ -392,6 +432,12 @@ export function analyzeRequiredSectionsStructure(input: {
     if (matches.length === 1) foundKinds.set(kind, matches[0].index);
     else if (matches.length > 1) warnings.push(`${BUILTIN[kind].label}: pronađeno je više mogućih naslova`);
   }
+  const levelOf = (p: ParagraphLike): number | null => {
+    if (typeof p.headingLevel === 'number' && p.headingLevel >= 1) return p.headingLevel;
+    const style = byIndex.get(p.index)?.ownXml.match(/<w:pStyle\b[^>]*w:val=["'](?:Heading|Naslov)([1-9])["']/i);
+    return style ? Number(style[1]) : null;
+  };
+  const intro = introPlace(paragraphs, tocEntries, levelOf, new Set(foundKinds.values()));
   const candidates: RequiredSectionCandidate[] = [];
   for (const kind of order) {
     const profile = profileMap.get(kind);
@@ -409,9 +455,11 @@ export function analyzeRequiredSectionsStructure(input: {
     const evidence: string[] = present ? ['pronađen je jedinstveni naslov ili postojeća struktura'] : ['dio nije pronađen među body-level naslovima'];
     const candidateWarnings: string[] = [];
     if (!present) {
-      const anchorIndex = kind === 'appendices' ? (paragraphs.at(-1)?.index ?? 1) : (paragraphs.find((p) => !tocEntries.has(p.index) && /\b(?:uvod|introduction)\b/i.test(normalize(p.text)))?.index ?? paragraphs.at(-1)?.index ?? 1);
-      insertionAnchor = findAnchor(orderNeighbor(kind, order, foundKinds), anchorIndex, paragraphs, byIndex, tocEntries, kind === 'appendices');
-      if (!insertionAnchor) { confidence = 'low'; candidateWarnings.push('nije pronađeno sigurno body-level sidro za umetanje'); }
+      const atEnd = kind === 'appendices';
+      const neighbor = orderNeighbor(kind, order, foundKinds);
+      const named: NamedPlace[] = [...(neighbor ? [neighbor] : []), ...(!atEnd && 'index' in intro ? [{ index: intro.index, position: 'before' as const }] : [])];
+      insertionAnchor = findAnchor(named, paragraphs, byIndex, tocEntries, atEnd);
+      if (!insertionAnchor) { confidence = 'low'; candidateWarnings.push(!atEnd && !named.length && 'reason' in intro ? intro.reason : 'nije pronađeno sigurno body-level sidro za umetanje'); }
       /**
        * Upozorenje se pise UGRADJENOM oznakom (`BUILTIN[kind].label`), a ovdje je `label`
        * EFEKTIVNA (profil ju smije pregaziti preko `rules.labels`). Kad se razlikuju, zastita od

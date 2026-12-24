@@ -67,36 +67,6 @@
       }
     },
     {
-      "id": "fpzg-ba-vvu",
-      "officialInstitutionId": null,
-      "componentId": "fpzg",
-      "officialProgramCode": null,
-      "name": "Sveučilišni prijediplomski studij Vojno vođenje i upravljanje",
-      "level": "prijediplomski",
-      "track": null,
-      "language": null,
-      "deliveryMode": null,
-      "jointPartner": "nije zabiljezen",
-      "subjectCount": null,
-      "academicYear": null,
-      "ruleVersion": null,
-      "status": "active",
-      "expectedWorkTypes": [
-        "final"
-      ],
-      "expectedProfileIds": [],
-      "unsupportedReason": "external-institution",
-      "provenance": {
-        "kind": "faculty-page",
-        "sourceId": null,
-        "sourceUrl": "https://www.fpzg.unizg.hr/studiji",
-        "sourcePage": null,
-        "snapshotHash": null,
-        "verifiedAt": "2026-06-29",
-        "note": "FPZG je izvoditelj, a studij se izvodi na Hrvatskom vojnom učilištu; pravila završetka treba razgraničiti između ustanova."
-      }
-    },
-    {
       "id": "fpzg-joint-se",
       "officialInstitutionId": null,
       "componentId": "fpzg",
