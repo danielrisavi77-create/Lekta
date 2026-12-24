@@ -212,6 +212,8 @@ type BodyRange = ReturnType<typeof extractBodyParagraphs>[number];
 interface IndexedRange extends BodyRange {
   /** XML odlomka bez okvira koje sidri: tekst koji analiza za taj odlomak cita. */
   ownXml: string;
+  /** Stoji li ispred udvojeni okvir: tada starije brojanje istim brojem oznacava drugi odlomak. */
+  shifted: boolean;
 }
 
 /**
@@ -241,7 +243,7 @@ export function rangesByParagraphIndex(documentXml: string, ranges: readonly Bod
   const byIndex = new Map<number, IndexedRange>();
   enumerateAnalysisParagraphs(documentXml).forEach((paragraph, i) => {
     const range = byStart.get(paragraph.start);
-    if (range) byIndex.set(i + 1, { ...range, ownXml: paragraph.ownXml });
+    if (range) byIndex.set(i + 1, { ...range, ownXml: paragraph.ownXml, shifted: paragraph.rawIndex !== i + 1 });
   });
   return byIndex;
 }

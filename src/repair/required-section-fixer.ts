@@ -180,11 +180,11 @@ export function requiredSectionFixer(parts: DocxXmlParts, params: RequiredSectio
     const anchorTextUnique = typeof anchorText === 'string' && anchorText.length > 0
       && textOccurrencesOf(normalizeAnchorText(anchorText)) === 1;
     if (!range) return { section, range: undefined, error: 'stale-anchor' as const };
-    // Prazan odlomak i odlomak s istovjetnim blizancem otisak ne razlikuje: isti bi otisak potvrdio i krivi
-    // indeks (npr. zahtjev starijeg klijenta koji je brojao i udvojene okvire).
+    // Stariji klijent je brojao i udvojene okvire, pa iza okvira isti broj moze znaciti drugi odlomak. Otisak
+    // tada razlikuje samo odlomak bez istovjetnog blizanca; bez okvira dvojbe nema. Prazan nije sidro nikad.
     const ownText = anchorTextOf(range.ownXml);
     const fingerprintOk = ownText !== '' && range.fingerprint === section.insertionAnchor.anchorFingerprint
-      && ranges.filter((candidate) => candidate.fingerprint === range.fingerprint).length === 1;
+      && (!range.shifted || ranges.filter((candidate) => candidate.fingerprint === range.fingerprint).length === 1);
     const textOk = anchorTextUnique && ownText === normalizeAnchorText(anchorText ?? '');
     if (!fingerprintOk && !textOk) return { section, range: undefined, error: 'stale-anchor' as const };
     if (PROTECTED.test(range.xml)) return { section, range, error: 'unsupported-structure' as const };
