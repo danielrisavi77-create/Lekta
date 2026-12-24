@@ -3,10 +3,10 @@
  * okvira" i "16 okvira", ili "stup visine 2 m" i "isti stup visine 2,5 m") s razlicitim
  * vrijednostima na razlicitim mjestima u tekstu. Domena rada (celik/elektro/strojarstvo/it) se
  * detektira iz sadrzaja (src/analysis/domains.ts), s generickim fallbackom kad se ne prepozna
- * specifican inzenjerski domen. Cist, bez DOM-a, bez mreze, testabilan, kao submission-lint.ts.
+ * specifican inzenjerski domen. Brojke o istrazivanju koje vrijede za sve struke (uzorak, intervjui,
+ * razdoblje, udjeli, zbroj) izvlaci numeric-study-claims.ts. Cist, bez DOM-a, bez mreze, testabilan, kao submission-lint.ts.
  *
- * Rezultat ide u `details.numericConsistency`; golden-normalize ga NE snapshota pa golden ostaje
- * netaknut (vidi submission-lint.ts:4 - isti mehanizam).
+ * Rezultat ide u `details.numericConsistency`; tekst za studenta slaze numeric-consistency-labels.ts.
  *
  * POSTENO: svaki nalaz je KANDIDAT za rucnu provjeru, ne presuda - razlika moze biti vec
  * obrazlozena u tekstu (npr. "razlika dolazi od kasnije izmjene projekta"). Ne ulazi u ocjenu.
@@ -15,8 +15,11 @@
  *  - jednoslovna jedinica 's' (sekunde) moze kolidirati s hrvatskim prijedlogom "s"/"sa" odmah
  *    iza broja (npr. "5 s time povezanih pogresaka") - takvi nalazi su niske pouzdanosti.
  *  - recenicni splitter je lagana heuristika (kao i drugi lint moduli u repou), ne pravi NLP.
+ *  - u radovima s anketom ili ispitanicima postoci se ne usporedjuju po pojmu (svako pitanje ima
+ *    svoj udio), a osobe, upitnike, tablice i slike broji samo numeric-study-claims.ts.
  */
 import { DOMAINS, NUMBER_UNIT_RE, detectDomain, genericFallbackKeywords, type DomainId, type DomainScore } from '../analysis/domains';
+import { analyzeStudyClaims, splitStudySentences } from './numeric-study-claims';
 
 export interface NumericConsistencyParagraph {
   index: number;
@@ -39,6 +42,10 @@ export interface NumericConflictCandidate {
   unit: string;
   values: string[];
   occurrences: NumericOccurrence[];
+  /** Provjera o istrazivanju (uzorak, intervjui, razdoblje, udio, zbroj); samo se te prikazuju. */
+  study?: boolean;
+  /** Skupina kako stoji u radu ("medicinskih sestara"), kad je nalaz o velicini uzorka. */
+  subject?: string;
 }
 
 export interface NumericConsistencyResult {
@@ -66,12 +73,9 @@ function parseHrNumber(value: string): number {
   return parseFloat(value.replace(',', '.'));
 }
 
-/** Grubo cijepanje na recenice bez lookbehind (kao src/audits/register.ts): namjerno bez zastite
- * kratica jer je krivo prerano-prekinuta "recenica" ovdje bezopasna (najgore izgubi par, ne stvori
- * lazni sukob), dok bi rucno pisana zastita kratica dodala rizik bez stvarne koristi ovdje. */
-function splitSentences(text: string): string[] {
-  return (text.match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter(Boolean);
-}
+/** Rijeci koje generickom brojanju "N <pojam>" daju samo lazne sukobe: osobe su cesto podskupovi,
+ * a upitnici, tablice, slike i stranice nisu mjera o kojoj rad tvrdi jednu vrijednost. */
+const NOT_A_MEASURE_RE = /^(?:ispitani|sudioni|anketiran|student|učeni|pacijen|upitni[kc]|intervju|tablic|slik[aeu]|stranic|član[ak]|godin)/iu;
 
 interface RawMatch {
   keyword: string;
@@ -89,12 +93,17 @@ export function analyzeNumericConsistency(input: NumericConsistencyInput): Numer
   const { domain, label, scores } = detectDomain(fullText);
   const domainDef = DOMAINS.find((d) => d.id === domain) ?? null;
   const genericKeywordsUsed = domain === 'generic' ? genericFallbackKeywords(fullText) : [];
-  const activeKeywords = domain === 'generic' ? genericKeywordsUsed : (domainDef?.keywords ?? []);
+  const activeKeywords = (domain === 'generic' ? genericKeywordsUsed : (domainDef?.keywords ?? [])).filter(
+    (kw) => !NOT_A_MEASURE_RE.test(kw),
+  );
+  const surveyPaper = (fullText.match(/ispitani|sudioni|anket|upitni[kc]/giu)?.length ?? 0) >= 2;
 
   const raw: RawMatch[] = [];
   if (activeKeywords.length) {
     for (const p of paragraphs) {
-      for (const sentence of splitSentences(p.text || '')) {
+      for (const rawSentence of splitStudySentences(p.text || '')) {
+        // "1.200" i "1200" su isti broj.
+        const sentence = rawSentence.replace(/(\d)\.(?=\d{3}(?!\d))/g, '$1');
         const norm = sentence.toLocaleLowerCase('hr');
         const present = activeKeywords.filter((kw) => norm.includes(kw.toLocaleLowerCase('hr')));
         if (!present.length) continue;
@@ -103,6 +112,7 @@ export function analyzeNumericConsistency(input: NumericConsistencyInput): Numer
         NUMBER_UNIT_RE.lastIndex = 0;
         let m: RegExpExecArray | null;
         while ((m = NUMBER_UNIT_RE.exec(sentence))) {
+          if (surveyPaper && m[2] === '%') continue;
           for (const kw of present) {
             raw.push({ keyword: kw, unit: m[2], value: m[1], numeric: parseHrNumber(m[1]), paragraphIndex: p.index, excerpt: snip(sentence) });
           }
@@ -114,6 +124,7 @@ export function analyzeNumericConsistency(input: NumericConsistencyInput): Numer
           const countRe = new RegExp(`(\\d+(?:,\\d+)?)\\s+${escapeRegExp(kw)}[\\p{L}]*`, 'giu');
           let cm: RegExpExecArray | null;
           while ((cm = countRe.exec(sentence))) {
+            if (NOT_A_MEASURE_RE.test(cm[0].replace(/^[\d,]+\s+/, ''))) continue;
             raw.push({ keyword: kw, unit: 'kom.', value: cm[1], numeric: parseHrNumber(cm[1]), paragraphIndex: p.index, excerpt: snip(cm[0]) });
           }
         }
@@ -148,6 +159,8 @@ export function analyzeNumericConsistency(input: NumericConsistencyInput): Numer
       occurrences: occs.map((o) => ({ paragraphIndex: o.paragraphIndex, value: o.value, excerpt: o.excerpt })),
     });
   }
+  const study = analyzeStudyClaims(paragraphs, snip);
+  conflicts.push(...study.conflicts);
   conflicts.sort((a, b) => (a.occurrences[0]?.paragraphIndex ?? 0) - (b.occurrences[0]?.paragraphIndex ?? 0));
 
   return {
@@ -156,7 +169,7 @@ export function analyzeNumericConsistency(input: NumericConsistencyInput): Numer
     domainLabel: label,
     domainScores: scores,
     genericKeywordsUsed,
-    totalMatches: raw.length,
+    totalMatches: raw.length + study.totalMatches,
     conflicts,
     summary: {
       total: conflicts.length,
