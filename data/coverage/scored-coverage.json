@@ -671,6 +671,26 @@
       "lastVerified": "2026-12-09"
     },
     {
+      "profileId": "efzg-integrirani-diplomski",
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 15,
+      "advisory": 1,
+      "ratio": 0.9333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 12,
+      "machineCheckable": 13,
+      "advisory": 1,
+      "ratio": 0.9230769230769231,
+      "state": "scored",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "profileId": "efzg-seminarski",
       "scoredMachineCheckable": 10,
       "scoredTotal": 10,
@@ -5051,8 +5071,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 3921,
-  "scoredTotal": 4018,
+  "scoredMachineCheckable": 3947,
+  "scoredTotal": 4044,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

@@ -9898,5 +9898,29 @@
       "graduate"
     ],
     "status": "partial"
+  },
+  {
+    "id": "efzg-integrirani-diplomski",
+    "unitId": "efzg",
+    "programs": [
+      "Integrirani prijediplomski i diplomski studij Ekonomija",
+      "Integrirani prijediplomski i diplomski studij Poslovna ekonomija"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "efzg-integrirani-seminarski",
+    "unitId": "efzg",
+    "programs": [
+      "Integrirani prijediplomski i diplomski studij Ekonomija",
+      "Integrirani prijediplomski i diplomski studij Poslovna ekonomija"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
   }
 ]

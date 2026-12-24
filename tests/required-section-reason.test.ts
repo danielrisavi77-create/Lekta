@@ -21,7 +21,7 @@ const BEZ_UVODA = ['Rasprava', 'Tijelo izmisljenog rada dovoljne duljine, sa zav
 const S_UVODOM = ['Uvod', ...BEZ_UVODA];
 
 /** Isti put kao u aplikaciji: repair unosi stizu uz pravila, slaganje profila, analiza, ponuda, prikaz. */
-async function shown(id: string, texts: string[], offered?: false) {
+async function shown(id: string, texts: string[], without: readonly ('sectionInsertOffered' | 'sectionPlaces')[] = []) {
   const { profile: row, repairEntries } = served.profiles[id];
   const rules = row.rules as Record<string, unknown>;
   const workType = String((row.workTypes as string[])[0]);
@@ -29,7 +29,7 @@ async function shown(id: string, texts: string[], offered?: false) {
     ...composeAnalysisProfile({ definition: { id, rules }, unitId: String(row.unitId), workType, citationStyle: String(rules.recommendedCitation || 'fpzg') }),
     definitionId: id, selection: { workType }, statusKey: row.status, verified: row.status === 'verified',
   };
-  if (offered === false) delete profile.sectionInsertOffered;
+  for (const key of without) delete profile[key];
   const bytes = buildDocx({ paragraphs: texts.map((text) => ({ text })) });
   const result = await analyzeFixture(new File([Uint8Array.from(bytes)], 'rad.docx'), { profileId: id, profile });
   const all = buildAllRepairableItems({ result, profile, entries: repairEntries as RuleEntry[], includeNonViolated: true });
@@ -46,8 +46,9 @@ describe('Razlog zasto se obvezni dio ne nudi', () => {
   });
 
   it('rad bez uvoda pokazuje razlog u kartici i u popisu rucnih stavki, a bodovi ostaju isti', async () => {
-    const now = await shown(FPZG, BEZ_UVODA);
-    const before = await shown(FPZG, BEZ_UVODA, false);
+    // Bez zapisa o mjestu vrijedi samo uvod. Danas ovakav dio nema nijedan zivi profil, pa se zapis ovdje mice.
+    const now = await shown(FPZG, BEZ_UVODA, ['sectionPlaces']);
+    const before = await shown(FPZG, BEZ_UVODA, ['sectionPlaces', 'sectionInsertOffered']);
     expect(availableSections(now.items)).toBe(0);
     expect(now.card).toBe(`${before.card} Naslove „sažetak / abstract” i „ključne riječi / keywords” popravak ne umeće: `
       + 'u radu nije prepoznat naslov „Uvod” ni susjedni obvezni dio, pa mjesto umetanja nije sigurno. Dodaj ih ručno.');
@@ -56,10 +57,16 @@ describe('Razlog zasto se obvezni dio ne nudi', () => {
     expect(points(now)).toEqual(points(before));
   });
 
+  it('kad upute traze kraj rada, rad bez uvoda dobiva ponudu, pa razloga nema', async () => {
+    const live = await shown(FPZG, BEZ_UVODA);
+    expect(availableSections(live.items)).toBe(2);
+    expect(live.card).toBe((await shown(FPZG, BEZ_UVODA, ['sectionInsertOffered'])).card);
+  });
+
   it('rad s uvodom i profil bez umetanja zadrzavaju danasnji tekst', async () => {
     const intro = await shown(FPZG, S_UVODOM);
     expect(availableSections(intro.items)).toBe(2);
-    expect(intro.card).toBe((await shown(FPZG, S_UVODOM, false)).card);
+    expect(intro.card).toBe((await shown(FPZG, S_UVODOM, ['sectionInsertOffered'])).card);
     expect(intro.card).not.toContain('popravak ne umeće');
     const fsb = await shown('fsb-zavrsni', BEZ_UVODA);
     expect(fsb.card).not.toContain('popravak ne umeće');

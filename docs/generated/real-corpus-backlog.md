@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **497/502**.
+Ukupno profila bez uzorka: **499/504**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -73,6 +73,8 @@ Ukupno profila bez uzorka: **497/502**.
 - **efzg-specijalisticki** — 6 ponudjenih opcija
 - **efzg-strucni-racunovodstvo** — 6 ponudjenih opcija
 - **efzg-zavrsni** — 6 ponudjenih opcija
+- **efzg-integrirani-diplomski** — 5 ponudjenih opcija
+- **efzg-integrirani-seminarski** — 5 ponudjenih opcija
 - **efzg-doktorski** — 4 ponudjenih opcija
 
 ## Fakultet agrobiotehničkih znanosti Osijek (fazos)
