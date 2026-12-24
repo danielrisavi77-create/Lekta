@@ -232,11 +232,18 @@ odlomak iza udvojenog okvira, jer se ne zna kojim je brojanjem nastao. Gard:
 `tests/gate-mutations-repair-naslovi-enumeracija.test.ts`. Na samom corpus-0052 i u Wordu NIJE
 provjereno (rad nije dostupan u oblaku). Nijedna fixtura u `tests/fixtures/docx` nema `mc:Fallback`.
 
+**Obvezni dijelovi (`required-section-fixer`): zatvoreno u kodu 2026-12-24.** Bilo je TIHO KRIVO MJESTO:
+uz jedan okvir ispred zahvale "Sazetak" se umetao ispred zahvale umjesto ispred "Uvod", bez upozorenja,
+jer se sidro racunalo iz istog krivog odlomka i samo se potvrdilo. Sada `rangesByParagraphIndex` broji
+zajednickom enumeracijom, a sidro nastaje samo kad se tekst odlomka u XML-u slaze s tekstom koji je vidjela
+analiza. Uvod koji nije dokaziv (u content controlu ili samo u okviru) vise se ne zamjenjuje "prvim
+sljedecim odlomkom": ne nudi se nista, uz upozorenje "nije pronadeno sigurno body-level sidro". Popravak
+otisak prihvaca samo za odlomak s tekstom i bez istovjetnog blizanca, pa i zahtjev starijeg klijenta pada
+kao `stale-anchor`. Gard: `tests/repair-required-section-box.test.ts`, mutacije u
+`tests/gate-mutations-repair-okvir-umetanje.test.ts`. U Wordu i na stvarnim radovima NIJE provjereno.
+
 **Isti korijen na drugim mjestima (OTVORENO, izmjereno istom sondom, nitko ne drzi):**
 
-    required-section-fixer      TIHO KRIVO MJESTO. `rangesByParagraphIndex` broji i `mc:Fallback`, a
-                                `p.index` ne. Uz jedan okvir ispred zahvale "Sazetak" se umece ispred
-                                zahvale umjesto ispred "Uvod"; sidro se samo potvrdi, bez upozorenja.
     bibliography-repair-fixer   jedan okvir ispred literature: `stale-anchor`, cijela literatura izostane;
                                 isti rad bez okvira prolazi.
     citation-bibliography-sync  ista enumeracija u kodu (`paragraphRanges`); nije izmjereno.
