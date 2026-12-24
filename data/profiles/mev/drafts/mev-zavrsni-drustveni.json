@@ -204,6 +204,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "mev-zavrsni-drustveni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "mev-predlozak-prilog2",
+      "sourcePage": "PDF str. 5",
+      "quote": "Sažetak i ključne riječi potrebno je prevesti na novoj stranici na engleski jezik.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "7959f9530bfffe1ae3b969bd1e24578db08538ab4fbdffb6fece8cf200574a19",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "mev-zavrsni-drustveni--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

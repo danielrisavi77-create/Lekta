@@ -224,6 +224,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "biolos-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "binding",
+      "sourceId": "biolos-pravilnik-diplomski-2023",
+      "sourcePage": "PDF str. 7",
+      "quote": "Sadrži iste podatke kao i Temeljna dokumentacijska kartica, ali na engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Ključne riječi su dio kartice, a engleski obrazac u prilogu ima redak Keywords.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "859abb3cf02a8be7bc97f096ffec5cc2be71690eb72b361c00044e8ca42e02a1",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "biolos-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
       "value": {

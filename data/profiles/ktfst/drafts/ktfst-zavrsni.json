@@ -202,6 +202,28 @@
       "verifiedHash": "b08e0561fb2dfa8c1337fa15a20a2df281f62f8de3232b67c23a486cfdcd0bde",
       "lastVerified": "2026-12-20",
       "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "ktfst-zavrsni--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ktf-prilog3-zavrsni",
+      "sourcePage": "Prilog, obrazac engleskog sažetka",
+      "quote": "Keywords: (3-6 words)",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Redak propisanog obrasca sažetka na engleskom.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "b08e0561fb2dfa8c1337fa15a20a2df281f62f8de3232b67c23a486cfdcd0bde",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
     }
   ],
   "generatedAt": "2026-07-02"

@@ -11438,6 +11438,7 @@
       "abstractMaxWordsHr": 200,
       "keywordMin": 3,
       "keywordMax": 6,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -12358,6 +12359,7 @@
       "requireToc": true,
       "recommendedCitation": "harvard",
       "keywordMax": 6,
+      "keywordLanguages": "hr+en",
       "accessDate": true
     },
     "facts": [
@@ -15378,6 +15380,7 @@
       "pageMax": 50,
       "minReferences": 15,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -15459,6 +15462,7 @@
       "pageMax": 50,
       "minReferences": 15,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -15611,6 +15615,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 6,
+      "keywordLanguages": "hr",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -15680,6 +15685,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 6,
+      "keywordLanguages": "hr",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -15897,6 +15903,7 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
       "requireElementSources": true
     },
@@ -16043,6 +16050,7 @@
         }
       ],
       "keywordMin": 5,
+      "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
       "requireElementSources": true
     },
@@ -16103,7 +16111,8 @@
         "A4"
       ],
       "keywordMin": 3,
-      "keywordMax": 5
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -16178,7 +16187,8 @@
         "A4"
       ],
       "keywordMin": 3,
-      "keywordMax": 5
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -16931,6 +16941,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -17017,6 +17028,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -17798,7 +17810,8 @@
         "A4"
       ],
       "keywordMin": 3,
-      "keywordMax": 6
+      "keywordMax": 6,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Kemijsko-tehnološki fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -17871,7 +17884,8 @@
         "A4"
       ],
       "keywordMin": 3,
-      "keywordMax": 6
+      "keywordMax": 6,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Kemijsko-tehnološki fakultet u Splitu, Sveučilište u Splitu), čitano izravno.",
@@ -18447,6 +18461,7 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "figure": "below"
@@ -18514,6 +18529,7 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "figure": "below"
@@ -19554,6 +19570,7 @@
       "pageMin": 20,
       "keywordMin": 4,
       "keywordMax": 6,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -19637,6 +19654,7 @@
       "pageMin": 30,
       "keywordMin": 4,
       "keywordMax": 6,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -19722,6 +19740,7 @@
       "requireBilingualAbstracts": true,
       "keywordMin": 3,
       "keywordMax": 7,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -19885,6 +19904,7 @@
       "requireBilingualAbstracts": true,
       "keywordMin": 3,
       "keywordMax": 7,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -21956,7 +21976,8 @@
       "recommendedCitation": "vancouver",
       "checkMargins": false,
       "keywordMin": 3,
-      "keywordMax": 5
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Fakultet biotehnologije i razvoja lijekova, Rijeka), čitano izravno.",
@@ -22022,6 +22043,7 @@
       "checkMargins": false,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "requiredSections": [
         {
           "key": "Uvod",
@@ -23547,6 +23569,7 @@
       "pageMin": 30,
       "abstractMaxWordsHr": 200,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -23655,6 +23678,7 @@
       "pageMin": 40,
       "abstractMaxWordsHr": 200,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -23757,6 +23781,7 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -24483,6 +24508,7 @@
       "pageMin": 20,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -27387,6 +27413,7 @@
       "requireBilingualAbstracts": true,
       "keywordMin": 3,
       "keywordMax": 7,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -27549,6 +27576,7 @@
       "charMax": 108000,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "requireElementSources": true,
       "requiredSections": [
         {
@@ -27665,6 +27693,7 @@
       "requirePageNumbers": true,
       "abstractMaxWordsHr": 150,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -27750,6 +27779,7 @@
       "requirePageNumbers": true,
       "abstractMaxWordsHr": 200,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -30062,6 +30092,7 @@
       "charMax": 144000,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "abstractMaxWordsHr": 250,
       "requireBilingualAbstracts": true,
       "quoteLocatorRequired": true,
@@ -31247,6 +31278,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -31417,6 +31449,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -31508,6 +31541,7 @@
       ],
       "keywordMin": 5,
       "keywordMax": 7,
+      "keywordLanguages": "hr+en",
       "requireElementSources": true
     },
     "facts": [],
@@ -31599,6 +31633,7 @@
       ],
       "keywordMin": 5,
       "keywordMax": 7,
+      "keywordLanguages": "hr+en",
       "requireElementSources": true
     },
     "facts": [],
@@ -31694,7 +31729,8 @@
       },
       "requireElementSources": true,
       "keywordMin": 3,
-      "keywordMax": 5
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Prilog 4 Upute pokriva obje razine (naslovnica predloska izrijekom navodi strucne diplomske studije): A4, margine 25 mm, TNR 12, prored 1,5, obostrano. Citiranje autor-godina -> harvard.",
@@ -31857,6 +31893,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -31934,6 +31971,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -32018,6 +32056,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "quoteLocatorRequired": true,
       "elementCaptionRules": {
         "captionPosition": {
@@ -32100,6 +32139,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "quoteLocatorRequired": true,
       "elementCaptionRules": {
         "captionPosition": {
@@ -32180,6 +32220,7 @@
       "justify": true,
       "requirePageNumbers": true,
       "keywordMin": 3,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -37646,6 +37687,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -37720,6 +37762,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -38664,6 +38707,7 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -43707,6 +43751,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -44874,7 +44919,8 @@
       "spacing": 1.5,
       "requirePageNumbers": true,
       "checkPageNumberStartAtIntro": true,
-      "keywordMax": 6
+      "keywordMax": 6,
+      "keywordLanguages": "hr+en"
     },
     "facts": [],
     "note": "Bodovano po odluci vlasnika 2026-12-09 (ODLUKE 6): 5 od 5 pravila. Opseg: samo Geoloski odsjek PMF-a, prijediplomski studij Geologija, kolegij Seminar III (Upute i predlozak, azurirano 2024). Isti izvor vec hrani nacrt pmf-geologija-zavrsni (workTypes prazan, ne rutira se na final); ovaj profil ga usmjerava na vrstu rada seminar jer dokument izrijekom nosi naslov Seminar III. Drugi odsjeci PMF-a nemaju zajednicke upute za seminar. Nacrt: status draft, scored false; modalitet 'Koristiti' preuzet strojno.",
@@ -45406,6 +45452,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -45472,6 +45519,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -46640,6 +46688,7 @@
       "abstractMaxWordsHr": 250,
       "keywordMin": 3,
       "keywordMax": 6,
+      "keywordLanguages": "hr",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "below",

@@ -267,6 +267,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "vevu-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "vevu-prilog4-diplomski",
+      "sourcePage": "Opće smjernice",
+      "quote": "Sažetak i ključne riječi također moraju biti prevedene na engleski jezik.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "8bc9008e9fcc705c1cbcb74a3608acbc4d3b36eab00d6a070819d0aa5f35d026",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "vevu-diplomski--required-sections",
       "checkId": "required-sections",
       "value": [

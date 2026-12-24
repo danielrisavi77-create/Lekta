@@ -307,6 +307,28 @@
       "confirmedVia": "ai-1pass-batch"
     },
     {
+      "ruleId": "veleri-diplomski--keyword-languages",
+      "checkId": "keyword-languages",
+      "value": "work",
+      "category": "scope",
+      "label": "Jezik ključnih riječi",
+      "machineCheckable": true,
+      "authority": "general",
+      "sourceId": "veleri-upute-formalni-izgled",
+      "sourcePage": "PDF str. 1",
+      "quote": "Završni/diplomski rad sastoji se od: - korica završnog/diplomskog rada - druge unutarnje stranice - sažetka i ključnih riječi - sadržaja - uvoda - razrade teme - zaključka - popisa literature i drugih izvora podataka koji su korišteni u izradi rada",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "Daniel Risavi",
+      "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): jezik ključnih riječi upisuje se prema službenom izvoru; vlasnik izvor nije pojedinačno čitao. Popis sastavnih dijelova ne sadrži ključne riječi na engleskom.",
+      "modality": "directive",
+      "modalitySource": "human",
+      "scope": "whole",
+      "verifiedHash": "bcd508baf14574b8955a1d06dc4179f79bfa509903b543e30ccad6894a0959fb",
+      "lastVerified": "2026-12-24",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
       "ruleId": "veleri-diplomski--heading-rules",
       "checkId": "heading-rules",
       "value": {
