@@ -19,3 +19,10 @@ export function kvaroviTekstaNalaza(tekstovi: readonly string[]): string[] {
     return UZ_JEDAN.test(nas) || DECIMALNA_TOCKA.test(nas);
   });
 }
+
+const VI_GLAGOL = /(?<!\p{L})(?:provjer|zadrž|korist|razmisl|zamijen|preoblikuj|govor|uspored|uklon|isprav|dopun|odaber|otvor|potvrd|dodaj|pogledaj|naved)i?te(?!\p{L})/iu;
+
+/** Popis nasih tekstova koji studentu govore "vi"; rijeci u navodnicima su primjeri, ne obracanje. */
+export function viOblici(tekstovi: readonly string[]): string[] {
+  return tekstovi.filter((tekst) => VI_GLAGOL.test(tekst.replace(/„[^”]*”/g, '')));
+}

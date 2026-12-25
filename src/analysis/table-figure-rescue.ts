@@ -1,4 +1,4 @@
-import { els, attr } from '../utils/helpers';
+import { els, attr, hasDescendant } from '../utils/helpers';
 import { elementXml, anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
 import { hasMergedCellsXml, isMergeMarker } from './merged-cells';
 import { broj } from '../scoring/broj.ts';
@@ -123,10 +123,6 @@ function bodyChildren(document: Document): Element[] {
 function numberAttribute(node: Element | null, name: string): number | null {
   const value = node ? Number(attr(node, name)) : NaN;
   return Number.isFinite(value) && value > 0 ? value : null;
-}
-
-function hasDescendant(node: Element, names: string[]): boolean {
-  return els(node, '*').some((candidate) => names.includes(localName(candidate)));
 }
 
 

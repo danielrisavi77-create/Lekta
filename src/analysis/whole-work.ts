@@ -80,7 +80,7 @@ function numberingFindings(core: readonly CoreFinding[]): SubmissionFinding[] {
     if (!own.length) return [];
     const first = own.reduce((a, b) => ((b.block ?? 0) < (a.block ?? 0) ? b : a));
     const parts = [...new Set(own.map((f) => (f.id === 'caption-number' ? `ispred broja ${f.values.number} nedostaje ${f.values.expected}` : `broj ${f.values.number} upotrijebljen je više puta`)))];
-    return [{ paragraphIndex: first.block ?? 0, kind: KIND_ELEMENT_NUMERIRANJE, severity: 'info', excerpt: `${LABELS[kind]} ${first.values.number}`, message: `Numeriranje ${PLURALS[kind]}: ${parts.join('; ')}. Provjerite brojeve u natpisima.` }];
+    return [{ paragraphIndex: first.block ?? 0, kind: KIND_ELEMENT_NUMERIRANJE, severity: 'info', excerpt: `${LABELS[kind]} ${first.values.number}`, message: `Numeriranje ${PLURALS[kind]}: ${parts.join('; ')}. Provjeri brojeve u natpisima.` }];
   });
 }
 
@@ -89,7 +89,7 @@ export function withElementMentions(findings: readonly SubmissionFinding[], doc:
   const core = checkElements(doc, { elsewhere: footnotes.map((f) => String(f.text ?? '')), unreferenced: settings?.unreferencedCheck, numbering: settings?.elementNumberingCheck });
   const silent = core.filter((f) => f.id === 'caption-unreferenced').map((f): SubmissionFinding => {
     const name = `${LABELS[String(f.values.kind)]} ${f.values.number}`;
-    return { paragraphIndex: f.block ?? 0, kind: KIND_ELEMENT_BEZ_REFERENCE, severity: 'info', excerpt: name, message: `${name}: u tekstu nije pronađen spomen. Provjerite upućuje li tekst na taj prikaz.` };
+    return { paragraphIndex: f.block ?? 0, kind: KIND_ELEMENT_BEZ_REFERENCE, severity: 'info', excerpt: name, message: `${name}: u tekstu nije pronađen spomen. Provjeri upućuje li tekst na taj prikaz.` };
   });
   return [...findings, ...numberingFindings(core), ...silent].sort((a, b) => a.paragraphIndex - b.paragraphIndex);
 }

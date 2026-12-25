@@ -73,7 +73,7 @@ describe('numeriranje natpisa kroz analyzeDocx', () => {
     const on = await analiza(rad);
     const off = await analiza(rad, { elementNumberingCheck: false });
     expect(broj(on)).toHaveLength(1);
-    expect(broj(on)[0].message).toBe('Numeriranje tablica: ispred broja 2.3 nedostaje 2.2; broj 2.3 upotrijebljen je više puta. Provjerite brojeve u natpisima.');
+    expect(broj(on)[0].message).toBe('Numeriranje tablica: ispred broja 2.3 nedostaje 2.2; broj 2.3 upotrijebljen je više puta. Provjeri brojeve u natpisima.');
     expect(on.preview.paragraphs.find((x: any) => x.index === broj(on)[0].paragraphIndex).text).toBe('Tablica 2.3. Spol');
     expect(broj(off)).toEqual([]);
     expect([on.score, on.categories, on.checks]).toEqual([off.score, off.categories, off.checks]);

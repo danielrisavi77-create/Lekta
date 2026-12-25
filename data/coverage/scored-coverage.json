@@ -732,13 +732,13 @@
     },
     {
       "profileId": "erf-diplomski",
-      "scoredMachineCheckable": 4,
-      "scoredTotal": 5,
-      "machineCheckable": 5,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 9,
+      "machineCheckable": 9,
       "advisory": 2,
-      "ratio": 0.8,
+      "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-07-02"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "erf-doktorski",
@@ -892,13 +892,13 @@
     },
     {
       "profileId": "ferit-diplomski",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 7,
-      "machineCheckable": 7,
+      "scoredMachineCheckable": 16,
+      "scoredTotal": 16,
+      "machineCheckable": 16,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "ferit-doktorski",
@@ -912,13 +912,13 @@
     },
     {
       "profileId": "ferit-zavrsni",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 7,
-      "machineCheckable": 7,
+      "scoredMachineCheckable": 16,
+      "scoredTotal": 16,
+      "machineCheckable": 16,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "fesb-diplomski",
@@ -1642,23 +1642,23 @@
     },
     {
       "profileId": "foi-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 13,
-      "advisory": 2,
-      "ratio": 0.9230769230769231,
+      "scoredMachineCheckable": 16,
+      "scoredTotal": 16,
+      "machineCheckable": 18,
+      "advisory": 3,
+      "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "foi-zavrsni",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 13,
-      "advisory": 2,
-      "ratio": 0.9230769230769231,
+      "scoredMachineCheckable": 16,
+      "scoredTotal": 16,
+      "machineCheckable": 18,
+      "advisory": 3,
+      "ratio": 0.8888888888888888,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-24"
     },
     {
       "profileId": "foozos-diplomski",
@@ -5071,8 +5071,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4000,
-  "scoredTotal": 4097,
+  "scoredMachineCheckable": 4030,
+  "scoredTotal": 4127,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

@@ -170,6 +170,128 @@
         "reviewedBy": "Daniel Risavi",
         "confirmedVia": "human-audit",
         "verifiedHash": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896"
+      },
+      {
+        "ruleId": "erf-diplomski--keywords",
+        "modality": "directive",
+        "scope": "whole",
+        "modalitySource": "agent-read",
+        "checkId": "keywords",
+        "value": {
+          "max": 5
+        },
+        "category": "scope",
+        "label": "Broj ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "erf-upute-sazetak-diplomski",
+        "sourcePage": "PDF str. 1",
+        "quote": "najviše do 5 ključnih riječi",
+        "status": "verified",
+        "scored": true,
+        "additionalSources": [
+          {
+            "sourceId": "erf-upute-diplomski",
+            "sourcePage": "str. 1, bilješka 2",
+            "quote": "Vidi upute za pisanje sažetka."
+          }
+        ],
+        "verifiedHash": "83ef61bce799cbe94074f4b5555908c28571106045a66e63b9edede1a0556290",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "owner-bulk-approval",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa."
+      },
+      {
+        "ruleId": "erf-diplomski--abstract-length",
+        "modality": "directive",
+        "scope": "whole",
+        "modalitySource": "agent-read",
+        "checkId": "abstract-length",
+        "value": {
+          "hrMaxChars": 2500
+        },
+        "category": "scope",
+        "label": "Duljina sažetka",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "erf-upute-sazetak-diplomski",
+        "sourcePage": "PDF str. 1",
+        "quote": "do 2500 znakova s razmacima",
+        "status": "verified",
+        "scored": true,
+        "additionalSources": [
+          {
+            "sourceId": "erf-upute-diplomski",
+            "sourcePage": "str. 1, bilješka 2",
+            "quote": "Vidi upute za pisanje sažetka."
+          }
+        ],
+        "verifiedHash": "83ef61bce799cbe94074f4b5555908c28571106045a66e63b9edede1a0556290",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "owner-bulk-approval",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa. Motor zasad ne mjeri duljinu sažetka u znakovima (abstractMaxCharsHr nema čitača), pa pravilo ne mijenja ocjenu."
+      },
+      {
+        "ruleId": "erf-diplomski--abstract-bilingual",
+        "modality": "directive",
+        "scope": "whole",
+        "modalitySource": "agent-read",
+        "checkId": "abstract-length",
+        "value": {
+          "bilingual": true
+        },
+        "category": "structure",
+        "label": "Sažetak na hrvatskom i engleskom",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "erf-upute-diplomski",
+        "sourcePage": "str. 1, A) Istraživački rad, i str. 2, B) Pregledni rad",
+        "quote": "Sažetak i ključne riječi na engleskom jeziku",
+        "status": "verified",
+        "scored": true,
+        "additionalSources": [
+          {
+            "sourceId": "erf-upute-diplomski",
+            "sourcePage": "str. 1 i 2",
+            "quote": "treba sadržavati sljedeća poglavlja"
+          }
+        ],
+        "verifiedHash": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "owner-bulk-approval",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Izvor je isti kao i prije; pravilo dosad nije bilo upisano."
+      },
+      {
+        "ruleId": "erf-diplomski--keyword-languages",
+        "modality": "directive",
+        "scope": "whole",
+        "modalitySource": "agent-read",
+        "checkId": "keyword-languages",
+        "value": "hr+en",
+        "category": "scope",
+        "label": "Jezici ključnih riječi",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "erf-upute-diplomski",
+        "sourcePage": "str. 1, A) Istraživački rad, i str. 2, B) Pregledni rad",
+        "quote": "Sažetak i ključne riječi na engleskom jeziku",
+        "status": "verified",
+        "scored": true,
+        "additionalSources": [
+          {
+            "sourceId": "erf-upute-diplomski",
+            "sourcePage": "str. 1 i 2",
+            "quote": "treba sadržavati sljedeća poglavlja"
+          }
+        ],
+        "verifiedHash": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896",
+        "lastVerified": "2026-12-24",
+        "verifiedBy": "owner-bulk-approval",
+        "confirmedVia": "ai-1pass-batch",
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Izvor je isti kao i prije; pravilo dosad nije bilo upisano."
       }
     ]
   },
