@@ -306,8 +306,8 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
       expect(blokZa(CSS, selektor), selektor).toContain('var(--ui)');
     }
     // MUTACIJA: meta vracena na mono gard mora VIDJETI (`blokZa` cita pravi selektor).
-    const sMonom = CSS.replace('font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.08em;text-align:left;',
-      'font-family:var(--mono);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.08em;text-align:left;');
+    const sMonom = CSS.replace('font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.02em;text-align:left;',
+      'font-family:var(--mono);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.02em;text-align:left;');
     expect(sMonom, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(CSS);
     expect(blokZa(sMonom, '.intake-zaglavlje')).not.toContain('var(--ui)');
     // KONTROLA SMJERA: spomen u KOMENTARU nije deklaracija.

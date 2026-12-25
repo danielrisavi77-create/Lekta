@@ -293,10 +293,10 @@
    pocne citati dokument, pa zaglavlje nikad ne tvrdi "Nepregledano" nad dokumentom koji se upravo
    provjerava. Omata se (`flex-wrap`), jer dugo ime na 360 px ne smije gurnuti knjigu s lista. */
 .intake-zaglavlje{
-  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  display:flex;justify-content:space-between;align-items:baseline;
   width:100%;padding-bottom:14px;border-bottom:1px solid var(--paper-line);
   color:var(--paper-muted);font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);
-  letter-spacing:.08em;text-align:left;flex-wrap:wrap;row-gap:6px;
+  letter-spacing:.02em;text-align:left;flex-wrap:wrap;row-gap:6px;column-gap:8px;
 }
 /* Sirina broja je REZERVIRANA: `list-number.ts` ga zamijeni nakon ucitavanja, a bez tabularnih
    znamenki bi "0001" i "0013" bili razlicite sirine pa bi se desna strana zaglavlja trznula. */
@@ -306,7 +306,7 @@
    neovisno o duljini brendiranog naslova i širini prikaza. Zakret je samo vizualan; raspored već
    rezervira prostor, a transform-origin na desnom rubu zadržava natpis u svojoj koloni. */
 .intake-pecat{
-  justify-self:end;margin:16px 0 24px;
+  justify-self:end;margin:12px 0 18px;
   padding:8px 14px;border:2.5px solid var(--red);border-radius:2px;
   /* OKVIR ide na `--red` (nije tekst, pa prag 4,5:1 za njega ne vrijedi), a TEKST na
      `--red-on-soft`, koji je za tekst na svijetlim plohama vec izmjeren. Papir je svijetao u OBJE

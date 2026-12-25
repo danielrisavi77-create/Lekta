@@ -1342,7 +1342,7 @@ a.ks-red-btn:hover{color:#F7F3E8}
 @media(max-width:900px){.finding-list--top{grid-template-columns:1fr}}
 @media(max-width:720px){
   .lek-head-cta{display:none}
-  #analyzer{padding-top:8px}
+  #analyzer{padding-top:2px}
   .lek-head-copy h1{font-size:clamp(27px,8vw,34px);line-height:1.03;margin-top:7px}
   .lek-head-copy h1 br{display:none}
   .lek-head-copy .lek-top-lead{font-family:var(--ui);font-size:16px;line-height:1.38;margin-top:9px;max-width:none;}

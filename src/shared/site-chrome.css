@@ -726,7 +726,7 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
 @media (max-width: 720px) {
   .rad-doc-meta { gap: 8px 10px; margin-top: 6px; padding-bottom: 6px; }
   .rad-doc-meta .rad-doc-save { font-size: var(--fs-mono-label); }
-  .rad-doc-meta .local-badge { margin-top: 0; padding: 3px 8px; font-size: var(--fs-mono-label); }
+  .rad-doc-meta .local-badge { margin-top: 0; padding: 2px 8px; font-size: var(--fs-mono-label); letter-spacing: 0; text-transform: none; }
   .rad-doc-meta .rad-doc-new-version { position: relative; margin-left: 0; min-height: 28px; padding: 0 2px; font-size: var(--fs-mono-label); }
   .rad-doc-meta .rad-doc-new-version::after { content: ""; position: absolute; inset: -8px 0; }
 }
