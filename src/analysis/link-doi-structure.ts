@@ -68,6 +68,33 @@ function relationTargets(relsXml: string | undefined): Map<string, string> {
   return result;
 }
 
+/** Mjesta u spojenom tekstu odlomka na kojima stoji prijelom retka ili tabulator. */
+function breakOffsets(xml: string): number[] {
+  const out: number[] = [];
+  let at = 0;
+  for (const match of xml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:br|cr|tab)(?=[\s/>])(?![^>]*w:(?:pos|val)=)[^>]*>/gi)) {
+    if (match[1] !== undefined) at += decode(match[1]).length;
+    else out.push(at);
+  }
+  return out;
+}
+/** "http://[CONTAINER_IP]:3000" je primjer u tekstu, a ne adresa na koju poveznica moze voditi. */
+function isWebAddress(value: string): boolean {
+  try { return /^https?:$/.test(new URL(value).protocol); } catch { return false; }
+}
+/** Tocka, zarez, navodnik i zagrada iza adrese pripadaju recenici, a ne adresi; zagrada iz adrese ostaje. */
+function withoutSentenceEnd(value: string): string {
+  let end = value.length;
+  for (; end > 0; end--) {
+    const ch = value[end - 1];
+    if ('.,;:!?\'"”“„»'.includes(ch)) continue;
+    const open = ch === ')' ? '(' : ch === ']' ? '[' : '';
+    if (!open) break;
+    const head = value.slice(0, end);
+    if (head.split(open).length >= head.split(ch).length) break;
+  }
+  return value.slice(0, end);
+}
 function cleanTrailing(value: string): string { return value.replace(/[.,;:!?]+$/g, ''); }
 function canonicalDoi(value: string): string | undefined {
   const match = value.match(/(?:https?:\/\/(?:dx\.)?doi\.org\/|^\s*doi:\s*)(10\.\d{4,9}\/[-._;()/:A-Z0-9]+)\.?$/i);
@@ -122,8 +149,14 @@ export function analyzeLinkDoiStructure(input: {
       const id = match[1].match(/\br:id=["']([^"']+)["']/i)?.[1];
       hyperlinkRanges.push({ text: visible, target: id ? relationMap.get(id) : undefined, start: offset, end: offset + visible.length });
     }
+    const breaks = breakOffsets(block);
     const candidates: Array<{ raw: string; start: number; end: number; broken: boolean }> = [];
-    for (const match of text.matchAll(/(?:https?:\/\/|www\.)[^\s<>]+/gi)) candidates.push({ raw: match[0], start: match.index ?? 0, end: (match.index ?? 0) + match[0].length, broken: false });
+    for (const match of text.matchAll(/(?:https?:\/\/|www\.)[^\s<>]+/gi)) {
+      // Prijelom retka i tabulator nisu u spojenom tekstu, a zavrsavaju adresu.
+      const stop = breaks.find((at) => at > (match.index ?? 0) && at < (match.index ?? 0) + match[0].length);
+      const raw = withoutSentenceEnd(stop === undefined ? match[0] : match[0].slice(0, stop - (match.index ?? 0)));
+      candidates.push({ raw, start: match.index ?? 0, end: (match.index ?? 0) + raw.length, broken: false });
+    }
     for (const match of text.matchAll(/(?:https?:\/\/|www\.)[^\s<>]*\s+[^\s<>]+\.[A-Za-z]{2,}(?:\/[^\s<>]*)?/gi)) {
       if (!match[0].split(/\s+/).some((part) => /^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(part))) candidates.push({ raw: match[0], start: match.index ?? 0, end: (match.index ?? 0) + match[0].length, broken: true });
     }
@@ -140,7 +173,7 @@ export function analyzeLinkDoiStructure(input: {
       const displayMismatch = !!target && cleanTrailing(target) !== cleanTrailing(candidate.raw) && normalizedUrl(candidate.raw) !== cleanTrailing(target);
       const status: LinkStatus = candidate.broken ? 'broken-spacing' : displayMismatch ? 'display-target-mismatch' : tracking.length ? 'tracking-parameters' : link ? 'hyperlink-ok' : 'plain-text';
       const safeOperations: LinkOccurrence['safeOperations'] = [];
-      if (!link && (kind === 'url' || kind === 'doi')) safeOperations.push(kind === 'doi' ? 'normalize-doi' : 'make-hyperlink');
+      if (!link && (kind === 'doi' || (kind === 'url' && isWebAddress(normalizedUrl(candidate.raw, input.rules))))) safeOperations.push(kind === 'doi' ? 'normalize-doi' : 'make-hyperlink');
       if (candidate.broken) safeOperations.push('repair-spacing');
       if (tracking.length) safeOperations.push('remove-tracking');
       const style = link ? (block.slice(Math.max(0, block.indexOf('<w:hyperlink', 0)), block.indexOf('</w:hyperlink>', 0) + 15).match(/<w:u\b|<w:color\b/i) ? 'styled' : 'plain') : undefined;

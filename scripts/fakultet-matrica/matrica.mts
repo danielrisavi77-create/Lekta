@@ -51,6 +51,35 @@ const vidljivi = (xml: string) => [...xml.matchAll(/<w:t(?:\s[^>]*)?>([\s\S]*?)<
 const uputaToc = vidljivi(buildTocFieldXml());
 const tekst = async (bytes: Uint8Array) => vidljivi(new TextDecoder().decode((await readZip(bytes)).find((e) => e.name === 'word/document.xml')!.data));
 
+/**
+ * Steta koju ocjena ne vidi: nestao ili udvostrucen autorov odlomak, Wordov kod u vidljivom tekstu, manje
+ * biljeski, polja, slika ili poveznica. Usporeduju se samo slova, pa broj natpisa i razmak smiju biti drugi.
+ * Rucni sadrzaj koji zamijeni Wordovo polje nije gubitak.
+ */
+const odlomci = (xml: string): string[] => (xml.match(/<w:p[ >][\s\S]*?<\/w:p>/g) ?? []).filter((p) => !/w:pStyle w:val="(?:TOC|Sadraj)/.test(p)).map((p) => vidljivi(p));
+const slova = (s: string): string => s.replace(/&(?:quot|apos|amp|lt|gt|#\d+);/g, ' ').replace(/[^\p{L}]+/gu, '').toLowerCase();
+const KOD = /\\\* ?(?:ARABIC|MERGEFORMAT)|\bSTYLEREF \d|\bSEQ (?:Slika|Tablica|Grafikon)|\bPAGEREF _/;
+const KRAJ_SADRZAJA = /[.…]{2,}\s*\d+\s*$|\t\s*[\divxl]+\s*$/;
+async function gubici(prije: Uint8Array, poslije: Uint8Array): Promise<string[]> {
+  const xml = async (bytes: Uint8Array) => new TextDecoder().decode((await readZip(bytes)).find((e) => e.name === 'word/document.xml')!.data);
+  const [x, y] = [await xml(prije), await xml(poslije)];
+  const [a, b] = [odlomci(x), odlomci(y)];
+  const sve = slova(vidljivi(y));
+  const out: string[] = [];
+  const nestali = a.filter((p) => slova(p).length >= 20 && !KRAJ_SADRZAJA.test(p) && !sve.includes(slova(p)));
+  if (nestali.length) out.push(`nestao tekst (${nestali.length}): ${nestali[0].slice(0, 60)}`);
+  if (b.filter((p) => KOD.test(p)).length > a.filter((p) => KOD.test(p)).length) out.push('Wordov kod u vidljivom tekstu');
+  const visak = (list: string[]) => list.map(slova).filter((p) => p.length >= 25).reduce((m, p) => m.set(p, (m.get(p) ?? 0) + 1), new Map<string, number>());
+  const [m, n] = [visak(a), visak(b)];
+  const dupli = [...n].filter(([p, k]) => k > 1 && k > (m.get(p) ?? 0));
+  if (dupli.length) out.push(`udvostrucen tekst (${dupli.length}): ${dupli[0][0].slice(0, 60)}`);
+  for (const oznaka of ['footnoteReference', 'endnoteReference', 'drawing', 'hyperlink', 'commentReference']) {
+    const broj = (s: string) => s.match(new RegExp(`<w:${oznaka}[ >/]`, 'g'))?.length ?? 0;
+    if (broj(y) < broj(x)) out.push(`manje oznaka ${oznaka}: ${broj(x)} -> ${broj(y)}`);
+  }
+  return out;
+}
+
 /** Stilovi odlomaka koje rad poziva, a nema ih: Word takav naslov prikaze kao obican tekst. */
 const nepostojeciStilovi = async (bytes: Uint8Array): Promise<string[]> => {
   const zip = await readZip(bytes);
@@ -92,6 +121,7 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           const poslije = await analiza(popravak.docxBytes);
           const drugi = await applyFixers(popravak.docxBytes, zahtjevi);
           const [a, b] = [await tekst(bytes), await tekst(popravak.docxBytes)];
+          for (const gubitak of await gubici(bytes, popravak.docxBytes)) row.kvarovi.push(gubitak);
           const stilovaPrije = await nepostojeciStilovi(bytes);
           for (const id of await nepostojeciStilovi(popravak.docxBytes)) if (!stilovaPrije.includes(id)) row.kvarovi.push(`nepostojeci stil ${id}`);
           const stanje = poslije.details.sectionStructure.introNumbering;

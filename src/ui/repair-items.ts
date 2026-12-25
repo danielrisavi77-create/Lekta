@@ -930,6 +930,15 @@ export function elementCaptionRepairableItem(result: any, profile: any): Repaira
     ? { labels: { table: 'Tablica', figure: 'Slika', chart: 'Grafikon' }, captionPosition: { table: 'above', figure: 'below', chart: 'below' } }
     : ruleEntry.value;
   const labels = { table: String(rules.labels.table || 'Tablica'), figure: String(rules.labels.figure || 'Slika'), chart: String(rules.labels.chart || 'Grafikon') };
+  // Popravak broji 1, 2, 3 kroz cijeli rad. Kad autor broji po poglavljima ("Slika 3.1") ili preskace,
+  // novi broj vise ne bi odgovarao uputama u tekstu ("vidi sliku 3.1"), pa se natpisi ne predodabiru.
+  const sameNumbers = new Set((['table', 'figure', 'chart'] as const).filter((kind) => {
+    const captioned = candidates.filter((candidate: any) => candidate.kind === kind && candidate.existingCaption);
+    return captioned.every((candidate: any, i: number) => {
+      const number = candidate.existingCaption.manualNumber;
+      return !number || number === String(i + 1);
+    });
+  }));
   const form: ElementCaptionFormDefinition = {
     candidates: candidates.map((candidate: any) => ({
       id: String(candidate.id),
@@ -941,7 +950,7 @@ export function elementCaptionRepairableItem(result: any, profile: any): Repaira
       position: candidate.existingCaption?.position || rules.captionPosition[candidate.kind] || 'below',
       replaceManualCaption: Boolean(candidate.existingCaption?.manualNumber),
       evidence: Array.isArray(candidate.evidence) ? candidate.evidence.map(String) : [],
-      selected: candidate.confidence === 'high' && Boolean(candidate.existingCaption?.description),
+      selected: candidate.confidence === 'high' && Boolean(candidate.existingCaption?.description) && sameNumbers.has(candidate.kind) && candidate.existingCaption.replaceable !== false,
     })),
     lists: (['table', 'figure', 'chart'] as const).flatMap((kind) => rules.lists?.[kind] && !structure.lists?.[kind] && !listItems.length
       ? [{ kind, title: `Popis ${kind === 'table' ? labels.table.toLocaleLowerCase('hr') : kind === 'figure' ? labels.figure.toLocaleLowerCase('hr') : labels.chart.toLocaleLowerCase('hr')}`, selected: false, placement: rules.listPlacement || 'after-toc' }]

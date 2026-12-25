@@ -1,5 +1,5 @@
 import { els, attr } from '../utils/helpers';
-import { anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
+import { elementXml, anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
 import { hasMergedCellsXml, isMergeMarker } from './merged-cells';
 import { broj } from '../scoring/broj.ts';
 
@@ -129,9 +129,6 @@ function hasDescendant(node: Element, names: string[]): boolean {
   return els(node, '*').some((candidate) => names.includes(localName(candidate)));
 }
 
-function elementXml(node: Element): string {
-  return typeof XMLSerializer !== 'undefined' ? new XMLSerializer().serializeToString(node) : node.toString();
-}
 
 /**
  * T65 krug 2: tekst tablice za `hasMergedCellsXml`. Analiza radi u tri DOM okoline: worker i

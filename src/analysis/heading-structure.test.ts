@@ -325,4 +325,9 @@ describe('detectHeadingStructure: dvojbeno sidro', () => {
       expect(c.proposedLevel, 'dvojnik zadrzava svoju razinu').toBe(1);
     }
   });
+
+  it('obrazac zadatka nije naslov poglavlja', () => {
+    expect(['ZADATAK ZAVRŠNOG RADA', 'Zadatak diplomskog rada:'].map(looksLikeTitlePageLabel)).toEqual([true, true]);
+    expect(['Zadatak i ciljevi istraživanja', 'Zadatak diplomskog rada i hipoteze'].map(looksLikeTitlePageLabel)).toEqual([false, false]);
+  });
 });
