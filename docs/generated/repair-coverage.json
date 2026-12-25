@@ -4133,7 +4133,7 @@
     },
     {
       "profileId": "pbf-diplomski",
-      "ruleId": "pbf-diplomski--font",
+      "ruleId": "pbf-diplomski--font-2026",
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
@@ -4141,7 +4141,7 @@
     },
     {
       "profileId": "pbf-diplomski",
-      "ruleId": "pbf-diplomski--font-size",
+      "ruleId": "pbf-diplomski--font-size-2026",
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
@@ -4149,7 +4149,7 @@
     },
     {
       "profileId": "pbf-diplomski",
-      "ruleId": "pbf-diplomski--line-spacing",
+      "ruleId": "pbf-diplomski--line-spacing-2026",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
@@ -4157,7 +4157,7 @@
     },
     {
       "profileId": "pbf-diplomski",
-      "ruleId": "pbf-diplomski--paper-size",
+      "ruleId": "pbf-diplomski--paper-size-2026",
       "fixerId": "paper-size-fixer",
       "checkId": "paper-size",
       "templateId": "basic-text-styles",

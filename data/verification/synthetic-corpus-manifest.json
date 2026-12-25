@@ -22568,10 +22568,10 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Arial"
         ],
         "size": [
-          12
+          11
         ],
         "spacing": 1.5,
         "paperSizes": [
@@ -22581,31 +22581,6 @@
         "requireToc": true,
         "requirePageNumbers": true,
         "requiredSections": [
-          {
-            "key": "naslovnica",
-            "label": "Naslovnica (korice)",
-            "terms": [
-              "naslovnica",
-              "korice",
-              "diplomski rad"
-            ]
-          },
-          {
-            "key": "kartica",
-            "label": "Temeljna dokumentacijska kartica (sazetak)",
-            "terms": [
-              "temeljna dokumentacijska kartica",
-              "sazetak",
-              "kljucne rijeci"
-            ]
-          },
-          {
-            "key": "sadrzaj",
-            "label": "Sadrzaj",
-            "terms": [
-              "sadrzaj"
-            ]
-          },
           {
             "key": "uvod",
             "label": "Uvod",
@@ -34289,7 +34264,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T20:35:43.414Z",
-  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
+  "generatedAt": "2026-12-25T00:36:41.066Z",
+  "generatedFromCommit": "43ac4ddc106ab8907fd597529a25d21459109007",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }
