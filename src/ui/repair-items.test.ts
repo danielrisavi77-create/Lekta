@@ -405,6 +405,13 @@ describe('introSectionItem (numeriranje od Uvoda: umetni prijelom sekcije)', () 
     expect(brojevi([2, 8, 9])).toEqual([{ format: 'lowerRoman', start: 1 }, { format: 'decimal', start: 1 }, { format: 'decimal' }]);
     expect(brojevi([9])).toEqual([]);
     expect(brojevi([5, 9])).toEqual([]);
+    // Sekcija u Wordovu sadrzaju vidi se samo u `details.sections`: glavni dio ne smije dobiti rimske brojeve.
+    const [razlika] = [[1, 2, 9].map((paragraphIndex, ordinal) => ({ id: `s${ordinal}`, ordinal, paragraphIndex, anchorFingerprint: 'x' }))];
+    const bezSadrzaja = [razlika[0], { ...razlika[2], ordinal: 1 }];
+    expect(sectionSurgeryRepairableItem({ details: { introParagraphIndex: 3, sections: razlika, sectionStructure: { sections: bezSadrzaja } } }, profile)).toEqual([]);
+    // Raspored koji je autor vec slozio se ne mijenja.
+    const slozeno = razlika.slice(1).map((s, ordinal) => ({ ...s, ordinal }));
+    expect(sectionSurgeryRepairableItem({ details: { introParagraphIndex: 3, sections: slozeno, sectionStructure: { sections: slozeno, introNumbering: 'done' } } }, profile)).toEqual([]);
   });
 
   it('align u params.target dolazi IZ PROFILA (pageNumberAlignment "right"), ne hardkodiran "center"', () => {

@@ -2588,6 +2588,12 @@ function paragraphPlainText(documentXml: string, start: number, endPos: number):
     .replace(/&apos;/g, "'");
 }
 
+/** Prijelom sekcije u zadnjem odlomku ispred polozaja, i kad je taj odlomak unutar Wordova sadrzaja (`w:sdt`). */
+function endsWithSectionBreak(before: string): boolean {
+  const last = before.lastIndexOf('</w:sectPr>');
+  return last >= 0 && !/<w:(?:p|tbl|sdt)(?=[\s/>])|<w:t(?=[\s>])|<\/w:pPrChange>/.test(before.slice(last));
+}
+
 /** Prvi odlomak na razini tijela ciji tekst zadovoljava matches(), s podacima o granici prije njega. */
 export function locateBodyHeading(
   documentXml: string,
@@ -2612,7 +2618,7 @@ export function locateBodyHeading(
         start,
         hasFrontMatter: prevStart >= 0 || /<w:tbl\b/.test(masked.slice(0, start)),
         ownsSectPr: paragraphOwnsSectPr(masked, start),
-        breakBefore: prevStart >= 0 && paragraphOwnsSectPr(masked, prevStart),
+        breakBefore: (prevStart >= 0 && paragraphOwnsSectPr(masked, prevStart)) || endsWithSectionBreak(masked.slice(0, start)),
       };
     }
     prevStart = start;
