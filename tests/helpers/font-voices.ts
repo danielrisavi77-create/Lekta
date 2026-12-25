@@ -1084,6 +1084,7 @@ export function problemiProzeStranice(html: string, listovi: ReadonlyArray<ListC
  */
 export const DOPUSTENA_GEORGIA: ReadonlyArray<DopustenaGeorgia> = [
   ['src/shared/page-app.css', '.preview-doc', 'pregled korisnikova dokumenta u modalu'],
+  ['src/shared/page-app.css', '.preview-doc .lekta-pv-heading', 'naslovi korisnikova rada u istom pregledu'],
   ['src/shared/page-app.css', '.ks-doc-paper', 'faksimil studentskog rada na /saznaj-vise/'],
   ['src/shared/page-app.css', '.ks-doc-paper p', 'odlomci istog faksimila'],
   ['src/shared/pricing-receipt.css', '.pl-letter', 'pismo instituciji: dokument koji student salje, ne sucelje'],
