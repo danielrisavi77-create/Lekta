@@ -826,6 +826,58 @@
     "note": "Važeći predložak s javne stranice Opći akti PBF-a; zadnja izmjena datoteke 2026-05-14. Obvezan je prema izvoru pbf-upute-diplomski-2025. Zamjenjuje upute iz 2018. (Times New Roman 12), čija adresa više ne radi. Margine se razlikuju po dijelovima predloška (glavni tekst 2,54 cm, literatura 2,5 cm, uvodne stranice drukčije)."
   },
   {
+    "id": "pbf-upute-zavrsni-2025",
+    "kind": "guidelines",
+    "title": "Prilog 1: Upute za izradu i obranu završnog rada (PBF, 7. 4. 2025.)",
+    "url": "https://www.pbf.unizg.hr/_download/repository/PRILOG%201_UPUTE%20ZA%20IZRADU%20ZAVRSNOG%20RADA.docx",
+    "publisher": "Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/pbf/pbf-upute-zavrsni-2025.docx",
+    "snapshotHash": "939406d5d1d4f100816a8cdf8c5c8128b9c50ab012119a1b6880a52be833d51f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Važeće upute s javne stranice Opći akti PBF-a, datirane 7. travnja 2025. Propisuju predložak čiji se font, prored, poravnanje i margine ne smiju mijenjati, opseg i obvezna poglavlja teorijskog i eksperimentalnog rada."
+  },
+  {
+    "id": "pbf-predlozak-zavrsni-teorijski-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+    "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx",
+    "publisher": "Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/pbf/pbf-predlozak-zavrsni-teorijski-2026.docx",
+    "snapshotHash": "4e9a0722c13751966aa004229d0dfc48d43e2c6ef55d693fc2805ba04dd1beef",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Važeći predložak s javne stranice Opći akti PBF-a; zadnja izmjena datoteke 2026-05-14. Obvezan je prema izvoru pbf-upute-zavrsni-2025. Margine su u svim odjeljcima 2,5 cm gore i dolje te 2,54 cm lijevo i desno."
+  },
+  {
+    "id": "pbf-predlozak-zavrsni-eksperimentalni-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje eksperimentalnog završnog rada (PBF, 2026.)",
+    "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni.docx",
+    "publisher": "Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/pbf/pbf-predlozak-zavrsni-eksperimentalni-2026.docx",
+    "snapshotHash": "5ea964410702d9dde12380e0069334698816f25f790a3cf1359898c6ac3da493",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Važeći predložak s javne stranice Opći akti PBF-a; zadnja izmjena datoteke 2026-05-14. Oblikovanje propisuje jednako kao teorijski predložak, a dodaje poglavlja Eksperimentalni dio i Rezultati i rasprava."
+  },
+  {
+    "id": "pbf-predlozak-zavrsni-engleski-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje eksperimentalnog završnog rada na engleskom jeziku (PBF, 2026.)",
+    "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni_2025_engl.docx",
+    "publisher": "Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/pbf/pbf-predlozak-zavrsni-engleski-2026.docx",
+    "snapshotHash": "c05811e809fc2f624634bffe1310aee4c5e22629cef4ca143ebac1a15a06d246",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Predložak s javne stranice Opći akti PBF-a; zadnja izmjena datoteke 2026-05-14. Služi za nazive poglavlja na engleskom; sam ne propisuje oblikovanje teksta. Engleski je dopušten kad je veći dio eksperimentalnog rada izrađen u inozemstvu."
+  },
+  {
     "id": "ffrz-oblikovanje-diplomski-2021",
     "kind": "guidelines",
     "title": "Upute za formalno oblikovanje diplomskoga rada (Fakultet filozofije i religijskih znanosti, 2021)",
@@ -966,7 +1018,7 @@
     "snapshotHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Upute Bioloskog odsjeka izraene na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka; nose authority program-page. Sadrze konkretna imperativna pravila oblikovanja (A4, prored 1,5, margine 2,5 cm, velicina slova 11 ili 12 pt, numeracija stranica od Uvoda, opseg 30 do 80 stranica). Font (obitelj) nije propisan. Dokument je odsjecki (biologija, znanost o okolisu, IPDBK), ne faculty-wide; drugi odsjeci PMF-a imaju vlastite upute. Citati verbatim provjereni grepom nad ekstrahiranim tekstom (pdftotext -layout)."
+    "note": "Upute Bioloskog odsjeka izrađene na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka; nose authority program-page. Sadrze konkretna imperativna pravila oblikovanja (A4, prored 1,5, margine 2,5 cm, velicina slova 11 ili 12 pt, numeracija stranica od Uvoda, opseg 30 do 80 stranica). Font (obitelj) nije propisan. Dokument je odsjecki (biologija, znanost o okolisu, IPDBK), ne faculty-wide; drugi odsjeci PMF-a imaju vlastite upute. Citati verbatim provjereni grepom nad ekstrahiranim tekstom (pdftotext -layout)."
   },
   {
     "id": "pmf-phy-upute-diplomski-2014",

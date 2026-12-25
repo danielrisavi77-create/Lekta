@@ -34106,6 +34106,167 @@
     ]
   },
   {
+    "id": "pbf-zavrsni",
+    "label": "Prehrambeno-biotehnološki fakultet, završni rad",
+    "unitId": "pbf",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "pbf-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Arial",
+        "params": {
+          "fontName": "Arial"
+        },
+        "source": {
+          "id": "pbf-predlozak-zavrsni-teorijski-2026",
+          "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+        },
+        "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "pbf-zavrsni--font-size",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "11 pt",
+        "params": {
+          "fontSizePt": 11
+        },
+        "source": {
+          "id": "pbf-predlozak-zavrsni-teorijski-2026",
+          "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+        },
+        "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "pbf-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "pbf-predlozak-zavrsni-teorijski-2026",
+          "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+        },
+        "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "pbf-zavrsni--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
+        },
+        "source": {
+          "id": "pbf-predlozak-zavrsni-teorijski-2026",
+          "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+        },
+        "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 14 pt podebljano; razina 2 podebljano; razina 3 11 pt",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "bold": true
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 22
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 1, 2",
+        "params": {
+          "levels": [
+            1,
+            2
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "pfri-diplomski",
     "label": "PFRI, diplomski rad",
     "unitId": "pfri",

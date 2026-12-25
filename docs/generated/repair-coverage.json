@@ -242,6 +242,10 @@
       "offeredOptionCount": 3
     },
     {
+      "profileId": "pbf-zavrsni",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "pbf-diplomski",
       "offeredOptionCount": 4
     },
@@ -4128,6 +4132,38 @@
       "ruleId": "fkit-zavrsni--line-spacing",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "pbf-zavrsni",
+      "ruleId": "pbf-zavrsni--font",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "pbf-zavrsni",
+      "ruleId": "pbf-zavrsni--font-size",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "pbf-zavrsni",
+      "ruleId": "pbf-zavrsni--line-spacing",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "pbf-zavrsni",
+      "ruleId": "pbf-zavrsni--paper-size",
+      "fixerId": "paper-size-fixer",
+      "checkId": "paper-size",
       "templateId": "basic-text-styles",
       "recommended": false
     },
@@ -19106,9 +19142,9 @@
     }
   ],
   "summary": {
-    "profileCount": 504,
-    "profileOptionCount": 2089,
-    "rowCount": 2089,
+    "profileCount": 505,
+    "profileOptionCount": 2093,
+    "rowCount": 2093,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

@@ -12,14 +12,14 @@
     "E": 38,
     "D": 40,
     "B": 385,
-    "C": 10,
+    "C": 11,
     "A": 34
   },
   "countsByRegistry": {
     "E": 38,
     "D": 37,
     "B": 385,
-    "C": 10,
+    "C": 11,
     "A": 34
   },
   "countsByLegalDepartment": {
@@ -408,6 +408,7 @@
     "par-zavrsni": "D",
     "pbf-diplomski": "C",
     "pbf-doktorski": "B",
+    "pbf-zavrsni": "C",
     "pfri-diplomski": "B",
     "pfri-doktorski": "B",
     "pfri-seminarski": "E",

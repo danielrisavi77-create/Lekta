@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 504,
-  "profilesWithoutSample": 499,
+  "totalProfiles": 505,
+  "profilesWithoutSample": 500,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -2069,6 +2069,12 @@
     },
     {
       "profileId": "pbf-doktorski",
+      "unitId": "pbf",
+      "facultyLabel": "Prehrambeno-biotehnološki fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "pbf-zavrsni",
       "unitId": "pbf",
       "facultyLabel": "Prehrambeno-biotehnološki fakultet",
       "offeredOptionCount": 4

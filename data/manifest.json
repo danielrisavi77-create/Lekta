@@ -2,7 +2,7 @@
   {
     "name": "VERIFIED_PROFILE_REGISTRY",
     "file": "data/profiles/verified-profiles.json",
-    "entries": 504
+    "entries": 505
   },
   {
     "name": "LEGAL_DEPARTMENT_REGISTRY",
@@ -72,12 +72,12 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 418
+    "entries": 422
   },
   {
     "name": "VERIFICATION_LEDGER",
     "file": "data/verification/ledger.json",
-    "entries": 3760
+    "entries": 3779
   },
   {
     "name": "LAW_DRAFTS",
@@ -87,16 +87,16 @@
   {
     "name": "SCORED_COVERAGE",
     "file": "data/coverage/scored-coverage.json",
-    "entries": 507
+    "entries": 508
   },
   {
     "name": "TITLE_PAGE_TEMPLATES",
     "file": "data/title-pages/templates.json",
-    "entries": 198
+    "entries": 199
   },
   {
     "name": "DECLARATION_TEMPLATES",
     "file": "data/declarations/declarations.json",
-    "entries": 18
+    "entries": 19
   }
 ]

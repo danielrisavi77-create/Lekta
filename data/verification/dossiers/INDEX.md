@@ -2,12 +2,13 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.
 
-Profila sa scored: 469. Scored ukupno: 4097.
-Vec ljudski potvrdjeno: 4045. Za audit (bulk): 52. Needs-recheck: 16. Dosjea zapisano: 23.
+Profila sa scored: 470. Scored ukupno: 4110.
+Vec ljudski potvrdjeno: 4045. Za audit (bulk): 65. Needs-recheck: 16. Dosjea zapisano: 24.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|
 | pbf-diplomski | 14 | 0 | 14 | 0 | [pbf-diplomski.md](pbf-diplomski.md) |
+| pbf-zavrsni | 13 | 0 | 13 | 0 | [pbf-zavrsni.md](pbf-zavrsni.md) |
 | effectus-seminarski | 10 | 5 | 15 | 0 | [effectus-seminarski.md](effectus-seminarski.md) |
 | kif-specijalisticki | 9 | 3 | 12 | 0 | [kif-specijalisticki.md](kif-specijalisticki.md) |
 | efos-doktorski | 5 | 7 | 12 | 0 | [efos-doktorski.md](efos-doktorski.md) |

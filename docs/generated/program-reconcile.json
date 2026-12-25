@@ -2163,6 +2163,12 @@
       "programIds": []
     },
     {
+      "profileId": "pbf-zavrsni",
+      "unitId": "pbf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "pfri-diplomski",
       "unitId": "pfri",
       "state": "unit-not-in-registry",
@@ -3599,7 +3605,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 507,
+    "profileCount": 508,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3611,12 +3617,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 481,
+      "unit-not-in-registry": 482,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-24T20:35:30.523Z",
-  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
+  "generatedAt": "2026-12-25T01:47:56.134Z",
+  "generatedFromCommit": "66de0b84befacfac7cbd8a43d0e3aa036b7f5de0",
   "generator": "npm run reconcile-programs"
 }

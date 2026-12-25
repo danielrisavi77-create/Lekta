@@ -4,17 +4,17 @@
     "totalPrograms": 1312,
     "mappedPrograms": 1312,
     "unmappedPrograms": 0,
-    "exactCandidatePrograms": 168,
-    "noExactCandidatePrograms": 1144,
-    "candidatePrograms": 403,
-    "noCandidatePrograms": 909,
-    "evidenceBackedCandidatePrograms": 374,
+    "exactCandidatePrograms": 171,
+    "noExactCandidatePrograms": 1141,
+    "candidatePrograms": 406,
+    "noCandidatePrograms": 906,
+    "evidenceBackedCandidatePrograms": 377,
     "notApplicablePrograms": 28,
     "evidenceConflictPrograms": 2,
     "coverageByStatus": {
-      "verified": 374,
+      "verified": 377,
       "component-unresolved": 0,
-      "profile-missing-for-component-level": 257,
+      "profile-missing-for-component-level": 254,
       "exact-name-candidate-needs-evidence": 29,
       "identity-evidence-needed": 622,
       "not-applicable": 28,
@@ -3832,21 +3832,27 @@
       "componentIds": [
         "pbf"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "pbf-zavrsni",
+          "sourceUrl": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx",
+          "sourceLocator": "naslovna stranica predloška za završni rad, treći redak",
+          "quote": "Sveučilišni prijediplomski studij Prehrambena tehnologija ili Biotehnologija ili Nutricionizam"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
-      "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pbf nije pronađen profil za vrstu rada final.",
-        "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
-        ],
-        "sources": []
-      }
+      "exactCandidateProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "234",
@@ -3854,21 +3860,27 @@
       "componentIds": [
         "pbf"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "pbf-zavrsni",
+          "sourceUrl": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx",
+          "sourceLocator": "naslovna stranica predloška za završni rad, treći redak",
+          "quote": "Sveučilišni prijediplomski studij Prehrambena tehnologija ili Biotehnologija ili Nutricionizam"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
-      "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pbf nije pronađen profil za vrstu rada final.",
-        "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
-        ],
-        "sources": []
-      }
+      "exactCandidateProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "235",
@@ -3876,21 +3888,27 @@
       "componentIds": [
         "pbf"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "pbf-zavrsni",
+          "sourceUrl": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx",
+          "sourceLocator": "naslovna stranica predloška za završni rad, treći redak",
+          "quote": "Sveučilišni prijediplomski studij Prehrambena tehnologija ili Biotehnologija ili Nutricionizam"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
-      "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu pbf nije pronađen profil za vrstu rada final.",
-        "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
-        ],
-        "sources": []
-      }
+      "exactCandidateProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "pbf-zavrsni"
+      ],
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "236",
@@ -36376,7 +36394,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T20:36:17.681Z",
-  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
+  "generatedAt": "2026-12-25T02:13:34.251Z",
+  "generatedFromCommit": "66de0b84befacfac7cbd8a43d0e3aa036b7f5de0",
   "generator": "npm run match-upisnik-program-components"
 }
