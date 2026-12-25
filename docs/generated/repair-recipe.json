@@ -9655,13 +9655,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "ferit-upute-diplomski",
-          "title": "Upute za izradu diplomskog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.1",
+        "sourcePage": "Upute za izradu diplomskog rada, t. 2.1., PDF str. 43",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-diplomski--line-spacing",
@@ -9673,13 +9673,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ferit-upute-diplomski",
-          "title": "Upute za izradu diplomskog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-diplomski--font",
@@ -9691,31 +9691,31 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ferit-upute-diplomski",
-          "title": "Upute za izradu diplomskog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-diplomski--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
         "source": {
-          "id": "ferit-upute-diplomski",
-          "title": "Upute za izradu diplomskog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-diplomski--margins",
@@ -9730,13 +9730,39 @@
           "left": 2.5
         },
         "source": {
-          "id": "ferit-upute-diplomski",
-          "title": "Upute za izradu diplomskog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 14 pt podebljano; razina 2 14 pt podebljano; razina 3 12 pt podebljano",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 24,
+              "bold": true
+            }
+          ]
+        }
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -9749,6 +9775,24 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -9880,13 +9924,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "ferit-upute-zavrsni-2010",
-          "title": "Upute za izradu završnog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.1",
+        "sourcePage": "Upute za izradu završnog rada, t. 2.1., PDF str. 33",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-zavrsni--line-spacing",
@@ -9898,13 +9942,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ferit-upute-zavrsni-2010",
-          "title": "Upute za izradu završnog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-zavrsni--font",
@@ -9916,31 +9960,31 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ferit-upute-zavrsni-2010",
-          "title": "Upute za izradu završnog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-zavrsni--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
         "source": {
-          "id": "ferit-upute-zavrsni-2010",
-          "title": "Upute za izradu završnog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "ferit-zavrsni--margins",
@@ -9955,13 +9999,39 @@
           "left": 2.5
         },
         "source": {
-          "id": "ferit-upute-zavrsni-2010",
-          "title": "Upute za izradu završnog rada (FERIT)",
-          "url": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+          "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+          "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
         },
-        "sourcePage": "t. 2.4",
+        "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 14 pt podebljano; razina 2 14 pt podebljano; razina 3 12 pt podebljano",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 24,
+              "bold": true
+            }
+          ]
+        }
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -9974,6 +10044,24 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -18970,41 +19058,41 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Arial"
         },
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/styles.xml, stil Normal",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-16"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "foi-diplomski--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Veličina slova",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 11
         },
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/styles.xml, stil Normal",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-16"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "foi-diplomski--paper-size",
         "fixerId": "paper-size-fixer",
-        "label": "A4 format",
+        "label": "Format papira A4",
         "scope": "profil",
         "target": "21 x 29,7 cm",
         "params": {
@@ -19012,13 +19100,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/document.xml, sectPr",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-16"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "foi-diplomski--margins",
@@ -19034,13 +19122,76 @@
         },
         "recommended": true,
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/document.xml, sectPr (tijelo)",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
         "lastVerified": null
+      },
+      {
+        "ruleId": "foi-diplomski--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
+          "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
+        },
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "foi-diplomski--justify",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "recommended": true,
+        "source": {
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
+          "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
+        },
+        "sourcePage": "word/document.xml, odlomci osnovnog teksta",
+        "authority": "program-page",
+        "lastVerified": null
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 18 pt podebljano; razina 2 16 pt podebljano; razina 3 14 pt podebljano",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 36,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 32,
+              "bold": true
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 28,
+              "bold": true
+            }
+          ]
+        }
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -19053,6 +19204,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -19079,41 +19239,41 @@
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Arial"
         },
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/styles.xml, stil Normal",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-16"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "foi-zavrsni--font-size",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Veličina slova",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 11
         },
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/styles.xml, stil Normal",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-16"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "foi-zavrsni--paper-size",
         "fixerId": "paper-size-fixer",
-        "label": "A4 format",
+        "label": "Format papira A4",
         "scope": "profil",
         "target": "21 x 29,7 cm",
         "params": {
@@ -19121,13 +19281,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/document.xml, sectPr",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-16"
+        "lastVerified": "2026-12-24"
       },
       {
         "ruleId": "foi-zavrsni--margins",
@@ -19143,13 +19303,76 @@
         },
         "recommended": true,
         "source": {
-          "id": "foi-predlozak-zavrsni-diplomski",
-          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
           "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
         },
-        "sourcePage": "word/document.xml, sectPr (tijelo)",
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
         "authority": "program-page",
         "lastVerified": null
+      },
+      {
+        "ruleId": "foi-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
+          "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
+        },
+        "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "foi-zavrsni--justify",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "recommended": true,
+        "source": {
+          "id": "foi-predlozak-zavrsni-diplomski-2026",
+          "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
+          "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
+        },
+        "sourcePage": "word/document.xml, odlomci osnovnog teksta",
+        "authority": "program-page",
+        "lastVerified": null
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 18 pt podebljano; razina 2 16 pt podebljano; razina 3 14 pt podebljano",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 36,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 32,
+              "bold": true
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 28,
+              "bold": true
+            }
+          ]
+        }
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -19162,6 +19385,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "empty-paragraphs-universal",
