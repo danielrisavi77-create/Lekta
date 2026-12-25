@@ -16,7 +16,7 @@ async function scores(paragraphs: ParaSpec[]) {
   const result = await analyzeDocx(
     buildDocxFile({ paragraphs: [heading('Sadržaj'), ...paragraphs] }),
     profile, { profileId, workType: 'final', language: 'hr', citationStyle: 'fpzg', strictness: 'standard', methodology: 'auto', selectionIds: {} },
-    () => {}, { skipFinalDelay: true }
+    () => {}
   );
   const check = (id: string) => {
     const matches = result.checks.filter((c: { id: string }) => c.id === id);

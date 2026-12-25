@@ -30,7 +30,7 @@ for (const row of report.rows.filter(r => r.claim !== 'verified')) {
       const profile = composeAnalysisProfile({ definition, workType, citationStyle });
       const result = await analyzeDocx(fixture, profile, {
         language: 'hr', workType, citationStyle, citationStyleExplicit,
-      }, () => {}, { skipFinalDelay: true });
+      }, () => {});
       return result.checks as Check[];
     };
     const defaults = await analyze(row.token, false);

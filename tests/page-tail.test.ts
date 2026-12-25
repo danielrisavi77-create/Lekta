@@ -103,4 +103,9 @@ describe('page-tail: dug odlomak', () => {
     expect(hasTocLeader(text)).toBe(false);
     expect(hasTocEntryTail(text)).toBe(false);
   });
+
+  it('stavka sadrzaja smije zavrsiti rimskim brojem stranice', () => {
+    expect(['1.\tUvod\ti', 'Predgovor\t.... xiv', '\tiv'].map(hasTocEntryTail)).toEqual([true, true, true]);
+    expect(['1. Uvod i', 'Stupac\trazvoj', 'tekst\tali'].map(hasTocEntryTail)).toEqual([false, false, false]);
+  });
 });

@@ -26,7 +26,7 @@ async function analyze(profileId: string, style: string, explicit?: boolean, fal
     { text: 'Literatura', styleId: 'Heading1' },
     { text: 'Ogled, A. (2022). Mrežni izvor. https://example.invalid/izvor' },
   ] });
-  return analyzeDocx(file, profile, settings, () => {}, { skipFinalDelay: true });
+  return analyzeDocx(file, profile, settings, () => {});
 }
 
 function pick(checks: Check[], id: string) {

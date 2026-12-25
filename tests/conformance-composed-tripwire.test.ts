@@ -27,7 +27,7 @@ describe('slozeni profil tripwire (uzorak u check)', () => {
         const result = await analyzeDocx(file, plan.profile, {
           profileId, workType, citationStyle: 'fpzg', language: 'hr', strictness: 'standard',
           methodology: 'auto', selectionIds: {},
-        }, () => {}, { skipFinalDelay: true });
+        }, () => {});
         const scored = result.checks.filter((c: any) => c.max > 0).map((c: any) => c.id);
         expect(scored).not.toContain('structure.sections.profile');
         expect(scored).toContain('structure.sections.basic');

@@ -207,9 +207,14 @@ function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: Lin
     }
     return textCounts.get(text) ?? 0;
   };
+  // Jedna poveznica u zasticenom ili promijenjenom odlomku ne zaustavlja ostale; svaka ima vlastito sidro.
+  let blocked: NonNullable<FixerOutput['reason']> | undefined;
+  let blockedCount = 0;
+  const blockedParagraphs = new Set<number>();
+  const block = (reason: NonNullable<FixerOutput['reason']>, count = 1): void => { blocked ??= reason; blockedCount += count; };
   for (const [paragraphIndex, operations] of grouped) {
     const range = ranges[paragraphIndex - 1];
-    if (!range) return noOp(parts, 'no-target');
+    if (!range) { block('no-target', operations.length); blockedParagraphs.add(paragraphIndex); continue; }
     /**
      * Sidro vrijedi uz podudaranje OTISKA ili TEKSTA odlomka.
      *
@@ -237,8 +242,8 @@ function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: Lin
     const anchorOk = (operation: { anchorFingerprint: string; anchorText?: string }): boolean =>
       range.fingerprint === operation.anchorFingerprint
       || (typeof operation.anchorText === 'string' && normalizeAnchorText(operation.anchorText).length > 0 && normalizeAnchorText(operation.anchorText) === rangeText && textOccurrencesOf(rangeText) === 1);
-    if (!operations.every(anchorOk)) return noOp(parts, 'stale-anchor');
-    if (PROTECTED.test(range.xml)) return noOp(parts, 'unsupported-structure');
+    const reason = !operations.every(anchorOk) ? 'stale-anchor' : PROTECTED.test(range.xml) ? 'unsupported-structure' : undefined;
+    if (reason) { block(reason, operations.length); blockedParagraphs.add(paragraphIndex); continue; }
     /**
      * Odbija se PREKLAPANJE, ne ista meta.
      *
@@ -280,23 +285,24 @@ function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: Lin
    */
   const claimedRanges = new Map<number, { start: number; end: number }>();
   for (const requested of pending) {
+    if (blockedParagraphs.has(requested.paragraphIndex)) continue;
     const range = ranges[requested.paragraphIndex - 1];
     const paragraphXml = documentXml.slice(range.start, range.end);
     const nodes = paragraphTextNodes(paragraphXml);
     const operation = relocated(requested, nodes.map((node) => node.text).join(''));
     const node = nodes.find((candidate) => operation.start >= nodes.slice(0, nodes.indexOf(candidate)).reduce((sum, x) => sum + x.text.length, 0) && operation.end <= nodes.slice(0, nodes.indexOf(candidate)).reduce((sum, x) => sum + x.text.length, 0) + candidate.text.length);
-    if (!node) return noOp(parts, 'unsupported-structure');
+    if (!node) { block('unsupported-structure'); continue; }
     const beforeNodes = nodes.slice(0, nodes.indexOf(node));
     const baseOffset = beforeNodes.reduce((sum, x) => sum + x.text.length, 0);
     const run = enclosingRun(paragraphXml, node);
     const partsOfRun = run ? runParts(run.xml) : undefined;
-    if (!run || !partsOfRun || partsOfRun.hasOther) return noOp(parts, 'unsupported-structure');
+    if (!run || !partsOfRun || partsOfRun.hasOther) { block('unsupported-structure'); continue; }
     const localStart = operation.start - baseOffset;
     const localEnd = operation.end - baseOffset;
     const beforeText = partsOfRun.text.slice(0, localStart);
     const oldText = partsOfRun.text.slice(localStart, localEnd);
     const afterText = partsOfRun.text.slice(localEnd);
-    if (oldText !== operation.before) return noOp(parts, 'stale-anchor');
+    if (oldText !== operation.before) { block('stale-anchor'); continue; }
     const parent = findHyperlinkParent(paragraphXml, run);
     /**
      * Zauzimanje ide PRIJE ijedne mutacije, i to je srz popravka.
@@ -345,9 +351,9 @@ function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: Lin
     replacements.push({ start: range.start + run.start, end: range.start + run.end, value: replacement });
   }
   // Sve operacije su pale na vec preuzet raspon: nista se nije primijenilo, pa se to i kaze.
-  if (!replacements.length) return noOp(parts, 'unsupported-structure');
+  if (!replacements.length) return noOp(parts, blocked ?? 'unsupported-structure');
   for (const replacement of replacements.sort((a, b) => b.start - a.start)) documentXml = documentXml.slice(0, replacement.start) + replacement.value + documentXml.slice(replacement.end);
   const packageXmlParts = { ...(parts.packageXmlParts ?? {}) };
   const nextParts: DocxXmlParts = { ...parts, documentXml: ensureRNamespace(documentXml), documentRelsXml: rels, packageXmlParts: { ...packageXmlParts, 'word/_rels/document.xml.rels': rels } };
-  return { parts: nextParts, applied: true, beforeLabel: `${replacements.length} poveznica`, afterLabel: 'poveznice i DOI-ji normalizirani' };
+  return { parts: nextParts, applied: true, beforeLabel: `${replacements.length} poveznica`, afterLabel: 'poveznice i DOI-ji normalizirani', ...(blockedCount ? { skippedActions: [`poveznice u složenim odlomcima nisu mijenjane (${blockedCount})`] } : {}) };
 }

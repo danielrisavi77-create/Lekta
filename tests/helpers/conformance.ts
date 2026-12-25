@@ -273,7 +273,7 @@ export async function analyzeWith(profile: any, file: File): Promise<any> {
     methodology: 'auto',
     selectionIds: {},
   };
-  return analyzeDocx(file, profile, settings, () => {}, { skipFinalDelay: true });
+  return analyzeDocx(file, profile, settings, () => {});
 }
 
 /**
