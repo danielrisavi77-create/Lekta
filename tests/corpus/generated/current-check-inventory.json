@@ -1362,13 +1362,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 449,
+          "line": 455,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 451,
+          "line": 457,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         }
@@ -2155,7 +2155,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 434,
+          "line": 440,
           "provenance": "emitter",
           "titleLiteral": "Nije moguće utvrditi: rad je učitan kao PDF"
         }
@@ -2454,13 +2454,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 449,
+          "line": 455,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 451,
+          "line": 457,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         }

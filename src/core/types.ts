@@ -38,6 +38,7 @@ export type CoreRules = {
   readonly announcements?: boolean;
   readonly unreferencedElements?: boolean;
   readonly elementNumbering?: boolean;
+  readonly conclusionSources?: boolean;
 };
 
 export type CoreArea = 'headings' | 'sections' | 'scope' | 'contents' | 'elements' | 'consistency' | 'references' | 'announcements';

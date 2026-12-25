@@ -50,8 +50,8 @@ describe('Lekta Error Corpus - stabilni ID-evi provjera (faza 2)', () => {
   it('registar nema mrtvih unosa (svaki naslov postoji u artefaktu)', () => {
     // This check is intentionally gated by draft rules and proven by a synthetic profile.
     // 'Naslov nesigurnog položaja' ovisi o dokumentu, ne o profilu: dokazuje ga tests/cover-boundary.test.ts.
-    // 'Najave u uvodu' (L10) isto: dokazuje je tests/whole-work.test.ts.
-    const known = new Set([...artifactTitles, 'Redaka po stranici (kapacitet)', 'Naslov nesigurnog položaja', 'Najave u uvodu']);
+    // 'Najave u uvodu', 'Brojke iz sažetka' i 'Izvori u zaključku' (L10) isto: tests/whole-work.test.ts i whole-work-sources-corpus.test.ts.
+    const known = new Set([...artifactTitles, 'Redaka po stranici (kapacitet)', 'Naslov nesigurnog položaja', 'Najave u uvodu', 'Brojke iz sažetka', 'Izvori u zaključku']);
     const dead = Object.keys(CHECK_ID_BY_TITLE).filter((t) => !known.has(t));
     expect(dead, `registar mapira nepostojeci naslov: ${dead.join(', ')}`).toEqual([]);
   });

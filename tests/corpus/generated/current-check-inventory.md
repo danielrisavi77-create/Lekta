@@ -90,7 +90,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | structure | Tipografija korica i naslovnice | info | informational | src/analysis/analyze-docx.ts:125 |
 | structure | Uporaba Word stilova naslova | da | pass/informational | src/analysis/analyze-docx.ts:395 |
 | structure | Zahtjevi za ručnu završnu provjeru | info | unmeasurable | (samo runtime) |
-| typography | Tehničko-tipografska dosljednost | info | informational | src/analysis/analyze-docx.ts:449, src/analysis/analyze-docx.ts:451 |
+| typography | Tehničko-tipografska dosljednost | info | informational | src/analysis/analyze-docx.ts:455, src/analysis/analyze-docx.ts:457 |
 
 ## Intake kodovi (runtime-dokazani)
 
@@ -168,7 +168,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | structure | Nedostaju mogući obvezni dijelovi verificiranog profila | warning | src/analysis/analyze-docx.ts:368 |
 | structure | Neke stavke sadržaja nemaju broj stranice | warning | src/analysis/analyze-docx.ts:123 |
 | structure | Neki naslovi možda nisu označeni Word stilom | warning | src/analysis/analyze-docx.ts:395 |
-| structure | Nije moguće utvrditi: rad je učitan kao PDF | info | src/analysis/analyze-docx.ts:434 |
+| structure | Nije moguće utvrditi: rad je učitan kao PDF | info | src/analysis/analyze-docx.ts:440 |
 | structure | Nije prepoznat osvrt na etičke aspekte | warning | src/analysis/analyze-docx.ts:369 |
 | structure | Nije pronađen sadržaj | error | (samo runtime) |
 | structure | Nisu prepoznati svi osnovni dijelovi rada | warning | src/analysis/analyze-docx.ts:366 |
@@ -188,4 +188,4 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | structure | Sadržaj možda nije ažuriran | warning | src/analysis/analyze-docx.ts:123 |
 | structure | Sadržaj nije oblikovan kao glavni tekst | warning | src/analysis/analyze-docx.ts:123 |
 | structure | Službene tehničke provjere | info | (samo runtime) |
-| typography | Pronađene su tehničko-tipografske nedosljednosti | warning | src/analysis/analyze-docx.ts:449, src/analysis/analyze-docx.ts:451 |
+| typography | Pronađene su tehničko-tipografske nedosljednosti | warning | src/analysis/analyze-docx.ts:455, src/analysis/analyze-docx.ts:457 |

@@ -1,6 +1,7 @@
 // Izvjestaj jezgre: sva podrucja, redom kojim ih sucelje prikazuje. Cist; cita jednu snimku dokumenta.
-// Navodi i literatura (`references`) nisu u ovom koraku: ovise o Lektinim citatnim vratima (L1, zaseban korak).
+// Od navoda i literature (`references`) ovdje je samo zakljucak; ostalo ovisi o Lektinim citatnim vratima (L1, zaseban korak).
 import { checkAnnouncements } from './announcements.ts';
+import { checkConclusion } from './conclusion.ts';
 import { checkConsistency } from './consistency.ts';
 import { checkContents } from './contents.ts';
 import { checkElements } from './elements.ts';
@@ -18,6 +19,7 @@ export function runCore(doc: CoreDoc, rules: CoreRules): CoreReport {
     ...checkElements(doc, { unreferenced: rules.unreferencedElements, numbering: rules.elementNumbering }),
     ...checkConsistency(doc),
     ...(rules.announcements === false ? [] : checkAnnouncements(doc)),
+    ...(rules.conclusionSources === false ? [] : checkConclusion(doc)),
   ];
   return { findings, deviations: findings.filter((f) => f.status === 'deviation').length };
 }
