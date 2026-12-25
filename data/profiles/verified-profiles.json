@@ -13207,7 +13207,7 @@
     "sourceHierarchy": [
       "Pravilnik o preddiplomskim i diplomskim studijima na PMF-u",
       "Upute za prijavu i izradu diplomskog rada (PMF, Biološki odsjek, 2026)",
-      "Odluke Vijea Biološkog odsjeka"
+      "Odluke Vijeća Biološkog odsjeka"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -14065,7 +14065,7 @@
       "Preporučeni opseg magistarskog rada je 70-100 stranica teksta (preporuka -> advisory).",
       "Obavezni dijelovi rada i citiranje u fusnotama (chicago-notes) su navedeni, ali kao nestrojna pravila ostaju advisory."
     ],
-    "note": "Diplomski (magistarski) rad Odsjeka za arheologiju iz Uputa za izradu pisanih radova (Katedra za anticku provincijalnu i ranokrsansku arheologiju). Dokument je objavljen na odsjeckoj poddomeni i pokriva magistarski rad koji studenti diplomskoga studija arheologije pišu u 4. semestru. Izgled sloga (font, veličina, prored, margine) je formuliran imperativno pa je scored; sadržaj je scored (toc). Opseg (70-100 str.) je izrijekom preporuka -> advisory. Required-sections i citation-style su nestrojna pravila (machineCheckable:false) -> advisory. Dvojba: dokument je razina katedre (antika smjer), a ne cijeli odsjek; kako je to jedini službeni odsjecki izvor s tehničkim pravilima za arheologiju, tretira se kao program-page autoritet.",
+    "note": "Diplomski (magistarski) rad Odsjeka za arheologiju iz Uputa za izradu pisanih radova (Katedra za anticku provincijalnu i ranokršćansku arheologiju). Dokument je objavljen na odsjeckoj poddomeni i pokriva magistarski rad koji studenti diplomskoga studija arheologije pišu u 4. semestru. Izgled sloga (font, veličina, prored, margine) je formuliran imperativno pa je scored; sadržaj je scored (toc). Opseg (70-100 str.) je izrijekom preporuka -> advisory. Required-sections i citation-style su nestrojna pravila (machineCheckable:false) -> advisory. Dvojba: dokument je razina katedre (antika smjer), a ne cijeli odsjek; kako je to jedini službeni odsjecki izvor s tehničkim pravilima za arheologiju, tretira se kao program-page autoritet.",
     "sources": [
       {
         "title": "Upute za izradu pisanih radova (FFZG, Odsjek za arheologiju)",
@@ -14073,7 +14073,7 @@
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu pisanih radova (FFZG, Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokrsansku arheologiju)"
+      "Upute za izradu pisanih radova (FFZG, Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokršćansku arheologiju)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -52675,7 +52675,7 @@
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokrsansku arheologiju)"
+      "Upute za izradu pisanih radova (Filozofski fakultet, Odsjek za arheologiju, Katedra za antičku provincijalnu i ranokršćansku arheologiju)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [

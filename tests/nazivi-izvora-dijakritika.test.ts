@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 const KRNJE =
-  /\b(?:zavrs|sveucil|veleucil|uciteljsk|ucilist|strucn|specijalisticki|tehnick|graficki|matematick|bioloski|geoloski|knjiz|predloz|proci|precis|pocis|vodic\b|prirucnik|medunarod|drustv|sluzben|opce\b|opci\b|sijecanj|veljac|ozujak)/iu;
+  /\b(?:zavrs|sveucil|veleucil|uciteljsk|ucilist|strucn|specijalisticki|tehnick|graficki|matematick|bioloski|geoloski|knjiz|predloz|ranokrsc|ranokrsans|vijea\b|proci|precis|pocis|vodic\b|prirucnik|medunarod|drustv|sluzben|opce\b|opci\b|sijecanj|veljac|ozujak)/iu;
 const krnji = (nazivi: readonly string[]) => nazivi.filter((n) => KRNJE.test(n));
 
 type Izvor = string | { title: string };
