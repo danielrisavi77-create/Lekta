@@ -1,6 +1,7 @@
 import path from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { cekajApp } from './app-ready';
+import { potvrdiProfil } from './confirm-profile';
 
 /**
  * NAPREDAK ODMAH (vlasnik, 2026-12-24): klik na "Provjeri dokument" pokazuje ekran provjere i dok
@@ -19,24 +20,6 @@ async function otvori(page: Page): Promise<void> {
   await page.goto('/rad/');
   await cekajApp(page);
   await page.locator('#analyticsDecline').click({ timeout: 3_000 }).catch(() => {});
-}
-
-/** Ucitaj rad i po potrebi rucno odaberi FPZG i studij (bez klika na provjeru). */
-async function pripremiRad(page: Page): Promise<void> {
-  await page.locator('#fileInput').setInputFiles(FPZG);
-  const gumb = page.locator('#analyzeBtn');
-  await expect(gumb).toBeEnabled({ timeout: 20_000 });
-  if (await page.locator('#programSelect').inputValue()) return;
-  await gumb.click();
-  const fakultet = page.locator('#unitSelect');
-  if (!(await fakultet.inputValue())) {
-    await page.locator('#institutionSelect').selectOption('unizg');
-    await fakultet.selectOption('fpzg');
-  }
-  await page.locator('#programSelect').selectOption('Diplomski studij Politologija');
-  await page.locator('#profileSheetDone').click();
-  await expect(page.locator('#profileSheet')).toBeHidden();
-  await expect(gumb).toBeEnabled();
 }
 
 /** Stranica sama mjeri: od klika do prvog kadra s vidljivim ekranom provjere. */
@@ -74,9 +57,10 @@ for (const [ime, odbij] of [['spor dohvat pravila (5 s)', false], ['odbijen dohv
       else await route.continue();
     });
     await otvori(page);
-    await pripremiRad(page);
     const mjera = await mjeriDoEkrana(page);
-    await page.locator('#analyzeBtn').click();
+    await page.locator('#fileInput').setInputFiles(FPZG);
+    // Mjeri se zadnji klik: raniji samo otvara list ako studij nije prepoznat.
+    await potvrdiProfil(page);
     const { ms, recenica } = await mjera();
     expect(ms, 'klik -> ekran provjere').toBeLessThanOrEqual(ROK);
     expect(recenica, 'ekran kaze sto ceka').toBe('Dohvaćam pravila fakulteta');
@@ -94,8 +78,8 @@ test('prekid dok se cekaju pravila: analiza ne krene ni kad pravila stignu', asy
     await route.continue();
   });
   await otvori(page);
-  await pripremiRad(page);
-  await page.locator('#analyzeBtn').click();
+  await page.locator('#fileInput').setInputFiles(FPZG);
+  await potvrdiProfil(page);
   await page.locator('#cancelAnalysisBtn').click();
   await expect(page.locator('#progressView')).toBeHidden();
   await page.waitForTimeout(8_000);
