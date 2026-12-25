@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4127,
-  "units": 2820,
+  "rules": 4125,
+  "units": 2819,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -31084,7 +31084,7 @@
           ]
         }
       ],
-      "quote": "Zavrsni/diplomski rad sastoji se od naslovne stranice, izjave o izvornosti rada, sazetka, kljucnih rijeci, sadrzaja, uvoda, obrade teme, zakljucka, popisa literature i drugih izvora podataka koji su koristeni u izradi zavrsnog/diplomskog rada te priloga (ako postoje).",
+      "quote": "Završni/diplomski rad sastoji se od naslovne stranice, izjave o izvornosti rada, sažetka, ključnih riječi, sadržaja, uvoda, obrade teme, zaključka, popisa literature i drugih izvora podataka koji su korišteni u izradi završnog/diplomskog rada te priloga (ako postoje).",
       "ruleCount": 2,
       "profileIds": [
         "foi-diplomski",
@@ -31359,39 +31359,6 @@
         "bare-indicative"
       ],
       "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "agent-read"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
-      "checkId": "justify",
-      "sourcePage": "word/document.xml, odlomci osnovnog teksta",
-      "value": true,
-      "quote": "Obvezni predložak, word/document.xml: svih 17 odlomaka osnovnog teksta ima jc both (obostrano poravnanje).",
-      "ruleCount": 2,
-      "profileIds": [
-        "foi-diplomski",
-        "foi-zavrsni"
-      ],
-      "ruleIds": [
-        "foi-diplomski--justify",
-        "foi-zavrsni--justify"
-      ],
-      "proposedModality": "obligation",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "obligation"
-      ],
-      "namedScopes": [
-        "body"
-      ],
       "writtenModality": {
         "count": 2,
         "sources": [

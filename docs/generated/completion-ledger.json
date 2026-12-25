@@ -5560,11 +5560,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 17,
-        "scoredTotal": 17,
-        "bulkPending": 14,
+        "scoredMachineCheckable": 16,
+        "scoredTotal": 16,
+        "bulkPending": 13,
         "offeredRepairOptions": 6,
-        "facultySpecificRepairOptions": 5,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -5594,11 +5594,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 17,
-        "scoredTotal": 17,
-        "bulkPending": 14,
+        "scoredMachineCheckable": 16,
+        "scoredTotal": 16,
+        "bulkPending": 13,
         "offeredRepairOptions": 6,
-        "facultySpecificRepairOptions": 5,
+        "facultySpecificRepairOptions": 4,
         "realDocxSamples": 0
       },
       "blockedReasons": [

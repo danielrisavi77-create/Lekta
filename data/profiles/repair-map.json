@@ -8728,11 +8728,11 @@
       "ruleId": "foi-diplomski--justify",
       "checkId": "justify",
       "label": "Obostrano poravnanje",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
-      "sourcePage": "word/document.xml, odlomci osnovnog teksta",
-      "lastVerified": "2026-12-24"
+      "recommended": true,
+      "value": true,
+      "sourcePage": "word/document.xml, odlomci osnovnog teksta"
     },
     {
       "ruleId": "foi-diplomski--element-caption-rules-figure",
@@ -8821,11 +8821,11 @@
       "ruleId": "foi-zavrsni--justify",
       "checkId": "justify",
       "label": "Obostrano poravnanje",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
-      "sourcePage": "word/document.xml, odlomci osnovnog teksta",
-      "lastVerified": "2026-12-24"
+      "recommended": true,
+      "value": true,
+      "sourcePage": "word/document.xml, odlomci osnovnog teksta"
     },
     {
       "ruleId": "foi-zavrsni--element-caption-rules-figure",

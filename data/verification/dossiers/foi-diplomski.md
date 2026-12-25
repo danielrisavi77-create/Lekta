@@ -2,9 +2,9 @@
 
 Covjek potvrdjuje, AI ne proglasava verified. Otvori PDF snapshot na lokatoru (sourcePage), provjeri VRIJEDNOST protiv DOSLOVNOG citata, pa postavi verifiedBy=svoje ime (i po zelji reviewedBy).
 
-Scored ukupno: 17. Vec ljudski potvrdjeno: 3. Za audit (bulk): 14. Needs-recheck: 0.
+Scored ukupno: 16. Vec ljudski potvrdjeno: 3. Za audit (bulk): 13. Needs-recheck: 0.
 
-## Za audit - masovno odobreno (14)
+## Za audit - masovno odobreno (13)
 
 ### font - Vrsta slova
 - Vrijednost: `["Arial"]`
@@ -75,13 +75,6 @@ Scored ukupno: 17. Vec ljudski potvrdjeno: 3. Za audit (bulk): 14. Needs-recheck
 - Izvor: foi-predlozak-zavrsni-diplomski-2026 - Predložak, 4.1. Upute za oblikovanje izgleda rada
 - Snapshot: `data/sources/foi/foi-predlozak-zavrsni-diplomski-2026.docx`
 - Citat: "u pisanju teksta koristite font Arial 11 pt, s proredom 1,5 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka, pri čemu je prvi redak uvučen za 1,25 cm"
-
-### justify - Obostrano poravnanje
-- Vrijednost: `true`
-- Autoritet: program-page
-- Izvor: foi-predlozak-zavrsni-diplomski-2026 - word/document.xml, odlomci osnovnog teksta
-- Snapshot: `data/sources/foi/foi-predlozak-zavrsni-diplomski-2026.docx`
-- Citat: "Obvezni predložak, word/document.xml: svih 17 odlomaka osnovnog teksta ima jc both (obostrano poravnanje)."
 
 ### page-number-start-at-intro - Arapski brojevi od prvog poglavlja
 - Vrijednost: `true`

@@ -13681,7 +13681,7 @@
       "fixerId": "alignment-fixer",
       "checkId": "justify",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "foi-diplomski",
@@ -13729,7 +13729,7 @@
       "fixerId": "alignment-fixer",
       "checkId": "justify",
       "templateId": "basic-text-styles",
-      "recommended": false
+      "recommended": true
     },
     {
       "profileId": "simet-zavrsni",

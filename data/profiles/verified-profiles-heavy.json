@@ -36355,7 +36355,6 @@
       "requireElementSources": true,
       "quoteLocatorRequired": true,
       "spacing": 1.5,
-      "justify": true,
       "checkPageNumberStartAtIntro": true,
       "checkTitlePageNumberSuppression": true,
       "headingRules": {
@@ -36384,10 +36383,11 @@
       "Naslovi su podebljani: prva razina 18 pt, druga 16, treća 14, četvrta 12.",
       "Naslovnica nema broj, stranice do 1. poglavlja imaju rimske brojeve, a od 1. poglavlja arapske.",
       "Predložak traži margine 2,5 cm, ali su u njemu stranice prije 1. poglavlja postavljene na 3 cm lijevo. Zato margine ne utječu na ocjenu.",
+      "U predlošku je tekst obostrano poravnat, ali to nijedna uputa ne traži, pa ne utječe na ocjenu.",
       "Sažetak ima od 100 do 300 riječi, a ključnih je pojmova od 5 do 9.",
       "Možete odabrati APA ili IEEE stil."
     ],
-    "note": "Oblikovanje je iz obveznog predloška FOI-ja iz studenoga 2026., a obvezni dijelovi iz Pravilnika iz 2021. (čl. 10.). Izmjene Pravilnika od 19. 11. 2026. ne mijenjaju oblikovanje. Margine i stil citiranja su savjet.",
+    "note": "Oblikovanje je iz obveznog predloška FOI-ja iz studenoga 2026., a obvezni dijelovi iz Pravilnika iz 2021. (čl. 10.). Izmjene Pravilnika od 19. 11. 2026. ne mijenjaju oblikovanje. Margine, poravnanje i stil citiranja su savjet.",
     "sources": [
       {
         "title": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
@@ -36412,7 +36412,6 @@
       "Vrsta slova",
       "Veličina slova",
       "Prored",
-      "Obostrano poravnanje",
       "Format papira",
       "Oblikovanje naslova",
       "Numeriranje stranica",
@@ -36420,6 +36419,7 @@
     ],
     "advisoryScope": [
       "Margine",
+      "Obostrano poravnanje",
       "Stil citiranja"
     ]
   },
@@ -36510,7 +36510,6 @@
       "requireElementSources": true,
       "quoteLocatorRequired": true,
       "spacing": 1.5,
-      "justify": true,
       "checkPageNumberStartAtIntro": true,
       "checkTitlePageNumberSuppression": true,
       "headingRules": {
@@ -36539,10 +36538,11 @@
       "Naslovi su podebljani: prva razina 18 pt, druga 16, treća 14, četvrta 12.",
       "Naslovnica nema broj, stranice do 1. poglavlja imaju rimske brojeve, a od 1. poglavlja arapske.",
       "Predložak traži margine 2,5 cm, ali su u njemu stranice prije 1. poglavlja postavljene na 3 cm lijevo. Zato margine ne utječu na ocjenu.",
+      "U predlošku je tekst obostrano poravnat, ali to nijedna uputa ne traži, pa ne utječe na ocjenu.",
       "Sažetak ima od 100 do 300 riječi, a ključnih je pojmova od 5 do 9.",
       "Možete odabrati APA ili IEEE stil."
     ],
-    "note": "Oblikovanje je iz obveznog predloška FOI-ja iz studenoga 2026., a obvezni dijelovi iz Pravilnika iz 2021. (čl. 10.). Izmjene Pravilnika od 19. 11. 2026. ne mijenjaju oblikovanje. Margine i stil citiranja su savjet.",
+    "note": "Oblikovanje je iz obveznog predloška FOI-ja iz studenoga 2026., a obvezni dijelovi iz Pravilnika iz 2021. (čl. 10.). Izmjene Pravilnika od 19. 11. 2026. ne mijenjaju oblikovanje. Margine, poravnanje i stil citiranja su savjet.",
     "sources": [
       {
         "title": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
@@ -36567,7 +36567,6 @@
       "Vrsta slova",
       "Veličina slova",
       "Prored",
-      "Obostrano poravnanje",
       "Format papira",
       "Oblikovanje naslova",
       "Numeriranje stranica",
@@ -36575,6 +36574,7 @@
     ],
     "advisoryScope": [
       "Margine",
+      "Obostrano poravnanje",
       "Stil citiranja"
     ]
   },

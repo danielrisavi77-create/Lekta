@@ -56,23 +56,31 @@ describe.each(['foi-zavrsni', 'foi-diplomski'])('FOI predložak 2026: %s', (id) 
 
   it('rad pisan u službenom predlošku ne gubi bodove oblikovanja', async () => {
     const r = await analyzeFixture(await radUFoiPredlosku(), { profileId: id }) as any;
-    for (const t of [...TIJELO, 'Poravnanje osnovnog teksta', NASLOVI, 'Brojevi stranica']) punBod(r, t);
+    for (const t of [...TIJELO, NASLOVI, 'Brojevi stranica']) punBod(r, t);
   });
 
   it('jednako oblikovan rad izvan predloška dobiva sve bodove', async () => {
     const r = await analiza(id, PO_UPUTI);
-    for (const t of [...TIJELO, 'Poravnanje osnovnog teksta', NASLOVI]) punBod(r, t);
+    for (const t of [...TIJELO, NASLOVI]) punBod(r, t);
   });
 
   it.each<[string, Oblik]>([
     ['Dominantni font', { font: 'Times New Roman' }],
     ['Veličina osnovnog teksta', { pt: 12 }],
     ['Prored osnovnog teksta', { line: 240 }],
-    ['Poravnanje osnovnog teksta', { jc: 'left' }],
     [NASLOVI, { naslovPt: 12 }],
   ])('%s: odstupanje gubi bodove (Times New Roman 12 bila je pogrešna stara vrijednost)', async (naslov, oblik) => {
     const c = check(await analiza(id, { ...PO_UPUTI, ...oblik }), naslov);
     expect(c.earned).toBeLessThan(c.max);
+  });
+});
+
+describe.each(['foi-zavrsni', 'foi-diplomski'])('FOI poravnanje je savjet: %s', (id) => {
+  it('lijevo poravnat rad ne gubi bodove, jer izvor poravnanje ne propisuje rečenicom', async () => {
+    const o: Oblik = { font: 'Arial', pt: 11, naslovPt: 18 };
+    const obostrano = await analiza(id, o), lijevo = await analiza(id, { ...o, jc: 'left' });
+    expect(check(lijevo, 'Poravnanje osnovnog teksta').max).toBe(0);
+    expect(lijevo.score).toBe(obostrano.score);
   });
 });
 

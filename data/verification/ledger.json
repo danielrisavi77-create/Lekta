@@ -45503,5 +45503,53 @@
     "sourcePage": "str. 1, A) Istraživački rad, i str. 2, B) Pregledni rad",
     "quote": "Sažetak i ključne riječi na engleskom jeziku",
     "note": "Odluka vlasnika 2026-12-24 (prenio koordinator); vlasnik nije pojedinačno čitao dokument."
+  },
+  {
+    "id": "led-foi-zavrsni--justify-advisory-2026-12-25",
+    "ruleId": "foi-zavrsni--justify",
+    "profileId": "foi-zavrsni",
+    "action": "advisory",
+    "actor": "ai-1pass",
+    "timestamp": "2026-12-25",
+    "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+    "sourcePage": "word/document.xml, odlomci osnovnog teksta",
+    "quote": null,
+    "note": "Uputa koordinatora 2026-12-25: bez doslovnog citata nema bodovanja. Raniji \"citat\" bio je opis XML-a predloška, pa je zapis vraćen na savjet."
+  },
+  {
+    "id": "led-foi-zavrsni--required-sections-rechecked-2026-12-25",
+    "ruleId": "foi-zavrsni--required-sections",
+    "profileId": "foi-zavrsni",
+    "action": "rechecked",
+    "actor": "ai-1pass",
+    "timestamp": "2026-12-25",
+    "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+    "sourcePage": "Clanak 10. stavak 1.",
+    "quote": "Završni/diplomski rad sastoji se od naslovne stranice, izjave o izvornosti rada, sažetka, ključnih riječi, sadržaja, uvoda, obrade teme, zaključka, popisa literature i drugih izvora podataka koji su korišteni u izradi završnog/diplomskog rada te priloga (ako postoje).",
+    "note": "Citat usklađen s doslovnim tekstom izvora (dosad bez dijakritike); vrijednost nije mijenjana."
+  },
+  {
+    "id": "led-foi-diplomski--justify-advisory-2026-12-25",
+    "ruleId": "foi-diplomski--justify",
+    "profileId": "foi-diplomski",
+    "action": "advisory",
+    "actor": "ai-1pass",
+    "timestamp": "2026-12-25",
+    "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+    "sourcePage": "word/document.xml, odlomci osnovnog teksta",
+    "quote": null,
+    "note": "Uputa koordinatora 2026-12-25: bez doslovnog citata nema bodovanja. Raniji \"citat\" bio je opis XML-a predloška, pa je zapis vraćen na savjet."
+  },
+  {
+    "id": "led-foi-diplomski--required-sections-rechecked-2026-12-25",
+    "ruleId": "foi-diplomski--required-sections",
+    "profileId": "foi-diplomski",
+    "action": "rechecked",
+    "actor": "ai-1pass",
+    "timestamp": "2026-12-25",
+    "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+    "sourcePage": "Clanak 10. stavak 1.",
+    "quote": "Završni/diplomski rad sastoji se od naslovne stranice, izjave o izvornosti rada, sažetka, ključnih riječi, sadržaja, uvoda, obrade teme, zaključka, popisa literature i drugih izvora podataka koji su korišteni u izradi završnog/diplomskog rada te priloga (ako postoje).",
+    "note": "Citat usklađen s doslovnim tekstom izvora (dosad bez dijakritike); vrijednost nije mijenjana."
   }
 ]

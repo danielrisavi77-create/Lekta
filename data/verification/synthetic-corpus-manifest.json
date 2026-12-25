@@ -10987,7 +10987,6 @@
         ],
         "spacing": 1.5,
         "requireA4": true,
-        "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
         "requiredSections": [
@@ -11071,7 +11070,6 @@
         ],
         "spacing": 1.5,
         "requireA4": true,
-        "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
         "requiredSections": [
@@ -34371,7 +34369,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T00:25:39.810Z",
-  "generatedFromCommit": "207e5d3b52908c5498d574fc38e77012cec0932f",
+  "generatedAt": "2026-12-25T01:16:27.016Z",
+  "generatedFromCommit": "19cde321eefcefb007b958965dd7679496e3e219",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

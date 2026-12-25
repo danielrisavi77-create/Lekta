@@ -195,14 +195,15 @@
       "authority": "program-page",
       "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
       "sourcePage": "Clanak 10. stavak 1.",
-      "quote": "Zavrsni/diplomski rad sastoji se od naslovne stranice, izjave o izvornosti rada, sazetka, kljucnih rijeci, sadrzaja, uvoda, obrade teme, zakljucka, popisa literature i drugih izvora podataka koji su koristeni u izradi zavrsnog/diplomskog rada te priloga (ako postoje).",
+      "quote": "Završni/diplomski rad sastoji se od naslovne stranice, izjave o izvornosti rada, sažetka, ključnih riječi, sadržaja, uvoda, obrade teme, zaključka, popisa literature i drugih izvora podataka koji su korišteni u izradi završnog/diplomskog rada te priloga (ako postoje).",
       "status": "verified",
       "scored": true,
       "verifiedHash": "cc2a40c2abc829dea5dbcedac0f2df30da9ec8d2554dc4f369468dd6d3b64b98",
       "lastVerified": "2026-07-16",
       "verifiedBy": "Daniel",
       "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit"
+      "confirmedVia": "human-audit",
+      "note": "Citat 2026-12-25 usklađen s doslovnim tekstom izvora (dosad je bio bez dijakritike); vrijednost i potpis nisu mijenjani."
     },
     {
       "ruleId": "foi-zavrsni--margins",
@@ -442,9 +443,6 @@
     },
     {
       "ruleId": "foi-zavrsni--justify",
-      "modality": "directive",
-      "scope": "body",
-      "modalitySource": "agent-read",
       "checkId": "justify",
       "value": true,
       "category": "format",
@@ -453,23 +451,12 @@
       "authority": "program-page",
       "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "word/document.xml, odlomci osnovnog teksta",
-      "quote": "Obvezni predložak, word/document.xml: svih 17 odlomaka osnovnog teksta ima jc both (obostrano poravnanje).",
-      "status": "verified",
-      "scored": true,
-      "autoFixable": true,
-      "fixerId": "alignment-fixer",
-      "additionalSources": [
-        {
-          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
-          "sourcePage": "Članak 10. stavak 2.",
-          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
-        }
-      ],
-      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
-      "lastVerified": "2026-12-24",
-      "verifiedBy": "owner-bulk-approval",
-      "confirmedVia": "ai-1pass-batch",
-      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Citat opisuje XML predloška (nije tekst dokumenta)."
+      "quote": null,
+      "status": "advisory",
+      "scored": false,
+      "note": "Savjet: izvor poravnanje ne propisuje nijednom rečenicom, pa nema doslovnog citata ni bodovanja. Opis predloška (nije citat): svih 17 odlomaka osnovnog teksta u word/document.xml ima obostrano poravnanje (w:jc both).",
+      "recommendedFixerId": "alignment-fixer",
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c"
     },
     {
       "ruleId": "foi-zavrsni--page-number-start-at-intro",

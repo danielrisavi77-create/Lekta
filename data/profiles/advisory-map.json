@@ -849,10 +849,12 @@
   ],
   "foi-diplomski": [
     "margins",
+    "justify",
     "toc"
   ],
   "foi-zavrsni": [
     "margins",
+    "justify",
     "toc"
   ],
   "foozos-diplomski": [

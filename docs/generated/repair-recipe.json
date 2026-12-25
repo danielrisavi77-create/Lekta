@@ -19157,6 +19157,7 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "foi-predlozak-zavrsni-diplomski-2026",
           "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
@@ -19164,7 +19165,7 @@
         },
         "sourcePage": "word/document.xml, odlomci osnovnog teksta",
         "authority": "program-page",
-        "lastVerified": "2026-12-24"
+        "lastVerified": null
       },
       {
         "ruleId": "heading-format-universal",
@@ -19337,6 +19338,7 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "foi-predlozak-zavrsni-diplomski-2026",
           "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
@@ -19344,7 +19346,7 @@
         },
         "sourcePage": "word/document.xml, odlomci osnovnog teksta",
         "authority": "program-page",
-        "lastVerified": "2026-12-24"
+        "lastVerified": null
       },
       {
         "ruleId": "heading-format-universal",

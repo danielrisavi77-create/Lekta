@@ -1642,21 +1642,21 @@
     },
     {
       "profileId": "foi-diplomski",
-      "scoredMachineCheckable": 17,
-      "scoredTotal": 17,
+      "scoredMachineCheckable": 16,
+      "scoredTotal": 16,
       "machineCheckable": 18,
-      "advisory": 2,
-      "ratio": 0.9444444444444444,
+      "advisory": 3,
+      "ratio": 0.8888888888888888,
       "state": "scored",
       "lastVerified": "2026-12-24"
     },
     {
       "profileId": "foi-zavrsni",
-      "scoredMachineCheckable": 17,
-      "scoredTotal": 17,
+      "scoredMachineCheckable": 16,
+      "scoredTotal": 16,
       "machineCheckable": 18,
-      "advisory": 2,
-      "ratio": 0.9444444444444444,
+      "advisory": 3,
+      "ratio": 0.8888888888888888,
       "state": "scored",
       "lastVerified": "2026-12-24"
     },
@@ -5071,8 +5071,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4030,
-  "scoredTotal": 4127,
+  "scoredMachineCheckable": 4028,
+  "scoredTotal": 4125,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,
