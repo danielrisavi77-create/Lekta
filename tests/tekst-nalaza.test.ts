@@ -8,9 +8,16 @@ import { registerLint } from '../src/audits/register';
 import { evaluateEmptyParagraphs, evaluateHeadingHierarchy, evaluateScopePages } from '../src/scoring/evaluate/structure';
 import { evaluateMargins } from '../src/scoring/evaluate/margins';
 import { evaluateLinesPerPage } from '../src/scoring/lines-per-page';
+import { describeNumericConflict } from '../src/audits/numeric-consistency-labels';
+import { grammarLint } from '../src/audits/grammar-hr';
+import { withElementMentions, wholeWorkDoc } from '../src/analysis/whole-work';
+import { analyzeSectionStructure } from '../src/analysis/section-structure';
+import { buildLegalCitationEngine } from '../src/citations/legal-citation';
+import { parseXml } from '../src/docx/parser';
 import { suggestTool } from '../src/ui/tool-suggestions';
 import { buildDocx } from './helpers/docx-builder';
-import { kvaroviTekstaNalaza } from './helpers/hr-tekst-nalaza';
+import { buildComposedProfile, departmentCases } from './helpers/conformance';
+import { kvaroviTekstaNalaza, viOblici } from './helpers/hr-tekst-nalaza';
 
 const analiziraj = async (tekstovi: string[]): Promise<any> => analyzeFixture(
   new File([buildDocx({ paragraphs: tekstovi.map((text) => ({ text })) }) as BlobPart], 'rad.docx'),
@@ -83,14 +90,106 @@ describe('mnozina i decimalni zarez', () => {
   });
 });
 
+describe('mnozina u pravnom motoru i sekcijama', () => {
+  const pravni = (tekstovi: string[]) => {
+    const { checks } = buildLegalCitationEngine(tekstovi.map((text, i) => ({ id: i + 1, text })), [], []);
+    return (id: string): string => checks.find((c: any) => c.id === id)!.detail;
+  };
+  const ponovi = (n: number, text: string) => Array.from({ length: n }, () => text);
+  const KNJIGA = 'Barbić, Jakša, Pravo društava, Organizator, Zagreb, 2010., str. 15.';
+
+  it.each([
+    [1, '1 numerirana Word fusnota'], [2, '2 numerirane Word fusnote'], [5, '5 numeriranih Word fusnota'],
+    [11, '11 numeriranih Word fusnota'], [21, '21 numerirana Word fusnota'], [22, '22 numerirane Word fusnote'],
+  ])('fusnote, %i', (n, tekst) => {
+    expect(pravni(ponovi(n, KNJIGA))('legal.footnotes-present')).toBe(tekst);
+  });
+
+  it.each([
+    [0, 'navoda ima', 'navoda slijedi'], [1, 'navod ima', 'navod slijedi'], [2, 'navoda imaju', 'navoda slijede'],
+    [5, 'navoda ima', 'navoda slijedi'], [11, 'navoda ima', 'navoda slijedi'], [21, 'navod ima', 'navod slijedi'],
+    [22, 'navoda imaju', 'navoda slijede'],
+  ])('op. cit. i Ibid., %i', (n, opCit, ibid) => {
+    expect(pravni([KNJIGA, ...ponovi(n, 'Barbić, op. cit. u bilj. 1, str. 20.')])('legal.opcit')).toBe(`${n} op. cit. ${opCit} razrješivu poveznicu`);
+    expect(pravni([KNJIGA, ...ponovi(n, 'Ibid., str. 20.')])('legal.ibid')).toBe(`${n} Ibid. ${ibid} razrješivu prethodnu bilješku`);
+  });
+
+  it.each([
+    [1, '1 uporaba kratice id. slijedi', '1 pravni akt'], [2, '2 uporabe kratice id. slijede', '2 pravna akta'],
+    [5, '5 uporaba kratice id. slijedi', '5 pravnih akata'], [11, '11 uporaba kratice id. slijedi', '11 pravnih akata'],
+    [21, '21 uporaba kratice id. slijedi', '21 pravni akt'], [22, '22 uporabe kratice id. slijede', '22 pravna akta'],
+  ])('kratica id. i pravni akti, %i', (n, id, akti) => {
+    expect(pravni(ponovi(n, `${KNJIGA.slice(0, -1)}; id., Pravo grupa, Zagreb, 2012., str. 3.`))('legal.id-abbrev')).toBe(`${id} već navedenog autora`);
+    const zakon = 'Zakon o radu (dalje u tekstu: ZR), Narodne novine, br. 93/14.';
+    expect(pravni(ponovi(n, zakon))('legal.act-abbrev')).toContain(`${akti} · `);
+  });
+
+  it.each([
+    [2, '2 postojeće sekcije zahtijevaju'], [5, '5 postojećih sekcija zahtijeva'], [11, '11 postojećih sekcija zahtijeva'],
+    [21, '21 postojeća sekcija zahtijeva'], [22, '22 postojeće sekcije zahtijevaju'],
+  ])('sekcije, %i', (n, tekst) => {
+    const W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main';
+    const odlomci = '<w:p><w:pPr><w:sectPr/></w:pPr><w:r><w:t>Tekst</w:t></w:r></w:p>'.repeat(n - 1);
+    const { warnings } = analyzeSectionStructure({ document: parseXml(`<w:document xmlns:w="${W}"><w:body>${odlomci}<w:sectPr/></w:body></w:document>`, 'sekcije') });
+    expect(warnings[0]).toBe(`${tekst} provjeru redoslijeda i nasljeđivanja.`);
+  });
+});
+
+describe('opseg u autorskim karticama: podrijetlo raspona', () => {
+  const naslov = async (profileId: string, workType: string, departmentId?: string) => {
+    const profile = buildComposedProfile({ id: profileId, profileId, workType, departmentId });
+    const file = new File([buildDocx({ paragraphs: [{ text: 'Uvod' }, { text: 'Kratak rad.' }] }) as BlobPart], 'rad.docx');
+    const r = await analyzeFixture(file, { profileId, profile, settings: { workType } });
+    return r.checks.find((c: any) => c.id === 'scope.cards').issue.title;
+  };
+
+  it.each(['kbfdj-diplomski', 'unizd-klasicna-filologija-diplomski', 'unizd-germanistika-diplomski', 'unizd-sociologija-diplomski',
+    'bak-diplomski', 'adu-snimanje-diplomski', 'adu-montaza-diplomski', 'apuri-diplomski'])('%s nije katedarski', async (id) => {
+    expect(await naslov(id, 'graduate')).toBe('Opseg je izvan propisanog raspona');
+  });
+
+  it('katedarski ostaje samo kad raspon propisuje odabrana katedra', async () => {
+    const katedra = departmentCases().find((c) => c.departmentId === 'trgovacko-pravo')!;
+    expect(await naslov(katedra.profileId, katedra.workType, katedra.departmentId)).toBe('Informativno: Opseg je izvan katedarskog raspona');
+  });
+});
+
+describe('nalaz studentu govori "ti"', () => {
+  it('brojcana dosljednost, natpisi i gramatika', () => {
+    const par = (id: string, unit = '') => describeNumericConflict({
+      id: `${id}|x`, study: true, subject: '', unit, values: ['120', '95'],
+      occurrences: [{ value: '120', paragraphIndex: 3 }, { value: '95', paragraphIndex: 8 }],
+    } as any)!.message;
+    const doc = wholeWorkDoc([
+      { index: 1, text: 'Uvod', headingLevel: 1 }, { index: 2, text: 'Tablica 1. Prvi prikaz' }, { index: 3, text: 'Tekst.' }, { index: 4, text: 'Tablica 3. Drugi prikaz' },
+    ]);
+    const natpisi = withElementMentions([], doc, [], null).map((f) => f.message);
+    expect(natpisi.length).toBeGreaterThan(1);
+    const gramatika = grammarLint([
+      'Mi bi mogli reći više.', 'Bilo je otprilike oko sto ljudi, oko cca deset, čak štoviše i više.', 'Pisano je od strane komisije po pitanju novca bez da se zna, iz razloga što kasni.',
+      'To je za očekivati, za pretpostaviti, za primijetiti, za napomenuti, za vidjeti i za zaključiti.', 'Velik je impakt mjera.',
+    ]).map((f) => f.suggestion);
+    expect(gramatika.length).toBeGreaterThan(8);
+    const poruke = [...['uzorak', 'intervju', 'razdoblje', 'udio', 'spol'].map((id) => par(id)), par('spol', '%'), ...natpisi, ...gramatika];
+    expect(viOblici(poruke)).toEqual([]);
+    expect(poruke.filter((p) => /Provjeri /.test(p)).length).toBeGreaterThanOrEqual(6 + natpisi.length);
+  });
+
+  it('negativna kontrola: hvata "vi", ne dira imenice, veznike ni navedene primjere', () => {
+    const krivo = ['Provjerite brojeve.', 'zadržite jedan izraz', 'govorite li o sebi', 'koristite „jer”'];
+    expect(viOblici(krivo)).toEqual(krivo);
+    expect(viOblici(['Provjeri brojeve.', 'Različite brojke.', 'umjesto „izvinite” piši „ispričajte se”', 'različite'])).toEqual([]);
+  });
+});
+
 describe('gard: broj i imenica u tekstovima nalaza', () => {
   it('zatecene golden snimke su ciste', () => {
     for (const ime of ['docx-golden', 'synthetic-golden']) {
       const snimka = readFileSync(new URL(`./__snapshots__/${ime}.test.ts.snap`, import.meta.url), 'utf8').replace(/\r\n/g, '\n');
       const tekstovi = [...snimka.matchAll(/"detail": "((?:[^"\\]|\\.)*)"/g)].map((m) => m[1]);
       expect(tekstovi.length).toBeGreaterThan(50);
-      // Dva teksta pravnog motora (src/citations) jos imaju krivu mnozinu; izvan su ovog zahvata.
-      const nasi = tekstovi.filter((t) => !/ pravnih akata · | izvora iz fusnota bez podudaranja/.test(t));
+      // Tekst koji ulazi u nalaz dio je kljuca spremljene odluke (src/ui/finding-decisions.ts), pa se ne mijenja usput.
+      const nasi = tekstovi.filter((t) => !/ izvora iz fusnota bez podudaranja/.test(t));
       expect(kvaroviTekstaNalaza(nasi)).toEqual([]);
     }
   });

@@ -3129,7 +3129,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "3 numeriranih Word fusnota",
+        "detail": "3 numerirane Word fusnote",
         "earned": 7,
         "max": 7,
         "status": "pass",
@@ -3161,7 +3161,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "1 Ibid. navoda slijedi razrješivu prethodnu bilješku",
+        "detail": "1 Ibid. navod slijedi razrješivu prethodnu bilješku",
         "earned": 5,
         "max": 5,
         "status": "pass",
@@ -3177,7 +3177,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "1 pravnih akata · 0 uvedenih kratica",
+        "detail": "1 pravni akt · 0 uvedenih kratica",
         "earned": 7,
         "max": 7,
         "status": "pass",
