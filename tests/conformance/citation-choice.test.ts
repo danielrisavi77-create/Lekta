@@ -46,6 +46,8 @@ for (const row of report.rows.filter(r => r.claim !== 'verified')) {
       'pmf-fizika-graduate', 'pmf-geologija-graduate', 'ufri-diplomski', 'unizd-ekologija-diplomski',
       'unizd-geografija-diplomski', 'veleri-diplomski', 'veleri-zavrsni', 'vuka-poslovni-diplomski',
       'vuka-poslovni-zavrsni', 'vuv-diplomski', 'vuv-zavrsni',
+      // 2026-12-25: Pravilnik FERIT-a iz 2024. u propisanom zapisu mreznog izvora trazi datum zadnje posjete.
+      'ferit-diplomski', 'ferit-zavrsni',
     ].includes(id);
     for (const checks of [defaults, potential]) {
       const violations = checks.filter(c => c.scored && (
