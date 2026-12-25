@@ -81,7 +81,7 @@ describe('duljina sažetka u znakovima', () => {
   it('kad izvor ne spominje razmake, to piše u nalazu', async () => {
     const found = await check(PRAVOS, hr(letters(1801)));
     expect(found!.issue!.detail).toContain('1.801 znak bez razmaka');
-    expect(found!.issue!.detail).toContain('Izvor ne navodi broje li se razmaci');
+    expect(found!.issue!.detail).toContain('Pravilo profila ne navodi broje li se razmaci');
   });
 
   it('dvojezični sažeci mjere se zasebno, a nalaz vodi samo na predugi', async () => {
@@ -118,7 +118,7 @@ describe('pravila o duljini sažetka stižu do analize', () => {
       else { expect(live, id).toEqual(claim); compared += 1; }
     }
     expect(missing.sort()).toEqual(WITHOUT);
-    expect(compared).toBe(22);
+    expect(compared).toBe(23);
   });
 });
 

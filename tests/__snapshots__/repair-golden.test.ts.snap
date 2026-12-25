@@ -776,19 +776,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
         "elements": [
           {
             "anchor": {
-              "bodyChildIndex": 17,
-              "tableIndex": 0,
-            },
-            "anchorFingerprint": "e9d2409a",
-            "description": "Pregled izmjerenih vrijednosti",
-            "id": "element-table-1-e9d2409a",
-            "kind": "table",
-            "label": "Tablica",
-            "position": "above",
-            "replaceManualCaption": true,
-          },
-          {
-            "anchor": {
               "bodyChildIndex": 19,
               "drawingIndex": 0,
               "paragraphIndex": 37,
@@ -799,19 +786,6 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
             "kind": "figure",
             "label": "Slika",
             "position": "below",
-            "replaceManualCaption": true,
-          },
-          {
-            "anchor": {
-              "bodyChildIndex": 29,
-              "tableIndex": 1,
-            },
-            "anchorFingerprint": "e9d2409a",
-            "description": "Pregled izmjerenih vrijednosti",
-            "id": "element-table-2-e9d2409a",
-            "kind": "table",
-            "label": "Tablica",
-            "position": "above",
             "replaceManualCaption": true,
           },
         ],
@@ -1873,8 +1847,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
             "bodyChildIndex": 17,
             "id": "element-table-1-e9d2409a",
             "landscape": {
-              "afterFingerprint": "2ea2072f",
-              "beforeFingerprint": "2ea2072f",
+              "afterFingerprint": "dc67ef6c",
+              "beforeFingerprint": "8fd69014",
               "confirmed": true,
               "enabled": true,
             },
@@ -23036,8 +23010,8 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
             "bodyChildIndex": 424,
             "id": "element-table-1-b9b9a89a",
             "landscape": {
-              "afterFingerprint": "2ea2072f",
-              "beforeFingerprint": "2ea2072f",
+              "afterFingerprint": "cad225e8",
+              "beforeFingerprint": "d5d8ad99",
               "confirmed": true,
               "enabled": true,
             },

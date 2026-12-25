@@ -32,23 +32,23 @@ export function describeNumericConflict(c: NumericConflictCandidate): NumericCon
     case 'uzorak':
       return make(
         'Veličina uzorka',
-        `Veličina uzorka${c.subject ? ` (${c.subject})` : ''} navedena je s različitim brojevima: ${valuesWithPlaces(c)}. Provjerite odnose li se na istu skupinu.`,
+        `Veličina uzorka${c.subject ? ` (${c.subject})` : ''} navedena je s različitim brojevima: ${valuesWithPlaces(c)}. Provjeri odnose li se na istu skupinu.`,
       );
     case 'intervju':
-      return make('Broj intervjua', `Broj intervjua naveden je različito: ${valuesWithPlaces(c)}. Provjerite odnose li se na iste intervjue.`);
+      return make('Broj intervjua', `Broj intervjua naveden je različito: ${valuesWithPlaces(c)}. Provjeri odnose li se na iste intervjue.`);
     case 'razdoblje':
       return make(
         'Razdoblje istraživanja',
-        `Za provedbu istraživanja navedena su različita razdoblja: ${valuesWithPlaces(c)}. Provjerite odnose li se na isto istraživanje.`,
+        `Za provedbu istraživanja navedena su različita razdoblja: ${valuesWithPlaces(c)}. Provjeri odnose li se na isto istraživanje.`,
       );
     case 'udio':
-      return make('Udio i broj', `U odlomku ${at} piše ${c.values[0]}, a iz brojeva u istoj rečenici proizlazi ${c.values[1]}. Provjerite izračun.`);
+      return make('Udio i broj', `U odlomku ${at} piše ${c.values[0]}, a iz brojeva u istoj rečenici proizlazi ${c.values[1]}. Provjeri izračun.`);
     default:
       return make(
         'Zbroj po spolu',
         c.unit === '%'
-          ? `U odlomku ${at} udjeli po spolu zajedno daju ${c.values[1]}. Provjerite udjele.`
-          : `U odlomku ${at} zbroj po spolu je ${c.values[1]}, a kao ukupan broj naveden je ${c.values[0]}. Provjerite brojeve.`,
+          ? `U odlomku ${at} udjeli po spolu zajedno daju ${c.values[1]}. Provjeri udjele.`
+          : `U odlomku ${at} zbroj po spolu je ${c.values[1]}, a kao ukupan broj naveden je ${c.values[0]}. Provjeri brojeve.`,
       );
   }
 }

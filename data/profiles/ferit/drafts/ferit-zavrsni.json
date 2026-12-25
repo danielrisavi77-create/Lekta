@@ -5,55 +5,69 @@
       "ruleId": "ferit-zavrsni--paper-size",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "paper-size",
       "value": "A4",
       "category": "format",
       "label": "Format papira",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "t. 2.1",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.1., PDF str. 33",
       "quote": "Format rada je A4 (210 x 297 mm).",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "paper-size-fixer",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-07-02",
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, vrijednost ista."
     },
     {
       "ruleId": "ferit-zavrsni--line-spacing",
       "modality": "directive",
       "scope": "body",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "checkId": "line-spacing",
       "value": 1.5,
       "category": "format",
       "label": "Prored",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "t. 2.4",
-      "quote": "Rad se piše na računalu (preporuča se MS Word) uz prored od 1,5. Pri obradi teksta potrebno je koristiti font Times Roman 12 pt (ili 10opi).",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "quote": "Tekst napisati nekim od programa za obradu teksta na računalu (preporuča se MS Word) uz prored od 1,5.",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "line-spacing-fixer",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-07-02",
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, vrijednost ista. Preporuka se odnosi samo na MS Word, ne na prored."
     },
     {
       "ruleId": "ferit-zavrsni--font",
       "modality": "directive",
       "scope": "body",
-      "modalitySource": "human",
+      "modalitySource": "agent-read",
       "checkId": "font",
       "value": [
         "Times New Roman"
@@ -62,48 +76,62 @@
       "label": "Vrsta slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "t. 2.4",
-      "quote": "Rad se piše na računalu (preporuča se MS Word) uz prored od 1,5. Pri obradi teksta potrebno je koristiti font Times Roman 12 pt (ili 10opi).",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "quote": "Pri obradi teksta potrebno je koristiti font Times Roman 12 pt (ili 10opi).",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-07-02",
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, vrijednost ista. Izvor dopušta najsličniji font samo ako Times Roman nije raspoloživ."
     },
     {
       "ruleId": "ferit-zavrsni--font-size",
       "modality": "directive",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "font-size",
       "value": 12,
       "category": "format",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "t. 2.4",
-      "quote": "Rad se piše na računalu (preporuča se MS Word) uz prored od 1,5. Pri obradi teksta potrebno je koristiti font Times Roman 12 pt (ili 10opi).",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "quote": "Pri obradi teksta potrebno je koristiti font Times Roman 12 pt (ili 10opi).",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-07-02",
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, vrijednost ista."
     },
     {
       "ruleId": "ferit-zavrsni--margins",
       "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "margins",
       "value": {
         "top": 2.5,
@@ -115,51 +143,123 @@
       "label": "Margine",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "t. 2.4",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
       "quote": "Margine teksta trebaju biti: lijeva 25 mm, desna 20 mm, gornja i donja 25 mm.",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "margins-fixer",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-07-02",
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, vrijednost ista."
     },
     {
       "ruleId": "ferit-zavrsni--required-sections",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
       "checkId": "required-sections",
       "value": [
-        "Uvod",
-        "Glavni dio",
-        "Zaključak",
-        "Popis upotrijebljene literature",
-        "Sažetak",
-        "Životopis",
-        "Prilozi"
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "popis upotrijebljene literature"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak"
+          ]
+        }
       ],
       "category": "structure",
       "label": "Obvezni dijelovi rada",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "2.4.",
-      "quote": "Rad mora sadržavati:",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, odjeljak 1., PDF str. 30 do 32",
+      "quote": "Završni rad treba sadržavati:",
       "status": "verified",
-      "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; citat je samo uvodni redak popisa; izvor: glavni dio \"do najviše 4 poglavlja\", sažetak na hrvatskom i engleskom jeziku, prilozi \"(ako ih ima)\"; izvor je iz 2010. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
-      "modality": "recommendation",
-      "modalitySource": "human",
-      "scope": "whole",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.3., PDF str. 30",
+          "quote": "Sadržaj završnog rada s naslovima poglavlja i potpoglavlja"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.4., PDF str. 30",
+          "quote": "Uvod (PRVO POGLAVLJE)"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.6., PDF str. 31",
+          "quote": "Zaključak (ZADNJE POGLAVLJE)"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.7., PDF str. 32",
+          "quote": "Literaturu - popis upotrijebljene literature."
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.10., PDF str. 32",
+          "quote": "Sažetak s ključnim riječima na hrvatskom jeziku"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute. Popis je sužen na dijelove koje Upute traže bez ograde: životopis više nije obavezan (\"Životopis (nije obavezno)\"), popisi oznaka i kratica te prilozi vrijede po potrebi, a obrazac ocjene i izjavu o izvornosti umeće sustav Mak."
     },
     {
       "ruleId": "ferit-zavrsni--element-caption-rules",
+      "modality": "directive",
+      "scope": "caption",
+      "modalitySource": "agent-read",
       "checkId": "element-caption-rules",
       "value": {
         "captionPosition": {
@@ -171,19 +271,333 @@
       "label": "Položaj natpisa tablice i slike",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "2.6.",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.6., PDF str. 33",
       "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor je iz 2010. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, vrijednost ista."
+    },
+    {
+      "ruleId": "ferit-zavrsni--toc",
       "modality": "directive",
-      "modalitySource": "human",
-      "scope": "caption",
-      "verifiedHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
-      "lastVerified": "2026-12-20",
-      "confirmedVia": "ai-1pass-batch"
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "toc",
+      "value": true,
+      "category": "structure",
+      "label": "Sadržaj",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 1.3., PDF str. 30",
+      "quote": "Sadržaj završnog rada s naslovima poglavlja i potpoglavlja, pri čemu su početne stranice poglavlja i potpoglavlja upisane uz desni rub stranice.",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu."
+    },
+    {
+      "ruleId": "ferit-zavrsni--page-numbers",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-numbers",
+      "value": true,
+      "category": "format",
+      "label": "Numeriranje stranica",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.2., PDF str. 33",
+      "quote": "Stranice treba numerirati uz desnu marginu (prvo poglavlje započinje sa str. 1.).",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu."
+    },
+    {
+      "ruleId": "ferit-zavrsni--page-number-start-at-intro",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-number-start-at-intro",
+      "value": true,
+      "category": "format",
+      "label": "Prvo poglavlje počinje stranicom 1",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.2., PDF str. 33",
+      "quote": "Stranice treba numerirati uz desnu marginu (prvo poglavlje započinje sa str. 1.).",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu."
+    },
+    {
+      "ruleId": "ferit-zavrsni--heading-rules",
+      "modality": "directive",
+      "scope": "heading",
+      "modalitySource": "agent-read",
+      "checkId": "heading-rules",
+      "value": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true
+          },
+          "2": {
+            "size": 14,
+            "bold": true
+          },
+          "3": {
+            "size": 12,
+            "bold": true
+          }
+        }
+      },
+      "category": "format",
+      "label": "Oblikovanje naslova po razinama",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.6., PDF str. 33",
+      "quote": "Naslovi poglavlja pišu se velikim slovima (14 pt, bold, razmak 12 do 16 pt) i numeriraju arapskim rednim brojevima (s točkom), počevši brojem 1 za uvod, a posljednjim brojem zaključak.",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 2.6., PDF str. 33",
+          "quote": "Potpoglavlja se pišu malim slovima (14 pt, bold, razmak 8 do 12 pt)"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 2.6., PDF str. 33",
+          "quote": "Naslovi odjeljaka se pišu malim slovima (12 pt, bold, razmaci 6 do 9 pt)."
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu. Velika slova se ne boduju: provjera čita samo utipkani tekst, pa bi kaznila ispravan naslov u kojem su velika slova zadana oblikovanjem (w:caps). Numeriranje se ne traži jer životopis i prilozi nemaju broj."
+    },
+    {
+      "ruleId": "ferit-zavrsni--keywords",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "keywords",
+      "value": {
+        "max": 5
+      },
+      "category": "scope",
+      "label": "Broj ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 1.10., PDF str. 32",
+      "quote": "Sažetak s ključnim riječima na hrvatskom jeziku (do 5, poredanih abecedno).",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu."
+    },
+    {
+      "ruleId": "ferit-zavrsni--keyword-languages",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "keyword-languages",
+      "value": "hr+en",
+      "category": "scope",
+      "label": "Jezici ključnih riječi",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 1.10. i 1.11., PDF str. 32",
+      "quote": "Naslov i sažetak s ključnim riječima na engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.10., PDF str. 32",
+          "quote": "Sažetak s ključnim riječima na hrvatskom jeziku (do 5, poredanih abecedno)."
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu."
+    },
+    {
+      "ruleId": "ferit-zavrsni--citation-style",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "citation-style",
+      "value": "custom",
+      "category": "citation",
+      "label": "Brojčano navođenje u uglatim zagradama",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.9. i 2.10., PDF str. 34 do 35",
+      "quote": "Na literaturu broj 2 poziva se: prema [2].",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 2.9., PDF str. 34",
+          "quote": "Literaturu treba svrstati redom kojim se pojavljuje u radu i napisati na sljedeći način:"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu. Izvor traži brojeve po redu pojavljivanja i ima vlastite primjere zapisa; ne imenuje IEEE, zato custom."
+    },
+    {
+      "ruleId": "ferit-zavrsni--access-date",
+      "modality": "directive",
+      "scope": "bibliography",
+      "modalitySource": "agent-read",
+      "checkId": "access-date",
+      "value": true,
+      "category": "citation",
+      "label": "Datum pristupa mrežnom izvoru",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.9., PDF str. 34",
+      "quote": "[datum zadnje posjete stranici]",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 2.9., PDF str. 34",
+          "quote": "Literaturu treba svrstati redom kojim se pojavljuje u radu i napisati na sljedeći način:"
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu. Citat je dio propisanog zapisa web-stranice."
+    },
+    {
+      "ruleId": "ferit-zavrsni--abstract-bilingual",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "abstract-length",
+      "value": {
+        "bilingual": true
+      },
+      "category": "structure",
+      "label": "Sažetak na hrvatskom i engleskom",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 1.11., PDF str. 32",
+      "quote": "Naslov i sažetak s ključnim riječima na engleskom jeziku.",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Upute za izradu završnog rada, t. 1.10., PDF str. 32",
+          "quote": "Sažetak s ključnim riječima na hrvatskom jeziku (do 5, poredanih abecedno)."
+        },
+        {
+          "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+          "sourcePage": "Članak 19. stavak 1., PDF str. 11",
+          "quote": "Sastavni dio ovog Pravilnika čine:"
+        }
+      ],
+      "verifiedHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Upute su sastavni dio Pravilnika iz 2024.; zamjenjuju starije Upute, pravilo je novo u profilu. Opseg od 10 do 15 redaka nije strojno mjerljiv."
     }
   ],
   "generatedAt": "2026-07-02"

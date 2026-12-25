@@ -56,7 +56,7 @@ export function abstractLengthChecks(doc: CoreDoc, rules: Rules): Check[] {
   const detail = found.map((m) => `${m.label}: ${m.count} / ${m.limit}`).join(' · ');
   const advice = [
     ...wrong.map((m) => `Sažetak na ${m.name} jeziku ima ${m.count}, a prema odabranom profilu duljina je ${m.limit}.`),
-    ...(withSpaces ? [] : ['Izvor ne navodi broje li se razmaci, pa je uzeto brojenje koje je za tebe povoljnije.']),
+    ...(withSpaces ? [] : ['Pravilo profila ne navodi broje li se razmaci, pa je uzeto brojenje koje je za tebe povoljnije.']),
     ...(scored ? [] : ['Ovo je savjet i ne utječe na ocjenu.']),
   ].join(' ');
   const place = ok ? null : atParagraphs(issue(scored ? 'warning' : 'info', 'structure', 'Provjeri duljinu sažetka', advice, 'Sažetak'), wrong.map((m) => m.block));

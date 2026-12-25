@@ -6,7 +6,7 @@
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
     "citation:pending": 63,
-    "citation:unbacked": 56,
+    "citation:unbacked": 54,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -154,26 +154,6 @@
     },
     {
       "profileId": "pfst-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "custom",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "ferit-zavrsni",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "custom",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
-    },
-    {
-      "profileId": "ferit-diplomski",
       "ruleId": null,
       "kind": "unbacked",
       "claimValue": null,

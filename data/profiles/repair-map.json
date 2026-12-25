@@ -4211,8 +4211,8 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.1",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu diplomskog rada, t. 2.1., PDF str. 43",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-diplomski--line-spacing",
@@ -4221,8 +4221,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-diplomski--font",
@@ -4231,18 +4231,18 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-diplomski--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-diplomski--margins",
@@ -4251,15 +4251,15 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu diplomskog rada, t. 2.4., PDF str. 43",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-diplomski--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "ferit-upute-diplomski",
-      "sourcePage": "2.6.",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu diplomskog rada, t. 2.6., PDF str. 43",
       "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice",
       "value": {
         "captionPosition": {
@@ -4323,8 +4323,8 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.1",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu završnog rada, t. 2.1., PDF str. 33",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-zavrsni--line-spacing",
@@ -4333,8 +4333,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-zavrsni--font",
@@ -4343,18 +4343,18 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-zavrsni--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-zavrsni--margins",
@@ -4363,15 +4363,15 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "t. 2.4",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "Upute za izradu završnog rada, t. 2.4., PDF str. 33",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "ferit-zavrsni--element-caption-rules",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "ferit-upute-zavrsni-2010",
-      "sourcePage": "2.6.",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
+      "sourcePage": "Upute za izradu završnog rada, t. 2.6., PDF str. 33",
       "quote": "Numerička oznaka i opis slike pišu se neposredno ispod slike, a numerička oznaka i opis tablice iznad tablice",
       "value": {
         "captionPosition": {
@@ -8676,28 +8676,28 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "word/styles.xml, stil Normal",
-      "lastVerified": "2026-07-16"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "foi-diplomski--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "word/styles.xml, stil Normal",
-      "lastVerified": "2026-07-16"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "foi-diplomski--paper-size",
       "checkId": "paper-size",
-      "label": "A4 format",
+      "label": "Format papira A4",
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "word/document.xml, sectPr",
-      "lastVerified": "2026-07-16"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "foi-diplomski--margins",
@@ -8712,13 +8712,33 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "sourcePage": "word/document.xml, sectPr (tijelo)"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada"
+    },
+    {
+      "ruleId": "foi-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "label": "Prored",
+      "status": "verified",
+      "fixerId": "line-spacing-fixer",
+      "autoFixable": true,
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "foi-diplomski--justify",
+      "checkId": "justify",
+      "label": "Obostrano poravnanje",
+      "status": "advisory",
+      "fixerId": "alignment-fixer",
+      "recommended": true,
+      "value": true,
+      "sourcePage": "word/document.xml, odlomci osnovnog teksta"
     },
     {
       "ruleId": "foi-diplomski--element-caption-rules-figure",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv slike navedite ispod slike uz numeraciju",
       "value": {
@@ -8731,7 +8751,7 @@
       "ruleId": "foi-diplomski--element-caption-rules-table",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv tablice navedite iznad slike",
       "value": {
@@ -8749,28 +8769,28 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "word/styles.xml, stil Normal",
-      "lastVerified": "2026-07-16"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "foi-zavrsni--font-size",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "word/styles.xml, stil Normal",
-      "lastVerified": "2026-07-16"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "foi-zavrsni--paper-size",
       "checkId": "paper-size",
-      "label": "A4 format",
+      "label": "Format papira A4",
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "word/document.xml, sectPr",
-      "lastVerified": "2026-07-16"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
     },
     {
       "ruleId": "foi-zavrsni--margins",
@@ -8785,13 +8805,33 @@
         "bottom": 2.5,
         "left": 2.5
       },
-      "sourcePage": "word/document.xml, sectPr (tijelo)"
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada"
+    },
+    {
+      "ruleId": "foi-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "label": "Prored",
+      "status": "verified",
+      "fixerId": "line-spacing-fixer",
+      "autoFixable": true,
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "ruleId": "foi-zavrsni--justify",
+      "checkId": "justify",
+      "label": "Obostrano poravnanje",
+      "status": "advisory",
+      "fixerId": "alignment-fixer",
+      "recommended": true,
+      "value": true,
+      "sourcePage": "word/document.xml, odlomci osnovnog teksta"
     },
     {
       "ruleId": "foi-zavrsni--element-caption-rules-figure",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv slike navedite ispod slike uz numeraciju",
       "value": {
@@ -8804,7 +8844,7 @@
       "ruleId": "foi-zavrsni--element-caption-rules-table",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv tablice navedite iznad slike",
       "value": {
@@ -16006,52 +16046,52 @@
   ],
   "pbf-diplomski": [
     {
-      "ruleId": "pbf-diplomski--font",
+      "ruleId": "pbf-diplomski--font-2026",
       "checkId": "font",
-      "label": "Font (pismo)",
+      "label": "Vrsta slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--font-size",
+      "ruleId": "pbf-diplomski--font-size-2026",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--line-spacing",
+      "ruleId": "pbf-diplomski--line-spacing-2026",
       "checkId": "line-spacing",
       "label": "Prored",
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--paper-size",
+      "ruleId": "pbf-diplomski--paper-size-2026",
       "checkId": "paper-size",
       "label": "Format papira",
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--element-caption-rules",
+      "ruleId": "pbf-diplomski--element-caption-rules-2026",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "pbf-upute-diplomski-2018",
-      "sourcePage": "odjeljak 5.5. Tablice i slike",
-      "quote": "Nazivi svih tablica unutar rada pišu se iznad tablica. Nazivi svih slikovnih prikaza unutar rada pišu se ispod slika.",
+      "sourceId": "pbf-predlozak-diplomski-2026",
+      "sourcePage": "odjeljak 4.1. Tablice i slike",
+      "quote": "Nazivi svih tablica unutar rada pišu se iznad tablica (font Arial 11, prored 1). Nazivi svih slikovnih prikaza unutar rada pišu se ispod slika (font Arial 11, prored 1).",
       "value": {
         "captionPosition": {
           "table": "above",

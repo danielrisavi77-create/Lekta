@@ -16,7 +16,7 @@
       "snapshotHash": "ee15276e21d30ee18c921eed75a144a111a51e913f411047b7d122ab67bbc641",
       "validityClass": "stable",
       "lastChecked": "2026-07-02",
-      "note": "Upute Bioloskog odsjeka izraene na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijea Bioloskog odsjeka; nose authority program-page. Sadrze konkretna imperativna pravila oblikovanja (A4, prored 1,5, margine 2,5 cm, velicina slova 11 ili 12 pt, numeracija stranica od Uvoda, opseg 30 do 80 stranica). Font (obitelj) nije propisan. Dokument je odsjecki (biologija, znanost o okolisu, IPDBK), ne faculty-wide; drugi odsjeci PMF-a imaju vlastite upute. Citati verbatim provjereni grepom nad ekstrahiranim tekstom (pdftotext -layout)."
+      "note": "Upute Bioloskog odsjeka izraene na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka; nose authority program-page. Sadrze konkretna imperativna pravila oblikovanja (A4, prored 1,5, margine 2,5 cm, velicina slova 11 ili 12 pt, numeracija stranica od Uvoda, opseg 30 do 80 stranica). Font (obitelj) nije propisan. Dokument je odsjecki (biologija, znanost o okolisu, IPDBK), ne faculty-wide; drugi odsjeci PMF-a imaju vlastite upute. Citati verbatim provjereni grepom nad ekstrahiranim tekstom (pdftotext -layout)."
     }
   ],
   "profiles": [
@@ -60,7 +60,7 @@
         "Decimalna numeracija poglavlja u Sadrzaju je preporuka (advisory).",
         "Obvezni dijelovi rada (uvod, materijal i metode, rezultati, rasprava, zakljucak, literatura, zivotopis) su propisani ali nisu strojno provjerljivi (advisory)."
       ],
-      "note": "Iz Uputa za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026), izraenih na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijea Bioloskog odsjeka, pa je authority program-page i imperativna, verbatim potvrdena pravila su scored. Font (obitelj) NIJE propisan pa nema font pravila. citation-style i required-sections nisu strojno provjerljivi pa su advisory (invarianta: scored mora biti machineCheckable true). VAZNO za ljudski pregled: izvor je Bioloskog odsjeka, ne faculty-wide; drugi odsjeci PMF-a (geografija, fizika, kemija, matematika, geologija) imaju vlastite upute i mogu propisati drugacije vrijednosti. Zavrsni (prijediplomski) i doktorski nisu pokriveni zasebnim dohvacenim formatnim uputama.",
+      "note": "Iz Uputa za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026), izraenih na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka, pa je authority program-page i imperativna, verbatim potvrdena pravila su scored. Font (obitelj) NIJE propisan pa nema font pravila. citation-style i required-sections nisu strojno provjerljivi pa su advisory (invarianta: scored mora biti machineCheckable true). VAZNO za ljudski pregled: izvor je Bioloskog odsjeka, ne faculty-wide; drugi odsjeci PMF-a (geografija, fizika, kemija, matematika, geologija) imaju vlastite upute i mogu propisati drugacije vrijednosti. Zavrsni (prijediplomski) i doktorski nisu pokriveni zasebnim dohvacenim formatnim uputama.",
       "sources": [
         {
           "title": "Upute za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026)",
@@ -70,7 +70,7 @@
       "sourceHierarchy": [
         "Pravilnik o preddiplomskim i diplomskim studijima na PMF-u",
         "Upute za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026)",
-        "Odluke Vijea Bioloskog odsjeka"
+        "Odluke Vijeća Bioloskog odsjeka"
       ],
       "ruleAuthority": "official-program-guidelines",
       "normativeScope": [

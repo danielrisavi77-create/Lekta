@@ -1,5 +1,5 @@
 import { els, attr } from '../utils/helpers';
-import { anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
+import { elementXml, anchorFingerprintForXml, type ElementCandidate, type ElementStructure } from './element-structure';
 import { hasMergedCellsXml, isMergeMarker } from './merged-cells';
 import { broj } from '../scoring/broj.ts';
 
@@ -129,9 +129,6 @@ function hasDescendant(node: Element, names: string[]): boolean {
   return els(node, '*').some((candidate) => names.includes(localName(candidate)));
 }
 
-function elementXml(node: Element): string {
-  return typeof XMLSerializer !== 'undefined' ? new XMLSerializer().serializeToString(node) : node.toString();
-}
 
 /**
  * T65 krug 2: tekst tablice za `hasMergedCellsXml`. Analiza radi u tri DOM okoline: worker i
@@ -266,7 +263,9 @@ export function analyzeTableFigureRescue(input: TableFigureRescueInput): TableFi
     if (!node) continue;
     if (candidate.kind === 'table' && localName(node) === 'tbl') {
       const table = tableMetrics(node, candidate, availableWidthEmu, warnings);
-      const sourceNode = children[candidate.anchor.bodyChildIndex + 1];
+      // Izvor smije stajati i ispod natpisa ili praznog retka, pa susjedni odlomak nije nuzno izvor.
+      const next = candidate.anchor.bodyChildIndex + 1;
+      const sourceNode = children.slice(next, next + 3).find((node) => localName(node) === 'p' && els(node, 'w:t').map((t) => t.textContent ?? '').join('').trim() === table.source?.text.trim()) ?? children[next];
       if (table.source && sourceNode && localName(sourceNode) === 'p') table.sourceAnchorFingerprint = anchorFingerprintForXml('figure', elementXml(sourceNode));
       const beforeNode = children[candidate.anchor.bodyChildIndex - 1];
       const afterNode = children[candidate.anchor.bodyChildIndex + 1];

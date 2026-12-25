@@ -114,6 +114,40 @@ function findHyperlinkParent(xml: string, run: { start: number; end: number }): 
   if (block.includes('<w:hyperlink', 1)) return undefined;
   return { start, end: end + '</w:hyperlink>'.length, id: block.match(/\br:id=["']([^"']+)["']/i)?.[1] };
 }
+/** Izmedju runova iste adrese Word smije ostaviti samo oznake bez teksta. */
+const BETWEEN_RUNS = /^(?:\s|<w:(?:proofErr|bookmarkStart|bookmarkEnd)\b[^>]*\/>)*$/;
+/**
+ * Adresa razlomljena na vise runova (Word je lomi na svakoj izmjeni i provjeri pravopisa): prvi i zadnji
+ * run se dijele, a svi u sredini ulaze u hipervezu sa svojim oblikovanjem.
+ */
+function acrossRuns(xml: string, nodes: ReturnType<typeof paragraphTextNodes>, operation: LinkDoiFixParams['operations'][number]): { start: number; end: number; before: string; inside: string; after: string; runStarts: number[] } | undefined {
+  if (!operation.targetUrl || (operation.action !== 'make-hyperlink' && operation.action !== 'normalize-doi')) return undefined;
+  let at = 0;
+  let previousEnd = -1;
+  let text = '';
+  const out = { start: -1, end: -1, before: '', inside: '', after: '', runStarts: [] as number[] };
+  let firstProperties = '';
+  for (const node of nodes) {
+    const from = at;
+    at += node.text.length;
+    if (at <= operation.start || from >= operation.end) continue;
+    const run = enclosingRun(xml, node);
+    const content = run ? runParts(run.xml) : undefined;
+    if (!run || !content || content.hasOther || findHyperlinkParent(xml, run) || (previousEnd >= 0 && !BETWEEN_RUNS.test(xml.slice(previousEnd, run.start)))) return undefined;
+    const [a, b] = [Math.max(0, operation.start - from), Math.min(node.text.length, operation.end - from)];
+    if (previousEnd < 0) { out.start = run.start; firstProperties = content.rPr; if (a > 0) out.before = runWithText(content.rPr, node.text.slice(0, a)); }
+    else out.inside += xml.slice(previousEnd, run.start);
+    out.inside += runWithText(content.rPr, node.text.slice(a, b));
+    if (b < node.text.length) out.after = runWithText(content.rPr, node.text.slice(b));
+    text += node.text.slice(a, b);
+    out.runStarts.push(run.start);
+    previousEnd = out.end = run.end;
+  }
+  if (text !== operation.before || out.start < 0) return undefined;
+  const visible = operation.replacementText ?? text;
+  if (visible !== text) out.inside = runWithText(firstProperties, visible);
+  return out;
+}
 function stripLinkStyle(run: string): string { return run.replace(/<w:(?:color|u)\b[^>]*\/?>/gi, ''); }
 function hasTracking(value: string): boolean { try { return [...new URL(value).searchParams.keys()].some((key) => /^(?:utm_[^]+|fbclid|gclid|dclid|mc_cid|mc_eid|_ga)$/i.test(key)); } catch { return false; } }
 function alreadyApplied(documentXml: string, rels: string, operation: LinkDoiFixParams['operations'][number]): boolean {
@@ -185,7 +219,23 @@ function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: Lin
   }
   if (!params.operations.length) return noOp(parts, 'no-target');
   const ranges = extractBodyParagraphs(parts.documentXml);
-  const pending = params.operations.filter((operation) => !alreadyApplied(parts.documentXml, parts.documentRelsXml ?? parts.packageXmlParts?.['word/_rels/document.xml.rels'] ?? '', operation));
+  /**
+   * Umetnut natpis ili obrisan prazan odlomak pomakne sve indekse iza sebe. Poveznica se tada trazi po
+   * tekstu svojega odlomka, ali samo kad je taj tekst u radu jedinstven i na starom mjestu ga nema.
+   */
+  let byText: Map<string, number> | undefined;
+  const inPlace = (operation: LinkDoiFixParams['operations'][number]): LinkDoiFixParams['operations'][number] => {
+    const wanted = normalizeAnchorText(operation.anchorText ?? '');
+    const range = ranges[operation.paragraphIndex - 1];
+    if (!wanted || (range && (range.fingerprint === operation.anchorFingerprint || anchorTextOf(range.xml) === wanted))) return operation;
+    if (!byText) {
+      byText = new Map();
+      ranges.forEach((candidate, i) => { const key = anchorTextOf(candidate.xml); if (key) byText!.set(key, byText!.has(key) ? -1 : i + 1); });
+    }
+    const found = byText.get(wanted) ?? -1;
+    return found > 0 ? { ...operation, paragraphIndex: found } : operation;
+  };
+  const pending = params.operations.map(inPlace).filter((operation) => !alreadyApplied(parts.documentXml, parts.documentRelsXml ?? parts.packageXmlParts?.['word/_rels/document.xml.rels'] ?? '', operation));
   if (!pending.length) return noOp(parts, 'already-ok');
   const grouped = new Map<number, LinkDoiFixParams['operations']>();
   for (const operation of pending) { const list = grouped.get(operation.paragraphIndex) ?? []; list.push(operation); grouped.set(operation.paragraphIndex, list); }
@@ -291,7 +341,16 @@ function linkDoiPass(parts: DocxXmlParts, params: LinkDoiFixParams, skipped: Lin
     const nodes = paragraphTextNodes(paragraphXml);
     const operation = relocated(requested, nodes.map((node) => node.text).join(''));
     const node = nodes.find((candidate) => operation.start >= nodes.slice(0, nodes.indexOf(candidate)).reduce((sum, x) => sum + x.text.length, 0) && operation.end <= nodes.slice(0, nodes.indexOf(candidate)).reduce((sum, x) => sum + x.text.length, 0) + candidate.text.length);
-    if (!node) { block('unsupported-structure'); continue; }
+    if (!node) {
+      const split = acrossRuns(paragraphXml, nodes, operation);
+      if (!split) { block('unsupported-structure'); continue; }
+      const keys = split.runStarts.map((start) => range.start + start);
+      if (keys.some((key) => claimedRanges.has(key))) { skipped.push(requested); continue; }
+      for (const key of keys) claimedRanges.set(key, { start: requested.start, end: requested.end });
+      const relation = addRelationship(rels, operation.targetUrl!); rels = relation.rels;
+      replacements.push({ start: range.start + split.start, end: range.start + split.end, value: `${split.before}<w:hyperlink r:id="${relation.id}" w:history="1">${split.inside}</w:hyperlink>${split.after}` });
+      continue;
+    }
     const beforeNodes = nodes.slice(0, nodes.indexOf(node));
     const baseOffset = beforeNodes.reduce((sum, x) => sum + x.text.length, 0);
     const run = enclosingRun(paragraphXml, node);

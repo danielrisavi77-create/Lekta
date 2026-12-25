@@ -228,6 +228,13 @@ export interface TypographyAnalysisOptions { rules?: CroatianTypographyRules; pr
 
 export function analyzeTypographyStructure(documentXml: string, options: TypographyAnalysisOptions = {}): TypographyStructure {
   const occurrences: TypographyOccurrence[] = [];
+  // Dva jednaka odlomka (ponovljen redak koda) imaju isti otisak; popravak trazi jedinstven id.
+  const usedIds = new Set<string>();
+  const freshId = (key: string, paragraphIndex: number): string => {
+    const id = usedIds.has(hash(key)) ? hash(`${key}:${paragraphIndex}`) : hash(key);
+    usedIds.add(id);
+    return id;
+  };
   const skipped: Array<{ paragraphIndex: number; reason: string }> = [];
   const paragraphs = extractBodyParagraphs(documentXml);
   const lastTitlePageParagraph = titlePageEnd(paragraphs);
@@ -243,7 +250,7 @@ export function analyzeTypographyStructure(documentXml: string, options: Typogra
       if (node.kind === 'tab' || node.kind === 'line-break') {
         const alignment = node.kind === 'tab' && alignmentTab(pieces.slice(0, nodeIndex).join(''), pieces.slice(nodeIndex + 1).join(''));
         if (!layout && !alignment) {
-          occurrences.push({ id: hash(`${paragraph.fingerprint}:${nodeIndex}:${node.kind}`), category: node.kind === 'tab' ? 'text-tabs' : 'manual-line-breaks', paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: 0, end: 1, rawText: node.kind === 'tab' ? '\\t' : '\\n', proposedText: ' ', confidence: 'medium', evidence: [node.kind === 'tab' ? 'tabulator unutar jednostavnog teksta; zamjena razmakom mijenja raspored, pa traži izričit odabir' : 'ručni prijelom retka u jednostavnom odlomku; zamjena razmakom spaja retke, pa traži izričit odabir'], anchorFingerprint: paragraph.fingerprint, safe: false });
+          occurrences.push({ id: freshId(`${paragraph.fingerprint}:${nodeIndex}:${node.kind}`, paragraph.index), category: node.kind === 'tab' ? 'text-tabs' : 'manual-line-breaks', paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: 0, end: 1, rawText: node.kind === 'tab' ? '\\t' : '\\n', proposedText: ' ', confidence: 'medium', evidence: [node.kind === 'tab' ? 'tabulator unutar jednostavnog teksta; zamjena razmakom mijenja raspored, pa traži izričit odabir' : 'ručni prijelom retka u jednostavnom odlomku; zamjena razmakom spaja retke, pa traži izričit odabir'], anchorFingerprint: paragraph.fingerprint, safe: false });
         }
         nodeIndex++;
         continue;
@@ -264,7 +271,7 @@ export function analyzeTypographyStructure(documentXml: string, options: Typogra
         lastEnd = candidate.end;
         // Gard: `high` (i time `safe` i zadani odabir) samo za kategoriju koja mijenja iskljucivo razmak.
         const confidence: TypographyConfidence = candidate.confidence === 'high' && !WHITESPACE_ONLY_CATEGORIES.has(candidate.category) ? 'medium' : candidate.confidence;
-        occurrences.push({ id: hash(`${paragraph.fingerprint}:${nodeIndex}:${candidate.category}:${candidate.start}:${candidate.end}:${candidate.proposed}`), category: candidate.category, paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: candidate.start, end: candidate.end, rawText: text.slice(candidate.start, candidate.end), proposedText: candidate.proposed, confidence, evidence: candidate.evidence, anchorFingerprint: paragraph.fingerprint, safe: confidence === 'high' });
+        occurrences.push({ id: freshId(`${paragraph.fingerprint}:${nodeIndex}:${candidate.category}:${candidate.start}:${candidate.end}:${candidate.proposed}`, paragraph.index), category: candidate.category, paragraphIndex: paragraph.index, textNodeIndex: nodeIndex, start: candidate.start, end: candidate.end, rawText: text.slice(candidate.start, candidate.end), proposedText: candidate.proposed, confidence, evidence: candidate.evidence, anchorFingerprint: paragraph.fingerprint, safe: confidence === 'high' });
       }
       nodeIndex++;
     }

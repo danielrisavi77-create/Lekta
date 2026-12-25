@@ -930,6 +930,15 @@ export function elementCaptionRepairableItem(result: any, profile: any): Repaira
     ? { labels: { table: 'Tablica', figure: 'Slika', chart: 'Grafikon' }, captionPosition: { table: 'above', figure: 'below', chart: 'below' } }
     : ruleEntry.value;
   const labels = { table: String(rules.labels.table || 'Tablica'), figure: String(rules.labels.figure || 'Slika'), chart: String(rules.labels.chart || 'Grafikon') };
+  // Popravak broji 1, 2, 3 kroz cijeli rad. Kad autor broji po poglavljima ("Slika 3.1") ili preskace,
+  // novi broj vise ne bi odgovarao uputama u tekstu ("vidi sliku 3.1"), pa se natpisi ne predodabiru.
+  const sameNumbers = new Set((['table', 'figure', 'chart'] as const).filter((kind) => {
+    const captioned = candidates.filter((candidate: any) => candidate.kind === kind && candidate.existingCaption);
+    return captioned.every((candidate: any, i: number) => {
+      const number = candidate.existingCaption.manualNumber;
+      return !number || number === String(i + 1);
+    });
+  }));
   const form: ElementCaptionFormDefinition = {
     candidates: candidates.map((candidate: any) => ({
       id: String(candidate.id),
@@ -941,7 +950,7 @@ export function elementCaptionRepairableItem(result: any, profile: any): Repaira
       position: candidate.existingCaption?.position || rules.captionPosition[candidate.kind] || 'below',
       replaceManualCaption: Boolean(candidate.existingCaption?.manualNumber),
       evidence: Array.isArray(candidate.evidence) ? candidate.evidence.map(String) : [],
-      selected: candidate.confidence === 'high' && Boolean(candidate.existingCaption?.description),
+      selected: candidate.confidence === 'high' && Boolean(candidate.existingCaption?.description) && sameNumbers.has(candidate.kind) && candidate.existingCaption.replaceable !== false,
     })),
     lists: (['table', 'figure', 'chart'] as const).flatMap((kind) => rules.lists?.[kind] && !structure.lists?.[kind] && !listItems.length
       ? [{ kind, title: `Popis ${kind === 'table' ? labels.table.toLocaleLowerCase('hr') : kind === 'figure' ? labels.figure.toLocaleLowerCase('hr') : labels.chart.toLocaleLowerCase('hr')}`, selected: false, placement: rules.listPlacement || 'after-toc' }]
@@ -1337,7 +1346,11 @@ export function sectionSurgeryRepairableItem(result: any, profile: any): Repaira
   // Pocetak od 1 dobiva samo sekcija koja pocinje Uvodom: prije je svaka vodoravna stranica u tijelu brojanje vracala na 1.
   const intro = result?.details?.introParagraphIndex;
   const podjela = typeof intro === 'number' ? sectionNumberingTargets(result.details.sections, intro) : null;
-  const mainStart = podjela
+  // Sekcija unutar Wordova sadrzaja (`w:sdt`) ne moze se mijenjati pa je `structure` ne broji, a `details.sections` broji:
+  // redni brojevi se tada razilaze i rimske bi brojeve dobio glavni dio. Isto se ne dira raspored koji je autor vec slozio.
+  const razilazenje = Array.isArray(result?.details?.sections) && structure.sections.length !== result.details.sections.length;
+  const neDirajBrojeve = razilazenje || structure.introNumbering === 'done' || structure.introNumbering === 'blocked';
+  const mainStart = neDirajBrojeve ? -1 : podjela
     ? (podjela.targets.find((t) => t.fmt === 'decimal' && t.start === 1)?.sectionIndex ?? -1)
     : structure.sections.length > 1 ? 1 : -1;
   const imaRub = (candidate: any) => [candidate.headers, candidate.footers].some((rub) => rub?.default || rub?.first || rub?.even);
@@ -1352,7 +1365,7 @@ export function sectionSurgeryRepairableItem(result: any, profile: any): Repaira
       const format = rules.appendices.numbering === 'letters' ? 'upperLetter' : rules.appendices.numbering === 'roman' ? 'upperRoman' : 'decimal';
       add('set-numbering', `Prilozi: ${rules.appendices.numbering} numeriranje`, { numbering: { format, start: Number(rules.appendices.restartAt || 1) } });
     }
-    if (candidate.ordinal === 0 && imaRub(candidate) && structure.introNumbering !== 'ready' && (rules.frontMatter?.differentFirstPage || rules.frontMatter?.removePageNumberFromTitlePage || rules.headersFooters?.differentFirstPage)) add('set-title-page', 'Different First Page, naslovnica bez broja', { enabled: true });
+    if (candidate.ordinal === 0 && imaRub(candidate) && !razilazenje && structure.introNumbering !== 'ready' && structure.introNumbering !== 'done' && (rules.frontMatter?.differentFirstPage || rules.frontMatter?.removePageNumberFromTitlePage || rules.headersFooters?.differentFirstPage)) add('set-title-page', 'Different First Page, naslovnica bez broja', { enabled: true });
     if (candidate.ordinal > 0 && rules.mainMatter?.margins) {
       const marginsTwips = Object.fromEntries(Object.entries(rules.mainMatter.margins).flatMap(([key, value]) => { const result = twips(value); return result === undefined ? [] : [[key, result]]; }));
       if (Object.keys(marginsTwips).length) add('set-geometry', 'Primijeni profilne margine ove sekcije', { marginsTwips });

@@ -75,6 +75,26 @@ describe('planIntroNumbering', () => {
     expect(izvedi(rad('', {}, { prije: `<w:p><w:r>${PRIJELOM}<w:t>Sadržaj</w:t></w:r></w:p>` })).plan.documentXml).toContain('w:type="page"');
   });
 
+  it('autor je raspored slozio sam (naslovnica bez broja, rimski, Uvod od 1): nema sto popraviti', () => {
+    const sekcija = (sect: string) => `<w:p><w:pPr><w:sectPr>${sect}</w:sectPr></w:pPr></w:p>`;
+    const slozen = (rimski: string, uvod = '<w:pgNumType w:start="1"/>') => {
+      const ulaz = rad(ref('footer', 1), { 'footer1.xml': PAGE }, { sect: uvod, prije: sekcija(ref('footer', 1) + rimski) });
+      return planIntroNumbering({ ...ulaz, documentXml: ulaz.documentXml.replace(par('Sažetak'), sekcija('<w:pgNumType w:fmt="upperRoman" w:start="1"/>') + par('Sažetak')) }).status;
+    };
+    expect(slozen('<w:pgNumType w:fmt="upperRoman" w:start="2"/>')).toBe('done');
+    // Prijelom sekcije u zadnjem odlomku Wordova sadrzaja (`w:sdt`) isto vrijedi.
+    const uSadrzaju = rad(ref('footer', 1), { 'footer1.xml': PAGE }, { sect: '<w:pgNumType w:start="1"/>', prije: `<w:sdt><w:sdtContent>${par('Uvod 1')}${sekcija('<w:pgNumType w:fmt="lowerRoman"/>')}</w:sdtContent></w:sdt>` });
+    expect(planIntroNumbering(uSadrzaju).status).toBe('done');
+    // Neprekinuta sekcija vrijedi samo kad Uvod vec stoji na novoj stranici.
+    const neprekinuta = rad(ref('footer', 1), { 'footer1.xml': PAGE }, { sect: '<w:type w:val="continuous"/><w:pgNumType w:start="1"/>', prije: sekcija('') });
+    expect(planIntroNumbering(neprekinuta).status).toBe('blocked');
+    const novaStranica = neprekinuta.documentXml.replace('<w:t>Uvod<', '<w:lastRenderedPageBreak/><w:t>Uvod<');
+    expect(planIntroNumbering({ ...neprekinuta, documentXml: novaStranica }).status).toBe('done');
+    // Arapski brojevi na prednjim listovima ili Uvod koji ne pocinje od 1 nisu trazeni raspored.
+    expect(slozen('<w:pgNumType w:start="2"/>')).toBe('blocked');
+    expect(slozen('<w:pgNumType w:fmt="upperRoman" w:start="2"/>', '<w:pgNumType w:start="3"/>')).toBe('blocked');
+  });
+
   it.each([
     ['uz broj stoji autorov tekst koji bi nestao s naslovnice', rad(ref('footer', 1), { 'footer1.xml': par('Ivan Ogledni') + PAGE })],
     ['razlicita parna i neparna zaglavlja', rad(ref('footer', 1), { 'footer1.xml': PAGE }, { settings: '<w:settings><w:evenAndOddHeaders/></w:settings>' })],

@@ -118,6 +118,8 @@ export function composeAnalysisProfile(input: ComposeProfileInput): Record<strin
       delete base.coverMarginsCm;
     }
     deepMerge(base, overlay);
+    // Nalaz o opsegu kaze "katedarski" samo kad je raspon stvarno propisala katedra.
+    if (overlay.charMin || overlay.charMax) base.charRangeFromDepartment = true;
   }
 
   normalizeCheckFlags(base as never);

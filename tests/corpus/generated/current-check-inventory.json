@@ -93,10 +93,10 @@
       "geof-opci-akademski-rad",
       "vuka-poslovni-opci-akademski-rad",
       "foi-zavrsni",
+      "simet-zavrsni",
       "more-zavrsni",
       "ozs-zavrsni",
       "ozs-diplomski",
-      "oss-zavrsni",
       "logri-diplomski",
       "iv-zavrsni",
       "vsig-zavrsni",
@@ -273,7 +273,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Fusnote ↔ bibliografija"
         }
@@ -309,7 +309,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Klasifikacija pravnih izvora"
         }
@@ -327,7 +327,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Kratica id. u istoj bilješci"
         }
@@ -400,7 +400,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "op. cit. → prvo navođenje"
         }
@@ -437,7 +437,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Potpunost prvog navođenja"
         }
@@ -456,12 +456,12 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Pravne fusnote"
         }
       ],
-      "exampleDetail": "3 numeriranih Word fusnota"
+      "exampleDetail": "3 numerirane Word fusnote"
     },
     {
       "title": "Prepoznate citatnice",
@@ -492,7 +492,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Propisi i uvedene kratice"
         }
@@ -510,12 +510,12 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Slijed Ibid."
         }
       ],
-      "exampleDetail": "1 Ibid. navoda slijedi razrješivu prethodnu bilješku"
+      "exampleDetail": "1 Ibid. navod slijedi razrješivu prethodnu bilješku"
     },
     {
       "title": "Sudska praksa",
@@ -528,7 +528,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Sudska praksa"
         }
@@ -1415,7 +1415,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Fusnote i bibliografija nisu potpuno povezane"
         }
@@ -1431,7 +1431,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Ibid. nema valjanu prethodnu poveznicu"
         }
@@ -1463,7 +1463,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Mnogo fusnota nije klasificirano"
         }
@@ -1479,7 +1479,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Moguća nepravilna uporaba kratice id."
         }
@@ -1543,7 +1543,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Mogući nepotpuni navodi sudske prakse"
         }
@@ -1559,7 +1559,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Mogući nepotpuni prvi navodi"
         }
@@ -1591,7 +1591,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Neispravno ili nejasno upućivanje op. cit."
         }
@@ -1639,7 +1639,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Nema pravnih fusnota"
         }
@@ -1710,7 +1710,7 @@
       "sources": [
         {
           "file": "src/citations/legal-citation.ts",
-          "line": 29,
+          "line": 30,
           "provenance": "emitter",
           "titleLiteral": "Provjeri navođenje pravnih akata"
         }
@@ -2272,20 +2272,13 @@
       ]
     },
     {
-      "title": "Opseg je izvan katedarskog raspona",
+      "title": "Opseg je izvan propisanog raspona",
       "category": "structure",
       "severities": [
         "warning"
       ],
       "observedAtRuntime": true,
-      "sources": [
-        {
-          "file": "src/analysis/analyze-docx.ts",
-          "line": 373,
-          "provenance": "emitter",
-          "titleLiteral": "Opseg je izvan katedarskog raspona"
-        }
-      ]
+      "sources": []
     },
     {
       "title": "Profil ograničeno terenski testiran",
@@ -5484,9 +5477,9 @@
         "margins": 1,
         "paper": 1,
         "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -5504,9 +5497,9 @@
         "margins": 1,
         "paper": 1,
         "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -9440,7 +9433,7 @@
       "dims": {
         "font": 1,
         "size": 1,
-        "spacing": 0,
+        "spacing": 1,
         "margins": 0,
         "paper": 1,
         "justify": 0,
@@ -9460,7 +9453,7 @@
       "dims": {
         "font": 1,
         "size": 1,
-        "spacing": 0,
+        "spacing": 1,
         "margins": 0,
         "paper": 1,
         "justify": 0,

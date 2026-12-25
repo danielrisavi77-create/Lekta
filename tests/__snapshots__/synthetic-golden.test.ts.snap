@@ -2458,7 +2458,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "1 op. cit. navoda ima razrješivu poveznicu",
+      "detail": "1 op. cit. navod ima razrješivu poveznicu",
       "earned": 8,
       "max": 8,
       "status": "pass",
@@ -2466,7 +2466,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "1 Ibid. navoda slijedi razrješivu prethodnu bilješku",
+      "detail": "1 Ibid. navod slijedi razrješivu prethodnu bilješku",
       "earned": 5,
       "max": 5,
       "status": "pass",
@@ -2482,7 +2482,7 @@ exports[`Sinteticki golden korpus (stabilan rezultat enginea) > stabilan rezulta
     },
     {
       "category": "citations",
-      "detail": "1 pravnih akata · 1 uvedenih kratica",
+      "detail": "1 pravni akt · 1 uvedena kratica",
       "earned": 7,
       "max": 7,
       "status": "pass",
