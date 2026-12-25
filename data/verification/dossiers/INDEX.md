@@ -2,8 +2,8 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.
 
-Profila sa scored: 469. Scored ukupno: 4095.
-Vec ljudski potvrdjeno: 4057. Za audit (bulk): 38. Needs-recheck: 16. Dosjea zapisano: 22.
+Profila sa scored: 469. Scored ukupno: 4098.
+Vec ljudski potvrdjeno: 4057. Za audit (bulk): 41. Needs-recheck: 16. Dosjea zapisano: 25.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|
@@ -15,6 +15,9 @@ Vec ljudski potvrdjeno: 4057. Za audit (bulk): 38. Needs-recheck: 16. Dosjea zap
 | kif-diplomski | 2 | 11 | 13 | 0 | [kif-diplomski.md](kif-diplomski.md) |
 | effectus-diplomski | 1 | 13 | 14 | 0 | [effectus-diplomski.md](effectus-diplomski.md) |
 | effectus-zavrsni | 1 | 13 | 14 | 0 | [effectus-zavrsni.md](effectus-zavrsni.md) |
+| rgnf-diplomski | 1 | 11 | 12 | 0 | [rgnf-diplomski.md](rgnf-diplomski.md) |
+| sumfak-diplomski | 1 | 13 | 14 | 0 | [sumfak-diplomski.md](sumfak-diplomski.md) |
+| sumfak-zavrsni | 1 | 13 | 14 | 0 | [sumfak-zavrsni.md](sumfak-zavrsni.md) |
 | efzg-seminarski | 0 | 10 | 10 | 2 | [efzg-seminarski.md](efzg-seminarski.md) |
 | ffst-diplomski | 0 | 10 | 10 | 1 | [ffst-diplomski.md](ffst-diplomski.md) |
 | ffst-zavrsni | 0 | 10 | 10 | 1 | [ffst-zavrsni.md](ffst-zavrsni.md) |
