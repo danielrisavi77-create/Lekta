@@ -3,8 +3,8 @@
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
     "advisory": 46,
-    "verified": 120,
-    "none": 78
+    "verified": 122,
+    "none": 76
   },
   "contradictedCount": 0,
   "unknownTokenCount": 0,
@@ -613,19 +613,19 @@
     {
       "profileId": "ferit-diplomski",
       "token": "custom",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "custom",
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
       "profileId": "ferit-zavrsni",
       "token": "custom",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "custom",
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
@@ -2492,7 +2492,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-25T02:21:43.591Z",
-  "generatedFromCommit": "23924eb57962b265b16b53737a7fedd8266efa14",
+  "generatedAt": "2026-12-25T02:43:31.271Z",
+  "generatedFromCommit": "a193cd9ee2dec9502b4a26deb386f1a989097f4c",
   "generator": "npm run citation-claim-coverage"
 }
