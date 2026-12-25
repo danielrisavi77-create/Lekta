@@ -1,0 +1,2091 @@
+[
+ {
+  "id": "ul-bf",
+  "name": "UL Biotehniška fakulteta",
+  "domain": "bf.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fa",
+  "name": "UL Fakulteta za arhitekturo",
+  "domain": "fa.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fa",
+    "url": "https://www.fa.uni-lj.si/wp-content/uploads/01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:40:06.579794+00:00",
+    "ok": true,
+    "kanal": "wayback:20260515103050",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 608740,
+    "hash": "48a820207b2a407780ee5dd423219582e744d017d22c43ca4fa4bc8314bae4a2",
+    "datoteka": "ul-fa-48a820207b2a.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Priporočljivo je, da je zgornji rob (nad besedilom) 30 mm, spodnji 30 mm, levi (notranji) 30 mm in",
+    "stranica": 4,
+    "url": "https://www.fa.uni-lj.si/wp-content/uploads/01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+    "hash": "48a820207b2a4077"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "harvardski sistem, to je sistem Ameriškega psihološkega združenja (APA), ki je opisan v priročniku",
+    "stranica": 5,
+    "url": "https://www.fa.uni-lj.si/wp-content/uploads/01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+    "hash": "48a820207b2a4077"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "zapis DOI (Digital Object Identifier) je pri navajanju literature to obvezno, skladno z pravili APA (na",
+    "stranica": 6,
+    "url": "https://www.fa.uni-lj.si/wp-content/uploads/01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+    "hash": "48a820207b2a4077"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "Abstract največ 250 besed",
+    "stranica": 8,
+    "url": "https://www.fa.uni-lj.si/wp-content/uploads/01_USU_Navodila-za-diplomsko-delo_dop_2022.pdf",
+    "hash": "48a820207b2a4077"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "ul-fdv",
+  "name": "UL Fakulteta za družbene vede",
+  "domain": "fdv.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fdv",
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:37:17.369978+00:00",
+    "ok": true,
+    "kanal": "wayback:20250805083253",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 876300,
+    "hash": "efb2be21754e65168749e9031627ae171b99d8648590f9199976659f19453c0b",
+    "datoteka": "ul-fdv-efb2be21754e.pdf"
+   },
+   {
+    "ustanova": "ul-fdv",
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:37:21.862328+00:00",
+    "ok": true,
+    "kanal": "wayback:20260324160223",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 198818,
+    "hash": "9914ee6d276b45110f7d0dce14bae8991aaa933316cfaf8345a44ab468c138c7",
+    "datoteka": "ul-fdv-9914ee6d276b.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Examples of prescribed APA citation style in Slovenian are available here.",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "examples of prescribed APA citation style can be found in the Publication manual of the",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "form APA style bibliographic record in English we also recommend you use cite and export",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "and in Times New Roman font.",
+    "stranica": 9,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "The abstract is between 150 and 250 words",
+    "stranica": 10,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "of this citation is 10 pt.",
+    "stranica": 13,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "1.5 cm",
+    "citat": "margin is 1.5 cm.",
+    "stranica": 15,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2.5 cm",
+    "citat": "The margins are 2.5 cm on all sides.",
+    "stranica": 19,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "The text is aligned on both sides, the typeface is Times",
+    "stranica": 19,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "New Roman, the font size is 12 pt.",
+    "stranica": 19,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.5",
+    "citat": "The line spacing is 1.5 (exceptions are longer quotations –",
+    "stranica": 19,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "Paragraph spacing is 10 pt at the bottom and 10 pt at the top.",
+    "stranica": 19,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "have the extra 10 pt spacing as this would make the lines too wide.",
+    "stranica": 19,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "edition of the Handbook of the American Psychological Association, known as the APA",
+    "stranica": 21,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "author year",
+    "citat": "author year title",
+    "stranica": 22,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Source: Adapted from APA (2020, p.",
+    "stranica": 22,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "apa",
+    "citat": "The examples on the official website of the citation system https://apastyle.apa.org/, and the",
+    "stranica": 34,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "American Psychological Association [APA].",
+    "stranica": 35,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Concise guide to APA style: the",
+    "stranica": 35,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "official APA style guide for students (7.",
+    "stranica": 35,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "apa",
+    "citat": "lj.si/subjects/guide.php?subject=apa",
+    "stranica": 36,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/guidelines-for-writing-and-editing-professional-and-scientific-works-at-fdv.pdf",
+    "hash": "efb2be21754e6516"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "45 80",
+    "citat": "krajše od 45 strani in ne daljše od 80 strani (15.000–20.000 besed) brez kazala, seznama uporabljenih",
+    "stranica": 1,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "15.000 20.000",
+    "citat": "krajše od 45 strani in ne daljše od 80 strani (15.000–20.000 besed) brez kazala, seznama uporabljenih",
+    "stranica": 1,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 400",
+    "citat": "relevantnost, cilje in pomen zaključnega dela z referencami (200–400 besed),",
+    "stranica": 2,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "150 250",
+    "citat": "− na eni strani z enojnim razmikom med vrsticami natisnjen naslov, povzetek (150–250 besed) in",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "− na eni strani z enojnim razmikom med vrsticami natisnjen naslov, povzetek (150–250 besed) in",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "ključne besede (3–5) v slovenskem in angleškem jeziku,",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "500 1000",
+    "citat": "členu, tudi daljši povzetek v slovenskem jeziku v obsegu 500 – 1000 besed",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "1000",
+    "citat": "členu, tudi daljši povzetek v slovenskem jeziku v obsegu 500 – 1000 besed",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "ul-fe",
+  "name": "UL Fakulteta za elektrotehniko",
+  "domain": "fe.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-ffa",
+  "name": "UL Fakulteta za farmacijo",
+  "domain": "ffa.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-ffa",
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:37:21.829679+00:00",
+    "ok": true,
+    "kanal": "wayback:20240329232808",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 441573,
+    "hash": "d08570939216743414af02a9b450cc36f7c41d384fc750b24a31ef636f373a56",
+    "datoteka": "ul-ffa-d08570939216.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,0 cm",
+    "citat": "papir s črnimi črkami ter s priporočenimi robnimi razmiki: levi 3,0 cm, desni 2,5 cm;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "12 (Times New Roman CE, SL Dutch;",
+    "stranica": 5,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "12",
+    "citat": "uvod ne presega 25 % celotne diplomske/magistrske naloge (največ do 12 strani pri diplomskem in do",
+    "stranica": 8,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "načinov citiranja",
+    "citat": "Za primer navajamo nekaj različnih načinov citiranja:",
+    "stranica": 11,
+    "url": "https://www.ffa.uni-lj.si/docs/default-source/referat/2018-19/navodila_za_izdelavo_in_pisanje_diplomske_magistrske_naloge.pdf",
+    "hash": "d085709392167434"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "ul-fgg",
+  "name": "UL Fakulteta za gradbeništvo in geodezijo",
+  "domain": "fgg.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fkkt",
+  "name": "UL Fakulteta za kemijo in kemijsko tehnologijo",
+  "domain": "fkkt.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "bodovi": 14,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:37:55.632505+00:00",
+    "ok": true,
+    "kanal": "wayback:20170825120324",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 409935,
+    "hash": "c6eb81f79d659056d8d7e1c787bf889a14506afb1d561c89b6c5a0649d92e3f5",
+    "datoteka": "ul-fkkt-c6eb81f79d65.pdf"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk1466/roki_za_zakljucni_kolokvij_2007.doc",
+    "bodovi": 10,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:37:58.589139+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008014644",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 26112,
+    "hash": "5b99ec8566c01bbfc0ac1344db0ef12ab60ce2e216af9d98b1eec50d18f9d2a4",
+    "datoteka": "ul-fkkt-5b99ec8566c0.doc"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk743/zakljucnikolokvij2005.doc",
+    "bodovi": 10,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:38:09.873666+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008024005",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 103936,
+    "hash": "9eacb007866e353b3706e0e5971b332ed5e809a93fe602ea6b7b3b963514d94e",
+    "datoteka": "ul-fkkt-9eacb007866e.doc"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk1459/navodila_mt_vss.doc",
+    "bodovi": 9,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:38:18.641243+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008013522",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 45056,
+    "hash": "af61fd41082bddb6376484d951065dfb048801261b65c8960f7c304bd47a2949",
+    "datoteka": "ul-fkkt-af61fd41082b.doc"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk1460/navodila_gr_vss.doc",
+    "bodovi": 9,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:38:21.438261+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008013636",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 45056,
+    "hash": "e82e969044eff314c8a4034c009349f69e33fbe4cf74300e9023e0d65dce90c0",
+    "datoteka": "ul-fkkt-e82e969044ef.doc"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk1476/navodila_g_in_mm.doc",
+    "bodovi": 9,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:38:25.593410+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008013615",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 45568,
+    "hash": "4317697bb71e203633939a35515c189395ef07b57ddb65efa6de579c19a1eaed",
+    "datoteka": "ul-fkkt-4317697bb71e.doc"
+   },
+   {
+    "ustanova": "ul-fkkt",
+    "url": "http://www.fkkt.uni-lj.si/attachments/dsk1477/navodila_gr_uni.doc",
+    "bodovi": 9,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:38:28.995532+00:00",
+    "ok": true,
+    "kanal": "wayback:20061008013528",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 44544,
+    "hash": "db5b224a0a61ea0a677126e1abd7a069553d8f2ad45c2dd860bc7a388774c404",
+    "datoteka": "ul-fkkt-db5b224a0a61.doc"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "00 cm",
+    "citat": "Robovi so 3,00 cm levo in desno ter 3,00 cm zgoraj in spodaj.",
+    "stranica": 1,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Besedilo dela je v celoti napisano v pisavi Times New Roman, velikost 12.",
+    "stranica": 1,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "50 60",
+    "citat": "pa 50–60 strani.",
+    "stranica": 1,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 5",
+    "citat": "mentorja – in naj obsega 3 do 5 strani.",
+    "stranica": 1,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "mentorja – in naj obsega 3 do 5 strani.",
+    "stranica": 1,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "Povzetek, naslov dela in ključne besede (3 do 5) naj bodo napisani v",
+    "stranica": 3,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "dela ¶ Povzetek: ¶ besedilo povzetka ¶ Ključne besede: 3 do 5 ključnih besed.",
+    "stranica": 3,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "of the work ¶ Abstract: ¶ text of the abstract ¶ Keywords: 3 to 5 keywords.",
+    "stranica": 3,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "(a) Za vire iz znanstvenih revij je pravilen način citiranja v poglavju »Literatura«: številka",
+    "stranica": 4,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "1 2",
+    "citat": "Poglavje »Namen dela« vsebuje kratek opis (1–2 strani) glavnih namenov dela.",
+    "stranica": 5,
+    "url": "http://www.fkkt.uni-lj.si/fileadmin/datoteke/1-O_fakulteti/3-Pravilniki__akti/2_stopnja_Pravilnik_Priloge/Navodila_izdelava_diploma_magisterij_kon%C4%8Dna.pdf",
+    "hash": "c6eb81f79d659056"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "ul-fmf",
+  "name": "UL Fakulteta za matematiko in fiziko",
+  "domain": "fmf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fmf",
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:37:26.621159+00:00",
+    "ok": true,
+    "kanal": "wayback:20251105140803",
+    "status": 200,
+    "content_type": "application/octet-stream",
+    "bajtova": 101550,
+    "hash": "ea217a17e8180b1cbb5deeb83cbc84acfa68b6bb1b6b98d7923494b20c385617",
+    "datoteka": "ul-fmf-ea217a17e818.docx"
+   },
+   {
+    "ustanova": "ul-fmf",
+    "url": "https://www.fmf.uni-lj.si/documents/1496/Pravilnik_o_zakljucnih_delih_2_stopnja_OM_s_spremembami_april_2025_cistopis_za_podpis.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:37:30.159821+00:00",
+    "ok": true,
+    "kanal": "wayback:20251118230722",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 253433,
+    "hash": "43aeda7a64e2eba3c633addc8ae79482fa267d0af4aed428d17d10caa4bfaec8",
+    "datoteka": "ul-fmf-43aeda7a64e2.pdf"
+   },
+   {
+    "ustanova": "ul-fmf",
+    "url": "https://www.fmf.uni-lj.si/documents/146/Pravilnik_o_zakljucnih_delih_1_stopnja_OM_dW2A6ON.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:37:33.184684+00:00",
+    "ok": true,
+    "kanal": "wayback:20241203024026",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 239526,
+    "hash": "34387ea4e8d9364374c3e65fd379df83788356af3d2e8fb06983d324a94dbec6",
+    "datoteka": "ul-fmf-34387ea4e8d9.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Book Antiqua",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Book Antiqua', 'Bookman Old Style', 'Calibri', 'Cambria', 'Cambria Math', 'Century Gothic', 'Garamond', 'Georgia', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 35.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 35.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "0.8333333333333334",
+    "citat": "predloga DOCX, prored iz XML-a: [0.8333333333333334, 1.0, 1.0041666666666667, 1.0166666666666666, 1.0416666666666667, 1.0583333333333333, 1.0666666666666667, 1.0791666666666666, 1.1125, 1.2, 1.425, 1.5, 1.6791666666666667, 1.6833333333333333, 1.7, 2.0]",
+    "stranica": 1,
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Keywords : Kazalo TOC \\o \"1-3\" \\h \\z \\u Seznam kratic in simbolov PAGEREF _Toc117844703 \\h 11 1.",
+    "stranica": 1,
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,5 cm",
+    "citat": "V tem vz o rcu so robovi nastavljeni za dvostranski tisk in sicer 3,5 cm na notranji strani in 2,5 cm na zunanji strani lista.",
+    "stranica": 1,
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,5 cm",
+    "citat": "Takrat morate levi rob nastaviti na 3,5 cm in desni rob na 2,5 cm.",
+    "stranica": 1,
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "50",
+    "citat": "slovenske in angleške ključne besede zaključnega dela (do 250 znakov), slovenski in angleški povzetek",
+    "stranica": 4,
+    "url": "https://www.fmf.uni-lj.si/documents/1496/Pravilnik_o_zakljucnih_delih_2_stopnja_OM_s_spremembami_april_2025_cistopis_za_podpis.pdf",
+    "hash": "43aeda7a64e2eba3"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "20 30",
+    "citat": "− besedilo, ki mora obsegati praviloma 20-30 strani v predpisanem formatu in mora biti",
+    "stranica": 3,
+    "url": "https://www.fmf.uni-lj.si/documents/146/Pravilnik_o_zakljucnih_delih_1_stopnja_OM_dW2A6ON.pdf",
+    "hash": "34387ea4e8d93643"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "50",
+    "citat": "zaključnega dela, slovenske in angleške ključne besede zaključnega dela (do 250 znakov), slovenski in",
+    "stranica": 4,
+    "url": "https://www.fmf.uni-lj.si/documents/146/Pravilnik_o_zakljucnih_delih_1_stopnja_OM_dW2A6ON.pdf",
+    "hash": "34387ea4e8d93643"
+   }
+  ],
+  "status": "partial",
+  "predlozak": [
+   {
+    "url": "https://www.fmf.uni-lj.si/documents/1122/Zak_naloga_2024_WroYNtK.docx",
+    "hash": "ea217a17e8180b1c",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 35.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Book Antiqua",
+     "Bookman Old Style",
+     "Calibri",
+     "Cambria",
+     "Cambria Math",
+     "Century Gothic",
+     "Garamond",
+     "Georgia",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     1.0,
+     10.0,
+     11.0,
+     11.5,
+     12.0,
+     12.5,
+     13.5,
+     14.0,
+     15.0,
+     16.0,
+     17.0,
+     17.5,
+     18.0,
+     20.0,
+     24.0,
+     24.5,
+     7.0,
+     8.0,
+     8.5,
+     9.0
+    ],
+    "prored": [
+     0.8333333333333334,
+     1.0,
+     1.0041666666666667,
+     1.0166666666666666,
+     1.0416666666666667,
+     1.0583333333333333,
+     1.0666666666666667,
+     1.0791666666666666,
+     1.1125,
+     1.2,
+     1.425,
+     1.5,
+     1.6791666666666667,
+     1.6833333333333333,
+     1.7,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ul-fpp",
+  "name": "UL Fakulteta za pomorstvo in promet",
+  "domain": "fpp.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fs",
+  "name": "UL Fakulteta za strojništvo",
+  "domain": "fs.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fsd",
+  "name": "UL Fakulteta za socialno delo",
+  "domain": "fsd.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fsp",
+  "name": "UL Fakulteta za šport",
+  "domain": "fsp.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-ff",
+  "name": "UL Filozofska fakulteta",
+  "domain": "ff.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-mf",
+  "name": "UL Medicinska fakulteta",
+  "domain": "mf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/1717/4497/7197/ZULMF_kolofon_predloga.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:39:15.670197+00:00",
+    "ok": true,
+    "kanal": "wayback:20260716080512",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 103972,
+    "hash": "9dc9df0dd6cd4fc9de579c39875218fb4b2a83f7f005eff9d057b0d089159470",
+    "datoteka": "ul-mf-9dc9df0dd6cd.docx"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/3916/2081/5303/navodila_za_oceno_predloga_doktorske_teme.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:39:19.421251+00:00",
+    "ok": true,
+    "kanal": "wayback:20220812140119",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 15549,
+    "hash": "b79d13e8ae180faad51f6897aa3c852b77299f1d8b617d5199c3991859a3085c",
+    "datoteka": "ul-mf-b79d13e8ae18.docx"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/1815/1073/4680/Obrazec_za_oceno_predloga_doktorske_disertacije_MS_WORD.doc",
+    "bodovi": 15,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:39:23.019734+00:00",
+    "ok": true,
+    "kanal": "wayback:20200719152506",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 45056,
+    "hash": "10856a1a0f687fb091bdd35961cd81d335e283167c76b3d566168eb6745501f1",
+    "datoteka": "ul-mf-10856a1a0f68.doc"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/2015/1073/4654/Obrazec_za_oceno_predloga_doktorske_disertacije.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:39:31.600314+00:00",
+    "ok": true,
+    "kanal": "wayback:20200721130309",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 22245,
+    "hash": "738178eb724e2ad44cc85eb3884e8efdee9707f0c313b3ee58d6e2251865707c",
+    "datoteka": "ul-mf-738178eb724e.pdf"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/2616/5172/9708/NAVODILA_DOKTORATI__nova_Pravilnik_UL_1_10_2021.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:39:40.941409+00:00",
+    "ok": true,
+    "kanal": "wayback:20220812151721",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 364727,
+    "hash": "fe7ed6fd3d94628c502ea5bc92b7a34bf366046d8ed92153e4014da7fd02c73f",
+    "datoteka": "ul-mf-fe7ed6fd3d94.pdf"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/3815/1073/4703/Vsebina_predloga_doktorske_teme_PDF.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:39:46.886284+00:00",
+    "ok": true,
+    "kanal": "wayback:20200719152428",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 149287,
+    "hash": "b388ca058db2fd6a0685dba5e53590f971fabd2acc040105e82c560b1f1862d6",
+    "datoteka": "ul-mf-b388ca058db2.pdf"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/3416/6914/8328/1.1_Predloga_Razpis_za_oddajo_kandidatur_za_izvolitev_predstavnikov_studentov_v_Senatu_UL_MF_in_Akademskem_zboru_UL_MF.pdf",
+    "bodovi": 12,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:39:54.222135+00:00",
+    "ok": true,
+    "kanal": "wayback:20240704201813",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 116799,
+    "hash": "6bb112c5dc929be58b3ea828f9849d2b7482219aec257d2135bd1ed1e9a8a5ee",
+    "datoteka": "ul-mf-6bb112c5dc92.pdf"
+   },
+   {
+    "ustanova": "ul-mf",
+    "url": "https://www.mf.uni-lj.si/application/files/4215/6793/7006/PREDLOGA_projektna_naloga_zagotavljanje_kakovosti.pdf",
+    "bodovi": 11,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:40:01.978704+00:00",
+    "ok": true,
+    "kanal": "wayback:20260518184320",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 237029,
+    "hash": "36cb46ff8ae8ba8a12ae953b897f91df9ffd6aff17067eb3574fede2cba11bf1",
+    "datoteka": "ul-mf-36cb46ff8ae8.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Times New Roman', 'Univerza Sans']",
+    "stranica": 1,
+    "url": "https://www.mf.uni-lj.si/application/files/1717/4497/7197/ZULMF_kolofon_predloga.docx",
+    "hash": "9dc9df0dd6cd4fc9"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 12.7, 'dolje': 12.7, 'lijevo': 12.7, 'desno': 12.7}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 12.7, 'dolje': 12.7, 'lijevo': 12.7, 'desno': 12.7}",
+    "stranica": 1,
+    "url": "https://www.mf.uni-lj.si/application/files/1717/4497/7197/ZULMF_kolofon_predloga.docx",
+    "hash": "9dc9df0dd6cd4fc9"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666, 1.125, 1.1583333333333334, 1.25, 1.375, 1.5, 1.625]",
+    "stranica": 1,
+    "url": "https://www.mf.uni-lj.si/application/files/1717/4497/7197/ZULMF_kolofon_predloga.docx",
+    "hash": "9dc9df0dd6cd4fc9"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Garamond",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Garamond', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.mf.uni-lj.si/application/files/3916/2081/5303/navodila_za_oceno_predloga_doktorske_teme.docx",
+    "hash": "b79d13e8ae180faa"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 17.5, 'dolje': 20.0, 'lijevo': 20.0, 'desno': 27.5}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 17.5, 'dolje': 20.0, 'lijevo': 20.0, 'desno': 27.5}",
+    "stranica": 1,
+    "url": "https://www.mf.uni-lj.si/application/files/3916/2081/5303/navodila_za_oceno_predloga_doktorske_teme.docx",
+    "hash": "b79d13e8ae180faa"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666]",
+    "stranica": 1,
+    "url": "https://www.mf.uni-lj.si/application/files/3916/2081/5303/navodila_za_oceno_predloga_doktorske_teme.docx",
+    "hash": "b79d13e8ae180faa"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "7",
+    "citat": "Dispozicija doktorske disertacije naj obsega od 3 do največ 7 strani besedila in seznam",
+    "stranica": 2,
+    "url": "https://www.mf.uni-lj.si/application/files/2616/5172/9708/NAVODILA_DOKTORATI__nova_Pravilnik_UL_1_10_2021.pdf",
+    "hash": "fe7ed6fd3d94628c"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "temeljnih raziskav z bibliografijo v zadnjih petih letih doseže 100 točk Z po SICRIS-u, oz.",
+    "stranica": 2,
+    "url": "https://www.mf.uni-lj.si/application/files/2616/5172/9708/NAVODILA_DOKTORATI__nova_Pravilnik_UL_1_10_2021.pdf",
+    "hash": "fe7ed6fd3d94628c"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "bibliografijo s področja teme doktorske disertacije v višini 100 točk Z po SICRIS-u v zadnjih",
+    "stranica": 2,
+    "url": "https://www.mf.uni-lj.si/application/files/2616/5172/9708/NAVODILA_DOKTORATI__nova_Pravilnik_UL_1_10_2021.pdf",
+    "hash": "fe7ed6fd3d94628c"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "da v zadnjih petih letih doseže 150 Z točk po SICRIS-u in hkrati doseže več kot 0 točk pri kazalcu",
+    "stranica": 2,
+    "url": "https://www.mf.uni-lj.si/application/files/2616/5172/9708/NAVODILA_DOKTORATI__nova_Pravilnik_UL_1_10_2021.pdf",
+    "hash": "fe7ed6fd3d94628c"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 4",
+    "citat": "- poleg naslovnice in diagrama ribje kosti naj bo dolžina teksta 2-4 strani",
+    "stranica": 2,
+    "url": "https://www.mf.uni-lj.si/application/files/4215/6793/7006/PREDLOGA_projektna_naloga_zagotavljanje_kakovosti.pdf",
+    "hash": "36cb46ff8ae8ba8a"
+   }
+  ],
+  "status": "partial",
+  "predlozak": [
+   {
+    "url": "https://www.mf.uni-lj.si/application/files/1717/4497/7197/ZULMF_kolofon_predloga.docx",
+    "hash": "9dc9df0dd6cd4fc9",
+    "margine_mm": {
+     "gore": 12.7,
+     "dolje": 12.7,
+     "lijevo": 12.7,
+     "desno": 12.7
+    },
+    "pisma": [
+     "Arial",
+     "Times New Roman",
+     "Univerza Sans"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     16.0,
+     8.0,
+     9.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     1.125,
+     1.1583333333333334,
+     1.25,
+     1.375,
+     1.5,
+     1.625
+    ]
+   },
+   {
+    "url": "https://www.mf.uni-lj.si/application/files/3916/2081/5303/navodila_za_oceno_predloga_doktorske_teme.docx",
+    "hash": "b79d13e8ae180faa",
+    "margine_mm": {
+     "gore": 17.5,
+     "dolje": 20.0,
+     "lijevo": 20.0,
+     "desno": 27.5
+    },
+    "pisma": [
+     "Garamond",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ul-ntf",
+  "name": "UL Naravoslovnotehniška fakulteta",
+  "domain": "ntf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-ntf",
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:43:20.830170+00:00",
+    "ok": true,
+    "kanal": "wayback:20231201161356",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 175609,
+    "hash": "d3a2b76b8f99c409b374dc77ef67db9892fd9e04cb7b1cee102ec23bc54004bc",
+    "datoteka": "ul-ntf-d3a2b76b8f99.pdf"
+   },
+   {
+    "ustanova": "ul-ntf",
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2025/10/Dopolnitve-Pravilnika-o-diplomskem-in-magistrskem-delu-NTF-velja-od-2.10.2025.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:43:23.931783+00:00",
+    "ok": true,
+    "kanal": "wayback:20260412053436",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 166016,
+    "hash": "34feaf0af1d393c64280005e1f7867845aa394cd6da8b7909ab4da9aecccb247",
+    "datoteka": "ul-ntf-34feaf0af1d3.pdf"
+   },
+   {
+    "ustanova": "ul-ntf",
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_diplomskem_in_magistrskem_delu_Priloga_platnica_in_prve_notranje_strani.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:43:37.002630+00:00",
+    "ok": true,
+    "kanal": "wayback:20250912141603",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 337461,
+    "hash": "e278ca21462d5f7210ab1f07dd2aeba7002066588bb45bb67bec31fcd0ca8a5a",
+    "datoteka": "ul-ntf-e278ca21462d.pdf"
+   },
+   {
+    "ustanova": "ul-ntf",
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/07/Pravilnik-o-doktorskem-studiju-UL_NTF_13-6-2024.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:43:47.323638+00:00",
+    "ok": true,
+    "kanal": "wayback:20250805062517",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 380465,
+    "hash": "27d1282ec05a551d3010b9485064a664dca8e272c2f54c0ffe137788ffd3b01b",
+    "datoteka": "ul-ntf-27d1282ec05a.pdf"
+   },
+   {
+    "ustanova": "ul-ntf",
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2025/10/Dopolnitve-Pravilnika-o-izvajanju-doktorskega-studija-na-Naravoslovnotehniski-fakulteti-velja-od-2.10.2025.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:43:49.965891+00:00",
+    "ok": true,
+    "kanal": "wayback:20260412055820",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 161432,
+    "hash": "238814919c7f1312492a371acdfdc234fc9f6a913bf0c8ede2d940f2d6884fc8",
+    "datoteka": "ul-ntf-238814919c7f.pdf"
+   },
+   {
+    "ustanova": "ul-ntf",
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_doktorskem_studiju_3_stopnje_Grajeno_okolje.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:43:54.027032+00:00",
+    "ok": true,
+    "kanal": "wayback:20220705043755",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 135125,
+    "hash": "874fea194347dfea6a307f7c8103ea18fb127d061cbead8566af498b51a0e22a",
+    "datoteka": "ul-ntf-874fea194347.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 3",
+    "citat": "širši povzetek vsebine z dosežki in ugotovitvami (2–3 strani;",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 300",
+    "citat": "Vsebovati mora 200 do 300 besed in",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 3",
+    "citat": "Njegova dolžina obsega 2 do 3 strani.",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "3",
+    "citat": "Njegova dolžina obsega 2 do 3 strani.",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "10.000 21.000",
+    "citat": "− diplomskega dela je 10.000–21.000 znakov s presledki (oz.",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "5 10",
+    "citat": "5–10 strani besedila) in",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "31.000 42.000",
+    "citat": "− magistrskega dela je 31.000–42.000 znakov s presledki (oz.",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "15 20",
+    "citat": "15–20 strani besedila).",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "40.000 54.000",
+    "citat": "− diplomskega dela je 40.000–54.000 znakov s presledki (oz.",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "19 26",
+    "citat": "19–26 strani besedila) in",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "44.000 84.000",
+    "citat": "− magistrskega dela je 44.000–84.000 znakov s presledki (oz.",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "21 40",
+    "citat": "21–40 strani besedila).",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "50.000 75.000",
+    "citat": "− diplomsko delo je 50.000–75.000 znakov s presledki (oz.",
+    "stranica": 8,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "24 36",
+    "citat": "24–36 strani, skupaj s",
+    "stranica": 8,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "75.000 126.000",
+    "citat": "− magistrsko delo je 75.000–126.000 znakov s presledki (oz.",
+    "stranica": 8,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "36 60",
+    "citat": "36–60 strani, skupaj s",
+    "stranica": 8,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2022/06/Pravilnik-o-diplomskem-in-magistrskem-delu-19.5.2022.pdf",
+    "hash": "d3a2b76b8f99c409"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "20",
+    "citat": "Ključne besede:20",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_diplomskem_in_magistrskem_delu_Priloga_platnica_in_prve_notranje_strani.pdf",
+    "hash": "e278ca21462d5f72"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 300",
+    "citat": "19 Izvleček obsega od 200 do 300 besed.",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_diplomskem_in_magistrskem_delu_Priloga_platnica_in_prve_notranje_strani.pdf",
+    "hash": "e278ca21462d5f72"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 3",
+    "citat": "ŠIRŠI POVZETEK VSEBINE (2 - 3 STRANI) – VELJA SAMO ZA MAGISTRSKO",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_diplomskem_in_magistrskem_delu_Priloga_platnica_in_prve_notranje_strani.pdf",
+    "hash": "e278ca21462d5f72"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "zadnjih petih letih doseže 150 Z točk po SICRIS in hkrati doseže več kot 0 točk pri kazalcu",
+    "stranica": 7,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/07/Pravilnik-o-doktorskem-studiju-UL_NTF_13-6-2024.pdf",
+    "hash": "27d1282ec05a551d"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 7",
+    "citat": "Dispozicija disertacije (3 do 7 strani besedila ter seznam najpomembnejše literature in virov)",
+    "stranica": 9,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/07/Pravilnik-o-doktorskem-studiju-UL_NTF_13-6-2024.pdf",
+    "hash": "27d1282ec05a551d"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "7",
+    "citat": "Dispozicija disertacije (3 do 7 strani besedila ter seznam najpomembnejše literature in virov)",
+    "stranica": 9,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/07/Pravilnik-o-doktorskem-studiju-UL_NTF_13-6-2024.pdf",
+    "hash": "27d1282ec05a551d"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 7",
+    "citat": "− opredelitev raziskovalnega problema (3–7 strani brez seznama relevantne literature),",
+    "stranica": 10,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/07/Pravilnik-o-doktorskem-studiju-UL_NTF_13-6-2024.pdf",
+    "hash": "27d1282ec05a551d"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 3",
+    "citat": "ugotovitvami (2–3 strani)«.",
+    "stranica": 1,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2025/10/Dopolnitve-Pravilnika-o-izvajanju-doktorskega-studija-na-Naravoslovnotehniski-fakulteti-velja-od-2.10.2025.pdf",
+    "hash": "238814919c7f1312"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 3",
+    "citat": "širši povzetek vsebine z dosežki in ugotovitvami (2–3 strani),",
+    "stranica": 1,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2025/10/Dopolnitve-Pravilnika-o-izvajanju-doktorskega-studija-na-Naravoslovnotehniski-fakulteti-velja-od-2.10.2025.pdf",
+    "hash": "238814919c7f1312"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "primeru temeljnih raziskav z bibliografijo v zadnjih petih letih doseže vsaj 100 točk po SICRISS oziroma v",
+    "stranica": 4,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_doktorskem_studiju_3_stopnje_Grajeno_okolje.pdf",
+    "hash": "874fea194347dfea"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "40",
+    "citat": "primeru aplikativnih raziskav vsaj 40 točk in ima dokazila o uspešnosti prenosa rezultatov v prakso.",
+    "stranica": 4,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_doktorskem_studiju_3_stopnje_Grajeno_okolje.pdf",
+    "hash": "874fea194347dfea"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "7",
+    "citat": "Predlog teme doktorske disertacije obsega največ 7 strani oziroma največ 3500 besed in vsebuje:",
+    "stranica": 6,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_doktorskem_studiju_3_stopnje_Grajeno_okolje.pdf",
+    "hash": "874fea194347dfea"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "navajanje virov",
+    "citat": "Disertacija mora biti napisana in urejena skladno z Navodili za oblikovanje in navajanje virov v zaključnih",
+    "stranica": 9,
+    "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_doktorskem_studiju_3_stopnje_Grajeno_okolje.pdf",
+    "hash": "874fea194347dfea"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "ul-pef",
+  "name": "UL Pedagoška fakulteta",
+  "domain": "pef.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-pef",
+    "url": "https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:39:32.404737+00:00",
+    "ok": true,
+    "kanal": "wayback:20250622082037",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 5242880,
+    "hash": "cdd395d8a6c3b12fb2e958147dd8830c2a338da842debd565551e3c6b442f86d",
+    "datoteka": "ul-pef-cdd395d8a6c3.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf"
+  ]
+ },
+ {
+  "id": "ul-pf",
+  "name": "UL Pravna fakulteta",
+  "domain": "pf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-pf",
+    "url": "https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:38:58.596395+00:00",
+    "ok": true,
+    "kanal": "wayback:20260415010412",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 398786,
+    "hash": "f192027a6b7776495543e73eff73037a386e1b1fa62c720da1130672269103d0",
+    "datoteka": "ul-pf-f192027a6b77.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf"
+  ]
+ },
+ {
+  "id": "ul-teof",
+  "name": "UL Teološka fakulteta",
+  "domain": "teof.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-teof",
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:39:29.273891+00:00",
+    "ok": true,
+    "kanal": "wayback:20260421004010",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 250433,
+    "hash": "8d8b563abae325be81bd2dd733ab593aa3498b6f2be5f5821dcac065e63640ce",
+    "datoteka": "ul-teof-8d8b563abae3.pdf"
+   },
+   {
+    "ustanova": "ul-teof",
+    "url": "https://www.teof.uni-lj.si/uploads/Navodila%20za%20navajanje%20literature%20in%20virov.doc",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:39:43.420819+00:00",
+    "ok": true,
+    "kanal": "wayback:20220616080721",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 1175040,
+    "hash": "d56d61a59cfeab036907cee80527c03ff6cb1be19f887e2787bcb02b0104c5df",
+    "datoteka": "ul-teof-d56d61a59cfe.doc"
+   },
+   {
+    "ustanova": "ul-teof",
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "bodovi": 16,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:39:54.698701+00:00",
+    "ok": true,
+    "kanal": "wayback:20240521044506",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 559385,
+    "hash": "b7c7c72c84a788ed5babff131b4542f3a5d3f52932c3eb80289bf578c304826f",
+    "datoteka": "ul-teof-b7c7c72c84a7.pdf"
+   },
+   {
+    "ustanova": "ul-teof",
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/prijava_k_zagovoru.doc",
+    "bodovi": 11,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:40:12.096828+00:00",
+    "ok": true,
+    "kanal": "wayback:20220616081218",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 306688,
+    "hash": "0c250996e393a7859f35cac9faabfdd93a50069238fc6d7b7a515db682e8a8e4",
+    "datoteka": "ul-teof-0c250996e393.doc"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 600",
+    "citat": "mentorjem praviloma obsega 200-600 besed, vsebuje pa naslednje elemente:",
+    "stranica": 4,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,5 cm",
+    "citat": "Robovi so: levo 3,5 cm, desno 2,5",
+    "stranica": 6,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "• Priporoča se uporaba standardne oblike pisave (Times New Roman);",
+    "stranica": 6,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "• Velikost črk v besedilu naj bo 12 pt, opombe 10 pt, za glavni naslov 16 pt in vse druge",
+    "stranica": 6,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "naslove pa 14 pt, razmik pa v skladnem sorazmerju;",
+    "stranica": 6,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "dvojni",
+    "citat": "• za naslovom poglavja je dvojni razmik, nato sledi besedilo oziroma navedba",
+    "stranica": 6,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "60.000 90.000",
+    "citat": "študiji (UTR) naj praviloma obsega od 60.000 do 90.000 znakov s presledki.",
+    "stranica": 7,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "50.000 60.000",
+    "citat": "stopnje Teološki študiji (UDT) naj praviloma obsega od 50.000 do 60.000 znakov s presledki.",
+    "stranica": 7,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "100.000 175.000",
+    "citat": "(EMT) naj praviloma obsega od 100.000 do 175.000 znakov brez presledkov.",
+    "stranica": 7,
+    "url": "https://www.teof.uni-lj.si/uploads/Pravilnik_o_zakljuc-nih_delih_UL_TEOF_UPB_1.pdf",
+    "hash": "8d8b563abae325be"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "chicaškega",
+    "citat": "Ljubljani, je različica razširjenega chicaškega sistema, ki dopušča dve vrsti citiranja:",
+    "stranica": 3,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "poglavju prikažemo tudi način citiranja v",
+    "stranica": 3,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Način citiranja",
+    "citat": "O Način citiranja v opombi.",
+    "stranica": 3,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Način citiranja",
+    "citat": "R Način citiranja v bibliografskem sklicu (referenca po sistemu avtor–letnica slog).",
+    "stranica": 3,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "The Chicago Manual of Style.",
+    "stranica": 4,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago: The University of Chicago.",
+    "stranica": 4,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "The University of Chicago Press) navedena dva",
+    "stranica": 7,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "različna kraja (Chicago in London), vpišemo pri navajanju le prvo ime (npr.",
+    "stranica": 7,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago:",
+    "stranica": 7,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "The University of Chicago Press).",
+    "stranica": 7,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Times), kar je",
+    "stranica": 8,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Times, 5.",
+    "stranica": 24,
+    "url": "http://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/navodila_za_navajanje_literature.pdf",
+    "hash": "b7c7c72c84a788ed"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "ul-vf",
+  "name": "UL Veterinarska fakulteta",
+  "domain": "vf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-vf",
+    "url": "http://www.vf.uni-lj.si/si/wp-content/uploads/sites/6/2015/03/NAVODILA-6.9.2016.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:39:58.495957+00:00",
+    "ok": true,
+    "kanal": "wayback:20170922053426",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1083519,
+    "hash": "926957913d1db29628cd131a97eddfed6b165dfb7b7c5bf96be80d9927bd3ee7",
+    "datoteka": "ul-vf-926957913d1d.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "ul-vf",
+    "url": "http://www.vf.uni-lj.si/si/wp-content/uploads/sites/6/2015/03/Pravilnik-o-%C5%A1tudijskem-redu-na-VF-UL-verzija-2-.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:40:38.101813+00:00",
+    "ok": true,
+    "kanal": "wayback:20170922022445",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 2768537,
+    "hash": "d8a4818d262202dfd8baabd48d4474f27400129374d4035464313e2fd7c3e69b",
+    "datoteka": "ul-vf-d8a4818d2622.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: http://www.vf.uni-lj.si/si/wp-content/uploads/sites/6/2015/03/NAVODILA-6.9.2016.pdf",
+   "skenirani PDF bez teksta, treba OCR: http://www.vf.uni-lj.si/si/wp-content/uploads/sites/6/2015/03/Pravilnik-o-%C5%A1tudijskem-redu-na-VF-UL-verzija-2-.pdf"
+  ]
+ },
+ {
+  "id": "ul-zf",
+  "name": "UL Zdravstvena fakulteta",
+  "domain": "zf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-zf",
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_dipl_v0921.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:41:06.239843+00:00",
+    "ok": true,
+    "kanal": "wayback:20240330234534",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 115665,
+    "hash": "d5de26773fcc12bd8853550d11c2330b45a5894f7ab020a76f5d1f7280b72fec",
+    "datoteka": "ul-zf-d5de26773fcc.docx"
+   },
+   {
+    "ustanova": "ul-zf",
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_mag_v0921.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:41:15.313500+00:00",
+    "ok": true,
+    "kanal": "wayback:20240330234454",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 115329,
+    "hash": "e72f821e13c25497853aa11e6a669798afcd072f6c740fd99975b25fabf08f25",
+    "datoteka": "ul-zf-e72f821e13c2.docx"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Tahoma', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_dipl_v0921.docx",
+    "hash": "d5de26773fcc12bd"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 30.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 30.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_dipl_v0921.docx",
+    "hash": "d5de26773fcc12bd"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666, 1.5]",
+    "stranica": 1,
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_dipl_v0921.docx",
+    "hash": "d5de26773fcc12bd"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Arial', 'Tahoma', 'Times New Roman']",
+    "stranica": 1,
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_mag_v0921.docx",
+    "hash": "e72f821e13c25497"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 25.0, 'dolje': 25.0, 'lijevo': 30.0, 'desno': 25.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 25.0, 'dolje': 25.0, 'lijevo': 30.0, 'desno': 25.0}",
+    "stranica": 1,
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_mag_v0921.docx",
+    "hash": "e72f821e13c25497"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666, 1.5]",
+    "stranica": 1,
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_mag_v0921.docx",
+    "hash": "e72f821e13c25497"
+   }
+  ],
+  "status": "partial",
+  "predlozak": [
+   {
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_dipl_v0921.docx",
+    "hash": "d5de26773fcc12bd",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 30.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     8.0,
+     9.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     1.5
+    ]
+   },
+   {
+    "url": "https://www.zf.uni-lj.si/images/knjiznica/Predloga_mag_v0921.docx",
+    "hash": "e72f821e13c25497",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 30.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     8.0,
+     9.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     1.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ul-ag",
+  "name": "UL Akademija za glasbo",
+  "domain": "ag.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-ag",
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:40:38.887382+00:00",
+    "ok": true,
+    "kanal": "wayback:20260412093323",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 306730,
+    "hash": "b905ff6cfb79422c023c467370d9d22b2554f55b40a8052117abbacf2c89a5ac",
+    "datoteka": "ul-ag-b905ff6cfb79.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "− razmik med vrsticami 1,5;",
+    "stranica": 3,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "− zunanji, zgornji in spodnji robovi so 2,5 cm, notranji robovi 3,5 cm;",
+    "stranica": 3,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "1,5 cm",
+    "citat": "− številka strani v nogi je od spodnjega roba oddaljena 1,5 cm in je glede na potek",
+    "stranica": 3,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "− besedilo je napisano v pisavi Times New Roman, velikost 12.",
+    "stranica": 3,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "2000 2200",
+    "citat": "Povzetek naj bo dolg od 2000 do 2200 znakov s presledki.",
+    "stranica": 4,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "4",
+    "citat": "ključnimi besedami naj bo napisan na eni strani A4.",
+    "stranica": 4,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "uporabljajo pravila bibliografskega navajanja The Chicago Manual of Style",
+    "stranica": 6,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "navajanja in citiranja APA-Approved Standards and Guidelines.",
+    "stranica": 6,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "apa",
+    "citat": "https://apastyle.apa.org/style-grammar-guidelines/references/examples/journal-",
+    "stranica": 6,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Priporočamo uporabo poslovenjenih smernic APA 7.",
+    "stranica": 6,
+    "url": "https://www.ag.uni-lj.si/e_files/content/studij/Smernice%20za%20oblikovanje%20magistrskega%20dela/2025/Smernice%20za%20oblikovanje%20magistrske%20naloge%20na%20magistrskih%20%C5%A1tudijskih%20programih%20druge%20stopnje%20GU%20IPP%20GTP%202025.pdf",
+    "hash": "b905ff6cfb79422c"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "ul-agrft",
+  "name": "UL Akademija za gledališče, radio, film in televizijo",
+  "domain": "agrft.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-aluo",
+  "name": "UL Akademija za likovno umetnost in oblikovanje",
+  "domain": "aluo.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-aluo",
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:41:40.386075+00:00",
+    "ok": true,
+    "kanal": "wayback:20260423132959",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1165794,
+    "hash": "0dedb847839b436c697528ea3ef4ffb4e9be0db9b9a3fbdc1449166f54b81a04",
+    "datoteka": "ul-aluo-0dedb847839b.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Robovi dokumenta so postavljeni takole: notranji rob na 3 cm, zunanji rob na 2 cm, spodnji in",
+    "stranica": 4,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "zgornji rob na 2,5 cm od roba lista.",
+    "stranica": 4,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "1,5 cm",
+    "citat": "Novi odstavki so od roba besedila zamaknjeni za 1,5 cm do",
+    "stranica": 4,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Razmik med vrsticami je 1,5 vrstice.",
+    "stranica": 4,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Večinoma uporabljamo pisavo Times New Roman velikosti",
+    "stranica": 4,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Victor MARGOLIN, The politics of the artificial : essays on design and design studies, Chicago in",
+    "stranica": 12,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "London: The University of Chicago Press, 2002.",
+    "stranica": 12,
+    "url": "https://www.aluo.uni-lj.si/wp-content/uploads/2026/04/Navodila-UL-ALUO-Urejanje-zakljucnih-del.pdf",
+    "hash": "0dedb847839b436c"
+   }
+  ],
+  "status": "verified-oblik"
+ }
+]

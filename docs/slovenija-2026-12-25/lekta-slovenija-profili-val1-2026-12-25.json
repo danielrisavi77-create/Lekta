@@ -1,0 +1,11 @@
+{"datum":"2026-12-25","profili":[
+{"id":"um-krovni","status":"verified-oblik","font":"Calibri 12","prored":1.5,"margine_mm":{"gore":30,"dolje":30,"unutarnja":35,"vanjska":25},"citiranje":"bira fakultet","opseg":"određuje fakultet","nasljednici":17},
+{"id":"ul-ef","status":"verified-oblik-citiranje","font":"Times 12","prored":1.2,"margine_cm":{"gore":2.5,"dolje":2.5,"vanjska":2.5,"unutarnja":3},"citiranje":"APA dopuna"},
+{"id":"ul-fdv","status":"partial","opseg":"45-80 stranica, 15000-20000 riječi","citiranje":"za provjeru"},
+{"id":"ul-pf","status":"partial","opseg":"65000-90000 znakova bez razmaka"},
+{"id":"ul-fe","status":"partial","prored":1.5,"citiranje":"broj u uglatoj zagradi","opseg":"dogovor s mentorom"},
+{"id":"ul-fri","status":"partial","font":"Times New Roman 12","prored":1.3,"citiranje":"IEEE"},
+{"id":"ul-pef","status":"partial","font":"Times New Roman ili Arial 12","prored":1.15,"opseg":"100000-200000 znakova bez razmaka"},
+{"id":"ul-ff","status":"partial-po-odjelima","margine_mm":25,"font":"12","prored":"1 ili 1.5"},
+{"id":"ul-mf","status":"nepoznato"}
+]}

@@ -1,0 +1,512 @@
+{
+ "country": "Slovenija",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "um",
+   "name": "Univerza v Mariboru, krovno",
+   "domain": "um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "ul-bf",
+   "name": "UL Biotehniška fakulteta",
+   "domain": "bf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-ef",
+   "name": "UL Ekonomska fakulteta",
+   "domain": "ef.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf"
+   ]
+  },
+  {
+   "id": "ul-fa",
+   "name": "UL Fakulteta za arhitekturo",
+   "domain": "fa.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fdv",
+   "name": "UL Fakulteta za družbene vede",
+   "domain": "fdv.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/navodila-za-pisanje-in-oblikovanje-strokovno-znanstvenih-del-fdv_2017.pdf?sfvrsn=24"
+   ]
+  },
+  {
+   "id": "ul-fe",
+   "name": "UL Fakulteta za elektrotehniko",
+   "domain": "fe.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx"
+   ]
+  },
+  {
+   "id": "ul-ffa",
+   "name": "UL Fakulteta za farmacijo",
+   "domain": "ffa.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fgg",
+   "name": "UL Fakulteta za gradbeništvo in geodezijo",
+   "domain": "fgg.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fkkt",
+   "name": "UL Fakulteta za kemijo in kemijsko tehnologijo",
+   "domain": "fkkt.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fmf",
+   "name": "UL Fakulteta za matematiko in fiziko",
+   "domain": "fmf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fpp",
+   "name": "UL Fakulteta za pomorstvo in promet",
+   "domain": "fpp.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fri",
+   "name": "UL Fakulteta za računalništvo in informatiko",
+   "domain": "fri.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf"
+   ]
+  },
+  {
+   "id": "ul-fs",
+   "name": "UL Fakulteta za strojništvo",
+   "domain": "fs.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fsd",
+   "name": "UL Fakulteta za socialno delo",
+   "domain": "fsd.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fsp",
+   "name": "UL Fakulteta za šport",
+   "domain": "fsp.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-fu",
+   "name": "UL Fakulteta za upravo",
+   "domain": "fu.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-ff",
+   "name": "UL Filozofska fakulteta",
+   "domain": "ff.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-mf",
+   "name": "UL Medicinska fakulteta",
+   "domain": "mf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-ntf",
+   "name": "UL Naravoslovnotehniška fakulteta",
+   "domain": "ntf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-pef",
+   "name": "UL Pedagoška fakulteta",
+   "domain": "pef.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf"
+   ]
+  },
+  {
+   "id": "ul-pf",
+   "name": "UL Pravna fakulteta",
+   "domain": "pf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf"
+   ]
+  },
+  {
+   "id": "ul-teof",
+   "name": "UL Teološka fakulteta",
+   "domain": "teof.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-vf",
+   "name": "UL Veterinarska fakulteta",
+   "domain": "vf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-zf",
+   "name": "UL Zdravstvena fakulteta",
+   "domain": "zf.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-ag",
+   "name": "UL Akademija za glasbo",
+   "domain": "ag.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-agrft",
+   "name": "UL Akademija za gledališče, radio, film in televizijo",
+   "domain": "agrft.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ul-aluo",
+   "name": "UL Akademija za likovno umetnost in oblikovanje",
+   "domain": "aluo.uni-lj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-epf",
+   "name": "UM Ekonomsko-poslovna fakulteta",
+   "domain": "epf.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-feri",
+   "name": "UM Fakulteta za elektrotehniko, računalništvo in informatiko",
+   "domain": "feri.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fe",
+   "name": "UM Fakulteta za energetiko",
+   "domain": "fe.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fgpa",
+   "name": "UM Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "domain": "fgpa.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fkkt",
+   "name": "UM Fakulteta za kemijo in kemijsko tehnologijo",
+   "domain": "fkkt.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fkbv",
+   "name": "UM Fakulteta za kmetijstvo in biosistemske vede",
+   "domain": "fkbv.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fl",
+   "name": "UM Fakulteta za logistiko",
+   "domain": "fl.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fnm",
+   "name": "UM Fakulteta za naravoslovje in matematiko",
+   "domain": "fnm.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fov",
+   "name": "UM Fakulteta za organizacijske vede",
+   "domain": "fov.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fs",
+   "name": "UM Fakulteta za strojništvo",
+   "domain": "fs.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-ft",
+   "name": "UM Fakulteta za turizem",
+   "domain": "ft.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fvv",
+   "name": "UM Fakulteta za varnostne vede",
+   "domain": "fvv.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-fzv",
+   "name": "UM Fakulteta za zdravstvene vede",
+   "domain": "fzv.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-ff",
+   "name": "UM Filozofska fakulteta",
+   "domain": "ff.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-mf",
+   "name": "UM Medicinska fakulteta",
+   "domain": "mf.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-pef",
+   "name": "UM Pedagoška fakulteta",
+   "domain": "pef.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "um-pf",
+   "name": "UM Pravna fakulteta",
+   "domain": "pf.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  }
+ ]
+}

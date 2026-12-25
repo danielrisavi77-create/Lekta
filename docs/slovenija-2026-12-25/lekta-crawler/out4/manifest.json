@@ -1,0 +1,29 @@
+[
+ {
+  "ustanova": "ul-fe",
+  "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:56:03.006839+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "ul-pef",
+  "url": "https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:56:28.311514+00:00",
+  "ok": true,
+  "kanal": "wayback:20250622082037",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 5242880,
+  "hash": "cdd395d8a6c3b12fb2e958147dd8830c2a338da842debd565551e3c6b442f86d",
+  "datoteka": "ul-pef-cdd395d8a6c3.pdf",
+  "napomena": "skenirani PDF bez teksta, treba OCR"
+ }
+]

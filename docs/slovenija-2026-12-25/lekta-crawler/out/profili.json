@@ -1,0 +1,524 @@
+[
+ {
+  "id": "um",
+  "name": "Univerza v Mariboru, krovno",
+  "domain": "um.si",
+  "dokumenti": [
+   {
+    "ustanova": "um",
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T18:36:29.224706+00:00",
+    "ok": true,
+    "kanal": "wayback:20260314080633",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 490516,
+    "hash": "5433d818486df97f49d7044ba15bd3fcb7b748b7660fca696f227f4043043e83",
+    "datoteka": "um-5433d818486d.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Besedilo naj bo napisano s proporcionalno velikostjo pisave Calibri oz.",
+    "stranica": 6,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Sprotne opombe 11 Calibri Normalno",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Povzetek 12 Calibri Ležeče",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Osnovno besedilo, 12 Calibri Normalno",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Naslovi podpoglavij 14 Calibri Normalno",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Naslovi poglavij 18 Calibri Krepko",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Calibri",
+    "citat": "Naslov zaključnega dela 26 Calibri",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Robovi besedila naj bodo zgoraj in spodaj oddaljeni 30 mm od roba strani, na levi",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "Razmik med vrsticami naj bo 1,5 (oziroma višina vrstice 18 točk).",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Razmik med vrsticami naj bo 1,5 (oziroma višina vrstice 18 točk).",
+    "stranica": 7,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "18 točk [3].",
+    "stranica": 9,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "• Chicago,",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Harvard",
+    "citat": "• Harvard,",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Vancouver",
+    "citat": "• Vancouver ali",
+    "stranica": 10,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Ključne besede: beseda1, beseda2, beseda3 (največ 5)",
+    "stranica": 20,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Keywords: word1, word2, word3 (maximum 5)",
+    "stranica": 21,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "200",
+    "citat": "The length of the abstract should not exceed 200 words.",
+    "stranica": 21,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "V predlogi smo uporabili slog navajanja IEEE.",
+    "stranica": 33,
+    "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+    "hash": "5433d818486df97f"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "ul-ef",
+  "name": "UL Ekonomska fakulteta",
+  "domain": "ef.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-ef",
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T18:36:49.505294+00:00",
+    "ok": true,
+    "kanal": "wayback:20250524193533",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 267019,
+    "hash": "991ca5387807c865d6d071ba619ccd3cf26f80ff04b6c6763f0542cb438701b8",
+    "datoteka": "ul-ef-991ca5387807.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Celotno besedilo, vključno z naslovi in podnapisi grafičnih prikazov in tabel, naj bo v pisavi družine Times",
+    "stranica": 1,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman).",
+    "stranica": 1,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Velikost črk osnovnega besedila je 12 pt (pik) z razmakom med vrsticami 1,2,",
+    "stranica": 1,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,2",
+    "citat": "Velikost črk osnovnega besedila je 12 pt (pik) z razmakom med vrsticami 1,2,",
+    "stranica": 1,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "(do 14 pt), za naslove na prvih dveh nivojih se uporablja krepki tisk (angl.",
+    "stranica": 1,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "rob znašajo 2,5 cm, notranji 3 cm (od tega je 0,5 cm za vezavo;",
+    "stranica": 2,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "kot dodaten pripomoček uporablja standard APA Style (http://www.apastyle.org/, glej tudi",
+    "stranica": 3,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "References v Word for Windows, BibTeX (v LaTeX), EndNote, kjer izberemo APA Style.",
+    "stranica": 3,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Tudi za seznam literature in virov uporabljamo standard APA Style za primere, ki niso navedeni v teh",
+    "stranica": 4,
+    "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+    "hash": "991ca5387807c865"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "ul-fdv",
+  "name": "UL Fakulteta za družbene vede",
+  "domain": "fdv.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fdv",
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T18:37:08.755777+00:00",
+    "ok": true,
+    "kanal": "wayback:20260324160223",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 198818,
+    "hash": "9914ee6d276b45110f7d0dce14bae8991aaa933316cfaf8345a44ab468c138c7",
+    "datoteka": "ul-fdv-9914ee6d276b.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "45 80",
+    "citat": "krajše od 45 strani in ne daljše od 80 strani (15.000–20.000 besed) brez kazala, seznama uporabljenih",
+    "stranica": 1,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "15.000 20.000",
+    "citat": "krajše od 45 strani in ne daljše od 80 strani (15.000–20.000 besed) brez kazala, seznama uporabljenih",
+    "stranica": 1,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 400",
+    "citat": "relevantnost, cilje in pomen zaključnega dela z referencami (200–400 besed),",
+    "stranica": 2,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "150 250",
+    "citat": "− na eni strani z enojnim razmikom med vrsticami natisnjen naslov, povzetek (150–250 besed) in",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "250",
+    "citat": "− na eni strani z enojnim razmikom med vrsticami natisnjen naslov, povzetek (150–250 besed) in",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "3",
+    "citat": "ključne besede (3–5) v slovenskem in angleškem jeziku,",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "500 1000",
+    "citat": "členu, tudi daljši povzetek v slovenskem jeziku v obsegu 500 – 1000 besed",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "1000",
+    "citat": "členu, tudi daljši povzetek v slovenskem jeziku v obsegu 500 – 1000 besed",
+    "stranica": 4,
+    "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+    "hash": "9914ee6d276b4511"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "ul-fe",
+  "name": "UL Fakulteta za elektrotehniko",
+  "domain": "fe.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-fri",
+  "name": "UL Fakulteta za računalništvo in informatiko",
+  "domain": "fri.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fri",
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T18:38:05.146155+00:00",
+    "ok": true,
+    "kanal": "wayback:20260416054036",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 300686,
+    "hash": "1616e452a4c0e14dcfd49239e98418e2360958ccaf3e1a0edf5218e0b71afb68",
+    "datoteka": "ul-fri-1616e452a4c0.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "20 mm",
+    "citat": "• zgornji rob 20 mm (nad ’pagino vivo’, če je ta uporabljena)",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "• spodnji rob 30 mm",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "• notranji rob 30 mm",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "20 mm",
+    "citat": "• zunanji rob 20 mm",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Besedilo postavite v pisavi “Times New Roman” ali podobni, naslove pa v pisavi “Arial” ali",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Helvetica",
+    "citat": "“Helvetica”.",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,3",
+    "citat": "Velikost črk naj bo 12, razmik med vrsticami pa 1,3–kraten.",
+    "stranica": 5,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Za navajanje virov uporabite slovensko inačico oblike IEEE.",
+    "stranica": 7,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "[4] (2005) IEEE Information for authors.",
+    "stranica": 7,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ieee",
+    "citat": "Dostopno na: http://www.ieee.org/portal/cms",
+    "stranica": 7,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "virov je mogoče dobiti v revijah IEEE, ki so na voljo v knjižnici, ali na spletnem naslovu [4].",
+    "stranica": 7,
+    "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+    "hash": "1616e452a4c0e14d"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "ul-ff",
+  "name": "UL Filozofska fakulteta",
+  "domain": "ff.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-mf",
+  "name": "UL Medicinska fakulteta",
+  "domain": "mf.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-pef",
+  "name": "UL Pedagoška fakulteta",
+  "domain": "pef.uni-lj.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ul-pf",
+  "name": "UL Pravna fakulteta",
+  "domain": "pf.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-pf",
+    "url": "https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T18:39:48.619215+00:00",
+    "ok": true,
+    "kanal": "wayback:20260415010412",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 398786,
+    "hash": "f192027a6b7776495543e73eff73037a386e1b1fa62c720da1130672269103d0",
+    "datoteka": "ul-pf-f192027a6b77.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf"
+  ]
+ }
+]

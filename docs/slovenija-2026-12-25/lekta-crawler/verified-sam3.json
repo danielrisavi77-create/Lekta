@@ -1,0 +1,166 @@
+{
+ "country": "Slovenija verified sam3",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "sam-arthouse",
+   "name": "Šola za risanje in slikanje Arthouse",
+   "domain": "arthouse-si.art",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.arthouse-si.art/pravilnik/",
+    "https://www.arthouse-si.art/wp-content/uploads/2025/11/Pravilnik-o-izpitih-in-drugih-preverjanjih-znanja-1.pdf"
+   ]
+  },
+  {
+   "id": "sam-vsom",
+   "name": "Visoka strokovna šola za oblikovanje materialov Sežana",
+   "domain": "vsom.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://vsom.si/wp-content/uploads/2026/02/PRAVILNIK-O-PREVERJANJU-VREDNOTENJU-IN-OCENJEVANJU-ZNANJA-IN-VESCIN-NA-VSOM.pdf"
+   ]
+  },
+  {
+   "id": "sam-ptuj",
+   "name": "Visoka šola na Ptuju",
+   "domain": "scptuj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.scptuj.si/vss/dokumenti/navodila06.doc",
+    "https://vss.scptuj.si/dokumenti/PublikacijaVSS_2023-24.pdf"
+   ]
+  },
+  {
+   "id": "sam-vsgi",
+   "name": "Visoka šola za gradbeno inženirstvo Kranj",
+   "domain": "vsgi.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "http://vsgi.si/wp-content/uploads/2026/02/Pravilnik-o-izdelavi-diplomske-naloge-in-poteku-diplomskega-izpita-2026.pdf"
+   ]
+  },
+  {
+   "id": "sam-vspi",
+   "name": "Visoka šola za proizvodno inženirstvo Celje",
+   "domain": "vspi.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://vspi.si/wp-content/uploads/2025/05/NAVODILA_ZA_PRIPRAVO_DIPLOMSKEGA_DELA_NOVA_GG_31FBE.pdf",
+    "https://vspi.si/wp-content/uploads/2025/05/Pravilnik-o-diplomiranju-na-prvi-stopnji_2023.pdf",
+    "https://vspi.si/o-nas/pravilniki-akti-in-porocila/"
+   ]
+  },
+  {
+   "id": "sam-vsr",
+   "name": "Visoka šola za računovodstvo in finance",
+   "domain": "vsr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.vsr.si/predmeti/"
+   ]
+  },
+  {
+   "id": "sam-bb",
+   "name": "Visoka šola za trajnostni razvoj B&B Kranj",
+   "domain": "bb.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://bb.si/f/docs/dokumenti-in-pravilniki-vstr/Akcijski-nacrt-Visoke-sole-za-trajnostni-razvoj.pdf"
+   ]
+  },
+  {
+   "id": "sam-fizioterapija",
+   "name": "Visokošolski zavod Fizioterapevtika",
+   "domain": "fizioterapevtika.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fizioterapevtika.si/wp-content/uploads/2026/10/Pravilnik-o-postopku-priprave-in-zagovora-zakljucnega-dela-na-VZF-22.-7.-2022.pdf"
+   ]
+  },
+  {
+   "id": "sam-vist",
+   "name": "VIST Fakulteta za aplikativne vede",
+   "domain": "vist.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://vist.si/images/datoteke/Samoevalvacija_24-25_kozmetika_260327_potrjeno.pdf"
+   ]
+  },
+  {
+   "id": "emuni",
+   "name": "Evro-sredozemska univerza EMUNI",
+   "domain": "emuni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://emuni.si/sl/domov/"
+   ]
+  },
+  {
+   "id": "ung",
+   "name": "Univerza v Novi Gorici, krovno i članice",
+   "domain": "ung.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://ung.si/documents/361/navodila_za_pisanje_magistrske.pdf",
+    "https://www.ung.si/documents/416/Pravila_prijava_zagovor_dipl_mag_FH_apr.2016_final_7dQtm9C.pdf",
+    "https://ung.si/sl/fakultete/akademija-umetnosti/studij/diplomska-magistrska-dela/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+[
+ {
+  "ustanova": "um",
+  "url": "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:36:29.224706+00:00",
+  "ok": true,
+  "kanal": "wayback:20260314080633",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 490516,
+  "hash": "5433d818486df97f49d7044ba15bd3fcb7b748b7660fca696f227f4043043e83",
+  "datoteka": "um-5433d818486d.pdf"
+ },
+ {
+  "ustanova": "ul-ef",
+  "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Navodila_za_izdelavo_pisnih_del_Ekonomske_fakultete_UL.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:36:49.505294+00:00",
+  "ok": true,
+  "kanal": "wayback:20250524193533",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 267019,
+  "hash": "991ca5387807c865d6d071ba619ccd3cf26f80ff04b6c6763f0542cb438701b8",
+  "datoteka": "ul-ef-991ca5387807.pdf"
+ },
+ {
+  "ustanova": "ul-fdv",
+  "url": "https://www.fdv.uni-lj.si/docs/default-source/magistrski-studij-2-stopnje/pravilnik-o-zakljucnem-delu-na-programih-druge-stopnje-doc.pdf?sfvrsn=18",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:37:08.755777+00:00",
+  "ok": true,
+  "kanal": "wayback:20260324160223",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 198818,
+  "hash": "9914ee6d276b45110f7d0dce14bae8991aaa933316cfaf8345a44ab468c138c7",
+  "datoteka": "ul-fdv-9914ee6d276b.pdf"
+ },
+ {
+  "ustanova": "ul-fdv",
+  "url": "https://www.fdv.uni-lj.si/docs/default-source/dodiplomski-studij-1-stopnje/navodila-za-pisanje-in-oblikovanje-strokovno-znanstvenih-del-fdv_2017.pdf?sfvrsn=24",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:37:14.259344+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "ul-fe",
+  "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:37:42.436416+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "ul-fri",
+  "url": "https://www.fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/slovenska/2025_junij_Navodila_za_magistrsk.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:38:05.146155+00:00",
+  "ok": true,
+  "kanal": "wayback:20260416054036",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 300686,
+  "hash": "1616e452a4c0e14dcfd49239e98418e2360958ccaf3e1a0edf5218e0b71afb68",
+  "datoteka": "ul-fri-1616e452a4c0.pdf"
+ },
+ {
+  "ustanova": "ul-pef",
+  "url": "https://www.pef.uni-lj.si/wp-content/uploads/2023/04/Pravilnik-o-studiju-prve-in-druge-stopnje-cistopis-velja-od-23-2-2023.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:39:19.975684+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "ul-pf",
+  "url": "https://www.pf.uni-lj.si/assets/Dokumenti/2-stopnja/Pravilnik-o-zakljucku-studija-in-magistrskem-delu-14.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T18:39:48.619215+00:00",
+  "ok": true,
+  "kanal": "wayback:20260415010412",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 398786,
+  "hash": "f192027a6b7776495543e73eff73037a386e1b1fa62c720da1130672269103d0",
+  "datoteka": "ul-pf-f192027a6b77.pdf"
+ }
+]

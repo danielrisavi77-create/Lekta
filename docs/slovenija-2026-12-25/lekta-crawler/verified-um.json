@@ -1,0 +1,276 @@
+{
+ "country": "Slovenija UM verified",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "um-epf",
+   "name": "UM Ekonomsko-poslovna fakulteta",
+   "domain": "epf.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.old.epf.um.si/fileadmin/user_upload/Referat/Navodila_za_izdelavo_pisnih_del_na_EPF_2020_Sternad_Zabukovsek_et_al.pdf",
+    "https://www.old.epf.um.si/fileadmin/user_upload/Pravilnik-o-zaklj.-delih-na-SP-1.-in-2.-st.-UM-UPB-2.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ],
+   "seed_urls": [
+    "https://www.epf.um.si/fileadmin/user_upload/Referat/Navodila_za_izdelavo_pisnih_del_na_EPF_2020_Sternad_Zabukovsek_et_al.pdf",
+    "https://www.epf.um.si/fileadmin/user_upload/Referat/Dodiplomski/BOLONJSKI/Diplomiranje_in_zakljucitev_studija/1_Navodila__o_postopku_priprave_in_zagovora_Diplomskega_dela.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-feri",
+   "name": "UM Fakulteta za elektrotehniko, računalništvo in informatiko",
+   "domain": "feri.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://feri.um.si/site/assets/files/7858/navodila_za_pisanje_zakljucnih_del_1_in_2_stopnje_2025.docx",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ],
+   "seed_urls": [
+    "https://feri.um.si/site/assets/files/7858/navodila_za_pisanje_zakljucnih_del_1_in_2_stopnje_2025.docx",
+    "https://feri.um.si/site/assets/files/7638/uvodne_strani_zakljucnega_dela_feri-2025.docx",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fe",
+   "name": "UM Fakulteta za energetiko",
+   "domain": "fe.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fe.um.si/images/Referat/Zakljucna_dela/2026_NAVODILA_za_izdelavo_ZD_1_in_2_st_potrjena_SenatFEUM_12022026_istopis.pdf",
+    "https://www.fe.um.si/images/Referat/Zakljucna_dela/Protokol_zakljuka_tudija_12022026.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ],
+   "seed_urls": [
+    "https://www.fe.um.si/images/Referat/Zakljucna_dela/2026_NAVODILA_za_izdelavo_ZD_1_in_2_st_potrjena_SenatFEUM_12022026_istopis.pdf",
+    "https://www.fe.um.si/images/obvestila/1_2022_Predloga_za_izdelavo_ZD_1_in_2_stopnja_na_FE_UM_od_10_5_2022_dalje_1.docx",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fgpa",
+   "name": "UM Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "domain": "fgpa.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fgpa.um.si/wp-content/uploads/2023/07/Navodila-za-izdelavo-zakljucnega-dela-FGPA-UM-2.docx",
+    "https://www.fgpa.um.si/wp-content/uploads/2025/12/Navodila-za-oddajo-zakljucnega-dela-na-2.-stopnji.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fkkt",
+   "name": "UM Fakulteta za kemijo in kemijsko tehnologijo",
+   "domain": "fkkt.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fkkt.um.si/wp-content/uploads/2021/11/Predloga_MAG_KE-2022.docx",
+    "https://www.fkkt.um.si/wp-content/uploads/2021/11/Predloga_diplome_UNI_KE-2022.docx",
+    "https://www.fkkt.um.si/wp-content/uploads/2021/12/NAVODILA-PRED-ZAGOVOROM-DIPLOMSKEGA-OZ.-MAGISTRSKEDA-DELA-2-1.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fkbv",
+   "name": "UM Fakulteta za kmetijstvo in biosistemske vede",
+   "domain": "fkbv.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fkbv.um.si/wp-content/uploads/2023/03/Predloga-za-zakljucna-dela-FKBV_revidirano_feb23.docx",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fnm",
+   "name": "UM Fakulteta za naravoslovje in matematiko",
+   "domain": "fnm.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+    "https://www.fnm.um.si/wp-content/uploads/2020/05/NAVODILA-ZA-ZAKLJUCEK-FNM-UM-v3.pdf",
+    "https://www.fnm.um.si/wp-content/uploads/2025/12/Pravilnik-o-zaklj.-delih-na-SP-1.-in-2.-st.-UM-UPB-2.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fs",
+   "name": "UM Fakulteta za strojništvo",
+   "domain": "fs.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fs.um.si/fileadmin/Documents/FS/Studij/Dokumentarno_sredisce/1_DIPL_-_Navodila_za_pripravo_del/2021-12-01_Navodila_za_pripravo_zakljucnega_dela_1._in_2._stopnje_FS.docx",
+    "https://www.fs.um.si/fileadmin/Documents/FS/Studij/Dokumentarno_sredisce/1_DIPL_-_Navodila_za_pripravo_del/2025_Smernice_za_pripravo_in_zagovor_zakljucnega_dela_1._in_2._stopnje_FS.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-ft",
+   "name": "UM Fakulteta za turizem",
+   "domain": "ft.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ft.um.si/wp-content/uploads/Prirocnik-za-pisanje-in-urejanje-besedil-FT-UM-2.-izdaja.pdf",
+    "https://www.ft.um.si/wp-content/uploads/PRAVILNIK-O-POSTOPKU-PRIPRAVE-IN-ZAGOVORA-ZDNA-FT-UM_feb-2026_potrjen-na-Senatu.pdf",
+    "https://www.ft.um.si/wp-content/uploads/ZD4_PREDLOGA-ZA-PRIPRAVO-ZAKLJUCNIH-DEL.docx",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ],
+   "seed_urls": [
+    "https://www.ft.um.si/wp-content/uploads/PRAVILNIK-O-POSTOPKU-PRIPRAVE-IN-ZAGOVORA-ZDNA-FT-UM_feb-2026_potrjen-na-Senatu.pdf",
+    "https://www.ft.um.si/wp-content/uploads/ZD4_PREDLOGA-ZA-PRIPRAVO-ZAKLJUCNIH-DEL.docx",
+    "https://www.ft.um.si/wp-content/uploads/ZD17_NAVODILO-ZA-PRIPRAVO-DISPOZICIJE-DIPLOMSKIH-DEL-IN-MAGISTRSKIH-DEL.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fvv",
+   "name": "UM Fakulteta za varnostne vede",
+   "domain": "fvv.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fvv.um.si/wp-content/uploads/2022/02/Navodila-za-izdelavo-ZD_2022.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-ff",
+   "name": "UM Filozofska fakulteta",
+   "domain": "ff.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://ff.um.si/wp-content/uploads/Navodila-za-pisanje-zaklju%C4%8Dnih-del-na-FF-UM.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-mf",
+   "name": "UM Medicinska fakulteta",
+   "domain": "mf.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.mf.um.si/attachments/083_zagovor.pdf",
+    "https://www.mf.um.si/attachments/article/63/NavodilaKMKDU.pdf",
+    "https://www.mf.um.si/attachments/article/4463/EN%20-%20Pravilnik%20o%20doktorskem%20studiju%20na%20UM_en.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-pef",
+   "name": "UM Pedagoška fakulteta",
+   "domain": "pef.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://pef.um.si/wp-content/uploads/2026/03/NOVI-PRIROCNIK-O-IZDELAVI-DIPLOMSKEGA-DELA.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ],
+   "seed_urls": [
+    "https://pef.um.si/wp-content/uploads/2026/03/NOVI-PRIROCNIK-O-IZDELAVI-DIPLOMSKEGA-DELA.pdf",
+    "https://pef.um.si/wp-content/uploads/2023/04/Navodila-k-postopkom-priprave-in-zagovora-zakljucnega-dela-1.-stopnja-na-UM-PEF.pdf",
+    "https://pef.um.si/wp-content/uploads/2023/04/NOVO-obvestilo-o-izdelavi-zakljucnih-del-7.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-pf",
+   "name": "UM Pravna fakulteta",
+   "domain": "pf.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://pf.um.si/site/assets/files/1280/navodilo_-_zaklljuno_delo_na_ii_stopnji_novo.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ],
+   "seed_urls": [
+    "https://pf.um.si/site/assets/files/1280/navodilo_-_zaklljuno_delo_na_ii_stopnji_novo.pdf",
+    "https://www.pf.um.si/site/assets/files/2474/navodilo_-_zaklljuno_delo_na_ii__stopnji_novo.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  },
+  {
+   "id": "um-fzv",
+   "name": "UM Fakulteta za zdravstvene vede",
+   "domain": "fzv.um.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fzv.um.si/sites/default/files/Navodila%20za%20izdelavo%20zaklju%C4%8Dnega%20dela%20_.pdf",
+    "https://www.fzv.um.si/sites/default/files/PRILOGA%203b_Usmeritve%20za%20izdelavo%20zaklju%C4%8Dnega%20dela_.pdf",
+    "https://www.um.si/wp-content/uploads/2021/11/Skupne-usmeritve-za-pripravo-zakljucnih-del_nov2021_koncna.pdf"
+   ]
+  }
+ ]
+}
