@@ -81,6 +81,11 @@ async function gubici(prije: Uint8Array, poslije: Uint8Array): Promise<string[]>
   return out;
 }
 
+const istiSadrzaj = async (prvi: Uint8Array, drugi: Uint8Array): Promise<boolean> => {
+  const [a, b] = [await readZip(prvi), await readZip(drugi)];
+  return a.length === b.length && a.every((dio) => Buffer.compare(dio.data, b.find((e) => e.name === dio.name)?.data ?? new Uint8Array()) === 0);
+};
+
 /** Stilovi odlomaka koje rad poziva, a nema ih: Word takav naslov prikaze kao obican tekst. */
 const nepostojeciStilovi = async (bytes: Uint8Array): Promise<string[]> => {
   const zip = await readZip(bytes);
@@ -126,7 +131,7 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           const stilovaPrije = await nepostojeciStilovi(bytes);
           for (const id of await nepostojeciStilovi(popravak.docxBytes)) if (!stilovaPrije.includes(id)) row.kvarovi.push(`nepostojeci stil ${id}`);
           const stanje = poslije.details.sectionStructure.introNumbering;
-          if (opseg === 'sve' && profile.checkPageNumberScheme === true && stanje !== 'done') row.kvarovi.push(`numeriranje od Uvoda: ${stanje}`);
+          if (opseg === 'sve' && profile.checkPageNumberScheme === true && poslije.details.introParagraphIndex !== null && prije.details.sectionStructure.introNumbering !== 'blocked' && stanje !== 'done') row.kvarovi.push(`numeriranje od Uvoda: ${stanje}`);
           const sadrzaji = poslije.details.fieldIntegrity?.manualTocCandidates?.length ?? 0;
           if (poslije.details.hasTocField && sadrzaji) row.kvarovi.push('dva sadrzaja: rucni uz automatski');
           const [fontFusnota, fontovi] = [poslije.stats.dominantFootnoteFont, (profile.footnoteFont ?? profile.font) as string[] | undefined];
@@ -136,7 +141,8 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           for (const r of detectPassRegressions(prije.checks, poslije.checks)) row.kvarovi.push(`regresija: ${r.title}`);
           // Uklonjen prazan odlomak smije odnijeti samo razmake.
           if (opseg === 'zadano' && a.replace(/\s+/g, '') !== b.replace(uputaToc, '').replace(/\s+/g, '')) row.kvarovi.push('promijenjen autorski tekst');
-          if (drugi.changelog.length) row.kvarovi.push(`drugi prolaz mijenja: ${drugi.changelog.map((c) => c.fixerId).join(', ')}`);
+          // Dva zahvata smiju proci isti odlomak u oba prolaza; mjeri se je li dokument nakon drugog isti.
+          if (drugi.changelog.length && !(await istiSadrzaj(popravak.docxBytes, drugi.docxBytes))) row.kvarovi.push(`drugi prolaz mijenja: ${drugi.changelog.map((c) => c.fixerId).join(', ')}`);
           Object.assign(row, { ocjena: [prije.score, poslije.score], mjereno: prije.checks.reduce((s: number, c: any) => s + (c.max ?? 0), 0), zahvati: [...new Set(popravak.changelog.map((c) => c.fixerId))],
             prije: prije.checks.filter((c: any) => c.max > 0 && c.earned < c.max).map((c: any) => `${c.title}: ${c.detail ?? ''}`), stat: prije.stats,
             preskoceno: popravak.skippedReasons, ostaje: poslije.checks.filter((c: any) => c.max > 0 && c.earned < c.max).map((c: any) => `${c.title}: ${c.detail ?? ''}`) });

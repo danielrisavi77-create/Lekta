@@ -85,6 +85,11 @@ describe('planIntroNumbering', () => {
     // Prijelom sekcije u zadnjem odlomku Wordova sadrzaja (`w:sdt`) isto vrijedi.
     const uSadrzaju = rad(ref('footer', 1), { 'footer1.xml': PAGE }, { sect: '<w:pgNumType w:start="1"/>', prije: `<w:sdt><w:sdtContent>${par('Uvod 1')}${sekcija('<w:pgNumType w:fmt="lowerRoman"/>')}</w:sdtContent></w:sdt>` });
     expect(planIntroNumbering(uSadrzaju).status).toBe('done');
+    // Neprekinuta sekcija vrijedi samo kad Uvod vec stoji na novoj stranici.
+    const neprekinuta = rad(ref('footer', 1), { 'footer1.xml': PAGE }, { sect: '<w:type w:val="continuous"/><w:pgNumType w:start="1"/>', prije: sekcija('') });
+    expect(planIntroNumbering(neprekinuta).status).toBe('blocked');
+    const novaStranica = neprekinuta.documentXml.replace('<w:t>Uvod<', '<w:lastRenderedPageBreak/><w:t>Uvod<');
+    expect(planIntroNumbering({ ...neprekinuta, documentXml: novaStranica }).status).toBe('done');
     // Arapski brojevi na prednjim listovima ili Uvod koji ne pocinje od 1 nisu trazeni raspored.
     expect(slozen('<w:pgNumType w:start="2"/>')).toBe('blocked');
     expect(slozen('<w:pgNumType w:fmt="upperRoman" w:start="2"/>', '<w:pgNumType w:start="3"/>')).toBe('blocked');

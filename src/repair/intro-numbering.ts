@@ -121,7 +121,6 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   const breakBefore = !continuous && heading!.breakBefore;
   if (home < 0 || (breakBefore && home === 0)) return BLOCKED;
   const sects = matches.map((m) => m[0]);
-  if (breakBefore && /<w:type\b[^>]*w:val="(?!nextPage")[^"]*"/.test(sects[home])) return BLOCKED;
   if (/<w:evenAndOddHeaders\b(?![^>]*w:val="(?:0|false|off)")/.test(input.settingsXml ?? '')) return BLOCKED;
 
   const align = options.align === 'left' || options.align === 'right' ? options.align : 'center';
@@ -144,11 +143,15 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   const headers = effective('header');
   const numbered = sects.map((_, i) => !!partOf(footers[i])?.hasPage || !!partOf(headers[i])?.hasPage);
   const present = numbered.slice(home).every(Boolean);
+  // Neprekinuta sekcija pocinje brojati na vrhu stranice samo kad Uvod vec stoji na novoj stranici.
+  const samePage = breakBefore && /<w:type\b[^>]*w:val="(?!nextPage")[^"]*"/.test(sects[home]);
+  const onNewPage = !samePage || /^(?:(?!<\/w:p>)[\s\S])*?<w:(?:lastRenderedPageBreak|pageBreakBefore)\s*\/>/.test(documentXml.slice(heading!.start));
   // Autor je raspored vec slozio sam: naslovnica bez broja, prednji listovi rimski, Uvod arapski od 1.
   const pgNum = (sect: string, name: string) => sect.match(/<w:pgNumType\b[^>]*>/)?.[0].match(new RegExp(`w:${name}="([^"]*)"`))?.[1];
-  if (breakBefore && present && pgNum(sects[home], 'start') === '1' && (!numbered[0] || TITLE_PG.test(sects[0]))
+  if (breakBefore && onNewPage && present && pgNum(sects[home], 'start') === '1' && (!numbered[0] || TITLE_PG.test(sects[0]))
     && sects.every((s, i) => (i < home ? !numbered[i] || /Roman$/.test(pgNum(s, 'fmt') ?? '')
       : (pgNum(s, 'fmt') ?? 'decimal') === 'decimal' && !TITLE_PG.test(s) && (i === home || !pgNum(s, 'start'))))) return { status: 'done' };
+  if (samePage) return BLOCKED;
   // Vlastiti pocetak brojanja usred skupine i "drukcija prva stranica" usred rada su autorova odluka.
   if (sects.some((s, i) => i !== 0 && ((i !== home && /<w:pgNumType\b[^>]*w:start=/.test(s)) || TITLE_PG.test(s)))) return BLOCKED;
   if (!present && numbered.some(Boolean)) return BLOCKED;
