@@ -2,11 +2,15 @@
  * Provjere cjeline rada (L10): jezgra (src/core) usporeduje ono sto rad sam navodi s njegovom gradom, a ovdje
  * se nalaz pretvara u zapis koji student vidi. Informativno: 0 bodova, bez utjecaja na ocjenu i popravak.
  *
- * Iskljucivanje: `settings.announcementCheck`, `settings.unreferencedCheck` i `settings.elementNumberingCheck` na `false`. U samoj
- * jezgri isto rade `CoreRules.announcements`, `CoreRules.unreferencedElements` i `CoreRules.elementNumbering`.
+ * Iskljucivanje: `settings.announcementCheck`, `settings.unreferencedCheck`, `settings.elementNumberingCheck`,
+ * `settings.summaryFiguresCheck` i `settings.conclusionSourcesCheck` na `false`. U samoj jezgri isto rade `CoreRules.announcements`,
+ * `CoreRules.unreferencedElements`, `CoreRules.elementNumbering` i `CoreRules.conclusionSources`.
  */
-import { checkAnnouncements, checkElements, coreDocFromParagraphs, type CoreDoc, type CoreFinding } from '../core/index.ts';
+import { checkAnnouncements, checkConclusion, checkElements, coreDocFromParagraphs, type CoreDoc, type CoreFinding } from '../core/index.ts';
 import { KIND_ELEMENT_BEZ_REFERENCE, KIND_ELEMENT_NUMERIRANJE, type SubmissionFinding } from '../audits/submission-lint';
+import type { NumericConflictCandidate } from '../audits/numeric-consistency.ts';
+import { summaryFigures } from '../audits/summary-figures.ts';
+import { sourceUse, type SourceUseInput } from '../citations/source-use.ts';
 import { atParagraphs, issue, makeCheck, type Check } from '../scoring/checks';
 
 type AnalyzedParagraph = { index: number; text: string; headingLevel?: number | null; numbered?: boolean; cell?: unknown };
@@ -34,6 +38,34 @@ export function announcementChecks(doc: CoreDoc, settings: { announcementCheck?:
   const detail = `${found.map(sentence).join(' ')} Provjerite najavu (${places}) ili naslove poglavlja.`;
   const place = atParagraphs(issue('info', 'structure', 'Provjerite najave poglavlja u uvodu', detail, 'Uvod'), found.map((f) => f.block));
   return [makeCheck('structure', 'Najave u uvodu', 'warn', 0, 0, `Najave koje se ne slažu s naslovima rada: ${found.length}`, place)];
+}
+
+const list = (parts: readonly string[]): string => (parts.length < 2 ? parts.join('') : `${parts.slice(0, -1).join(', ')} i ${parts[parts.length - 1]}`);
+
+/** Zapis "Brojke iz sažetka": brojka koje nema u ostatku rada. `conflicts` su nalazi koje student vec vidi u brojcanoj dosljednosti. */
+export function summaryFigureChecks(doc: CoreDoc, input: { footnotes: readonly { text?: string }[]; conflicts: readonly NumericConflictCandidate[]; nativeChart: boolean }, settings: { summaryFiguresCheck?: boolean } | null | undefined): Check[] {
+  if (settings?.summaryFiguresCheck === false) return [];
+  const found = summaryFigures(doc, input.footnotes.map((f) => String(f.text ?? '')), input.conflicts, input.nativeChart);
+  if (!found.length) return [];
+  const named = list(found.map((f) => `„${f.label}” (odlomak ${f.paragraphIndex})`));
+  const detail = found.length === 1
+    ? `U sažetku stoji ${named}, a te brojke nema u ostatku rada. Provjeri je li točna i treba li je navesti i u radu.`
+    : `U sažetku stoje brojke kojih nema u ostatku rada: ${named}. Provjeri jesu li točne i treba li ih navesti i u radu.`;
+  const place = atParagraphs(issue('info', 'structure', 'Provjeri brojke iz sažetka', detail, 'Sažetak'), found.map((f) => f.paragraphIndex));
+  return [makeCheck('structure', 'Brojke iz sažetka', 'warn', 0, 0, `Brojke iz sažetka kojih nema u ostatku rada: ${found.length}`, place)];
+}
+
+/** Zapis "Izvori u zaključku": izvor koji se prvi put navodi u zakljucku. Vecina uputa to ne preporucuje, ali ne sve, pa je ovo savjet. */
+export function conclusionSourceChecks(input: SourceUseInput, settings: { conclusionSourcesCheck?: boolean } | null | undefined): Check[] {
+  if (settings?.conclusionSourcesCheck === false) return [];
+  const found = checkConclusion({ ...input.doc, ...sourceUse(input) });
+  if (!found.length) return [];
+  const named = list(found.map((f) => `${f.values.source} (odlomak ${f.block})`));
+  const detail = found.length === 1
+    ? `U zaključku se prvi put navodi izvor ${named}. Provjeri pripada li ranije u rad, jer zaključak obično sažima ono što je već izneseno.`
+    : `U zaključku se prvi put navode izvori ${named}. Provjeri pripadaju li ranije u rad, jer zaključak obično sažima ono što je već izneseno.`;
+  const place = atParagraphs(issue('info', 'citations', 'Provjeri nove izvore u zaključku', detail, 'Zaključak'), found.map((f) => f.block));
+  return [makeCheck('citations', 'Izvori u zaključku', 'warn', 0, 0, `Izvori koji se prvi put navode u zaključku: ${found.length}`, place)];
 }
 
 const LABELS: Readonly<Record<string, string>> = { table: 'Tablica', figure: 'Slika', chart: 'Grafikon' };
