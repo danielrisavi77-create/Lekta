@@ -1511,6 +1511,7 @@ body:has(#profileSheet:not(.hidden)) #consentBanner{display:none}
  * pojavi kartica profila, gumb se ne smije pomaknuti ispod pokazivaca (klik na "Gotovo" je znao promasiti). */
 .sheet-akcije{position:sticky;bottom:-22px;margin:auto -22px -22px;padding:14px 22px;
   background:var(--panel);border-top:1px solid var(--line);display:flex;justify-content:flex-end}
+.sheet-akcije .btn{min-height:44px}
 
 @keyframes sheetIn{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){.modal--sheet{animation:none}}
