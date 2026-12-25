@@ -263,7 +263,9 @@ export function analyzeTableFigureRescue(input: TableFigureRescueInput): TableFi
     if (!node) continue;
     if (candidate.kind === 'table' && localName(node) === 'tbl') {
       const table = tableMetrics(node, candidate, availableWidthEmu, warnings);
-      const sourceNode = children[candidate.anchor.bodyChildIndex + 1];
+      // Izvor smije stajati i ispod natpisa ili praznog retka, pa susjedni odlomak nije nuzno izvor.
+      const next = candidate.anchor.bodyChildIndex + 1;
+      const sourceNode = children.slice(next, next + 3).find((node) => localName(node) === 'p' && els(node, 'w:t').map((t) => t.textContent ?? '').join('').trim() === table.source?.text.trim()) ?? children[next];
       if (table.source && sourceNode && localName(sourceNode) === 'p') table.sourceAnchorFingerprint = anchorFingerprintForXml('figure', elementXml(sourceNode));
       const beforeNode = children[candidate.anchor.bodyChildIndex - 1];
       const afterNode = children[candidate.anchor.bodyChildIndex + 1];

@@ -21,6 +21,18 @@ describe('table-figure-rescue fixer', () => {
     expect(second.applied).toBe(false);
   });
 
+  it('izvor koji je raniji zahvat izmijenio nalazi se uz tablicu, a izgubljen izvor ne zaustavlja ostalo', () => {
+    const rad = (iza: string) => ({ documentXml: `<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${table}${iza}<w:p><w:r><w:t>Tekst</w:t></w:r></w:p></w:body></w:document>`, stylesXml: '' });
+    const params = { version: 1 as const, tables: [{ id: 't', bodyChildIndex: 0, anchorFingerprint: anchorFingerprintForXml('table', table), source: { paragraphIndex: 1, anchorFingerprint: 'stari-otisak' }, actions: { center: true as const, separateSource: true as const } }], figures: [] };
+    const nadjen = tableFigureRescueFixer(rad(source), params);
+    expect(nadjen.parts.documentXml).toMatch(/<w:jc w:val="left"\/>[\s\S]*Izvor: službeni/);
+    expect(tableFigureRescueFixer(nadjen.parts, params).applied).toBe(false);
+    const bez = tableFigureRescueFixer(rad(''), params);
+    expect(bez.applied).toBe(true);
+    expect(bez.parts.documentXml).toContain('<w:p><w:r><w:t>Tekst</w:t></w:r></w:p>');
+    expect(bez.skippedActions?.join()).toContain('(1)');
+  });
+
   it('primjenjuje profilnu tipografiju i odvaja potvrđeni izvor', () => {
     const fontTable = table.replace('</w:tc></w:tr>', '<w:p><w:r><w:t>X</w:t></w:r></w:p></w:tc></w:tr>');
     const parts = { documentXml: `<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${fontTable}${source}</w:body></w:document>`, stylesXml: '' };

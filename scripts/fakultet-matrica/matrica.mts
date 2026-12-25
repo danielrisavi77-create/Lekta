@@ -57,7 +57,8 @@ const tekst = async (bytes: Uint8Array) => vidljivi(new TextDecoder().decode((aw
  * Rucni sadrzaj koji zamijeni Wordovo polje nije gubitak.
  */
 const odlomci = (xml: string): string[] => (xml.match(/<w:p[ >][\s\S]*?<\/w:p>/g) ?? []).filter((p) => !/w:pStyle w:val="(?:TOC|Sadraj)/.test(p)).map((p) => vidljivi(p));
-const slova = (s: string): string => s.replace(/&(?:quot|apos|amp|lt|gt|#\d+);/g, ' ').replace(/[^\p{L}]+/gu, '').toLowerCase();
+/** Oblik DOI-ja (`doi:` ili puna adresa) smije se promijeniti; sam broj ne. */
+const slova = (s: string): string => s.replace(/https?:\/\/(?:dx\.)?doi\.org\/|\bdoi\s*:?\s*(?=10\.)/gi, ' ').replace(/&(?:quot|apos|amp|lt|gt|#\d+);/g, ' ').replace(/[^\p{L}]+/gu, '').toLowerCase();
 const KOD = /\\\* ?(?:ARABIC|MERGEFORMAT)|\bSTYLEREF \d|\bSEQ (?:Slika|Tablica|Grafikon)|\bPAGEREF _/;
 const KRAJ_SADRZAJA = /[.…]{2,}\s*\d+\s*$|\t\s*[\divxl]+\s*$/;
 async function gubici(prije: Uint8Array, poslije: Uint8Array): Promise<string[]> {
