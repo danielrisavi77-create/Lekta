@@ -60,7 +60,7 @@ export function detectScoredSections(
     !toc.has(p.index) && !MANUAL_PAGE.test(p.text) && !TOC_STYLE.test(normalize(p.styleId)) && !TOC_STYLE.test(normalize(p.styleName))
   ).map(p => ({ p, name: sectionName(p.text) }));
   const terms = language === 'en'
-    ? { intro: ['introduction'], conclusion: ['conclusion'], refs: ['references', 'bibliography'] }
+    ? { intro: ['introduction'], conclusion: ['conclusion', 'conclusions'], refs: ['references', 'bibliography'] }
     : { intro: ['uvod'], conclusion: ['zakljucak', 'zakljucci'], refs: ['literatura', 'izvoriiliteratura', 'popisliterature', 'bibliografija'] };
   const names = new Set(candidates.map(c => c.name));
   const found = { intro: false, conclusion: false, refs: false };

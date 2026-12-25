@@ -1524,6 +1524,10 @@
     "justify",
     "toc"
   ],
+  "pbf-zavrsni": [
+    "margins",
+    "justify"
+  ],
   "pfri-diplomski": [
     "paper-size",
     "toc",

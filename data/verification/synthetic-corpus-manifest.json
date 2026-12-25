@@ -4,14 +4,14 @@
   "summary": {
     "rowCount": 790,
     "unitCount": 140,
-    "withoutFacultyProfile": 460,
+    "withoutFacultyProfile": 459,
     "defaultWordTarget": 783,
     "substituteProgram": 179,
     "totalWords": 4930750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 47
+        "bezProfila": 46
       },
       "graduate/diplomski": {
         "ukupno": 140,
@@ -22604,32 +22604,63 @@
       "level": "prijediplomski",
       "program": "Biotehnologija",
       "programSource": "fallback",
-      "routedProfileId": null,
+      "routedProfileId": "pbf-zavrsni",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Arial"
         ],
         "size": [
-          12,
           11
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
-        "requireA4": false,
-        "justify": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "teorijski",
+            "label": "Teorijski dio",
+            "terms": [
+              "teorijski dio",
+              "pregled literature",
+              "literature review"
+            ]
+          },
+          {
+            "key": "zakljucci",
+            "label": "Zakljucci",
+            "terms": [
+              "zakljucci",
+              "zakljucak",
+              "conclusions",
+              "conclusion"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          }
+        ]
       }
     },
     {
@@ -34344,7 +34375,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T01:47:43.796Z",
-  "generatedFromCommit": "fd8a7db5b175c9b33f297a789b76fb38375977a1",
+  "generatedAt": "2026-12-25T02:27:47.294Z",
+  "generatedFromCommit": "aff963eb3b42e7065ce3d57be70444ae0aa321d4",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

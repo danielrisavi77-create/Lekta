@@ -36174,7 +36174,7 @@
       "note": "Izvedeno iz eksplicitnih odluka za sve izvođače; slabiji prijedlog ostaje neriješen."
     }
   ],
-  "generatedAt": "2026-12-24T20:36:17.652Z",
-  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
+  "generatedAt": "2026-12-25T02:34:33.137Z",
+  "generatedFromCommit": "aff963eb3b42e7065ce3d57be70444ae0aa321d4",
   "generator": "npm run match-upisnik-program-components"
 }

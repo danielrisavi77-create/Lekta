@@ -1601,6 +1601,19 @@
     }
   },
   {
+    "id": "pbf-zavrsni",
+    "unitId": "pbf",
+    "programs": [
+      "Prehrambena tehnologija",
+      "Biotehnologija",
+      "Nutricionizam"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "pbf-diplomski",
     "unitId": "pbf",
     "programs": [
