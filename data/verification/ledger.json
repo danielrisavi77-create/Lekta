@@ -45277,18 +45277,6 @@
     "note": "Savjet bez bodova: broje se samo stranice od Uvoda do kraja Literature, a Word sprema ukupan broj stranica. Isti tekst stoji i u eksperimentalnom predlošku. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
   },
   {
-    "id": "led-pbf-zavrsni--citation-style-advisory-2026-12-25",
-    "ruleId": "pbf-zavrsni--citation-style",
-    "profileId": "pbf-zavrsni",
-    "action": "advisory",
-    "actor": "ai-1pass",
-    "timestamp": "2026-12-25",
-    "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
-    "sourcePage": "poglavlje Literatura",
-    "quote": "potrebno je koristiti jedan od dva ponuđena stila: harvardski ili numerički",
-    "note": "Izvor dopušta izbor. Isti tekst stoji i u eksperimentalnom predlošku. Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"); vlasnik izvor nije pojedinačno čitao."
-  },
-  {
     "id": "led-pbf-zavrsni--abstract-length-verified-2026-12-25",
     "ruleId": "pbf-zavrsni--abstract-length",
     "profileId": "pbf-zavrsni",
