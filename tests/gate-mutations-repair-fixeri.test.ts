@@ -88,7 +88,7 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
 
   it('MUTANT "rucni sadrzaj": stavka sadrzaja s brojem stranice prolazi', async () => {
     expect(await heading((s) => once(s, '    if (tail && texts.has(headingKey(tail[1]))) out.add(paragraph.index);\n', ''))).toEqual([
-      'rucni sadrzaj nakon prvog prolaza (tabulator je razmak): ocekivano [], dobiveno ["2 1. Uvod 3","4 2. Razrada 7","6 2.1. Pojmovni okvir 9"]',
+      'rucni sadrzaj nakon prvog prolaza (tabulator je razmak): ocekivano [], dobiveno ["6 2.1. Pojmovni okvir 9"]',
     ]);
   }, 60_000);
 
@@ -106,7 +106,7 @@ describe('mutacije: brana kandidata naslova (heading-style-fixer-guard)', () => 
 
   it('MUTANT "niz stavki": rucni sadrzaj odvojen od naslova Sadrzaj prolazi', async () => {
     expect(await heading((s) => once(s, '  for (const index of tocRunIndices(paragraphs)) out.add(index);\n', ''))).toEqual([
-      'rucni sadrzaj odvojen od naslova Sadrzaj: ocekivano ["11 2. Agenda 2030","13 3. Strategija 2050"], dobiveno ["6 2. Pregled literature 3","7 2.1. Metode 7","8 3. Zakljucak 21","11 2. Agenda 2030","13 3. Strategija 2050"]',
+      'rucni sadrzaj odvojen od naslova Sadrzaj: ocekivano ["11 2. Agenda 2030","13 3. Strategija 2050"], dobiveno ["7 2.1. Metode 7","8 3. Zakljucak 21","11 2. Agenda 2030","13 3. Strategija 2050"]',
     ]);
   }, 60_000);
 });

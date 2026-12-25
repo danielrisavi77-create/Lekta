@@ -139,13 +139,11 @@
     {
       "fixerId": "link-doi-fixer",
       "requested": 24,
-      "changed": 18,
+      "changed": 19,
       "reasons": {
-        "unsupported-structure": 1,
         "no-target": 5
       },
       "deadOn": [
-        "effectus--seminar--diplomski--word.docx",
         "fpzg--final--prijediplomski--neuredan.docx",
         "fpzg--final--prijediplomski--uskladjen.docx",
         "fpzg--final--prijediplomski--word.docx",
@@ -580,7 +578,8 @@
       ],
       "promijenili": [
         "final-document-inspector-fixer",
-        "line-spacing-fixer"
+        "line-spacing-fixer",
+        "link-doi-fixer"
       ],
       "bezUcinka": [
         {
@@ -590,10 +589,6 @@
         {
           "fixerId": "field-integrity-fixer",
           "reason": "already-ok"
-        },
-        {
-          "fixerId": "link-doi-fixer",
-          "reason": "unsupported-structure"
         }
       ],
       "rijeseno": [
@@ -1113,7 +1108,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-24T14:01:05.874Z",
-  "generatedFromCommit": "999655497dfcf21157df6bf97b8617066f54e96e",
+  "generatedAt": "2026-12-24T23:15:47.224Z",
+  "generatedFromCommit": "2d676631f182f743e2dd6a3771e0ee8d2b42a03f",
   "generator": "npm run repair-net -- --write"
 }
