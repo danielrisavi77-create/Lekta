@@ -196,3 +196,24 @@ test('poveznica fakulteta vrijedi kao odabir, a zapamćen fakultet kao prijedlog
   await expect(kartica).toContainText(NIJE_U_DOKUMENTU);
   await expect(page.locator('#analyzeBtn')).toHaveText('Odaberi studij →');
 });
+
+test('gumb "Gotovo" stoji na dnu lista i ne pomice se kad se pojavi kartica profila', async ({ page }) => {
+  await page.goto('/rad/');
+  await cekajApp(page);
+  await ucitaj(page, rad('Rad.docx'));
+  await klikniBezSkrolUtrke(page, page.locator('#analyzeBtn'));
+  const gumb = page.locator('#profileSheetDone');
+  await expect(gumb).toBeVisible();
+  // Obavijest o analitici ne smije prekriti radnju lista.
+  await expect(page.locator('#consentBanner')).toBeHidden();
+  const prije = (await gumb.boundingBox())!;
+  await page.locator('#institutionSelect').selectOption('unizg');
+  await page.locator('#unitSelect').selectOption('fpzg');
+  await page.locator('#programSelect').selectOption('Diplomski studij Politologija');
+  await expect(page.locator('#profileNote')).toContainText('Fakultet političkih znanosti');
+  const poslije = (await gumb.boundingBox())!;
+  expect(Math.abs(poslije.y - prije.y)).toBeLessThanOrEqual(1);
+  await gumb.click();
+  await expect(page.locator('#profileSheet')).toBeHidden();
+  await expect(page.locator('#consentBanner')).toBeVisible();
+});

@@ -2510,7 +2510,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-25T03:07:41.994Z",
-  "generatedFromCommit": "fbb16a69559ccf8d1770bbc96cd4837d27406f4d",
+  "generatedAt": "2026-12-25T03:15:27.363Z",
+  "generatedFromCommit": "284602c973578d5aeebb4f800ebe6735ed29c61d",
   "generator": "npm run citation-claim-coverage"
 }
