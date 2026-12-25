@@ -261,7 +261,7 @@ let preflightPanel: PreflightPanel|null=null, preflightPanelForResult: any=null;
    koji ih sam prikazuje (`src/routes/learn-more/main.ts`). Analizator ih je crtao u elemente
    kojih na `/` od 2026-09-03 nema, pa je to bio mrtav kod s drugom kopijom istog prikaza. */
 const VALID_WORK_TYPES=new Set(Object.keys(WORK_TYPE_LABELS));
-const VALID_CITATION_IDS=new Set(['fpzg','pravo-fusnote','pravo-social-author','apa7','harvard','chicago-author','chicago-notes','mla9','vancouver','ieee','custom']);
+const VALID_CITATION_IDS=new Set(['fpzg','pravo-fusnote','pravo-social-author','apa7','apa6','harvard','chicago-author','chicago-notes','mla9','vancouver','ieee','custom']);
 const params=new URLSearchParams(location.search),qaMode=__DEV_TOOLS__&&params.get('qa')==='1';
 /* Setup panel (produkcijska konfiguracija: endpointi, payment linkovi, Supabase URL) NIJE javan.
    Dopusten samo na localhostu ili kad je rucno postavljen admin flag u pregledniku

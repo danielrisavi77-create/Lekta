@@ -2056,7 +2056,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa6"
       }
     },
     {
@@ -2091,7 +2091,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa6"
       }
     },
     {
@@ -34344,7 +34344,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T01:47:43.796Z",
-  "generatedFromCommit": "fd8a7db5b175c9b33f297a789b76fb38375977a1",
+  "generatedAt": "2026-12-25T02:54:21.800Z",
+  "generatedFromCommit": "7fff74e2ab637144a2caecfd67427ea7187a4be0",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

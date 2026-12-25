@@ -393,12 +393,17 @@ function uDijelove(retci: readonly Redak[], g: Slaganje, fusnota: (w: Rijec) => 
   return out;
 }
 
-/** Fusnote stranice: sitni retci na dnu koji pocinju brojem. Vraca ih i uklanja iz redaka. */
-function izdvojiFusnote(x: Str, g: Geometrija): { broj: string; retci: Redak[] }[] {
+/**
+ * Fusnote stranice: sitni retci na dnu koji pocinju brojem. Vraca ih i uklanja iz redaka. `iduci` je broj koji
+ * slijedi iza zadnje fusnote rada: dokaz je i kad oznaka u tekstu nije procitana kao indeks, a crte nema.
+ */
+function izdvojiFusnote(x: Str, g: Geometrija, iduci: string): { broj: string; retci: Redak[] }[] {
   let k = x.retci.length;
   while (k > 0 && x.retci[k - 1].s <= g.vel - 1 && !POPIS_TOCAKA.test(x.retci[k - 1].t)) k--;
   // Kratka crta iznad fusnota je granica; bez nje pocinju prvim retkom s brojem.
-  const crta = x.crte.find((c) => c.x1 - c.x0 > 50 && c.x1 - c.x0 < 0.5 * x.w && c.y1 - c.y0 < 2 && Math.abs(c.x0 + x.pomak - g.L) < 6 && c.y0 > 0.2 * x.h
+  // Podcrtana poveznica u fusnoti nije ta crta: stoji tik ispod osnovice svojeg retka.
+  const podcrtano = (c: Okvir): boolean => x.retci.some((r) => c.y0 - r.y > -1 && c.y0 - r.y < 4 && r.x0 - 1 < c.x1 && r.x1 + 1 > c.x0);
+  const crta = x.crte.find((c) => !podcrtano(c) && c.x1 - c.x0 > 50 && c.x1 - c.x0 < 0.5 * x.w && c.y1 - c.y0 < 2 && Math.abs(c.x0 + x.pomak - g.L) < 6 && c.y0 > 0.2 * x.h
     && x.retci.some((r) => r.y > c.y0) && (x.retci.every((r, i) => (r.y > c.y0 ? i >= k : true)) || /^\d{1,3}\s/.test(x.retci.find((r) => r.y > c.y0)?.t ?? '')));
   if (crta) k = x.retci.findIndex((r) => r.y > crta.y0);
   const sitni = x.retci.slice(k);
@@ -422,7 +427,7 @@ function izdvojiFusnote(x: Str, g: Geometrija): { broj: string; retci: Redak[] }
   const out: { broj: string; retci: Redak[] }[] = [];
   if (prvi < 0) prvi = sitni.length;
   // Bez crte i bez oznake u tekstu to je sitno pisan popis, ne fusnota.
-  if (!crta && !sitni.slice(prvi).some((r) => { const b = pocetak(r); return b !== null && ref.has(b); })) return [];
+  if (!crta && !sitni.slice(prvi).some((r) => { const b = pocetak(r); return b !== null && (ref.has(b) || b === iduci); })) return [];
   if (crta && prvi > 0) out.push({ broj: '', retci: sitni.slice(0, prvi) });
   for (const r of sitni.slice(prvi)) {
     const b = pocetak(r);
@@ -449,6 +454,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
   const poStranici: Map<string, number>[] = [];
   const razmaci: number[] = [];
   let lit = false;
+  let iducaFusnota = '1';
   let numerirana: boolean | null = null;
   let zonaSadrzaja = false;
   let stavkiUZoni = 0;
@@ -466,7 +472,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
     const mapa = new Map<string, number>();
     poStranici.push(mapa);
     if (x.p > 0) {
-      for (const f of izdvojiFusnote(x, g)) {
+      for (const f of izdvojiFusnote(x, g, iducaFusnota)) {
         for (let i = 1; i < f.retci.length; i++) razmaci.push(f.retci[i].y - f.retci[i - 1].y);
         const dijelovi = uDijelove(f.retci, g);
         const zadnja = fusnote[fusnote.length - 1];
@@ -474,6 +480,7 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         // Redni broj je jedinstven i kad LaTeX broji fusnote ispocetka u svakom poglavlju.
         const id = fusnote.length + 1;
         mapa.set(f.broj, id);
+        iducaFusnota = /^\d+$/.test(f.broj) ? String(Number(f.broj) + 1) : '';
         fusnote.push({ id, dijelovi });
       }
     }
@@ -548,10 +555,13 @@ function sloziElemente(stranice: Str[], fusnote: Rad['fusnote'], g: Geometrija):
         if (numerirana) sam = (BROJ_STAVKE.test(cist) && o.x0 < pr.retci[0].x0 + 8) || o.y - pz.y > 1.6 * g.korak;
         else if (visi) sam = o.x0 < rubStavke + 6 || o.y - pz.y > 1.6 * g.korak;
         else if (AUTOR_GODINA.test(cist) && /(?:[.!?)\]>/]|\d)$/.test(pz.t)) sam = true;
+        // Popis propisa nema autora: novi propis pocinje iza broja Narodnih novina s tockom.
+        else if (/^(?:Zakon|Pravilnik|Uredba|Odluka|Ustav|Direktiva|Kazneni zakon)\s/.test(cist) && /\d\.$/.test(pz.t)) sam = true;
       }
       // Je li popis numeriran odlucuje prva stavka; "20. studenog" usred stavke nije broj stavke.
       if (naslovLit) numerirana = null;
-      else if (lit && numerirana === null) numerirana = BROJ_STAVKE.test(cist);
+      // Podnaslov ("Knjige", "Propisi") ispred prve stavke o tome jos ne govori.
+      else if (lit && numerirana === null && !(cist.length < 120 && !BROJ_STAVKE.test(cist) && iduci && BROJ_STAVKE.test(iduci.t.trim()))) numerirana = BROJ_STAVKE.test(cist);
       if (sam) {
         // Stavka sadrzaja u dva retka: prvi redak nema broj stranice.
         const zadnji = out[out.length - 1];
@@ -636,6 +646,8 @@ export function oznaciNaslove(elementi: Element[], vel: number): void {
   const imaStrukturu = odlomci.filter((o) => o.naslov > 0 && !o.sadrzaj).length >= 3;
   const zadnjaStavka = odlomci.reduce((a, o, i) => (o.sadrzaj && i < odlomci.length / 2 ? i : a), -1);
   let tijelo = false;
+  let zadnjePoglavlje = 0;
+  let izaLiterature = false;
   const velicinaRazine = new Map<number, number>();
   odlomci.forEach((o, i) => {
     const t = o.tekst.trim();
@@ -662,6 +674,11 @@ export function oznaciNaslove(elementi: Element[], vel: number): void {
       const velik = v > vel + 0.6;
       const verzal = t === t.toUpperCase() && t.length > 3;
       const poznat = ZNANI.test(t);
+      // Uz sadrzaj koji ga ne navodi, "6. Kako biste ocijenili...?" u prilogu je pitanje iz ankete, ne poglavlje.
+      if (m === 1 && stavke.size >= 3 && !poznat && (izaLiterature || /\?$/.test(t) || parseInt(t, 10) !== zadnjePoglavlje + 1)) return;
+      // Niz krupnih redaka bez broja je ispis koda ili popis kratica.
+      if (velik && !m && !poznat && [odlomci[i - 1], odlomci[i + 1]].some((q) => q && q.stranica === o.stranica && !q.sadrzaj && !dubina(q.tekst) && !ZNANI.test(q.tekst.trim()) && !stavke.has(kljuc(q.tekst)) && q.tekst.length < 160
+        && Math.abs((najcesce(q.dijelovi, (d) => d.vel, (d) => d.t.length) ?? vel) - v) < 0.6)) return;
       // Kad PDF nosi strukturu, podebljan redak bez broja izvan nje nije naslov.
       const brojcan = m > 0 && (bold || velik || (m > 1 && o.poravnanje !== 'both' && /^\S+\s+\p{Lu}/u.test(t) && t.length < 110));
       if (!(brojcan || (poznat && (bold || velik || verzal || t.length < 25)) || velik || (bold && !imaStrukturu))) return;
@@ -679,7 +696,12 @@ export function oznaciNaslove(elementi: Element[], vel: number): void {
         o.naslov = slicna.length && velik ? Math.max(...slicna) : velik && verzal ? 1 : 2;
       }
     }
-    if (o.naslov) { if (!velicinaRazine.has(o.naslov)) velicinaRazine.set(o.naslov, v); tijelo = true; }
+    if (o.naslov) {
+      if (!velicinaRazine.has(o.naslov)) velicinaRazine.set(o.naslov, v);
+      if (m === 1) zadnjePoglavlje = parseInt(t, 10) || zadnjePoglavlje;
+      if (LITERATURA.test(t)) izaLiterature = true;
+      tijelo = true;
+    }
   });
   spojiPoglavlja(elementi);
 }

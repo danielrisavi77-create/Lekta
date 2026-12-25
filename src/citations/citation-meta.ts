@@ -15,6 +15,7 @@ const CITATION_META: Record<string, CitationMeta> = {
   'pravo-fusnote': { label: 'Pravni fakultet: pravne fusnote', accessDate: false, mode: 'legal-notes' },
   'pravo-social-author': { label: 'Pravni fakultet: Socijalni rad autor-godina', accessDate: true, mode: 'author-year' },
   apa7: { label: 'APA 7', accessDate: false, mode: 'author-year' },
+  apa6: { label: 'APA 6', accessDate: false, mode: 'author-year' },
   harvard: { label: 'Harvard / autor-godina', accessDate: true, mode: 'author-year' },
   'chicago-author': { label: 'Chicago autor-datum', accessDate: false, mode: 'author-year' },
   'chicago-notes': { label: 'Chicago fusnote', accessDate: false, mode: 'notes' },

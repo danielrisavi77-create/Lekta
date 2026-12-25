@@ -199,3 +199,21 @@ describe('render golden (in-text): vjerni stilovi engleski, autor-godina hrvatsk
     });
   }
 });
+
+describe('APA 6 (npr. Veleučilište Baltazar): razlike prema APA 7', () => {
+  const apa6 = (inp: CitationInput) => formatCitation(inp, 'apa6').citation;
+  const autori = (n: number) => Array.from({ length: n }, (_, i) => `P${'abcdefghij'[i]}, Ana`).join('; ');
+
+  it('mjesto uz izdavača, "Retrieved from" i vrsta rada u oblim zagradama', () => {
+    expect(apa6({ type: 'knjiga', authors: 'Lave, Jean', title: 'Situated learning', year: '1991', place: 'Cambridge', publisher: 'CUP' })).toBe('Lave, J. (1991). Situated learning. Cambridge: CUP.');
+    expect(apa6({ type: 'mrezni', authors: 'Horvat, Ana', title: 'Naslov', year: '2020', url: 'https://a.hr/b' })).toBe('Horvat, A. (2020). Naslov. Retrieved from https://a.hr/b');
+    expect(apa6({ type: 'zavrsni', authors: 'Horvat, Ana', title: 'Naslov', year: '2020', institution: 'FPZG', workKind: 'Diplomski rad' })).toMatch(/^Horvat, A\. \(2020\)\. Naslov \(.*iplomski rad.*\)\. FPZG\.$/);
+  });
+
+  it('sedam autora ispisuje sve, a osam prvih šest, elipsu i zadnjega', () => {
+    const knjiga = (n: number) => apa6({ type: 'knjiga', authors: autori(n), title: 'T', year: '2020', place: 'Zagreb', publisher: 'I' });
+    expect(knjiga(7)).toContain('Pf, A., & Pg, A. (2020)');
+    expect(knjiga(8)).toContain('Pf, A., … Ph, A. (2020)');
+    expect(knjiga(8)).not.toContain('Pg');
+  });
+});
