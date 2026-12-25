@@ -1501,15 +1501,19 @@ a.mw-item-name:hover{text-decoration:underline}
  * bez izlaza tipkovnicom, a Tab je nastavljao u sadrzaj iza njih.
  */
 #profileSheet{place-items:stretch end;padding:0}
+/* Obavijest o analitici inace prekriva dno lista i gumb "Gotovo"; vraca se cim se list zatvori. */
+body:has(#profileSheet:not(.hidden)) #consentBanner{display:none}
 .modal--sheet{width:min(560px,100%);height:100dvh;max-height:100dvh;border-radius:0;
   display:flex;flex-direction:column;animation:sheetIn .28s var(--ease-out-3) both}
 .modal--sheet>.modal-head{flex:0 0 auto}
 /* `min-height:0` je nuzan da bi se tijelo smjelo stisnuti ispod svog sadrzaja i time DOBITI
  * vlastiti scroll; bez njega raste i gura akcije izvan zaslona (isti razred kao traka u zaglavlju). */
-.modal--sheet>.modal-body{flex:1 1 auto;min-height:0;overflow:auto}
+.modal--sheet>.modal-body{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column}
+.modal--sheet>.modal-body>*{flex:0 0 auto}
 
-/* Akcije ostaju dohvatljive i kod duge forme, bez trazenja dna. */
-.sheet-akcije{position:sticky;bottom:-22px;margin:18px -22px -22px;padding:14px 22px;
+/* Akcije ostaju dohvatljive i kod duge forme, bez trazenja dna. Kod kratke forme stoje na dnu lista: kad se
+ * pojavi kartica profila, gumb se ne smije pomaknuti ispod pokazivaca (klik na "Gotovo" je znao promasiti). */
+.sheet-akcije{position:sticky;bottom:-22px;margin:auto -22px -22px;padding:14px 22px;
   background:var(--panel);border-top:1px solid var(--line);display:flex;justify-content:flex-end}
 
 @keyframes sheetIn{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
