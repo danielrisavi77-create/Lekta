@@ -3,7 +3,7 @@
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
     "advisory": 46,
-    "verified": 125,
+    "verified": 127,
     "none": 75
   },
   "contradictedCount": 0,
@@ -285,9 +285,10 @@
   "byToken": {
     "harvard": 79,
     "custom": 38,
-    "apa7": 42,
-    "vancouver": 27,
+    "apa6": 2,
+    "vancouver": 28,
     "chicago-notes": 24,
+    "apa7": 41,
     "chicago-author": 7,
     "fpzg": 13,
     "pravo-fusnote": 10,
@@ -351,7 +352,7 @@
     },
     {
       "profileId": "bak-diplomski",
-      "token": "apa7",
+      "token": "apa6",
       "claim": "none",
       "claimedValue": null,
       "authority": null,
@@ -360,7 +361,7 @@
     },
     {
       "profileId": "bak-zavrsni",
-      "token": "apa7",
+      "token": "apa6",
       "claim": "none",
       "claimedValue": null,
       "authority": null,
@@ -971,6 +972,15 @@
       "quoteNamesStyle": true
     },
     {
+      "profileId": "foozos-zavrsni",
+      "token": "apa7",
+      "claim": "verified",
+      "claimedValue": "apa7",
+      "authority": "program-page",
+      "sourceId": "foozos-smjernice-s-empirijskim",
+      "quoteNamesStyle": true
+    },
+    {
       "profileId": "fpz-diplomski",
       "token": "custom",
       "claim": "advisory",
@@ -1400,6 +1410,15 @@
       "claimedValue": "vancouver",
       "authority": "program-page",
       "sourceId": "medri-naputak-diplomski-2026",
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "token": "vancouver",
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "medri-mld-upute-zavrsni-2024",
       "quoteNamesStyle": true
     },
     {
@@ -2510,7 +2529,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-25T03:15:27.363Z",
-  "generatedFromCommit": "284602c973578d5aeebb4f800ebe6735ed29c61d",
+  "generatedAt": "2026-12-25T04:15:40.965Z",
+  "generatedFromCommit": "431ddaafd81dc6bf2414758a6a74ec3d2577e55c",
   "generator": "npm run citation-claim-coverage"
 }

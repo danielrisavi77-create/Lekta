@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **502/507**.
+Ukupno profila bez uzorka: **506/511**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -69,12 +69,12 @@ Ukupno profila bez uzorka: **502/507**.
 ## Ekonomski fakultet (efzg)
 
 - **efzg-diplomski** — 6 ponudjenih opcija
+- **efzg-integrirani-diplomski** — 6 ponudjenih opcija
+- **efzg-integrirani-seminarski** — 6 ponudjenih opcija
 - **efzg-seminarski** — 6 ponudjenih opcija
 - **efzg-specijalisticki** — 6 ponudjenih opcija
 - **efzg-strucni-racunovodstvo** — 6 ponudjenih opcija
 - **efzg-zavrsni** — 6 ponudjenih opcija
-- **efzg-integrirani-diplomski** — 5 ponudjenih opcija
-- **efzg-integrirani-seminarski** — 5 ponudjenih opcija
 - **efzg-doktorski** — 4 ponudjenih opcija
 
 ## Fakultet agrobiotehničkih znanosti Osijek (fazos)
@@ -454,12 +454,14 @@ Ukupno profila bez uzorka: **502/507**.
 ## Odjel za fiziku, Sveučilište u Osijeku (fizos)
 
 - **fizos-diplomski** — 5 ponudjenih opcija
+- **fizos-zavrsni** — 5 ponudjenih opcija
 
 ## Fakultet za odgojne i obrazovne znanosti Osijek (foozos)
 
 - **foozos-diplomski** — 5 ponudjenih opcija
 - **foozos-doktorski** — 5 ponudjenih opcija
 - **foozos-vuoou-specijalisticki** — 5 ponudjenih opcija
+- **foozos-zavrsni** — 1 ponudjenih opcija
 
 ## Fakultet za odgojne i obrazovne znanosti, Pula (foozpu)
 
@@ -578,6 +580,7 @@ Ukupno profila bez uzorka: **502/507**.
 ## Medicinski fakultet u Rijeci (medri)
 
 - **medri-doktorski** — 5 ponudjenih opcija
+- **medri-mld-zavrsni** — 5 ponudjenih opcija
 - **medri-sanitarno-diplomski** — 5 ponudjenih opcija
 - **medri-farmacija-diplomski** — 4 ponudjenih opcija
 - **medri-medicina-diplomski** — 4 ponudjenih opcija
@@ -758,6 +761,12 @@ Ukupno profila bez uzorka: **502/507**.
 - **fpz-diplomski** — 3 ponudjenih opcija
 - **fpz-zavrsni** — 3 ponudjenih opcija
 
+## Katolički bogoslovni fakultet u Splitu (kbfst)
+
+- **kbfst-diplomski** — 4 ponudjenih opcija
+- **kbfst-zavrsni** — 4 ponudjenih opcija
+- **kbfst-doktorski** — 3 ponudjenih opcija
+
 ## Muzička akademija (muza)
 
 - **muza-doktorski** — 4 ponudjenih opcija
@@ -846,11 +855,6 @@ Ukupno profila bez uzorka: **502/507**.
 - **inf-doktorski** — 3 ponudjenih opcija
 - **inf-diplomski** — 1 ponudjenih opcija
 - **inf-zavrsni** — 1 ponudjenih opcija
-
-## Katolički bogoslovni fakultet u Splitu (kbfst)
-
-- **kbfst-diplomski** — 3 ponudjenih opcija
-- **kbfst-doktorski** — 3 ponudjenih opcija
 
 ## Fakultet primijenjene matematike i informatike (Osijek) (mathos)
 

@@ -10,7 +10,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 - Jedinstveni naslovi nalaza (issue): **77**
 - Intake reject kodovi: **6** (+ suspicious signal)
 - COMPILED_CHECK_IDS: **39**
-- Profili u registru: **507**
+- Profili u registru: **511**
 - Provjere bez stabilnog ID-a (faza 1): **74** (svi; ID dolazi u fazi 2)
 
 ## Provjere
