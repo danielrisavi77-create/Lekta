@@ -178,7 +178,7 @@ const WORD_NUMBER_RE = new RegExp(
 );
 
 /** "dvadeset pet" postaje "25"; samo 11-99, manji brojevi rijecima su najcesce dijelovi. */
-function wordsToDigits(sentence: string): string {
+export function wordsToDigits(sentence: string): string {
   return sentence.replace(WORD_NUMBER_RE, (_all, lead: string, tens: string | undefined, unit: string | undefined, teen: string | undefined) =>
     lead + String(teen ? 11 + TEENS.indexOf(teen.toLocaleLowerCase('hr')) : 20 + 10 * TENS.indexOf((tens ?? '').toLocaleLowerCase('hr')) + (unit ? UNITS[unit.toLocaleLowerCase('hr')] : 0)),
   );
@@ -479,4 +479,19 @@ export function analyzeStudyClaims(paragraphs: NumericConsistencyParagraph[], ex
   }
 
   return { conflicts: [...conflicts, ...single], totalMatches: samples.length + claims.length + single.length };
+}
+
+/** Brojane osobe, presude, uzorci i intervjui u recenici, svaki s oznakom kako stoji u tekstu. Bez tvrdnje da je broj cjelina. */
+export function countedMentions(sentence: string): Array<{ index: number; raw: string; label: string }> {
+  const out = [...sentence.matchAll(COUNTED_RE)].map((m) => {
+    const label = m[0].slice(m[1].length);
+    return { index: (m.index ?? 0) + m[1].length, raw: m[2], label };
+  });
+  const interview = INTERVIEW_RE.exec(sentence);
+  if (interview) out.push({ index: interview.index + interview[1].length, raw: interview[2], label: interview[0].slice(interview[1].length) });
+  for (const re of N_NOTATION_RES) {
+    const n = re.exec(sentence);
+    if (n && !out.some((o) => toInt(o.raw) === toInt(n[2]))) out.push({ index: n.index, raw: n[2], label: `${n[1]} = ${n[2]}` });
+  }
+  return out;
 }
