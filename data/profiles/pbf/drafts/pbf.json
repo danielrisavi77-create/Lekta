@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-02",
-  "source": "Port PBF (Prehrambeno-biotehnoloski fakultet) u produkciju iz Uputa za izradu diplomskog rada (PBF). Snapshot dohvacen preko Wayback Machine jer je live CMS migriran; izdanje 2018 (odjeljak 5. Pisanje diplomskog rada). Tehnicko oblikovanje i struktura formulirani su imperativno (treba biti napisan, mora sadrzavati) -> scored; stil citiranja je izbor (harvardski ILI numericki) -> advisory. Svi citati verbatim provjereni grepom nad pbf-upute-diplomski-2018.txt.",
-  "note": "Samo diplomski (graduate) profil: zavrsni (prijediplomski) i doktorski izvori PBF-a nisu bili dostupni (live /content/download rute vracaju 404, dokumenti se ucitavaju preko potpisanog jsxr AJAX-a, a aktualni 2021 Prilog 1/Prilog 2 nisu u Wayback arhivi). Za ljudski pregled: potvrditi vrijednosti prema aktualnom izdanju (Prilog 2, 2021) prije objave.",
+  "source": "Diplomski: Prilog 2 (Upute za izradu i obranu diplomskog rada, 7. 4. 2025.) i Predložak za pisanje diplomskog rada (2026.), oba s javne stranice Opći akti PBF-a. Prilog 2 traži pisanje u predlošku i zabranjuje mijenjanje njegovih postavki. Zapisi iz uputa iz 2018. povučeni su (retired).",
+  "note": "Pokriven je diplomski rad. Doktorski rad ima profil bez ovog nacrta; specijalistički nije pokriven. Vlasnik izvore nije osobno pročitao; čitanje je ai-1pass-batch uz drugo neovisno AI čitanje.",
   "profiles": {
     "pbf-diplomski": [
       {
