@@ -32,9 +32,17 @@ interface Scenario {
 
 const MOBILE_TARGETS = ['.ks-priv-btn', '.ks-step', '.ks-di', '.ks-ink-btn', '#faq .faq summary'];
 
+/**
+ * Kratko pitanje koje se ne prelama ni u jednom pismu. Harness ne ucitava webfontove, pa o zamjenskom
+ * pismu OS-a ovisi prelama li se pravo pitanje: prelomljeno je vise od 44 px i bez mobilnog pravila, a
+ * mutacija tada na tom stroju ne grize (izmjereno na CI-ju 2026-12-24). Ovaj redak grize uvijek.
+ */
+const KRATKO_PITANJE = '<section id="faq"><div class="faq"><details><summary>Kako?</summary></details></div></section>';
+
 export const SCENARIOS: Scenario[] = [
   // B-08: mete >= 44 px na mobitelu, a granica je tocno 600 (601 vise nije mobilni blok).
-  ...MOBILE_TARGETS.map((sel): Scenario => ({ page: 'saznaj-vise/index.html', w: 390, sel, prop: 'height', want: { min: 44 } })),
+  ...MOBILE_TARGETS.map((sel): Scenario => ({ page: 'saznaj-vise/index.html', w: 390, sel, prop: 'height', want: { min: 44 },
+    inject: sel === '#faq .faq summary' ? KRATKO_PITANJE : undefined })),
   { page: 'saznaj-vise/index.html', w: 390, sel: '.ks-alati', prop: 'flexDirection', want: 'column' },
   { page: 'saznaj-vise/index.html', w: 601, sel: '.ks-alati', prop: 'flexDirection', want: { not: 'column' } },
   // B-07: pecat granice sjeda ispod redaka oznaka samo na mobitelu.

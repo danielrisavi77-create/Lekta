@@ -158,7 +158,7 @@ describe('Z7 papir ulaza: sedam elemenata predloska', () => {
     // GLAS JE MONO, kako predlozak i trazi: gumb je pecat, ne recenica. Do paketa 2 je ovdje
     // stajala obrnuta tvrdnja, jer ulaz mono tada nije ucitavao pa bi token pao na sustavni
     // `ui-monospace`. Mjera predloska (14px, .02em) vrijedi i dalje, uz pismo.
-    expect(CSS).toMatch(/\.intake-cta\{[^}]*font-family:var\(--mono\)/);
+    expect(CSS).toMatch(/\.intake-cta\{[^}]*font-family:var\(--ui\)/);
     expect(CSS).toMatch(/\.intake-cta\{[^}]*font-size:14px/);
     expect(CSS).toMatch(/\.intake-cta\{[^}]*letter-spacing:\.02em/);
     expect(CSS).toMatch(/\.intake-cta\{[^}]*border-radius:var\(--radius-btn-lg\)/);
@@ -297,31 +297,21 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
     // `--mono` je mono, a `--ui` je od Z7 (paket 2) alias na `--mono`. Ime obitelji se u ovom
     // listu ne smije pojaviti ni u jednom od tri zapisa; koja je obitelj iza tokena, mjeri
     // `tests/entry-fonts.test.ts`.
-    expect(obitelji(CSS)).toEqual(['var(--display-serif)', 'var(--mono)', 'var(--ui)']);
+    expect(obitelji(CSS)).toEqual(['var(--display-serif)', 'var(--ui)']);
   });
 
-  it('mete obrasca crtaju se MONOOM, a recenice ne', () => {
-    // OVO JE IZMJENA ODLUKE IZ PAKETA 1, NE ISPRAVAK KVARA. Tada je ovdje stajala obrnuta tvrdnja
-    // (list ne smije referencirati `var(--mono)`), jer ulaz mono nije ucitavao pa bi token pao na
-    // sustavni `ui-monospace`. Sada ga ucitava, pa mete idu na mono kako predlozak i trazi.
-    // Z32: `.intake-korak-br` je otisao s koracima; `.intake-rok-pecat` je nova meta iste vrste.
-    const MONO = ['.intake-zaglavlje', '.intake-pecat', '.intake-foot', '.intake-cta'];
-    for (const selektor of MONO) {
-      expect(blokZa(CSS, selektor), selektor).toContain('var(--mono)');
+  it('mete obrasca i uvod crtaju se glasom sucelja, ne serifom ni monom', () => {
+    // Odluka 2026-12-24 (dopuna Z7): oznake, gumbi i recenice stoje u `--ui` (Geist).
+    for (const selektor of ['.intake-zaglavlje', '.intake-pecat', '.intake-foot', '.intake-cta', '.intake-lead']) {
+      expect(blokZa(CSS, selektor), selektor).toContain('var(--ui)');
     }
-    // RECENICA NIJE OZNAKA: `design/README.md` mono za recenice izricito zabranjuje. Ovo je druga
-    // polovica iste odluke; do Z32 ju je nosio tekst koraka, koji je otisao, pa je nosi uvod lista.
-    expect(blokZa(CSS, '.intake-lead'), 'uvod je recenica, ne oznaka').toContain('var(--display-serif)');
-    expect(blokZa(CSS, '.intake-lead')).not.toContain('var(--mono)');
-    // MUTACIJA: mono vracen na glas sucelja gard mora VIDJETI. Bez ovoga bi tvrdnja prosla i da
-    // `blokZa` gleda krivu datoteku ili krivi selektor.
-    const bezMonoa = CSS.replace('font-family:var(--mono);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.08em;text-align:left;',
-      'font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.08em;text-align:left;');
-    expect(bezMonoa, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(CSS);
-    expect(blokZa(bezMonoa, '.intake-zaglavlje'), 'gard ne vidi vracanje na glas sucelja')
-      .not.toContain('var(--mono)');
-    // KONTROLA SMJERA: spomen u KOMENTARU nije deklaracija (list `--mono` spominje u obrazlozenju).
-    expect(blokZa('/* var(--mono) */.intake-lead{font-family:var(--display-serif)}', '.intake-lead'))
+    // MUTACIJA: meta vracena na mono gard mora VIDJETI (`blokZa` cita pravi selektor).
+    const sMonom = CSS.replace('font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.02em;text-align:left;',
+      'font-family:var(--mono);font-weight:600;font-size:var(--fs-mono-label);\n  letter-spacing:.02em;text-align:left;');
+    expect(sMonom, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(CSS);
+    expect(blokZa(sMonom, '.intake-zaglavlje')).not.toContain('var(--ui)');
+    // KONTROLA SMJERA: spomen u KOMENTARU nije deklaracija.
+    expect(blokZa('/* var(--mono) */.intake-lead{font-family:var(--ui)}', '.intake-lead'))
       .not.toContain('var(--mono)');
   });
 
@@ -336,7 +326,7 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
     // samo longhand, a `.intake-kicker` obitelj postavlja bas kraticom. Podmetanje ide na STVARAN
     // redak datoteke, ne na sintetski niz, pa mutacija pada cim taj redak nestane.
     const kraticom = CSS.replace(
-      'font:italic 400 var(--fs-kicker)/1.3 var(--display-serif)',
+      'font:400 var(--fs-kicker)/1.3 var(--ui)',
       "font:italic 400 var(--fs-kicker)/1.3 'Instrument Serif',serif",
     );
     expect(kraticom, 'podmetanje u kraticu se nije primilo; provjeri oznaku').not.toBe(CSS);
@@ -344,7 +334,7 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
     // Isto vrijedi za drugu polovicu predloska (`Geist Mono`), da gard ne cuva samo jedno ime.
     // IME SE ZABRANJUJE I KAD JE OBITELJ UCITANA: ovaj list govori tokenima, pa je upisano ime
     // zaobilazenje dizajn-sustava i onda kad se slucajno poklapa s odlucenom obitelji.
-    expect(obitelji(CSS.replace('font-family:var(--mono)', "font-family:'Geist Mono',monospace")))
+    expect(obitelji(CSS.replace('font-family:var(--ui)', "font-family:'Geist Mono',monospace")))
       .toContain("'Geist Mono',monospace");
     // KONTROLA SMJERA: zamjena JEDNOG tokena DRUGIM tokenom nije nalaz, pa gard ne zabranjuje
     // legitimno preslagivanje glasova; ni visina retka u kratici nije obitelj.
@@ -416,8 +406,8 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
     // BASELINE: nemutiran list je cist u svim blokovima.
     expect(pecatBlokovi(CSS).some((b) => b.includes('position:absolute'))).toBe(false);
     const mutiran = CSS.replace(
-      '.intake-pecat{margin:12px 0 18px}',
-      '.intake-pecat{margin:12px 0 18px;position:absolute;top:44px;right:0}',
+      '.intake-pecat{margin:0 0 30px}',
+      '.intake-pecat{margin:0 0 30px;position:absolute;top:44px;right:0}',
     );
     expect(mutiran, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(CSS);
     expect(pecatBlokovi(mutiran).some((b) => b.includes('position:absolute')), 'gard ne vidi drugi blok')
@@ -478,7 +468,7 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
       expect(blokZa(CSS, selektor), selektor).toContain('font-size:var(--fs-mono-label)');
     }
     // Vrijednost se CITA iz jedinog izvora istine za tokene, ne prepisuje ovdje.
-    expect(read('src/shared/design-system.css')).toContain('--fs-mono-label: 11px');
+    expect(read('src/shared/design-system.css')).toContain('--fs-mono-label: 13px');
     // MUTACIJA: mjera upisana brojem mimo ljestvice (oznaka prestaje pratiti token).
     const rucnaMjera = CSS.replace('font-weight:600;font-size:var(--fs-mono-label);', 'font-weight:600;font-size:13px;');
     expect(rucnaMjera, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(CSS);

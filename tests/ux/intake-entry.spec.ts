@@ -587,7 +587,7 @@ test('Z32: 360 px bez preklapanja, pribor ispod lista', async ({ page }) => {
     return {
       scroll: document.documentElement.scrollWidth, viewport: window.innerWidth,
       papir: k('#intakeDropzone'), pribor: k('[data-intake-pribor]'),
-      mete: ['.intake-zaglavlje', '.intake-pecat', '.intake-title', '.intake-lead', '.intake-cta', '.intake-hint', '[data-intake-rok-pecat]', '[data-intake-foot]'].map((s) => ({ s, ...k(s) })),
+      mete: ['.intake-zaglavlje', '.intake-pecat', '.intake-kicker', '.intake-title', '.intake-lead', '.intake-cta', '.intake-hint', '[data-intake-rok-pecat]', '[data-intake-foot]'].map((s) => ({ s, ...k(s) })),
     };
   });
   expect(kutije.scroll, 'vodoravni scroll na 360 px').toBeLessThanOrEqual(kutije.viewport);

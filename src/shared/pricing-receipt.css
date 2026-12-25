@@ -40,7 +40,7 @@
   border-radius: 2px;
   box-shadow: var(--paper-sh);
   transform: rotate(-.6deg);
-  font-family: var(--mono);
+  font-family: var(--ui);
   font-size: var(--fs-ui-sm);
 }
 
@@ -128,11 +128,9 @@
 .pr-line-body { min-width: 0; }
 .pr-line-title {
   display: block;
-  font-family: var(--display-serif);
+  font-family: var(--ui);
   font-size: 18px;
   line-height: 1.1;
-  --emph-weight: 400;
-  --emph-style: italic;
 }
 .pr-line-note {
   display: block;
@@ -153,7 +151,7 @@
   margin-top: 1px;
   display: grid;
   place-items: center;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--paper);
   background: var(--paper-muted);
   border: 1.5px solid var(--paper-muted);
@@ -229,7 +227,7 @@
   border: 2px solid var(--pass);
   border-radius: 2px;
   color: var(--ok-on-soft);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .12em;
   text-transform: uppercase;
   line-height: 1.4;
@@ -317,7 +315,7 @@
 
 .pl-eyebrow {
   margin: 0;
-  font-family: var(--mono);
+  font-family: var(--ui);
   font-size: var(--fs-mono-label);
   letter-spacing: .08em;
   color: var(--desk-muted);
@@ -336,12 +334,10 @@
 .pl-lead {
   margin: 20px 0 0;
   max-width: 40ch;
-  font-family: var(--display-serif);
+  font-family: var(--ui);
   font-size: var(--fs-lead);
   line-height: 1.4;
   color: var(--desk-muted);
-  --emph-weight: 400;
-  --emph-style: italic;
 }
 
 .pl-letter {
@@ -376,7 +372,7 @@
   --emph-style: italic;
 }
 .pl-letterhead-tag {
-  font-family: var(--mono);
+  font-family: var(--ui);
   font-size: var(--fs-mono-label);
   letter-spacing: .1em;
   color: var(--paper-muted);
@@ -402,7 +398,7 @@
   flex-wrap: wrap;
   padding-top: 8px;
   border-top: 1px solid var(--paper-line);
-  font-family: var(--mono);
+  font-family: var(--ui);
 }
 .pl-btn {
   display: inline-flex;

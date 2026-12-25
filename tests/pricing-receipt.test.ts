@@ -224,7 +224,7 @@ describe('pecat racuna je vidljiv citacu ekrana', () => {
     const css = read('src/shared/pricing-receipt.css');
     const blok = css.slice(css.indexOf('.pr-stamp {'), css.indexOf('}', css.indexOf('.pr-stamp {')));
     expect(blok).not.toMatch(/opacity\s*:/);
-    expect(blok).toMatch(/font-size:\s*11px/);
+    expect(blok).toMatch(/font-size:\s*13px/);
   });
 });
 

@@ -219,7 +219,7 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
 .premium-kicker,
 .premium-eyebrow {
   color: var(--paper-muted);
-  font: 600 10px/1.2 var(--mono);
+  font: 600 13px/1.2 var(--ui);
   letter-spacing: .16em;
   text-transform: uppercase;
 }
@@ -265,7 +265,7 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
 .premium-viz-card > p {
   margin: 5px 0 0;
   color: var(--paper-muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .premium-ring {
@@ -296,7 +296,7 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
   z-index: 1;
   grid-area: 1 / 1;
   color: var(--paper-ink);
-  font: 700 25px/1 var(--mono);
+  font: 700 25px/1 var(--ui);
 }
 
 .premium-ring > small {
@@ -305,7 +305,7 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
   grid-area: 1 / 1;
   margin-top: 44px;
   color: var(--paper-muted);
-  font-size: 10px;
+  font-size: 13px;
 }
 
 .premium-bars {
@@ -319,11 +319,11 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
   grid-template-columns: minmax(80px, 1fr) auto;
   gap: 8px;
   color: var(--paper-ink);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .premium-bar > b {
-  font: 600 12px var(--mono);
+  font: 600 13px var(--ui);
 }
 
 .premium-bar-track {
@@ -366,8 +366,8 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
 .premium-severity-strip > span[data-tone="danger"] { border-color: var(--premium-viz-danger) }
 .premium-severity-strip > span[data-tone="warn"] { border-color: var(--premium-viz-warn) }
 .premium-severity-strip > span[data-tone="info"] { border-color: var(--premium-viz-info) }
-.premium-severity-strip b { display: block; color: var(--paper-ink); font: 700 18px var(--mono) }
-.premium-severity-strip small { color: var(--paper-muted); font-size: 11px }
+.premium-severity-strip b { display: block; color: var(--paper-ink); font: 700 18px var(--ui) }
+.premium-severity-strip small { color: var(--paper-muted); font-size: 13px }
 
 .premium-tool-index {
   position: relative;
@@ -440,8 +440,8 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
   border: 1px solid var(--paper-line);
 }
 
-.premium-data-grid b { display: block; color: var(--paper-ink); font: 700 24px var(--mono) }
-.premium-data-grid span { display: block; margin-top: 5px; color: var(--paper-muted); font-size: 11px }
+.premium-data-grid b { display: block; color: var(--paper-ink); font: 700 24px var(--ui) }
+.premium-data-grid span { display: block; margin-top: 5px; color: var(--paper-muted); font-size: 13px }
 
 @media (max-width: 820px) {
   .premium-viz-grid,
@@ -533,7 +533,7 @@ body:has(main[data-premium-surface="analyzer"]) .local-badge svg {
 .premium-tool-index__intro p,
 .premium-tool-index__signal p,
 .premium-viz-card > p,
-[data-premium-surface] .faq details p { font-family: var(--display-serif); font-weight: 400;--emph-weight:400;--emph-style:italic }
+[data-premium-surface] .faq details p { font-family: var(--ui); font-weight: 400;}
 
 /* Naglasak u serifnim blokovima je KURZIV, ne tezina: Instrument Serif rez iznad 400 nema.
    Globalno mono pravilo (`strong,b{font-weight:600}`) sada stoji u `design-system.css`
