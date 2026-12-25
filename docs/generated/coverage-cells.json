@@ -8,11 +8,11 @@
   },
   "summary": {
     "cellCount": 15624,
-    "coveredCount": 3800,
-    "uncoveredCount": 11824,
-    "resolvedCount": 2281,
+    "coveredCount": 3796,
+    "uncoveredCount": 11828,
+    "resolvedCount": 2277,
     "byReason": {
-      "profil-ne-propisuje-os": 7493,
+      "profil-ne-propisuje-os": 7497,
       "univerzalna-higijena-bez-dokaza": 2038,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 277,
@@ -49294,15 +49294,8 @@
     {
       "profileId": "ffri-germanistika-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffri-germanistika-zavrsni",
-        "checkIds": [
-          "margins"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffri-germanistika-zavrsni",
@@ -49536,15 +49529,8 @@
     {
       "profileId": "ffri-germanistika-diplomski",
       "fixerId": "margins-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffri-germanistika-diplomski",
-        "checkIds": [
-          "margins"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffri-germanistika-diplomski",
@@ -51221,15 +51207,8 @@
     {
       "profileId": "ffst-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffst-zavrsni",
-        "checkIds": [
-          "paper-size"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffst-zavrsni",
@@ -51456,15 +51435,8 @@
     {
       "profileId": "ffst-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffst-diplomski",
-        "checkIds": [
-          "paper-size"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffst-diplomski",
@@ -92479,8 +92451,7 @@
         "strength": "resolved",
         "artifactId": "closed-loop:ffri-kroatistika-zavrsni",
         "checkIds": [
-          "font",
-          "font-size"
+          "font"
         ]
       }
     },

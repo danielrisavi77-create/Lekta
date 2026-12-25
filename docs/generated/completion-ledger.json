@@ -3961,11 +3961,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 8,
-        "scoredTotal": 8,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
         "bulkPending": 0,
-        "offeredRepairOptions": 6,
-        "facultySpecificRepairOptions": 6,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -4027,11 +4027,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 8,
-        "scoredTotal": 8,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
         "bulkPending": 0,
-        "offeredRepairOptions": 6,
-        "facultySpecificRepairOptions": 6,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -4060,11 +4060,11 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 8,
-        "scoredTotal": 8,
+        "scoredMachineCheckable": 7,
+        "scoredTotal": 7,
         "bulkPending": 0,
-        "offeredRepairOptions": 6,
-        "facultySpecificRepairOptions": 6,
+        "offeredRepairOptions": 5,
+        "facultySpecificRepairOptions": 5,
         "realDocxSamples": 0
       },
       "blockedReasons": [
@@ -4080,28 +4080,29 @@
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
-      "rules": "verified",
+      "rules": "bulk-pending",
       "repair": "faculty-specific",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "B",
-      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
+      "claim": "C",
+      "claimLabel": "ima službena pravila i automatski popravak, ali popravak još nije dokazan na dokumentu",
       "assetDetail": {
         "titlePage": "exact-official",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 9,
-        "scoredTotal": 9,
-        "bulkPending": 0,
+        "scoredMachineCheckable": 8,
+        "scoredTotal": 8,
+        "bulkPending": 8,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "nema dokaza na stvarnom studentskom radu"
+        "dio bodovanih pravila jos ceka pojedinacni ljudski audit",
+        "dokaz postoji, ali pravila jos nisu potpuno ljudski potvrdjena"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4159,8 +4160,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 7,
-        "scoredTotal": 7,
+        "scoredMachineCheckable": 6,
+        "scoredTotal": 6,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -4378,27 +4379,27 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "faculty-specific",
+      "repair": "universal-hygiene",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "B",
-      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 10,
-        "scoredTotal": 10,
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "nema dokaza na stvarnom studentskom radu"
+        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -4411,27 +4412,27 @@
       "programIds": [],
       "program": "missing",
       "rules": "verified",
-      "repair": "faculty-specific",
+      "repair": "universal-hygiene",
       "proof": "synthetic-pass",
       "proofSource": null,
       "assets": "generic",
-      "claim": "B",
-      "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
       "assetDetail": {
         "titlePage": "exact-derived",
         "citation": "generic",
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 10,
-        "scoredTotal": 10,
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
         "bulkPending": 0,
-        "offeredRepairOptions": 5,
-        "facultySpecificRepairOptions": 5,
+        "offeredRepairOptions": 4,
+        "facultySpecificRepairOptions": 0,
         "realDocxSamples": 0
       },
       "blockedReasons": [
-        "nema dokaza na stvarnom studentskom radu"
+        "ponudjen je samo popravak opce higijene, bez fakultetskog zahtjeva"
       ],
       "pdfProof": null,
       "pdfClaim": null,
@@ -17604,14 +17605,14 @@
       "unsupported": 2
     },
     "byRules": {
-      "verified": 474,
-      "bulk-pending": 14,
+      "verified": 473,
+      "bulk-pending": 15,
       "advisory-only": 17,
       "none": 27
     },
     "byRepair": {
-      "faculty-specific": 443,
-      "universal-hygiene": 21,
+      "faculty-specific": 441,
+      "universal-hygiene": 23,
       "manual-only": 68
     },
     "byProof": {
@@ -17655,9 +17656,9 @@
     },
     "byClaim": {
       "A": 40,
-      "B": 388,
-      "C": 15,
-      "D": 45,
+      "B": 385,
+      "C": 16,
+      "D": 47,
       "E": 44
     },
     "byPdfClaim": {
@@ -17671,7 +17672,7 @@
     "nationalClaimBlockers": [
       "510 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
       "2 evidentiranih programa nema nijedan profil: fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
-      "104 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
+      "107 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]
   }
 }

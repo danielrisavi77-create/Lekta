@@ -10,16 +10,16 @@
   },
   "counts": {
     "E": 38,
-    "D": 40,
-    "B": 380,
-    "C": 15,
+    "D": 42,
+    "B": 377,
+    "C": 16,
     "A": 34
   },
   "countsByRegistry": {
     "E": 38,
-    "D": 37,
-    "B": 380,
-    "C": 15,
+    "D": 39,
+    "B": 377,
+    "C": 16,
     "A": 34
   },
   "countsByLegalDepartment": {
@@ -233,7 +233,7 @@
     "ffri-germanistika-seminarski": "B",
     "ffri-germanistika-zavrsni": "B",
     "ffri-kroatistika-zavrsni": "B",
-    "ffri-kulturalni-diplomski": "B",
+    "ffri-kulturalni-diplomski": "C",
     "ffri-pedagogija-seminarski": "D",
     "ffri-povum-diplomski": "B",
     "ffri-povum-zavrsni": "B",
@@ -242,8 +242,8 @@
     "ffrz-bakalaureatski": "B",
     "ffrz-diplomski": "B",
     "ffrz-doktorski": "B",
-    "ffst-diplomski": "B",
-    "ffst-zavrsni": "B",
+    "ffst-diplomski": "D",
+    "ffst-zavrsni": "D",
     "ffzg-arheologija-graduate": "A",
     "ffzg-arheologija-seminarski": "B",
     "ffzg-doktorski": "B",

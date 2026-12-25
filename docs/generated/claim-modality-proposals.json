@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4127,
-  "units": 2821,
+  "rules": 4110,
+  "units": 2811,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -21396,42 +21396,6 @@
     {
       "sourceId": "ffri-germanistika-leitfaden-2018",
       "checkId": "margins",
-      "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-      "value": {
-        "top": 2,
-        "right": 3,
-        "bottom": 2,
-        "left": 3
-      },
-      "quote": "Der vorliegende Leitfaden ist für alle Studierenden und Lehrenden ab dem Zeitpunkt der Veröffentlichung ein verbindliches Dokument. [...] Die folgenden Angaben gelten verbindlich für Seminar-, Bachelor- und Master-Arbeiten. Papierformat: DIN A4 Schriftart: Times New Roman Schriftgröße: 12pt Schriftgröße Fußnoten: 10pt Seitenzahlen: rechts unten, 10pt Textausrichtung: Blocksatz Zeilenabstand: 1,5 S",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffri-germanistika-diplomski",
-        "ffri-germanistika-zavrsni"
-      ],
-      "ruleIds": [
-        "ffri-germanistika-diplomski--margins",
-        "ffri-germanistika-zavrsni--margins"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffri-germanistika-leitfaden-2018",
-      "checkId": "margins",
       "sourcePage": "PDF str. 20",
       "value": {
         "top": 2,
@@ -21653,37 +21617,6 @@
     },
     {
       "sourceId": "ffri-hjk-upute-zavrsni",
-      "checkId": "font-size",
-      "sourcePage": "Postava stranice",
-      "value": [
-        14
-      ],
-      "quote": "Postava stranice: sve margine 2,5 cm. Font za tijelo teksta: Times New Roman 14 pt (po potrebi i u dogovoru s mentorom moguca je uporaba i drugih fontova). Font za biljeske (fusnote): Times New Roman 10 pt. Prored: 1,5 i u tijelu teksta i u biljeskama. Poravnanje: obostrano. Obrojcavanje stranica: u podnozju stranice, desno (obrojcavanje stranica pocinje od prve stranice poglavlja Uvoda).",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffri-kroatistika-zavrsni"
-      ],
-      "ruleIds": [
-        "ffri-kroatistika-zavrsni--font-size"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffri-hjk-upute-zavrsni",
       "checkId": "footnote-size",
       "sourcePage": "Postava stranice",
       "value": [
@@ -21851,13 +21784,13 @@
       ]
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "font",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": [
         "Times New Roman"
       ],
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Font: Times New Roman",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21874,7 +21807,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -21882,13 +21815,13 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "font-size",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": [
         12
       ],
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Veličina: 12pt, za fusnote 10pt",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21917,13 +21850,13 @@
       ]
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "footnote-size",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": [
         10
       ],
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Veličina: 12pt, za fusnote 10pt",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21942,7 +21875,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -21950,11 +21883,11 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "justify",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": true,
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Poravnanje: obostrano",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21963,13 +21896,11 @@
         "ffri-kulturalni-diplomski--justify"
       ],
       "proposedModality": "directive",
-      "proposedScope": "footnote",
+      "proposedScope": "body",
       "modalityMarks": [
         "bare-indicative"
       ],
-      "namedScopes": [
-        "footnote"
-      ],
+      "namedScopes": [],
       "writtenModality": {
         "count": 1,
         "sources": [
@@ -21977,17 +21908,15 @@
         ]
       },
       "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'footnote', a os po naravi mjeri 'body'"
-      ]
+      "needsHuman": false,
+      "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "line-spacing",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": 1.5,
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Prored: 1,5",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -22004,7 +21933,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -22012,16 +21941,16 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "margins",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": {
         "top": 2.5,
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
       },
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Margine: 2,5 cm",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -22038,7 +21967,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -22046,11 +21975,11 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "paper-size",
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "value": true,
-      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
+      "quote": "Diplomski rad otisnut je na papiru A4 formata (210 x 297 mm)",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -22059,13 +21988,11 @@
         "ffri-kulturalni-diplomski--paper-size"
       ],
       "proposedModality": "directive",
-      "proposedScope": "footnote",
+      "proposedScope": "whole",
       "modalityMarks": [
         "bare-indicative"
       ],
-      "namedScopes": [
-        "footnote"
-      ],
+      "namedScopes": [],
       "writtenModality": {
         "count": 1,
         "sources": [
@@ -22073,44 +22000,13 @@
         ]
       },
       "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'footnote', a os po naravi mjeri 'whole'"
-      ]
-    },
-    {
-      "sourceId": "ffri-kulturalni-upute-2021",
-      "checkId": "reference-count",
-      "sourcePage": "str. 3, odjeljak 2. Diplomski rad",
-      "value": 40,
-      "quote": "Diplomski rad mora imati najmanje 60 kartica teksta i 40 referenci.",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffri-kulturalni-diplomski"
-      ],
-      "ruleIds": [
-        "ffri-kulturalni-diplomski--reference-count"
-      ],
-      "proposedModality": "obligation",
-      "proposedScope": "bibliography",
-      "modalityMarks": [
-        "obligation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2021",
+      "sourceId": "ffri-kulturalni-upute-2026",
       "checkId": "required-sections",
-      "sourcePage": "str. 4, odjeljak 2. Diplomski rad (formalni elementi i sadržajne cjeline)",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad (popis dijelova nastavlja se na str. 5)",
       "value": [
         "Naslovna stranica",
         "Unutarnja naslovna stranica",
@@ -22139,7 +22035,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -22535,38 +22431,6 @@
         "count": 1,
         "sources": [
           "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffri-povum-upute-diplomski",
-      "checkId": "page-count",
-      "sourcePage": "str. 14 dokumenta (snimka str. 2), odjeljak Izgled diplomskog rada, parametri OPU",
-      "value": {
-        "min": 50,
-        "max": 100
-      },
-      "quote": "OPU utvrđuje opseg i duljinu diplomskog rada s minimalno 50, a maksimalno 100 stranica teksta",
-      "ruleCount": 1,
-      "profileIds": [
-        "ffri-povum-diplomski"
-      ],
-      "ruleIds": [
-        "ffri-povum-diplomski--page-count"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
         ]
       },
       "resolved": true,
@@ -24587,196 +24451,6 @@
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
-    },
-    {
-      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
-      "checkId": "font",
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffst-diplomski",
-        "ffst-zavrsni"
-      ],
-      "ruleIds": [
-        "ffst-diplomski--font",
-        "ffst-zavrsni--font"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
-      "checkId": "font-size",
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "value": [
-        12
-      ],
-      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffst-diplomski",
-        "ffst-zavrsni"
-      ],
-      "ruleIds": [
-        "ffst-diplomski--font-size",
-        "ffst-zavrsni--font-size"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
-      "checkId": "justify",
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "value": true,
-      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffst-diplomski",
-        "ffst-zavrsni"
-      ],
-      "ruleIds": [
-        "ffst-diplomski--justify",
-        "ffst-zavrsni--justify"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
-      "checkId": "line-spacing",
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "value": 1.5,
-      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffst-diplomski",
-        "ffst-zavrsni"
-      ],
-      "ruleIds": [
-        "ffst-diplomski--line-spacing",
-        "ffst-zavrsni--line-spacing"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
-      "checkId": "page-numbers",
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "value": true,
-      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffst-diplomski",
-        "ffst-zavrsni"
-      ],
-      "ruleIds": [
-        "ffst-diplomski--page-numbers",
-        "ffst-zavrsni--page-numbers"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
-      "checkId": "paper-size",
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "value": true,
-      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
-      "ruleCount": 2,
-      "profileIds": [
-        "ffst-diplomski",
-        "ffst-zavrsni"
-      ],
-      "ruleIds": [
-        "ffst-diplomski--paper-size",
-        "ffst-zavrsni--paper-size"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 2,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
     },
     {
       "sourceId": "ffst-upute-pisanje-final-2025",

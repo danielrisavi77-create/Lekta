@@ -606,6 +606,7 @@
     "toc"
   ],
   "ffri-germanistika-diplomski": [
+    "margins",
     "toc",
     "page-numbers",
     "required-sections"
@@ -614,11 +615,13 @@
     "toc"
   ],
   "ffri-germanistika-zavrsni": [
+    "margins",
     "toc",
     "page-numbers",
     "required-sections"
   ],
   "ffri-kroatistika-zavrsni": [
+    "font-size",
     "toc",
     "required-sections"
   ],
@@ -665,12 +668,24 @@
     "toc"
   ],
   "ffst-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
-    "toc"
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
   ],
   "ffst-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
-    "toc"
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
   ],
   "ffzg-arheologija-graduate": [
     "justify",

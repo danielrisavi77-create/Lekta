@@ -30287,10 +30287,11 @@
       "Prored",
       "Obostrano poravnanje",
       "Format papira",
-      "Margine",
       "Stil citiranja (odsječke upute)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Margine: Leitfaden traži 3 cm lijevo i desno te 2 cm gore i dolje, a Pravilnik 2,5 cm. Ne utječe na ocjenu; provjeri s mentorom."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -30404,10 +30405,11 @@
       "Prored",
       "Obostrano poravnanje",
       "Format papira",
-      "Margine",
       "Stil citiranja (odsječke upute)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Margine: Leitfaden traži 3 cm lijevo i desno te 2 cm gore i dolje, a Pravilnik 2,5 cm. Ne utječe na ocjenu; provjeri s mentorom."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -30761,9 +30763,7 @@
       "recommendedCitation": "chicago-notes",
       "footnoteSize": [
         10
-      ],
-      "pageMin": 50,
-      "pageMax": 100
+      ]
     },
     "facts": [],
     "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: fusnote/podrubne bilješke, numerički slijed (odsječke Upute). Odsjecke upute citane izravno.",
@@ -30795,7 +30795,9 @@
       "Margine",
       "Stil citiranja (odsječke upute)"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Opseg: starije Upute Odsjeka traže 50 do 100 stranica, a Pravilnik iz 2026. u pravilu 30 do 60. Ne utječe na ocjenu."
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -30859,7 +30861,7 @@
     ],
     "status": "partial",
     "profileLabel": "FFRI Kulturalni studiji, diplomski rad",
-    "verifiedAt": "2026-07-04",
+    "verifiedAt": "2026-12-25",
     "documentDate": null,
     "rules": {
       "font": [
@@ -30881,7 +30883,6 @@
       "footnoteSize": [
         10
       ],
-      "minReferences": 40,
       "requiredSections": [
         {
           "key": "Naslovna stranica",
@@ -30949,11 +30950,11 @@
       ]
     },
     "facts": [],
-    "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: iskljucivo unutartekstne citatnice, prezime-godina (Upute 2021). Odsjecke upute citane izravno.",
+    "note": "Fakultetska tipografija (FFRI Pravilnik 2023: Times New Roman 12, prored 1,5, margine 2,5 cm, obostrano) uz odsjecki citatni stil: iskljucivo unutartekstne citatnice, prezime-godina (Upute, veljača 2026.). Odsjecke upute citane izravno.",
     "sources": [
       {
-        "title": "Upute za izradu diplomskoga rada (Odsjek za kulturalne studije FFRI, 2021)",
-        "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+        "title": "Upute za izradu i prijavu diplomskoga rada (Odsjek za kulturalne studije FFRI, veljača 2026.)",
+        "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
       },
       {
         "title": "Pravilnik o diplomskom radu (FFRI, 2023)",
@@ -30961,7 +30962,7 @@
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu diplomskoga rada (Odsjek za kulturalne studije FFRI, 2021)",
+      "Upute za izradu i prijavu diplomskoga rada (Odsjek za kulturalne studije FFRI, veljača 2026.)",
       "Pravilnik o diplomskom radu (FFRI, 2023)"
     ],
     "ruleAuthority": "official-program-guidelines",
@@ -31367,7 +31368,7 @@
       "keywordMax": 5
     },
     "facts": [],
-    "note": "Filozofski fakultet u Splitu u javnim službenim izvorima NE propisuje strojno-provjerljivo oblikovanje: font, margine i prored delegirani su na predložak (Upute ga cak ne linkaju), a opseg 'Pravilnikom nije propisan'. Prikazana format-pravila su OPĆI hrvatski akademski baseline, NISU fakultetski propis; koristi službeni predložak. Citatni stil je CUSTOM: Pravilnik 2024 (Čl.9) nudi više stilova (APA, MLA, Chicago, Harvard 'ovisno o polju'), Upute izbor prepustaju mentoru.",
+    "note": "Filozofski fakultet u Splitu u javnim službenim izvorima NE propisuje strojno-provjerljivo oblikovanje: predložak izričito kaže da vrsta fonta, veličina i ostalo oblikovanje nisu propisani i sam je tek preporuka, a opseg 'Pravilnikom nije propisan'. Vrijednosti iz predloška zato su preporuka bez bodovanja. Citatni stil je CUSTOM: Pravilnik 2024 (Čl.9) nudi više stilova (APA, MLA, Chicago, Harvard 'ovisno o polju'), Upute izbor prepustaju mentoru.",
     "sources": [
       {
         "title": "Pravilnik o završnom i diplomskom radu (Filozofski fakultet u Splitu, 2024)",
@@ -31389,11 +31390,10 @@
     "ruleAuthority": "generic",
     "normativeScope": [],
     "advisoryScope": [
-      "Format papira (opći hrvatski akademski baseline, nije fakultetski propis)",
+      "Predložak preporučuje Times New Roman 12, prored 1,5 i obostrano poravnanje. Fakultet kaže da oblikovanje nije propisano, pa ne utječe na ocjenu.",
+      "Format papira",
       "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
+      "Numeracija stranica"
     ],
     "fieldValidation": {
       "status": "field-sampled",
@@ -31557,7 +31557,7 @@
       "keywordMax": 5
     },
     "facts": [],
-    "note": "Filozofski fakultet u Splitu u javnim službenim izvorima NE propisuje strojno-provjerljivo oblikovanje: font, margine i prored delegirani su na predložak (Upute ga cak ne linkaju), a opseg 'Pravilnikom nije propisan'. Prikazana format-pravila su OPĆI hrvatski akademski baseline, NISU fakultetski propis; koristi službeni predložak. Citatni stil je CUSTOM: Pravilnik 2024 (Čl.9) nudi više stilova (APA, MLA, Chicago, Harvard 'ovisno o polju'), Upute izbor prepustaju mentoru.",
+    "note": "Filozofski fakultet u Splitu u javnim službenim izvorima NE propisuje strojno-provjerljivo oblikovanje: predložak izričito kaže da vrsta fonta, veličina i ostalo oblikovanje nisu propisani i sam je tek preporuka, a opseg 'Pravilnikom nije propisan'. Vrijednosti iz predloška zato su preporuka bez bodovanja. Citatni stil je CUSTOM: Pravilnik 2024 (Čl.9) nudi više stilova (APA, MLA, Chicago, Harvard 'ovisno o polju'), Upute izbor prepustaju mentoru.",
     "sources": [
       {
         "title": "Pravilnik o završnom i diplomskom radu (Filozofski fakultet u Splitu, 2024)",
@@ -31579,11 +31579,10 @@
     "ruleAuthority": "generic",
     "normativeScope": [],
     "advisoryScope": [
-      "Format papira (opći hrvatski akademski baseline, nije fakultetski propis)",
+      "Predložak preporučuje Times New Roman 12, prored 1,5 i obostrano poravnanje. Fakultet kaže da oblikovanje nije propisano, pa ne utječe na ocjenu.",
+      "Format papira",
       "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
+      "Numeracija stranica"
     ],
     "fieldValidation": {
       "status": "field-sampled",
@@ -50122,13 +50121,13 @@
       "Format papira",
       "Margine",
       "Vrsta slova",
-      "Velicina slova",
       "Obostrano poravnanje",
       "Prored",
       "Numeracija stranica"
     ],
     "advisoryScope": [
-      "Odstupanje od fonta/velicine po dogovoru s mentorom (izricito dopusteno u izvoru)"
+      "Odstupanje od fonta/velicine po dogovoru s mentorom (izricito dopusteno u izvoru)",
+      "Veličina slova: Upute Odsjeka traže 14 pt, a Pravilnik iz 2026. 12 pt. Ne utječe na ocjenu; provjeri s mentorom."
     ]
   },
   {

@@ -178,25 +178,7 @@
       "offeredOptionCount": 6
     },
     {
-      "profileId": "ffri-germanistika-diplomski",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
-      "offeredOptionCount": 6
-    },
-    {
       "profileId": "ffri-germanistika-seminarski",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
-      "offeredOptionCount": 6
-    },
-    {
-      "profileId": "ffri-germanistika-zavrsni",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
-      "offeredOptionCount": 6
-    },
-    {
-      "profileId": "ffri-kroatistika-zavrsni",
       "unitId": "ffri",
       "facultyLabel": "Filozofski fakultet u Rijeci",
       "offeredOptionCount": 6
@@ -850,6 +832,24 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "ffri-germanistika-diplomski",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "ffri-germanistika-zavrsni",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "ffri-kroatistika-zavrsni",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "ffri-povum-diplomski",
       "unitId": "ffri",
       "facultyLabel": "Filozofski fakultet u Rijeci",
@@ -877,18 +877,6 @@
       "profileId": "ffrz-diplomski",
       "unitId": "ffrz",
       "facultyLabel": "Fakultet filozofije i religijskih znanosti",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "ffst-diplomski",
-      "unitId": "ffst",
-      "facultyLabel": "Filozofski fakultet u Splitu",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "ffst-zavrsni",
-      "unitId": "ffst",
-      "facultyLabel": "Filozofski fakultet u Splitu",
       "offeredOptionCount": 5
     },
     {
@@ -1855,6 +1843,18 @@
       "profileId": "ffrz-doktorski",
       "unitId": "ffrz",
       "facultyLabel": "Fakultet filozofije i religijskih znanosti",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffst-diplomski",
+      "unitId": "ffst",
+      "facultyLabel": "Filozofski fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffst-zavrsni",
+      "unitId": "ffst",
+      "facultyLabel": "Filozofski fakultet u Splitu",
       "offeredOptionCount": 4
     },
     {

@@ -13208,27 +13208,6 @@
         "lastVerified": "2026-07-28"
       },
       {
-        "ruleId": "ffri-germanistika-diplomski--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
-        "scope": "profil",
-        "target": "2 / 3 / 2 / 3 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "right": 3,
-          "bottom": 2,
-          "left": 3
-        },
-        "source": {
-          "id": "ffri-germanistika-leitfaden-2018",
-          "title": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf"
-        },
-        "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
         "ruleId": "ffri-germanistika-diplomski--paper-size",
         "fixerId": "paper-size-fixer",
         "label": "Format papira A4",
@@ -13518,27 +13497,6 @@
         "lastVerified": "2026-07-28"
       },
       {
-        "ruleId": "ffri-germanistika-zavrsni--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
-        "scope": "profil",
-        "target": "2 / 3 / 2 / 3 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "right": 3,
-          "bottom": 2,
-          "left": 3
-        },
-        "source": {
-          "id": "ffri-germanistika-leitfaden-2018",
-          "title": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf"
-        },
-        "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
         "ruleId": "ffri-germanistika-zavrsni--paper-size",
         "fixerId": "paper-size-fixer",
         "label": "Format papira A4",
@@ -13626,24 +13584,6 @@
         "target": "Times New Roman",
         "params": {
           "fontName": "Times New Roman"
-        },
-        "source": {
-          "id": "ffri-hjk-upute-zavrsni",
-          "title": "Upute za izradu završnoga rada (Odsjek za kroatistiku, FFRI)",
-          "url": "https://ffri.uniri.hr/wp-content/uploads/2022/09/HJK-Upute_za_izradu_zavrsnoga_rada.doc"
-        },
-        "sourcePage": "Postava stranice",
-        "authority": "program-page",
-        "lastVerified": "2026-08-01"
-      },
-      {
-        "ruleId": "ffri-kroatistika-zavrsni--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (tijelo, 14pt - odstupa od opce FFRI vrijednosti)",
-        "scope": "profil",
-        "target": "14 pt",
-        "params": {
-          "fontSizePt": 14
         },
         "source": {
           "id": "ffri-hjk-upute-zavrsni",
@@ -13783,13 +13723,13 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--font-size",
@@ -13801,13 +13741,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--line-spacing",
@@ -13819,13 +13759,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--margins",
@@ -13840,13 +13780,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--paper-size",
@@ -13859,13 +13799,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--justify",
@@ -13877,13 +13817,13 @@
           "val": "both"
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "footnote-typography-universal",
@@ -14882,14 +14822,15 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-diplomski--font-size",
@@ -14900,14 +14841,15 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-diplomski--line-spacing",
@@ -14918,33 +14860,15 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "ffst-diplomski--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format papira A4",
-        "scope": "profil",
-        "target": "21 x 29,7 cm",
-        "params": {
-          "w": 21,
-          "h": 29.7
-        },
-        "source": {
-          "id": "ffst-predlozak-zavrsnoga-diplomskoga",
-          "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
-          "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
-        },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-diplomski--justify",
@@ -14955,14 +14879,15 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -15005,14 +14930,15 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-zavrsni--font-size",
@@ -15023,14 +14949,15 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-zavrsni--line-spacing",
@@ -15041,33 +14968,15 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "ffst-zavrsni--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format papira A4",
-        "scope": "profil",
-        "target": "21 x 29,7 cm",
-        "params": {
-          "w": 21,
-          "h": 29.7
-        },
-        "source": {
-          "id": "ffst-predlozak-zavrsnoga-diplomskoga",
-          "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
-          "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
-        },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-zavrsni--justify",
@@ -15078,14 +14987,15 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",

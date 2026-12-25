@@ -3249,7 +3249,20 @@
     "snapshotHash": "5497e20bc8b063fce733ab100671956ea835898eaa8dd38ca43c2f1e9a9ca4dd",
     "validityClass": "stable",
     "lastChecked": "2026-07-28",
-    "note": "Uskladjeno s Pravilnikom o diplomskom radu 2021: \"Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom\": A4, margine 2,5cm sve strane, TNR 12pt/10pt fusnote, prored 1,5, obostrano. CIST potpuni nalaz, sve potvrdjeno."
+    "note": "ZAMIJENJENO izdanjem iz veljače 2026. (ffri-kulturalni-upute-2026). Uskladjeno s Pravilnikom o diplomskom radu 2021: \"Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom\": A4, margine 2,5cm sve strane, TNR 12pt/10pt fusnote, prored 1,5, obostrano. CIST potpuni nalaz, sve potvrdjeno."
+  },
+  {
+    "id": "ffri-kulturalni-upute-2026",
+    "kind": "guidelines",
+    "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+    "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf",
+    "publisher": "Filozofski fakultet Sveučilišta u Rijeci, Odsjek za kulturalne studije",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/ffri/ffri-kulturalni-upute-2026.pdf",
+    "snapshotHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Zamjenjuje ffri-kulturalni-upute-2021; povezano sa stranice Odsjeka. Dokument kaže da je usklađen s Pravilnikom o diplomskom radu iz 2026. Oblikovanje i popis dijelova rada nepromijenjeni su. Uvjet od najmanje 40 referenci iz izdanja 2021. više se ne pojavljuje; ostaje opseg od najmanje 60 kartica teksta."
   },
   {
     "id": "ffos-psihologija-zavrsni-2014",

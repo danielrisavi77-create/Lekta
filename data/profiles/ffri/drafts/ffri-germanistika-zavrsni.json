@@ -79,9 +79,7 @@
     },
     {
       "ruleId": "ffri-germanistika-zavrsni--margins",
-      "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
       "checkId": "margins",
       "value": {
         "top": 2,
@@ -90,21 +88,16 @@
         "left": 3
       },
       "category": "format",
-      "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
+      "label": "Margine (Leitfaden 3/2 cm, Pravilnik 2,5 cm)",
       "machineCheckable": true,
       "authority": "binding",
       "sourceId": "ffri-germanistika-leitfaden-2018",
       "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
       "quote": "Der vorliegende Leitfaden ist für alle Studierenden und Lehrenden ab dem Zeitpunkt der Veröffentlichung ein verbindliches Dokument. [...] Die folgenden Angaben gelten verbindlich für Seminar-, Bachelor- und Master-Arbeiten. Papierformat: DIN A4 Schriftart: Times New Roman Schriftgröße: 12pt Schriftgröße Fußnoten: 10pt Seitenzahlen: rechts unten, 10pt Textausrichtung: Blocksatz Zeilenabstand: 1,5 Seitenränder rechts und links: 3 cm Seitenränder oben und unten: 2 cm",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "lastVerified": "2026-07-28",
-      "confirmedVia": "ai-1pass-batch",
+      "status": "advisory",
+      "scored": false,
       "verifiedHash": "ed6e125afc5e09361c02188e6cf923a27314db94e7c96b6b788d09ef85a8abb8",
-      "autoFixable": true,
-      "fixerId": "margins-fixer"
+      "note": "Savjet: dva važeća službena dokumenta si proturječe, a fakultet oba objavljuje. Leitfaden iz 2018. traži 3 cm lijevo i desno te 2 cm gore i dolje; Pravilnik o završnom radu na snazi od 6. 2. 2026., čl. 8. st. 2. (ffri-pravilnik-zavrsni-2026) kaže \"Oblikovanje teksta mora biti kako slijedi\" i navodi \"Margine: 2,5 cm\". Bodovanje jedne vrijednosti kaznilo bi rad napisan po drugom dokumentu. Presuda čeka vlasnika."
     },
     {
       "ruleId": "ffri-germanistika-zavrsni--paper-size",
