@@ -264,7 +264,7 @@ describe('redoslijed provjere u izvoru', () => {
   };
   it.each([
     ['prilozi prekinutog rada ne prepisuju priloge novoga', APP, ['async function runAnalysis(', 'docxCoreMetadata(docxFile)', 'if(token!==_analyzeToken||selectedDocx!==docxFile)return;', 'currentPdfAudit=pdfAudit;']],
-    ['profil se cita za rad na koji je kliknuto', APP, ['async function runAnalysis(', 'await ensureRulesForCurrentSelection(', 'if(selectedDocx!==trazen)return;', 'buildAnalysisSettings(']],
+    ['profil se cita za rad na koji je kliknuto', APP, ['async function runAnalysis(', 'await ensureRulesForCurrentSelection(', 'if(selectedDocx!==trazen||token!==_analyzeToken)return;', 'buildAnalysisSettings(']],
     ['otkljucan izvjestaj ostaje uz svoj rezultat', APP, ['async function handleUnlockReport(', 'const r=currentResult,file=resultFile;', 'await unlockReportRequest(r,', 'r.fullReport=out.report;', "if(r===currentResult&&$('#progressView').classList.contains('hidden')){renderResult(r);"]],
     ['maknuti rad se ne salje na popravak', APP, ['function renderServerRepairPanel(', 'await file.arrayBuffer()', 'if(poslan.result!==currentResult||selectedDocx!==poslan.file)return;', 'binding.controller.start()']],
     ['popravljeni rad se provjerava profilom svojeg izvjestaja', APP, ['function renderServerRepairPanel(', 'const analyzed=analyzedProfile;', 'analyzeDocxOffThread(f,analyzed,r.settings']],
