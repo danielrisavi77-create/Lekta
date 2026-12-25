@@ -39,7 +39,7 @@ async function pokreniStranicu(): Promise<void> {
   const izvorna = klijent.analyzeDocxOffThread;
   vi.spyOn(klijent, 'analyzeDocxOffThread').mockImplementation(async (...a) => { const r = await izvorna(...a); rezultati.push(r as never); return r; });
   const sken = await import('../src/ui/progress-scan');
-  vi.spyOn(sken, 'revealLiveAnalysis').mockImplementation(async (r) => { otkriveno.push(String((r as { file?: { name?: string } }).file?.name)); });
+  vi.spyOn(sken, 'finishLiveAnalysis').mockImplementation((r) => { otkriveno.push(String((r as { file?: { name?: string } }).file?.name)); });
   ubaciStranicu();
   const { initAnalyzerApp } = await import('../src/ui/app');
   initAnalyzerApp(document);

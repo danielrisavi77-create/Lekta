@@ -39,7 +39,7 @@ async function measure({
   }] : []);
   const result = await analyze(file, profile, {
     profileId: id, workType, citationStyle, strictness: 'standard', language: 'hr', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   const pick = (key: string) => result.checks.find((c: Check) => c.id === key);
   return { line: pick('format.spacing.body'), align: pick('format.justify.body'), notes: result.details.measurements.footnotes };
 }

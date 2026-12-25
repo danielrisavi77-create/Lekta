@@ -108,7 +108,7 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
     const settings = { profileId: def?.id ?? null, workType, citationStyle, language, strictness: 'standard', methodology: 'auto', selectionIds: { unit: unitId, workType, program } };
     const profile: any = { ...composeAnalysisProfile({ definition: def, family: unit.family, unitId, workType, citationStyle }), definitionId: def?.id ?? null, unitId, selection: { workType, unit: unitId, program } };
     const analiza = async (bytes: Uint8Array): Promise<any> => attachHeadingStructure(
-      await analyzeDocx(new File([bytes as Uint8Array<ArrayBuffer>], 'rad.docx'), structuredClone(profile), settings, () => {}, { skipFinalDelay: true }), profile.headingRules || {});
+      await analyzeDocx(new File([bytes as Uint8Array<ArrayBuffer>], 'rad.docx'), structuredClone(profile), settings, () => {}), profile.headingRules || {});
     for (const oblik of OBLICI) {
       const datoteka = join(radovi, `${oblik}__${language === 'en' ? 'graduate__en' : `${workType}__hr`}.docx`);
       if (!existsSync(datoteka)) continue;

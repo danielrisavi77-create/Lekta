@@ -20,7 +20,7 @@ async function analyzeDate(parts: string[], profileId: string, citationStyle?: s
   const doc = buildDocxFile({ paragraphs: [
     heading('Uvod'), ...body(80), heading('Literatura'), ...parts.map(p => line(p)),
   ] });
-  const result = await analyzeDocx(doc, profile, settings, () => {}, { skipFinalDelay: true });
+  const result = await analyzeDocx(doc, profile, settings, () => {});
   const matches = (result.checks as Check[]).filter(x => x.id === 'reference.access-date');
   expect(matches).toHaveLength(1);
   const refs = result.details.references as { raw: string; p: number }[];

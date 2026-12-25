@@ -61,7 +61,7 @@ import { decideFinding, documentKey, pruneFindingDecisions, restoreFindingDecisi
 import { buildFindingViewModels, findingCardHtml, topFindings, type FindingSessionState, type FindingViewModel } from './finding-view-model';
 import { pluralHr } from './results/plural-hr';
 import { beginResultRender, settleResultRenderAfter } from './result-ready-signal';
-import { renderProgressScan, startLiveAnalysis, revealLiveAnalysis } from './progress-scan';
+import { renderProgressScan, startLiveAnalysis, finishLiveAnalysis } from './progress-scan';
 import { OPCA_PROVJERA, bezSluzbenihPravila, natpisBezOcjene, metaBezOcjene, natpisStatusa, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa, profilIzOdabira, razlogBezOcjene, sluzbenaOcjena } from './official-score';
 import { programNote } from '../profiles/program-notes';
 import type { ResultsCockpitAction } from './results/results-cockpit';
@@ -894,7 +894,7 @@ async function presentResult(result: any,ulaz: any,token: number,live: boolean){
 // marginama, a upravo on govori da CIJELI izvjestaj nije reprezentativan (ako dokument nije
 // rad, odstupanje fonta je sum). Ne oduzima bodove (nije check). Uvjet je uzak (postRunSuspicion:
 // <1000 rijeci I nula naslova u Word stilovima) pa je lazna uzbuna na stvarnom radu neizgledna.
- if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}if(live&&token===_analyzeToken&&selectedDocx===docxFile)await revealLiveAnalysis(result);const otkljucan=await RP.takeUnlockedReport(result,docxFile);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');withViewTransition(()=>{renderResult(currentResult);keepFocus('resultView',runtimeDocument())});if(otkljucan)toast(otkljucan);saveAnalysisHistory(currentResult)}
+ if(_gw){result.issues=result.issues||[];result.issues.unshift(issue('error','structure','Dokument ne izgleda kao završni ili diplomski rad',`${_gw} Provjeri je li učitana prava datoteka; rezultat provjere za ovakav dokument nije reprezentativan.`,'Cijeli dokument'))}}if(live&&token===_analyzeToken&&selectedDocx===docxFile)finishLiveAnalysis(result);const otkljucan=await RP.takeUnlockedReport(result,docxFile);if(token!==_analyzeToken||selectedDocx!==docxFile)return;currentResult=result;resultFile=docxFile;analyzedProfile=p;restoreFindingDecisions(findingStates,result);emitAnalyzerResultReady({file:docxFile,result});void trackEvent('analysis_completed',{profileStatus:p.statusKey||'generic',workType:settings.workType||'',issueCount:result.issues?.length||0});emitAnalysisOpportunitySignals(trackEvent,result,p.statusKey||'generic');renderResult(currentResult);keepFocus('resultView',runtimeDocument());if(otkljucan)toast(otkljucan);saveAnalysisHistory(currentResult)}
 // Ponovni pokusaj nakon pada dohvata. Rezultat vrijedi samo za profil po kojem je izracunat, pa se uz
 // promijenjen odabir rad analizira ponovno.
 function ponoviPrikaz(result: any,ulaz: any,token: number){
@@ -1355,7 +1355,7 @@ function celebrateReady(r: any){
     if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
     if(!document.createElement('canvas').getContext('2d'))return;
     import('canvas-confetti').then(mod=>{
-      const confetti=mod.default||mod;const colors=['#33407e','#4b50a4','#1a7a54','#c9a227'];
+      const confetti=(mod.default||mod).create(undefined,{resize:true}),colors=['#33407e','#4b50a4','#1a7a54','#c9a227'];
       confetti({particleCount:70,spread:64,startVelocity:42,origin:{y:.32},colors,scalar:.9,ticks:160,disableForReducedMotion:true});
       setTimeout(()=>confetti({particleCount:40,spread:82,startVelocity:30,origin:{y:.28},colors,scalar:.8,ticks:150,disableForReducedMotion:true}),150);
     }).catch(()=>{});
@@ -1908,7 +1908,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     const recheck=addHtml('<p class="muted">Provjeravam popravljeni dokument…</p>');
     let repaired: RepairedReport|null=null;
     await Promise.allSettled([_glavna,_spec.promise]); // ne prekidaj analizu koju korisnik ceka
-    try{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzed,r.settings,()=>{},{skipFinalDelay:true});
+    try{const f=new File([out.docxBytes as Uint8Array<ArrayBuffer>],out.fileName,{type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzed,r.settings,()=>{});
      if(res)repaired={file:f,result:res};
      if(res&&res.score!=null&&r.score!=null){
       const d=res.score-r.score,ocjenjuje=ocjenaRezultata(r)!=null;

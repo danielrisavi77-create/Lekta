@@ -23,7 +23,9 @@ declare module 'canvas-confetti' {
   type ConfettiFn = (options?: ConfettiOptions) => Promise<null> | null;
   const confetti: ConfettiFn & {
     reset(): void;
-    create(canvas: HTMLCanvasElement, options?: { resize?: boolean; useWorker?: boolean }): ConfettiFn;
+    // Bez platna i bez `useWorker` crta na glavnoj niti: zadani `confetti()` dize radnika iz `blob:`,
+    // sto CSP (`script-src`) odbija, pa se animacija nikad ne nacrta.
+    create(canvas: HTMLCanvasElement | undefined, options?: { resize?: boolean; useWorker?: boolean }): ConfettiFn;
   };
   export default confetti;
   export type { ConfettiOptions };
