@@ -406,8 +406,8 @@ describe('Z7 intake.css: nijedna nova obitelj, nijedan obojeni rub', () => {
     // BASELINE: nemutiran list je cist u svim blokovima.
     expect(pecatBlokovi(CSS).some((b) => b.includes('position:absolute'))).toBe(false);
     const mutiran = CSS.replace(
-      '.intake-pecat{margin:12px 0 18px}',
-      '.intake-pecat{margin:12px 0 18px;position:absolute;top:44px;right:0}',
+      '.intake-pecat{margin:0 0 30px}',
+      '.intake-pecat{margin:0 0 30px;position:absolute;top:44px;right:0}',
     );
     expect(mutiran, 'podmetanje se nije primilo; provjeri oznaku').not.toBe(CSS);
     expect(pecatBlokovi(mutiran).some((b) => b.includes('position:absolute')), 'gard ne vidi drugi blok')

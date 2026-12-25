@@ -520,7 +520,8 @@
      od pecata plus teksta ispod njega, pa bi prekrio necije slovo. U toku mu raspored rezervira
      vlastiti redak: na 375px sadrzaj papira mjeri ~291px, a pecat ~136px, dakle stane bez sudara.
      Smanjuje se samo razmak, jer je na uskom ekranu svaki redak skuplji. */
-  .intake-pecat{margin:12px 0 18px}
+  /* Zig je nakosen, pa mu lijevi kut visi ispod okvira: razmak je sav ispod, da ne dotakne kicker. */
+  .intake-pecat{margin:0 0 30px}
 }
 @media (prefers-reduced-motion:reduce){
   .intake-paper,.intake-cta{transition:none}
