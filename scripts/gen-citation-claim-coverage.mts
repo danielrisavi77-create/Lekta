@@ -35,17 +35,18 @@ interface DraftEntry {
 }
 
 /**
- * Imenovani stilovi i korijen po kojem se ime prepoznaje u citatu. `custom` i `none` nisu ovdje:
+ * Imenovani stilovi i korijeni po kojima se ime prepoznaje u citatu. `custom` i `none` nisu ovdje:
  * oni po definiciji ne imenuju stil, pa se od njihova citata to ni ne trazi.
  */
-const NAMED_STYLE_ROOT: Record<string, string> = {
-  ieee: 'ieee',
-  vancouver: 'vancouver',
-  apa7: 'apa',
-  harvard: 'harvard',
-  'chicago-notes': 'chicago',
-  'chicago-author': 'chicago',
-  mla9: 'mla',
+const NAMED_STYLE_ROOT: Record<string, string[]> = {
+  ieee: ['ieee'],
+  // Izvori pisu i hrvatski oblik ("vankuverskim stilom").
+  vancouver: ['vancouver', 'vankuver'],
+  apa7: ['apa'],
+  harvard: ['harvard'],
+  'chicago-notes': ['chicago'],
+  'chicago-author': ['chicago'],
+  mla9: ['mla'],
 };
 
 /**
@@ -83,6 +84,8 @@ function citationClaims(): Record<string, DraftEntry[]> {
     if (!Array.isArray(entries)) continue;
     for (const entry of entries as DraftEntry[]) {
       if (entry.checkId !== 'citation-style') continue;
+      // Neprovjeren nacrt i povucen zapis nisu tvrdnja, pa ne smiju ni potvrditi ni osporiti token.
+      if (entry.status === 'draft' || entry.status === 'retired') continue;
       (out[profileId] ??= []).push(entry);
     }
   }
@@ -110,9 +113,10 @@ const rows = registry
      * odredbe. Izmjereno na dan uvodjenja: 33 takve tvrdnje, od cega 14 sa statusom `verified`.
      */
     const unnamed = entries.some((e) => {
-      const root = NAMED_STYLE_ROOT[String(e.value)];
-      if (!root) return false;
-      return !String(e.quote ?? '').toLowerCase().includes(root);
+      const roots = NAMED_STYLE_ROOT[String(e.value)];
+      if (!roots) return false;
+      const quote = String(e.quote ?? '').toLowerCase();
+      return !roots.some((r) => quote.includes(r));
     });
     return {
       profileId: p.id,
