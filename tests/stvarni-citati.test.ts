@@ -22,7 +22,7 @@ async function analiza(tekst: string[], literatura: string[]) {
   const profile = buildComposedProfile(c);
   const settings = { profileId: c.profileId, workType: c.workType, citationStyle: profile.recommendedCitation, language: 'hr', strictness: 'standard', methodology: 'auto', selectionIds: {} };
   const file = buildDocxFile({ paragraphs: [heading('Uvod'), ...body(80), ...tekst.map((t) => line(t)), heading('Literatura'), ...literatura.map((t) => line(t))] });
-  const result: any = await analyzeDocx(file, profile, settings, () => {}, { skipFinalDelay: true });
+  const result: any = await analyzeDocx(file, profile, settings, () => {});
   return (id: string) => (result.checks as Check[]).find((x) => x.id === id)!;
 }
 

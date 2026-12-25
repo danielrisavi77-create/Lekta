@@ -15,10 +15,10 @@ const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise
     ['   if(poslan.result!==currentResult||selectedDocx!==poslan.file)return; // rad je u medjuvremenu maknut: ne salje se\n', ''],
     'maknuti rad je poslan na popravak'],
   ['serverski popravak se provjerava profilom svojeg izvjestaja', provjeraServerskogPopravka,
-    ['analyzeDocxOffThread(f,analyzed,r.settings,()=>{},{skipFinalDelay:true})', 'analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{},{skipFinalDelay:true})'],
+    ['type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzed,r.settings', 'type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzedProfile,r.settings'],
     'popravljeni rad provjeren tudjim profilom'],
   ['lokalni popravak se provjerava profilom svojeg izvjestaja', provjeraLokalnogPopravka,
-    ['analyzeDocxOffThread(f,analyzed,r.settings,()=>{});', 'analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{});'],
+    ['analyzeDocxOffThread(f,analyzed,r.settings,()=>{});return res?', 'analyzeDocxOffThread(f,analyzedProfile,r.settings,()=>{});return res?'],
     'lokalni popravak provjeren tudjim profilom'],
 ];
 

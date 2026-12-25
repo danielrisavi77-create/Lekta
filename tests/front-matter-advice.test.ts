@@ -19,7 +19,7 @@ async function advice(id: string) {
   const result = await analyzeDocx(buildDocxFile(EMPTY, 'rad.docx'), profile, {
     profileId: id, workType, language: 'hr', citationStyle: profile.recommendedCitation || 'fpzg',
     strictness: 'standard', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   const text = (check: string): string | undefined => (result.checks as Check[]).find((c) => c.id === check)?.issue?.detail;
   return { profile, abstract: text('structure.abstract'), keywords: text('structure.keywords') };
 }
