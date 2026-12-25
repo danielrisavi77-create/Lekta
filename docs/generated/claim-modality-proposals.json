@@ -5184,7 +5184,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -5620,7 +5620,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -8638,7 +8638,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -9160,7 +9160,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -37019,7 +37019,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -42231,7 +42231,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -81204,7 +81204,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -93861,7 +93861,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -96062,7 +96062,7 @@
       "writtenModality": {
         "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
