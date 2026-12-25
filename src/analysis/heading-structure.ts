@@ -161,11 +161,13 @@ const BIB_SIGNAL = /(?:doi\s*:|https?:\/\/|\bpp?\.\s*\d|\b\d{4}\s*[;:]\s*\d|\(\d
  * Izmjereno 2026-08-23 na stvarnom radu (`corpus-0221`): jedini predodabrani kandidat bio je
  * p12 "ZAVRSNI RAD". Isto vrijedi za oznake uloga ("Student:", "Mentor:") i za "Akademska godina".
  *
+ * "ZADATAK ZAVRSNOG RADA" je obrazac iza naslovnice (stvarni radovi, 2026-12-25).
+ *
  * Uvjet je poklapanje CIJELOG odlomka, pa naslov poglavlja koji tu rijec samo sadrzi
  * ("Diplomski rad kao zanr") ostaje kandidat.
  */
 const TITLE_PAGE_LABEL =
-  /^(?:(?:zavrsn\w*|diplomsk\w*|seminarsk\w*|doktorsk\w*|specijalistick\w*|magistarsk\w*|strucn\w*)\s+rad\w*|disertacij\w*|student\w*|mentor\w*|komentor\w*|kandidat\w*|akademska\s+godina|jmbag|oib)\s*:?\s*$/;
+  /^(?:(?:zavrsn\w*|diplomsk\w*|seminarsk\w*|doktorsk\w*|specijalistick\w*|magistarsk\w*|strucn\w*)\s+rad\w*|zadatak\s+(?:zavrsn\w*|diplomsk\w*)\s+rada|disertacij\w*|student\w*|mentor\w*|komentor\w*|kandidat\w*|akademska\s+godina|jmbag|oib)\s*:?\s*$/;
 
 /** Presavij dijakritiku; `d` se ne rastavlja NFD-om pa ide izricito. */
 function foldDiacritics(text: string): string {

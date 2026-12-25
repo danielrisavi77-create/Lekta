@@ -11,15 +11,15 @@
   "counts": {
     "E": 38,
     "D": 40,
-    "B": 386,
-    "C": 9,
+    "B": 385,
+    "C": 10,
     "A": 34
   },
   "countsByRegistry": {
     "E": 38,
     "D": 37,
-    "B": 386,
-    "C": 9,
+    "B": 385,
+    "C": 10,
     "A": 34
   },
   "countsByLegalDepartment": {
@@ -406,7 +406,7 @@
     "ozs-zavrsni": "B",
     "par-diplomski": "D",
     "par-zavrsni": "D",
-    "pbf-diplomski": "B",
+    "pbf-diplomski": "C",
     "pbf-doktorski": "B",
     "pfri-diplomski": "B",
     "pfri-doktorski": "B",

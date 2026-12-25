@@ -11680,13 +11680,13 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "pbf-upute-diplomski-2018"
+        "pbf-predlozak-diplomski-2026"
       ],
-      "sourceUrl": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf",
-      "sourceNote": "Odjeljak 5.2 Uputa i ogledni primjerak u Prilogu I propisuju izgled korica; prva stranica rada identična je koricama.",
-      "quote": "na koricama treba upisati na vrhu Sveučilište u Zagrebu (Times New Roman 16) i naziv fakulteta (Times New Roman 16), u sredini Diplomski rad (Times New Roman 28), a na dnu korica s lijeve strane Zagreb, mjesec i godina obrane, a s desne strane ime i prezime studenta i matični broj studenta (Times New Roman 12)",
-      "sourcePage": 15,
-      "verifiedAt": "2026-07-10",
+      "sourceUrl": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx",
+      "sourceNote": "Prva stranica važećeg predloška za pisanje diplomskog rada (2026) propisuje izgled korica i prve stranice rada.",
+      "quote": "SVEUČILIŠTE U ZAGREBU PREHRAMBENO-BIOTEHNOLOŠKI FAKULTET (Arial 14) DIPLOMSKI RAD (Arial 26) Zagreb, mjesec godina. (Arial 12) Ime i prezime (Arial 12)",
+      "sourcePage": 1,
+      "verifiedAt": "2026-12-25",
       "evidencePids": [
         "pbf:4880",
         "pbf:5070",
@@ -11701,8 +11701,8 @@
         "elementProvenance": "official-template",
         "group": 0,
         "fixedText": "SVEUČILIŠTE U ZAGREBU",
-        "font": "Times New Roman",
-        "sizePt": 16,
+        "font": "Arial",
+        "sizePt": 14,
         "uppercase": true
       },
       {
@@ -11711,8 +11711,8 @@
         "elementProvenance": "official-template",
         "group": 0,
         "fixedText": "PREHRAMBENO-BIOTEHNOLOŠKI FAKULTET",
-        "font": "Times New Roman",
-        "sizePt": 16,
+        "font": "Arial",
+        "sizePt": 14,
         "uppercase": true
       },
       {
@@ -11721,8 +11721,8 @@
         "elementProvenance": "official-template",
         "group": 1,
         "fixedText": "DIPLOMSKI RAD",
-        "font": "Times New Roman",
-        "sizePt": 28,
+        "font": "Arial",
+        "sizePt": 26,
         "uppercase": true
       },
       {
@@ -11730,8 +11730,8 @@
         "required": true,
         "elementProvenance": "official-template",
         "group": 2,
-        "label": "Zagreb, mjesec i godina obrane",
-        "font": "Times New Roman",
+        "label": "Zagreb, mjesec godina.",
+        "font": "Arial",
         "sizePt": 12,
         "align": "left"
       },
@@ -11740,32 +11740,17 @@
         "required": true,
         "elementProvenance": "official-template",
         "group": 2,
-        "label": "Ime i prezime studenta",
-        "font": "Times New Roman",
+        "label": "Ime i prezime",
+        "font": "Arial",
         "sizePt": 12,
         "align": "right"
-      },
-      {
-        "role": "title",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 2,
-        "confidence": 0.67
       }
     ],
-    "defaultFont": "Times New Roman",
-    "notes": "Uz ime i prezime studenta na dnu desno ide i matični broj studenta (Times New Roman 12); matični broj nema ulogu u generatoru v1. Naslov diplomskog rada NIJE na naslovnici: piše se na zasebnoj sljedećoj uvodnoj stranici verzalom, Times New Roman Bold 28 (Prilog I, str. 16 PDF-a). Placeyear i author stoje u istom retku na dnu (lijevo i desno). Prva stranica rada identična je koricama.",
+    "defaultFont": "Arial",
+    "notes": "Naslov diplomskog rada NIJE na naslovnici: piše se na sljedećoj uvodnoj stranici, Arial Bold 22, centrirano. Mjesto s datumom i ime stoje u istom retku na dnu (lijevo i desno). Prva stranica rada identična je koricama. Upute iz 2018. (Times New Roman 16 i 28, matični broj uz ime) više ne vrijede.",
     "derivation": {
       "samples": 3,
-      "conflicts": [
-        "university.font: sluzbeno \"Times New Roman\" vs teze \"Arial\"",
-        "university.sizePt: sluzbeno 16 vs teze 14",
-        "faculty.font: sluzbeno \"Times New Roman\" vs teze \"Arial\"",
-        "faculty.sizePt: sluzbeno 16 vs teze 14",
-        "worktype.font: sluzbeno \"Times New Roman\" vs teze \"Arial\"",
-        "worktype.sizePt: sluzbeno 28 vs teze 26",
-        "placeyear.font: sluzbeno \"Times New Roman\" vs teze \"Arial\""
-      ]
+      "conflicts": []
     }
   },
   {

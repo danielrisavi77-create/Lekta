@@ -20,4 +20,12 @@ describe('link and DOI structure', () => {
     expect(result.occurrences).toHaveLength(1);
     expect(result.occurrences[0].status).toBe('hyperlink-ok');
   });
+
+  it('adresa staje na kraju recenice i na prijelomu retka, a primjer bez valjane adrese se ne nudi', () => {
+    const redci = ['Vidi https://github.com/.', '(https://hr.wikipedia.org/wiki/Rad_(fizika)).', 'http://[CONTAINER_IP]:3000/'];
+    const slomljen = '<w:p><w:r><w:t>https://www.w3schools.com/</w:t></w:r><w:r><w:br/><w:t>FERIT</w:t></w:r></w:p>';
+    const result = analyzeLinkDoiStructure({ documentXml: doc(redci.map(p).join('') + slomljen), paragraphs: [...redci, 'https://www.w3schools.com/ FERIT'].map((text, i) => ({ index: i + 1, text })) });
+    expect(result.occurrences.map((x) => x.rawText)).toEqual(['https://github.com/', 'https://hr.wikipedia.org/wiki/Rad_(fizika)', 'http://[CONTAINER_IP]:3000/', 'https://www.w3schools.com/']);
+    expect(result.occurrences.map((x) => x.safeOperations.length)).toEqual([1, 1, 0, 1]);
+  });
 });

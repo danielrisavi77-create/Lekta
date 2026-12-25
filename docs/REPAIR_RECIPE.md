@@ -28,7 +28,7 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 - profila: **504**
 - s popravkom po UPUTI FAKULTETA: **457**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **47**
-- ukupno stavki recepta: **3350**
+- ukupno stavki recepta: **3353**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -4057,11 +4057,14 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Font (pismo) | `font-fixer` | Times New Roman | [Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)](http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf) | odjeljak 5.1. Jezik i obrada teksta |
-| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)](http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf) | odjeljak 5.1. Jezik i obrada teksta |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)](http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf) | odjeljak 5.1. Jezik i obrada teksta |
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)](http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf) | odjeljak 5.1. Jezik i obrada teksta |
+| Vrsta slova | `font-fixer` | Arial | [Predložak za pisanje diplomskog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx) | odjeljak 2.1. Jezik |
+| Veličina slova | `font-fixer` | 11 pt | [Predložak za pisanje diplomskog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx) | odjeljak 2.1. Jezik |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Predložak za pisanje diplomskog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx) | odjeljak 2.1. Jezik |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Predložak za pisanje diplomskog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx) | odjeljak 2.1. Jezik |
+| Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 14 pt podebljano; razina 2 12 pt podebljano; razina 3 11 pt |  |  |
+| Velika slova naslova | `heading-case-fixer` | velika slova, razine 1, 2<br><sub>Trazi izricitu privolu (mijenja autorov tekst ili strukturu).</sub> |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima.</sub> |  |  |
 | Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 

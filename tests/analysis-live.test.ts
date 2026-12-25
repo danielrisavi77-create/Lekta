@@ -319,4 +319,25 @@ describe('Z33-02/03: rezultat ne ceka lijeni modul', () => {
     ps.startLiveAnalysis(null);
     expect(v.querySelector('.z33'), 'kasni modul mora ostati zapamcen za sljedecu analizu').not.toBeNull();
   });
+
+  it('cekanje na pravila uklanja prikaz prethodne analize, pokaze sto ceka, a sljedeci pomak montira svjez', async () => {
+    vi.resetModules();
+    const v = ekranProvjere();
+    v.insertAdjacentHTML('beforeend', '<p class="sr-only" id="progressMessage">staro</p>');
+    const ps = await import('../src/ui/progress-scan');
+    ps.startLiveAnalysis(null);
+    ps.renderProgressScan(68);
+    await pricekajUvoz();
+    expect(v.querySelector('.z33'), 'KONTROLA: prethodna analiza ima prikaz uzivo').not.toBeNull();
+    ps.showRulesWait('rad.docx');
+    const poruka = v.querySelector('#progressMessage') as HTMLElement;
+    expect(v.querySelector('.z33')).toBeNull();
+    expect(v.dataset.z33).toBeUndefined();
+    expect(poruka.textContent).toBe(ps.PORUKA_CEKAM_PRAVILA);
+    expect(poruka.classList.contains('sr-only')).toBe(false);
+    expect([...v.querySelectorAll<HTMLElement>('.pscan__phase')].map((li) => li.dataset.state))
+      .toEqual(SCAN_PHASES.map(() => 'pending'));
+    ps.startLiveAnalysis(null);
+    expect(v.querySelectorAll('.z33')).toHaveLength(1);
+  });
 });

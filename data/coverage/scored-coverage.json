@@ -2922,13 +2922,13 @@
     },
     {
       "profileId": "pbf-diplomski",
-      "scoredMachineCheckable": 11,
-      "scoredTotal": 12,
-      "machineCheckable": 11,
-      "advisory": 1,
-      "ratio": 1,
+      "scoredMachineCheckable": 13,
+      "scoredTotal": 14,
+      "machineCheckable": 28,
+      "advisory": 18,
+      "ratio": 0.4642857142857143,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "pbf-doktorski",
@@ -5071,8 +5071,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 3998,
-  "scoredTotal": 4095,
+  "scoredMachineCheckable": 4000,
+  "scoredTotal": 4097,
   "scoredNonMachineCheckable": 97,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,

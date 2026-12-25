@@ -21734,10 +21734,10 @@
       "offeredOptionCount": 8,
       "mappedOptionCount": 8,
       "ruleIds": [
-        "pbf-diplomski--font",
-        "pbf-diplomski--font-size",
-        "pbf-diplomski--line-spacing",
-        "pbf-diplomski--paper-size",
+        "pbf-diplomski--font-2026",
+        "pbf-diplomski--font-size-2026",
+        "pbf-diplomski--line-spacing-2026",
+        "pbf-diplomski--paper-size-2026",
         "pbf-doktorski--font-size",
         "pbf-doktorski--line-spacing",
         "pbf-doktorski--margins",
@@ -21770,10 +21770,10 @@
         "uncoveredCount": 46,
         "resolvedCount": 10,
         "byReason": {
-          "profil-ne-propisuje-os": 30,
+          "profil-ne-propisuje-os": 25,
           "univerzalna-higijena-bez-dokaza": 8,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 0,
+          "nema-dokaza": 5,
           "ceka-ljudski-odabir": 4,
           "trazi-ulaz-izvan-dokumenta": 4
         }
@@ -21797,10 +21797,10 @@
           "offeredOptionCount": 4,
           "mappedOptionCount": 4,
           "ruleIds": [
-            "pbf-diplomski--font",
-            "pbf-diplomski--font-size",
-            "pbf-diplomski--line-spacing",
-            "pbf-diplomski--paper-size"
+            "pbf-diplomski--font-2026",
+            "pbf-diplomski--font-size-2026",
+            "pbf-diplomski--line-spacing-2026",
+            "pbf-diplomski--paper-size-2026"
           ],
           "fixerIds": [
             "font-fixer",
@@ -21823,10 +21823,10 @@
             "uncoveredCount": 23,
             "resolvedCount": 5,
             "byReason": {
-              "profil-ne-propisuje-os": 15,
+              "profil-ne-propisuje-os": 10,
               "univerzalna-higijena-bez-dokaza": 4,
               "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
+              "nema-dokaza": 5,
               "ceka-ljudski-odabir": 2,
               "trazi-ulaz-izvan-dokumenta": 2
             }
@@ -36194,10 +36194,10 @@
     "uncoveredCount": 11824,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7518,
+      "profil-ne-propisuje-os": 7513,
       "univerzalna-higijena-bez-dokaza": 2038,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 252,
+      "nema-dokaza": 257,
       "ceka-ljudski-odabir": 1008,
       "trazi-ulaz-izvan-dokumenta": 1008
     }
