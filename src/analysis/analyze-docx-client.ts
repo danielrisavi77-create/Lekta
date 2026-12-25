@@ -100,7 +100,7 @@ export function cancelActiveAnalysis(): boolean {
   return false;
 }
 
-function analyzeInWorker(file: File, profile: any, settings: any, onProgress: any, options?: AnalyzeOptions): Promise<any> {
+function analyzeInWorker(file: File, profile: any, settings: any, onProgress: any): Promise<any> {
   return new Promise((resolve, reject) => {
     let w: Worker;
     try {
@@ -161,7 +161,7 @@ function analyzeInWorker(file: File, profile: any, settings: any, onProgress: an
       }
     };
     try {
-      w.postMessage({ file, profile, settings, options });
+      w.postMessage({ file, profile, settings });
     } catch (e) {
       done(() => reject(new WorkerInfraError(String(e))));
     }
@@ -196,9 +196,6 @@ export function lastUsedAnalysisPath(): AnalysisPath | null { return lastAnalysi
 /** Koliko je puta analiza pala na inline granu u ovoj sesiji. */
 export function inlineFallbackTotal(): number { return inlineFallbackCount; }
 
-/** Postavke analize koje se prosljedjuju do analyzeDocx (i kroz worker protokol). */
-export interface AnalyzeOptions { skipFinalDelay?: boolean }
-
 function finalizeAnalysisForIntegrations(result: any, profile: any, settings: any): any {
   // No-op for ordinary Lekta users. If this session entered from Katedra, the
   // helper stores only the sanitized shared result needed for the return link.
@@ -207,10 +204,10 @@ function finalizeAnalysisForIntegrations(result: any, profile: any, settings: an
 }
 
 /** Isti ugovor kao analyzeDocx; u pregledniku radi u workeru, inace na glavnoj niti. */
-export async function analyzeDocxOffThread(file: File, profile: any, settings: any, onProgress: any, options?: AnalyzeOptions): Promise<any> {
+export async function analyzeDocxOffThread(file: File, profile: any, settings: any, onProgress: any): Promise<any> {
   if (canUseWorker()) {
     try {
-      const result = await analyzeInWorker(file, profile, settings, onProgress, options);
+      const result = await analyzeInWorker(file, profile, settings, onProgress);
       // BACKLOG (faza D): attachHeadingStructure trci NA GLAVNOJ NITI nad preview.paragraphs,
       // dakle izvan worker granice; kad sav 2 uvede heading measurements, ovo se moze preseliti
       // u internal. Zaseban problem od evaluacijskog sava; ne dirati usput.
@@ -232,6 +229,6 @@ export async function analyzeDocxOffThread(file: File, profile: any, settings: a
   // prihvaca moguca sitna razlika u parsiranju umjesto globalnog override-a DOMParsera na glavnoj niti.
   markAnalysisPath('inline');
   const { analyzeDocx } = await import('./analyze-docx');
-  const result = await analyzeDocx(file, profile, settings, onProgress, options);
+  const result = await analyzeDocx(file, profile, settings, onProgress);
   return finalizeAnalysisForIntegrations(await attachHeadingStructureLazy(result, profile?.headingRules || {}), profile, settings);
 }

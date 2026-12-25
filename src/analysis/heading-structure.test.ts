@@ -5,6 +5,15 @@ import { normalizeAnchorText } from '../repair/anchor-text';
 const run = (text: string, props: Record<string, unknown> = {}) => ({ text, runs: [{ text, ...props }] });
 
 describe('detectHeadingStructure', () => {
+  it('utipkani popis i sadrzaj s rimskim stranicama nisu naslovi, a naslovi s tekstom izmedju jesu', () => {
+    const redci = ['1.\tUvod\ti', '1. Teorijski okvir', 'Običan odlomak teksta između dva poglavlja rada.', '2. Metode', 'Sustav ima ova svojstva:', '1. pouzdanost',
+      'Mjeri se više veličina odjednom.', '1. A pada, B je uzemljen', '2. B pada, C je uzemljen', 'Običan odlomak na kraju rada.'];
+    const { candidates } = detectHeadingStructure(redci.map((text, i) => ({ index: i + 1, ...run(text, { size: 12 }) })), { maxLevel: 3 });
+    expect(candidates.filter((c) => c.selectedByDefault).map((c) => c.text)).toEqual(['1. Teorijski okvir', '2. Metode']);
+    // Popis na samom rubu rada nema susjeda s jedne strane.
+    expect(detectHeadingStructure([{ index: 1, ...run('1. Prva stavka') }, { index: 2, ...run('2. Druga stavka') }]).candidates.some((c) => c.selectedByDefault)).toBe(false);
+  });
+
   it('prepoznaje numerirane ručno oblikovane naslove i razine', () => {
     const result = detectHeadingStructure([
       { index: 1, text: 'Uvod', headingLevel: 1, runs: [{ text: 'Uvod', bold: true, size: 14 }] },

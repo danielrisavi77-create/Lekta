@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseXml } from '../docx/parser';
-import { analyzeElementStructure } from './element-structure';
+import { analyzeElementStructure, anchorFingerprintForXml } from './element-structure';
 
 describe('element-structure', () => {
   it('prepoznaje tablicu, sliku, grafikon, rucni broj, izvor i pozivanje', () => {
@@ -119,5 +119,14 @@ describe('element-structure: hrvatski padezi u upucivanju', () => {
   it('ne hvata broj koji ne pripada oznaci', () => {
     // "1. Uvod" ima broj, ali bez oznake elementa; ne smije postati unakrsna uputa.
     expect(analyse('1. Uvod donosi pregled podrucja.').references).toHaveLength(0);
+  });
+
+  it('otisak isjecka s Wordovim prefiksima (w14, wp14, mc) jednak je otisku iz analize', () => {
+    const tablica = '<w:tbl><w:tr w14:paraId="1A2B3C4D"><w:tc><w:p w14:textId="77777777"><w:r><w:t>X</w:t></w:r></w:p></w:tc></w:tr></w:tbl>';
+    const slika = '<w:p w14:paraId="0A0B0C0D"><w:r><mc:AlternateContent><mc:Choice Requires="wps"><w:drawing><wp:inline wp14:anchorId="7B4AC3D9"><a:graphic><a:blip r:embed="rId1"/></a:graphic></wp:inline></w:drawing></mc:Choice></mc:AlternateContent></w:r></w:p>';
+    const ns = ['w', 'w14', 'wp', 'wp14', 'mc', 'a', 'r'].map((p) => `xmlns:${p}="http://primjer/${p}"`).join(' ').replace('http://primjer/w"', 'http://schemas.openxmlformats.org/wordprocessingml/2006/main"');
+    const doc = parseXml(`<w:document ${ns}><w:body>${tablica}${slika}</w:body></w:document>`, 'doc');
+    const { candidates } = analyzeElementStructure(doc, [{ index: 1, text: 'X' }, { index: 2, text: '' }] as never);
+    expect(candidates.map((c) => c.anchorFingerprint)).toEqual([anchorFingerprintForXml('table', tablica), anchorFingerprintForXml('figure', slika)]);
   });
 });

@@ -15,7 +15,7 @@ async function analyze(profileId: string, workType: string, sections: ParaSpec[]
   const result = await analyzeDocx(buildDocxFile({ paragraphs: sections }), profile, {
     profileId, workType, language: 'hr', citationStyle: profile.recommendedCitation || 'fpzg',
     strictness: 'standard', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   const checks = result.checks as Check[];
   const required = checks.filter(c => c.id === 'structure.sections.profile');
   expect(required).toHaveLength(1);

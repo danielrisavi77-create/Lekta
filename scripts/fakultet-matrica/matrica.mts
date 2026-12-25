@@ -73,7 +73,7 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
     const settings = { profileId: def?.id ?? null, workType, citationStyle, language, strictness: 'standard', methodology: 'auto', selectionIds: { unit: unitId, workType, program } };
     const profile: any = { ...composeAnalysisProfile({ definition: def, family: unit.family, unitId, workType, citationStyle }), definitionId: def?.id ?? null, unitId, selection: { workType, unit: unitId, program } };
     const analiza = async (bytes: Uint8Array): Promise<any> => attachHeadingStructure(
-      await analyzeDocx(new File([bytes as Uint8Array<ArrayBuffer>], 'rad.docx'), structuredClone(profile), settings, () => {}, { skipFinalDelay: true }), profile.headingRules || {});
+      await analyzeDocx(new File([bytes as Uint8Array<ArrayBuffer>], 'rad.docx'), structuredClone(profile), settings, () => {}), profile.headingRules || {});
     for (const oblik of OBLICI) {
       const datoteka = join(radovi, `${oblik}__${language === 'en' ? 'graduate__en' : `${workType}__hr`}.docx`);
       if (!existsSync(datoteka)) continue;
@@ -103,7 +103,8 @@ for (const program of S.visibleProgramsForUnit(registry, unit)) for (const workT
           if (opseg === 'sve' && poslije.checks.some((c: any) => c.title === 'Brojevi stranica' && c.status === 'fail')) row.kvarovi.push('nema brojeva stranica');
           if (popravak.integrityFailure) row.kvarovi.push('neispravan paket');
           for (const r of detectPassRegressions(prije.checks, poslije.checks)) row.kvarovi.push(`regresija: ${r.title}`);
-          if (opseg === 'zadano' && a !== b.replace(uputaToc, '')) row.kvarovi.push('promijenjen autorski tekst');
+          // Uklonjen prazan odlomak smije odnijeti samo razmake.
+          if (opseg === 'zadano' && a.replace(/\s+/g, '') !== b.replace(uputaToc, '').replace(/\s+/g, '')) row.kvarovi.push('promijenjen autorski tekst');
           if (drugi.changelog.length) row.kvarovi.push(`drugi prolaz mijenja: ${drugi.changelog.map((c) => c.fixerId).join(', ')}`);
           Object.assign(row, { ocjena: [prije.score, poslije.score], mjereno: prije.checks.reduce((s: number, c: any) => s + (c.max ?? 0), 0), zahvati: [...new Set(popravak.changelog.map((c) => c.fixerId))],
             prije: prije.checks.filter((c: any) => c.max > 0 && c.earned < c.max).map((c: any) => `${c.title}: ${c.detail ?? ''}`), stat: prije.stats,

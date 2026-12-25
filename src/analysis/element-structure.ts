@@ -156,10 +156,20 @@ export function anchorFingerprintForElement(kind: ElementKind, node: Element): s
   return hash(`${kind}|${canonicalElement(node)}`);
 }
 
+/**
+ * Isjecak nema deklaracije s korijena dokumenta. Word redovito pise `w14:paraId`, `wp14:anchorId`
+ * ili `mc:AlternateContent`; nedeklariran prefiks rusi parser, pa bi otisak iz popravka bio drugi
+ * od otiska iz analize i nijedna tablica ni slika pravog rada ne bi bila pronadjena.
+ */
+function namespacesFor(xml: string): string {
+  const prefixes = new Set([...xml.matchAll(/[<\s/]([A-Za-z_][\w.-]*):[A-Za-z_][\w.-]*(?=[\s=/>])/g)].map((match) => match[1]));
+  return [...prefixes].filter((prefix) => !/^xml/i.test(prefix)).map((prefix) => ` xmlns:${prefix}="urn:${prefix}"`).join('');
+}
+
 /** Isti fingerprint koristi analizator i fixer. Ne ukljucuje susjedne natpise. */
 export function anchorFingerprintForXml(kind: ElementKind, anchorXml: string): string {
   try {
-    const doc = parseXml(`<root xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">${anchorXml}</root>`, 'element anchor');
+    const doc = parseXml(`<root${namespacesFor(anchorXml)}>${anchorXml}</root>`, 'element anchor');
     const node = childElements(doc.documentElement)[0];
     return node ? anchorFingerprintForElement(kind, node) : hash(`${kind}|${anchorXml}`);
   } catch {

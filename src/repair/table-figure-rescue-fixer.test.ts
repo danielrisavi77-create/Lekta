@@ -333,3 +333,41 @@ describe('table-figure-rescue kroz applyFixers: preskok je u changelogu (T65 kru
     expect(clean.skippedActions).toBeUndefined();
   });
 });
+
+describe('slika ciji je odlomak prije dirnuo drugi zahvat', () => {
+  const NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"';
+  const slika = (n: number, pPr = '') => `<w:p ${NS}>${pPr}<w:r><w:drawing><wp:inline><wp:extent cx="${n}000000" cy="1000000"/><a:blip/></wp:inline></w:drawing></w:r></w:p>`;
+  const omot = (...djeca: string[]) => ({ documentXml: `<w:document ${NS}><w:body>${djeca.join('')}</w:body></w:document>`, stylesXml: '' });
+  const params = { version: 1 as const, tables: [], figures: [1, 2].map((n) => ({ id: `f${n}`, paragraphIndex: n, drawingIndex: n - 1, anchorFingerprint: anchorFingerprintForXml('figure', slika(n)), actions: { center: true as const } })) };
+
+  it('centrira bas tu sliku, ne prvu u radu, i drugi prolaz ne prijavljuje izmjenu', () => {
+    const dirnuta = slika(2, '<w:pPr><w:spacing w:line="360"/></w:pPr>');
+    const prvi = tableFigureRescueFixer(omot(slika(1), dirnuta), params);
+    expect(prvi.applied).toBe(true);
+    expect(prvi.parts.documentXml.match(/<w:jc w:val="center"\/>/g)).toHaveLength(2);
+    const drugi = tableFigureRescueFixer(prvi.parts, params);
+    expect(drugi.applied).toBe(false);
+    expect(drugi.parts.documentXml).toBe(prvi.parts.documentXml);
+  });
+
+  it('kad slike vise nema, ne dira drugu', () => {
+    expect(tableFigureRescueFixer(omot(slika(1)), { ...params, figures: [{ ...params.figures[1], drawingIndex: 5 }] })).toMatchObject({ applied: false });
+  });
+
+  it('slozena slika ostaje ista, a ostale se svejedno sreduju', () => {
+    const slozena = slika(1).replace('<w:r>', '<w:r><w:instrText>REF x</w:instrText></w:r><w:r>');
+    const r = tableFigureRescueFixer(omot(slozena, slika(2)), { ...params, figures: [{ ...params.figures[0], anchorFingerprint: anchorFingerprintForXml('figure', slozena) }, params.figures[1]] });
+    expect(r.applied).toBe(true);
+    expect(r.parts.documentXml).toContain(slozena);
+    expect(r.parts.documentXml.match(/<w:jc /g)).toHaveLength(1);
+    expect(r.skippedActions).toEqual(['složene tablice i slike nisu mijenjane (1)']);
+  });
+
+  it('prelamanje postaje "iznad i ispod", zajedno s Wordovim poligonom, i paket ostaje valjan', () => {
+    const omotana = `<w:p ${NS}><w:r><w:drawing><wp:anchor><wp:extent cx="1000" cy="1000"/><wp:wrapTight wrapText="bothSides"><wp:wrapPolygon edited="0"><wp:start x="0" y="0"/></wp:wrapPolygon></wp:wrapTight><a:blip/></wp:anchor></w:drawing></w:r></w:p>`;
+    const p = { version: 1 as const, tables: [], figures: [{ id: 'f', paragraphIndex: 1, drawingIndex: 0, anchorFingerprint: anchorFingerprintForXml('figure', omotana), actions: { removeWrapping: true as const } }] };
+    const r = tableFigureRescueFixer(omot(omotana), p);
+    expect(r.parts.documentXml).toContain('<wp:extent cx="1000" cy="1000"/><wp:wrapTopAndBottom/><a:blip/></wp:anchor>');
+    expect(tableFigureRescueFixer(r.parts, p).applied).toBe(false);
+  });
+});

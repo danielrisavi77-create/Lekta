@@ -31,7 +31,7 @@ async function keywords(id: string, hr: number | null, en: number | null, bounds
   ] }, 'kljucne.docx');
   const result = await analyze(file, profile as never, {
     profileId: id, workType, citationStyle, strictness: 'standard', language: 'hr', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   return result.checks.find((c: Check) => c.id === 'structure.keywords');
 }
 
