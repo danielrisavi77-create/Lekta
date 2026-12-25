@@ -1,4 +1,4 @@
-import { els, first, textOf } from '../utils/helpers.ts';
+import { els, first, textOf, hasDescendant } from '../utils/helpers.ts';
 import { bodyParagraphs, parseXml } from '../docx/parser.ts';
 import { captionOwners, isPlainCaption } from '../repair/caption-owner.ts';
 import { captionBodyFromDom, captionListOffers, withoutCaptionListEntries, type CaptionListOffer } from './caption-lists.ts';
@@ -96,10 +96,6 @@ function childElements(node: Element): Element[] {
 
 function bodyChildren(body: Element): Element[] {
   return childElements(body).filter((node) => ['p', 'tbl', 'sectPr'].includes(localName(node)));
-}
-
-function hasDescendant(node: Element, names: string[]): boolean {
-  return els(node, '*').some((candidate) => names.includes(localName(candidate)));
 }
 
 function isTextbox(node: Element): boolean {
@@ -245,8 +241,9 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
   // `paragraph.index` broji `bodyParagraphs`, bez udvojenog zapisa okvira u `mc:Fallback`.
   const allParagraphNodes: Element[] = bodyParagraphs(doc);
   const paragraphByNode = new Map<Element, ParagraphLike>();
+  const paragraphByIndex = new Map([...paragraphs].reverse().map((entry) => [entry.index, entry]));
   for (const [index, node] of allParagraphNodes.entries()) {
-    const paragraph = paragraphs.find((entry) => entry.index === index + 1);
+    const paragraph = paragraphByIndex.get(index + 1);
     if (paragraph) paragraphByNode.set(node, paragraph);
   }
   const candidates: ElementCandidate[] = [];
@@ -335,12 +332,14 @@ export function analyzeElementStructure(doc: Document, paragraphs: readonly Para
 
   const references: ElementReferenceSuggestion[] = [];
   // Stavka popisa tablica ponavlja natpis; to nije uputa iz recenice.
-  const sentences = withoutCaptionListEntries(paragraphs);
+  // Koji odlomci dolaze u obzir ne ovisi o elementu, pa se bira jednom, a ne za svaku tablicu iznova.
+  const sentences = withoutCaptionListEntries(paragraphs).filter((paragraph) => {
+    const node = allParagraphNodes[paragraph.index - 1];
+    return !!node && paragraph.text.length > 0 && !isInsideExcludedContext(node) && !isTextbox(node);
+  });
   for (const candidate of candidates) {
     const labels = new Set(KIND_LABELS[candidate.kind].map((label) => label.toLocaleLowerCase('hr')));
     for (const paragraph of sentences) {
-      const node = allParagraphNodes[paragraph.index - 1];
-      if (!node || isTextbox(node) || isInsideExcludedContext(node) || paragraph.text.length === 0) continue;
       if (candidate.existingCaption?.paragraphIndex === paragraph.index || candidate.source?.paragraphIndex === paragraph.index) continue;
       const matcher = referenceRegex(candidate.kind);
       for (const match of paragraph.text.matchAll(matcher)) {
