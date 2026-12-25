@@ -22,4 +22,15 @@ describe('field-integrity analyzer', () => {
     expect(result.manualTocCandidates).toHaveLength(1);
     expect(result.manualTocCandidates[0].replacementAllowed).toBe(true);
   });
+
+  it('Wordov sadrzaj s ugnijezdenim PAGEREF poljima nije rucni sadrzaj, a rucni uz njega jest', () => {
+    const polje = (instr: string, sadrzaj: string) => `<w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve">${instr}</w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r>${sadrzaj}`;
+    const kraj = '<w:r><w:fldChar w:fldCharType="end"/></w:r>';
+    const stavka = (t: string, n: number) => `<w:r><w:t>${t}</w:t></w:r><w:r><w:tab/></w:r>${polje(` PAGEREF _Toc${n} \\h `, `<w:r><w:t>${n}</w:t></w:r>`)}${kraj}`;
+    const documentXml = `<w:document><w:body><w:p><w:r><w:t>Sadržaj</w:t></w:r></w:p><w:p>${polje(' TOC \\o "1-3" ', stavka('Uvod', 1))}</w:p><w:p>${stavka('Metode', 4)}${kraj}</w:p></w:body></w:document>`;
+    const word = [{ index: 1, text: 'Sadržaj' }, { index: 2, text: 'Uvod\t1' }, { index: 3, text: 'Metode\t4' }];
+    expect(analyzeFieldIntegrity({ parts: { 'word/document.xml': documentXml }, paragraphs: word }).manualTocCandidates).toEqual([]);
+    const rucni = [...word, { index: 4, text: '' }, { index: 5, text: 'Sadržaj' }, { index: 6, text: 'Rezultati........ 9' }, { index: 7, text: 'Rasprava........ 12' }];
+    expect(analyzeFieldIntegrity({ parts: { 'word/document.xml': documentXml }, paragraphs: rucni }).manualTocCandidates).toHaveLength(1);
+  });
 });
