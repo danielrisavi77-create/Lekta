@@ -602,6 +602,10 @@
       "offeredOptionCount": 6
     },
     {
+      "profileId": "ptfos-zavrsni",
+      "offeredOptionCount": 6
+    },
+    {
       "profileId": "ptfos-diplomski",
       "offeredOptionCount": 6
     },
@@ -759,6 +763,10 @@
     },
     {
       "profileId": "riteh-diplomski",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "kifst-zavrsni",
       "offeredOptionCount": 5
     },
     {
@@ -7352,40 +7360,48 @@
       "recommended": false
     },
     {
-      "profileId": "ptfos-diplomski",
-      "ruleId": "ptfos-diplomski--paper-size",
+      "profileId": "ptfos-zavrsni",
+      "ruleId": "ptfos-zavrsni--paper-size",
       "fixerId": "paper-size-fixer",
       "checkId": "paper-size",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "ptfos-diplomski",
-      "ruleId": "ptfos-diplomski--margins",
+      "profileId": "ptfos-zavrsni",
+      "ruleId": "ptfos-zavrsni--margins",
       "fixerId": "margins-fixer",
       "checkId": "margins",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "ptfos-diplomski",
-      "ruleId": "ptfos-diplomski--font",
+      "profileId": "ptfos-zavrsni",
+      "ruleId": "ptfos-zavrsni--font",
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "ptfos-diplomski",
-      "ruleId": "ptfos-diplomski--font-size",
+      "profileId": "ptfos-zavrsni",
+      "ruleId": "ptfos-zavrsni--font-size",
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "ptfos-diplomski",
-      "ruleId": "ptfos-diplomski--justify",
+      "profileId": "ptfos-zavrsni",
+      "ruleId": "ptfos-zavrsni--line-spacing",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ptfos-zavrsni",
+      "ruleId": "ptfos-zavrsni--justify",
       "fixerId": "alignment-fixer",
       "checkId": "justify",
       "templateId": "basic-text-styles",
@@ -7393,9 +7409,49 @@
     },
     {
       "profileId": "ptfos-diplomski",
-      "ruleId": "ptfos-diplomski--line-spacing",
+      "ruleId": "ptfos-diplomski--paper-size-2024",
+      "fixerId": "paper-size-fixer",
+      "checkId": "paper-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ptfos-diplomski",
+      "ruleId": "ptfos-diplomski--margins-2024",
+      "fixerId": "margins-fixer",
+      "checkId": "margins",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ptfos-diplomski",
+      "ruleId": "ptfos-diplomski--font-2024",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ptfos-diplomski",
+      "ruleId": "ptfos-diplomski--font-size-2024",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ptfos-diplomski",
+      "ruleId": "ptfos-diplomski--line-spacing-2024",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "ptfos-diplomski",
+      "ruleId": "ptfos-diplomski--justify-2024",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
       "templateId": "basic-text-styles",
       "recommended": false
     },
@@ -8976,32 +9032,40 @@
       "recommended": false
     },
     {
-      "profileId": "kifst-diplomski",
-      "ruleId": "kifst-diplomski--font",
+      "profileId": "kifst-zavrsni",
+      "ruleId": "kifst-zavrsni--font",
       "fixerId": "font-fixer",
       "checkId": "font",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "kifst-diplomski",
-      "ruleId": "kifst-diplomski--font-size",
+      "profileId": "kifst-zavrsni",
+      "ruleId": "kifst-zavrsni--font-size",
       "fixerId": "font-fixer",
       "checkId": "font-size",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "kifst-diplomski",
-      "ruleId": "kifst-diplomski--line-spacing",
+      "profileId": "kifst-zavrsni",
+      "ruleId": "kifst-zavrsni--line-spacing",
       "fixerId": "line-spacing-fixer",
       "checkId": "line-spacing",
       "templateId": "basic-text-styles",
       "recommended": false
     },
     {
-      "profileId": "kifst-diplomski",
-      "ruleId": "kifst-diplomski--margins",
+      "profileId": "kifst-zavrsni",
+      "ruleId": "kifst-zavrsni--justify",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "kifst-zavrsni",
+      "ruleId": "kifst-zavrsni--margins",
       "fixerId": "margins-fixer",
       "checkId": "margins",
       "templateId": "basic-text-styles",
@@ -9009,9 +9073,41 @@
     },
     {
       "profileId": "kifst-diplomski",
-      "ruleId": "kifst-diplomski--justify",
+      "ruleId": "kifst-diplomski--font-2026",
+      "fixerId": "font-fixer",
+      "checkId": "font",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "kifst-diplomski",
+      "ruleId": "kifst-diplomski--font-size-2026",
+      "fixerId": "font-fixer",
+      "checkId": "font-size",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "kifst-diplomski",
+      "ruleId": "kifst-diplomski--line-spacing-2026",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "kifst-diplomski",
+      "ruleId": "kifst-diplomski--justify-2026",
       "fixerId": "alignment-fixer",
       "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "kifst-diplomski",
+      "ruleId": "kifst-diplomski--margins-2026",
+      "fixerId": "margins-fixer",
+      "checkId": "margins",
       "templateId": "basic-text-styles",
       "recommended": false
     },
@@ -19174,9 +19270,9 @@
     }
   ],
   "summary": {
-    "profileCount": 505,
-    "profileOptionCount": 2097,
-    "rowCount": 2097,
+    "profileCount": 507,
+    "profileOptionCount": 2108,
+    "rowCount": 2108,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

@@ -149,7 +149,8 @@ ferit-zavrsni,ferit,partial,final,1,1,1,1,1,0,1,1,1,0,1,0
 ferit-diplomski,ferit,partial,graduate,1,1,1,1,1,0,1,1,1,0,1,0
 grafos-zavrsni,grafos,partial,final,1,1,1,1,1,1,0,0,0,0,1,0
 grafos-diplomski,grafos,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
-ptfos-diplomski,ptfos,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
+ptfos-zavrsni,ptfos,partial,final,1,1,1,1,1,1,1,1,1,0,1,0
+ptfos-diplomski,ptfos,partial,graduate,1,1,1,1,1,1,1,1,1,0,1,0
 efos-zavrsni,efos,partial,final,1,1,1,1,1,0,0,0,1,0,1,0
 efos-diplomski,efos,partial,graduate,1,1,1,1,1,0,0,0,1,0,1,0
 pravos-zavrsni,pravos,partial,final,1,1,1,1,1,0,0,0,1,0,1,0
@@ -189,7 +190,8 @@ fizri-diplomski,fizri,partial,graduate,0,1,1,0,1,0,0,0,1,0,1,0
 ufri-diplomski,ufri,partial,graduate,1,1,1,0,1,1,0,0,0,0,1,0
 riteh-zavrsni,riteh,partial,final,1,1,1,1,0,1,0,0,1,0,1,0
 riteh-diplomski,riteh,partial,graduate,1,1,1,1,0,1,0,0,1,0,1,0
-kifst-diplomski,kifst,partial,graduate,1,1,1,1,0,1,0,0,0,0,1,0
+kifst-zavrsni,kifst,partial,final,1,1,1,1,0,1,1,1,1,0,1,0
+kifst-diplomski,kifst,partial,graduate,1,1,1,1,0,1,1,1,1,0,1,0
 kbfst-diplomski,kbfst,partial,graduate,1,1,1,0,0,0,0,0,0,0,1,0
 unin-tehnicki-zavrsni,unin,partial,final,1,1,1,1,0,1,0,0,0,0,1,0
 unin-tehnicki-diplomski,unin,partial,graduate,1,1,1,1,0,1,0,0,0,0,1,0

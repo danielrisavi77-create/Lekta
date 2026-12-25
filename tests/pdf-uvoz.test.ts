@@ -13,7 +13,7 @@ import { PDF_GRANICE, pdfToDocx, PdfUvozGreska, type PdfImport } from '../src/im
 import { pdfToDocxUPozadini } from '../src/import/pdf/pdf-uvoz-client';
 import { opisiFont, prepoznajProgram, slozi, velicina } from '../src/import/pdf/fontovi';
 import { nemjerljivoZaRad, NEMJERLJIVO_UVIJEK } from '../src/import/pdf/nemjerljivo';
-import { izracunajProred, oznaciNaslove, spojRedaka, type Element, type Rad } from '../src/import/pdf/raspored';
+import { izracunajProred, oznaciNaslove, sloziRad, spojRedaka, type Element, type Rad } from '../src/import/pdf/raspored';
 import { sloziDijakritike, uRetke } from '../src/import/pdf/retci';
 import { nadjiTablice } from '../src/import/pdf/tablice';
 import type { Okvir, SirovaStranica, Znak } from '../src/import/pdf/tipovi';
@@ -226,6 +226,40 @@ describe('uvoz PDF-a: pravila', () => {
       odlomak(['3.1. Prednosti', true])];
     oznaciNaslove(redci, 12);
     expect(redci.flatMap((e) => (e.vrsta === 'p' && e.naslov ? [`${e.naslov} ${e.tekst}`] : []))).toEqual(['1 1. Uvod', '2 Tehnički SEO', '2 3.1. Prednosti']);
+  });
+
+  it('pitanja iz ankete i ispis koda nisu poglavlja, a pravo poglavlje izvan sadrzaja ostaje', () => {
+    const p = (tekst: string, vel = 12, sadrzaj = 0, stranica = 5): Element => ({
+      vrsta: 'p', tekst, naslov: 0, sadrzaj, stranicaStavke: '', poravnanje: 'left', visecaUvlaka: false, uStupcima: false, novaStranica: false, stranica,
+      dijelovi: [{ t: tekst, font: '', vel, bold: vel > 12, italic: false, indeks: false }],
+    });
+    const rad: Element[] = [
+      ...['1. Uvod', '2. Metode', 'Literatura'].map((t) => p(t, 12, 1, 1)),
+      p('1. Uvod', 14), p('Obican tekst.'), p('2. Metode', 14), p('Obican tekst.'), p('3. Rezultati', 14), p('Obican tekst.'),
+      p('CREATE VIEW Prikaz AS', 13), p('FROM Komponenta', 13), p('Obican tekst.'),
+      p('Literatura', 14), p('Obican tekst.'), p('4. Spol', 14), p('Obican tekst.'), p('2. Koliko cesto recikliras?', 14),
+    ];
+    oznaciNaslove(rad, 12);
+    expect(rad.flatMap((e) => (e.vrsta === 'p' && e.naslov ? [e.tekst] : []))).toEqual(['1. Uvod', '2. Metode', '3. Rezultati', 'Literatura']);
+  });
+
+  it('podcrtana poveznica u fusnoti nije crta iznad fusnota, a literatura s podnaslovom je numerirana', () => {
+    const slova = (t: string, y: number, s: number): Znak[] => [...t].map((c, i) => z(c, 72 + i * s * 0.45, y, s, s * 0.45));
+    const stranica = (redci: [string, number, number][], crte: Okvir[] = []): SirovaStranica => ({
+      w: 595, h: 842, znakovi: redci.flatMap(([t, y, s]) => slova(t, y, s)), slike: [], crte, crtezi: [], zakrenutih: 0,
+    });
+    const tekst = Array.from({ length: 12 }, (_, i): [string, number, number] => [`Ovo je obican redak teksta rada koji ispunjava cijelu sirinu stranice ${'abcdefghijkl'[i]}`, 100 + i * 20, 12]);
+    const rad = sloziRad({
+      opisPrograma: 'Word', bezZapisa: 0, nevidljivih: 0, fontovi: [{ ime: 'TimesNewRomanPSMT', type3: false, sirine: new Map() }],
+      stranice: [
+        stranica(tekst), stranica([...tekst, ['1 Autor A, Prvo djelo, Zagreb, 2020.', 700, 10], ['2 Autor B, Drugo djelo, dostupno na:', 712, 10], ['https://hrcak.srce.hr/clanak', 724, 10], ['3 Autor C, Trece djelo, Split, 2021.', 736, 10]],
+          [{ x0: 72, x1: 198, y0: 726, y1: 726.5 }]),
+        stranica([['Literatura', 100, 16], ['Knjige i clanci', 130, 12], ['1. Autor, A. (2020). Prvo djelo. Zagreb.', 150, 12], ['2. Autor, B. (2021). Drugo djelo. Split.', 170, 12]]),
+      ],
+    });
+    expect(rad.fusnote.map((f) => f.dijelovi.map((d) => d.t).join('').trim().slice(0, 7))).toEqual(['Autor A', 'Autor B', 'Autor C']);
+    const odlomci = rad.elementi.flatMap((e) => (e.vrsta === 'p' ? [e.tekst] : []));
+    expect(odlomci.slice(-4)).toEqual(['Literatura', 'Knjige i clanci', '1. Autor, A. (2020). Prvo djelo. Zagreb.', '2. Autor, B. (2021). Drugo djelo. Split.']);
   });
 
   it('prored: Wordov visekratnik i LaTeXov baselineskip', () => {

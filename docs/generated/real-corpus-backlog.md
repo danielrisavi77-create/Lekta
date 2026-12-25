@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **500/505**.
+Ukupno profila bez uzorka: **502/507**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -222,6 +222,7 @@ Ukupno profila bez uzorka: **500/505**.
 ## Prehrambeno-tehnološki fakultet Osijek (ptfos)
 
 - **ptfos-diplomski** — 6 ponudjenih opcija
+- **ptfos-zavrsni** — 6 ponudjenih opcija
 
 ## Poslovno veleučilište Zagreb (pvzg)
 
@@ -553,6 +554,7 @@ Ukupno profila bez uzorka: **500/505**.
 ## Kineziološki fakultet u Splitu (kifst)
 
 - **kifst-diplomski** — 5 ponudjenih opcija
+- **kifst-zavrsni** — 5 ponudjenih opcija
 - **kifst-doktorski** — 4 ponudjenih opcija
 
 ## Sveučilište Libertas (libertas)

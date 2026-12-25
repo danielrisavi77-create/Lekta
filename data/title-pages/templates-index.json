@@ -1080,6 +1080,16 @@
     "status": "verified"
   },
   {
+    "id": "kifst-final",
+    "unitId": "kifst",
+    "level": "final",
+    "name": "Kineziološki fakultet u Splitu: završni rad",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
     "id": "kifst-graduate",
     "unitId": "kifst",
     "level": "graduate",
@@ -1434,6 +1444,16 @@
     "unitId": "pravri",
     "level": "specialist",
     "name": "Pravni fakultet u Rijeci: završni rad specijalističkog studija",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "ptfos-final",
+    "unitId": "ptfos",
+    "level": "final",
+    "name": "Prehrambeno-tehnološki fakultet Osijek: završni rad",
     "provenance": {
       "status": "official"
     },

@@ -3393,6 +3393,60 @@
         "sourceLocator": "diplomski studijski programi",
         "quote": "Primijenjena ekonomija"
       }
+    },
+    {
+      "programCode": "232",
+      "profileId": "ptfos-zavrsni",
+      "evidence": {
+        "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/prijediplomski-studij-prehrambena-tehnologija",
+        "sourceLocator": "naslov stranice studija",
+        "quote": "Sveučilišni prijediplomski studij - Prehrambena tehnologija"
+      }
+    },
+    {
+      "programCode": "553",
+      "profileId": "ptfos-diplomski",
+      "evidence": {
+        "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+        "sourceLocator": "odjeljak studija, stečene kompetencije",
+        "quote": "Završetkom sveučilišnog diplomskog studija Prehrambeno inženjerstvo"
+      }
+    },
+    {
+      "programCode": "554",
+      "profileId": "ptfos-diplomski",
+      "evidence": {
+        "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+        "sourceLocator": "odjeljak studija, stečene kompetencije",
+        "quote": "Završetkom sveučilišnog diplomskog studija Znanost o hrani i nutricionizam"
+      }
+    },
+    {
+      "programCode": "555",
+      "profileId": "ptfos-diplomski",
+      "evidence": {
+        "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+        "sourceLocator": "odjeljak studija, stečene kompetencije",
+        "quote": "Završetkom sveučilišnog diplomskog studija Procesno inženjerstvo"
+      }
+    },
+    {
+      "programCode": "13",
+      "profileId": "kifst-zavrsni",
+      "evidence": {
+        "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+        "sourceLocator": "naslovna stranica, treći redak",
+        "quote": "SVEUČILIŠNI PRIJEDIPLOMSKI/DIPLOMSKI STUDIJ KINEZIOLOGIJE"
+      }
+    },
+    {
+      "programCode": "317",
+      "profileId": "kifst-diplomski",
+      "evidence": {
+        "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+        "sourceLocator": "naslovna stranica, treći redak",
+        "quote": "SVEUČILIŠNI PRIJEDIPLOMSKI/DIPLOMSKI STUDIJ KINEZIOLOGIJE"
+      }
     }
   ],
   "exclusions": [

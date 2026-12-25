@@ -39,12 +39,14 @@ async function check(id: string, front: ParaSpec[], over: Record<string, unknown
 
 const CLEAN = { status: 'pass', earned: 4, max: 4, issue: null };
 const LONG = { status: 'warn', earned: 2, max: 4 };
-const VNT = 'vnt-zavrsni', PRAVOS = 'pravos-diplomski', EFRI = 'efri-diplomski', HKS = 'hks-diplomski', KBF = 'kbf-zavrsni';
+const VNT = 'vnt-zavrsni', PRAVOS = 'pravos-diplomski', EFRI = 'efri-diplomski', HKS = 'hks-diplomski', KBF = 'kbf-zavrsni', ERF = 'erf-diplomski';
 
 /** [naziv, profil, prednji listovi, ishod]; ishod je pass, warn ili null (bez zapisa). */
 const SCENARIOS: [string, string, ParaSpec[], 'pass' | 'warn' | null][] = [
   ['s razmacima točno na granici', VNT, hr(chars(1200)), 'pass'],
   ['s razmacima znak iznad granice', VNT, hr(chars(1201)), 'warn'],
+  ['ERF broji razmake, točno na granici', ERF, hr(chars(2500)), 'pass'],
+  ['ERF broji razmake, znak iznad granice', ERF, hr(chars(2501)), 'warn'],
   ['kratak sažetak bez donje granice', VNT, hr(chars(60)), 'pass'],
   ['više odlomaka, prijelom nije znak', VNT, hr(chars(600), chars(600)), 'pass'],
   ['više odlomaka zajedno predugo', VNT, hr(chars(600), chars(601)), 'warn'],
@@ -138,7 +140,7 @@ describe('duljina sažetka: mutacije', () => {
   });
   it('pomaknuta gornja granica pada na sažetku točno na granici', async () => {
     expect(await mutant((s) => once(s, 'upper > max', 'upper >= max'))).toEqual([
-      's razmacima točno na granici', 'više odlomaka, prijelom nije znak', 'naslov rada ispod oznake ne ulazi u duljinu', 'izvor bez riječi o razmacima broji bez njih',
+      's razmacima točno na granici', 'ERF broji razmake, točno na granici', 'više odlomaka, prijelom nije znak', 'naslov rada ispod oznake ne ulazi u duljinu', 'izvor bez riječi o razmacima broji bez njih',
     ]);
   });
   it('brojenje razmaka kad ih izvor ne spominje obara uredan rad', async () => {

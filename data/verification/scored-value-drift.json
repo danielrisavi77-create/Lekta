@@ -6,7 +6,7 @@
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
     "citation:pending": 63,
-    "citation:unbacked": 54,
+    "citation:unbacked": 53,
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
@@ -181,16 +181,6 @@
       "sourceId": "grafos-smjernice-2022",
       "sourcePage": "3.4. Citiranje i uređivanje popisa literature",
       "kind": "pending"
-    },
-    {
-      "profileId": "ptfos-diplomski",
-      "ruleId": null,
-      "kind": "unbacked",
-      "claimValue": null,
-      "liveValue": "harvard",
-      "scored": false,
-      "sourceId": null,
-      "sourcePage": null
     },
     {
       "profileId": "kemos-zavrsni",
@@ -825,8 +815,8 @@
     {
       "profileId": "bak-zavrsni",
       "ruleId": "bak-zavrsni--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
+      "claimValue": "apa6",
+      "liveValue": "apa6",
       "scored": false,
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 8)",
@@ -835,8 +825,8 @@
     {
       "profileId": "bak-diplomski",
       "ruleId": "bak-diplomski--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
+      "claimValue": "apa6",
+      "liveValue": "apa6",
       "scored": false,
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 8)",

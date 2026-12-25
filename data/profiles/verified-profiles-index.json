@@ -3567,10 +3567,27 @@
     }
   },
   {
+    "id": "ptfos-zavrsni",
+    "unitId": "ptfos",
+    "programs": [
+      "Prehrambena tehnologija"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "harvard"
+    }
+  },
+  {
     "id": "ptfos-diplomski",
     "unitId": "ptfos",
     "programs": [
-      "Diplomski studiji PTFOS"
+      "Diplomski studiji PTFOS",
+      "Prehrambeno inženjerstvo",
+      "Znanost o hrani i nutricionizam",
+      "Procesno inženjerstvo"
     ],
     "workTypes": [
       "graduate"
@@ -4491,10 +4508,25 @@
     }
   },
   {
+    "id": "kifst-zavrsni",
+    "unitId": "kifst",
+    "programs": [
+      "Kineziologija (sveučilišni studij)"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
     "id": "kifst-diplomski",
     "unitId": "kifst",
     "programs": [
-      "Diplomski studiji Kineziološkog fakulteta (Split)"
+      "Diplomski studiji Kineziološkog fakulteta (Split)",
+      "Kineziologija (sveučilišni studij)"
     ],
     "workTypes": [
       "graduate"
@@ -6831,7 +6863,7 @@
       }
     },
     "rules": {
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa6"
     }
   },
   {
@@ -6854,7 +6886,7 @@
       }
     },
     "rules": {
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa6"
     }
   },
   {

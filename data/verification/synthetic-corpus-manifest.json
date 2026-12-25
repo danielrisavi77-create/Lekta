@@ -2056,7 +2056,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa6"
       }
     },
     {
@@ -2091,7 +2091,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa6"
       }
     },
     {
@@ -17743,8 +17743,37 @@
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "Zaključak",
+            "terms": [
+              "zakljucak",
+              "zakljucci",
+              "conclusion",
+              "conclusions"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          }
+        ],
         "recommendedCitation": "apa7"
       }
     },
@@ -25386,11 +25415,9 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          11,
           12
         ],
         "spacing": 1.5,
@@ -25405,9 +25432,73 @@
         ],
         "requireA4": true,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
-        "requiredSections": [],
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "teorijski",
+            "label": "Teorijski dio",
+            "terms": [
+              "teorijski dio",
+              "theoretical part",
+              "theoretical background"
+            ]
+          },
+          {
+            "key": "eksperimentalni",
+            "label": "Eksperimentalni dio",
+            "terms": [
+              "eksperimentalni dio",
+              "experimental part",
+              "experimental"
+            ]
+          },
+          {
+            "key": "rezultati",
+            "label": "Rezultati",
+            "terms": [
+              "rezultati",
+              "results"
+            ]
+          },
+          {
+            "key": "rasprava",
+            "label": "Rasprava",
+            "terms": [
+              "rasprava",
+              "rezultati i rasprava",
+              "discussion",
+              "results and discussion"
+            ]
+          },
+          {
+            "key": "zakljucci",
+            "label": "Zaključci",
+            "terms": [
+              "zakljucci",
+              "zakljucak",
+              "conclusions",
+              "conclusion"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          }
+        ],
         "recommendedCitation": "harvard"
       }
     },
@@ -34375,7 +34466,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T02:27:47.294Z",
-  "generatedFromCommit": "aff963eb3b42e7065ce3d57be70444ae0aa321d4",
+  "generatedAt": "2026-12-25T03:39:32.236Z",
+  "generatedFromCommit": "46d8aee84c563ef04c15dabf56781a836c70e9bc",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

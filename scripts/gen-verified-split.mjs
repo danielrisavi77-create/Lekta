@@ -60,8 +60,16 @@ function lightEntry(profile) {
 const index = src.map(lightEntry);
 // Malen javni izvadak za birač i naslovnicu. Jednak redoslijed kao u katalogu,
 // bez ponavljanja naziva i uključivanja cijelog registra na svakoj stranici.
-// null skriva suvišnu krovnu opciju, prazan niz zadržava trenutnu vrstu.
-// Inače je prvi element zadana vrsta, a ostali su dopuštene zatečene vrste.
+// Jedan niz znakova po jedinici, studiji odvojeni zarezom, slovo po vrsti rada (popis se
+// skida s izbornikom profila, koji ima strogu granicu veličine).
+// "-" skriva suvišnu krovnu opciju, prazno zadržava trenutnu vrstu.
+// Inače je prvo slovo zadana vrsta, a ostala su dopuštene zatečene vrste.
+const { WORK_TYPE_BY_LETTER } = await tsImport('../src/catalog/work-type-letters.ts', import.meta.url);
+const letterOf = Object.fromEntries(Object.entries(WORK_TYPE_BY_LETTER).map(([letter, type]) => [type, letter]));
+const lettersOf = types => types.map(type => {
+  if (!letterOf[type]) throw new Error(`vrsta rada bez slova u work-type-letters.ts: ${type}`);
+  return letterOf[type];
+}).join('');
 const { visibleProgramsForUnit, workTypesForSelection, defaultWorkTypeForProgram, WORK_TYPE_PRIORITY, FALLBACK_PROGRAM }
   = await tsImport('../src/ui/work-selection.ts', import.meta.url);
 const catalog = JSON.parse(readFileSync(join(root, 'data/catalog/zagreb-catalog.json'), 'utf8'));
@@ -69,15 +77,15 @@ const choices = catalog.flatMap(i => i.units).map(unit => {
   const visible = new Set(visibleProgramsForUnit(index, unit));
   const names = unit.programs?.length ? unit.programs : [FALLBACK_PROGRAM];
   return names.map(name => {
-    if (!visible.has(name)) return null;
+    if (!visible.has(name)) return '-';
     const exact = workTypesForSelection(index, unit.id, name);
     const select = current => defaultWorkTypeForProgram(name, exact, current);
     const first = select('');
-    if (!first) return [];
-    return [first, ...WORK_TYPE_PRIORITY.filter(type => type !== first && select(type) === type)];
-  });
+    if (!first) return '';
+    return lettersOf([first, ...WORK_TYPE_PRIORITY.filter(type => type !== first && select(type) === type)]);
+  }).join(',');
 });
-const lines = choices.map(pairs => '  ' + JSON.stringify(pairs));
+const lines = choices.map(unit => '  ' + JSON.stringify(unit));
 writeFileSync(join(root, 'data/catalog/program-selection.json'), '[\n' + lines.join(',\n') + '\n]\n');
 const heavy = {};
 for (const profile of src) heavy[profile.id] = stripPublicSources(profile);

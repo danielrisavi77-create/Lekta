@@ -2503,7 +2503,7 @@ describe('Upisnik heuristic guard redesign', () => {
     expect(validateUpisnikProfileCoverageHolds(report)).toEqual([]);
   });
 
-  it('preserves all 377 evidence links and every coverage status in the committed inventory', () => {
+  it('preserves all 383 evidence links and every coverage status in the committed inventory', () => {
     const report = buildUpisnikProfileCandidates(
       upisnik.rows, programComponents.decisions, Object.values(verifiedProfiles) as ProfileCandidateInput[],
       profileDecisions.decisions, profileDecisions.exclusions, profileDecisions.blockers,
@@ -2518,8 +2518,9 @@ describe('Upisnik heuristic guard redesign', () => {
     // ostaju na holdu (Codex #284: izjava o opsegu ne imenuje te programe).
     // plus FER 52 (2026-10-05): vlasnik je 2026-10-04 prihvatio izvor profila fer-zavrsni iz 2013., pa autorski hold
     // otpada i 52 ide pravilom jedinog profila kroz stranicu prijediplomskog studija.
-    // plus 3 PBF prijediplomska (2026-12-25): naslovnica službenog predloška imenuje sva tri programa.
-    expect(links(report.programs)).toHaveLength(377);
+    // plus 3 PBF prijediplomska (2026-12-25): naslovnica službenog predloška imenuje sva tri programa;
+    // PTFOS 232, 553, 554, 555 (stranice studija) i KIFST 13, 317 (prilozi Pravilnika iz 2026.).
+    expect(links(report.programs)).toHaveLength(383);
     const pilot = new Map(report.programs.filter((row) => row.profileDecisionEvidence.some((e) => /^(efst|fer)-/u.test(e.profileId)))
       .map((row) => [row.programCode, row.profileDecisionEvidence.map((e) => e.profileId)]));
     for (const [code, profileId] of [['52', 'fer-zavrsni'], ['375', 'fer-diplomski'], ['392', 'fer-diplomski'], ['393', 'fer-diplomski'],
