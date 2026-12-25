@@ -56,6 +56,18 @@ function esc(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+/** Isti popis izraza trazi se u svakom odlomku, pa se izraz slaze jednom po popisu, a ne jednom po odlomku. */
+const PHRASE_REGEX = new WeakMap<string[], RegExp>();
+function phraseRegex(phrases: string[], caseSensitive: boolean): RegExp {
+  const flags = caseSensitive ? 'gu' : 'giu';
+  const cached = PHRASE_REGEX.get(phrases);
+  if (cached?.flags === flags) return cached;
+  const alt = phrases.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
+  const re = new RegExp(`(^|[^\\p{L}\\p{N}])(${alt})(?=$|[^\\p{L}\\p{N}])`, flags);
+  PHRASE_REGEX.set(phrases, re);
+  return re;
+}
+
 /** Iterira cjelorijecna poklapanja bilo kojeg izraza (duzi imaju prednost u alternaciji). */
 function* boundedFind(
   text: string,
@@ -63,8 +75,8 @@ function* boundedFind(
   caseSensitive: boolean,
 ): Generator<{ m: string; at: number }> {
   if (!phrases.length) return;
-  const alt = phrases.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
-  const re = new RegExp(`(^|[^\\p{L}\\p{N}])(${alt})(?=$|[^\\p{L}\\p{N}])`, caseSensitive ? 'gu' : 'giu');
+  const re = phraseRegex(phrases, caseSensitive);
+  re.lastIndex = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
     yield { m: m[2], at: m.index + m[1].length };
@@ -182,7 +194,7 @@ function checkKondicionalMi(paragraphs: string[], out: GrammarFinding[]): void {
         paragraphIndex: pi,
         kind: KIND_KONDICIONAL,
         excerpt: excerptAt(p, at + Math.max(sklop, 0), m[2].length - Math.max(sklop, 0)),
-        suggestion: 'govorite li o sebi (1. lice množine), piše se „bismo”: „mogli bismo”, a ne „mogli bi”',
+        suggestion: 'govoriš li o sebi (1. lice množine), piše se „bismo”: „mogli bismo”, a ne „mogli bi”',
       });
     }
   });
@@ -396,9 +408,9 @@ function checkSrbizmi(paragraphs: string[], out: GrammarFinding[]): void {
 // 8. Pleonazmi i suvisne konstrukcije (stil). Cjelorijecno.
 // ---------------------------------------------------------------------------------------------
 const PLEONAZMI: Array<[string, string]> = [
-  ['čak štoviše', 'zadržite „štoviše” ili „čak”'], ['cak stovise', 'zadržite „štoviše” ili „čak”'],
-  ['otprilike oko', 'zadržite jedan izraz: „oko” ili „otprilike”'], ['približno oko', 'zadržite jedan izraz: „oko” ili „približno”'],
-  ['oko cca', 'zadržite jedan izraz'], ['cca oko', 'zadržite jedan izraz'],
+  ['čak štoviše', 'zadrži „štoviše” ili „čak”'], ['cak stovise', 'zadrži „štoviše” ili „čak”'],
+  ['otprilike oko', 'zadrži jedan izraz: „oko” ili „otprilike”'], ['približno oko', 'zadrži jedan izraz: „oko” ili „približno”'],
+  ['oko cca', 'zadrži jedan izraz'], ['cca oko', 'zadrži jedan izraz'],
   ['vremenski period', 'dovoljno je „razdoblje”'], ['vremenskog perioda', 'dovoljno je „razdoblja”'],
   ['vremenskom periodu', 'dovoljno je „razdoblju”'], ['vremenskim periodom', 'dovoljno je „razdobljem”'],
   ['zajednička suradnja', 'dovoljno je „suradnja”'], ['zajedničke suradnje', 'dovoljno je „suradnje”'],
@@ -444,18 +456,18 @@ function checkDvostrukiSuperlativ(paragraphs: string[], out: GrammarFinding[]): 
 //    smislu "po pojedinom pitanju ankete".
 // ---------------------------------------------------------------------------------------------
 const ADMINISTRATIVIZMI: Array<[string, string]> = [
-  ['od strane', 'razmislite o aktivnoj rečenici: umjesto „ispitano od strane komisije” bolje „komisija je ispitala”'],
-  ['bez da', 'nestandardno „bez da”: koristite „a da (ne)”, npr. „otišao je a da se nije javio”'],
-  ['po pitanju', '„po pitanju” zamijenite izrazom „što se tiče” ili „u vezi s”'],
+  ['od strane', 'razmisli o aktivnoj rečenici: umjesto „ispitano od strane komisije” bolje „komisija je ispitala”'],
+  ['bez da', 'nestandardno „bez da”: koristi „a da (ne)”, npr. „otišao je a da se nije javio”'],
+  ['po pitanju', '„po pitanju” zamijeni izrazom „što se tiče” ili „u vezi s”'],
   ['na način da', 'umjesto „na način da” dovoljno je „tako da”'],
-  ['iz razloga što', 'umjesto „iz razloga što” koristite „jer” ili „zato što”'],
-  ['iz razloga jer', 'umjesto „iz razloga jer” koristite „jer” ili „zato što”'],
-  ['za očekivati', 'germanizam „za + infinitiv”: umjesto „za očekivati” koristite „treba očekivati” ili „očekuje se”'],
-  ['za pretpostaviti', 'germanizam „za + infinitiv”: umjesto „za pretpostaviti” koristite „može se pretpostaviti”'],
-  ['za primijetiti', 'germanizam „za + infinitiv”: umjesto „za primijetiti” koristite „može se primijetiti”'],
-  ['za napomenuti', 'germanizam „za + infinitiv”: umjesto „za napomenuti” koristite „treba napomenuti”'],
-  ['za vidjeti', 'germanizam „za + infinitiv”: preoblikujte, npr. „može se vidjeti” ili „ostaje vidjeti”'],
-  ['za zaključiti', 'germanizam „za + infinitiv”: umjesto „za zaključiti” koristite „može se zaključiti”'],
+  ['iz razloga što', 'umjesto „iz razloga što” koristi „jer” ili „zato što”'],
+  ['iz razloga jer', 'umjesto „iz razloga jer” koristi „jer” ili „zato što”'],
+  ['za očekivati', 'germanizam „za + infinitiv”: umjesto „za očekivati” koristi „treba očekivati” ili „očekuje se”'],
+  ['za pretpostaviti', 'germanizam „za + infinitiv”: umjesto „za pretpostaviti” koristi „može se pretpostaviti”'],
+  ['za primijetiti', 'germanizam „za + infinitiv”: umjesto „za primijetiti” koristi „može se primijetiti”'],
+  ['za napomenuti', 'germanizam „za + infinitiv”: umjesto „za napomenuti” koristi „treba napomenuti”'],
+  ['za vidjeti', 'germanizam „za + infinitiv”: preoblikuj, npr. „može se vidjeti” ili „ostaje vidjeti”'],
+  ['za zaključiti', 'germanizam „za + infinitiv”: umjesto „za zaključiti” koristi „može se zaključiti”'],
 ];
 
 function administrativizamIznimka(before: string, hit: string, after: string): boolean {
@@ -623,7 +635,7 @@ const ANGLIZMI: Array<[string, string]> = [
   ['na mjesečnoj bazi', 'kalk prema „on a monthly basis”: dovoljno je „mjesečno”'],
   ['na godišnjoj bazi', 'kalk prema „on a yearly basis”: dovoljno je „godišnje”'],
   ...['impakt', 'impakta', 'impaktu', 'impaktom', 'impakti', 'impakte', 'impaktima'].map(
-    (f): [string, string] => [f, 'anglizam „impakt”: razmislite o „utjecaj” ili „učinak”'],
+    (f): [string, string] => [f, 'anglizam „impakt”: razmisli o „utjecaj” ili „učinak”'],
   ),
 ];
 

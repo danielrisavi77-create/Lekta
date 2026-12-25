@@ -198,6 +198,12 @@ function patchTable(xml: string, table: TableFigureRescueTable): string {
   return result;
 }
 
+function isSourceParagraph(child: BodyChild | undefined): boolean {
+  if (child?.tag !== 'p') return false;
+  const text = [...child.xml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>/g)].map((m) => m[1]).join('');
+  return /^\s*(?:izvor|source)\s*:/i.test(text);
+}
+
 function patchSourceParagraph(xml: string): string {
   let result = patchParagraph(xml, 'left', false);
   const pPr = result.match(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/i)?.[0];
@@ -322,14 +328,15 @@ export function tableFigureRescueFixer(parts: DocxXmlParts, params: TableFigureR
     if (next !== child.xml) changed = true;
     replacements.set(table.bodyChildIndex, next);
     if (table.actions.separateSource && table.source) {
-      const sourceIndex = layout.children.findIndex((entry) => entry.tag === 'p' && anchorFingerprintForXml('figure', entry.xml) === table.source!.anchorFingerprint);
-      const source = sourceIndex >= 0 ? layout.children[sourceIndex] : null;
-      if (!source || source.tag !== 'p') {
-        if (!tableAlreadyPatched(child.xml, table)) return noOp(parts, 'no-target');
-      } else {
-        replacements.set(sourceIndex, patchSourceParagraph(source.xml));
-        changed = true;
-      }
+      const byAnchor = layout.children.findIndex((entry) => entry.tag === 'p' && anchorFingerprintForXml('figure', entry.xml) === table.source!.anchorFingerprint);
+      // Raniji zahvat (tipografija, poveznica) mijenja otisak retka izvora; tada vrijedi redak "Izvor:" uz tablicu.
+      const sourceIndex = byAnchor >= 0 ? byAnchor : [1, 2, 3].map((step) => table.bodyChildIndex + step).find((i) => isSourceParagraph(layout.children[i])) ?? -1;
+      if (sourceIndex >= 0) {
+        const source = layout.children[sourceIndex].xml;
+        const patched = patchSourceParagraph(source);
+        replacements.set(sourceIndex, patched);
+        if (patched !== source) changed = true;
+      } else if (!tableAlreadyPatched(child.xml, table)) block('no-target');
     }
     if (table.landscape?.enabled) {
       if (!table.landscape.confirmed) return noOp(parts, 'invalid-params');

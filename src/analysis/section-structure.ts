@@ -1,4 +1,5 @@
 import { planIntroNumbering } from '../repair/intro-numbering.ts';
+import { broj } from '../scoring/broj.ts';
 import { attr } from '../utils/helpers.ts';
 
 export type SectionOrientation = 'portrait' | 'landscape' | 'unknown';
@@ -299,7 +300,7 @@ export function analyzeSectionStructure(input: SectionStructureInput): SectionSt
     if (sections[i].headers.linkedToPrevious) sections[i].headers.linkedToPrevious = !sections[i].headers.default && !sections[i].headers.first && !sections[i].headers.even;
     if (sections[i].footers.linkedToPrevious) sections[i].footers.linkedToPrevious = !sections[i].footers.default && !sections[i].footers.first && !sections[i].footers.even;
   }
-  if (sections.length > 1) globalWarnings.push(`${sections.length} postojećih sekcija zahtijeva provjeru redoslijeda i nasljeđivanja.`);
+  if (sections.length > 1) globalWarnings.push(`${broj(sections.length, ['postojeća sekcija zahtijeva', 'postojeće sekcije zahtijevaju', 'postojećih sekcija zahtijeva'])} provjeru redoslijeda i nasljeđivanja.`);
   if (sections.some((section) => section.warnings.length)) globalWarnings.push('Neke sekcije imaju složenu ili nepotpunu XML strukturu.');
   const numberingInput = {
     documentXml: input.documentXml ?? '',

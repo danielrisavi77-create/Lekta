@@ -4341,7 +4341,7 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "apa7",
    "pageMin": 40,
    "pageMax": 50,
@@ -4356,16 +4356,27 @@
     "literatura",
     "prilozi"
    ],
+   "writing": {
+    "keywords": {
+     "max": 5
+    },
+    "bilingualAbstract": true
+   },
    "facts": [
     "Rad se piše fontom Times New Roman, veličina 12 pt, prored 1,5 (gola obvezna specifikacija, scored).",
     "Rad (istraživački ili pregledni) treba sadržavati propisana poglavlja ukljucujuci Sadržaj (imperativ, scored).",
     "Preporucen broj stranica je 40-50, a broj referenci 20-40, što su preporuke (advisory).",
-    "Citiranje literature ide po propozicijama casopisa Hrvatska revija za rehabilitacijska istraživanja ili Kriminologija i socijalna integracija; HRRI upute autorima imenuju APA 7 pa je efektivni stil apa7 (autor-godina)."
+    "Citiranje literature ide po propozicijama casopisa Hrvatska revija za rehabilitacijska istraživanja ili Kriminologija i socijalna integracija; HRRI upute autorima imenuju APA 7 pa je efektivni stil apa7 (autor-godina).",
+    "Sažetak ima do 2500 znakova s razmacima i najviše 5 ključnih riječi; piše se na hrvatskom i engleskom."
    ],
    "sources": [
     {
      "t": "Upute za pisanje diplomskog rada (ERF)",
      "u": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_diplomskog_rada.pdf"
+    },
+    {
+     "t": "Upute za pisanje sažetka diplomskog rada (Edukacijsko-rehabilitacijski fakultet)",
+     "u": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_sazetka_diplomskog_rada.pdf"
     }
    ]
   },
@@ -5050,7 +5061,7 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "custom",
    "font": "Times New Roman",
    "size": 12,
@@ -5061,25 +5072,37 @@
     "bottom": 2.5,
     "left": 2.5
    },
+   "pageNumbering": "od-uvoda",
    "sections": [
-    "Uvod",
-    "Glavni dio",
-    "Zaključak",
-    "Popis upotrijebljene literature",
-    "Sažetak",
-    "Životopis",
-    "Prilozi"
+    "sadržaj",
+    "uvod",
+    "zaključak",
+    "literatura",
+    "sažetak"
    ],
    "writing": {
+    "keywords": {
+     "max": 5
+    },
+    "bilingualAbstract": true,
+    "accessDate": true,
     "captions": {
      "table": "above",
      "figure": "below"
     }
    },
+   "facts": [
+    "Times New Roman 12, prored 1,5; margine lijeva, gornja i donja 2,5 cm, desna 2 cm.",
+    "Naslovi poglavlja: velika slova, 14 pt, podebljano. Potpoglavlja: 14 pt, podebljano. Odjeljci: 12 pt, podebljano.",
+    "Brojevi stranica su uz desnu marginu, a prvo poglavlje počinje stranicom 1.",
+    "Najviše 5 ključnih riječi, abecednim redom, na hrvatskom i engleskom.",
+    "Literatura je popisana redom pojavljivanja u radu, a u tekstu se navodi brojem u uglatoj zagradi, npr. [2].",
+    "Životopis više nije obavezan."
+   ],
    "sources": [
     {
-     "t": "Upute za izradu diplomskog rada (FERIT)",
-     "u": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+     "t": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu diplomskog rada (FERIT, travanj 2024.)",
+     "u": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
     }
    ]
   },
@@ -5134,7 +5157,7 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-24",
    "citation": "custom",
    "font": "Times New Roman",
    "size": 12,
@@ -5145,25 +5168,37 @@
     "bottom": 2.5,
     "left": 2.5
    },
+   "pageNumbering": "od-uvoda",
    "sections": [
-    "Uvod",
-    "Glavni dio",
-    "Zaključak",
-    "Popis upotrijebljene literature",
-    "Sažetak",
-    "Životopis",
-    "Prilozi"
+    "sadržaj",
+    "uvod",
+    "zaključak",
+    "literatura",
+    "sažetak"
    ],
    "writing": {
+    "keywords": {
+     "max": 5
+    },
+    "bilingualAbstract": true,
+    "accessDate": true,
     "captions": {
      "table": "above",
      "figure": "below"
     }
    },
+   "facts": [
+    "Times New Roman 12, prored 1,5; margine lijeva, gornja i donja 2,5 cm, desna 2 cm.",
+    "Naslovi poglavlja: velika slova, 14 pt, podebljano. Potpoglavlja: 14 pt, podebljano. Odjeljci: 12 pt, podebljano.",
+    "Brojevi stranica su uz desnu marginu, a prvo poglavlje počinje stranicom 1.",
+    "Najviše 5 ključnih riječi, abecednim redom, na hrvatskom i engleskom.",
+    "Literatura je popisana redom pojavljivanja u radu, a u tekstu se navodi brojem u uglatoj zagradi, npr. [2].",
+    "Životopis više nije obavezan."
+   ],
    "sources": [
     {
-     "t": "Upute za izradu završnog rada (FERIT)",
-     "u": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+     "t": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog rada (FERIT, travanj 2024.)",
+     "u": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
     }
    ]
   },
@@ -8128,16 +8163,19 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-16",
+   "verifiedAt": "2026-12-24",
    "citation": "apa7",
-   "font": "Times New Roman",
-   "size": 12,
+   "font": "Arial",
+   "size": 11,
+   "spacing": 1.5,
    "margins": {
     "top": 2.5,
     "right": 2.5,
     "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
+   "pageNumbering": "od-uvoda",
    "sections": [
     "izjava o izvornosti",
     "sazetak",
@@ -8163,13 +8201,22 @@
      "figure": "below"
     }
    },
+   "facts": [
+    "Predložak je obvezan (Pravilnik, čl. 10. st. 2.): Arial 11, prored 1,5, razmak 6 pt poslije odlomka i prvi redak uvučen 1,25 cm.",
+    "Naslovi su podebljani: prva razina 18 pt, druga 16, treća 14, četvrta 12.",
+    "Naslovnica nema broj, stranice do 1. poglavlja imaju rimske brojeve, a od 1. poglavlja arapske.",
+    "Predložak traži margine 2,5 cm, ali su u njemu stranice prije 1. poglavlja postavljene na 3 cm lijevo. Zato margine ne utječu na ocjenu.",
+    "U predlošku je tekst obostrano poravnat, ali to nijedna uputa ne traži, pa ne utječe na ocjenu.",
+    "Sažetak ima od 100 do 300 riječi, a ključnih je pojmova od 5 do 9.",
+    "Možete odabrati APA ili IEEE stil."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021)",
+     "t": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
      "u": "https://radovi.foi.hr/build/files/FOI_Pravilnik_o_zavrsnom_i_diplomskom_radu.pdf"
     },
     {
-     "t": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+     "t": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
      "u": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
     },
     {
@@ -8186,16 +8233,19 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-16",
+   "verifiedAt": "2026-12-24",
    "citation": "apa7",
-   "font": "Times New Roman",
-   "size": 12,
+   "font": "Arial",
+   "size": 11,
+   "spacing": 1.5,
    "margins": {
     "top": 2.5,
     "right": 2.5,
     "bottom": 2.5,
     "left": 2.5
    },
+   "justify": true,
+   "pageNumbering": "od-uvoda",
    "sections": [
     "izjava o izvornosti",
     "sazetak",
@@ -8221,13 +8271,22 @@
      "figure": "below"
     }
    },
+   "facts": [
+    "Predložak je obvezan (Pravilnik, čl. 10. st. 2.): Arial 11, prored 1,5, razmak 6 pt poslije odlomka i prvi redak uvučen 1,25 cm.",
+    "Naslovi su podebljani: prva razina 18 pt, druga 16, treća 14, četvrta 12.",
+    "Naslovnica nema broj, stranice do 1. poglavlja imaju rimske brojeve, a od 1. poglavlja arapske.",
+    "Predložak traži margine 2,5 cm, ali su u njemu stranice prije 1. poglavlja postavljene na 3 cm lijevo. Zato margine ne utječu na ocjenu.",
+    "U predlošku je tekst obostrano poravnat, ali to nijedna uputa ne traži, pa ne utječe na ocjenu.",
+    "Sažetak ima od 100 do 300 riječi, a ključnih je pojmova od 5 do 9.",
+    "Možete odabrati APA ili IEEE stil."
+   ],
    "sources": [
     {
-     "t": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021)",
+     "t": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
      "u": "https://radovi.foi.hr/build/files/FOI_Pravilnik_o_zavrsnom_i_diplomskom_radu.pdf"
     },
     {
-     "t": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+     "t": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
      "u": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
     },
     {

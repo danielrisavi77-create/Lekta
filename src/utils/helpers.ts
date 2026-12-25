@@ -77,6 +77,16 @@ export const attr = (el: Element | null | undefined, name: string): string | nul
 export const els = (node: Element | Document | null | undefined, name: string): Element[] =>
   node ? [...node.getElementsByTagName(name)] : [];
 
+/** Ima li cvor potomka jednog od lokalnih imena; staje na prvom, bez popisa svih potomaka (skupo na velikim tablicama). */
+export function hasDescendant(node: Node, names: readonly string[]): boolean {
+  for (let child = node.firstChild; child; child = child.nextSibling) {
+    if (child.nodeType !== 1) continue;
+    const name = (child as Element).localName || child.nodeName.split(':').pop() || child.nodeName;
+    if (names.includes(name) || hasDescendant(child, names)) return true;
+  }
+  return false;
+}
+
 /** Prvi potomak po tag imenu, ili null. */
 export const first = (node: Element | Document | null | undefined, name: string): Element | null =>
   node?.getElementsByTagName(name)?.[0] || null;

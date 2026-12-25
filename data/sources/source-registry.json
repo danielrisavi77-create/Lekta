@@ -705,8 +705,21 @@
     "snapshotPath": "data/sources/erf/erf-upute-diplomski.pdf",
     "snapshotHash": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896",
     "validityClass": "stable",
-    "lastChecked": "2026-07-02",
+    "lastChecked": "2026-12-24",
     "note": "Sluzbene Upute za pisanje diplomskog rada s mrezne stranice ERF-a (diplomski_rad). Kratki dokument (3 str.) bez datuma u tekstu ili metapodacima. Daje obvezne poglavlja (dva tipa rada: istrazivacki i pregledni) kroz 'treba sadrzavati sljedea poglavlja' -> scored strukture; font 12/Times New Roman/prored 1.5 kao gola specifikacija bez 'preporuca' -> scored oblikovanje. Broj stranica 40-50 i broj referenci su izrijekom 'Preporucen' -> advisory. Citiranje delegirano na propozicije casopisa (Hrvatska revija za rehabilitacijska istrazivanja / Kriminologija i socijalna integracija); stil nije imenovan U OVOM dokumentu, ali delegirani HRRI (erf-hrri-upute-autorima) ga imenuje kao APA 7 -> apa7. Margine, format papira, numeracija stranica i poravnanje NISU spomenuti. Citati verbatim potvrdeni grepom nad erf-upute-diplomski.txt."
+  },
+  {
+    "id": "erf-upute-sazetak-diplomski",
+    "kind": "guidelines",
+    "title": "Upute za pisanje sažetka diplomskog rada (Edukacijsko-rehabilitacijski fakultet)",
+    "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_sazetka_diplomskog_rada.pdf",
+    "publisher": "Edukacijsko-rehabilitacijski fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/erf/erf-upute-sazetak-diplomski.pdf",
+    "snapshotHash": "83ef61bce799cbe94074f4b5555908c28571106045a66e63b9edede1a0556290",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Prilog 3 Uputa za pisanje diplomskog rada (erf-upute-diplomski, bilješka 2: \"Vidi upute za pisanje sažetka.\"). Tekstni PDF, 1 str., bez datuma u tekstu; metapodaci 2014-07-22. Na stranici Diplomski rad i dalje je važeći dokument (provjereno 2026-12-24)."
   },
   {
     "id": "erf-hrri-upute-autorima",
@@ -1746,7 +1759,7 @@
     "snapshotHash": "e0d591463e3e452f77ddec8d9f66c25a834acc573f7b4ca72fb2bb397390e9ca",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Tekstualni PDF; pogl. 2 Obrada teksta."
+    "note": "ZAMIJENJENO Uputama uz Pravilnik iz 2024. (ferit-pravilnik-zavrsni-diplomski-2024). Tekstualni PDF; pogl. 2 Obrada teksta."
   },
   {
     "id": "ferit-upute-diplomski",
@@ -1759,7 +1772,20 @@
     "snapshotHash": "d596eb1f8605be080f3e722738852da5c059a780f2eaa1632242521894202dfb",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Tekstualni PDF; pogl. 2 Obrada teksta. Ista pravila kao zavrsni."
+    "note": "ZAMIJENJENO Uputama uz Pravilnik iz 2024. (ferit-pravilnik-zavrsni-diplomski-2024). Tekstualni PDF; pogl. 2 Obrada teksta. Ista pravila kao zavrsni."
+  },
+  {
+    "id": "ferit-pravilnik-zavrsni-diplomski-2024",
+    "kind": "pravilnik",
+    "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog i diplomskog rada (FERIT, travanj 2024.)",
+    "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf",
+    "publisher": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/ferit/ferit-pravilnik-zavrsni-diplomski-2024.pdf",
+    "snapshotHash": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Doneseno 16. 4. 2024., u primjeni od 1. 6. 2024. (stranica Dokumenti za fakultet). Tekstni PDF, 61 str. Čl. 19.: Upute za izradu završnog rada (PDF str. 30 do 39) i Upute za izradu diplomskog rada (PDF str. 40 do 49) sastavni su dio Pravilnika, a čl. 3. st. 8. njihov sadržaj prepušta Odboru. Zamjenjuje ferit-upute-zavrsni-2010 i ferit-upute-diplomski, koji više nisu na stranici Fakulteta. Neispravni znakovi u adresi dolaze iz same poveznice Fakulteta; ispravno napisana adresa vraća 404."
   },
   {
     "id": "grafos-smjernice-2022",
@@ -2439,8 +2465,21 @@
     "snapshotPath": "data/sources/foi/foi-pravilnik-zavrsni-diplomski-2021.pdf",
     "snapshotHash": "cc2a40c2abc829dea5dbcedac0f2df30da9ec8d2554dc4f369468dd6d3b64b98",
     "validityClass": "stable",
-    "lastChecked": "2026-07-16",
+    "lastChecked": "2026-12-24",
     "note": "Proceduralni pravilnik; cl.10 st.1 daje obvezne dijelove rada, cl.10 st.2 propisuje obavezni Predlozak."
+  },
+  {
+    "id": "foi-pravilnik-izmjene-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o izmjenama i dopunama Pravilnika o završnom i diplomskom radu FOI-ja (2026)",
+    "url": "https://radovi.foi.hr/build/files/FOI_Pravilnik_o_izmjenama_i_dopunama_Pravilnika.pdf",
+    "publisher": "Fakultet organizacije i informatike Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/foi/foi-pravilnik-izmjene-2026.pdf",
+    "snapshotHash": "d36e616407e5c60c8f2810219c623736f6c71a358a5f9393b64c7e7f5531d4dc",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Doneseno 19. 11. 2026., 2 str., sken bez tekstnog sloja (pročitano iz rendera, bez ocrTranscript). Mijenja čl. 4., 5. i 6. (mentori, kvote) i nazivlje; čl. 10. (dijelovi rada i obvezni Predložak) ne dira, pa pravila iz Pravilnika 2021. ostaju. Nijedno pravilo profila ne stoji na ovom izvoru."
   },
   {
     "id": "foi-predlozak-zavrsni-diplomski",
@@ -2453,7 +2492,20 @@
     "snapshotHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
     "validityClass": "stable",
     "lastChecked": "2026-07-16",
-    "note": "Obavezan predlozak (Pravilnik cl.10 st.2). Format citan iz word/styles.xml (Normal: TNR, sz24=12pt) i word/document.xml sectPr (pgSz A4, pgNumType). Margine mijesane (predtekst 3,0 lijevo / tijelo 2,5) pa advisory."
+    "note": "ZAMIJENJENO izdanjem iz studenoga 2026. (foi-predlozak-zavrsni-diplomski-2026). Obavezan predlozak (Pravilnik cl.10 st.2). Format citan iz word/styles.xml (Normal: TNR, sz24=12pt) i word/document.xml sectPr (pgSz A4, pgNumType). Margine mijesane (predtekst 3,0 lijevo / tijelo 2,5) pa advisory."
+  },
+  {
+    "id": "foi-predlozak-zavrsni-diplomski-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
+    "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx",
+    "publisher": "Fakultet organizacije i informatike Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-24",
+    "snapshotPath": "data/sources/foi/foi-predlozak-zavrsni-diplomski-2026.docx",
+    "snapshotHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-24",
+    "note": "Zamjenjuje foi-predlozak-zavrsni-diplomski (izdanje 2017.) na istoj adresi; dokument je zadnji put mijenjan 2026-11-18. Obvezan prema Pravilniku FOI-ja 2021., čl. 10. st. 2. Vrijednosti su u tekstu (4.1. Upute za oblikovanje izgleda rada): Arial 11, prored 1,5, margine 2,5 cm. Stil Normal u word/styles.xml (Times New Roman 12) nije vrijednost osnovnog teksta: svi odlomci tijela izravno su oblikovani kao Arial 11. Proturječje: predtekst ima lijevu marginu 3,0 cm iako tekst traži 2,5 cm sa svake strane, pa margine ostaju savjet."
   },
   {
     "id": "foi-preporuke-citiranja-apa",
@@ -2465,7 +2517,7 @@
     "snapshotPath": "data/sources/foi/foi-preporuke-citiranja-apa.pdf",
     "snapshotHash": "9c293fbbdda869dec80831a92d2330270a4d0ebaa61b93c5f17df07cc210bedd",
     "validityClass": "stable",
-    "lastChecked": "2026-07-16",
+    "lastChecked": "2026-12-24",
     "note": "FOI nudi APA i IEEE (student bira) - citation-style ostaje advisory."
   },
   {
@@ -3079,7 +3131,7 @@
     "snapshotPath": "data/sources/fpz/fpz-upute-2026.pdf",
     "snapshotHash": "3328794a2b9b7963f80af701a01b43ceb10002798f70da52bc5f77af55806880",
     "validityClass": "stable",
-    "lastChecked": "2026-07-28",
+    "lastChecked": "2026-12-24",
     "note": "Zamjenjuje fpz-upute-zavrsni-diplomski-2018 (superseded). Odjeljak 7 \"Tehnicke upute\", str. 13: \"Kako bi rad bio pregledan i sustavno oblikovan, preporucuje se: odabrati velicinu slova 12 i prored 1,15, za fusnote odabrati velicinu slova 10, upotrebljavati standardne margine (gore, dolje, lijevo, desno po 2,5 cm)\". Suzeno naspram 2018 izdanja (prored bio \"1,15 ili 1,5\", sada flat 1,15) ali JOS UVIJEK izricito \"preporucuje se\" (donio Odbor, ne Fakultetsko vijece/Senat) - ostaje advisory, ne scored."
   },
   {
