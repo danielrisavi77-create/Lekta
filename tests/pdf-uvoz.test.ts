@@ -228,6 +228,28 @@ describe('uvoz PDF-a: pravila', () => {
     expect(redci.flatMap((e) => (e.vrsta === 'p' && e.naslov ? [`${e.naslov} ${e.tekst}`] : []))).toEqual(['1 1. Uvod', '2 Tehnički SEO', '2 3.1. Prednosti']);
   });
 
+  it('tablica prekinutih crta je jedna, dvije tablice s natpisom ostaju dvije, a prelomljena celija je jedan red', () => {
+    const pis = (t: string, x: number, y: number): Znak[] => [...t].map((c, i) => z(c, x + i * 5, y));
+    const vodoravna = (y: number, x1 = 300): Okvir => ({ x0: 70, x1, y0: y, y1: y + 0.5 });
+    const okomita = (x: number, y0: number, y1: number): Okvir => ({ x0: x, x1: x + 0.5, y0, y1 });
+    const komad = (y: number): Okvir[] => [vodoravna(y), vodoravna(y + 20), vodoravna(y + 40), okomita(70, y, y + 40), okomita(180, y, y + 40), okomita(300, y, y + 40)];
+    const redci = (y: number): Znak[] => [...pis('Da', 80, y + 14), ...pis('12', 200, y + 14), ...pis('Ne', 80, y + 34), ...pis('7', 200, y + 34)];
+    const nadji = (medju: string): string[][][] => {
+      const s: SirovaStranica = { w: 595, h: 842, znakovi: [...redci(100), ...pis(medju, 75, 155), ...redci(165)], slike: [], crte: [...komad(100), ...komad(165)], crtezi: [], zakrenutih: 0 };
+      const uTekst = (znakovi: Znak[]) => uRetke(znakovi, [], (v) => v).map((r) => r.t).join(' ');
+      return nadjiTablice(s, uTekst, () => uRetke(s.znakovi, [], (v) => v)).map((t) => t.redovi);
+    };
+    expect(nadji('Je li skrb potrebna?')).toEqual([[['Da', '12'], ['Ne', '7'], ['Je li skrb potrebna?', ''], ['Da', '12'], ['Ne', '7']]]);
+    expect(nadji('Tablica 2. Druga')).toHaveLength(2);
+
+    // Opis u sest redaka: vecina "redaka" ima samo jednu celiju, a crta dijeli svaki red tablice.
+    const opis = ['jedan', 'dva', 'tri', 'cetiri', 'pet', 'sest'];
+    const red = (naziv: string, y: number): Znak[] => [...pis(naziv, 75, y), ...opis.flatMap((t, i) => pis(t, 160, y + i * 12)), ...pis('P4', 270, y)];
+    const znakovi = [...pis('Pojam', 75, 110), ...pis('Opis', 160, 110), ...pis('Br', 270, 110), ...red('Medij', 130), ...red('Izvor', 210)];
+    const s: SirovaStranica = { w: 595, h: 842, znakovi, slike: [], crte: [100, 116, 196, 276].map((y) => vodoravna(y)), crtezi: [], zakrenutih: 0 };
+    expect(nadjiTablice(s, () => '', () => uRetke(znakovi, [], (v) => v)).map((t) => t.redovi)).toEqual([[['Pojam', 'Opis', 'Br'], ['Medij', opis.join(' '), 'P4'], ['Izvor', opis.join(' '), 'P4']]]);
+  });
+
   it('pitanja iz ankete i ispis koda nisu poglavlja, a pravo poglavlje izvan sadrzaja ostaje', () => {
     const p = (tekst: string, vel = 12, sadrzaj = 0, stranica = 5): Element => ({
       vrsta: 'p', tekst, naslov: 0, sadrzaj, stranicaStavke: '', poravnanje: 'left', visecaUvlaka: false, uStupcima: false, novaStranica: false, stranica,
