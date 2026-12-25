@@ -123,6 +123,29 @@ let generacija = 0;
 let rezultatStigao = false;
 let zadnjiPct = 0;
 
+export const PORUKA_CEKAM_PRAVILA = 'Dohvaćam pravila fakulteta';
+
+/**
+ * EKRAN PROVJERE ODMAH (vlasnik 2026-12-24): na klik, prije nego pravila fakulteta stignu. Analiza
+ * ceka pravila, ekran ne. Prikaz uzivo prethodne analize se uklanja (nosio bi njezin profil i retke),
+ * a recenica sto se ceka je vidljiva dok je prvi pomak analize ne zamijeni.
+ */
+export function showRulesWait(fileName: string): void {
+  generacija += 1;
+  aktivan = null;
+  handle = null;
+  const view = document.getElementById('progressView');
+  if (!view) return;
+  view.querySelector(':scope > .z33')?.remove();
+  delete view.dataset.z33;
+  const file = view.querySelector<HTMLElement>('#progressFileName');
+  if (file) { file.textContent = fileName; file.title = fileName; }
+  const message = view.querySelector('#progressMessage');
+  if (message) { message.textContent = PORUKA_CEKAM_PRAVILA; message.classList.remove('sr-only'); }
+  renderProgressScan(0);
+  view.scrollIntoView?.({ behavior: 'smooth', block: 'start' });
+}
+
 /** Poziva se iz runAnalysis u app.ts kad analiza krene; `profile` je profil po kojem se mjeri. */
 export function startLiveAnalysis(profile: unknown): void {
   generacija += 1;
