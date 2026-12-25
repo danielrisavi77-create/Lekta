@@ -475,9 +475,7 @@
     "page-numbers"
   ],
   "ferit-diplomski": [
-    "justify",
-    "toc",
-    "page-numbers"
+    "justify"
   ],
   "ferit-doktorski": [
     "font",
@@ -485,9 +483,7 @@
     "justify"
   ],
   "ferit-zavrsni": [
-    "justify",
-    "toc",
-    "page-numbers"
+    "justify"
   ],
   "fesb-diplomski": [
     "font",
@@ -852,15 +848,11 @@
     "page-numbers"
   ],
   "foi-diplomski": [
-    "line-spacing",
     "margins",
-    "justify",
     "toc"
   ],
   "foi-zavrsni": [
-    "line-spacing",
     "margins",
-    "justify",
     "toc"
   ],
   "foozos-diplomski": [

@@ -6929,8 +6929,47 @@
           "A4"
         ],
         "requireA4": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "sadrzaj",
+            "label": "sadržaj",
+            "terms": [
+              "sadržaj"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "popis upotrijebljene literature"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -6966,8 +7005,47 @@
           "A4"
         ],
         "requireA4": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "sadrzaj",
+            "label": "sadržaj",
+            "terms": [
+              "sadržaj"
+            ]
+          },
+          {
+            "key": "uvod",
+            "label": "uvod",
+            "terms": [
+              "uvod"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "zaključak",
+            "terms": [
+              "zaključak"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "popis upotrijebljene literature"
+            ]
+          },
+          {
+            "key": "sazetak",
+            "label": "sažetak",
+            "terms": [
+              "sažetak"
+            ]
+          }
+        ],
         "recommendedCitation": "custom"
       }
     },
@@ -10902,12 +10980,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Arial"
         ],
         "size": [
-          12
+          11
         ],
+        "spacing": 1.5,
         "requireA4": true,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
         "requiredSections": [
@@ -10984,12 +11064,14 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman"
+          "Arial"
         ],
         "size": [
-          12
+          11
         ],
+        "spacing": 1.5,
         "requireA4": true,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": true,
         "requiredSections": [
@@ -34289,7 +34371,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T20:35:43.414Z",
-  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
+  "generatedAt": "2026-12-25T00:25:39.810Z",
+  "generatedFromCommit": "207e5d3b52908c5498d574fc38e77012cec0932f",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

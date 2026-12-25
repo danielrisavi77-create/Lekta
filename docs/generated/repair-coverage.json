@@ -1375,11 +1375,11 @@
     },
     {
       "profileId": "foi-zavrsni",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 6
     },
     {
       "profileId": "foi-diplomski",
-      "offeredOptionCount": 4
+      "offeredOptionCount": 6
     },
     {
       "profileId": "simet-zavrsni",
@@ -13668,6 +13668,22 @@
       "recommended": true
     },
     {
+      "profileId": "foi-zavrsni",
+      "ruleId": "foi-zavrsni--line-spacing",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "foi-zavrsni",
+      "ruleId": "foi-zavrsni--justify",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
       "profileId": "foi-diplomski",
       "ruleId": "foi-diplomski--font",
       "fixerId": "font-fixer",
@@ -13698,6 +13714,22 @@
       "checkId": "margins",
       "templateId": "basic-text-styles",
       "recommended": true
+    },
+    {
+      "profileId": "foi-diplomski",
+      "ruleId": "foi-diplomski--line-spacing",
+      "fixerId": "line-spacing-fixer",
+      "checkId": "line-spacing",
+      "templateId": "basic-text-styles",
+      "recommended": false
+    },
+    {
+      "profileId": "foi-diplomski",
+      "ruleId": "foi-diplomski--justify",
+      "fixerId": "alignment-fixer",
+      "checkId": "justify",
+      "templateId": "basic-text-styles",
+      "recommended": false
     },
     {
       "profileId": "simet-zavrsni",
@@ -19107,8 +19139,8 @@
   ],
   "summary": {
     "profileCount": 504,
-    "profileOptionCount": 2089,
-    "rowCount": 2089,
+    "profileOptionCount": 2093,
+    "rowCount": 2093,
     "fixerCount": 6,
     "registeredFixerCount": 31,
     "profileFixerCount": 5,

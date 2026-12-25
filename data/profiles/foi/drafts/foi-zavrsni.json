@@ -3,101 +3,129 @@
   "entries": [
     {
       "ruleId": "foi-zavrsni--font",
-      "modality": "obligation",
+      "modality": "directive",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "font",
       "value": [
-        "Times New Roman"
+        "Arial"
       ],
       "category": "format",
       "label": "Vrsta slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
-      "sourcePage": "word/styles.xml, stil Normal",
-      "quote": "Obavezni predlozak (Pravilnik cl.10 st.2), word/styles.xml stil Normal: w:rFonts w:ascii=Times New Roman, w:sz w:val=24 (24 polutocke = 12 pt).",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "u pisanju teksta koristite font Arial 11 pt, s proredom 1,5 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka, pri čemu je prvi redak uvučen za 1,25 cm",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-07-16",
-      "verifiedBy": "Daniel",
-      "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Prijašnja vrijednost Times New Roman bila je pročitana iz stila Normal u word/styles.xml, koji se u tijelu predloška ne koristi: uputa u tekstu i svih 17 odlomaka tijela traže Arial 11 (isto je i u izdanju iz 2017.)."
     },
     {
       "ruleId": "foi-zavrsni--font-size",
-      "modality": "obligation",
+      "modality": "directive",
       "scope": "body",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "font-size",
       "value": [
-        12
+        11
       ],
       "category": "format",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
-      "sourcePage": "word/styles.xml, stil Normal",
-      "quote": "Obavezni predlozak (Pravilnik cl.10 st.2), word/styles.xml stil Normal: w:rFonts w:ascii=Times New Roman, w:sz w:val=24 (24 polutocke = 12 pt).",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "u pisanju teksta koristite font Arial 11 pt, s proredom 1,5 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka, pri čemu je prvi redak uvučen za 1,25 cm",
       "status": "verified",
       "scored": true,
       "autoFixable": true,
       "fixerId": "font-fixer",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-07-16",
-      "verifiedBy": "Daniel",
-      "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Prijašnja vrijednost 12 pt bila je pročitana iz stila Normal u word/styles.xml, koji se u tijelu predloška ne koristi: uputa u tekstu i svih 17 odlomaka tijela traže Arial 11 (isto je i u izdanju iz 2017.)."
     },
     {
       "ruleId": "foi-zavrsni--paper-size",
-      "modality": "obligation",
+      "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "paper-size",
       "value": true,
       "category": "format",
-      "label": "A4 format",
+      "label": "Format papira A4",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
-      "sourcePage": "word/document.xml, sectPr",
-      "quote": "Obavezni predlozak, word/document.xml sectPr: w:pgSz w:w=11906 w:h=16838 (210x297 mm = A4 format).",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "veličina i oblik papira je A4, okomito usmjerenje, margine 2,5 cm na svakoj strani",
       "status": "verified",
       "scored": true,
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-07-16",
-      "verifiedBy": "Daniel",
-      "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit",
       "autoFixable": true,
-      "fixerId": "paper-size-fixer"
+      "fixerId": "paper-size-fixer",
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
     },
     {
       "ruleId": "foi-zavrsni--page-numbers",
-      "modality": "obligation",
+      "modality": "directive",
       "scope": "whole",
-      "modalitySource": "mechanical",
+      "modalitySource": "agent-read",
       "checkId": "page-numbers",
       "value": true,
       "category": "format",
       "label": "Numeriranje stranica",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
-      "sourcePage": "word/document.xml, sectPr",
-      "quote": "Obavezni predlozak, word/document.xml sectPr: w:pgNumType (predtekst rimski, tijelo arapski od 1) - stranice se numeriraju.",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "od 1. poglavlja nadalje, stranice se numeriraju arapskim brojevima",
       "status": "verified",
       "scored": true,
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-07-16",
-      "verifiedBy": "Daniel",
-      "reviewedBy": "Daniel",
-      "confirmedVia": "human-audit"
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
     },
     {
       "ruleId": "foi-zavrsni--required-sections",
@@ -189,14 +217,14 @@
       "label": "Margine",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
-      "sourcePage": "word/document.xml, sectPr (tijelo)",
-      "quote": "Obavezni predlozak, word/document.xml sectPr (tijelo): w:pgMar left/top/right/bottom=1417 twips (2,5 cm); predtekst ima lijevu marginu 1701 (3,0 cm) pa margine ostaju advisory.",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "veličina i oblik papira je A4, okomito usmjerenje, margine 2,5 cm na svakoj strani",
       "status": "advisory",
       "scored": false,
-      "note": "Advisory: nije jedinstveno/nedvosmisleno propisano u izvoru (vidi quote).",
+      "note": "Savjet: predložak je u proturječju sam sa sobom. Tekst traži 2,5 cm sa svake strane, a sekcije predteksta imaju lijevu marginu 1701 twips (3,0 cm); tijelo ima 1417 twips (2,5 cm). Bodovanje bi kaznilo rad pisan u obveznom predlošku.",
       "recommendedFixerId": "margins-fixer",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358"
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c"
     },
     {
       "ruleId": "foi-zavrsni--citation-style",
@@ -224,18 +252,18 @@
       "label": "Duljina sažetka",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, stranica Sažetak",
       "quote": "Opsega od 100 do 300 riječi.",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedBy": "owner-bulk-approval",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Izvor navodi i donju granicu (100 riječi), koju shema ne nosi. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "whole",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-12-20",
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
       "confirmedVia": "ai-1pass-batch"
     },
     {
@@ -249,18 +277,18 @@
       "label": "Broj ključnih riječi",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, stranica Sažetak",
       "quote": "Obuhvaća 7+/-2 ključna pojma koji su glavni predmet rasprave u radu.",
       "status": "verified",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor kaže \"7+/-2 ključna pojma\", upisano kao 5 do 9. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "verifiedBy": "owner-bulk-approval",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor kaže \"7+/-2 ključna pojma\", upisano kao 5 do 9. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-12-20",
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
       "confirmedVia": "ai-1pass-batch"
     },
     {
@@ -275,18 +303,18 @@
       "label": "Položaj natpisa slike",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv slike navedite ispod slike uz numeraciju",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedBy": "owner-bulk-approval",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "caption",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-12-20",
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
       "confirmedVia": "ai-1pass-batch"
     },
     {
@@ -301,18 +329,18 @@
       "label": "Položaj natpisa tablice",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "naziv tablice navedite iznad slike",
       "status": "verified",
       "scored": false,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor doslovno kaže \"iznad slike\" u točki o tablicama (vjerojatno previd za \"iznad tablice\"); primjer tablice u predlošku ima naslov iznad tablice. Potreban pregled čovjeka. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "verifiedBy": "owner-bulk-approval",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. TUMACENJE: izvor doslovno kaže \"iznad slike\" u točki o tablicama (vjerojatno previd za \"iznad tablice\"); primjer tablice u predlošku ima naslov iznad tablice. Potreban pregled čovjeka. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "caption",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-12-20",
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
       "confirmedVia": "ai-1pass-batch"
     },
     {
@@ -323,18 +351,18 @@
       "label": "Izvor uz sliku ili tablicu preuzetu iz drugog izvora",
       "machineCheckable": true,
       "authority": "program-page",
-      "sourceId": "foi-predlozak-zavrsni-diplomski",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
       "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
       "quote": "ako je slika preuzeta iz drugog izvora, nakon navođenja naziva slike u zagradi navedite izvor",
       "status": "verified",
       "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za tablice: \"ako je tablica preuzeta iz drugog izvora, nakon navođenja naziva tablice potrebno je navesti izvor\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "verifiedBy": "owner-bulk-approval",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Za tablice: \"ako je tablica preuzeta iz drugog izvora, nakon navođenja naziva tablice potrebno je navesti izvor\". Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Vlasnikova ranija potvrda odnosi se na izdanje iz 2017. Citat ponovno potvrđen u izdanju predloška iz studenoga 2026. (2026-12-24), vrijednost ista.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "caption",
-      "verifiedHash": "57551d6b28d3af1046aaad67a04b54001ccaa92a9ac5f509d9b8bc806ec38358",
-      "lastVerified": "2026-12-20",
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
       "confirmedVia": "ai-1pass-batch"
     },
     {
@@ -380,6 +408,189 @@
       "verifiedHash": "9c293fbbdda869dec80831a92d2330270a4d0ebaa61b93c5f17df07cc210bedd",
       "lastVerified": "2026-12-20",
       "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "foi-zavrsni--line-spacing",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "line-spacing",
+      "value": 1.5,
+      "category": "format",
+      "label": "Prored",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "u pisanju teksta koristite font Arial 11 pt, s proredom 1,5 te razmakom 0 pt prije i razmakom 6 pt poslije odlomka, pri čemu je prvi redak uvučen za 1,25 cm",
+      "status": "verified",
+      "scored": true,
+      "autoFixable": true,
+      "fixerId": "line-spacing-fixer",
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
+    },
+    {
+      "ruleId": "foi-zavrsni--justify",
+      "modality": "directive",
+      "scope": "body",
+      "modalitySource": "agent-read",
+      "checkId": "justify",
+      "value": true,
+      "category": "format",
+      "label": "Obostrano poravnanje",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "word/document.xml, odlomci osnovnog teksta",
+      "quote": "Obvezni predložak, word/document.xml: svih 17 odlomaka osnovnog teksta ima jc both (obostrano poravnanje).",
+      "status": "verified",
+      "scored": true,
+      "autoFixable": true,
+      "fixerId": "alignment-fixer",
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Citat opisuje XML predloška (nije tekst dokumenta)."
+    },
+    {
+      "ruleId": "foi-zavrsni--page-number-start-at-intro",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-number-start-at-intro",
+      "value": true,
+      "category": "format",
+      "label": "Arapski brojevi od prvog poglavlja",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "od 1. poglavlja nadalje, stranice se numeriraju arapskim brojevima",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Početak od broja 1 zadaje sekcija glavnog dijela predloška (word/document.xml, zadnji sectPr: pgNumType start 1); predtekst ima rimske brojeve."
+    },
+    {
+      "ruleId": "foi-zavrsni--page-number-title-suppression",
+      "modality": "directive",
+      "scope": "whole",
+      "modalitySource": "agent-read",
+      "checkId": "page-number-title-suppression",
+      "value": true,
+      "category": "format",
+      "label": "Naslovnica bez broja stranice",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "naslovna stranica rada se ne numerira",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument."
+    },
+    {
+      "ruleId": "foi-zavrsni--heading-rules",
+      "modality": "directive",
+      "scope": "heading",
+      "modalitySource": "agent-read",
+      "checkId": "heading-rules",
+      "value": {
+        "levels": {
+          "1": {
+            "size": 18,
+            "bold": true
+          },
+          "2": {
+            "size": 16,
+            "bold": true
+          },
+          "3": {
+            "size": 14,
+            "bold": true
+          },
+          "4": {
+            "size": 12,
+            "bold": true
+          }
+        }
+      },
+      "category": "format",
+      "label": "Oblikovanje naslova po razinama",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+      "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+      "quote": "u naslovima prve razine „3. Razrada teme“ koristite font Arial 18 pt, podebljano",
+      "status": "verified",
+      "scored": true,
+      "additionalSources": [
+        {
+          "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+          "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+          "quote": "u naslovima druge razine „2.1. Naslov“ koristite font Arial 16 pt, podebljano"
+        },
+        {
+          "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+          "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+          "quote": "u naslovima treće razine „2.1.1. Naslov“ koristite font Arial 14 pt, podebljano"
+        },
+        {
+          "sourceId": "foi-predlozak-zavrsni-diplomski-2026",
+          "sourcePage": "Predložak, 4.1. Upute za oblikovanje izgleda rada",
+          "quote": "u naslovima četvrte razine „2.1.1.1. Naslov“ koristite font Arial 12 pt, podebljano"
+        },
+        {
+          "sourceId": "foi-pravilnik-zavrsni-diplomski-2021",
+          "sourcePage": "Članak 10. stavak 2.",
+          "quote": "Prilikom izrade završnog/diplomskog rada student je obavezan koristiti Predložak za izradu završnog/diplomskog rada koji je objavljen na mrežnim stranicama Fakulteta."
+        }
+      ],
+      "verifiedHash": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+      "lastVerified": "2026-12-24",
+      "verifiedBy": "owner-bulk-approval",
+      "confirmedVia": "ai-1pass-batch",
+      "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Font naslova, razmaci i nova stranica za prvu razinu nisu u strojnoj provjeri."
     }
   ],
   "generatedAt": "2026-07-16"

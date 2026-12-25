@@ -2,16 +2,21 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.
 
-Profila sa scored: 469. Scored ukupno: 4083.
-Vec ljudski potvrdjeno: 4045. Za audit (bulk): 38. Needs-recheck: 16. Dosjea zapisano: 22.
+Profila sa scored: 469. Scored ukupno: 4115.
+Vec ljudski potvrdjeno: 4013. Za audit (bulk): 102. Needs-recheck: 16. Dosjea zapisano: 27.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|
+| ferit-diplomski | 16 | 0 | 16 | 0 | [ferit-diplomski.md](ferit-diplomski.md) |
+| ferit-zavrsni | 16 | 0 | 16 | 0 | [ferit-zavrsni.md](ferit-zavrsni.md) |
+| foi-diplomski | 14 | 3 | 17 | 0 | [foi-diplomski.md](foi-diplomski.md) |
+| foi-zavrsni | 14 | 3 | 17 | 0 | [foi-zavrsni.md](foi-zavrsni.md) |
 | effectus-seminarski | 10 | 5 | 15 | 0 | [effectus-seminarski.md](effectus-seminarski.md) |
 | kif-specijalisticki | 9 | 3 | 12 | 0 | [kif-specijalisticki.md](kif-specijalisticki.md) |
 | efos-doktorski | 5 | 7 | 12 | 0 | [efos-doktorski.md](efos-doktorski.md) |
 | efos-specijalisticki | 5 | 7 | 12 | 0 | [efos-specijalisticki.md](efos-specijalisticki.md) |
 | pravri-specijalisticki | 5 | 0 | 5 | 0 | [pravri-specijalisticki.md](pravri-specijalisticki.md) |
+| erf-diplomski | 4 | 5 | 9 | 0 | [erf-diplomski.md](erf-diplomski.md) |
 | kif-diplomski | 2 | 11 | 13 | 0 | [kif-diplomski.md](kif-diplomski.md) |
 | effectus-diplomski | 1 | 13 | 14 | 0 | [effectus-diplomski.md](effectus-diplomski.md) |
 | effectus-zavrsni | 1 | 13 | 14 | 0 | [effectus-zavrsni.md](effectus-zavrsni.md) |
