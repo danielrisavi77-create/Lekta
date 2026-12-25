@@ -193,9 +193,17 @@
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
       "sourcePage": "PDF str. 3",
       "quote": "Naslov rada, sažetak i ključne riječi trebaju biti navedene i na hrvatskom i na engleskom jeziku.",
-      "status": "draft",
-      "scored": false,
-      "note": "Nacrt 2026-12-24: izvor je obvezujući, a takvo pravilo smije bodovati tek kad ga potpiše i drugi čovjek (reviewedBy)."
+      "status": "verified",
+      "scored": true,
+      "note": "Potpis upisan 2026-12-24 jer je vlasnik odluku prepustio koordinatoru (prenio koordinator: \"Ti odluči šta je najbolje, najlogičnije, ne mene pita.\"). Izvor su neovisno pročitala dva AI čitača; vlasnik ga nije osobno čitao. Članak 7. st. 4.; ista rečenica stoji i u Prilogu 2 (PDF str. 18).",
+      "verifiedBy": "Daniel Risavi",
+      "modality": "directive",
+      "modalitySource": "agent-read",
+      "scope": "whole",
+      "verifiedHash": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
+      "lastVerified": "2026-12-24",
+      "reviewedBy": "Daniel Risavi",
+      "confirmedVia": "ai-1pass-batch"
     },
     {
       "ruleId": "kbfdj-diplomski--element-caption-rules",

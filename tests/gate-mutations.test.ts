@@ -12993,19 +12993,19 @@ describe('Z33 analiza uzivo: gardovi pokreta i lijene granice grizu', () => {
   });
 
   it('MUTACIJA: prijelaz sirine (layout u petlji) obara gard', () => {
-    const mutant = css.replace('.z33-slot { display: grid;', '.z33-slot { transition: width .3s; display: grid;');
+    const mutant = css.replace('.z33-col { display: grid;', '.z33-col { transition: width .3s; display: grid;');
     expect(mutant).not.toBe(css);
     expect(motionCssProblems(mutant)).toEqual(['transition mijenja width']);
   });
 
   it('MUTACIJA: keyframes koji animiraju left (kao predlozak) obaraju gard', () => {
-    const mutant = css.replace('@keyframes z33-caret { 50% { opacity: 0 } }', '@keyframes z33-caret { 50% { opacity: 0; left: 4px } }');
+    const mutant = css.replace('50% { opacity: .25 } }', '50% { opacity: .25; left: 4px } }');
     expect(mutant).not.toBe(css);
-    expect(motionCssProblems(mutant)).toEqual(['@keyframes z33-caret animira left']);
+    expect(motionCssProblems(mutant)).toEqual(['@keyframes z33-pulse animira left']);
   });
 
   it('MUTACIJA: backdrop-filter na listu obara gard', () => {
-    const mutant = css.replace('.z33-verdict-wait {', '.z33-verdict-wait { backdrop-filter: blur(4px);');
+    const mutant = css.replace('.z33-sheet {', '.z33-sheet { backdrop-filter: blur(4px);');
     expect(mutant).not.toBe(css);
     expect(motionCssProblems(mutant)).toContain('backdrop-filter je zabranjen (Z31)');
   });
@@ -13031,32 +13031,29 @@ describe('Z33 analiza uzivo: gardovi pokreta i lijene granice grizu', () => {
 });
 
 /**
- * Z33 COPY (F31, odluka vlasnika 2026-10-04): natpisi gumba na ekranu analize uzivo su doslovno iz
- * predloska `Analysis.dc.html`; "Preskoči" je jedino zapisano odstupanje. Gard `copyProblems`.
+ * Z33 COPY (F31): natpisi gumba na ekranu analize uzivo su doslovno iz predloska `Analysis.dc.html`;
+ * od 2026-12-24 (otkrivanje uklonjeno) nema nijednog zapisanog odstupanja. Gard `copyProblems`.
  */
 describe('Z33 analiza uzivo: gard doslovnog copyja grize', () => {
   const citaj = (rel: string): string => readFileSync(resolve(__dirname, '..', rel), 'utf8').split('\r\n').join('\n');
   const modul = citaj('src/ui/analysis-live/analysis-live.ts');
   const predlozak = citaj('design/templates/analysis/Analysis.dc.html');
-  const ODSTUPANJA = ['Preskoči'];
 
   it('BASELINE: stvarni kostur i predlozak su cisti', () => {
-    expect(copyProblems(modul, predlozak, ODSTUPANJA)).toEqual([]);
+    expect(copyProblems(modul, predlozak, [])).toEqual([]);
   });
 
-  it('MUTACIJA: preformuliran natpis plana popravka obara gard', () => {
-    // Natpis koji NIJE podniz predloska ("Napravi plan" bi to bio, pa ne bi bio mutacija copyja).
-    const mutant = modul.replace('>Napravi plan popravka</button>', '>Izradi plan popravka</button>');
+  it('MUTACIJA: preformuliran natpis obavijesti obara gard', () => {
+    const mutant = modul.replace('>Javi mi kad bude gotovo</button>', '>Obavijesti me kasnije</button>');
     expect(mutant).not.toBe(modul);
-    expect(copyProblems(mutant, predlozak, ODSTUPANJA)).toEqual(['natpis "Izradi plan popravka" nije u predlosku']);
-  });
-
-  it('MUTACIJA: odstupanje izbrisano s popisa obara gard', () => {
-    expect(copyProblems(modul, predlozak, [])).toEqual(['natpis "Preskoči" nije u predlosku']);
+    expect(copyProblems(mutant, predlozak, [])).toEqual(['natpis "Obavijesti me kasnije" nije u predlosku']);
   });
 
   it('MUTACIJA: natpis iz predloska proglasen odstupanjem obara gard', () => {
-    expect(copyProblems(modul, predlozak, [...ODSTUPANJA, 'Pregledaj nalaze'])).toEqual(['"Pregledaj nalaze" je u predlosku, nije odstupanje']);
+    expect(copyProblems(modul, predlozak, ['Pregledaj nalaze'])).toEqual([
+      '"Pregledaj nalaze" je u predlosku, nije odstupanje',
+      'odstupanje "Pregledaj nalaze" nema gumba u kosturu',
+    ]);
   });
 });
 

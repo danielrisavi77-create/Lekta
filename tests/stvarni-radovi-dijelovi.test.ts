@@ -63,7 +63,7 @@ async function run(paragraphs: ParaSpec[], over: Record<string, unknown> = {}) {
   const profile = { ...composeAnalysisProfile({ definition: null, family: 'fpzg', unitId: 'fpzg', workType: 'final', citationStyle: 'apa7' } as never), ...over };
   const result = await analyzeDocx(buildDocxFile({ paragraphs }), profile, {
     profileId: null, workType: 'final', language: 'hr', citationStyle: 'apa7', strictness: 'standard', methodology: 'auto', selectionIds: {},
-  } as never, () => {}, { skipFinalDelay: true });
+  } as never, () => {});
   return (title: string) => (result.checks as Check[]).find((c) => c.title === title);
 }
 

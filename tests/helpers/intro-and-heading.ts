@@ -43,7 +43,7 @@ export async function inspectIntro(selection: Selection, v: Variant) {
   };
   const settings = { profileId, workType, citationStyle: profile.recommendedCitation || 'fpzg',
     language: profile.documentLanguage || 'hr', strictness: 'standard', methodology: 'auto', selectionIds: {} };
-  const result = await analyzeDocx(buildDocxFile(spec), profile, settings, () => {}, { skipFinalDelay: true });
+  const result = await analyzeDocx(buildDocxFile(spec), profile, settings, () => {});
   return { profile, measurements: result.details.measurements as StructureEvalMeasurements,
     checks: result.checks as Check[] };
 }

@@ -53,6 +53,8 @@ export function runPageNumber(text: string): number | null {
 export function hasTocEntryTail(text: string): boolean {
   const trimmed = text.trimEnd();
   let end = digitsStart(trimmed);
+  // Pocetne stranice nose rimski broj ("1.\tUvod\ti").
+  if (end === trimmed.length) end -= /(?:^|[\t .…])([ivxl]{1,6})$/.exec(trimmed.slice(-7))?.[1].length ?? 0;
   if (end === trimmed.length) return false;
   for (; end > 0; end--) {
     const ch = trimmed[end - 1];

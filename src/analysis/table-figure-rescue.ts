@@ -236,7 +236,7 @@ function figureMetrics(paragraph: Element, candidate: ElementCandidate, drawingI
   const dpiY = heightPx && heightEmu ? heightPx / (heightEmu / 914400) : null;
   const ratio = widthEmu && heightEmu ? widthEmu / heightEmu : null;
   const anchor = !!els(drawing, '*').find((node) => localName(node) === 'anchor');
-  const wrapsText = anchor && !els(drawing, '*').some((node) => localName(node) === 'wrapNone');
+  const wrapsText = anchor && els(drawing, '*').some((node) => /^wrap(?:Square|Tight|Through)$/.test(localName(node)));
   const docPr = els(drawing, '*').find((node) => localName(node) === 'docPr');
   const hasAltText = !!docPr && !!(attr(docPr, 'descr') || '').trim();
   const lowResolution = dpiX != null && dpiY != null && Math.min(dpiX, dpiY) < minimumDpi;

@@ -22,7 +22,7 @@ async function scopeFor(profileId: string, workType: string, pages: number | nul
   const result = await analyzeDocx(buildDocxFile(plan.compliantSpec, 'opseg.docx', app), plan.profile, {
     profileId, workType, citationStyle: plan.profile.recommendedCitation || 'fpzg',
     language: 'hr', strictness: 'standard', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   expect(result.stats.storedPages).toBe(pages);
   const checks = (result.checks as Check[]).filter(c => c.id === 'scope.pages' || c.id === 'scope.cards');
   expect(checks).toHaveLength(1);
