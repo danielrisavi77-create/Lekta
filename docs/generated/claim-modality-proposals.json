@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4115,
-  "units": 2811,
+  "rules": 4127,
+  "units": 2820,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -5166,6 +5166,35 @@
     },
     {
       "sourceId": "biolos-pravilnik-diplomski-2023",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 7",
+      "value": "hr+en",
+      "quote": "Sadrži iste podatke kao i Temeljna dokumentacijska kartica, ali na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "biolos-diplomski"
+      ],
+      "ruleIds": [
+        "biolos-diplomski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "biolos-pravilnik-diplomski-2023",
       "checkId": "keywords",
       "sourcePage": "Upute: Temeljna dokumentacijska kartica",
       "value": {
@@ -5563,6 +5592,35 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "biolos-pravilnik-zavrsni-2023",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 6",
+      "value": "hr+en",
+      "quote": "Treba sadržavati iste podatke kao i temeljna dokumentacijska kartica, ali na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "biolos-zavrsni"
+      ],
+      "ruleIds": [
+        "biolos-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -8555,6 +8613,42 @@
     },
     {
       "sourceId": "efri-pravilnik-diplomski-2014",
+      "checkId": "keyword-languages",
+      "sourcePage": "Članak 3., st. 1.",
+      "value": "work",
+      "quote": "Obavezni dijelovi diplomskog rada su: korica diplomskog rada, naslovna stranica diplomskog rada, sažetak s ključnim riječima, sadržaj, uvod, glavna poglavlja, zaključak, popis korištene literature, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji) i izjava, a navedeni dijelovi rada moraju se navesti tim redoslijedom.",
+      "ruleCount": 1,
+      "profileIds": [
+        "efri-diplomski"
+      ],
+      "ruleIds": [
+        "efri-diplomski--keyword-languages"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "table",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading"
+      ]
+    },
+    {
+      "sourceId": "efri-pravilnik-diplomski-2014",
       "checkId": "keywords",
       "sourcePage": "Članak 4., st. 2.",
       "value": {
@@ -9037,6 +9131,42 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje vise dijelova rada: title-page, bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "efri-pravilnik-zavrsni-2014",
+      "checkId": "keyword-languages",
+      "sourcePage": "Članak 3., st. 1.",
+      "value": "work",
+      "quote": "Obavezni dijelovi završnog rada su: naslovnica, sažetak s ključnim riječima, sadržaj, uvod, glavna poglavlja, zaključak, literatura, popis tablica, shema, grafikona (i ostalih ilustracija), popis priloga (ako postoji) i izjava, a navedeni dijelovi rada moraju se navesti tim redoslijedom.",
+      "ruleCount": 1,
+      "profileIds": [
+        "efri-zavrsni"
+      ],
+      "ruleIds": [
+        "efri-zavrsni--keyword-languages"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "table",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: title-page, bibliography, table, heading"
       ]
     },
     {
@@ -37404,6 +37534,37 @@
     },
     {
       "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
+      "checkId": "keyword-languages",
+      "sourcePage": "Članak 12. st. 2., PDF str. 7",
+      "value": "hr+foreign",
+      "quote": "sažetka (od 100 do 300 riječi) i ključnih riječi (od 3 do 5 ključnih riječi) na hrvatskom i engleskom ili njemačkom jeziku",
+      "ruleCount": 2,
+      "profileIds": [
+        "ftrr-diplomski",
+        "ftrr-zavrsni"
+      ],
+      "ruleIds": [
+        "ftrr-diplomski--keyword-languages",
+        "ftrr-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "checkId": "keywords",
       "sourcePage": "čl. 12. st. 2.",
       "value": {
@@ -42580,6 +42741,39 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "kbfdj-pravilnik-diplomski-2025",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 3",
+      "value": "hr+en",
+      "quote": "Naslov rada, sažetak i ključne riječi trebaju biti navedene i na hrvatskom i na engleskom jeziku.",
+      "ruleCount": 1,
+      "profileIds": [
+        "kbfdj-diplomski"
+      ],
+      "ruleIds": [
+        "kbfdj-diplomski--keyword-languages"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "kbfdj-pravilnik-diplomski-2025",
@@ -81527,6 +81721,35 @@
     },
     {
       "sourceId": "unizd-sociologija-upute-dipr-2014",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 7",
+      "value": "hr+en",
+      "quote": "Key words: (na engleskom, 3-5 pojmova, obostrano poravnanje)",
+      "ruleCount": 1,
+      "profileIds": [
+        "unizd-sociologija-diplomski"
+      ],
+      "ruleIds": [
+        "unizd-sociologija-diplomski--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "unizd-sociologija-upute-dipr-2014",
       "checkId": "keywords",
       "sourcePage": "Odjeljak 5, Treći list",
       "value": {
@@ -94153,6 +94376,37 @@
     },
     {
       "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
+      "checkId": "keyword-languages",
+      "sourcePage": "PDF str. 14 i 28",
+      "value": "hr+en",
+      "quote": "Keywords: (three to five words)",
+      "ruleCount": 2,
+      "profileIds": [
+        "vus-diplomski",
+        "vus-zavrsni"
+      ],
+      "ruleIds": [
+        "vus-diplomski--keyword-languages",
+        "vus-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "vus-pravilnik-zavrsni-diplomski-2023",
       "checkId": "keywords",
       "sourcePage": "Prilog III. Temeljna dokumentacijska kartica",
       "value": {
@@ -96316,6 +96570,42 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",
+      "checkId": "keyword-languages",
+      "sourcePage": "Članak 12., PDF str. 4",
+      "value": "work",
+      "quote": "Završni / Diplomski se rad sastoji od sljedećih dijelova: naslovnica, sadržaj, sažetak, ključne riječi, uvod, središnji dio rada, zaključak, popis literature, prilozi.",
+      "ruleCount": 2,
+      "profileIds": [
+        "zvu-specijalisticki",
+        "zvu-zavrsni"
+      ],
+      "ruleIds": [
+        "zvu-specijalisticki--keyword-languages",
+        "zvu-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [
+        "title-page",
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje vise dijelova rada: title-page, bibliography, heading"
+      ]
     },
     {
       "sourceId": "zvu-pravilnik-zavrsni-diplomski-2023",

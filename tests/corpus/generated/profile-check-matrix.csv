@@ -144,8 +144,8 @@ ktfst-diplomski,ktfst,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
 pfst-zavrsni,pfst,partial,final,1,1,1,0,0,1,0,0,0,0,1,0
 pfst-diplomski,pfst,partial,graduate,1,1,1,0,0,1,0,0,1,0,1,0
 mefst-diplomski,mefst,partial,graduate,1,1,1,1,1,1,0,0,1,0,1,0
-ferit-zavrsni,ferit,partial,final,1,1,1,1,1,0,0,0,0,0,1,0
-ferit-diplomski,ferit,partial,graduate,1,1,1,1,1,0,0,0,0,0,1,0
+ferit-zavrsni,ferit,partial,final,1,1,1,1,1,0,1,1,1,0,1,0
+ferit-diplomski,ferit,partial,graduate,1,1,1,1,1,0,1,1,1,0,1,0
 grafos-zavrsni,grafos,partial,final,1,1,1,1,1,1,0,0,0,0,1,0
 grafos-diplomski,grafos,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
 ptfos-diplomski,ptfos,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
@@ -342,8 +342,8 @@ efos-opci-akademski-rad,efos,partial,seminar,1,1,1,1,1,0,0,0,0,0,0,0
 pravri-opci-akademski-rad,pravri,partial,seminar,1,1,1,1,1,0,0,0,0,0,0,0
 geof-opci-akademski-rad,geof,partial,seminar,0,0,0,0,0,0,0,0,0,0,0,0
 vuka-poslovni-opci-akademski-rad,vuka,partial,seminar,1,1,1,0,1,0,0,0,0,0,0,0
-foi-zavrsni,foi,partial,final,1,1,0,0,1,0,0,1,1,0,1,0
-foi-diplomski,foi,partial,graduate,1,1,0,0,1,0,0,1,1,0,1,0
+foi-zavrsni,foi,partial,final,1,1,1,0,1,1,0,1,1,0,1,0
+foi-diplomski,foi,partial,graduate,1,1,1,0,1,1,0,1,1,0,1,0
 simet-zavrsni,simet,partial,final,1,1,0,0,1,0,0,1,1,0,1,0
 more-zavrsni,more,partial,final,1,1,1,1,1,0,0,1,1,0,1,0
 more-diplomski,more,partial,graduate,1,1,1,1,1,0,0,1,1,0,1,0

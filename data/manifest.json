@@ -72,12 +72,12 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 416
+    "entries": 420
   },
   {
     "name": "VERIFICATION_LEDGER",
     "file": "data/verification/ledger.json",
-    "entries": 3728
+    "entries": 3792
   },
   {
     "name": "LAW_DRAFTS",

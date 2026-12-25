@@ -1281,8 +1281,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 11,
-        "scoredTotal": 11,
+        "scoredMachineCheckable": 12,
+        "scoredTotal": 12,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -1314,8 +1314,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 10,
-        "scoredTotal": 10,
+        "scoredMachineCheckable": 11,
+        "scoredTotal": 11,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -1948,8 +1948,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 12,
-        "scoredTotal": 13,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 14,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
@@ -2047,8 +2047,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 12,
-        "scoredTotal": 13,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 14,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
@@ -6792,8 +6792,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 12,
-        "scoredTotal": 12,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 13,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -6858,8 +6858,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 12,
-        "scoredTotal": 12,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 13,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -7980,8 +7980,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 9,
-        "scoredTotal": 9,
+        "scoredMachineCheckable": 10,
+        "scoredTotal": 10,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -15498,8 +15498,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 15,
-        "scoredTotal": 15,
+        "scoredMachineCheckable": 16,
+        "scoredTotal": 16,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
@@ -17217,8 +17217,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 8,
-        "scoredTotal": 8,
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 9,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 4,
@@ -17250,8 +17250,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 8,
-        "scoredTotal": 8,
+        "scoredMachineCheckable": 9,
+        "scoredTotal": 9,
         "bulkPending": 0,
         "offeredRepairOptions": 4,
         "facultySpecificRepairOptions": 4,
@@ -17547,8 +17547,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 12,
-        "scoredTotal": 12,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 13,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -17580,8 +17580,8 @@
         "declaration": "generic"
       },
       "evidence": {
-        "scoredMachineCheckable": 12,
-        "scoredTotal": 12,
+        "scoredMachineCheckable": 13,
+        "scoredTotal": 13,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,

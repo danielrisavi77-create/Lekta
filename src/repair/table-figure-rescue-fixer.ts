@@ -228,7 +228,9 @@ function patchFigure(xml: string, figure: TableFigureRescueFigure): string {
     result = result.replace(/<a:ext\b[^>]*>/i, (value) => value.replace(/cx="\d+"/i, `cx="${newCx}"`).replace(/cy="\d+"/i, `cy="${newCy}"`));
   }
   if (figure.actions.removeWrapping && /<wp:anchor\b/i.test(result)) {
-    result = result.replace(/<wp:wrap(?:Square|Tight|Through|TopBottom|None)\b[^>]*\/?>(?:<\/wp:wrap(?:Square|Tight|Through|TopBottom|None)>)?/gi, '<wp:wrapNone/>');
+    // Tekst ide iznad i ispod slike. `wrapNone` bi sliku stavio PREKO teksta, a Word uz Tight i Through
+    // pise poligon, pa se zamjenjuje cijeli element, ne samo otvarajuca oznaka.
+    result = result.replace(/<wp:wrap(Square|Tight|Through)\b(?:[^>]*\/>|[^>]*>[\s\S]*?<\/wp:wrap\1>)/gi, '<wp:wrapTopAndBottom/>');
   }
   if (figure.altText != null) {
     const alt = escapeXml(figure.altText.trim());
@@ -251,7 +253,7 @@ function tableAlreadyPatched(xml: string, target: TableFigureRescueTable): boole
 }
 
 function figureAlreadyPatched(xml: string, target: TableFigureRescueFigure): boolean {
-  if (target.actions.removeWrapping && /<wp:anchor\b/i.test(xml) && !/<wp:wrapNone\b/i.test(xml)) return false;
+  if (target.actions.removeWrapping && /<wp:wrap(?:Square|Tight|Through)\b/i.test(xml)) return false;
   if (target.altText != null && !new RegExp(`descr="${target.altText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`, 'i').test(xml)) return false;
   return Object.values(target.actions).some(Boolean) || target.altText != null;
 }
@@ -302,11 +304,15 @@ export function tableFigureRescueFixer(parts: DocxXmlParts, params: TableFigureR
   // Tablica kojoj je equalColumns bio JEDINA trazena akcija, a preskocen je: za nju Lekta nista
   // ne moze napraviti, pa bez druge izmjene to nije 'already-ok' nego 'unsupported-structure'.
   let skippedWithoutOtherActions = false;
+  // Slozena tablica ili slika ostaje kakva jest i ne zaustavlja popravak ostalih.
+  let blocked: NonNullable<FixerOutput['reason']> | undefined;
+  let blockedCount = 0;
+  const block = (reason: NonNullable<FixerOutput['reason']>): void => { blocked ??= reason; blockedCount++; };
   for (const table of params.tables) {
     const child = layout.children[table.bodyChildIndex];
-    if (!child || child.tag !== 'tbl') return noOp(parts, 'no-target');
-    if (hasUnsupported(child.xml)) return noOp(parts, 'unsupported-structure');
-    if (anchorFingerprintForXml('table', child.xml) !== table.anchorFingerprint && !tableAlreadyPatched(child.xml, table)) return noOp(parts, 'unsupported-structure');
+    if (!child || child.tag !== 'tbl') { block('no-target'); continue; }
+    if (hasUnsupported(child.xml)) { block('unsupported-structure'); continue; }
+    if (anchorFingerprintForXml('table', child.xml) !== table.anchorFingerprint && !tableAlreadyPatched(child.xml, table)) { block('unsupported-structure'); continue; }
     if (table.actions.equalColumns && hasMergedCells(child.xml)) {
       skippedEqualColumns = true;
       const otherActions = Object.entries(table.actions).some(([key, value]) => key !== 'equalColumns' && value === true);
@@ -340,13 +346,23 @@ export function tableFigureRescueFixer(parts: DocxXmlParts, params: TableFigureR
       changed = true;
     }
   }
+  // Isto brojenje kao `analyzeElementStructure`: prvi crtez odlomka koji nije okvir s tekstom. Potpis
+  // rukom (Ink) nosi sliku samo u `mc:Fallback`, pa nije slika rada.
+  const crtezi = layout.children.flatMap((entry, i) => {
+    if (entry.tag !== 'p') return [];
+    const crtez = [...entry.xml.matchAll(/<w:drawing\b[\s\S]*?<\/w:drawing>/g)].map((m) => m[0]).find((xml) => !/<w:txbxContent\b/.test(xml)) ?? /<w:pict\b[\s\S]*?<\/w:pict>/.exec(entry.xml)?.[0];
+    return crtez && /<(?:\w+:)?(?:blip|imagedata)\b/i.test(crtez) !== /<(?:\w+:)?chart\b/i.test(crtez) ? [i] : [];
+  });
   for (const figure of params.figures) {
-    const child = layout.children[figure.paragraphIndex > 0 ? layout.children.findIndex((entry) => entry.tag === 'p' && entry.xml.includes(`w:drawing`)) : -1];
-    const index = layout.children.findIndex((entry) => entry.tag === 'p' && anchorFingerprintForXml('figure', entry.xml) === figure.anchorFingerprint);
-    const located = index >= 0 ? layout.children[index] : child;
-    if (!located || located.tag !== 'p') return noOp(parts, 'no-target');
-    if (hasUnsupported(located.xml)) return noOp(parts, 'unsupported-structure');
-    if (anchorFingerprintForXml('figure', located.xml) !== figure.anchorFingerprint && anchorFingerprintForXml('chart', located.xml) !== figure.anchorFingerprint && !figureAlreadyPatched(located.xml, figure)) return noOp(parts, 'unsupported-structure');
+    let index = layout.children.findIndex((entry) => entry.tag === 'p' && anchorFingerprintForXml('figure', entry.xml) === figure.anchorFingerprint);
+    const poOtisku = index >= 0;
+    // Otisak se mijenja cim odlomak dirne raniji zahvat ili prijasnji prolaz. Redni broj slike tada
+    // jos vrijedi, pa se ne smije uzeti prva slika u radu (stari pad: lazna tvrdnja da je popravljeno).
+    if (!poOtisku) index = crtezi[figure.drawingIndex] ?? -1;
+    const located = layout.children[index];
+    if (!located || located.tag !== 'p') { block('no-target'); continue; }
+    if (hasUnsupported(located.xml)) { block('unsupported-structure'); continue; }
+    if (!poOtisku && anchorFingerprintForXml('chart', located.xml) !== figure.anchorFingerprint && !figureAlreadyPatched(located.xml, figure)) { block('unsupported-structure'); continue; }
     let next = patchFigure(located.xml, figure);
     if (figure.actions.center || figure.actions.keepWithCaption) next = patchParagraph(next, 'center', figure.actions.keepWithCaption === true);
     if (next !== located.xml) changed = true;
@@ -358,8 +374,9 @@ export function tableFigureRescueFixer(parts: DocxXmlParts, params: TableFigureR
   // su akcije vec na cilju, pa je odgovor 'already-ok'. Krug 3: fixer ne razlikuje prvi prolaz od
   // drugog (ostale akcije mogu biti na cilju vec u ulaznom dokumentu), pa preskok equalColumns ide
   // u skippedActions i uz applied:false; bez toga 'already-ok' ne bi nosio nikakav trag preskoka.
-  const skippedActions = skippedEqualColumns ? [EQUAL_COLUMNS_SKIPPED_NOTE] : undefined;
-  if (!changed) return noOp(parts, skippedWithoutOtherActions ? 'unsupported-structure' : 'already-ok', skippedActions);
+  const skipped = [...(skippedEqualColumns ? [EQUAL_COLUMNS_SKIPPED_NOTE] : []), ...(blockedCount ? [`složene tablice i slike nisu mijenjane (${blockedCount})`] : [])];
+  const skippedActions = skipped.length ? skipped : undefined;
+  if (!changed) return noOp(parts, blocked ?? (skippedWithoutOtherActions ? 'unsupported-structure' : 'already-ok'), skippedActions);
   let inner = layout.children.map((child, index) => `${insertBefore.get(index) ?? ''}${replacements.get(index) ?? child.xml}${insertAfter.get(index) ?? ''}`).join('');
   const nextDocument = parts.documentXml.slice(0, layout.innerStart) + inner + parts.documentXml.slice(layout.innerEnd);
   // T65 krug 2 (M3): mijesani zahtjev s preskocenim equalColumns ne smije izgledati kao potpuno

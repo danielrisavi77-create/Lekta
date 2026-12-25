@@ -92,7 +92,7 @@
       "efos-opci-akademski-rad",
       "geof-opci-akademski-rad",
       "vuka-poslovni-opci-akademski-rad",
-      "foi-zavrsni",
+      "simet-zavrsni",
       "more-zavrsni",
       "ozs-zavrsni",
       "ozs-diplomski",
@@ -147,7 +147,7 @@
     "dynamicEmitters": [
       {
         "file": "src/analysis/analyze-docx.ts",
-        "line": 390
+        "line": 388
       },
       {
         "file": "src/audits/structure.ts",
@@ -187,7 +187,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 419,
+          "line": 417,
           "provenance": "emitter",
           "titleLiteral": "Abecedni poredak literature"
         }
@@ -217,7 +217,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 403,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Citirano → literatura"
         }
@@ -237,7 +237,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 425,
+          "line": 423,
           "provenance": "emitter",
           "titleLiteral": "Datumi pristupa mrežnim izvorima"
         }
@@ -255,7 +255,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 418,
+          "line": 416,
           "provenance": "emitter",
           "titleLiteral": "Dosljednost interpunkcije citatnica"
         }
@@ -291,7 +291,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 420,
+          "line": 418,
           "provenance": "emitter",
           "titleLiteral": "Isti autor i godina (a/b/c)"
         }
@@ -346,7 +346,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 403,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Literatura → citirano"
         }
@@ -364,7 +364,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 417,
+          "line": 415,
           "provenance": "emitter",
           "titleLiteral": "Lokator uz izravne citate"
         }
@@ -382,7 +382,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 421,
+          "line": 419,
           "provenance": "emitter",
           "titleLiteral": "Minimalan broj izvora profila"
         }
@@ -419,7 +419,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 412,
+          "line": 410,
           "provenance": "emitter",
           "titleLiteral": "Potpunost bibliografskih zapisa"
         }
@@ -474,7 +474,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 403,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Prepoznate citatnice"
         }
@@ -546,7 +546,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 428,
+          "line": 426,
           "provenance": "emitter",
           "titleLiteral": "Izvori ispod slika i tablica"
         }
@@ -565,7 +565,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 427,
+          "line": 425,
           "provenance": "emitter",
           "titleLiteral": "Naslovi slika i grafikona"
         }
@@ -584,7 +584,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 426,
+          "line": 424,
           "provenance": "emitter",
           "titleLiteral": "Naslovi tablica"
         }
@@ -603,7 +603,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 430,
+          "line": 428,
           "provenance": "emitter",
           "titleLiteral": "Oblik poveznica"
         }
@@ -621,7 +621,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 429,
+          "line": 427,
           "provenance": "emitter",
           "titleLiteral": "Popisi slika i tablica"
         }
@@ -807,7 +807,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 375,
+          "line": 373,
           "provenance": "emitter",
           "titleLiteral": "Broj glavnih poglavlja"
         }
@@ -871,7 +871,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 368,
           "provenance": "emitter",
           "titleLiteral": "Dijelovi verificiranog profila"
         }
@@ -902,7 +902,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 390,
+          "line": 388,
           "provenance": "emitter",
           "titleLiteral": "Elementi naslovne stranice"
         }
@@ -918,7 +918,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Etički aspekti empirijskog istraživanja"
         }
@@ -965,7 +965,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 377,
+          "line": 375,
           "provenance": "emitter",
           "titleLiteral": "Ključne riječi u samom radu"
         }
@@ -981,7 +981,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Metodološka varijanta rada"
         }
@@ -1097,7 +1097,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 385,
+          "line": 383,
           "provenance": "emitter",
           "titleLiteral": "Omjer Uvoda i Zaključka"
         }
@@ -1116,7 +1116,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 374,
+          "line": 372,
           "provenance": "emitter",
           "titleLiteral": "Opseg u autorskim karticama"
         }
@@ -1147,7 +1147,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 368,
+          "line": 366,
           "provenance": "emitter",
           "titleLiteral": "Osnovni dijelovi rada"
         }
@@ -1195,7 +1195,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 384,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Profilni opseg riječi"
         }
@@ -1231,7 +1231,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 390,
+          "line": 388,
           "provenance": "emitter",
           "titleLiteral": "Redoslijed elemenata naslovnice"
         }
@@ -1262,7 +1262,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 376,
+          "line": 374,
           "provenance": "emitter",
           "titleLiteral": "Sažeci u samom radu"
         }
@@ -1280,7 +1280,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 363,
+          "line": 361,
           "provenance": "emitter",
           "titleLiteral": "Shema numeriranja stranica"
         }
@@ -1296,7 +1296,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Struktura metodološkog profila"
         }
@@ -1333,7 +1333,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 397,
+          "line": 395,
           "provenance": "emitter",
           "titleLiteral": "Uporaba Word stilova naslova"
         }
@@ -1362,13 +1362,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 451,
+          "line": 449,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 455,
+          "line": 451,
           "provenance": "emitter",
           "titleLiteral": "Tehničko-tipografska dosljednost"
         }
@@ -1387,7 +1387,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 418,
+          "line": 416,
           "provenance": "emitter",
           "titleLiteral": "Citatnice koriste nedosljednu interpunkciju"
         }
@@ -1435,7 +1435,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 420,
+          "line": 418,
           "provenance": "emitter",
           "titleLiteral": "Isti autor i godina možda nisu razlučeni slovima"
         }
@@ -1483,7 +1483,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 421,
+          "line": 419,
           "provenance": "emitter",
           "titleLiteral": "Moguće premalo izvora prema verificiranom profilu"
         }
@@ -1499,7 +1499,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 417,
+          "line": 415,
           "provenance": "emitter",
           "titleLiteral": "Mogući izravni citati bez broja stranice"
         }
@@ -1515,7 +1515,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 412,
+          "line": 410,
           "provenance": "emitter",
           "titleLiteral": "Mogući nepotpuni izvori u literaturi"
         }
@@ -1563,7 +1563,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 425,
+          "line": 423,
           "provenance": "emitter",
           "titleLiteral": "Mrežni izvori bez datuma pristupa"
         }
@@ -1595,7 +1595,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 403,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Neke citatnice nisu pronađene u literaturi"
         }
@@ -1611,7 +1611,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 403,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Neki izvori iz literature nisu pronađeni u tekstu"
         }
@@ -1643,7 +1643,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 403,
+          "line": 401,
           "provenance": "emitter",
           "titleLiteral": "Nisu prepoznate autor-godina citatnice"
         }
@@ -1668,7 +1668,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 407,
+          "line": 405,
           "provenance": "emitter",
           "titleLiteral": "Odabrani citatni stil nije u potpunosti automatiziran"
         }
@@ -1684,7 +1684,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 419,
+          "line": 417,
           "provenance": "emitter",
           "titleLiteral": "Popis literature možda nije abecedno poredan"
         }
@@ -1714,7 +1714,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 428,
+          "line": 426,
           "provenance": "emitter",
           "titleLiteral": "Mogu nedostajati izvori uz grafičke elemente"
         }
@@ -1730,7 +1730,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 429,
+          "line": 427,
           "provenance": "emitter",
           "titleLiteral": "Mogu nedostajati popisi ilustracija"
         }
@@ -1746,7 +1746,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 430,
+          "line": 428,
           "provenance": "emitter",
           "titleLiteral": "Moguće neispravno zapisane poveznice"
         }
@@ -1762,7 +1762,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 426,
+          "line": 424,
           "provenance": "emitter",
           "titleLiteral": "Neke tablice nemaju prepoznat naslov"
         }
@@ -1778,7 +1778,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 427,
+          "line": 425,
           "provenance": "emitter",
           "titleLiteral": "Neki grafički elementi nemaju prepoznat naslov"
         }
@@ -1893,7 +1893,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 384,
+          "line": 382,
           "provenance": "emitter",
           "titleLiteral": "Broj riječi je izvan raspona odabranog profila (uz ±10% toleranciju)"
         }
@@ -2011,7 +2011,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Metodološku varijantu nije moguće pouzdano prepoznati"
         }
@@ -2075,7 +2075,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 390,
+          "line": 388,
           "provenance": "emitter",
           "titleLiteral": "Naslovna stranica možda nije potpuna"
         }
@@ -2091,7 +2091,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Nedostaju dijelovi odabranog metodološkog profila"
         }
@@ -2107,7 +2107,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 370,
+          "line": 368,
           "provenance": "emitter",
           "titleLiteral": "Nedostaju mogući obvezni dijelovi verificiranog profila"
         }
@@ -2139,7 +2139,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 397,
+          "line": 395,
           "provenance": "emitter",
           "titleLiteral": "Neki naslovi možda nisu označeni Word stilom"
         }
@@ -2155,7 +2155,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 436,
+          "line": 434,
           "provenance": "emitter",
           "titleLiteral": "Nije moguće utvrditi: rad je učitan kao PDF"
         }
@@ -2171,7 +2171,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Nije prepoznat osvrt na etičke aspekte"
         }
@@ -2196,7 +2196,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 368,
+          "line": 366,
           "provenance": "emitter",
           "titleLiteral": "Nisu prepoznati svi osnovni dijelovi rada"
         }
@@ -2237,7 +2237,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 371,
+          "line": 369,
           "provenance": "emitter",
           "titleLiteral": "Odabrana metodološka varijanta možda ne odgovara dokumentu"
         }
@@ -2253,7 +2253,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 385,
+          "line": 383,
           "provenance": "emitter",
           "titleLiteral": "Omjer Uvoda ili Zaključka odstupa od FPZG smjernice"
         }
@@ -2269,7 +2269,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 374,
+          "line": 372,
           "provenance": "emitter",
           "titleLiteral": "Opseg je izvan katedarskog raspona"
         }
@@ -2285,7 +2285,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 334,
+          "line": 332,
           "provenance": "emitter",
           "titleLiteral": "Profil ograničeno terenski testiran"
         }
@@ -2301,7 +2301,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 377,
+          "line": 375,
           "provenance": "emitter",
           "titleLiteral": "Provjeri ključne riječi u samom radu"
         }
@@ -2317,7 +2317,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 363,
+          "line": 361,
           "provenance": "emitter",
           "titleLiteral": "Provjeri rimsku i arapsku numeraciju"
         }
@@ -2349,7 +2349,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 376,
+          "line": 374,
           "provenance": "emitter",
           "titleLiteral": "Provjeri sažetke u samom radu"
         }
@@ -2365,7 +2365,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 375,
+          "line": 373,
           "provenance": "emitter",
           "titleLiteral": "Rad ima više glavnih poglavlja od katedarske preporuke"
         }
@@ -2381,7 +2381,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 390,
+          "line": 388,
           "provenance": "emitter",
           "titleLiteral": "Redoslijed naslovne stranice nije očekivan"
         }
@@ -2397,7 +2397,7 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 395,
+          "line": 393,
           "provenance": "emitter",
           "titleLiteral": "Ručna završna provjera verificiranog profila"
         }
@@ -2454,13 +2454,13 @@
       "sources": [
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 451,
+          "line": 449,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         },
         {
           "file": "src/analysis/analyze-docx.ts",
-          "line": 455,
+          "line": 451,
           "provenance": "emitter",
           "titleLiteral": "Pronađene su tehničko-tipografske nedosljednosti"
         }
@@ -5472,9 +5472,9 @@
         "margins": 1,
         "paper": 1,
         "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -5492,9 +5492,9 @@
         "margins": 1,
         "paper": 1,
         "justify": 0,
-        "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -9428,10 +9428,10 @@
       "dims": {
         "font": 1,
         "size": 1,
-        "spacing": 0,
+        "spacing": 1,
         "margins": 0,
         "paper": 1,
-        "justify": 0,
+        "justify": 1,
         "toc": 0,
         "pagenums": 1,
         "sections": 1,
@@ -9448,10 +9448,10 @@
       "dims": {
         "font": 1,
         "size": 1,
-        "spacing": 0,
+        "spacing": 1,
         "margins": 0,
         "paper": 1,
-        "justify": 0,
+        "justify": 1,
         "toc": 0,
         "pagenums": 1,
         "sections": 1,

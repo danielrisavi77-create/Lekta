@@ -260,6 +260,8 @@ function candidateFor(
    * predodabire.
    */
   if (/[,;]$/.test(text)) score -= 6;
+  // "2. pouzdanost" je stavka popisa: naslov poglavlja u hrvatskom pocinje velikim slovom.
+  if (number && /^\p{Ll}/u.test(text.slice(text.indexOf(number.prefix) + number.prefix.length).replace(/^[.)\s]+/, ''))) score -= 6;
   if (text.split(/\s+/).length > 24) score -= 2;
 
   if (score < 4) return null;
@@ -278,6 +280,27 @@ function candidateFor(
     existingHeading: false,
     selectedByDefault: confidence === 'high',
   };
+}
+
+/**
+ * Rucno utipkan popis ("1. A pada ..." pa odmah "2. B pada ...") nije niz naslova poglavlja: izmedju
+ * dva poglavlja stoji tekst. Vrijedi samo bez ikakva oblikovanja, pa podebljan ili veci redak ostaje.
+ */
+function demoteTypedLists(candidates: HeadingCandidate[], paragraphs: HeadingStructureParagraph[]): void {
+  const filled = paragraphs.filter((paragraph) => normalizedText(paragraph.text));
+  const position = new Map(filled.map((paragraph, i) => [paragraph.index, i]));
+  const item = (i: number): boolean => {
+    const paragraph = filled[i];
+    return paragraph != null && paragraph.headingLevel == null && /^\d{1,2}[.)]\s/.test(normalizedText(paragraph.text)) && !hasTocEntryTail(String(paragraph.text));
+  };
+  for (const candidate of candidates) {
+    const at = position.get(candidate.paragraphIndex);
+    if (at == null || !/^\d{1,2}\.?$/.test(candidate.numberPrefix ?? '') || candidate.score > 7) continue;
+    if (!item(at - 1) && !item(at + 1)) continue;
+    candidate.confidence = 'medium';
+    candidate.selectedByDefault = false;
+    candidate.evidence.push('dio utipkanog popisa');
+  }
 }
 
 function inferUnnumberedLevels(candidates: HeadingCandidate[], paragraphs: HeadingStructureParagraph[], maxLevel: number): void {
@@ -474,6 +497,7 @@ export function detectHeadingStructure(
     .filter((paragraph) => !styleRejects.has(paragraph.index) && !titlePage.has(paragraph.index))
     .map((paragraph) => candidateFor(paragraph, { ...rules, maxLevel }, bodySize))
     .filter((candidate): candidate is HeadingCandidate => candidate != null);
+  demoteTypedLists(candidates, paragraphs);
   inferUnnumberedLevels(candidates, paragraphs, maxLevel);
   const existingCandidates = existing.map((heading) => ({
     paragraphIndex: heading.paragraphIndex,

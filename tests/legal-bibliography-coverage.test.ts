@@ -25,7 +25,7 @@ async function run(c: ConformanceCase, spec: DocSpec) {
     citationStyleExplicit: true,
     language: profile.documentLanguage || 'hr', strictness: 'standard', methodology: 'auto', selectionIds: {},
   };
-  const doc = await analyzeDocx(buildDocxFile(spec), profile, settings, () => {}, { skipFinalDelay: true });
+  const doc = await analyzeDocx(buildDocxFile(spec), profile, settings, () => {});
   const checks: Check[] = doc.checks;
   const found = checks.filter(check => check.id === checkId);
   expect(found).toHaveLength(1);

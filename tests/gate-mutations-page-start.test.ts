@@ -38,7 +38,7 @@ async function problems(analyze: typeof analyzeDocx) {
   const result = await analyze(file, profile, {
     profileId, workType, citationStyle: profile.recommendedCitation || 'fpzg', language: 'hr',
     strictness: 'standard', methodology: 'auto', selectionIds: {},
-  }, () => {}, { skipFinalDelay: true });
+  }, () => {});
   const sections: SectionMeasurement[] = result.details.measurements.sections;
   expect(sections).toHaveLength(starts.length);
   const expected = [...cases.map(([, start]) => start), 0];

@@ -97,11 +97,11 @@ function mount(view: HTMLElement): { root: HTMLElement; items: HTMLElement[] } |
  * rute `/rad/` raste samo za ovih nekoliko redaka. Iza `?resultRenderer=legacy` ostaje stari
  * popis faza, kao i stari ekran rezultata. Gard granice: tests/analysis-live.test.ts.
  *
- * REZULTAT NIKAD NE CEKA MODUL (Codex Z33-02/03). Dok modul ne stigne, ekran provjere je ovaj
+ * REZULTAT NIKAD NE CEKA NI MODUL NI PRIKAZ (Codex Z33-02/03, vlasnik 2026-12-24). Dok modul ne stigne, ekran provjere je ovaj
  * kompaktni popis faza. Modul koji stigne dok analiza jos traje i prije nego je korisnik sam
  * pomaknuo prikaz preuzima ekran; inace ceka SLJEDECU analizu, da se veliki prikaz ne umetne pod
- * prstom ili usred rezultata. Analiza bez montiranog prikaza otkriva rezultat odmah, kao prije
- * Z33, a modul koji nikad ne stigne ili baci pri montazi ostavlja upravo taj put.
+ * prstom ili usred rezultata. Modul koji nikad ne stigne ili baci pri montazi ostavlja kompaktni
+ * popis faza.
  *
  * ROK UVOZA (Codex Z33-02, runda 2). Odbijen uvoz se ne pamti: sljedeca analiza pokusava ponovno
  * (npr. nakon oporavka mreze). Uvoz koji ne zavrsi u `ROK_UVOZA` otpusta slusace skrola i vise ne
@@ -111,14 +111,12 @@ function mount(view: HTMLElement): { root: HTMLElement; items: HTMLElement[] } |
 type Montaza = (view: HTMLElement) => LiveHandle;
 const SKROL_TIPKE = new Set(['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' ']);
 const SKROL_DOGADAJI = ['wheel', 'touchmove', 'keydown'] as const;
-/** Otkrivanje traje najvise oko 4 s i ima vlastiti osigurac; ovo je ograda i za njegov kvar. */
-const OGRADA_OTKRIVANJA = 6_000;
 /** Koliko analiza ceka lijeni modul prije nego odustane od njega za sebe (rezultat ga nikad ne ceka). */
 export const ROK_UVOZA = 10_000;
 let modul: Promise<Montaza | null> | null = null;
 let montaza: Montaza | null = null;
 let handle: LiveHandle | null = null;
-/** Prikaz uzivo OVE analize; `null` znaci kompaktni popis faza i rezultat bez otkrivanja. */
+/** Prikaz uzivo OVE analize; `null` znaci kompaktni popis faza. */
 let aktivan: LiveHandle | null = null;
 let generacija = 0;
 /** Rezultat ove analize je stigao: kasni modul vise ne preuzima ekran. */
@@ -142,7 +140,7 @@ export function startLiveAnalysis(profile: unknown): void {
       handle.progress(zadnjiPct);
       aktivan = handle;
     } catch {
-      // Prikaz ne smije srusiti analizu: ostaje popis faza, a rezultat se prikazuje odmah.
+      // Prikaz ne smije srusiti analizu: ostaje popis faza.
       aktivan = null;
     }
   };
@@ -182,16 +180,13 @@ export function startLiveAnalysis(profile: unknown): void {
   });
 }
 
-/** Rezultat stigao: otkrij ga uzivo. Rjesava se kad ekran rezultata smije preuzeti. */
-export async function revealLiveAnalysis(result: unknown): Promise<void> {
+/**
+ * Rezultat stigao: ekran rezultata preuzima ODMAH, pa ovo ne vraca nista sto bi se cekalo (vlasnik
+ * 2026-12-24). Prikaz uzivo samo posalje obavijest koju je korisnik zatrazio.
+ */
+export function finishLiveAnalysis(result: unknown): void {
   rezultatStigao = true;
-  const h = aktivan;
-  if (!h) return;
-  try {
-    await Promise.race([h.reveal(result), new Promise<void>((r) => { window.setTimeout(r, OGRADA_OTKRIVANJA); })]);
-  } catch {
-    // Prikaz ne smije srusiti analizu: bez otkrivanja rezultat se prikazuje odmah, kao prije Z33.
-  }
+  try { aktivan?.finish(result); } catch { /* prikaz ne smije srusiti analizu */ }
 }
 
 /** Poziva se iz progress() u app.ts uz svaki stvarni pomak analize. */

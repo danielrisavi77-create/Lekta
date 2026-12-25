@@ -15392,6 +15392,7 @@
       "pageMax": 50,
       "minReferences": 15,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -15473,6 +15474,7 @@
       "pageMax": 50,
       "minReferences": 15,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -15913,6 +15915,7 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
       "requireElementSources": true
     },
@@ -16059,6 +16062,7 @@
         }
       ],
       "keywordMin": 5,
+      "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
       "requireElementSources": true
     },
@@ -27732,6 +27736,7 @@
       "charMax": 108000,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "requireElementSources": true,
       "requiredSections": [
         {
@@ -27848,6 +27853,7 @@
       "requirePageNumbers": true,
       "abstractMaxWordsHr": 150,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -27933,6 +27939,7 @@
       "requirePageNumbers": true,
       "abstractMaxWordsHr": 200,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -30245,6 +30252,7 @@
       "charMax": 144000,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "abstractMaxWordsHr": 250,
       "requireBilingualAbstracts": true,
       "quoteLocatorRequired": true,
@@ -32045,6 +32053,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -32122,6 +32131,7 @@
       "abstractMaxWordsHr": 300,
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+en",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above"
@@ -34325,6 +34335,7 @@
       },
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+foreign",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
@@ -34412,6 +34423,7 @@
       },
       "keywordMin": 3,
       "keywordMax": 5,
+      "keywordLanguages": "hr+foreign",
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",

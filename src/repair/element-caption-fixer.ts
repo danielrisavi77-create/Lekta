@@ -312,20 +312,23 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   const body = bodyChildren(parts.documentXml);
   if (!body) return noOp(parts, 'unsupported-structure');
   const located: LocatedTarget[] = [];
+  // Element koji se ne moze sigurno naci ostaje bez natpisa; ostali ga svejedno dobivaju.
+  let missing = 0;
+  let missingReason: NonNullable<FixerOutput['reason']> = 'no-target';
   for (const target of params.elements) {
     const exact = body.children[target.anchor.bodyChildIndex];
     const exactMatches = exact && anchorKind(exact.xml) === target.kind && anchorFingerprintForXml(target.kind, exact.xml) === target.anchorFingerprint;
     let index = exactMatches ? target.anchor.bodyChildIndex : -1;
     if (index < 0) {
       const matches = body.children.map((child, childIndex) => ({ child, childIndex })).filter(({ child }) => anchorKind(child.xml) === target.kind && anchorFingerprintForXml(target.kind, child.xml) === target.anchorFingerprint);
-      if (matches.length !== 1) return noOp(parts, matches.length === 0 ? 'no-target' : 'unsupported-structure');
+      if (matches.length !== 1) { missing++; if (matches.length) missingReason = 'unsupported-structure'; continue; }
       index = matches[0].childIndex;
     }
     const child = body.children[index];
     if (!child) return noOp(parts, 'no-target');
     located.push({ target, index, child });
   }
-  if (!located.length && !params.lists?.length && !params.references?.length) return noOp(parts, 'no-target');
+  if (!located.length && (missing || (!params.lists?.length && !params.references?.length))) return noOp(parts, missingReason);
   const labels = { ...DEFAULT_LABELS, ...(params.labels ?? {}) };
   const remove = new Set<number>();
   const before = new Map<number, string>();
@@ -380,7 +383,7 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   const packageXmlParts = nextSettings !== null && nextSettings !== settings ? { ...parts.packageXmlParts, 'word/settings.xml': nextSettings } : parts.packageXmlParts;
   const titles = lists.titles.join(', ');
   const onlyLists = titles !== '' && !captionsChanged && !refsChanged;
-  const skippedActions = [...(refs.skipped ? [REFERENCE_SKIPPED] : []), ...(lists.blocked ? ['popis nije umetnut: natpisi ili mjesto iza sadržaja nisu jednoznačni'] : [])];
+  const skippedActions = [...(missing ? [`natpisi nisu dodani uz elemente koji nisu pronađeni (${missing})`] : []), ...(refs.skipped ? [REFERENCE_SKIPPED] : []), ...(lists.blocked ? ['popis nije umetnut: natpisi ili mjesto iza sadržaja nisu jednoznačni'] : [])];
   return {
     parts: { ...parts, documentXml, stylesXml, ...(packageXmlParts ? { packageXmlParts } : {}) },
     applied: true,
