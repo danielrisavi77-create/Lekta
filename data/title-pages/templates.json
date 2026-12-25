@@ -11673,6 +11673,116 @@
     }
   },
   {
+    "id": "pbf-final",
+    "unitId": "pbf",
+    "level": "final",
+    "name": "Prehrambeno-biotehnološki fakultet: završni rad",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "pbf-predlozak-zavrsni-teorijski-2026",
+        "pbf-predlozak-zavrsni-eksperimentalni-2026"
+      ],
+      "sourceUrl": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx",
+      "sourceNote": "Prva stranica važećih predložaka za teorijski i eksperimentalni završni rad (2026) jednaka je u oba i propisuje izgled naslovnice.",
+      "quote": "Sveučilište u Zagrebu Prehrambeno-biotehnološki fakultet Sveučilišni prijediplomski studij Prehrambena tehnologija ili Biotehnologija ili Nutricionizam Ime i prezime JMBAG studenta NASLOV RADA ZAVRŠNI RAD",
+      "sourcePage": 1,
+      "verifiedAt": "2026-12-25",
+      "evidencePids": []
+    },
+    "status": "verified",
+    "elements": [
+      {
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Arial",
+        "fixedText": "Sveučilište u Zagrebu",
+        "sizePt": 14,
+        "bold": true
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Arial",
+        "fixedText": "Prehrambeno-biotehnološki fakultet",
+        "sizePt": 14,
+        "bold": true
+      },
+      {
+        "role": "study",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Arial",
+        "label": "Sveučilišni prijediplomski studij",
+        "sizePt": 14,
+        "bold": true
+      },
+      {
+        "role": "author",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "font": "Arial",
+        "label": "Ime i prezime",
+        "sizePt": 14,
+        "bold": true
+      },
+      {
+        "role": "title",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
+        "font": "Arial",
+        "label": "Naslov rada",
+        "sizePt": 18,
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
+        "font": "Arial",
+        "fixedText": "ZAVRŠNI RAD",
+        "sizePt": 12,
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "mentor",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "font": "Arial",
+        "label": "Mentor:",
+        "sizePt": 12,
+        "align": "left"
+      },
+      {
+        "role": "placeyear",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 4,
+        "font": "Arial",
+        "label": "Zagreb, godina.",
+        "sizePt": 12,
+        "bold": true
+      }
+    ],
+    "defaultFont": "Arial",
+    "notes": "Ispod imena predložak traži JMBAG studenta (Arial 14, bez podebljanja), a iznad mentora lijevo „Kolegij:” ili „Naziv znanstveno-istraživačkog ili stručnog projekta:”; ti podaci nemaju ulogu u generatoru, pa ih student upisuje ručno. Podebljan je samo natpis „Mentor:”, ne i ime.",
+    "derivation": {
+      "samples": 0,
+      "conflicts": []
+    }
+  },
+  {
     "id": "pbf-graduate",
     "unitId": "pbf",
     "level": "graduate",

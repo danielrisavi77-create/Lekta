@@ -345,12 +345,12 @@
     {
       "executor": "Sveučilište Josipa Jurja Strossmayera u Osijeku, Katolički bogoslovni fakultet u Đakovu",
       "match": {
-        "unitId": "kbf",
-        "confidence": "strong",
-        "reason": "poklapa se naziv sastavnice, ustanova nije potvrdjena"
+        "unitId": "kbfdj",
+        "confidence": "exact",
+        "reason": "poklapaju se i sastavnica i ustanova"
       },
       "alternatives": [
-        "kbfdj",
+        "kbf",
         "biolos",
         "efos"
       ],
@@ -1488,6 +1488,7 @@
     "apuri",
     "btho",
     "cps",
+    "ebus",
     "fetpu",
     "ffpu",
     "fipu",
@@ -1496,7 +1497,6 @@
     "fpzpu",
     "hig",
     "inf",
-    "kbfdj",
     "logri",
     "mapu",
     "mfpu",
@@ -1515,14 +1515,14 @@
   ],
   "summary": {
     "executorCount": 131,
-    "unitCount": 139,
+    "unitCount": 140,
     "byConfidence": {
-      "exact": 73,
-      "strong": 1,
+      "exact": 74,
+      "strong": 0,
       "weak": 37,
       "none": 20
     },
-    "unitsMatched": 109,
+    "unitsMatched": 110,
     "unitsWithoutExecutor": 30,
     "programsWithoutUnit": 71
   }

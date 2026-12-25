@@ -56,6 +56,18 @@ function esc(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+/** Isti popis izraza trazi se u svakom odlomku, pa se izraz slaze jednom po popisu, a ne jednom po odlomku. */
+const PHRASE_REGEX = new WeakMap<string[], RegExp>();
+function phraseRegex(phrases: string[], caseSensitive: boolean): RegExp {
+  const flags = caseSensitive ? 'gu' : 'giu';
+  const cached = PHRASE_REGEX.get(phrases);
+  if (cached?.flags === flags) return cached;
+  const alt = phrases.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
+  const re = new RegExp(`(^|[^\\p{L}\\p{N}])(${alt})(?=$|[^\\p{L}\\p{N}])`, flags);
+  PHRASE_REGEX.set(phrases, re);
+  return re;
+}
+
 /** Iterira cjelorijecna poklapanja bilo kojeg izraza (duzi imaju prednost u alternaciji). */
 function* boundedFind(
   text: string,
@@ -63,8 +75,8 @@ function* boundedFind(
   caseSensitive: boolean,
 ): Generator<{ m: string; at: number }> {
   if (!phrases.length) return;
-  const alt = phrases.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
-  const re = new RegExp(`(^|[^\\p{L}\\p{N}])(${alt})(?=$|[^\\p{L}\\p{N}])`, caseSensitive ? 'gu' : 'giu');
+  const re = phraseRegex(phrases, caseSensitive);
+  re.lastIndex = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
     yield { m: m[2], at: m.index + m[1].length };

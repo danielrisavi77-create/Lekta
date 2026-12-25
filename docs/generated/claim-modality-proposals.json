@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4130,
-  "units": 2822,
+  "rules": 4143,
+  "units": 2835,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -55118,6 +55118,344 @@
       ]
     },
     {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "abstract-length",
+      "sourcePage": "Temeljna dokumentacijska kartica",
+      "value": {
+        "hrMax": 150,
+        "enMax": 150,
+        "bilingual": true
+      },
+      "quote": "do 150 riječi; sažetak sadrži osnovne informacije o radu",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "font",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": [
+        "Arial"
+      ],
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "font-size",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": [
+        11
+      ],
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "heading-rules",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "bold": true,
+            "uppercase": true
+          },
+          "3": {
+            "size": 11
+          },
+          "4": {
+            "size": 11,
+            "italic": true
+          }
+        }
+      },
+      "quote": "Navođenje naslova glavnih poglavlja i potpoglavlja unutar samog rada mora biti ujednačeno:",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--heading-rules"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "keyword-languages",
+      "sourcePage": "Basic documentation card",
+      "value": "hr+en",
+      "quote": "Keywords: up to 5 words ranked by significance",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "keywords",
+      "sourcePage": "Temeljna dokumentacijska kartica",
+      "value": {
+        "max": 5
+      },
+      "quote": "do 5 ključnih riječi poredanih po važnosti",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--keywords"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": 1.5,
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "page-number-start-at-intro",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": true,
+      "quote": "Numeracija završnog rada započinje tekstom u poglavlju Uvod, a završava zadnjom stranicom poglavlja Literatura.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--page-number-start-at-intro"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "page-numbers",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": true,
+      "quote": "Oznaku broja stranice (font Arial 10) potrebno je pozicionirati u sredini stranice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "paper-size",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": "A4",
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
       "sourceId": "pbf-upute-diplomski-2025",
       "checkId": "required-sections",
       "sourcePage": "odjeljak Pisanje diplomskog rada",
@@ -55153,6 +55491,115 @@
       "needsHuman": true,
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "checkId": "element-caption-rules",
+      "sourcePage": "odjeljak Obrada rezultata",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quote": "Naziv tablice se piše iznad tablice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--element-caption-rules"
+      ],
+      "proposedModality": null,
+      "proposedScope": "table",
+      "modalityMarks": [],
+      "namedScopes": [
+        "table"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "checkId": "required-sections",
+      "sourcePage": "odjeljak Pisanje završnog rada",
+      "value": [
+        "uvod",
+        "teorijski dio",
+        "zakljucak",
+        "literatura"
+      ],
+      "quote": "Ukoliko se piše TEORIJSKI završni rad, obvezni su sljedeći dijelovi rada tj. poglavlja: naslov rada, sažetak, uvod, teorijski dio, zaključak i popis literature.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--required-sections"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "checkId": "toc",
+      "sourcePage": "odjeljak Pisanje završnog rada",
+      "value": true,
+      "quote": "Predložak također sadrži i obavezan izgled naslovne i početnih stranica rada (temeljne dokumentacijske kartice na hrvatskom i engleskom jeziku te sadržaj), kod kojih postavke teksta također nije dozvoljeno mijenjati.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },

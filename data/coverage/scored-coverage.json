@@ -2941,6 +2941,16 @@
       "lastVerified": "2026-12-09"
     },
     {
+      "profileId": "pbf-zavrsni",
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 13,
+      "machineCheckable": 17,
+      "advisory": 5,
+      "ratio": 0.7058823529411765,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
+    },
+    {
       "profileId": "pfri-diplomski",
       "scoredMachineCheckable": 13,
       "scoredTotal": 13,
@@ -5071,12 +5081,12 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4033,
-  "scoredTotal": 4130,
-  "scoredNonMachineCheckable": 97,
+  "scoredMachineCheckable": 4045,
+  "scoredTotal": 4143,
+  "scoredNonMachineCheckable": 98,
   "nonMachineCheckableByCheckId": {
     "citation-style": 66,
     "reference-count": 1,
-    "required-sections": 30
+    "required-sections": 31
   }
 }

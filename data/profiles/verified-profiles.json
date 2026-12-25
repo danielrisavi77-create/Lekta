@@ -11219,6 +11219,168 @@
     "advisoryScope": []
   },
   {
+    "id": "pbf-zavrsni",
+    "unitId": "pbf",
+    "programs": [
+      "Prehrambena tehnologija",
+      "Biotehnologija",
+      "Nutricionizam"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Prehrambeno-biotehnološki fakultet, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2025-04-07",
+    "rules": {
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": true,
+      "requirePageNumbers": true,
+      "requireA4": true,
+      "checkMargins": false,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "teorijski",
+          "label": "Teorijski dio",
+          "terms": [
+            "teorijski dio",
+            "pregled literature",
+            "literature review"
+          ]
+        },
+        {
+          "key": "zakljucci",
+          "label": "Zakljucci",
+          "terms": [
+            "zakljucci",
+            "zakljucak",
+            "conclusions",
+            "conclusion"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        }
+      ],
+      "paperSizes": [
+        "A4"
+      ],
+      "pageMin": 20,
+      "abstractMaxWordsHr": 150,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "abstractMaxWordsEn": 150,
+      "keywordLanguages": "hr+en",
+      "checkPageNumberStartAtIntro": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "bold": true,
+            "uppercase": true
+          },
+          "3": {
+            "size": 11
+          },
+          "4": {
+            "size": 11,
+            "italic": true
+          }
+        }
+      },
+      "pageMax": 35
+    },
+    "facts": [
+      "Rad se piše u službenom predlošku fakulteta, zasebnom za teorijski i za eksperimentalni rad; font, prored, poravnanje i margine predloška ne smiju se mijenjati.",
+      "Tekst je Arial 11 s proredom 1,5 na papiru A4, obostrano poravnat (iznimka su osobe s poremećajem čitanja); temeljna dokumentacijska kartica piše se slovima veličine 10, a kartica i popis literature jednostrukim proredom.",
+      "Opseg je 20 do 35 numeriranih stranica, od Uvoda do kraja Literature. Lekta taj raspon ne mjeri pouzdano, pa ga provjerite sami.",
+      "Uvod i Zaključci stanu svaki na jednu stranicu. Eksperimentalni rad uz Teorijski dio ima i poglavlja Eksperimentalni dio te Rezultati i rasprava.",
+      "Naslovi poglavlja su Arial 14, podebljani i velikim slovima, svaki na novoj stranici; potpoglavlja su Arial 12, podebljana i velikim slovima. Broj stranice stoji u sredini, Arial 10.",
+      "Izbor stila citiranja je studentov: harvardski ili numerički, dosljedno u cijelom radu.",
+      "Upotreba alata umjetne inteligencije mora se opisati u radu, a uz grafikon, sliku ili tablicu izrađenu njima navodi se alat. Pisanje teksta tim alatima nije dopušteno, osim jezične i stilske provjere.",
+      "Popis literature ne bi trebao imati više od 50 izvora.",
+      "Zadnja stranica rada je vlastoručno potpisana Izjava o izvornosti.",
+      "Rad se piše na hrvatskom. Predložak dopušta engleski kad je veći dio eksperimentalnog dijela izrađen u inozemstvu."
+    ],
+    "note": "Prema Prilogu 1 (Upute za izradu i obranu završnog rada, 7. 4. 2025.) i važećim predlošcima za teorijski i eksperimentalni završni rad (2026.).",
+    "sources": [
+      {
+        "title": "Prilog 1: Upute za izradu i obranu završnog rada (PBF, 7. 4. 2025.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/PRILOG%201_UPUTE%20ZA%20IZRADU%20ZAVRSNOG%20RADA.docx"
+      },
+      {
+        "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+      },
+      {
+        "title": "Predložak za pisanje eksperimentalnog završnog rada (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni.docx"
+      },
+      {
+        "title": "Predložak za pisanje eksperimentalnog završnog rada na engleskom jeziku (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni_2025_engl.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Prilog 1: Upute za izradu i obranu završnog rada (PBF, 7. 4. 2025.)",
+      "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+      "Predložak za pisanje eksperimentalnog završnog rada (PBF, 2026.)",
+      "Predložak za pisanje eksperimentalnog završnog rada na engleskom jeziku (PBF, 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "format papira",
+      "numeracija stranica od Uvoda",
+      "sadržaj",
+      "oblik naslova",
+      "obvezna poglavlja",
+      "sažetak i ključne riječi",
+      "položaj naziva tablica i slika"
+    ],
+    "advisoryScope": [
+      "opseg",
+      "stil citiranja (harvardski ili numerički)",
+      "obostrano poravnanje",
+      "margine",
+      "izvor uz preuzete slike"
+    ],
+    "fieldValidation": null
+  },
+  {
     "id": "pbf-diplomski",
     "unitId": "pbf",
     "programs": [
@@ -13224,7 +13386,7 @@
       "Decimalna numeracija poglavlja u Sadrzaju je preporuka (advisory).",
       "Obvezni dijelovi rada (uvod, materijal i metode, rezultati, rasprava, zaključak, literatura, životopis) su propisani ali nisu strojno provjerljivi (advisory)."
     ],
-    "note": "Iz Uputa za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026), izraenih na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka, pa je authority program-page i imperativna, verbatim potvrđena pravila su scored. Font (obitelj) NIJE propisan pa nema font pravila. citation-style i required-sections nisu strojno provjerljivi pa su advisory (invarianta: scored mora biti machineCheckable true). VAZNO za ljudski pregled: izvor je Bioloskog odsjeka, ne faculty-wide; drugi odsjeci PMF-a (geografija, fizika, kemija, matematika, geologija) imaju vlastite upute i mogu propisati drugacije vrijednosti. Završni (prijediplomski) i doktorski nisu pokriveni zasebnim dohvacenim formatnim uputama.",
+    "note": "Iz Uputa za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026), izrađenih na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka, pa je authority program-page i imperativna, verbatim potvrđena pravila su scored. Font (obitelj) NIJE propisan pa nema font pravila. citation-style i required-sections nisu strojno provjerljivi pa su advisory (invarianta: scored mora biti machineCheckable true). VAZNO za ljudski pregled: izvor je Bioloskog odsjeka, ne faculty-wide; drugi odsjeci PMF-a (geografija, fizika, kemija, matematika, geologija) imaju vlastite upute i mogu propisati drugacije vrijednosti. Završni (prijediplomski) i doktorski nisu pokriveni zasebnim dohvacenim formatnim uputama.",
     "sources": [
       {
         "title": "Upute za prijavu i izradu diplomskog rada (PMF, Biološki odsjek, 2026)",
