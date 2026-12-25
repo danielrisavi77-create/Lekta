@@ -9750,7 +9750,7 @@
     ],
     "status": "partial",
     "profileLabel": "Prehrambeno-biotehnoloski fakultet, diplomski rad",
-    "verifiedAt": "2026-07-02",
+    "verifiedAt": "2026-12-25",
     "documentDate": null,
     "fieldValidation": {
       "status": "field-sampled",
@@ -9779,10 +9779,10 @@
     },
     "rules": {
       "font": [
-        "Times New Roman"
+        "Arial"
       ],
       "size": [
-        12
+        11
       ],
       "spacing": 1.5,
       "requireToc": true,
@@ -9791,31 +9791,6 @@
       "checkMargins": false,
       "recommendedCitation": "harvard",
       "requiredSections": [
-        {
-          "key": "naslovnica",
-          "label": "Naslovnica (korice)",
-          "terms": [
-            "naslovnica",
-            "korice",
-            "diplomski rad"
-          ]
-        },
-        {
-          "key": "kartica",
-          "label": "Temeljna dokumentacijska kartica (sazetak)",
-          "terms": [
-            "temeljna dokumentacijska kartica",
-            "sazetak",
-            "kljucne rijeci"
-          ]
-        },
-        {
-          "key": "sadrzaj",
-          "label": "Sadrzaj",
-          "terms": [
-            "sadrzaj"
-          ]
-        },
         {
           "key": "uvod",
           "label": "Uvod",
@@ -9869,10 +9844,8 @@
         "A4"
       ],
       "pageMin": 40,
-      "pageMax": 80,
       "abstractMaxWordsHr": 150,
       "requireBilingualAbstracts": true,
-      "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
         "captionPosition": {
@@ -9880,22 +9853,51 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true
+      "abstractMaxWordsEn": 150,
+      "keywordLanguages": "hr+en",
+      "checkPageNumberStartAtIntro": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "size": 12,
+            "bold": true,
+            "uppercase": true
+          },
+          "3": {
+            "size": 11
+          },
+          "4": {
+            "size": 11,
+            "italic": true
+          }
+        }
+      }
     },
     "facts": [
-      "Diplomski rad mora sadržavati propisane uvodne stranice (naslovnica, temeljna dokumentacijska kartica sa sažetkom, sadržaj) te glavna poglavlja Uvod, Teorijski dio, Eksperimentalni dio, Rezultati i Rasprava, Zakljucci i Literatura (imperativ).",
-      "Tekst se piše u formatu Times New Roman 12 s proredom 1,5 na papiru A4; opseg je najmanje 40 i najviše 80 stranica bez Priloga; numeracija stranica počinje u poglavlju Uvod, a zavrsava u poglavlju Literatura (imperativ).",
-      "Literaturni navodi svrstavaju se prema harvardskom ILI numerickom sustavu; buduci da je izbor prepusten, stil citiranja je advisory (preporučeni prikaz je harvard)."
+      "Rad se piše u službenom predlošku fakulteta; font, prored, poravnanje i margine predloška ne smiju se mijenjati.",
+      "Tekst je Arial 11 s proredom 1,5 na papiru A4, obostrano poravnat (iznimka su osobe s poremećajem čitanja); temeljna dokumentacijska kartica piše se slovima veličine 10.",
+      "Opseg je najmanje 40 stranica bez priloga; numeracija počinje u poglavlju Uvod i završava u poglavlju Literatura, a broj stranice stoji u sredini.",
+      "Izbor stila citiranja je studentov: harvardski ili numerički, dosljedno u cijelom radu."
     ],
-    "note": "Diplomski rad iz službenih Uputa za izradu diplomskog rada PBF-a (odjeljak 5. Pisanje diplomskog rada). Scored su imperativna pravila oblikovanja, opsega, numeracije stranica i strukture; stil citiranja je advisory jer izvor dopušta izbor između harvardskog i numerickog sustava. Izvor je dohvacen preko Wayback Machine (live CMS migriran); aktualni 2021 Prilog 2 nije bio dostupan pa je za produkciju potrebna ljudska reverifikacija prema aktualnom izdanju. Završni (prijediplomski) i doktorski profili nisu izradeni jer njihovi PBF izvori nisu bili dohvatljivi.",
+    "note": "Prema Prilogu 2 (Upute za izradu i obranu diplomskog rada, 7. 4. 2025.) i važećem predlošku iz 2026. Zamjenjuje upute iz 2018. (Times New Roman 12). Margine su savjet jer ih predložak nema jednake u svim odjeljcima; poravnanje je savjet zbog iznimke za poremećaj čitanja, a izvor uz tablicu i sliku jer vlastiti rezultati ne trebaju navod.",
     "sources": [
       {
-        "title": "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet)",
-        "url": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
+        "title": "Prilog 2: Upute za izradu i obranu diplomskog rada (PBF, 7. 4. 2025.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Prilog%202_Upute%20za%20izradu%20i%20obranu%20diplomskog%20rada.docx"
+      },
+      {
+        "title": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet)"
+      "Prilog 2: Upute za izradu i obranu diplomskog rada (PBF, 7. 4. 2025.)",
+      "Predložak za pisanje diplomskog rada (PBF, 2026.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -9909,7 +9911,10 @@
       "opseg (stranice)"
     ],
     "advisoryScope": [
-      "stil citiranja (harvardski ili numerički)"
+      "stil citiranja (harvardski ili numerički)",
+      "obostrano poravnanje",
+      "margine",
+      "izvor uz preuzete tablice i slike"
     ],
     "catalogPrograms": [
       "Diplomski studiji Prehrambeno-biotehnološkog fakulteta"

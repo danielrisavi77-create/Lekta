@@ -800,6 +800,32 @@
     "note": "Sluzbene fakultetske Upute za izradu diplomskog rada PBF-a (36 str., odjeljak 5. Pisanje diplomskog rada). Snapshot dohvacen preko Wayback Machine (web.archive.org, capture 2018-10-24) jer je live PBF CMS migriran pa originalna /content/download ruta vraca 404, a dokumenti se sada ucitavaju preko potpisanog jsxr AJAX poziva. Tehnicko oblikovanje (Times New Roman 12, prored 1,5, A4), opseg 40-80 str., numeracija stranica od Uvoda te obvezna struktura formulirani su imperativno (treba biti napisan, mora sadrzavati) -> scored. Stil citiranja je izbor (harvardski ILI numericki) -> advisory. Margine i obostrano poravnanje NISU u izvoru (spominje se samo tiskan obostrano = dvostrani tisak, ne poravnanje teksta) pa nisu preuzeti. Za ljudski pregled: aktualni 2021 Prilog 2 nije bio dostupan; potvrditi vrijednosti prije objave."
   },
   {
+    "id": "pbf-upute-diplomski-2025",
+    "kind": "guidelines",
+    "title": "Prilog 2: Upute za izradu i obranu diplomskog rada (PBF, 7. 4. 2025.)",
+    "url": "https://www.pbf.unizg.hr/_download/repository/Prilog%202_Upute%20za%20izradu%20i%20obranu%20diplomskog%20rada.docx",
+    "publisher": "Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/pbf/pbf-upute-diplomski-2025.docx",
+    "snapshotHash": "3ce7686f5c2a4bbffc2897f980993f05753e08af881de555c455b6846f05780c",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Važeće upute s javne stranice Opći akti PBF-a, datirane 7. travnja 2025. Propisuju da se rad piše u predlošku i da se njegov font, prored, poravnanje i margine ne smiju mijenjati, te poglavlja rada."
+  },
+  {
+    "id": "pbf-predlozak-diplomski-2026",
+    "kind": "template",
+    "title": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+    "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx",
+    "publisher": "Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/pbf/pbf-predlozak-diplomski-2026.docx",
+    "snapshotHash": "97216b80c5c25688330a9bbe2e247c8f4b7969a98b37390727e480656432511b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Važeći predložak s javne stranice Opći akti PBF-a; zadnja izmjena datoteke 2026-05-14. Obvezan je prema izvoru pbf-upute-diplomski-2025. Zamjenjuje upute iz 2018. (Times New Roman 12), čija adresa više ne radi. Margine se razlikuju po dijelovima predloška (glavni tekst 2,54 cm, literatura 2,5 cm, uvodne stranice drukčije)."
+  },
+  {
     "id": "ffrz-oblikovanje-diplomski-2021",
     "kind": "guidelines",
     "title": "Upute za formalno oblikovanje diplomskoga rada (Fakultet filozofije i religijskih znanosti, 2021)",
