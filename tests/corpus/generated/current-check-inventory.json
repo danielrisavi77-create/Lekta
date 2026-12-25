@@ -171,7 +171,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 505,
+    "profiles": 507,
     "checksWithoutSource": 24,
     "checksWithStableId": 0
   },
@@ -5554,6 +5554,26 @@
       }
     },
     {
+      "profileId": "ptfos-zavrsni",
+      "unitId": "ptfos",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "ptfos-diplomski",
       "unitId": "ptfos",
       "status": "partial",
@@ -5565,9 +5585,9 @@
         "margins": 1,
         "paper": 1,
         "justify": 1,
-        "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0
@@ -6354,6 +6374,26 @@
       }
     },
     {
+      "profileId": "kifst-zavrsni",
+      "unitId": "kifst",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 1,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "kifst-diplomski",
       "unitId": "kifst",
       "status": "partial",
@@ -6365,9 +6405,9 @@
         "margins": 1,
         "paper": 0,
         "justify": 1,
-        "toc": 0,
-        "pagenums": 0,
-        "sections": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0

@@ -2412,13 +2412,13 @@
     },
     {
       "profileId": "kifst-diplomski",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 9,
-      "machineCheckable": 8,
-      "advisory": 0,
-      "ratio": 1,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 13,
+      "machineCheckable": 20,
+      "advisory": 10,
+      "ratio": 0.55,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "kifst-doktorski",
@@ -2429,6 +2429,16 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "profileId": "kifst-zavrsni",
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 13,
+      "machineCheckable": 12,
+      "advisory": 1,
+      "ratio": 0.9166666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "ktfst-diplomski",
@@ -3372,13 +3382,23 @@
     },
     {
       "profileId": "ptfos-diplomski",
-      "scoredMachineCheckable": 12,
-      "scoredTotal": 12,
-      "machineCheckable": 13,
-      "advisory": 1,
-      "ratio": 0.9230769230769231,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 16,
+      "machineCheckable": 29,
+      "advisory": 15,
+      "ratio": 0.4827586206896552,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "profileId": "ptfos-zavrsni",
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 14,
+      "machineCheckable": 14,
+      "advisory": 2,
+      "ratio": 0.8571428571428571,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "pvzg-specijalisticki",
@@ -5081,12 +5101,12 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4042,
-  "scoredTotal": 4140,
-  "scoredNonMachineCheckable": 98,
+  "scoredMachineCheckable": 4070,
+  "scoredTotal": 4175,
+  "scoredNonMachineCheckable": 105,
   "nonMachineCheckableByCheckId": {
-    "citation-style": 66,
+    "citation-style": 69,
     "reference-count": 1,
-    "required-sections": 31
+    "required-sections": 35
   }
 }

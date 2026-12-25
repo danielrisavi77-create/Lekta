@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 505,
-  "profilesWithoutSample": 500,
+  "totalProfiles": 507,
+  "profilesWithoutSample": 502,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -341,6 +341,12 @@
     },
     {
       "profileId": "ptfos-diplomski",
+      "unitId": "ptfos",
+      "facultyLabel": "Prehrambeno-tehnološki fakultet Osijek",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "ptfos-zavrsni",
       "unitId": "ptfos",
       "facultyLabel": "Prehrambeno-tehnološki fakultet Osijek",
       "offeredOptionCount": 6
@@ -1217,6 +1223,12 @@
     },
     {
       "profileId": "kifst-diplomski",
+      "unitId": "kifst",
+      "facultyLabel": "Kineziološki fakultet u Splitu",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "kifst-zavrsni",
       "unitId": "kifst",
       "facultyLabel": "Kineziološki fakultet u Splitu",
       "offeredOptionCount": 5

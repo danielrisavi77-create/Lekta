@@ -10060,21 +10060,22 @@
     "defaultFont": "Times New Roman",
     "notes": "Isti predlozak kao za diplomski rad (poglavlje Upute za izradu i opremanje diplomskog/specijalističkog diplomskog rada). Prikazani primjer nosi oznaku diplomski rad; tocan tekst oznake za specijalistički diplomski rad nije prikazan pa fixedText nije postavljen."
   },
-  "kifst-graduate": {
-    "id": "kifst-graduate",
+  "kifst-final": {
+    "id": "kifst-final",
     "unitId": "kifst",
-    "level": "graduate",
-    "name": "Kineziološki fakultet u Splitu: diplomski rad",
+    "level": "final",
+    "name": "Kineziološki fakultet u Splitu: završni rad",
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "kifst-upute-diplomski-2022"
+        "kifst-upute-strucna-tema-2026",
+        "kifst-upute-znanstvena-tema-2026"
       ],
-      "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf",
-      "sourceNote": "Upute za izradu diplomskog rada (2022) propisuju sadrzaj i tipografiju naslovne stranice na str. 1, a str. 6 donosi ogledni predlozak.",
-      "quote": "NASLOVNA STRANICA: SVEUČILIŠTE U SPLITU, KINEZIOLOŠKI FAKULTET, SVEUČILIŠNI DIPLOMSKI STUDIJ KINEZIOLOGIJE, Centrirano Times New Roman 16pt; NASLOV DIPLOMSKOG RADA, Centrirano Times New Roman 22pt BOLD",
+      "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+      "sourceNote": "Oba priloga propisuju sadržaj i veličine slova naslovne stranice i donose isti primjer.",
+      "quote": "SVEUČILIŠTE U SPLITU KINEZIOLOŠKI FAKULTET SVEUČILIŠNI PRIJEDIPLOMSKI/DIPLOMSKI STUDIJ KINEZIOLOGIJE Centrirano- Times New Roman 16pt",
       "sourcePage": 1,
-      "verifiedAt": "2026-07-10"
+      "verifiedAt": "2026-12-25"
     },
     "status": "verified",
     "elements": [
@@ -10083,32 +10084,33 @@
         "required": true,
         "elementProvenance": "official-template",
         "group": 0,
-        "fixedText": "SVEUČILIŠTE U SPLITU",
         "font": "Times New Roman",
         "sizePt": 16,
-        "uppercase": true,
-        "align": "center"
+        "align": "center",
+        "fixedText": "SVEUČILIŠTE U SPLITU",
+        "uppercase": true
       },
       {
         "role": "faculty",
         "required": true,
         "elementProvenance": "official-template",
         "group": 0,
-        "fixedText": "KINEZIOLOŠKI FAKULTET",
         "font": "Times New Roman",
         "sizePt": 16,
-        "uppercase": true,
-        "align": "center"
+        "align": "center",
+        "fixedText": "KINEZIOLOŠKI FAKULTET",
+        "uppercase": true
       },
       {
         "role": "study",
         "required": true,
         "elementProvenance": "official-template",
         "group": 0,
-        "fixedText": "SVEUČILIŠNI DIPLOMSKI STUDIJ KINEZIOLOGIJE",
         "font": "Times New Roman",
-        "uppercase": true,
-        "align": "center"
+        "sizePt": 16,
+        "align": "center",
+        "fixedText": "SVEUČILIŠNI PRIJEDIPLOMSKI STUDIJ KINEZIOLOGIJE",
+        "uppercase": true
       },
       {
         "role": "title",
@@ -10117,40 +10119,40 @@
         "group": 1,
         "font": "Times New Roman",
         "sizePt": 22,
+        "align": "center",
         "bold": true,
-        "uppercase": true,
-        "align": "center"
+        "uppercase": true
       },
       {
         "role": "worktype",
         "required": true,
         "elementProvenance": "official-template",
         "group": 2,
-        "fixedText": "DIPLOMSKI RAD",
         "font": "Times New Roman",
         "sizePt": 14,
-        "uppercase": true,
-        "align": "center"
+        "align": "center",
+        "fixedText": "ZAVRŠNI RAD",
+        "uppercase": true
       },
       {
         "role": "author",
         "required": true,
         "elementProvenance": "official-template",
         "group": 3,
-        "label": "Student:",
         "font": "Times New Roman",
         "sizePt": 14,
-        "align": "left"
+        "align": "left",
+        "label": "Student:"
       },
       {
         "role": "mentor",
         "required": true,
         "elementProvenance": "official-template",
         "group": 3,
-        "label": "Mentor:",
         "font": "Times New Roman",
         "sizePt": 14,
-        "align": "right"
+        "align": "right",
+        "label": "Mentor:"
       },
       {
         "role": "placeyear",
@@ -10163,7 +10165,114 @@
       }
     ],
     "defaultFont": "Times New Roman",
-    "notes": "Nekonzistentnosti izvora: pravilo na str. 1 propisuje 16 pt za sve tri institucijske linije, a predlozak na str. 6 pokazuje naziv studija u 14 pt, pa je sizePt za study izostavljen; str. 1 navodi oznaku vrste rada kao (DIPLOMSKI RAD) u zagradama, dok je predlozak pokazuje bez zagrada, preuzeto bez zagrada po predlosku. Pravilo trazi bold za natpise Student: i Mentor: (14 pt), dok su imena ispod njih regular; bold flag nije postavljen jer se odnosi samo na natpis, ne na ime. Student je u lijevom, mentor u desnom stupcu u istoj visini. Nema propisanih margina naslovnice ni logotipa."
+    "notes": "Tri institucijske linije su 16 pt; pravilo ne traži podebljanje, a primjer u istom dokumentu ih podebljava. Podebljani su samo natpisi „Student:” i „Mentor:”, ne i imena. U uputama vrsta rada stoji u zagradi, kao izbor između završnog i diplomskog. Student i mentor su u istom retku, lijevo i desno. Pravilnik (čl. 25.) traži i unutarnju naslovnu stranicu s prijevodom naslova."
+  },
+  "kifst-graduate": {
+    "id": "kifst-graduate",
+    "unitId": "kifst",
+    "level": "graduate",
+    "name": "Kineziološki fakultet u Splitu: diplomski rad",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "kifst-upute-strucna-tema-2026",
+        "kifst-upute-znanstvena-tema-2026"
+      ],
+      "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+      "sourceNote": "Oba priloga propisuju sadržaj i veličine slova naslovne stranice i donose isti primjer.",
+      "quote": "SVEUČILIŠTE U SPLITU KINEZIOLOŠKI FAKULTET SVEUČILIŠNI PRIJEDIPLOMSKI/DIPLOMSKI STUDIJ KINEZIOLOGIJE Centrirano- Times New Roman 16pt",
+      "sourcePage": 1,
+      "verifiedAt": "2026-12-25"
+    },
+    "status": "verified",
+    "elements": [
+      {
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "fixedText": "SVEUČILIŠTE U SPLITU",
+        "uppercase": true
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "fixedText": "KINEZIOLOŠKI FAKULTET",
+        "uppercase": true
+      },
+      {
+        "role": "study",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "fixedText": "SVEUČILIŠNI DIPLOMSKI STUDIJ KINEZIOLOGIJE",
+        "uppercase": true
+      },
+      {
+        "role": "title",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 22,
+        "align": "center",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "fixedText": "DIPLOMSKI RAD",
+        "uppercase": true
+      },
+      {
+        "role": "author",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "left",
+        "label": "Student:"
+      },
+      {
+        "role": "mentor",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "right",
+        "label": "Mentor:"
+      },
+      {
+        "role": "placeyear",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 4,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center"
+      }
+    ],
+    "defaultFont": "Times New Roman",
+    "notes": "Tri institucijske linije su 16 pt; pravilo ne traži podebljanje, a primjer u istom dokumentu ih podebljava. Podebljani su samo natpisi „Student:” i „Mentor:”, ne i imena. U uputama vrsta rada stoji u zagradi, kao izbor između završnog i diplomskog. Student i mentor su u istom retku, lijevo i desno. Pravilnik (čl. 25.) traži i unutarnju naslovnu stranicu s prijevodom naslova."
   },
   "ktfst-final": {
     "id": "ktfst-final",
@@ -13605,6 +13714,113 @@
     "defaultFont": "Times New Roman",
     "notes": "Isti raspored za sva tri sveucilisna specijalisticka studija (Financijsko pravo trgovackih drustava str. 34, Pravo europskih integracija str. 36, Kriminalisticko istrazivanje str. 38 PDF-a); razlikuje se samo naziv studija. Rad se oznacava kao (završni rad). Predlozak sadrzi i polje 'JMBAG studenta:' bez uloge u generatoru v1. Naziv sveucilista i fakulteta nije tekst naslovnice (ide na korice). Dvije vodoravne crte s oznakama 3 cm i 2 cm nisu podrzane u generatoru v1."
   },
+  "ptfos-final": {
+    "id": "ptfos-final",
+    "unitId": "ptfos",
+    "level": "final",
+    "name": "Prehrambeno-tehnološki fakultet Osijek: završni rad",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "ptfos-upute-zavrsni-diplomski-2024"
+      ],
+      "sourceUrl": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf",
+      "sourceNote": "Pogl. A (Korice, I. Naslovna stranica) propisuje sadržaj, pogl. B veličinu slova, a pogl. C donosi oglednu naslovnu stranicu.",
+      "quote": "Tekst naslovne stranice uz podatke navedene na koricama dodatno sadrži i podatak o mentoru.",
+      "sourcePage": 3,
+      "verifiedAt": "2026-12-25"
+    },
+    "status": "verified",
+    "elements": [
+      {
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "fixedText": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "fixedText": "Prehrambeno-tehnološki fakultet Osijek",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "author",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Ime i prezime autora",
+        "bold": true
+      },
+      {
+        "role": "title",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 2,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Naslov rada",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 3,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Naznaka vrste rada",
+        "fixedText": "ZAVRŠNI RAD",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "mentor",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 4,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Mentor:",
+        "bold": true
+      },
+      {
+        "role": "placeyear",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 5,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Mjesto, mjesec i godina obrane rada"
+      }
+    ],
+    "notes": "Upute propisuju 16 pt za sav tekst naslovne stranice, a ogledna stranica na kraju uputa cijela je u 14 pt; primijenjen je tekst uputa. Propisani su i razmaci od gornje margine: autor 8,5 cm, naslov 10,5 cm, vrsta rada 15,5 cm, mentor 19 cm; mjesto, mjesec i godina su pri dnu.",
+    "derivation": {
+      "samples": 0,
+      "conflicts": []
+    },
+    "defaultFont": "Times New Roman"
+  },
   "ptfos-graduate": {
     "id": "ptfos-graduate",
     "unitId": "ptfos",
@@ -13613,13 +13829,13 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "ptfos-upute-diplomski-2020"
+        "ptfos-upute-zavrsni-diplomski-2024"
       ],
-      "sourceUrl": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf",
-      "sourceNote": "Upute PTFOS 2020 propisuju sadrzaj korica, a naslovna stranica je tekstom identicna koricama; font Arial ili Calibri, sve 16 pt.",
-      "quote": "Na prednjoj stranici korica diplomskog rada nalaze se sljedeći podaci: naziv sveučilišta (pri vrhu stranice; podebljanim velikim slovima, Arial 16 pt ili Calibri 16 pt)... Tekst naslovne stranice identičan je onom na koricama.",
+      "sourceUrl": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf",
+      "sourceNote": "Pogl. A (Korice, I. Naslovna stranica) propisuje sadržaj, pogl. B veličinu slova, a pogl. C donosi oglednu naslovnu stranicu.",
+      "quote": "Tekst naslovne stranice uz podatke navedene na koricama dodatno sadrži i podatak o mentoru.",
       "sourcePage": 3,
-      "verifiedAt": "2026-07-10",
+      "verifiedAt": "2026-12-25",
       "evidencePids": [
         "ptfos:85",
         "ptfos:86",
@@ -13633,8 +13849,10 @@
         "required": true,
         "elementProvenance": "official-rules",
         "group": 0,
-        "label": "Naziv sveučilišta",
+        "font": "Times New Roman",
         "sizePt": 16,
+        "align": "center",
+        "fixedText": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
         "bold": true,
         "uppercase": true
       },
@@ -13643,26 +13861,33 @@
         "required": true,
         "elementProvenance": "official-rules",
         "group": 0,
-        "label": "Naziv fakulteta",
+        "font": "Times New Roman",
         "sizePt": 16,
-        "uppercase": true,
-        "bold": true
+        "align": "center",
+        "fixedText": "Prehrambeno-tehnološki fakultet Osijek",
+        "bold": true,
+        "uppercase": true
       },
       {
         "role": "author",
         "required": true,
         "elementProvenance": "official-rules",
         "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
         "label": "Ime i prezime autora",
-        "sizePt": 16
+        "bold": true
       },
       {
         "role": "title",
         "required": true,
         "elementProvenance": "official-rules",
         "group": 2,
-        "label": "Naslov rada",
+        "font": "Times New Roman",
         "sizePt": 16,
+        "align": "center",
+        "label": "Naslov rada",
         "bold": true,
         "uppercase": true
       },
@@ -13671,25 +13896,42 @@
         "required": true,
         "elementProvenance": "official-rules",
         "group": 3,
-        "label": "Naznaka vrste rada",
-        "fixedText": "diplomski rad",
+        "font": "Times New Roman",
         "sizePt": 16,
+        "align": "center",
+        "label": "Naznaka vrste rada",
+        "fixedText": "DIPLOMSKI RAD",
+        "bold": true,
         "uppercase": true
+      },
+      {
+        "role": "mentor",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 4,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Mentor:",
+        "bold": true
       },
       {
         "role": "placeyear",
         "required": true,
         "elementProvenance": "official-rules",
-        "group": 4,
-        "label": "Mjesto, mjesec i godina obrane rada",
-        "sizePt": 16
+        "group": 5,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "label": "Mjesto, mjesec i godina obrane rada"
       }
     ],
-    "notes": "Upute dopustaju Arial 16 pt ILI Calibri 16 pt (izbor korisnika), pa font nije fiksiran po elementu. Naznaka 'diplomski rad' propisana je 'smanjenim velikim slovima' (small caps). Propisane su i vertikalne pozicije: autor 8,5 cm, naslov 10,5 cm, naznaka vrste rada 15,5 cm od gornje margine; mjesto, mjesec i godina obrane pri dnu stranice. Poravnanje nije izricito propisano. Margine (3 lijevo, 2 desno, 2,5 gore/dolje cm) propisane su za cijeli rad, ne posebno za naslovnicu, pa nisu ukljucene. Mentor, studij i logotip nisu propisani na naslovnici.",
+    "notes": "Upute propisuju 16 pt za sav tekst naslovne stranice, a ogledna stranica na kraju uputa cijela je u 14 pt; primijenjen je tekst uputa. Propisani su i razmaci od gornje margine: autor 8,5 cm, naslov 10,5 cm, vrsta rada 15,5 cm, mentor 19 cm; mjesto, mjesec i godina su pri dnu.",
     "derivation": {
       "samples": 3,
       "conflicts": []
-    }
+    },
+    "defaultFont": "Times New Roman"
   },
   "pvzg": {
     "id": "pvzg",

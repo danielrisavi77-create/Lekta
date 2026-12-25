@@ -1257,6 +1257,7 @@
         "family": "social",
         "status": "partial",
         "programs": [
+          "Kineziologija (sveučilišni studij)",
           "Diplomski studiji Kineziološkog fakulteta (Split)",
           "Doktorski studij Kineziologija"
         ]
@@ -1572,6 +1573,10 @@
         "family": "stem",
         "status": "partial",
         "programs": [
+          "Prehrambena tehnologija",
+          "Prehrambeno inženjerstvo",
+          "Znanost o hrani i nutricionizam",
+          "Procesno inženjerstvo",
           "Diplomski studiji PTFOS"
         ]
       },
