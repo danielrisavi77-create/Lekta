@@ -815,8 +815,8 @@
     {
       "profileId": "bak-zavrsni",
       "ruleId": "bak-zavrsni--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
+      "claimValue": "apa6",
+      "liveValue": "apa6",
       "scored": false,
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 8)",
@@ -825,8 +825,8 @@
     {
       "profileId": "bak-diplomski",
       "ruleId": "bak-diplomski--citation-style",
-      "claimValue": "apa7",
-      "liveValue": "apa7",
+      "claimValue": "apa6",
+      "liveValue": "apa6",
       "scored": false,
       "sourceId": "bak-uputa-2025",
       "sourcePage": "Tehničko oblikovanje rada (str. 8)",

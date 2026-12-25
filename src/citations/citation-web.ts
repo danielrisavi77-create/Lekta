@@ -33,6 +33,7 @@ export function engineStyleFor(token: string): CitationStyle | null {
   // Vjerni autor-datum pod-stilovi (validirano protiv doi.org/CSL). fpzg/pravo-social-author ostaju
   // genericki 'autor-godina' (hrvatske strukturne rijeci; njihov TOCAN oblik zivi u per-fakultet spec-u).
   if (token === 'apa7') return 'apa';
+  if (token === 'apa6') return 'apa6';
   if (token === 'harvard') return 'harvard';
   if (token === 'chicago-author') return 'chicago-author-date';
   const mode = citationMeta(token).mode;

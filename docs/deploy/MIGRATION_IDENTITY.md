@@ -340,6 +340,11 @@ migrations directory"). Kad bi one usle u master, sljedece spajanje moglo bi sam
 `tests/migration-numbering.test.ts`. Isti ucinak imao
 bi i `supabase migration repair --status reverted`: brise retke koji integraciju zaustavljaju.
 
+**Stanje 2026-12-25 (samo citanje):** produkcija ima sve verzije iz repozitorija do ukljucivo `0228`. Samo u bazi su i dalje
+`0104` do `0114` i cetiri verzije `20260830...`. "Supabase Preview" je zato crven na svakom commitu mastera; to je
+kocnica opisana gore, ne kvar PR-a. Zelen smije postati samo tako da vlasnik u Supabaseu iskljuci automatsku primjenu
+na produkciju, nikad dodavanjem praznih datoteka.
+
 ### Prije
 
 1. Procitaj stanje (samo SELECT). Ocekuje se `0214 | 131`, i `t` u trecem stupcu. Drugaciji odgovor znaci da se
