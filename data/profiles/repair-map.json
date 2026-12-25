@@ -16046,52 +16046,52 @@
   ],
   "pbf-diplomski": [
     {
-      "ruleId": "pbf-diplomski--font",
+      "ruleId": "pbf-diplomski--font-2026",
       "checkId": "font",
-      "label": "Font (pismo)",
+      "label": "Vrsta slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--font-size",
+      "ruleId": "pbf-diplomski--font-size-2026",
       "checkId": "font-size",
-      "label": "Velicina slova",
+      "label": "Veličina slova",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--line-spacing",
+      "ruleId": "pbf-diplomski--line-spacing-2026",
       "checkId": "line-spacing",
       "label": "Prored",
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--paper-size",
+      "ruleId": "pbf-diplomski--paper-size-2026",
       "checkId": "paper-size",
       "label": "Format papira",
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
-      "lastVerified": "2026-07-02"
+      "sourcePage": "odjeljak 2.1. Jezik",
+      "lastVerified": "2026-12-25"
     },
     {
-      "ruleId": "pbf-diplomski--element-caption-rules",
+      "ruleId": "pbf-diplomski--element-caption-rules-2026",
       "checkId": "element-caption-rules",
       "status": "verified",
-      "sourceId": "pbf-upute-diplomski-2018",
-      "sourcePage": "odjeljak 5.5. Tablice i slike",
-      "quote": "Nazivi svih tablica unutar rada pišu se iznad tablica. Nazivi svih slikovnih prikaza unutar rada pišu se ispod slika.",
+      "sourceId": "pbf-predlozak-diplomski-2026",
+      "sourcePage": "odjeljak 4.1. Tablice i slike",
+      "quote": "Nazivi svih tablica unutar rada pišu se iznad tablica (font Arial 11, prored 1). Nazivi svih slikovnih prikaza unutar rada pišu se ispod slika (font Arial 11, prored 1).",
       "value": {
         "captionPosition": {
           "table": "above",

@@ -34077,43 +34077,43 @@
     ],
     "items": [
       {
-        "ruleId": "pbf-diplomski--font",
+        "ruleId": "pbf-diplomski--font-2026",
         "fixerId": "font-fixer",
-        "label": "Font (pismo)",
+        "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "Arial",
         "params": {
-          "fontName": "Times New Roman"
+          "fontName": "Arial"
         },
         "source": {
-          "id": "pbf-upute-diplomski-2018",
-          "title": "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)",
-          "url": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
+          "id": "pbf-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx"
         },
-        "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
+        "sourcePage": "odjeljak 2.1. Jezik",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "pbf-diplomski--font-size",
+        "ruleId": "pbf-diplomski--font-size-2026",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Veličina slova",
         "scope": "profil",
-        "target": "12 pt",
+        "target": "11 pt",
         "params": {
-          "fontSizePt": 12
+          "fontSizePt": 11
         },
         "source": {
-          "id": "pbf-upute-diplomski-2018",
-          "title": "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)",
-          "url": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
+          "id": "pbf-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx"
         },
-        "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
+        "sourcePage": "odjeljak 2.1. Jezik",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "pbf-diplomski--line-spacing",
+        "ruleId": "pbf-diplomski--line-spacing-2026",
         "fixerId": "line-spacing-fixer",
         "label": "Prored",
         "scope": "profil",
@@ -34122,16 +34122,16 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "pbf-upute-diplomski-2018",
-          "title": "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)",
-          "url": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
+          "id": "pbf-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx"
         },
-        "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
+        "sourcePage": "odjeljak 2.1. Jezik",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "pbf-diplomski--paper-size",
+        "ruleId": "pbf-diplomski--paper-size-2026",
         "fixerId": "paper-size-fixer",
         "label": "Format papira",
         "scope": "profil",
@@ -34141,13 +34141,52 @@
           "h": 29.7
         },
         "source": {
-          "id": "pbf-upute-diplomski-2018",
-          "title": "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu)",
-          "url": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
+          "id": "pbf-predlozak-diplomski-2026",
+          "title": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+          "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx"
         },
-        "sourcePage": "odjeljak 5.1. Jezik i obrada teksta",
+        "sourcePage": "odjeljak 2.1. Jezik",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 14 pt podebljano; razina 2 12 pt podebljano; razina 3 11 pt",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 24,
+              "bold": true
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 22
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 1, 2",
+        "params": {
+          "levels": [
+            1,
+            2
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -34160,6 +34199,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
       },
       {
         "ruleId": "toc-field-universal",

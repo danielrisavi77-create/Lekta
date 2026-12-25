@@ -14002,17 +14002,21 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-02",
+   "verifiedAt": "2026-12-25",
    "citation": "harvard",
    "pageMin": 40,
-   "pageMax": 80,
-   "font": "Times New Roman",
-   "size": 12,
+   "font": "Arial",
+   "size": 11,
    "spacing": 1.5,
+   "margins": {
+    "top": 2.54,
+    "right": 2.54,
+    "bottom": 2.54,
+    "left": 2.54
+   },
+   "justify": true,
+   "pageNumbering": "od-uvoda",
    "sections": [
-    "naslovnica",
-    "temeljna dokumentacijska kartica (sazetak)",
-    "sadrzaj",
     "uvod",
     "teorijski dio",
     "eksperimentalni dio",
@@ -14022,11 +14026,11 @@
    ],
    "writing": {
     "keywords": {
-     "min": 3,
      "max": 5
     },
     "abstractMaxWords": {
-     "hr": 150
+     "hr": 150,
+     "en": 150
     },
     "bilingualAbstract": true,
     "displaySources": true,
@@ -14036,14 +14040,19 @@
     }
    },
    "facts": [
-    "Diplomski rad mora sadržavati propisane uvodne stranice (naslovnica, temeljna dokumentacijska kartica sa sažetkom, sadržaj) te glavna poglavlja Uvod, Teorijski dio, Eksperimentalni dio, Rezultati i Rasprava, Zakljucci i Literatura (imperativ).",
-    "Tekst se piše u formatu Times New Roman 12 s proredom 1,5 na papiru A4; opseg je najmanje 40 i najviše 80 stranica bez Priloga; numeracija stranica počinje u poglavlju Uvod, a zavrsava u poglavlju Literatura (imperativ).",
-    "Literaturni navodi svrstavaju se prema harvardskom ILI numerickom sustavu; buduci da je izbor prepusten, stil citiranja je advisory (preporučeni prikaz je harvard)."
+    "Rad se piše u službenom predlošku fakulteta; font, prored, poravnanje i margine predloška ne smiju se mijenjati.",
+    "Tekst je Arial 11 s proredom 1,5 na papiru A4, obostrano poravnat (iznimka su osobe s poremećajem čitanja); temeljna dokumentacijska kartica piše se slovima veličine 10.",
+    "Opseg je najmanje 40 stranica bez priloga; numeracija počinje u poglavlju Uvod i završava u poglavlju Literatura, a broj stranice stoji u sredini.",
+    "Izbor stila citiranja je studentov: harvardski ili numerički, dosljedno u cijelom radu."
    ],
    "sources": [
     {
-     "t": "Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet)",
-     "u": "http://www.pbf.unizg.hr/content/download/793/9738/file/Upute%20za%20izradu%20diplomskog%20rada.pdf"
+     "t": "Prilog 2: Upute za izradu i obranu diplomskog rada (PBF, 7. 4. 2025.)",
+     "u": "https://www.pbf.unizg.hr/_download/repository/Prilog%202_Upute%20za%20izradu%20i%20obranu%20diplomskog%20rada.docx"
+    },
+    {
+     "t": "Predložak za pisanje diplomskog rada (PBF, 2026.)",
+     "u": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20diplomskog%20rada%20(hrv).docx"
     }
    ]
   },
