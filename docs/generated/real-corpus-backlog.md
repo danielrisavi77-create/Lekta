@@ -142,6 +142,11 @@ Ukupno profila bez uzorka: **500/505**.
 - **fmtu-zavrsni** — 6 ponudjenih opcija
 - **fmtu-doktorski** — 3 ponudjenih opcija
 
+## Fakultet organizacije i informatike (foi)
+
+- **foi-diplomski** — 6 ponudjenih opcija
+- **foi-zavrsni** — 6 ponudjenih opcija
+
 ## Fakultet zdravstvenih studija u Rijeci (fzsri)
 
 - **fzsri-diplomski** — 6 ponudjenih opcija
@@ -744,11 +749,6 @@ Ukupno profila bez uzorka: **500/505**.
 - **fkit-doktorski** — 4 ponudjenih opcija
 - **fkit-diplomski** — 3 ponudjenih opcija
 - **fkit-zavrsni** — 3 ponudjenih opcija
-
-## Fakultet organizacije i informatike (foi)
-
-- **foi-diplomski** — 4 ponudjenih opcija
-- **foi-zavrsni** — 4 ponudjenih opcija
 
 ## Fakultet prometnih znanosti (fpz)
 

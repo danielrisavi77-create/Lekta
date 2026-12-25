@@ -10345,7 +10345,7 @@
     ],
     "status": "partial",
     "profileLabel": "Edukacijsko-rehabilitacijski fakultet, diplomski rad",
-    "verifiedAt": "2026-07-02",
+    "verifiedAt": "2026-12-24",
     "documentDate": null,
     "fieldValidation": {
       "status": "field-sampled",
@@ -10450,23 +10450,33 @@
             "prilozi"
           ]
         }
-      ]
+      ],
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en",
+      "abstractMaxCharsHr": 2500,
+      "requireBilingualAbstracts": true
     },
     "facts": [
       "Rad se piše fontom Times New Roman, veličina 12 pt, prored 1,5 (gola obvezna specifikacija, scored).",
       "Rad (istraživački ili pregledni) treba sadržavati propisana poglavlja ukljucujuci Sadržaj (imperativ, scored).",
       "Preporucen broj stranica je 40-50, a broj referenci 20-40, što su preporuke (advisory).",
-      "Citiranje literature ide po propozicijama casopisa Hrvatska revija za rehabilitacijska istraživanja ili Kriminologija i socijalna integracija; HRRI upute autorima imenuju APA 7 pa je efektivni stil apa7 (autor-godina)."
+      "Citiranje literature ide po propozicijama casopisa Hrvatska revija za rehabilitacijska istraživanja ili Kriminologija i socijalna integracija; HRRI upute autorima imenuju APA 7 pa je efektivni stil apa7 (autor-godina).",
+      "Sažetak ima do 2500 znakova s razmacima i najviše 5 ključnih riječi; piše se na hrvatskom i engleskom."
     ],
     "note": "Iz službenih Uputa za pisanje diplomskog rada (ERF, mrezna stranica). Scored su samo verbatim potvrđene imperativne/gole specifikacije (font, veličina, prored, Sadržaj, obvezne cjeline). VAZNO za ljudski pregled: (1) font/velicina/prored dani su kao gola specifikacija 'Font: 12 pt, Times New Roman, prored 1.5' bez riječi 'preporuča' pa su tretirani kao imperativ; provjeriti slaze li se s namjerom fakulteta. (2) Dokument nema datum u tekstu ni PDF metapodacima -> documentDate je null. (3) Postoje dva tipa rada (istraživački A i pregledni B) s različitim poglavljima; required-sections drzi presjek zajednickih obveznih cjelina. (4) Citatni stil je delegiran (lanac kao kod prava): ERF upute delegiraju citiranje na propozicije casopisa HRRI ili KiSI; HRRI upute autorima izrijekom kazu 'The journal uses the APA 7th edition referencing style' pa je efektivni obvezujuci stil APA 7 -> recommendedCitation 'apa7' (autor-godina). Dopunski izvor snapshotiran (erf-hrri-upute-autorima, volatile HTML). (5) Margine, A4, numeracija stranica i obostrano poravnanje nisu spomenuti pa nema pravila. Završni (prijediplomski) i doktorski nisu pokriveni ovim izvorom (doktorski koristi DR.SC.-08 koji ne imenuje citatni stil).",
     "sources": [
       {
         "title": "Upute za pisanje diplomskog rada (ERF)",
         "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_diplomskog_rada.pdf"
+      },
+      {
+        "title": "Upute za pisanje sažetka diplomskog rada (Edukacijsko-rehabilitacijski fakultet)",
+        "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_sazetka_diplomskog_rada.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za pisanje diplomskog rada (Edukacijsko-rehabilitacijski fakultet)"
+      "Upute za pisanje diplomskog rada (Edukacijsko-rehabilitacijski fakultet)",
+      "Upute za pisanje sažetka diplomskog rada (Edukacijsko-rehabilitacijski fakultet)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -10474,7 +10484,9 @@
       "veličina slova",
       "prored",
       "sadržaj (toc)",
-      "obvezne cjeline strukture"
+      "obvezne cjeline strukture",
+      "Duljina sažetka",
+      "Ključne riječi"
     ],
     "advisoryScope": [
       "opseg u stranicama",
@@ -21755,8 +21767,8 @@
     ],
     "status": "partial",
     "profileLabel": "FERIT, završni rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": null,
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2024-04-16",
     "rules": {
       "recommendedCitation": "custom",
       "font": [
@@ -21781,18 +21793,87 @@
           "table": "above",
           "figure": "below"
         }
-      }
+      },
+      "requiredSections": [
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "popis upotrijebljene literature"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak"
+          ]
+        }
+      ],
+      "requireToc": true,
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true
+          },
+          "2": {
+            "size": 14,
+            "bold": true
+          },
+          "3": {
+            "size": 12,
+            "bold": true
+          }
+        }
+      },
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en",
+      "requireBilingualAbstracts": true,
+      "accessDate": true
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Uputa (brojčano [1] uglate zagrade). Validacija podatkovno blokirana: FERIT (etfos) objavljuje samo produzeni sažetak, puni rad embargiran.",
+    "facts": [
+      "Times New Roman 12, prored 1,5; margine lijeva, gornja i donja 2,5 cm, desna 2 cm.",
+      "Naslovi poglavlja: velika slova, 14 pt, podebljano. Potpoglavlja: 14 pt, podebljano. Odjeljci: 12 pt, podebljano.",
+      "Brojevi stranica su uz desnu marginu, a prvo poglavlje počinje stranicom 1.",
+      "Najviše 5 ključnih riječi, abecednim redom, na hrvatskom i engleskom.",
+      "Literatura je popisana redom pojavljivanja u radu, a u tekstu se navodi brojem u uglatoj zagradi, npr. [2].",
+      "Životopis više nije obavezan."
+    ],
+    "note": "Pravila su iz Uputa za izradu završnog rada, koje su sastavni dio Pravilnika o završnim i diplomskim radovima iz travnja 2024. (u primjeni od 1. 6. 2024.). Zamijenile su starije Upute.",
     "sources": [
       {
-        "title": "Upute za izradu završnog rada (FERIT)",
-        "url": "https://www.ferit.unios.hr/preuzmi/1350/upute_za_izradu_zavr%C5%A1nog_rada_26-01-2010.pdf"
+        "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog rada (FERIT, travanj 2024.)",
+        "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu završnog rada (FERIT)"
+      "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu završnog rada (FERIT, travanj 2024.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -21800,7 +21881,12 @@
       "Prored",
       "Vrsta slova",
       "Veličina slova",
-      "Margine"
+      "Margine",
+      "Oblikovanje naslova",
+      "Numeriranje stranica",
+      "Obvezni dijelovi rada",
+      "Ključne riječi",
+      "Datum pristupa mrežnom izvoru"
     ],
     "advisoryScope": [],
     "fieldValidation": {
@@ -21866,8 +21952,8 @@
     ],
     "status": "partial",
     "profileLabel": "FERIT, diplomski rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": null,
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2024-04-16",
     "rules": {
       "recommendedCitation": "custom",
       "font": [
@@ -21892,18 +21978,87 @@
           "table": "above",
           "figure": "below"
         }
-      }
+      },
+      "requiredSections": [
+        {
+          "key": "sadrzaj",
+          "label": "sadržaj",
+          "terms": [
+            "sadržaj"
+          ]
+        },
+        {
+          "key": "uvod",
+          "label": "uvod",
+          "terms": [
+            "uvod"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "zaključak",
+          "terms": [
+            "zaključak"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "popis upotrijebljene literature"
+          ]
+        },
+        {
+          "key": "sazetak",
+          "label": "sažetak",
+          "terms": [
+            "sažetak"
+          ]
+        }
+      ],
+      "requireToc": true,
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true
+          },
+          "2": {
+            "size": 14,
+            "bold": true
+          },
+          "3": {
+            "size": 12,
+            "bold": true
+          }
+        }
+      },
+      "keywordMax": 5,
+      "keywordLanguages": "hr+en",
+      "requireBilingualAbstracts": true,
+      "accessDate": true
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Fakultet elektrotehnike, racunarstva i informacijskih tehnologija Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat IEEE iz Uputa. Field-sampled 4 stvarna javna diplomska rada iz FERIT repozitorija (repozitorij.etfos.hr).",
+    "facts": [
+      "Times New Roman 12, prored 1,5; margine lijeva, gornja i donja 2,5 cm, desna 2 cm.",
+      "Naslovi poglavlja: velika slova, 14 pt, podebljano. Potpoglavlja: 14 pt, podebljano. Odjeljci: 12 pt, podebljano.",
+      "Brojevi stranica su uz desnu marginu, a prvo poglavlje počinje stranicom 1.",
+      "Najviše 5 ključnih riječi, abecednim redom, na hrvatskom i engleskom.",
+      "Literatura je popisana redom pojavljivanja u radu, a u tekstu se navodi brojem u uglatoj zagradi, npr. [2].",
+      "Životopis više nije obavezan."
+    ],
+    "note": "Pravila su iz Uputa za izradu diplomskog rada, koje su sastavni dio Pravilnika o završnim i diplomskim radovima iz travnja 2024. (u primjeni od 1. 6. 2024.). Zamijenile su starije Upute.",
     "sources": [
       {
-        "title": "Upute za izradu diplomskog rada (FERIT)",
-        "url": "https://www.ferit.unios.hr/dokumenti/dodiplomski/upute_za_izradu_diplomskog_rada.pdf"
+        "title": "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu diplomskog rada (FERIT, travanj 2024.)",
+        "url": "https://www.ferit.unios.hr/2021/dokumenti/707/Pravilnik%20o%20zavr%C4%B9%CB%87nim%20i%20diplomskim%20radovima_04-2024.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu diplomskog rada (FERIT)"
+      "Pravilnik o završnim i diplomskim radovima, s Uputama za izradu diplomskog rada (FERIT, travanj 2024.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -21911,7 +22066,12 @@
       "Prored",
       "Vrsta slova",
       "Veličina slova",
-      "Margine"
+      "Margine",
+      "Oblikovanje naslova",
+      "Numeriranje stranica",
+      "Obvezni dijelovi rada",
+      "Ključne riječi",
+      "Datum pristupa mrežnom izvoru"
     ],
     "advisoryScope": [],
     "fieldValidation": {
@@ -44626,14 +44786,14 @@
     ],
     "status": "partial",
     "profileLabel": "FOI, zavrsni rad",
-    "verifiedAt": "2026-07-16",
-    "documentDate": "2021-10-21",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2026-11-18",
     "rules": {
       "font": [
-        "Times New Roman"
+        "Arial"
       ],
       "size": [
-        12
+        11
       ],
       "requireA4": true,
       "requirePageNumbers": true,
@@ -44700,17 +44860,48 @@
         }
       },
       "requireElementSources": true,
-      "quoteLocatorRequired": true
+      "quoteLocatorRequired": true,
+      "spacing": 1.5,
+      "checkPageNumberStartAtIntro": true,
+      "checkTitlePageNumberSuppression": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 18,
+            "bold": true
+          },
+          "2": {
+            "size": 16,
+            "bold": true
+          },
+          "3": {
+            "size": 14,
+            "bold": true
+          },
+          "4": {
+            "size": 12,
+            "bold": true
+          }
+        }
+      }
     },
-    "facts": [],
-    "note": "Format iz obaveznog FOI predloska (Pravilnik cl.10 st.2); obvezni dijelovi iz Pravilnika cl.10 st.1. Margine/prored/stil citiranja advisory.",
+    "facts": [
+      "Predložak je obvezan (Pravilnik, čl. 10. st. 2.): Arial 11, prored 1,5, razmak 6 pt poslije odlomka i prvi redak uvučen 1,25 cm.",
+      "Naslovi su podebljani: prva razina 18 pt, druga 16, treća 14, četvrta 12.",
+      "Naslovnica nema broj, stranice do 1. poglavlja imaju rimske brojeve, a od 1. poglavlja arapske.",
+      "Predložak traži margine 2,5 cm, ali su u njemu stranice prije 1. poglavlja postavljene na 3 cm lijevo. Zato margine ne utječu na ocjenu.",
+      "U predlošku je tekst obostrano poravnat, ali to nijedna uputa ne traži, pa ne utječe na ocjenu.",
+      "Sažetak ima od 100 do 300 riječi, a ključnih je pojmova od 5 do 9.",
+      "Možete odabrati APA ili IEEE stil."
+    ],
+    "note": "Oblikovanje je iz obveznog predloška FOI-ja iz studenoga 2026., a obvezni dijelovi iz Pravilnika iz 2021. (čl. 10.). Izmjene Pravilnika od 19. 11. 2026. ne mijenjaju oblikovanje. Margine, poravnanje i stil citiranja su savjet.",
     "sources": [
       {
-        "title": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021)",
+        "title": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
         "url": "https://radovi.foi.hr/build/files/FOI_Pravilnik_o_zavrsnom_i_diplomskom_radu.pdf"
       },
       {
-        "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+        "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
         "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
       },
       {
@@ -44719,21 +44910,23 @@
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021)",
-      "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+      "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
+      "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
       "Preporuke citiranja i referenciranja primjenom stila referenciranja APA"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "Vrsta slova",
-      "Velicina slova",
+      "Veličina slova",
+      "Prored",
       "Format papira",
+      "Oblikovanje naslova",
       "Numeriranje stranica",
       "Obvezni dijelovi rada"
     ],
     "advisoryScope": [
       "Margine",
-      "Prored",
+      "Obostrano poravnanje",
       "Stil citiranja"
     ]
   },
@@ -44748,14 +44941,14 @@
     ],
     "status": "partial",
     "profileLabel": "FOI, diplomski rad",
-    "verifiedAt": "2026-07-16",
-    "documentDate": "2021-10-21",
+    "verifiedAt": "2026-12-24",
+    "documentDate": "2026-11-18",
     "rules": {
       "font": [
-        "Times New Roman"
+        "Arial"
       ],
       "size": [
-        12
+        11
       ],
       "requireA4": true,
       "requirePageNumbers": true,
@@ -44822,17 +45015,48 @@
         }
       },
       "requireElementSources": true,
-      "quoteLocatorRequired": true
+      "quoteLocatorRequired": true,
+      "spacing": 1.5,
+      "checkPageNumberStartAtIntro": true,
+      "checkTitlePageNumberSuppression": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 18,
+            "bold": true
+          },
+          "2": {
+            "size": 16,
+            "bold": true
+          },
+          "3": {
+            "size": 14,
+            "bold": true
+          },
+          "4": {
+            "size": 12,
+            "bold": true
+          }
+        }
+      }
     },
-    "facts": [],
-    "note": "Format iz obaveznog FOI predloska (Pravilnik cl.10 st.2); obvezni dijelovi iz Pravilnika cl.10 st.1. Margine/prored/stil citiranja advisory.",
+    "facts": [
+      "Predložak je obvezan (Pravilnik, čl. 10. st. 2.): Arial 11, prored 1,5, razmak 6 pt poslije odlomka i prvi redak uvučen 1,25 cm.",
+      "Naslovi su podebljani: prva razina 18 pt, druga 16, treća 14, četvrta 12.",
+      "Naslovnica nema broj, stranice do 1. poglavlja imaju rimske brojeve, a od 1. poglavlja arapske.",
+      "Predložak traži margine 2,5 cm, ali su u njemu stranice prije 1. poglavlja postavljene na 3 cm lijevo. Zato margine ne utječu na ocjenu.",
+      "U predlošku je tekst obostrano poravnat, ali to nijedna uputa ne traži, pa ne utječe na ocjenu.",
+      "Sažetak ima od 100 do 300 riječi, a ključnih je pojmova od 5 do 9.",
+      "Možete odabrati APA ili IEEE stil."
+    ],
+    "note": "Oblikovanje je iz obveznog predloška FOI-ja iz studenoga 2026., a obvezni dijelovi iz Pravilnika iz 2021. (čl. 10.). Izmjene Pravilnika od 19. 11. 2026. ne mijenjaju oblikovanje. Margine, poravnanje i stil citiranja su savjet.",
     "sources": [
       {
-        "title": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021)",
+        "title": "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
         "url": "https://radovi.foi.hr/build/files/FOI_Pravilnik_o_zavrsnom_i_diplomskom_radu.pdf"
       },
       {
-        "title": "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+        "title": "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
         "url": "https://radovi.foi.hr/build/files/Predlozak_za_pisanje_zavsnog-diplomskog_rada.docx"
       },
       {
@@ -44841,21 +45065,23 @@
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021)",
-      "Predložak za pisanje završnog/diplomskog rada (DOCX)",
+      "Pravilnik o završnom radu na preddiplomskim studijima i diplomskom radu na diplomskim studijima FOI-ja (2021.)",
+      "Predložak za pisanje završnog/diplomskog rada (DOCX, studeni 2026.)",
       "Preporuke citiranja i referenciranja primjenom stila referenciranja APA"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
       "Vrsta slova",
-      "Velicina slova",
+      "Veličina slova",
+      "Prored",
       "Format papira",
+      "Oblikovanje naslova",
       "Numeriranje stranica",
       "Obvezni dijelovi rada"
     ],
     "advisoryScope": [
       "Margine",
-      "Prored",
+      "Obostrano poravnanje",
       "Stil citiranja"
     ]
   },

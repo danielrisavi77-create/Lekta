@@ -22,21 +22,21 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | citations | Citirano → literatura | da | pass/fail | src/analysis/analyze-docx.ts:401 |
 | citations | Datumi pristupa mrežnim izvorima | da | pass/unmeasurable/informational | src/analysis/analyze-docx.ts:423 |
 | citations | Dosljednost interpunkcije citatnica | da | pass | src/analysis/analyze-docx.ts:416 |
-| citations | Fusnote ↔ bibliografija | da | warn | src/citations/legal-citation.ts:29 |
+| citations | Fusnote ↔ bibliografija | da | warn | src/citations/legal-citation.ts:30 |
 | citations | Isti autor i godina (a/b/c) | da | pass | src/analysis/analyze-docx.ts:418 |
-| citations | Klasifikacija pravnih izvora | da | fail | src/citations/legal-citation.ts:29 |
-| citations | Kratica id. u istoj bilješci | info | informational | src/citations/legal-citation.ts:29 |
+| citations | Klasifikacija pravnih izvora | da | fail | src/citations/legal-citation.ts:30 |
+| citations | Kratica id. u istoj bilješci | info | informational | src/citations/legal-citation.ts:30 |
 | citations | Literatura → citirano | da | warn/unmeasurable | src/analysis/analyze-docx.ts:401 |
 | citations | Lokator uz izravne citate | info | informational | src/analysis/analyze-docx.ts:415 |
 | citations | Minimalan broj izvora profila | da | warn | src/analysis/analyze-docx.ts:419 |
-| citations | op. cit. → prvo navođenje | da | pass | src/citations/legal-citation.ts:29 |
+| citations | op. cit. → prvo navođenje | da | pass | src/citations/legal-citation.ts:30 |
 | citations | Potpunost bibliografskih zapisa | da | pass/unmeasurable | src/analysis/analyze-docx.ts:410 |
-| citations | Potpunost prvog navođenja | da | pass | src/citations/legal-citation.ts:29 |
-| citations | Pravne fusnote | da | pass/fail | src/citations/legal-citation.ts:29 |
+| citations | Potpunost prvog navođenja | da | pass | src/citations/legal-citation.ts:30 |
+| citations | Pravne fusnote | da | pass/fail | src/citations/legal-citation.ts:30 |
 | citations | Prepoznate citatnice | da | pass | src/analysis/analyze-docx.ts:401 |
-| citations | Propisi i uvedene kratice | info | informational | src/citations/legal-citation.ts:29 |
-| citations | Slijed Ibid. | da | pass | src/citations/legal-citation.ts:29 |
-| citations | Sudska praksa | info | informational | src/citations/legal-citation.ts:29 |
+| citations | Propisi i uvedene kratice | info | informational | src/citations/legal-citation.ts:30 |
+| citations | Slijed Ibid. | da | pass | src/citations/legal-citation.ts:30 |
+| citations | Sudska praksa | info | informational | src/citations/legal-citation.ts:30 |
 | elements | Izvori ispod slika i tablica | da | pass | src/analysis/analyze-docx.ts:426 |
 | elements | Naslovi slika i grafikona | da | pass/informational | src/analysis/analyze-docx.ts:425 |
 | elements | Naslovi tablica | da | pass/informational | src/analysis/analyze-docx.ts:424 |
@@ -113,26 +113,26 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | Kategorija | Naslov | Severity | Izvor(i) |
 |---|---|---|---|
 | citations | Citatnice koriste nedosljednu interpunkciju | warning | src/analysis/analyze-docx.ts:416 |
-| citations | Fusnote i bibliografija nisu potpuno povezane | warning | src/citations/legal-citation.ts:29 |
-| citations | Ibid. nema valjanu prethodnu poveznicu | error | src/citations/legal-citation.ts:29 |
+| citations | Fusnote i bibliografija nisu potpuno povezane | warning | src/citations/legal-citation.ts:30 |
+| citations | Ibid. nema valjanu prethodnu poveznicu | error | src/citations/legal-citation.ts:30 |
 | citations | Isti autor i godina možda nisu razlučeni slovima | warning | src/analysis/analyze-docx.ts:418 |
-| citations | Mnogo fusnota nije klasificirano | warning | src/citations/legal-citation.ts:29 |
-| citations | Moguća nepravilna uporaba kratice id. | warning | src/citations/legal-citation.ts:29 |
+| citations | Mnogo fusnota nije klasificirano | warning | src/citations/legal-citation.ts:30 |
+| citations | Moguća nepravilna uporaba kratice id. | warning | src/citations/legal-citation.ts:30 |
 | citations | Moguće premalo izvora prema verificiranom profilu | warning | src/analysis/analyze-docx.ts:419 |
 | citations | Mogući izravni citati bez broja stranice | info | src/analysis/analyze-docx.ts:415 |
 | citations | Mogući nepotpuni izvori u literaturi | warning | src/analysis/analyze-docx.ts:410 |
-| citations | Mogući nepotpuni navodi sudske prakse | warning | src/citations/legal-citation.ts:29 |
-| citations | Mogući nepotpuni prvi navodi | warning | src/citations/legal-citation.ts:29 |
+| citations | Mogući nepotpuni navodi sudske prakse | warning | src/citations/legal-citation.ts:30 |
+| citations | Mogući nepotpuni prvi navodi | warning | src/citations/legal-citation.ts:30 |
 | citations | Mrežni izvori bez datuma pristupa | warning | src/analysis/analyze-docx.ts:423 |
-| citations | Neispravno ili nejasno upućivanje op. cit. | error | src/citations/legal-citation.ts:29 |
+| citations | Neispravno ili nejasno upućivanje op. cit. | error | src/citations/legal-citation.ts:30 |
 | citations | Neke citatnice nisu pronađene u literaturi | error | src/analysis/analyze-docx.ts:401 |
 | citations | Neki izvori iz literature nisu pronađeni u tekstu | warning | src/analysis/analyze-docx.ts:401 |
-| citations | Nema pravnih fusnota | error | src/citations/legal-citation.ts:29 |
+| citations | Nema pravnih fusnota | error | src/citations/legal-citation.ts:30 |
 | citations | Nisu prepoznate autor-godina citatnice | info | src/analysis/analyze-docx.ts:401 |
 | citations | Nisu pronađene automatske fusnote | error | (samo runtime) |
 | citations | Odabrani citatni stil nije u potpunosti automatiziran | info | src/analysis/analyze-docx.ts:405 |
 | citations | Popis literature možda nije abecedno poredan | warning | src/analysis/analyze-docx.ts:417 |
-| citations | Provjeri navođenje pravnih akata | - | src/citations/legal-citation.ts:29 |
+| citations | Provjeri navođenje pravnih akata | - | src/citations/legal-citation.ts:30 |
 | elements | Mogu nedostajati izvori uz grafičke elemente | warning | src/analysis/analyze-docx.ts:426 |
 | elements | Mogu nedostajati popisi ilustracija | warning | src/analysis/analyze-docx.ts:427 |
 | elements | Moguće neispravno zapisane poveznice | warning | src/analysis/analyze-docx.ts:428 |
@@ -176,7 +176,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | structure | Numeriranje naslova nije dosljedno | warning | src/audits/structure.ts:30 |
 | structure | Odabrana metodološka varijanta možda ne odgovara dokumentu | warning | src/analysis/analyze-docx.ts:369 |
 | structure | Omjer Uvoda ili Zaključka odstupa od FPZG smjernice | info | src/analysis/analyze-docx.ts:383 |
-| structure | Opseg je izvan katedarskog raspona | warning | src/analysis/analyze-docx.ts:372 |
+| structure | Opseg je izvan propisanog raspona | warning | (samo runtime) |
 | structure | Profil ograničeno terenski testiran | info | src/analysis/analyze-docx.ts:332 |
 | structure | Provjeri ključne riječi u samom radu | warning | src/analysis/analyze-docx.ts:375 |
 | structure | Provjeri rimsku i arapsku numeraciju | info | src/analysis/analyze-docx.ts:361 |
