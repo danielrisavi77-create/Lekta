@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "audited": 3442,
+  "audited": 3479,
   "unreadable": 88,
   "findings": [
     {
@@ -312,11 +312,33 @@
       ]
     },
     {
+      "profileId": "kifst-diplomski",
+      "ruleId": "kifst-diplomski--line-spacing-2026",
+      "checkId": "line-spacing",
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "snapshot": "data/sources/kifst/kifst-upute-strucna-tema-2026.docx",
+      "quote": "Oblikovanje teksta - koristiti prored 1,5",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"
+      ]
+    },
+    {
       "profileId": "kifst-doktorski",
       "ruleId": "kifst-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "kifst-upute-doktorska-disertacija",
       "snapshot": "data/sources/kifst/kifst-upute-doktorska-disertacija.docx",
+      "quote": "Oblikovanje teksta - koristiti prored 1,5",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"
+      ]
+    },
+    {
+      "profileId": "kifst-zavrsni",
+      "ruleId": "kifst-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "snapshot": "data/sources/kifst/kifst-upute-strucna-tema-2026.docx",
       "quote": "Oblikovanje teksta - koristiti prored 1,5",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"

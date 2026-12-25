@@ -91,7 +91,7 @@
       "executor": "Univerza v Ljubljani (Ljubljana, Slovenija)"
     }
   ],
-  "generatedAt": "2026-12-25T02:34:33.158Z",
-  "generatedFromCommit": "aff963eb3b42e7065ce3d57be70444ae0aa321d4",
+  "generatedAt": "2026-12-25T02:56:14.318Z",
+  "generatedFromCommit": "fbb16a69559ccf8d1770bbc96cd4837d27406f4d",
   "generator": "npm run match-upisnik-program-components"
 }

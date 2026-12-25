@@ -2,7 +2,7 @@
 /**
  * Skup dopustenih velicina slova NIJE izmisljena ciljana vrijednost.
  *
- * Tri profila (`mef-diplomski`, `pmf-biologija-graduate`, `ptfos-diplomski`) nose `value: [11, 12]`
+ * Profili `mef-diplomski` i `pmf-biologija-graduate` nose `value: [11, 12]`
  * jer im izvor doslovno dopusta oboje ("velicina fonta: 11 ili 12"). Revizija bodovanih pravila je
  * to prijavljivala kao "vrijednost je SKUP, ne ciljana vrijednost", pod premisom da brojcane osi ne
  * znaju za skup, pa da je jedna od dvije vrijednosti nuzno izmisljena.
@@ -21,7 +21,7 @@ import { buildDocxFile, type ParaSpec } from './helpers/docx-builder';
 import { analyzeFixture, resolveProfile } from '../src/analysis/golden-entry';
 
 const TITLE = 'Veličina osnovnog teksta';
-const PROFILES = ['mef-diplomski', 'pmf-biologija-graduate', 'ptfos-diplomski'] as const;
+const PROFILES = ['mef-diplomski', 'pmf-biologija-graduate'] as const;
 
 const check = (r: any, title: string) => (r.checks || []).find((c: any) => c.title === title);
 

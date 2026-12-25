@@ -1866,6 +1866,58 @@
     "note": "Tekstualni PDF; samo diplomski. Font Arial 11 ili Calibri 12. Opseg 30-50 preporucljiv -> advisory."
   },
   {
+    "id": "ptfos-upute-zavrsni-diplomski-2024",
+    "kind": "guidelines",
+    "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+    "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf",
+    "publisher": "Prehrambeno-tehnološki fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/ptfos/ptfos-upute-zavrsni-diplomski-2024.pdf",
+    "snapshotHash": "85f80e892c136ff52e2fe39a07a00989abd88e07520a736d4b3f5a07aa3beb78",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Važeće upute za završni i diplomski rad. Na naslovnici stoji srpanj 2024., a PDF je izrađen 1. 7. 2025. Sastavni su dio pravilnika ptfos-pravilnik-zavrsni-diplomski-2024 (čl. 15. i 25.). Zamjenjuju upute iz 2020."
+  },
+  {
+    "id": "ptfos-pravilnik-zavrsni-diplomski-2024",
+    "kind": "regulation",
+    "title": "Pravilnik o završnim i diplomskim radovima te diplomskim ispitima (PTFOS, srpanj 2024.)",
+    "url": "https://www.ptfos.unios.hr/images/dokumenti/na-razini-fakulteta/Pravilnik_o_zavrsnim_i_diplomskim_radovima_te_diplomskim_ispitima.pdf",
+    "publisher": "Prehrambeno-tehnološki fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/ptfos/ptfos-pravilnik-zavrsni-diplomski-2024.pdf",
+    "snapshotHash": "46bc61cab73412ada2509e79702bc97c53efb9802d0350e4542cc0294e22ac70",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Čl. 2.: student sveučilišnog prijediplomskog studija na kraju studija izrađuje završni rad, a student sveučilišnog diplomskog studija diplomski rad. Čl. 15.: rad mora biti napisan i tehnički uređen prema Uputama, koje su sastavni dio Pravilnika. Zamjenjuje pravilnik iz 2010."
+  },
+  {
+    "id": "ptfos-studij-prijediplomski-2026",
+    "kind": "program-page",
+    "title": "Prijediplomski studij Prehrambena tehnologija (PTFOS, stranica studija)",
+    "url": "https://www.ptfos.unios.hr/index.php/studiji/prijediplomski-studij-prehrambena-tehnologija",
+    "publisher": "Prehrambeno-tehnološki fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/ptfos/ptfos-studij-prijediplomski-2026.html",
+    "snapshotHash": "b2ee877b1f91b813979dae54c7198c362e7d3f8ee959ff8e38f8ce7946588851",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Studij završava završnim radom i ispitom."
+  },
+  {
+    "id": "ptfos-studij-diplomski-2026",
+    "kind": "program-page",
+    "title": "Sveučilišni diplomski studiji (PTFOS, stranica studija)",
+    "url": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+    "publisher": "Prehrambeno-tehnološki fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/ptfos/ptfos-studij-diplomski-2026.html",
+    "snapshotHash": "1a34f900848f1896c3560e2ea6500e063b86a8d1a08844f07b2c53b90d1f3aa9",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Studiji završavaju diplomskim radom i ispitom."
+  },
+  {
     "id": "efos-upute-studentski-2023",
     "kind": "guidelines",
     "title": "Upute za pisanje studentskih radova (EFOS, 2023)",
@@ -2259,6 +2311,32 @@
     "validityClass": "stable",
     "lastChecked": "2026-07-03",
     "note": "Tekstualni PDF. A4 nenaveden->izostavljen. Citiranje PO APA STANDARDU (imenovano)->scored."
+  },
+  {
+    "id": "kifst-upute-strucna-tema-2026",
+    "kind": "guidelines",
+    "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+    "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+    "publisher": "Kineziološki fakultet u Splitu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/kifst/kifst-upute-strucna-tema-2026.docx",
+    "snapshotHash": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Prilog 1. Pravilnika o izradi i obrani završnog i diplomskog rada od 25. 2. 2026. (skenirani PDF, https://web.kifst.unist.hr/wp-content/uploads/2026/02/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada-na-sveucilisnim-studijima-Kinezioloskog-fakulteta-u-Splitu.pdf, nije pohranjen zbog veličine). Čl. 25. proglašava priloge sastavnim dijelom Pravilnika, a čl. 28. ukida pravilnike iz 2018. i 2022. Datoteka je na papiru Letter s marginama 2,54 cm, protivno vlastitom tekstu; vrijedi tekst."
+  },
+  {
+    "id": "kifst-upute-znanstvena-tema-2026",
+    "kind": "guidelines",
+    "title": "Upute za izradu završnog/diplomskog rada, znanstveni rad (KIFST, Prilog 2. Pravilnika iz 2026.)",
+    "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-ZNANSTV.-TEMA.docx",
+    "publisher": "Kineziološki fakultet u Splitu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/kifst/kifst-upute-znanstvena-tema-2026.docx",
+    "snapshotHash": "836c53e7a91e2fa8de1ef985b5c0affc4344c3285bd0bf6d373ac9e0abab28d7",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Prilog 2. istog Pravilnika. Pravila oblikovanja jednaka su Prilogu 1.; razlikuje se primjer strukture rada."
   },
   {
     "id": "kbfst-tehnicke-postavke",

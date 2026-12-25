@@ -3,8 +3,8 @@
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
     "advisory": 46,
-    "verified": 120,
-    "none": 78
+    "verified": 125,
+    "none": 75
   },
   "contradictedCount": 0,
   "unknownTokenCount": 0,
@@ -283,9 +283,9 @@
     }
   ],
   "byToken": {
-    "harvard": 78,
+    "harvard": 79,
     "custom": 38,
-    "apa7": 41,
+    "apa7": 42,
     "vancouver": 27,
     "chicago-notes": 24,
     "chicago-author": 7,
@@ -613,19 +613,19 @@
     {
       "profileId": "ferit-diplomski",
       "token": "custom",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "custom",
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
       "profileId": "ferit-zavrsni",
       "token": "custom",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "custom",
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
@@ -1363,7 +1363,16 @@
       "claim": "verified",
       "claimedValue": "apa7",
       "authority": "program-page",
-      "sourceId": "kifst-upute-diplomski-2022",
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "kifst-zavrsni",
+      "token": "apa7",
+      "claim": "verified",
+      "claimedValue": "apa7",
+      "authority": "program-page",
+      "sourceId": "kifst-upute-strucna-tema-2026",
       "quoteNamesStyle": true
     },
     {
@@ -1747,10 +1756,19 @@
     {
       "profileId": "ptfos-diplomski",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "quoteNamesStyle": true
+    },
+    {
+      "profileId": "ptfos-zavrsni",
+      "token": "harvard",
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
@@ -2492,7 +2510,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-25T02:21:43.591Z",
-  "generatedFromCommit": "23924eb57962b265b16b53737a7fedd8266efa14",
+  "generatedAt": "2026-12-25T03:07:41.994Z",
+  "generatedFromCommit": "fbb16a69559ccf8d1770bbc96cd4837d27406f4d",
   "generator": "npm run citation-claim-coverage"
 }

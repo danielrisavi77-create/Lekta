@@ -1232,15 +1232,16 @@
     "toc"
   ],
   "kifst-diplomski": [
-    "paper-size",
-    "toc",
-    "page-numbers"
+    "paper-size"
   ],
   "kifst-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
+  ],
+  "kifst-zavrsni": [
+    "paper-size"
   ],
   "ktfst-diplomski": [
     "toc",
@@ -1740,11 +1741,8 @@
     "toc",
     "page-numbers"
   ],
-  "ptfos-diplomski": [
-    "toc",
-    "page-numbers",
-    "required-sections"
-  ],
+  "ptfos-diplomski": [],
+  "ptfos-zavrsni": [],
   "pvzg-specijalisticki": [
     "toc",
     "page-numbers"

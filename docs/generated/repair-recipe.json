@@ -28254,7 +28254,7 @@
     ],
     "items": [
       {
-        "ruleId": "kifst-diplomski--font",
+        "ruleId": "kifst-diplomski--font-2026",
         "fixerId": "font-fixer",
         "label": "Vrsta slova",
         "scope": "profil",
@@ -28263,34 +28263,34 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "kifst-upute-diplomski-2022",
-          "title": "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)",
-          "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
         },
-        "sourcePage": "Upute, oblikovanje teksta",
+        "sourcePage": "Izgled završnog/diplomskog rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "kifst-diplomski--font-size",
+        "ruleId": "kifst-diplomski--font-size-2026",
         "fixerId": "font-fixer",
-        "label": "Velicina slova",
+        "label": "Veličina slova",
         "scope": "profil",
         "target": "12 pt",
         "params": {
           "fontSizePt": 12
         },
         "source": {
-          "id": "kifst-upute-diplomski-2022",
-          "title": "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)",
-          "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
         },
-        "sourcePage": "Upute, oblikovanje teksta",
+        "sourcePage": "Izgled završnog/diplomskog rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "kifst-diplomski--line-spacing",
+        "ruleId": "kifst-diplomski--line-spacing-2026",
         "fixerId": "line-spacing-fixer",
         "label": "Prored",
         "scope": "profil",
@@ -28299,16 +28299,34 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "kifst-upute-diplomski-2022",
-          "title": "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)",
-          "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
         },
-        "sourcePage": "Upute, oblikovanje teksta",
+        "sourcePage": "Izgled završnog/diplomskog rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "kifst-diplomski--margins",
+        "ruleId": "kifst-diplomski--justify-2026",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+        },
+        "sourcePage": "Izgled završnog/diplomskog rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kifst-diplomski--margins-2026",
         "fixerId": "margins-fixer",
         "label": "Margine",
         "scope": "profil",
@@ -28320,31 +28338,33 @@
           "left": 3.5
         },
         "source": {
-          "id": "kifst-upute-diplomski-2022",
-          "title": "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)",
-          "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
         },
-        "sourcePage": "Upute, oblikovanje teksta",
+        "sourcePage": "Izgled završnog/diplomskog rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "kifst-diplomski--justify",
-        "fixerId": "alignment-fixer",
-        "label": "Obostrano poravnanje",
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
         "scope": "profil",
-        "target": "obostrano",
+        "target": "razina 1 14 pt podebljano; razina 2 14 pt",
         "params": {
-          "val": "both"
-        },
-        "source": {
-          "id": "kifst-upute-diplomski-2022",
-          "title": "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)",
-          "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
-        },
-        "sourcePage": "Upute, oblikovanje teksta",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 28
+            }
+          ]
+        }
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -28357,6 +28377,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -28464,6 +28493,160 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "kifst-zavrsni",
+    "label": "Split - Kineziološki fakultet, završni rad",
+    "unitId": "kifst",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "kifst-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+        },
+        "sourcePage": "Izgled završnog/diplomskog rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kifst-zavrsni--font-size",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+        },
+        "sourcePage": "Izgled završnog/diplomskog rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kifst-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+        },
+        "sourcePage": "Izgled završnog/diplomskog rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kifst-zavrsni--justify",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+        },
+        "sourcePage": "Izgled završnog/diplomskog rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kifst-zavrsni--margins",
+        "fixerId": "margins-fixer",
+        "label": "Margine",
+        "scope": "profil",
+        "target": "2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo)",
+        "params": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 3.5
+        },
+        "source": {
+          "id": "kifst-upute-strucna-tema-2026",
+          "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+          "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+        },
+        "sourcePage": "Izgled završnog/diplomskog rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 14 pt podebljano; razina 2 14 pt",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "sizeHalfPoints": 28,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "sizeHalfPoints": 28
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -39806,7 +39989,7 @@
     ],
     "items": [
       {
-        "ruleId": "ptfos-diplomski--paper-size",
+        "ruleId": "ptfos-diplomski--paper-size-2024",
         "fixerId": "paper-size-fixer",
         "label": "Format papira",
         "scope": "profil",
@@ -39816,16 +39999,16 @@
           "h": 29.7
         },
         "source": {
-          "id": "ptfos-upute-diplomski-2020",
-          "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
         },
-        "sourcePage": "pogl. Izgled rada",
+        "sourcePage": "pogl. B, Izgled rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "ptfos-diplomski--margins",
+        "ruleId": "ptfos-diplomski--margins-2024",
         "fixerId": "margins-fixer",
         "label": "Margine",
         "scope": "profil",
@@ -39837,78 +40020,52 @@
           "left": 3
         },
         "source": {
-          "id": "ptfos-upute-diplomski-2020",
-          "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
         },
-        "sourcePage": "pogl. Izgled rada",
+        "sourcePage": "pogl. B, Izgled rada",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "ptfos-diplomski--font",
+        "ruleId": "ptfos-diplomski--font-2024",
         "fixerId": "font-fixer",
-        "label": "Vrsta slova (Arial ili Calibri)",
+        "label": "Vrsta slova",
         "scope": "profil",
-        "target": "Arial ili Calibri",
+        "target": "Times New Roman",
         "params": {
-          "fontName": "Arial",
-          "fontNameAllowed": [
-            "Arial",
-            "Calibri"
-          ]
+          "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ptfos-upute-diplomski-2020",
-          "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
         },
-        "sourcePage": "pogl. Oblikovanje teksta",
+        "sourcePage": "pogl. B, Izgled teksta",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "ptfos-diplomski--font-size",
+        "ruleId": "ptfos-diplomski--font-size-2024",
         "fixerId": "font-fixer",
-        "label": "Velicina slova (Arial 11 / Calibri 12)",
+        "label": "Veličina slova",
         "scope": "profil",
-        "target": "11 ili 12 pt",
+        "target": "12 pt",
         "params": {
-          "fontSizePt": 11,
-          "fontSizeAllowedPt": [
-            11,
-            12
-          ]
+          "fontSizePt": 12
         },
         "source": {
-          "id": "ptfos-upute-diplomski-2020",
-          "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
         },
-        "sourcePage": "pogl. Oblikovanje teksta",
+        "sourcePage": "pogl. B, Izgled teksta",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "ptfos-diplomski--justify",
-        "fixerId": "alignment-fixer",
-        "label": "Obostrano poravnanje",
-        "scope": "profil",
-        "target": "obostrano",
-        "params": {
-          "val": "both"
-        },
-        "source": {
-          "id": "ptfos-upute-diplomski-2020",
-          "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
-        },
-        "sourcePage": "pogl. Oblikovanje teksta",
-        "authority": "program-page",
-        "lastVerified": "2026-07-02"
-      },
-      {
-        "ruleId": "ptfos-diplomski--line-spacing",
+        "ruleId": "ptfos-diplomski--line-spacing-2024",
         "fixerId": "line-spacing-fixer",
         "label": "Prored",
         "scope": "profil",
@@ -39917,13 +40074,62 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ptfos-upute-diplomski-2020",
-          "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
         },
-        "sourcePage": "pogl. Oblikovanje teksta",
+        "sourcePage": "pogl. B, Izgled teksta",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "ptfos-diplomski--justify-2024",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled teksta",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 2 14 pt; razina 3 14 pt",
+        "params": {
+          "targets": [
+            {
+              "level": 2,
+              "sizeHalfPoints": 28
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 28
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "footnote-typography-universal",
+        "fixerId": "footnote-typography-fixer",
+        "label": "Font i veličina fusnota",
+        "scope": "profil",
+        "target": "10 pt",
+        "params": {
+          "fontSizePt": 10,
+          "lineSpacing": 1,
+          "deep": true
+        }
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -39936,6 +40142,199 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ptfos-zavrsni",
+    "label": "PTFOS, završni rad",
+    "unitId": "ptfos",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "ptfos-zavrsni--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "ptfos-zavrsni--margins",
+        "fixerId": "margins-fixer",
+        "label": "Margine",
+        "scope": "profil",
+        "target": "2,5 / 2 / 2,5 / 3 cm (gore/desno/dolje/lijevo)",
+        "params": {
+          "top": 2.5,
+          "right": 2,
+          "bottom": 2.5,
+          "left": 3
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled rada",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "ptfos-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled teksta",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "ptfos-zavrsni--font-size",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled teksta",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "ptfos-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled teksta",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "ptfos-zavrsni--justify",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "ptfos-upute-zavrsni-diplomski-2024",
+          "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+          "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+        },
+        "sourcePage": "pogl. B, Izgled teksta",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 2 14 pt; razina 3 14 pt",
+        "params": {
+          "targets": [
+            {
+              "level": 2,
+              "sizeHalfPoints": 28
+            },
+            {
+              "level": 3,
+              "sizeHalfPoints": 28
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "footnote-typography-universal",
+        "fixerId": "footnote-typography-fixer",
+        "label": "Font i veličina fusnota",
+        "scope": "profil",
+        "target": "10 pt",
+        "params": {
+          "fontSizePt": 10,
+          "lineSpacing": 1,
+          "deep": true
+        }
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",

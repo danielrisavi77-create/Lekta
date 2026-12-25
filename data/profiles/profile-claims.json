@@ -11,15 +11,15 @@
   "counts": {
     "E": 38,
     "D": 40,
-    "B": 380,
-    "C": 16,
+    "B": 378,
+    "C": 20,
     "A": 34
   },
   "countsByRegistry": {
     "E": 38,
     "D": 37,
-    "B": 380,
-    "C": 16,
+    "B": 378,
+    "C": 20,
     "A": 34
   },
   "countsByLegalDepartment": {
@@ -355,8 +355,9 @@
     "kif-specijalisticki": "C",
     "kifos-diplomski": "B",
     "kifos-zavrsni": "B",
-    "kifst-diplomski": "B",
+    "kifst-diplomski": "C",
     "kifst-doktorski": "B",
+    "kifst-zavrsni": "C",
     "ktfst-diplomski": "B",
     "ktfst-doktorski": "B",
     "ktfst-zavrsni": "B",
@@ -451,7 +452,8 @@
     "pravri-zavrsni": "B",
     "pravst-diplomski": "E",
     "pravst-zavrsni": "E",
-    "ptfos-diplomski": "B",
+    "ptfos-diplomski": "C",
+    "ptfos-zavrsni": "C",
     "pvzg-specijalisticki": "B",
     "pvzg-zavrsni": "B",
     "radno-socijalno-pravo": "D",

@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `505` skupova vrijednosti.
+jedna masina, `507` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **505**
-- s popravkom po UPUTI FAKULTETA: **458**
+- profila: **507**
+- s popravkom po UPUTI FAKULTETA: **460**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **47**
-- ukupno stavki recepta: **3377**
+- ukupno stavki recepta: **3402**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -3337,12 +3337,14 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)](https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf) | Upute, oblikovanje teksta |
-| Velicina slova | `font-fixer` | 12 pt | [Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)](https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf) | Upute, oblikovanje teksta |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)](https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf) | Upute, oblikovanje teksta |
-| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)](https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf) | Upute, oblikovanje teksta |
-| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)](https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf) | Upute, oblikovanje teksta |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 14 pt podebljano; razina 2 14 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 #### Kineziolosi fakultet u Splitu, doktorski rad
@@ -3356,6 +3358,22 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu doktorske disertacije (Kineziološki fakultet Split)](http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx) | odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije) |
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu doktorske disertacije (Kineziološki fakultet Split)](http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx) | odjeljak 'Izgled doktorske disertacije' (Upute za izradu doktorske disertacije) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Split - Kineziološki fakultet, završni rad
+
+`kifst-zavrsni` · status: partial · vrste rada: final
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 3,5 cm (gore/desno/dolje/lijevo) | [Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)](https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx) | Izgled završnog/diplomskog rada |
+| Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 14 pt podebljano; razina 2 14 pt |  |  |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### ktfst
@@ -4702,13 +4720,34 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 
 | Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
 |---|---|---|---|---|
-| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf) | pogl. Izgled rada |
-| Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf) | pogl. Izgled rada |
-| Vrsta slova (Arial ili Calibri) | `font-fixer` | Arial ili Calibri | [Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf) | pogl. Oblikovanje teksta |
-| Velicina slova (Arial 11 / Calibri 12) | `font-fixer` | 11 ili 12 pt | [Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf) | pogl. Oblikovanje teksta |
-| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf) | pogl. Oblikovanje teksta |
-| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf) | pogl. Oblikovanje teksta |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled rada |
+| Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled rada |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Oblikovanje naslova po razinama | `heading-format-fixer` | razina 2 14 pt; razina 3 14 pt |  |  |
+| Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### PTFOS, završni rad
+
+`ptfos-zavrsni` · status: partial · vrste rada: final
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled rada |
+| Margine | `margins-fixer` | 2,5 / 2 / 2,5 / 3 cm (gore/desno/dolje/lijevo) | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled rada |
+| Vrsta slova | `font-fixer` | Times New Roman | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Veličina slova | `font-fixer` | 12 pt | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Obostrano poravnanje | `alignment-fixer` | obostrano | [Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)](https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf) | pogl. B, Izgled teksta |
+| Oblikovanje naslova po razinama | `heading-format-fixer` | razina 2 14 pt; razina 3 14 pt |  |  |
+| Font i veličina fusnota | `footnote-typography-fixer` | 10 pt |  |  |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### pvzg

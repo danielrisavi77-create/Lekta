@@ -4,19 +4,19 @@
     "totalPrograms": 1312,
     "mappedPrograms": 1312,
     "unmappedPrograms": 0,
-    "exactCandidatePrograms": 171,
-    "noExactCandidatePrograms": 1141,
-    "candidatePrograms": 406,
-    "noCandidatePrograms": 906,
-    "evidenceBackedCandidatePrograms": 377,
+    "exactCandidatePrograms": 175,
+    "noExactCandidatePrograms": 1137,
+    "candidatePrograms": 412,
+    "noCandidatePrograms": 900,
+    "evidenceBackedCandidatePrograms": 383,
     "notApplicablePrograms": 28,
     "evidenceConflictPrograms": 2,
     "coverageByStatus": {
-      "verified": 377,
+      "verified": 383,
       "component-unresolved": 0,
-      "profile-missing-for-component-level": 254,
+      "profile-missing-for-component-level": 253,
       "exact-name-candidate-needs-evidence": 29,
-      "identity-evidence-needed": 622,
+      "identity-evidence-needed": 617,
       "not-applicable": 28,
       "evidence-conflict": 2
     }
@@ -200,21 +200,25 @@
       "componentIds": [
         "kifst"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "kifst-zavrsni"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "kifst-zavrsni",
+          "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+          "sourceLocator": "naslovna stranica, treći redak",
+          "quote": "SVEUČILIŠNI PRIJEDIPLOMSKI/DIPLOMSKI STUDIJ KINEZIOLOGIJE"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
-      "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu kifst nije pronađen profil za vrstu rada final.",
-        "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
-        ],
-        "sources": []
-      }
+      "componentWorkTypeProfileIds": [
+        "kifst-zavrsni"
+      ],
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "16",
@@ -3810,21 +3814,27 @@
       "componentIds": [
         "ptfos"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "ptfos-zavrsni"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "ptfos-zavrsni",
+          "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/prijediplomski-studij-prehrambena-tehnologija",
+          "sourceLocator": "naslov stranice studija",
+          "quote": "Sveučilišni prijediplomski studij - Prehrambena tehnologija"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
-      "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu ptfos nije pronađen profil za vrstu rada final.",
-        "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
-        ],
-        "sources": []
-      }
+      "exactCandidateProfileIds": [
+        "ptfos-zavrsni"
+      ],
+      "componentWorkTypeProfileIds": [
+        "ptfos-zavrsni"
+      ],
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "233",
@@ -5187,23 +5197,25 @@
       "componentIds": [
         "kifst"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "kifst-diplomski"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "kifst-diplomski",
+          "sourceUrl": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+          "sourceLocator": "naslovna stranica, treći redak",
+          "quote": "SVEUČILIŠNI PRIJEDIPLOMSKI/DIPLOMSKI STUDIJ KINEZIOLOGIJE"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
       "componentWorkTypeProfileIds": [
         "kifst-diplomski"
       ],
-      "coverageStatus": "identity-evidence-needed",
-      "remainingHold": {
-        "code": "program-profile-identity-needed",
-        "reason": "Za Upisnik šifru 317 kandidat kifst-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
-        "missingEvidence": [
-          "Službeni aktualni izvor koji imenuje program 317 i potvrđuje primjenu uputa profila kifst-diplomski te obveznu vrstu rada."
-        ],
-        "sources": []
-      }
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "318",
@@ -8950,23 +8962,27 @@
       "componentIds": [
         "ptfos"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "ptfos-diplomski"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "ptfos-diplomski",
+          "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+          "sourceLocator": "odjeljak studija, stečene kompetencije",
+          "quote": "Završetkom sveučilišnog diplomskog studija Prehrambeno inženjerstvo"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
+      "exactCandidateProfileIds": [
+        "ptfos-diplomski"
+      ],
       "componentWorkTypeProfileIds": [
         "ptfos-diplomski"
       ],
-      "coverageStatus": "identity-evidence-needed",
-      "remainingHold": {
-        "code": "program-profile-identity-needed",
-        "reason": "Za Upisnik šifru 553 kandidat ptfos-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
-        "missingEvidence": [
-          "Službeni aktualni izvor koji imenuje program 553 i potvrđuje primjenu uputa profila ptfos-diplomski te obveznu vrstu rada."
-        ],
-        "sources": []
-      }
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "554",
@@ -8974,23 +8990,27 @@
       "componentIds": [
         "ptfos"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "ptfos-diplomski"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "ptfos-diplomski",
+          "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+          "sourceLocator": "odjeljak studija, stečene kompetencije",
+          "quote": "Završetkom sveučilišnog diplomskog studija Znanost o hrani i nutricionizam"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
+      "exactCandidateProfileIds": [
+        "ptfos-diplomski"
+      ],
       "componentWorkTypeProfileIds": [
         "ptfos-diplomski"
       ],
-      "coverageStatus": "identity-evidence-needed",
-      "remainingHold": {
-        "code": "program-profile-identity-needed",
-        "reason": "Za Upisnik šifru 554 kandidat ptfos-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
-        "missingEvidence": [
-          "Službeni aktualni izvor koji imenuje program 554 i potvrđuje primjenu uputa profila ptfos-diplomski te obveznu vrstu rada."
-        ],
-        "sources": []
-      }
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "555",
@@ -8998,23 +9018,27 @@
       "componentIds": [
         "ptfos"
       ],
-      "candidateProfileIds": [],
-      "profileDecisionEvidence": [],
+      "candidateProfileIds": [
+        "ptfos-diplomski"
+      ],
+      "profileDecisionEvidence": [
+        {
+          "profileId": "ptfos-diplomski",
+          "sourceUrl": "https://www.ptfos.unios.hr/index.php/studiji/diplomski-studij",
+          "sourceLocator": "odjeljak studija, stečene kompetencije",
+          "quote": "Završetkom sveučilišnog diplomskog studija Procesno inženjerstvo"
+        }
+      ],
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
-      "exactCandidateProfileIds": [],
+      "exactCandidateProfileIds": [
+        "ptfos-diplomski"
+      ],
       "componentWorkTypeProfileIds": [
         "ptfos-diplomski"
       ],
-      "coverageStatus": "identity-evidence-needed",
-      "remainingHold": {
-        "code": "program-profile-identity-needed",
-        "reason": "Za Upisnik šifru 555 kandidat ptfos-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
-        "missingEvidence": [
-          "Službeni aktualni izvor koji imenuje program 555 i potvrđuje primjenu uputa profila ptfos-diplomski te obveznu vrstu rada."
-        ],
-        "sources": []
-      }
+      "coverageStatus": "verified",
+      "remainingHold": null
     },
     {
       "programCode": "556",
@@ -20454,15 +20478,13 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [
-        "kifst-diplomski"
-      ],
-      "coverageStatus": "identity-evidence-needed",
+      "componentWorkTypeProfileIds": [],
+      "coverageStatus": "profile-missing-for-component-level",
       "remainingHold": {
-        "code": "program-profile-identity-needed",
-        "reason": "Za Upisnik šifru 1889 kandidat kifst-diplomski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
+        "code": "profile-for-study-level-needed",
+        "reason": "Za sastavnicu kifst nije pronađen profil za vrstu rada graduate.",
         "missingEvidence": [
-          "Službeni aktualni izvor koji imenuje program 1889 i potvrđuje primjenu uputa profila kifst-diplomski te obveznu vrstu rada."
+          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
         ],
         "sources": []
       }
@@ -36394,7 +36416,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T02:34:33.165Z",
-  "generatedFromCommit": "aff963eb3b42e7065ce3d57be70444ae0aa321d4",
+  "generatedAt": "2026-12-25T02:56:14.324Z",
+  "generatedFromCommit": "fbb16a69559ccf8d1770bbc96cd4837d27406f4d",
   "generator": "npm run match-upisnik-program-components"
 }
