@@ -3432,13 +3432,13 @@
     },
     {
       "profileId": "rgnf-diplomski",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 11,
-      "machineCheckable": 10,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 12,
+      "machineCheckable": 11,
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "rgnf-doktorski",
@@ -3622,13 +3622,13 @@
     },
     {
       "profileId": "sumfak-diplomski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 15,
       "advisory": 3,
-      "ratio": 0.9285714285714286,
+      "ratio": 0.9333333333333333,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "sumfak-doktorski",
@@ -3642,13 +3642,13 @@
     },
     {
       "profileId": "sumfak-zavrsni",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 14,
       "advisory": 2,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "tfpu-diplomski",
@@ -5101,8 +5101,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4070,
-  "scoredTotal": 4175,
+  "scoredMachineCheckable": 4073,
+  "scoredTotal": 4178,
   "scoredNonMachineCheckable": 105,
   "nonMachineCheckableByCheckId": {
     "citation-style": 69,

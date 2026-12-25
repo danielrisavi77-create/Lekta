@@ -1,14 +1,14 @@
 {
   "summary": {
-    "totalChecks": 74,
-    "scoredChecks": 48,
-    "scoredWithAtomic": 45,
+    "totalChecks": 75,
+    "scoredChecks": 49,
+    "scoredWithAtomic": 46,
     "scoredAtomicPct": 94,
-    "scoredWithFailCase": 46,
+    "scoredWithFailCase": 47,
     "scoredFailCasePct": 96,
     "checksWithValidControl": 20,
     "checksWithBoundary": 4,
-    "atomicCases": 50,
+    "atomicCases": 51,
     "validControlCases": 21,
     "boundaryCases": 14,
     "intakeCodes": 6
@@ -417,6 +417,15 @@
       "scored": true,
       "hasAtomic": true,
       "hasValidControl": true,
+      "hasBoundary": false
+    },
+    {
+      "title": "Duljina sažetka u znakovima",
+      "checkId": "structure.abstract.length",
+      "category": "structure",
+      "scored": true,
+      "hasAtomic": true,
+      "hasValidControl": false,
       "hasBoundary": false
     },
     {

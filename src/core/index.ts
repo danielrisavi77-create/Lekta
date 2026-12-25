@@ -9,7 +9,7 @@ export { checkContents, manualContents } from './contents.ts';
 export { checkAnnouncements } from './announcements.ts';
 export { checkElements, captionsOf } from './elements.ts';
 export { checkConclusion, conclusionOf } from './conclusion.ts';
-export { summaryParts } from './summary.ts';
+export { summaryParts, summaryTexts } from './summary.ts';
 export { checkConsistency } from './consistency.ts';
 export { coreDocFromParagraphs } from './from-paragraphs.ts';
 export type { LektaParagraph } from './from-paragraphs.ts';

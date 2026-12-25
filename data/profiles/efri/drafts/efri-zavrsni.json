@@ -285,7 +285,8 @@
       "ruleId": "efri-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "value": {
-        "hrMaxChars": 1800
+        "hrMaxChars": 1800,
+        "hrMinChars": 500
       },
       "category": "scope",
       "label": "Duljina sažetka (najviše 1800 znakova)",
@@ -297,7 +298,7 @@
       "status": "verified",
       "scored": true,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu od 500 znakova koju shema ne nosi Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja).",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi i donju granicu od 500 znakova koju shema ne nosi Potpisano po odluci vlasnika 2026-12-20; reviewedBy upisan po izricitom nalogu vlasnika za skupno odobrenje obvezujucih pravila (AI provjera znacenja, bez pojedinacnog ljudskog citanja). Dopuna 2026-12-25 (izvor pročitao agent): upisana je i donja granica od 500 znakova iz iste rečenice. Izvor ne kaže broje li se razmaci.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "whole",

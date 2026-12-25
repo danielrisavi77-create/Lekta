@@ -11,15 +11,15 @@
   "counts": {
     "E": 38,
     "D": 40,
-    "B": 378,
-    "C": 20,
+    "B": 375,
+    "C": 23,
     "A": 34
   },
   "countsByRegistry": {
     "E": 38,
     "D": 37,
-    "B": 378,
-    "C": 20,
+    "B": 375,
+    "C": 23,
     "A": 34
   },
   "countsByLegalDepartment": {
@@ -457,7 +457,7 @@
     "pvzg-specijalisticki": "B",
     "pvzg-zavrsni": "B",
     "radno-socijalno-pravo": "D",
-    "rgnf-diplomski": "B",
+    "rgnf-diplomski": "C",
     "rgnf-doktorski": "B",
     "rgnf-zavrsni": "B",
     "riteh-diplomski": "B",
@@ -476,9 +476,9 @@
     "sois-ft-vojno-pomorstvo-diplomski": "B",
     "sois-ft-vojno-vodjenje-diplomski": "B",
     "sois-ft-vojno-vodjenje-zavrsni": "B",
-    "sumfak-diplomski": "B",
+    "sumfak-diplomski": "C",
     "sumfak-doktorski": "B",
-    "sumfak-zavrsni": "B",
+    "sumfak-zavrsni": "C",
     "tfpu-diplomski": "B",
     "tfpu-zavrsni": "B",
     "trgovacko-pravo": "D",

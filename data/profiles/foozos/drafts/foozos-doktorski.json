@@ -225,7 +225,9 @@
       "checkId": "abstract-length",
       "value": {
         "hrMaxChars": 1800,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1800,
+        "spaces": "included"
       },
       "category": "scope",
       "label": "Najveća duljina sažetka (znakovi s razmacima)",
@@ -237,7 +239,7 @@
       "status": "verified",
       "scored": false,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi jednu granicu za sažetak na hrvatskom i engleskom (\"na jednoj kartici teksta, 1 kartica 1800 znakova\"); engleska granica nije posebno upisana Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; izvor navodi jednu granicu za sažetak na hrvatskom i engleskom (\"na jednoj kartici teksta, 1 kartica 1800 znakova\"); engleska granica nije posebno upisana Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): izvor u istoj rečenici imenuje hrvatski i engleski i izričito broji razmake.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",

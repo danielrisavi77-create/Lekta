@@ -177,7 +177,8 @@
       "ruleId": "rgnf-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "value": {
-        "hrMaxChars": 2500
+        "hrMaxChars": 2500,
+        "spaces": "included"
       },
       "category": "scope",
       "label": "Sažetak do 2500 znakova",
@@ -189,7 +190,7 @@
       "status": "verified",
       "scored": true,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi granicu u znakovima s razmacima uz font Times New Roman 10 pt) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi granicu u znakovima s razmacima uz font Times New Roman 10 pt) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Dopuna 2026-12-25 (izvor pročitao agent): izvor izričito broji i razmake, pa vrijednost to sada nosi.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "whole",

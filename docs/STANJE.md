@@ -22,7 +22,7 @@
 
 ## Provjere i fixeri
 
-- Provjera (jedinstveni `check.id`, `src/scoring/check-id-registry.ts`): 78.
+- Provjera (jedinstveni `check.id`, `src/scoring/check-id-registry.ts`): 79.
 - Fixera (`FIXER_IDS`, `src/repair/apply-fixers.ts`): 31.
 
 ## Gate

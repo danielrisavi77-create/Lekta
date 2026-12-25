@@ -114,6 +114,8 @@ const CASES: Case[] = [
   // --- prednji listovi, sadrzaj i naslovnica ---
   { id: 'structure.abstract', profile: { abstractMaxWords: 12 }, defect: (x) => x.text === 'Sažetak',
     spec: { paragraphs: [...PREFIX, h('Sažetak'), p(`${TEXT} ${TEXT}`), h('Abstract'), p('Short text.'), h('1. Uvod'), p(TEXT)] } },
+  { id: 'structure.abstract.length', profile: { abstractMaxCharsHr: 80 }, defect: has('KVAR'),
+    spec: { paragraphs: [...PREFIX, h('Sažetak'), p(`KVAR. ${TEXT} ${TEXT}`), p('Ključne riječi: more, otok'), h('1. Uvod'), p(TEXT)] } },
   { id: 'structure.keywords', profile: { keywordMin: 3, keywordMax: 5 }, defect: has('KVAR'),
     spec: { paragraphs: [...PREFIX, p('Ključne riječi:'), p('KVAR, samo dvije'), p('Keywords: one, two, three'), h('1. Uvod'), p(TEXT)] } },
   ...(['toc.format', 'toc.page-numbers', 'toc.coverage'] as const).map((id): Case => ({

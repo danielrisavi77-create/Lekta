@@ -231,7 +231,9 @@
       "checkId": "abstract-length",
       "value": {
         "hrMaxChars": 1800,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1800,
+        "spaces": "included"
       },
       "category": "scope",
       "label": "Opseg sažetka (obično 1 kartica)",
@@ -243,7 +245,7 @@
       "status": "verified",
       "scored": false,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet: \"obično obuhvaća 1 karticu teksta\"; TUMACENJE: 1 kartica = 1800 znakova prema odjeljku 2 izvora; dvojezičnost iz retka \"Sažetak rada i ključne riječi pišu se na hrvatskom jeziku i na engleskom jeziku\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "note": "nacrt pravila za pisanje, val 2, 2026-12-19. Modalitet: \"obično obuhvaća 1 karticu teksta\"; TUMACENJE: 1 kartica = 1800 znakova prema odjeljku 2 izvora; dvojezičnost iz retka \"Sažetak rada i ključne riječi pišu se na hrvatskom jeziku i na engleskom jeziku\" Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): isti izvor karticu određuje kao 1800 slovnih znakova uključujući razmake, a sažetak se piše na hrvatskom i engleskom jeziku.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",

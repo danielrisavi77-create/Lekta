@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4175,
-  "units": 2842,
+  "rules": 4178,
+  "units": 2843,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -2583,7 +2583,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Upute za pisanje diplomskog rada, Obavezni dijelovi rada",
       "value": {
-        "hrMaxChars": 900
+        "hrMaxChars": 900,
+        "spaces": "included"
       },
       "quote": "SAŽETAK je jezgrovit prikaz glavnih teza rada u dužini od najviše pola kartice teksta.",
       "ruleCount": 1,
@@ -8389,7 +8390,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Članak 4., st. 2.",
       "value": {
-        "hrMaxChars": 1800
+        "hrMaxChars": 1800,
+        "hrMinChars": 1000
       },
       "quote": "Sažetak mora imati minimalno 1000, a maksimalno 1800 znakova",
       "ruleCount": 1,
@@ -8911,7 +8913,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Članak 4., st. 2.",
       "value": {
-        "hrMaxChars": 1800
+        "hrMaxChars": 1800,
+        "hrMinChars": 500
       },
       "quote": "Sažetak mora imati minimalno 500, a maksimalno 1800 znakova",
       "ruleCount": 1,
@@ -13092,7 +13095,8 @@
       "checkId": "abstract-length",
       "sourcePage": "PDF str. 1",
       "value": {
-        "hrMaxChars": 2500
+        "hrMaxChars": 2500,
+        "spaces": "included"
       },
       "quote": "do 2500 znakova s razmacima",
       "ruleCount": 1,
@@ -20128,7 +20132,9 @@
       "sourcePage": "odjeljak 3, Sažetak i ključne riječi",
       "value": {
         "hrMaxChars": 1800,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1800,
+        "spaces": "included"
       },
       "quote": "Sažetak ne treba biti predugačak (obično obuhvaća 1 karticu teksta).",
       "ruleCount": 1,
@@ -32867,7 +32873,9 @@
       "sourcePage": "Doktorski rad mora sadržavati, stavka 7",
       "value": {
         "hrMaxChars": 1800,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1800,
+        "spaces": "included"
       },
       "quote": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku - 1800 znakova uključujući razmake",
       "ruleCount": 1,
@@ -42169,7 +42177,8 @@
       "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
       "value": {
         "hrMaxChars": 1000,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1000
       },
       "quote": "Opseg Sažetka iznosi do 1000 znakova.",
       "ruleCount": 2,
@@ -62894,7 +62903,7 @@
       "checkId": "abstract-length",
       "sourcePage": "1.2. Dijelovi studentskoga rada",
       "value": {
-        "hrMaxChars": 900
+        "hrMaxChars": 1000
       },
       "quote": "Sažetak - ne bi trebao prelaziti pola kartice teksta",
       "ruleCount": 2,
@@ -64439,9 +64448,42 @@
     {
       "sourceId": "rgnf-predlozak-2022",
       "checkId": "abstract-length",
+      "sourcePage": "Predložak, kartica sažetka na engleskom jeziku (3. stranica)",
+      "value": {
+        "enMaxChars": 2500,
+        "spaces": "included"
+      },
+      "quote": "Maximum 2500 characters with spaces.",
+      "ruleCount": 1,
+      "profileIds": [
+        "rgnf-diplomski"
+      ],
+      "ruleIds": [
+        "rgnf-diplomski--abstract-length-en"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "rgnf-predlozak-2022",
+      "checkId": "abstract-length",
       "sourcePage": "Predložak, Kartica sažetka",
       "value": {
-        "hrMaxChars": 2500
+        "hrMaxChars": 2500,
+        "spaces": "included"
       },
       "quote": "Najviše 2500 znakova ubrajajući i razmake.",
       "ruleCount": 2,
@@ -64808,7 +64850,9 @@
       "sourcePage": "odjeljak 2.3., Sažetak i ključne riječi",
       "value": {
         "hrMaxChars": 1500,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1500,
+        "spaces": "included"
       },
       "quote": "Sažetak mora biti napisan na jednoj kartici teksta i sadržavati ključne riječi.",
       "ruleCount": 1,
@@ -68060,17 +68104,20 @@
       "checkId": "abstract-length",
       "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
       "value": {
-        "hrMaxChars": 1000
+        "hrMaxChars": 1000,
+        "spaces": "included"
       },
       "quote": "Opseg je sažetka do 1000 znakova s razmacima.",
-      "ruleCount": 2,
+      "ruleCount": 4,
       "profileIds": [
         "sumfak-diplomski",
         "sumfak-zavrsni"
       ],
       "ruleIds": [
         "sumfak-diplomski--abstract-length",
-        "sumfak-zavrsni--abstract-length"
+        "sumfak-diplomski--abstract-length-en",
+        "sumfak-zavrsni--abstract-length",
+        "sumfak-zavrsni--abstract-length-en"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -68079,8 +68126,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 2,
+        "count": 4,
         "sources": [
+          "agent-read",
           "human"
         ]
       },
@@ -89410,7 +89458,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Članak 19.",
       "value": {
-        "hrMaxChars": 1200
+        "hrMaxChars": 1200,
+        "spaces": "included"
       },
       "quote": "Sažetak se piše u jednom odlomku i ne smije prelaziti 1200 znakova s razmacima.",
       "ruleCount": 2,
