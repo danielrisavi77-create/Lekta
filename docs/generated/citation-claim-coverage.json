@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "napomena": "GENERIRANO (npm run citation-claim-coverage). Ne uredjuj rucno. Mjeri je li citatni token profila potkrijepljen tvrdnjom; NE mijenja bodovanje.",
   "counts": {
-    "advisory": 48,
-    "verified": 103,
-    "none": 93
+    "advisory": 46,
+    "verified": 122,
+    "none": 76
   },
   "contradictedCount": 0,
   "unknownTokenCount": 0,
   "unknownToken": [],
-  "styleNotInQuoteCount": 32,
+  "styleNotInQuoteCount": 30,
   "styleNotInQuote": [
     {
       "profileId": "agr-diplomski",
@@ -280,24 +280,6 @@
       "authority": "program-page",
       "sourceId": "vef-naputak-diplomski-2024",
       "quoteNamesStyle": false
-    },
-    {
-      "profileId": "vss-diplomski",
-      "token": "vancouver",
-      "claim": "verified",
-      "claimedValue": "vancouver",
-      "authority": "general",
-      "sourceId": "vss-upute-zavrsni-2023",
-      "quoteNamesStyle": false
-    },
-    {
-      "profileId": "vss-zavrsni",
-      "token": "vancouver",
-      "claim": "verified",
-      "claimedValue": "vancouver",
-      "authority": "general",
-      "sourceId": "vss-upute-zavrsni-2023",
-      "quoteNamesStyle": false
     }
   ],
   "byToken": {
@@ -361,10 +343,10 @@
     {
       "profileId": "alu-konzerviranje-seminarski",
       "token": "custom",
-      "claim": "advisory",
-      "claimedValue": "custom",
-      "authority": "program-page",
-      "sourceId": "alu-okiru-upute-seminarski-2025",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
       "quoteNamesStyle": true
     },
     {
@@ -451,10 +433,10 @@
     {
       "profileId": "efos-diplomski",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
       "quoteNamesStyle": true
     },
     {
@@ -478,10 +460,10 @@
     {
       "profileId": "efos-zavrsni",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "efos-upute-studentski-2023",
       "quoteNamesStyle": true
     },
     {
@@ -595,10 +577,10 @@
     {
       "profileId": "fdmz-diplomski",
       "token": "vancouver",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "fdmz-upute-2025",
       "quoteNamesStyle": true
     },
     {
@@ -631,19 +613,19 @@
     {
       "profileId": "ferit-diplomski",
       "token": "custom",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "custom",
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
       "profileId": "ferit-zavrsni",
       "token": "custom",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "custom",
+      "authority": "program-page",
+      "sourceId": "ferit-pravilnik-zavrsni-diplomski-2024",
       "quoteNamesStyle": true
     },
     {
@@ -694,10 +676,10 @@
     {
       "profileId": "ffos-informatologija-seminarski",
       "token": "apa7",
-      "claim": "advisory",
-      "claimedValue": "apa7",
-      "authority": "program-page",
-      "sourceId": "ffos-informatologija-upute",
+      "claim": "none",
+      "claimedValue": null,
+      "authority": null,
+      "sourceId": null,
       "quoteNamesStyle": true
     },
     {
@@ -802,10 +784,10 @@
     {
       "profileId": "ffri-psihologija-diplomski",
       "token": "apa7",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "apa7",
+      "authority": "program-page",
+      "sourceId": "ffri-psihologija-brosura-2022",
       "quoteNamesStyle": true
     },
     {
@@ -964,10 +946,10 @@
     {
       "profileId": "foozos-diplomski",
       "token": "apa7",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "apa7",
+      "authority": "program-page",
+      "sourceId": "foozos-smjernice-s-empirijskim",
       "quoteNamesStyle": true
     },
     {
@@ -1171,10 +1153,10 @@
     {
       "profileId": "ftrr-diplomski",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "quoteNamesStyle": true
     },
     {
@@ -1189,10 +1171,10 @@
     {
       "profileId": "ftrr-zavrsni",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "binding",
+      "sourceId": "ftrr-pravilnik-zavrsni-diplomski",
       "quoteNamesStyle": true
     },
     {
@@ -1396,19 +1378,19 @@
     {
       "profileId": "medri-farmacija-diplomski",
       "token": "vancouver",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "medri-naputak-diplomski-farmacija-2025",
       "quoteNamesStyle": true
     },
     {
       "profileId": "medri-medicina-diplomski",
       "token": "vancouver",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "medri-naputak-diplomski-2026",
       "quoteNamesStyle": true
     },
     {
@@ -1432,28 +1414,28 @@
     {
       "profileId": "mefos-diplomski",
       "token": "vancouver",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
       "quoteNamesStyle": true
     },
     {
       "profileId": "mefos-zavrsni",
       "token": "vancouver",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "mefos-upute-radovi-2025",
       "quoteNamesStyle": true
     },
     {
       "profileId": "mefst-diplomski",
       "token": "vancouver",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "vancouver",
+      "authority": "program-page",
+      "sourceId": "mefst-uputa-diplomski-2021",
       "quoteNamesStyle": true
     },
     {
@@ -1507,7 +1489,7 @@
       "claim": "advisory",
       "claimedValue": "harvard",
       "authority": "program-page",
-      "sourceId": "pbf-upute-diplomski-2018",
+      "sourceId": "pbf-predlozak-diplomski-2026",
       "quoteNamesStyle": true
     },
     {
@@ -1918,19 +1900,19 @@
     {
       "profileId": "unidu-ekonomija-diplomski",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
       "quoteNamesStyle": true
     },
     {
       "profileId": "unidu-ekonomija-zavrsni",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "unidu-ekonomija-prirucnik-2024",
       "quoteNamesStyle": true
     },
     {
@@ -2062,10 +2044,10 @@
     {
       "profileId": "unizd-ekologija-diplomski",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "unizd-ekologija-upute-diplomski",
       "quoteNamesStyle": true
     },
     {
@@ -2098,10 +2080,10 @@
     {
       "profileId": "unizd-geografija-diplomski",
       "token": "harvard",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "harvard",
+      "authority": "program-page",
+      "sourceId": "unizd-geografija-upute-2015",
       "quoteNamesStyle": true
     },
     {
@@ -2170,10 +2152,10 @@
     {
       "profileId": "unizd-psihologija-diplomski",
       "token": "apa7",
-      "claim": "none",
-      "claimedValue": null,
-      "authority": null,
-      "sourceId": null,
+      "claim": "verified",
+      "claimedValue": "apa7",
+      "authority": "binding",
+      "sourceId": "unizd-psihologija-upute-diplomski",
       "quoteNamesStyle": true
     },
     {
@@ -2318,7 +2300,7 @@
       "claimedValue": "vancouver",
       "authority": "general",
       "sourceId": "vss-upute-zavrsni-2023",
-      "quoteNamesStyle": false
+      "quoteNamesStyle": true
     },
     {
       "profileId": "vss-zavrsni",
@@ -2327,7 +2309,7 @@
       "claimedValue": "vancouver",
       "authority": "general",
       "sourceId": "vss-upute-zavrsni-2023",
-      "quoteNamesStyle": false
+      "quoteNamesStyle": true
     },
     {
       "profileId": "vub-diplomski",
@@ -2510,7 +2492,7 @@
       "quoteNamesStyle": true
     }
   ],
-  "generatedAt": "2026-12-09T11:21:27.350Z",
-  "generatedFromCommit": "6a0df8fcf774ba2bc4f9f98ee79ac4cd8539cf8c",
+  "generatedAt": "2026-12-25T02:43:31.271Z",
+  "generatedFromCommit": "a193cd9ee2dec9502b4a26deb386f1a989097f4c",
   "generator": "npm run citation-claim-coverage"
 }

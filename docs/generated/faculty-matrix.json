@@ -21740,13 +21740,14 @@
       "unitId": "pbf",
       "facultyLabel": "Prehrambeno-biotehnološki fakultet",
       "catalogStatus": "generic",
-      "profileCount": 2,
+      "profileCount": 3,
       "profileIds": [
+        "pbf-zavrsni",
         "pbf-diplomski",
         "pbf-doktorski"
       ],
-      "offeredOptionCount": 8,
-      "mappedOptionCount": 8,
+      "offeredOptionCount": 12,
+      "mappedOptionCount": 12,
       "ruleIds": [
         "pbf-diplomski--font-2026",
         "pbf-diplomski--font-size-2026",
@@ -21755,7 +21756,11 @@
         "pbf-doktorski--font-size",
         "pbf-doktorski--line-spacing",
         "pbf-doktorski--margins",
-        "pbf-doktorski--paper-size"
+        "pbf-doktorski--paper-size",
+        "pbf-zavrsni--font",
+        "pbf-zavrsni--font-size",
+        "pbf-zavrsni--line-spacing",
+        "pbf-zavrsni--paper-size"
       ],
       "fixerIds": [
         "font-fixer",
@@ -21765,37 +21770,91 @@
       ],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
+        "pbf-zavrsni",
         "pbf-diplomski",
         "pbf-doktorski"
       ],
       "automaticTestSummary": {
-        "profileCoveragePassCount": 2,
+        "profileCoveragePassCount": 3,
         "profileCoverageFailCount": 0,
         "realCorpusPassCount": 0,
         "realCorpusReviewCount": 0,
         "realCorpusNoOpCount": 0,
         "realCorpusFailCount": 0,
         "syntheticClosedLoopPassCount": 2,
-        "syntheticClosedLoopNotRunCount": 0
+        "syntheticClosedLoopNotRunCount": 1
       },
       "cellSummary": {
-        "cellCount": 62,
+        "cellCount": 93,
         "coveredCount": 16,
-        "uncoveredCount": 46,
+        "uncoveredCount": 77,
         "resolvedCount": 10,
         "byReason": {
-          "profil-ne-propisuje-os": 25,
-          "univerzalna-higijena-bez-dokaza": 8,
+          "profil-ne-propisuje-os": 35,
+          "univerzalna-higijena-bez-dokaza": 17,
           "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 5,
-          "ceka-ljudski-odabir": 4,
-          "trazi-ulaz-izvan-dokumenta": 4
+          "nema-dokaza": 13,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
         }
       },
       "manualReviewReasons": [
         "nema-stvarnog-docx-uzorka"
       ],
       "profiles": [
+        {
+          "profileId": "pbf-zavrsni",
+          "programs": [
+            "Prehrambena tehnologija",
+            "Biotehnologija",
+            "Nutricionizam"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 4,
+          "mappedOptionCount": 4,
+          "ruleIds": [
+            "pbf-zavrsni--font",
+            "pbf-zavrsni--font-size",
+            "pbf-zavrsni--line-spacing",
+            "pbf-zavrsni--paper-size"
+          ],
+          "fixerIds": [
+            "font-fixer",
+            "line-spacing-fixer",
+            "paper-size-fixer"
+          ],
+          "templateIds": [
+            "basic-text-styles"
+          ],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 10,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 8,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
         {
           "profileId": "pbf-diplomski",
           "programs": [
@@ -36183,37 +36242,37 @@
   ],
   "summary": {
     "facultyCount": 138,
-    "profileCount": 504,
-    "offeredOptionCount": 2093,
-    "mappedOptionCount": 2093,
+    "profileCount": 505,
+    "offeredOptionCount": 2097,
+    "mappedOptionCount": 2097,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
     "facultiesWithoutRealDocx": 133,
-    "profilesWithoutRealDocx": 499,
+    "profilesWithoutRealDocx": 500,
     "profileCoverageFailCount": 0,
     "realCorpusPassCount": 5,
     "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 457,
-    "syntheticClosedLoopNotRunCount": 4,
-    "cellCount": 15624,
+    "syntheticClosedLoopNotRunCount": 5,
+    "cellCount": 15655,
     "coveredCellCount": 3800,
-    "uncoveredCellCount": 11824,
+    "uncoveredCellCount": 11855,
     "resolvedCellCount": 2281
   },
   "cellSummary": {
-    "cellCount": 15624,
+    "cellCount": 15655,
     "coveredCount": 3800,
-    "uncoveredCount": 11824,
+    "uncoveredCount": 11855,
     "resolvedCount": 2281,
     "byReason": {
-      "profil-ne-propisuje-os": 7493,
-      "univerzalna-higijena-bez-dokaza": 2038,
+      "profil-ne-propisuje-os": 7503,
+      "univerzalna-higijena-bez-dokaza": 2047,
       "closed-loop-nije-rijesio": 0,
-      "nema-dokaza": 277,
-      "ceka-ljudski-odabir": 1008,
-      "trazi-ulaz-izvan-dokumenta": 1008
+      "nema-dokaza": 285,
+      "ceka-ljudski-odabir": 1010,
+      "trazi-ulaz-izvan-dokumenta": 1010
     }
   }
 }

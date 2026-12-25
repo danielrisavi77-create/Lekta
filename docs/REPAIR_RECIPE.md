@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `504` skupova vrijednosti.
+jedna masina, `505` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **504**
-- s popravkom po UPUTI FAKULTETA: **457**
+- profila: **505**
+- s popravkom po UPUTI FAKULTETA: **458**
 - samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **47**
-- ukupno stavki recepta: **3367**
+- ukupno stavki recepta: **3377**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -4093,6 +4093,23 @@ postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
 | Margine | `margins-fixer` | 2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo) | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveučilište u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | odjeljak 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Format papira A4 | `paper-size-fixer` | 21 x 29,7 cm | [Upute za oblikovanje doktorskoga rada (obrazac DR.08, verzija 2025-02-06, Sveučilište u Zagrebu)](https://www.unizg.hr/istrazivanje/doktorski-studiji/obrasci-dr/) | uvodni dio, prije odjeljka 'Postavke stranice' (DR.08, Upute za oblikovanje doktorskoga rada, 25-02-06) |
 | Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
+
+#### Prehrambeno-biotehnološki fakultet, završni rad
+
+`pbf-zavrsni` · status: partial · vrste rada: final
+
+| Pravilo | Fixer | Ciljana vrijednost | Izvor | Str. |
+|---|---|---|---|---|
+| Vrsta slova | `font-fixer` | Arial | [Predložak za pisanje teorijskog završnog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx) | odjeljak 2.1. Numeracija stranica i označavanje poglavlja |
+| Veličina slova | `font-fixer` | 11 pt | [Predložak za pisanje teorijskog završnog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx) | odjeljak 2.1. Numeracija stranica i označavanje poglavlja |
+| Prored | `line-spacing-fixer` | prored 1,5 | [Predložak za pisanje teorijskog završnog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx) | odjeljak 2.1. Numeracija stranica i označavanje poglavlja |
+| Format papira | `paper-size-fixer` | 21 x 29,7 cm | [Predložak za pisanje teorijskog završnog rada (PBF, 2026.)](https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx) | odjeljak 2.1. Numeracija stranica i označavanje poglavlja |
+| Oblikovanje naslova po razinama | `heading-format-fixer` | razina 1 14 pt podebljano; razina 2 podebljano; razina 3 11 pt |  |  |
+| Velika slova naslova | `heading-case-fixer` | velika slova, razine 1, 2<br><sub>Trazi izricitu privolu (mijenja autorov tekst ili strukturu).</sub> |  |  |
+| Usklađivanje predajnog paketa | `submission-metadata-fixer` | potvrđene DOCX metapodatke između Worda, PDF-a i obrasca<br><sub>Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni.</sub> |  |  |
+| Numeriranje stranica od Uvoda | `page-numbering-fixer / section-insert-fixer` | Početak od 1 samo u sekciji Uvoda<br><sub>Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima.</sub> |  |  |
+| Sadrzaj kao zivo TOC polje | `toc-field-fixer` | Word sam azurira sadrzaj<br><sub>Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu.</sub> |  |  |
 | Prazni odlomci | `empty-paragraph-fixer` | uklanjanje viska praznih odlomaka<br><sub>Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka.</sub> |  |  |
 
 ### pfri

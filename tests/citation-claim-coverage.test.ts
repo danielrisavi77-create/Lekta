@@ -19,6 +19,7 @@
 import { describe, it, expect } from 'vitest';
 import artifact from '../docs/generated/citation-claim-coverage.json';
 import registry from '../data/profiles/verified-profiles.json';
+import grafosDraft from '../data/profiles/grafos/drafts/grafos-diplomski.json';
 
 interface Row {
   profileId: string;
@@ -64,10 +65,14 @@ const art = artifact as unknown as {
  * to isti profili koji su prije bili krivo brojani kao `none`, ne nove tvrdnje.
  *
  * `contradicted` je s 3 spusten na 0 nakon normalizacije u kanonski token i vise se ne vraca.
+ *
+ * 2026-12-25: zapisi sa statusom `draft` i `retired` vise se ne broje kao tvrdnja, a artefakt je
+ * ponovno izmjeren (zadnji put 2026-12-09). Verificirano 120, savjetodavno 46, bez tvrdnje 78; svi
+ * pragovi su time strozi.
  */
-const MIN_VERIFIED = 103;
-const MAX_ADVISORY = 48;
-const MAX_NONE = 93;
+const MIN_VERIFIED = 120;
+const MAX_ADVISORY = 46;
+const MAX_NONE = 78;
 const MAX_CONTRADICTED = 0;
 
 /**
@@ -101,8 +106,10 @@ const MAX_UNKNOWN_TOKEN = 0;
  *
  * 13 -> 32 (PR #439, odobrio vlasnik 2026-12-09): ispravljeni generator vidi tvrdnje koje je prije
  * preskakao; razred je isti, samo je sad cijelo izmjeren.
+ *
+ * 32 -> 30 (2026-12-25): nacrti se ne broje, a "vankuverskim stilom" prepoznaje se kao Vancouver.
  */
-const MAX_STYLE_NOT_IN_QUOTE = 32;
+const MAX_STYLE_NOT_IN_QUOTE = 30;
 
 describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
   it('artefakt pokriva svaki profil koji postavlja citatni token', () => {
@@ -130,6 +137,18 @@ describe('citatni token: koliko ih tvrdnja potkrepljuje', () => {
       art.styleNotInQuoteCount,
       'vise tvrdnji koje imenuju stil sto ga njihov citat ne spominje',
     ).toBeLessThanOrEqual(MAX_STYLE_NOT_IN_QUOTE);
+  });
+
+  it('neprovjeren nacrt nije tvrdnja: ne potvrdjuje i ne osporava token', () => {
+    const nacrt = grafosDraft.entries.filter((e) => e.checkId === 'citation-style');
+    expect(nacrt.map((e) => e.status), 'ulaz mora biti samo nacrt, inace test ne dokazuje nista').toEqual(['draft']);
+    const row = art.rows.find((r) => r.profileId === 'grafos-diplomski');
+    expect(row).toMatchObject({ claim: 'none', claimedValue: null });
+    expect(art.contradicted.map((r) => r.profileId)).not.toContain('grafos-diplomski');
+  });
+
+  it('hrvatski oblik imena stila u citatu broji se kao ime stila', () => {
+    expect(art.rows.find((r) => r.profileId === 'fdmz-diplomski')).toMatchObject({ claim: 'verified', quoteNamesStyle: true });
   });
 
   it('svaka tvrdnja bez imena stila u citatu je imenovana, ne samo prebrojana', () => {

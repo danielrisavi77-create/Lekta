@@ -22,7 +22,7 @@
   [["graduate"],["graduate"],["graduate"],["doctoral"],["specialist"],null],
   [["graduate"],["graduate"],["specialist"],["graduate"],["doctoral"],[]],
   [["graduate"],["graduate"],["graduate"],["graduate"],["graduate"],["graduate"],["graduate"],["doctoral"],null],
-  [["graduate"],["graduate"],["graduate"],["graduate"],["doctoral"],null],
+  [["graduate","final"],["graduate","final"],["graduate","final"],["graduate"],["doctoral"],null],
   [["graduate","final"],["graduate"],["graduate"],["graduate"],["graduate","seminar"],[],["graduate"],["graduate"],["doctoral"],["doctoral"],["doctoral"],["doctoral"],["doctoral"],["doctoral"],["doctoral"],[],["final"]],
   [["graduate"],["seminar"],["seminar"],["seminar"],["graduate"],["graduate"],["graduate"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["specialist"],["doctoral"],["doctoral"],[],["article","project","seminar"]],
   [["graduate","final"],["graduate","final"],["graduate","final"],["final"],["graduate"],[],["doctoral"],[]],

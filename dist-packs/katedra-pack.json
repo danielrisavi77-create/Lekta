@@ -4,7 +4,7 @@
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
    "units": 137,
-   "profiles": 502
+   "profiles": 503
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -931,7 +931,8 @@
    "inst": "Sveučilište u Zagrebu",
    "profiles": [
     "pbf-diplomski",
-    "pbf-doktorski"
+    "pbf-doktorski",
+    "pbf-zavrsni"
    ]
   },
   {
@@ -14078,6 +14079,78 @@
     {
      "t": "Upute za oblikovanje doktorskog rada (Obrazac DR.SC.-08)",
      "u": "https://www.unizg.hr/nc/vijest/article/obrasci-za-doktorski-studij/"
+    }
+   ]
+  },
+  {
+   "id": "pbf-zavrsni",
+   "unitId": "pbf",
+   "label": "Prehrambeno-biotehnološki fakultet, završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-25",
+   "pageMin": 20,
+   "pageMax": 35,
+   "font": "Arial",
+   "size": 11,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.54,
+    "bottom": 2.5,
+    "left": 2.54
+   },
+   "justify": true,
+   "pageNumbering": "od-uvoda",
+   "sections": [
+    "uvod",
+    "teorijski dio",
+    "zakljucak",
+    "literatura"
+   ],
+   "writing": {
+    "keywords": {
+     "max": 5
+    },
+    "abstractMaxWords": {
+     "hr": 150,
+     "en": 150
+    },
+    "bilingualAbstract": true,
+    "displaySources": true,
+    "captions": {
+     "table": "above",
+     "figure": "below"
+    }
+   },
+   "facts": [
+    "Rad se piše u službenom predlošku fakulteta, zasebnom za teorijski i za eksperimentalni rad; font, prored, poravnanje i margine predloška ne smiju se mijenjati.",
+    "Tekst je Arial 11 s proredom 1,5 na papiru A4, obostrano poravnat (iznimka su osobe s poremećajem čitanja); temeljna dokumentacijska kartica piše se slovima veličine 10, a kartica i popis literature jednostrukim proredom.",
+    "Opseg je 20 do 35 numeriranih stranica, od Uvoda do kraja Literature. Lekta taj raspon ne mjeri pouzdano, pa ga provjerite sami.",
+    "Uvod i Zaključci stanu svaki na jednu stranicu. Eksperimentalni rad uz Teorijski dio ima i poglavlja Eksperimentalni dio te Rezultati i rasprava.",
+    "Naslovi poglavlja su Arial 14, podebljani i velikim slovima, svaki na novoj stranici; potpoglavlja su Arial 12, podebljana i velikim slovima. Broj stranice stoji u sredini, Arial 10.",
+    "Izbor stila citiranja je studentov: harvardski ili numerički, dosljedno u cijelom radu.",
+    "Upotreba alata umjetne inteligencije mora se opisati u radu, a uz grafikon, sliku ili tablicu izrađenu njima navodi se alat. Pisanje teksta tim alatima nije dopušteno, osim jezične i stilske provjere.",
+    "Popis literature ne bi trebao imati više od 50 izvora."
+   ],
+   "sources": [
+    {
+     "t": "Prilog 1: Upute za izradu i obranu završnog rada (PBF, 7. 4. 2025.)",
+     "u": "https://www.pbf.unizg.hr/_download/repository/PRILOG%201_UPUTE%20ZA%20IZRADU%20ZAVRSNOG%20RADA.docx"
+    },
+    {
+     "t": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+     "u": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+    },
+    {
+     "t": "Predložak za pisanje eksperimentalnog završnog rada (PBF, 2026.)",
+     "u": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni.docx"
+    },
+    {
+     "t": "Predložak za pisanje eksperimentalnog završnog rada na engleskom jeziku (PBF, 2026.)",
+     "u": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni_2025_engl.docx"
     }
    ]
   },

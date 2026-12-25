@@ -35,7 +35,7 @@
       "ufzg-zavrsni",
       "arh-diplomski",
       "fkit-diplomski",
-      "pbf-diplomski",
+      "pbf-zavrsni",
       "ffrz-diplomski",
       "alu-diplomski",
       "ffzg-psihologija-diplomski",
@@ -171,7 +171,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 504,
+    "profiles": 505,
     "checksWithoutSource": 24,
     "checksWithStableId": 0
   },
@@ -3748,6 +3748,26 @@
         "toc": 0,
         "pagenums": 0,
         "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pbf-zavrsni",
+      "unitId": "pbf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0

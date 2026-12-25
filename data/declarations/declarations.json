@@ -224,9 +224,27 @@
     "notes": "Tekst je doslovno izvucen iz sluzbenog snapshota (tekstualni sloj PDF-a, bez OCR-a). Redoslijed redaka u viseslupcanom PDF-u zna biti izmijesan, pa prijepis treba potvrditi prije nego se zapis proglasi verificiranim."
   },
   {
+    "id": "pbf-final",
+    "unitId": "pbf",
+    "level": "final",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "pbf-predlozak-zavrsni-teorijski-2026",
+        "pbf-predlozak-zavrsni-eksperimentalni-2026"
+      ],
+      "sourcePage": 19,
+      "sourceNote": "doslovno iz predložaka za teorijski i eksperimentalni rad (2026), zadnja stranica; Word je u datoteku teorijskog predloška zapisao 19 stranica, a eksperimentalnog 22",
+      "verifiedAt": null
+    },
+    "status": "draft",
+    "wording": "Izjava o izvornosti Ja Ime i Prezime izjavljujem da je ovaj završni rad izvorni rezultat mojeg rada te da se u njegovoj izradi nisam koristio/la drugim izvorima, osim onih koji su u njemu navedeni. Završni rad je napisan prema važećim Uputama za izradu i obranu završnog rada. Vlastoručni potpis",
+    "notes": "Tekst je doslovno iz predložaka za završni rad. Stoji na zadnjoj, nenumeriranoj stranici rada. Prijepis treba potvrditi prije nego se zapis proglasi verificiranim."
+  },
+  {
     "id": "pbf-official",
     "unitId": "pbf",
-    "level": null,
+    "level": "graduate",
     "provenance": {
       "status": "official",
       "sourceIds": [

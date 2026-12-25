@@ -16142,6 +16142,62 @@
       "lastVerified": "2026-12-09"
     }
   ],
+  "pbf-zavrsni": [
+    {
+      "ruleId": "pbf-zavrsni--font",
+      "checkId": "font",
+      "label": "Vrsta slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "ruleId": "pbf-zavrsni--font-size",
+      "checkId": "font-size",
+      "label": "Veličina slova",
+      "status": "verified",
+      "fixerId": "font-fixer",
+      "autoFixable": true,
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "ruleId": "pbf-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "label": "Prored",
+      "status": "verified",
+      "fixerId": "line-spacing-fixer",
+      "autoFixable": true,
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "ruleId": "pbf-zavrsni--paper-size",
+      "checkId": "paper-size",
+      "label": "Format papira",
+      "status": "verified",
+      "fixerId": "paper-size-fixer",
+      "autoFixable": true,
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "ruleId": "pbf-zavrsni--element-caption-rules",
+      "checkId": "element-caption-rules",
+      "status": "verified",
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "sourcePage": "odjeljak Obrada rezultata",
+      "quote": "Naziv tablice se piše iznad tablice.",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
+    }
+  ],
   "pfri-diplomski": [
     {
       "ruleId": "pfri-diplomski--font",

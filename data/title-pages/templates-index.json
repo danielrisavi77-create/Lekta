@@ -1250,6 +1250,16 @@
     "status": "verified"
   },
   {
+    "id": "pbf-final",
+    "unitId": "pbf",
+    "level": "final",
+    "name": "Prehrambeno-biotehnološki fakultet: završni rad",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
     "id": "pbf-graduate",
     "unitId": "pbf",
     "level": "graduate",
