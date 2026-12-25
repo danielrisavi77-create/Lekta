@@ -6987,6 +6987,8 @@
       "justify": true,
       "pageMin": 30,
       "abstractMaxCharsHr": 1000,
+      "abstractCharsWithSpaces": true,
+      "abstractMaxCharsEn": 1000,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -7093,6 +7095,8 @@
       "justify": true,
       "pageMin": 20,
       "abstractMaxCharsHr": 1000,
+      "abstractCharsWithSpaces": true,
+      "abstractMaxCharsEn": 1000,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -9092,6 +9096,7 @@
       "keywordMax": 5,
       "keywordLanguages": "hr+en",
       "abstractMaxCharsHr": 2500,
+      "abstractCharsWithSpaces": true,
       "requireBilingualAbstracts": true
     },
     "facts": [
@@ -10850,7 +10855,10 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "abstractMaxCharsHr": 1000,
+      "abstractMaxCharsEn": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [
       "Tehničko oblikovanje je imperativno: Times New Roman, veličina 12, prored 1,5, margine 3,5 cm lijevo te 2,5 cm desno, gore i dolje (odjeljak 4.5).",
@@ -10990,7 +10998,10 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "abstractMaxCharsHr": 1000,
+      "abstractMaxCharsEn": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [
       "Tehničko oblikovanje je imperativno: Times New Roman, veličina 12, prored 1,5, margine 3,5 cm lijevo te 2,5 cm desno, gore i dolje (odjeljak 4.5).",
@@ -14352,6 +14363,7 @@
       "requireToc": true,
       "recommendedCitation": "harvard",
       "abstractMaxCharsHr": 2500,
+      "abstractCharsWithSpaces": true,
       "elementCaptionRules": {
         "captionPosition": {
           "figure": "below"
@@ -14465,6 +14477,8 @@
       "requireToc": true,
       "recommendedCitation": "harvard",
       "abstractMaxCharsHr": 2500,
+      "abstractCharsWithSpaces": true,
+      "abstractMaxCharsEn": 2500,
       "elementCaptionRules": {
         "captionPosition": {
           "figure": "below"
@@ -15940,6 +15954,7 @@
       "footnoteSpacing": 1,
       "footnoteJustify": true,
       "abstractMaxCharsHr": 1800,
+      "abstractMaxCharsEn": 1800,
       "requireBilingualAbstracts": true,
       "keywordMax": 5,
       "requireElementSources": true
@@ -16084,6 +16099,7 @@
       "keywordMax": 5,
       "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
+      "abstractMinCharsHr": 500,
       "requireElementSources": true
     },
     "facts": [],
@@ -16231,6 +16247,7 @@
       "keywordMin": 5,
       "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
+      "abstractMinCharsHr": 1000,
       "requireElementSources": true
     },
     "facts": [],
@@ -16291,7 +16308,9 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
-      "keywordLanguages": "hr+en"
+      "keywordLanguages": "hr+en",
+      "abstractMaxCharsHr": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -16367,7 +16386,9 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
-      "keywordLanguages": "hr+en"
+      "keywordLanguages": "hr+en",
+      "abstractMaxCharsHr": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -39359,6 +39380,7 @@
         }
       ],
       "abstractMaxCharsHr": 1200,
+      "abstractCharsWithSpaces": true,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -39478,6 +39500,7 @@
         }
       ],
       "abstractMaxCharsHr": 1200,
+      "abstractCharsWithSpaces": true,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -41201,7 +41224,10 @@
       "requireToc": true,
       "charMin": 54000,
       "charMax": 126000,
-      "accessDate": true
+      "accessDate": true,
+      "abstractMaxCharsHr": 900,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Završni i diplomski rad sastoje se od praktičnog umjetničkog rada i pisanog dijela; provjerava se samo pisani dio. Pravilnik ne propisuje imenovani stil citiranja (upute traže fusnotni sustav bez imenovanog standarda), pa se citiranje ne boduje. Za završni rad opseg je propisan \"u pravilu\" (2 do 10 stranica) pa se ne boduje kao tvrdo pravilo.",
@@ -46397,7 +46423,9 @@
         "left": 2.5
       },
       "pageMin": 13,
-      "pageMax": 20
+      "pageMax": 20,
+      "abstractMaxCharsHr": 1800,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Nacrt (draft, ne boduje se). NAJNIZI AUTORITET (mentor-or-course): smjernice i silabus seminara jednog kolegija (ak. god. 2025./2026.), nema fakultetskih ni odsjecnih uputa za seminarski rad. Ne vrijedi za druge kolegije ni katedre. Sazetak \"do 1800 znakova\"; citiranje fusnotama (stil nije imenovan).",
@@ -48497,7 +48525,11 @@
         }
       },
       "requireElementSources": true,
-      "quoteLocatorRequired": true
+      "quoteLocatorRequired": true,
+      "abstractMaxCharsHr": 1800,
+      "abstractMaxCharsEn": 1800,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Upute doktorskog studija Pedagogija i kultura suvremene skole (veljaca 2022., docx objavljen 2022-07). Opseg: samo taj doktorski studij FFOS-a. Parametri Worda kao u ostalim FFOS doktorskim uputama (margine 2,5 cm, Times New Roman 12 osim gdje je drugacije navedeno, prored 1,5, obostrano). A4 i obveza numeracije nisu izrijekom navedeni. Stil citiranja: APA se navodi kao najcesci u polju pedagogije (\"koji doktorand treba dosljedno primjenjivati\"), izostavljen iz nacrta jer nije izrijecna obveza oblikovanja rada. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -48819,7 +48851,11 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true
+      "requireElementSources": true,
+      "abstractMaxCharsHr": 1800,
+      "abstractMaxCharsEn": 1800,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -49524,7 +49560,11 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true
+      "requireElementSources": true,
+      "abstractMaxCharsHr": 1500,
+      "abstractMaxCharsEn": 1500,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Fakultetske Upute za izradu doktorskoga rada (2025.) delegiraju graficki izgled na DR.08; sadrzaj i obvezne cjeline iz njih, format iz DR.08. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

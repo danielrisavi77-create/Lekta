@@ -255,7 +255,8 @@
       "ruleId": "apuri-diplomski--abstract-length",
       "checkId": "abstract-length",
       "value": {
-        "hrMaxChars": 900
+        "hrMaxChars": 900,
+        "spaces": "included"
       },
       "category": "scope",
       "label": "Sažetak do pola kartice",
@@ -267,7 +268,7 @@
       "status": "verified",
       "scored": false,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: pola kartice = 900 znakova s razmacima (kartica = 1.800 znakova)) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: pola kartice = 900 znakova s razmacima (kartica = 1.800 znakova)) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): isti izvor karticu određuje kao 1800 znakova s prazninama.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",

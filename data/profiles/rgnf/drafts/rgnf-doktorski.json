@@ -296,7 +296,9 @@
       "checkId": "abstract-length",
       "value": {
         "hrMaxChars": 1500,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1500,
+        "spaces": "included"
       },
       "category": "scope",
       "label": "Sažetak na jednoj kartici, hrvatski i engleski",
@@ -308,7 +310,7 @@
       "status": "verified",
       "scored": false,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: kartica = 1500 znakova s razmacima prema odjeljku 2.5 istih Uputa; dvojezičnost iz naslova \"Sažetak i ključne riječi na hrvatskom i engleskom jeziku\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (TUMACENJE: kartica = 1500 znakova s razmacima prema odjeljku 2.5 istih Uputa; dvojezičnost iz naslova \"Sažetak i ključne riječi na hrvatskom i engleskom jeziku\") Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): isti izvor karticu određuje kao 1500 znakova uključujući razmake, a sažetak se piše na hrvatskom i engleskom jeziku.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",

@@ -57,6 +57,7 @@ export const CHECK_ID_BY_TITLE: Record<string, string> = {
   'Dijelovi verificiranog profila': 'structure.sections.profile',
   'Broj glavnih poglavlja': 'structure.chapters.count',
   'Sažeci u samom radu': 'structure.abstract',
+  'Duljina sažetka u znakovima': 'structure.abstract.length',
   'Ključne riječi u samom radu': 'structure.keywords',
   'Najave u uvodu': 'structure.announcements',
   'Brojke iz sažetka': 'structure.abstract.figures',
