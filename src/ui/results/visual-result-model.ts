@@ -251,7 +251,10 @@ function authorityKind(authority: ReadinessAuthority): VisualAuthorityKind {
   return 'limited';
 }
 
-function authorityModel(kind: VisualAuthorityKind, authoritative: boolean): VisualAuthorityModel {
+/** Sufiks koji `currentProfile` dodaje imenu profila kad pravila fakulteta nisu stigla. */
+export const SUFIKS_OPCE_PROVJERE = ' · opća provjera (pravila fakulteta nisu učitana)';
+
+function authorityModel(kind: VisualAuthorityKind, authoritative: boolean, profil = ''): VisualAuthorityModel {
   if (kind === 'verified') {
     return {
       kind,
@@ -271,7 +274,9 @@ function authorityModel(kind: VisualAuthorityKind, authoritative: boolean): Visu
   return {
     kind,
     label: 'Opća provjera',
-    description: 'Rezultat koristi opće provjere jer nema dovoljno podataka o izvoru pravila za ovaj studij.',
+    description: profil.includes(SUFIKS_OPCE_PROVJERE)
+      ? 'Opća provjera: pravila fakulteta nisu učitana.'
+      : 'Opća provjera: nema dovoljno podataka o izvoru pravila za ovaj studij.',
     authoritative,
   };
 }
@@ -459,7 +464,7 @@ export function buildVisualResultModel(result: VisualResultInput, options: Visua
     readiness,
     signals,
     header,
-    authority: authorityModel(authority, readiness.authoritative),
+    authority: authorityModel(authority, readiness.authoritative, result.profile ?? ''),
     findings: {
       document: visualDocument,
       limitations: visualLimitations,

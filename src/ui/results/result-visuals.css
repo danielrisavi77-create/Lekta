@@ -136,10 +136,6 @@
   font-size: .8125rem;
   white-space: nowrap;
 }
-.cockpit-mark--confirmed {
-  border-color: color-mix(in srgb, var(--ck-green) 40%, transparent);
-  color: var(--ck-green-text);
-}
 
 /* OGRADA UZ PRESUDU. Jedan redak sitne proze: nosi tvrdnju o tome koliko izvor pravila obvezuje.
    Stoji ISPOD sazetka (popravak drugog kruga, c2d9da7d), jer ogranicava upravo procitanu tvrdnju
@@ -720,24 +716,22 @@ button.cockpit-finding__location:hover { text-decoration-thickness: 2px; }
    bila samo sitan tekst nego promasene dodirne mete: klik na "Prilagodi popravke" nije
    prolazio ni u 120 s. Isti razred kao `.wizard-grid > *`. */
 .result-cockpit-advanced-shell > * { min-width: 0; }
-.result-cockpit-advanced-head { display: none; }
-.result-renderer-v1 .result-cockpit-advanced-head {
-  display: grid;
-  gap: .2rem;
-  padding-top: .5rem;
-}
-.result-renderer-v1 .result-cockpit-advanced-head strong { color: var(--paper-ink, #26221B); font-weight: 500; }
-.result-renderer-v1 .result-cockpit-advanced-head p { margin: 0; color: var(--paper-muted, #6E6656); font-size: .82rem; }
 .result-cockpit-advanced-content[hidden] { display: none !important; }
 
 /* ---- Uzak zaslon ------------------------------------------------------------ */
 
 @media (max-width: 780px) {
-  .result-cockpit { padding: 1.25rem 1rem; gap: 1.5rem; }
-  .cockpit-sheet { grid-template-columns: minmax(0, 1fr); }
-  .cockpit-sheet__lead { justify-items: stretch; }
-  /* Prsten ide POD presudu, lijevo poravnat s tekstom: centriran bi na 360 px razbio stupac. */
-  .cockpit-ring-wrap { justify-items: start; }
+  .result-cockpit { padding: 1.25rem 1rem; gap: 1rem; }
+  .cockpit-sheet { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .cockpit-sheet__lead { justify-items: stretch; gap: .7rem; }
+  /* Prsten ide POD presudu, lijevo poravnat s tekstom: centriran bi na 360 px razbio stupac. Natpis, legenda i
+     dokaz stoje UZ prsten, ne ispod njega, da prvi nalaz dodje unutar 1,5 ekrana. */
+  .cockpit-ring-wrap { grid-template-columns: auto minmax(0, 1fr); justify-items: start; align-content: center; column-gap: 1rem; }
+  .cockpit-ring-wrap > * { grid-column: 2; }
+  .cockpit-ring-wrap > .cockpit-ring { grid-column: 1; grid-row: 1 / span 2; }
+  .cockpit-ring__label { text-align: left; }
+  /* Cipovi i recenica o dokazu idu preko cijele sirine: u uskom stupcu uz prsten lome se u sest redaka. */
+  .cockpit-ring-wrap > .cockpit-marks { grid-column: 1 / -1; }
   .cockpit-marks { justify-content: flex-start; }
   .cockpit-mark__explanation { text-align: left; }
   .cockpit-stamp { justify-self: start; }
@@ -923,7 +917,9 @@ button.cockpit-finding__location:hover { text-decoration-thickness: 2px; }
  * ne udvostrucuje. */
 
 @media (max-width: 700px) {
-  .fsum { grid-template-columns: 1fr; gap: 16px }
+  /* Na uskom ekranu list je vec okvir: okvir u okviru samo trosi visinu i sirinu retka. */
+  .fsum { grid-template-columns: 1fr; gap: 16px; padding: 0; border: 0; background: none }
+  .fsum-jedinica { line-height: 1.4 }
 }
 
 /* Presuda kao OZNAKA, ne kao naslov. Odgovara na "smijem li predati"; sazetak ispod odgovara na
@@ -1181,7 +1177,6 @@ summary.mt-kicker:focus-visible { outline: 2px solid var(--ck-accent, #c8102e); 
 .cockpit-hero__copy p,
 .cockpit-authority p,
 .cockpit-finding__answer p,
-.result-renderer-v1 .result-cockpit-advanced-head p,
 .rs--pitanje p,
 .outlook__manual li { font-family: var(--ui); font-weight: 400;}
 
@@ -1198,8 +1193,6 @@ summary.mt-kicker:focus-visible { outline: 2px solid var(--ck-accent, #c8102e); 
 .cockpit-authority p b,
 .cockpit-finding__answer p strong,
 .cockpit-finding__answer p b,
-.result-renderer-v1 .result-cockpit-advanced-head p strong,
-.result-renderer-v1 .result-cockpit-advanced-head p b,
 .rs--pitanje p strong,
 .rs--pitanje p b,
 .outlook__manual li strong,

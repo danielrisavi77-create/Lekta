@@ -622,13 +622,13 @@ body:has(.site-command-dialog[open]) { overflow: hidden; }
 }
 /* Dugi natpis profila sirio je desnu skupinu ulaza preko logotipa. Suzi samo vidljivi natpis;
    puno ime ostaje u stablu pristupacnosti, a klik i profil ne nestaju s uskog zaglavlja. Natpis je
-   8ch, ne 9ch: uz hamburger od 44 px (D-01) 9ch je na 320 px ostavljao 15 px razmaka umjesto 16. */
+   6ch: u Geistu od 13 px 8ch je na 320 px ostavljao 3 px razmaka umjesto 16. */
 @media (max-width: 367px) {
   .site-chrome__plate { min-width: 0; gap: 6px; padding-inline: 8px; }
   .site-chrome__plate [data-site-chrome-profile-label] {
     display: block;
     min-width: 0;
-    max-width: 8ch;
+    max-width: 6ch;
     overflow: hidden;
     text-overflow: ellipsis;
   }

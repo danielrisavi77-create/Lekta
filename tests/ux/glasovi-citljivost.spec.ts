@@ -30,6 +30,7 @@ async function nalazi(page: Page, ime: string): Promise<string[]> {
       const obitelj = stil.fontFamily.split(',')[0].trim().replace(/^["']|["']$/g, '');
       if (obitelj === 'Georgia') return;
       const px = Math.round(parseFloat(stil.fontSize) * 100) / 100;
+      if (px === 0) return;
       const gdje = `${ekran}: ${el.tagName.toLowerCase()}.${String((el as HTMLElement).className?.toString?.() ?? '').trim().split(/\s+/).join('.')} "${tekst.slice(0, 40)}" ${obitelj} ${px}px`;
       mjereno += 1;
       if (obitelj === 'Instrument Serif') { if (px < (serifPrag as number)) out.add(`SERIF<${serifPrag} ${gdje}`); }
@@ -48,7 +49,8 @@ async function nalazi(page: Page, ime: string): Promise<string[]> {
       const el = walker.currentNode.parentElement;
       // Sami znakovi (strelice, kvačice, crtice) nisu tekst za čitanje.
       if (!el || !/[\p{L}\p{N}]/u.test(tekst)) continue;
-      if (el.closest('script, style, noscript, option, svg')) continue;
+      // `aria-hidden` podstabla su ukrasni crteži (minijature dokumenta i sheme), ne tekst sučelja.
+      if (el.closest('script, style, noscript, option, svg, [aria-hidden="true"]')) continue;
       if (vidljiv(el)) provjeri(el, tekst);
     }
     for (const el of document.querySelectorAll<HTMLInputElement>('input, select, textarea')) {

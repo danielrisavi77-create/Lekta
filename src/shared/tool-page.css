@@ -179,7 +179,11 @@ body{background:var(--desk);color:var(--desk-ink);font:15px/1.6 var(--ui);overfl
    ZA `.lead` TO NE VRIJEDI i prva verzija ovog pravila bila je zato mrtva: stranice imaju
    `.hero p.lead` (0,2,1), sto tuce goli `.lead` (0,1,0) BEZ OBZIRA na redoslijed ucitavanja.
    Kaskada pada na redoslijed tek pri JEDNAKOJ specificnosti. Zato je i ovdje `.hero p.lead`. */
-@media(max-width:720px){.hero{padding:26px 0 4px}.hero p.lead{font-size:15.5px;line-height:1.5}}
+/* Od 2026-12-24 uvod je u Geistu, koji je dvostruko siri od Instrument Serifa: isti tekst trazi vise
+   redaka, pa se razmaci i uvod na mobitelu stisnu da prva kontrola ostane gdje je bila. */
+@media(max-width:720px){.hero{padding:14px 0 2px}.hero-back{margin-bottom:4px}.hero .eyebrow{letter-spacing:.06em;gap:8px}
+  .hero h1{margin:8px auto}.hero p.lead{font-size:14px;line-height:1.4}.hero .sibling{margin-top:6px}
+  .card{padding-top:14px}.card h2{margin-bottom:8px}.card .sub{margin-bottom:8px}}
 /* Dok banner stoji, stranica mora REZERVIRATI prostor ispod sebe. Banner je `position:fixed`
    uz `bottom:18px` i izmjerenih 125 px visine na telefonu, a `body` nije imao nikakav donji
    razmak: sadrzaj na samom dnu skrola zato je trajno lezao ispod njega, sve dok korisnik ne

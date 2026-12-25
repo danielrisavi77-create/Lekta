@@ -170,6 +170,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
       ring.classList.add('rl-ring');
       ring.style.setProperty('--rl-ceil', String(p.strop ?? p.sada));
       ring.setAttribute('aria-label', p.opis);
+      // Bez stropa legenda bi samo ponovila broj iz prstena.
       const legenda = doc.createElement('p');
       legenda.className = 'rl-legend';
       legenda.dataset.rlLegend = '';
@@ -178,7 +179,7 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
           ? `<span class="rl-legend__red" data-rl-strop><i class="rl-sw rl-sw--strop" aria-hidden="true"></i>najviše <b>${p.strop}</b> ako svi zahvati uspiju</span>`
           : '');
       const natpis = ring.parentElement?.querySelector('.cockpit-ring__label');
-      (natpis ?? ring).after(legenda);
+      if (p.strop !== null) (natpis ?? ring).after(legenda);
     }
     // ULAZNI TRENUTAK: ocjena raste od 0 do stvarne (1,2 s), tek onda padne pecat, u toku stranice.
     // Pod smanjenim pokretom i pri ponovnom crtanju istog rezultata sve je odmah u zavrsnom stanju.
@@ -351,7 +352,8 @@ function postavi(mount: HTMLElement, host: HTMLElement, o: LiveOptions, ciscenja
     const naslov = ukupno === null ? 'Gdje su nalazi' : `Gdje su nalazi · ${ukupno} ${pluralHr(ukupno, ['stranica', 'stranice', 'stranica'])}`;
     return '<div class="rl-strip" data-rl-strip>'
       + `<div class="rl-strip__head"><span>${naslov}</span>`
-      + `<span data-rl-pagenote>${esc(oznakaTrake(nalazi[i].scope, sel))}</span></div>`
+      // Kad Word nema broj stranica, to jednom kaze legenda ispod.
+      + `<span data-rl-pagenote>${ukupno === null ? '' : esc(oznakaTrake(nalazi[i].scope, sel))}</span></div>`
       + (c ? '<div class="rl-strip__line" aria-hidden="true"></div>' : '')
       + (celije ? `<div class="rl-strip__cells" style="--rl-n:${ukupno}" aria-hidden="true">${celije}</div>` : '')
       + (stranice || skup ? `<div class="rl-strip__go" role="group" aria-label="Skok na nalaze">${stranice}${skup}</div>` : '')
