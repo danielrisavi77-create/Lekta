@@ -1,3 +1,4 @@
+import { captionOwners, isPlainCaption } from './caption-owner.ts';
 import { anchorFingerprintForXml, referenceRegex, type ElementKind } from '../analysis/element-structure.ts';
 import type { DocxXmlParts, FixerOutput } from './fixers.ts';
 import { insertCaptionList, type CaptionListStyles } from './element-caption-list.ts';
@@ -96,6 +97,8 @@ function captionKind(text: string): ElementKind | null {
   if (['slika', 'figure'].includes(label)) return 'figure';
   return ['grafikon', 'chart'].includes(label) ? 'chart' : null;
 }
+
+const isOwnCaption = (xml: string): boolean => /LektaCaption_[A-Za-z0-9_]+/.test(xml);
 
 function isGeneratedCaption(xml: string): boolean {
   return /LektaCaption_[A-Za-z0-9_]+/.test(xml) || /<w:instrText\b[^>]*>\s*SEQ\s+(?:Tablica|Slika|Grafikon)\b/i.test(xml);
@@ -335,19 +338,21 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   const after = new Map<number, string>();
   let bookmarkId = nextBookmarkId(parts.documentXml);
   const captionLook = captionStyleInfo(parts.stylesXml);
+  const owners = captionOwners(body.children.map((child) => (child.tag === 'tbl' ? { element: 'table' as const } : { element: anchorKind(child.xml), caption: anchorKind(child.xml) ? null : captionKind(paragraphText(child.xml)) })));
+  let kept = 0;
   const ordinals: Record<ElementKind, number> = { table: 0, figure: 0, chart: 0 };
   for (const { target, index } of located.sort((a, b) => a.index - b.index)) {
     // Tablice i slike broje se svaka za sebe: Tablica 1, Slika 1, a ne Slika 2.
     const ordinal = ++ordinals[target.kind];
-    const above = body.children[index - 1];
-    const below = body.children[index + 1];
-    const captionIndex = above && captionKind(paragraphText(above.xml)) === target.kind ? index - 1 : below && captionKind(paragraphText(below.xml)) === target.kind ? index + 1 : -1;
+    const captionIndex = owners.get(index) ?? -1;
     const sourceIndex = sourceIndexFor(body.children, index, captionIndex);
     if (captionIndex >= 0 && isGeneratedCaption(body.children[captionIndex].xml)) {
       const current = paragraphText(body.children[captionIndex].xml).replace(/^\s*(?:Tablica|Tabela|Table|Slika|Figure|Grafikon|Chart)\s+\d+(?:\.\d+)*\.?\s*/i, '').trim();
       const expected = target.description.trim();
       if (current === expected && (!target.source?.trim() || sameSource(body.children[sourceIndex], target.source))) continue;
     }
+    // Natpis s poljem, fusnotom ili citatom ostaje autorov: ispis iznova bi ih izgubio.
+    if (captionIndex >= 0 && !isOwnCaption(body.children[captionIndex].xml) && !isPlainCaption(body.children[captionIndex].xml)) { kept++; continue; }
     if (captionIndex >= 0 && !target.replaceManualCaption && !isGeneratedCaption(body.children[captionIndex].xml)) continue;
     const bookmark = bookmarkName(target.id);
     // Rucni natpis bez stila i boje ostaje crn i kad stil natpisa ima svoju boju (Wordov zadani je plav).
@@ -383,7 +388,7 @@ export function elementCaptionFixer(parts: DocxXmlParts, params: ElementCaptionF
   const packageXmlParts = nextSettings !== null && nextSettings !== settings ? { ...parts.packageXmlParts, 'word/settings.xml': nextSettings } : parts.packageXmlParts;
   const titles = lists.titles.join(', ');
   const onlyLists = titles !== '' && !captionsChanged && !refsChanged;
-  const skippedActions = [...(missing ? [`natpisi nisu dodani uz elemente koji nisu pronađeni (${missing})`] : []), ...(refs.skipped ? [REFERENCE_SKIPPED] : []), ...(lists.blocked ? ['popis nije umetnut: natpisi ili mjesto iza sadržaja nisu jednoznačni'] : [])];
+  const skippedActions = [...(kept ? [`natpisi s poljima, fusnotama ili poveznicama nisu mijenjani (${kept})`] : []), ...(missing ? [`natpisi nisu dodani uz elemente koji nisu pronađeni (${missing})`] : []), ...(refs.skipped ? [REFERENCE_SKIPPED] : []), ...(lists.blocked ? ['popis nije umetnut: natpisi ili mjesto iza sadržaja nisu jednoznačni'] : [])];
   return {
     parts: { ...parts, documentXml, stylesXml, ...(packageXmlParts ? { packageXmlParts } : {}) },
     applied: true,

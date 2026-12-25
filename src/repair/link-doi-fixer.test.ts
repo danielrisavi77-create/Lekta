@@ -395,4 +395,21 @@ describe('link DOI fixer', () => {
       expect(() => parse(second.parts.documentXml)).not.toThrow();
     });
   });
+
+  it('povezuje adresu razlomljenu na vise runova i nalazi je kad se odlomak pomakne', () => {
+    const redak = '<w:p><w:r><w:t xml:space="preserve">Vidi https://primjer</w:t></w:r><w:proofErr w:type="spellStart"/><w:r><w:rPr><w:i/></w:rPr><w:t>.hr/rad</w:t></w:r><w:r><w:t>. Kraj.</w:t></w:r></w:p>';
+    const omot = (tijelo: string) => documentXml.replace(/<w:body>[\s\S]*<\/w:body>/, `<w:body>${tijelo}</w:body>`);
+    const url = 'https://primjer.hr/rad';
+    const params: LinkDoiFixParams = { version: 1, operations: [{ id: 'a', part: 'word/document.xml', paragraphIndex: 1, start: 5, end: 5 + url.length, anchorFingerprint: extractBodyParagraphs(omot(redak))[0].fingerprint, anchorText: 'vidi https primjer hr rad kraj', before: url, replacementText: url, targetUrl: url, action: 'make-hyperlink', confirmed: true }] };
+    for (const prije of ['', '<w:p><w:r><w:t>Umetnut natpis</w:t></w:r></w:p>']) {
+      const r = linkDoiFixer({ ...parts, documentXml: omot(prije + redak) }, params);
+      expect(r.applied).toBe(true);
+      const veza = /<w:hyperlink[^>]*>([\s\S]*?)<\/w:hyperlink>/.exec(r.parts.documentXml)![1];
+      expect(veza.replace(/<[^>]+>/g, '')).toBe(url);
+      expect(veza).toContain('<w:i/>');
+      expect(r.parts.documentXml.replace(/<[^>]+>/g, '')).toContain('Vidi https://primjer.hr/rad. Kraj.');
+      expect(new DOMParser().parseFromString(r.parts.documentXml, 'text/xml').getElementsByTagName('w:hyperlink')).toHaveLength(1);
+      expect(linkDoiFixer(r.parts, params).applied).toBe(false);
+    }
+  });
 });
