@@ -70,7 +70,7 @@ describe('brojke koje se ne slažu u proizvodu', () => {
     const [a, b] = bad.details.numericConsistency.conflicts[0].occurrences;
     const text = panel(bad)!.textContent!;
     expect(text).toContain(`120 (odlomak ${a.paragraphIndex}) i 95 (odlomak ${b.paragraphIndex})`);
-    expect(text).toContain('Provjerite');
+    expect(text).toMatch(/Provjeri (?!li)/);
   });
 
   it('vrijednosti se vide besplatno, i uz naplatu', () => {
