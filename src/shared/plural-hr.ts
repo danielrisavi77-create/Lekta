@@ -8,7 +8,7 @@
  * dva druga prikaza, pa je dobio vlastitu datoteku umjesto da drzi na zivotu praznu ljusku.
  *
  * Zivi u `src/shared`, ne u `src/ui`: zove ga i `src/scoring/broj.ts`, a paket koji preuzima Ductura
- * ne nosi sucelje (gard: `tests/paket-bez-sucelja.test.ts`).
+ * ne nosi sucelje (gard: `paket-bez-sucelja`).
  */
 
 /**
