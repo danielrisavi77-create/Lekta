@@ -1,0 +1,74 @@
+[
+ {
+  "kod": "HR",
+  "naziv": "Hrvatska",
+  "jezici": [
+   "hr"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": "data/catalog/zagreb-catalog.json"
+ },
+ {
+  "kod": "BA",
+  "naziv": "Bosna i Hercegovina",
+  "jezici": [
+   "bs",
+   "hr",
+   "sr"
+  ],
+  "pisma": [
+   "latinica",
+   "ćirilica"
+  ],
+  "ustanove": "discovery/svijet/ustanove/ba.json"
+ },
+ {
+  "kod": "RS",
+  "naziv": "Srbija",
+  "jezici": [
+   "sr"
+  ],
+  "pisma": [
+   "ćirilica",
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "ME",
+  "naziv": "Crna Gora",
+  "jezici": [
+   "cnr",
+   "sr"
+  ],
+  "pisma": [
+   "latinica",
+   "ćirilica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "SI",
+  "naziv": "Slovenija",
+  "jezici": [
+   "sl"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "MK",
+  "naziv": "Sjeverna Makedonija",
+  "jezici": [
+   "mk"
+  ],
+  "pisma": [
+   "ćirilica"
+  ],
+  "ustanove": null
+ }
+]
