@@ -131,7 +131,7 @@
    "scored": false,
    "lastVerified": null,
    "verifiedBy": null,
-   "note": "Nacrt: čeka potpis vlasnika (prijepis skena i vrijednost)."
+   "note": "Nacrt: čeka potpis vlasnika (prijepis skena i vrijednost). Izvor traži i položaj u donjem desnom kutu (čl. 4. st. 4.); nacrt ga ne provjerava."
   },
   {
    "ruleId": "efst-doktorski--page-number-start-at-intro",
@@ -175,7 +175,7 @@
    "scored": false,
    "lastVerified": null,
    "verifiedBy": null,
-   "note": "Nacrt: čeka potpis vlasnika (prijepis skena i vrijednost)."
+   "note": "Nacrt: čeka potpis vlasnika (prijepis skena i vrijednost). Izvor traži i naslov i numeraciju svih ilustracija; nacrt pokriva samo položaj."
   },
   {
    "ruleId": "efst-doktorski--element-caption-rules-figure",
@@ -199,7 +199,7 @@
    "scored": false,
    "lastVerified": null,
    "verifiedBy": null,
-   "note": "Nacrt: čeka potpis vlasnika (prijepis skena i vrijednost)."
+   "note": "Nacrt: čeka potpis vlasnika (prijepis skena i vrijednost). Izvor traži i naslov i numeraciju svih ilustracija; nacrt pokriva samo položaj."
   },
   {
    "ruleId": "efst-doktorski--element-sources",
@@ -219,7 +219,7 @@
    "scored": false,
    "lastVerified": null,
    "verifiedBy": null,
-   "note": "Nacrt: čeka potpis vlasnika. Uvjetno: izvor se traži samo za ilustracije koje nisu izvoran doprinos autora."
+   "note": "Nacrt: čeka potpis vlasnika. Uvjetno: izvor se traži samo za ilustracije koje nisu izvoran doprinos autora. Izvor traži da se navede neposredno ispod ilustracije."
   },
   {
    "ruleId": "efst-doktorski--abstract-length",
@@ -270,7 +270,7 @@
    "scored": false,
    "lastVerified": null,
    "verifiedBy": null,
-   "note": "Nacrt: čeka potpis vlasnika. Citat je uvod u popis; sam popis je u natuknicama iste stranice. Zahvale, prošireni sažetak i prilozi izrijekom su neobavezni pa nisu na popisu."
+   "note": "Nacrt: čeka potpis vlasnika. Citat je uvod u popis; sam popis je u natuknicama iste stranice. Zahvale, prošireni sažetak i prilozi izrijekom su neobavezni pa nisu na popisu. Obvezni su i hrbat i prva unutrašnja stranica s podacima o mentoru, ali se u dokumentu ne prepoznaju pa nisu na popisu. Ključne riječi traže se na hrvatskom i engleskom, a životopis u trećem licu do 1800 znakova."
   }
  ]
 }

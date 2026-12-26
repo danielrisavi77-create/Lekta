@@ -61,7 +61,8 @@ const BEZ_PROFILA_RATCHET = 463;
 // 2026-12-09, integracija profila: 750 -> 790. Katalog je dobio jedinice i razine rada novih profila
 // (40 novih redaka: 25 doktorskih, 10 specijalistickih, 3 seminarska, 1 zavrsni, 1 diplomski; ebus 5). BEZ_PROFILA_RATCHET je gornja
 // granica i NIJE dirana; izmjereno 461 <= 463.
-const OCEKIVANO_REDAKA = 790;
+// 2026-12-26: 790 -> 791, doktorska razina na EFST-u (efst-doktorski).
+const OCEKIVANO_REDAKA = 791;
 
 describe('manifest sintetickog korpusa', () => {
   it('commitani artefakt je jednak svjezem izracunu (nije ustajao)', () => {
