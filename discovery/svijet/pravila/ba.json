@@ -2032,7 +2032,7 @@
    "naziv": "Filozofski fakultet",
    "url": "https://ff.unibl.org/wp-content/uploads/2026/01/pravilnik-o-prijavi-i-izradi-master-rada.pdf",
    "naslov": "ПРАВИЛНИК о пријави, изради и одбрани завршног (мастер) рада на другом циклусу студија на Филозофском факултету Универзитета у Бањој Луци",
-   "sha256": "92750d8890c2e320cdb60753302603d779f4c94f9ecc4651c82a3fd53ea956c5",
+   "sha256": "2d5926042bceb0f5a61dc7db374e7ebace6ed78a514ea54f76b38069a8f96887",
    "pravila": {},
    "sporno": {}
   },
@@ -4347,26 +4347,107 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/06/INSTRUCTIONS-FOR-CREATING-A-DOCTORAL-DISSERTATION.pdf",
    "naslov": "Guidelines and Resources for Writing a Doctoral Dissertation - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "56f6f5d6fb450804becbba44e6215a6ee589e7307854b4f1ca6098fe83e9b619",
-   "pravila": {},
-   "sporno": {}
+   "sha256": "d7f31f44138f29e4cbc84149945c8a6ceb31cbe435d0d94f66fc7b0cc072afb3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "the doctoral thesis dissertations, then to as source states: \"processing author, year\" (Times New Roman",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "- Name) (Times New Roman, 12",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "1.5 line spac",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 2,
+      "citat": "1 line spacing, justify (double",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "ba-upa-fzn",
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Uputstvo-za-izradu-zavrsnog-magistarskog-rada.doc",
    "naslov": "Uputstva i resursi za pisanje magistarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "bee322e9130b949e4d37923165a6234bfd58f3843772d529efca7fd0425398a5",
-   "pravila": {},
-   "sporno": {}
+   "sha256": "f963e1619412efc5cd9a9cd17006f04d81d448338acf8848e8863390e6f9f763",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Preporučeni font za pisanje osnovnog dijela teksta završnog rada je Times New Roman",
+     "mjesto": "odlomak 197"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "U pisanju završnog rada koristiti prored 1,5",
+     "mjesto": "odlomak 195"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margine se podešavaju na: 3,00 cm lijeva, 2,5 cm gornja, 2 cm donja i 2,5 cm desna",
+     "mjesto": "odlomak 193"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "Preporučeni font za pisanje osnovnog dijela teksta završnog rada je Times New Roman 12",
+      "mjesto": "odlomak 197"
+     },
+     {
+      "vrijednost": 14,
+      "citat": "Na prvoj stranici rada koristi se Times New Roman 14",
+      "mjesto": "odlomak 200"
+     }
+    ]
+   }
   },
   {
    "id": "ba-upa-fzn",
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-creation-final-masters-work.pdf",
    "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "109d6768812bad11761e282630d668ad0abfab2129109541eab84c48c5e22503",
-   "pravila": {},
+   "sha256": "6ef70679162ab40860279bf488c007233c06c84c52c8f09be2eb126c46299208",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "of the final paper is Times New Roman 12 pts, except for footnotes, which are written in Times New Roman",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fonts The recommended font for writing the main part of the text of the final paper is Times New Roman 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -4374,18 +4455,92 @@
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-writing-a-thesis.pdf",
    "naslov": "Guidelines and resources for preparing a thesis - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "c4d93400a3d029f6b8117f3cee3a4461633af4c2c0e6f9ceadc918456b00dcba",
-   "pravila": {},
-   "sporno": {}
+   "sha256": "0a59fdd5d2587a6d5b1818ad2d0f739fbb60644aeb75f59164cf54eaec5a74fd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "approach require compliance with some rules related to the clarity of the work: 1 select Times New Roman",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "1 select Times New Roman font 2 select font size 12 and spacing 1.5, 3 use the following margins for Page Setup – Top 2.5 cm, Bottom 2 cm, Left 3 cm, Right 2.5 cm",
+     "mjesto": "stranica 7"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "For writing text in tables, figures, etc., the Times New Roman font, size 11",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "some rules related to the clarity of the work: 1 select Times New Roman font 2 select font size 12",
+      "mjesto": "stranica 7",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "ba-upa-fzn",
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/02/Uputstvo-za-izradu-seminarskog-rada.pdf",
    "naslov": "Uputstvo i resursi za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "48310b7aa5ad74d258498c546c90bc9acce4e9e313af3ae6bd89bc7778c91a37",
-   "pravila": {},
-   "sporno": {}
+   "sha256": "ade97fe17dfb67f9992fbd6b7e2199b1bf457db9d833711b14bf07e2b356c73f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "1 odabrati font Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "font Times New Roman 2 odabrati veličinu slova 12 i prored 1.5, 3 koristiti sledeće margine za Page Setup – Top 2,5 cm, Bottom 2 cm, Left 3 cm, Right 2,5 cm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 11,
+      "citat": "koristi se font Times New Roman, veličina 11",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "1 odabrati font Times New Roman 2 odabrati veličinu slova 12",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "ba-upa-fzn",
@@ -4394,15 +4549,29 @@
    "naslov": "Uputstvo i resuri za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
    "sha256": "cc3f4b68cebed67cb5f4039c9071a0171c19df668bca126c6229ca8e2f7f77db",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "nestalo": true
   },
   {
    "id": "ba-upa-fzn",
    "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
    "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Regulations-on-the-form-and-method-of-archiving-the-masters.pdf",
    "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
-   "sha256": "7f98ff1f06baa7d897448d250409bcfef856d79ba4b310bccf038be834cc2f51",
-   "pravila": {},
+   "sha256": "63d213a4209708d27288347609f074aa7c05da98e981a801cf3219ebc3eb4ad1",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "points) Place, year (font size: 14 typographic points) Text master's degree work: (size letters: 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "14 typographic points) Text master's degree work: (size letters: 12 Times New Novel and line spacing 1.5",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   },
   {
@@ -4410,7 +4579,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
    "naslov": "pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije 1",
-   "sha256": "8ea1d471ca91fdb4ca0605dbdefdc2f0cf0d89c00f53dd5c69c597d9e2332a56",
+   "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28",
    "pravila": {},
    "sporno": {}
   },
@@ -4419,7 +4588,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
    "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova",
-   "sha256": "a113808bb9b191cb16cf2cc54ad5a47801195d0803215afe6e48575fd931ff4f",
+   "sha256": "dee019a28202646478a3b3df6a4c108a96805fca0bdf21f103498808cc70bed2",
    "pravila": {},
    "sporno": {}
   },
@@ -4428,7 +4597,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
    "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski radova1",
-   "sha256": "18bb3b38aa639ff777a7c600dc3bd90eedea28f099997236be805715002742f5",
+   "sha256": "dbd572f2a1746017fcd54bf053e41a1d21f34df87ecc3ce5f4fd01ecfa2149c9",
    "pravila": {},
    "sporno": {}
   },
@@ -4437,7 +4606,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/Uputstvo-za-pisanje-pristupnog-rada.pdf",
    "naslov": "Uputstvo za pisanje pristupnog rada",
-   "sha256": "c86198f38e287b2812fb5d40e3eba7980c24899522da49131922961c8ca7a92f",
+   "sha256": "ee2661ea9be192ff2c3cf3cced69ee91efc9191c0d369c7e39b7e85aaca7f544",
    "pravila": {},
    "sporno": {}
   },
@@ -4446,7 +4615,7 @@
    "naziv": "Fakultet pedagoških nauka i umjetnosti",
    "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
    "naslov": "obrazac_zadatka_master_rada_2016",
-   "sha256": "6b1493faaa01c54900c6c9e7c86507ec08ec1edb5e43a4d8e177c0a178751cac",
+   "sha256": "63ae7b8ca7ba4efaee7d50103bf21931c534ccf7b26b07d5b1294a86b86d3f34",
    "pravila": {},
    "sporno": {}
   },
