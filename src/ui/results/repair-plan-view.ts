@@ -9,7 +9,7 @@
  * stavke dobivaju TOCKU, ne praznu kvacicu: kvacica bi izgledala kao nesto sto se moze ukljuciti.
  */
 import { defaultPlanSelection, planSelectionSummary, type PlanStavka, type RepairPlan } from './repair-plan';
-import { pluralHr } from './plural-hr';
+import { pluralHr } from '../../shared/plural-hr';
 
 function stavkaHtml(s: PlanStavka, esc: (v: string) => string, kvacica: boolean, odabrana: boolean): string {
   // PRIJELAZ SE PISE SAMO KAD GA ZNAMO. Redak bez izmjerene i ciljane vrijednosti nosi samo naziv;

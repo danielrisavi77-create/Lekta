@@ -16,7 +16,7 @@
  * zapisano kao F stavka u `docs/agents/orchestrator-backlog.md`.
  */
 import { buildVisualResultModel, type VisualResultInput } from '../results/visual-result-model';
-import { pluralHr } from '../results/plural-hr';
+import { pluralHr } from '../../shared/plural-hr';
 
 /** Osam redaka provjere, doslovno iz predloska, i prag faze motora u kojoj se racunaju. */
 const ROWS = [

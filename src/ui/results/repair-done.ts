@@ -15,7 +15,7 @@
  * nula nego NEPOZNAT. Nula bi ondje bila izmisljena umirujuca tvrdnja o dokumentu koji nitko nije
  * pogledao. Ugovor i mutacije: `tests/repair-done.test.ts`.
  */
-import { pluralHr } from './plural-hr';
+import { pluralHr } from '../../shared/plural-hr';
 
 export interface DoneRedak {
   readonly naziv: string;

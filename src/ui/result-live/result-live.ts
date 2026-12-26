@@ -16,7 +16,7 @@ import './result-live.css';
 import { pokretPrigusen } from '../../shared/display-prefs';
 import { rokZaSesiju } from '../../shared/intake-choice';
 import { parseSessionFragment } from '../../session/local-document-session';
-import { pluralHr } from '../results/plural-hr';
+import { pluralHr } from '../../shared/plural-hr';
 import { decisionHtml, evidenceHtml, locationHtml, recommendation } from '../results/priority-findings';
 import { obradiIgnoreKlik, radnjaZaKlik } from '../results/desk-mount';
 import type { DeskItem } from '../results/desk-model';

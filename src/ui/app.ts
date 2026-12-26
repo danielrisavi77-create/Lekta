@@ -59,7 +59,7 @@ import { expire } from './rad-entry';
 import { profileClaimFor, claimSentence } from './profile-claim';
 import { decideFinding, documentKey, pruneFindingDecisions, restoreFindingDecisions } from './finding-decisions';
 import { buildFindingViewModels, findingCardHtml, topFindings, type FindingSessionState, type FindingViewModel } from './finding-view-model';
-import { pluralHr } from './results/plural-hr';
+import { pluralHr } from '../shared/plural-hr';
 import { beginResultRender, settleResultRenderAfter } from './result-ready-signal';
 import { renderProgressScan, startLiveAnalysis,showRulesWait, finishLiveAnalysis } from './progress-scan';
 import { OPCA_PROVJERA, bezSluzbenihPravila, natpisBezOcjene, metaBezOcjene, natpisStatusa, ocjenaRezultata, ocjenaZaIzvoz, ocjenaZapisa, profilIzOdabira, razlogBezOcjene, sluzbenaOcjena } from './official-score';
