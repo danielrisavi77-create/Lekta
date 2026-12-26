@@ -28,7 +28,7 @@ h1{font-family:var(--display-serif);font-weight:400;font-size:clamp(2.6rem,6vw,4
 @media(max-width:720px){.consent-actions .btn{flex:1}.shell{width:min(100% - 24px,var(--max))}h1{font-size:42px}}
 @media print{.topbar,.hero,.logo-strip,.section:not(#analyzer),footer,.analyzer-header,.wizard-rail,.wizard-view,.progress-view,.result-actions,.tabs,.issues-toolbar,.repair-view{display:none!important}body{background:#fff;color:#111}.shell{width:100%}}.launch-actions .btn{white-space:nowrap}
 .analyze-actions .btn-primary:not(:disabled){box-shadow:0 12px 28px color-mix(in srgb,var(--brand) 34%,transparent)}
-.result-actions .btn{font-size:12px;padding:8px 11px}
+.result-actions .btn{font-size:13px;padding:8px 11px}
 .lekta-fac-zoombar .btn{padding:6px 9px;min-height:34px}
 /* Mobitel: modal je pun ekran. Glava (X) i dno (Zatvori) su fiksni i UVIJEK vidljivi, a srednji
    dio (dokument + popis nalaza) sam skrola. Time se rjesava "Zatvori nije dohvatljiv": prije je
@@ -69,7 +69,7 @@ h1{font-family:var(--display-serif);font-weight:400;font-size:clamp(2.6rem,6vw,4
 @keyframes diff-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .cta .btn{background:var(--bg);color:var(--text)}
 
-.local-badge{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 11px;font:600 10.5px/1.3 var(--ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.local-badge{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 11px;font:600 13px/1.3 var(--ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
 .local-badge svg{width:12px;height:12px;color:var(--ok)}
 /* ===== KS W1: Korektorski stol, tokeni + baza + stol + nav + footer (appended sloj pobjeduje kaskadu) =====
    Tamna radna ploha pod lampom; sadrzaj zive na papirima. Novi tokeni --desk/--paper/--red/... +
@@ -105,7 +105,7 @@ html:root{
   --shadow:var(--paper-sh);--shadow-sm:var(--paper-sh-sm);
   --radius-xl:2px;--radius:2px;--radius-sm:2px;
   --mono:"Geist Mono","Geist Mono Fallback","Geist Mono Fallback Courier",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --ui:var(--mono);/* glas sucelja JE mono (Z7); imena --ui i --sans ostaju zbog zatecenih poziva */
+  --ui:"Geist","Geist Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;/* glas sucelja je Geist (zrcalo design-system.css) */
   --sans:var(--ui);
 }
 /* SVIJETLA PALETA OVDJE NE STOJI. Obje svijetle grane (izricito danje svjetlo i "kao sustav" pod
@@ -145,14 +145,14 @@ body{position:relative}
 @keyframes triageRepairFlash{0%{box-shadow:0 0 0 0 rgba(26,122,84,0)}22%{box-shadow:0 0 0 3px rgba(26,122,84,.42)}100%{box-shadow:0 0 0 0 rgba(26,122,84,0)}}
 .net-proof.hidden{display:none}
 .logo{display:inline-flex;align-items:center;gap:12px;color:var(--desk-ink);font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
-.ks-mark{position:relative;width:30px;height:30px;flex:none;background:var(--desk-ink);color:var(--desk);display:grid;place-items:center;font-family:var(--display-serif);font-weight:400;font-size:19px;line-height:1;--emph-weight:400;--emph-style:italic}
+.ks-mark{position:relative;width:30px;height:30px;flex:none;background:var(--desk-ink);color:var(--desk);display:grid;place-items:center;font-family:var(--ui);font-weight:400;font-size:19px;line-height:1;}
 .ks-tick{position:absolute;right:-4px;bottom:-4px;width:13px;height:13px;background:var(--red);color:#F7F3E8;display:grid;place-items:center}
 .ks-tick svg{width:9px;height:9px;display:block}
 .logo-word{font-family:var(--display-serif);font-style:italic;font-weight:400;font-size:27px;letter-spacing:-.01em;background:none;-webkit-text-fill-color:currentColor;color:var(--desk-ink);--emph-weight:400;--emph-style:italic}
-.lampa-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--desk-line);background:transparent;padding:8px 13px;border-radius:var(--radius-btn);color:var(--desk-muted);font:600 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.lampa-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--desk-line);background:transparent;padding:8px 13px;border-radius:var(--radius-btn);color:var(--desk-muted);font:600 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 .lampa-btn:hover{color:var(--desk-ink);border-color:var(--desk-muted)}
 .lampa-btn svg{width:13px;height:13px;flex:none}
-.local-badge{display:inline-flex;align-items:center;gap:8px;margin-top:4px;border:1px dashed var(--desk-line);border-radius:0;background:none;padding:8px 13px;font-family:var(--display-serif);font-style:italic;font-weight:400;font-size:13px;color:var(--pass);--emph-weight:400;--emph-style:italic}
+.local-badge{display:inline-flex;align-items:center;gap:8px;margin-top:4px;border:1px dashed var(--desk-line);border-radius:0;background:none;padding:8px 13px;font-family:var(--ui);font-weight:400;font-size:13px;color:var(--pass);}
 .local-badge svg{width:13px;height:13px}
 /* ===== KS W2: hero "zivi pregled" (stol s papirima) + marquee vrpca ===== */
 @keyframes ksPulse{0%,100%{opacity:.5}50%{opacity:1}}
@@ -162,9 +162,9 @@ body{position:relative}
 /* ===== KS W3: analizator kao papirnati obrazac LK-01 (wizard, progres, rezultati, modali) ===== */
 @keyframes ksScan{0%{top:6%}55%{top:88%}100%{top:6%}}
 @keyframes ksCircle{from{stroke-dashoffset:560}to{stroke-dashoffset:0}}
-.analyze-actions .btn-ghost{font-family:var(--display-serif);font-style:italic;font-size:15.5px;font-weight:400;color:var(--red-deep);border-bottom:1px dashed var(--red-deep);border-radius:0;padding:0 0 2px;text-transform:none;letter-spacing:0;--emph-weight:400;--emph-style:italic}
+.analyze-actions .btn-ghost{font-family:var(--ui);font-size:15.5px;font-weight:400;color:var(--red-deep);border-bottom:1px dashed var(--red-deep);border-radius:0;padding:0 0 2px;text-transform:none;letter-spacing:0;}
 .analyze-actions .btn-ghost:hover{color:var(--paper-ink);border-bottom-color:var(--paper-ink)}
-.result-actions .btn-ghost{font:600 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--paper-muted)}
+.result-actions .btn-ghost{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--paper-muted)}
 .result-actions .btn-ghost:hover{color:var(--paper-ink)}
 /* ===== KS W4: sadrzajne sekcije (kako radi, lektor podcrta, privatnost, tarife, alati, FAQ, CTA) ===== */
 @keyframes ksPrivTry{0%{left:10%;opacity:0}10%{opacity:1;transform:rotate(-2deg)}42%{left:calc(50% - 74px);transform:rotate(1deg)}50%{left:calc(50% - 74px);transform:rotate(1deg)}56%{left:calc(50% - 96px);transform:rotate(-4deg)}88%{left:10%;opacity:1;transform:rotate(-2deg)}100%{left:10%;opacity:0}}

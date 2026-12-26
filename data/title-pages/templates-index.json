@@ -610,12 +610,22 @@
     "status": "verified"
   },
   {
+    "id": "fizos-final",
+    "unitId": "fizos",
+    "level": "final",
+    "name": "Odjel za fiziku, Sveučilište u Osijeku: završni rad",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
     "id": "fizos-graduate",
     "unitId": "fizos",
     "level": "graduate",
     "name": "Odjel za fiziku, Sveučilište u Osijeku: diplomski rad",
     "provenance": {
-      "status": "derived"
+      "status": "official"
     },
     "status": "verified"
   },
@@ -1025,7 +1035,7 @@
     "level": "graduate",
     "name": "Katolički bogoslovni fakultet u Splitu: diplomski rad",
     "provenance": {
-      "status": "derived"
+      "status": "official"
     },
     "status": "verified"
   },
@@ -1134,6 +1144,16 @@
     "unitId": "mathos",
     "level": null,
     "name": "Fakultet primijenjene matematike i informatike (Osijek): naslovnica",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "medri-final",
+    "unitId": "medri",
+    "level": "final",
+    "name": "Medicinski fakultet u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },

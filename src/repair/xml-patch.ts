@@ -25,7 +25,7 @@ import { HEADING_STYLE_NAME_RE, headingStyleLevels, paragraphHeadingLevel } from
 import { isFrontMatterHeading } from '../audits/metrics.ts';
 import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver } from './fixed-box-guard.ts';
 import { elementTokens } from './ooxml-child-order.ts';
-import { coverParagraphIndices, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
+import { coverParagraphIndices, isPreliminary, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
@@ -1461,9 +1461,32 @@ export function ensureHeadingNumbering(
   return { xml: xml.slice(0, close) + abstract + num + xml.slice(close), applied: true, numId };
 }
 
+/**
+ * Stil naslova smije nositi automatski broj i prijelom stranice. Odlomak koji broj nije imao ne smije ga dobiti:
+ * "Izjava" ili "Sadrzaj" postali bi poglavlje 1, a Uvod 2. Izjava, zahvala i predgovor ostaju i na svojoj stranici.
+ */
+function keepOwnNumbering(paragraphXml: string, original: string, target: HeadingParagraphTarget, styleFlags: ReturnType<typeof styleFrontResolver>): string {
+  if (target.numbered === true || target.removeManualNumbering) return paragraphXml;
+  const own = maskAll(original, ['w:pPrChange']);
+  const before = styleFlags(own.match(/<w:pStyle\b[^>]*w:val="([^"]*)"/)?.[1] ?? null);
+  const after = styleFlags(target.styleId ?? `Heading${target.level}`);
+  const numId = own.match(/<w:numPr\b[^>]*>(?:(?!<\/w:numPr>)[\s\S])*?<w:numId\b[^>]*w:val="([^"]+)"/)?.[1];
+  const text = [...original.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>/g)].map((m) => decodeXmlText(m[1])).join('');
+  const add = (xml: string, tag: string, child: string): string => xml.replace(/<w:pPr>([\s\S]*?)<\/w:pPr>/, (pPr, inner: string) => {
+    if (inner.includes(`<${tag}`)) return pPr;
+    const at = schemaInsertIndex(inner, tag, CT_PPR_ORDER, ['w:rPr']);
+    return `<w:pPr>${inner.slice(0, at)}${child}${inner.slice(at)}</w:pPr>`;
+  });
+  let xml = paragraphXml;
+  if (after.numbered && !(numId !== undefined ? numId !== '0' : before.numbered)) xml = add(xml, 'w:numPr', '<w:numPr><w:ilvl w:val="0"/><w:numId w:val="0"/></w:numPr>');
+  if (after.pageBreakBefore && !before.pageBreakBefore && isPreliminary(text)) xml = add(xml, 'w:pageBreakBefore', '<w:pageBreakBefore w:val="0"/>');
+  return xml;
+}
+
 export function patchHeadingParagraphs(
   documentXml: string,
   targets: HeadingParagraphTarget[],
+  stylesXml = '',
 ): { xml: string; applied: boolean; changed: number; inTextBox: number } {
   if (!targets.length) return { xml: documentXml, applied: false, changed: 0, inTextBox: 0 };
   const ranges = paragraphRanges(documentXml);
@@ -1478,6 +1501,7 @@ export function patchHeadingParagraphs(
    */
   const textBoxes = balancedRanges(documentXml, 'w:txbxContent');
   const insideTextBox = (start: number) => textBoxes.some(([open, close]) => start > open && start < close);
+  const styleFlags = styleFrontResolver(stylesXml);
   let xml = documentXml;
   let changed = 0;
   let inTextBox = 0;
@@ -1493,8 +1517,9 @@ export function patchHeadingParagraphs(
     nested.forEach((box, index) => { block = block.replace(box, `<lekta-okvir-${index}/>`); });
     const result = patchHeadingParagraph(block, target);
     const numbered = addHeadingNumbering(result.xml, target);
-    if (!result.applied && !numbered.applied) continue;
-    const nextXml = numbered.xml.replace(/<lekta-okvir-(\d+)\/>/g, (_m, index: string) => nested[Number(index)]);
+    const kept = keepOwnNumbering(numbered.xml, block, target, styleFlags);
+    if (kept === block) continue;
+    const nextXml = kept.replace(/<lekta-okvir-(\d+)\/>/g, (_m, index: string) => nested[Number(index)]);
     const delta = nextXml.length - original.length;
     xml = xml.slice(0, range.start) + nextXml + xml.slice(range.end);
     if (delta !== 0) {

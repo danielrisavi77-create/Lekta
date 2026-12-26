@@ -180,6 +180,7 @@ unidu-ekonomija-zavrsni,unidu,partial,final,1,1,0,1,1,1,0,0,1,0,1,0
 unidu-ekonomija-diplomski,unidu,partial,graduate,1,1,0,1,1,1,0,0,1,0,1,0
 unidu-umjetnost-diplomski,unidu,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
 medri-medicina-diplomski,medri,partial,graduate,0,1,1,1,1,0,0,0,0,0,1,0
+medri-mld-zavrsni,medri,partial,final,1,1,1,1,1,0,1,1,1,0,1,0
 medri-sanitarno-diplomski,medri,partial,graduate,1,1,1,1,1,0,0,1,0,0,1,0
 fzsri-zavrsni,fzsri,partial,final,1,1,1,1,1,1,0,0,0,0,1,0
 fzsri-diplomski,fzsri,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
@@ -192,7 +193,8 @@ riteh-zavrsni,riteh,partial,final,1,1,1,1,0,1,0,0,1,0,1,0
 riteh-diplomski,riteh,partial,graduate,1,1,1,1,0,1,0,0,1,0,1,0
 kifst-zavrsni,kifst,partial,final,1,1,1,1,0,1,1,1,1,0,1,0
 kifst-diplomski,kifst,partial,graduate,1,1,1,1,0,1,1,1,1,0,1,0
-kbfst-diplomski,kbfst,partial,graduate,1,1,1,0,0,0,0,0,0,0,1,0
+kbfst-zavrsni,kbfst,partial,final,1,1,1,0,0,1,0,0,0,0,1,0
+kbfst-diplomski,kbfst,partial,graduate,1,1,1,0,0,1,0,0,0,0,1,0
 unin-tehnicki-zavrsni,unin,partial,final,1,1,1,1,0,1,0,0,0,0,1,0
 unin-tehnicki-diplomski,unin,partial,graduate,1,1,1,1,0,1,0,0,0,0,1,0
 unin-biomedicina-zavrsni,unin,partial,final,1,1,1,1,0,1,0,0,0,0,1,0
@@ -238,11 +240,13 @@ ffos-germanistika-diplomski,ffos,partial,graduate,1,1,1,1,1,0,0,0,1,0,1,0
 uaos-zavrsni,uaos,partial,final,1,1,1,1,1,0,0,0,0,0,1,0
 uaos-diplomski,uaos,partial,graduate,1,1,1,1,1,0,0,0,0,0,1,0
 fdmz-diplomski,fdmz,partial,graduate,1,1,1,1,1,1,0,0,0,0,1,0
+foozos-zavrsni,foozos,partial,final,1,1,1,0,1,1,0,1,0,0,1,0
 foozos-diplomski,foozos,partial,graduate,1,1,1,0,1,1,0,1,0,0,1,0
 kbfdj-diplomski,kbfdj,partial,graduate,1,1,1,1,1,0,0,0,1,0,1,0
 biolos-zavrsni,biolos,partial,final,1,1,1,1,1,1,0,1,0,0,1,0
 biolos-diplomski,biolos,partial,graduate,1,1,1,1,1,1,0,1,1,0,1,0
-fizos-diplomski,fizos,partial,graduate,1,1,1,1,1,0,0,1,0,0,1,0
+fizos-zavrsni,fizos,partial,final,1,1,1,1,1,0,1,1,1,0,1,0
+fizos-diplomski,fizos,partial,graduate,1,1,1,1,1,0,1,1,1,0,1,0
 unizd-kroatistika-zavrsni,unizd,partial,final,0,0,0,0,0,0,0,0,0,0,1,0
 unizd-kroatistika-diplomski,unizd,partial,graduate,0,0,0,0,0,0,0,0,0,0,1,0
 unizd-ekonomija-zavrsni,unizd,partial,final,0,0,0,0,0,0,0,0,0,0,1,0

@@ -14,8 +14,8 @@
   padding: 0;
   list-style: none;
   text-align: left;
-  font-family: var(--mono, ui-monospace, monospace);
-  font-size: .74rem;
+  font-family: var(--ui);
+  font-size: .8125rem;
   letter-spacing: .01em;
 }
 .pscan__phase {
@@ -72,7 +72,7 @@
 }
 
 @media (max-width: 520px) {
-  .pscan__phases { font-size: .7rem; }
+  .pscan__phases { font-size: .8125rem; }
 }
 
 /* Ime dokumenta i napomena o lokalnosti. Zive uz popis faza jer su dio istog ekrana; markup je
@@ -83,7 +83,7 @@
 }
 .progress-view .pv-local {
   display: inline-flex; align-items: center; gap: 7px; margin: 4px 0 0;
-  font: 500 12px/1.3 var(--ui, system-ui); color: var(--muted, #8A8171);
+  font: 500 13px/1.3 var(--ui, system-ui); color: var(--muted, #8A8171);
 }
 /* Lokot je 12px kao i tekst uz njega: veci bi od napomene napravio znacku, a ovo je fusnota. */
 .progress-view .pv-local svg { width: 12px; height: 12px; color: var(--ok, #2E8B5F) }

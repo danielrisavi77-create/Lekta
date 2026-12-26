@@ -275,7 +275,8 @@
         "ruleId": "sumfak-diplomski--abstract-length",
         "checkId": "abstract-length",
         "value": {
-          "hrMaxChars": 1000
+          "hrMaxChars": 1000,
+          "spaces": "included"
         },
         "category": "scope",
         "label": "Opseg sažetka",
@@ -287,12 +288,37 @@
         "status": "verified",
         "scored": true,
         "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Dopuna 2026-12-25 (izvor pročitao agent): izvor izričito broji i razmake, pa vrijednost to sada nosi.",
         "modality": "directive",
         "modalitySource": "human",
         "scope": "whole",
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "sumfak-diplomski--abstract-length-en",
+        "checkId": "abstract-length",
+        "value": {
+          "enMaxChars": 1000,
+          "spaces": "included"
+        },
+        "category": "scope",
+        "label": "Opseg sažetka na engleskom",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+        "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
+        "quote": "Opseg je sažetka do 1000 znakova s razmacima.",
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "owner-bulk-approval",
+        "note": "Odlomak počinje riječima \"U sažetku (hrvatski i engleski)\", pa se granica odnosi na oba sažetka. Bodovano po trajnom odobrenju vlasnika od 2026-12-24 da službena pravila fakulteta ulaze u bodovanje bez pitanja; izvor je pročitao agent, a vlasnik ovaj zapis nije osobno pregledao.",
+        "modality": "directive",
+        "modalitySource": "agent-read",
+        "scope": "whole",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-25",
         "confirmedVia": "ai-1pass-batch"
       },
       {
@@ -649,7 +675,8 @@
         "ruleId": "sumfak-zavrsni--abstract-length",
         "checkId": "abstract-length",
         "value": {
-          "hrMaxChars": 1000
+          "hrMaxChars": 1000,
+          "spaces": "included"
         },
         "category": "scope",
         "label": "Opseg sažetka",
@@ -661,12 +688,37 @@
         "status": "verified",
         "scored": true,
         "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Dopuna 2026-12-25 (izvor pročitao agent): izvor izričito broji i razmake, pa vrijednost to sada nosi.",
         "modality": "directive",
         "modalitySource": "human",
         "scope": "whole",
         "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
         "lastVerified": "2026-12-20",
+        "confirmedVia": "ai-1pass-batch"
+      },
+      {
+        "ruleId": "sumfak-zavrsni--abstract-length-en",
+        "checkId": "abstract-length",
+        "value": {
+          "enMaxChars": 1000,
+          "spaces": "included"
+        },
+        "category": "scope",
+        "label": "Opseg sažetka na engleskom",
+        "machineCheckable": true,
+        "authority": "program-page",
+        "sourceId": "sumfak-upute-zavrsni-diplomski-2024",
+        "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
+        "quote": "Opseg je sažetka do 1000 znakova s razmacima.",
+        "status": "verified",
+        "scored": true,
+        "verifiedBy": "owner-bulk-approval",
+        "note": "Odlomak počinje riječima \"U sažetku (hrvatski i engleski)\", pa se granica odnosi na oba sažetka. Bodovano po trajnom odobrenju vlasnika od 2026-12-24 da službena pravila fakulteta ulaze u bodovanje bez pitanja; izvor je pročitao agent, a vlasnik ovaj zapis nije osobno pregledao.",
+        "modality": "directive",
+        "modalitySource": "agent-read",
+        "scope": "whole",
+        "verifiedHash": "16c870fde070cb045db02d4a961605251ce89608ae994c58c23f1a90147c36de",
+        "lastVerified": "2026-12-25",
         "confirmedVia": "ai-1pass-batch"
       },
       {

@@ -141,6 +141,16 @@ export const PROFILE_ATOMIC_CASES: ErrorCase[] = [
     expect: { checkId: 'structure.abstract', title: 'Sažeci u samom radu', kind: 'status', outcome: 'not-pass' },
   },
 
+  // --- vnt-zavrsni: sazetak najvise 1200 znakova s razmacima ----------------------------------
+  {
+    id: 'atomic.structure.abstract.length',
+    title: 'Sažetak dulji od granice u znakovima',
+    category: 'structure', oracle: 'atomic-fail', profileId: 'vnt-zavrsni', detectableNow: true,
+    cleanBuild: () => pravoSocialSpec(),
+    build: () => mutPravo((ps) => { const i = ps.findIndex((p) => /^Sažetak rada u jednom odlomku/.test(p.text)); ps[i].text = Array(20).fill(ps[i].text).join(' '); }),
+    expect: { checkId: 'structure.abstract.length', title: 'Duljina sažetka u znakovima', kind: 'status', outcome: 'not-pass' },
+  },
+
   // --- fpzg-politologija-diplomski: minReferences=15 -----------------------------------------
   {
     id: 'atomic.reference.min-count',

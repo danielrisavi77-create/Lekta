@@ -35,18 +35,18 @@
 .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;align-items:start}
 .grid>*{min-width:0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:24px}
-.card h2{font-family:var(--display-serif);margin:0 0 4px;font-size:19px;font-weight:400;--emph-weight:400;--emph-style:italic}
+.card h2{font-family:var(--ui);margin:0 0 4px;font-size:20px;font-weight:400;}
 .field{margin-bottom:12px}
 .field textarea,.field select{width:100%;padding:13px 14px;border:1px solid var(--line-strong);border-radius:12px;background:var(--panel-2);color:var(--text);font:inherit;resize:vertical}
 .field textarea:focus,.field select:focus{outline:none;box-shadow:var(--focus);background:var(--panel);border-color:var(--brand)}
 textarea#lit-input{min-height:380px;line-height:1.6}
-#lit-order-note{font-size:12.5px;color:var(--muted);margin:-4px 0 10px}
+#lit-order-note{font-size:13px;color:var(--muted);margin:-4px 0 10px}
 .kt-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:6px}
 
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
 .metric{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--panel-2);text-align:center}
-.metric span{display:block;font-size:10px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
-.metric b{display:block;font-size:22px;font-weight:800;margin-top:3px;font-family:var(--mono)}
+.metric span{display:block;font-size:13px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.metric b{display:block;font-size:22px;font-weight:800;margin-top:3px;font-family:var(--ui)}
 .metric.warnstat b{color:var(--warn)}
 
 .lit-list{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-height:52vh;overflow:auto}
@@ -54,7 +54,7 @@ textarea#lit-input{min-height:380px;line-height:1.6}
 .lit-item.has-issue{border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
 .lit-text{display:inline}
 .lit-chips{display:block;margin-top:7px;text-indent:0}
-.lit-chip{display:inline-block;font-family:var(--sans);font-size:10px;font-weight:800;color:var(--text);background:var(--warn-soft);border-radius:999px;padding:3px 8px;margin:0 5px 4px 0}
+.lit-chip{display:inline-block;font-family:var(--sans);font-size:13px;font-weight:800;color:var(--text);background:var(--warn-soft);border-radius:999px;padding:3px 8px;margin:0 5px 4px 0}
 .lit-empty{color:var(--muted);font-style:italic;font-family:var(--sans);padding:22px;text-align:center}
 .lit-dupes-detail{margin:0 0 12px;font-size:13px}
 .lit-dupes-detail summary{cursor:pointer;font-weight:700;color:var(--muted);padding:2px 0}
@@ -68,16 +68,16 @@ textarea#lit-input{min-height:380px;line-height:1.6}
 .sec-h{font-family:var(--display-serif);font-size:clamp(21px,3vw,27px);font-weight:400;letter-spacing:-.015em;line-height:1.15;margin:0 0 6px;--emph-weight:400;--emph-style:italic}
 .sec-sub{color:var(--muted);font-size:14.5px;line-height:1.55;max-width:640px;margin:0}
 .fact-list>div{display:grid;grid-template-columns:minmax(104px,150px) 1fr;gap:18px;align-items:baseline;padding:13px 2px;border-bottom:1px solid var(--line)}
-.fact-list dt{margin:0;font-family:var(--mono);font-size:16px;font-weight:800;color:var(--brand)}
+.fact-list dt{margin:0;font-family:var(--ui);font-size:16px;font-weight:800;color:var(--brand)}
 .fact-list dd{margin:0;font-size:14px;color:var(--text);line-height:1.5}
-.faq summary{list-style:none;cursor:pointer;padding:15px 2px;font-family:var(--display-serif);font-size:16px;font-weight:400;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:16px;--emph-weight:400;--emph-style:italic}
+.faq summary{list-style:none;cursor:pointer;padding:15px 2px;font-family:var(--ui);font-size:16px;font-weight:400;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:16px;}
 .faq details[open] summary{color:var(--brand)}
 .faq details[open] summary::after{content:"\2212";color:var(--brand)}
 .faq details p{margin:0 2px 16px;color:var(--muted);font-size:14.5px;line-height:1.6;max-width:640px}
 .cta h2{font-family:var(--display-serif);font-size:clamp(21px,3vw,27px);letter-spacing:-.02em;margin:0 0 10px;font-weight:400;color:var(--text);--emph-weight:400;--emph-style:italic}
 .cta{border:1px solid var(--line-strong);border-radius:18px;background:var(--panel);padding:clamp(26px,5vw,40px);text-align:center;margin:8px 0 30px}
 .cta-upsell a{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.disclaimer{text-align:center;color:var(--muted);font-size:12px;margin:18px auto 0;max-width:760px}
+.disclaimer{text-align:center;color:var(--muted);font-size:13px;margin:18px auto 0;max-width:760px}
 
 @media(max-width:560px){.fact-list>div{grid-template-columns:1fr;gap:2px;padding:12px 2px}}
 @media(max-width:820px){.grid{grid-template-columns:1fr}.hero{padding:32px 0 2px}}
@@ -89,7 +89,7 @@ textarea#lit-input{min-height:380px;line-height:1.6}
 .sec-h,
 .cta h2{font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
 /* Brojaci: mono (Geist Mono) s tabelarnim brojkama da metrike ostanu poravnate */
-.metric b{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.metric b{font-family:var(--ui);font-variant-numeric:tabular-nums}
 /* Jedan suzdrzan proof akcent: crvena korektorska crta ispod imena alata u heroju */
 /* Sredjeni popis (.lit-item) je citateljska ploha i zadrzava vlastitu tipografiju, bez Fraunces */
 /* .ink je u dijeljenom tool-page.css bez media scopinga, pa ucitava se NAKON ovog inline
@@ -97,7 +97,7 @@ textarea#lit-input{min-height:380px;line-height:1.6}
    print-only izgled prezivi taj kasniji, nescopani KS redak. */
 @media print{.hero h1 .ink{font-style:italic!important;font-weight:480!important;color:var(--brand)!important}}
 
-.lampa-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--desk-line);background:transparent;padding:8px 13px;border-radius:2px;color:var(--desk-muted);font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.lampa-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--desk-line);background:transparent;padding:8px 13px;border-radius:2px;color:var(--desk-muted);font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 
 /* KS: papir scope ove stranice (paneli alata + CTA kutija su listovi papira na stolu) */
 .card,.cta{--text:var(--paper-ink);--muted:var(--paper-muted);--muted-2:var(--paper-muted);--line:var(--paper-line);--line-strong:var(--paper-line);--panel:#fff;--panel-2:var(--paper-2);--bg:var(--paper);--brand:var(--red-deep);--brand-2:var(--paper-ink);--brand-soft:var(--red-soft);--on-brand:#F7F3E8;--info-soft:rgba(74,108,240,.08);--pass:#1E7F4F;--ok:#1E7F4F;--ok-soft:rgba(30,127,79,.12);--warn:#8A570E;--warn-strong:#8A570E;--warn-soft:rgba(138,87,14,.14);background:var(--paper);color:var(--paper-ink);border:0;border-radius:0;box-shadow:var(--paper-sh-sm)}

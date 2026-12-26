@@ -41,8 +41,8 @@ const LJESTVICA: ReadonlyArray<readonly [string, string]> = [
   ['--fs-kicker', 'clamp(.84rem,1.7vw,.98rem)'],
   ['--fs-ui', '.9rem'],
   ['--fs-ui-sm', '.82rem'],
-  ['--fs-ui-xs', '.76rem'],
-  ['--fs-mono-label', '11px'],
+  ['--fs-ui-xs', '.8125rem'],
+  ['--fs-mono-label', '13px'],
 ];
 
 const bezKomentara = (css: string): string => css.replace(/\/\*[\s\S]*?\*\//g, ' ');
@@ -200,8 +200,8 @@ describe('Z5 tipografska ljestvica', () => {
     // Gola velicina, sa i bez razmaka iza dvotocke.
     expect(zaostaliLiterali('.a{font-size:.9rem}')).toEqual(['font-size: .9rem -> var(--fs-ui)']);
     expect(zaostaliLiterali('.a{font-size: .82rem}')).toEqual(['font-size: .82rem -> var(--fs-ui-sm)']);
-    expect(zaostaliLiterali('.a{font-size: .76rem}')).toEqual(['font-size: .76rem -> var(--fs-ui-xs)']);
-    expect(zaostaliLiterali('.a{font:700 11px/1 var(--mono)}')).toHaveLength(1);
+    expect(zaostaliLiterali('.a{font-size: .8125rem}')).toEqual(['font-size: .8125rem -> var(--fs-ui-xs)']);
+    expect(zaostaliLiterali('.a{font:700 13px/1 var(--mono)}')).toHaveLength(1);
     // Clamp, i kad je napisan s razmacima iza zareza (route-shell ga je tako imao).
     expect(zaostaliLiterali('.a{font-size:clamp(1.95rem,5.6vw,3.25rem)}')).toHaveLength(1);
     expect(zaostaliLiterali('.a{font: 650 clamp(1.8rem, 4vw, 2.7rem)/1 var(--display-serif)}')).toHaveLength(1);
@@ -338,7 +338,7 @@ describe('Z7: tokeni glasa i tezina na serifu', () => {
   const OCEKIVANO: ReadonlyArray<readonly [string, string]> = [
     ['--display-serif', '"Instrument Serif","Instrument Serif Fallback","Instrument Serif Fallback Times",Georgia,"Times New Roman",serif'],
     ['--mono', '"Geist Mono","Geist Mono Fallback","Geist Mono Fallback Courier",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace'],
-    ['--ui', 'var(--mono)'],
+    ['--ui', '"Geist","Geist Fallback",system-ui,-apple-system,"Segoe UI",sans-serif'],
     ['--sans', 'var(--ui)'],
     ['--ink-serif', 'var(--font-doc)'],
     ['--font-hand', 'var(--display-serif)'],
@@ -712,7 +712,7 @@ describe('Z7(a) popravak: proza i glas tudjeg rada', () => {
     expect(korijenske.filter((x) => !(STRANICE_PROZE as readonly string[]).includes(x))).toEqual([]);
   });
 
-  it('svaki visereceni odlomak na svakoj stranici govori serifom', () => {
+  it('svaki visereceni odlomak na svakoj stranici govori Geistom', () => {
     let ukupno = 0;
     for (const rel of STRANICE_PROZE) {
       const { html, listovi } = stranica(rel);
@@ -723,39 +723,32 @@ describe('Z7(a) popravak: proza i glas tudjeg rada', () => {
       if (['citat.html', 'izjava.html', 'kartice.html', 'literatura.html', 'naslovnica.html'].includes(rel)) {
         expect(uFaqu, `${rel}: nula odlomaka u FAQ-u znaci da citac ne vidi odgovore`).toBeGreaterThan(2);
       }
-      expect(problemi, `${rel}: mono nikad za recenicu duzu od jednog retka (design/README.md)`).toEqual([]);
+      expect(problemi, `${rel}: recenice govore Geistom (odluka 2026-12-24)`).toEqual([]);
     }
     // SENTINEL populacije: prazan skup odlomaka ne bi bio cist nalaz nego slijep citac.
     expect(ukupno).toBeGreaterThan(80);
   });
 
-  it('IZRAVAN SIGNAL: golo pravilo u design-system.css stvarno odlucuje o odgovoru u listi cinjenica', () => {
-    // Nizvodno poboljsanje nije dokaz uzroka (CLAUDE.md): tvrdi se da je pobjednik kaskade za
-    // `dd` na kartice.html BAS novo pravilo, a ne neko slucajno pravilo koje je vec postojalo.
+  it('IZRAVAN SIGNAL: o odgovoru u listi cinjenica odlucuje body ljuske, a ne serifno pravilo', () => {
     const { html, listovi } = stranica('kartice.html');
     const doc = dokumentStranice(html);
     const dd = visereceniOdlomci(doc).find((el) => el.tagName === 'DD');
     expect(dd, 'kartice.html nema visereceni dd').toBeTruthy();
     const { obitelj, odakle } = obiteljElementa(dd as NonNullable<typeof dd>, pravilaIz(listovi));
-    expect(odakle).toBe('src/shared/design-system.css: dd:where(:not([class]))');
-    expect(jeSerif(obitelj)).toBe(true);
+    expect(odakle).toContain('tool-page.css: body');
+    expect(obitelj).toContain('var(--ui)');
   });
 
-  it('MUTACIJA: odlomak bez pravila nasljedjuje mono i pada; pravilo s klasom nadjacava golo', () => {
+  it('MUTACIJA: serif ili mono na odlomku pada, bez pravila odlomak nasljedjuje Geist s body', () => {
     const TIJELO = 'body{font:15px var(--ui)}';
-    const PRAVILO = 'p:where(:not([class])),dd:where(:not([class])){font-family:var(--display-serif)}';
     const html = '<body><div class="faq"><details><summary>P</summary><p>Prva recenica. Druga recenica.</p></details></div>'
       + '<p class="meta">Oznaka. Druga oznaka.</p></body>';
     const mjeri = (css: string): string[] => problemiProzeStranice(html, [{ ime: 'x.css', css }]).problemi;
-    // BASELINE: golo pravilo daje serif odgovoru, a klasa `.meta` sama dodjeljuje serif.
-    expect(mjeri(TIJELO + PRAVILO + '.meta{font-family:var(--display-serif)}'), 'baseline').toEqual([]);
-    // MUTACIJA 1: bez golog pravila odgovor u FAQ-u nasljedjuje mono s body (tocan nalaz pregleda).
-    expect(mjeri(TIJELO + '.meta{font-family:var(--display-serif)}')).toHaveLength(1);
-    // MUTACIJA 2: pravilo s pretkom vraca mono i nadjacava golo pravilo (specificnost, ne redoslijed).
-    expect(mjeri(PRAVILO + TIJELO + '.meta{font-family:var(--display-serif)}.faq details p{font-family:var(--mono)}'))
-      .toHaveLength(1);
-    // KONTROLA: golo pravilo NE dira element s klasom, pa `.meta` bez vlastitog pravila ostaje mono.
-    expect(mjeri(TIJELO + PRAVILO)).toEqual([expect.stringContaining('p.meta')]);
+    expect(mjeri(TIJELO), 'baseline').toEqual([]);
+    // MUTACIJA 1: vraceno golo serifno pravilo obara samo odlomak bez klase.
+    expect(mjeri(TIJELO + 'p:where(:not([class])){font-family:var(--display-serif)}')).toHaveLength(1);
+    // MUTACIJA 2: mono pravilo s pretkom obara odgovor u FAQ-u.
+    expect(mjeri(TIJELO + '.faq details p{font-family:var(--mono)}')).toHaveLength(1);
     // KONTROLA: jednorecenicni odlomak nije proza u smislu naloga i ne mjeri se.
     expect(problemiProzeStranice('<body><p>Kopirano.</p></body>', [{ ime: 'x.css', css: TIJELO }]).odlomaka).toBe(0);
   });

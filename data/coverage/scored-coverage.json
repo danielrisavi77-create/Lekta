@@ -1542,13 +1542,23 @@
     },
     {
       "profileId": "fizos-diplomski",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 7,
-      "machineCheckable": 7,
-      "advisory": 0,
-      "ratio": 1,
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 13,
+      "machineCheckable": 21,
+      "advisory": 9,
+      "ratio": 0.5714285714285714,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 13,
+      "machineCheckable": 14,
+      "advisory": 2,
+      "ratio": 0.8571428571428571,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "fizri-diplomski",
@@ -1689,6 +1699,16 @@
       "ratio": 0.9166666666666666,
       "state": "scored",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "scoredMachineCheckable": 5,
+      "scoredTotal": 6,
+      "machineCheckable": 11,
+      "advisory": 6,
+      "ratio": 0.45454545454545453,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "foozpu-diplomski",
@@ -2322,13 +2342,13 @@
     },
     {
       "profileId": "kbfst-diplomski",
-      "scoredMachineCheckable": 5,
-      "scoredTotal": 5,
-      "machineCheckable": 5,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 8,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-07-02"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "kbfst-doktorski",
@@ -2339,6 +2359,16 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
+      "machineCheckable": 10,
+      "advisory": 3,
+      "ratio": 0.8,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "kemos-diplomski",
@@ -2649,6 +2679,16 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "scoredMachineCheckable": 12,
+      "scoredTotal": 14,
+      "machineCheckable": 13,
+      "advisory": 1,
+      "ratio": 0.9230769230769231,
+      "state": "scored",
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
@@ -3432,13 +3472,13 @@
     },
     {
       "profileId": "rgnf-diplomski",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 11,
-      "machineCheckable": 10,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 12,
+      "machineCheckable": 11,
       "advisory": 1,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "rgnf-doktorski",
@@ -3622,13 +3662,13 @@
     },
     {
       "profileId": "sumfak-diplomski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 14,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 15,
       "advisory": 3,
-      "ratio": 0.9285714285714286,
+      "ratio": 0.9333333333333333,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "sumfak-doktorski",
@@ -3642,13 +3682,13 @@
     },
     {
       "profileId": "sumfak-zavrsni",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 14,
+      "scoredTotal": 14,
+      "machineCheckable": 14,
       "advisory": 2,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "tfpu-diplomski",
@@ -5101,12 +5141,12 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4070,
-  "scoredTotal": 4175,
-  "scoredNonMachineCheckable": 105,
+  "scoredMachineCheckable": 4118,
+  "scoredTotal": 4228,
+  "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
-    "citation-style": 69,
+    "citation-style": 71,
     "reference-count": 1,
-    "required-sections": 35
+    "required-sections": 38
   }
 }

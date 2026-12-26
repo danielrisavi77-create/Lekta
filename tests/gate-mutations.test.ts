@@ -5750,10 +5750,10 @@ const MUTATIONS: Mutation[] = [
     id: 'z7a/glas-sucelja-vracen-na-sans',
     imitates:
       'Glas sucelja vracen na Inter Tight (stanje prije Z7): gumbi, navigacija i oznake bi opet ' +
-      'bili sans, iako README trazi da ih nosi Geist Mono.',
+      'bili tudji sans, a odluka 2026-12-24 trazi Geist.',
     caught: () => {
       const css = z7aList('src/shared/design-system.css');
-      const mut = css.replace(/--ui:\s*var\(--mono\);/, '--ui: "Inter Tight Variable", system-ui, sans-serif;');
+      const mut = css.replace(/--ui:\s*"Geist",/, '--ui: "Inter Tight Variable",');
       return mut !== css && problemiTokena(mut).some((p) => p.startsWith('--ui'));
     },
     cleanBefore: () => problemiTokena(z7aList('src/shared/design-system.css')).length === 0,
@@ -5999,10 +5999,10 @@ const MUTATIONS: Mutation[] = [
   {
     id: 'z7a/tezina-iznad-400-na-serifu',
     imitates:
-      'Opisna kartica dobije `font-weight:600` na odlomku koji govori serifom (`.check-card p`): ' +
+      'Naslov sekcije dobije `font-weight:600` na serifu (`.section-head h2`): ' +
       'Instrument Serif rez 600 nema, a uz font-synthesis: none zahtjev se tiho ignorira.',
-    caught: () => tezineIznad400(z7aListoviSrc({ 'src/shared/page-app.css': (t) => `${t}\n.check-card p{font-weight:600}\n` }))
-      .some((p) => p.includes('.check-card p -> 600')),
+    caught: () => tezineIznad400(z7aListoviSrc({ 'src/shared/page-app.css': (t) => `${t}\n.section-head h2{font-weight:600}\n` }))
+      .some((p) => p.includes('.section-head h2 -> 600')),
     cleanBefore: () => tezineIznad400(z7aListoviSrc()).length === 0,
   },
   {
@@ -6017,9 +6017,9 @@ const MUTATIONS: Mutation[] = [
   {
     id: 'z7a/mono-u-serifu-bez-para',
     imitates:
-      'Mono cip unutar serifnog odlomka (`.ks-tvrdnja p .cip`) ne vraca par naglaska, pa njegov ' +
+      'Mono cip unutar serifnog naslova (`.ks-doc-h .cip`) ne vraca par naglaska, pa njegov ' +
       '`<strong>` nasljedjuje kurziv u Geist Monu, koji se ucitava samo uspravno.',
-    caught: () => monoUSerifnomNaglasku(z7aListoviSrc({ 'src/shared/page-app.css': (t) => `${t}\n.ks-tvrdnja p .z7-cip{font-family:var(--mono)}\n` }))
+    caught: () => monoUSerifnomNaglasku(z7aListoviSrc({ 'src/shared/page-app.css': (t) => `${t}\n.ks-doc-h .z7-cip{font-family:var(--mono)}\n` }))
       .some((p) => p.includes('.z7-cip')),
     cleanBefore: () => monoUSerifnomNaglasku(z7aListoviSrc()).length === 0,
   },
@@ -6047,10 +6047,10 @@ const MUTATIONS: Mutation[] = [
   {
     id: 'z7a/proza-bez-pravila',
     imitates:
-      'Nalaz pregleda Z7(a): bez pravila za gole `p`/`dd` u design-system.css odgovor u listi cinjenica ' +
-      'alata (i ogledni odlomci na citat.html) nasljedjuju mono s body-ja.',
+      'Golo serifno pravilo za `p`/`dd` vraceno u design-system.css: opisi i odgovori opet stoje u ' +
+      'Instrument Serifu od 15 px, protiv odluke 2026-12-24.',
     caught: () => {
-      const izvor = z7aOverlay({ 'src/shared/design-system.css': (t) => t.replace(/p:where\(:not\(\[class\]\)\),\s*dd:where\(:not\(\[class\]\)\),\s*blockquote:where\(:not\(\[class\]\)\)/, '.z7-ugaseno') });
+      const izvor = z7aOverlay({ 'src/shared/design-system.css': (t) => `${t}\np:where(:not([class])),dd:where(:not([class])){font-family:var(--display-serif)}\n` });
       return z7aProblemiProze('kartice.html', izvor).some((p) => p.startsWith('dd '));
     },
     cleanBefore: () => z7aProblemiProze('kartice.html').length === 0,
@@ -6059,7 +6059,7 @@ const MUTATIONS: Mutation[] = [
     id: 'z7a/opis-cinjenice-u-monu',
     imitates:
       'Inline stil alata vrati mono na opis u listi cinjenica (`.fact-list dd`), pravilom s klasom koje ' +
-      'nadjacava golo serifno pravilo po specificnosti, pa visereceni opis opet govori monom.',
+      'nadjacava glas ljuske po specificnosti, pa visereceni opis opet govori monom.',
     caught: () => {
       const izvor = z7aOverlay({ 'kartice.html': (t) => t.replace('</style>', '.fact-list dd{font-family:var(--mono)}</style>') });
       return z7aProblemiProze('kartice.html', izvor).some((p) => p.startsWith('dd ') && p.includes('.fact-list dd'));
@@ -6089,7 +6089,7 @@ const MUTATIONS: Mutation[] = [
     imitates:
       'Vite promijeni obrazac imena asseta (hash ispred imena): obrasci generatora ne pogadjaju nista, ' +
       'a stari generator je tada tiho pisao pravne stranice bez ijednog glasa proizvoda.',
-    caught: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => `Ab12Cd34-${n}`)).problemi.length === 6,
+    caught: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => `Ab12Cd34-${n}`)).problemi.length === 9,
     cleanBefore: () => webfontFaces(z7aDatoteke().names.filter((n) => n.endsWith('.woff2')).map((n) => n.replace(/\.woff2$/, '-Ab12Cd34.woff2'))).problemi.length === 0,
   },
   {

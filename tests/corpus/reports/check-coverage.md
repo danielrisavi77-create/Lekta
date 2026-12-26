@@ -4,12 +4,12 @@
 
 ## Sazetak
 
-- Provjere ukupno: **74** (bodovane 48)
-- Bodovane s fail-slucajem (atomic ili boundary): **46/48 (96%)**
-- Bodovane s atomskim fail-slucajem: **45/48 (94%)**
+- Provjere ukupno: **75** (bodovane 49)
+- Bodovane s fail-slucajem (atomic ili boundary): **47/49 (96%)**
+- Bodovane s atomskim fail-slucajem: **46/49 (94%)**
 - Provjere s valid-controlom: **20**
 - Provjere s boundary testom: **4**
-- Korpusni slucajevi: atomic **50**, valid **21**, boundary **14**
+- Korpusni slucajevi: atomic **51**, valid **21**, boundary **14**
 - Intake kodovi (svi runtime-dokazani u fazi 1): **6**
 
 ## Pokrivenost po provjeri
@@ -61,6 +61,7 @@
 | toc.field | Detalji automatskog sadržaja | structure | din | · | · | · |
 | structure.sections.profile | Dijelovi verificiranog profila | structure | da | ✓ | · | · |
 | structure.heading.depth | Dubina decimalnog numeriranja | structure | da | ✓ | ✓ | · |
+| structure.abstract.length | Duljina sažetka u znakovima | structure | da | ✓ | · | · |
 | title.elements | Elementi naslovne stranice | structure | da | ✓ | · | · |
 | method.ethics | Etički aspekti empirijskog istraživanja | structure | din | · | · | · |
 | toc.format | Font i veličina sadržaja | structure | din | ✓ | · | · |

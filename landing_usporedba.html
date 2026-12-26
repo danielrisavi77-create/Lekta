@@ -43,8 +43,8 @@ a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radiu
 .hero{padding:48px 0 20px}
 .paper{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:40px 44px 40px 60px;overflow:hidden}
 .paper:before{content:"";position:absolute;left:34px;top:26px;bottom:26px;width:1.5px;background:color-mix(in srgb,var(--brand) 55%,transparent);opacity:.5}
-.folio{position:absolute;top:20px;right:26px;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
-.eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.folio{position:absolute;top:20px;right:26px;font-family:var(--ui);font-size:13px;color:var(--muted);letter-spacing:.02em}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
 .hero h1{font-family:var(--display-serif);font-size:clamp(30px,4.6vw,50px);line-height:1.08;letter-spacing:-.015em;margin:14px 0 14px;max-width:760px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .hero h1 .ink{font-style:italic;font-weight:480;color:var(--brand)}
 .hero p.lead{font-size:18px;color:var(--muted);max-width:620px;margin:0 0 22px}
@@ -56,7 +56,7 @@ a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radiu
 
 .section{padding:34px 0}
 .section-head{max-width:720px;margin:0 auto 22px;text-align:center}
-.section-head .kicker{font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--brand)}
+.section-head .kicker{font-size:13px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--brand)}
 .section-head h2{font-family:var(--display-serif);font-size:clamp(24px,3.4vw,36px);letter-spacing:-.02em;margin:9px 0 8px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .section-head p{color:var(--muted);margin:0}
 
@@ -65,8 +65,8 @@ a{color:inherit}:focus-visible{outline:none;box-shadow:var(--focus);border-radiu
 .tbl-wrap{overflow:auto}
 table.cmp{width:100%;border-collapse:collapse;min-width:760px}
 table.cmp th,table.cmp td{padding:15px 16px;border-top:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
-table.cmp thead th{position:sticky;top:0;background:var(--panel-2);border-top:0;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:800}
-table.cmp thead th.lekta{color:var(--brand);font-family:var(--display-serif);font-size:15px;text-transform:none;letter-spacing:0;--emph-weight:400;--emph-style:italic}
+table.cmp thead th{position:sticky;top:0;background:var(--panel-2);border-top:0;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:800}
+table.cmp thead th.lekta{color:var(--brand);font-family:var(--ui);font-size:15px;text-transform:none;letter-spacing:0;}
 table.cmp td.dim,.cmp th.dim{font-weight:750;color:var(--text);width:250px}
 table.cmp td.lekta{background:color-mix(in srgb,var(--brand-soft) 55%,var(--panel));font-weight:650}
 table.cmp tbody tr:hover td{background:color-mix(in srgb,var(--panel-2) 40%,var(--panel))}
@@ -76,13 +76,13 @@ table.cmp tbody tr:hover td.lekta{background:color-mix(in srgb,var(--brand-soft)
 /* stupovi kao paragrafi rada */
 .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .pillar{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:12px;padding:22px;box-shadow:var(--shadow-sm)}
-.pillar .sec{font-family:var(--mono);color:var(--brand);font-weight:700;font-size:15px}
-.pillar h3{font-family:var(--display-serif);margin:8px 0 8px;font-size:18px;font-weight:400;--emph-weight:400;--emph-style:italic}
+.pillar .sec{font-family:var(--ui);color:var(--brand);font-weight:700;font-size:15px}
+.pillar h3{font-family:var(--ui);margin:8px 0 8px;font-size:18px;font-weight:400;}
 .pillar p{margin:0 0 8px;color:var(--muted);font-size:13.5px}
 .pillar p:last-child{margin-bottom:0}
 .pillar p b{color:var(--text)}
-.pillar .schema{font-family:var(--mono);font-size:11.5px;color:var(--muted);background:var(--panel-2);border-radius:8px;padding:8px 10px;margin:8px 0}
-.pillar .caption{display:block;font-size:11px;color:var(--muted);font-style:italic;margin-top:6px}
+.pillar .schema{font-family:var(--ui);font-size:13px;color:var(--muted);background:var(--panel-2);border-radius:8px;padding:8px 10px;margin:8px 0}
+.pillar .caption{display:block;font-size:13px;color:var(--muted);font-style:italic;margin-top:6px}
 
 /* citati kao marginalije */
 .quotes{display:grid;gap:12px;max-width:800px;margin:0 auto}
@@ -94,20 +94,20 @@ table.cmp tbody tr:hover td.lekta{background:color-mix(in srgb,var(--brand-soft)
 .fee-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 4px;border-bottom:1px solid var(--line)}
 .fee-row:last-child{border-bottom:0}
 .fee-row .label{font-weight:700}.fee-row .dots{flex:1;border-bottom:1px dotted var(--line-strong);transform:translateY(-2px)}
-.fee-row .amount{font-family:var(--mono);font-size:19px;font-weight:800}
-.bench{margin:16px auto 0;max-width:640px;text-align:center;color:var(--muted);font-size:13px;background:var(--warn-soft);border-radius:12px;padding:11px 14px;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
+.fee-row .amount{font-family:var(--ui);font-size:19px;font-weight:800}
+.bench{margin:16px auto 0;max-width:640px;text-align:center;color:var(--muted);font-size:13px;background:var(--warn-soft);border-radius:12px;padding:11px 14px;font-family:var(--ui);}
 
 /* detaljna usporedba: link-out kartice prema competitor podstranicama */
 .linkout{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .linkout a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--text);font-weight:700;font-size:13.5px;transition:.18s transform,.18s box-shadow}
 .linkout a:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
-.linkout a span{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:4px}
+.linkout a span{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-top:4px}
 @media(max-width:720px){.linkout{grid-template-columns:1fr 1fr}}
 
 .cta{background:linear-gradient(140deg,#191d31,#2a2d63);color:#fff;border-radius:22px;padding:40px;text-align:center;margin:8px 0 34px}
 .cta h2{font-family:var(--display-serif);font-size:29px;letter-spacing:-.02em;margin:0 0 8px;font-weight:400;--emph-weight:400;--emph-style:italic}
 .cta p{color:#cdd0e0;margin:0 0 18px}.cta .btn{background:#fff;color:#191d31}
-.disclaimer{text-align:center;color:var(--muted);font-size:12px;margin:20px auto 0;max-width:760px;font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
+.disclaimer{text-align:center;color:var(--muted);font-size:13px;margin:20px auto 0;max-width:760px;font-family:var(--ui);}
 
 @media(max-width:860px){.pillars{grid-template-columns:1fr}.paper{padding:32px 24px 30px 40px}.paper:before{left:22px}}
 @media(max-width:720px){
@@ -135,7 +135,7 @@ table.cmp tbody tr:hover td.lekta{background:color-mix(in srgb,var(--brand-soft)
 /* usporedbeni naslov (Lekta stupac) kao folio naslov */
 table.cmp thead th.lekta{font-family:var(--display-serif);--emph-weight:400;--emph-style:italic}
 /* brojcani izlazi: tabular serif za poravnate iznose */
-.fee-row .amount{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.fee-row .amount{font-family:var(--ui);font-variant-numeric:tabular-nums}
 /* paper-edge inset na folijama (zadrzi postojecu sjenu, dodaj rubni highlight) */
 .paper{box-shadow:var(--shadow)}
 .card,.fees.card{box-shadow:var(--shadow)}
@@ -146,20 +146,20 @@ table.cmp thead th.lekta{font-family:var(--display-serif);--emph-weight:400;--em
 @media print{.section-head .kicker::before{display:none}}
 
 /* Val 4: Tinta i papir eyebrow (mono podatkovni glas) */
-.eyebrow{font-family:var(--mono);font-weight:600;letter-spacing:.1em}
+.eyebrow{font-family:var(--ui);font-weight:600;letter-spacing:.1em}
 
 /* ===== KS: Korektorski stol sloj ===== */
 /* ===== KS: Korektorski stol chrome (dijeljeni predlozak) ===== */
 ::selection{background:var(--red);color:#fff}
 h1,h2,h3,h4{font-family:var(--display-serif);font-optical-sizing:auto;font-weight:400;--emph-weight:400;--emph-style:italic}
-.ks-mark{position:relative;width:30px;height:30px;flex:none;background:var(--desk-ink);color:var(--desk);display:grid;place-items:center;font-family:var(--display-serif);font-weight:400;font-size:19px;line-height:1;--emph-weight:400;--emph-style:italic}
+.ks-mark{position:relative;width:30px;height:30px;flex:none;background:var(--desk-ink);color:var(--desk);display:grid;place-items:center;font-family:var(--ui);font-weight:400;font-size:19px;line-height:1;}
 .ks-tick{position:absolute;right:-4px;bottom:-4px;width:13px;height:13px;background:var(--red);color:#F7F3E8;display:grid;place-items:center}
 .ks-tick svg{width:9px;height:9px;display:block}
 .logo-word{font-family:var(--display-serif);font-style:italic;font-weight:400;font-size:26px;letter-spacing:-.01em;color:var(--desk-ink);--emph-weight:400;--emph-style:italic}
 footer .logo-word{font-size:21px}
 footer .ks-mark{width:24px;height:24px;font-size:15px}
 footer .ks-tick{width:11px;height:11px}
-.lampa-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--desk-line);background:transparent;padding:8px 13px;border-radius:2px;color:var(--desk-muted);font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.lampa-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--desk-line);background:transparent;padding:8px 13px;border-radius:2px;color:var(--desk-muted);font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 
 /* KS: papir scope ove stranice (hero list, tablica-karta, stupovi, cjenik, CTA) */
 .paper,.card,.pillar,.cta,.linkout a{--text:var(--paper-ink);--muted:var(--paper-muted);--muted-2:var(--paper-muted);--line:var(--paper-line);--line-strong:var(--paper-line);--panel:#fff;--panel-2:var(--paper-2);--bg:var(--paper);--brand:var(--red-deep);--brand-2:var(--paper-ink);--brand-soft:var(--red-soft);--on-brand:#F7F3E8;--info-soft:rgba(74,108,240,.08);--pass:#1E7F4F;--ok:#1E7F4F;--ok-soft:rgba(30,127,79,.12);--warn:#8A570E;--warn-strong:#8A570E;--danger:var(--red-deep);background:var(--paper);color:var(--paper-ink);border:0;border-radius:0;box-shadow:var(--paper-sh-sm)}
@@ -167,7 +167,7 @@ footer .ks-tick{width:11px;height:11px}
 /* KS: unutar papir scopea */
 .paper h2,.paper h3,.card h2,.card h3,.pillar h3,.cta h2,.cta h3{font-family:var(--display-serif);font-weight:400;--emph-weight:400;--emph-style:italic}
 .paper input,.paper select,.paper textarea,.card input,.card select,.card textarea,.cta input,.cta select,.cta textarea{background:#fff;border:1px solid var(--paper-line);border-radius:0;color:var(--paper-ink)}
-.paper label,.card label,.cta label{font:500 10px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-muted)}
+.paper label,.card label,.cta label{font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-muted)}
 .paper .btn-primary,.card .btn-primary,.cta .btn{background:var(--paper-ink);color:var(--paper);box-shadow:3px 3px 0 var(--red-deep)}
 .paper .btn-primary:hover,.card .btn-primary:hover,.cta .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--red-deep);background:var(--paper-ink);color:var(--paper)}
 

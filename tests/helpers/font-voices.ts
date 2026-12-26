@@ -12,8 +12,8 @@ import { staticRuntimeImports, type IzvorDatoteka } from './module-graph';
  * mutiranim ulazom i baseline je tocno ono sto gard mjeri.
  */
 
-/** Dva glasa proizvoda. Sve ostale obitelji su gosti (sistemske) ili metricki zamjenski glasovi. */
-export const GLASOVI = ['Geist Mono', 'Instrument Serif'] as const;
+/** Tri glasa proizvoda (serif za naslove, Geist za sucelje, Geist Mono za strojno). Sve ostale obitelji su gosti (sistemske) ili metricki zamjenski glasovi. */
+export const GLASOVI = ['Geist', 'Geist Mono', 'Instrument Serif'] as const;
 
 /**
  * Svi ulazi proizvoda koji crtaju sucelje: rute, alati, admin i demo. Staze su relativne prema
@@ -235,7 +235,7 @@ export function problemiFontova(css: string, datoteke: ReadonlyMap<string, Uint8
     const obitelj = imeObitelji(b['font-family']);
     const src = b.src ?? '';
     if (/url\(/.test(src)) continue;
-    const glas = GLASOVI.find((g) => obitelj.startsWith(`${g} Fallback`));
+    const glas = GLASOVI.find((g) => obitelj === `${g} Fallback` || obitelj.startsWith(`${g} Fallback `));
     const oznaka = `@font-face "${obitelj}" ${src}`;
     if (!glas) { problemi.push(`${oznaka}: lokalna obitelj koja nije zamjenski glas proizvoda`); continue; }
     if (!/^local\(/.test(src)) problemi.push(`${oznaka}: zamjenski glas smije imati samo local() izvor`);
@@ -283,12 +283,12 @@ export function problemiPreloada(obrasci: readonly RegExp[], datoteke: readonly 
     pogoci.forEach((d) => pogodjene.add(d));
   }
   const dopusteno = (d: string): boolean =>
-    /^instrument-serif-latin-400-normal\.woff2$/.test(d) || /^geist-mono-latin-wght-normal\.woff2$/.test(d);
-  for (const d of pogodjene) if (!dopusteno(d)) problemi.push(`${d} se preloada, a Z31 dopusta samo serif 400 i mono 400 (latin)`);
+    /^instrument-serif-latin-400-normal\.woff2$/.test(d) || /^geist-latin-wght-normal\.woff2$/.test(d);
+  for (const d of pogodjene) if (!dopusteno(d)) problemi.push(`${d} se preloada, a Z31 dopusta samo serif 400 i Geist (latin)`);
   const serif = [...pogodjene].some((d) => d.startsWith('instrument-serif-'));
-  const mono = [...pogodjene].some((d) => d.startsWith('geist-mono-'));
+  const sans = [...pogodjene].some((d) => d.startsWith('geist-latin-'));
   if (!serif) problemi.push('uspravni Instrument Serif 400 se ne preloada');
-  if (!mono) problemi.push('Geist Mono se ne preloada');
+  if (!sans) problemi.push('Geist se ne preloada');
   return problemi;
 }
 
@@ -303,7 +303,7 @@ export function prvaObiteljTokena(css: string, token: string): string | null {
 
 /**
  * Z7(a) obrnuto od opcije (b): `--display-serif` mora poceti Instrument Serifom, `--mono` Geist
- * Monom, a `--ui` mora biti mono (izravno ili kroz alias). Obrnut gard iz 45e88fd1: ondje je
+ * Monom, a `--ui` Geistom (dopuna 2026-12-24). Obrnut gard iz 45e88fd1: ondje je
  * pojava tih dviju obitelji bila kvar, ovdje je kvar njihova odsutnost.
  */
 export function problemiTokena(css: string): string[] {
@@ -313,7 +313,7 @@ export function problemiTokena(css: string): string[] {
   const ui = prvaObiteljTokena(css, '--ui');
   if (serif !== 'Instrument Serif') problemi.push(`--display-serif pocinje s "${serif}", a mora s Instrument Serif`);
   if (mono !== 'Geist Mono') problemi.push(`--mono pocinje s "${mono}", a mora s Geist Mono`);
-  if (ui !== 'var(--mono)' && ui !== 'Geist Mono') problemi.push(`--ui je "${ui}", a glas sucelja je mono`);
+  if (ui !== 'Geist') problemi.push(`--ui je "${ui}", a glas sucelja je Geist`);
   return problemi;
 }
 
@@ -420,7 +420,7 @@ export function problemiOvisnosti(pkg: unknown): string[] {
 }
 
 /** Datoteke licence koje moraju putovati uz vendorirane rezove, po jedna za svaki glas. */
-export const LICENCE = ['OFL-geist-mono.txt', 'OFL-instrument-serif.txt'] as const;
+export const LICENCE = ['OFL-geist-mono.txt', 'OFL-geist.txt', 'OFL-instrument-serif.txt'] as const;
 
 /** Gard "OFL licenca putuje uz svaku obitelj". `mapa` je ime datoteke -> tekst. */
 export function problemiLicenci(mapa: ReadonlyMap<string, string>): string[] {
@@ -455,7 +455,7 @@ export type Pravilo = {
 };
 
 export const SERIF_OBITELJ = /var\(\s*--(?:display-serif|font-hand)\s*[,)]|Instrument Serif/i;
-export const MONO_OBITELJ = /var\(\s*--(?:mono|ui|sans)\s*[,)]|Geist Mono/i;
+export const MONO_OBITELJ = /var\(\s*--(?:mono|ui|sans)\s*[,)]|Geist/i;
 /** Glas tudjeg rada: Georgia, kroz token ili doslovno kao prva obitelj. */
 export const DOKUMENT_OBITELJ = /var\(\s*--(?:ink-serif|font-doc)\s*[,)]|^\s*Georgia\b/i;
 export const KORIJENSKI = ['body', 'html', ':root'];
@@ -963,15 +963,18 @@ export function visereceniOdlomci(korijen: { querySelectorAll(sel: string): Arra
     .filter((el) => brojRecenica(el.textContent ?? '') >= 2);
 }
 
+/** Glas sucelja (Geist): kroz token `--ui`/`--sans` ili doslovno. Mono NIJE ovaj glas. */
+export const SANS_OBITELJ = /var\(\s*--(?:ui|sans)\s*[,)]|Geist(?! Mono)/i;
+
 /**
- * Visereceni odlomci kojima kaskada NE daje serif (ni display serif ni Georgiju tudjeg teksta).
- * `design/README.md`: mono nikad za recenicu duzu od jednog retka.
+ * Visereceni odlomci kojima kaskada NE daje Geist (ni Georgiju tudjeg teksta). Od 2026-12-24
+ * recenice govore sansom: serif je samo za naslove od 20 px, a mono samo za strojno.
  */
-export function prozaBezSerifa(odlomci: readonly ElementDom[], sva: Pravilo[]): string[] {
+export function prozaIzvanSansa(odlomci: readonly ElementDom[], sva: Pravilo[]): string[] {
   const nalazi: string[] = [];
   for (const el of odlomci) {
     const { obitelj, odakle } = obiteljElementa(el, sva);
-    if (jeSerif(obitelj) || jeDokument(obitelj)) continue;
+    if ((obitelj !== null && SANS_OBITELJ.test(obitelj)) || jeDokument(obitelj)) continue;
     const pocetak = (el.textContent ?? '').replace(/\s+/g, ' ').trim().slice(0, 48);
     nalazi.push(`${opisElementa(el)} "${pocetak}" -> ${obitelj ?? 'bez obitelji'} (${odakle})`);
   }
@@ -1065,11 +1068,11 @@ export const STRANICE_PROZE = [
   'citati-i-literatura.html', 'landing_usporedba.html', 'landing_benchmark.html', 'public/404.html',
 ] as const;
 
-/** Proza jedne stranice: koliko je visereceniih odlomaka, koliko ih je u FAQ-u, i koji nemaju serif. */
+/** Proza jedne stranice: koliko je visereceniih odlomaka, koliko ih je u FAQ-u, i koji nisu u Geistu. */
 export function problemiProzeStranice(html: string, listovi: ReadonlyArray<ListCss>): { odlomaka: number; uFaqu: number; problemi: string[] } {
   const odlomci = visereceniOdlomci(dokumentStranice(html));
   const uFaqu = odlomci.filter((el) => (el as unknown as Element).closest('.faq, .fact-list') !== null).length;
-  return { odlomaka: odlomci.length, uFaqu, problemi: prozaBezSerifa(odlomci, pravilaIz(listovi)) };
+  return { odlomaka: odlomci.length, uFaqu, problemi: prozaIzvanSansa(odlomci, pravilaIz(listovi)) };
 }
 
 /**
@@ -1081,6 +1084,7 @@ export function problemiProzeStranice(html: string, listovi: ReadonlyArray<ListC
  */
 export const DOPUSTENA_GEORGIA: ReadonlyArray<DopustenaGeorgia> = [
   ['src/shared/page-app.css', '.preview-doc', 'pregled korisnikova dokumenta u modalu'],
+  ['src/shared/page-app.css', '.preview-doc .lekta-pv-heading', 'naslovi korisnikova rada u istom pregledu'],
   ['src/shared/page-app.css', '.ks-doc-paper', 'faksimil studentskog rada na /saznaj-vise/'],
   ['src/shared/page-app.css', '.ks-doc-paper p', 'odlomci istog faksimila'],
   ['src/shared/pricing-receipt.css', '.pl-letter', 'pismo instituciji: dokument koji student salje, ne sucelje'],
