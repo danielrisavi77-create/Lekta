@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "rules": 4110,
-  "units": 2811,
+  "rules": 4228,
+  "units": 2884,
   "proposals": [
     {
       "sourceId": "adu-montaza-diplomski",
@@ -2583,7 +2583,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Upute za pisanje diplomskog rada, Obavezni dijelovi rada",
       "value": {
-        "hrMaxChars": 900
+        "hrMaxChars": 900,
+        "spaces": "included"
       },
       "quote": "SAŽETAK je jezgrovit prikaz glavnih teza rada u dužini od najviše pola kartice teksta.",
       "ruleCount": 1,
@@ -8389,7 +8390,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Članak 4., st. 2.",
       "value": {
-        "hrMaxChars": 1800
+        "hrMaxChars": 1800,
+        "hrMinChars": 1000
       },
       "quote": "Sažetak mora imati minimalno 1000, a maksimalno 1800 znakova",
       "ruleCount": 1,
@@ -8911,7 +8913,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Članak 4., st. 2.",
       "value": {
-        "hrMaxChars": 1800
+        "hrMaxChars": 1800,
+        "hrMinChars": 500
       },
       "quote": "Sažetak mora imati minimalno 500, a maksimalno 1800 znakova",
       "ruleCount": 1,
@@ -13092,7 +13095,8 @@
       "checkId": "abstract-length",
       "sourcePage": "PDF str. 1",
       "value": {
-        "hrMaxChars": 2500
+        "hrMaxChars": 2500,
+        "spaces": "included"
       },
       "quote": "do 2500 znakova s razmacima",
       "ruleCount": 1,
@@ -20128,7 +20132,9 @@
       "sourcePage": "odjeljak 3, Sažetak i ključne riječi",
       "value": {
         "hrMaxChars": 1800,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1800,
+        "spaces": "included"
       },
       "quote": "Sažetak ne treba biti predugačak (obično obuhvaća 1 karticu teksta).",
       "ruleCount": 1,
@@ -21396,6 +21402,42 @@
     {
       "sourceId": "ffri-germanistika-leitfaden-2018",
       "checkId": "margins",
+      "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
+      "value": {
+        "top": 2,
+        "right": 3,
+        "bottom": 2,
+        "left": 3
+      },
+      "quote": "Der vorliegende Leitfaden ist für alle Studierenden und Lehrenden ab dem Zeitpunkt der Veröffentlichung ein verbindliches Dokument. [...] Die folgenden Angaben gelten verbindlich für Seminar-, Bachelor- und Master-Arbeiten. Papierformat: DIN A4 Schriftart: Times New Roman Schriftgröße: 12pt Schriftgröße Fußnoten: 10pt Seitenzahlen: rechts unten, 10pt Textausrichtung: Blocksatz Zeilenabstand: 1,5 S",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffri-germanistika-diplomski",
+        "ffri-germanistika-zavrsni"
+      ],
+      "ruleIds": [
+        "ffri-germanistika-diplomski--margins",
+        "ffri-germanistika-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffri-germanistika-leitfaden-2018",
+      "checkId": "margins",
       "sourcePage": "PDF str. 20",
       "value": {
         "top": 2,
@@ -21617,6 +21659,37 @@
     },
     {
       "sourceId": "ffri-hjk-upute-zavrsni",
+      "checkId": "font-size",
+      "sourcePage": "Postava stranice",
+      "value": [
+        14
+      ],
+      "quote": "Postava stranice: sve margine 2,5 cm. Font za tijelo teksta: Times New Roman 14 pt (po potrebi i u dogovoru s mentorom moguca je uporaba i drugih fontova). Font za biljeske (fusnote): Times New Roman 10 pt. Prored: 1,5 i u tijelu teksta i u biljeskama. Poravnanje: obostrano. Obrojcavanje stranica: u podnozju stranice, desno (obrojcavanje stranica pocinje od prve stranice poglavlja Uvoda).",
+      "ruleCount": 1,
+      "profileIds": [
+        "ffri-kroatistika-zavrsni"
+      ],
+      "ruleIds": [
+        "ffri-kroatistika-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffri-hjk-upute-zavrsni",
       "checkId": "footnote-size",
       "sourcePage": "Postava stranice",
       "value": [
@@ -21784,13 +21857,13 @@
       ]
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "font",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": [
         "Times New Roman"
       ],
-      "quote": "Font: Times New Roman",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21807,7 +21880,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "agent-read"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -21815,13 +21888,13 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "font-size",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": [
         12
       ],
-      "quote": "Veličina: 12pt, za fusnote 10pt",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21850,13 +21923,13 @@
       ]
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "footnote-size",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": [
         10
       ],
-      "quote": "Veličina: 12pt, za fusnote 10pt",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21875,7 +21948,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "agent-read"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -21883,11 +21956,11 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "justify",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": true,
-      "quote": "Poravnanje: obostrano",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21896,11 +21969,13 @@
         "ffri-kulturalni-diplomski--justify"
       ],
       "proposedModality": "directive",
-      "proposedScope": "body",
+      "proposedScope": "footnote",
       "modalityMarks": [
         "bare-indicative"
       ],
-      "namedScopes": [],
+      "namedScopes": [
+        "footnote"
+      ],
       "writtenModality": {
         "count": 1,
         "sources": [
@@ -21908,15 +21983,17 @@
         ]
       },
       "resolved": true,
-      "needsHuman": false,
-      "reasons": []
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'footnote', a os po naravi mjeri 'body'"
+      ]
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "line-spacing",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": 1.5,
-      "quote": "Prored: 1,5",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21933,7 +22010,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "agent-read"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -21941,16 +22018,16 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "margins",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": {
         "top": 2.5,
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
       },
-      "quote": "Margine: 2,5 cm",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21967,7 +22044,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "agent-read"
+          "mechanical"
         ]
       },
       "resolved": true,
@@ -21975,11 +22052,11 @@
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "paper-size",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
       "value": true,
-      "quote": "Diplomski rad otisnut je na papiru A4 formata (210 x 297 mm)",
+      "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom: Diplomski rad otisnut je na papiru A4 formata. Margine: 2,5 cm. Font: Times New Roman. Velicina: 12pt, za fusnote 10pt. Prored: 1,5. Poravnanje: obostrano.",
       "ruleCount": 1,
       "profileIds": [
         "ffri-kulturalni-diplomski"
@@ -21988,11 +22065,13 @@
         "ffri-kulturalni-diplomski--paper-size"
       ],
       "proposedModality": "directive",
-      "proposedScope": "whole",
+      "proposedScope": "footnote",
       "modalityMarks": [
         "bare-indicative"
       ],
-      "namedScopes": [],
+      "namedScopes": [
+        "footnote"
+      ],
       "writtenModality": {
         "count": 1,
         "sources": [
@@ -22000,13 +22079,44 @@
         ]
       },
       "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'footnote', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "ffri-kulturalni-upute-2021",
+      "checkId": "reference-count",
+      "sourcePage": "str. 3, odjeljak 2. Diplomski rad",
+      "value": 40,
+      "quote": "Diplomski rad mora imati najmanje 60 kartica teksta i 40 referenci.",
+      "ruleCount": 1,
+      "profileIds": [
+        "ffri-kulturalni-diplomski"
+      ],
+      "ruleIds": [
+        "ffri-kulturalni-diplomski--reference-count"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
+        ]
+      },
+      "resolved": true,
       "needsHuman": false,
       "reasons": []
     },
     {
-      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourceId": "ffri-kulturalni-upute-2021",
       "checkId": "required-sections",
-      "sourcePage": "str. 4, odjeljak 3. Diplomski rad (popis dijelova nastavlja se na str. 5)",
+      "sourcePage": "str. 4, odjeljak 2. Diplomski rad (formalni elementi i sadržajne cjeline)",
       "value": [
         "Naslovna stranica",
         "Unutarnja naslovna stranica",
@@ -22035,7 +22145,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "agent-read"
+          "human"
         ]
       },
       "resolved": true,
@@ -22431,6 +22541,38 @@
         "count": 1,
         "sources": [
           "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffri-povum-upute-diplomski",
+      "checkId": "page-count",
+      "sourcePage": "str. 14 dokumenta (snimka str. 2), odjeljak Izgled diplomskog rada, parametri OPU",
+      "value": {
+        "min": 50,
+        "max": 100
+      },
+      "quote": "OPU utvrđuje opseg i duljinu diplomskog rada s minimalno 50, a maksimalno 100 stranica teksta",
+      "ruleCount": 1,
+      "profileIds": [
+        "ffri-povum-diplomski"
+      ],
+      "ruleIds": [
+        "ffri-povum-diplomski--page-count"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "human"
         ]
       },
       "resolved": true,
@@ -24451,6 +24593,196 @@
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
       ]
+    },
+    {
+      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
+      "checkId": "font",
+      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffst-diplomski",
+        "ffst-zavrsni"
+      ],
+      "ruleIds": [
+        "ffst-diplomski--font",
+        "ffst-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
+      "checkId": "font-size",
+      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
+      "value": [
+        12
+      ],
+      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffst-diplomski",
+        "ffst-zavrsni"
+      ],
+      "ruleIds": [
+        "ffst-diplomski--font-size",
+        "ffst-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
+      "checkId": "justify",
+      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
+      "value": true,
+      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffst-diplomski",
+        "ffst-zavrsni"
+      ],
+      "ruleIds": [
+        "ffst-diplomski--justify",
+        "ffst-zavrsni--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
+      "checkId": "line-spacing",
+      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
+      "value": 1.5,
+      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffst-diplomski",
+        "ffst-zavrsni"
+      ],
+      "ruleIds": [
+        "ffst-diplomski--line-spacing",
+        "ffst-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
+      "checkId": "page-numbers",
+      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
+      "value": true,
+      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffst-diplomski",
+        "ffst-zavrsni"
+      ],
+      "ruleIds": [
+        "ffst-diplomski--page-numbers",
+        "ffst-zavrsni--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ffst-predlozak-zavrsnoga-diplomskoga",
+      "checkId": "paper-size",
+      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
+      "value": true,
+      "quote": "Normal stil: font Times New Roman, velicina 12pt (w:sz=24), prored 1,5 (w:line=360 auto), obostrano poravnanje (w:jc=both). Stranica A4 (21x29,7cm), margine 2,54cm sve strane. Footer: PAGE polje, desno poravnano, dno stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ffst-diplomski",
+        "ffst-zavrsni"
+      ],
+      "ruleIds": [
+        "ffst-diplomski--paper-size",
+        "ffst-zavrsni--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "mechanical"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "ffst-upute-pisanje-final-2025",
@@ -28987,17 +29319,192 @@
       "reasons": []
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
-      "checkId": "access-date",
-      "sourcePage": "Primjeri citiranja u popisu literature, Mrežna stranica",
-      "value": true,
-      "quote": "Prezime i inicijali imena autora stranice/institucije, naslov teksta, naslov cijele stranice, adresa stranice i datum pristupa.",
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "abstract-length",
+      "sourcePage": "t. 5. i 6.",
+      "value": {
+        "bilingual": true
+      },
+      "quote": "SAŽETAK NA ENGLESKOM JEZIKU",
       "ruleCount": 1,
       "profileIds": [
         "fizos-diplomski"
       ],
       "ruleIds": [
-        "fizos-diplomski--access-date"
+        "fizos-diplomski--abstract-length-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "element-caption-rules",
+      "sourcePage": "t. 10.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "quote": "Broj slike i opis slike idu ispod slike",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--element-caption-rules-figure-2024"
+      ],
+      "proposedModality": null,
+      "proposedScope": "caption",
+      "modalityMarks": [],
+      "namedScopes": [
+        "caption"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'caption', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "element-caption-rules",
+      "sourcePage": "t. 10.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "quote": "Broj tablice i opis tablice uvijek idu iznad tablice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--element-caption-rules-table-2024"
+      ],
+      "proposedModality": null,
+      "proposedScope": "table",
+      "modalityMarks": [],
+      "namedScopes": [
+        "table"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "font",
+      "sourcePage": "uvodni odlomak",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--font-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "font-size",
+      "sourcePage": "uvodni odlomak",
+      "value": [
+        12
+      ],
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--font-size-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "heading-rules",
+      "sourcePage": "uvodni odlomak",
+      "value": {
+        "levels": {
+          "1": {
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "uppercase": false
+          }
+        }
+      },
+      "quote": "Nazive poglavlja pisati velikim podebljanim (bold) slovima, a nazive potpoglavlja malim slovima.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--heading-rules-2024"
       ],
       "proposedModality": "directive",
       "proposedScope": "heading",
@@ -29010,7 +29517,227 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "line-spacing",
+      "sourcePage": "uvodni odlomak",
+      "value": 1.5,
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--line-spacing-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "margins",
+      "sourcePage": "uvodni odlomak",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--margins-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "page-number-start-at-intro",
+      "sourcePage": "t. 8.",
+      "value": true,
+      "quote": "Stranice od UVODA se numeriraju arapskim brojkama u donjem desnom kutu",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--page-number-start-at-intro-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "page-numbers",
+      "sourcePage": "uvodni odlomak",
+      "value": true,
+      "quote": "a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--page-numbers-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "paper-size",
+      "sourcePage": "uvodni odlomak",
+      "value": "A4",
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--paper-size-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "required-sections",
+      "sourcePage": "t. 9., 13., 14. i 17.",
+      "value": [
+        "uvod",
+        "zakljucak",
+        "literatura",
+        "zivotopis"
+      ],
+      "quote": "Poglavlje LITERATURA sadrži popis svih izvornika",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--required-sections-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "fizos-upute-diplomski-2024",
+      "checkId": "toc",
+      "sourcePage": "t. 7. SADRŽAJ",
+      "value": true,
+      "quote": "SADRŽAJ je kazalo pojedinih naslova (poglavlja) s navođenjem stranica.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-diplomski"
+      ],
+      "ruleIds": [
+        "fizos-diplomski--toc-2024"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -29020,19 +29747,122 @@
       ]
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "abstract-length",
+      "sourcePage": "t. 5. i 6.",
+      "value": {
+        "bilingual": true
+      },
+      "quote": "SAŽETAK NA ENGLESKOM JEZIKU",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "element-caption-rules",
+      "sourcePage": "t. 10.",
+      "value": {
+        "captionPosition": {
+          "figure": "below"
+        }
+      },
+      "quote": "Broj slike i opis slike idu ispod slike",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--element-caption-rules-figure"
+      ],
+      "proposedModality": null,
+      "proposedScope": "caption",
+      "modalityMarks": [],
+      "namedScopes": [
+        "caption"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'caption', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "element-caption-rules",
+      "sourcePage": "t. 10.",
+      "value": {
+        "captionPosition": {
+          "table": "above"
+        }
+      },
+      "quote": "Broj tablice i opis tablice uvijek idu iznad tablice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--element-caption-rules-table"
+      ],
+      "proposedModality": null,
+      "proposedScope": "table",
+      "modalityMarks": [],
+      "namedScopes": [
+        "table"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
       "checkId": "font",
-      "sourcePage": "str. 1",
+      "sourcePage": "uvodni odlomak",
       "value": [
         "Times New Roman"
       ],
-      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, velicina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm. Tekst se ispisuje jednostrano, a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
       "ruleCount": 1,
       "profileIds": [
-        "fizos-diplomski"
+        "fizos-zavrsni"
       ],
       "ruleIds": [
-        "fizos-diplomski--font"
+        "fizos-zavrsni--font"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -29043,7 +29873,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -29051,19 +29881,19 @@
       "reasons": []
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
+      "sourceId": "fizos-upute-zavrsni-2024",
       "checkId": "font-size",
-      "sourcePage": "str. 1",
+      "sourcePage": "uvodni odlomak",
       "value": [
         12
       ],
-      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, velicina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm. Tekst se ispisuje jednostrano, a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
       "ruleCount": 1,
       "profileIds": [
-        "fizos-diplomski"
+        "fizos-zavrsni"
       ],
       "ruleIds": [
-        "fizos-diplomski--font-size"
+        "fizos-zavrsni--font-size"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -29074,7 +29904,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -29082,17 +29912,58 @@
       "reasons": []
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "heading-rules",
+      "sourcePage": "uvodni odlomak",
+      "value": {
+        "levels": {
+          "1": {
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "uppercase": false
+          }
+        }
+      },
+      "quote": "Nazive poglavlja pisati velikim podebljanim (bold) slovima, a nazive potpoglavlja malim slovima.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--heading-rules"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
       "checkId": "line-spacing",
-      "sourcePage": "str. 1",
+      "sourcePage": "uvodni odlomak",
       "value": 1.5,
-      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, velicina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm. Tekst se ispisuje jednostrano, a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
       "ruleCount": 1,
       "profileIds": [
-        "fizos-diplomski"
+        "fizos-zavrsni"
       ],
       "ruleIds": [
-        "fizos-diplomski--line-spacing"
+        "fizos-zavrsni--line-spacing"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -29103,7 +29974,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -29111,22 +29982,22 @@
       "reasons": []
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
+      "sourceId": "fizos-upute-zavrsni-2024",
       "checkId": "margins",
-      "sourcePage": "str. 1",
+      "sourcePage": "uvodni odlomak",
       "value": {
         "top": 2.5,
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
       },
-      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, velicina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm. Tekst se ispisuje jednostrano, a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
       "ruleCount": 1,
       "profileIds": [
-        "fizos-diplomski"
+        "fizos-zavrsni"
       ],
       "ruleIds": [
-        "fizos-diplomski--margins"
+        "fizos-zavrsni--margins"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -29137,7 +30008,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -29145,17 +30016,46 @@
       "reasons": []
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "page-number-start-at-intro",
+      "sourcePage": "t. 8.",
+      "value": true,
+      "quote": "Stranice od UVODA se numeriraju arapskim brojkama u donjem desnom kutu",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--page-number-start-at-intro"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
       "checkId": "page-numbers",
-      "sourcePage": "str. 1",
+      "sourcePage": "uvodni odlomak",
       "value": true,
-      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, velicina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm. Tekst se ispisuje jednostrano, a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "quote": "a stranice trebaju biti numerirane u donjem desnom kutu.",
       "ruleCount": 1,
       "profileIds": [
-        "fizos-diplomski"
+        "fizos-zavrsni"
       ],
       "ruleIds": [
-        "fizos-diplomski--page-numbers"
+        "fizos-zavrsni--page-numbers"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -29166,7 +30066,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -29174,33 +30074,105 @@
       "reasons": []
     },
     {
-      "sourceId": "fizos-opce-upute-diplomski",
+      "sourceId": "fizos-upute-zavrsni-2024",
       "checkId": "paper-size",
-      "sourcePage": "str. 1",
-      "value": true,
-      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, velicina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm. Tekst se ispisuje jednostrano, a stranice trebaju biti numerirane u donjem desnom kutu.",
+      "sourcePage": "uvodni odlomak",
+      "value": "A4",
+      "quote": "Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, poravnanje teksta s marginama sa svih strana od 2,5 cm.",
       "ruleCount": 1,
       "profileIds": [
-        "fizos-diplomski"
+        "fizos-zavrsni"
       ],
       "ruleIds": [
-        "fizos-diplomski--paper-size"
+        "fizos-zavrsni--paper-size"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
       "modalityMarks": [
-        "directive"
+        "bare-indicative"
       ],
       "namedScopes": [],
       "writtenModality": {
         "count": 1,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "required-sections",
+      "sourcePage": "t. 9., 13., 14. i 17.",
+      "value": [
+        "uvod",
+        "zakljucak",
+        "literatura",
+        "zivotopis"
+      ],
+      "quote": "Poglavlje LITERATURA sadrži popis svih izvornika",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--required-sections"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "fizos-upute-zavrsni-2024",
+      "checkId": "toc",
+      "sourcePage": "t. 7. SADRŽAJ",
+      "value": true,
+      "quote": "SADRŽAJ je kazalo pojedinih naslova (poglavlja) s navođenjem stranica.",
+      "ruleCount": 1,
+      "profileIds": [
+        "fizos-zavrsni"
+      ],
+      "ruleIds": [
+        "fizos-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "fizri-pravilnik-radovi-2023",
@@ -32313,12 +33285,14 @@
       "sourcePage": "Popis literature",
       "value": true,
       "quote": "Ukoliko se neki od korištenih izvora preuzimaju s interneta, onda je potrebno navesti mrežnu stranicu i datum pristupanja istoj",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "foozos-diplomski"
+        "foozos-diplomski",
+        "foozos-zavrsni"
       ],
       "ruleIds": [
-        "foozos-diplomski--access-date"
+        "foozos-diplomski--access-date",
+        "foozos-zavrsni--access-date"
       ],
       "proposedModality": "condition",
       "proposedScope": "whole",
@@ -32327,8 +33301,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
+          "agent-read",
           "human"
         ]
       },
@@ -32344,12 +33319,14 @@
       "sourcePage": "Popis literature",
       "value": "apa7",
       "quote": "Literatura se navodi koristeći se APA stilom navođenja koji je dostupan i na sljedećoj poveznici",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "foozos-diplomski"
+        "foozos-diplomski",
+        "foozos-zavrsni"
       ],
       "ruleIds": [
-        "foozos-diplomski--citation-style"
+        "foozos-diplomski--citation-style",
+        "foozos-zavrsni--citation-style"
       ],
       "proposedModality": null,
       "proposedScope": "bibliography",
@@ -32358,8 +33335,9 @@
         "bibliography"
       ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
+          "agent-read",
           "human"
         ]
       },
@@ -32380,12 +33358,14 @@
         }
       },
       "quote": "Naslovi slika (grafova, dijagrama, crteža, fotografija) nalaze se ispod slike i počinju oznakom i numeracijom: Slika 1., Slika 2., Slika X.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "foozos-diplomski"
+        "foozos-diplomski",
+        "foozos-zavrsni"
       ],
       "ruleIds": [
-        "foozos-diplomski--element-caption-rules-figure"
+        "foozos-diplomski--element-caption-rules-figure",
+        "foozos-zavrsni--element-caption-rules-figure"
       ],
       "proposedModality": null,
       "proposedScope": "heading",
@@ -32394,8 +33374,9 @@
         "heading"
       ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
+          "agent-read",
           "human"
         ]
       },
@@ -32416,12 +33397,14 @@
         }
       },
       "quote": "Naslovi tablica nalaze se iznad tablica i počinju oznakom i numeracijom: Tablica 1., Tablica 2., Tablica X.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "foozos-diplomski"
+        "foozos-diplomski",
+        "foozos-zavrsni"
       ],
       "ruleIds": [
-        "foozos-diplomski--element-caption-rules-table"
+        "foozos-diplomski--element-caption-rules-table",
+        "foozos-zavrsni--element-caption-rules-table"
       ],
       "proposedModality": null,
       "proposedScope": "whole",
@@ -32431,8 +33414,9 @@
         "heading"
       ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
+          "agent-read",
           "human"
         ]
       },
@@ -32483,12 +33467,14 @@
       "sourcePage": "PDF str. 9",
       "value": true,
       "quote": "Svaku stranicu treba numerirati na način da se stranice do Uvoda numeriraju rimskim brojevima, a stranice od Uvoda pa nadalje arapskim brojevima.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "foozos-diplomski"
+        "foozos-diplomski",
+        "foozos-zavrsni"
       ],
       "ruleIds": [
-        "foozos-diplomski--page-numbers"
+        "foozos-diplomski--page-numbers",
+        "foozos-zavrsni--page-numbers"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -32497,8 +33483,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
+          "agent-read",
           "mechanical"
         ]
       },
@@ -32512,12 +33499,14 @@
       "sourcePage": "PDF str. 9",
       "value": "A4",
       "quote": "Veličina je stranice A4.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "foozos-diplomski"
+        "foozos-diplomski",
+        "foozos-zavrsni"
       ],
       "ruleIds": [
-        "foozos-diplomski--paper-size"
+        "foozos-diplomski--paper-size",
+        "foozos-zavrsni--paper-size"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -32526,8 +33515,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
+          "agent-read",
           "mechanical"
         ]
       },
@@ -32541,7 +33531,9 @@
       "sourcePage": "Doktorski rad mora sadržavati, stavka 7",
       "value": {
         "hrMaxChars": 1800,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1800,
+        "spaces": "included"
       },
       "quote": "Sažetak i ključne riječi na hrvatskom i engleskom jeziku - 1800 znakova uključujući razmake",
       "ruleCount": 1,
@@ -41843,7 +42835,8 @@
       "sourcePage": "Struktura završnog/diplomskog rada, 1. Sažetak",
       "value": {
         "hrMaxChars": 1000,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1000
       },
       "quote": "Opseg Sažetka iznosi do 1000 znakova.",
       "ruleCount": 2,
@@ -42578,6 +43571,273 @@
       "reasons": [
         "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
       ]
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "font",
+      "sourcePage": "pogl. 3, tablica",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Times New Roman; za grčke i hebrejske tekstove rabe se fontovi koji",
+      "ruleCount": 1,
+      "profileIds": [
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "font-size",
+      "sourcePage": "pogl. 3, tablica",
+      "value": [
+        12
+      ],
+      "quote": "12 (osnovni tekst); 11 (sažetci, ključne riječi i izdvojeni citati); 10 (bilješke)",
+      "ruleCount": 1,
+      "profileIds": [
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "body"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "footnote-font",
+      "sourcePage": "pogl. 3, tablica",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Times New Roman; za grčke i hebrejske tekstove rabe se fontovi koji",
+      "ruleCount": 1,
+      "profileIds": [
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-zavrsni--footnote-font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "footnote-size",
+      "sourcePage": "pogl. 3, tablica",
+      "value": [
+        10
+      ],
+      "quote": "12 (osnovni tekst); 11 (sažetci, ključne riječi i izdvojeni citati); 10 (bilješke)",
+      "ruleCount": 1,
+      "profileIds": [
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-zavrsni--footnote-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "footnote-spacing",
+      "sourcePage": "pogl. 3, tablica",
+      "value": 1,
+      "quote": "1,5 (osnovni tekst); 1 (bilješke i izdvojeni citati)",
+      "ruleCount": 2,
+      "profileIds": [
+        "kbfst-diplomski",
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-diplomski--footnote-spacing-2026",
+        "kbfst-zavrsni--footnote-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "body",
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: body, footnote"
+      ]
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "heading-rules",
+      "sourcePage": "pogl. 3.1",
+      "value": {
+        "levels": {
+          "1": {
+            "bold": true
+          },
+          "2": {
+            "uppercase": true,
+            "italic": true
+          }
+        }
+      },
+      "quote": "dvije brojke; verzal, kurziv, nije",
+      "ruleCount": 2,
+      "profileIds": [
+        "kbfst-diplomski",
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-diplomski--heading-rules-2026",
+        "kbfst-zavrsni--heading-rules"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "justify",
+      "sourcePage": "pogl. 3, tablica",
+      "value": true,
+      "quote": "Poravnanje obostrano",
+      "ruleCount": 2,
+      "profileIds": [
+        "kbfst-diplomski",
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-diplomski--justify-2026",
+        "kbfst-zavrsni--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "pogl. 3, tablica",
+      "value": 1.5,
+      "quote": "1,5 (osnovni tekst); 1 (bilješke i izdvojeni citati)",
+      "ruleCount": 1,
+      "profileIds": [
+        "kbfst-zavrsni"
+      ],
+      "ruleIds": [
+        "kbfst-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "body"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
     },
     {
       "sourceId": "kbfst-pravilnik-pds-izmjene-2022",
@@ -44648,295 +45908,6 @@
       ]
     },
     {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "abstract-length",
-      "sourcePage": "Predložak: SAŽETAK i ABSTRACT",
-      "value": {
-        "hrMax": 300,
-        "enMax": 300,
-        "bilingual": true
-      },
-      "quote": "Sažetak mora sadržavati do maksimalno 300 riječi.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--abstract-length"
-      ],
-      "proposedModality": "obligation",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "obligation"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "citation-style",
-      "sourcePage": "Upute, citiranje",
-      "value": "apa7",
-      "quote": "CITIRANJE I NAVOĐENJE IZVORA PO APA STANDARDU. U tekstu je moguće citirati autora na način da se i autor i godina stave u zagradu (Prezime, godina).",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--citation-style"
-      ],
-      "proposedModality": null,
-      "proposedScope": "whole",
-      "modalityMarks": [],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
-      ]
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "element-caption-rules",
-      "sourcePage": "Izgled diplomskog rada",
-      "value": {
-        "captionPosition": {
-          "table": "above",
-          "figure": "below"
-        }
-      },
-      "quote": "Kratak opis slike ili grafikona stavlja se ispod slike odnosno grafikona, a opis tablice stavlja se neposredno iznad tablice.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--element-caption-rules"
-      ],
-      "proposedModality": null,
-      "proposedScope": "whole",
-      "modalityMarks": [],
-      "namedScopes": [
-        "table",
-        "caption"
-      ],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
-        "recenica imenuje vise dijelova rada: table, caption"
-      ]
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "font",
-      "sourcePage": "Upute, oblikovanje teksta",
-      "value": [
-        "Times New Roman"
-      ],
-      "quote": "Rad treba biti poravnan od ruba do ruba. Oblikovanje teksta - koristiti prored 1,5. Font- tekst : Times New Roman 12 pt. Font – naslovi: Times New Roman 14pt BOLD. Font – podnaslovi: Times New Roman 14pt. Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--font"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "heading",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [
-        "heading"
-      ],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "agent-read"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'heading', a os po naravi mjeri 'body'"
-      ]
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "font-size",
-      "sourcePage": "Upute, oblikovanje teksta",
-      "value": 12,
-      "quote": "Rad treba biti poravnan od ruba do ruba. Oblikovanje teksta - koristiti prored 1,5. Font- tekst : Times New Roman 12 pt. Font – naslovi: Times New Roman 14pt BOLD. Font – podnaslovi: Times New Roman 14pt. Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--font-size"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "justify",
-      "sourcePage": "Upute, oblikovanje teksta",
-      "value": true,
-      "quote": "Rad treba biti poravnan od ruba do ruba. Oblikovanje teksta - koristiti prored 1,5. Font- tekst : Times New Roman 12 pt. Font – naslovi: Times New Roman 14pt BOLD. Font – podnaslovi: Times New Roman 14pt. Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--justify"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "heading",
-      "modalityMarks": [
-        "directive"
-      ],
-      "namedScopes": [
-        "heading"
-      ],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "agent-read"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje 'heading', a os po naravi mjeri 'body'"
-      ]
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "line-spacing",
-      "sourcePage": "Upute, oblikovanje teksta",
-      "value": 1.5,
-      "quote": "Rad treba biti poravnan od ruba do ruba. Oblikovanje teksta - koristiti prored 1,5. Font- tekst : Times New Roman 12 pt. Font – naslovi: Times New Roman 14pt BOLD. Font – podnaslovi: Times New Roman 14pt. Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--line-spacing"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "body",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "margins",
-      "sourcePage": "Upute, oblikovanje teksta",
-      "value": {
-        "top": 2.5,
-        "right": 2.5,
-        "bottom": 2.5,
-        "left": 3.5
-      },
-      "quote": "Rad treba biti poravnan od ruba do ruba. Oblikovanje teksta - koristiti prored 1,5. Font- tekst : Times New Roman 12 pt. Font – naslovi: Times New Roman 14pt BOLD. Font – podnaslovi: Times New Roman 14pt. Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm.",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--margins"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "bare-indicative"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "mechanical"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
-      "sourceId": "kifst-upute-diplomski-2022",
-      "checkId": "quote-locator",
-      "sourcePage": "Navođenje literature, literatura u tekstu",
-      "value": true,
-      "quote": "citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi",
-      "ruleCount": 1,
-      "profileIds": [
-        "kifst-diplomski"
-      ],
-      "ruleIds": [
-        "kifst-diplomski--quote-locator"
-      ],
-      "proposedModality": "directive",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "directive"
-      ],
-      "namedScopes": [],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": false,
-      "reasons": []
-    },
-    {
       "sourceId": "kifst-upute-doktorska-disertacija",
       "checkId": "element-caption-rules",
       "sourcePage": "Izgled doktorske disertacije",
@@ -45127,6 +46098,455 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "abstract-length",
+      "sourcePage": "Primjer rada, Sažetak i Abstract",
+      "value": {
+        "hrMax": 300,
+        "bilingual": true
+      },
+      "quote": "Sažetak mora sadržavati do maksimalno 300 riječi.",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--abstract-length-2026",
+        "kifst-zavrsni--abstract-length"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "citation-style",
+      "sourcePage": "Primjer rada, Literatura",
+      "value": "apa7",
+      "quote": "CITIRANJE I NAVOĐENJE IZVORA PO APA STANDARDU",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--citation-style-2026",
+        "kifst-zavrsni--citation-style"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "element-caption-rules",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quote": "Kratak opis slike ili grafikona stavlja se ispod slike odnosno grafikona, a opis tablice stavlja se neposredno iznad tablice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--element-caption-rules-2026",
+        "kifst-zavrsni--element-caption-rules"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [
+        "table",
+        "caption"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje vise dijelova rada: table, caption"
+      ]
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "font",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Font- tekst : Times New Roman 12 pt",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--font-2026",
+        "kifst-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "font-size",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": [
+        12
+      ],
+      "quote": "Font- tekst : Times New Roman 12 pt",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--font-size-2026",
+        "kifst-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "heading-rules",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true
+          },
+          "2": {
+            "size": 14
+          }
+        }
+      },
+      "quote": "Font – naslovi: Times New Roman 14pt BOLD",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--heading-rules-2026",
+        "kifst-zavrsni--heading-rules"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "justify",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": true,
+      "quote": "Rad treba biti poravnan od ruba do ruba",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--justify-2026",
+        "kifst-zavrsni--justify"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": 1.5,
+      "quote": "Oblikovanje teksta - koristiti prored 1,5",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--line-spacing-2026",
+        "kifst-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "margins",
+      "sourcePage": "Izgled završnog/diplomskog rada",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "quote": "Margine stranice postaviti na 2,5 cm, osim lijeve strane na 3,5 cm",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--margins-2026",
+        "kifst-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "page-numbers",
+      "sourcePage": "Druga stranica, Sadržaj",
+      "value": true,
+      "quote": "Ostale su stranice označene rednim brojem koji se nalazi u sredini na dnu stranice.",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--page-numbers-2026",
+        "kifst-zavrsni--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "quote-locator",
+      "sourcePage": "Navođenje literature, Literatura u tekstu",
+      "value": true,
+      "quote": "citat treba staviti u navodnike i napisati na kojoj stranici izvornika se nalazi",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--quote-locator-2026",
+        "kifst-zavrsni--quote-locator"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "required-sections",
+      "sourcePage": "Ostale cjeline rada",
+      "value": [
+        "uvod",
+        "zakljucak",
+        "literatura"
+      ],
+      "quote": "Zaključak te popis literature (Literatura) i drugih izvora podataka koji su korišteni u izradi završnog/diplomskog rada i to navedenim redoslijedom",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--required-sections-2026",
+        "kifst-zavrsni--required-sections"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "kifst-upute-strucna-tema-2026",
+      "checkId": "toc",
+      "sourcePage": "Druga stranica, Sadržaj",
+      "value": true,
+      "quote": "Nakon naslovne stranice navodi se sadržaj.",
+      "ruleCount": 2,
+      "profileIds": [
+        "kifst-diplomski",
+        "kifst-zavrsni"
+      ],
+      "ruleIds": [
+        "kifst-diplomski--toc-2026",
+        "kifst-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "title-page",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: title-page, heading"
+      ]
     },
     {
       "sourceId": "ktf-prilog3-zavrsni",
@@ -48565,6 +49985,450 @@
       "resolved": true,
       "needsHuman": false,
       "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "abstract-length",
+      "sourcePage": "pogl. 6",
+      "value": {
+        "bilingual": true
+      },
+      "quote": "Summary se nalazi iza hrvatskog sažetka, a prijevod je sažetka na engleski jezik.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "citation-style",
+      "sourcePage": "pogl. 7",
+      "value": "vancouver",
+      "quote": "U području biomedicine i zdravstva najčešći je Vancouverski stil koji se koristi i na našem fakultetu.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--citation-style"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "element-caption-rules",
+      "sourcePage": "pogl. 9",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quote": "Naslovi slika nalaze se uvijek ispod tijela slika, a naslovi tablica nalaze se uvijek iznad tijela tablica.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--element-caption-rules"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [
+        "table",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje vise dijelova rada: table, heading"
+      ]
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "font",
+      "sourcePage": "uvodni odlomak",
+      "value": [
+        "Times New Roman"
+      ],
+      "quote": "Potrebno je rabiti Times New Roman pismo veličine 12 tipografskih točaka",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "font-size",
+      "sourcePage": "uvodni odlomak",
+      "value": [
+        12
+      ],
+      "quote": "Potrebno je rabiti Times New Roman pismo veličine 12 tipografskih točaka",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "keywords",
+      "sourcePage": "pogl. 6",
+      "value": {
+        "max": 6
+      },
+      "quote": "Ispod sažetka navode se ključne riječi (ne više od 6).",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--keywords"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "line-spacing",
+      "sourcePage": "uvodni odlomak",
+      "value": 1.5,
+      "quote": "Završni rad treba biti pripremljen u pisanom obliku na računalu standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i s proredom 1,5.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "margins",
+      "sourcePage": "uvodni odlomak",
+      "value": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "quote": "Završni rad treba biti pripremljen u pisanom obliku na računalu standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i s proredom 1,5.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--margins"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "page-count",
+      "sourcePage": "uvodni odlomak",
+      "value": {
+        "min": 35,
+        "max": 60
+      },
+      "quote": "Završni rad ne može sadržavati manje od 35 niti više od 60 stranica.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--page-count"
+      ],
+      "proposedModality": "prohibition",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "prohibition"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "page-number-start-at-intro",
+      "sourcePage": "pogl. 4",
+      "value": true,
+      "quote": "Prva stranica Uvoda i pregleda područja istraživanja prva je stranica numerirana arapskim brojevima, koji slijede do kraja rada",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--page-number-start-at-intro"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "page-numbers",
+      "sourcePage": "uvodni odlomak",
+      "value": true,
+      "quote": "Sve stranice moraju biti numerirane, tj. označene brojevima (donji desno kut).",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--page-numbers"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "paper-size",
+      "sourcePage": "uvodni odlomak",
+      "value": "A4",
+      "quote": "Završni rad treba biti pripremljen u pisanom obliku na računalu standardne veličine (A4, 210x297 mm), sa slobodnim rubnicima od 2,5 cm i s proredom 1,5.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "required-sections",
+      "sourcePage": "pogl. 5",
+      "value": [
+        "uvod",
+        "cilj rada",
+        "ispitanici i postupci",
+        "rezultati",
+        "rasprava",
+        "zakljucak",
+        "literatura",
+        "zivotopis"
+      ],
+      "quote": "Svaki od navedenih dijelova rada treba započeti na novoj stranici.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--required-sections"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "medri-mld-upute-zavrsni-2024",
+      "checkId": "toc",
+      "sourcePage": "pogl. 4",
+      "value": true,
+      "quote": "Sadržaj završnog rada navodi poglavlja i brojeve stranica na kojima poglavlja započinju.",
+      "ruleCount": 1,
+      "profileIds": [
+        "medri-mld-zavrsni"
+      ],
+      "ruleIds": [
+        "medri-mld-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
     },
     {
       "sourceId": "medri-naputak-diplomski-2026",
@@ -54784,6 +56648,344 @@
       ]
     },
     {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "abstract-length",
+      "sourcePage": "Temeljna dokumentacijska kartica",
+      "value": {
+        "hrMax": 150,
+        "enMax": 150,
+        "bilingual": true
+      },
+      "quote": "do 150 riječi; sažetak sadrži osnovne informacije o radu",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--abstract-length"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "font",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": [
+        "Arial"
+      ],
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--font"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "font-size",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": [
+        11
+      ],
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--font-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'body'"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "heading-rules",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "bold": true,
+            "uppercase": true
+          },
+          "3": {
+            "size": 11
+          },
+          "4": {
+            "size": 11,
+            "italic": true
+          }
+        }
+      },
+      "quote": "Navođenje naslova glavnih poglavlja i potpoglavlja unutar samog rada mora biti ujednačeno:",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--heading-rules"
+      ],
+      "proposedModality": "obligation",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "obligation"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "keyword-languages",
+      "sourcePage": "Basic documentation card",
+      "value": "hr+en",
+      "quote": "Keywords: up to 5 words ranked by significance",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--keyword-languages"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "keywords",
+      "sourcePage": "Temeljna dokumentacijska kartica",
+      "value": {
+        "max": 5
+      },
+      "quote": "do 5 ključnih riječi poredanih po važnosti",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--keywords"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "line-spacing",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": 1.5,
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--line-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "body",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "page-number-start-at-intro",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": true,
+      "quote": "Numeracija završnog rada započinje tekstom u poglavlju Uvod, a završava zadnjom stranicom poglavlja Literatura.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--page-number-start-at-intro"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "page-numbers",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": true,
+      "quote": "Oznaku broja stranice (font Arial 10) potrebno je pozicionirati u sredini stranice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--page-numbers"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "directive"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "pbf-predlozak-zavrsni-teorijski-2026",
+      "checkId": "paper-size",
+      "sourcePage": "odjeljak 2.1. Numeracija stranica i označavanje poglavlja",
+      "value": "A4",
+      "quote": "Rad treba biti napisan proredom od 1,5 (1.5 Lines; iznimka: temeljna dokumentacijska kartica (TDK) i Literatura - Single), u fontu Arial 11 (iznimka TDK font 10), na papiru formata A4.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--paper-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "bibliography",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
       "sourceId": "pbf-upute-diplomski-2025",
       "checkId": "required-sections",
       "sourcePage": "odjeljak Pisanje diplomskog rada",
@@ -54819,6 +57021,115 @@
       "needsHuman": true,
       "reasons": [
         "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "checkId": "element-caption-rules",
+      "sourcePage": "odjeljak Obrada rezultata",
+      "value": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quote": "Naziv tablice se piše iznad tablice.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--element-caption-rules"
+      ],
+      "proposedModality": null,
+      "proposedScope": "table",
+      "modalityMarks": [],
+      "namedScopes": [
+        "table"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje 'table', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "checkId": "required-sections",
+      "sourcePage": "odjeljak Pisanje završnog rada",
+      "value": [
+        "uvod",
+        "teorijski dio",
+        "zakljucak",
+        "literatura"
+      ],
+      "quote": "Ukoliko se piše TEORIJSKI završni rad, obvezni su sljedeći dijelovi rada tj. poglavlja: naslov rada, sažetak, uvod, teorijski dio, zaključak i popis literature.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--required-sections"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "pbf-upute-zavrsni-2025",
+      "checkId": "toc",
+      "sourcePage": "odjeljak Pisanje završnog rada",
+      "value": true,
+      "quote": "Predložak također sadrži i obavezan izgled naslovne i početnih stranica rada (temeljne dokumentacijske kartice na hrvatskom i engleskom jeziku te sadržaj), kod kojih postavke teksta također nije dozvoljeno mijenjati.",
+      "ruleCount": 1,
+      "profileIds": [
+        "pbf-zavrsni"
+      ],
+      "ruleIds": [
+        "pbf-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
         "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },
@@ -61961,7 +64272,7 @@
       "checkId": "abstract-length",
       "sourcePage": "1.2. Dijelovi studentskoga rada",
       "value": {
-        "hrMaxChars": 900
+        "hrMaxChars": 1000
       },
       "quote": "Sažetak - ne bi trebao prelaziti pola kartice teksta",
       "ruleCount": 2,
@@ -62428,31 +64739,32 @@
       ]
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "abstract-length",
-      "sourcePage": "Uvodni dio, II. Temeljna dokumentacijska kartica",
+      "sourcePage": "pogl. A, II. Temeljna dokumentacijska kartica",
       "value": {
         "hrMax": 200,
+        "enMax": 200,
         "bilingual": true
       },
-      "quote": "Sažetak uključuje osnovne zadatke, metode rada i zaključke u maksimalno 200 riječi",
+      "quote": "Sažetak uključuje osnovne namjere, metode rada i zaključke u maksimalno 200 riječi, a piše se u jednom odlomku.",
       "ruleCount": 1,
       "profileIds": [
         "ptfos-diplomski"
       ],
       "ruleIds": [
-        "ptfos-diplomski--abstract-length"
+        "ptfos-diplomski--abstract-length-2024"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
       "modalityMarks": [
-        "bare-indicative"
+        "directive"
       ],
       "namedScopes": [],
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62460,38 +64772,44 @@
       "reasons": []
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
-      "checkId": "access-date",
-      "sourcePage": "Literatura, Mrežni izvori",
-      "value": true,
-      "quote": "potpuna www adresa [datum pristupa: dan.mjesec.godina].",
-      "ruleCount": 1,
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "citation-style",
+      "sourcePage": "pogl. B, Literaturni citati",
+      "value": "harvard",
+      "quote": "Literatura se citira prema Harvard stilu",
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--access-date"
+        "ptfos-diplomski--citation-style-2024",
+        "ptfos-zavrsni--citation-style"
       ],
       "proposedModality": "directive",
-      "proposedScope": "whole",
+      "proposedScope": "bibliography",
       "modalityMarks": [
         "bare-indicative"
       ],
-      "namedScopes": [],
+      "namedScopes": [
+        "bibliography"
+      ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
-      "needsHuman": false,
-      "reasons": []
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'bibliography', a os po naravi mjeri 'whole'"
+      ]
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "element-caption-rules",
-      "sourcePage": "Slike, tablice, formule, mjerne jedinice",
+      "sourcePage": "pogl. B, Slike, tablice, formule",
       "value": {
         "captionPosition": {
           "table": "above",
@@ -62499,12 +64817,14 @@
         }
       },
       "quote": "Naslov tablice piše se iznad same tablice, a naslov slike ispod slike.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--element-caption-rules"
+        "ptfos-diplomski--element-caption-rules-2024",
+        "ptfos-zavrsni--element-caption-rules"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -62516,9 +64836,9 @@
         "heading"
       ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62528,55 +64848,21 @@
       ]
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
-      "checkId": "element-sources",
-      "sourcePage": "Slike, tablice, formule, mjerne jedinice",
-      "value": true,
-      "quote": "Naslovi slika i tablica preuzetih iz stručne literature moraju biti popraćeni odgovarajućim literaturnim citatom",
-      "ruleCount": 1,
-      "profileIds": [
-        "ptfos-diplomski"
-      ],
-      "ruleIds": [
-        "ptfos-diplomski--element-sources"
-      ],
-      "proposedModality": "obligation",
-      "proposedScope": "whole",
-      "modalityMarks": [
-        "obligation"
-      ],
-      "namedScopes": [
-        "bibliography",
-        "table",
-        "heading"
-      ],
-      "writtenModality": {
-        "count": 1,
-        "sources": [
-          "human"
-        ]
-      },
-      "resolved": true,
-      "needsHuman": true,
-      "reasons": [
-        "recenica imenuje vise dijelova rada: bibliography, table, heading"
-      ]
-    },
-    {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "font",
-      "sourcePage": "pogl. Oblikovanje teksta",
+      "sourcePage": "pogl. B, Izgled teksta",
       "value": [
-        "Arial",
-        "Calibri"
+        "Times New Roman"
       ],
-      "quote": "Za unos teksta koristi se font Arial, veličine 11 pt ili Calibri, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
-      "ruleCount": 1,
+      "quote": "Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--font"
+        "ptfos-diplomski--font-2024",
+        "ptfos-zavrsni--font"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -62585,9 +64871,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62595,20 +64881,21 @@
       "reasons": []
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "font-size",
-      "sourcePage": "pogl. Oblikovanje teksta",
+      "sourcePage": "pogl. B, Izgled teksta",
       "value": [
-        11,
         12
       ],
-      "quote": "Za unos teksta koristi se font Arial, veličine 11 pt ili Calibri, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
-      "ruleCount": 1,
+      "quote": "Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--font-size"
+        "ptfos-diplomski--font-size-2024",
+        "ptfos-zavrsni--font-size"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -62617,9 +64904,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62627,17 +64914,127 @@
       "reasons": []
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "footnote-size",
+      "sourcePage": "pogl. B, Izgled teksta",
+      "value": [
+        10
+      ],
+      "quote": "tekst bilježaka, tekst zaglavlja i podnožja: 10 pt, jednostruki prored",
+      "ruleCount": 2,
+      "profileIds": [
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
+      ],
+      "ruleIds": [
+        "ptfos-diplomski--footnote-size-2024",
+        "ptfos-zavrsni--footnote-size"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "footnote-spacing",
+      "sourcePage": "pogl. B, Izgled teksta",
+      "value": 1,
+      "quote": "tekst bilježaka, tekst zaglavlja i podnožja: 10 pt, jednostruki prored",
+      "ruleCount": 2,
+      "profileIds": [
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
+      ],
+      "ruleIds": [
+        "ptfos-diplomski--footnote-spacing-2024",
+        "ptfos-zavrsni--footnote-spacing"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "footnote"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "heading-rules",
+      "sourcePage": "pogl. B, Izgled teksta",
+      "value": {
+        "levels": {
+          "2": {
+            "size": 14
+          },
+          "3": {
+            "size": 14
+          }
+        }
+      },
+      "quote": "naslove podpoglavlja (2.1. , 2.3.1.): 14 pt; podebljano",
+      "ruleCount": 2,
+      "profileIds": [
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
+      ],
+      "ruleIds": [
+        "ptfos-diplomski--heading-rules-2024",
+        "ptfos-zavrsni--heading-rules"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "justify",
-      "sourcePage": "pogl. Oblikovanje teksta",
+      "sourcePage": "pogl. B, Izgled teksta",
       "value": true,
-      "quote": "Za unos teksta koristi se font Arial, veličine 11 pt ili Calibri, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
-      "ruleCount": 1,
+      "quote": "Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--justify"
+        "ptfos-diplomski--justify-2024",
+        "ptfos-zavrsni--justify"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -62646,9 +65043,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62656,19 +65053,19 @@
       "reasons": []
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "keywords",
-      "sourcePage": "Uvodni dio, II. Temeljna dokumentacijska kartica",
+      "sourcePage": "pogl. A, II. Temeljna dokumentacijska kartica",
       "value": {
         "max": 5
       },
-      "quote": "Poslije sažetka valja navesti do pet ključnih riječi",
+      "quote": "Poslije sažetka navesti do pet ključnih riječi, odvojenih zarezom.",
       "ruleCount": 1,
       "profileIds": [
         "ptfos-diplomski"
       ],
       "ruleIds": [
-        "ptfos-diplomski--keywords"
+        "ptfos-diplomski--keywords-2024"
       ],
       "proposedModality": null,
       "proposedScope": "whole",
@@ -62677,7 +65074,7 @@
       "writtenModality": {
         "count": 1,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62687,17 +65084,19 @@
       ]
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "line-spacing",
-      "sourcePage": "pogl. Oblikovanje teksta",
+      "sourcePage": "pogl. B, Izgled teksta",
       "value": 1.5,
-      "quote": "Za unos teksta koristi se font Arial, veličine 11 pt ili Calibri, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
-      "ruleCount": 1,
+      "quote": "Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt.",
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--line-spacing"
+        "ptfos-diplomski--line-spacing-2024",
+        "ptfos-zavrsni--line-spacing"
       ],
       "proposedModality": "directive",
       "proposedScope": "body",
@@ -62706,9 +65105,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "mechanical"
+          "agent-read"
         ]
       },
       "resolved": true,
@@ -62716,9 +65115,9 @@
       "reasons": []
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "margins",
-      "sourcePage": "pogl. Izgled rada",
+      "sourcePage": "pogl. B, Izgled rada",
       "value": {
         "top": 2.5,
         "right": 2,
@@ -62726,12 +65125,14 @@
         "left": 3
       },
       "quote": "Rad treba pisati na papiru formata A4, s marginama 3 cm lijevo, 2 cm desno, 2,5 cm gore i dolje) i zaglavljem i podnožjem 1,5 cm od ruba stranice.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--margins"
+        "ptfos-diplomski--margins-2024",
+        "ptfos-zavrsni--margins"
       ],
       "proposedModality": "directive",
       "proposedScope": "footnote",
@@ -62742,7 +65143,7 @@
         "footnote"
       ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
           "agent-read"
         ]
@@ -62754,51 +65155,54 @@
       ]
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
-      "checkId": "page-count",
-      "sourcePage": "Oblikovanje teksta, opseg rada",
-      "value": {
-        "min": 30,
-        "max": 50
-      },
-      "quote": "Preporučljiv opseg diplomskog rada je 30 – 50 stranica ispisanih jednostrano.",
-      "ruleCount": 1,
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "page-numbers",
+      "sourcePage": "pogl. B, Zaglavlje i podnožje",
+      "value": true,
+      "quote": "U podnožju stranice, s centralnim poravnanjem, upisuje se tekući broj stranice.",
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--page-count"
+        "ptfos-diplomski--page-numbers-2024",
+        "ptfos-zavrsni--page-numbers"
       ],
-      "proposedModality": "recommendation",
-      "proposedScope": "whole",
+      "proposedModality": "directive",
+      "proposedScope": "footnote",
       "modalityMarks": [
-        "recommendation"
+        "bare-indicative"
       ],
-      "namedScopes": [],
+      "namedScopes": [
+        "footnote"
+      ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
-          "human"
+          "agent-read"
         ]
       },
       "resolved": true,
       "needsHuman": true,
       "reasons": [
-        "ublazavanje u citatu (recommendation): pripisivanje osi je citanje, ne uzorak"
+        "recenica imenuje 'footnote', a os po naravi mjeri 'whole'"
       ]
     },
     {
-      "sourceId": "ptfos-upute-diplomski-2020",
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
       "checkId": "paper-size",
-      "sourcePage": "pogl. Izgled rada",
+      "sourcePage": "pogl. B, Izgled rada",
       "value": "A4",
       "quote": "Rad treba pisati na papiru formata A4, s marginama 3 cm lijevo, 2 cm desno, 2,5 cm gore i dolje) i zaglavljem i podnožjem 1,5 cm od ruba stranice.",
-      "ruleCount": 1,
+      "ruleCount": 2,
       "profileIds": [
-        "ptfos-diplomski"
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
       ],
       "ruleIds": [
-        "ptfos-diplomski--paper-size"
+        "ptfos-diplomski--paper-size-2024",
+        "ptfos-zavrsni--paper-size"
       ],
       "proposedModality": "directive",
       "proposedScope": "footnote",
@@ -62809,7 +65213,7 @@
         "footnote"
       ],
       "writtenModality": {
-        "count": 1,
+        "count": 2,
         "sources": [
           "agent-read"
         ]
@@ -62818,6 +65222,84 @@
       "needsHuman": true,
       "reasons": [
         "recenica imenuje 'footnote', a os po naravi mjeri 'whole'"
+      ]
+    },
+    {
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "required-sections",
+      "sourcePage": "pogl. A, Osnovni dio",
+      "value": [
+        "uvod",
+        "teorijski dio",
+        "eksperimentalni dio",
+        "rezultati",
+        "rasprava",
+        "zakljucak",
+        "literatura"
+      ],
+      "quote": "Završni rad koji je koncipiran kao sustavni pregled literature sadrži poglavlja 1, 2, 6, i 7, dok završni odnosno diplomski rad koji ima i praktični dio sadrži sva navedena poglavlja.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
+      ],
+      "ruleIds": [
+        "ptfos-diplomski--required-sections-2024",
+        "ptfos-zavrsni--required-sections"
+      ],
+      "proposedModality": null,
+      "proposedScope": "whole",
+      "modalityMarks": [],
+      "namedScopes": [
+        "bibliography",
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "nema modalnog biljega, a vrijednost se ne moze smjestiti ni u jednu recenicu citata",
+        "recenica imenuje vise dijelova rada: bibliography, heading"
+      ]
+    },
+    {
+      "sourceId": "ptfos-upute-zavrsni-diplomski-2024",
+      "checkId": "toc",
+      "sourcePage": "pogl. A, VI. Sadržaj",
+      "value": true,
+      "quote": "Ova stranica sadrži naslove poglavlja i potpoglavlja s brojevima stranica na kojima se nalaze.",
+      "ruleCount": 2,
+      "profileIds": [
+        "ptfos-diplomski",
+        "ptfos-zavrsni"
+      ],
+      "ruleIds": [
+        "ptfos-diplomski--toc-2024",
+        "ptfos-zavrsni--toc"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "heading",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [
+        "heading"
+      ],
+      "writtenModality": {
+        "count": 2,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": true,
+      "reasons": [
+        "recenica imenuje 'heading', a os po naravi mjeri 'whole'"
       ]
     },
     {
@@ -63335,9 +65817,42 @@
     {
       "sourceId": "rgnf-predlozak-2022",
       "checkId": "abstract-length",
+      "sourcePage": "Predložak, kartica sažetka na engleskom jeziku (3. stranica)",
+      "value": {
+        "enMaxChars": 2500,
+        "spaces": "included"
+      },
+      "quote": "Maximum 2500 characters with spaces.",
+      "ruleCount": 1,
+      "profileIds": [
+        "rgnf-diplomski"
+      ],
+      "ruleIds": [
+        "rgnf-diplomski--abstract-length-en"
+      ],
+      "proposedModality": "directive",
+      "proposedScope": "whole",
+      "modalityMarks": [
+        "bare-indicative"
+      ],
+      "namedScopes": [],
+      "writtenModality": {
+        "count": 1,
+        "sources": [
+          "agent-read"
+        ]
+      },
+      "resolved": true,
+      "needsHuman": false,
+      "reasons": []
+    },
+    {
+      "sourceId": "rgnf-predlozak-2022",
+      "checkId": "abstract-length",
       "sourcePage": "Predložak, Kartica sažetka",
       "value": {
-        "hrMaxChars": 2500
+        "hrMaxChars": 2500,
+        "spaces": "included"
       },
       "quote": "Najviše 2500 znakova ubrajajući i razmake.",
       "ruleCount": 2,
@@ -63704,7 +66219,9 @@
       "sourcePage": "odjeljak 2.3., Sažetak i ključne riječi",
       "value": {
         "hrMaxChars": 1500,
-        "bilingual": true
+        "bilingual": true,
+        "enMaxChars": 1500,
+        "spaces": "included"
       },
       "quote": "Sažetak mora biti napisan na jednoj kartici teksta i sadržavati ključne riječi.",
       "ruleCount": 1,
@@ -66956,17 +69473,20 @@
       "checkId": "abstract-length",
       "sourcePage": "odjeljak Struktura i sadržaj završnoga i diplomskoga rada (docx bez stranica)",
       "value": {
-        "hrMaxChars": 1000
+        "hrMaxChars": 1000,
+        "spaces": "included"
       },
       "quote": "Opseg je sažetka do 1000 znakova s razmacima.",
-      "ruleCount": 2,
+      "ruleCount": 4,
       "profileIds": [
         "sumfak-diplomski",
         "sumfak-zavrsni"
       ],
       "ruleIds": [
         "sumfak-diplomski--abstract-length",
-        "sumfak-zavrsni--abstract-length"
+        "sumfak-diplomski--abstract-length-en",
+        "sumfak-zavrsni--abstract-length",
+        "sumfak-zavrsni--abstract-length-en"
       ],
       "proposedModality": "directive",
       "proposedScope": "whole",
@@ -66975,8 +69495,9 @@
       ],
       "namedScopes": [],
       "writtenModality": {
-        "count": 2,
+        "count": 4,
         "sources": [
+          "agent-read",
           "human"
         ]
       },
@@ -88306,7 +90827,8 @@
       "checkId": "abstract-length",
       "sourcePage": "Članak 19.",
       "value": {
-        "hrMaxChars": 1200
+        "hrMaxChars": 1200,
+        "spaces": "included"
       },
       "quote": "Sažetak se piše u jednom odlomku i ne smije prelaziti 1200 znakova s razmacima.",
       "ruleCount": 2,

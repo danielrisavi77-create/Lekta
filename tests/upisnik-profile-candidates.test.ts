@@ -1605,7 +1605,9 @@ describe('dodatne ERF i EFZG Upisnik odluke', () => {
       Object.values(verifiedProfiles) as ProfileCandidateInput[], profileDecisions.decisions,
       profileDecisions.exclusions, profileDecisions.blockers, profileDecisions.holds,
     );
-    for (const programCode of ['229', '790', '831', '1967', '1998', '2188', '2210', '2214', '2221', '2318', '2607', '2624']) {
+    // 2607 (Medicinsko laboratorijska dijagnostika) od 2026-12-25 ima vlastiti profil iz službenih uputa.
+    expect(report.programs.find((row) => row.programCode === '2607')?.candidateProfileIds).toEqual(['medri-mld-zavrsni']);
+    for (const programCode of ['229', '790', '831', '1967', '1998', '2188', '2210', '2214', '2221', '2318', '2624']) {
       const program = report.programs.find((row) => row.programCode === programCode);
       expect(program?.coverageStatus, programCode).not.toBe('verified');
       expect(program?.remainingHold?.reason, programCode).not.toMatch(/nema točnog naziva kandidatskog profila|nije pronađen profil/);
@@ -2503,7 +2505,7 @@ describe('Upisnik heuristic guard redesign', () => {
     expect(validateUpisnikProfileCoverageHolds(report)).toEqual([]);
   });
 
-  it('preserves all 374 evidence links and every coverage status in the committed inventory', () => {
+  it('preserves all 391 evidence links and every coverage status in the committed inventory', () => {
     const report = buildUpisnikProfileCandidates(
       upisnik.rows, programComponents.decisions, Object.values(verifiedProfiles) as ProfileCandidateInput[],
       profileDecisions.decisions, profileDecisions.exclusions, profileDecisions.blockers,
@@ -2518,7 +2520,10 @@ describe('Upisnik heuristic guard redesign', () => {
     // ostaju na holdu (Codex #284: izjava o opsegu ne imenuje te programe).
     // plus FER 52 (2026-10-05): vlasnik je 2026-10-04 prihvatio izvor profila fer-zavrsni iz 2013., pa autorski hold
     // otpada i 52 ide pravilom jedinog profila kroz stranicu prijediplomskog studija.
-    expect(links(report.programs)).toHaveLength(374);
+    // plus 3 PBF prijediplomska (2026-12-25): naslovnica službenog predloška imenuje sva tri programa;
+    // PTFOS 232, 553, 554, 555 (stranice studija) i KIFST 13, 317 (prilozi Pravilnika iz 2026.);
+    // FIZOS 205, 511; MEDRI 2607; KBF Split 182, 493, 906; FOOZOS 2816, 2874 (službene stranice studija i upute).
+    expect(links(report.programs)).toHaveLength(391);
     const pilot = new Map(report.programs.filter((row) => row.profileDecisionEvidence.some((e) => /^(efst|fer)-/u.test(e.profileId)))
       .map((row) => [row.programCode, row.profileDecisionEvidence.map((e) => e.profileId)]));
     for (const [code, profileId] of [['52', 'fer-zavrsni'], ['375', 'fer-diplomski'], ['392', 'fer-diplomski'], ['393', 'fer-diplomski'],

@@ -6987,6 +6987,8 @@
       "justify": true,
       "pageMin": 30,
       "abstractMaxCharsHr": 1000,
+      "abstractCharsWithSpaces": true,
+      "abstractMaxCharsEn": 1000,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -7093,6 +7095,8 @@
       "justify": true,
       "pageMin": 20,
       "abstractMaxCharsHr": 1000,
+      "abstractCharsWithSpaces": true,
+      "abstractMaxCharsEn": 1000,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -9092,6 +9096,7 @@
       "keywordMax": 5,
       "keywordLanguages": "hr+en",
       "abstractMaxCharsHr": 2500,
+      "abstractCharsWithSpaces": true,
       "requireBilingualAbstracts": true
     },
     "facts": [
@@ -9747,6 +9752,168 @@
       "prored"
     ],
     "advisoryScope": []
+  },
+  "pbf-zavrsni": {
+    "id": "pbf-zavrsni",
+    "unitId": "pbf",
+    "programs": [
+      "Prehrambena tehnologija",
+      "Biotehnologija",
+      "Nutricionizam"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Prehrambeno-biotehnološki fakultet, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2025-04-07",
+    "rules": {
+      "font": [
+        "Arial"
+      ],
+      "size": [
+        11
+      ],
+      "spacing": 1.5,
+      "requireToc": true,
+      "requirePageNumbers": true,
+      "requireA4": true,
+      "checkMargins": false,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "teorijski",
+          "label": "Teorijski dio",
+          "terms": [
+            "teorijski dio",
+            "pregled literature",
+            "literature review"
+          ]
+        },
+        {
+          "key": "zakljucci",
+          "label": "Zakljucci",
+          "terms": [
+            "zakljucci",
+            "zakljucak",
+            "conclusions",
+            "conclusion"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        }
+      ],
+      "paperSizes": [
+        "A4"
+      ],
+      "pageMin": 20,
+      "abstractMaxWordsHr": 150,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "abstractMaxWordsEn": 150,
+      "keywordLanguages": "hr+en",
+      "checkPageNumberStartAtIntro": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "bold": true,
+            "uppercase": true
+          },
+          "3": {
+            "size": 11
+          },
+          "4": {
+            "size": 11,
+            "italic": true
+          }
+        }
+      },
+      "pageMax": 35
+    },
+    "facts": [
+      "Rad se piše u službenom predlošku fakulteta, zasebnom za teorijski i za eksperimentalni rad; font, prored, poravnanje i margine predloška ne smiju se mijenjati.",
+      "Tekst je Arial 11 s proredom 1,5 na papiru A4, obostrano poravnat (iznimka su osobe s poremećajem čitanja); temeljna dokumentacijska kartica piše se slovima veličine 10, a kartica i popis literature jednostrukim proredom.",
+      "Opseg je 20 do 35 numeriranih stranica, od Uvoda do kraja Literature. Lekta taj raspon ne mjeri pouzdano, pa ga provjerite sami.",
+      "Uvod i Zaključci stanu svaki na jednu stranicu. Eksperimentalni rad uz Teorijski dio ima i poglavlja Eksperimentalni dio te Rezultati i rasprava.",
+      "Naslovi poglavlja su Arial 14, podebljani i velikim slovima, svaki na novoj stranici; potpoglavlja su Arial 12, podebljana i velikim slovima. Broj stranice stoji u sredini, Arial 10.",
+      "Izbor stila citiranja je studentov: harvardski ili numerički, dosljedno u cijelom radu.",
+      "Upotreba alata umjetne inteligencije mora se opisati u radu, a uz grafikon, sliku ili tablicu izrađenu njima navodi se alat. Pisanje teksta tim alatima nije dopušteno, osim jezične i stilske provjere.",
+      "Popis literature ne bi trebao imati više od 50 izvora.",
+      "Zadnja stranica rada je vlastoručno potpisana Izjava o izvornosti.",
+      "Rad se piše na hrvatskom. Predložak dopušta engleski kad je veći dio eksperimentalnog dijela izrađen u inozemstvu."
+    ],
+    "note": "Prema Prilogu 1 (Upute za izradu i obranu završnog rada, 7. 4. 2025.) i važećim predlošcima za teorijski i eksperimentalni završni rad (2026.).",
+    "sources": [
+      {
+        "title": "Prilog 1: Upute za izradu i obranu završnog rada (PBF, 7. 4. 2025.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/PRILOG%201_UPUTE%20ZA%20IZRADU%20ZAVRSNOG%20RADA.docx"
+      },
+      {
+        "title": "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_teorijski.docx"
+      },
+      {
+        "title": "Predložak za pisanje eksperimentalnog završnog rada (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni.docx"
+      },
+      {
+        "title": "Predložak za pisanje eksperimentalnog završnog rada na engleskom jeziku (PBF, 2026.)",
+        "url": "https://www.pbf.unizg.hr/_download/repository/Predlo%C5%BEak%20za%20pisanje%20ZR_eksperimentalni_2025_engl.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Prilog 1: Upute za izradu i obranu završnog rada (PBF, 7. 4. 2025.)",
+      "Predložak za pisanje teorijskog završnog rada (PBF, 2026.)",
+      "Predložak za pisanje eksperimentalnog završnog rada (PBF, 2026.)",
+      "Predložak za pisanje eksperimentalnog završnog rada na engleskom jeziku (PBF, 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "format papira",
+      "numeracija stranica od Uvoda",
+      "sadržaj",
+      "oblik naslova",
+      "obvezna poglavlja",
+      "sažetak i ključne riječi",
+      "položaj naziva tablica i slika"
+    ],
+    "advisoryScope": [
+      "opseg",
+      "stil citiranja (harvardski ili numerički)",
+      "obostrano poravnanje",
+      "margine",
+      "izvor uz preuzete slike"
+    ],
+    "fieldValidation": null
   },
   "pbf-diplomski": {
     "id": "pbf-diplomski",
@@ -10688,7 +10855,10 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "abstractMaxCharsHr": 1000,
+      "abstractMaxCharsEn": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [
       "Tehničko oblikovanje je imperativno: Times New Roman, veličina 12, prored 1,5, margine 3,5 cm lijevo te 2,5 cm desno, gore i dolje (odjeljak 4.5).",
@@ -10828,7 +10998,10 @@
           ]
         }
       ],
-      "justify": true
+      "justify": true,
+      "abstractMaxCharsHr": 1000,
+      "abstractMaxCharsEn": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [
       "Tehničko oblikovanje je imperativno: Times New Roman, veličina 12, prored 1,5, margine 3,5 cm lijevo te 2,5 cm desno, gore i dolje (odjeljak 4.5).",
@@ -11472,7 +11645,7 @@
       "Decimalna numeracija poglavlja u Sadrzaju je preporuka (advisory).",
       "Obvezni dijelovi rada (uvod, materijal i metode, rezultati, rasprava, zaključak, literatura, životopis) su propisani ali nisu strojno provjerljivi (advisory)."
     ],
-    "note": "Iz Uputa za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026), izraenih na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka, pa je authority program-page i imperativna, verbatim potvrđena pravila su scored. Font (obitelj) NIJE propisan pa nema font pravila. citation-style i required-sections nisu strojno provjerljivi pa su advisory (invarianta: scored mora biti machineCheckable true). VAZNO za ljudski pregled: izvor je Bioloskog odsjeka, ne faculty-wide; drugi odsjeci PMF-a (geografija, fizika, kemija, matematika, geologija) imaju vlastite upute i mogu propisati drugacije vrijednosti. Završni (prijediplomski) i doktorski nisu pokriveni zasebnim dohvacenim formatnim uputama.",
+    "note": "Iz Uputa za prijavu i izradu diplomskog rada (PMF, Bioloski odsjek, 2026), izrađenih na temelju Pravilnika o preddiplomskim i diplomskim studijima na PMF-u i odluka Vijeća Bioloskog odsjeka, pa je authority program-page i imperativna, verbatim potvrđena pravila su scored. Font (obitelj) NIJE propisan pa nema font pravila. citation-style i required-sections nisu strojno provjerljivi pa su advisory (invarianta: scored mora biti machineCheckable true). VAZNO za ljudski pregled: izvor je Bioloskog odsjeka, ne faculty-wide; drugi odsjeci PMF-a (geografija, fizika, kemija, matematika, geologija) imaju vlastite upute i mogu propisati drugacije vrijednosti. Završni (prijediplomski) i doktorski nisu pokriveni zasebnim dohvacenim formatnim uputama.",
     "sources": [
       {
         "title": "Upute za prijavu i izradu diplomskog rada (PMF, Biološki odsjek, 2026)",
@@ -14190,6 +14363,7 @@
       "requireToc": true,
       "recommendedCitation": "harvard",
       "abstractMaxCharsHr": 2500,
+      "abstractCharsWithSpaces": true,
       "elementCaptionRules": {
         "captionPosition": {
           "figure": "below"
@@ -14303,6 +14477,8 @@
       "requireToc": true,
       "recommendedCitation": "harvard",
       "abstractMaxCharsHr": 2500,
+      "abstractCharsWithSpaces": true,
+      "abstractMaxCharsEn": 2500,
       "elementCaptionRules": {
         "captionPosition": {
           "figure": "below"
@@ -15778,6 +15954,7 @@
       "footnoteSpacing": 1,
       "footnoteJustify": true,
       "abstractMaxCharsHr": 1800,
+      "abstractMaxCharsEn": 1800,
       "requireBilingualAbstracts": true,
       "keywordMax": 5,
       "requireElementSources": true
@@ -15922,6 +16099,7 @@
       "keywordMax": 5,
       "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
+      "abstractMinCharsHr": 500,
       "requireElementSources": true
     },
     "facts": [],
@@ -16069,6 +16247,7 @@
       "keywordMin": 5,
       "keywordLanguages": "work",
       "abstractMaxCharsHr": 1800,
+      "abstractMinCharsHr": 1000,
       "requireElementSources": true
     },
     "facts": [],
@@ -16129,7 +16308,9 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
-      "keywordLanguages": "hr+en"
+      "keywordLanguages": "hr+en",
+      "abstractMaxCharsHr": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -16205,7 +16386,9 @@
       ],
       "keywordMin": 3,
       "keywordMax": 5,
-      "keywordLanguages": "hr+en"
+      "keywordLanguages": "hr+en",
+      "abstractMaxCharsHr": 1000,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (Pravni fakultet u Rijeci, Sveučilište u Rijeci), čitano izravno.",
@@ -18725,27 +18908,25 @@
     ],
     "advisoryScope": []
   },
-  "ptfos-diplomski": {
-    "id": "ptfos-diplomski",
+  "ptfos-zavrsni": {
+    "id": "ptfos-zavrsni",
     "unitId": "ptfos",
     "programs": [
-      "Diplomski studiji PTFOS"
+      "Prehrambena tehnologija"
     ],
     "workTypes": [
-      "graduate"
+      "final"
     ],
     "status": "partial",
-    "profileLabel": "PTFOS, diplomski rad",
-    "verifiedAt": "2026-07-02",
-    "documentDate": null,
+    "profileLabel": "PTFOS, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2024-07-09",
     "rules": {
       "recommendedCitation": "harvard",
       "font": [
-        "Arial",
-        "Calibri"
+        "Times New Roman"
       ],
       "size": [
-        11,
         12
       ],
       "spacing": 1.5,
@@ -18760,38 +18941,297 @@
       "paperSizes": [
         "A4"
       ],
-      "abstractMaxWordsHr": 200,
-      "requireBilingualAbstracts": true,
-      "keywordMax": 5,
+      "footnoteSize": [
+        10
+      ],
+      "requirePageNumbers": true,
+      "requireToc": true,
+      "headingRules": {
+        "levels": {
+          "2": {
+            "size": 14
+          },
+          "3": {
+            "size": 14
+          }
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "teorijski",
+          "label": "Teorijski dio",
+          "terms": [
+            "teorijski dio",
+            "theoretical part",
+            "theoretical background"
+          ]
+        },
+        {
+          "key": "zakljucci",
+          "label": "Zaključci",
+          "terms": [
+            "zakljucci",
+            "zakljucak",
+            "conclusions",
+            "conclusion"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        }
+      ],
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
           "figure": "below"
         }
       },
-      "requireElementSources": true
+      "footnoteSpacing": 1
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Prehrambeno-tehnološki fakultet Osijek, Sveučilište Josipa Jurja Strossmayera u Osijeku), čitano izravno. Citat autor-godina/Harvard iz Uputa 2020 ('uz prezime autora godina u zagradi', abecedni popis). Field-sampled 3 rada.",
+    "facts": [
+      "Svako poglavlje počinje razdjelnom stranicom s brojem i naslovom poglavlja pri dnu, desno; ta se stranica broji, ali broj na njoj nije vidljiv.",
+      "Naslov poglavlja na razdjelnoj stranici je 20 pt, podebljan i desno poravnat, a naslovi potpoglavlja su 14 pt. Razmak između odlomaka je 6 pt.",
+      "U radu s praktičnim dijelom Uvod i Teorijski dio zajedno mogu biti najviše trećina rada.",
+      "Rad s praktičnim dijelom ima i poglavlja Eksperimentalni dio, Rezultati i Rasprava; Rezultati i Rasprava mogu se spojiti.",
+      "Literatura se citira prema harvardskom stilu, a popis je abecedni.",
+      "U zaglavlju stoji broj i naslov poglavlja, a u podnožju, u sredini, broj stranice.",
+      "Rad se piše na hrvatskom, a iznimno, uz odobrenje Fakultetskog vijeća, na engleskom.",
+      "Temeljna dokumentacijska kartica sa sažetkom propisana je samo za diplomski rad.",
+      "Popis literature ima jednostruki prored, razmak od 6 pt i viseću uvlaku od 1,25 cm.",
+      "Engleske izraze „and” i „et al.” treba u hrvatskom tekstu zamijeniti s „i” i „i sur.”.",
+      "Sadržaj je 10 pt, a tekst u tablicama 10 ili 11 pt."
+    ],
+    "note": "Prema Uputama za pisanje završnog i diplomskog rada (srpanj 2024.), koje su sastavni dio Pravilnika iz iste godine.",
     "sources": [
       {
-        "title": "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)",
-        "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/ptf_upute_za_diplomske_radove_07-2020.pdf"
+        "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+        "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+      },
+      {
+        "title": "Pravilnik o završnim i diplomskim radovima te diplomskim ispitima (PTFOS, srpanj 2024.)",
+        "url": "https://www.ptfos.unios.hr/images/dokumenti/na-razini-fakulteta/Pravilnik_o_zavrsnim_i_diplomskim_radovima_te_diplomskim_ispitima.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za pisanje, ocjenu i obranu diplomskog rada (PTFOS, 2020)"
+      "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+      "Pravilnik o završnim i diplomskim radovima te diplomskim ispitima (PTFOS, srpanj 2024.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
-      "Format papira",
-      "Margine",
-      "Vrsta slova (Arial ili Calibri)",
-      "Veličina slova (Arial 11 / Calibri 12)",
-      "Obostrano poravnanje",
-      "Prored"
+      "format papira",
+      "margine",
+      "font",
+      "veličina slova",
+      "prored",
+      "obostrano poravnanje",
+      "veličina bilježaka",
+      "prored bilježaka",
+      "numeracija stranica",
+      "sadržaj",
+      "veličina naslova potpoglavlja",
+      "obvezna poglavlja",
+      "položaj naslova tablica i slika",
+      "stil citiranja"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "početak numeracije",
+      "izvor uz preuzete slike i tablice"
+    ],
+    "fieldValidation": null
+  },
+  "ptfos-diplomski": {
+    "id": "ptfos-diplomski",
+    "unitId": "ptfos",
+    "programs": [
+      "Diplomski studiji PTFOS",
+      "Prehrambeno inženjerstvo",
+      "Znanost o hrani i nutricionizam",
+      "Procesno inženjerstvo"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "PTFOS, diplomski rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2024-07-09",
+    "rules": {
+      "recommendedCitation": "harvard",
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "justify": true,
+      "requireA4": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "paperSizes": [
+        "A4"
+      ],
+      "footnoteSize": [
+        10
+      ],
+      "requirePageNumbers": true,
+      "requireToc": true,
+      "headingRules": {
+        "levels": {
+          "2": {
+            "size": 14
+          },
+          "3": {
+            "size": 14
+          }
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "teorijski",
+          "label": "Teorijski dio",
+          "terms": [
+            "teorijski dio",
+            "theoretical part",
+            "theoretical background"
+          ]
+        },
+        {
+          "key": "eksperimentalni",
+          "label": "Eksperimentalni dio",
+          "terms": [
+            "eksperimentalni dio",
+            "experimental part",
+            "experimental"
+          ]
+        },
+        {
+          "key": "rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "rezultati",
+            "results"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "rasprava",
+            "rezultati i rasprava",
+            "discussion",
+            "results and discussion"
+          ]
+        },
+        {
+          "key": "zakljucci",
+          "label": "Zaključci",
+          "terms": [
+            "zakljucci",
+            "zakljucak",
+            "conclusions",
+            "conclusion"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "abstractMaxWordsHr": 200,
+      "abstractMaxWordsEn": 200,
+      "requireBilingualAbstracts": true,
+      "keywordMax": 5,
+      "footnoteSpacing": 1
+    },
+    "facts": [
+      "Svako poglavlje počinje razdjelnom stranicom s brojem i naslovom poglavlja pri dnu, desno; ta se stranica broji, ali broj na njoj nije vidljiv.",
+      "Naslov poglavlja na razdjelnoj stranici je 20 pt, podebljan i desno poravnat, a naslovi potpoglavlja su 14 pt. Razmak između odlomaka je 6 pt.",
+      "Uvod i Teorijski dio zajedno mogu biti najviše trećina rada.",
+      "Diplomski rad mora imati vlastito istraživanje, pa i poglavlja Eksperimentalni dio, Rezultati i Rasprava; Rezultati i Rasprava mogu se spojiti.",
+      "Literatura se citira prema harvardskom stilu, a popis je abecedni.",
+      "U zaglavlju stoji broj i naslov poglavlja, a u podnožju, u sredini, broj stranice.",
+      "Rad se piše na hrvatskom, a iznimno, uz odobrenje Fakultetskog vijeća, na engleskom.",
+      "Popis literature ima jednostruki prored, razmak od 6 pt i viseću uvlaku od 1,25 cm.",
+      "Engleske izraze „and” i „et al.” treba u hrvatskom tekstu zamijeniti s „i” i „i sur.”.",
+      "Sadržaj je 10 pt, a tekst u tablicama 10 ili 11 pt.",
+      "Diplomski rad ima Temeljnu dokumentacijsku karticu na hrvatskom i engleskom, s tekstom od 10 pt i sažetkom u jednom odlomku.",
+      "Diplomski rad se predaje u tvrdom uvezu, a na hrbatu stoje ime, oznaka DIPLOMSKI RAD i godina."
+    ],
+    "note": "Prema Uputama za pisanje završnog i diplomskog rada (srpanj 2024.), koje su sastavni dio Pravilnika iz iste godine. Raniji zapis temeljio se na uputama iz 2020. (Arial 11 ili Calibri 12).",
+    "sources": [
+      {
+        "title": "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+        "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Upute/upute-za-pisanje-zavrsnog-i-diplomskog-rada_2025.pdf"
+      },
+      {
+        "title": "Pravilnik o završnim i diplomskim radovima te diplomskim ispitima (PTFOS, srpanj 2024.)",
+        "url": "https://www.ptfos.unios.hr/images/dokumenti/na-razini-fakulteta/Pravilnik_o_zavrsnim_i_diplomskim_radovima_te_diplomskim_ispitima.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute za pisanje završnog i diplomskog rada (PTFOS, srpanj 2024.)",
+      "Pravilnik o završnim i diplomskim radovima te diplomskim ispitima (PTFOS, srpanj 2024.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "format papira",
+      "margine",
+      "font",
+      "veličina slova",
+      "prored",
+      "obostrano poravnanje",
+      "veličina bilježaka",
+      "prored bilježaka",
+      "numeracija stranica",
+      "sadržaj",
+      "veličina naslova potpoglavlja",
+      "obvezna poglavlja",
+      "položaj naslova tablica i slika",
+      "stil citiranja",
+      "sažetak i ključne riječi"
+    ],
+    "advisoryScope": [
+      "početak numeracije",
+      "izvor uz preuzete slike i tablice"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -21877,6 +22317,166 @@
       ]
     }
   },
+  "medri-mld-zavrsni": {
+    "id": "medri-mld-zavrsni",
+    "unitId": "medri",
+    "programs": [
+      "Medicinsko laboratorijska dijagnostika"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "MEDRI, Medicinsko laboratorijska dijagnostika, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2023./2024.",
+    "rules": {
+      "recommendedCitation": "vancouver",
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "paperSizes": [
+        "A4"
+      ],
+      "requireA4": true,
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "pageMin": 35,
+      "pageMax": 60,
+      "requireToc": true,
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod i pregled područja",
+          "terms": [
+            "uvod",
+            "uvod i pregled podrucja"
+          ]
+        },
+        {
+          "key": "cilj",
+          "label": "Cilj rada",
+          "terms": [
+            "cilj rada",
+            "ciljevi rada",
+            "cilj i hipoteze"
+          ]
+        },
+        {
+          "key": "postupci",
+          "label": "Ispitanici i postupci (Materijali i postupci)",
+          "terms": [
+            "ispitanici i postupci",
+            "materijali i postupci"
+          ]
+        },
+        {
+          "key": "rezultati",
+          "label": "Rezultati",
+          "terms": [
+            "rezultati"
+          ]
+        },
+        {
+          "key": "rasprava",
+          "label": "Rasprava",
+          "terms": [
+            "rasprava"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zakljucak",
+            "zakljucci",
+            "conclusion",
+            "conclusions"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "Životopis",
+          "terms": [
+            "zivotopis"
+          ]
+        }
+      ],
+      "requireBilingualAbstracts": true,
+      "keywordMax": 6,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
+    },
+    "facts": [
+      "U opseg od 35 do 60 stranica broje se sve stranice od sažetka nadalje.",
+      "Sažetak uobičajeno ima od 200 do 250 riječi na svakom jeziku.",
+      "Svaki dio rada počinje na novoj stranici.",
+      "Treća stranica sadrži mentora, datum obrane, povjerenstvo i broj stranica, slika, tablica i literaturnih navoda.",
+      "Životopis ima najviše 200 riječi i piše se u trećem licu.",
+      "Slike i tablice numeriraju se kroz cijeli rad, svaka svojim nizom.",
+      "Literatura se navodi brojem u okrugloj zagradi, redom pojavljivanja (Vancouver).",
+      "Popis skraćenica dolazi nakon literature, a u naslovu rada skraćenice nisu dopuštene.",
+      "Upute broj stranice na jednom mjestu stavljaju desno, a na drugom u sredinu dna stranice."
+    ],
+    "note": "Prema Uputama o izradi završnog rada na studiju MLD, a obvezu rada potvrđuje Naputak za 2025./2026.",
+    "sources": [
+      {
+        "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+        "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf"
+      },
+      {
+        "title": "Naputak za prijavu i obranu završnog rada, Medicinsko laboratorijska dijagnostika (MEDRI, 2025./2026.)",
+        "url": "https://medri.uniri.hr/wp-content/uploads/2026/06/1.-NAPUTAK_ZA_PRIJAVU-ZAVRSNOG-RADA-MLD-2025_26.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+      "Naputak za prijavu i obranu završnog rada, Medicinsko laboratorijska dijagnostika (MEDRI, 2025./2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "format papira",
+      "margine",
+      "font",
+      "veličina slova",
+      "prored",
+      "numeracija stranica",
+      "opseg",
+      "sadržaj",
+      "obvezna poglavlja",
+      "dvojezični sažetak",
+      "ključne riječi",
+      "položaj naslova tablica i slika"
+    ],
+    "advisoryScope": [
+      "izvor uz preuzete slike i tablice",
+      "stil citiranja (Vancouver)"
+    ],
+    "fieldValidation": null
+  },
   "medri-sanitarno-diplomski": {
     "id": "medri-sanitarno-diplomski",
     "unitId": "medri",
@@ -22846,19 +23446,19 @@
       ]
     }
   },
-  "kifst-diplomski": {
-    "id": "kifst-diplomski",
+  "kifst-zavrsni": {
+    "id": "kifst-zavrsni",
     "unitId": "kifst",
     "programs": [
-      "Diplomski studiji Kineziološkog fakulteta (Split)"
+      "Kineziologija (sveučilišni studij)"
     ],
     "workTypes": [
-      "graduate"
+      "final"
     ],
     "status": "partial",
-    "profileLabel": "Split - Kineziološki fakultet, diplomski rad",
-    "verifiedAt": "2026-07-03",
-    "documentDate": null,
+    "profileLabel": "Split - Kineziološki fakultet, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2026-02-25",
     "rules": {
       "font": [
         "Times New Roman"
@@ -22875,8 +23475,49 @@
         "left": 3.5
       },
       "recommendedCitation": "apa7",
+      "requirePageNumbers": true,
+      "requireToc": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true
+          },
+          "2": {
+            "size": 14
+          }
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zakljucak",
+            "zakljucci",
+            "conclusion",
+            "conclusions"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        }
+      ],
       "abstractMaxWordsHr": 300,
-      "abstractMaxWordsEn": 300,
       "requireBilingualAbstracts": true,
       "elementCaptionRules": {
         "captionPosition": {
@@ -22886,27 +23527,196 @@
       },
       "quoteLocatorRequired": true
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Kineziološki fakultet u Splitu), čitano izravno.",
+    "facts": [
+      "Svaki naslov počinje na novoj stranici, a podnaslov može početi i na polovici stranice.",
+      "Odlomci se ne uvlače, nego se odvajaju jednim praznim retkom. Za isticanje služe kosa slova, ne podebljana ni podcrtana.",
+      "Slike, grafikoni i tablice numeriraju se svaki svojim nizom kroz cijeli rad.",
+      "Na naslovnici i stranici sadržaja nema broja stranice.",
+      "Znanstvena tema ima i poglavlja Dosadašnja istraživanja, Cilj, Problemi i hipoteze, Metodologija rada te Rezultati i Rasprava.",
+      "Popis literature je abecedni, prema prezimenu prvog autora.",
+      "Nakon sažetka navode se ključne riječi, a uz engleski sažetak i naslov rada na engleskom.",
+      "Upute ne navode format papira.",
+      "Engleski sažetak također ima najviše 300 riječi.",
+      "Kad izvor ima tri do pet autora, pri prvom navođenju pišu se svi, a poslije prvi autor i „i sur.”; za više od pet autora odmah „i sur.”.",
+      "Pravilnik (čl. 25.) traži i unutarnju naslovnu stranicu s prijevodom naslova, a upute je u primjeru ne pokazuju.",
+      "Rad se piše na hrvatskom; iznimke su u čl. 7., 16. i 17. Pravilnika. Rad na stranom jeziku ima sažetak i ključne riječi i na hrvatskom."
+    ],
+    "note": "Prema prilozima 1. i 2. Pravilnika o izradi i obrani završnog i diplomskog rada na sveučilišnim studijima (25. 2. 2026.). Vrijedi za sveučilišne studije, ne za stručne.",
     "sources": [
       {
-        "title": "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)",
-        "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/UPUTE-ZA-IZRADU-DIPLOMSKOG-RADA-STRUCNA-TEMA.pdf"
+        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada na sveučilišnim studijima (KIFST, 2026.)",
+        "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/02/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada-na-sveucilisnim-studijima-Kinezioloskog-fakulteta-u-Splitu.pdf"
+      },
+      {
+        "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+        "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+      },
+      {
+        "title": "Upute za izradu završnog/diplomskog rada, znanstveni rad (KIFST, Prilog 2. Pravilnika iz 2026.)",
+        "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-ZNANSTV.-TEMA.docx"
       }
     ],
     "sourceHierarchy": [
-      "Upute za izradu diplomskog rada - stručna tema (KIFST, 2022)"
+      "Pravilnik o izradi i obrani završnog i diplomskog rada na sveučilišnim studijima (KIFST, 2026.)",
+      "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+      "Upute za izradu završnog/diplomskog rada, znanstveni rad (KIFST, Prilog 2. Pravilnika iz 2026.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored",
-      "Margine",
-      "Obostrano poravnanje",
-      "Stil citiranja (APA)"
+      "font",
+      "veličina slova",
+      "prored",
+      "obostrano poravnanje",
+      "margine",
+      "oblik naslova",
+      "numeracija stranica",
+      "sadržaj",
+      "obvezna poglavlja",
+      "sažetak",
+      "položaj opisa tablica i slika",
+      "stil citiranja (APA)",
+      "broj stranice uz doslovni navod"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "naslovnica i sadržaj bez broja"
+    ],
+    "fieldValidation": null
+  },
+  "kifst-diplomski": {
+    "id": "kifst-diplomski",
+    "unitId": "kifst",
+    "programs": [
+      "Diplomski studiji Kineziološkog fakulteta (Split)",
+      "Kineziologija (sveučilišni studij)"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Split - Kineziološki fakultet, diplomski rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2026-02-25",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "justify": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "recommendedCitation": "apa7",
+      "requirePageNumbers": true,
+      "requireToc": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "size": 14,
+            "bold": true
+          },
+          "2": {
+            "size": 14
+          }
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zakljucak",
+            "zakljucci",
+            "conclusion",
+            "conclusions"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        }
+      ],
+      "abstractMaxWordsHr": 300,
+      "requireBilingualAbstracts": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "quoteLocatorRequired": true
+    },
+    "facts": [
+      "Svaki naslov počinje na novoj stranici, a podnaslov može početi i na polovici stranice.",
+      "Odlomci se ne uvlače, nego se odvajaju jednim praznim retkom. Za isticanje služe kosa slova, ne podebljana ni podcrtana.",
+      "Slike, grafikoni i tablice numeriraju se svaki svojim nizom kroz cijeli rad.",
+      "Na naslovnici i stranici sadržaja nema broja stranice.",
+      "Znanstvena tema ima i poglavlja Dosadašnja istraživanja, Cilj, Problemi i hipoteze, Metodologija rada te Rezultati i Rasprava.",
+      "Popis literature je abecedni, prema prezimenu prvog autora.",
+      "Nakon sažetka navode se ključne riječi, a uz engleski sažetak i naslov rada na engleskom.",
+      "Upute ne navode format papira.",
+      "Engleski sažetak također ima najviše 300 riječi.",
+      "Kad izvor ima tri do pet autora, pri prvom navođenju pišu se svi, a poslije prvi autor i „i sur.”; za više od pet autora odmah „i sur.”.",
+      "Pravilnik (čl. 25.) traži i unutarnju naslovnu stranicu s prijevodom naslova, a upute je u primjeru ne pokazuju.",
+      "Rad se piše na hrvatskom; iznimke su u čl. 7., 16. i 17. Pravilnika. Rad na stranom jeziku ima sažetak i ključne riječi i na hrvatskom."
+    ],
+    "note": "Prema prilozima 1. i 2. Pravilnika o izradi i obrani završnog i diplomskog rada na sveučilišnim studijima (25. 2. 2026.). Vrijedi za sveučilišne studije, ne za stručne.",
+    "sources": [
+      {
+        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada na sveučilišnim studijima (KIFST, 2026.)",
+        "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/02/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada-na-sveucilisnim-studijima-Kinezioloskog-fakulteta-u-Splitu.pdf"
+      },
+      {
+        "title": "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+        "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx"
+      },
+      {
+        "title": "Upute za izradu završnog/diplomskog rada, znanstveni rad (KIFST, Prilog 2. Pravilnika iz 2026.)",
+        "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-ZNANSTV.-TEMA.docx"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravilnik o izradi i obrani završnog i diplomskog rada na sveučilišnim studijima (KIFST, 2026.)",
+      "Upute za izradu završnog/diplomskog rada, stručni rad (KIFST, Prilog 1. Pravilnika iz 2026.)",
+      "Upute za izradu završnog/diplomskog rada, znanstveni rad (KIFST, Prilog 2. Pravilnika iz 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "obostrano poravnanje",
+      "margine",
+      "oblik naslova",
+      "numeracija stranica",
+      "sadržaj",
+      "obvezna poglavlja",
+      "sažetak",
+      "položaj opisa tablica i slika",
+      "stil citiranja (APA)",
+      "broj stranice uz doslovni navod"
+    ],
+    "advisoryScope": [
+      "naslovnica i sadržaj bez broja"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-03",
@@ -22923,19 +23733,101 @@
       ]
     }
   },
+  "kbfst-zavrsni": {
+    "id": "kbfst-zavrsni",
+    "unitId": "kbfst",
+    "programs": [
+      "Studij teološko-religijskih znanosti"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Split - Katolički bogoslovni fakultet, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2026",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "footnoteFont": [
+        "Times New Roman"
+      ],
+      "footnoteSize": [
+        10
+      ],
+      "justify": true,
+      "footnoteSpacing": 1,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "bold": true
+          },
+          "2": {
+            "uppercase": true,
+            "italic": true
+          }
+        }
+      }
+    },
+    "facts": [
+      "Tekst se piše slovima veličine 12, a sažetak, ključne riječi i izdvojeni citati veličinom 11.",
+      "Citat dulji od tri retka izdvaja se u uvučen odlomak, prored 1, bez navodnika.",
+      "Bilješke se numeriraju od 1 kroz cijeli rad.",
+      "Izvori se navode u bilješkama prema vlastitim pravilima fakulteta, a na kraju stoji bibliografija podijeljena na Izvore i Literaturu.",
+      "Biblijska mjesta navode se u tekstu, kraticama Jeruzalemske Biblije.",
+      "Završni rad treba imati najmanje 30 autorskih kartica."
+    ],
+    "note": "Prema Pravilima citiranja i oblikovanja studentskih radova (2026.). Fakultet ima vlastiti način navođenja u bilješkama, koji ne odgovara nijednom od stilova u Lekti. Format papira, margine i položaj broja stranice nisu propisani.",
+    "sources": [
+      {
+        "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+        "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
+      },
+      {
+        "title": "Elaborat prijediplomskog studija teološko-religijskih znanosti (KBF Split)",
+        "url": "https://www.kbf.unist.hr/images/dok/ects/KBFST-2026-Elaborat_Prijediplomski_Sveucilisni_studij_TRZ.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+      "Elaborat prijediplomskog studija teološko-religijskih znanosti (KBF Split)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "obostrano poravnanje",
+      "veličina i prored bilježaka",
+      "oblik naslova"
+    ],
+    "advisoryScope": [
+      "sadržaj",
+      "dijelovi rada",
+      "najmanji opseg"
+    ],
+    "fieldValidation": null
+  },
   "kbfst-diplomski": {
     "id": "kbfst-diplomski",
     "unitId": "kbfst",
     "programs": [
-      "Diplomski studij (Katolički bogoslovni fakultet, Split)"
+      "Diplomski studij (Katolički bogoslovni fakultet, Split)",
+      "Studij teološko-religijskih znanosti",
+      "Integrirani filozofsko-teološki studij"
     ],
     "workTypes": [
       "graduate"
     ],
     "status": "partial",
     "profileLabel": "Split - Katolički bogoslovni fakultet, diplomski rad",
-    "verifiedAt": "2026-07-03",
-    "documentDate": null,
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2026",
     "rules": {
       "font": [
         "Times New Roman"
@@ -22950,18 +23842,42 @@
       ],
       "footnoteSize": [
         10
-      ]
+      ],
+      "justify": true,
+      "footnoteSpacing": 1,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "bold": true
+          },
+          "2": {
+            "uppercase": true,
+            "italic": true
+          }
+        }
+      }
     },
-    "facts": [],
-    "note": "Tehničko uređenje rada iz službenog izvora (Katolički bogoslovni fakultet u Splitu), čitano izravno.",
+    "facts": [
+      "Citat dulji od tri retka izdvaja se u uvučen odlomak, prored 1, bez navodnika.",
+      "Bilješke se numeriraju od 1 kroz cijeli rad.",
+      "Izvori se navode u bilješkama prema vlastitim pravilima fakulteta, a na kraju stoji bibliografija podijeljena na Izvore i Literaturu.",
+      "Biblijska mjesta navode se u tekstu, kraticama Jeruzalemske Biblije.",
+      "Prvi redak odlomka uvlači se 1,25 cm."
+    ],
+    "note": "Vrsta i veličina slova te prored prema Pojedinostima o tehničkim postavkama diplomskoga rada, a ostalo prema općim Pravilima iz 2026., koja vrijede gdje poseban propis šuti.",
     "sources": [
       {
         "title": "Pojedinosti o tehničkim postavkama diplomskoga rada (KBF Split)",
         "url": "https://www.kbf.unist.hr/images/dok/pravilnici/Izgled_diplomskog_rada_napomene.pdf"
+      },
+      {
+        "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+        "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pojedinosti o tehničkim postavkama diplomskoga rada (KBF Split)"
+      "Pojedinosti o tehničkim postavkama diplomskoga rada (KBF Split)",
+      "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -22969,7 +23885,10 @@
       "Veličina slova (12 ili 13)",
       "Prored",
       "Vrsta slova bilješke",
-      "Veličina slova bilješke"
+      "Veličina slova bilješke",
+      "Obostrano poravnanje",
+      "Prored bilježaka",
+      "Oblik naslova"
     ],
     "advisoryScope": [],
     "fieldValidation": {
@@ -27632,11 +28551,88 @@
       "productDecision": "PDF preflight je plitak (A4 + integritet + razina iz OAI), NE prored/font sadržaja. Radovi služe samo provjeri parsera i formata (CLAUDE.md). PID je identitet; PDF-ovi se ne commitaju."
     }
   },
+  "foozos-zavrsni": {
+    "id": "foozos-zavrsni",
+    "unitId": "foozos",
+    "programs": [
+      "Prijediplomski studij Edukacijska rehabilitacija",
+      "Rani i predškolski odgoj i obrazovanje",
+      "Logopedija"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "profileLabel": "Fakultet za odgojne i obrazovne znanosti Osijek, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": null,
+    "rules": {
+      "recommendedCitation": "apa7",
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "justify": true,
+      "requireA4": true,
+      "checkMargins": false,
+      "requirePageNumbers": true,
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      },
+      "accessDate": true
+    },
+    "facts": [
+      "Preporuka je da sažetak ima oko 300 riječi, a naslov rada najviše 12 riječi.",
+      "Stranice do Uvoda nose rimske brojeve, a od Uvoda arapske.",
+      "Riječ UVOD piše se velikim slovima; ako je Uvod numeriran, numerira se i Zaključak.",
+      "Na kraju rada stoji izjava o samostalnoj izradi.",
+      "Naslovi poglavlja pišu se velikim podebljanim slovima veličine 14, a podnaslovi podebljano, veličine 12.",
+      "Margine nisu propisane."
+    ],
+    "note": "Prema Smjernicama za pisanje završnoga/diplomskoga rada, prilogu Pravilnika o završnim i diplomskim radovima (pročišćeni tekst, siječanj 2026.). Pravilnik formalni oblik iz Smjernica naziva preporučenim, pa se font, veličina, prored i poravnanje ne boduju.",
+    "sources": [
+      {
+        "title": "Smjernice za pisanje završnoga/diplomskoga rada koji ima empirijsko istraživanje (FOOZOS)",
+        "url": "https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf"
+      },
+      {
+        "title": "Smjernice za pisanje završnoga/diplomskoga rada koji nema empirijsko istraživanje (FOOZOS)",
+        "url": "https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-nema-empirijsko-istrazivanje.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Smjernice za pisanje završnoga/diplomskoga rada koji ima empirijsko istraživanje (FOOZOS)",
+      "Smjernice za pisanje završnoga/diplomskoga rada koji nema empirijsko istraživanje (FOOZOS)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "format papira",
+      "numeracija stranica",
+      "položaj naslova tablica i slika",
+      "datum pristupa mrežnom izvoru"
+    ],
+    "advisoryScope": [
+      "font",
+      "veličina slova",
+      "prored",
+      "obostrano poravnanje",
+      "broj ključnih riječi",
+      "stil citiranja (APA)"
+    ],
+    "fieldValidation": null
+  },
   "foozos-diplomski": {
     "id": "foozos-diplomski",
     "unitId": "foozos",
     "programs": [
-      "Diplomski/integrirani studiji FOOZOS"
+      "Diplomski/integrirani studiji FOOZOS",
+      "Diplomski studij Edukacijska rehabilitacija"
     ],
     "workTypes": [
       "graduate"
@@ -27660,7 +28656,8 @@
       "requirePageNumbers": true,
       "elementCaptionRules": {
         "captionPosition": {
-          "table": "above"
+          "table": "above",
+          "figure": "below"
         }
       },
       "accessDate": true
@@ -28041,19 +29038,19 @@
       "productDecision": "PDF preflight je plitak (A4 + integritet + razina iz OAI), NE prored/font sadržaja. Radovi služe samo provjeri parsera i formata (CLAUDE.md). PID je identitet; PDF-ovi se ne commitaju."
     }
   },
-  "fizos-diplomski": {
-    "id": "fizos-diplomski",
+  "fizos-zavrsni": {
+    "id": "fizos-zavrsni",
     "unitId": "fizos",
     "programs": [
-      "Diplomski studij Fizika i informatika (Osijek)"
+      "Fizika"
     ],
     "workTypes": [
-      "graduate"
+      "final"
     ],
     "status": "partial",
-    "profileLabel": "Odjel za fiziku Osijek, diplomski rad",
-    "verifiedAt": "2026-07-04",
-    "documentDate": null,
+    "profileLabel": "Odjel za fiziku Osijek, završni rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2024",
     "rules": {
       "font": [
         "Times New Roman"
@@ -28063,34 +29060,249 @@
       ],
       "spacing": 1.5,
       "requireA4": true,
+      "paperSizes": [
+        "A4"
+      ],
       "margins": {
         "top": 2.5,
         "right": 2.5,
         "bottom": 2.5,
         "left": 2.5
       },
-      "requirePageNumbers": true
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "requireToc": true,
+      "requireBilingualAbstracts": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "uppercase": false
+          }
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zakljucak",
+            "zakljucci",
+            "conclusion",
+            "conclusions"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "Životopis",
+          "terms": [
+            "zivotopis"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
     },
-    "facts": [],
-    "note": "Upute 2023: 'Format: A4 (210x297 mm), tekst s 1,5 proredom, veličina slova 12 pt, pisano u Times New Roman, margine sa svih strana od 2,5 cm'. Citatni stil NIJE pinan: novije Upute daju autor-godina primjere bez imena stila, a starije Opće upute propisuju CROSBI/HZB format; kontradikcija bez imenovanog stila = bez pina (posten strop).",
+    "facts": [
+      "Broj stranice stoji u donjem desnom kutu. Prvih pet stranica nosi rimske brojeve ili nema broja.",
+      "Sažeci na hrvatskom i engleskom dolaze prije sadržaja.",
+      "Uz naslovnicu ide i stranica s iskazom o mentoru i akademskom nazivu.",
+      "Popis literature numerira se redom pojavljivanja, [1], [2]; iste upute u tekstu traže prezime i godinu, pa stil citiranja nije određen.",
+      "Svaki izvor iz teksta mora biti u popisu literature i obrnuto.",
+      "Na kraju dolazi životopis u trećem licu.",
+      "Ako je korišten alat umjetne inteligencije, na kraju rada mora stajati izjava o korištenju; bez nje se rad smatra nepotpunim."
+    ],
+    "note": "Prema Općim uputama za pisanje završnog rada (2024.). Stil citiranja nije određen jer upute istodobno traže numerirani popis i navođenje po autoru i godini.",
     "sources": [
       {
-        "title": "Upute za pisanje diplomskog rada (Odjel za fiziku, Sveučilište u Osijeku, 2023)",
-        "url": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
+        "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+        "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf"
+      },
+      {
+        "title": "Pravilnik o završnom radu (Odjel za fiziku Osijek, pročišćeni tekst 2026.)",
+        "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-radu-procisceni-tekst-2026.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Upute za pisanje diplomskog rada (Odjel za fiziku, Sveučilište u Osijeku, 2023)"
+      "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+      "Pravilnik o završnom radu (Odjel za fiziku Osijek, pročišćeni tekst 2026.)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
-      "Format papira",
-      "Margine",
-      "Vrsta slova",
-      "Veličina slova",
-      "Prored"
+      "format papira",
+      "margine",
+      "font",
+      "veličina slova",
+      "prored",
+      "oblik naslova",
+      "numeracija stranica",
+      "sadržaj",
+      "dvojezični sažetak",
+      "obvezna poglavlja",
+      "položaj naslova tablica i slika"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "izvor uz preuzete slike i tablice",
+      "datum pristupa"
+    ],
+    "fieldValidation": null
+  },
+  "fizos-diplomski": {
+    "id": "fizos-diplomski",
+    "unitId": "fizos",
+    "programs": [
+      "Diplomski studij Fizika i informatika (Osijek)",
+      "Fizika i informatika"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "profileLabel": "Odjel za fiziku Osijek, diplomski rad",
+    "verifiedAt": "2026-12-25",
+    "documentDate": "2024",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "requireA4": true,
+      "paperSizes": [
+        "A4"
+      ],
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "requirePageNumbers": true,
+      "checkPageNumberStartAtIntro": true,
+      "requireToc": true,
+      "requireBilingualAbstracts": true,
+      "headingRules": {
+        "levels": {
+          "1": {
+            "bold": true,
+            "uppercase": true
+          },
+          "2": {
+            "uppercase": false
+          }
+        }
+      },
+      "requiredSections": [
+        {
+          "key": "uvod",
+          "label": "Uvod",
+          "terms": [
+            "uvod",
+            "introduction"
+          ]
+        },
+        {
+          "key": "zakljucak",
+          "label": "Zaključak",
+          "terms": [
+            "zakljucak",
+            "zakljucci",
+            "conclusion",
+            "conclusions"
+          ]
+        },
+        {
+          "key": "literatura",
+          "label": "Literatura",
+          "terms": [
+            "literatura",
+            "popis literature",
+            "references"
+          ]
+        },
+        {
+          "key": "zivotopis",
+          "label": "Životopis",
+          "terms": [
+            "zivotopis"
+          ]
+        }
+      ],
+      "elementCaptionRules": {
+        "captionPosition": {
+          "table": "above",
+          "figure": "below"
+        }
+      }
+    },
+    "facts": [
+      "Broj stranice stoji u donjem desnom kutu. Prvih pet stranica nosi rimske brojeve ili nema broja.",
+      "Sažeci na hrvatskom i engleskom dolaze prije sadržaja.",
+      "Uz naslovnicu ide i stranica s iskazom o mentoru i akademskom nazivu.",
+      "Popis literature numerira se redom pojavljivanja, [1], [2]; iste upute u tekstu traže prezime i godinu, pa stil citiranja nije određen.",
+      "Svaki izvor iz teksta mora biti u popisu literature i obrnuto.",
+      "Na kraju dolazi životopis u trećem licu.",
+      "Ako je korišten alat umjetne inteligencije, na kraju rada mora stajati izjava o korištenju; bez nje se rad smatra nepotpunim."
+    ],
+    "note": "Prema Općim uputama za pisanje diplomskog rada (2024.), prilogu Pravilnika o diplomskom radu. Stil citiranja nije određen jer upute istodobno traže numerirani popis i navođenje po autoru i godini.",
+    "sources": [
+      {
+        "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+        "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf"
+      },
+      {
+        "title": "Pravilnik o diplomskom radu (Odjel za fiziku Osijek, pročišćeni tekst 2026.)",
+        "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu_procisceni-tekst-2026.pdf"
+      }
+    ],
+    "sourceHierarchy": [
+      "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+      "Pravilnik o diplomskom radu (Odjel za fiziku Osijek, pročišćeni tekst 2026.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [
+      "format papira",
+      "margine",
+      "font",
+      "veličina slova",
+      "prored",
+      "oblik naslova",
+      "numeracija stranica",
+      "sadržaj",
+      "dvojezični sažetak",
+      "obvezna poglavlja",
+      "položaj naslova tablica i slika"
+    ],
+    "advisoryScope": [
+      "izvor uz preuzete slike i tablice",
+      "datum pristupa"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -32200,7 +33412,7 @@
     "verifiedAt": "2026-07-04",
     "documentDate": null,
     "rules": {
-      "recommendedCitation": "apa7",
+      "recommendedCitation": "apa6",
       "font": [
         "Times New Roman"
       ],
@@ -32283,7 +33495,7 @@
     "verifiedAt": "2026-07-04",
     "documentDate": null,
     "rules": {
-      "recommendedCitation": "apa7",
+      "recommendedCitation": "apa6",
       "font": [
         "Times New Roman"
       ],
@@ -38167,6 +39379,7 @@
         }
       ],
       "abstractMaxCharsHr": 1200,
+      "abstractCharsWithSpaces": true,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -38286,6 +39499,7 @@
         }
       ],
       "abstractMaxCharsHr": 1200,
+      "abstractCharsWithSpaces": true,
       "keywordMin": 3,
       "keywordMax": 5,
       "elementCaptionRules": {
@@ -40009,7 +41223,10 @@
       "requireToc": true,
       "charMin": 54000,
       "charMax": 126000,
-      "accessDate": true
+      "accessDate": true,
+      "abstractMaxCharsHr": 900,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Završni i diplomski rad sastoje se od praktičnog umjetničkog rada i pisanog dijela; provjerava se samo pisani dio. Pravilnik ne propisuje imenovani stil citiranja (upute traže fusnotni sustav bez imenovanog standarda), pa se citiranje ne boduje. Za završni rad opseg je propisan \"u pravilu\" (2 do 10 stranica) pa se ne boduje kao tvrdo pravilo.",
@@ -45205,7 +46422,9 @@
         "left": 2.5
       },
       "pageMin": 13,
-      "pageMax": 20
+      "pageMax": 20,
+      "abstractMaxCharsHr": 1800,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Nacrt (draft, ne boduje se). NAJNIZI AUTORITET (mentor-or-course): smjernice i silabus seminara jednog kolegija (ak. god. 2025./2026.), nema fakultetskih ni odsjecnih uputa za seminarski rad. Ne vrijedi za druge kolegije ni katedre. Sazetak \"do 1800 znakova\"; citiranje fusnotama (stil nije imenovan).",
@@ -47305,7 +48524,11 @@
         }
       },
       "requireElementSources": true,
-      "quoteLocatorRequired": true
+      "quoteLocatorRequired": true,
+      "abstractMaxCharsHr": 1800,
+      "abstractMaxCharsEn": 1800,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Upute doktorskog studija Pedagogija i kultura suvremene skole (veljaca 2022., docx objavljen 2022-07). Opseg: samo taj doktorski studij FFOS-a. Parametri Worda kao u ostalim FFOS doktorskim uputama (margine 2,5 cm, Times New Roman 12 osim gdje je drugacije navedeno, prored 1,5, obostrano). A4 i obveza numeracije nisu izrijekom navedeni. Stil citiranja: APA se navodi kao najcesci u polju pedagogije (\"koji doktorand treba dosljedno primjenjivati\"), izostavljen iz nacrta jer nije izrijecna obveza oblikovanja rada. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -47627,7 +48850,11 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true
+      "requireElementSources": true,
+      "abstractMaxCharsHr": 1800,
+      "abstractMaxCharsEn": 1800,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Upute za doktorski rad kao monografiju (objavljeno 2026-04 prema putanji datoteke). Postavke stranica: Times New Roman (preporuka), 12 tocaka, prored 1,5, margine 2,5 cm; stranice numerirane; literatura prema APA; obavezni elementi (sadrzaj, uvod, rezultati, rasprava, zakljucak, literatura...). Naslovnica na koricama ima margine 3 cm (izuzeta). Opseg: doktorski rad kao monografija; oblik na temelju objavljenih radova nije u ovom dokumentu. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",
@@ -48332,7 +49559,11 @@
           "figure": "below"
         }
       },
-      "requireElementSources": true
+      "requireElementSources": true,
+      "abstractMaxCharsHr": 1500,
+      "abstractMaxCharsEn": 1500,
+      "abstractCharsWithSpaces": true,
+      "abstractCharsAdvisory": true
     },
     "facts": [],
     "note": "Fakultetske Upute za izradu doktorskoga rada (2025.) delegiraju graficki izgled na DR.08; sadrzaj i obvezne cjeline iz njih, format iz DR.08. Bodovano po odluci vlasnika 2026-12-09 (odluke 6 i 8) gdje su citat, stranica i hash potvrdjeni; nebodovana pravila ostaju nacrt uz razlog u ruleEntries.",

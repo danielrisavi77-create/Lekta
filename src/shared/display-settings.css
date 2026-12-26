@@ -17,24 +17,23 @@
 
 /* ---------- 1. UCINAK POSTAVKI ------------------------------------------------------------- */
 
-/* Pismo za citanje: preslikava se ISKLJUCIVO `--display-serif` (naslovi i dugi opisi). `--ui`
-   (glas sucelja) i `--mono` ostaju netaknuti: promjena glasa sucelja nije prilagodba citanja nego
-   druga stranica.
-
-   OD Z7 (opcija a) `--ui` JEST `--mono`, pa se izbori "sans" i "dyslexic" vise NE smiju na njega
-   oslanjati: citanje duzeg teksta u monospaceu je losije, a ne bolje, i to bi obesmislilo upravo
-   postavku pristupacnosti. Oba zato imenuju sistemski sans izravno. */
+/* Pismo za citanje: preslikava `--display-serif` (naslovi) i `--ui` (sav ostali tekst). Od 2026-12-24
+   recenice i opisi stoje u `--ui` (Geist), pa bi izbor koji dira samo naslove prestao pomagati
+   citanju. `--mono` (strojno) ostaje netaknut. */
 html:root[data-reading-font="serif"] {
   --display-serif: Georgia, "Times New Roman", serif;
+  --ui: Georgia, "Times New Roman", serif;
 }
 html:root[data-reading-font="sans"] {
   --display-serif: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 /* NIJEDAN WEBFONT SE NE UCITAVA. OpenDyslexic i Atkinson Hyperlegible su pisma koja korisnik
    instalira sam; ako ih nema, lanac pada na sistemski sans, koji preglednik uvijek ima. Skidanje
    pisma za disleksiju svima koji ga ne trebaju kostalo bi vise nego sto vrijedi. */
 html:root[data-reading-font="dyslexic"] {
   --display-serif: "OpenDyslexic", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --ui: "OpenDyslexic", "Atkinson Hyperlegible", system-ui, sans-serif;
 }
 
 /* KONTROLA "VELICINA TEKSTA" JE UKLONJENA (Z7 pregled, 2026-09-20), s njom i njezin selektor nad
@@ -117,7 +116,7 @@ html:root[data-motion="reduce"] *::after {
 .ps__eyebrow {
   display: block;
   margin-bottom: 4px;
-  font: 500 var(--fs-mono-label)/1 var(--mono);
+  font: 500 var(--fs-mono-label)/1 var(--ui);
   letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--paper-muted);
@@ -147,7 +146,7 @@ html:root[data-motion="reduce"] *::after {
   border-radius: var(--radius-pill);
   background: none;
   color: var(--paper-muted);
-  font: 500 var(--fs-ui-sm)/1 var(--mono);
+  font: 500 var(--fs-ui-sm)/1 var(--ui);
   cursor: pointer;
 }
 
@@ -191,7 +190,7 @@ html:root[data-motion="reduce"] *::after {
 }
 
 .ps-ctrl__lbl small {
-  font: 400 var(--fs-mono-label)/1 var(--mono);
+  font: 400 var(--fs-mono-label)/1 var(--ui);
   color: var(--paper-muted);
   letter-spacing: .04em;
 }
@@ -262,9 +261,7 @@ html:root[data-motion="reduce"] *::after {
   border-radius: var(--radius-btn);
   background: var(--paper-2);
   color: var(--paper-ink);
-  font: 400 var(--fs-ui)/1 var(--display-serif);
-  --emph-weight: 400;
-  --emph-style: italic;
+  font: 400 var(--fs-ui)/1 var(--ui);
 }
 
 .ps-preklopka__unos {
@@ -313,7 +310,7 @@ html:root[data-motion="reduce"] *::after {
 }
 
 .ps-uzorak__eyebrow {
-  font: 500 var(--fs-mono-label)/1 var(--mono);
+  font: 500 var(--fs-mono-label)/1 var(--ui);
   letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--paper-muted);
@@ -321,10 +318,8 @@ html:root[data-motion="reduce"] *::after {
 
 .ps-uzorak__tekst {
   margin: 6px 0 0;
-  font: 400 1rem/1.5 var(--display-serif);
+  font: 400 1rem/1.5 var(--ui);
   color: var(--paper-ink);
-  --emph-weight: 400;
-  --emph-style: italic;
 }
 
 .ps__foot {

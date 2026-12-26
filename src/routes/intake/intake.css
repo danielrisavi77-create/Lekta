@@ -66,11 +66,10 @@
   /* --brand (--red) mjeri 3,3:1 na --paper u tamnoj temi: tekst na papiru trazi tamniji
      par (--red-on-soft, vec izmjeren za "tekst na soft podlogama" u design-system.css). */
   color:var(--red-on-soft, #A62B23);
-  font:italic 400 var(--fs-kicker)/1.3 var(--display-serif);
+  font:400 var(--fs-kicker)/1.3 var(--ui);
   letter-spacing:.005em;
   --emph-weight: 400;
-  --emph-style: italic;
-}
+  --emph-style: italic;--emph-weight:600;--emph-style:normal}
 .intake-title{
   margin:10px auto 0;max-width:20ch;color:var(--paper-ink);
   font-family:var(--display-serif);font-weight:400;
@@ -91,13 +90,11 @@
 }
 .intake-lead{
   margin:18px 0 0;max-width:44ch;color:var(--paper-muted);
-  font-family:var(--display-serif);
+  font-family:var(--ui);
   font-size:var(--fs-lead);line-height:1.5;letter-spacing:-.003em;text-wrap:balance;
-  --emph-weight: 400;
-  --emph-style: italic;
 }
 /* TRI TOCKE: sto student dobiva (A-06). Kratki redovi, bez ikona, lijevo poravnati u uskom bloku. */
-.intake-tocke{list-style:none;margin:10px auto 0;padding:0;display:grid;gap:4px;width:fit-content;max-width:100%;text-align:left;color:var(--paper-ink);font-family:var(--display-serif);font-size:clamp(16px,1.5vw,19px);line-height:1.35;--emph-weight:400;--emph-style:italic}
+.intake-tocke{list-style:none;margin:10px auto 0;padding:0;display:grid;gap:4px;width:fit-content;max-width:100%;text-align:left;color:var(--paper-ink);font-family:var(--ui);font-size:clamp(16px,1.5vw,19px);line-height:1.35;}
 .intake-tocke li{position:relative;padding-left:18px}
 .intake-tocke li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;background:var(--red-on-soft,#A62B23)}
 /* RED RADNJE: gumb i uputa za ispustanje stoje JEDAN UZ DRUGI (Z7), jer su ista radnja izvedena
@@ -111,7 +108,7 @@
   /* GLAS JE MONO, kako predlozak i trazi: gumb je pecat, ne recenica. Mjera je isto iz
      predloska (14px, razmak .02em). Do Z7 je ovdje stajao glas sucelja uz biljesku da mono nije
      na raspolaganju; sada jest, jer ga ulaz ucitava kao i svaka druga ruta. */
-  font-family:var(--mono);font-weight:650;font-size:14px;letter-spacing:.02em;
+  font-family:var(--ui);font-weight:650;font-size:14px;letter-spacing:.02em;
   box-shadow:0 10px 24px color-mix(in srgb,var(--brand) 26%,transparent);
   transition:transform .2s ease;
 }
@@ -173,7 +170,7 @@
 .intake-promo__shell{width:min(920px,calc(100% - 32px));margin:0 auto;display:grid;gap:22px}
 .intake-promo__head{display:grid;gap:10px;text-align:center}
 .intake-promo__eyebrow{
-  font-family:var(--mono);font-size:var(--fs-mono-label);font-weight:650;letter-spacing:.12em;text-transform:uppercase;
+  font-family:var(--ui);font-size:var(--fs-mono-label);font-weight:650;letter-spacing:.12em;text-transform:uppercase;
   color:var(--red-on-desk);
 }
 .intake-promo h2{
@@ -199,7 +196,7 @@
   transition:transform .22s var(--ease-out,cubic-bezier(.22,1,.36,1));
 }
 .intake-promo__krug svg{width:42%;height:42%;margin-left:6%}
-.intake-promo__nota{line-height:clamp(48px,6vw,68px);font-family:var(--mono);font-size:var(--fs-mono-label);letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.intake-promo__nota{line-height:clamp(48px,6vw,68px);font-family:var(--ui);font-size:var(--fs-mono-label);letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 @media(max-width:520px){.intake-promo__nota{display:none}}
 .intake-promo__play:hover .intake-promo__krug,.intake-promo__play:focus-visible .intake-promo__krug{transform:scale(1.06)}
 .intake-promo__play:focus-visible{outline:2px solid var(--brand);outline-offset:-4px}
@@ -215,7 +212,7 @@
 .intake-seo__shell{width:min(1180px,calc(100% - 40px));margin:0 auto;display:grid;gap:40px}
 .intake-seo__intro{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,84px);align-items:start}
 .intake-seo__eyebrow{
-  display:block;margin-bottom:12px;font-family:var(--mono);font-size:var(--fs-mono-label);font-weight:650;
+  display:block;margin-bottom:12px;font-family:var(--ui);font-size:var(--fs-mono-label);font-weight:650;
   letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));
 }
 .intake-seo h2{
@@ -223,20 +220,20 @@
   line-height:1.03;letter-spacing:-.018em;text-wrap:balance;
 }
 .intake-seo__intro>p,.intake-seo__privacy>p{
-  margin:0;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));font-family:var(--display-serif);
-  font-size:clamp(15px,1.5vw,17px);line-height:1.75;--emph-weight:400;--emph-style:italic;
+  margin:0;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));font-family:var(--ui);
+  font-size:clamp(15px,1.5vw,17px);line-height:1.75;
 }
 .intake-seo__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .intake-seo__grid article{
   min-width:0;padding:24px;border:1px solid var(--desk-line);background:color-mix(in srgb,var(--desk-ink) 4%,transparent);
 }
 .intake-seo__grid article>span{
-  font-family:var(--mono);font-size:10px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--ui);font-size:var(--fs-mono-label);font-weight:650;letter-spacing:.1em;text-transform:uppercase;
   color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));
 }
 .intake-seo__grid h3{margin:14px 0 10px;font-family:var(--display-serif);font-size:26px;font-weight:400;line-height:1.1}
 .intake-seo__grid p{
-  margin:0;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));font-family:var(--display-serif);font-size:14px;line-height:1.7;--emph-weight:400;--emph-style:italic;
+  margin:0;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));font-family:var(--ui);font-size:14px;line-height:1.7;
 }
 .intake-seo__privacy{
   display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,84px);
@@ -249,8 +246,8 @@
 .intake-seo__faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .intake-seo__faq details{border:1px solid var(--desk-line);padding:16px 18px;background:color-mix(in srgb,var(--desk-ink) 3%,transparent)}
 .intake-seo__faq summary{cursor:pointer;font-family:var(--ui);font-size:14px;font-weight:650;color:var(--desk-ink)}
-.intake-seo__faq p{margin:10px 0 0;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));font-family:var(--display-serif);font-size:13.5px;line-height:1.65;--emph-weight:400;--emph-style:italic;}
-.intake-seo__links{margin:0;display:flex;gap:12px;flex-wrap:wrap;font-family:var(--ui);font-size:13px;color:var(--desk-muted)}
+.intake-seo__faq p{margin:10px 0 0;color:color-mix(in srgb,var(--desk-ink) 88%,var(--desk));font-family:var(--ui);font-size:13.5px;line-height:1.65;}
+.intake-seo__links{margin:0;display:flex;gap:12px;flex-wrap:wrap;font-family:var(--ui);font-size:var(--fs-mono-label);color:var(--desk-muted)}
 @media(max-width:760px){
   .intake-seo__shell{width:min(100% - 28px,1180px);gap:28px}
   .intake-seo__intro,.intake-seo__privacy{grid-template-columns:1fr;gap:18px}
@@ -296,10 +293,10 @@
    pocne citati dokument, pa zaglavlje nikad ne tvrdi "Nepregledano" nad dokumentom koji se upravo
    provjerava. Omata se (`flex-wrap`), jer dugo ime na 360 px ne smije gurnuti knjigu s lista. */
 .intake-zaglavlje{
-  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  display:flex;justify-content:space-between;align-items:baseline;
   width:100%;padding-bottom:14px;border-bottom:1px solid var(--paper-line);
-  color:var(--paper-muted);font-family:var(--mono);font-weight:600;font-size:var(--fs-mono-label);
-  letter-spacing:.08em;text-align:left;flex-wrap:wrap;row-gap:6px;
+  color:var(--paper-muted);font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);
+  letter-spacing:.02em;text-align:left;flex-wrap:wrap;row-gap:6px;column-gap:8px;
 }
 /* Sirina broja je REZERVIRANA: `list-number.ts` ga zamijeni nakon ucitavanja, a bez tabularnih
    znamenki bi "0001" i "0013" bili razlicite sirine pa bi se desna strana zaglavlja trznula. */
@@ -309,12 +306,12 @@
    neovisno o duljini brendiranog naslova i širini prikaza. Zakret je samo vizualan; raspored već
    rezervira prostor, a transform-origin na desnom rubu zadržava natpis u svojoj koloni. */
 .intake-pecat{
-  justify-self:end;margin:16px 0 24px;
+  justify-self:end;margin:12px 0 18px;
   padding:8px 14px;border:2.5px solid var(--red);border-radius:2px;
   /* OKVIR ide na `--red` (nije tekst, pa prag 4,5:1 za njega ne vrijedi), a TEKST na
      `--red-on-soft`, koji je za tekst na svijetlim plohama vec izmjeren. Papir je svijetao u OBJE
      teme, pa isti par vrijedi u obje. */
-  color:var(--red-on-soft);font-family:var(--mono);font-weight:700;font-size:var(--fs-mono-label);
+  color:var(--red-on-soft);font-family:var(--ui);font-weight:700;font-size:var(--fs-mono-label);
   letter-spacing:.12em;text-transform:uppercase;line-height:1;
   transform:rotate(-9deg);transform-origin:100% 50%;pointer-events:none;
 }
@@ -324,7 +321,7 @@
    polovicu granice proizvoda (provjeravamo FORMU, ne sadrzaj). */
 .intake-foot{
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;width:100%;margin-top:26px;
-  color:var(--paper-muted);font-family:var(--mono);font-weight:600;
+  color:var(--paper-muted);font-family:var(--ui);font-weight:600;
   font-size:var(--fs-mono-label);letter-spacing:.04em;
 }
 
@@ -365,7 +362,7 @@
    pomice list. Mjere pravilnika se NE ispisuju: ulaz ih ne zna (vidi `intake-live.ts`). */
 .intake-list-red{
   justify-self:stretch;min-height:14px;margin-top:8px;text-align:right;
-  color:var(--paper-muted);font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  color:var(--paper-muted);font-family:var(--ui);font-size:var(--fs-mono-label);letter-spacing:.08em;
 }
 
 /* POTVRDA FAKULTETA MIJENJA LIST: neutralna unutarnja margina i prored, jednom. */
@@ -403,7 +400,7 @@
 .intake-rok-pecat:not([hidden]){
   display:inline-block;justify-self:end;margin-top:36px;padding:6px 10px;
   border:1.5px solid var(--paper-ink);border-radius:2px;color:var(--paper-ink);
-  font-family:var(--mono);font-weight:600;font-size:var(--fs-mono-label);letter-spacing:.08em;
+  font-family:var(--ui);font-weight:600;font-size:var(--fs-mono-label);letter-spacing:.08em;
   text-transform:uppercase;line-height:1;transform:rotate(4deg);pointer-events:none;
 }
 
@@ -413,12 +410,12 @@
 .intake-deadline{grid-column:1;grid-row:2}.intake-pribor{
   display:grid;gap:0;min-width:0;padding:0;text-align:left;
   background:var(--paper);color:var(--paper-ink);border:1px solid var(--paper-line);border-radius:2px;box-shadow:var(--paper-sh-sm);
-  font-family:var(--mono);font-size:13px;
+  font-family:var(--ui);font-size:var(--fs-mono-label);
 }
 .intake-deadline{
   min-width:0;padding:18px 20px;background:var(--paper);color:var(--paper-ink);
   border:1px solid var(--paper-line);border-radius:2px;box-shadow:var(--paper-sh-sm);
-  text-align:left;font-family:var(--mono);font-size:13px;
+  text-align:left;font-family:var(--ui);font-size:var(--fs-mono-label);
 }
 .intake-pribor-oznaka,.intake-polje-oznaka,.intake-kartoteka-oznaka{
   font-size:var(--fs-mono-label);letter-spacing:.08em;text-transform:uppercase;
@@ -429,14 +426,14 @@
 .intake-fakultet{flex:1 1 160px;min-width:0;padding:8px 0;overflow-wrap:anywhere;color:var(--paper-ink)}
 /* Bez predodabira kartica ne tvrdi fakultet nego kaze da ce biti prepoznat iz rada: isti redak,
    prigusen ton oznake, pa se ne cita kao odabrana vrijednost. */
-.intake-napomena{color:var(--paper-muted);font-size:13px;line-height:1.5}
+.intake-napomena{color:var(--paper-muted);font-size:var(--fs-mono-label);line-height:1.5}
 .intake-potvrdi{
   min-height:44px;padding:0 14px;border:1.5px solid var(--red);border-radius:2px;
-  background:var(--red);color:var(--on-red,#fff);font:inherit;font-size:12px;cursor:pointer;
+  background:var(--red);color:var(--on-red,#fff);font:inherit;font-size:var(--fs-mono-label);cursor:pointer;
 }
 .intake-potvrdi[aria-pressed="true"]{background:transparent;border-color:var(--paper-line);color:var(--paper-ink)}
 .intake-potvrdi:disabled{opacity:.5;cursor:not-allowed}
-.intake-promijeni{justify-self:start;font-size:13px;color:var(--paper-ink);text-underline-offset:3px}
+.intake-promijeni{justify-self:start;font-size:var(--fs-mono-label);color:var(--paper-ink);text-underline-offset:3px}
 .intake-promijeni:hover,.intake-promijeni:focus-visible{color:var(--brand)}
 .intake-rok{
   flex:1 1 150px;min-width:0;min-height:44px;padding:0 4px;
@@ -446,17 +443,17 @@
 .intake-rok-ukloni{min-height:40px;padding:0 10px;border:1px solid var(--paper-line);border-radius:2px;background:transparent;color:var(--paper-ink);font:inherit;font-size:var(--fs-mono-label);cursor:pointer}
 .intake-rok-ukloni:hover,.intake-rok-ukloni:focus-visible{border-color:var(--red)}
 .intake-rok-sazetak{margin:14px 0 0;color:var(--paper-ink);font-family:var(--display-serif);font-size:26px;line-height:1.05;--emph-weight:400;--emph-style:italic}
-.intake-rok-napomena{margin:8px 0 0;color:var(--paper-muted);font-family:var(--ui);font-size:12px;line-height:1.5}
+.intake-rok-napomena{margin:8px 0 0;color:var(--paper-muted);font-family:var(--ui);font-size:var(--fs-mono-label);line-height:1.5}
 .intake-kartoteka-naslov{display:grid;gap:6px;padding:16px 18px 10px}
 .intake-kartoteka-profil{display:grid;gap:2px;min-width:0}
 .intake-kartoteka-tabs{display:flex;gap:2px;padding:0 12px;border-bottom:1px solid var(--paper-line)}
-.intake-kartoteka-tabs [role="tab"]{position:relative;top:1px;min-height:40px;padding:8px 10px;border:1px solid transparent;border-bottom:0;border-radius:2px 2px 0 0;background:transparent;color:var(--paper-muted);font:inherit;font-size:12px;cursor:pointer}
+.intake-kartoteka-tabs [role="tab"]{position:relative;top:1px;min-height:40px;padding:8px 10px;border:1px solid transparent;border-bottom:0;border-radius:2px 2px 0 0;background:transparent;color:var(--paper-muted);font:inherit;font-size:var(--fs-mono-label);cursor:pointer}
 .intake-kartoteka-tabs [role="tab"][aria-selected="true"]{border-color:var(--paper-line);background:var(--paper);color:var(--paper-ink)}
 .intake-kartoteka-tabs [role="tab"][aria-selected="true"]::after{content:"";position:absolute;top:0;left:10px;right:10px;height:2px;background:var(--red)}
 .intake-kartoteka-panel{min-height:142px;padding:14px 18px 18px;background:var(--paper)}
 .intake-kartoteka-panel[hidden]{display:none}
-.intake-kartoteka-panel p{margin:9px 0 12px;max-width:34ch;color:var(--paper-ink);font-family:var(--display-serif);font-size:17px;line-height:1.45;--emph-weight:400;--emph-style:italic}
-.intake-kartoteka-panel a{display:inline-flex;gap:6px;align-items:center;color:var(--red-on-soft);font:600 12px/1.4 var(--ui);text-underline-offset:3px}
+.intake-kartoteka-panel p{margin:9px 0 12px;max-width:34ch;color:var(--paper-ink);font-family:var(--ui);font-size:17px;line-height:1.45;}
+.intake-kartoteka-panel a{display:inline-flex;gap:6px;align-items:center;color:var(--red-on-soft);font:600 var(--fs-mono-label)/1.4 var(--ui);text-underline-offset:3px}
 .intake-kartoteka-panel a:hover,.intake-kartoteka-panel a:focus-visible{color:var(--red)}
 
 /* Sekundarno (A-07): rok i pribor bez sjene i pozadine, ispod glavne radnje. */
@@ -523,7 +520,8 @@
      od pecata plus teksta ispod njega, pa bi prekrio necije slovo. U toku mu raspored rezervira
      vlastiti redak: na 375px sadrzaj papira mjeri ~291px, a pecat ~136px, dakle stane bez sudara.
      Smanjuje se samo razmak, jer je na uskom ekranu svaki redak skuplji. */
-  .intake-pecat{margin:12px 0 18px}
+  /* Zig je nakosen, pa mu lijevi kut visi ispod okvira: razmak je sav ispod, da ne dotakne kicker. */
+  .intake-pecat{margin:0 0 30px}
 }
 @media (prefers-reduced-motion:reduce){
   .intake-paper,.intake-cta{transition:none}
@@ -542,7 +540,7 @@
 [hidden]{display:none!important}
 
 /* Primjer je izvan površine za učitavanje datoteke. */
-.intake-primjer{margin-top:20px;color:var(--desk-ink);font:400 1rem/1.5 var(--display-serif);--emph-weight:400;--emph-style:italic}
+.intake-primjer{margin-top:20px;color:var(--desk-ink);font:400 1rem/1.5 var(--ui);}
 .intake-primjer summary{width:fit-content;margin-inline:auto;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;padding:11px 6px}
 .intake-primjer summary:focus-visible{outline:2px solid currentColor}
 .intake-primjer p{margin:12px auto;max-width:62ch}

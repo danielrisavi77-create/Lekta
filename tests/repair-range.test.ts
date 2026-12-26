@@ -93,7 +93,7 @@ describe('serverski autoritet nosi popis i minimum (pecena mapa koju server stva
   it('za poznat par (profil, pravilo) server salje popis velicina, popis fontova i minimum margina', () => {
     const server = (profileId: string, check: string, fixerId: string) => resolveParams(profileId, `${profileId}--${check}`, fixerId, {});
     expect(server('fbf-specijalisticki', 'font-size', 'font-fixer')).toEqual({ source: 'profile', params: { fontSizePt: 10, fontSizeAllowedPt: [10, 11, 12] } });
-    expect(server('ptfos-diplomski', 'font-size', 'font-fixer')).toEqual({ source: 'profile', params: { fontSizePt: 11, fontSizeAllowedPt: [11, 12] } });
+    expect(server('mef-diplomski', 'font-size', 'font-fixer')).toEqual({ source: 'profile', params: { fontSizePt: 11, fontSizeAllowedPt: [11, 12] } });
     expect(server('efzg-zavrsni', 'font', 'font-fixer')).toEqual({ source: 'profile', params: { fontName: 'Times New Roman', fontNameAllowed: ['Times New Roman', 'Arial'] } });
     expect(server('forenzika-diplomski', 'margins', 'margins-fixer')).toEqual({ source: 'profile', params: { top: 2.5, right: 2.5, bottom: 2.5, left: 2.5, minimum: true } });
     // Zapis nosi samo cilj [12], a analiza prihvaca "12 ili 11": popis putuje iz profila uz cilj iz zapisa.

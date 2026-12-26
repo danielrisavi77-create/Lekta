@@ -4,14 +4,14 @@
   "summary": {
     "rowCount": 790,
     "unitCount": 140,
-    "withoutFacultyProfile": 460,
+    "withoutFacultyProfile": 458,
     "defaultWordTarget": 783,
-    "substituteProgram": 179,
+    "substituteProgram": 177,
     "totalWords": 4930750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 47
+        "bezProfila": 45
       },
       "graduate/diplomski": {
         "ukupno": 140,
@@ -2056,7 +2056,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa6"
       }
     },
     {
@@ -2091,7 +2091,7 @@
         "justify": true,
         "requireToc": false,
         "requirePageNumbers": false,
-        "recommendedCitation": "apa7"
+        "recommendedCitation": "apa6"
       }
     },
     {
@@ -10136,9 +10136,48 @@
           "bottom": 2.5,
           "left": 2.5
         },
+        "paperSizes": [
+          "A4"
+        ],
         "requireA4": true,
-        "requireToc": false,
-        "requirePageNumbers": true
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "Zaključak",
+            "terms": [
+              "zakljucak",
+              "zakljucci",
+              "conclusion",
+              "conclusions"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          },
+          {
+            "key": "zivotopis",
+            "label": "Životopis",
+            "terms": [
+              "zivotopis"
+            ]
+          }
+        ]
       }
     },
     {
@@ -11282,34 +11321,26 @@
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Prijediplomski studij Edukacijska rehabilitacija",
+      "programSource": "level-match",
+      "routedProfileId": "foozos-zavrsni",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
-        "requireA4": false,
+        "requireA4": true,
         "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireToc": false,
+        "requirePageNumbers": true,
+        "recommendedCitation": "apa7"
       }
     },
     {
@@ -11319,7 +11350,7 @@
       "family": "social",
       "workType": "graduate",
       "level": "diplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
+      "program": "Diplomski studij Edukacijska rehabilitacija",
       "programSource": "level-match",
       "routedProfileId": "foozos-diplomski",
       "variant": null,
@@ -11348,7 +11379,7 @@
       "family": "social",
       "workType": "seminar",
       "level": "diplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
+      "program": "Diplomski studij Edukacijska rehabilitacija",
       "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
@@ -11422,8 +11453,8 @@
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
-      "programSource": "fallback",
+      "program": "Prijediplomski studij Edukacijska rehabilitacija",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "social",
@@ -16817,6 +16848,7 @@
         ],
         "spacing": 1.5,
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false
       }
@@ -17743,8 +17775,37 @@
         },
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "Zaključak",
+            "terms": [
+              "zakljucak",
+              "zakljucci",
+              "conclusion",
+              "conclusions"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          }
+        ],
         "recommendedCitation": "apa7"
       }
     },
@@ -22604,32 +22665,63 @@
       "level": "prijediplomski",
       "program": "Biotehnologija",
       "programSource": "fallback",
-      "routedProfileId": null,
+      "routedProfileId": "pbf-zavrsni",
       "variant": null,
-      "fallbackFamily": "stem",
+      "fallbackFamily": null,
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Arial"
         ],
         "size": [
-          12,
           11
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
-        "requireA4": false,
-        "justify": true,
+        "paperSizes": [
+          "A4"
+        ],
+        "requireA4": true,
         "requireToc": true,
-        "requirePageNumbers": true
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "teorijski",
+            "label": "Teorijski dio",
+            "terms": [
+              "teorijski dio",
+              "pregled literature",
+              "literature review"
+            ]
+          },
+          {
+            "key": "zakljucci",
+            "label": "Zakljucci",
+            "terms": [
+              "zakljucci",
+              "zakljucak",
+              "conclusions",
+              "conclusion"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          }
+        ]
       }
     },
     {
@@ -25355,11 +25447,9 @@
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          11,
           12
         ],
         "spacing": 1.5,
@@ -25374,9 +25464,73 @@
         ],
         "requireA4": true,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": false,
-        "requiredSections": [],
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "teorijski",
+            "label": "Teorijski dio",
+            "terms": [
+              "teorijski dio",
+              "theoretical part",
+              "theoretical background"
+            ]
+          },
+          {
+            "key": "eksperimentalni",
+            "label": "Eksperimentalni dio",
+            "terms": [
+              "eksperimentalni dio",
+              "experimental part",
+              "experimental"
+            ]
+          },
+          {
+            "key": "rezultati",
+            "label": "Rezultati",
+            "terms": [
+              "rezultati",
+              "results"
+            ]
+          },
+          {
+            "key": "rasprava",
+            "label": "Rasprava",
+            "terms": [
+              "rasprava",
+              "rezultati i rasprava",
+              "discussion",
+              "results and discussion"
+            ]
+          },
+          {
+            "key": "zakljucci",
+            "label": "Zaključci",
+            "terms": [
+              "zakljucci",
+              "zakljucak",
+              "conclusions",
+              "conclusion"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          }
+        ],
         "recommendedCitation": "harvard"
       }
     },
@@ -34344,7 +34498,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T03:41:56.260Z",
-  "generatedFromCommit": "7fff74e2ab637144a2caecfd67427ea7187a4be0",
+  "generatedAt": "2026-12-26T19:04:18.824Z",
+  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

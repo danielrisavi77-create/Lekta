@@ -252,7 +252,8 @@
         "checkId": "abstract-length",
         "value": {
           "hrMaxChars": 1000,
-          "bilingual": true
+          "bilingual": true,
+          "enMaxChars": 1000
         },
         "category": "scope",
         "label": "Najveća duljina sažetka (znakovi)",
@@ -264,7 +265,7 @@
         "status": "verified",
         "scored": false,
         "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): izvor traži sažetak na hrvatskom i na drugom jeziku i daje jednu granicu za oba, pa savjet vrijedi i za engleski.",
         "modality": "recommendation",
         "modalitySource": "human",
         "scope": "whole",
@@ -569,7 +570,8 @@
         "checkId": "abstract-length",
         "value": {
           "hrMaxChars": 1000,
-          "bilingual": true
+          "bilingual": true,
+          "enMaxChars": 1000
         },
         "category": "scope",
         "label": "Najveća duljina sažetka (znakovi)",
@@ -581,7 +583,7 @@
         "status": "verified",
         "scored": false,
         "verifiedBy": "Daniel Risavi",
-        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+        "note": "nacrt pravila za pisanje, val 3, 2026-12-20; duljina u znakovima; sažetak na hrvatskom i na drugom jeziku; izvor je \"Prijedlog uputa\" iz 2017. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): izvor traži sažetak na hrvatskom i na drugom jeziku i daje jednu granicu za oba, pa savjet vrijedi i za engleski.",
         "modality": "recommendation",
         "modalitySource": "human",
         "scope": "whole",

@@ -252,7 +252,7 @@
     {
       "ruleId": "bak-zavrsni--citation-style",
       "checkId": "citation-style",
-      "value": "apa7",
+      "value": "apa6",
       "category": "citation",
       "label": "Stil citiranja APA",
       "machineCheckable": true,
@@ -263,7 +263,7 @@
       "status": "draft",
       "scored": false,
       "verifiedBy": null,
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; TUMACENJE: izvor kaže \"APA stil navođenja literature (6. izdanje)\", a kanonski token je apa7 Provjera 2026-12-20: ostaje nacrt (Izvor traži APA stil, 6. izdanje, a vrijednost apa7 ne odgovara izdanju.)."
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20; čeka potpis vlasnika; vlasnik je 2026-12-25 odabrao 6. izdanje, prema tekstu upute."
     },
     {
       "ruleId": "bak-zavrsni--quote-locator",

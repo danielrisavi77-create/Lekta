@@ -1551,7 +1551,9 @@
         "lastVerified": "2026-12-24",
         "verifiedBy": "Daniel Risavi",
         "confirmedVia": "ai-1pass-batch",
-        "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): EFZG integrirani studij je zaseban izbor, bodovan po Pravilniku iz 2020.; vlasnik pravilnik nije pojedinačno čitao."
+        "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): EFZG integrirani studij je zaseban izbor, bodovan po Pravilniku iz 2020.; vlasnik pravilnik nije pojedinačno čitao.",
+        "autoFixable": true,
+        "fixerId": "paper-size-fixer"
       },
       {
         "ruleId": "efzg-integrirani-diplomski--page-numbers",
@@ -1921,7 +1923,9 @@
         "lastVerified": "2026-12-24",
         "verifiedBy": "Daniel Risavi",
         "confirmedVia": "ai-1pass-batch",
-        "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): EFZG integrirani studij je zaseban izbor, bodovan po Pravilniku iz 2020.; vlasnik pravilnik nije pojedinačno čitao."
+        "note": "Odobrenje vlasnika 2026-12-24 (prenio koordinator: \"Ako pravila to nalažu, to se tako radi\"): EFZG integrirani studij je zaseban izbor, bodovan po Pravilniku iz 2020.; vlasnik pravilnik nije pojedinačno čitao.",
+        "autoFixable": true,
+        "fixerId": "paper-size-fixer"
       },
       {
         "ruleId": "efzg-integrirani-seminarski--page-numbers",

@@ -1305,6 +1305,12 @@
       "programIds": []
     },
     {
+      "profileId": "fizos-zavrsni",
+      "unitId": "fizos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fizri-diplomski",
       "unitId": "fizri",
       "state": "unit-not-in-registry",
@@ -1384,6 +1390,12 @@
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "foozos-zavrsni",
       "unitId": "foozos",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1803,6 +1815,12 @@
       "programIds": []
     },
     {
+      "profileId": "kbfst-zavrsni",
+      "unitId": "kbfst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "kemos-diplomski",
       "unitId": "kemos",
       "state": "unit-not-in-registry",
@@ -1852,6 +1870,12 @@
     },
     {
       "profileId": "kifst-doktorski",
+      "unitId": "kifst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "kifst-zavrsni",
       "unitId": "kifst",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1978,6 +2002,12 @@
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "unitId": "medri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
       "unitId": "medri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2158,6 +2188,12 @@
     },
     {
       "profileId": "pbf-doktorski",
+      "unitId": "pbf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "pbf-zavrsni",
       "unitId": "pbf",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -2432,6 +2468,12 @@
     },
     {
       "profileId": "ptfos-diplomski",
+      "unitId": "ptfos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ptfos-zavrsni",
       "unitId": "ptfos",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -3599,7 +3641,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 507,
+    "profileCount": 514,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3611,12 +3653,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 481,
+      "unit-not-in-registry": 488,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-24T20:35:30.523Z",
-  "generatedFromCommit": "b48a4616d89d5ba2afd6c8d69ce72ee9daff2b2c",
+  "generatedAt": "2026-12-26T19:04:03.966Z",
+  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
   "generator": "npm run reconcile-programs"
 }

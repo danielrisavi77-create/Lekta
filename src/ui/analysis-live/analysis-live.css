@@ -27,7 +27,7 @@
   width: 100%;
   max-width: 1180px;
   margin: 8px auto 32px;
-  font-family: var(--mono);
+  font-family: var(--ui);
   color: var(--desk-ink);
   text-align: left;
 }
@@ -35,7 +35,7 @@
 /* ---------------- stol ---------------- */
 .z33-desk { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start }
 .z33-col { display: grid; gap: 12px; min-width: 0 }
-.z33-status { display: flex; justify-content: space-between; gap: 12px; font-size: 11px; letter-spacing: .08em; color: var(--desk-faint) }
+.z33-status { display: flex; justify-content: space-between; gap: 12px; font-size: var(--fs-mono-label); letter-spacing: .08em; color: var(--desk-faint) }
 .z33-stack { position: relative; min-width: 0 }
 .z33-under { position: absolute; inset: 0; background: var(--paper-line) }
 .z33-under--2 { transform: translate(10px, 10px) rotate(1.2deg); box-shadow: var(--paper-sh-sm) }
@@ -76,10 +76,10 @@
 
 /* ---------------- desni stupac ---------------- */
 .z33-aside { display: grid; gap: 28px; min-width: 0 }
-.z33-label { font-size: 11px; letter-spacing: .08em; color: var(--desk-faint) }
+.z33-label { font-size: var(--fs-mono-label); letter-spacing: .08em; color: var(--desk-faint) }
 .z33-profile { display: grid; gap: 6px }
 .z33-profile-name { --emph-weight: 400; --emph-style: italic; font-family: var(--display-serif); font-size: 22px; line-height: 1.2; overflow-wrap: anywhere }
-.z33-faint { font-size: 12px; color: var(--desk-faint) }
+.z33-faint { font-size: var(--fs-mono-label); color: var(--desk-faint) }
 .z33-rows { display: grid; margin: 0; padding: 0; list-style: none }
 .z33-row {
   display: grid;
@@ -93,7 +93,7 @@
 }
 .z33-row[data-state='active'] { color: var(--desk-ink) }
 .z33-row[data-state='active'] .z33-icon { animation: z33-pulse 1s ease-in-out infinite }
-.z33-notify { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--desk-muted) }
+.z33-notify { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: var(--fs-mono-label); color: var(--desk-muted) }
 .z33-link {
   display: inline-flex;
   align-items: center;

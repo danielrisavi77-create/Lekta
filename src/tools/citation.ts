@@ -15,7 +15,7 @@ export type SourceType = 'knjiga' | 'poglavlje' | 'clanak' | 'mrezni' | 'zavrsni
 // stila (IEEE, Vancouver) koja Lekta profili stvarno koriste (recommendedCitation tokeni).
 // 'autor-godina' = naslijedeni genericki autor-godina (back-compat, hrvatske strukturne rijeci).
 // 'apa'/'harvard'/'chicago-author-date' = VJERNI pod-stilovi (validirani protiv doi.org/CSL).
-export type CitationStyle = 'autor-godina' | 'apa' | 'harvard' | 'chicago-author-date' | 'fusnota' | 'ieee' | 'vancouver';
+export type CitationStyle = 'autor-godina' | 'apa' | 'apa6' | 'harvard' | 'chicago-author-date' | 'fusnota' | 'ieee' | 'vancouver';
 
 export interface CitationInput {
   type: SourceType;
@@ -175,6 +175,11 @@ function authorsApa(list: ParsedAuthor[]): string {
     return `${list.slice(0, 19).map(fmt).join(', ')}, … ${fmt(list[list.length - 1])}`;
   }
   return `${list.slice(0, -1).map(fmt).join(', ')}, & ${fmt(list[list.length - 1])}`;
+}
+/** APA 6: osam i vise autora daje prvih sest, elipsu i zadnjega; do sedam se ispisuju svi. */
+function authorsApa6(list: ParsedAuthor[]): string {
+  if (list.length < 8) return authorsApa(list);
+  return `${list.slice(0, 6).map((a) => authorsApa([a])).join(', ')}, … ${authorsApa(list.slice(-1))}`;
 }
 /** Harvard (cite-them-right): "Prezime, I.I."; spoj " and " (bez Oxford zareza). */
 function authorsHarvard(list: ParsedAuthor[]): string {
@@ -381,8 +386,11 @@ function chicagoPages(p?: string): string {
 // po stilskim prirucnicima. Strukturne rijeci su ENGLESKE (In, Eds., pp., Available at) jer su to
 // engleski standardi; hrvatske adaptacije (FPZG) su per-fakultet citation-spec, ne motor.
 
-function formatApa(inp: CitationInput): string {
-  const A = authorsApa(parseAuthors(inp.authors));
+/** `sixth`: 6. izdanje pise mjesto uz izdavaca, "Retrieved from" ispred adrese i vrstu rada u oblim zagradama. */
+function formatApa(inp: CitationInput, sixth = false): string {
+  const A = (sixth ? authorsApa6 : authorsApa)(parseAuthors(inp.authors));
+  const publisher = sixth ? [inp.place, inp.publisher].filter(Boolean).join(': ') : inp.publisher;
+  const online = (url: string) => (sixth ? `Retrieved from ${url}` : url);
   const year = inp.year ? `(${inp.year}).` : (A ? '(n.d.).' : '');
   const { lead: who, title: t } = leadAndTitle(A, inp.title);
   const doi = doiUrl(inp.doi);
@@ -398,14 +406,19 @@ function formatApa(inp: CitationInput): string {
       const vi = trimLead(`${[inp.container, inp.volume].filter(Boolean).join(', ')}${inp.issue ? `(${inp.issue})` : ''}${pgs ? `, ${pgs}` : ''}`);
       if (vi) parts.push(withDot(vi));
       if (doi) parts.push(doi);
-      else if (inp.url) parts.push(inp.url); // mrezni clanak bez DOI-a: URL na kraju (Hrcak/Srce)
+      else if (inp.url) parts.push(online(inp.url)); // mrezni clanak bez DOI-a: URL na kraju (Hrcak/Srce)
       break;
     }
     case 'knjiga':
     case 'zavrsni': {
+      if (inp.type === 'zavrsni' && sixth) {
+        parts.push(withDot(`${t} (${unpublished(inp)})`));
+        if (inp.institution) parts.push(withDot(inp.institution));
+        break;
+      }
       parts.push(withDot(t));
       if (inp.type === 'zavrsni') parts.push(withDot(inp.institution ? `[${unpublished(inp)}, ${inp.institution}]` : `[${unpublished(inp)}]`));
-      else if (inp.publisher) parts.push(withDot(inp.publisher)); // APA7 ISPUSTA mjesto
+      else if (publisher) parts.push(withDot(publisher)); // APA7 ISPUSTA mjesto
       if (doi) parts.push(doi);
       break;
     }
@@ -418,14 +431,14 @@ function formatApa(inp: CitationInput): string {
       }
       const pg = inp.pages ? ` (pp. ${inp.pages})` : '';
       if (inp.container) parts.push(withDot(`In ${ed}${inp.container}${pg}`));
-      if (inp.publisher) parts.push(withDot(inp.publisher));
+      if (publisher) parts.push(withDot(publisher));
       if (doi) parts.push(doi);
       break;
     }
     case 'mrezni': {
       parts.push(withDot(t));
       if (inp.publisher) parts.push(withDot(inp.publisher));
-      const link = doi || inp.url;
+      const link = doi || (inp.url && online(inp.url));
       if (link) parts.push(link);
       break;
     }
@@ -796,6 +809,7 @@ interface InTextStyle { two: string; etAl: string; noDate: string; comma: boolea
 const IN_TEXT: Record<string, InTextStyle> = {
   'autor-godina': { two: ' i ', etAl: ' i sur.', noDate: 'bez dat.', comma: true },
   apa: { two: ' & ', etAl: ' et al.', noDate: 'n.d.', comma: true },
+  apa6: { two: ' & ', etAl: ' et al.', noDate: 'n.d.', comma: true },
   harvard: { two: ' and ', etAl: ' et al.', noDate: 'no date', comma: false },
   'chicago-author-date': { two: ' and ', etAl: ' et al.', noDate: 'n.d.', comma: false },
 };
@@ -922,6 +936,7 @@ function renderGeneric(inp: CitationInput, style: CitationStyle): string {
     case 'ieee': return closeCitation(formatIeee(inp));
     case 'vancouver': return closeCitation(formatVancouver(inp));
     case 'apa': return closeCitation(formatApa(inp));
+    case 'apa6': return closeCitation(formatApa(inp, true));
     case 'harvard': return closeCitation(formatHarvard(inp));
     case 'chicago-author-date': return closeCitation(formatChicagoAuthorDate(inp));
     default: return closeCitation(formatAutorGodina(inp));

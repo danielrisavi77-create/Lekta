@@ -238,6 +238,12 @@ function applyEntry(eff: EffectiveRules, entry: RuleEntry): boolean {
         if (value.hrMax != null) eff.abstractMaxWordsHr = value.hrMax;
         if (value.enMax != null) eff.abstractMaxWordsEn = value.enMax;
         if (value.hrMaxChars != null) eff.abstractMaxCharsHr = value.hrMaxChars;
+        if (value.enMaxChars != null) eff.abstractMaxCharsEn = value.enMaxChars;
+        if (value.hrMinChars != null) eff.abstractMinCharsHr = value.hrMinChars;
+        // Samo kad izvor izricito broji i razmake; inace provjera broji blaze, bez njih.
+        if (value.spaces === 'included') eff.abstractCharsWithSpaces = true;
+        // Nebodovano pravilo o znakovima ostaje savjet (0 bodova).
+        if (entry.scored === false && (value.hrMaxChars != null || value.enMaxChars != null)) eff.abstractCharsAdvisory = true;
         if (value.bilingual === true) eff.requireBilingualAbstracts = true;
       }
       return true;

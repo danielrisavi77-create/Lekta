@@ -22,6 +22,7 @@ import { confidentTitlePageIndices, coverParagraphIndices, isProse, titlePagePar
 import { auditHeadingRules, measureZeroParagraphSpacing, firstPageParagraphs, tocEntryParagraphs } from '../audits/structure';
 import { evaluateFormatting } from '../scoring/evaluate/formatting';
 import { abstractAdvice, keywordAdvice } from '../scoring/evaluate/front-matter-advice.ts';
+import { abstractLengthChecks } from '../scoring/evaluate/abstract-length.ts';
 import { evaluateKeywordLines } from '../scoring/evaluate/keywords.ts';
 import { withCoverage } from '../scoring/evaluate/dominant-coverage';
 import { numericCoverage } from '../scoring/evaluate/citation-numeric';
@@ -428,7 +429,7 @@ ok=!missingTitle.length;checks.push(makeCheck('structure','Elementi naslovne str
  const malformed=paragraphs.filter(p=>/(https?:\/\/\S*\s+\S*\.(com|org|hr|net)|https?:\/\/[^\s]*[<>{}])/i.test(p.text));checks.push(makeCheck('elements','Oblik poveznica',malformed.length?'warn':'pass',profile.scoreElements===false?0:(malformed.length?1:3),profile.scoreElements===false?0:3,malformed.length?broj(malformed.length,['potencijalno problematična poveznica','potencijalno problematične poveznice','potencijalno problematičnih poveznica']):'Nisu pronađene očito neispravne poveznice',malformed.length?atParagraphs(issue('warning','elements','Moguće neispravno zapisane poveznice',malformed.slice(0,5).map(p=>`odlomak ${p.index}`).join(', ')),malformed.map(p=>p.index)):null));
  for(const c of evaluateEmptyParagraphs(_structEval))checks.push(c);
  applyCitationChoice(checks, profile, settings);
- const _wholeWork=wholeWorkDoc(paragraphs);checks.push(...announcementChecks(_wholeWork,settings));
+ const _wholeWork=wholeWorkDoc(paragraphs);checks.push(...abstractLengthChecks(_wholeWork,profile),...announcementChecks(_wholeWork,settings));
  const _numericConsistency=analyzeNumericConsistency({paragraphs:citationParagraphs});
  const _sourceMode=legalNotesSupported?'legal-notes':numericke||profile.citationMode==='numeric'?'numeric':authorYearSupported?'author-year':null;
  // Zavrsne biljeske citac ne cita po sadrzaju, pa bi izvor naveden samo ondje izgledao kao nov.

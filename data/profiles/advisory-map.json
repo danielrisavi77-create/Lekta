@@ -806,8 +806,10 @@
     "page-numbers"
   ],
   "fizos-diplomski": [
-    "justify",
-    "toc"
+    "justify"
+  ],
+  "fizos-zavrsni": [
+    "justify"
   ],
   "fizri-diplomski": [
     "font",
@@ -887,6 +889,14 @@
     "margins",
     "toc",
     "required-sections"
+  ],
+  "foozos-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "toc"
   ],
   "foozpu-diplomski": [
     "justify",
@@ -1206,7 +1216,6 @@
   ],
   "kbfst-diplomski": [
     "margins",
-    "justify",
     "paper-size",
     "toc",
     "page-numbers"
@@ -1215,6 +1224,12 @@
     "margins",
     "justify",
     "paper-size",
+    "page-numbers"
+  ],
+  "kbfst-zavrsni": [
+    "margins",
+    "paper-size",
+    "toc",
     "page-numbers"
   ],
   "kemos-diplomski": [
@@ -1247,15 +1262,16 @@
     "toc"
   ],
   "kifst-diplomski": [
-    "paper-size",
-    "toc",
-    "page-numbers"
+    "paper-size"
   ],
   "kifst-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
+  ],
+  "kifst-zavrsni": [
+    "paper-size"
   ],
   "ktfst-diplomski": [
     "toc",
@@ -1374,6 +1390,9 @@
     "font",
     "justify",
     "toc"
+  ],
+  "medri-mld-zavrsni": [
+    "justify"
   ],
   "medri-promocija-zdravlja-specijalisticki": [
     "font",
@@ -1538,6 +1557,10 @@
     "font",
     "justify",
     "toc"
+  ],
+  "pbf-zavrsni": [
+    "margins",
+    "justify"
   ],
   "pfri-diplomski": [
     "paper-size",
@@ -1751,11 +1774,8 @@
     "toc",
     "page-numbers"
   ],
-  "ptfos-diplomski": [
-    "toc",
-    "page-numbers",
-    "required-sections"
-  ],
+  "ptfos-diplomski": [],
+  "ptfos-zavrsni": [],
   "pvzg-specijalisticki": [
     "toc",
     "page-numbers"

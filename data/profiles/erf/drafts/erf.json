@@ -209,7 +209,8 @@
         "modalitySource": "agent-read",
         "checkId": "abstract-length",
         "value": {
-          "hrMaxChars": 2500
+          "hrMaxChars": 2500,
+          "spaces": "included"
         },
         "category": "scope",
         "label": "Duljina sažetka",
@@ -231,7 +232,7 @@
         "lastVerified": "2026-12-24",
         "verifiedBy": "owner-bulk-approval",
         "confirmedVia": "ai-1pass-batch",
-        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa. Motor zasad ne mjeri duljinu sažetka u znakovima (abstractMaxCharsHr nema čitača), pa pravilo ne mijenja ocjenu."
+        "note": "Odluka vlasnika 2026-12-24 (prenio koordinator: \"Ako tako traže pravila, da. Ne moraš me to pitati.\"); vlasnik je odobrio pravilo postupanja, nije pojedinačno čitao dokument. Pravilo je novo u profilu; dokument je prilog Uputa. Od 2026-12-25 duljinu mjeri provjera structure.abstract.length; izvor izričito broji i razmake, pa vrijednost to nosi."
       },
       {
         "ruleId": "erf-diplomski--abstract-bilingual",

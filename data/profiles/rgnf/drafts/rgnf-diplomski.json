@@ -177,7 +177,8 @@
       "ruleId": "rgnf-diplomski--abstract-length",
       "checkId": "abstract-length",
       "value": {
-        "hrMaxChars": 2500
+        "hrMaxChars": 2500,
+        "spaces": "included"
       },
       "category": "scope",
       "label": "Sažetak do 2500 znakova",
@@ -189,12 +190,37 @@
       "status": "verified",
       "scored": true,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi granicu u znakovima s razmacima uz font Times New Roman 10 pt) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20 (izvor navodi granicu u znakovima s razmacima uz font Times New Roman 10 pt) Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik). Dopuna 2026-12-25 (izvor pročitao agent): izvor izričito broji i razmake, pa vrijednost to sada nosi.",
       "modality": "directive",
       "modalitySource": "human",
       "scope": "whole",
       "verifiedHash": "1773255a260cb9605b38b69acbc64296411f95d298b11cc1adb957b01984bd35",
       "lastVerified": "2026-12-20",
+      "confirmedVia": "ai-1pass-batch"
+    },
+    {
+      "ruleId": "rgnf-diplomski--abstract-length-en",
+      "checkId": "abstract-length",
+      "value": {
+        "enMaxChars": 2500,
+        "spaces": "included"
+      },
+      "category": "scope",
+      "label": "Sažetak na engleskom do 2500 znakova",
+      "machineCheckable": true,
+      "authority": "program-page",
+      "sourceId": "rgnf-predlozak-2022",
+      "sourcePage": "Predložak, kartica sažetka na engleskom jeziku (3. stranica)",
+      "quote": "Maximum 2500 characters with spaces.",
+      "status": "verified",
+      "scored": true,
+      "verifiedBy": "owner-bulk-approval",
+      "note": "Predložak traži karticu na engleskom samo za diplomski rad (\"OVA STRANICA POTREBNA JE PRI IZRADI DIPLOMSKOG RADA\"). Bodovano po trajnom odobrenju vlasnika od 2026-12-24 da službena pravila fakulteta ulaze u bodovanje bez pitanja; izvor je pročitao agent, a vlasnik ovaj zapis nije osobno pregledao.",
+      "modality": "directive",
+      "modalitySource": "agent-read",
+      "scope": "whole",
+      "verifiedHash": "1773255a260cb9605b38b69acbc64296411f95d298b11cc1adb957b01984bd35",
+      "lastVerified": "2026-12-25",
       "confirmedVia": "ai-1pass-batch"
     },
     {

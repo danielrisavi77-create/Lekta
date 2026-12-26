@@ -14,7 +14,7 @@ Scored ukupno: 9. Vec ljudski potvrdjeno: 5. Za audit (bulk): 4. Needs-recheck: 
 - Citat: "najviše do 5 ključnih riječi"
 
 ### abstract-length - Duljina sažetka
-- Vrijednost: `{"hrMaxChars":2500}`
+- Vrijednost: `{"hrMaxChars":2500,"spaces":"included"}`
 - Autoritet: program-page
 - Izvor: erf-upute-sazetak-diplomski - PDF str. 1
 - Snapshot: `data/sources/erf/erf-upute-sazetak-diplomski.pdf`

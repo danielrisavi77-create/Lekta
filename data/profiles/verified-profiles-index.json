@@ -1601,6 +1601,19 @@
     }
   },
   {
+    "id": "pbf-zavrsni",
+    "unitId": "pbf",
+    "programs": [
+      "Prehrambena tehnologija",
+      "Biotehnologija",
+      "Nutricionizam"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "pbf-diplomski",
     "unitId": "pbf",
     "programs": [
@@ -3554,10 +3567,27 @@
     }
   },
   {
+    "id": "ptfos-zavrsni",
+    "unitId": "ptfos",
+    "programs": [
+      "Prehrambena tehnologija"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "harvard"
+    }
+  },
+  {
     "id": "ptfos-diplomski",
     "unitId": "ptfos",
     "programs": [
-      "Diplomski studiji PTFOS"
+      "Diplomski studiji PTFOS",
+      "Prehrambeno inženjerstvo",
+      "Znanost o hrani i nutricionizam",
+      "Procesno inženjerstvo"
     ],
     "workTypes": [
       "graduate"
@@ -4232,6 +4262,20 @@
     }
   },
   {
+    "id": "medri-mld-zavrsni",
+    "unitId": "medri",
+    "programs": [
+      "Medicinsko laboratorijska dijagnostika"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "vancouver"
+    }
+  },
+  {
     "id": "medri-sanitarno-diplomski",
     "unitId": "medri",
     "programs": [
@@ -4478,10 +4522,25 @@
     }
   },
   {
+    "id": "kifst-zavrsni",
+    "unitId": "kifst",
+    "programs": [
+      "Kineziologija (sveučilišni studij)"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
     "id": "kifst-diplomski",
     "unitId": "kifst",
     "programs": [
-      "Diplomski studiji Kineziološkog fakulteta (Split)"
+      "Diplomski studiji Kineziološkog fakulteta (Split)",
+      "Kineziologija (sveučilišni studij)"
     ],
     "workTypes": [
       "graduate"
@@ -4501,10 +4560,23 @@
     }
   },
   {
+    "id": "kbfst-zavrsni",
+    "unitId": "kbfst",
+    "programs": [
+      "Studij teološko-religijskih znanosti"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "kbfst-diplomski",
     "unitId": "kbfst",
     "programs": [
-      "Diplomski studij (Katolički bogoslovni fakultet, Split)"
+      "Diplomski studij (Katolički bogoslovni fakultet, Split)",
+      "Studij teološko-religijskih znanosti",
+      "Integrirani filozofsko-teološki studij"
     ],
     "workTypes": [
       "graduate"
@@ -5578,10 +5650,27 @@
     }
   },
   {
+    "id": "foozos-zavrsni",
+    "unitId": "foozos",
+    "programs": [
+      "Prijediplomski studij Edukacijska rehabilitacija",
+      "Rani i predškolski odgoj i obrazovanje",
+      "Logopedija"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
     "id": "foozos-diplomski",
     "unitId": "foozos",
     "programs": [
-      "Diplomski/integrirani studiji FOOZOS"
+      "Diplomski/integrirani studiji FOOZOS",
+      "Diplomski studij Edukacijska rehabilitacija"
     ],
     "workTypes": [
       "graduate"
@@ -5675,10 +5764,22 @@
     }
   },
   {
+    "id": "fizos-zavrsni",
+    "unitId": "fizos",
+    "programs": [
+      "Fizika"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "fizos-diplomski",
     "unitId": "fizos",
     "programs": [
-      "Diplomski studij Fizika i informatika (Osijek)"
+      "Diplomski studij Fizika i informatika (Osijek)",
+      "Fizika i informatika"
     ],
     "workTypes": [
       "graduate"
@@ -6818,7 +6919,7 @@
       }
     },
     "rules": {
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa6"
     }
   },
   {
@@ -6841,7 +6942,7 @@
       }
     },
     "rules": {
-      "recommendedCitation": "apa7"
+      "recommendedCitation": "apa6"
     }
   },
   {

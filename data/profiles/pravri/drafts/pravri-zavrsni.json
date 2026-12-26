@@ -132,7 +132,7 @@
       "ruleId": "pravri-zavrsni--abstract-length",
       "checkId": "abstract-length",
       "value": {
-        "hrMaxChars": 900
+        "hrMaxChars": 1000
       },
       "category": "scope",
       "label": "Sažetak do pola kartice teksta",
@@ -144,7 +144,7 @@
       "status": "verified",
       "scored": false,
       "verifiedBy": "Daniel Risavi",
-      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet doslovno: \"ne bi trebao prelaziti\". TUMACENJE: pola kartice = 900 znakova (kartica 1800 znakova); izvor navodi karticu kao 1800 do 2000 znakova (2.1. Normativ stranice). Opći dio uputa za studentske radove. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava.",
+      "note": "nacrt pravila za pisanje, val 3, 2026-12-20. Modalitet doslovno: \"ne bi trebao prelaziti\". TUMACENJE: pola kartice = 900 znakova (kartica 1800 znakova); izvor navodi karticu kao 1800 do 2000 znakova (2.1. Normativ stranice). Opći dio uputa za studentske radove. Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik); savjetodavno jer izvor pravilo ublazava. Dopuna 2026-12-25 (izvor pročitao agent): izvor karticu određuje kao 1800 do 2000 znakova, pa je pola kartice 900 do 1000; savjet uzima gornju vrijednost da rad unutar tog raspona ne dobije nalaz. Prije je pisalo 900.",
       "modality": "recommendation",
       "modalitySource": "human",
       "scope": "whole",

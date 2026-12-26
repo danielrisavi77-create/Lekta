@@ -14,7 +14,7 @@
 .pf-head { margin-bottom: 0.6rem; }
 .pf-kicker {
   display: block;
-  font-size: 0.72rem;
+  font-size: .8125rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted, #6b7280);
@@ -87,7 +87,7 @@
 }
 .pf-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
 .pf-chip {
-  font-size: 0.78rem;
+  font-size: .8125rem;
   font-weight: 600;
   padding: 0.2rem 0.55rem;
   border-radius: 999px;

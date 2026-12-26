@@ -82,6 +82,7 @@ const CITATION_LABELS = {
   'pravo-fusnote': 'Pravni fakultet: pravne fusnote',
   'pravo-social-author': 'Pravni fakultet: Socijalni rad autor-godina',
   apa7: 'APA 7',
+  apa6: 'APA 6',
   harvard: 'Harvard / autor-godina',
   'chicago-author': 'Chicago autor-datum',
   'chicago-notes': 'Chicago fusnote',

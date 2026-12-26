@@ -610,12 +610,22 @@
     "status": "verified"
   },
   {
+    "id": "fizos-final",
+    "unitId": "fizos",
+    "level": "final",
+    "name": "Odjel za fiziku, Sveučilište u Osijeku: završni rad",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
     "id": "fizos-graduate",
     "unitId": "fizos",
     "level": "graduate",
     "name": "Odjel za fiziku, Sveučilište u Osijeku: diplomski rad",
     "provenance": {
-      "status": "derived"
+      "status": "official"
     },
     "status": "verified"
   },
@@ -1025,7 +1035,7 @@
     "level": "graduate",
     "name": "Katolički bogoslovni fakultet u Splitu: diplomski rad",
     "provenance": {
-      "status": "derived"
+      "status": "official"
     },
     "status": "verified"
   },
@@ -1080,6 +1090,16 @@
     "status": "verified"
   },
   {
+    "id": "kifst-final",
+    "unitId": "kifst",
+    "level": "final",
+    "name": "Kineziološki fakultet u Splitu: završni rad",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
     "id": "kifst-graduate",
     "unitId": "kifst",
     "level": "graduate",
@@ -1124,6 +1144,16 @@
     "unitId": "mathos",
     "level": null,
     "name": "Fakultet primijenjene matematike i informatike (Osijek): naslovnica",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "medri-final",
+    "unitId": "medri",
+    "level": "final",
+    "name": "Medicinski fakultet u Rijeci: završni rad",
     "provenance": {
       "status": "official"
     },
@@ -1246,6 +1276,16 @@
     "name": "Prehrambeno-biotehnološki fakultet: doktorski rad",
     "provenance": {
       "status": "derived"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "pbf-final",
+    "unitId": "pbf",
+    "level": "final",
+    "name": "Prehrambeno-biotehnološki fakultet: završni rad",
+    "provenance": {
+      "status": "official"
     },
     "status": "verified"
   },
@@ -1424,6 +1464,16 @@
     "unitId": "pravri",
     "level": "specialist",
     "name": "Pravni fakultet u Rijeci: završni rad specijalističkog studija",
+    "provenance": {
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "ptfos-final",
+    "unitId": "ptfos",
+    "level": "final",
+    "name": "Prehrambeno-tehnološki fakultet Osijek: završni rad",
     "provenance": {
       "status": "official"
     },

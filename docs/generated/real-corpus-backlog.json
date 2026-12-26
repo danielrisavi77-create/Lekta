@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 504,
-  "profilesWithoutSample": 499,
+  "totalProfiles": 511,
+  "profilesWithoutSample": 506,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -101,6 +101,18 @@
     },
     {
       "profileId": "efzg-diplomski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "efzg-integrirani-diplomski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
       "unitId": "efzg",
       "facultyLabel": "Ekonomski fakultet",
       "offeredOptionCount": 6
@@ -323,6 +335,12 @@
     },
     {
       "profileId": "ptfos-diplomski",
+      "unitId": "ptfos",
+      "facultyLabel": "Prehrambeno-tehnološki fakultet Osijek",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "ptfos-zavrsni",
       "unitId": "ptfos",
       "facultyLabel": "Prehrambeno-tehnološki fakultet Osijek",
       "offeredOptionCount": 6
@@ -694,18 +712,6 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "efzg-integrirani-diplomski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "efzg-integrirani-seminarski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
-      "offeredOptionCount": 5
-    },
-    {
       "profileId": "evtos-diplomski",
       "unitId": "evtos",
       "facultyLabel": "Evanđeosko teološko veleučilište (Osijek)",
@@ -947,6 +953,12 @@
     },
     {
       "profileId": "fizos-diplomski",
+      "unitId": "fizos",
+      "facultyLabel": "Odjel za fiziku, Sveučilište u Osijeku",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "fizos-zavrsni",
       "unitId": "fizos",
       "facultyLabel": "Odjel za fiziku, Sveučilište u Osijeku",
       "offeredOptionCount": 5
@@ -1210,6 +1222,12 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "kifst-zavrsni",
+      "unitId": "kifst",
+      "facultyLabel": "Kineziološki fakultet u Splitu",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "ktfst-doktorski",
       "unitId": "ktfst",
       "facultyLabel": "Kemijsko-tehnološki fakultet u Splitu",
@@ -1247,6 +1265,12 @@
     },
     {
       "profileId": "medri-doktorski",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
       "unitId": "medri",
       "facultyLabel": "Medicinski fakultet u Rijeci",
       "offeredOptionCount": 5
@@ -1978,6 +2002,18 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "kbfst-diplomski",
+      "unitId": "kbfst",
+      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "unitId": "kbfst",
+      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "kifst-doktorski",
       "unitId": "kifst",
       "facultyLabel": "Kineziološki fakultet u Splitu",
@@ -2069,6 +2105,12 @@
     },
     {
       "profileId": "pbf-doktorski",
+      "unitId": "pbf",
+      "facultyLabel": "Prehrambeno-biotehnološki fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "pbf-zavrsni",
       "unitId": "pbf",
       "facultyLabel": "Prehrambeno-biotehnološki fakultet",
       "offeredOptionCount": 4
@@ -2422,12 +2464,6 @@
       "offeredOptionCount": 3
     },
     {
-      "profileId": "kbfst-diplomski",
-      "unitId": "kbfst",
-      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
-      "offeredOptionCount": 3
-    },
-    {
       "profileId": "kbfst-doktorski",
       "unitId": "kbfst",
       "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
@@ -2617,6 +2653,12 @@
       "profileId": "ffzg-informacijske-zavrsni",
       "unitId": "ffzg",
       "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 1
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "unitId": "foozos",
+      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti Osijek",
       "offeredOptionCount": 1
     },
     {
