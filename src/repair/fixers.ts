@@ -522,7 +522,7 @@ export function fontFixer(
 }
 
 export function lineSpacingFixer(parts: DocxXmlParts, multiplier: number, deep = false): FixerOutput {
-  const bodyStyleId = resolveBodyParagraphStyleId(parts.documentXml, parts.stylesXml);
+  const bodyStyleId = resolveBodyParagraphStyleId(parts.documentXml, parts.stylesXml, true);
   const allowedStyleId = deepAllowedStyles(parts.stylesXml, bodyStyleId);
   const result = patchDefaultSpacing(parts.stylesXml, multiplierToTwips(multiplier), 'auto', bodyStyleId);
   const base: FixerOutput = !result.applied
@@ -555,7 +555,7 @@ export function alignmentFixer(
   val: 'left' | 'right' | 'center' | 'both',
   deep = false,
 ): FixerOutput {
-  const bodyStyleId = resolveBodyParagraphStyleId(parts.documentXml, parts.stylesXml);
+  const bodyStyleId = resolveBodyParagraphStyleId(parts.documentXml, parts.stylesXml, true);
   const allowedStyleId = deepAllowedStyles(parts.stylesXml, bodyStyleId);
   const result = patchDefaultAlignment(parts.stylesXml, val, bodyStyleId);
   const base: FixerOutput = !result.applied

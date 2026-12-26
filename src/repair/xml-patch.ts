@@ -698,6 +698,9 @@ function isHeadingStyle(stylesXml: string, styleId: string): boolean {
 /** Udio teksta koji dominantni stil tijela mora nositi da bi ga se uopce diralo. */
 const BODY_STYLE_MIN_SHARE = 0.2;
 
+/** Koliki dio teksta mora biti izvan tablica da taj tekst predstavlja tijelo; isti prag ima `analyze-docx.ts`. */
+const MIN_NON_TABLE_SHARE = 0.2;
+
 /**
  * Stil kojim je STVARNO oblikovano tijelo rada, kad to NIJE zadani paragraf stil.
  *
@@ -717,11 +720,16 @@ const BODY_STYLE_MIN_SHARE = 0.2;
  * duljini teksta), a ne s najvise odlomaka: inace bi desetak praznih odlomaka nadglasalo tijelo.
  * Vraca `null` kad tijelo vec koristi zadani stil ili kad nijedan kandidat ne nosi barem
  * `BODY_STYLE_MIN_SHARE` teksta, jer tada nema sto nadjacavati.
+ *
+ * `outsideTables` trazi prored i poravnanje: njih popravak u celijama ne dira, pa se stil trazi samo
+ * izvan tablica. Inace bi u radu s puno tablica stil celije (`TableParagraph`) prosao kao stil tijela:
+ * celije bi dobile prored rada, a pravo tijelo bi ostalo nepopravljeno.
  */
-export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: string): string | null {
+export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: string, outsideTables = false): string | null {
   const defaultId = resolveDefaultParagraphStyleId(stylesXml);
-  const weights = new Map<string, number>();
-  let total = 0;
+  const tables = outsideTables ? balancedRanges(documentXml, 'w:tbl') : [];
+  const everywhere = { total: 0, weights: new Map<string, number>() };
+  const outside = { total: 0, weights: new Map<string, number>() };
 
   // `<w:p\b` namjerno NE hvata `<w:pPr` (iza `p` slijedi `P`, oba su rijec-znakovi pa granice nema).
   const paragraphRe = /<w:p\b[^>]*(?:\/>|>([\s\S]*?)<\/w:p>)/g;
@@ -735,7 +743,9 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
     while ((t = textRe.exec(inner)) !== null) text += t[1];
     const weight = text.trim().length;
     if (!weight) continue;
-    total += weight;
+    const at = match.index;
+    const scopes = tables.some(([start, end]) => at >= start && at < end) ? [everywhere] : [everywhere, outside];
+    for (const scope of scopes) scope.total += weight;
 
     const pPr = /<w:pPr\b[^>]*>([\s\S]*?)<\/w:pPr>/.exec(inner);
     const styleId = pPr ? /<w:pStyle\b[^>]*w:val="([^"]*)"/.exec(pPr[1])?.[1] ?? null : null;
@@ -743,8 +753,9 @@ export function resolveBodyParagraphStyleId(documentXml: string, stylesXml: stri
     if (!styleId || styleId === defaultId) continue;
     if (NON_BODY_STYLE_RE.test(styleId)) continue;
     if (isHeadingStyle(stylesXml, styleId)) continue;
-    weights.set(styleId, (weights.get(styleId) ?? 0) + weight);
+    for (const scope of scopes) scope.weights.set(styleId, (scope.weights.get(styleId) ?? 0) + weight);
   }
+  const { total, weights } = outside.total >= everywhere.total * MIN_NON_TABLE_SHARE ? outside : everywhere;
 
   if (!total) return null;
   let best: string | null = null;

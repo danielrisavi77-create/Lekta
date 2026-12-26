@@ -286,7 +286,29 @@ function hasBlockQuoteIndent(pPr: string): boolean {
   return Number(left[1]) >= BLOCK_QUOTE_INDENT_TWIPS;
 }
 
-function stripParagraphProps(pPr: string, opts: RunLevelOptions): { out: string; changed: boolean } {
+/** Izravne vrijednosti koje nosi vecina teksta tijela; `null` kad pretezi tekst bez izravne vrijednosti. */
+interface DominantParagraphProps {
+  line: number | null;
+  justify: string | null;
+}
+
+/** Razlika proreda koju citatelj ne vidi (0,05 retka); pretvaraci iz PDF-a isti prored zapisuju kao 247, 249 i 252. */
+const SAME_LINE_TOLERANCE = 12;
+
+/** Izravni prored u 240-tinama retka; `exact` i `atLeast` su odluka o rasporedu i ne racunaju se. */
+function directAutoLine(xml: string): number | null {
+  const tag = /<w:spacing\b[^>]*\bw:line="[^"]*"[^>]*>/.exec(xml)?.[0];
+  if (!tag || !/^(?:auto)?$/.test(/w:lineRule="([^"]*)"/.exec(tag)?.[1] ?? '')) return null;
+  const line = Number(/\bw:line="([^"]*)"/.exec(tag)?.[1]);
+  return Number.isFinite(line) ? line : null;
+}
+
+function directJustify(xml: string): string | null {
+  const val = /<w:jc\b[^>]*w:val="([^"]*)"/.exec(xml)?.[1] ?? null;
+  return val === 'start' ? 'left' : val;
+}
+
+function stripParagraphProps(pPr: string, opts: RunLevelOptions, body: DominantParagraphProps): { out: string; changed: boolean } {
   let out = pPr;
   let changed = false;
   // RE-15: prored, razmak I poravnanje se NE diraju na namjerno uvucenom bloku. Poravnanje je
@@ -295,8 +317,14 @@ function stripParagraphProps(pPr: string, opts: RunLevelOptions): { out: string;
   // obostrano iz stila, pa bi namjerno raged-right citat postao obostrano poravnat (Codex
   // adversarijalni nalaz: "left je Word default" ne vrijedi kad je STIL vec obostran).
   const protectBlockIndent = hasBlockQuoteIndent(pPr);
+  // Uvuceni blok je namjerno drukciji samo ako se od tijela stvarno razlikuje. U radovima kojima je
+  // CIJELO tijelo uvuceno (uvlaka po razini naslova, pretvorba iz PDF-a) uvlaka sama ne znaci citat,
+  // pa blok s istim proredom ili poravnanjem kakvo ima vecina teksta prati tijelo.
+  const line = directAutoLine(pPr);
+  const sameLineAsBody = line !== null && body.line !== null && Math.abs(line - body.line) <= SAME_LINE_TOLERANCE;
+  const sameJustifyAsBody = body.justify !== null && directJustify(pPr) === body.justify;
 
-  if (opts.stripLineSpacing && !protectBlockIndent) {
+  if (opts.stripLineSpacing && (!protectBlockIndent || sameLineAsBody)) {
     out = out.replace(/<w:spacing\b[^>]*\/?>/g, (tag) => {
       if (!/w:line="/.test(tag)) return tag;
       const ruleMatch = tag.match(/w:lineRule="([^"]*)"/);
@@ -322,7 +350,7 @@ function stripParagraphProps(pPr: string, opts: RunLevelOptions): { out: string;
     });
   }
 
-  if (opts.stripLeftJustify && !protectBlockIndent) {
+  if (opts.stripLeftJustify && (!protectBlockIndent || sameJustifyAsBody)) {
     // Podnosi i prosireni prazni oblik <w:jc w:val="left"></w:jc>: inace bi
     // ostao siroce zatvarajuci tag i document.xml bi postao malformiran.
     out = out.replace(/<w:jc\b[^>]*w:val="(?:left|start)"[^>]*?(?:\/>|><\/w:jc>)/g, () => {
@@ -522,6 +550,31 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
     return Math.abs(dominant - target) > SIZE_TOLERANCE_HALF_POINTS ? dominant : undefined;
   })();
 
+  // Isti racun dominante kao za velicinu, bez celija: prored i poravnanje se u njima ne diraju.
+  // Vrijednost mora nositi barem dva odlomka: usamljeni uvuceni blok ne moze sam sebi biti tijelo.
+  const dominantProp = (read: (paragraph: string) => string | null): string | null => {
+    const carriers = new Map<string, Set<number>>();
+    let current = 0;
+    const dominant = dominantDirectRunValue(
+      documentXml,
+      (paragraph, offset) => {
+        current = offset;
+        return insideRanges(offset, tables) || shouldSkipParagraph(paragraph, offset);
+      },
+      (_run, paragraph) => {
+        const value = read(paragraph.replace(/<w:pPrChange\b[\s\S]*?<\/w:pPrChange>/g, ''));
+        if (value !== null) carriers.set(value, (carriers.get(value) ?? new Set()).add(current));
+        return value;
+      },
+    );
+    return dominant !== null && (carriers.get(dominant)?.size ?? 0) > 1 ? dominant : null;
+  };
+  const dominantLine = opts.stripLineSpacing ? dominantProp((p) => directAutoLine(p)?.toString() ?? null) : null;
+  const bodyProps: DominantParagraphProps = {
+    line: dominantLine === null ? null : Number(dominantLine),
+    justify: opts.stripLeftJustify ? dominantProp(directJustify) : null,
+  };
+
   // Otvarajuci tag NE smije biti samozatvarajuci (<w:p/> ili <w:p attrs/>):
   // inace bi match progutao sve do </w:p> SLJEDECEG odlomka i obradio dva kao
   // jedan. Zadnji znak prije ">" zato ne smije biti "/".
@@ -568,7 +621,7 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
 
     // Svojstva odlomka (prored, poravnanje) zive u prvom w:pPr bloku.
     out = out.replace(/<w:pPr\b[^>]*>[\s\S]*?<\/w:pPr>/, (pPr) => {
-      const r = stripParagraphProps(pPr, paraOpts);
+      const r = stripParagraphProps(pPr, paraOpts, bodyProps);
       if (r.changed) paragraphChanged = true;
       return r.out;
     });
