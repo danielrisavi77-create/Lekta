@@ -1,4 +1,6 @@
-# Testovi svjetskog crawlera uputa (scripts/svijet-crawler). Ne obilazi nijedan tudji web: sve ide na lokalni posluzitelj.
+# Svjetski crawler uputa (scripts/svijet-crawler). Dva posla:
+# `test` na PR-u ne obilazi nijedan tudji web, sve ide na lokalni posluzitelj;
+# `krug` obilazi webove ucilista, pokrece ga samo vlasnik i samo s mastera. Nema rasporeda i nista ne pise u repo.
 name: svijet-crawler
 
 on:
@@ -6,6 +8,13 @@ on:
     paths:
       - 'scripts/svijet-crawler/**'
       - '.github/workflows/svijet-crawler.yml'
+
+  workflow_dispatch:
+    inputs:
+      drzave:
+        description: 'Oznake drzava odvojene zarezom'
+        type: string
+        default: 'HR,SI,BA,RS,ME,HU'
 
 permissions:
   contents: read
@@ -16,6 +25,7 @@ concurrency:
 
 jobs:
   test:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -24,3 +34,46 @@ jobs:
           persist-credentials: false
       - run: cargo test --locked --release
         working-directory: scripts/svijet-crawler
+
+  krug:
+    if: github.event_name == 'workflow_dispatch' && github.repository == 'danielrisavi77-create/Lekta' && github.ref == 'refs/heads/master' && github.triggering_actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Citac PDF-a
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils
+      - run: cargo build --locked --release
+        working-directory: scripts/svijet-crawler
+      # Stanje proslog kruga: nepromijenjene stranice pitaju se uvjetno i ne citaju ponovno.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/stanje
+          key: svijet-stanje-${{ inputs.drzave }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: svijet-stanje-${{ inputs.drzave }}-
+      - name: Krug
+        env:
+          DRZAVE: ${{ inputs.drzave }}
+          RAD: ${{ runner.temp }}
+        run: |
+          [[ "$DRZAVE" =~ ^[A-Z]{2}(,[A-Z]{2})*$ ]] || { echo "::error::drzave: ocekujem npr. HR,SI"; exit 1; }
+          node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVE"
+          stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
+          scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --zahtjeva 200 --po-hostu 100 --rok 360
+          mkdir -p "$RAD/stanje" && cp "$RAD/izlaz/stranice.jsonl" "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
+          { echo '```json'; cat "$RAD/izlaz/sazetak.json"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      # Samo adrese i presude; tekst dokumenata alat ne sprema.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: svijet-krug
+          path: |
+            ${{ runner.temp }}/sjeme.jsonl
+            ${{ runner.temp }}/izlaz/upute.jsonl
+            ${{ runner.temp }}/izlaz/webovi.jsonl
+            ${{ runner.temp }}/izlaz/sazetak.json
+          retention-days: 30
