@@ -1,0 +1,369 @@
+{
+ "krug": 52022912331,
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-26",
+ "nacin": "model je procijenio signale i pocetak teksta iz dohvat.mjs, ne cijeli dokument",
+ "zbroj": {
+  "upute": "20/27",
+  "mozda": "1/13",
+  "sve": "21/40"
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "simet",
+   "sha": "3de3b8c86d963daedf8f3612",
+   "url": "https://www.simet.unizg.hr/sites/default/files/prilozeno/Obrazac%20ZR-1.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, ne uputa"
+  },
+  {
+   "n": 2,
+   "ustanova": "erf",
+   "sha": "ba5b786114e83db3df96ae99",
+   "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_upute_za_pisanje_diplomskog_rada.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 3,
+   "ustanova": "03e9akr35",
+   "sha": "82e65a3cb997f8c89e5451ec",
+   "url": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 4,
+   "ustanova": "vuv",
+   "sha": "82e65a3cb997f8c89e5451ec",
+   "url": "https://vuv.hr/wp-content/uploads/2025/04/UPUTE-ZA-PRIPREMU-I-PISANJE-ZAVR%C5%A0NOG-RADA-2025-final-korekcija.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 5,
+   "ustanova": "uaos",
+   "sha": "91b3f58e70a748f1899f543e",
+   "url": "https://www.uaos.unios.hr/wp-content/uploads/2021/11/Upute-za-pisanje-rada-2.-konferencija.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "upute autorima za casopis ili skup"
+  },
+  {
+   "n": 6,
+   "ustanova": "agr",
+   "sha": "063ac1590d83a26cc5330392",
+   "url": "https://www.agr.unizg.hr/upload/nastava/ms_dipl_rad_predlozak_azurirano_2026.docx",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 7,
+   "ustanova": "erf",
+   "sha": "b627d13678e587773f6e3735",
+   "url": "https://www.erf.unizg.hr/o_fakultetu/ustroj_i_upravljanje/odsjeci/odsjek_za_poremecaje_u_ponasanju",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica s popisom ili obavijestima"
+  },
+  {
+   "n": 8,
+   "ustanova": "ffos",
+   "sha": "ad2fd26aa82c3851af200e8a",
+   "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/11/APA-upute.pdf",
+   "crawler": "mozda",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 9,
+   "ustanova": "gradri",
+   "sha": "84ca526afbd5ab85a9ae92fa",
+   "url": "https://gradri.uniri.hr/wp-content/uploads/2022/06/GF-Zavrsni-i-Diplomski-rad-upute-2022.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 10,
+   "ustanova": "ffst",
+   "sha": "88db9e1b71eceac231c1ae81",
+   "url": "https://www.ffst.unist.hr/knjiznica",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica s popisom ili obavijestima"
+  },
+  {
+   "n": 11,
+   "ustanova": "fpzg",
+   "sha": "f15775b9f96c08bfb1367499",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "disertacija (studentski rad), ne uputa"
+  },
+  {
+   "n": 12,
+   "ustanova": "vevu",
+   "sha": "208f0db71cd7d14522c2edae",
+   "url": "https://vevu.hr/wp-content/uploads/2021/08/50P-r-i-l-o-g-1-Zahtjev-za-odobrenje-teme-zavrsnog-diplomskog-rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, ne uputa"
+  },
+  {
+   "n": 13,
+   "ustanova": "sfzg",
+   "sha": "f3c685a443b265e7ad97fc46",
+   "url": "https://www.sfzg.unizg.hr/_images/50340791/Naputak%20za%20oblikovanje%20disertacije.docx",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 14,
+   "ustanova": "fpzpu",
+   "sha": "a1e273dbb25df236c81fba2f",
+   "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 15,
+   "ustanova": "foozpu",
+   "sha": "a1e273dbb25df236c81fba2f",
+   "url": "https://fooz.unipu.hr/_download/repository/Upute%20za%20pisanje%20seminarskih%2C%20zavr%C5%A1nih%20i%20diplomskih%20radova.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 16,
+   "ustanova": "fpzg",
+   "sha": "bb3e562dde685502da86abff",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "disertacija (studentski rad), ne uputa"
+  },
+  {
+   "n": 17,
+   "ustanova": "fmtu",
+   "sha": "46d446afdc141c2a858861c7",
+   "url": "https://fthm.uniri.hr/wp-content/uploads/2025/11/3-Upute-za-zavrsni-rad-2025-EN.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 18,
+   "ustanova": "kbf",
+   "sha": "53ca0392f8a4870f7097aa68",
+   "url": "https://www.kbf.unizg.hr/wp-content/uploads/2019/06/upute_autorima_Croatica_Christiana_periodica.pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "upute autorima za casopis ili skup"
+  },
+  {
+   "n": 19,
+   "ustanova": "fdmz",
+   "sha": "02a44bc641386ef1d987130d",
+   "url": "https://www.fdmz.hr/images/studenti/zavrsni_i_diplomski_radovi/2026/2a.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, ne uputa"
+  },
+  {
+   "n": 20,
+   "ustanova": "00mv6sv71",
+   "sha": "9a4456a9b97e5b07231ccbe7",
+   "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/09/Upute-za-oblikovanje-licencijatskoga-rada.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "licencijatski rad (nije zavrsni, diplomski ni doktorski)"
+  },
+  {
+   "n": 21,
+   "ustanova": "kbf",
+   "sha": "9a4456a9b97e5b07231ccbe7",
+   "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/09/Upute-za-oblikovanje-licencijatskoga-rada.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "licencijatski rad (nije zavrsni, diplomski ni doktorski)"
+  },
+  {
+   "n": 22,
+   "ustanova": "sfzg",
+   "sha": "f82cb8807e3a66af5ed92e17",
+   "url": "https://www.sfzg.unizg.hr/_images/50340802/Obrazac%20za%20tehnicku%20recenziju%20doktorata%20PDS-D-RO%20ver.%202024.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "obrazac, ne uputa"
+  },
+  {
+   "n": 23,
+   "ustanova": "uaos",
+   "sha": "91b3f58e70a748f1899f543e",
+   "url": "https://www.uaos.unios.hr/wp-content/uploads/2021/10/Upute-za-pisanje-rada-2.-konferencija.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "upute autorima za casopis ili skup"
+  },
+  {
+   "n": 24,
+   "ustanova": "fpzg",
+   "sha": "10575f7cdc5f6492302327ec",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "disertacija (studentski rad), ne uputa"
+  },
+  {
+   "n": 25,
+   "ustanova": "vuka",
+   "sha": "d73de07034527be55b6b5c4a",
+   "url": "https://www.vuka.hr/_download/repository/UPUTE%20STROJARSKI%20ODJEL%202025.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 26,
+   "ustanova": "00mv6sv71",
+   "sha": "a63d13141e01d831557014a8",
+   "url": "https://www.pmf.unizg.hr/math/studenti/diplomski_rad_i_diplomski_ispiti?@=1lx23",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica s popisom ili obavijestima"
+  },
+  {
+   "n": 27,
+   "ustanova": "pmf",
+   "sha": "a63d13141e01d831557014a8",
+   "url": "https://www.pmf.unizg.hr/math/studenti/diplomski_rad_i_diplomski_ispiti?@=1lx23",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica s popisom ili obavijestima"
+  },
+  {
+   "n": 28,
+   "ustanova": "fkit",
+   "sha": "38fec1c9e30921ae4b047bb4",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "disertacija (studentski rad), ne uputa"
+  },
+  {
+   "n": 29,
+   "ustanova": "sfzg",
+   "sha": "d5e98ca6339020a332f1e590",
+   "url": "https://www.sfzg.unizg.hr/_images/50343984/Naputak%20za%20oblikovanje%20disertacije.docx",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 30,
+   "ustanova": "mef",
+   "sha": "81f4d67c6c0df87d48c917e6",
+   "url": "https://mef.unizg.hr/app/uploads/2021/02/PhD-thesis-Layout-Guidelines-Scandinavian-model.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 31,
+   "ustanova": "vub",
+   "sha": "1876cc576a5475f36c42a3cf",
+   "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Sestrinstvo-strucni-2.doc",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 32,
+   "ustanova": "05r8dqr10",
+   "sha": "1943a0cbb283419c152c8d42",
+   "url": "https://pravri.uniri.hr/files/Dokumenti/Pravilnici/uputeradovi.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 33,
+   "ustanova": "pravri",
+   "sha": "1943a0cbb283419c152c8d42",
+   "url": "https://pravri.uniri.hr/files/Dokumenti/Pravilnici/uputeradovi.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 34,
+   "ustanova": "hks",
+   "sha": "7cf649c7eff6fa7211ec032c",
+   "url": "https://www.arhiva.unicath.hr/hks2015/wp-content/uploads/2022/06/Posebne-upute-za-pisanje-i-tehnicko-opremanje-diplomskog-rada-_-Sestrinstvo-2022..pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 35,
+   "ustanova": "pravo",
+   "sha": "7547b28b4dbe8a01f3345074",
+   "url": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Preddiplomski-socijalni-rad-Upute_za_izradu_zavrsnog_rada-2022.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 36,
+   "ustanova": "veleknin",
+   "sha": "5ab07b7e6acce5009c06904a",
+   "url": "https://www.veleknin.hr/wp-content/uploads/2025/01/CJELOVITI-RAD-Upute-autorima-za-pisanje-radova-Predlozak-KNIN-2025-Prezime-HR.docx",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "upute autorima za casopis ili skup"
+  },
+  {
+   "n": 37,
+   "ustanova": "vuka",
+   "sha": "e34ef7c2c471f8ad43c0d3ce",
+   "url": "https://www.vuka.hr/_download/repository/2025_Upute_za_pisanje_zavrs%CC%8Cnog_rada.docx",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 38,
+   "ustanova": "ffri",
+   "sha": "8b198fa9e6e2d43b2e8b2178",
+   "url": "https://ffri.uniri.hr/wp-content/uploads/2022/09/HJK-Upute_za_izradu_zavrsnoga_rada.doc",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 39,
+   "ustanova": "foozos",
+   "sha": "d88cd39c6e716db035dd4cfe",
+   "url": "https://www.foozos.hr/wp-content/uploads/2023/11/Upute-za-pisanje-diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf",
+   "crawler": "upute",
+   "tocno": true,
+   "razlog": "uputa ili predlozak za zavrsni, diplomski ili doktorski rad"
+  },
+  {
+   "n": 40,
+   "ustanova": "00mv6sv71",
+   "sha": "36e6a15556615e430584859a",
+   "url": "https://www.pmf.unizg.hr/math/studenti/diplomski_rad_i_diplomski_ispiti?@=1myj3",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "web stranica s popisom ili obavijestima"
+  }
+ ]
+}
