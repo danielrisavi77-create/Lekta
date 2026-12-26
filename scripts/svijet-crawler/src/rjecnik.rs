@@ -1,4 +1,4 @@
-//! Rijeci na 15 jezika (`rjecnik.json`, `oblik.json`): naziv poveznice bira sto se cita, a sadrzaj odlucuje.
+//! Rijeci na 17 jezika (`rjecnik.json`, `oblik.json`): naziv poveznice bira sto se cita, a sadrzaj odlucuje.
 use aho_corasick::AhoCorasick;
 use std::collections::{BTreeMap, HashMap};
 use unicode_normalization::UnicodeNormalization;
@@ -18,7 +18,10 @@ struct Popis { ac: AhoCorasick, vrsta: Vec<(u8, u32)>, granica: Vec<bool> }
 
 impl Popis {
     fn novi(rijeci: Vec<(String, (u8, u32))>) -> Self {
-        let r: Vec<(String, (u8, u32))> = rijeci.into_iter().map(|(w, k)| {
+        // Ista rijec u dva srodna jezika ("diplomski rad") smije se brojati samo jednom.
+        let mut spojeno = BTreeMap::<(String, u8), u32>::new();
+        for (w, (k, bit)) in rijeci { *spojeno.entry((w, k)).or_default() |= bit }
+        let r: Vec<(String, (u8, u32))> = spojeno.into_iter().map(|((w, k), bit)| (w, (k, bit))).map(|(w, k)| {
             let p = pojednostavi(&w);
             (if w.ends_with(' ') { p[1..].to_string() } else { p.trim().to_string() }, k)
         }).filter(|(w, _)| !w.trim().is_empty()).collect();
@@ -35,6 +38,10 @@ impl Popis {
         }
     }
 }
+
+/// Bosanski i crnogorski nemaju svoj popis: pokrivaju ih hrvatske i srpske rijeci.
+fn srodni(jezik: &str) -> std::slice::Iter<'_, &str> { match jezik { "bs" | "cnr" => ["sr", "hr"].iter(), _ => SVI.iter().find(|x| **x == jezik).map_or([].iter(), |x| std::slice::from_ref(x).iter()) } }
+const SVI: [&str; 17] = ["en", "hr", "sl", "de", "fr", "es", "pt", "it", "pl", "cs", "tr", "uk", "id", "ja", "zh", "sr", "hu"];
 
 const UPUTA: u8 = 1;
 const RAD: u8 = 2;
@@ -73,10 +80,11 @@ impl Rjecnik {
         Rjecnik { nazivi: Popis::novi(n), oblik: Popis::novi(oblik), rad: Popis::novi(rad), trazi, jezici }
     }
 
-    pub fn trazi(&self, jezik: &str) -> Option<&str> { self.trazi.get(jezik).map(String::as_str) }
+    /// `jezik` smije biti popis (`bs,hr`); vrijedi prvi poznati.
+    pub fn trazi(&self, jezik: &str) -> Option<&str> { jezik.split(',').flat_map(srodni).find_map(|j| self.trazi.get(*j)).map(String::as_str) }
 
     /// Nepoznat jezik znaci sve rijeci.
-    pub fn za(&self, jezik: &str) -> Citac<'_> { Citac { r: self, jezici: self.jezici.get(jezik).map_or(u32::MAX, |b| b | self.jezici["en"]) } }
+    pub fn za(&self, jezik: &str) -> Citac<'_> { Citac { r: self, jezici: match jezik.split(',').flat_map(srodni).filter_map(|j| self.jezici.get(*j)).fold(0, |a, b| a | b) { 0 => u32::MAX, b => b | self.jezici["en"] } } }
 }
 
 impl Citac<'_> {
@@ -133,6 +141,18 @@ mod tests {
         assert!(!svi.za("en").o_radu("Promotion of health") && svi.za("de").o_radu("Promotion"));
         // Pocetak rijeci: "hypothesis" nije "thesis".
         assert!(!r.o_radu("hypothesis") && r.o_radu("bachelor-thesis"));
+    }
+    #[test]
+    fn srodni_jezici() {
+        let r = Rjecnik::novi();
+        assert_eq!(r.jezici.len(), SVI.len());
+        for (j, n) in [("sr", "Упутство за израду мастер рада"), ("sr", "Uputstvo za izradu završnog rada"), ("bs,hr", "Pravilnik o završnom radu i završni rad"), ("cnr", "Pravila za magistarski rad"), ("hu", "Szakdolgozat formai követelmények")] {
+            assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
+        }
+        assert!(!r.za("hr").o_radu("szakdolgozat") && r.trazi("cnr") == r.trazi("sr") && r.trazi("xx").is_none());
+        let mut n = 0;
+        r.za("bs").r.rad.broji(&pojednostavi("diplomski rad"), r.za("bs").jezici, |_| n += 1);
+        assert_eq!(n, 1, "zajednicka rijec broji se jednom");
     }
     #[test]
     fn sadrzaj_odlucuje() {

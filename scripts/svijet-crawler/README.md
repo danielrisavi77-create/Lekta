@@ -19,6 +19,12 @@ cargo run --release -- --sjeme sjeme.jsonl --izlaz krug2 --stanje krug1 --zahtje
 cargo test --release
 ```
 
+Uz `sve` se za Hrvatsku i Bosnu i Hercegovinu uzimaju i nasi popisi fakulteta (`data/source-watch/faculty-pages.json`,
+`discovery/svijet/ustanove/`), pa je `ustanova` id fakulteta; ostale drzave zasad idu iz ROR-a, po ucilistima.
+
+Na GitHubu: Actions, `svijet-crawler`, Run workflow, oznake drzava. Pokrece ga samo vlasnik, rucno, besplatno na javnom
+repozitoriju. Rezultat je artefakt `svijet-krug` (30 dana), a stanje za iduci krug cuva se u kesu.
+
 Izlaz: `upute.jsonl` (kandidati), `webovi.jsonl` (stanje svake ustanove i `propusteno`: vrijedne adrese koje se nisu dale
 procitati), `stranice.jsonl` (stanje za iduci krug), `sazetak.json`. Izlaz se ne commita. Dokumenti se citaju u memoriji
 i ne spremaju.
@@ -33,9 +39,13 @@ i ne spremaju.
 
 ## Kako bira
 
-`rjecnik.json` ima rijeci na 15 jezika; vrijede samo jezik ustanove i engleski. Naziv poveznice daje ocjenu 0 do 10 i
+`rjecnik.json` ima rijeci na 17 jezika; vrijede samo jezici ustanove i engleski (bosanski i crnogorski citaju se hrvatskim i
+srpskim rijecima). Naziv poveznice daje ocjenu 0 do 10 i
 time redoslijed. `presudi` zatim cita sadrzaj: kandidat mora govoriti o radu i o vise vrsta oblikovanja iz `oblik.json`,
 medju kojima su font, prored ili margine. U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.
+
+Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
+Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.
 
 ## Proba 26. 12. 2026.
 
@@ -60,11 +70,11 @@ Sto ne radi dobro:
 - 33 weba crtaju sadrzaj tek u pregledniku, a 26 odbija robote. Njih alat ne cita.
 - Oko 60 ustanova palo je na mreznim prekidima. Proba je isla kroz posrednika razvojne okoline, pa na obicnom posluzitelju
   taj broj i brzina mogu biti drukciji.
-- Rijeci za kineski, japanski, indonezijski i ukrajinski nije pregledao izvorni govornik.
+- Rijeci za kineski, japanski, indonezijski, ukrajinski, srpski i madjarski nije pregledao izvorni govornik.
 
 ## Cijeli svijet i trosak (procjena)
 
 ROR ima oko 31.600 aktivnih obrazovnih ustanova. Uz 33 zahtjeva po ustanovi to je oko milijun zahtjeva i 130 GB prometa,
 dakle oko sat vremena pri izmjerenoj brzini. Standardni GitHub runner za javni repozitorij (4 jezgre, 16 GB, do 6 h po poslu)
 je besplatan i po tim brojkama dovoljan, pa zaseban posluzitelj zasad ne treba. To nije isprobano, a `sjeme.mjs` ima jezike
-za 20 drzava; za ostale treba dopuniti `JEZIK` i rjecnik. Redoviti raspored nije ukljucen.
+za 24 drzave; za ostale treba dopuniti `JEZIK` i rjecnik. Redoviti raspored nije ukljucen.
