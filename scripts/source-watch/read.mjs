@@ -59,6 +59,11 @@ function htmlDocument(html) {
   };
 }
 
+/** Skenirani PDF nakon citanja slike: isti oblik kao PDF s tekstom. */
+export function scannedDocument(pages) {
+  return { format: 'pdf', ocr: true, title: '', links: [], tables: [], text: pages.join('\n\n'), blocks: pages.map((text, i) => ({ text, locator: `stranica ${i + 1}` })) };
+}
+
 /** Vraca { format, title, links, blocks, tables, text, scanned, partial } ili null za format bez podrske. */
 export async function readDocument({ url, contentType = '', bytes }) {
   const format = documentFormat(url, contentType, bytes);

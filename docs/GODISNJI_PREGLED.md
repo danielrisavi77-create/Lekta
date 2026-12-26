@@ -16,7 +16,7 @@ U izvještaju ([data/source-watch/report.md](../data/source-watch/report.md)) pi
 2. promijenjeni ili uklonjeni dokumenti na kojima počivaju bodovana pravila, s pravilima i profilima
 3. ostali promijenjeni izvori
 4. dokumenti za novu akademsku godinu
-5. što treba pogledati ručno, jer alat ne pogađa (raspon, datum bez godine, skenirani PDF, više vrsta rada)
+5. što treba pogledati ručno, jer alat ne pogađa (raspon, datum bez godine, nejasno očitan sken, više vrsta rada)
 6. što je bilo nedostupno; to nije dokaz promjene
 7. pokrivenost: koji fakulteti imaju stranicu s rokovima, a koji samo kalendar ili upute
 
@@ -62,7 +62,13 @@ da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
 ## Granice
 
 - Prijedlog nastaje samo iz odlomka ili stupca koji govori o predaji rada, jedne vrste rada, s jednim
-  potpunim datumom. Rok objavljen samo na slici, iza prijave ili kao termin obrane nećeš dobiti kao prijedlog.
+  potpunim datumom. Rok objavljen iza prijave ili kao termin obrane nećeš dobiti kao prijedlog.
+- Kad predaja traje dva uzastopna dana („17. i 18. 2. 2027.”), prijedlog je zadnji dan, uz napomenu.
+- Skenirane odluke čita program za prepoznavanje teksta (tesseract), bez modela i bez slanja podataka. Takav
+  prijedlog ima napomenu „datum je očitan sa slike”: usporedi ga s dokumentom, jer program može pogriješiti u
+  znamenci. Sken u kojem se predaja rada ne spominje ne javlja se, osim ako je dokument o rokovima.
+- Kad fakultet za istu vrstu rada ima različite rokove po vrsti studija, prijedlog ne nastaje; upiši ih ručno.
+- Što čeka ručni pregled čita se svaki tjedan ispočetka, pa samo nestane s popisa kad ga alat nauči pročitati.
 - Alat poštuje `robots.txt`, šalje jedan zahtjev po poslužitelju u isto vrijeme i ne prijavljuje se nigdje.
 - Poveznice i odlomci koji mogu imenovati osobu izostavljaju se iz javnog izvještaja. Za dokumente s
   nepoznatom riječju u nazivu 5. poglavlje navodi samo fakultet i broj takvih poveznica.
@@ -77,6 +83,9 @@ npm run source-watch -- --fakultet fsb,fpzg           # samo neki
 npm run source-watch -- --istrazi                     # ponovno traži stranice i ondje gdje je jedna poznata
 npm run source-watch:decide -- --potvrdi <oznaka>     # isto što i potvrda na GitHubu
 ```
+
+Za čitanje skenova lokalno trebaju `poppler-utils`, `tesseract-ocr` i `tesseract-ocr-hrv`; bez njih skenovi idu na
+ručni pregled.
 
 Za `unizd.hr` lokalno postavi `NODE_EXTRA_CA_CERTS=scripts/source-watch/geant-tls-rsa-1.pem`: taj
 poslužitelj ne šalje međucertifikat. Provjera certifikata pritom ostaje uključena.
