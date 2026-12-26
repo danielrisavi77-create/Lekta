@@ -143,8 +143,23 @@
    "web": "https://www.ucg.ac.me/",
    "stranica": 6,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://ucg.ac.me/skladiste/blog_623259/objava_189600/fajlovi/Diplomski%20rad%20%C5%A1ablon.docx",
+     "naslov": "Diplomski rad šablon.docx Preuzmi",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "me-university-of-montenegro-af",
@@ -305,8 +320,24 @@
    "web": "https://jee.ucg.ac.me/",
    "stranica": 1,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://jee.ucg.ac.me/index.php/files/libraryFiles/downloadPublic/1",
+     "naslov": "template",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f9e85b9802c29c2e0c7dd69a783b4216c76f7e3ce2cc3ad3556f82db539d94a1"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "me-university-of-montenegro-jms",

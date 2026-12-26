@@ -26,7 +26,8 @@ Na GitHubu: Actions, `svijet-crawler`, Run workflow, oznake drzava. Pokrece ga s
 repozitoriju. Rezultat je artefakt `svijet-krug` (30 dana; `pregledano.jsonl` popisuje sve procitane adrese), a stanje za iduci krug cuva se u kesu.
 
 Izlaz: `upute.jsonl` (kandidati), `webovi.jsonl` (stanje svake ustanove i `propusteno`: vrijedne adrese koje se nisu dale
-procitati), `stranice.jsonl` (stanje za iduci krug), `sazetak.json`. Izlaz se ne commita. Dokumenti se citaju u memoriji
+procitati), `stranice.jsonl` (stanje za iduci krug), `sazetak.json`. Izlaz se ne commita; `discovery/svijet/spoji.mjs` ga
+ponovno cita i prenosi u nalaze po fakultetu. Dokumenti se citaju u memoriji
 i ne spremaju.
 
 ## Pravila ponasanja
@@ -39,7 +40,7 @@ i ne spremaju.
 
 ## Kako bira
 
-`rjecnik.json` ima rijeci na 17 jezika; vrijede samo jezici ustanove i engleski (bosanski i crnogorski citaju se hrvatskim i
+`rjecnik.json` ima rijeci na 18 jezika (isti cita i `discovery/svijet`); vrijede samo jezici ustanove i engleski (bosanski i crnogorski citaju se hrvatskim i
 srpskim rijecima). Naziv poveznice daje ocjenu 0 do 10 i
 time redoslijed. `presudi` zatim cita sadrzaj: kandidat mora govoriti o radu i o vise vrsta oblikovanja iz `oblik.json`,
 medju kojima su font, prored ili margine. U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.

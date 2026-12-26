@@ -3,7 +3,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
-const JEZIK = { HR: 'hr', SI: 'sl', DE: 'de', AT: 'de', FR: 'fr', ES: 'es', MX: 'es', PT: 'pt', BR: 'pt', IT: 'it', PL: 'pl', CZ: 'cs', TR: 'tr', UA: 'uk', ID: 'id', JP: 'ja', CN: 'zh', US: 'en', GB: 'en', IN: 'en', BA: 'bs', RS: 'sr', ME: 'cnr', HU: 'hu' };
+const JEZIK = { HR: 'hr', SI: 'sl', DE: 'de', AT: 'de', FR: 'fr', ES: 'es', MX: 'es', PT: 'pt', BR: 'pt', IT: 'it', PL: 'pl', CZ: 'cs', TR: 'tr', UA: 'uk', ID: 'id', JP: 'ja', CN: 'zh', US: 'en', GB: 'en', IN: 'en', BA: 'bs', RS: 'sr', ME: 'cnr', HU: 'hu', MK: 'mk' };
 const VISOKO = /universi|univerz|uniwersy|sveučili|veleučili|visoka|visoko|vysok|hochschule|akadem|academ|politechni|polytechni|politecnic|politekni|politécnic|institut|sekolah tinggi|fakult|facult|főiskola|egyetem|teológi|višja|business school|college|école|escuela superior|faculdade|centro universit|üniversite|університет|інститут|академі|大学|学院/i;
 const [, , koliko = '25', izlaz, popis] = process.argv;
 if (!izlaz) throw new Error('node sjeme.mjs <po-drzavi|sve> <izlaz.jsonl> [drzave]');

@@ -207,8 +207,37 @@
    "web": "https://msu.edu.mk/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://eucenje.msu.edu.mk/upatstva/magisterski-trud/",
+     "naslov": "Упатство за подготовка на магистерски труд – МСУ Е-учење Онлајн",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5c76d81d1b6d7fdd8f292d05abe47fb7db44267cc7860737dd40c80a7c08572e"
+    },
+    {
+     "url": "https://eucenje.msu.edu.mk/upatstva/diplomska-rabota/",
+     "naslov": "Упатство за подготовка на дипломска работа – МСУ Е-учење Онлајн",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "54d98f545cc405da847c022a86f7199b74ec232e0258bbd73a0aa87ce305a14a"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "mk-macedonian-academy-of-sciences-and-arts-sve",
@@ -562,6 +591,35 @@
      "oblik": [],
      "godine": [],
      "sha256": "3f52365d116f6fe0bb0d93f7379822a7386f79a25c77e6270eabed914e681f44"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O21-%D0%9E%D0%90-%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4%D0%BE%D1%82-%D0%B8-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5.docx",
+     "naslov": "O21-ОА &#8211; Упатство за изгледот и содржината на авторезиме",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "68738c5b12475ec710877341947f99689313b9984b00eefad7872b93f4e29206"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/2020/06/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D1%82%D0%B5.pdf",
+     "naslov": "Техничко-упатство-за-авторите",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "17c1a288f52b88580e5a8416c4f609d033db2676b379df7a0e3f6d2b6e513a58"
     }
    ],
    "stanje": "pravila"
@@ -770,6 +828,20 @@
      "oblik": [],
      "godine": [],
      "sha256": "ef2e6905ad976f6135c2ef39ff873d261be00184995475f05fea9cc9f09a0ba6"
+    },
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/2019/upatstvo_za_izrabotka_na_diplomskiot_trud_za_studenti_.pdf",
+     "naslov": "Open: Guide to registering, writing and publicly defending a diploma thesis PDF · 224 KB · 2 pages",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "98202dd642ca240eb9270e6ec2718d0cf2d86f7f3cf3d8caa659bfd0b3b47aa1"
     }
    ],
    "izostavljeno": 3,
@@ -791,9 +863,24 @@
      ],
      "godine": [],
      "sha256": "909545ba764824c6bf99ba3d53eaec1000ff25ca13e848168bb2e192647de006"
+    },
+    {
+     "url": "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/%D0%A3%D1%80%D0%BD%D0%B5%D0%BA-%D0%B7%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+     "naslov": "Template for the technical formatting of a Master's thesis",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7fbca3b06f3358f9a08e2bffb2c664aa22bc90c4f64d498c72ff4d3b9086acea"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-medf",
@@ -906,6 +993,21 @@
      ],
      "godine": [],
      "sha256": "b3087b9b2d817282e3facc37a11c99fdbf0cc0d4c97e0473c749ec8c74c8a760"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2022/06/O18-%D0%94%D0%A2-%D0%98%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4-%D0%B8-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%BE%D1%82-%D1%82%D1%80%D1%83%D0%B4.pdf",
+     "naslov": "INSTRUCTIONS FOR THE APPEARANCE AND CONTENT OF THE DOCTORAL DISSERTATION",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b7d11f98a63034ea9f34f7ddf413ff9dfb911f4867fba345c3e8f8ed5249075b"
     }
    ],
    "izostavljeno": 2,
@@ -930,6 +1032,21 @@
      ],
      "godine": [],
      "sha256": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b"
+    },
+    {
+     "url": "https://www.mf.ukim.edu.mk/sites/default/files/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%B0%20%D0%B8%20%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4.pdf",
+     "naslov": "Упатство за структурна и техничка подготовка на магистерски труд",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7"
     }
    ],
    "stanje": "pravila"
@@ -1018,9 +1135,22 @@
      ],
      "godine": [],
      "sha256": "2254792389afa73f4b26c33879b201f6f611821228de07e45b6ac3b5fcf5fcc3"
+    },
+    {
+     "url": "https://ih.pmf.ukim.edu.mk/tabs/view/0507249e18d15c08fce82c4f97982fe0",
+     "naslov": "Институт за хемија, ПМФ",
+     "format": "html",
+     "oblik": [
+      "font",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9798ef90f15271fc98e5bea2e780edf9de1d70f5f7450328d3ad11bfa8645331"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-sf",

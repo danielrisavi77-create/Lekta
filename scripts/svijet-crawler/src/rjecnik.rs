@@ -1,4 +1,4 @@
-//! Rijeci na 17 jezika (`rjecnik.json`, `oblik.json`): naziv poveznice bira sto se cita, a sadrzaj odlucuje.
+//! Rijeci na 18 jezika (`rjecnik.json`, `oblik.json`; dijeli ih i `discovery/svijet`): naziv poveznice bira sto se cita, a sadrzaj odlucuje.
 use aho_corasick::AhoCorasick;
 use std::collections::{BTreeMap, HashMap};
 use unicode_normalization::UnicodeNormalization;
@@ -41,7 +41,7 @@ impl Popis {
 
 /// Bosanski i crnogorski nemaju svoj popis: pokrivaju ih hrvatske i srpske rijeci.
 fn srodni(jezik: &str) -> std::slice::Iter<'_, &str> { match jezik { "bs" | "cnr" => ["sr", "hr"].iter(), _ => SVI.iter().find(|x| **x == jezik).map_or([].iter(), |x| std::slice::from_ref(x).iter()) } }
-const SVI: [&str; 17] = ["en", "hr", "sl", "de", "fr", "es", "pt", "it", "pl", "cs", "tr", "uk", "id", "ja", "zh", "sr", "hu"];
+const SVI: [&str; 18] = ["en", "hr", "sl", "de", "fr", "es", "pt", "it", "pl", "cs", "tr", "uk", "id", "ja", "zh", "sr", "hu", "mk"];
 
 const UPUTA: u8 = 1;
 const RAD: u8 = 2;
@@ -146,7 +146,7 @@ mod tests {
     fn srodni_jezici() {
         let r = Rjecnik::novi();
         assert_eq!(r.jezici.len(), SVI.len());
-        for (j, n) in [("sr", "Упутство за израду мастер рада"), ("sr", "Uputstvo za izradu završnog rada"), ("bs,hr", "Pravilnik o završnom radu i završni rad"), ("cnr", "Pravila za magistarski rad"), ("hu", "Szakdolgozat formai követelmények")] {
+        for (j, n) in [("sl", "NAVODILA ZA OBLIKOVANJE PISNIH IZDELKOV"), ("sl", "TEHNICNA-NAVODILA-2025"), ("mk", "Упатство за изработка на магистерски труд"), ("sr", "Упутство за израду мастер рада"), ("sr", "Uputstvo za izradu završnog rada"), ("bs,hr", "Pravilnik o završnom radu i završni rad"), ("cnr", "Pravila za magistarski rad"), ("hu", "Szakdolgozat formai követelmények")] {
             assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
         }
         assert!(!r.za("hr").o_radu("szakdolgozat") && r.trazi("cnr") == r.trazi("sr") && r.trazi("xx").is_none());
