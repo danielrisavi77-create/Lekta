@@ -53,6 +53,8 @@ medju kojima su font, prored ili margine. U iducem krugu pita se uvjetno (ETag),
 
 Sto ne radi dobro:
 
+- Uzorak za probu slozen je dok je `sjeme.mjs` jos listao ROR, sto preskace dio ustanova (HR: 54 od 61). To je ispravljeno i
+  sada se broj provjerava, ali proba nije ponovljena na potpunom popisu.
 - Najbolje pokriva Hrvatsku, Cesku, Tursku, Brazil i Poljsku. Ni nakon treceg kruga nema nijedne upute iz Indije, Japana i
   Portugala, a iz SAD-a, Velike Britanije i Kine su po 2 do 4. Dio uzorka su ucilista bez zavrsnog rada, a dio uputa je iza prijave ili dublje na webu.
 - 33 weba crtaju sadrzaj tek u pregledniku, a 26 odbija robote. Njih alat ne cita.

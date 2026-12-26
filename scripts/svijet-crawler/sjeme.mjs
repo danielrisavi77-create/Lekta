@@ -8,22 +8,39 @@ const VISOKO = /universi|univerz|uniwersy|sveučili|veleučili|visoka|visoko|vys
 const [, , koliko = '25', izlaz, popis] = process.argv;
 if (!izlaz) throw new Error('node sjeme.mjs <po-drzavi|sve> <izlaz.jsonl> [drzave]');
 
-async function stranica(drzava, broj) {
-  const adresa = `https://api.ror.org/v2/organizations?filter=types:education,status:active,country.country_code:${drzava}&page=${broj}`;
+// Listanje ROR-a ponavlja i preskace zapise (HR: 54 od 61), pa se svaka drzava dijeli po pocetku oznake dok odgovor ne stane na jednu stranicu.
+const ZNAKOVI = [...'0123456789abcdefghjkmnpqrstvwxyz'];
+
+async function upit(drzava, pocetak) {
+  const uvjet = encodeURIComponent(`id:https\\:\\/\\/ror.org\\/${pocetak}*`);
+  const adresa = `https://api.ror.org/v2/organizations?filter=types:education,status:active,country.country_code:${drzava}&query.advanced=${uvjet}`;
   for (let pokusaj = 0; ; pokusaj += 1) {
     const r = await fetch(adresa).catch(() => null);
     if (r?.ok) return r.json();
-    if (pokusaj === 4) throw new Error(`ROR ${drzava} ${broj}: ${r?.status ?? 'mreza'}`);
-    await new Promise((ok) => setTimeout(ok, 2000 * 2 ** pokusaj));
+    if (pokusaj === 9) throw new Error(`ROR ${drzava} ${pocetak}: ${r?.status ?? 'mreza'}`);
+    await new Promise((ok) => setTimeout(ok, Math.min(60_000, 2000 * 2 ** pokusaj)));
   }
+}
+
+async function ustanove(drzava) {
+  const nadjeno = new Map();
+  const red = ['0'];
+  let ukupno = 0;
+  while (red.length) {
+    await Promise.all(red.splice(0, 6).map(async (pocetak) => {
+      const o = await upit(drzava, pocetak);
+      if (pocetak === '0') ukupno = o.number_of_results;
+      if (o.number_of_results > o.items.length) red.push(...ZNAKOVI.map((z) => pocetak + z));
+      else for (const x of o.items) nadjeno.set(x.id, x);
+    }));
+  }
+  if (nadjeno.size !== ukupno) throw new Error(`ROR ${drzava}: ${nadjeno.size} od ${ukupno} ustanova`);
+  return [...nadjeno.values()];
 }
 
 const redci = [];
 for (const drzava of popis ? popis.split(',') : Object.keys(JEZIK)) {
-  const prva = await stranica(drzava, 1);
-  const sve = [...prva.items];
-  const stranice = Array.from({ length: Math.ceil(prva.number_of_results / 20) - 1 }, (_, i) => i + 2);
-  await Promise.all(Array.from({ length: 6 }, async () => { for (let b; (b = stranice.shift()); ) sve.push(...(await stranica(drzava, b)).items); }));
+  const sve = await ustanove(drzava);
   const vidjeno = new Set();
   const dobre = sve
     .map((x) => ({ id: x.id.split('/').pop(), url: x.links.find((l) => l.type === 'website')?.value, ime: x.names.map((n) => n.value).join(' | ') }))
