@@ -1473,7 +1473,8 @@ function keepOwnNumbering(paragraphXml: string, original: string, target: Headin
   const numId = own.match(/<w:numPr\b[^>]*>(?:(?!<\/w:numPr>)[\s\S])*?<w:numId\b[^>]*w:val="([^"]+)"/)?.[1];
   const text = [...original.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>/g)].map((m) => decodeXmlText(m[1])).join('');
   const add = (xml: string, tag: string, child: string): string => xml.replace(/<w:pPr>([\s\S]*?)<\/w:pPr>/, (pPr, inner: string) => {
-    if (inner.includes(`<${tag}`)) return pPr;
+    // Stari oblik u pracenoj izmjeni (`w:pPrChange`) nije svojstvo ovog odlomka.
+    if (inner.split('<w:pPrChange')[0].includes(`<${tag}`)) return pPr;
     const at = schemaInsertIndex(inner, tag, CT_PPR_ORDER, ['w:rPr']);
     return `<w:pPr>${inner.slice(0, at)}${child}${inner.slice(at)}</w:pPr>`;
   });

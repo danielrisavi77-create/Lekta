@@ -5931,16 +5931,6 @@
       "lastVerified": "2026-07-28"
     },
     {
-      "ruleId": "ffri-germanistika-diplomski--margins",
-      "checkId": "margins",
-      "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
-      "status": "verified",
-      "fixerId": "margins-fixer",
-      "autoFixable": true,
-      "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-      "lastVerified": "2026-07-28"
-    },
-    {
       "ruleId": "ffri-germanistika-diplomski--paper-size",
       "checkId": "paper-size",
       "label": "Format papira A4",
@@ -6067,16 +6057,6 @@
       "lastVerified": "2026-07-28"
     },
     {
-      "ruleId": "ffri-germanistika-zavrsni--margins",
-      "checkId": "margins",
-      "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
-      "status": "verified",
-      "fixerId": "margins-fixer",
-      "autoFixable": true,
-      "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-      "lastVerified": "2026-07-28"
-    },
-    {
       "ruleId": "ffri-germanistika-zavrsni--paper-size",
       "checkId": "paper-size",
       "label": "Format papira A4",
@@ -6114,16 +6094,6 @@
       "ruleId": "ffri-kroatistika-zavrsni--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
-      "fixerId": "font-fixer",
-      "autoFixable": true,
-      "sourcePage": "Postava stranice",
-      "lastVerified": "2026-08-01"
-    },
-    {
-      "ruleId": "ffri-kroatistika-zavrsni--font-size",
-      "checkId": "font-size",
-      "label": "Velicina slova (tijelo, 14pt - odstupa od opce FFRI vrijednosti)",
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
@@ -6179,8 +6149,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-      "lastVerified": "2026-07-28"
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "lastVerified": "2026-12-25"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--font-size",
@@ -6189,8 +6159,8 @@
       "status": "verified",
       "fixerId": "font-fixer",
       "autoFixable": true,
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-      "lastVerified": "2026-07-28"
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "lastVerified": "2026-12-25"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--line-spacing",
@@ -6199,8 +6169,8 @@
       "status": "verified",
       "fixerId": "line-spacing-fixer",
       "autoFixable": true,
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-      "lastVerified": "2026-07-28"
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "lastVerified": "2026-12-25"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--margins",
@@ -6209,8 +6179,8 @@
       "status": "verified",
       "fixerId": "margins-fixer",
       "autoFixable": true,
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-      "lastVerified": "2026-07-28"
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "lastVerified": "2026-12-25"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--paper-size",
@@ -6219,8 +6189,8 @@
       "status": "verified",
       "fixerId": "paper-size-fixer",
       "autoFixable": true,
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-      "lastVerified": "2026-07-28"
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "lastVerified": "2026-12-25"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--justify",
@@ -6229,15 +6199,15 @@
       "status": "verified",
       "fixerId": "alignment-fixer",
       "autoFixable": true,
-      "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-      "lastVerified": "2026-07-28"
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+      "lastVerified": "2026-12-25"
     },
     {
       "ruleId": "ffri-kulturalni-diplomski--required-section-rules",
       "checkId": "required-section-rules",
       "status": "advisory",
-      "sourceId": "ffri-kulturalni-upute-2021",
-      "sourcePage": "str. 4 do 5",
+      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourcePage": "str. 4 do 5, odjeljak 3. Diplomski rad",
       "quote": "Diplomski rad treba sadržavati sljedeće formalne elemente i sadržajne cjeline: 1. Prozirne folije i meke stražnje korice (meki spiralni uvez) 2. Naslovna stranica sadrži... 3. Unutarnja naslovna stranica sadrži... 4. lzjava o autorstvu vlastoručno potpisana (privitak) 5. Sadržaj 6. Sažetak i ključne riječi i (na hrvatskom jeziku odnosno na jeziku na kojem se diplomski rad piše te na engleskom jeziku) 7. Uvod 8. Glavni dio 9. Zaključak 10. Popis literature 11. Prilozi (npr. slikovni grafički, zvučni zapisi i sl.)",
       "value": {
         "order": [
@@ -6256,8 +6226,8 @@
       "ruleId": "ffri-kulturalni-diplomski--section-surgery-rules",
       "checkId": "section-surgery-rules",
       "status": "advisory",
-      "sourceId": "ffri-kulturalni-upute-2021",
-      "sourcePage": "str. 4",
+      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
       "quote": "Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom o diplomskom radu i diplomskom ispitu na diplomskim sveučilišnim studijima Filozofskoga fakulteta Sveučilišta u Rijeci kako slijedi: ... Obrojčavanje stranica: u podnožju, desno, počevši od Uvoda",
       "value": {
         "frontMatter": {
@@ -6274,8 +6244,8 @@
       "ruleId": "ffri-kulturalni-diplomski--citation-sync-rules",
       "checkId": "citation-sync-rules",
       "status": "advisory",
-      "sourceId": "ffri-kulturalni-upute-2021",
-      "sourcePage": "str. 7 do 8 (Treci dio, odjeljak 3. Citiranje)",
+      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourcePage": "str. 8 (Treći dio, Citiranje)",
       "quote": "U diplomskome se radu koriste isključivo unutartekstne citatnice. Kada se u tekstu referencira na rad nekog autora uz autorovo ime navedeno u tekstu tada se navodi prezime autora i u zagradi godina objave rada. ... Kod doslovnog preuzimanja dijela teksta drugih autora (citiranje) vrijede sva do sada navedena pravila s tim da se dio koji se doslovno preuzima navodi unutar navodnih znakova... Za ovaj slučaj posebno je važan prošireni način označavanja referenci dodavanjem broja stranica kako bi se omogućilo što lakše praćenje upotrijebljenih izvora.",
       "value": {
         "mode": "author-year",
@@ -6286,9 +6256,9 @@
       "ruleId": "ffri-kulturalni-diplomski--bibliography-rules",
       "checkId": "bibliography-rules",
       "status": "advisory",
-      "sourceId": "ffri-kulturalni-upute-2021",
-      "sourcePage": "str. 9 do 10 (Treci dio, odjeljak 4. Sastavljanje popisa literature)",
-      "quote": "4. Sastavljanje popisa literature Osnovno pravilo je da se abecednim redom navedu svi izvori navedeni u radu prema prezimenu prvog autora ili prema naslovu, ukoliko autor nije poznat. ... Ako se navodi više radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c, itd.)",
+      "sourceId": "ffri-kulturalni-upute-2026",
+      "sourcePage": "str. 9 do 10 (Treći dio, Sastavljanje popisa literature)",
+      "quote": "Osnovno pravilo je da se abecednim redom navedu svi izvori navedeni u radu prema prezimenu prvog autora ili prema naslovu, ukoliko autor nije poznat. ... Ako se navodi više radova istog autora koji imaju istu godinu izdanja, treba ih razlikovati slovima (a, b, c, itd.)",
       "value": {
         "sort": "alphabetical",
         "authorYearSuffixes": true
@@ -6742,51 +6712,45 @@
       "ruleId": "ffst-diplomski--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     },
     {
       "ruleId": "ffst-diplomski--font-size",
       "checkId": "font-size",
       "label": "Velicina slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": [
+        12
+      ],
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     },
     {
       "ruleId": "ffst-diplomski--line-spacing",
       "checkId": "line-spacing",
       "label": "Prored",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "ffst-diplomski--paper-size",
-      "checkId": "paper-size",
-      "label": "Format papira A4",
-      "status": "verified",
-      "fixerId": "paper-size-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": 1.5,
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     },
     {
       "ruleId": "ffst-diplomski--justify",
       "checkId": "justify",
       "label": "Poravnanje",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": true,
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     }
   ],
   "ffst-zavrsni": [
@@ -6794,51 +6758,45 @@
       "ruleId": "ffst-zavrsni--font",
       "checkId": "font",
       "label": "Font",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": [
+        "Times New Roman"
+      ],
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     },
     {
       "ruleId": "ffst-zavrsni--font-size",
       "checkId": "font-size",
       "label": "Velicina slova",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "font-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": [
+        12
+      ],
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     },
     {
       "ruleId": "ffst-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "label": "Prored",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "line-spacing-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
-    },
-    {
-      "ruleId": "ffst-zavrsni--paper-size",
-      "checkId": "paper-size",
-      "label": "Format papira A4",
-      "status": "verified",
-      "fixerId": "paper-size-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": 1.5,
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     },
     {
       "ruleId": "ffst-zavrsni--justify",
       "checkId": "justify",
       "label": "Poravnanje",
-      "status": "verified",
+      "status": "advisory",
       "fixerId": "alignment-fixer",
-      "autoFixable": true,
-      "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-      "lastVerified": "2026-07-28"
+      "recommended": true,
+      "value": true,
+      "sourcePage": "Predložak, 2. Tijelo teksta"
     }
   ],
   "ffzg-arheologija-graduate": [

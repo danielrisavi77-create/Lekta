@@ -3658,7 +3658,7 @@
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-25T03:58:36.898Z",
-  "generatedFromCommit": "9815efa27b60a533e79864fc4dbcbb97279f97f9",
+  "generatedAt": "2026-12-26T19:04:03.966Z",
+  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
   "generator": "npm run reconcile-programs"
 }

@@ -1152,11 +1152,11 @@
     },
     {
       "profileId": "ffri-germanistika-diplomski",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
+      "scoredMachineCheckable": 7,
+      "scoredTotal": 7,
       "machineCheckable": 10,
-      "advisory": 2,
-      "ratio": 0.8,
+      "advisory": 3,
+      "ratio": 0.7,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -1172,33 +1172,33 @@
     },
     {
       "profileId": "ffri-germanistika-zavrsni",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
+      "scoredMachineCheckable": 7,
+      "scoredTotal": 7,
       "machineCheckable": 10,
-      "advisory": 2,
-      "ratio": 0.8,
+      "advisory": 3,
+      "ratio": 0.7,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
     {
       "profileId": "ffri-kroatistika-zavrsni",
-      "scoredMachineCheckable": 8,
-      "scoredTotal": 8,
+      "scoredMachineCheckable": 7,
+      "scoredTotal": 7,
       "machineCheckable": 10,
-      "advisory": 2,
-      "ratio": 0.8,
+      "advisory": 3,
+      "ratio": 0.7,
       "state": "scored",
       "lastVerified": "2026-08-01"
     },
     {
       "profileId": "ffri-kulturalni-diplomski",
-      "scoredMachineCheckable": 9,
-      "scoredTotal": 9,
+      "scoredMachineCheckable": 8,
+      "scoredTotal": 8,
       "machineCheckable": 13,
-      "advisory": 4,
-      "ratio": 0.6923076923076923,
+      "advisory": 5,
+      "ratio": 0.6153846153846154,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-25"
     },
     {
       "profileId": "ffri-pedagogija-seminarski",
@@ -1212,13 +1212,13 @@
     },
     {
       "profileId": "ffri-povum-diplomski",
-      "scoredMachineCheckable": 7,
-      "scoredTotal": 7,
+      "scoredMachineCheckable": 6,
+      "scoredTotal": 6,
       "machineCheckable": 8,
-      "advisory": 1,
-      "ratio": 0.875,
+      "advisory": 2,
+      "ratio": 0.75,
       "state": "scored",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-08-24"
     },
     {
       "profileId": "ffri-povum-zavrsni",
@@ -1282,21 +1282,21 @@
     },
     {
       "profileId": "ffst-diplomski",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 10,
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
       "machineCheckable": 13,
-      "advisory": 3,
-      "ratio": 0.7692307692307693,
+      "advisory": 9,
+      "ratio": 0.3076923076923077,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
     {
       "profileId": "ffst-zavrsni",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 10,
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
       "machineCheckable": 13,
-      "advisory": 3,
-      "ratio": 0.7692307692307693,
+      "advisory": 9,
+      "ratio": 0.3076923076923077,
       "state": "scored",
       "lastVerified": "2026-12-20"
     },
@@ -5141,8 +5141,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 4118,
-  "scoredTotal": 4228,
+  "scoredMachineCheckable": 4101,
+  "scoredTotal": 4211,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

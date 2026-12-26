@@ -72,7 +72,7 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 444
+    "entries": 445
   },
   {
     "name": "VERIFICATION_LEDGER",

@@ -123,4 +123,13 @@ describe('heading style XML fixer', () => {
     expect(odlomci.map((o) => o.includes('<w:pageBreakBefore w:val="0"/>'))).toEqual([true, false, false]);
     expect(headingStyleFixer(out.parts, mete).applied).toBe(false);
   });
+
+  it('broj iz starog oblika pracene izmjene ne vraca automatski broj naslovu', () => {
+    const stylesXml = '<w:styles><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:numPr><w:numId w:val="2"/></w:numPr></w:pPr></w:style></w:styles>';
+    const staro = '<w:pPrChange w:id="1" w:author="a"><w:pPr><w:numPr><w:ilvl w:val="0"/><w:numId w:val="5"/></w:numPr></w:pPr></w:pPrChange>';
+    const documentXml = `<w:document><w:body><w:p><w:pPr><w:jc w:val="center"/>${staro}</w:pPr><w:r><w:t>Zakljucak</w:t></w:r></w:p></w:body></w:document>`;
+    const out = patchHeadingParagraphs(documentXml, [{ paragraphIndex: 1, level: 1, styleId: 'Heading1' }], stylesXml);
+    expect(out.xml).toContain('<w:numId w:val="0"/></w:numPr><w:jc w:val="center"/><w:pPrChange');
+    expect(out.xml).toContain(staro);
+  });
 });

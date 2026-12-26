@@ -107,12 +107,12 @@ Ukupno profila bez uzorka: **506/511**.
 ## Filozofski fakultet u Rijeci (ffri)
 
 - **ffri-diplomski** — 6 ponudjenih opcija
-- **ffri-germanistika-diplomski** — 6 ponudjenih opcija
 - **ffri-germanistika-seminarski** — 6 ponudjenih opcija
-- **ffri-germanistika-zavrsni** — 6 ponudjenih opcija
-- **ffri-kroatistika-zavrsni** — 6 ponudjenih opcija
 - **ffri-kulturalni-diplomski** — 6 ponudjenih opcija
 - **ffri-zavrsni** — 6 ponudjenih opcija
+- **ffri-germanistika-diplomski** — 5 ponudjenih opcija
+- **ffri-germanistika-zavrsni** — 5 ponudjenih opcija
+- **ffri-kroatistika-zavrsni** — 5 ponudjenih opcija
 - **ffri-povum-diplomski** — 5 ponudjenih opcija
 - **ffri-povum-zavrsni** — 5 ponudjenih opcija
 - **ffri-psihologija-diplomski** — 5 ponudjenih opcija
@@ -434,11 +434,6 @@ Ukupno profila bez uzorka: **506/511**.
 - **ffrz-diplomski** — 5 ponudjenih opcija
 - **ffrz-doktorski** — 4 ponudjenih opcija
 
-## Filozofski fakultet u Splitu (ffst)
-
-- **ffst-diplomski** — 5 ponudjenih opcija
-- **ffst-zavrsni** — 5 ponudjenih opcija
-
 ## Fakultet hrvatskih studija (fhs)
 
 - **fhs-diplomski** — 5 ponudjenih opcija
@@ -742,6 +737,11 @@ Ukupno profila bez uzorka: **506/511**.
 
 - **fbf-doktorski** — 4 ponudjenih opcija
 - **fbf-specijalisticki** — 4 ponudjenih opcija
+
+## Filozofski fakultet u Splitu (ffst)
+
+- **ffst-diplomski** — 4 ponudjenih opcija
+- **ffst-zavrsni** — 4 ponudjenih opcija
 
 ## Fakultet građevinarstva, arhitekture i geodezije u Splitu (fgag)
 
