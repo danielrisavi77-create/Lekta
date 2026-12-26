@@ -12,6 +12,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import esbuild from 'esbuild';
 
+import { FONTOVI_LINK } from '../scripts/lib/page-fonts.mjs';
 import { buildUnitPage, buildIndexPage, selectOfficialPages } from '../scripts/generate-title-page-tools.mjs';
 import rawTemplates from '../data/title-pages/templates.json';
 import rawCatalog from '../data/catalog/zagreb-catalog.json';
@@ -93,6 +94,7 @@ describe('generate-title-page-tools: CSP (bez unsafe-inline)', () => {
     const { template, disambiguate } = selected[0];
     const page = buildUnitPage(template, unitMeta[template.unitId], disambiguate, engine);
     expect(page.html).toContain('<style>');
-    expect(page.html).not.toContain('<link rel="stylesheet"');
+    // Jedini vanjski list je vlastiti list fontova, s istog origina.
+    expect(page.html.match(/<link[^>]*rel="stylesheet"[^>]*>/g)).toEqual([FONTOVI_LINK]);
   });
 });

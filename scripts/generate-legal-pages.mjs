@@ -22,6 +22,7 @@ import { loadEnv } from 'vite';
 import { SITE_ORIGIN } from './site-origin.mjs';
 import { themeBootTag } from './lib/theme-boot.mjs';
 import { fallbackFaces, ubaciU404, webfontFaces } from './lib/legal-webfonts.mjs';
+import { FONTOVI_LIST } from './lib/page-fonts.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -87,7 +88,7 @@ const PAGE_STYLE = `
     --red:#E4573D; --red-deep:#C4372E;
     --paper-sh:0 3px 8px rgba(0,0,0,.35),0 22px 60px rgba(0,0,0,.55);
     --font-serif:"Instrument Serif","Instrument Serif Fallback","Instrument Serif Fallback Times",Georgia,"Times New Roman",serif;
-    --font-mono:"Geist Mono","Geist Mono Fallback","Geist Mono Fallback Courier",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --font-sans:"Geist","Geist Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
     /* Instrument Serif ima samo rez 400: bez ovoga bi preglednik h1/h4 lazno podebljao. */
     font-synthesis: none;
   }
@@ -108,16 +109,16 @@ const PAGE_STYLE = `
     }
   }
   * { box-sizing: border-box; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; color: var(--desk-ink); line-height: 1.62; background: var(--desk); }
+  body { font-family: var(--font-sans); margin: 0; color: var(--desk-ink); line-height: 1.62; background: var(--desk); }
   header { max-width: 760px; margin: 2rem auto 0; padding: 0 1.1rem; }
-  header a.home { color: var(--desk-ink); text-decoration: none; font-weight: 600; font-size: 0.82rem; font-family: var(--font-mono); letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 1px solid var(--desk-line); padding-bottom: 2px; }
+  header a.home { color: var(--desk-ink); text-decoration: none; font-weight: 600; font-size: 0.82rem; font-family: var(--font-sans); letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 1px solid var(--desk-line); padding-bottom: 2px; }
   header a.home:hover { color: var(--red); border-bottom-color: var(--red); }
   main { max-width: 760px; margin: 1.1rem auto; padding: 1.7rem 1.9rem 2.2rem; position: relative; overflow: hidden; background: var(--paper); color: var(--paper-ink); border: 1px solid var(--paper-line); border-radius: 2px; box-shadow: var(--paper-sh); }
   main::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red-deep); }
   h1 { font-family: var(--font-serif); font-weight: 400; font-size: 1.8rem; margin: 0.2rem 0 0.25rem; letter-spacing: -0.01em; line-height: 1.12; color: var(--paper-ink); }
-  .legal-meta { color: var(--paper-muted); font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.02em; margin: 0.55rem 0 1.25rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--paper-line); }
+  .legal-meta { color: var(--paper-muted); font-family: var(--font-sans); font-size: 0.8125rem; letter-spacing: 0.02em; margin: 0.55rem 0 1.25rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--paper-line); }
   .legal-note { background: var(--paper-2); border: 1px solid var(--paper-line); border-left: 3px solid var(--red-deep); padding: 0.6rem 0.8rem; border-radius: 0 2px 2px 0; font-size: 0.9rem; color: var(--paper-ink); }
-  h4 { font-family: var(--font-serif); font-weight: 400; margin: 1.5rem 0 0.35rem; font-size: 1.12rem; color: var(--paper-ink); }
+  h4 { font-family: var(--font-serif); font-weight: 400; margin: 1.5rem 0 0.35rem; font-size: 1.35rem; color: var(--paper-ink); }
   p, li { font-size: 0.95rem; }
   ul { padding-left: 1.2rem; }
   a { color: var(--red-deep); text-decoration-thickness: 1px; text-underline-offset: 2px; }
@@ -202,5 +203,9 @@ if (!fs.existsSync(put404)) padni(['dist/404.html ne postoji (public/404.html ni
 const s404 = ubaciU404(fs.readFileSync(put404, 'utf8'), FONT_FACES);
 padni(s404.problemi, '404.html nije dobio webfontove');
 fs.writeFileSync(put404, s404.html, 'utf-8');
+
+// Ostali generatori ne ucitavaju Vite bundle, a rezovi nose hash u imenu, pa ih ovaj generator zapise JEDNOM,
+// iz istih provjerenih blokova. List je u korijenu, ne u /assets/, jer se ondje kesira godinu dana, a ime mu je stalno.
+fs.writeFileSync(path.join(DIST, FONTOVI_LIST), `${FONT_FACES}\n`, 'utf-8');
 
 console.log(`[generate-legal-pages] gotovo: ${written} stranica (verzija ${legal.TERMS_VERSION}) i 404.html s webfontovima u dist/.`);
