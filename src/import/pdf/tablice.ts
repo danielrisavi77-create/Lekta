@@ -77,10 +77,51 @@ function crtaste(crte: Okvir[], retci: readonly Redak[]): PdfTablica[] {
         else { if (prazno >= 6 && x > prazno) stupci.push(o.x0 + x - prazno / 2); prazno = 0; }
       }
       stupci.push(o.x1);
-      const t = redovi.map((r) => stupci.slice(1).map((d, c) => tekstRijeci(r.r.filter((w) => (w.x0 + w.x1) / 2 >= stupci[c] && (w.x0 + w.x1) / 2 < d))));
-      if (stupci.length > 2 && t.flat().filter(Boolean).length >= 0.5 * t.length * (stupci.length - 1)) out.push({ okvir: o, stupci, redovi: t });
+      const uCelije = (rijeci: Redak['r']): string[] => stupci.slice(1).map((d, c) => tekstRijeci(rijeci.filter((w) => (w.x0 + w.x1) / 2 >= stupci[c] && (w.x0 + w.x1) / 2 < d)));
+      const popunjena = (t: string[][]): boolean => stupci.length > 2 && t.flat().filter(Boolean).length >= 0.5 * t.length * (stupci.length - 1);
+      let t = redovi.map((r) => uCelije(r.r));
+      // Tekst prelomljen u celiji ostavlja prazna mjesta: kad crta dijeli svaki red, red je pojas izmedju dviju crta.
+      if (!popunjena(t) && j - i >= 3) {
+        const pojasevi = v.slice(i + 1, j + 1).map((d, k) => redovi.filter((r) => r.y > v[i + k].y0 && r.y < d.y0));
+        if (pojasevi.every((r) => r.length > 0)) t = pojasevi.map((r) => stupci.slice(1).map((_d, c) => r.map((q) => uCelije(q.r)[c]).filter(Boolean).join(' ')));
+      }
+      if (popunjena(t)) out.push({ okvir: o, stupci, redovi: t });
     }
     i = j + 1;
+  }
+  return out;
+}
+
+const NOVA_CJELINA = /^(?:Tablica|Tabela|Slika|Grafikon|Graf|Shema|Table|Figure|Izvor|Source|Napomena)\b/;
+
+/**
+ * Tablica s crtama prekinutim kod svakog medjunaslova ("Je li palijativna skrb potrebna...?") raspadne se na
+ * komade. Komadi istog lijevog ruba spajaju se kad je medju njima najvise par kratkih redaka bez natpisa i
+ * odlomka teksta; ti redci postaju redci tablice.
+ */
+function spojiKomade(tablice: PdfTablica[], crte: readonly Okvir[], retci: () => readonly Redak[]): PdfTablica[] {
+  const out: PdfTablica[] = [];
+  let sviRetci: readonly Redak[] | null = null;
+  for (const t of tablice) {
+    const pret = out[out.length - 1];
+    const razmak = pret ? t.okvir.y0 - pret.okvir.y1 : Infinity;
+    if (!pret || razmak < -2 || razmak > 60 || Math.abs(t.okvir.x0 - pret.okvir.x0) > 4) { out.push(t); continue; }
+    sviRetci ??= retci();
+    const lijevo = pret.okvir.x0 - 4;
+    const desno = Math.max(pret.okvir.x1, t.okvir.x1, ...crte.filter((c) => c.x1 - c.x0 > c.y1 - c.y0 && Math.abs(c.x0 - pret.okvir.x0) < 4 && c.y0 > pret.okvir.y0 - 4 && c.y1 < t.okvir.y1 + 4).map((c) => c.x1));
+    const izmedju = sviRetci.filter((r) => r.y > pret.okvir.y1 && r.y - 0.5 * r.s < t.okvir.y0);
+    // Bez ijednog retka izmedju to su dvije tablice, osim kad se dodiruju.
+    if (izmedju.length ? izmedju.length > 5 || izmedju.some((r) => NOVA_CJELINA.test(r.t.trim()) || r.x0 < lijevo || r.x1 > desno + 4) : razmak > 4) { out.push(t); continue; }
+    // Redak pune sirine iza kojeg slijedi jos teksta je odlomak, ne medjunaslov.
+    if (izmedju.length > 1 && izmedju.some((r) => r.x1 > desno - 4 && !r.bold)) { out.push(t); continue; }
+    const stupci = t.stupci.length > pret.stupci.length ? t.stupci : pret.stupci;
+    const n = stupci.length - 1;
+    const popuni = (r: string[]): string[] => [...r, ...Array<string>(Math.max(0, n - r.length)).fill('')];
+    out[out.length - 1] = {
+      okvir: { x0: Math.min(pret.okvir.x0, t.okvir.x0), y0: pret.okvir.y0, x1: desno, y1: t.okvir.y1 },
+      stupci,
+      redovi: [...pret.redovi, ...izmedju.map((r) => [r.t.trim()]), ...t.redovi].map(popuni),
+    };
   }
   return out;
 }
@@ -95,5 +136,5 @@ export function nadjiTablice(s: SirovaStranica, uTekst: UTekst, retci: () => rea
   const slobodne = g.filter((c) => c.length === 1 && c[0].x1 - c[0].x0 > c[0].y1 - c[0].y0).flat()
     .filter((c) => !out.some((t) => uOkviru(t.okvir, (c.x0 + c.x1) / 2, c.y0, 3)));
   if (slobodne.length >= 3) out.push(...crtaste(slobodne, retci()));
-  return out.sort((a, b) => a.okvir.y0 - b.okvir.y0);
+  return spojiKomade(out.sort((a, b) => a.okvir.y0 - b.okvir.y0), crte, retci);
 }

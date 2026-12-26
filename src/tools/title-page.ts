@@ -23,12 +23,13 @@ export interface TitlePageInput {
   comentorLabel?: string; // 'Komentor' (zadano) ili 'Komentorica'
   place?: string;      // npr. Zagreb
   year?: string;       // npr. 2026
+  academicYear?: string; // cijeli redak, npr. Akademska godina 2025./2026. (opcionalno)
 }
 
 export type TitleRole =
   | 'university' | 'faculty' | 'study'
   | 'author' | 'studentId' | 'course' | 'title' | 'subtitle' | 'worktype'
-  | 'mentor' | 'comentor' | 'placeyear';
+  | 'mentor' | 'comentor' | 'academicyear' | 'placeyear';
 
 /** Tipografija jednog retka kad je naslovnica gradjena po predlosku fakulteta. */
 export interface TitleLineStyle {
@@ -104,6 +105,7 @@ const ROLE_LABELS_HR: Record<TitleRole, string> = {
   worktype: 'vrsta rada',
   mentor: 'mentor',
   comentor: 'komentor',
+  academicyear: 'akademska godina',
   placeyear: 'mjesto i godina',
 };
 
@@ -122,7 +124,7 @@ function omittedFields(f: CleanFields, lines: TitleLine[]): string[] {
 type CleanFields = {
   university: string; faculty: string; study: string; author: string; studentId: string;
   course: string; title: string; subtitle: string; workType: string; mentor: string;
-  comentor: string; place: string; year: string;
+  comentor: string; place: string; year: string; academicYear: string;
 };
 
 function cleanFields(input: TitlePageInput): CleanFields {
@@ -140,6 +142,7 @@ function cleanFields(input: TitlePageInput): CleanFields {
     comentor: clean(input.comentor),
     place: clean(input.place),
     year: clean(input.year),
+    academicYear: clean(input.academicYear),
   };
 }
 
@@ -157,6 +160,7 @@ function textForRole(role: TitleRole, f: CleanFields, input: TitlePageInput): st
     case 'worktype': return f.workType;
     case 'mentor': return f.mentor ? `${clean(input.mentorLabel) || 'Mentor'}: ${f.mentor}` : '';
     case 'comentor': return f.comentor ? `${clean(input.comentorLabel) || 'Komentor'}: ${f.comentor}` : '';
+    case 'academicyear': return f.academicYear;
     case 'placeyear': return placeYear(f.place, f.year);
   }
 }
@@ -242,6 +246,11 @@ export function buildTitlePage(input: TitlePageInput, template?: TitlePageTempla
     if (f.course) {
       insertAfterRole(lines, ['study', 'faculty'], { role: 'course', text: textForRole('course', f, input), style: injectedStyle });
     }
+    if (f.academicYear) {
+      // Predlosci je ne modeliraju; stoji neposredno iznad mjesta i godine, u istoj skupini.
+      const at = lines.findIndex((line) => line.role === 'placeyear');
+      lines.splice(at < 0 ? lines.length : at, 0, { role: 'academicyear', text: f.academicYear, style: injectedStyle, group: (lines[at] ?? lines[lines.length - 1])?.group });
+    }
     return { lines, missing, omitted: omittedFields(f, lines), templateId: template.id };
   }
 
@@ -259,6 +268,7 @@ export function buildTitlePage(input: TitlePageInput, template?: TitlePageTempla
   push('worktype', f.workType);
   push('mentor', textForRole('mentor', f, input));
   push('comentor', textForRole('comentor', f, input));
+  push('academicyear', f.academicYear);
   push('placeyear', placeYear(f.place, f.year));
 
   const missing = RECOMMENDED
@@ -290,6 +300,6 @@ export function titlePageText(model: TitlePageModel): string {
     group(['university', 'faculty', 'study', 'course']),
     group(['author', 'studentId', 'title', 'subtitle', 'worktype']),
     group(['mentor', 'comentor']),
-    group(['placeyear']),
+    group(['academicyear', 'placeyear']),
   ].filter(Boolean).join('\n\n');
 }

@@ -54,6 +54,7 @@ import {
   type ParagraphStyleFormattingRule,
   type ParagraphFormattingTarget,
   decodeXmlText,
+  coverTitleStarts,
 } from './xml-patch.ts';
 import { upperCaseHeadings } from './heading-case.ts';
 import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
@@ -63,6 +64,7 @@ import { freezeFixedBoxParagraphs } from './fixed-box-guard.ts';
 import { insertChildInSchemaOrder } from './ooxml-child-order.ts';
 import { normalize, sectionName } from '../utils/helpers.ts';
 import { lostTitlePageText } from '../shared/title-page-carry.ts';
+import { hasSpaceBefore, pPrXml, rPrXml, titlePageLineFormats, withAlignment, withSpaceBefore, type TitlePageLineFormat } from './title-page-format.ts';
 import { type ElementCaptionFixParams } from './element-caption-fixer.ts';
 import { type BibliographyRepairParams } from './bibliography-repair-fixer.ts';
 import { type CitationBibliographySyncParams } from './citation-bibliography-sync-fixer.ts';
@@ -606,10 +608,11 @@ export function paragraphSpacingFixer(parts: DocxXmlParts, deepOrOptions: boolea
 
 /**
  * Velika slova naslova. JEDINI fixer koji mijenja AUTOROV TEKST, pa ga UI nikad ne stavlja pod
- * "Popravi sve" nego iskljucivo uz izricitu privolu za tu stavku (requiresConfirmation).
+ * "Popravi sve" nego iskljucivo uz izricitu privolu za tu stavku (requiresConfirmation). Naslov rada na
+ * naslovnici i nesiguran naslov ostaju kako su napisani: pravilo o velikim slovima vrijedi za poglavlja.
  */
 export function headingCaseFixer(parts: DocxXmlParts, levels: number[]): FixerOutput {
-  const res = upperCaseHeadings(parts.documentXml, levels, parts.stylesXml);
+  const res = upperCaseHeadings(parts.documentXml, levels, parts.stylesXml, coverTitleStarts(parts.documentXml, parts.stylesXml));
   if (!res.applied) return NO_OP(parts);
   return {
     parts: { ...parts, documentXml: res.xml },
@@ -721,7 +724,7 @@ export function headingStyleFixer(
   const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets.map((target) => {
     const style = headingStyleInfo(styles.xml, target.level);
     return { ...target, styleId: style.styleId, keepAutoColor: style.colored };
-  }));
+  }), styles.xml);
   // Sve mete u tekstualnim okvirima: nista za popraviti, pa ni stil ni numeracija ne ulaze u paket.
   if (!paragraphs.applied && paragraphs.inTextBox === unique.length) return NO_OP(parts, 'unsupported-structure');
   if (!paragraphs.applied && !styles.applied && !numbering.applied) return NO_OP(parts, 'already-ok');
@@ -795,18 +798,31 @@ function titlePageParagraphRanges(documentXml: string): Array<{ start: number; e
   return ranges.filter((range) => bodyLevel(range.start)).sort((a, b) => a.start - b.start);
 }
 
-function titlePageParagraphXml(line: TitlePageRepairLine, previousGroup: number | undefined): string {
+/** Sto predlozak propisuje, to vrijedi; ostalo ostaje kako je bilo na izvornoj naslovnici. */
+function titlePageParagraphXml(line: TitlePageRepairLine, previousGroup: number | undefined, format: TitlePageLineFormat): string {
   const style = line.style ?? {};
-  const rPr: string[] = [];
-  if (style.font) rPr.push(`<w:rFonts w:ascii="${titlePageEscape(style.font)}" w:hAnsi="${titlePageEscape(style.font)}"/>`);
-  if (style.bold) rPr.push('<w:b/>');
-  if (style.italic) rPr.push('<w:i/>');
-  if (style.uppercase) rPr.push('<w:caps/>');
-  if (typeof style.sizePt === 'number') rPr.push(`<w:sz w:val="${Math.round(style.sizePt * 2)}"/>`);
-  const pPr: string[] = [];
-  if (line.group !== undefined && previousGroup !== undefined && line.group !== previousGroup) pPr.push('<w:spacing w:before="120"/>');
-  if (style.align) pPr.push(`<w:jc w:val="${style.align}"/>`);
-  return `<w:p>${pPr.length ? `<w:pPr>${pPr.join('')}</w:pPr>` : ''}<w:r>${rPr.length ? `<w:rPr>${rPr.join('')}</w:rPr>` : ''}<w:t xml:space="preserve">${titlePageEscape(line.text)}</w:t></w:r></w:p>`;
+  let pPr = style.align ? withAlignment(format.pPr, style.align) : format.pPr;
+  if (line.group !== undefined && previousGroup !== undefined && line.group !== previousGroup && !format.blanks.length && !hasSpaceBefore(pPr)) pPr = withSpaceBefore(pPr, 120);
+  const runs: Array<{ rPr: string; text: string }> = [];
+  format.runs.forEach(({ start, rPr: source }, i) => {
+    const rPr = { ...source };
+    if (style.font) rPr.rFonts = `<w:rFonts w:ascii="${titlePageEscape(style.font)}" w:hAnsi="${titlePageEscape(style.font)}"/>`;
+    if (style.bold) rPr.b = '<w:b/>';
+    if (style.italic) rPr.i = '<w:i/>';
+    if (style.uppercase) {
+      rPr.caps = '<w:caps/>';
+      delete rPr.smallCaps;
+    }
+    if (typeof style.sizePt === 'number') {
+      rPr.sz = `<w:sz w:val="${Math.round(style.sizePt * 2)}"/>`;
+      delete rPr.szCs;
+    }
+    const xml = rPrXml(rPr);
+    const text = line.text.slice(start, format.runs[i + 1]?.start);
+    if (runs.at(-1)?.rPr === xml) runs[runs.length - 1].text += text;
+    else runs.push({ rPr: xml, text });
+  });
+  return `<w:p>${pPrXml(pPr)}${runs.map((run) => `<w:r>${run.rPr}<w:t xml:space="preserve">${titlePageEscape(run.text)}</w:t></w:r>`).join('')}</w:p>`;
 }
 
 function patchTitlePageSection(section: string, margins?: TitlePageRepairTarget['marginsCm'], addTitlePg = true): string {
@@ -838,18 +854,11 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
   const lines = target.lines.filter((line) => line && typeof line.text === 'string' && line.text.trim());
   if (lines.length !== target.lines.length || lines.some((line) => line.text.length > 1000 || (line.group !== undefined && (!Number.isInteger(line.group) || line.group < 0 || line.group > 100)))) return NO_OP(parts, 'invalid-params');
   const ranges = titlePageParagraphRanges(parts.documentXml);
-  const generated: string[] = [];
-  let previousGroup: number | undefined;
-  for (const line of lines) {
-    generated.push(titlePageParagraphXml(line, previousGroup));
-    previousGroup = line.group;
-  }
-  // Broj redaka nakon popravka može biti i veći i manji od izvornog broja
-  // odlomaka. Stari zahtjev ne smije duplicirati retke ni zahvatiti Uvod.
+  const texts = lines.map((line) => line.text);
   const pageBreak = /<w:br\b[^>]*\bw:type="page"[^>]*\/>/;
   const sectionBreak = /<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/;
-  function withBoundary(lastParagraph: string): string {
-    let line = generated[generated.length - 1];
+  function withBoundary(paragraph: string, lastParagraph: string): string {
+    let line = paragraph;
     const section = lastParagraph.match(sectionBreak)?.[0];
     if (section) {
       // Prijelom pripada svojstvima posljednjeg odlomka naslovnice, ispred teksta.
@@ -860,12 +869,30 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
     const br = lastParagraph.match(pageBreak)?.[0];
     return br ? line.replace('</w:p>', () => '<w:r>' + br + '</w:r></w:p>') : line;
   }
-  if (generated.length !== target.paragraphCount && ranges.length >= generated.length) {
-    const already = generated.every((line, i) => {
-      const current = parts.documentXml.slice(ranges[i].start, ranges[i].end);
-      return current === (i === generated.length - 1 ? withBoundary(current) : line);
+  function compose(source: readonly string[]): string[] {
+    const formats = titlePageLineFormats(source, parts.stylesXml, texts);
+    const out: string[] = [];
+    let previousGroup: number | undefined;
+    lines.forEach((line, i) => {
+      out.push(...formats.lines[i].blanks, titlePageParagraphXml(line, previousGroup, formats.lines[i]));
+      previousGroup = line.group;
     });
-    if (already) return NO_OP(parts, 'already-ok');
+    const last = source[source.length - 1];
+    // Iza prijeloma stranice prazni retci nemaju ucinka; bez njega drze razmak do tijela rada.
+    if (!sectionBreak.test(last) && !pageBreak.test(last)) return [...out, ...formats.tail];
+    out.push(withBoundary(out.pop()!, last));
+    return out;
+  }
+  // Broj redaka nakon popravka može biti i veći i manji od izvornog broja
+  // odlomaka. Stari zahtjev ne smije duplicirati retke ni zahvatiti Uvod.
+  const current: string[] = [];
+  for (let i = 0, found = 0; i < ranges.length && found < lines.length; i += 1) {
+    const xml = parts.documentXml.slice(ranges[i].start, ranges[i].end);
+    const text = titlePageVisibleText(xml).trim();
+    if (text && text !== texts[found].trim()) break;
+    current.push(xml);
+    if (text) found += 1;
+    if (found === lines.length && current.length !== target.paragraphCount && compose(current).join('') === current.join('')) return NO_OP(parts, 'already-ok');
   }
   if (ranges.length < target.paragraphCount) return NO_OP(parts, 'invalid-params');
   const selected = ranges.slice(0, target.paragraphCount);
@@ -874,11 +901,11 @@ export function titlePageFixer(parts: DocxXmlParts, target: TitlePageRepairTarge
   if (selectedXml.some((xml) => /<w:(?:tbl|txbxContent|sectPrChange|pPrChange)\b/.test(xml))) return NO_OP(parts, 'unsupported-structure');
 
   // Tekst koji novi retci ne nose bio bi izbrisan, pa se naslovnica tada ne dira.
-  if (lostTitlePageText(selectedXml.map(titlePageVisibleText), lines.map((line) => line.text)).length) return NO_OP(parts, 'unsupported-structure');
+  if (lostTitlePageText(selectedXml.map(titlePageVisibleText), texts).length) return NO_OP(parts, 'unsupported-structure');
 
+  const generated = compose(selectedXml);
   const lastSelected = selectedXml[selectedXml.length - 1];
   const lastSectPr = sectionBreak.test(lastSelected);
-  generated[generated.length - 1] = withBoundary(lastSelected);
   if (generated.length > selected.length) {
     generated.splice(selected.length - 1, generated.length, generated.slice(selected.length - 1).join(''));
   }

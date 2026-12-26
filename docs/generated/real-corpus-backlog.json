@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 507,
-  "profilesWithoutSample": 502,
+  "totalProfiles": 511,
+  "profilesWithoutSample": 506,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -106,6 +106,18 @@
       "offeredOptionCount": 6
     },
     {
+      "profileId": "efzg-integrirani-diplomski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 6
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "unitId": "efzg",
+      "facultyLabel": "Ekonomski fakultet",
+      "offeredOptionCount": 6
+    },
+    {
       "profileId": "efzg-seminarski",
       "unitId": "efzg",
       "facultyLabel": "Ekonomski fakultet",
@@ -178,25 +190,7 @@
       "offeredOptionCount": 6
     },
     {
-      "profileId": "ffri-germanistika-diplomski",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
-      "offeredOptionCount": 6
-    },
-    {
       "profileId": "ffri-germanistika-seminarski",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
-      "offeredOptionCount": 6
-    },
-    {
-      "profileId": "ffri-germanistika-zavrsni",
-      "unitId": "ffri",
-      "facultyLabel": "Filozofski fakultet u Rijeci",
-      "offeredOptionCount": 6
-    },
-    {
-      "profileId": "ffri-kroatistika-zavrsni",
       "unitId": "ffri",
       "facultyLabel": "Filozofski fakultet u Rijeci",
       "offeredOptionCount": 6
@@ -718,18 +712,6 @@
       "offeredOptionCount": 5
     },
     {
-      "profileId": "efzg-integrirani-diplomski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "efzg-integrirani-seminarski",
-      "unitId": "efzg",
-      "facultyLabel": "Ekonomski fakultet",
-      "offeredOptionCount": 5
-    },
-    {
       "profileId": "evtos-diplomski",
       "unitId": "evtos",
       "facultyLabel": "Evanđeosko teološko veleučilište (Osijek)",
@@ -856,6 +838,24 @@
       "offeredOptionCount": 5
     },
     {
+      "profileId": "ffri-germanistika-diplomski",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "ffri-germanistika-zavrsni",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "ffri-kroatistika-zavrsni",
+      "unitId": "ffri",
+      "facultyLabel": "Filozofski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
       "profileId": "ffri-povum-diplomski",
       "unitId": "ffri",
       "facultyLabel": "Filozofski fakultet u Rijeci",
@@ -883,18 +883,6 @@
       "profileId": "ffrz-diplomski",
       "unitId": "ffrz",
       "facultyLabel": "Fakultet filozofije i religijskih znanosti",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "ffst-diplomski",
-      "unitId": "ffst",
-      "facultyLabel": "Filozofski fakultet u Splitu",
-      "offeredOptionCount": 5
-    },
-    {
-      "profileId": "ffst-zavrsni",
-      "unitId": "ffst",
-      "facultyLabel": "Filozofski fakultet u Splitu",
       "offeredOptionCount": 5
     },
     {
@@ -965,6 +953,12 @@
     },
     {
       "profileId": "fizos-diplomski",
+      "unitId": "fizos",
+      "facultyLabel": "Odjel za fiziku, Sveučilište u Osijeku",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "fizos-zavrsni",
       "unitId": "fizos",
       "facultyLabel": "Odjel za fiziku, Sveučilište u Osijeku",
       "offeredOptionCount": 5
@@ -1271,6 +1265,12 @@
     },
     {
       "profileId": "medri-doktorski",
+      "unitId": "medri",
+      "facultyLabel": "Medicinski fakultet u Rijeci",
+      "offeredOptionCount": 5
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
       "unitId": "medri",
       "facultyLabel": "Medicinski fakultet u Rijeci",
       "offeredOptionCount": 5
@@ -1870,6 +1870,18 @@
       "offeredOptionCount": 4
     },
     {
+      "profileId": "ffst-diplomski",
+      "unitId": "ffst",
+      "facultyLabel": "Filozofski fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "ffst-zavrsni",
+      "unitId": "ffst",
+      "facultyLabel": "Filozofski fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
       "profileId": "ffzg-arheologija-graduate",
       "unitId": "ffzg",
       "facultyLabel": "Filozofski fakultet",
@@ -1987,6 +1999,18 @@
       "profileId": "kbf-doktorski",
       "unitId": "kbf",
       "facultyLabel": "Katolički bogoslovni fakultet",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "kbfst-diplomski",
+      "unitId": "kbfst",
+      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
+      "offeredOptionCount": 4
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "unitId": "kbfst",
+      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
       "offeredOptionCount": 4
     },
     {
@@ -2440,12 +2464,6 @@
       "offeredOptionCount": 3
     },
     {
-      "profileId": "kbfst-diplomski",
-      "unitId": "kbfst",
-      "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
-      "offeredOptionCount": 3
-    },
-    {
       "profileId": "kbfst-doktorski",
       "unitId": "kbfst",
       "facultyLabel": "Katolički bogoslovni fakultet u Splitu",
@@ -2635,6 +2653,12 @@
       "profileId": "ffzg-informacijske-zavrsni",
       "unitId": "ffzg",
       "facultyLabel": "Filozofski fakultet",
+      "offeredOptionCount": 1
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "unitId": "foozos",
+      "facultyLabel": "Fakultet za odgojne i obrazovne znanosti Osijek",
       "offeredOptionCount": 1
     },
     {

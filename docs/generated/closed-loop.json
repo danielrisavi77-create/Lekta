@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "profileCount": 500,
+  "profileCount": 511,
   "byOutcome": {
-    "no-rules": 43,
-    "pass": 457
+    "no-rules": 45,
+    "pass": 466
   },
   "rows": [
     {
@@ -133,6 +133,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -859,6 +860,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -1249,6 +1251,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -1339,6 +1342,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -1728,6 +1732,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -1987,6 +1992,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -2029,6 +2035,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -2158,6 +2165,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -2200,6 +2208,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -2531,6 +2540,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -2700,6 +2710,106 @@
       "textPreserved": true
     },
     {
+      "profileId": "efzg-integrirani-diplomski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 8,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 8,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "efzg-integrirani-seminarski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 8,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 8,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
       "profileId": "efzg-seminarski",
       "outcome": "pass",
       "violated": [
@@ -2710,6 +2820,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -2802,6 +2913,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -3109,6 +3221,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -3372,6 +3485,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -3573,20 +3687,23 @@
       "violated": [
         "font",
         "line-spacing",
+        "toc-field",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 8,
       "axesResolved": [
         "font",
         "line-spacing",
+        "toc-field",
         "heading-style",
         "margins",
         "paper-size"
@@ -3605,7 +3722,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 5,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -3620,6 +3737,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -3659,20 +3777,23 @@
       "violated": [
         "font",
         "line-spacing",
+        "toc-field",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
         "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 8,
       "axesResolved": [
         "font",
         "line-spacing",
+        "toc-field",
         "heading-style",
         "margins",
         "paper-size"
@@ -3691,7 +3812,7 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 5,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -3707,6 +3828,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -3752,6 +3874,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -3923,6 +4046,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4051,6 +4175,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4140,6 +4265,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4281,6 +4407,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4324,6 +4451,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4366,6 +4494,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4501,6 +4630,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -4731,7 +4861,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -4827,7 +4957,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -4875,7 +5005,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -4940,7 +5070,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -5128,7 +5257,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -5338,18 +5466,16 @@
         "element-caption",
         "field-integrity",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "requested": 7,
+      "requested": 2,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
       "axesRemaining": [],
       "axesApplied": [
@@ -5364,10 +5490,9 @@
         "font-size",
         "line-spacing",
         "justify",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "resolved": 7,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -5386,18 +5511,16 @@
         "element-caption",
         "field-integrity",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "requested": 7,
+      "requested": 2,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
       "axesRemaining": [],
       "axesApplied": [
@@ -5412,10 +5535,9 @@
         "font-size",
         "line-spacing",
         "justify",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "resolved": 7,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -5598,6 +5720,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style"
@@ -5869,7 +5992,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -6445,6 +6567,7 @@
         "font",
         "font-size",
         "line-spacing",
+        "toc-field",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -6455,11 +6578,12 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 9,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
+        "toc-field",
         "heading-style",
         "margins",
         "paper-size"
@@ -6479,7 +6603,54 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 6,
+      "resolved": 7,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 9,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "toc-field",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6846,6 +7017,8 @@
       "violated": [
         "font",
         "font-size",
+        "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -6857,10 +7030,12 @@
         "margins",
         "paper-size"
       ],
-      "requested": 5,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
+        "line-spacing",
+        "justify",
         "heading-style",
         "margins",
         "paper-size"
@@ -6876,10 +7051,12 @@
       "profileAxesViolated": [
         "font",
         "font-size",
+        "line-spacing",
+        "justify",
         "margins",
         "paper-size"
       ],
-      "resolved": 5,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -6889,6 +7066,8 @@
       "violated": [
         "font",
         "font-size",
+        "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -6900,10 +7079,12 @@
         "margins",
         "paper-size"
       ],
-      "requested": 5,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
+        "line-spacing",
+        "justify",
         "heading-style",
         "margins",
         "paper-size"
@@ -6919,10 +7100,12 @@
       "profileAxesViolated": [
         "font",
         "font-size",
+        "line-spacing",
+        "justify",
         "margins",
         "paper-size"
       ],
-      "resolved": 5,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -7036,6 +7219,51 @@
         "paper-size"
       ],
       "requested": 7,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "heading-style",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "paper-size"
+      ],
+      "resolved": 6,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "paper-size"
+      ],
+      "requested": 3,
       "axesResolved": [
         "font",
         "font-size",
@@ -8108,6 +8336,7 @@
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -8118,11 +8347,12 @@
         "heading-style",
         "margins"
       ],
-      "requested": 2,
+      "requested": 6,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "heading-style",
         "margins"
       ],
@@ -8138,9 +8368,10 @@
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "margins"
       ],
-      "resolved": 5,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -8322,6 +8553,7 @@
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -8332,11 +8564,12 @@
         "heading-style",
         "margins"
       ],
-      "requested": 2,
+      "requested": 6,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "heading-style",
         "margins"
       ],
@@ -8352,9 +8585,10 @@
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "margins"
       ],
-      "resolved": 5,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -9830,6 +10064,7 @@
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -9838,11 +10073,12 @@
         "field-integrity",
         "heading-style"
       ],
-      "requested": 4,
+      "requested": 6,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
+        "justify",
         "heading-style"
       ],
       "axesRemaining": [],
@@ -9856,9 +10092,10 @@
       "profileAxesViolated": [
         "font",
         "font-size",
-        "line-spacing"
+        "line-spacing",
+        "justify"
       ],
-      "resolved": 4,
+      "resolved": 5,
       "regressions": 0,
       "textPreserved": true
     },
@@ -9898,6 +10135,48 @@
         "font",
         "font-size",
         "line-spacing"
+      ],
+      "resolved": 5,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style"
+      ],
+      "requested": 7,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "heading-style"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify"
       ],
       "resolved": 5,
       "regressions": 0,
@@ -10216,8 +10495,10 @@
       "outcome": "pass",
       "violated": [
         "font",
+        "font-size",
         "line-spacing",
         "justify",
+        "toc-field",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -10227,11 +10508,13 @@
         "heading-style",
         "margins"
       ],
-      "requested": 6,
+      "requested": 9,
       "axesResolved": [
         "font",
+        "font-size",
         "line-spacing",
         "justify",
+        "toc-field",
         "heading-style",
         "margins"
       ],
@@ -10245,11 +10528,12 @@
       ],
       "profileAxesViolated": [
         "font",
+        "font-size",
         "line-spacing",
         "justify",
         "margins"
       ],
-      "resolved": 5,
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -10292,6 +10576,53 @@
         "margins"
       ],
       "resolved": 5,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "kifst-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins"
+      ],
+      "requested": 9,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "heading-style",
+        "margins"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins"
+      ],
+      "resolved": 7,
       "regressions": 0,
       "textPreserved": true
     },
@@ -10440,6 +10771,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -11174,6 +11506,53 @@
       "textPreserved": true
     },
     {
+      "profileId": "medri-mld-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 8,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "toc-field",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 7,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
       "profileId": "medri-promocija-zdravlja-specijalisticki",
       "outcome": "pass",
       "violated": [
@@ -11397,6 +11776,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -11442,6 +11822,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -11487,6 +11868,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -11655,6 +12037,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -12141,6 +12524,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -12398,7 +12782,9 @@
       "outcome": "pass",
       "violated": [
         "font",
+        "font-size",
         "line-spacing",
+        "justify",
         "toc-field",
         "empty-paragraphs",
         "croatian-typography",
@@ -12407,14 +12793,18 @@
         "element-caption",
         "field-integrity",
         "heading-style",
+        "margins",
         "paper-size"
       ],
-      "requested": 6,
+      "requested": 8,
       "axesResolved": [
         "font",
+        "font-size",
         "line-spacing",
+        "justify",
         "toc-field",
         "heading-style",
+        "margins",
         "paper-size"
       ],
       "axesRemaining": [],
@@ -12427,10 +12817,13 @@
       ],
       "profileAxesViolated": [
         "font",
+        "font-size",
         "line-spacing",
+        "justify",
+        "margins",
         "paper-size"
       ],
-      "resolved": 5,
+      "resolved": 8,
       "regressions": 0,
       "textPreserved": true
     },
@@ -12476,6 +12869,56 @@
         "paper-size"
       ],
       "resolved": 6,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "pbf-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 8,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 8,
       "regressions": 0,
       "textPreserved": true
     },
@@ -12646,6 +13089,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style"
@@ -13179,6 +13623,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -13828,6 +14273,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -13871,6 +14317,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -13957,6 +14404,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -14265,6 +14713,7 @@
         "font-size",
         "line-spacing",
         "justify",
+        "toc-field",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
@@ -14275,12 +14724,13 @@
         "margins",
         "paper-size"
       ],
-      "requested": 7,
+      "requested": 9,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
+        "toc-field",
         "heading-style",
         "margins",
         "paper-size"
@@ -14301,7 +14751,57 @@
         "margins",
         "paper-size"
       ],
-      "resolved": 7,
+      "resolved": 8,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "ptfos-zavrsni",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "requested": 9,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "toc-field",
+        "heading-style",
+        "margins",
+        "paper-size"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "justify",
+        "margins",
+        "paper-size"
+      ],
+      "resolved": 8,
       "regressions": 0,
       "textPreserved": true
     },
@@ -14972,6 +15472,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -15020,6 +15521,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -15068,6 +15570,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -15116,6 +15619,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -15164,6 +15668,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -15650,6 +16155,64 @@
       "textPreserved": true
     },
     {
+      "profileId": "tvz-diplomski",
+      "outcome": "no-rules",
+      "violated": [
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style"
+      ],
+      "requested": 2,
+      "axesResolved": [
+        "heading-style"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [],
+      "resolved": 1,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "tvz-zavrsni",
+      "outcome": "no-rules",
+      "violated": [
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style"
+      ],
+      "requested": 2,
+      "axesResolved": [
+        "heading-style"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [],
+      "resolved": 1,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
       "profileId": "uaos-diplomski",
       "outcome": "pass",
       "violated": [
@@ -16108,6 +16671,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16150,6 +16714,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16599,6 +17164,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16641,6 +17207,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16684,6 +17251,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16730,6 +17298,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16772,6 +17341,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16814,6 +17384,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -16856,6 +17427,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -17293,6 +17865,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -17457,7 +18030,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -17790,6 +18362,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -17836,6 +18409,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -17970,6 +18544,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -18238,7 +18813,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18401,6 +18975,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -18423,7 +18998,6 @@
       ],
       "recommendationsApplied": [
         "element-caption-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18449,6 +19023,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -18470,7 +19045,6 @@
       ],
       "recommendationsApplied": [
         "element-caption-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18607,7 +19181,6 @@
       ],
       "recommendationsApplied": [
         "element-caption-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18799,7 +19372,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18824,6 +19396,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -18845,7 +19418,6 @@
       ],
       "recommendationsApplied": [
         "element-caption-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18870,6 +19442,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -18892,7 +19465,6 @@
       "recommendationsApplied": [
         "element-caption-fixer",
         "required-section-fixer",
-        "section-surgery-fixer",
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
@@ -18918,6 +19490,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -18964,6 +19537,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -19003,6 +19577,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -19362,6 +19937,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -19438,6 +20014,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -19612,6 +20189,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -19657,6 +20235,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -19702,6 +20281,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -20123,6 +20703,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -20307,6 +20888,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -20712,6 +21294,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -20760,6 +21343,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -21101,6 +21685,7 @@
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style"
@@ -21217,11 +21802,14 @@
       "profileId": "zvu-specijalisticki",
       "outcome": "pass",
       "violated": [
+        "font",
         "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -21230,7 +21818,9 @@
       ],
       "requested": 5,
       "axesResolved": [
+        "font",
         "line-spacing",
+        "justify",
         "heading-style",
         "margins",
         "paper-size"
@@ -21244,11 +21834,13 @@
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
+        "font",
         "line-spacing",
+        "justify",
         "margins",
         "paper-size"
       ],
-      "resolved": 4,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -21256,11 +21848,14 @@
       "profileId": "zvu-zavrsni",
       "outcome": "pass",
       "violated": [
+        "font",
         "line-spacing",
+        "justify",
         "empty-paragraphs",
         "croatian-typography",
         "link-doi",
         "revision-metadata",
+        "required-section",
         "element-caption",
         "field-integrity",
         "heading-style",
@@ -21269,7 +21864,9 @@
       ],
       "requested": 5,
       "axesResolved": [
+        "font",
         "line-spacing",
+        "justify",
         "heading-style",
         "margins",
         "paper-size"
@@ -21283,11 +21880,13 @@
         "table-figure-rescue-fixer"
       ],
       "profileAxesViolated": [
+        "font",
         "line-spacing",
+        "justify",
         "margins",
         "paper-size"
       ],
-      "resolved": 4,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     }

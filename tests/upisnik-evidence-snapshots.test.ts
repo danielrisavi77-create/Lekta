@@ -40,7 +40,7 @@ describe('Upisnik citati u registriranim snimkama', () => {
     expect(ratchet.entries.length).toBe(380);
     expect(baseline.entries.length).toBe(380);
     const urls = new Set(registry.map((r) => r.url));
-    expect([...file.decisions, ...file.exclusions, ...(file.integratedGraduateCoverage ?? [])].filter((r) => urls.has(r.evidence.sourceUrl))).toHaveLength(32); // 13 prije pilota kategorije A + 9 iz pilota (2026-10-03) + FER 52 (2026-10-05); broji odluke s registriranim URL-om, dva EFST URL-a dijele istu snimku; + 3 PBF završna, 4 PTFOS i 2 KIFST (2026-12-25)
+    expect([...file.decisions, ...file.exclusions, ...(file.integratedGraduateCoverage ?? [])].filter((r) => urls.has(r.evidence.sourceUrl))).toHaveLength(40); // 13 prije pilota kategorije A + 9 iz pilota (2026-10-03) + FER 52 (2026-10-05); broji odluke s registriranim URL-om, dva EFST URL-a dijele istu snimku; + 3 PBF završna, 4 PTFOS, 2 KIFST, 2 FIZOS, 1 MEDRI, 3 KBF Split i 2 FOOZOS (2026-12-25)
     expect(await verifyUpisnikEvidenceSnapshots(file, registry, read, ratchet, baseline)).toEqual([]);
   });
   it('registrirani HTML prihvaca doslovan citat i dekodira entitete', async () => {

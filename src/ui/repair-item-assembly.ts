@@ -47,6 +47,7 @@ import {
   linkDoiRepairableItem,
   crossFileSubmissionRepairableItem,
 } from './repair-items';
+import { repairDisplayLabel } from './repair-label';
 import type { RuleEntry } from '../profiles/profile-schema';
 
 export interface RepairAssemblyInput {
@@ -130,7 +131,9 @@ export function buildAllRepairableItems(input: RepairAssemblyInput): RepairableI
   const officialMargins: Record<string, number> | undefined = sameTemplate ? template.marginsCm :
     (!template && (!profile?.selection?.workType || profile.selection.workType === level) ? profile?.coverMarginsCm : undefined);
   const protectShared = !!officialMargins && !(sections?.length > 1 && end > 0 && end <= TITLE_PAGE_MAX_PARAGRAPHS);
-  const items = buildRepairableItems(r?.checks || [], profile, entries, includeNonViolated ? { includeNonViolated: true } : {});
+  // Oznaka iz repair-mape ispravlja se samo za prikaz (`repair-label.ts`); recept i podaci ostaju isti.
+  const items = buildRepairableItems(r?.checks || [], profile, entries, includeNonViolated ? { includeNonViolated: true } : {})
+    .map((item) => ({ ...item, label: repairDisplayLabel(item.label) }));
   return [
     ...items.filter((item) => item.fixerId !== 'margins-fixer' || !protectShared ||
       !Object.entries(officialMargins ?? {}).some(([side, target]) => {

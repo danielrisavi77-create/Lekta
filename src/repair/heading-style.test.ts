@@ -110,4 +110,26 @@ describe('heading style XML fixer', () => {
     expect(headingStyleFixer({ documentXml: crveni, stylesXml: hr }, target).parts.documentXml).not.toContain('w:val="auto"');
     expect(headingStyleFixer({ documentXml, stylesXml: hr.replace('2E74B5', 'auto') }, target).parts.documentXml).not.toContain('w:color');
   });
+
+  it('stil s automatskim brojem ne broji naslov koji broj nije imao, pa Uvod ostaje prvo poglavlje', () => {
+    const stylesXml = '<w:styles><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:pageBreakBefore/><w:numPr><w:numId w:val="2"/></w:numPr></w:pPr></w:style></w:styles>';
+    const odlomak = (tekst: string, pPr = '') => `<w:p><w:pPr>${pPr}<w:jc w:val="center"/></w:pPr><w:r><w:t>${tekst}</w:t></w:r></w:p>`;
+    const documentXml = `<w:document><w:body>${odlomak('IZJAVA O AUTORSTVU')}${odlomak('Sažetak')}${odlomak('Uvod', '<w:numPr><w:ilvl w:val="0"/><w:numId w:val="2"/></w:numPr>')}</w:body></w:document>`;
+    const mete = [1, 2, 3].map((paragraphIndex) => ({ paragraphIndex, level: 1 }));
+    const out = headingStyleFixer({ documentXml, stylesXml }, mete);
+    const odlomci = out.parts.documentXml.match(/<w:p>.*?<\/w:p>/g)!;
+    expect(odlomci.map((o) => /<w:numId w:val="(\d)"/.exec(o)?.[1])).toEqual(['0', '0', '2']);
+    // Izjava ostaje na stranici sa svojim zaglavljem; novi dio rada smije na novu.
+    expect(odlomci.map((o) => o.includes('<w:pageBreakBefore w:val="0"/>'))).toEqual([true, false, false]);
+    expect(headingStyleFixer(out.parts, mete).applied).toBe(false);
+  });
+
+  it('broj iz starog oblika pracene izmjene ne vraca automatski broj naslovu', () => {
+    const stylesXml = '<w:styles><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:numPr><w:numId w:val="2"/></w:numPr></w:pPr></w:style></w:styles>';
+    const staro = '<w:pPrChange w:id="1" w:author="a"><w:pPr><w:numPr><w:ilvl w:val="0"/><w:numId w:val="5"/></w:numPr></w:pPr></w:pPrChange>';
+    const documentXml = `<w:document><w:body><w:p><w:pPr><w:jc w:val="center"/>${staro}</w:pPr><w:r><w:t>Zakljucak</w:t></w:r></w:p></w:body></w:document>`;
+    const out = patchHeadingParagraphs(documentXml, [{ paragraphIndex: 1, level: 1, styleId: 'Heading1' }], stylesXml);
+    expect(out.xml).toContain('<w:numId w:val="0"/></w:numPr><w:jc w:val="center"/><w:pPrChange');
+    expect(out.xml).toContain(staro);
+  });
 });

@@ -11,8 +11,12 @@ const EQUATION = /\d.*[=≈].*\d/u;
 /** Rijec od tri latinicna slova; matematicka slova iz Wordove jednadzbe to nisu. */
 const WORD = /\p{Script=Latin}{3}/u;
 
+/** "127.0.0.1 - korisnik [...]" je redak zapisnika; "2.3.1.2 Naslov" je poglavlje (bez nule i bez velikih brojeva). */
+const isIpLine = (text: string): boolean => /^\s*(?:\d{1,3}\.){3}\d{1,3}(?=$|[\s:/])/.test(text)
+  && text.trim().split(/[^\d.]/)[0].split('.').some((part) => part === '0' || Number(part) > 40);
+
 export function isMeasurementLine(text: string): boolean {
-  return MEASUREMENT.test(text) || (/^\s*\d/.test(text) && EQUATION.test(text) && !WORD.test(text));
+  return isIpLine(text) || MEASUREMENT.test(text) || (/^\s*\d/.test(text) && EQUATION.test(text) && !WORD.test(text));
 }
 
 const SAME_SOURCE = /^\s*\d{1,3}[.)]?\s+(?:isto|ibid(?:em)?|op\.\s*cit|loc\.\s*cit)\.?\s*(?:$|,?\s*(?:str\.|s\.|p\.|pp\.)?\s*\d[\d\s,.\u2013-]*$)/iu;

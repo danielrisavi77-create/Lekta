@@ -7038,6 +7038,25 @@
         "lastVerified": "2026-12-24"
       },
       {
+        "ruleId": "efzg-integrirani-diplomski--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
+        },
+        "source": {
+          "id": "efzg-pravilnik-integrirani-2020",
+          "title": "Pravilnik o izradi pisanih radova na integriranom preddiplomskom i diplomskom sveučilišnom studiju (Ekonomski fakultet u Zagrebu, 28. 4. 2020.)",
+          "url": "https://www.efzg.unizg.hr/UserDocsImages/Dokumenti/Pravilnik%20o%20izradi%20pisanih%20radova%20na%20integriranom%20studiju.pdf"
+        },
+        "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
         "ruleId": "cross-file-submission-consistency-assisted",
         "fixerId": "submission-metadata-fixer",
         "label": "Usklađivanje predajnog paketa",
@@ -7174,6 +7193,25 @@
         "target": "obostrano",
         "params": {
           "val": "both"
+        },
+        "source": {
+          "id": "efzg-pravilnik-integrirani-2020",
+          "title": "Pravilnik o izradi pisanih radova na integriranom preddiplomskom i diplomskom sveučilišnom studiju (Ekonomski fakultet u Zagrebu, 28. 4. 2020.)",
+          "url": "https://www.efzg.unizg.hr/UserDocsImages/Dokumenti/Pravilnik%20o%20izradi%20pisanih%20radova%20na%20integriranom%20studiju.pdf"
+        },
+        "sourcePage": "pogl. 3. Osnovne tehničke upute za pisanje radova, PDF str. 12 (tiskana 10)",
+        "authority": "program-page",
+        "lastVerified": "2026-12-24"
+      },
+      {
+        "ruleId": "efzg-integrirani-seminarski--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
         },
         "source": {
           "id": "efzg-pravilnik-integrirani-2020",
@@ -13208,27 +13246,6 @@
         "lastVerified": "2026-07-28"
       },
       {
-        "ruleId": "ffri-germanistika-diplomski--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
-        "scope": "profil",
-        "target": "2 / 3 / 2 / 3 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "right": 3,
-          "bottom": 2,
-          "left": 3
-        },
-        "source": {
-          "id": "ffri-germanistika-leitfaden-2018",
-          "title": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf"
-        },
-        "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
         "ruleId": "ffri-germanistika-diplomski--paper-size",
         "fixerId": "paper-size-fixer",
         "label": "Format papira A4",
@@ -13518,27 +13535,6 @@
         "lastVerified": "2026-07-28"
       },
       {
-        "ruleId": "ffri-germanistika-zavrsni--margins",
-        "fixerId": "margins-fixer",
-        "label": "Margine (lijevo/desno 3cm, gore/dolje 2cm)",
-        "scope": "profil",
-        "target": "2 / 3 / 2 / 3 cm (gore/desno/dolje/lijevo)",
-        "params": {
-          "top": 2,
-          "right": 3,
-          "bottom": 2,
-          "left": 3
-        },
-        "source": {
-          "id": "ffri-germanistika-leitfaden-2018",
-          "title": "Leitfaden: Standards des wissenschaftlichen Arbeitens, 5. Version (Odsjek za germanistiku, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/GER/Leitfaden-November_2018.pdf"
-        },
-        "sourcePage": "S3.7, str. 20 (uz obvezujucu deklaraciju na str. 5)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
         "ruleId": "ffri-germanistika-zavrsni--paper-size",
         "fixerId": "paper-size-fixer",
         "label": "Format papira A4",
@@ -13626,24 +13622,6 @@
         "target": "Times New Roman",
         "params": {
           "fontName": "Times New Roman"
-        },
-        "source": {
-          "id": "ffri-hjk-upute-zavrsni",
-          "title": "Upute za izradu završnoga rada (Odsjek za kroatistiku, FFRI)",
-          "url": "https://ffri.uniri.hr/wp-content/uploads/2022/09/HJK-Upute_za_izradu_zavrsnoga_rada.doc"
-        },
-        "sourcePage": "Postava stranice",
-        "authority": "program-page",
-        "lastVerified": "2026-08-01"
-      },
-      {
-        "ruleId": "ffri-kroatistika-zavrsni--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova (tijelo, 14pt - odstupa od opce FFRI vrijednosti)",
-        "scope": "profil",
-        "target": "14 pt",
-        "params": {
-          "fontSizePt": 14
         },
         "source": {
           "id": "ffri-hjk-upute-zavrsni",
@@ -13783,13 +13761,13 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--font-size",
@@ -13801,13 +13779,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--line-spacing",
@@ -13819,13 +13797,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--margins",
@@ -13840,13 +13818,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--paper-size",
@@ -13859,13 +13837,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "ffri-kulturalni-diplomski--justify",
@@ -13877,13 +13855,13 @@
           "val": "both"
         },
         "source": {
-          "id": "ffri-kulturalni-upute-2021",
-          "title": "Upute za izradu diplomskog rada, 9.11.2021 (Odsjek za kulturalne studije, FFRI)",
-          "url": "https://www.ffri.uniri.hr/files/dokumentiodsjeka/KULT/Upute_za_izradu_dipl_rada.pdf"
+          "id": "ffri-kulturalni-upute-2026",
+          "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+          "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf"
         },
-        "sourcePage": "cijeli dokument, uskladjeno s Pravilnikom 2021",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "str. 4, odjeljak 3. Diplomski rad",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "footnote-typography-universal",
@@ -14882,14 +14860,15 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-diplomski--font-size",
@@ -14900,14 +14879,15 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-diplomski--line-spacing",
@@ -14918,33 +14898,15 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "ffst-diplomski--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format papira A4",
-        "scope": "profil",
-        "target": "21 x 29,7 cm",
-        "params": {
-          "w": 21,
-          "h": 29.7
-        },
-        "source": {
-          "id": "ffst-predlozak-zavrsnoga-diplomskoga",
-          "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
-          "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
-        },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-diplomski--justify",
@@ -14955,14 +14917,15 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -15005,14 +14968,15 @@
         "params": {
           "fontName": "Times New Roman"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-zavrsni--font-size",
@@ -15023,14 +14987,15 @@
         "params": {
           "fontSizePt": 12
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-zavrsni--line-spacing",
@@ -15041,33 +15006,15 @@
         "params": {
           "multiplier": 1.5
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
-      },
-      {
-        "ruleId": "ffst-zavrsni--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format papira A4",
-        "scope": "profil",
-        "target": "21 x 29,7 cm",
-        "params": {
-          "w": 21,
-          "h": 29.7
-        },
-        "source": {
-          "id": "ffst-predlozak-zavrsnoga-diplomskoga",
-          "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
-          "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
-        },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "ffst-zavrsni--justify",
@@ -15078,14 +15025,15 @@
         "params": {
           "val": "both"
         },
+        "recommended": true,
         "source": {
           "id": "ffst-predlozak-zavrsnoga-diplomskoga",
           "title": "Predložak završnoga/diplomskoga rada, final (Filozofski fakultet u Splitu)",
           "url": "https://www.ffst.unist.hr/_download/repository/PREDLOZAK%20ZAVRSNOGA-DIPLOMSKOGA%20RADA%20-%20final.docx"
         },
-        "sourcePage": "Predlozak, stil Normal + footer2.xml (obvezujuc preko Pravilnik Clanak 9 -> Upute)",
-        "authority": "binding",
-        "lastVerified": "2026-07-28"
+        "sourcePage": "Predložak, 2. Tijelo teksta",
+        "authority": "general",
+        "lastVerified": null
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -17988,61 +17936,26 @@
     ],
     "items": [
       {
-        "ruleId": "fizos-diplomski--font",
-        "fixerId": "font-fixer",
-        "label": "Font",
+        "ruleId": "fizos-diplomski--paper-size-2024",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
         "scope": "profil",
-        "target": "Times New Roman",
+        "target": "21 x 29,7 cm",
         "params": {
-          "fontName": "Times New Roman"
+          "w": 21,
+          "h": 29.7
         },
         "source": {
-          "id": "fizos-opce-upute-diplomski",
-          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku, Osijek)",
-          "url": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
+          "id": "fizos-upute-diplomski-2024",
+          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf"
         },
-        "sourcePage": "str. 1",
-        "authority": "general",
-        "lastVerified": "2026-07-27"
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "fizos-diplomski--font-size",
-        "fixerId": "font-fixer",
-        "label": "Velicina slova",
-        "scope": "profil",
-        "target": "12 pt",
-        "params": {
-          "fontSizePt": 12
-        },
-        "source": {
-          "id": "fizos-opce-upute-diplomski",
-          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku, Osijek)",
-          "url": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
-        },
-        "sourcePage": "str. 1",
-        "authority": "general",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "fizos-diplomski--line-spacing",
-        "fixerId": "line-spacing-fixer",
-        "label": "Prored",
-        "scope": "profil",
-        "target": "prored 1,5",
-        "params": {
-          "multiplier": 1.5
-        },
-        "source": {
-          "id": "fizos-opce-upute-diplomski",
-          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku, Osijek)",
-          "url": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
-        },
-        "sourcePage": "str. 1",
-        "authority": "general",
-        "lastVerified": "2026-07-27"
-      },
-      {
-        "ruleId": "fizos-diplomski--margins",
+        "ruleId": "fizos-diplomski--margins-2024",
         "fixerId": "margins-fixer",
         "label": "Margine",
         "scope": "profil",
@@ -18054,32 +17967,95 @@
           "left": 2.5
         },
         "source": {
-          "id": "fizos-opce-upute-diplomski",
-          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku, Osijek)",
-          "url": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
+          "id": "fizos-upute-diplomski-2024",
+          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf"
         },
-        "sourcePage": "str. 1",
-        "authority": "general",
-        "lastVerified": "2026-07-27"
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
-        "ruleId": "fizos-diplomski--paper-size",
-        "fixerId": "paper-size-fixer",
-        "label": "Format papira A4",
+        "ruleId": "fizos-diplomski--font-2024",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
         "scope": "profil",
-        "target": "21 x 29,7 cm",
+        "target": "Times New Roman",
         "params": {
-          "w": 21,
-          "h": 29.7
+          "fontName": "Times New Roman"
         },
         "source": {
-          "id": "fizos-opce-upute-diplomski",
-          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku, Osijek)",
-          "url": "https://www.fizika.unios.hr/wp-content/uploads/2023/06/Opce_Upute_za_pisanje_diplomskog_rada.pdf"
+          "id": "fizos-upute-diplomski-2024",
+          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf"
         },
-        "sourcePage": "str. 1",
-        "authority": "general",
-        "lastVerified": "2026-07-27"
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "fizos-diplomski--font-size-2024",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "fizos-upute-diplomski-2024",
+          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "fizos-diplomski--line-spacing-2024",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "fizos-upute-diplomski-2024",
+          "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 podebljano",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "bold": true
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 1",
+        "params": {
+          "levels": [
+            1
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -18092,6 +18068,196 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "fizos-zavrsni",
+    "label": "Odjel za fiziku Osijek, završni rad",
+    "unitId": "fizos",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "fizos-zavrsni--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
+        },
+        "source": {
+          "id": "fizos-upute-zavrsni-2024",
+          "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "fizos-zavrsni--margins",
+        "fixerId": "margins-fixer",
+        "label": "Margine",
+        "scope": "profil",
+        "target": "2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "params": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "source": {
+          "id": "fizos-upute-zavrsni-2024",
+          "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "fizos-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "fizos-upute-zavrsni-2024",
+          "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "fizos-zavrsni--font-size",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "fizos-upute-zavrsni-2024",
+          "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "fizos-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "fizos-upute-zavrsni-2024",
+          "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+          "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 podebljano",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "bold": true
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 1",
+        "params": {
+          "levels": [
+            1
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -19767,6 +19933,57 @@
         "sourcePage": "str. 9",
         "authority": "program-page",
         "lastVerified": "2026-12-09"
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "foozos-zavrsni",
+    "label": "Fakultet za odgojne i obrazovne znanosti Osijek, završni rad",
+    "unitId": "foozos",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "foozos-zavrsni--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
+        },
+        "source": {
+          "id": "foozos-smjernice-s-empirijskim",
+          "title": "Smjernice za pisanje završnoga/diplomskoga rada koji ima empirijsko istraživanje (FOOZOS)",
+          "url": "https://www.foozos.hr/wp-content/uploads/2024/11/12_2_Smjernice-za-pisanje-zavrsnoga_diplomskoga-rada-koji-ima-empirijsko-istrazivanje.pdf"
+        },
+        "sourcePage": "PDF str. 9",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -27216,6 +27433,43 @@
         "lastVerified": "2026-07-02"
       },
       {
+        "ruleId": "kbfst-diplomski--justify-2026",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "kbfst-pravila-citiranja-2026",
+          "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+          "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
+        },
+        "sourcePage": "pogl. 3, tablica",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 podebljano; razina 2 kurziv",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "italic": true
+            }
+          ]
+        }
+      },
+      {
         "ruleId": "footnote-typography-universal",
         "fixerId": "footnote-typography-fixer",
         "label": "Font i veličina fusnota",
@@ -27224,8 +27478,22 @@
         "params": {
           "fontName": "Times New Roman",
           "fontSizePt": 10,
+          "lineSpacing": 1,
           "deep": true
         }
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 2",
+        "params": {
+          "levels": [
+            2
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -27333,6 +27601,155 @@
         "target": "Word sam azurira sadrzaj",
         "params": {},
         "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "kbfst-zavrsni",
+    "label": "Split - Katolički bogoslovni fakultet, završni rad",
+    "unitId": "kbfst",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "kbfst-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "kbfst-pravila-citiranja-2026",
+          "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+          "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
+        },
+        "sourcePage": "pogl. 3, tablica",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kbfst-zavrsni--font-size",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "kbfst-pravila-citiranja-2026",
+          "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+          "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
+        },
+        "sourcePage": "pogl. 3, tablica",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kbfst-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "kbfst-pravila-citiranja-2026",
+          "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+          "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
+        },
+        "sourcePage": "pogl. 3, tablica",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "kbfst-zavrsni--justify",
+        "fixerId": "alignment-fixer",
+        "label": "Obostrano poravnanje",
+        "scope": "profil",
+        "target": "obostrano",
+        "params": {
+          "val": "both"
+        },
+        "source": {
+          "id": "kbfst-pravila-citiranja-2026",
+          "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+          "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf"
+        },
+        "sourcePage": "pogl. 3, tablica",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "heading-format-universal",
+        "fixerId": "heading-format-fixer",
+        "label": "Oblikovanje naslova po razinama",
+        "scope": "profil",
+        "target": "razina 1 podebljano; razina 2 kurziv",
+        "params": {
+          "targets": [
+            {
+              "level": 1,
+              "bold": true
+            },
+            {
+              "level": 2,
+              "italic": true
+            }
+          ]
+        }
+      },
+      {
+        "ruleId": "footnote-typography-universal",
+        "fixerId": "footnote-typography-fixer",
+        "label": "Font i veličina fusnota",
+        "scope": "profil",
+        "target": "Times New Roman, 10 pt",
+        "params": {
+          "fontName": "Times New Roman",
+          "fontSizePt": 10,
+          "lineSpacing": 1,
+          "deep": true
+        }
+      },
+      {
+        "ruleId": "heading-case-universal",
+        "fixerId": "heading-case-fixer",
+        "label": "Velika slova naslova",
+        "scope": "profil",
+        "target": "velika slova, razine 2",
+        "params": {
+          "levels": [
+            2
+          ]
+        },
+        "condition": "Trazi izricitu privolu (mijenja autorov tekst ili strukturu)."
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -30999,6 +31416,150 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "medri-mld-zavrsni",
+    "label": "MEDRI, Medicinsko laboratorijska dijagnostika, završni rad",
+    "unitId": "medri",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "medri-mld-zavrsni--paper-size",
+        "fixerId": "paper-size-fixer",
+        "label": "Format papira",
+        "scope": "profil",
+        "target": "21 x 29,7 cm",
+        "params": {
+          "w": 21,
+          "h": 29.7
+        },
+        "source": {
+          "id": "medri-mld-upute-zavrsni-2024",
+          "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+          "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "medri-mld-zavrsni--margins",
+        "fixerId": "margins-fixer",
+        "label": "Margine",
+        "scope": "profil",
+        "target": "2,5 / 2,5 / 2,5 / 2,5 cm (gore/desno/dolje/lijevo)",
+        "params": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "source": {
+          "id": "medri-mld-upute-zavrsni-2024",
+          "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+          "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "medri-mld-zavrsni--line-spacing",
+        "fixerId": "line-spacing-fixer",
+        "label": "Prored",
+        "scope": "profil",
+        "target": "prored 1,5",
+        "params": {
+          "multiplier": 1.5
+        },
+        "source": {
+          "id": "medri-mld-upute-zavrsni-2024",
+          "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+          "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "medri-mld-zavrsni--font",
+        "fixerId": "font-fixer",
+        "label": "Vrsta slova",
+        "scope": "profil",
+        "target": "Times New Roman",
+        "params": {
+          "fontName": "Times New Roman"
+        },
+        "source": {
+          "id": "medri-mld-upute-zavrsni-2024",
+          "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+          "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "medri-mld-zavrsni--font-size",
+        "fixerId": "font-fixer",
+        "label": "Veličina slova",
+        "scope": "profil",
+        "target": "12 pt",
+        "params": {
+          "fontSizePt": 12
+        },
+        "source": {
+          "id": "medri-mld-upute-zavrsni-2024",
+          "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+          "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf"
+        },
+        "sourcePage": "uvodni odlomak",
+        "authority": "program-page",
+        "lastVerified": "2026-12-25"
+      },
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "page-numbering-universal / section-insert-intro",
+        "fixerId": "page-numbering-fixer / section-insert-fixer",
+        "label": "Numeriranje stranica od Uvoda",
+        "scope": "profil",
+        "target": "Početak od 1 samo u sekciji Uvoda",
+        "params": {},
+        "condition": "Na postojećem prijelomu prije Uvoda za sam početak treba decimalno polje PAGE. U jednoj sekciji korisnik može zasebno odobriti prijelom i rimske brojeve na prednjim listovima."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",

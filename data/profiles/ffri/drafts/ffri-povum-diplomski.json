@@ -181,16 +181,10 @@
       "sourceId": "ffri-povum-upute-diplomski",
       "sourcePage": "str. 14 dokumenta (snimka str. 2), odjeljak Izgled diplomskog rada, parametri OPU",
       "quote": "OPU utvrđuje opseg i duljinu diplomskog rada s minimalno 50, a maksimalno 100 stranica teksta",
-      "status": "verified",
-      "scored": true,
-      "lastVerified": "2026-12-20",
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": null,
-      "note": "nacrt pravila za pisanje, val 1, 2026-12-19 Potpisano po odluci vlasnika 2026-12-20 (strojna provjera citata i AI provjera znacenja, batch odobrio vlasnik).",
-      "modality": "directive",
-      "modalitySource": "human",
-      "verifiedHash": "50c1ac2c1e8211bc91f6e7a29db4860031eb07c7bcab5775104d78294fbd0a3d",
-      "confirmedVia": "ai-1pass-batch"
+      "status": "advisory",
+      "scored": false,
+      "note": "Savjet: stranica Odsjeka (pregledana 2026-12-25) više ne povezuje ove Upute, nego Pravilnik o diplomskom radu na snazi od 6. 2. 2026., čl. 11. st. 3.: \"Opseg teksta diplomskoga rada u pravilu iznosi između 30 i 60 stranica ne računajući sažetak, sadržaj, popis literature i priloge.\" (https://ffri.uniri.hr/wp-content/uploads/Pravilnik_o_diplomskom_radu-2026.pdf). Donja granica od 50 stranica kaznila bi rad koji Pravilnik dopušta. Presuda čeka vlasnika.",
+      "verifiedHash": "50c1ac2c1e8211bc91f6e7a29db4860031eb07c7bcab5775104d78294fbd0a3d"
     }
   ]
 }

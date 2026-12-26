@@ -7,17 +7,17 @@
     "realCorpusSource": "docs/generated/repair-real-corpus.json"
   },
   "summary": {
-    "cellCount": 15717,
-    "coveredCount": 3800,
-    "uncoveredCount": 11917,
-    "resolvedCount": 2281,
+    "cellCount": 15841,
+    "coveredCount": 3884,
+    "uncoveredCount": 11957,
+    "resolvedCount": 2343,
     "byReason": {
-      "profil-ne-propisuje-os": 7526,
-      "univerzalna-higijena-bez-dokaza": 2065,
+      "profil-ne-propisuje-os": 7569,
+      "univerzalna-higijena-bez-dokaza": 2046,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 298,
-      "ceka-ljudski-odabir": 1014,
-      "trazi-ulaz-izvan-dokumenta": 1014
+      "ceka-ljudski-odabir": 1022,
+      "trazi-ulaz-izvan-dokumenta": 1022
     }
   },
   "cells": [
@@ -7391,8 +7391,15 @@
     {
       "profileId": "fsb-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "fsb-diplomski",
@@ -7612,8 +7619,15 @@
     {
       "profileId": "fsb-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fsb-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "fsb-zavrsni",
@@ -14032,20 +14046,42 @@
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "pbf-zavrsni",
@@ -14080,8 +14116,13 @@
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "pbf-zavrsni",
@@ -14098,8 +14139,13 @@
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "pbf-zavrsni",
@@ -14110,8 +14156,13 @@
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "pbf-zavrsni",
@@ -14134,8 +14185,13 @@
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "pbf-zavrsni",
@@ -14164,8 +14220,13 @@
     {
       "profileId": "pbf-zavrsni",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:pbf-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "pbf-zavrsni",
@@ -14237,7 +14298,8 @@
         "strength": "resolved",
         "artifactId": "closed-loop:pbf-diplomski",
         "checkIds": [
-          "font"
+          "font",
+          "font-size"
         ]
       }
     },
@@ -18386,13 +18448,8 @@
     {
       "profileId": "ffzg-povijest-umjetnosti-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:ffzg-povijest-umjetnosti-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffzg-povijest-umjetnosti-diplomski",
@@ -26870,8 +26927,15 @@
     {
       "profileId": "zvu-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:zvu-zavrsni",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "zvu-zavrsni",
@@ -27097,8 +27161,15 @@
     {
       "profileId": "zvu-specijalisticki",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:zvu-specijalisticki",
+        "checkIds": [
+          "font"
+        ]
+      }
     },
     {
       "profileId": "zvu-specijalisticki",
@@ -34150,8 +34221,13 @@
     {
       "profileId": "ferit-zavrsni",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ferit-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ferit-zavrsni",
@@ -34384,8 +34460,13 @@
     {
       "profileId": "ferit-diplomski",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ferit-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ferit-diplomski",
@@ -34995,32 +35076,68 @@
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -35049,8 +35166,13 @@
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -35067,8 +35189,13 @@
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -35079,8 +35206,13 @@
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -35103,8 +35235,13 @@
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -35133,8 +35270,13 @@
     {
       "profileId": "ptfos-zavrsni",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:ptfos-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ptfos-zavrsni",
@@ -35294,8 +35436,13 @@
     {
       "profileId": "ptfos-diplomski",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:ptfos-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "ptfos-diplomski",
@@ -38458,13 +38605,8 @@
     {
       "profileId": "unizd-turizam-zavrsni",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-turizam-zavrsni",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-turizam-zavrsni",
@@ -38709,13 +38851,8 @@
     {
       "profileId": "unizd-turizam-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-turizam-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-turizam-diplomski",
@@ -38948,13 +39085,8 @@
     {
       "profileId": "unizd-psihologija-zavrsni",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-psihologija-zavrsni",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-psihologija-zavrsni",
@@ -39187,13 +39319,8 @@
     {
       "profileId": "unizd-pedagogija-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-pedagogija-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-pedagogija-diplomski",
@@ -39438,13 +39565,8 @@
     {
       "profileId": "unizd-povijest-umj-zavrsni",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-povijest-umj-zavrsni",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-povijest-umj-zavrsni",
@@ -42293,6 +42415,246 @@
     },
     {
       "profileId": "medri-medicina-diplomski",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "margins-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "paper-size-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "font-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "line-spacing-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "toc-field-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "heading-style-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "element-caption-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:medri-mld-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
       "fixerId": "submission-metadata-fixer",
       "status": "nepokriveno",
       "reason": "trazi-ulaz-izvan-dokumenta"
@@ -44601,8 +44963,15 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44613,20 +44982,42 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44655,8 +45046,13 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44673,8 +45069,13 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44685,8 +45086,13 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44709,8 +45115,13 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44739,8 +45150,13 @@
     {
       "profileId": "kifst-zavrsni",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:kifst-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "kifst-zavrsni",
@@ -44812,7 +45228,8 @@
         "strength": "resolved",
         "artifactId": "closed-loop:kifst-diplomski",
         "checkIds": [
-          "font"
+          "font",
+          "font-size"
         ]
       }
     },
@@ -44892,8 +45309,13 @@
     {
       "profileId": "kifst-diplomski",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kifst-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "kifst-diplomski",
@@ -45014,6 +45436,234 @@
     },
     {
       "profileId": "kifst-diplomski",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "paper-size-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "font-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "line-spacing-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "alignment-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "heading-style-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "element-caption-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:kbfst-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "kbfst-zavrsni",
       "fixerId": "submission-metadata-fixer",
       "status": "nepokriveno",
       "reason": "trazi-ulaz-izvan-dokumenta"
@@ -45060,8 +45710,15 @@
     {
       "profileId": "kbfst-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:kbfst-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "kbfst-diplomski",
@@ -45120,7 +45777,7 @@
       "profileId": "kbfst-diplomski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "kbfst-diplomski",
@@ -45149,7 +45806,7 @@
       "profileId": "kbfst-diplomski",
       "fixerId": "heading-case-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "kbfst-diplomski",
@@ -49852,15 +50509,8 @@
     {
       "profileId": "ffri-germanistika-zavrsni",
       "fixerId": "margins-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffri-germanistika-zavrsni",
-        "checkIds": [
-          "margins"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffri-germanistika-zavrsni",
@@ -50094,15 +50744,8 @@
     {
       "profileId": "ffri-germanistika-diplomski",
       "fixerId": "margins-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffri-germanistika-diplomski",
-        "checkIds": [
-          "margins"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffri-germanistika-diplomski",
@@ -50529,13 +51172,8 @@
     {
       "profileId": "ffri-psihologija-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:ffri-psihologija-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffri-psihologija-diplomski",
@@ -51251,13 +51889,8 @@
     {
       "profileId": "ffri-kulturalni-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:ffri-kulturalni-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "ffri-kulturalni-diplomski",
@@ -51779,15 +52412,8 @@
     {
       "profileId": "ffst-zavrsni",
       "fixerId": "paper-size-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffst-zavrsni",
-        "checkIds": [
-          "paper-size"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffst-zavrsni",
@@ -52014,15 +52640,8 @@
     {
       "profileId": "ffst-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "resolved",
-        "artifactId": "closed-loop:ffst-diplomski",
-        "checkIds": [
-          "paper-size"
-        ]
-      }
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "ffst-diplomski",
@@ -55720,6 +56339,219 @@
       "reason": "trazi-ulaz-izvan-dokumenta"
     },
     {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "paper-size-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "font-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "line-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:foozos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "heading-style-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foozos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "element-caption-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:foozos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:foozos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "foozos-zavrsni",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
       "profileId": "foozos-diplomski",
       "fixerId": "margins-fixer",
       "status": "nepokriveno",
@@ -56660,6 +57492,246 @@
       "reason": "trazi-ulaz-izvan-dokumenta"
     },
     {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "margins-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": [
+          "margins"
+        ]
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "paper-size-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "font-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "line-spacing-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "toc-field-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "heading-style-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "element-caption-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:fizos-zavrsni",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "fizos-zavrsni",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
       "profileId": "fizos-diplomski",
       "fixerId": "margins-fixer",
       "status": "pokriveno",
@@ -56728,19 +57800,19 @@
       "profileId": "fizos-diplomski",
       "fixerId": "page-numbering-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizos-diplomski",
       "fixerId": "footer-page-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizos-diplomski",
       "fixerId": "section-insert-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizos-diplomski",
@@ -56768,14 +57840,19 @@
     {
       "profileId": "fizos-diplomski",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:fizos-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "fizos-diplomski",
       "fixerId": "heading-format-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizos-diplomski",
@@ -56804,7 +57881,7 @@
       "profileId": "fizos-diplomski",
       "fixerId": "heading-case-fixer",
       "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "fizos-diplomski",
@@ -58149,13 +59226,8 @@
     {
       "profileId": "unizd-ekologija-zavrsni",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-ekologija-zavrsni",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-ekologija-zavrsni",
@@ -65165,13 +66237,8 @@
     {
       "profileId": "unizd-povijest-umj-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-povijest-umj-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-povijest-umj-diplomski",
@@ -80017,14 +81084,28 @@
     {
       "profileId": "foi-zavrsni",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foi-zavrsni",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "foi-zavrsni",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foi-zavrsni",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "foi-zavrsni",
@@ -80245,14 +81326,28 @@
     {
       "profileId": "foi-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foi-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "foi-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:foi-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "foi-diplomski",
@@ -86365,13 +87460,8 @@
     {
       "profileId": "unizd-tko-diplomski",
       "fixerId": "section-surgery-fixer",
-      "status": "pokriveno",
-      "evidence": {
-        "kind": "closed-loop",
-        "strength": "applied",
-        "artifactId": "closed-loop:unizd-tko-diplomski",
-        "checkIds": []
-      }
+      "status": "nepokriveno",
+      "reason": "nema-dokaza"
     },
     {
       "profileId": "unizd-tko-diplomski",
@@ -93037,8 +94127,7 @@
         "strength": "resolved",
         "artifactId": "closed-loop:ffri-kroatistika-zavrsni",
         "checkIds": [
-          "font",
-          "font-size"
+          "font"
         ]
       }
     },
@@ -116210,8 +117299,13 @@
     {
       "profileId": "tvz-zavrsni",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:tvz-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-zavrsni",
@@ -116229,7 +117323,7 @@
       "profileId": "tvz-zavrsni",
       "fixerId": "toc-field-fixer",
       "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "tvz-zavrsni",
@@ -116240,8 +117334,13 @@
     {
       "profileId": "tvz-zavrsni",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:tvz-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-zavrsni",
@@ -116264,8 +117363,13 @@
     {
       "profileId": "tvz-zavrsni",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:tvz-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-zavrsni",
@@ -116294,8 +117398,13 @@
     {
       "profileId": "tvz-zavrsni",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:tvz-zavrsni",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-zavrsni",
@@ -116396,8 +117505,13 @@
     {
       "profileId": "tvz-diplomski",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:tvz-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-diplomski",
@@ -116415,7 +117529,7 @@
       "profileId": "tvz-diplomski",
       "fixerId": "toc-field-fixer",
       "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "reason": "profil-ne-propisuje-os"
     },
     {
       "profileId": "tvz-diplomski",
@@ -116426,8 +117540,13 @@
     {
       "profileId": "tvz-diplomski",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:tvz-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-diplomski",
@@ -116450,8 +117569,13 @@
     {
       "profileId": "tvz-diplomski",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:tvz-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-diplomski",
@@ -116480,8 +117604,13 @@
     {
       "profileId": "tvz-diplomski",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:tvz-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "tvz-diplomski",
@@ -116528,32 +117657,68 @@
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
@@ -116582,8 +117747,13 @@
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
@@ -116600,8 +117770,13 @@
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
@@ -116612,8 +117787,13 @@
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
@@ -116636,8 +117816,13 @@
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
@@ -116666,8 +117851,13 @@
     {
       "profileId": "efzg-integrirani-diplomski",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efzg-integrirani-diplomski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-diplomski",
@@ -116714,32 +117904,68 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "margins-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": [
+          "margins"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "paper-size-fixer",
-      "status": "nepokriveno",
-      "reason": "profil-ne-propisuje-os"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": [
+          "paper-size"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "font-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": [
+          "font",
+          "font-size"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "line-spacing-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": [
+          "line-spacing"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "alignment-fixer",
-      "status": "nepokriveno",
-      "reason": "nema-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": [
+          "justify"
+        ]
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
@@ -116768,8 +117994,13 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "empty-paragraph-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
@@ -116786,8 +118017,13 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "toc-field-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
@@ -116798,8 +118034,13 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "heading-style-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
@@ -116822,8 +118063,13 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "element-caption-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",
@@ -116852,8 +118098,13 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "fixerId": "table-figure-rescue-fixer",
-      "status": "nepokriveno",
-      "reason": "univerzalna-higijena-bez-dokaza"
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efzg-integrirani-seminarski",
+        "checkIds": []
+      }
     },
     {
       "profileId": "efzg-integrirani-seminarski",

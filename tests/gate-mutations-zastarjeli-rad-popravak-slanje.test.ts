@@ -12,7 +12,7 @@ vi.mock('../src/shared/ui-boot', () => ({}));
 
 const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise<string[]>, izmjena: Izmjena, problem: string | string[]]> = [
   ['maknuti rad se ne salje na popravak', slanjeMaknutog,
-    ['   if(poslan.result!==currentResult||selectedDocx!==poslan.file)return; // rad je u medjuvremenu maknut: ne salje se\n', ''],
+    ['   if(poslan.result!==currentResult||selectedDocx!==poslan.file||RP.repairSuperseded(poslan))return; // maknut rad ili druge postavke: ne salje se\n', ''],
     'maknuti rad je poslan na popravak'],
   ['serverski popravak se provjerava profilom svojeg izvjestaja', provjeraServerskogPopravka,
     ['type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzed,r.settings', 'type:DOCX_MIME});const res: any=await analyzeDocxOffThread(f,analyzedProfile,r.settings'],

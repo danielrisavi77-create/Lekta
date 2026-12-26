@@ -3213,6 +3213,71 @@
     "note": "Obvezujuce preko Pravilnika o diplomskim ispitima Clanak 7(1) (\"treba biti napisan u obliku propisanom u Opcim uputama...\"). Format A4, prored 1,5, velicina 12pt TNR, margine 2,5cm sve strane. Poravnanje NIJE eksplicitno \"obostrano\" u tekstu (dvosmisleno, ne bodujem justify). Postoji ODVOJENI, NEreferenciran \"Upute_za_pisanje_diplomskog_rada.pdf\" s eksplicitno \"Preporuca se\" jezikom i drugacijom desnom marginom (2cm) - namjerno NIJE koristen jer Pravilnik imenuje bas \"Opce upute\", ne taj drugi dokument."
   },
   {
+    "id": "fizos-upute-zavrsni-2024",
+    "kind": "guidelines",
+    "title": "Opće upute za pisanje završnog rada (Odjel za fiziku Osijek, 2024.)",
+    "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf",
+    "publisher": "Odjel za fiziku, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/fizos/fizos-upute-zavrsni-2024.pdf",
+    "snapshotHash": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Čl. 10. Pravilnika o završnom radu (pročišćeni tekst 2026., skenirani PDF bez teksta) za oblik i sadržaj naslovnice upućuje na ove upute. Čl. 2. traži završni rad na kraju sveučilišnog prijediplomskog studija Fizike."
+  },
+  {
+    "id": "fizos-upute-diplomski-2024",
+    "kind": "guidelines",
+    "title": "Opće upute za pisanje diplomskog rada (Odjel za fiziku Osijek, 2024.)",
+    "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf",
+    "publisher": "Odjel za fiziku, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/fizos/fizos-upute-diplomski-2024.pdf",
+    "snapshotHash": "6eb31c5c251f87a492a6f3de1467900eac3005403973b7f63e5fc7ee778ebd24",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Prilog Pravilnika o diplomskom radu (pročišćeni tekst 2026.). Zamjenjuju upute iz 2023. (fizos-opce-upute-diplomski)."
+  },
+  {
+    "id": "fizos-pravilnik-zavrsni-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o završnom radu (Odjel za fiziku Osijek, pročišćeni tekst 2026.)",
+    "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-radu-procisceni-tekst-2026.pdf",
+    "publisher": "Odjel za fiziku, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/fizos/fizos-pravilnik-zavrsni-2026.pdf",
+    "snapshotHash": "6f9e83fba28037a4039e77a57b5dfa2e4f890f62a781c8a246e3ed99dfa98275",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Skenirani PDF bez teksta, čitan kao slika. Čl. 2. traži završni rad, čl. 10. upućuje na Opće upute, a čl. 11. st. 8. i 10. traži izjavu o korištenju UI alata."
+  },
+  {
+    "id": "fizos-pravilnik-diplomski-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o diplomskom radu (Odjel za fiziku Osijek, pročišćeni tekst 2026.)",
+    "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu_procisceni-tekst-2026.pdf",
+    "publisher": "Odjel za fiziku, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/fizos/fizos-pravilnik-diplomski-2026.pdf",
+    "snapshotHash": "ebcbcd541d476018accf42635dcc445a4135ac951c01a04006683c8b92ac3680",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Traži rad u obliku iz Općih uputa i izjavu o korištenju UI alata na kraju rada, ako su korišteni (čl. 16.)."
+  },
+  {
+    "id": "fizos-upisi-prijediplomski-2026",
+    "kind": "program-page",
+    "title": "Upisi na prijediplomski studij fizike (Odjel za fiziku Osijek)",
+    "url": "https://www.fizika.unios.hr/index.php/upisi-na-prijediplomski-studij-fizike/",
+    "publisher": "Odjel za fiziku, Sveučilište Josipa Jurja Strossmayera u Osijeku",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/fizos/fizos-upisi-prijediplomski-2026.html",
+    "snapshotHash": "cce0e6a8633697bd4d7a30cc227485910e7853b7d3dbc6cb3bbca3824330ef27",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Potvrđuje naziv i razinu studija."
+  },
+  {
     "id": "kbfdj-pravilnik-diplomski-2025",
     "kind": "regulation",
     "title": "Pravilnik o diplomskim ispitima (pročišćeni tekst, tezarij i obrasci), 2025 (Katolički bogoslovni fakultet u Đakovu)",
@@ -3379,7 +3444,20 @@
     "snapshotHash": "5497e20bc8b063fce733ab100671956ea835898eaa8dd38ca43c2f1e9a9ca4dd",
     "validityClass": "stable",
     "lastChecked": "2026-07-28",
-    "note": "Uskladjeno s Pravilnikom o diplomskom radu 2021: \"Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom\": A4, margine 2,5cm sve strane, TNR 12pt/10pt fusnote, prored 1,5, obostrano. CIST potpuni nalaz, sve potvrdjeno."
+    "note": "ZAMIJENJENO izdanjem iz veljače 2026. (ffri-kulturalni-upute-2026). Uskladjeno s Pravilnikom o diplomskom radu 2021: \"Izgled diplomskoga rada i oblikovanje teksta definirani su Pravilnikom\": A4, margine 2,5cm sve strane, TNR 12pt/10pt fusnote, prored 1,5, obostrano. CIST potpuni nalaz, sve potvrdjeno."
+  },
+  {
+    "id": "ffri-kulturalni-upute-2026",
+    "kind": "guidelines",
+    "title": "Upute za izradu i prijavu diplomskoga rada, veljača 2026. (Odsjek za kulturalne studije, FFRI)",
+    "url": "https://ffri.uniri.hr/wp-content/uploads/KULT-upute_za_izradu_dipl_rada.pdf",
+    "publisher": "Filozofski fakultet Sveučilišta u Rijeci, Odsjek za kulturalne studije",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/ffri/ffri-kulturalni-upute-2026.pdf",
+    "snapshotHash": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-25",
+    "note": "Zamjenjuje ffri-kulturalni-upute-2021; povezano sa stranice Odsjeka. Dokument kaže da je usklađen s Pravilnikom o diplomskom radu iz 2026. Oblikovanje i popis dijelova rada nepromijenjeni su. Uvjet od najmanje 40 referenci iz izdanja 2021. više se ne pojavljuje; ostaje opseg od najmanje 60 kartica teksta."
   },
   {
     "id": "ffos-psihologija-zavrsni-2014",
@@ -5144,6 +5222,58 @@
     "note": "Pravilnik s izmjenama (Fakultetsko vijece 7.4.2022., Veliki kancelar 14.4.2022.). Prilog \"Pojedinosti o tehnickim postavkama pisanoga licencijatskog/doktorskog rada\" (PDF str. 19) cini sastavni dio Pravilnika. Tekstualni sloj ima mjestimicne OCR pogreske (npr. \"nasłovna\"); citirani retci su ispravni. Starija inacica (Pravilnik_PDS_19_01_2016) ima iste vrijednosti. Margine su od ruba lista do teksta; korice i hrbat imaju vlastite obrasce."
   },
   {
+    "id": "kbfst-pravila-citiranja-2026",
+    "kind": "guidelines",
+    "title": "Pravila citiranja i oblikovanja studentskih radova (KBF Split, 2026.)",
+    "url": "https://www.kbf.unist.hr/images/dok/pravilnici/KBFST-2026-DOK-Pravila_citiranja_studentski_radovi.pdf",
+    "publisher": "Katolički bogoslovni fakultet Sveučilišta u Splitu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/kbfst/kbfst-pravila-citiranja-2026.pdf",
+    "snapshotHash": "fd73c5e3abcb1ab5cbff426e3f997742eefe42d90709be88b23259efc542eb5b",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Vrijede za seminarske, završne, diplomske, licencijatske i doktorske radove, ako pravilnik za pojedinu vrstu rada ne propisuje drukčije."
+  },
+  {
+    "id": "kbfst-trz-prijediplomski-elaborat-2026",
+    "kind": "program-page",
+    "title": "Elaborat prijediplomskog studija teološko-religijskih znanosti (KBF Split)",
+    "url": "https://www.kbf.unist.hr/images/dok/ects/KBFST-2026-Elaborat_Prijediplomski_Sveucilisni_studij_TRZ.pdf",
+    "publisher": "Katolički bogoslovni fakultet Sveučilišta u Splitu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/kbfst/kbfst-trz-prijediplomski-elaborat-2026.pdf",
+    "snapshotHash": "e679c71103dff785ec02ec812b7c6f14f4c0a229d696fd0d81fcd289c48ef8cf",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Naslovnica elaborata nosi datum siječanj 2019., a fakultet ga objavljuje kao inačicu za 2026. Odjeljak 2.11. propisuje pisani završni rad i najmanji opseg."
+  },
+  {
+    "id": "kbfst-trz-diplomski-2026",
+    "kind": "program-page",
+    "title": "Opis studijskog programa Diplomski TRZ (KBF Split)",
+    "url": "https://www.kbf.unist.hr/hr/studiji/diplomski-trz",
+    "publisher": "Katolički bogoslovni fakultet Sveučilišta u Splitu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/kbfst/kbfst-trz-diplomski-2026.html",
+    "snapshotHash": "ba8e65f6b951b053df5646284e0c1c253f74718e00f0a3b7f76fec3a68358391",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Potvrđuje naziv i razinu studija."
+  },
+  {
+    "id": "kbfst-fts-integrirani-2026",
+    "kind": "program-page",
+    "title": "Opis studijskog programa Integrirani FTS (KBF Split)",
+    "url": "https://www.kbf.unist.hr/hr/studiji/integrirani-fts",
+    "publisher": "Katolički bogoslovni fakultet Sveučilišta u Splitu",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/kbfst/kbfst-fts-integrirani-2026.html",
+    "snapshotHash": "48b232f1d15cff307f2805c01befeb89ef9d648f91cd4c9996e3a09f0d77e430",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Potvrđuje naziv i razinu studija; izbornik sadrži stranicu Diplomski rad i ispit FTS."
+  },
+  {
     "id": "kifst-upute-doktorska-disertacija",
     "kind": "guidelines",
     "title": "Upute za izradu doktorske disertacije (Kineziološki fakultet Split)",
@@ -5313,6 +5443,32 @@
     "note": "Naputak za jedan poslijediplomski specijalistički studij (Psihijatrija); MEDRI objavljuje po jedan naputak istog sadržaja za svaki PSS (Promocija zdravlja, Menadžment u zdravstvu, Psihijatrija). Opseg: samo taj studij."
   },
   {
+    "id": "medri-mld-upute-zavrsni-2024",
+    "kind": "guidelines",
+    "title": "Upute o izradi završnog rada na prijediplomskom studiju Medicinsko laboratorijska dijagnostika (MEDRI)",
+    "url": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf",
+    "publisher": "Medicinski fakultet Sveučilišta u Rijeci",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/medri/medri-mld-upute-zavrsni-2024.pdf",
+    "snapshotHash": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Broj stranice na str. 1 stoji u donjem desnom kutu, a na str. 4 u sredini dna stranice; položaj se zato ne boduje."
+  },
+  {
+    "id": "medri-mld-naputak-zavrsni-2025-26",
+    "kind": "regulation",
+    "title": "Naputak za prijavu i obranu završnog rada, Medicinsko laboratorijska dijagnostika (MEDRI, 2025./2026.)",
+    "url": "https://medri.uniri.hr/wp-content/uploads/2026/06/1.-NAPUTAK_ZA_PRIJAVU-ZAVRSNOG-RADA-MLD-2025_26.pdf",
+    "publisher": "Medicinski fakultet Sveučilišta u Rijeci",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/medri/medri-mld-naputak-zavrsni-2025-26.pdf",
+    "snapshotHash": "9de951f20f4ccd02e4a61529a9a5f74c1f75a2b24dd0edeb3abc891752edc290",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Potvrđuje obvezan završni rad na studiju."
+  },
+  {
     "id": "oss-upute-zavrsni-strucni-2018",
     "kind": "guidelines",
     "title": "Upute za izradu završnog rada (Sveučilišni odjel za stručne studije Sveučilišta u Splitu, odsjeci za elektrotehniku, strojarstvo i informacijske tehnologije, studeni 2018.)",
@@ -5454,6 +5610,19 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "Tekstni sloj. Prilog 2 Pravilniku. Odjeljak Tehnicka obrada teksta isti kao u inacici s empirijskim istrazivanjem (A4, Times New Roman 12, prored 1,5, obostrano; rimska/arapska numeracija). Isti modalitetni raskorak (cl. 4(2) 'preporucen' naspram 'sastavni dio')."
+  },
+  {
+    "id": "foozos-studijski-programi-2026",
+    "kind": "program-page",
+    "title": "Studijski programi i ishodi učenja (FOOZOS)",
+    "url": "https://www.foozos.hr/hr/studijski-programi-i-ishodi-ucenja/",
+    "publisher": "Fakultet za odgojne i obrazovne znanosti Osijek",
+    "fetchedAt": "2026-12-25",
+    "snapshotPath": "data/sources/foozos/foozos-studijski-programi-2026.html",
+    "snapshotHash": "af1ec8d859d6ca17af92eea56b7c3be08ab93209c106ceb48b6ad88be80da38f",
+    "validityClass": "volatile",
+    "lastChecked": "2026-12-25",
+    "note": "Potvrđuje prijediplomski i diplomski studij Edukacijske rehabilitacije."
   },
   {
     "id": "efzg-pravilnik-zavrsni-seminarski-2011",

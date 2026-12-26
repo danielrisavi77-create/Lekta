@@ -1305,6 +1305,12 @@
       "programIds": []
     },
     {
+      "profileId": "fizos-zavrsni",
+      "unitId": "fizos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "fizri-diplomski",
       "unitId": "fizri",
       "state": "unit-not-in-registry",
@@ -1384,6 +1390,12 @@
     },
     {
       "profileId": "foozos-vuoou-specijalisticki",
+      "unitId": "foozos",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "foozos-zavrsni",
       "unitId": "foozos",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -1803,6 +1815,12 @@
       "programIds": []
     },
     {
+      "profileId": "kbfst-zavrsni",
+      "unitId": "kbfst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "kemos-diplomski",
       "unitId": "kemos",
       "state": "unit-not-in-registry",
@@ -1984,6 +2002,12 @@
     },
     {
       "profileId": "medri-menadzment-zdravstvo-specijalisticki",
+      "unitId": "medri",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "medri-mld-zavrsni",
       "unitId": "medri",
       "state": "unit-not-in-registry",
       "programIds": []
@@ -3617,7 +3641,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 510,
+    "profileCount": 514,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3629,12 +3653,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 484,
+      "unit-not-in-registry": 488,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-25T02:47:17.815Z",
-  "generatedFromCommit": "fbb16a69559ccf8d1770bbc96cd4837d27406f4d",
+  "generatedAt": "2026-12-26T19:04:03.966Z",
+  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
   "generator": "npm run reconcile-programs"
 }

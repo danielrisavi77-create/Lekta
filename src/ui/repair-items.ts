@@ -789,16 +789,17 @@ const TITLE_PAGE_FIELD_LABELS: Record<string, string> = {
   comentor: 'Komentor i titula',
   place: 'Mjesto',
   year: 'Godina',
+  academicYear: 'Akademska godina',
   studentId: 'JMBAG',
 };
 
-const TITLE_PAGE_FIELD_ORDER = ['study', 'author', 'title', 'workType', 'mentor', 'comentor', 'place', 'year', 'studentId'];
+const TITLE_PAGE_FIELD_ORDER = ['study', 'author', 'title', 'workType', 'mentor', 'comentor', 'academicYear', 'place', 'year', 'studentId'];
 
 function titlePageFields(plan: ReturnType<typeof buildTitlePageRepairPlan>, template: TitlePageTemplate): Array<{ key: string; label: string; required: boolean; value: string }> {
   if (!plan) return [];
   const values = plan.values as Record<string, unknown>;
   return TITLE_PAGE_FIELD_ORDER.flatMap((key) => {
-    const role = key === 'workType' ? 'worktype' : key === 'place' || key === 'year' ? 'placeyear' : key;
+    const role = key === 'workType' ? 'worktype' : key === 'place' || key === 'year' ? 'placeyear' : key === 'academicYear' ? 'academicyear' : key;
     const elements = template.elements.filter((element) => element.role === role);
     const required = elements.some((element) => element.required);
     const isRelevant = elements.length > 0 || Boolean(String(values[key] ?? '').trim()) || (key === 'studentId' && template.notes?.match(/jmbag|mati(?:č|c)ni broj/i));
