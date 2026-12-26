@@ -64,6 +64,9 @@ export function scannedDocument(pages) {
   return { format: 'pdf', ocr: true, title: '', links: [], tables: [], text: pages.join('\n\n'), blocks: pages.map((text, i) => ({ text, locator: `stranica ${i + 1}` })) };
 }
 
+/** Biblioteka za .doc nevidljivu spojnicu usred rijeci (znak 0x1F) ispise kao "undefined", pa citat ne bi bio doslovan. */
+export const bezSpojnica = (tekst) => tekst.replace(/(?<=\p{L})undefined(?=\p{L})/gu, '');
+
 /** Vraca { format, title, links, blocks, tables, text, scanned, partial } ili null za format bez podrske. */
 export async function readDocument({ url, contentType = '', bytes }) {
   const format = documentFormat(url, contentType, bytes);
@@ -82,7 +85,7 @@ export async function readDocument({ url, contentType = '', bytes }) {
   if (format === 'word') {
     const WordExtractor = createRequire(import.meta.url)('word-extractor');
     const body = (await new WordExtractor().extract(Buffer.from(bytes))).getBody();
-    const paragraphs = body.split('\n').map(squash).filter(Boolean);
+    const paragraphs = bezSpojnica(body).split('\n').map(squash).filter(Boolean);
     return { ...empty, format, text: paragraphs.join('\n\n'), blocks: paragraphs.map((text, i) => ({ text, locator: `odlomak ${i + 1}` })) };
   }
   return null;

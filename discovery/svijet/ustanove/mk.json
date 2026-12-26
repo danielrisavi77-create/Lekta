@@ -1,0 +1,690 @@
+{
+ "zemlja": "MK",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "mk-megunaroden-univerzitet-struga",
+   "naziv": "Меѓународен Универзитет Струга",
+   "ror": "https://ror.org/01rk9d029",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-megunaroden-univerzitet-struga-sve",
+     "naziv": "Меѓународен Универзитет Струга",
+     "web": "https://iust.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-evropski-univerzitet",
+   "naziv": "Европски универзитет",
+   "ror": "https://ror.org/04gpw1v92",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-evropski-univerzitet-sve",
+     "naziv": "Европски универзитет",
+     "web": "https://www.eu.edu.mk/"
+    },
+    {
+     "id": "mk-evropski-univerzitet-fakultet-za-informatika-rezultati",
+     "naziv": "Факултет за информатика резултати",
+     "web": "https://www.eu.edu.mk/%d1%84%d0%b0%d0%ba%d1%83%d0%bb%d1%82%d0%b5%d1%82-%d0%b7%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%82%d0%b8%d0%ba%d0%b0-%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%82%d0%b0%d1%82%d0%b8/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fakultet-za-ekonomski-nauki-rezultat",
+     "naziv": "Факултет за економски науки резултати",
+     "web": "https://www.eu.edu.mk/%d1%84%d0%b0%d0%ba%d1%83%d0%bb%d1%82%d0%b5%d1%82-%d0%b7%d0%b0-%d0%b5%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d1%81%d0%ba%d0%b8-%d0%bd%d0%b0%d1%83%d0%ba%d0%b8-%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%82%d0%b0%d1%82/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fakultet-za-detektivi-i-kriminalisti",
+     "naziv": "Факултет за детективи и криминалистика резултати",
+     "web": "https://www.eu.edu.mk/%d1%84%d0%b0%d0%ba%d1%83%d0%bb%d1%82%d0%b5%d1%82-%d0%b7%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d0%ba%d1%82%d0%b8%d0%b2%d0%b8-%d0%b8-%d0%ba%d1%80%d0%b8%d0%bc%d0%b8%d0%bd%d0%b0%d0%bb%d0%b8%d1%81%d1%82%d0%b8/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fad-misija",
+     "naziv": "Факултет за арт и дизајн",
+     "web": "https://www.eu.edu.mk/fad-misija/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fakultet-za-pravni-nauki",
+     "naziv": "Факултет за правни науки",
+     "web": "https://www.eu.edu.mk/fakultet-za-pravni-nauki/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fdk-misija",
+     "naziv": "Факултет за детективи и криминалистика",
+     "web": "https://www.eu.edu.mk/fdk-misija/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fdm-rezultati",
+     "naziv": "Факултет за дентална медицина резултати",
+     "web": "https://www.eu.edu.mk/fdm-rezultati/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fen-misija",
+     "naziv": "Факултет за економски науки",
+     "web": "https://www.eu.edu.mk/fen-misija/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fi-misija",
+     "naziv": "Факултет за информатика",
+     "web": "https://www.eu.edu.mk/fi-misija/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fpn-misija",
+     "naziv": "Факултет за правни науки – мисија",
+     "web": "https://www.eu.edu.mk/fpn-misija/",
+     "podstranica": true
+    },
+    {
+     "id": "mk-evropski-univerzitet-fs-misija",
+     "naziv": "Факултет за стоматологија",
+     "web": "https://www.eu.edu.mk/fs-misija/",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "mk-international-balkan-university",
+   "naziv": "International Balkan University",
+   "ror": "https://ror.org/00ghx1590",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "zapreka": "HTTP 403",
+   "sastavnice": [
+    {
+     "id": "mk-international-balkan-university-sve",
+     "naziv": "International Balkan University",
+     "web": "http://www.ibu.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-seizmoloska-opservatorija-skopje",
+   "naziv": "Сеизмолошка опсерваторија Скопје",
+   "ror": "https://ror.org/04p3kp518",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-seizmoloska-opservatorija-skopje-sve",
+     "naziv": "Сеизмолошка опсерваторија Скопје",
+     "web": "https://seismobsko.pmf.ukim.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-majka-tereza",
+   "naziv": "Универзитет Мајка Тереза",
+   "ror": "https://ror.org/04wnz0192",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-majka-tereza-sve",
+     "naziv": "Универзитет Мајка Тереза",
+     "web": "https://unt.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa",
+   "naziv": "Универзитет на Југоисточна Европа",
+   "ror": "https://ror.org/00m04y575",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-na-jugoistocna-evropa-sve",
+     "naziv": "Универзитет на Југоисточна Европа",
+     "web": "https://www.seeu.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-za-informaticki-nauki-i-tehnologii-sv-apostol-pa",
+   "naziv": "Универзитет за информатички науки и технологии Св. Апостол Павле",
+   "ror": "https://ror.org/0264mz016",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-za-informaticki-nauki-i-tehnologii-sv-apostol-pa-sve",
+     "naziv": "Универзитет за информатички науки и технологии Св. Апостол Павле",
+     "web": "http://uist.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-fon-univerzitet",
+   "naziv": "ФОН Универзитет",
+   "ror": "https://ror.org/00q7dn693",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "sastavnice": [
+    {
+     "id": "mk-fon-univerzitet-sve",
+     "naziv": "ФОН Универзитет",
+     "web": "https://fon.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-institutot-za-opstestveni-i-humanisticki-nauki-skopje",
+   "naziv": "Институтот за општествени и хуманистички науки – Скопје",
+   "ror": "https://ror.org/03fktew82",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-institutot-za-opstestveni-i-humanisticki-nauki-skopje-sve",
+     "naziv": "Институтот за општествени и хуманистички науки – Скопје",
+     "web": "https://www.isshs.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi",
+   "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
+   "ror": "https://ror.org/02qtq4y04",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi-sve",
+     "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
+     "web": "https://msu.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-macedonian-academy-of-sciences-and-arts",
+   "naziv": "Macedonian Academy of Sciences and Arts",
+   "ror": "https://ror.org/003jsdw96",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-macedonian-academy-of-sciences-and-arts-sve",
+     "naziv": "Macedonian Academy of Sciences and Arts",
+     "web": "http://www.manu.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-nacionalna-i-univerzitetska-biblioteka-sv-kliment-ohridski",
+   "naziv": "Национална и универзитетска библиотека „Св. Климент Охридски “",
+   "ror": "https://ror.org/00d36eq66",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "zapreka": "mreža: TimeoutError",
+   "sastavnice": [
+    {
+     "id": "mk-nacionalna-i-univerzitetska-biblioteka-sv-kliment-ohridski-sve",
+     "naziv": "Национална и универзитетска библиотека „Св. Климент Охридски “",
+     "web": "http://nubsk.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-evro-balkan",
+   "naziv": "Универзитет Евро-Балкан",
+   "ror": "https://ror.org/00wp3ct36",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-evro-balkan-sve",
+     "naziv": "Универзитет Евро-Балкан",
+     "web": "http://www.euba.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-mit-univerzitet",
+   "naziv": "МИТ Универзитет",
+   "ror": "https://ror.org/00v140q16",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-mit-univerzitet-sve",
+     "naziv": "МИТ Универзитет",
+     "web": "http://www.mit.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-jzu-univerzitetska-klinika-za-radioterapija-i-onkologija",
+   "naziv": "ЈЗУ Универзитетска клиника за радиотерапија и онкологија",
+   "ror": "https://ror.org/052m9k994",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-jzu-univerzitetska-klinika-za-radioterapija-i-onkologija-sve",
+     "naziv": "ЈЗУ Универзитетска клиника за радиотерапија и онкологија",
+     "web": "https://www.oncology.org.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-uluslaras-vizyon-unversitesi",
+   "naziv": "Uluslarası Vizyon Ünversitesi",
+   "ror": "https://ror.org/04xfnd416",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-uluslaras-vizyon-unversitesi-sve",
+     "naziv": "Uluslarası Vizyon Ünversitesi",
+     "web": "https://www.vision.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kliment-ohridski-bitola",
+   "naziv": "Универзитет Св. „Климент Охридски“ Битола",
+   "ror": "https://ror.org/04161ta68",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "zapreka": "robots.txt ne dopušta",
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-sv-kliment-ohridski-bitola-sve",
+     "naziv": "Универзитет Св. „Климент Охридски“ Битола",
+     "web": "https://uklo.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij",
+   "naziv": "Универзитет Св. Кирил и Методиј",
+   "ror": "https://ror.org/02wk2vx54",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-sve",
+     "naziv": "Универзитет Св. Кирил и Методиј",
+     "web": "https://www.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-arh",
+     "naziv": "Факултети",
+     "web": "https://www.arh.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-cmb",
+     "naziv": "Медицински факултет",
+     "web": "http://cmb.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-eccf",
+     "naziv": "Факултети",
+     "web": "https://eccf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-fdtme",
+     "naziv": "Факултети",
+     "web": "https://www.fdtme.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-fdu",
+     "naziv": "Факултети",
+     "web": "https://www.fdu.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-feit",
+     "naziv": "Факултети",
+     "web": "https://feit.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+     "naziv": "Факултети",
+     "web": "https://www.ff.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-ffosz",
+     "naziv": "Факултети",
+     "web": "https://www.ffosz.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-finki",
+     "naziv": "Факултет за информатички науки и компјутерско инженерство",
+     "web": "https://www.finki.ukim.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+     "naziv": "Филолошки факултет „Блаже Конески“",
+     "web": "https://flf.ukim.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
+     "naziv": "Факултети",
+     "web": "https://flu.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-fmu",
+     "naziv": "Факултети",
+     "web": "https://www.fmu.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-fvm",
+     "naziv": "Факултети",
+     "web": "https://www.fvm.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-fzf",
+     "naziv": "Факултети",
+     "web": "https://www.fzf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-fznh",
+     "naziv": "Факултети",
+     "web": "https://www.fznh.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+     "naziv": "Факултети",
+     "web": "https://gf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-medf",
+     "naziv": "Факултети",
+     "web": "https://medf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
+     "naziv": "Факултети",
+     "web": "https://www.mf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-pbf",
+     "naziv": "Православен богословски факултет „Св. Климент Охридски“-Скопје",
+     "web": "https://pbf.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-pf",
+     "naziv": "Факултети",
+     "web": "https://www.pf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
+     "naziv": "Факултети",
+     "web": "https://www.pfsko.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+     "naziv": "Факултети",
+     "web": "https://www.pmf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-sf",
+     "naziv": "Факултети",
+     "web": "https://www.sf.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+     "naziv": "Факултети",
+     "web": "https://www.stomfak.ukim.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-sv-kiril-i-metodij-tmf",
+     "naziv": "Факултети",
+     "web": "https://www.tmf.ukim.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-university-american-college-skopje",
+   "naziv": "University American College Skopje",
+   "ror": "https://ror.org/05hknds03",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-university-american-college-skopje-sve",
+     "naziv": "University American College Skopje",
+     "web": "https://uacs.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip",
+   "naziv": "Универзитет Гоце Делчев Штип",
+   "ror": "https://ror.org/058q1cn43",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-sve",
+     "naziv": "Универзитет Гоце Делчев Штип",
+     "web": "https://www.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-ef",
+     "naziv": "Факултети и академии",
+     "web": "https://ef.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-etf",
+     "naziv": "Факултети и академии",
+     "web": "https://etf.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-fa",
+     "naziv": "Факултети и академии",
+     "web": "https://fa.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-ff",
+     "naziv": "Факултети и академии",
+     "web": "https://ff.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-fi",
+     "naziv": "Факултети и академии",
+     "web": "https://fi.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-fiofa",
+     "naziv": "Институт за филм-Филмска Академија Охрид",
+     "web": "https://fiofa.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-fmn",
+     "naziv": "Факултети и академии",
+     "web": "https://fmn.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-fon",
+     "naziv": "Факултети и академии",
+     "web": "https://fon.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-fptn",
+     "naziv": "Факултети и академии",
+     "web": "https://fptn.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-ftbl",
+     "naziv": "Факултети и академии",
+     "web": "https://ftbl.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-la",
+     "naziv": "Факултети и академии",
+     "web": "https://la.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-life",
+     "naziv": "Мартин Алексов – Правен факултет, насока Правни студии",
+     "web": "https://life.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-ma",
+     "naziv": "Факултети и академии",
+     "web": "https://ma.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-ma-2",
+     "naziv": "Воена Академија",
+     "web": "https://ma.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-makprogres",
+     "naziv": "Макпрогрес ДОО и Прогресив академија – Виница",
+     "web": "https://makprogres.com.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-mf",
+     "naziv": "Факултети и академии",
+     "web": "https://mf.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-pf",
+     "naziv": "Факултети и академии",
+     "web": "https://pf.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-ttf",
+     "naziv": "Факултети и академии",
+     "web": "https://ttf.ugd.edu.mk/"
+    },
+    {
+     "id": "mk-univerzitet-goce-delcev-stip-zf",
+     "naziv": "Факултети и академии",
+     "web": "https://zf.ugd.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-drzaven-univerzitet-vo-tetovo",
+   "naziv": "Државен универзитет во Тетово",
+   "ror": "https://ror.org/01e4kx996",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-drzaven-univerzitet-vo-tetovo-sve",
+     "naziv": "Државен универзитет во Тетово",
+     "web": "https://unite.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-institut-za-komunikaciski-studii",
+   "naziv": "Institut za komunikaciski studii",
+   "ror": "https://ror.org/05jr3a430",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-institut-za-komunikaciski-studii-sve",
+     "naziv": "Institut za komunikaciski studii",
+     "web": "https://iks.edu.mk/"
+    }
+   ]
+  },
+  {
+   "id": "mk-utms",
+   "naziv": "УТМС",
+   "ror": "https://ror.org/01rn8ry26",
+   "jezici": [
+    "mk",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "mk-utms-sve",
+     "naziv": "УТМС",
+     "web": "https://www.utms.edu.mk/"
+    },
+    {
+     "id": "mk-utms-ef",
+     "naziv": "Економски факултет",
+     "web": "https://ef.utms.edu.mk/"
+    },
+    {
+     "id": "mk-utms-fi",
+     "naziv": "Факултет за информатика",
+     "web": "https://fi.utms.edu.mk/"
+    },
+    {
+     "id": "mk-utms-fmcr",
+     "naziv": "Факултет за менаџмент на човечки ресурси",
+     "web": "https://fmcr.utms.edu.mk/"
+    },
+    {
+     "id": "mk-utms-fmmm",
+     "naziv": "Факултет за меѓународен маркетинг менаџмент",
+     "web": "https://fmmm.utms.edu.mk/"
+    },
+    {
+     "id": "mk-utms-ft",
+     "naziv": "Факултет за туризам",
+     "web": "https://ft.utms.edu.mk/"
+    }
+   ]
+  }
+ ]
+}

@@ -56,6 +56,7 @@ describe('svaki job koji instalira npm ovisnosti ide kroz setup-deps', () => {
     // Obradjuje tudje PDF, DOCX i HTML datoteke: ne smije puniti node_modules kes koji dijele poslovi
     // s vecim ovlastima, a instalacijske skripte paketa mu ne trebaju (--ignore-scripts).
     { file: 'source-watch.yml', job: 'pregled' },
+    { file: 'svijet.yml', job: 'pregled' },
   ];
 
   it('svaka iznimka i dalje postoji i instalira bez skripti paketa', () => {

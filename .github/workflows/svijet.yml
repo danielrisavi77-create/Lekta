@@ -1,0 +1,125 @@
+# Tjedna provjera pravilnika fakulteta po zemljama. Javlja se samo kad se pravilnik promijenio, pojavio ili nestao:
+# jednim nacrtom PR-a s doslovnim citatima. Nista ne spaja, nista ne boduje i ne dira profile.
+#
+# Poznati dokumenti provjeravaju se svaki tjedan, a cijele stranice pretrazuju prvi tjedan u mjesecu, da se tudji
+# posluzitelji ne opterecuju bez potrebe. Posao koji cita tudje stranice smije repo samo citati; u granu pise drugi.
+name: svijet
+
+on:
+  schedule:
+    - cron: '47 2 * * 3'
+  workflow_dispatch:
+    inputs:
+      pretrazi:
+        description: 'Pretraži i cijele stranice, ne samo poznate dokumente'
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  zemlje:
+    if: github.repository == 'danielrisavi77-create/Lekta' && (github.event_name == 'schedule' || github.triggering_actor == github.repository_owner)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      popis: ${{ steps.popis.outputs.popis }}
+      pretrazi: ${{ steps.popis.outputs.pretrazi }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+      - id: popis
+        env:
+          TRAZENO: ${{ inputs.pretrazi }}
+        run: |
+          echo "popis=$(ls discovery/svijet/nalazi | sed 's/\.json$//' | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+          if [ "$TRAZENO" = true ] || { [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$(date -u +%-d)" -le 7 ]; }; then echo "pretrazi=da" >> "$GITHUB_OUTPUT"; fi
+
+  pregled:
+    needs: zemlje
+    strategy:
+      fail-fast: false
+      matrix:
+        zemlja: ${{ fromJSON(needs.zemlje.outputs.popis) }}
+    concurrency:
+      group: svijet-pregled-${{ matrix.zemlja }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: read
+    env:
+      ZEMLJA: ${{ matrix.zemlja }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          cache: npm
+      # Namjerno mimo setup-deps: posao cita tudje datoteke pa ne smije puniti dijeljeni node_modules kes.
+      - run: npm ci --ignore-scripts
+      - name: Citac skenova
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr \
+            tesseract-ocr-hrv tesseract-ocr-bos tesseract-ocr-srp tesseract-ocr-srp-latn tesseract-ocr-slv tesseract-ocr-mkd
+      - name: Pretraga stranica
+        if: needs.zemlje.outputs.pretrazi == 'da'
+        run: |
+          npx playwright install --with-deps chromium
+          node discovery/svijet/pretrazi.mjs "$ZEMLJA"
+      - name: Pravila iz dokumenata
+        run: node discovery/svijet/pravila.mjs "$ZEMLJA"
+      - name: Rezultat
+        env:
+          MAPA: ${{ runner.temp }}/svijet
+        run: |
+          for vrsta in nalazi pravila; do mkdir -p "$MAPA/$vrsta"; cp "discovery/svijet/$vrsta/$ZEMLJA.json" "$MAPA/$vrsta/"; done
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: svijet-${{ matrix.zemlja }}
+          path: ${{ runner.temp }}/svijet
+          if-no-files-found: error
+          retention-days: 14
+
+  objava:
+    needs: pregled
+    # Zemlja ciji je pregled pao ne smije zaustaviti dojavu za ostale.
+    if: ${{ !cancelled() && needs.pregled.result != 'skipped' }}
+    concurrency:
+      group: svijet-objava
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: svijet-*
+          path: ${{ runner.temp }}/svijet
+          merge-multiple: true
+      - name: Dojava samo kad ima promjena
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          REZULTAT: ${{ runner.temp }}/svijet
+        run: node discovery/svijet/usporedi.mjs "$REZULTAT" --objavi

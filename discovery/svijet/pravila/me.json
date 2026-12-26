@@ -1,0 +1,367 @@
+{
+ "zemlja": "ME",
+ "inacica": 3,
+ "dokumenti": [
+  {
+   "id": "me-university-of-montenegro-mleuim",
+   "naziv": "Pravni fakultet",
+   "url": "https://mleuim.ucg.ac.me/wafx_res/Files/Osnovne%20smjernice%20za%20izradu%20seminarskog%20rada%20MLEUIM.pdf",
+   "naslov": "Osnovne smjernice za izradu seminarskog rada MLEUIM",
+   "sha256": "c701470b3ed74559abe6752666306f1e187f02befca5c307c8434105276c132b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " Veličina slova: 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2024/01/UPUTSTVO_O_BLIZIM_PRAVILIMA_ZA_PISANJE_MASTER_RADA.pdf",
+   "naslov": "preuzmi",
+   "sha256": "b441254868b02380afb9fc3b222796c84c301bc2f16c075cd4a0f6b51ad7e52f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "ove liste predstavljaju ujedno i primjer ove liste, navode se u tekstu, kako slijedi:  font je TNR, veličine 12",
+     "mjesto": "stranica 15"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Listing koda treba da bude dat posebnim fontom Courier New, veličine 10 pt, prored Single",
+     "mjesto": "stranica 18",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2014/01/Bliza-Pravila-o-upisu-i-prepisu-na-master-studije-Fakultet-z.pdf",
+   "naslov": "Bliza-Pravila-o-upisu-i-prepisu-na-master-studije-Fakultet-z",
+   "sha256": "36a844712c62c957b9f4fdf190cf48ab95e6b32a1415051577dc223ff824a3c1",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2014/01/Izmjene-i-dopune-Pravila-master-studije.pdf",
+   "naslov": "Izmjene-i-dopune-Pravila-master-studije",
+   "sha256": "a533ceb87b72f7e86767aea38a622ee420aae8e2a9e884a0074400c7cacf5ec8",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravilnik-o-blizim-uslovima-i-kriterijumima-upisa-i-prepisa-na-master-studije-FIT.pdf",
+   "naslov": "Pravilnik-o-blizim-uslovima-i-kriterijumima-upisa-i-prepisa-na-master-studije-FIT",
+   "sha256": "a8c7ec10da52bec2bb6815ed273a55b099f5f3df8de13af2f6cbe10cf5aa34f0",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila-o-upisu-i-prepisu-na-master-studije-FEB.pdf",
+   "naslov": "Pravila-o-upisu-i-prepisu-na-master-studije-FEB",
+   "sha256": "e8b3d590fa033266fdd98b559bcd9562ace2f6944275eb43ac645a024d99c7c7",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila-o-upisu-i-prepisu-na-master-primjenjenje-MBA-studije-FE.pdf",
+   "naslov": "Pravila-o-upisu-i-prepisu-na-master-primjenjenje-MBA-studije-FE",
+   "sha256": "44ae30aafc076d035642554cb36abbf14f40b30aaca0cd80e08ea756e92070f2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2022/12/Pravila_o_upisu_studiranju_na_master_studijama.pdf",
+   "naslov": "preuzmi",
+   "sha256": "7bf5aab6f3c6893d5fd12ddbb1e57ce6f95b89b7927629a59cb559c8d9f525a8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2026/05/PRAVILA_DOKTORSKIH_STUDIJA_maj2026.pdf",
+   "naslov": "preuzmi",
+   "sha256": "c00ec9bdf02bf9d9ab42a484e20b957a6d5ca66cb87dd70eef3ad84bf43bf1da",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "url": "https://unimediteran.net/wp-content/uploads/2026/08/Obrazac_prijave_master_rada_UM26.pdf",
+   "naslov": "preuzmi",
+   "sha256": "c08eb5311a90fff58a1ba2920d5b6ba709e6a037b6d949cb467a3e2b9a842354",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst se piše Times New Roman",
+     "mjesto": "stranica 3"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst se piše Times New Roman fontom veličine 12",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tekst se piše Times New Roman fontom veličine 12 pt i proredom 1.5",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-mediterranean-university-ftht",
+   "naziv": "Fakultet za turizam",
+   "url": "https://ftht.unimediteran.net/wp-content/uploads/2026/10/OBRAZAC%20PRIJAVE%20MASTER%20RADA%20(1).docx",
+   "naslov": "Uputstvo za pripremu magistarskog rada",
+   "sha256": "47a50741be5e467599e1a577805380ace1d11ab1b4d1b6bab6912470405880a9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Tekst se piše Times New Roman",
+     "mjesto": "odlomak 24"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Tekst se piše Times New Roman fontom veličine 12",
+     "mjesto": "odlomak 24"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Tekst se piše Times New Roman fontom veličine 12 pt i proredom 1.5",
+     "mjesto": "odlomak 24"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2018/10/FMHN-Opšte-uputstvo-za-pisanje-seminarskog-rada.docx",
+   "naslov": "FMHN Opšte uputstvo za pisanje seminarskog rada",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
+   "naslov": "UPUTSTVA ZA PISANJE ZAVRSNOG, SPECIJALISTICKOG I MAGISTARSKOG RADA",
+   "sha256": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "6 Abstract – Times New Roman font size 16, Tekst abstract-a na engleskom jeziku, Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "6 Abstract – Times New Roman font size 16, Tekst abstract-a na engleskom jeziku, Times New Roman 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Prored je uvijek single",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": " Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf",
+   "naslov": "FMHN 38 &#8211; Pravila o organizovanju i izvodjenju master studijskog programa FMHN",
+   "sha256": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma / Arial",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "dr Marko Marković (Times New Roman",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2019/05/FMHN-29-Pravilnik-o-master-akademskim-studijama-2018.pdf",
+   "naslov": "FMHN 29 &#8211; Pravilnik o master akademskim studijama 2018",
+   "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Диу (Times New Roman Воја 16) NAZIV PREDMETA | i >>MASTER RAD<< (Times New Roman 12) + (Times New Roman 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines ı Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "1.5 lines ı Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma / Arial",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "dr Marko Marković (Times New Roman",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "url": "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf",
+   "naslov": "OVDJE",
+   "sha256": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman",
+     "mjesto": "stranica 9"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman 12",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019.pdf",
+   "naslov": "3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019",
+   "sha256": "143b25c371bd8d1817e38fbe52b687466687e8539baccdb12519aa609c4ef064",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.PRAVILA-STUDIRANJA-MASTER.pdf",
+   "naslov": "3.1.PRAVILA-STUDIRANJA-MASTER",
+   "sha256": "3a8736b081623bb8406af2fb3572feac87eeabe8da1bd7759e919fd3b204bedf",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  }
+ ]
+}

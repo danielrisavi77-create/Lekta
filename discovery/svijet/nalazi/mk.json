@@ -1,0 +1,1335 @@
+{
+ "zemlja": "MK",
+ "pregledano": "2026-12-26",
+ "nalazi": [
+  {
+   "id": "mk-megunaroden-univerzitet-struga-sve",
+   "naziv": "Меѓународен Универзитет Струга",
+   "web": "https://iust.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-sve",
+   "naziv": "Европски универзитет",
+   "web": "https://www.eu.edu.mk/",
+   "stranica": 20,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-ПРИЛАВУВАНЕ-ПОДГОТОВКА-ОЦЕНКА-И-ОДБРАНА-НА-МАГИСТЕРСКИ-ТРУД-НА-ВТОР-ЦИКЛУС-СТУДИИ-СПОРЕД-ЕКТС.pdf",
+     "naslov": "ПРАВИЛНИК ЗА ПРИЛАВУВАНЕ, ПОДГОТОВКА, ОЦЕНКА И ОДБРАНА НА МАГИСТЕРСКИ ТРУД НА ВТОР ЦИКЛУС СТУДИИ, СПОРЕД ЕКТС",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3",
+     "sken": true
+    },
+    {
+     "url": "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-НАЧИНОТ-НА-ПРИЗАВУВАНЕ-ИЗРАБОТКА-И-ОДБРАНА-НА-ДИПЛОМСКИ-ТРУДОВИ-СТРУЧНИ-ТРУДОВИ-И-ЕСЕИ.pdf",
+     "naslov": "ПРАВИЛНИК ЗА НАЧИНОТ НА ПРИЗАВУВАНЕ, ИЗРАБОТКА И ОДБРАНА НА ДИПЛОМСКИ ТРУДОВИ, СТРУЧНИ ТРУДОВИ И ЕСЕИ",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "8a8e9bc4d8b648d3c396e7c0d1fb13fdae94794193c33043924152f7781433d3",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fakultet-za-informatika-rezultati",
+   "naziv": "Факултет за информатика резултати",
+   "web": "https://www.eu.edu.mk/%d1%84%d0%b0%d0%ba%d1%83%d0%bb%d1%82%d0%b5%d1%82-%d0%b7%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%82%d0%b8%d0%ba%d0%b0-%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%82%d0%b0%d1%82%d0%b8/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fakultet-za-ekonomski-nauki-rezultat",
+   "naziv": "Факултет за економски науки резултати",
+   "web": "https://www.eu.edu.mk/%d1%84%d0%b0%d0%ba%d1%83%d0%bb%d1%82%d0%b5%d1%82-%d0%b7%d0%b0-%d0%b5%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d1%81%d0%ba%d0%b8-%d0%bd%d0%b0%d1%83%d0%ba%d0%b8-%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%82%d0%b0%d1%82/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fakultet-za-detektivi-i-kriminalisti",
+   "naziv": "Факултет за детективи и криминалистика резултати",
+   "web": "https://www.eu.edu.mk/%d1%84%d0%b0%d0%ba%d1%83%d0%bb%d1%82%d0%b5%d1%82-%d0%b7%d0%b0-%d0%b4%d0%b5%d1%82%d0%b5%d0%ba%d1%82%d0%b8%d0%b2%d0%b8-%d0%b8-%d0%ba%d1%80%d0%b8%d0%bc%d0%b8%d0%bd%d0%b0%d0%bb%d0%b8%d1%81%d1%82%d0%b8/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fad-misija",
+   "naziv": "Факултет за арт и дизајн",
+   "web": "https://www.eu.edu.mk/fad-misija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fakultet-za-pravni-nauki",
+   "naziv": "Факултет за правни науки",
+   "web": "https://www.eu.edu.mk/fakultet-za-pravni-nauki/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fdk-misija",
+   "naziv": "Факултет за детективи и криминалистика",
+   "web": "https://www.eu.edu.mk/fdk-misija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fdm-rezultati",
+   "naziv": "Факултет за дентална медицина резултати",
+   "web": "https://www.eu.edu.mk/fdm-rezultati/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fen-misija",
+   "naziv": "Факултет за економски науки",
+   "web": "https://www.eu.edu.mk/fen-misija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fi-misija",
+   "naziv": "Факултет за информатика",
+   "web": "https://www.eu.edu.mk/fi-misija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fpn-misija",
+   "naziv": "Факултет за правни науки – мисија",
+   "web": "https://www.eu.edu.mk/fpn-misija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-evropski-univerzitet-fs-misija",
+   "naziv": "Факултет за стоматологија",
+   "web": "https://www.eu.edu.mk/fs-misija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-international-balkan-university-sve",
+   "naziv": "International Balkan University",
+   "web": "http://www.ibu.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-seizmoloska-opservatorija-skopje-sve",
+   "naziv": "Сеизмолошка опсерваторија Скопје",
+   "web": "https://seismobsko.pmf.ukim.edu.mk/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-majka-tereza-sve",
+   "naziv": "Универзитет Мајка Тереза",
+   "web": "https://unt.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-sve",
+   "naziv": "Универзитет на Југоисточна Европа",
+   "web": "https://www.seeu.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-za-informaticki-nauki-i-tehnologii-sv-apostol-pa-sve",
+   "naziv": "Универзитет за информатички науки и технологии Св. Апостол Павле",
+   "web": "http://uist.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-fon-univerzitet-sve",
+   "naziv": "ФОН Универзитет",
+   "web": "https://fon.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-institutot-za-opstestveni-i-humanisticki-nauki-skopje-sve",
+   "naziv": "Институтот за општествени и хуманистички науки – Скопје",
+   "web": "https://www.isshs.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi-sve",
+   "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
+   "web": "https://msu.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-macedonian-academy-of-sciences-and-arts-sve",
+   "naziv": "Macedonian Academy of Sciences and Arts",
+   "web": "http://www.manu.edu.mk/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-nacionalna-i-univerzitetska-biblioteka-sv-kliment-ohridski-sve",
+   "naziv": "Национална и универзитетска библиотека „Св. Климент Охридски “",
+   "web": "http://nubsk.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-evro-balkan-sve",
+   "naziv": "Универзитет Евро-Балкан",
+   "web": "http://www.euba.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-mit-univerzitet-sve",
+   "naziv": "МИТ Универзитет",
+   "web": "http://www.mit.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-jzu-univerzitetska-klinika-za-radioterapija-i-onkologija-sve",
+   "naziv": "ЈЗУ Универзитетска клиника за радиотерапија и онкологија",
+   "web": "https://www.oncology.org.mk/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-uluslaras-vizyon-unversitesi-sve",
+   "naziv": "Uluslarası Vizyon Ünversitesi",
+   "web": "https://www.vision.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kliment-ohridski-bitola-sve",
+   "naziv": "Универзитет Св. „Климент Охридски“ Битола",
+   "web": "https://uklo.edu.mk/",
+   "stranica": 0,
+   "zapreka": "robots.txt ne dopušta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-sve",
+   "naziv": "Универзитет Св. Кирил и Методиј",
+   "web": "https://www.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ukim.edu.mk/wp-content/uploads/2025/04/o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud.doc",
+     "naslov": "O10-СТ-Упатство за изгледат и содржината на семинарскиот труд",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+    },
+    {
+     "url": "https://ukim.edu.mk/wp-content/uploads/2025/04/o18-dt-upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx",
+     "naslov": "O18-ДТ-Упатство за изгледот и содржината на докторскиот труд",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+    },
+    {
+     "url": "https://ukim.edu.mk/wp-content/uploads/2024/10/75_279059274.pdf",
+     "naslov": "Правилник за условите, критериумите и правилата за запишување и студирање на трет циклус студии – докторски студии на Универзитетот „Св. Кирил и Методиј” во Ско",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5bd6f5c717791d0212cf8857fabf51f7d0742a33b06857c8db2b4585b2a4cff2"
+    }
+   ],
+   "izostavljeno": 4,
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-arh",
+   "naziv": "Факултети",
+   "web": "https://www.arh.ukim.edu.mk/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-cmb",
+   "naziv": "Медицински факултет",
+   "web": "http://cmb.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-eccf",
+   "naziv": "Факултети",
+   "web": "https://eccf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://eccf.ukim.edu.mk/wp-content/uploads/2021/05/Упатство-за-дипломски-труд.pdf",
+     "naslov": "Упатство за дипломски труд",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3cd8539ba891c6f9ca6a0cb9347c956f8f1007c337c1c90f6c8e56d65233fa8b"
+    },
+    {
+     "url": "https://eccf.ukim.edu.mk/wp-content/uploads/2023/05/Guide-and-Template-for-Preparing-an-Application-for-Masters-theses-1.docx",
+     "naslov": "Темплејт АНГ (MBA in SHRM)",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "235c36fd418d16ae49dd79dd6832a1fdfbf81142429ad05345b26af14a6126ec"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fdtme",
+   "naziv": "Факултети",
+   "web": "https://www.fdtme.ukim.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fdu",
+   "naziv": "Факултети",
+   "web": "https://www.fdu.ukim.edu.mk/",
+   "stranica": 13,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-feit",
+   "naziv": "Факултети",
+   "web": "https://feit.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Факултети",
+   "web": "https://www.ff.ukim.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ffosz",
+   "naziv": "Факултети",
+   "web": "https://www.ffosz.ukim.edu.mk/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-finki",
+   "naziv": "Факултет за информатички науки и компјутерско инженерство",
+   "web": "https://www.finki.ukim.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://finki.ukim.mk/wp-content/uploads/2026/06/pravilnik_doktorski_studii_po_stara_programa.pdf",
+     "naslov": "Pravilnik_doktorski_studii_po_stara_programa",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "273dea92a2c78ba69aca561bf066ce41d231284997c8ff7d203fc87ed027756c"
+    }
+   ],
+   "izostavljeno": 2,
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "web": "https://flf.ukim.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O18-ДТ-Упатство-за-изгледот-и-содржината-на-докторскиот-труд.docx",
+     "naslov": "O18-ДТ &#8211; Упатство за изгледот и содржината на докторскиот труд",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a4356140650c5b9b9ee7d2445a0d34f6d1009b4e2eb1ed34d329a43ef7a098e8"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O10-СТ-Упатство-за-изгледот-и-содржината-на-семинарскиот-труд.doc",
+     "naslov": "O10-СТ &#8211; Упатство за изгледот и содржината на семинарскиот труд",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "557da0f182da2fc0af77838bca5cf151b6277a329ef14281c7e178c60d5b9c3f"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-22-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+     "naslov": "Образец 22 – Барање за продолжување на рок за одбрана на дипломски трудDOCX",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ff31364e788dd62375513600ccc255d7c7c9f4eb6f70bbbaffcc7054aad328a8"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-24-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+     "naslov": "Образец 24 – Барање за промена на тема за дипломски трудDOCX",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "fdf16f2f030a7a967630b96921b92805a1fd3ea389f2be036c269ba7dbf7d27c"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-25-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+     "naslov": "Образец 25 – Барање за определување термин за одбрана на дипломски трудDOCX",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "a5fecda7ddc12addcf1dc761deef3b004c447682764dcfc2484b8e4a7014a4ce"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-19-2-%D1%86%D0%B8%D0%BA%D0%BB%D1%83%D1%81-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA%D0%BE%D1%82-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+     "naslov": "Образец 19 – Барање за продолжување на рокот за изработка на магистерски трудDOCX",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "5e68597dcefc8485dcec6ec4d8a7fe7f9323fc8b70e8d30406dc6c1b14facebe"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/2020/05/Nasoki-za-pisuvanje-diplomski-trud.pdf",
+     "naslov": "Насоки за пишување дипломска работаPDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-23-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+     "naslov": "Образец 23 – Барање за продолжување на рок за пријавување на тема за дипломски трудDOCX",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "57e56fe2a11d268ebbc4f03739491a22da037d1fdda20116896e4549ae1fead7"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%98%D0%B7%D1%98%D0%B0%D0%B2%D0%B0-%D0%BF%D1%80%D0%B8-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.docx",
+     "naslov": "Образец ДТ – Изјава при изработка на дипломска работаDOCX",
+     "format": "word",
+     "oblik": [
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "d6a16a810d493e6a791247460565d0bd55462a6dea802f793a8690dfd8044854"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-35-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.doc",
+     "naslov": "Образец 35 – Пријава за тема за дипломска работаDOC",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e708ba1abc971dbb4db83561ae0a362d7eedb0f80eb2e44fb5a646749fe49f99"
+    },
+    {
+     "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-%D0%94%D0%A2-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.doc",
+     "naslov": "Пријава за тема за изработка на дипломска работаDOC",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "3f52365d116f6fe0bb0d93f7379822a7386f79a25c77e6270eabed914e681f44"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
+   "naziv": "Факултети",
+   "web": "https://flu.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/2024_%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE%20%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4_%D0%A4%D0%9B%D0%A3.docx",
+     "naslov": "2024_Упатство за техничко уредување на магистерски труд_ФЛУ",
+     "format": "word",
+     "oblik": [
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7"
+    },
+    {
+     "url": "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/Guidelines%20for%20the%20technical%20layout%20of%20the%20master's%20thesis,%20FLU%20(2024).docx",
+     "naslov": "Guidelines for the technical layout of the master’s thesis, FLU (2024)",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    },
+    {
+     "url": "https://flu.ukim.edu.mk/download/%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%b5%d1%86-1%d0%b0-%d0%bf%d1%80%d0%b8%d1%98%d0%b0%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d0%ba%d0%b8-%d1%82%d1%80%d1%83%d0%b4/",
+     "naslov": "Образец 1а Пријава за магистерски труд ФЛУ",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "7d771cad9fe7a14c834023ec480636f0173606676e931d8488ae2410c6238cdc"
+    },
+    {
+     "url": "https://flu.ukim.edu.mk/download/%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%b5%d1%86-1-%d0%bf%d1%80%d0%b8%d1%98%d0%b0%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d0%ba%d0%b8-%d1%82%d1%80%d1%83%d0%b4-%d1%84/",
+     "naslov": "Образец 1 Пријава за магистерски труд ФЛУ",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "cacf9a45dc85a90ac9baf275e8c5337e02ed7c24148d64af4fdad80a95e22a01"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fmu",
+   "naziv": "Факултети",
+   "web": "https://www.fmu.ukim.edu.mk/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fvm",
+   "naziv": "Факултети",
+   "web": "https://www.fvm.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fvm.ukim.edu.mk/wp-content/uploads/2014/04/ПРАВИЛНИК-ЗА-ДИПЛОМСКИ-ТРУД.docx",
+     "naslov": "ПРАВИЛНИК ЗА ДИПЛОМСКИ ТРУД",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b05545eaf7ad54e12f0b093a695d24e5ec1cadf4c786c5621348308f4b112ba9"
+    },
+    {
+     "url": "https://fvm.ukim.edu.mk/wp-content/uploads/2020/09/Упатство-за-изработка-на-дипломски-труд-НОВО.docx",
+     "naslov": "Упатство за изработка на дипломски труд НОВО",
+     "format": "word",
+     "oblik": [
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d25590af5e0d9c8649da663967dc75a2dda2bca1273fb62c1efe3481d543fe99"
+    },
+    {
+     "url": "https://fvm.ukim.edu.mk/wp-content/uploads/2020/10/%D0%A2%D0%B5%D0%BC%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BD%D1%82%D0%B8%D0%BD%D1%83%D0%B8%D1%80%D0%B0%D0%BD%D0%B0-%D0%B5%D0%B4%D1%83%D0%BA%D0%B0%D1%86%D0%B8%D1%98%D0%B0-2020-2021.pdf",
+     "naslov": "You searched for правилник магистерски • Универзитет „Св. Кирил и Методиј“ во Скопје Факултет за ветеринарна медицина - Скопје",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [
+      2020
+     ],
+     "sha256": "821b813bd1c7c6723bcacc49df1a6c168273f77774ef8d93c4485f39a13346e2"
+    },
+    {
+     "url": "https://fvm.ukim.edu.mk/documents/UKIM-Pravilnik-za-doktorski%20studii.pdf",
+     "naslov": "УКИМ Правилник за докторски студии",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1449cba3be25ee5ebc7ebc5c30ec704d25571abe1d2e93150c9ddca2d2334587"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fzf",
+   "naziv": "Факултети",
+   "web": "https://www.fzf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fzf.ukim.edu.mk/wp-content/uploads/2020/09/05.01-Obrazec-Prijava-za-izrabotka-na-diplomski-trud.doc",
+     "naslov": "Пријава за изработка на дипломски труд",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "abd7190115d71a6901eb851b7f6cc5955b4e7a07203b7b17535c84cbd5a8f791"
+    },
+    {
+     "url": "https://fzf.ukim.edu.mk/wp-content/uploads/Упатство-за-пријавување-оценка-и-одбрана-на-магистерски-на-втор-циклус-ФЗФ.pdf",
+     "naslov": "Упатство за пријавување оценка и одбрана на магистерски на втор циклус ФЗФ",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "8ee6a7d7097c61c0ae8a89b397fbd7cc6d14f42854bc203edb9e0538778d1c78",
+     "sken": true
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "sken"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fznh",
+   "naziv": "Факултети",
+   "web": "https://www.fznh.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/2019/obrazec_2_reshenie_za_izrabotka_na___diplomska.pdf",
+     "naslov": "Отвори: Образец 2 – Решение за изработка на дипломска работаPDF · 215 KB · 1 страница",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "0b5a453c8773fab286593255b9d9143b82a0626addf760dd37578576310f6bc3"
+    },
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/zs/2025/603-2025.pdf",
+     "naslov": "Отвори: Завршна сметка за 2025 година – образец 603PDF · 10,4 MB · 13 страници",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "9cace75ae9a55f9d616df3444ba84a4799cbbe8543cf4417dfa51c58b5ad2010",
+     "sken": true
+    },
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/zs/2025/631-2025.pdf",
+     "naslov": "Отвори: Завршна сметка за 2025 година – образец 631PDF · 10,2 MB · 13 страници",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "9f4c4d5ec9a5f23807f82e114c7a7b541394194c702a434685c948bef91bd96f",
+     "sken": true
+    },
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/magisterski/upatstvo_za_prijava_izrabotka_i_odbrana_na_magisterski_trud_2019.pdf",
+     "naslov": "Отвори: Упатство за пријава, изработка и одбрана на магистерски труд (2019)PDF · 274 KB · 8 страници",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7223135d60251d5d01a991c141bca0f14d13bf0a7a26df25b262b9d0ba0a02a6"
+    },
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/magisterski/aneks_kon_upatstvoto_za_prijava_izrabotka_i_odbrana_na_magisterski_trud_2019.pdf",
+     "naslov": "Отвори: Анекс кон упатството за пријава, изработка и одбрана на магистерски трудPDF · 1,4 MB · 20 страници",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "af080e37c4be31feda8da015c267e3ab6ca6fa32a7e6f0073cca39dbca990acb"
+    },
+    {
+     "url": "https://www.fznh.ukim.edu.mk/datoteki/fznh/2019/obrazec_1_prijava_za_izrabotka_na___diplomska.pdf",
+     "naslov": "Отвори: Образец 1 – Пријава за изработка на дипломска работаPDF · 252 KB · 2 страници",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ef2e6905ad976f6135c2ef39ff873d261be00184995475f05fea9cc9f09a0ba6"
+    }
+   ],
+   "izostavljeno": 3,
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+   "naziv": "Факултети",
+   "web": "https://gf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/Упатство-за-пријава-оцена-и-одбрана-на-магистерски-труд_финално-3.docx",
+     "naslov": "Упатство-за-пријава-оцена-и-одбрана-на-магистерски-труд_финално-3",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "909545ba764824c6bf99ba3d53eaec1000ff25ca13e848168bb2e192647de006"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-medf",
+   "naziv": "Факултети",
+   "web": "https://medf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/02/O10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud.doc",
+     "naslov": "О10-СТ-Упатство за изглед и созджина на семинарски труд",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/09/%D0%A3%D0%9F%D0%90%D0%A2%D0%A1%D0%A2%D0%92%D0%9E.docx",
+     "naslov": "Упатства за изработка на дипломски за тригодишните стручни студии | Медицински факултет",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "de7b56e023b33686591f4738805f72771d9b59e6ec4657db202595a7640b8b1e"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2018/07/3258_12583513.pdf",
+     "naslov": "Упатства за изработка на дипломски за тригодишните стручни студии | Медицински факултет",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "035246bfb60cfabf7318b08bd7234a1fc84611019291900c05ec7527d4244920"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2018/07/154_49560546.pdf",
+     "naslov": "Упатства за изработка на дипломски за тригодишните стручни студии | Медицински факултет",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "533172459b6ed79c0068389d21fba962479d48ae592372cf621953d11a1b4e3f"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2019/03/%D0%98%D0%9D%D0%A4%D0%9E%D0%A0%D0%9C%D0%90%D0%A6%D0%98%D0%98-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.docx",
+     "naslov": "Упатства за изработка на дипломски за тригодишните стручни студии | Медицински факултет",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "975cba33cfacd97cfcd523f5c5c5aa1c57db54e3fe2f4babff6a7e126c81c00e"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/04/M%D0%B5%D0%BD%D1%82%D0%BE%D1%80-%D1%81%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D0%B6%D1%83%D0%B2%D0%B0-%D0%BE%D0%B4-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82.doc",
+     "naslov": "Упатства за изработка на дипломски за тригодишните стручни студии | Медицински факултет",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c886da7768f41782b9e94eabf48a058ef3057b4f402cb4cf47e87dd0c5edfecc"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/01/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-2-%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D1%80-%D0%B8-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D1%81%D0%BE-%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BC.doc",
+     "naslov": "Образец за изработка на дипломска работа | Медицински факултет",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e7a4e9ab513c3fa9af0e5255d79add153a8fdd73d441ebf94e8c7fad3ccec35a"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/07/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-3-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%BD%D0%B0-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%BE-%D0%B4%D0%BE%D1%81%D0%B8%D0%B5-%D1%81%D0%BE-%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BC.doc",
+     "naslov": "Образец за изработка на дипломска работа | Медицински факултет",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c2af8f7876b3ee4012a7b5d6d6e7b06195d48090911a496472a9f712c7c01b03"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/07/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-1-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4-%D1%81%D0%BE-%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BC.doc",
+     "naslov": "Образец за изработка на дипломска работа | Медицински факултет",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ffc0d9bf8b4355e29582861278c3505e5bea1bb4879c39abe9beb3986206b2e5"
+    },
+    {
+     "url": "https://medf.ukim.edu.mk/wp-content/uploads/2024/04/%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%9E%D1%82%D0%BA%D0%B0%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D1%80.doc",
+     "naslov": "Упатства за изработка на дипломски за тригодишните стручни студии | Медицински факултет",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b3087b9b2d817282e3facc37a11c99fdbf0cc0d4c97e0473c749ec8c74c8a760"
+    }
+   ],
+   "izostavljeno": 2,
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
+   "naziv": "Факултети",
+   "web": "https://www.mf.ukim.edu.mk/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.mf.ukim.edu.mk/sites/default/files/files/QMS/Obrasci/OB%208610%20Upatstvo%20za%20tehnichko%20oformuvanje%20na%20diplomska%20rabota.docx",
+     "naslov": "Упатство за техничко оформување на дипломска работа ОБ 8.6/10",
+     "format": "word",
+     "oblik": [
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pbf",
+   "naziv": "Православен богословски факултет „Св. Климент Охридски“-Скопје",
+   "web": "https://pbf.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pf",
+   "naziv": "Факултети",
+   "web": "https://www.pf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
+   "naziv": "Факултети",
+   "web": "https://www.pfsko.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2026/09/O10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud.doc",
+     "naslov": "DOCO10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "09c5af17525c1e2fb8d126740dad13abe64e9bcebc9ccfda31cb11b7bab0b36c"
+    },
+    {
+     "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2026/09/O18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx",
+     "naslov": "DOCXO18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c60c112f6adaa8f0e66b9c1569bb7a187ec8f96807ecc9a33860ee67f5101289"
+    },
+    {
+     "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2025/03/Glasnik-614-Правилник-за-дипломски-исчит.pdf",
+     "naslov": "Glasnik-614 Правилник за дипломски исчит",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5f02f6d36b582cfdbfc712b72435adb25f662fdd69f79d1fa81bcd4d6e83286e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+   "naziv": "Факултети",
+   "web": "https://www.pmf.ukim.edu.mk/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.pmf.ukim.edu.mk/filemanager/2021/%20%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%2029.11.pdf",
+     "naslov": "Упатство 2: за пријавување, оцена и одбрана на дипломска работа на прв циклус (додипломски) студии на Универзитетот „Св. Кирил и Методиј“ во Скопје, Природно-ма",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2254792389afa73f4b26c33879b201f6f611821228de07e45b6ac3b5fcf5fcc3"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-sf",
+   "naziv": "Факултети",
+   "web": "https://www.sf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Факултети",
+   "web": "https://www.stomfak.ukim.edu.mk/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-tmf",
+   "naziv": "Факултети",
+   "web": "https://www.tmf.ukim.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-university-american-college-skopje-sve",
+   "naziv": "University American College Skopje",
+   "web": "https://uacs.edu.mk/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-sve",
+   "naziv": "Универзитет Гоце Делчев Штип",
+   "web": "https://www.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-ef",
+   "naziv": "Факултети и академии",
+   "web": "https://ef.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-etf",
+   "naziv": "Факултети и академии",
+   "web": "https://etf.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-fa",
+   "naziv": "Факултети и академии",
+   "web": "https://fa.ugd.edu.mk/",
+   "stranica": 0,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-ff",
+   "naziv": "Факултети и академии",
+   "web": "https://ff.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-fi",
+   "naziv": "Факултети и академии",
+   "web": "https://fi.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fi.ugd.edu.mk/wp-content/uploads/2024/09/%D0%9E%D0%9C%D0%94%D0%A1.%D0%9F%D0%A0%D0%92.02-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%B7%D0%B0-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BA%D1%80%D0%B8%D1%82%D0%B5%D1%80%D0%B8%D1%83%D0%BC%D0%B8%D1%82%D0%B5-%D0%B8-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%D1%82%D0%B0-%D0%B7%D0%B0-%D0%B7%D0%B0%D0%BF%D0%B8%D1%88%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%B8-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%82%D1%80%D0%B5%D1%82-%D1%86%D0%B8%D0%BA%D0%BB%D1%83%D1%81-%D0%BD%D0%B0-%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%81%D0%BA%D0%B8-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D0%B8-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D0%B8.pdf",
+     "naslov": "Правилник за условите, критериумите и правилата за запишување и студирање на трет циклус на академски студии - докторски студии",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "acb439602758561f64fe94367d4be8236bac4d93b4e88518b9411ad02416a08f"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-fiofa",
+   "naziv": "Институт за филм-Филмска Академија Охрид",
+   "web": "https://fiofa.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: 0",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-fmn",
+   "naziv": "Факултети и академии",
+   "web": "https://fmn.ugd.edu.mk/",
+   "stranica": 0,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-fon",
+   "naziv": "Факултети и академии",
+   "web": "https://fon.ugd.edu.mk/",
+   "stranica": 0,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-fptn",
+   "naziv": "Факултети и академии",
+   "web": "https://fptn.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-ftbl",
+   "naziv": "Факултети и академии",
+   "web": "https://ftbl.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-la",
+   "naziv": "Факултети и академии",
+   "web": "https://la.ugd.edu.mk/",
+   "stranica": 0,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-life",
+   "naziv": "Мартин Алексов – Правен факултет, насока Правни студии",
+   "web": "https://life.ugd.edu.mk/",
+   "stranica": 0,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-ma",
+   "naziv": "Факултети и академии",
+   "web": "https://ma.ugd.edu.mk/",
+   "stranica": 0,
+   "zapreka": "HTTP 404",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-ma-2",
+   "naziv": "Воена Академија",
+   "web": "https://ma.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-makprogres",
+   "naziv": "Макпрогрес ДОО и Прогресив академија – Виница",
+   "web": "https://makprogres.com.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-mf",
+   "naziv": "Факултети и академии",
+   "web": "https://mf.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-pf",
+   "naziv": "Факултети и академии",
+   "web": "https://pf.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-ttf",
+   "naziv": "Факултети и академии",
+   "web": "https://ttf.ugd.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-zf",
+   "naziv": "Факултети и академии",
+   "web": "https://zf.ugd.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-drzaven-univerzitet-vo-tetovo-sve",
+   "naziv": "Државен универзитет во Тетово",
+   "web": "https://unite.edu.mk/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-institut-za-komunikaciski-studii-sve",
+   "naziv": "Institut za komunikaciski studii",
+   "web": "https://iks.edu.mk/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-utms-sve",
+   "naziv": "УТМС",
+   "web": "https://www.utms.edu.mk/",
+   "stranica": 13,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-utms-ef",
+   "naziv": "Економски факултет",
+   "web": "https://ef.utms.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-utms-fi",
+   "naziv": "Факултет за информатика",
+   "web": "https://fi.utms.edu.mk/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-utms-fmcr",
+   "naziv": "Факултет за менаџмент на човечки ресурси",
+   "web": "https://fmcr.utms.edu.mk/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-utms-fmmm",
+   "naziv": "Факултет за меѓународен маркетинг менаџмент",
+   "web": "https://fmmm.utms.edu.mk/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "mk-utms-ft",
+   "naziv": "Факултет за туризам",
+   "web": "https://ft.utms.edu.mk/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  }
+ ]
+}
