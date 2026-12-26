@@ -23,7 +23,7 @@ Uz `sve` se za Hrvatsku i Bosnu i Hercegovinu uzimaju i nasi popisi fakulteta (`
 `discovery/svijet/ustanove/`), pa je `ustanova` id fakulteta; ostale drzave zasad idu iz ROR-a, po ucilistima.
 
 Na GitHubu: Actions, `svijet-crawler`, Run workflow, oznake drzava. Pokrece ga samo vlasnik, rucno, besplatno na javnom
-repozitoriju. Rezultat je artefakt `svijet-krug` (30 dana), a stanje za iduci krug cuva se u kesu.
+repozitoriju. Rezultat je artefakt `svijet-krug` (30 dana; `pregledano.jsonl` popisuje sve procitane adrese), a stanje za iduci krug cuva se u kesu.
 
 Izlaz: `upute.jsonl` (kandidati), `webovi.jsonl` (stanje svake ustanove i `propusteno`: vrijedne adrese koje se nisu dale
 procitati), `stranice.jsonl` (stanje za iduci krug), `sazetak.json`. Izlaz se ne commita. Dokumenti se citaju u memoriji
