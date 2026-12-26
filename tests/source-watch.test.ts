@@ -701,6 +701,10 @@ describe('upute i predlosci kojih nema u registru', () => {
     const reader = createReader();
     const judge = (over = {}) => judgeGuides({ candidates: [{ url: GUIDE, text: 'Upute', score: 10 }], known: {}, accepted: {}, registered: new Set(), hashes: new Set(), gone, get: fakeWeb({ [GUIDE]: file(fresh) }).get, read: reader.read, ...over });
     expect((await judge()).guides).toEqual([{ url: GUIDE, kind: 'upute', replaces: 's1', quotes: '1 od 2' }]);
+    // Dva skena bez teksta nisu isti dokument (ALU: doktorski i zavrsni pravilnik).
+    const blank = { ...gone[0], snapshot: '\n\f\n', rules: [] };
+    const scan = { value: { format: 'pdf', text: '\f\n' } };
+    expect((await judge({ gone: [blank], read: async () => scan })).guides).toEqual([]);
     // Preko granice citanja kandidat ceka sljedeci krug i broji se.
     expect(await judge({ limit: 0 })).toEqual({ state: {}, waiting: 1, guides: [] });
     await reader.close();

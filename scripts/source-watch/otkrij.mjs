@@ -177,6 +177,9 @@ export async function findGuides({ homepage, hosts, get, read, sitemaps = async 
   return { candidates, withheld };
 }
 
+// Dva skena bez teksta oba daju prazninu; to nije dokaz da je dokument isti.
+const sameText = (a, b) => quoteForm(a ?? '').length >= 40 && quoteForm(a) === quoteForm(b);
+
 /**
  * Cita nove kandidate i vraca { state, guides }. `gone` su izvori istog fakulteta kojih na staroj adresi vise
  * nema ({ id, snapshotHash, snapshot, rules }): za njih se trazi zamjena, pa se i vec poznati dokumenti citaju
@@ -200,7 +203,7 @@ export async function judgeGuides({ candidates, known, accepted, registered, has
         if (doc) {
           const text = doc.text ?? '';
           row = { sha: doc.format === 'html' ? sha256(quoteForm(text)) : sha256(result.bytes), kind: guideKind(text, { name: `${c.text} ${decoded(c.url)}`, word: doc.format === 'word' }) };
-          replaces = gone.find((s) => s.snapshotHash === row.sha || (s.snapshot && text && quoteForm(s.snapshot) === quoteForm(text))) ?? null;
+          replaces = gone.find((s) => s.snapshotHash === row.sha || sameText(s.snapshot, text)) ?? null;
           if (!replaces && row.kind) {
             const best = gone.map((s) => ({ s, kept: ruleImpact(s.rules, text, s.snapshot).filter((r) => r.quoteState === 'citat i dalje stoji').length })).sort((a, b) => b.kept - a.kept)[0];
             if (best?.kept) { replaces = best.s; quotes = `${best.kept} od ${best.s.rules.length}`; }

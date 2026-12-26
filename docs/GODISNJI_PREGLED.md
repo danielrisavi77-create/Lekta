@@ -88,7 +88,7 @@ viđen i iste se poveznice više ne javljaju.
 ## Pokretanje na računalu
 
 ```
-npm run source-watch                                  # svi fakulteti, oko pet minuta
+npm run source-watch                                  # svi fakulteti, oko 15 minuta
 npm run source-watch -- --fakultet fsb,fpzg           # samo neki
 npm run source-watch -- --istrazi                     # ponovno traži stranice i ondje gdje je jedna poznata
 npm run source-watch:decide -- --potvrdi <oznaka>     # isto što i potvrda na GitHubu
