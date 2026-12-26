@@ -69,6 +69,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let (mut hostovi, mut vidjeno, mut red) = (HashMap::<String, Host>::new(), HashSet::<String>::new(), BinaryHeap::new());
     let mut prvi_kvar = None;
     let mut odjeljci = HashMap::<String, u32>::new();
+    let mut bez_pretrage = HashSet::<String>::new();
     let (mut mapa, mut trazeno, mut http, mut u_letu) = (0, HashSet::<String>::new(), false, FuturesUnordered::new());
     vidjeno.insert(kljuc(&polazna));
     red.push(Zadatak { ocjena: 100, plitko: 9, veza: Veza { ocjena: 100, vrsta: Vrsta::Pocetna, url: polazna.to_string(), naziv: String::new() }, skokova: 0, ponovno: false });
@@ -103,6 +104,8 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 },
                 None => {}
             }
+            // Prvi 403 ili 404 kaze da pretrage nema; ostali upiti bi samo trosili zahtjeve.
+            if z.veza.vrsta == Vrsta::Wordpress && bez_pretrage.contains(&ime) { continue }
             if h.zauzet || h.slobodan > sada { if !h.zauzet { ceka = Some(ceka.map_or(h.slobodan, |c: Instant| c.min(h.slobodan))) } odgodjeni.push(z); if odgodjeni.len() > 400 { break } continue }
             if h.robots.is_some() && z.veza.vrsta == Vrsta::Stranica && z.veza.ocjena < 9 {
                 let n = odjeljci.entry(odjeljak(&url)).or_default();
@@ -162,6 +165,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 }
                 // Prolazni kvar ne smije odnijeti uputu: vrijedna adresa dobiva jos jedan pokusaj, a ostatak se zapisuje.
                 if matches!(kod, 404 | 410) { if let Ok(x) = Url::parse(&z.veza.url) { staro.remove(&kljuc(&x)); } }
+                if z.veza.vrsta == Vrsta::Wordpress && matches!(kod, 401 | 403 | 404) { bez_pretrage.insert(ime.clone()); continue }
                 let prolazan = matches!(kod, 0 | 429 | 500..=599);
                 if prolazan && !z.ponovno && z.veza.ocjena >= 5 && z.veza.vrsta != Vrsta::Pocetna { red.push(Zadatak { ponovno: true, ..z }); continue }
                 if z.veza.ocjena >= 9 && z.veza.vrsta != Vrsta::Pocetna && ishod.propusteno.len() < 20 { ishod.propusteno.push((z.veza.url.clone(), razlog.clone())) }
@@ -267,7 +271,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 // S pocetne se obilaze i poddomene bez poznate rijeci: ondje su fakulteti.
                 (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && !r.odbijeno(&c) && (pocetna && url.path().len() <= 1 || url.host_str() == ovdje.as_deref()) { 1 } else { b })
             };
-            let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) { ocjena.saturating_sub(4) } else { ocjena };
+            let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) { ocjena.saturating_sub(4) } else if vrsta == Vrsta::Stranica && ocjena > 1 && ocjena < 10 && sporedna(url, &u.jezik) { ocjena.saturating_sub(4).max(1) } else { ocjena };
             (ocjena > 0).then(|| Veza { ocjena, vrsta, url: url.to_string(), naziv: naziv.to_string() })
         };
         let mut wordpress = false;
