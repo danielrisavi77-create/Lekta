@@ -28,7 +28,7 @@ Broj fakulteta od 15 po zemlji. „S oblikovanjem” je nazivnik za fakultetsku 
 - Okviri izvan HR djelomično su iz sekundarnih popisa i znanja modela; potpunost nije potvrđena.
 - `oblikovanje` je procijenjeno iz isječaka i signala, ne čitanjem cijelih dokumenata; skenovi i ZIP uglavnom nisu čitani.
 - HR je vjerojatno optimističan: velik dio izvora već je bio poznat iz `data/`.
-- Crawler je uspoređen samo za HR (niže); za SI, BA, RS, ME i HU čeka se njegov krug.
+- Oba kruga (niže) su od prije popravka crawlera nakon HR nalaza.
 
 ## Rezultat: Hrvatska (run 52022912331)
 
@@ -51,6 +51,41 @@ Pogreške (19): web stranica s popisom ili obavijestima 5, obrazac 4, disertacij
 licencijatski rad 2 (uz njih bi `upute` bilo 22 od 27). Presudio je model po signalima i početku teksta, ne čovjek.
 
 Crawler sprema doktorske disertacije kao `mozda`: to su studentski radovi s imenima autora.
+
+## Rezultat: SI, BA, RS, ME, HU (run 52024324403, master ec0abb05)
+
+**Pronalazak:** 15 od 64 poznata dokumenta (23 %), barem jedan po fakultetu 11 od 44 (25 %).
+
+| zemlja | dokumenti | fakulteti | nije pročitano | web nedostupan | fakultet nije u popisu | sken |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 10/18 (56 %) | 6/11 | 6 | 1 | 1 | 0 |
+| SI | 2/10 | 2/9 | 7 | 0 | 1 | 0 |
+| RS | 2/9 | 2/7 | 4 | 1 | 1 | 1 |
+| HU | 1/18 | 1/10 | 12 | 4 | 1 | 0 |
+| ME | 0/9 | 0/7 | 9 | 0 | 0 | 0 |
+
+Zasebni, neslučajni skup za BA (`discovery/svijet/mjerilo/ba.json`): 6 od 24.
+
+Najčešći uzrok je da crawler do dokumenta nije došao (38 od 49 propusta): sveučilišni web potroši
+ograničenje od oko 200 zahtjeva, a poddomene fakulteta ostanu slabo ili nimalo pročitane.
+
+**Točnost**, ponovljivi uzorak do 40 nalaza po zemlji (`tocnost/<cc>.json`):
+
+| zemlja | `upute` | `mozda` | ukupno | nije otvoreno (zaštita od robota) |
+| --- | --- | --- | --- | --- |
+| BA | 27/29 | 5/8 | 32/37 (86 %) | 3 |
+| SI | 26/30 | 3/7 | 29/37 (78 %) | 3 |
+| RS | 25/28 | 0/11 | 25/39 (64 %) | 1 |
+| ME | 4/4 | 0/3 | 4/7 | 1 |
+| HU | 20/22 | 2/18 | 22/40 (55 %) | 0 |
+| zbroj | 102/113 (90 %) | 10/47 (21 %) | 112/160 (70 %) | 8 |
+
+- Najčešće pogreške (48): obrasci, prijave, obavijesti i dispozicije 15; studentski radovi 11; opći pravilnici
+  i priručnici 7; nevezane ili procesne stranice 9; časopisi, seminarski rad, specijalistički studij i mjerila za izbor 6.
+- Granični slučajevi brojani su kao netočni (3 pravilnika doktorskog studija u SI; obrazac i 2 upute za učitavanje
+  u HU). Da su točni, SI bi bio 32/37, HU 25/40.
+- Uzorak je nad recima `upute.jsonl`, pa sadrži i isti dokument dvaput: različitih je točnih 100 od 148 provjerenih.
+- Studentski radovi nose imena autora u izlazu crawlera; ovdje im adresa i naziv nisu zapisani.
 
 ## Pokretanje
 
