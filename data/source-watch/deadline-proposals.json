@@ -1,13 +1,93 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22",
-  "proposals": [],
+  "checkedAt": "2026-12-26",
+  "proposals": [
+    {
+      "id": "vuv-diplomski-2027-05-12-651f4a",
+      "facultyId": "vuv",
+      "programId": null,
+      "workType": "diplomski",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-05-12",
+      "quote": "Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 10.9.2027. u 12:00",
+      "locator": "stranica 1",
+      "sourceUrl": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "sourceSha256": "0ab483a362014c5fd7d6591b67faf11e603f02f4a4ce42db5d631d7446ec1aa5",
+      "fetchedAt": "2026-12-26",
+      "confirmed": false,
+      "notes": [
+        "vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta",
+        "uvjet u izvoru: u 12:00"
+      ]
+    },
+    {
+      "id": "vuv-diplomski-2027-09-10-651f4a",
+      "facultyId": "vuv",
+      "programId": null,
+      "workType": "diplomski",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-09-10",
+      "quote": "Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 10.9.2027. u 12:00",
+      "locator": "stranica 1",
+      "sourceUrl": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "sourceSha256": "0ab483a362014c5fd7d6591b67faf11e603f02f4a4ce42db5d631d7446ec1aa5",
+      "fetchedAt": "2026-12-26",
+      "confirmed": false,
+      "notes": [
+        "vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta",
+        "uvjet u izvoru: u 12:00"
+      ]
+    },
+    {
+      "id": "vuv-zavrsni-2027-05-12-651f4a",
+      "facultyId": "vuv",
+      "programId": null,
+      "workType": "zavrsni",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-05-12",
+      "quote": "Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00",
+      "locator": "stranica 1",
+      "sourceUrl": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "sourceSha256": "0ab483a362014c5fd7d6591b67faf11e603f02f4a4ce42db5d631d7446ec1aa5",
+      "fetchedAt": "2026-12-26",
+      "confirmed": false,
+      "notes": [
+        "vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta",
+        "uvjet u izvoru: u 12:00"
+      ]
+    },
+    {
+      "id": "vuv-zavrsni-2027-09-03-651f4a",
+      "facultyId": "vuv",
+      "programId": null,
+      "workType": "zavrsni",
+      "academicYear": "2026/2027",
+      "deadlineDate": "2027-09-03",
+      "quote": "Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00",
+      "locator": "stranica 1",
+      "sourceUrl": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "sourceSha256": "0ab483a362014c5fd7d6591b67faf11e603f02f4a4ce42db5d631d7446ec1aa5",
+      "fetchedAt": "2026-12-26",
+      "confirmed": false,
+      "notes": [
+        "vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta",
+        "uvjet u izvoru: u 12:00"
+      ]
+    }
+  ],
   "manual": [
     {
-      "facultyId": "algebra",
-      "url": "https://www.algebra.hr/",
+      "facultyId": "agr",
+      "url": null,
       "reasons": [
-        "početna stranica nije dostupna (HTTP 403)"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "algebra",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -18,6 +98,27 @@
       ]
     },
     {
+      "facultyId": "apuri",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "biolos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 8; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "biotech",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 11; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "ebus",
       "url": "http://ebus.hr/",
       "reasons": [
@@ -25,10 +126,17 @@
       ]
     },
     {
+      "facultyId": "efos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "efzg",
       "url": "https://www.efzg.unizg.hr/",
       "reasons": [
-        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+        "početna stranica nije dostupna (robots.txt vraća HTTP 503)"
       ]
     },
     {
@@ -36,6 +144,13 @@
       "url": "https://www.erf.unizg.hr/studiranje/akademski_zivot/nastava/diplomski_rad",
       "reasons": [
         "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "erf",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -53,10 +168,66 @@
       ]
     },
     {
+      "facultyId": "fdmri",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "ferit",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "fesb",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "fetpu",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "ffos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "ffri",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "ffrz",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "ffst",
       "url": "https://www.ffst.unist.hr/za_studente/studentska_sluzba",
       "reasons": [
         "stranica o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ffst",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -74,6 +245,13 @@
       ]
     },
     {
+      "facultyId": "ffzg",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 11; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "fgag",
       "url": "https://gradst.unist.hr/ustroj-fakulteta/referada",
       "reasons": [
@@ -81,10 +259,66 @@
       ]
     },
     {
+      "facultyId": "fgag",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "fhs",
       "url": "https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf",
       "reasons": [
-        "skenirani dokument bez teksta"
+        "skenirani dokument bez jednoznačno očitanog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "fhs",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "fizos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "fizri",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 14; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "fkit",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "foozos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 7; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "foozpu",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "forenzika",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -102,6 +336,13 @@
       ]
     },
     {
+      "facultyId": "fpz",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "fpzg",
       "url": "https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova",
       "reasons": [
@@ -112,21 +353,14 @@
       "facultyId": "fpzg",
       "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20zavr%C5%A1nih%20radova%202026-27.pdf",
       "reasons": [
-        "skenirani dokument bez teksta"
+        "skenirani dokument bez jednoznačno očitanog datuma predaje rada"
       ]
     },
     {
       "facultyId": "fpzg",
       "url": "https://www.fpzg.unizg.hr/_download/repository/Odluka_rokovi%20prijave%20i%20obrane%20diplomskih%20radova%202026-27.pdf",
       "reasons": [
-        "skenirani dokument bez teksta"
-      ]
-    },
-    {
-      "facultyId": "fsb",
-      "url": "https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
-      "reasons": [
-        "više datuma, raspon ili datum bez godine"
+        "odlomak možda sadrži osobne podatke"
       ]
     },
     {
@@ -148,6 +382,34 @@
       "url": "https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf",
       "reasons": [
         "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "ftrr",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 36; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "fzsri",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "geof",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "geoteh",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -180,6 +442,13 @@
       ]
     },
     {
+      "facultyId": "grafos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "grf",
       "url": "https://www.grf.unizg.hr/category/referada/",
       "reasons": [
@@ -187,17 +456,31 @@
       ]
     },
     {
+      "facultyId": "hks",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 13; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "inf",
       "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/ZR_2027_-_uputa_o_rokovima.pdf",
       "reasons": [
-        "skenirani dokument bez teksta"
+        "odlomak možda sadrži osobne podatke"
       ]
     },
     {
       "facultyId": "inf",
       "url": "https://www.inf.uniri.hr/images/nastava/zavrsni_diplomski/DR_2027_-_uputa_o_rokovima.pdf",
       "reasons": [
-        "skenirani dokument bez teksta"
+        "odlomak možda sadrži osobne podatke"
+      ]
+    },
+    {
+      "facultyId": "iv",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -215,6 +498,13 @@
       ]
     },
     {
+      "facultyId": "kbf",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 14; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "kemos",
       "url": "https://www.kemija.unios.hr/zavrsetak-studija/",
       "reasons": [
@@ -229,10 +519,17 @@
       ]
     },
     {
-      "facultyId": "kifos",
-      "url": "https://www.kifos.hr/wp-content/uploads/2026/09/Akademski-kalendar-2026-2027.pdf",
+      "facultyId": "kif",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "kifos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -250,6 +547,13 @@
       ]
     },
     {
+      "facultyId": "matematika",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 9; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "mefos",
       "url": "https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija",
       "reasons": [
@@ -261,6 +565,13 @@
       "url": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf",
       "reasons": [
         "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "mefos",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -281,7 +592,14 @@
       "facultyId": "muza",
       "url": "https://www.muza.unizg.hr/",
       "reasons": [
-        "početna stranica nije dostupna (mreža: UND_ERR_CONNECT_TIMEOUT)"
+        "početna stranica nije dostupna (HTTP 503)"
+      ]
+    },
+    {
+      "facultyId": "mvi",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -302,14 +620,42 @@
       "facultyId": "ozs",
       "url": "https://fzz.unist.hr/Portals/0/adam/Documents/82aXxsd2R0qLvnHzJ4Yohg/Files/Odluka%20o%20ispitnim%20rokovima%20za%20zavr%C5%A1ne%20i%20diplomske%20radove%202026_2027.pdf",
       "reasons": [
-        "skenirani dokument bez teksta"
+        "skenirani dokument bez jednoznačno očitanog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "par",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "pbf",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "pmfst",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 8; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "pravo",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
       ]
     },
     {
       "facultyId": "pravri",
-      "url": "https://pravri.uniri.hr/wp-content/uploads/2026/06/Akalendar26.pdf",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -321,9 +667,9 @@
     },
     {
       "facultyId": "ptfos",
-      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/Odluke-pravilnici-upute/Odluke/odluka-o-nastavnom-kalendaru-za-ak-g--2026-2027.pdf",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -334,10 +680,59 @@
       ]
     },
     {
-      "facultyId": "securus",
-      "url": "https://www.vs-securus.hr/",
+      "facultyId": "pvzg",
+      "url": null,
       "reasons": [
-        "početna stranica nije dostupna (HTTP 503)"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "rgnf",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "riteh",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 5; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "rrif",
+      "url": "https://rvs.hr/hr/studij/prijediplomski-studij/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+      ]
+    },
+    {
+      "facultyId": "rrif",
+      "url": "https://rvs.hr/hr/studij/diplomski-studij/kalendar-nastave/",
+      "reasons": [
+        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+      ]
+    },
+    {
+      "facultyId": "rrif",
+      "url": "https://rvs.hr/hr/studij/prijediplomski-studij/zavrsni-rad/",
+      "reasons": [
+        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+      ]
+    },
+    {
+      "facultyId": "rrif",
+      "url": "https://rvs.hr/hr/studij/diplomski-studij/diplomski-rad/",
+      "reasons": [
+        "stranica je nedostupna (robots.txt vraća HTTP 503)"
+      ]
+    },
+    {
+      "facultyId": "rrif",
+      "url": "https://rvs.hr/",
+      "reasons": [
+        "početna stranica nije dostupna (robots.txt vraća HTTP 503)"
       ]
     },
     {
@@ -355,17 +750,24 @@
       ]
     },
     {
-      "facultyId": "simet",
-      "url": "https://www.simet.unizg.hr/sites/default/files/Dokumenti/Kalendar%20nastave%20i%20ispita%202026-2027.pdf",
+      "facultyId": "sfzg",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "tfpu",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
       ]
     },
     {
       "facultyId": "uaos",
-      "url": "https://www.uaos.unios.hr/wp-content/uploads/2026/07/Odluka-o-nastavnom-kalendaru-2026_2027.pdf",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -376,10 +778,38 @@
       ]
     },
     {
-      "facultyId": "unizd",
-      "url": "https://www.unizd.hr/Portals/0/docs/akkalendari/2026_27_Kalendar_nastavnih_aktivnosti_20260529.pdf?ver=F1sQrL0NkqyFCRgUUSjbbg%3d%3d",
+      "facultyId": "ufri",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "ufzg",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "umas",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "unidu",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "unin",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 10; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -397,10 +827,31 @@
       ]
     },
     {
+      "facultyId": "vef",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "veleknin",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "veleri",
       "url": "https://www.veleri.hr/sites/default/files/2025-11/2.Odluka-o-Terminskom-planu-zavrsnih-i-diplomskih-radova-i-Terminski-plan-zavrsnih-i-diplomskih-radova.pdf",
       "reasons": [
         "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "veleri",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -415,6 +866,13 @@
       "url": "https://vern.hr/wp-content/uploads/2026/10/TERMINI-OBRANA-ZAVRSNIH-RADOVA-U-AKADEMSKOJ-GODINI-2026_27.pdf",
       "reasons": [
         "dokument o rokovima bez jednoznačnog datuma predaje rada"
+      ]
+    },
+    {
+      "facultyId": "vern",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 2; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -439,6 +897,13 @@
       ]
     },
     {
+      "facultyId": "vhzk",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
       "facultyId": "vnt",
       "url": "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-poslovni-odjel-poduzetnistvo-u-turizmu/",
       "reasons": [
@@ -453,10 +918,38 @@
       ]
     },
     {
-      "facultyId": "vus",
-      "url": "https://www.vus.hr/_download/repository/ODLUKA%20O%20AKADEMSKOM%20KALENDARU%20ZA%20AKADEMSKU%20GODINU%202026.-2027..pdf",
+      "facultyId": "vsig",
+      "url": null,
       "reasons": [
-        "skenirani dokument bez teksta"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 4; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "vsite",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "vss",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "vub",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 6; pogledaj stranicu fakulteta"
+      ]
+    },
+    {
+      "facultyId": "vuka",
+      "url": null,
+      "reasons": [
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 3; pogledaj stranicu fakulteta"
       ]
     },
     {
@@ -477,23 +970,9 @@
     },
     {
       "facultyId": "vuv",
-      "url": "https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+      "url": null,
       "reasons": [
-        "odlomak možda sadrži osobne podatke"
-      ]
-    },
-    {
-      "facultyId": "vuv",
-      "url": "https://vuv.hr/wp-content/uploads/2026/07/Kalendar-nastave-2026-2027.pdf",
-      "reasons": [
-        "skenirani dokument bez teksta"
-      ]
-    },
-    {
-      "facultyId": "vvg",
-      "url": "https://vvg.hr/",
-      "reasons": [
-        "početna stranica nije dostupna (HTTP 403)"
+        "izostavljeno poveznica na dokumente čiji naziv možda sadrži ime osobe: 1; pogledaj stranicu fakulteta"
       ]
     },
     {

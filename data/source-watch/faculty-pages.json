@@ -33,7 +33,14 @@
     "algebra": {
       "homepage": "https://www.algebra.hr/",
       "homepageBasis": "domaćin izvora algebra-pravilnik-radovi-2026",
-      "pages": []
+      "pages": [
+        {
+          "url": "https://www.algebra.hr/sveuciliste/zavrsni-i-diplomski-rad/",
+          "kind": "upute",
+          "status": "kandidat",
+          "foundOn": "https://www.algebra.hr/sveuciliste/referada/katedre-i-nastavnici/"
+        }
+      ]
     },
     "alu": {
       "homepage": "https://www.alu.unizg.hr/",
@@ -390,6 +397,12 @@
       "pages": [
         {
           "url": "https://www.fizika.unios.hr/index.php/akademski-kalendar/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.fizika.unios.hr/"
+        },
+        {
+          "url": "https://www.fizika.unios.hr/index.php/dokumenti/",
           "kind": "kalendar",
           "status": "kandidat",
           "foundOn": "https://www.fizika.unios.hr/"
@@ -1257,7 +1270,14 @@
     "securus": {
       "homepage": "https://www.vs-securus.hr/",
       "homepageBasis": "domaćin izvora securus-pravilnik-zavrsni-2023",
-      "pages": []
+      "pages": [
+        {
+          "url": "https://www.vs-securus.hr/kalendar-nastave/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://www.vs-securus.hr/"
+        }
+      ]
     },
     "sfsb": {
       "homepage": "https://sfsb.unisb.hr/",
@@ -1794,7 +1814,20 @@
     "vvg": {
       "homepage": "https://vvg.hr/",
       "homepageBasis": "domaćin izvora vvg-upute-radovi-2013",
-      "pages": []
+      "pages": [
+        {
+          "url": "https://vvg.hr/studenti/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://vvg.hr/"
+        },
+        {
+          "url": "https://vvg.hr/savjetovaliste-za-studente/",
+          "kind": "kalendar",
+          "status": "kandidat",
+          "foundOn": "https://vvg.hr/"
+        }
+      ]
     },
     "zsem": {
       "homepage": "https://zsem.hr/",
