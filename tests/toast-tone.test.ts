@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import ts from 'typescript';
+import { parseSync } from 'vite';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { showToast, type ToastTone } from '../src/ui/toast';
 
@@ -17,57 +17,61 @@ const TONOVI = ['info', 'ok', 'warn', 'error'];
 /** Rijeci neuspjeha: poruka s njima ne smije izgledati ni kao uspjeh ni kao obicna obavijest. */
 const NEUSPJEH = /nije uspj|grešk|ne mogu|nije moguć|nije dostupn|se nije učital|nisu učitan|nije poslan|nije konfiguriran|nije pronađen|ne podržava/i;
 
-/** Sav tekst koji izraz moze dati: literali, predlosci i imenovane konstante iz src. */
-function tekst(n: ts.Node, konstante: Map<string, string>): string {
-  if (ts.isStringLiteralLike(n) || ts.isTemplateHead(n) || ts.isTemplateMiddle(n) || ts.isTemplateTail(n)) return n.text;
-  if (ts.isIdentifier(n)) return konstante.get(n.text) ?? '';
-  const djeca: string[] = [];
-  n.forEachChild((d) => { djeca.push(tekst(d, konstante)); });
-  return djeca.join(' ');
+type Cvor = { type: string; start: number; end: number; [k: string]: unknown };
+const jeCvor = (x: unknown): x is Cvor => !!x && typeof x === 'object' && typeof (x as Cvor).type === 'string';
+const djeca = (n: Cvor): Cvor[] => Object.values(n).flat().filter(jeCvor);
+const parsiraj = (ime: string, izvor: string): Cvor => {
+  const { program, errors } = parseSync(ime, izvor);
+  expect(errors, ime).toEqual([]);
+  return program as unknown as Cvor;
+};
+function obidji(n: Cvor, posjet: (c: Cvor) => void): void {
+  posjet(n);
+  for (const d of djeca(n)) obidji(d, posjet);
 }
 
-const parsiraj = (ime: string, izvor: string) => ts.createSourceFile(ime, izvor, ts.ScriptTarget.Latest, true);
+/** Sav tekst koji izraz moze dati: literali, predlosci i imenovane konstante iz src. */
+function tekst(n: Cvor, konstante: Map<string, string>): string {
+  if (n.type === 'Literal') return typeof n.value === 'string' ? n.value : '';
+  if (n.type === 'TemplateElement') return (n.value as { raw: string }).raw;
+  if (n.type === 'Identifier') return konstante.get(String(n.name)) ?? '';
+  return djeca(n).map((d) => tekst(d, konstante)).join(' ');
+}
 
-function skupiKonstante(datoteke: Array<[string, string]>): Map<string, string> {
+function skupiKonstante(datoteke: Array<[string, Cvor]>): Map<string, string> {
   const out = new Map<string, string>();
-  for (const [ime, izvor] of datoteke) {
-    const hodaj = (n: ts.Node): void => {
-      if (ts.isVariableDeclaration(n) && ts.isIdentifier(n.name) && /^[A-Z_]+$/.test(n.name.text) && n.initializer) {
-        out.set(n.name.text, tekst(n.initializer, out));
-      }
-      n.forEachChild(hodaj);
-    };
-    hodaj(parsiraj(ime, izvor));
+  for (const [, program] of datoteke) {
+    obidji(program, (n) => {
+      if (n.type !== 'VariableDeclarator' || !jeCvor(n.id) || !jeCvor(n.init)) return;
+      const ime = String(n.id.name ?? '');
+      if (/^[A-Z_]+$/.test(ime)) out.set(ime, tekst(n.init, out));
+    });
   }
   return out;
 }
 
 /** Problemi poziva `toast(...)` i `*.toast(...)`; prazan popis je cisto. */
 function problemiPoziva(datoteke: Array<[string, string]>): { pozivi: number; problemi: string[] } {
-  const konstante = skupiKonstante(datoteke);
+  const stabla = datoteke.map(([ime, izvor]): [string, Cvor] => [ime, parsiraj(ime, izvor)]);
+  const konstante = skupiKonstante(stabla);
   const problemi: string[] = [];
   let pozivi = 0;
-  for (const [ime, izvor] of datoteke) {
-    const sf = parsiraj(ime, izvor);
-    const hodaj = (n: ts.Node): void => {
-      if (ts.isCallExpression(n)) {
-        const f = n.expression;
-        const naziv = ts.isIdentifier(f) ? f.text : ts.isPropertyAccessExpression(f) ? f.name.text : '';
-        if (naziv === 'toast') {
-          pozivi += 1;
-          const [poruka, ton] = n.arguments;
-          const gdje = `${ime}:${sf.getLineAndCharacterOfPosition(n.getStart()).line + 1}`;
-          const vrijednost = ton && ts.isStringLiteral(ton) ? ton.text : '';
-          if (!TONOVI.includes(vrijednost)) problemi.push(`${gdje} nema ton`);
-          else if (NEUSPJEH.test(tekst(poruka, konstante)) && vrijednost !== 'error' && vrijednost !== 'warn') {
-            problemi.push(`${gdje} neuspjeh s tonom ${vrijednost}`);
-          }
-        }
+  stabla.forEach(([ime, program], i) => {
+    obidji(program, (n) => {
+      if (n.type !== 'CallExpression') return;
+      const f = n.callee as Cvor;
+      const naziv = f.type === 'Identifier' ? f.name : f.type === 'MemberExpression' ? (f.property as Cvor).name : '';
+      if (naziv !== 'toast') return;
+      pozivi += 1;
+      const [poruka, ton] = n.arguments as Cvor[];
+      const gdje = `${ime}:${datoteke[i][1].slice(0, n.start).split('\n').length}`;
+      const vrijednost = ton?.type === 'Literal' ? String(ton.value) : '';
+      if (!TONOVI.includes(vrijednost)) problemi.push(`${gdje} nema ton`);
+      else if (NEUSPJEH.test(tekst(poruka, konstante)) && vrijednost !== 'error' && vrijednost !== 'warn') {
+        problemi.push(`${gdje} neuspjeh s tonom ${vrijednost}`);
       }
-      n.forEachChild(hodaj);
-    };
-    hodaj(sf);
-  }
+    });
+  });
   return { pozivi, problemi };
 }
 

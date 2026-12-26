@@ -5,6 +5,7 @@
  * Neuspjeh ostaje napisan na kartici: toast nosi zelenu oznaku i nestaje, pa bi izgledao kao uspjeh.
  * Uspjeh se javlja iskljucivo uz potvrdu posluzitelja, jer je povlacenje privole i brisanje pravo korisnika.
  */
+import type { ToastTone } from './toast';
 import type { AccessAttempt } from '../auth/anonymous-session-flight';
 import { awaitAbortable } from '../shared/await-abortable';
 import { accessCause } from './repair-history-view';
@@ -13,7 +14,7 @@ export interface RepairHistoryActionDeps {
   access: (signal: AbortSignal) => Promise<AccessAttempt>;
   openAuth: (afterSignIn: () => void) => void;
   reload: () => void;
-  toast: (message: string) => void;
+  toast: (message: string, tone: ToastTone) => void;
   signDownload: (token: string, path: string) => Promise<string>;
   deleteJob: (token: string, id: string) => Promise<{ ok: boolean }>;
   withdrawConsent: (token: string, id: string) => Promise<{ ok: boolean }>;
@@ -65,7 +66,7 @@ async function withdraw(button: HTMLButtonElement, deps: RepairHistoryActionDeps
       showFailure(button, 'Nemamo potvrdu da je privola povučena. Pokušaj ponovno za koji trenutak.');
       return;
     }
-    deps.toast('Privola je povučena, kopija je obrisana.');
+    deps.toast('Privola je povučena, kopija je obrisana.', 'ok');
     deps.reload();
   } finally {
     if (!done) button.disabled = false;
@@ -79,7 +80,7 @@ async function remove(button: HTMLButtonElement, deps: RepairHistoryActionDeps):
   button.disabled = true;
   const { ok } = await deps.deleteJob(token, button.dataset.repairDel || '').catch(() => ({ ok: false }));
   if (ok) {
-    deps.toast('Popravak je obrisan.');
+    deps.toast('Popravak je obrisan.', 'ok');
     deps.reload();
   } else {
     button.disabled = false;

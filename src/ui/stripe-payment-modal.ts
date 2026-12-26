@@ -23,6 +23,7 @@
  * pa bi drugi poziv ovdje dvaput brojao istu kupnju u KPI-ju.
  */
 
+import type { ToastTone } from './toast';
 import {
   loadStripeJs,
   mountPaymentElement,
@@ -37,7 +38,7 @@ import {
 /** Ono sto `createCheckout` vrati na uspjeh; drzi se labavo da modul ne ovisi o cijelom tipu. */
 export interface StripePaymentArgs {
   out: { clientSecret: string; publishableKey: string; paymentIntentId?: string };
-  toast: (message: string) => void;
+  toast: (message: string, tone: ToastTone) => void;
   /** Isti potpis kao trapModal/releaseModal iz modal-utils.ts; modal je uvijek HTMLElement. */
   trapModal: (el: HTMLElement) => void;
   releaseModal: (el: HTMLElement) => void;
@@ -100,7 +101,7 @@ export async function openStripePaymentModal(args: StripePaymentArgs): Promise<v
   const host = el<HTMLElement>(doc, 'stripePaymentElement');
   const pay = el<HTMLButtonElement>(doc, 'confirmStripePayment');
   if (!modal || !host || !pay) {
-    args.toast('Plaćanje nije dostupno na ovoj stranici.');
+    args.toast('Plaćanje nije dostupno na ovoj stranici.', 'error');
     return;
   }
   const status = el<HTMLElement>(doc, 'stripePaymentStatus');
@@ -114,7 +115,7 @@ export async function openStripePaymentModal(args: StripePaymentArgs): Promise<v
     if (status) status.textContent = '';
     elements = mountPaymentElement({ stripe, clientSecret: args.out.clientSecret, container: host }).elements;
   } catch {
-    args.toast('Plaćanje se nije učitalo. Pokušaj ponovno.');
+    args.toast('Plaćanje se nije učitalo. Pokušaj ponovno.', 'error');
     return;
   }
 
@@ -134,13 +135,13 @@ export async function openStripePaymentModal(args: StripePaymentArgs): Promise<v
       const res = await confirmPayment({ stripe, elements, returnUrl: location.href });
       if (res.kind === 'ok') {
         closeStripePaymentModal();
-        args.toast('Plaćanje je uspjelo. Čekam potvrdu uplate…');
+        args.toast('Plaćanje je uspjelo. Čekam potvrdu uplate…', 'ok');
         const id = args.out.paymentIntentId || res.paymentIntentId;
         const wait = args.waitForBooking ?? ((pi: string) => waitForEntitlement(args.config, args.token, pi));
         const booking = await wait(id);
         // `unknown` (okruzenje bez Supabase konfiguracije) zadrzava stari nastavak bez cekanja.
         if (booking === 'pending') {
-          args.toast(PAID_PENDING_MESSAGE);
+          args.toast(PAID_PENDING_MESSAGE, 'ok');
           return;
         }
         await args.onPaid();
@@ -148,7 +149,7 @@ export async function openStripePaymentModal(args: StripePaymentArgs): Promise<v
       }
       if (res.kind === 'processing') {
         closeStripePaymentModal();
-        args.toast(PAYMENT_PROCESSING_MESSAGE);
+        args.toast(PAYMENT_PROCESSING_MESSAGE, 'info');
         return;
       }
       // Greska, ukljucujuci odgovor bez statusa (neocekivano preusmjeravanje, jer PaymentIntent
