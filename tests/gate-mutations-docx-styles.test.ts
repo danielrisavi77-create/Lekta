@@ -73,6 +73,8 @@ function inherited(key: 'before' | 'after', parent: number, fallback: number, di
 
 const correct = para(good, run(tnr + size(12)));
 const wrong = para(bad, run(calibri + size(10)));
+const table = (cells: string) => `<w:tbl><w:tr><w:tc>${cells}</w:tc></w:tr></w:tbl>`;
+const inControl = (cells: string) => `<w:tbl><w:tr><w:sdt><w:sdtContent><w:tc>${cells}</w:tc></w:sdtContent></w:sdt></w:tr></w:tbl>`;
 const minority = para(good).repeat(4) + para(jc('left')).repeat(3) + para(jc('center')).repeat(3);
 
 describe('DAN-1612, stilovi i mjerenje vidljivog teksta', () => {
@@ -156,6 +158,16 @@ describe('DAN-1612, stilovi i mjerenje vidljivog teksta', () => {
     expect((await measure({ body: fixed.repeat(3) + correct.repeat(2) })).spacing).toMatchObject({ status: 'unmeasurable', max: 0 });
     expect((await measure({ body: fixed.repeat(2) + correct.repeat(3) })).spacing).toMatchObject({ status: 'pass', earned: 6 });
   });
+
+  it('prored i poravnanje mjere se izvan tablica, a rad složen u tablici mjeri se cijeli', async () => {
+    for (const wrap of [table, inControl]) {
+      expect(await measure({ body: correct.repeat(2) + wrap(wrong.repeat(5)) })).toMatchObject({ spacing: { status: 'pass', earned: 6 }, align: { status: 'pass', earned: 4 } });
+      // Ispravne ćelije ne smiju sakriti pogrešno tijelo.
+      expect(await measure({ body: wrong.repeat(2) + wrap(correct.repeat(5)) })).toMatchObject({ spacing: { earned: 1 }, align: { earned: 2 } });
+    }
+    expect(await measure({ body: table(wrong.repeat(5)) })).toMatchObject({ spacing: { earned: 1 }, align: { earned: 2 } });
+    expect(await measure({ body: correct + table(wrong.repeat(9)) })).toMatchObject({ spacing: { earned: 1 }, align: { earned: 2 } });
+  });
 });
 
 const marginProfile = 'grf-doktorski';
@@ -211,6 +223,9 @@ async function problems(analyze: typeof analyzeDocx) {
   if (foot.notes.earned !== 2) issues.push('skrivena fusnota');
   if ((await read({ body: minority })).align.status !== 'unmeasurable') issues.push('manjina');
   if ((await read({ body: wrong + correct })).spacing.status !== 'unmeasurable') issues.push('izjednačenje');
+  if ((await read({ body: correct.repeat(2) + table(wrong.repeat(5)) })).spacing.earned !== 6) issues.push('prored u tablici');
+  if ((await read({ body: correct.repeat(2) + table(wrong.repeat(5)) })).align.earned !== 4) issues.push('poravnanje u tablici');
+  if ((await read({ body: correct + table(wrong.repeat(9)) })).spacing.earned !== 1) issues.push('rad u tablici');
   if ((await read({ id: marginProfile, marginXml: partial })).margins.max !== 0) issues.push('nepotpun rub');
   if ((await read({ id: marginProfile, marginXml: invalid })).margins.max !== 0) issues.push('nečitljiv rub');
   if ((await read({ id: marginProfile, marginXml: zero })).margins.earned !== 4.5) issues.push('nulti rub');
@@ -237,6 +252,9 @@ describe('DAN-1612, mutacije kaskade i ponderiranja', () => {
     [analyzer, 'const visibleWeight = visibleText.trim().length;\n _fnParaW', 'const visibleWeight = t.length;\n _fnParaW', 'skrivena fusnota'],
     [evaluator, 'const gap = dominantGap(dominantAlign, justified);', 'const gap = null;', 'manjina'],
     [coverage, "if (mode.tied === true) return 'no-majority';", '', 'izjednačenje'],
+    [analyzer, 'formattingMode(_nonTable.spacing, _nonTable.weight)', 'formattingMode(spacingMap, _bodyParaW)', 'prored u tablici'],
+    [analyzer, 'formattingMode(_nonTable.align, _nonTable.weight, alignmentKey)', 'formattingMode(alignMap, _bodyParaW, alignmentKey)', 'poravnanje u tablici'],
+    [analyzer, '_nonTable.weight >= _bodyParaW * MIN_NON_TABLE_SHARE && ', '', 'rad u tablici'],
     [marginEvaluator, '!Number.isFinite(s.margins?.[side])',
       's.margins?.[side] != null && !Number.isFinite(s.margins[side])', 'nepotpun rub'],
     [marginEvaluator, 'got == null || !Number.isFinite(got)', 'got == null', 'nečitljiv rub'],
