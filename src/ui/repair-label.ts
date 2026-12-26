@@ -7,7 +7,6 @@ const CIJELE = new Map<string, string>([
   ['Font (preporuka, vidi napomenu o tenziji)', 'Font (preporuka)'],
   ['Font (samo primjer, fiksna je potpora hrvatskih znakova)', 'Font (samo primjer)'],
   ['Format papira A4 (polozeni/landscape - provjera je orijentacijski neutralna)', 'Format papira A4 (položeni)'],
-  ['Velicina slova (tijelo, 14pt - odstupa od opce FFRI vrijednosti)', 'Veličina slova (tijelo, 14 pt)'],
 ]);
 
 /** Rijeci bez kvacica; dodatak uz naziv (vrijednost, dio rada) ostaje kakav jest. */
