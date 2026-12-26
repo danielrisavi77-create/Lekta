@@ -5,7 +5,7 @@ import type { VisualFindingModel, VisualResultModel } from './visual-result-mode
 import { categorySummaryHtml } from './category-summary';
 import { priorityFindingsHtml } from './priority-findings';
 import { findingSummary, findingSummaryHtml, type FindingSummary } from './finding-summary';
-import { pluralHr } from './plural-hr';
+import { pluralHr } from '../../shared/plural-hr';
 import { NEMA_SLUZBENIH_PRAVILA } from '../official-score';
 import { syncIgnoredRepairs } from './ignored-repair';
 import { ignoredFindingsHtml } from './ignored-findings';

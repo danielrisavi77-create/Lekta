@@ -186,7 +186,7 @@ export function captionListPosition(rows: readonly CaptionRow[], placement: 'aft
  * prvoj fazi. `documentHasTocField` i popis tablica broji kao sadrzaj, pa bi popis umetnut prije pretvorbe
  * zaustavio automatski sadrzaj. Zato se uz rucni sadrzaj nudi tek kad je sadrzaj vec automatski.
  * Kad `apply-fixers.ts` zahtjev bez elemenata pomakne iza sadrzaja, ovdje ide `true`; gard je u
- * `element-caption-list.test.ts`.
+ * `element-caption-list` u testovima popravka.
  */
 export const CAPTION_LIST_RUNS_AFTER_TOC: boolean = true;
 

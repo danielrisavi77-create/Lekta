@@ -28,7 +28,7 @@
 import type { VisualReadinessSignals, VisualScoreModel } from './visual-result-model';
 // Ista izvedba mnozine kao ostatak kokpita. Vlastita kopija bi bila drugo pravilo za isti jezik,
 // a dvije izvedbe istog pravila se prije ili kasnije raziđu.
-import { pluralHr } from './plural-hr';
+import { pluralHr } from '../../shared/plural-hr';
 import { NEMA_SLUZBENIH_PRAVILA } from '../official-score';
 
 export interface SummaryRazina {

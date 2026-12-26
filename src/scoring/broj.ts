@@ -1,6 +1,6 @@
 /** Broj uz imenicu u tekstu nalaza. Bez DOM-a i ovisnosti o sucelju (Deno Edge). */
 // Eksplicitne .ts ekstenzije: modul ulazi u Deno graf preko src/scoring/evaluate.
-import { pluralHr } from '../ui/results/plural-hr.ts';
+import { pluralHr } from '../shared/plural-hr.ts';
 
 /** `[jedan, dva do cetiri, pet i vise]`, vidi `pluralHr`. */
 type Oblici = readonly [string, string, string];

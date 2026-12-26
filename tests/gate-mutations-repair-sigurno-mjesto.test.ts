@@ -35,7 +35,7 @@ describe('mutacija: sigurno mjesto obveznog dijela', () => {
     ['razina ne razlikuje uvod rada od potpoglavlja', 'levelOf(p) ?? Infinity', '1', [
       'uvod prve razine ispred uvoda u potpoglavlju: u radu je više naslova „Uvod”, pa mjesto umetanja nije sigurno; dodaj ovaj dio ručno',
     ]],
-    ['prvi od dva uvoda', 'if (top.length === 1) return', 'if (top.length) return', [
+    ['prvi od dva uvoda', 'if (najvisi.length === 1) return', 'if (najvisi.length) return', [
       'dva ravnopravna uvoda: 1 before',
     ]],
     ['"Uvod u ..." nije prvi naslov iza sadrzaja', 'levelOf(p) !== null && !found.has(p.index));', "levelOf(p) !== null && /uvod/i.test(p.text));", [

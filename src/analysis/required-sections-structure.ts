@@ -369,9 +369,9 @@ function introPlace(paragraphs: readonly ParagraphLike[], tocEntries: ReadonlySe
   const body = paragraphs.filter((p) => !tocEntries.has(p.index));
   const titles = body.filter((p) => INTRO_TITLE.test(normalize(p.text)));
   const levels = titles.map((p) => levelOf(p) ?? Infinity);
-  const top = titles.filter((_, i) => levels[i] === Math.min(...levels));
-  if (top.length === 1) return { index: top[0].index };
-  if (top.length > 1) return { reason: MANY_INTROS };
+  const najvisi = titles.filter((_, i) => levels[i] === Math.min(...levels));
+  if (najvisi.length === 1) return { index: najvisi[0].index };
+  if (najvisi.length > 1) return { reason: MANY_INTROS };
   const contents = body.filter((p) => TOC_TITLE.test(normalizedWithoutLeadingNumber(p.text)));
   if (contents.length !== 1) return { reason: NO_PLACE };
   const first = body.find((p) => p.index > contents[0].index && levelOf(p) !== null && !found.has(p.index));

@@ -205,11 +205,11 @@ function tocResults(xml: string): string[] {
   const vidljivo = (part: string): string => textFromXml(part.replace(/<w:instrText\b[^>]*>[^<]*<\/w:instrText>/gi, ''));
   const open: Array<{ start: number; instruction: string; separated: boolean }> = [];
   for (const m of xml.matchAll(/<w:fldChar\b[^>]*w:fldCharType=["'](begin|separate|end)["'][^>]*>|<w:instrText\b[^>]*>([^<]*)<\/w:instrText>/gi)) {
-    const top = open[open.length - 1];
-    if (m[2] !== undefined) { if (top && !top.separated) top.instruction += decodeXml(m[2]); }
+    const zadnje = open[open.length - 1];
+    if (m[2] !== undefined) { if (zadnje && !zadnje.separated) zadnje.instruction += decodeXml(m[2]); }
     else if (/begin/i.test(m[1])) open.push({ start: m.index, instruction: '', separated: false });
-    else if (top && /separate/i.test(m[1])) { top.separated = true; top.start = m.index; }
-    else if (top) { open.pop(); if (kindForInstruction(top.instruction) === 'toc') out.push(vidljivo(xml.slice(top.start, m.index))); }
+    else if (zadnje && /separate/i.test(m[1])) { zadnje.separated = true; zadnje.start = m.index; }
+    else if (zadnje) { open.pop(); if (kindForInstruction(zadnje.instruction) === 'toc') out.push(vidljivo(xml.slice(zadnje.start, m.index))); }
   }
   for (const m of xml.matchAll(/<w:fldSimple\b([^>]*)>([\s\S]*?)<\/w:fldSimple>/gi)) if (kindForInstruction(decodeXml(attr(`<x${m[1]}>`, 'w:instr') || '')) === 'toc') out.push(vidljivo(m[2]));
   for (const m of xml.matchAll(/<w:sdt\b(?:(?!<\/w:sdt>)[\s\S])*?<w:docPartGallery\b[^>]*w:val=["']Table of Contents["'][\s\S]*?<\/w:sdt>/gi)) out.push(vidljivo(m[0]));
