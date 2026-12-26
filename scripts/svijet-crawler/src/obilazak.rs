@@ -150,7 +150,10 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 if z.skokova >= 5 || !javna(&cilj, p.proba) { continue }
                 // Pocetna stranica smije preseliti ustanovu na novu domenu; ostale poveznice ne smiju van.
                 if z.veza.vrsta == Vrsta::Pocetna { if let Some(h) = cilj.host_str() { domene.insert(svoj(h).to_string()); } }
-                if !pripada(&cilj, &domene, p.proba) || (cilj.as_str() != z.veza.url && kljuc(&cilj) != kljuc(&Url::parse(&z.veza.url).expect("url")) && !vidjeno.insert(kljuc(&cilj))) { continue }
+                if z.veza.vrsta == Vrsta::Stranica { if let Some(h) = cilj.host_str().filter(|h| domene.iter().any(|d| preseljena(d, h))) { domene.insert(h.to_string()); } }
+                // Uputu koju ustanova preusmjeri na drugi web i dalje je objavila ona: cita se samo ta adresa.
+                let objavljena = z.veza.ocjena == 10 && javna(&cilj, p.proba) && !cilj.host_str().is_none_or(preskoci_host);
+                if !(objavljena || pripada(&cilj, &domene, p.proba)) || (cilj.as_str() != z.veza.url && kljuc(&cilj) != kljuc(&Url::parse(&z.veza.url).expect("url")) && !vidjeno.insert(kljuc(&cilj))) { continue }
                 if z.veza.vrsta == Vrsta::Stranica && dokument(&cilj) { z.veza.vrsta = Vrsta::Dokument }
                 z.veza.url = cilj.into();
                 z.skokova += 1;
