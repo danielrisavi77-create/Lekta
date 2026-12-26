@@ -1,0 +1,10 @@
+{
+  "font": ["font", "times new roman", "arial", "calibri", "typeface", "schriftart", "schriftgroß", "schriftgro", "police de caract", "taille de police", "tipo de letra", "tamano de letra", "fuente", "carattere", "czcionk", "pismo ", "velikost pisma", "yazi tipi", "punto", "шрифт", "кегл", "huruf", "フォント", "明朝", "字体", "宋体", "字号"],
+  "prored": ["line spacing", "double spac", "double-spac", "single spac", "prored", "razmik med vrsticami", "zeilenabstand", "interligne", "interlineado", "espacamento", "espaciado", "interlinea", "interlini", "radkovani", "satir araligi", "міжрядков", "інтервал", "spasi", "行間", "行距"],
+  "margina": ["margin", "rubov", "robov", "seitenrand", "seitenrander", "marge", "margen", "margem", "margini", "marginesy", "marginesow", "okraj", "kenar bosluk", "поля ", "полів", "余白", "页边距"],
+  "citat": ["citation", "citing", "citir", "navajanj", "zitier", "zitat", "citazion", "citac", "cytowan", "przypis", "atif", "kaynak goster", "цитуван", "посилан", "kutipan", "sitasi", "引用", "引文", "apa ", "footnote", "fusnot", "fußnot", "fussnot"],
+  "literatura": ["bibliograph", "bibliograf", "reference list", "list of references", "works cited", "popis literature", "seznam literature", "literaturverzeichnis", "referencias", "piu literatura", "literatury", "kaynakca", "список літератури", "список використаних", "daftar pustaka", "参考文献"],
+  "naslovnica": ["title page", "cover page", "naslovna stranica", "naslovnic", "naslovna stran", "titelblatt", "deckblatt", "page de titre", "page de garde", "portada", "capa ", "folha de rosto", "frontespizio", "strona tytulowa", "strony tytulowej", "titulni", "kapak", "титульн", "halaman judul", "sampul", "表紙", "封面"],
+  "numeracija": ["page number", "pagination", "numeriranj", "numeracij", "seitenzahl", "paginierung", "numerotation", "numeracion", "numeracao", "paginacao", "numerazione", "numeracja", "cislovani", "sayfa numara", "нумерац", "nomor halaman", "penomoran", "ページ番号", "页码"],
+  "sazetak": ["abstract", "sazetak", "povzetek", "zusammenfassung", "resume ", "resumen", "resumo", "riassunto", "streszczenie", "abstrakt", "ozet", "анотац", "реферат", "abstrak", "要旨", "摘要"]
+}

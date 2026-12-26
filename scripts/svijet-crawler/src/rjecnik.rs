@@ -1,0 +1,146 @@
+//! Rijeci na 15 jezika (`rjecnik.json`, `oblik.json`): naziv poveznice bira sto se cita, a sadrzaj odlucuje.
+use aho_corasick::AhoCorasick;
+use std::collections::{BTreeMap, HashMap};
+use unicode_normalization::UnicodeNormalization;
+
+pub fn pojednostavi(tekst: &str) -> String {
+    let mut out = String::with_capacity(tekst.len() + 2);
+    out.push(' ');
+    for c in tekst.nfkd().filter(|c| !unicode_normalization::char::is_combining_mark(*c)).flat_map(char::to_lowercase) {
+        let c = match c { 'đ' => 'd', 'ł' => 'l', 'ı' => 'i', 'ø' => 'o', c => c };
+        if c.is_alphanumeric() { out.push(c) } else if !out.ends_with(' ') { out.push(' ') }
+    }
+    if !out.ends_with(' ') { out.push(' ') }
+    out
+}
+
+struct Popis { ac: AhoCorasick, vrsta: Vec<(u8, u32)>, granica: Vec<bool> }
+
+impl Popis {
+    fn novi(rijeci: Vec<(String, (u8, u32))>) -> Self {
+        let r: Vec<(String, (u8, u32))> = rijeci.into_iter().map(|(w, k)| {
+            let p = pojednostavi(&w);
+            (if w.ends_with(' ') { p[1..].to_string() } else { p.trim().to_string() }, k)
+        }).filter(|(w, _)| !w.trim().is_empty()).collect();
+        // Kinesko i japansko pismo nema razmaka izmedju rijeci, pa se ondje ne trazi pocetak rijeci.
+        let granica = r.iter().map(|(w, _)| w.chars().next().is_some_and(|c| (c as u32) < 0x2E80)).collect();
+        let vrsta = r.iter().map(|x| x.1).collect();
+        Popis { ac: AhoCorasick::new(r.iter().map(|x| x.0.as_str())).expect("rjecnik"), vrsta, granica }
+    }
+    fn broji(&self, t: &str, jezici: u32, mut f: impl FnMut(u8)) {
+        for m in self.ac.find_overlapping_iter(t) {
+            let i = m.pattern().as_usize();
+            if self.vrsta[i].1 & jezici == 0 { continue }
+            if !self.granica[i] || t[..m.start()].chars().next_back().is_none_or(|c| !c.is_alphanumeric()) { f(self.vrsta[i].0) }
+        }
+    }
+}
+
+const UPUTA: u8 = 1;
+const RAD: u8 = 2;
+const PUT: u8 = 4;
+const NE: u8 = 8;
+
+pub struct Rjecnik { nazivi: Popis, oblik: Popis, rad: Popis, trazi: HashMap<String, String>, jezici: HashMap<String, u32> }
+
+/// Rjecnik ogranicen na jezik ustanove i engleski: njemacko "Promotion" je doktorat, a englesko nije.
+pub struct Citac<'a> { r: &'a Rjecnik, jezici: u32 }
+
+#[derive(serde::Deserialize)]
+struct Jezik { uputa: Vec<String>, rad: Vec<String>, put: Vec<String>, ne: Vec<String>, trazi: String }
+
+#[derive(Debug, PartialEq, Clone, Copy, serde::Serialize, serde::Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo }
+
+impl Default for Rjecnik { fn default() -> Self { Self::novi() } }
+
+impl Rjecnik {
+    pub fn novi() -> Self {
+        let j: BTreeMap<String, Jezik> = serde_json::from_str(include_str!("../rjecnik.json")).expect("rjecnik.json");
+        let o: BTreeMap<String, Vec<String>> = serde_json::from_str(include_str!("../oblik.json")).expect("oblik.json");
+        let (mut n, mut rad, mut trazi, mut jezici) = (vec![], vec![], HashMap::new(), HashMap::new());
+        for (i, (kod, x)) in j.into_iter().enumerate() {
+            let bit = 1u32 << i;
+            jezici.insert(kod.clone(), bit);
+            rad.extend(x.rad.iter().map(|w| (w.clone(), (RAD, bit))));
+            for (w, k) in [(x.uputa, UPUTA), (x.rad, RAD), (x.put, PUT), (x.ne, NE)] { n.extend(w.into_iter().map(|w| (w, (k, bit)))) }
+            trazi.insert(kod, x.trazi);
+        }
+        // Slova A do H su vrste oblika; prve tri (font, prored, margine) nose najvise.
+        let red = ["font", "prored", "margina", "citat", "literatura", "naslovnica", "numeracija", "sazetak"];
+        let oblik = red.iter().enumerate().flat_map(|(i, k)| o[*k].iter().map(move |w| (w.clone(), (i as u8, u32::MAX)))).collect();
+        Rjecnik { nazivi: Popis::novi(n), oblik: Popis::novi(oblik), rad: Popis::novi(rad), trazi, jezici }
+    }
+
+    pub fn trazi(&self, jezik: &str) -> Option<&str> { self.trazi.get(jezik).map(String::as_str) }
+
+    /// Nepoznat jezik znaci sve rijeci.
+    pub fn za(&self, jezik: &str) -> Citac<'_> { Citac { r: self, jezici: self.jezici.get(jezik).map_or(u32::MAX, |b| b | self.jezici["en"]) } }
+}
+
+impl Citac<'_> {
+    fn oznake(&self, naziv: &str) -> u8 { let mut z = 0; self.r.nazivi.broji(&pojednostavi(naziv), self.jezici, |k| z |= k); z }
+
+    /// Govori li naziv ili adresa o studentskom radu (stranica o radovima daje kontekst svojim poveznicama).
+    pub fn o_radu(&self, naziv: &str) -> bool { self.oznake(naziv) & RAD != 0 }
+
+    /// `naziv` je tekst poveznice i zadnji dio adrese, `mjesto` ostatak adrese. Odbijaju samo rijeci iz naziva.
+    pub fn dokument(&self, naziv: &str, mjesto: &str, na_stranici_o_radu: bool) -> u32 {
+        let z = self.oznake(naziv);
+        if z & NE != 0 { return 0 }
+        let blizu = na_stranici_o_radu || self.o_radu(mjesto);
+        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, _ => 0 }
+    }
+
+    pub fn stranica(&self, naziv: &str, mjesto: &str) -> u32 {
+        let z = self.oznake(naziv);
+        if z & NE != 0 { return 0 }
+        let blizu = self.o_radu(mjesto);
+        match (z & UPUTA != 0, z & RAD != 0, z & PUT != 0) { (true, true, _) => 10, (true, ..) if blizu => 9, (_, true, true) => 7, (_, true, _) => 6, (_, _, true) => 5, (true, ..) => 4, _ if blizu => 3, _ => 0 }
+    }
+
+    /// Uputa mora govoriti o radu i o vise vrsta oblikovanja, od kojih barem jedna nije tek dio rada.
+    /// Kad vec naziv kaze da je rijec o uputi za rad (ocjena 10), dovoljna je jedna jaka vrsta.
+    pub fn presudi(&self, tekst: &str, ocjena: u32) -> Presuda {
+        let t = pojednostavi(tekst);
+        if t.chars().take(200).count() < 200 { return Presuda::Sken }
+        let (mut radova, mut vrste) = (0, 0u8);
+        self.r.rad.broji(&t, self.jezici, |_| radova += 1);
+        self.r.oblik.broji(&t, self.jezici, |k| vrste |= 1 << k);
+        let sigurno = ocjena == 10;
+        let (sve, jake) = (vrste.count_ones(), (vrste & 0b111).count_ones());
+        if radova >= 2 && (jake >= 2 && sve >= 4 || sigurno && jake >= 1 && sve >= 4) { Presuda::Upute } else if radova >= 2 && jake >= 1 && sve >= 3 { Presuda::Mozda } else { Presuda::Ne }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn nazivi_na_vise_jezika() {
+        let r = Rjecnik::novi();
+        let r = r.za("");
+        for n in ["Upute za izradu diplomskog rada", "Thesis formatting guidelines", "Leitfaden Bachelorarbeit", "Guía para la tesis", "Вимоги до оформлення кваліфікаційної роботи", "修士論文の手引き", "硕士学位论文格式规范", "Tez yazım kılavuzu", "Pedoman Penulisan Skripsi", "Pokyny pro diplomové práce"] {
+            assert_eq!(r.dokument(n, "", false), 10, "{n}");
+        }
+        assert_eq!(r.dokument("Thesis defense event guidelines", "", false), 0);
+        assert_eq!(r.dokument("Template", "", true), 7);
+        assert_eq!(r.dokument("Template", "", false), 0);
+        // Popis obranjenih radova nije uputa: naslov rada unutar mape o radovima vrijedi manje od same stranice.
+        assert!(r.stranica("Umweltethik", "/abschlussarbeiten") < r.stranica("Abschlussarbeiten", "/forschung"));
+        let svi = Rjecnik::novi();
+        assert!(!svi.za("en").o_radu("Promotion of health") && svi.za("de").o_radu("Promotion"));
+        // Pocetak rijeci: "hypothesis" nije "thesis".
+        assert!(!r.o_radu("hypothesis") && r.o_radu("bachelor-thesis"));
+    }
+    #[test]
+    fn sadrzaj_odlucuje() {
+        let r = Rjecnik::novi();
+        let r = r.za("");
+        let uputa = "The thesis must use Times New Roman 12, double spacing and margins of 2.5 cm. Every thesis has a title page, an abstract and a list of references. ".repeat(2);
+        assert_eq!(r.presudi(&uputa, 0), Presuda::Upute);
+        assert_eq!(r.presudi(&"This thesis studies rivers. The abstract and the list of references follow the title page. ".repeat(4), 10), Presuda::Ne);
+        assert_eq!(r.presudi("  ", 0), Presuda::Sken);
+    }
+}

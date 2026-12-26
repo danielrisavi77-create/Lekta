@@ -1,0 +1,75 @@
+//! Cijeli obilazak nad malim lokalnim posluziteljem: robots.txt, razmak, tudja domena, prolazni kvar i drugi krug.
+use std::sync::{Arc, Mutex};
+use std::time::{Duration, Instant};
+use svijet::{dohvat::Mreza, obilazak::*, rjecnik::{Presuda, Rjecnik}};
+use tokio::io::{AsyncReadExt, AsyncWriteExt};
+
+const UPUTA: &str = "The thesis must use Times New Roman 12, double spacing and margins of 2.5 cm. Every thesis has a title page, an abstract and a list of references. This applies to each thesis submitted to the faculty.";
+type Dnevnik = Arc<Mutex<Vec<(Instant, String, bool)>>>;
+
+async fn posluzitelj() -> (String, Dnevnik) {
+    let l = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let (adresa, dnevnik) = (format!("http://{}/", l.local_addr().unwrap()), Dnevnik::default());
+    let d = dnevnik.clone();
+    tokio::spawn(async move {
+        loop {
+            let (mut s, _) = l.accept().await.unwrap();
+            let d = d.clone();
+            tokio::spawn(async move {
+                let (mut b, mut n) = (vec![0u8; 8192], 0);
+                loop {
+                    let k = s.read(&mut b[n..]).await.unwrap_or(0);
+                    if k == 0 { return }
+                    n += k;
+                    if !b[..n].ends_with(b"\r\n\r\n") { continue }
+                    let z = String::from_utf8_lossy(&b[..n]).to_lowercase();
+                    n = 0;
+                    let put = z.split(' ').nth(1).unwrap_or("").to_string();
+                    let uvjetno = z.contains("if-none-match: \"a\"");
+                    let prvi_put = { let mut d = d.lock().unwrap(); d.push((Instant::now(), put.clone(), uvjetno)); d.iter().filter(|x| x.1 == put).count() == 1 };
+                    let (kod, t) = match put.as_str() {
+                        "/robots.txt" => ("200 OK", "User-agent: *\nDisallow: /tajno".to_string()),
+                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/news'>News</a>".to_string()),
+                        // Prvi dohvat upute pada: crawler je mora pokusati jos jednom.
+                        "/thesis" if prvi_put => ("500 Internal Server Error", String::new()),
+                        "/thesis" => ("200 OK", format!("<title>Thesis guidelines</title><p>{UPUTA}</p>")),
+                        _ => ("404 Not Found", String::new()),
+                    };
+                    let o = if uvjetno { "HTTP/1.1 304 Not Modified\r\n\r\n".to_string() } else { format!("HTTP/1.1 {kod}\r\ncontent-type: {}\r\netag: \"a\"\r\ncontent-length: {}\r\n\r\n{t}", if put == "/robots.txt" { "text/plain" } else { "text/html" }, t.len()) };
+                    if s.write_all(o.as_bytes()).await.is_err() { return }
+                }
+            });
+        }
+    });
+    (adresa, dnevnik)
+}
+
+fn okolina(krug: u32) -> Arc<Okolina> {
+    let razmak = Duration::from_millis(60);
+    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { zahtjeva: 20, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug } })
+}
+
+#[tokio::test]
+async fn pristojan_obilazak_i_drugi_krug() {
+    let (url, dnevnik) = posluzitelj().await;
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
+    let prvi = obidi(u.clone(), vec![], okolina(1)).await;
+    assert_eq!((prvi.stanje.as_str(), prvi.upute), ("u redu", 1), "{prvi:?}");
+    assert!(prvi.zapisi.iter().any(|z| z.url.ends_with("/thesis") && z.presuda == Some(Presuda::Upute)));
+    let d = dnevnik.lock().unwrap().clone();
+    let putovi: Vec<&str> = d.iter().map(|x| x.1.as_str()).collect();
+    assert_eq!(putovi[0], "/robots.txt");
+    assert!(putovi.contains(&"/thesis") && !putovi.iter().any(|p| p.contains("tajno") || p.contains("news")), "{putovi:?}");
+    assert!(d.windows(2).all(|w| w[1].0 - w[0].0 >= Duration::from_millis(55)), "razmak");
+
+    dnevnik.lock().unwrap().clear();
+    let mut nedostupna = prvi.zapisi.iter().find(|z| z.url.ends_with("/thesis")).unwrap().clone();
+    nedostupna.url = nedostupna.url.replace("/thesis", "/uputa-bez-poveznice");
+    nedostupna.sha = "druga".into();
+    let staro: Vec<Zapis> = prvi.zapisi.iter().cloned().chain([nedostupna.clone()]).collect();
+    let drugi = obidi(u.clone(), staro, okolina(2)).await;
+    assert_eq!((drugi.stanje.as_str(), drugi.upute), ("u redu", 2), "neprocitana uputa ostaje iz prijasnjeg kruga");
+    assert_eq!(drugi.zapisi.len(), prvi.zapisi.len() + 1, "nijedan zapis dvaput");
+    assert_eq!(obidi(u, vec![nedostupna], okolina(20)).await.upute, 1, "nakon trinaest krugova zastarjela uputa otpada");
+    assert!(dnevnik.lock().unwrap().iter().any(|x| x.1 == "/" && x.2), "drugi krug mora pitati uvjetno");
+}

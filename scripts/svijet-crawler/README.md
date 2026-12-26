@@ -1,0 +1,68 @@
+# Svjetski crawler uputa za akademske radove
+
+Pronalazi javne upute za oblikovanje zavrsnih, diplomskih i doktorskih radova na webovima visokih ucilista.
+Pisan je u Rustu na biblioteci [Spider](https://crates.io/crates/spider) (mreza, ETag, prilagodba brzine, DNS), a
+izbor stranica, robots.txt i presuda o sadrzaju su nasi. Ne koristi nijedan model i ne trosi tokene.
+
+Rezultat je **popis kandidata**, ne pravila: `upute.jsonl` nikad ne ide izravno u profile. Pravilo i dalje nastaje samo
+iz sluzbenog izvora s citatom i ljudskom potvrdom. Hrvatske izvore prati `source-watch`, ovaj alat ga ne zamjenjuje.
+
+## Pokretanje
+
+Treba Rust, Node 24 i `pdftotext` (paket `poppler-utils`).
+
+```bash
+cd scripts/svijet-crawler
+node sjeme.mjs 25 sjeme.jsonl               # 25 ustanova iz svake od 20 drzava; `sve` umjesto 25 uzima sve
+cargo run --release -- --sjeme sjeme.jsonl --izlaz krug1 --zahtjeva 100 --po-hostu 40
+cargo run --release -- --sjeme sjeme.jsonl --izlaz krug2 --stanje krug1 --zahtjeva 100 --po-hostu 40
+cargo test --release
+```
+
+Izlaz: `upute.jsonl` (kandidati), `webovi.jsonl` (stanje svake ustanove i `propusteno`: vrijedne adrese koje se nisu dale
+procitati), `stranice.jsonl` (stanje za iduci krug), `sazetak.json`. Izlaz se ne commita. Dokumenti se citaju u memoriji
+i ne spremaju.
+
+## Pravila ponasanja
+
+- robots.txt po RFC 9309: najdulje pravilo pobjeduje, 4xx znaci bez ogranicenja, 5xx ili mrezni kvar potpunu zabranu.
+- Jedan zahtjev odjednom po domacinu, najmanje sekunda razmaka; `Crawl-delay` i `Retry-After` se postuju.
+- Prijava, zastita od robota i zabrana (401, 403) biljeze se i **ne zaobilaze**. Privatne adrese se odbijaju.
+- Predstavlja se kao `uputnik/0.1`. Prije stalnog rada treba mu javna stranica s kontaktom.
+- Brzina dolazi od mnogo ustanova odjednom, nikad od pritiska na jednu.
+
+## Kako bira
+
+`rjecnik.json` ima rijeci na 15 jezika; vrijede samo jezik ustanove i engleski. Naziv poveznice daje ocjenu 0 do 10 i
+time redoslijed. `presudi` zatim cita sadrzaj: kandidat mora govoriti o radu i o vise vrsta oblikovanja iz `oblik.json`,
+medju kojima su font, prored ili margine. U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.
+
+## Proba 26. 12. 2026.
+
+500 ustanova iz registra ROR, 20 drzava po 25, na 4 jezgre.
+
+| | Izmjereno |
+| --- | --- |
+| Vrijeme | 90 % ustanova gotovo za oko 80 s, zadnja spora za 219 s |
+| Brzina | oko 330 zahtjeva u sekundi u punom radu, ukupno 16.422 zahtjeva i 2,1 GB |
+| Dostupne ustanove | 355 od 500 |
+| Ustanove s uputama | 62 (17 % dostupnih), 140 razlicitih uputa i jos 67 mogucih |
+| Tocnost prvog kruga | u nasumicnom uzorku od 40 procitano je 36, a oko 31 su stvarne upute za rad (provjera izvatka, ne cijelog teksta) |
+| Drugi krug | svaka se adresa provjeri ponovno: isto trajanje, 41 % manje prometa |
+| Treci krug | mirne stranice se preskacu pa alat stigne dublje: 76 ustanova i 239 uputa u 127 s, uz 21 % manje zahtjeva |
+
+Sto ne radi dobro:
+
+- Najbolje pokriva Hrvatsku, Cesku, Tursku, Brazil i Poljsku. Ni nakon treceg kruga nema nijedne upute iz Indije, Japana i
+  Portugala, a iz SAD-a, Velike Britanije i Kine su po 2 do 4. Dio uzorka su ucilista bez zavrsnog rada, a dio uputa je iza prijave ili dublje na webu.
+- 33 weba crtaju sadrzaj tek u pregledniku, a 26 odbija robote. Njih alat ne cita.
+- Oko 60 ustanova palo je na mreznim prekidima. Proba je isla kroz posrednika razvojne okoline, pa na obicnom posluzitelju
+  taj broj i brzina mogu biti drukciji.
+- Rijeci za kineski, japanski, indonezijski i ukrajinski nije pregledao izvorni govornik.
+
+## Cijeli svijet i trosak (procjena)
+
+ROR ima oko 31.600 aktivnih obrazovnih ustanova. Uz 33 zahtjeva po ustanovi to je oko milijun zahtjeva i 130 GB prometa,
+dakle oko sat vremena pri izmjerenoj brzini. Standardni GitHub runner za javni repozitorij (4 jezgre, 16 GB, do 6 h po poslu)
+je besplatan i po tim brojkama dovoljan, pa zaseban posluzitelj zasad ne treba. To nije isprobano, a `sjeme.mjs` ima jezike
+za 20 drzava; za ostale treba dopuniti `JEZIK` i rjecnik. Redoviti raspored nije ukljucen.
