@@ -65,7 +65,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let mut staro: HashMap<String, Zapis> = staro.into_iter().filter_map(|z| Some((kljuc(&Url::parse(&z.url).ok()?), z))).collect();
     for z in staro.values() { znano.store(&z.url, z.etag.as_deref(), z.izmjena.as_deref()) }
 
-    let mut domene: HashSet<String> = polazna.host_str().map(|h| domena(h).unwrap_or(h).to_string()).into_iter().collect();
+    let mut domene: HashSet<String> = polazna.host_str().map(|h| svoj(h).to_string()).into_iter().collect();
     let (mut hostovi, mut vidjeno, mut red) = (HashMap::<String, Host>::new(), HashSet::<String>::new(), BinaryHeap::new());
     let mut prvi_kvar = None;
     let mut odjeljci = HashMap::<String, u32>::new();
@@ -145,7 +145,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 let Ok(cilj) = Url::parse(&z.veza.url).and_then(|x| x.join(&cilj)) else { continue };
                 if z.skokova >= 5 || !javna(&cilj, p.proba) { continue }
                 // Pocetna stranica smije preseliti ustanovu na novu domenu; ostale poveznice ne smiju van.
-                if z.veza.vrsta == Vrsta::Pocetna { if let Some(d) = cilj.host_str().and_then(domena) { domene.insert(d.to_string()); } }
+                if z.veza.vrsta == Vrsta::Pocetna { if let Some(h) = cilj.host_str() { domene.insert(svoj(h).to_string()); } }
                 if !pripada(&cilj, &domene, p.proba) || (cilj.as_str() != z.veza.url && kljuc(&cilj) != kljuc(&Url::parse(&z.veza.url).expect("url")) && !vidjeno.insert(kljuc(&cilj))) { continue }
                 if z.veza.vrsta == Vrsta::Stranica && dokument(&cilj) { z.veza.vrsta = Vrsta::Dokument }
                 z.veza.url = cilj.into();
@@ -212,7 +212,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
 }
 
 fn pripada(u: &Url, domene: &HashSet<String>, proba: bool) -> bool {
-    javna(u, proba) && u.host_str().is_some_and(|h| domene.contains(domena(h).unwrap_or(h)) && !preskoci_host(h))
+    javna(u, proba) && u.host_str().is_some_and(|h| domene.iter().any(|d| na_webu(h, d)) && !preskoci_host(h))
 }
 
 fn dodaj_veze(veze: &[Veza], plitko: u32, red: &mut BinaryHeap<Zadatak>, vidjeno: &mut HashSet<String>) {
@@ -256,9 +256,6 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
     // Citanje stranice trosi procesor, pa ide izvan mreznih niti.
     tokio::task::spawn_blocking(move || {
         let r = o.rjecnik.za(&u.jezik);
-        // Ustanova na poddomeni (skup ustanova dijeli domenu) prvo cita svoje, pa tek onda zajednicko.
-        let svoj = Url::parse(&u.url).ok().and_then(|x| x.host_str().map(|h| h.trim_start_matches("www.").to_string())).unwrap_or_default();
-        let poddomena = domena(&svoj).is_some_and(|d| d != svoj);
         let veza = |url: &Url, naziv: &str, o_radu: bool, pocetna: bool| -> Option<Veza> {
             if preskoci_datoteku(url) || url.as_str().len() > 600 { return None }
             let (c, mjesto) = naziv_i_mjesto(naziv, url);
@@ -267,7 +264,6 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 // S pocetne se obilaze i poddomene bez poznate rijeci: ondje su fakulteti.
                 (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && pocetna && url.path().len() <= 1 { 1 } else { b })
             };
-            let ocjena = ocjena.saturating_sub(if poddomena && !url.host_str().is_some_and(|h| h == svoj || h.ends_with(&format!(".{svoj}"))) { 3 } else { 0 });
             let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) { ocjena.saturating_sub(4) } else { ocjena };
             (ocjena > 0).then(|| Veza { ocjena, vrsta, url: url.to_string(), naziv: naziv.to_string() })
         };

@@ -4,6 +4,21 @@ use std::net::IpAddr;
 
 pub fn domena(host: &str) -> Option<&str> { psl::domain_str(host) }
 
+/// Web same ustanove. Fakultet na poddomeni sveucilista ne smije dobiti upute drugog fakulteta s iste domene, pa se
+/// skidaju samo opce oznake ispred imena; sveuciliste na vlastitoj domeni i dalje obuhvaca sve svoje poddomene.
+pub fn svoj(host: &str) -> &str {
+    let najmanje = domena(host).map_or(host.len(), str::len);
+    let mut h = host;
+    while let Some((oznaka, ostatak)) = h.split_once('.') {
+        let opca = matches!(oznaka, "web" | "w3" | "en" | "eng" | "english" | "hr" | "sr" | "home" | "honlap" | "international" | "stari" | "old" | "portal" | "sveuciliste") || oznaka.strip_prefix("www").is_some_and(|x| x.chars().all(|c| c.is_ascii_digit()));
+        if ostatak.len() < najmanje || !opca { break }
+        h = ostatak;
+    }
+    h
+}
+
+pub fn na_webu(host: &str, web: &str) -> bool { host == web || host.strip_suffix(web).is_some_and(|x| x.ends_with('.')) }
+
 /// Samo javno ime na uobicajenom portu: tudja poveznica ne smije voditi u privatnu mrezu.
 pub fn javna(url: &Url, proba: bool) -> bool {
     if proba { return true }
@@ -78,5 +93,7 @@ mod tests {
         for ip in ["10.1.1.1", "169.254.169.254", "::ffff:127.0.0.1", "fd00::1", "100.64.0.1"] { assert!(privatna(ip.parse().unwrap()), "{ip}") }
         assert!(!privatna("161.53.72.1".parse().unwrap()));
         assert_eq!(domena("law.ox.ac.uk"), Some("ox.ac.uk"));
+        for (h, w) in [("www.grf.unizg.hr", "grf.unizg.hr"), ("www.unizg.hr", "unizg.hr"), ("web.kifst.unist.hr", "kifst.unist.hr"), ("www2.scpo.si", "scpo.si"), ("en.kg.ac.rs", "kg.ac.rs"), ("www.hr", "www.hr"), ("127.0.0.1", "127.0.0.1")] { assert_eq!(svoj(h), w) }
+        assert!(na_webu("mapmf.pmf.unizg.hr", "pmf.unizg.hr") && !na_webu("kbf.unizg.hr", "grf.unizg.hr") && !na_webu("xgrf.unizg.hr", "grf.unizg.hr") && na_webu("kbf.unizg.hr", "unizg.hr"));
     }
 }
