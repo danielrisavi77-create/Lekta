@@ -8747,10 +8747,10 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "requireA4": true,
+        "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true,
+        "requirePageNumbers": false,
         "requiredSections": [
           {
             "key": "naslovnica",
@@ -8860,10 +8860,10 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "requireA4": true,
+        "requireA4": false,
         "justify": true,
         "requireToc": false,
-        "requirePageNumbers": true,
+        "requirePageNumbers": false,
         "requiredSections": [
           {
             "key": "naslovnica",
@@ -34498,7 +34498,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T03:58:49.061Z",
-  "generatedFromCommit": "9815efa27b60a533e79864fc4dbcbb97279f97f9",
+  "generatedAt": "2026-12-26T19:04:18.824Z",
+  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

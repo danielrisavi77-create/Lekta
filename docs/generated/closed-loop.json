@@ -4861,7 +4861,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -4957,7 +4957,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -5005,7 +5005,7 @@
         "margins",
         "paper-size"
       ],
-      "requested": 8,
+      "requested": 7,
       "axesResolved": [
         "font",
         "font-size",
@@ -5466,18 +5466,16 @@
         "element-caption",
         "field-integrity",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "requested": 7,
+      "requested": 2,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
       "axesRemaining": [],
       "axesApplied": [
@@ -5492,10 +5490,9 @@
         "font-size",
         "line-spacing",
         "justify",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "resolved": 7,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },
@@ -5514,18 +5511,16 @@
         "element-caption",
         "field-integrity",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "requested": 7,
+      "requested": 2,
       "axesResolved": [
         "font",
         "font-size",
         "line-spacing",
         "justify",
         "heading-style",
-        "margins",
-        "paper-size"
+        "margins"
       ],
       "axesRemaining": [],
       "axesApplied": [
@@ -5540,10 +5535,9 @@
         "font-size",
         "line-spacing",
         "justify",
-        "margins",
-        "paper-size"
+        "margins"
       ],
-      "resolved": 7,
+      "resolved": 6,
       "regressions": 0,
       "textPreserved": true
     },

@@ -29,29 +29,22 @@
     },
     {
       "ruleId": "ffri-kroatistika-zavrsni--font-size",
-      "modality": "directive",
       "scope": "body",
-      "modalitySource": "mechanical",
       "checkId": "font-size",
       "value": [
         14
       ],
       "category": "format",
-      "label": "Velicina slova (tijelo, 14pt - odstupa od opce FFRI vrijednosti)",
+      "label": "Veličina slova (Upute Odsjeka 14 pt, Pravilnik 12 pt)",
       "machineCheckable": true,
       "authority": "program-page",
       "sourceId": "ffri-hjk-upute-zavrsni",
       "sourcePage": "Postava stranice",
-      "quote": "Postava stranice: sve margine 2,5 cm. Font za tijelo teksta: Times New Roman 14 pt (po potrebi i u dogovoru s mentorom moguca je uporaba i drugih fontova). Font za biljeske (fusnote): Times New Roman 10 pt. Prored: 1,5 i u tijelu teksta i u biljeskama. Poravnanje: obostrano. Obrojcavanje stranica: u podnozju stranice, desno (obrojcavanje stranica pocinje od prve stranice poglavlja Uvoda).",
-      "status": "verified",
-      "scored": true,
-      "verifiedBy": "Daniel Risavi",
-      "reviewedBy": "Daniel Risavi",
-      "lastVerified": "2026-08-01",
-      "confirmedVia": "ai-1pass-batch",
+      "quote": "Font za tijelo teksta: Times New Roman 14 pt (po potrebi i u dogovoru s mentorom moguća je uporaba i drugih fontova)",
+      "status": "advisory",
+      "scored": false,
       "verifiedHash": "8b198fa9e6e2d43b2e8b2178abef7cfa2cd3acb03fae59da6cb4ccee2fa9b446",
-      "autoFixable": true,
-      "fixerId": "font-fixer"
+      "note": "Savjet: dva važeća službena dokumenta si proturječe, a fakultet oba povezuje sa stranice Odsjeka. Upute Odsjeka traže 14 pt; Pravilnik o završnom radu na snazi od 6. 2. 2026., čl. 8. st. 2. (ffri-pravilnik-zavrsni-2026) kaže \"Oblikovanje teksta mora biti kako slijedi\" i navodi \"Veličina: 12pt, za fusnote 10pt\". Bodovanje bilo koje od dviju vrijednosti kaznilo bi rad napisan po drugom dokumentu. Presuda čeka vlasnika."
     },
     {
       "ruleId": "ffri-kroatistika-zavrsni--line-spacing",

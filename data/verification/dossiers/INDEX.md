@@ -2,8 +2,8 @@
 
 Audit masovno odobrenih (owner-bulk-approval) scored pravila. Otvori dosje profila, provjeri svako pravilo protiv izvora na lokatoru, pa u konzoli/rucno postavi verifiedBy=svoje ime.
 
-Profila sa scored: 476. Scored ukupno: 4228.
-Vec ljudski potvrdjeno: 3985. Za audit (bulk): 243. Needs-recheck: 16. Dosjea zapisano: 42.
+Profila sa scored: 476. Scored ukupno: 4211.
+Vec ljudski potvrdjeno: 3960. Za audit (bulk): 251. Needs-recheck: 16. Dosjea zapisano: 43.
 
 | Profil | Za audit (bulk) | Ljudski OK | Scored | Recheck | Dosje |
 |---|---:|---:|---:|---:|---|
@@ -22,6 +22,7 @@ Vec ljudski potvrdjeno: 3985. Za audit (bulk): 243. Needs-recheck: 16. Dosjea za
 | pbf-zavrsni | 13 | 0 | 13 | 0 | [pbf-zavrsni.md](pbf-zavrsni.md) |
 | effectus-seminarski | 10 | 5 | 15 | 0 | [effectus-seminarski.md](effectus-seminarski.md) |
 | kif-specijalisticki | 9 | 3 | 12 | 0 | [kif-specijalisticki.md](kif-specijalisticki.md) |
+| ffri-kulturalni-diplomski | 8 | 0 | 8 | 0 | [ffri-kulturalni-diplomski.md](ffri-kulturalni-diplomski.md) |
 | kbfst-zavrsni | 8 | 0 | 8 | 0 | [kbfst-zavrsni.md](kbfst-zavrsni.md) |
 | foozos-zavrsni | 6 | 0 | 6 | 0 | [foozos-zavrsni.md](foozos-zavrsni.md) |
 | efos-doktorski | 5 | 7 | 12 | 0 | [efos-doktorski.md](efos-doktorski.md) |
@@ -36,8 +37,8 @@ Vec ljudski potvrdjeno: 3985. Za audit (bulk): 243. Needs-recheck: 16. Dosjea za
 | sumfak-diplomski | 1 | 13 | 14 | 0 | [sumfak-diplomski.md](sumfak-diplomski.md) |
 | sumfak-zavrsni | 1 | 13 | 14 | 0 | [sumfak-zavrsni.md](sumfak-zavrsni.md) |
 | efzg-seminarski | 0 | 10 | 10 | 2 | [efzg-seminarski.md](efzg-seminarski.md) |
-| ffst-diplomski | 0 | 10 | 10 | 1 | [ffst-diplomski.md](ffst-diplomski.md) |
-| ffst-zavrsni | 0 | 10 | 10 | 1 | [ffst-zavrsni.md](ffst-zavrsni.md) |
+| ffst-diplomski | 0 | 4 | 4 | 1 | [ffst-diplomski.md](ffst-diplomski.md) |
+| ffst-zavrsni | 0 | 4 | 4 | 1 | [ffst-zavrsni.md](ffst-zavrsni.md) |
 | simet-zavrsni | 0 | 6 | 6 | 2 | [simet-zavrsni.md](simet-zavrsni.md) |
 | unisb-btho-diplomski | 0 | 2 | 2 | 1 | [unisb-btho-diplomski.md](unisb-btho-diplomski.md) |
 | unisb-btho-zavrsni | 0 | 2 | 2 | 1 | [unisb-btho-zavrsni.md](unisb-btho-zavrsni.md) |
