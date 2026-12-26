@@ -44,4 +44,5 @@ node --test discovery/svijet-provjera/usporedi.test.mjs
 
 - Uzorak je malen (15 fakulteta po zemlji), pa postoci po zemlji imaju veliku nesigurnost.
 - Mjerilo nije potpun popis uputa fakulteta (do 4 dokumenta) i nije ga pregledao čovjek.
+- Bez `stranice.jsonl` (prvi krug u CI-ju) dio razloga ostaje „nije poznato”.
 - Razlog propusta čita se iz izlaza kruga; poveznice uklonjene zbog niske ocjene ne vide se i broje se kao neviđene.

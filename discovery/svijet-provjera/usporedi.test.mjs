@@ -31,6 +31,11 @@ test('bez nalaza nista nije nadjeno', () => {
   assert.equal(r.po.nadjeno, 0);
 });
 
+test('bez stranice.jsonl razlog se ne izmislja', () => {
+  const [r] = usporedi(mjerilo, { ...podaci, stranice: [] });
+  assert.deepEqual(r.redovi.slice(1, 4).map((x) => x.razlog), ['nije poznato', 'nije poznato', 'nije poznato']);
+});
+
 test('domena i ponovljiv uzorak', () => {
   assert.equal(domena('https://www.etf.bg.ac.rs/x'), 'bg.ac.rs');
   const sve = ['a', 'b', 'c', 'd'];
