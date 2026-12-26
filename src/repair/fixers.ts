@@ -56,6 +56,7 @@ import {
   decodeXmlText,
   coverTitleStarts,
 } from './xml-patch.ts';
+import { findStyleBlock } from './repeated-styles.ts';
 import { upperCaseHeadings } from './heading-case.ts';
 import { dominantBodyRunProperty, stripDirectFormatting, type RunLevelResult } from './run-level.ts';
 import { resolveTarget } from './target-constraint.ts';
@@ -271,9 +272,9 @@ function frozenDocument(parts: DocxXmlParts, stylesAfter: string): string {
 
 /** Run-rPr Normal stila (child od <w:style>, ne pPr>rPr paragraph-mark). */
 function normalRunRPr(stylesXml: string): string {
-  const styleMatch = stylesXml.match(/<w:style\b[^>]*w:styleId="Normal"[^>]*>[\s\S]*?<\/w:style>/);
-  if (!styleMatch) return '';
-  const withoutPPr = styleMatch[0].replace(/<w:pPr\b[\s\S]*?<\/w:pPr>/, '');
+  const style = findStyleBlock(stylesXml, 'Normal');
+  if (!style) return '';
+  const withoutPPr = style.block.replace(/<w:pPr\b[\s\S]*?<\/w:pPr>/, '');
   const rPr = withoutPPr.match(/<w:rPr\b[\s\S]*?<\/w:rPr>/);
   return rPr ? rPr[0] : '';
 }

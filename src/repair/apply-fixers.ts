@@ -60,6 +60,7 @@ import {
 import { submissionMetadataFixer, type SubmissionMetadataFixParams } from './submission-metadata-fixer.ts';
 import { scanXmlWellFormed, checkPackageStructure } from './package-integrity.ts';
 import type { SectionNumberingTarget, ParagraphStyleFormattingRule, ParagraphFormattingTarget } from './xml-patch.ts';
+import { syncRepeatedStyles } from './repeated-styles.ts';
 
 /** Poznati fixeri kao runtime konstanta: profile-validator provjerava clanstvo
  * fixerId-a iz podataka u ovom popisu (tipfeler u draftu = strukturna greska,
@@ -1317,6 +1318,12 @@ export async function applyFixers(
   // ne bude tiho prepisan.
   if (changelog.length === 0) {
     return withSkippedActions({ docxBytes, changelog, skipped, skippedReasons });
+  }
+
+  const syncedStylesXml = syncRepeatedStyles(originalStylesXml, parts.stylesXml);
+  if (syncedStylesXml !== parts.stylesXml) {
+    parts = { ...parts, stylesXml: syncedStylesXml };
+    if (parts.packageXmlParts) parts.packageXmlParts = { ...parts.packageXmlParts, [STYLES_XML_PATH]: syncedStylesXml };
   }
 
   // Rekonstruiraj zip: SAMO stvarno promijenjeni dio (document.xml odnosno
