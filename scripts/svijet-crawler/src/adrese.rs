@@ -72,6 +72,9 @@ pub fn preseljena(web: &str, cilj: &str) -> bool {
     ime.len() >= 3 && web.rsplit('.').next() == cilj.rsplit('.').next() && !preskoci_host(cilj) && domena(cilj).and_then(|d| d.split('.').next()) == Some(ime)
 }
 
+/// Naslovnica drugog hosta: na webu sveucilista to je obicno fakultet, pa ide rano i s punom dubinom.
+pub fn naslovnica(url: &Url) -> bool { url.path().len() <= 1 && url.query().is_none() }
+
 pub fn kljuc(url: &Url) -> String {
     let host = url.host_str().unwrap_or("").trim_start_matches("www.");
     let mut k = format!("{host}{}", url.path().trim_end_matches('/'));
@@ -123,6 +126,7 @@ mod tests {
         for ip in ["10.1.1.1", "169.254.169.254", "::ffff:127.0.0.1", "fd00::1", "100.64.0.1"] { assert!(privatna(ip.parse().unwrap()), "{ip}") }
         assert!(!privatna("161.53.72.1".parse().unwrap()));
         assert_eq!(domena("law.ox.ac.uk"), Some("ox.ac.uk"));
+        for (u, da) in [("https://gf.unsa.ba/", true), ("https://gf.unsa.ba", true), ("https://gf.unsa.ba/studij", false), ("https://gf.unsa.ba/?p=1", false)] { assert_eq!(naslovnica(&Url::parse(u).unwrap()), da, "{u}") }
         for (h, w) in [("www.grf.unizg.hr", "grf.unizg.hr"), ("www.unizg.hr", "unizg.hr"), ("web.kifst.unist.hr", "kifst.unist.hr"), ("www2.scpo.si", "scpo.si"), ("en.kg.ac.rs", "kg.ac.rs"), ("www.hr", "www.hr"), ("127.0.0.1", "127.0.0.1")] { assert_eq!(svoj(h), w) }
         assert!(na_webu("mapmf.pmf.unizg.hr", "pmf.unizg.hr") && !na_webu("kbf.unizg.hr", "grf.unizg.hr") && !na_webu("xgrf.unizg.hr", "grf.unizg.hr") && na_webu("kbf.unizg.hr", "unizg.hr"));
     }

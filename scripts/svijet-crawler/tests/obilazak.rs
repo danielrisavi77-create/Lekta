@@ -44,9 +44,11 @@ async fn posluzitelj() -> (String, Dnevnik) {
     (adresa, dnevnik)
 }
 
-fn okolina(krug: u32) -> Arc<Okolina> {
+fn okolina(krug: u32) -> Arc<Okolina> { s_granicama(krug, 20, 20) }
+
+fn s_granicama(krug: u32, ukupno: usize, zahtjeva: usize) -> Arc<Okolina> {
     let razmak = Duration::from_millis(60);
-    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { zahtjeva: 20, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug } })
+    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { ukupno, zahtjeva, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug } })
 }
 
 #[tokio::test]
@@ -73,4 +75,15 @@ async fn pristojan_obilazak_i_drugi_krug() {
     assert_eq!(drugi.zapisi.len(), prvi.zapisi.len() + 1, "nijedan zapis dvaput");
     assert_eq!(obidi(u, vec![nedostupna], okolina(20)).await.upute, 1, "nakon trinaest krugova zastarjela uputa otpada");
     assert!(dnevnik.lock().unwrap().iter().any(|x| x.1 == "/" && x.2), "drugi krug mora pitati uvjetno");
+}
+
+#[tokio::test]
+async fn granica_po_hostu_i_za_ustanovu() {
+    for (ukupno, po_hostu, najvise) in [(20, 2, 3), (2, 20, 2)] {
+        let (url, dnevnik) = posluzitelj().await;
+        let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
+        obidi(u, vec![], s_granicama(1, ukupno, po_hostu)).await;
+        // `robots.txt` se broji ustanovi, ali ne hostu.
+        assert_eq!(dnevnik.lock().unwrap().len(), najvise, "ukupno {ukupno}, po hostu {po_hostu}");
+    }
 }

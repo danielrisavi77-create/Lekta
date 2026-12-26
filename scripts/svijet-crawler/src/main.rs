@@ -1,4 +1,4 @@
-//! svijet --sjeme sjeme.jsonl --izlaz mapa [--stanje prethodni-izlaz] [--istodobno 1000] [--zahtjeva 60] [--rok 240] [--polazak 25]
+//! svijet --sjeme sjeme.jsonl --izlaz mapa [--stanje prethodni-izlaz] [--istodobno 1000] [--zahtjeva 60] [--ukupno 1500] [--rok 240] [--polazak 25]
 use futures::StreamExt;
 use std::collections::HashMap;
 use std::io::{BufRead, BufReader, BufWriter, Write};
@@ -23,7 +23,7 @@ async fn main() -> std::io::Result<()> {
     let (mut staro, mut krug) = (HashMap::<String, Vec<Zapis>>::new(), 1);
     if let Some(s) = opcija("--stanje") { for z in citaj::<Zapis>(&Path::new(&s).join("stranice.jsonl")) { krug = krug.max(z.krug + 1); staro.entry(z.ustanova.clone()).or_default().push(z) } }
     let istodobno = broj("--istodobno", 1000);
-    let postavke = Postavke { zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 4), rok: Duration::from_secs(broj("--rok", 240) as u64), razmak: Duration::from_secs(1), proba: false, krug };
+    let postavke = Postavke { ukupno: broj("--ukupno", 1500), zahtjeva: broj("--zahtjeva", 60), po_hostu: broj("--po-hostu", 30), hostova: broj("--hostova", 8), rok: Duration::from_secs(broj("--rok", 240) as u64), razmak: Duration::from_secs(1), proba: false, krug };
     let jezgri = std::thread::available_parallelism().map_or(4, |n| n.get());
     let o = Arc::new(Okolina { mreza: Mreza::nova(istodobno, Duration::from_millis(1000), Duration::from_secs(30), false), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(jezgri * 3), postavke });
     let (t, n) = (Instant::now(), ustanove.len());

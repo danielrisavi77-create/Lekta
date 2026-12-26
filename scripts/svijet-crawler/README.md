@@ -44,10 +44,15 @@ srpskim rijecima). Naziv poveznice daje ocjenu 0 do 10 i
 time redoslijed. `presudi` zatim cita sadrzaj: kandidat mora govoriti o radu i o vise vrsta oblikovanja iz `oblik.json`,
 medju kojima su font, prored ili margine. Stranica se trazi na jeziku ustanove. Sken s jasnim nazivom (`sken`)
 izdvaja se za rucno citanje i ne broji se kao uputa. Upute autorima casopisa, zapisnici, prijavnice i predani radovi se
-odbijaju. Poveznice bez poznate rijeci dolaze na red zadnje, unutar istog ogranicenja broja zahtjeva. U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.
+odbijaju. Poveznice bez poznate rijeci dolaze na red zadnje, unutar istog ogranicenja broja zahtjeva. Stranice s dokumentima i aktima citaju se prije opcih, a prijevodi zadnji.
+U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.
 
 Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
 Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.
+
+Zbirka dokumenata na drugoj domeni istog imena (`foi.unizg.hr` prema `dokumenti.foi.hr`) pripada ustanovi. `--zahtjeva` i
+`--po-hostu` vrijede za svaki host, a `--ukupno` za cijelu ustanovu, pa fakulteti na poddomenama ne dijele jedan broj;
+njihove naslovnice idu rano na red.
 
 ## Proba 26. 12. 2026.
 

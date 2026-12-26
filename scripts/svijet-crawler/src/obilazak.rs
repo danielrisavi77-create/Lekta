@@ -16,8 +16,9 @@ use tokio::sync::Semaphore;
 #[derive(Deserialize, Clone, Debug)]
 pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String }
 
+/// `ukupno` vrijedi za ustanovu, a `zahtjeva` i `po_hostu` (bez uputa) za svaki njezin host: fakultet na poddomeni ima svoj broj.
 #[derive(Clone)]
-pub struct Postavke { pub zahtjeva: usize, pub po_hostu: usize, pub hostova: usize, pub rok: Duration, pub razmak: Duration, pub proba: bool, pub krug: u32 }
+pub struct Postavke { pub ukupno: usize, pub zahtjeva: usize, pub po_hostu: usize, pub hostova: usize, pub rok: Duration, pub razmak: Duration, pub proba: bool, pub krug: u32 }
 
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Debug, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -76,15 +77,15 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
 
     loop {
         let sada = Instant::now();
-        let kraj = sada.duration_since(pocetak) >= p.rok || ishod.zahtjeva >= p.zahtjeva;
+        let kraj = sada.duration_since(pocetak) >= p.rok || ishod.zahtjeva >= p.ukupno;
         if kraj && u_letu.is_empty() { break }
         let (mut odgodjeni, mut ceka) = (vec![], None::<Instant>);
-        while !kraj && u_letu.len() < p.hostova && ishod.zahtjeva < p.zahtjeva {
+        while !kraj && u_letu.len() < p.hostova && ishod.zahtjeva < p.ukupno {
             let Some(z) = red.pop() else { break };
             let Ok(url) = Url::parse(&z.veza.url) else { continue };
             let ime = url.host_str().unwrap_or("").to_string();
             let h = hostovi.entry(ime.clone()).or_insert_with(|| Host { slobodan: sada, zauzet: false, robots: None, kvarova: 0, broj: 0 });
-            if h.kvarova >= 3 || (h.broj >= p.po_hostu && z.veza.ocjena < 9) { continue }
+            if h.kvarova >= 3 || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 9) { continue }
             match &h.robots {
                 Some(Err(e)) => {
                     if z.veza.vrsta == Vrsta::Pocetna {
@@ -106,7 +107,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             }
             // Prvi 403 ili 404 kaze da pretrage nema; ostali upiti bi samo trosili zahtjeve.
             if z.veza.vrsta == Vrsta::Wordpress && bez_pretrage.contains(&ime) { continue }
-            if h.zauzet || h.slobodan > sada { if !h.zauzet { ceka = Some(ceka.map_or(h.slobodan, |c: Instant| c.min(h.slobodan))) } odgodjeni.push(z); if odgodjeni.len() > 400 { break } continue }
+            if h.zauzet || h.slobodan > sada { if !h.zauzet { ceka = Some(ceka.map_or(h.slobodan, |c: Instant| c.min(h.slobodan))) } odgodjeni.push(z); if odgodjeni.len() > 4000 { break } continue }
             if h.robots.is_some() && z.veza.vrsta == Vrsta::Stranica && z.veza.ocjena < 9 {
                 let n = odjeljci.entry(odjeljak(&url)).or_default();
                 // WordPress drzi sve stranice u korijenu, pa korijen smije dati vise od pojedinog odjeljka.
@@ -225,7 +226,7 @@ fn pripada(u: &Url, domene: &HashSet<String>, proba: bool) -> bool {
 
 fn dodaj_veze(veze: &[Veza], plitko: u32, red: &mut BinaryHeap<Zadatak>, vidjeno: &mut HashSet<String>) {
     if plitko <= 4 { return }
-    for v in veze { if Url::parse(&v.url).is_ok_and(|x| vidjeno.insert(kljuc(&x))) { red.push(Zadatak { ocjena: v.ocjena, plitko: plitko - 1, veza: v.clone(), skokova: 0, ponovno: false }) } }
+    for v in veze { if Url::parse(&v.url).is_ok_and(|x| vidjeno.insert(kljuc(&x))) { let nov = v.ocjena == 8 && Url::parse(&v.url).is_ok_and(|x| naslovnica(&x)); red.push(Zadatak { ocjena: v.ocjena, plitko: if nov { 8 } else { plitko - 1 }, veza: v.clone(), skokova: 0, ponovno: false }) } }
 }
 
 async fn robots(o: &Okolina, url: &str, host: &str, znano: &ETagCache) -> Obrada {
@@ -272,7 +273,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
             let (vrsta, ocjena) = if dokument(url) { (Vrsta::Dokument, r.dokument(&c, &mjesto, o_radu)) } else {
                 let b = r.stranica(&c, &mjesto);
                 // S pocetne se obilaze i poddomene bez poznate rijeci: ondje su fakulteti.
-                (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && !r.odbijeno(&c) && (pocetna && url.path().len() <= 1 || url.host_str() == ovdje.as_deref()) { 1 } else { b })
+                (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && !r.odbijeno(&c) && (pocetna && url.path().len() <= 1 || url.host_str() == ovdje.as_deref()) { 1 } else if (3..8).contains(&b) && naslovnica(url) && url.host_str() != ovdje.as_deref() { 8 } else { b })
             };
             let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) { ocjena.saturating_sub(4) } else if vrsta == Vrsta::Stranica && ocjena > 1 && ocjena < 10 && sporedna(url, &u.jezik) { ocjena.saturating_sub(4).max(1) } else { ocjena };
             (ocjena > 0).then(|| Veza { ocjena, vrsta, url: url.to_string(), naziv: naziv.to_string() })
