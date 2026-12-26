@@ -6,6 +6,7 @@
 // konzola) procure u HTML ili JS bundle, pravne stranice fale, ili je interna
 // verifikacijska konzola zavrsila u distu. Bolje pasti na buildu nego objaviti rupu.
 
+import { FONTOVI_LINK, FONTOVI_LIST } from './lib/page-fonts.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -121,6 +122,19 @@ for (const [file, marker] of LEGAL_PAGES) {
   const p = path.join(DIST, file);
   if (!fs.existsSync(p)) fail(`dist/${file} ne postoji (generate-legal-pages nije prosao?)`);
   if (!fs.readFileSync(p, 'utf8').includes(marker)) fail(`dist/${file} ne sadrzi "${marker}"`);
+}
+
+// 3a0. zajednicki list fontova: postoji, svaki rez iz njega je u dist/, i svaki generator ga povezuje
+{
+  const p = path.join(DIST, FONTOVI_LIST);
+  if (!fs.existsSync(p)) fail(`dist/${FONTOVI_LIST} ne postoji (generate-legal-pages nije prosao?)`);
+  const rezovi = [...fs.readFileSync(p, 'utf8').matchAll(/url\("\/([^"]+)"\)/g)].map((m) => m[1]);
+  if (!rezovi.length) fail(`dist/${FONTOVI_LIST} nema nijedan rez`);
+  for (const rez of rezovi) if (!fs.existsSync(path.join(DIST, rez))) fail(`dist/${FONTOVI_LIST} trazi ${rez}, a datoteke nema`);
+  for (const rel of ['pokrivenost.html', 'alati/brojac-kartica.html', 'alati/citati/index.html', 'alati/naslovnica/index.html', 'usporedba/scribbr/index.html']) {
+    const stranica = path.join(DIST, rel);
+    if (!fs.existsSync(stranica) || !fs.readFileSync(stranica, 'utf8').includes(FONTOVI_LINK)) fail(`dist/${rel} ne povezuje ${FONTOVI_LIST}`);
+  }
 }
 
 // 3a. pravni tekst bez neobjavljivih oznaka (T86). `[ODLUKA VLASNIKA: ...]` i `[PROVJERITI: ...]`

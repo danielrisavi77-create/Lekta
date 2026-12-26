@@ -18,6 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE_ORIGIN } from './site-origin.mjs';
+import { FONTOVI_LINK } from './lib/page-fonts.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -63,8 +64,10 @@ const PAGE_STYLE = `
     --red:#E4573D; --red-deep:#C4372E; --red-soft:#F6E3DE; --on-red:#FFF6EF;
     --ok:#1E7F4F;
     --paper-sh:0 3px 8px rgba(0,0,0,.35),0 22px 60px rgba(0,0,0,.55);
-    --font-serif:Georgia,"Iowan Old Style","Times New Roman",serif;
-    --font-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --font-serif:"Instrument Serif","Instrument Serif Fallback","Instrument Serif Fallback Times",Georgia,"Times New Roman",serif;
+    --font-sans:"Geist","Geist Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+    /* Instrument Serif ima samo rez 400: bez ovoga bi preglednik lazno podebljao naslove. */
+    font-synthesis: none;
   }
   :root[data-theme="light"] { color-scheme: light; --desk:#DFD8C6; --desk-ink:#26221B; --paper:#FDFBF3; --paper-2:#F4EFDF; --sheet:#FFFFFF; --red:#C4372E; --paper-sh:0 2px 6px rgba(56,46,32,.16),0 18px 44px rgba(56,46,32,.2); }
   @media (prefers-color-scheme: light) {
@@ -73,31 +76,32 @@ const PAGE_STYLE = `
   * { box-sizing: border-box; }
   html { background: var(--desk); min-height: 100%; }
   body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-family: var(--font-sans);
     max-width: 780px; margin: 2rem auto; padding: 1.75rem 1.85rem 2.5rem;
     color: var(--paper-ink); line-height: 1.6; position: relative;
     background: var(--paper); border: 1px solid var(--paper-line); border-radius: 2px; box-shadow: var(--paper-sh);
   }
   body::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red-deep); }
-  .lekta-brand { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.9rem; }
+  button, input, select, textarea { font-family: inherit; }
+  .lekta-brand { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; font-family: var(--font-sans); font-size: 0.8125rem; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.9rem; }
   .lekta-brand a { color: var(--paper-muted); text-decoration: none; font-weight: 700; }
-  .lekta-kicker { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.4rem; }
+  .lekta-kicker { font-family: var(--font-sans); font-size: 0.8125rem; letter-spacing: 0.03em; color: var(--paper-muted); margin-bottom: 0.4rem; }
   .lekta-kicker a { color: var(--paper-muted); text-decoration: none; }
   .lekta-kicker a:hover { color: var(--paper-ink); text-decoration: underline; }
   .lekta-kicker .sep { margin: 0 0.35em; color: var(--paper-line-strong); }
-  h1 { font-family: var(--font-serif); font-weight: 600; font-size: 1.7rem; letter-spacing: -0.01em; line-height: 1.18; margin: 0.1rem 0 0.6rem; color: var(--paper-ink); }
-  h2 { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; margin: 1.9rem 0 0.6rem; color: var(--paper-ink); border-bottom: 1px solid var(--paper-line); padding-bottom: 0.35rem; }
+  h1 { font-family: var(--font-serif); font-weight: 400; font-size: 1.7rem; letter-spacing: -0.01em; line-height: 1.18; margin: 0.1rem 0 0.6rem; color: var(--paper-ink); }
+  h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.35rem; margin: 1.9rem 0 0.6rem; color: var(--paper-ink); border-bottom: 1px solid var(--paper-line); padding-bottom: 0.35rem; }
   .lekta-lead { font-size: 1rem; color: var(--paper-ink); margin: 0 0 1.1rem; }
   .fact-list { margin: 0.6rem 0; padding: 0; list-style: none; }
   .fact-list li { background: var(--paper-2); border: 1px solid var(--paper-line); border-left: 3px solid var(--red-deep); border-radius: 0 2px 2px 0; padding: 0.65rem 0.85rem; margin: 0.6rem 0; }
   .fact-list .fact-claim { display: block; margin-bottom: 0.35rem; }
-  .fact-list .fact-source { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--paper-muted); }
+  .fact-list .fact-source { display: block; font-family: var(--font-sans); font-size: 0.8125rem; color: var(--paper-muted); }
   .fact-list .fact-source a { color: var(--red-deep); }
   .hardrule { font-size: 0.9rem; background: var(--paper-2); border: 1px solid var(--paper-line); border-left: 3px solid var(--ok); border-radius: 0 2px 2px 0; padding: 0.65rem 0.85rem; margin: 0.9rem 0; }
   .lekta-cta-box { margin: 1.6rem 0; padding: 1.1rem 1.2rem; background: var(--paper-2); border: 1px solid var(--paper-line); border-radius: 2px; text-align: center; }
   .lekta-cta-box a.btn { display: inline-block; margin-top: 0.5rem; padding: 0.65rem 1.3rem; background: var(--red-deep); color: var(--on-red); font-weight: 700; text-decoration: none; border-radius: 2px; }
   .lekta-cta-box a.btn:hover { background: var(--red); }
-  .lekta-disclaimer { font-size: 0.8rem; color: var(--paper-muted); margin-top: 1.6rem; padding-top: 0.9rem; border-top: 1px solid var(--paper-line); }
+  .lekta-disclaimer { font-size: 0.8125rem; color: var(--paper-muted); margin-top: 1.6rem; padding-top: 0.9rem; border-top: 1px solid var(--paper-line); }
   .lekta-links { margin-top: 1.2rem; font-size: 0.85rem; }
   .lekta-links a { color: var(--red-deep); margin-right: 1rem; }
   a { color: var(--red-deep); }
@@ -132,6 +136,7 @@ function pageShell({ title, description, canonical, bodyHtml, jsonLd }) {
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">${jsonInline(jsonLd)}</script>
+${FONTOVI_LINK}
 <style>${PAGE_STYLE}</style>
 </head>
 <body>
