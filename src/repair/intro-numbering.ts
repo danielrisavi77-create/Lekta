@@ -54,8 +54,8 @@ const INTRO_HEADING_TERMS = ['uvod', 'introduction'];
 const SECT = /<w:sectPr\b[^>]*?(?:\/>|>[\s\S]*?<\/w:sectPr>)/g;
 const REF = /<w:(header|footer)Reference\b[^>]*?(?:\/>|>\s*<\/w:\1Reference>)/g;
 const TITLE_PG = /<w:titlePg\b(?![^>]*w:val="(?:0|false|off)")[^>]*?(?:\/>|>\s*<\/w:titlePg>)/;
-/** Tekst koji uz broj stranice smije nestati s naslovnice: samo oznaka samog broja. */
-const NUMBER_ONLY = /^(?:str(?:anica|\.)?|page|od|of|[\s\d.,|/\-\u2013\u2014])*$/i;
+/** Tekst koji uz broj stranice smije nestati s naslovnice: samo oznaka samog broja. Tocku cita samo razred znakova: dva puta do iste tocke znace eksponencijalno trazenje. */
+const NUMBER_ONLY = /^(?:str(?:anica)?|page|od|of|[\s\d.,|/\-\u2013\u2014])*$/i;
 
 type Kind = 'header' | 'footer';
 interface Ref { kind: Kind; type: string; id: string; xml: string }
