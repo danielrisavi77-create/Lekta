@@ -29,12 +29,15 @@ function problems(m: Pick<typeof runLevel, 'stripDirectFormatting'>): string[] {
   const plain = run(para(480, 'both', 0, 5) + para(240, 'left', 1134));
   if (!kept(plain, para(240, 'left', 1134))) issues.push('citat u obicnom radu nije zasticen');
 
-  // Tijelo cita stil: izravna vrijednost citata je iznimka i kad je jedina takva u radu.
-  const styled = run(para(null, null, 0, 5) + para(240, 'left', 1134));
-  if (!kept(styled, para(240, 'left', 1134))) issues.push('citat uz tijelo iz stila nije zasticen');
+  // Tijelo cita stil: izravna vrijednost citata je iznimka i kad drugih izravnih vrijednosti nema.
+  const styled = run(para(null, null, 0, 5) + para(240, 'left', 1134, 2));
+  if (!kept(styled, para(240, 'left', 1134, 2))) issues.push('citat uz tijelo iz stila nije zasticen');
 
   const cells = run(para(480, 'both', 0, 3) + para(240, 'left', 1134) + table(para(240, 'left', 0, 9)));
   if (!kept(cells, para(240, 'left', 1134))) issues.push('celije su odlucile o tijelu');
+
+  const lone = para(240, 'left', 1134);
+  if (run(lone) !== doc(lone)) issues.push('usamljeni blok je sam sebi tijelo');
 
   const old = '<w:pPrChange w:id="1" w:author="A"><w:pPr><w:spacing w:line="240" w:lineRule="auto"/><w:jc w:val="left"/></w:pPr></w:pPrChange>';
   const tracked = run(para(null, null, 0, 5, old) + para(240, 'left', 1134));
@@ -58,6 +61,7 @@ describe('uvuceno tijelo i dugi citat', () => {
     ['Math.abs(line - body.line) <= SAME_LINE_TOLERANCE', 'true', 'citat u uvucenom tijelu je izgubio prored'],
     ['insideRanges(offset, tables) || shouldSkipParagraph(paragraph, offset)', 'shouldSkipParagraph(paragraph, offset)', 'celije su odlucile o tijelu'],
     ["paragraph.replace(/<w:pPrChange\\b[\\s\\S]*?<\\/w:pPrChange>/g, '')", 'paragraph', 'povijest izmjena je odlucila o tijelu'],
+    ['(carriers.get(dominant)?.size ?? 0) > 1', 'true', 'usamljeni blok je sam sebi tijelo'],
     ['return bestWeight > inheritedWeight ? best : null;', 'return best;', 'citat uz tijelo iz stila nije zasticen'],
   ])('mutacija: %s', async (from, to, expected) => {
     expect(await copy(from, to)).toContain(expected);

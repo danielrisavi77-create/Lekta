@@ -551,12 +551,24 @@ export function stripDirectFormatting(documentXml: string, opts: RunLevelOptions
   })();
 
   // Isti racun dominante kao za velicinu, bez celija: prored i poravnanje se u njima ne diraju.
-  const dominantProp = (read: (paragraph: string) => string | null) =>
-    dominantDirectRunValue(
+  // Vrijednost mora nositi barem dva odlomka: usamljeni uvuceni blok ne moze sam sebi biti tijelo.
+  const dominantProp = (read: (paragraph: string) => string | null): string | null => {
+    const carriers = new Map<string, Set<number>>();
+    let current = 0;
+    const dominant = dominantDirectRunValue(
       documentXml,
-      (paragraph, offset) => insideRanges(offset, tables) || shouldSkipParagraph(paragraph, offset),
-      (_run, paragraph) => read(paragraph.replace(/<w:pPrChange\b[\s\S]*?<\/w:pPrChange>/g, '')),
+      (paragraph, offset) => {
+        current = offset;
+        return insideRanges(offset, tables) || shouldSkipParagraph(paragraph, offset);
+      },
+      (_run, paragraph) => {
+        const value = read(paragraph.replace(/<w:pPrChange\b[\s\S]*?<\/w:pPrChange>/g, ''));
+        if (value !== null) carriers.set(value, (carriers.get(value) ?? new Set()).add(current));
+        return value;
+      },
     );
+    return dominant !== null && (carriers.get(dominant)?.size ?? 0) > 1 ? dominant : null;
+  };
   const dominantLine = opts.stripLineSpacing ? dominantProp((p) => directAutoLine(p)?.toString() ?? null) : null;
   const bodyProps: DominantParagraphProps = {
     line: dominantLine === null ? null : Number(dominantLine),
