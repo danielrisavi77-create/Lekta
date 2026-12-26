@@ -19,7 +19,7 @@ export function domena(url) {
 
 const gazdina = (url) => { try { return new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; } };
 
-export function kljuc(url) {
+function kljuc(url) {
   try {
     const u = new URL(url);
     let put = u.pathname.replace(/\/+$/, '');
@@ -28,9 +28,9 @@ export function kljuc(url) {
   } catch { return url; }
 }
 
-export const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
+const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
 
-export function indeks({ upute, webovi, stranice, sjeme }) {
+function indeks({ upute, webovi, stranice, sjeme }) {
   const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x]]));
   const procitano = new Map(stranice.flatMap((z) => [[kljuc(z.url), z], [`sha:${z.sha}`, z]]));
   const vidjeno = new Set(stranice.flatMap((z) => (z.veze ?? []).map((v) => kljuc(v.url))));
@@ -40,7 +40,7 @@ export function indeks({ upute, webovi, stranice, sjeme }) {
 }
 
 /** Ishod jedne poznate upute. `sha` hvata isti dokument na drugoj adresi. */
-export function presudi(uputa, fakultet, i) {
+function presudi(uputa, fakultet, i) {
   const k = kljuc(uputa.url);
   const s = uputa.sha ? `sha:${uputa.sha}` : null;
   if (i.nalazi.has(k) || (s && i.nalazi.has(s))) return 'nadjeno';
@@ -70,7 +70,7 @@ export function usporedi(mjerila, podaci) {
   });
 }
 
-export function ispisi(rezultati, propusti = false) {
+function ispisi(rezultati, propusti = false) {
   const postotak = (a, b) => (b ? `${a}/${b} (${Math.round((100 * a) / b)} %)` : `0/0 (nema mjere)`);
   const redci = [];
   for (const r of rezultati) {
@@ -81,12 +81,12 @@ export function ispisi(rezultati, propusti = false) {
   return redci.join('\n');
 }
 
-export function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
+function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
   return readdirSync(mapa).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(readFileSync(new URL(f, mapa), 'utf8')));
 }
 
 /** Drugo, ranije slozeno mjerilo za BiH (discovery/svijet/mjerilo/ba.json): ispisuje se zasebno, nije slucajan uzorak. */
-export function dodatnoBa(put = new URL('../svijet/mjerilo/ba.json', import.meta.url)) {
+function dodatnoBa(put = new URL('../svijet/mjerilo/ba.json', import.meta.url)) {
   if (!existsSync(put)) return [];
   const { dokumenti } = JSON.parse(readFileSync(put, 'utf8'));
   return [{ zemlja: 'BA-dodatno', fakulteti: dokumenti.map((d) => ({ id: d.id, web: d.url, ishod: 'nadjeno', upute: [{ url: d.url, oblikovanje: true }] })) }];

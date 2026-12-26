@@ -1,6 +1,7 @@
-// node --test discovery/svijet-provjera/
+// npx vitest run discovery/svijet-provjera
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import { test } from 'vitest';
+import { signali } from './dohvat.mjs';
 import { uzorak } from './uzorak.mjs';
 import { domena, usporedi } from './usporedi.mjs';
 
@@ -40,4 +41,9 @@ test('domena i ponovljiv uzorak', () => {
   assert.equal(domena('https://www.etf.bg.ac.rs/x'), 'bg.ac.rs');
   const sve = ['a', 'b', 'c', 'd'];
   assert.deepEqual(uzorak(sve, (x) => x, 2), uzorak([...sve].reverse(), (x) => x, 2));
+});
+
+test('signali oblikovanja', () => {
+  assert.deepEqual(signali('Font Times New Roman, prored 1,5'), ['font', 'prored']);
+  assert.deepEqual(signali('Raspored ispita'), []);
 });

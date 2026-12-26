@@ -37,7 +37,7 @@ node discovery/svijet-provjera/uzorak.mjs fakulteti si                 # isti uz
 node discovery/svijet-provjera/usporedi.mjs <mapa-kruga> <sjeme.jsonl> --propusti
 node discovery/svijet-provjera/uzorak.mjs nalazi <mapa-kruga>/upute.jsonl   # do 40 po zemlji za ručnu provjeru
 NODE_USE_ENV_PROXY=1 node discovery/svijet-provjera/dohvat.mjs <url>   # pristojan dohvat (NODE_USE_ENV_PROXY samo iza posrednika)
-node --test discovery/svijet-provjera/usporedi.test.mjs
+npx vitest run discovery/svijet-provjera
 ```
 
 ## Ograničenja

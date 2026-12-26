@@ -8,7 +8,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
-export const SJEME = 'svijet-provjera-1';
+const SJEME = 'svijet-provjera-1';
 
 export function uzorak(stavke, kljuc, n) {
   const red = (x) => createHash('sha256').update(`${SJEME}:${kljuc(x)}`).digest('hex');
