@@ -28,7 +28,29 @@ Broj fakulteta od 15 po zemlji. „S oblikovanjem” je nazivnik za fakultetsku 
 - Okviri izvan HR djelomično su iz sekundarnih popisa i znanja modela; potpunost nije potvrđena.
 - `oblikovanje` je procijenjeno iz isječaka i signala, ne čitanjem cijelih dokumenata; skenovi i ZIP uglavnom nisu čitani.
 - HR je vjerojatno optimističan: velik dio izvora već je bio poznat iz `data/`.
-- Crawler još nije uspoređen i točnost nalaza još nije mjerena: čeka se njegov krug.
+- Crawler je uspoređen samo za HR (niže); za SI, BA, RS, ME i HU čeka se njegov krug.
+
+## Rezultat: Hrvatska (run 52022912331)
+
+Krug: 154 ustanove, 450 redaka u `upute.jsonl` (354 `upute`, 96 `mozda`), 341 različit dokument po `sha`.
+
+**Pronalazak:** 13 od 24 poznata dokumenta (54 %), barem jedan po fakultetu 9 od 15 (60 %). Svih 13 nosi presudu `upute`.
+
+| uzrok 11 propusta | broj | pouzdanost uzroka |
+| --- | --- | --- |
+| nađena druga, novija verzija s istog weba (pravo, unin) | 2 | adresa viđena, sadržaj nije uspoređen |
+| ZIP arhiva (fesb) | 2 | pretpostavka |
+| dokument na drugoj domeni (ttf: api.ttf.hr, fhs: fhs.hr) | 2 | pretpostavka |
+| web traži preglednik (fbf) | 1 | iz `webovi.jsonl` |
+| nije poznato (pravo, kbf, kif, unin) | 4 | bez `stranice.jsonl` se ne vidi |
+
+**Točnost**, ponovljivi uzorak od 40 nalaza (`tocnost/hr.json`): presuda `upute` točna u 20 od 27 (74 %),
+`mozda` u 1 od 13, ukupno 21 od 40.
+
+Pogreške (19): web stranica s popisom ili obavijestima 5, obrazac 4, disertacija 4, upute autorima za časopis ili skup 4,
+licencijatski rad 2 (uz njih bi `upute` bilo 22 od 27). Presudio je model po signalima i početku teksta, ne čovjek.
+
+Crawler sprema doktorske disertacije kao `mozda`: to su studentski radovi s imenima autora.
 
 ## Pokretanje
 
