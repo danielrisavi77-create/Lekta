@@ -24,7 +24,7 @@ const sortKeys = (o) => Object.fromEntries(Object.entries(o ?? {}).sort(([a], [b
 export function writeResult(root, { pages, state, file, registry, report }) {
   const write = (path, text) => { mkdirSync(dirname(join(root, path)), { recursive: true }); writeFileSync(join(root, path), text); };
   if (pages) write(FILES.pages, `${JSON.stringify(pages, null, 2)}\n`);
-  if (state) write(FILES.state, `${JSON.stringify({ checkedAt: state.checkedAt, sources: sortKeys(state.sources), pages: sortKeys(state.pages), documents: sortKeys(state.documents) }, null, 1)}\n`);
+  if (state) write(FILES.state, `${JSON.stringify({ checkedAt: state.checkedAt, sources: sortKeys(state.sources), pages: sortKeys(state.pages), documents: sortKeys(state.documents), guides: sortKeys(state.guides) }, null, 1)}\n`);
   if (file) write(FILES.file, `${JSON.stringify(file, null, 2)}\n`);
   if (registry) write(FILES.registry, `${JSON.stringify(registry, null, 2)}\n`);
   if (report) write(FILES.report, report);

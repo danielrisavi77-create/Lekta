@@ -41,7 +41,9 @@ const splitCamel = (text) => text.normalize('NFC').replace(/(\p{Ll})(?=\p{Lu})/g
 const FILE_WORDS = new Set(('akalendar akgod cestitosti dabar datumi definiranim demonstratora dizajn dodiplomskom donosenje dotx dsg eff eng erfunizg evidencija fdmri fesb fgag fidit fizri fmri foi from fts icg inf ispravna izjednacavanju '
   + 'izvadak izvornosti jljetnom kal katolickog kbf kon konacna korekcija korekciji korice korigirani kriteriji link click linkclick logri merged misljenje nacin nacionalna naziva nim nove najnovije npp obaveza odjava odl odlukaoakademskomkalendaruvuaza oiri orgulje osnovno ozivljeni ozzid pada pages pds '
   + 'pohrana pohranjivanju pohranu pokretanje polaganja popis ppt prihvacanju pripremu priznavanje promjena promjenama promjene protokol protokola razlikovni rezerva rgnf samopohranjivanje sazetka sbg sds sem senata ses sfzg siz sjever soss sps '
-  + 'stranice suglasnost template tijek travanj troskovi trz turnitin unin unutarnja usvaja usvajanju vano vbz vezani vijece zadnje zapisnik zavretku').split(' '));
+  + 'stranice suglasnost template tijek travanj troskovi trz turnitin unin unutarnja usvaja usvajanju vano vbz vezani vijece zadnje zapisnik zavretku '
+  + 'alata arca arial azurirano bibliografskih casopisa cjelozivotnom citatnica citiranja digitalni dipl empirijsko esejski formalni formalno formatu generativne inteligencije izgled izgledu izobrazba izvora izvornost izvjesce jedinica koristenje kriterijima kroz literaturnih literature mfo narrow navodenja navodenje new nacinu '
+  + 'oblikovanje opremanje otvorenom podnosenja pohrani polaganje ponasanju ponavljace praktickom priloga prilozi primjeni privremeni priznavanja procedura radionica repozitoriju roman samoarhiviranje sceduly seminarski skandinavski skandinavskom softvera teorijski times ucenju umjetne uporabu word zagrebu').split(' '));
 
 /**
  * Stroze pravilo za naziv datoteke, koji cijeli izlazi u javnu poveznicu: dovoljna je jedna rijec koja nije

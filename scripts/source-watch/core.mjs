@@ -336,7 +336,7 @@ export function mergeResults(base, ours, theirs) {
   const proposals = Object.values(merge3(...files.map(byId), (_id, _base, o, t) => (o && t ? (newer === 1 ? o : t) : undefined)));
   return {
     pages: { ...ours.pages, faculties: mergeFaculties(...[base, ours, theirs].map((x) => x.pages?.faculties ?? {})) },
-    state: { checkedAt: states[newer].checkedAt, sources: section('sources'), pages: section('pages'), documents: section('documents') },
+    state: { checkedAt: states[newer].checkedAt, sources: section('sources'), pages: section('pages'), documents: section('documents'), guides: section('guides') },
     file: { ...files[newer], proposals: mergeProposals(proposals, { registry, rejectedIds, previous: proposals }), rejectedIds },
     registry,
     report: [ours, theirs][newer - 1].report || ours.report || theirs.report,
@@ -404,7 +404,7 @@ export function reportProblems(report) {
 }
 
 export function renderReport(data) {
-  const { summary, sources, documents, proposals, manual, coverageGroups, faculties, names } = data;
+  const { summary, sources, documents, proposals, manual, coverageGroups, faculties, names, guides = [], guidesWithheld = {}, guidesWaiting = 0 } = data;
   const name = (id) => names[id] ?? id;
   const lines = [
     `# Pregled službenih izvora, ${pad(summary.checkedAt)}`, '',
@@ -450,5 +450,14 @@ export function renderReport(data) {
   for (const [id, entry] of Object.entries(faculties)) {
     for (const p of entry.pages) if (p.status === 'kandidat' && p.kind !== 'upute') lines.push(`- ${name(id)}, ${p.kind}: ${safeLink(p.url)}`);
   }
+  lines.push('', `## 8. Upute i predlošci koji nisu u registru izvora (${guides.length})`, '',
+    'Nađeno na službenim stranicama; tekst govori o oblikovanju rada. Pravilo iz njih nastaje tek kad ih netko pročita.', '');
+  for (const g of [...guides].sort((a, b) => Number(Boolean(b.replaces)) - Number(Boolean(a.replaces)))) {
+    const why = !g.replaces ? '' : g.quotes ? `, moguća zamjena za \`${g.replaces}\` (citata koji i dalje stoje: ${g.quotes})` : `, isti dokument kao \`${g.replaces}\` na novoj adresi`;
+    lines.push(`- ${name(g.facultyId)}, ${g.kind}${why}: ${safeLink(g.url)}`);
+  }
+  if (guidesWaiting) lines.push('', `Još nepročitanih kandidata: ${guidesWaiting}; čitaju se u sljedećim krugovima.`);
+  const withheld = Object.entries(guidesWithheld);
+  if (withheld.length) lines.push('', `Izostavljeno jer naziv možda sadrži ime osobe (pogledaj na stranici fakulteta): ${withheld.map(([id, n]) => `${name(id)} ${n}`).join('; ')}.`);
   return `${lines.join('\n').replace(/\n{3,}/g, '\n\n')}\n`;
 }
