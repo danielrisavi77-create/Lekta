@@ -125,9 +125,9 @@ const isTitleLike = (p: FrontParagraph): boolean => p.headingLevel != null && !!
 const isSubtitle = (p: FrontParagraph, title: FrontParagraph): boolean =>
   (p.headingLevel ?? 0) > (title.headingLevel ?? 0) && p.numbered !== true && !/^\s*\d/.test(p.text);
 
-/** Redni broj na pocetku naslova ("2. Razrada", "2 Razrada", "II. Razrada"); bez njega 0. */
+/** Redni broj na pocetku naslova ("2. Razrada", "2 Razrada", "II. Razrada", "Poglavlje 2: Razrada"); bez njega 0. */
 function ordinal(text: string): number {
-  const m = text.match(/^\s*(?:(\d+)\.?|([IVX]+)\.)\s/);
+  const m = text.replace(/^\s*(?:poglavlje|chapter)\s+(\d+|[IVX]+)(?![\p{L}\d])[.:)]*\s*/iu, '$1. ').match(/^\s*(?:(\d+)\.?|([IVX]+)\.)\s/);
   return m ? (m[1] ? Number(m[1]) : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'].indexOf(m[2])) : 0;
 }
 
@@ -135,8 +135,9 @@ function ordinal(text: string): number {
  * Moze li numerirani naslov ispred kojeg naslova rada jos nema biti naslov rada: do `end` (sljedeci naslov ili
  * kraj prve stranice, `pageEnd`) nema dovoljno teksta za poglavlje, a sljedeci naslov ne nastavlja njegov broj
  * niti mu je podnaslov. `closed`: stranicu ustanove zatvara redak naslovnice, pa kolicina teksta nije bitna. Unutar iste stranice treba i redak naslovnice.
+ * `coverBelow`: redak naslovnice stoji ispod naslova, iza zadnje recenice.
  */
-function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: number, pageEnd: number, closed: boolean): boolean {
+function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: number, pageEnd: number, closed: boolean, coverBelow: boolean): boolean {
   const own = paragraphs.slice(mark + 1, end);
   const prose = own.filter(isProse);
   if (!closed && (prose.length >= MAX_COVER_PROSE || prose.reduce((sum, p) => sum + wordCount(p.text), 0) > MAX_COVER_WORDS)) return false;
@@ -145,8 +146,8 @@ function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: n
   const number = ordinal(following.text);
   if (number > 1 && number === ordinal(paragraphs[mark].text) + 1 || /^\s*\d+\.\d/.test(following.text)) return false;
   const covered = coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;
-  // Dva automatski numerirana naslova iste razine bez retka naslovnice dva su poglavlja.
-  if (!covered && paragraphs[mark].numbered && following.numbered && following.headingLevel === paragraphs[mark].headingLevel) return false;
+  // Dva automatski numerirana naslova iste razine dva su poglavlja kad retka naslovnice nema ili kad ispod prvoga stoji samo tekst.
+  if ((!covered || prose.length > 0 && !coverBelow && coverEvidence(own).last < 0) && paragraphs[mark].numbered && following.numbered && following.headingLevel === paragraphs[mark].headingLevel) return false;
   if (pageEnd >= 0) return true;
   const deeper = (following.headingLevel ?? 0) > (paragraphs[mark].headingLevel ?? 0);
   if (deeper && !INTRO.has(sectionName(following.text)) && number !== 1) return false;
@@ -239,7 +240,9 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
       const bounded = stop === n || paragraphs[stop].pageStart || endsPage(paragraphs[stop - 1]);
       // Bez prijeloma stranice: iza numeriranog naslova bez teksta brojanje prestaje ili pocinje ispocetka, pa to nije bilo poglavlje.
       const restarts = !prose.length && stop < n && (startKind(paragraphs[stop]) !== 'chapter' || INTRO.has(sectionName(paragraphs[stop].text)) || ordinal(paragraphs[stop].text) === 1);
-      const foreign = closed && (bounded ? !prose.length || (short && coverEvidence(own).placeYear >= 0) : restarts);
+      // Kratki retci ispod "1. Popis kratica" nalikuju naslovnici, ali "2. ..." iza njih nastavlja brojanje poglavlja.
+      const continued = stop < n && coverEvidence(own).placeYear < 0 && ordinal(title.text) > 0 && ordinal(paragraphs[stop].text) === ordinal(title.text) + 1;
+      const foreign = closed && !continued && (bounded ? !prose.length || (short && coverEvidence(own).placeYear >= 0) : restarts);
       if (!foreign && !(repeated && (closed || short))) break;
       doubt(at, stop);
       if (ambiguous) end = stop;
@@ -278,7 +281,7 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
         const heading = next(mark + 1, (p) => isTitleLike(p) && !(closed && isSubtitle(p, paragraphs[mark])), end);
         if (heading >= 0) end = heading;
         const pageEnd = front.confident && end === front.length ? end : -1;
-        ambiguous = isLoneTitle(paragraphs, mark, end, pageEnd, pageEnd >= 0 && before.last >= 0 && closedByCoverLine(mark));
+        ambiguous = isLoneTitle(paragraphs, mark, end, pageEnd, pageEnd >= 0 && before.last >= 0 && closedByCoverLine(mark), closedByCoverLine(mark, end));
       }
     }
     if (ambiguous) {

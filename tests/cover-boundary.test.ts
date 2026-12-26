@@ -348,9 +348,11 @@ describe('pocetak rada', () => {
     ['engleska stranica bez prijeloma', ': restarts);', ': false);', [row(1, 'Fakultet'), row(2, '1. SVJETSKI RAT', h), row(3, 'Zagreb'), row(4, '1. WORLD WAR', h), row(5, 'Zagreb'), row(6, '1. UVOD', h)]],
     ['podnaslov bez prijeloma', 'front.confident || prose < 0 ? closedByCoverLine(mark)', 'front.confident || prose < 0 ? false', [...NUMBERED.slice(0, 2), row(3, 'Studija', { headingLevel: 2 }), row(4, 'Zagreb'), row(5, '1. UVOD', h)]],
     ['podnaslov na naslovnici', '!(closed && isSubtitle(p, paragraphs[mark]))', 'true', [...NUMBERED.slice(0, 2), row(3, 'Studija', { headingLevel: 2 }), row(4, 'Zagreb'), row(5, '1. UVOD', h)]],
-    ['dva automatski numerirana poglavlja', 'if (!covered && ', 'if (false && ', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.', { pageEnd: true }), row(3, 'RAZRADA', { ...h, numbered: true })]],
+    ['dva automatski numerirana poglavlja', 'if ((!covered || ', 'if ((false || ', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.', { pageEnd: true }), row(3, 'RAZRADA', { ...h, numbered: true })]],
     ['redni broj bez tocke', '(?:(\\d+)\\.?|', '(?:(\\d+)\\.|', [row(1, '1 OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2 RAZRADA', h)]],
     ['nastavak brojeva', 'number > 1 && number === ordinal(paragraphs[mark].text) + 1 || ', '', [row(1, '1. OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2. RAZRADA', h)]],
+    ['nastavak brojeva uz rijec poglavlje', "(?:poglavlje|chapter)\\s+(\\d+", "(?:nista)\\s+(\\d+", [row(1, 'Poglavlje 1. OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, 'Poglavlje 2. RAZRADA', h)]],
+    ['automatski numerirana poglavlja iza korica', 'prose.length > 0 && !coverBelow', 'false && !coverBelow', [row(1, 'Fakultet'), row(2, 'Seminarski rad'), row(3, 'OKVIR', { ...h, numbered: true }), row(4, BODY), row(5, 'RAZRADA', { ...h, numbered: true }), row(6, BODY)]],
     ['podnaslov', '|| /^\\s*\\d+\\.\\d/.test(following.text)) return false;', ') return false;', [row(1, 'Fakultet'), row(2, '1. OKVIR', h), row(3, '1.1. Pojam', h), row(4, BODY)]],
     ['dublja razina', 'if (deeper && ', 'if (false && ', [row(1, 'Fakultet'), row(2, 'OKVIR', { ...h, numbered: true }), row(3, 'Pojam', { headingLevel: 2, numbered: true }), row(4, BODY)]],
     ['redak naslovnice bez prijeloma', 'return covered;', 'return true;', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.'), row(3, 'ANALIZA', h), row(4, BODY)]],
@@ -364,6 +366,21 @@ describe('pocetak rada', () => {
   ])('MUTANT: %s', async (_name, from, to, paragraphs) => {
     const mutated = await withMutants([{ relative: 'src/shared/cover-section.ts', mutate: (s) => once(s, from, to) }], (mod) => [...mod.coverParagraphIndices(paragraphs)]);
     expect(mutated).not.toEqual([...coverParagraphIndices(paragraphs)]);
+  });
+});
+
+describe('kratko prvo poglavlje iza potpune naslovnice', () => {
+  const front = [row(1, 'Fakultet'), row(2, 'NASLOV', h), row(3, 'Zagreb, 2026.', { pageEnd: true })];
+  const paragraphs = (next: string) => [...front, row(4, '1. POPIS KRATICA', h), row(5, 'Ustavni sud'), row(6, 'Europska unija', { pageEnd: true }), row(7, next, h), row(8, BODY)];
+
+  it('nastavak brojeva znaci poglavlje, a uvod iza njega naslovnu stranicu', () => {
+    expect([...uncertainHeadingIndices(paragraphs('2. RAZRADA'))]).toEqual([]);
+    expect([...uncertainHeadingIndices(paragraphs('1. UVOD'))]).toEqual([4]);
+  });
+
+  it('MUTANT bez provjere nastavka brojeva', async () => {
+    const mutated = await withMutants([{ relative: 'src/shared/cover-section.ts', mutate: (s) => once(s, '!continued && ', '') }], (mod) => [...mod.uncertainHeadingIndices(paragraphs('2. RAZRADA'))]);
+    expect(mutated).toEqual([4]);
   });
 });
 

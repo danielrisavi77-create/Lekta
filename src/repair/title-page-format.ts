@@ -49,9 +49,18 @@ function element(name: string, attrs: Map<string, string>): string {
   return `<w:${name}${[...attrs].map(([key, value]) => ` ${key}="${value}"`).join('')}/>`;
 }
 
-/** Blize svojstvo nadjacava dalje; razmak i uvlaka odlomka spajaju se po atributima, kao u Wordu. */
+/** Blize svojstvo nadjacava dalje; font te razmak i uvlaka odlomka spajaju se po atributima, kao u Wordu. */
 function over(base: Props, next: Props, mergeSpacing = false): Props {
   const out = { ...base, ...next };
+  if (base.rFonts && next.rFonts) {
+    const fonts = attributes(base.rFonts);
+    for (const [key, value] of attributes(next.rFonts)) {
+      // Font iz teme nadjacava izravni u istom elementu, pa blizi izravni mora ukloniti dalju temu.
+      fonts.delete(key === 'w:cs' ? 'w:cstheme' : `${key}Theme`);
+      fonts.set(key, value);
+    }
+    out.rFonts = element('rFonts', fonts);
+  }
   if (mergeSpacing) for (const name of ['spacing', 'ind']) {
     if (base[name] && next[name]) out[name] = element(name, new Map([...attributes(base[name]), ...attributes(next[name])]));
   }

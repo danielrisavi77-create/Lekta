@@ -167,6 +167,18 @@ describe('titlePageFixer: oblikovanje koje predložak ne propisuje', () => {
     expect(second).toMatch(/^<w:p><w:r><w:t /);
   });
 
+  it('font se spaja po atributima: dopuna pisma ne briše font stila, a izravni font uklanja temu', () => {
+    const fonts = (style: string, run: string) => {
+      const input = doc([row('Naslov', '<w:pStyle w:val="Slova"/>', run), row('Autor', '', '', BREAK)]);
+      input.stylesXml = input.stylesXml.replace('</w:styles>', `<w:style w:type="paragraph" w:styleId="Slova"><w:name w:val="Slova"/><w:rPr>${style}</w:rPr></w:style></w:styles>`);
+      const out = titlePageFixer(input, { paragraphCount: 2, lines: [{ text: 'Naslov' }, { text: 'Autor' }, { text: 'Mentor: Ivo' }] });
+      expect(out.applied).toBe(true);
+      return out.parts.documentXml.match(/<w:rFonts[^>]*>/)?.[0];
+    };
+    expect(fonts('<w:rFonts w:ascii="Arial" w:hAnsi="Arial"/>', '<w:rFonts w:eastAsia="X"/>')).toBe('<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="X"/>');
+    expect(fonts('<w:rFonts w:asciiTheme="minorHAnsi" w:cstheme="minorBidi"/>', '<w:rFonts w:ascii="Arial" w:cs="Arial"/>')).toBe('<w:rFonts w:ascii="Arial" w:cs="Arial"/>');
+  });
+
   it('spojeni i razdijeljeni retci zadržavaju oblik svojih riječi', () => {
     const joined = replace([row('Student:', '<w:jc w:val="right"/>', '<w:b/>'), row('Ana Primjer', '<w:jc w:val="right"/>', '<w:i/>', BREAK)], [{ text: 'Student: Ana Primjer' }]);
     expect(joined[0]).toContain('<w:jc w:val="right"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Student: </w:t></w:r><w:r><w:rPr><w:i/></w:rPr><w:t xml:space="preserve">Ana Primjer</w:t></w:r>');
