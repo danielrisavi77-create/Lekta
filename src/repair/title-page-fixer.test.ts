@@ -177,6 +177,7 @@ describe('titlePageFixer: oblikovanje koje predložak ne propisuje', () => {
     };
     expect(fonts('<w:rFonts w:ascii="Arial" w:hAnsi="Arial"/>', '<w:rFonts w:eastAsia="X"/>')).toBe('<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="X"/>');
     expect(fonts('<w:rFonts w:asciiTheme="minorHAnsi" w:cstheme="minorBidi"/>', '<w:rFonts w:ascii="Arial" w:cs="Arial"/>')).toBe('<w:rFonts w:ascii="Arial" w:cs="Arial"/>');
+    expect(fonts('<w:rFonts w:eastAsia="X"/>', '<w:rFonts w:asciiTheme="minorHAnsi" w:ascii="Calibri"/>')).toBe('<w:rFonts w:eastAsia="X" w:asciiTheme="minorHAnsi" w:ascii="Calibri"/>');
   });
 
   it('spojeni i razdijeljeni retci zadržavaju oblik svojih riječi', () => {

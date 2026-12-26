@@ -351,6 +351,8 @@ describe('pocetak rada', () => {
     ['dva automatski numerirana poglavlja', 'if ((!covered || ', 'if ((false || ', [row(1, 'OKVIR', { ...h, numbered: true }), row(2, 'Kratko.', { pageEnd: true }), row(3, 'RAZRADA', { ...h, numbered: true })]],
     ['redni broj bez tocke', '(?:(\\d+)\\.?|', '(?:(\\d+)\\.|', [row(1, '1 OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2 RAZRADA', h)]],
     ['nastavak brojeva', 'number > 1 && number === ordinal(paragraphs[mark].text) + 1 || ', '', [row(1, '1. OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, '2. RAZRADA', h)]],
+    ['automatski numeriran naslov rada s recenicom ispred uvoda', '!INTRO.has(sectionName(following.text)) && prose', 'prose', [row(1, 'Pravni fakultet'), row(2, 'Ustavni sud', { ...h, numbered: true }), row(3, 'Rad je izrađen u okviru kolegija Ustavno pravo.'), row(4, 'Autor: Ana Primjer', { pageEnd: true }), row(5, 'Uvod', { ...h, numbered: true }), row(6, BODY)]],
+    ['redni broj malim rimskim slovom', '${value.toUpperCase()}. ', '${value}. ', [row(1, 'Poglavlje i. Okvir', h), row(2, 'Kratko.', { pageEnd: true }), row(3, 'Poglavlje ii. Razrada', h)]],
     ['nastavak brojeva uz rijec poglavlje', "(?:poglavlje|chapter)\\s+(\\d+", "(?:nista)\\s+(\\d+", [row(1, 'Poglavlje 1. OKVIR', h), row(2, 'Kratko.', { pageEnd: true }), row(3, 'Poglavlje 2. RAZRADA', h)]],
     ['automatski numerirana poglavlja iza korica', 'prose.length > 0 && !coverBelow', 'false && !coverBelow', [row(1, 'Fakultet'), row(2, 'Seminarski rad'), row(3, 'OKVIR', { ...h, numbered: true }), row(4, BODY), row(5, 'RAZRADA', { ...h, numbered: true }), row(6, BODY)]],
     ['podnaslov', '|| /^\\s*\\d+\\.\\d/.test(following.text)) return false;', ') return false;', [row(1, 'Fakultet'), row(2, '1. OKVIR', h), row(3, '1.1. Pojam', h), row(4, BODY)]],
@@ -375,6 +377,7 @@ describe('kratko prvo poglavlje iza potpune naslovnice', () => {
 
   it('nastavak brojeva znaci poglavlje, a uvod iza njega naslovnu stranicu', () => {
     expect([...uncertainHeadingIndices(paragraphs('2. RAZRADA'))]).toEqual([]);
+    expect([...uncertainHeadingIndices(paragraphs('1.1. POJAM'))]).toEqual([]);
     expect([...uncertainHeadingIndices(paragraphs('1. UVOD'))]).toEqual([4]);
   });
 

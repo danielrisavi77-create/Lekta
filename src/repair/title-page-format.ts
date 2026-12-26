@@ -54,11 +54,10 @@ function over(base: Props, next: Props, mergeSpacing = false): Props {
   const out = { ...base, ...next };
   if (base.rFonts && next.rFonts) {
     const fonts = attributes(base.rFonts);
-    for (const [key, value] of attributes(next.rFonts)) {
-      // Font iz teme nadjacava izravni u istom elementu, pa blizi izravni mora ukloniti dalju temu.
-      fonts.delete(key === 'w:cs' ? 'w:cstheme' : `${key}Theme`);
-      fonts.set(key, value);
-    }
+    const closer = attributes(next.rFonts);
+    // Font iz teme nadjacava izravni u istom elementu, pa blizi izravni mora ukloniti dalju temu.
+    for (const key of closer.keys()) fonts.delete(key === 'w:cs' ? 'w:cstheme' : `${key}Theme`);
+    for (const [key, value] of closer) fonts.set(key, value);
     out.rFonts = element('rFonts', fonts);
   }
   if (mergeSpacing) for (const name of ['spacing', 'ind']) {

@@ -129,8 +129,8 @@ const isSubtitle = (p: FrontParagraph, title: FrontParagraph): boolean =>
 
 /** Redni broj na pocetku naslova ("2. Razrada", "2 Razrada", "II. Razrada", "Poglavlje 2: Razrada"); bez njega 0. */
 function ordinal(text: string): number {
-  const m = text.replace(/^\s*(?:poglavlje|chapter)\s+(\d+|[IVX]+)(?![\p{L}\d])[.:)]*\s*/iu, '$1. ').match(/^\s*(?:(\d+)\.?|([IVX]+)\.)\s/);
-  return m ? (m[1] ? Number(m[1]) : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'].indexOf(m[2])) : 0;
+  const m = text.replace(/^\s*(?:poglavlje|chapter)\s+(\d+|[IVX]+)(?![\p{L}\d])[.:)]*\s*/iu, (_m, value: string) => `${value.toUpperCase()}. `).match(/^\s*(?:(\d+)\.?|([IVX]+)\.)\s/);
+  return m ? (m[1] ? Number(m[1]) : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'].indexOf(m[2])) : 0;
 }
 
 /**
@@ -149,7 +149,8 @@ function isLoneTitle(paragraphs: readonly FrontParagraph[], mark: number, end: n
   if (number > 1 && number === ordinal(paragraphs[mark].text) + 1 || /^\s*\d+\.\d/.test(following.text)) return false;
   const covered = coverEvidence(paragraphs.slice(0, mark)).last >= 0 || coverEvidence(own).last >= 0;
   // Dva automatski numerirana naslova iste razine dva su poglavlja kad retka naslovnice nema ili kad ispod prvoga stoji samo tekst.
-  if ((!covered || prose.length > 0 && !coverBelow && coverEvidence(own).last < 0) && paragraphs[mark].numbered && following.numbered && following.headingLevel === paragraphs[mark].headingLevel) return false;
+  // Ispred uvoda poglavlje s tekstom ne stoji: ondje je to naslov rada s recenicom ispod.
+  if ((!covered || !INTRO.has(sectionName(following.text)) && prose.length > 0 && !coverBelow && coverEvidence(own).last < 0) && paragraphs[mark].numbered && following.numbered && following.headingLevel === paragraphs[mark].headingLevel) return false;
   if (pageEnd >= 0) return true;
   const deeper = (following.headingLevel ?? 0) > (paragraphs[mark].headingLevel ?? 0);
   if (deeper && !INTRO.has(sectionName(following.text)) && number !== 1) return false;
@@ -243,7 +244,8 @@ function frontZones(paragraphs: readonly FrontParagraph[]): FrontZones {
       // Bez prijeloma stranice: iza numeriranog naslova bez teksta brojanje prestaje ili pocinje ispocetka, pa to nije bilo poglavlje.
       const restarts = !prose.length && stop < n && (startKind(paragraphs[stop]) !== 'chapter' || INTRO.has(sectionName(paragraphs[stop].text)) || ordinal(paragraphs[stop].text) === 1);
       // Kratki retci ispod "1. Popis kratica" nalikuju naslovnici, ali "2. ..." iza njih nastavlja brojanje poglavlja.
-      const continued = stop < n && coverEvidence(own).placeYear < 0 && ordinal(title.text) > 0 && ordinal(paragraphs[stop].text) === ordinal(title.text) + 1;
+      const continued = stop < n && coverEvidence(own).placeYear < 0 && ordinal(title.text) > 0
+        && (ordinal(paragraphs[stop].text) === ordinal(title.text) + 1 || /^\s*\d+\.\d/.test(paragraphs[stop].text));
       const foreign = closed && !continued && (bounded ? !prose.length || (short && coverEvidence(own).placeYear >= 0) : restarts);
       if (!foreign && !(repeated && (closed || short))) break;
       doubt(at, stop);
