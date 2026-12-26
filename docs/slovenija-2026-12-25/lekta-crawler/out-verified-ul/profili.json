@@ -1,0 +1,496 @@
+[
+ {
+  "id": "ul-fe",
+  "name": "UL Fakulteta za elektrotehniko",
+  "domain": "fe.uni-lj.si",
+  "dokumenti": [
+   {
+    "ustanova": "ul-fe",
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:52:46.191457+00:00",
+    "ok": true,
+    "kanal": "wayback:20261225193358",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 555180,
+    "hash": "de2ef16c045cc91128e0fbfdabc7e4d82a4c3d45285f8f68f9cd0a1bfaab195c",
+    "datoteka": "ul-fe-de2ef16c045c.docx"
+   },
+   {
+    "ustanova": "ul-fe",
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/NAVODILO-ZA-ODDAJO-ELEKTRONSKEGA-IZVODA-ZAKLJUCNEGA-DELA_2026.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:52:49.441796+00:00",
+    "ok": true,
+    "kanal": "wayback:20261225193437",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 247165,
+    "hash": "421487a7c380ef3b2cea62d2bccb1d020553290ee686d9f300c1129b3625d865",
+    "datoteka": "ul-fe-421487a7c380.pdf"
+   },
+   {
+    "ustanova": "ul-fe",
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:52:59.562493+00:00",
+    "ok": true,
+    "kanal": "wayback:20231025092522",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 546450,
+    "hash": "b5557b675b118db446d916446c084aa25d054146c62523c3319cc6c64270fa58",
+    "datoteka": "ul-fe-b5557b675b11.docx"
+   },
+   {
+    "ustanova": "ul-fe",
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "bodovi": 99,
+    "via": "seed",
+    "datum": "2026-12-25T19:53:04.464141+00:00",
+    "ok": true,
+    "kanal": "wayback:20251013215127",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 681300,
+    "hash": "9762b2c5102e1595b591830db792135cea83a46d894c0ac5ce797b2687859866",
+    "datoteka": "ul-fe-9762b2c5102e.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Times New Roman']",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 30.0, 'dolje': 30.0, 'lijevo': 30.0, 'desno': 20.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 30.0, 'dolje': 30.0, 'lijevo': 30.0, 'desno': 20.0}",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666, 1.2, 1.5]",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovna stran zaključnega dela vsebuje naslov velik 22 pik, font Times New Roman, krepki tisk (slog Title) .",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Razmik med vrsticami naj bo 1,5 vrstice, okvirna postavitev besedila pa naj bo 20 mm od zunanjega in zgornjega roba ter 30 mm od notranjega in spodnjega roba.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Razmik med vrsticami naj bo 1,5 vrstice, okvirna postavitev besedila pa naj bo 20 mm od zunanjega in zgornjega roba ter 30 mm od notranjega in spodnjega roba.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 5",
+    "citat": "V primeru tujejezičnega dela, mora povzetek zaključnega dela v slovenskem jeziku obsegati 3 do 5 strani ( razširjen povzetek).",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "V primeru tujejezičnega dela, mora povzetek zaključnega dela v slovenskem jeziku obsegati 3 do 5 strani ( razširjen povzetek).",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Če želite na primer za naslov uporabiti krepko pisavo Times New Roman velikosti 16 točk, lahko to namesto v treh ločenih korakih naredite v enem samem koraku, tako da uporabite vgrajeni slog »Naslov 1« ( Heading 1) .",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "16",
+    "citat": "Če želite na primer za naslov uporabiti krepko pisavo Times New Roman velikosti 16 točk, lahko to namesto v treh ločenih korakih naredite v enem samem koraku, tako da uporabite vgrajeni slog »Naslov 1« ( Heading 1) .",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "119–122, Slovenska sekcija IEEE, sept.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Oven, “Navodila za sklicevanje (citiranje) in navajanje uporabljenih virov v IEEE načinu .” Dosegljivo: http://www.fe.uni-lj.si/o_fakulteti/knjiznica/navajanje_virov/.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "predloga DOCX, pismo iz XML-a: ['Times New Roman']",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "{'gore': 30.0, 'dolje': 30.0, 'lijevo': 30.0, 'desno': 20.0}",
+    "citat": "predloga DOCX, margine mm iz XML-a: {'gore': 30.0, 'dolje': 30.0, 'lijevo': 30.0, 'desno': 20.0}",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1.0",
+    "citat": "predloga DOCX, prored iz XML-a: [1.0, 1.0791666666666666, 1.2, 1.5]",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovna stran zaključnega dela vsebuje naslov velik 22 pik, font Times New Roman, krepki tisk (slog Title) .",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Razmik med vrsticami naj bo 1, 5 vrstice, okvirna postavitev besedila pa naj bo 20 mm od zunanjega in zgornjega roba ter 30 mm od notranjega in spodnjega roba.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "3 5",
+    "citat": "V primeru tujejezičnega dela, mora povzetek zaključnega dela v slovenskem jeziku obsegati 3 do 5 strani (razširjen povzetek).",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "V primeru tujejezičnega dela, mora povzetek zaključnega dela v slovenskem jeziku obsegati 3 do 5 strani (razširjen povzetek).",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Če želite na primer za naslov uporabiti krepko pisavo Times New Roman velikosti 16 točk, lahko to namesto v treh ločenih korakih naredite v enem samem koraku, tako da uporabite vgrajeni slog »Naslov 1« (Heading 1) .",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "16",
+    "citat": "Če želite na primer za naslov uporabiti krepko pisavo Times New Roman velikosti 16 točk, lahko to namesto v treh ločenih korakih naredite v enem samem koraku, tako da uporabite vgrajeni slog »Naslov 1« (Heading 1) .",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "119–122, Slovenska sekcija IEEE, sept.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Oven, “Navodila za sklicevanje (citiranje) in navajanje uporabljenih virov v IEEE načinu.” Dosegljivo: http://www.fe.uni-lj.si/o_fakulteti/knjiznica/navajanje_virov/.",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "navajanje uporabljenih virov v IEEE",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA, AIP, Chicago, Harvard, IEEE, MLA, Vancouver",
+    "stranica": 1,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "načina citiranja",
+    "citat": "Fakulteta za elektrotehniko je sprejela izpeljanko načina citiranja in navajanja virov v 1IEEE",
+    "stranica": 2,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "IEEE način citiranja in navajanja virov je številčni sistem z dvema komponentama:",
+    "stranica": 2,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "način citiranja",
+    "citat": "IEEE način citiranja in navajanja virov je številčni sistem z dvema komponentama:",
+    "stranica": 2,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Navajanje virov",
+    "citat": "Oblika gradiva Sklic med Navajanje virov na koncu besedila (Bibliografija/ Viri/",
+    "stranica": 3,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "IEEE Region 8, Slovenska sekcija IEEE, 2012.",
+    "stranica": 4,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Ljubljana: IEEE",
+    "stranica": 4,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Region 8, Slovenska sekcija IEEE, 2012, zv.",
+    "stranica": 4,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "properties of materials using a haptic robot.” 4th IEEE RAS &",
+    "stranica": 6,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Dosegljivo: IEEE Xplore",
+    "stranica": 6,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ieee",
+    "citat": "https://ieeexplore.ieee.org/Xplore/home.jsp.",
+    "stranica": 6,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "podatkovni zbirki) Clinical Trial.” IEEE Transactions on Information Technology in",
+    "stranica": 7,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Dosegljivo: IEEE",
+    "stranica": 7,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ieee",
+    "citat": "Xplore, https://ieeexplore.ieee.org/Xplore/home.jsp.",
+    "stranica": 7,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Opomba: IEEE za citiranje določenih virov nima navedenih smernic, zato lahko pri citiranju in navajanju virov",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "IEEE citation style guide.",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Dosegljivo: http://www.ijssst.info/info/IEEE-Citation-",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "IEEE editorial style manual.",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ieee",
+    "citat": "Dosegljivo: http://ieeeauthorcenter.ieee.org/wp-",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "How to cite references: IEEE Documentation Style.",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ieee",
+    "citat": "Dosegljivo: https://ieee-",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "dataport.org/sites/default/files/analysis/27/IEEE%20Citation%20Guidelines.pdf.",
+    "stranica": 8,
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/01/NAVODILA-za-sklicevanje-in-navajanje-virov-2.v2018.pdf",
+    "hash": "9762b2c5102e1595"
+   }
+  ],
+  "status": "verified-oblik",
+  "predlozak": [
+   {
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2026/08/zakljucno-delo-predloga-2026.docx",
+    "hash": "de2ef16c045cc911",
+    "margine_mm": {
+     "gore": 30.0,
+     "dolje": 30.0,
+     "lijevo": 30.0,
+     "desno": 20.0
+    },
+    "pisma": [
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     10.5,
+     11.0,
+     12.0,
+     14.0,
+     16.0,
+     22.0,
+     9.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     1.2,
+     1.5
+    ]
+   },
+   {
+    "url": "https://fe.uni-lj.si/wp-content/uploads/2023/02/zakljucno-delo-predloga-cepin-2022.docx",
+    "hash": "b5557b675b118db4",
+    "margine_mm": {
+     "gore": 30.0,
+     "dolje": 30.0,
+     "lijevo": 30.0,
+     "desno": 20.0
+    },
+    "pisma": [
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     10.5,
+     11.0,
+     12.0,
+     14.0,
+     16.0,
+     22.0,
+     9.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     1.2,
+     1.5
+    ]
+   }
+  ]
+ }
+]

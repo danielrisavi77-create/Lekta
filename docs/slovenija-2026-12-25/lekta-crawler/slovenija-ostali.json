@@ -1,0 +1,633 @@
+{
+ "country": "Slovenija ostali",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "up",
+   "name": "Univerza na Primorskem, krovno",
+   "domain": "upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-fhs",
+   "name": "UP Fakulteta za humanistične študije",
+   "domain": "fhs.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-fm",
+   "name": "UP Fakulteta za management",
+   "domain": "fm.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-famnit",
+   "name": "UP FAMNIT",
+   "domain": "famnit.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-pef",
+   "name": "UP Pedagoška fakulteta",
+   "domain": "pef.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-fts",
+   "name": "UP Fakulteta za turistične študije Turistica",
+   "domain": "turistica.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-fvz",
+   "name": "UP Fakulteta za vede o zdravju",
+   "domain": "fvz.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "up-ftpo",
+   "name": "UP Fakulteta za tehnologijo polimerov",
+   "domain": "ftpo.eu",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm",
+   "name": "Univerza v Novem mestu, krovno",
+   "domain": "unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fei",
+   "name": "UNM Fakulteta za ekonomijo in informatiko",
+   "domain": "fei.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fini",
+   "name": "UNM Fakulteta za industrijski inženiring",
+   "domain": "fini-unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fis",
+   "name": "UNM Fakulteta za informacijske študije",
+   "domain": "fis.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fos",
+   "name": "UNM Fakulteta za organizacijske študije",
+   "domain": "fos.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fpuv",
+   "name": "UNM Fakulteta za poslovne in upravne vede",
+   "domain": "fpuv.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fs",
+   "name": "UNM Fakulteta za strojništvo",
+   "domain": "fs.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-fzv",
+   "name": "UNM Fakulteta za zdravstvene vede",
+   "domain": "fzv.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "unm-vup",
+   "name": "UNM Visoka šola za upravljanje podeželja",
+   "domain": "vup.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "ung",
+   "name": "Univerza v Novi Gorici, krovno i članice",
+   "domain": "ung.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "nu",
+   "name": "Nova univerza, krovno",
+   "domain": "nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "nu-epf",
+   "name": "NU Evropska pravna fakulteta",
+   "domain": "epf.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "nu-fds",
+   "name": "NU Fakulteta za državne in evropske študije",
+   "domain": "fds.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "nu-fsms",
+   "name": "NU Fakulteta za slovenske in mednarodne študije",
+   "domain": "fsms.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "nu-fp",
+   "name": "NU Fakulteta za psihoterapijo",
+   "domain": "fp.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "uameu",
+   "name": "Univerza Alma Mater Europaea",
+   "domain": "almamater.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "emuni",
+   "name": "Evro-sredozemska univerza EMUNI",
+   "domain": "emuni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-ava",
+   "name": "Akademija za vizualne umetnosti",
+   "domain": "ava.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-arema",
+   "name": "AREMA Visoka šola Rogaška Slatina",
+   "domain": "arema.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-b2",
+   "name": "B2 Visoka šola za poslovne vede",
+   "domain": "vspv.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-doba",
+   "name": "DOBA Fakulteta",
+   "domain": "fakulteta.doba.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-erudio",
+   "name": "ERUDIO Visokošolsko središče",
+   "domain": "erudio.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fd",
+   "name": "Fakulteta za dizajn",
+   "domain": "fd.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fkpv",
+   "name": "Fakulteta za komercialne in poslovne vede",
+   "domain": "fkpv.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fpe",
+   "name": "Fakulteta za pravo in ekonomijo",
+   "domain": "katoliski-institut.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-sfu",
+   "name": "SFU Ljubljana",
+   "domain": "sfu-ljubljana.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fuds",
+   "name": "Fakulteta za uporabne družbene študije Nova Gorica",
+   "domain": "fuds.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fvo",
+   "name": "Fakulteta za varstvo okolja",
+   "domain": "fvo.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fzsv",
+   "name": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "domain": "fzsv.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fzvce",
+   "name": "Fakulteta za zdravstvene vede v Celju",
+   "domain": "fzvce.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fzab",
+   "name": "Fakulteta za zdravstvo Angele Boškin",
+   "domain": "fzab.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-gea",
+   "name": "Gea College Fakulteta za podjetništvo",
+   "domain": "gea-college.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-iam",
+   "name": "IAM Visoka šola za multimedije",
+   "domain": "iam.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-ibs",
+   "name": "IBS Mednarodna poslovna šola Ljubljana",
+   "domain": "ibs.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-iedc",
+   "name": "IEDC Poslovna šola Bled",
+   "domain": "iedc.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-mfdps",
+   "name": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "domain": "mfdps.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-mps",
+   "name": "Mednarodna podiplomska šola Jožefa Stefana",
+   "domain": "mps.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-noa",
+   "name": "NOA visoka šola",
+   "domain": "mynoa.com",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-zrc",
+   "name": "Podiplomska šola ZRC SAZU",
+   "domain": "ps-zrc-sazu.org",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-arthouse",
+   "name": "Šola za risanje in slikanje Arthouse",
+   "domain": "arthouse-si.art",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-vsom",
+   "name": "Visoka strokovna šola za oblikovanje materialov Sežana",
+   "domain": "vsom.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-ptuj",
+   "name": "Visoka šola na Ptuju",
+   "domain": "scptuj.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-vsgi",
+   "name": "Visoka šola za gradbeno inženirstvo Kranj",
+   "domain": "vsgi.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-vmbled",
+   "name": "Visoka šola za management Bled",
+   "domain": "vm-bled.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-vspi",
+   "name": "Visoka šola za proizvodno inženirstvo Celje",
+   "domain": "vspi.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-vsr",
+   "name": "Visoka šola za računovodstvo in finance",
+   "domain": "vsr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-bb",
+   "name": "Visoka šola za trajnostni razvoj B&B Kranj",
+   "domain": "bb.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-fizioterapija",
+   "name": "Visokošolski zavod Fizioterapevtika",
+   "domain": "fizioterapevtika.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  },
+  {
+   "id": "sam-vist",
+   "name": "VIST Fakulteta za aplikativne vede",
+   "domain": "vist.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo"
+   ]
+  }
+ ]
+}

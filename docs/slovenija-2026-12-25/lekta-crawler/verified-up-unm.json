@@ -1,0 +1,396 @@
+{
+ "country": "Slovenija verified UP UNM UNG NU EMUNI",
+ "delay": 0.7,
+ "institutions": [
+  {
+   "id": "up",
+   "name": "Univerza na Primorskem, krovno",
+   "domain": "upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "up-fhs",
+   "name": "UP Fakulteta za humanistične študije",
+   "domain": "fhs.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "up-fm",
+   "name": "UP Fakulteta za management",
+   "domain": "fm.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.fm-kp.si/Media/Default/predstavitev/Interni_akti/Pravilnik%20o%20diplomiranju_1%20stopnja_dopolnitev%20december_2015_kon%C4%8Dna.pdf"
+   ]
+  },
+  {
+   "id": "up-famnit",
+   "name": "UP FAMNIT",
+   "domain": "famnit.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "up-pef",
+   "name": "UP Pedagoška fakulteta",
+   "domain": "pef.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.pef.upr.si/mma/Smernice__izd_zakll_del_UP_PEF-sprem_maj26_cist.pdf/2026071508064021/?m=1784095600"
+   ]
+  },
+  {
+   "id": "up-fts",
+   "name": "UP Fakulteta za turistične študije Turistica",
+   "domain": "turistica.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "up-fvz",
+   "name": "UP Fakulteta za vede o zdravju",
+   "domain": "fvz.upr.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fvz.upr.si/wp-content/uploads/2024/04/Navodila_citiranje_navajanje_APA_7_20240325.pdf",
+    "https://fvz.upr.si/wp-content/uploads/2025/10/Pravilnik-o-prirpavi-in-zagovoru-zakljucnega-dela-na-2.stopnji-1.pdf",
+    "https://fvz.upr.si/wp-content/uploads/2025/09/2_Pravilnik_zakljucna-naloga-na-UNI_1.st_._1.10.2025_podp-1.pdf"
+   ]
+  },
+  {
+   "id": "up-ftpo",
+   "name": "UP Fakulteta za tehnologijo polimerov",
+   "domain": "ftpo.eu",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.ftpo.eu/Portals/0/06_1_5_Priloga5-DD-Navodila_za_pripravo_diplomskega_dela_1.pdf",
+    "https://www.ftpo.eu/Portals/0/06_2_5_Priloga5-MD-Navodila_za_pripravo_magistrskega_dela_1.pdf",
+    "https://www.ftpo.eu/Portals/0/Pravilnik_o_diplomiranju-2023-1128.pdf"
+   ]
+  },
+  {
+   "id": "unm",
+   "name": "Univerza v Novem mestu, krovno",
+   "domain": "uni-nm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://uni-nm.si/uploads/uni/public/document/71-apa_7_unm_cistopis_29102025_sl.pdf"
+   ]
+  },
+  {
+   "id": "unm-fei",
+   "name": "UNM Fakulteta za ekonomijo in informatiko",
+   "domain": "fei.uni-nm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fei.uni-nm.si/uploads/_custom/UNM_FEI_Pravilnik_o_pripravi_predstavitvi_in_zagovoru_magistrskega_dela_veljavno_od_1.10.2023.pdf",
+    "https://uni-nm.si/uploads/uni/public/document/71-apa_7_unm_cistopis_29102025_sl.pdf"
+   ]
+  },
+  {
+   "id": "unm-fini",
+   "name": "UNM Fakulteta za industrijski inženiring",
+   "domain": "fini-unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf"
+   ]
+  },
+  {
+   "id": "unm-fis",
+   "name": "UNM Fakulteta za informacijske študije",
+   "domain": "fis.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "unm-fos",
+   "name": "UNM Fakulteta za organizacijske študije",
+   "domain": "fos-unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "unm-fpuv",
+   "name": "UNM Fakulteta za poslovne in upravne vede",
+   "domain": "fpuv.uni-nm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fpuv.uni-nm.si/uploads/_custom/02_unmfpuv/pravni_akti/UNMFPUV_navodila_za_pisanje_pisnih_izdelkov_na_tretji_stopnji_11102023.pdf",
+    "https://uni-nm.si/uploads/uni/public/document/71-apa_7_unm_cistopis_29102025_sl.pdf"
+   ]
+  },
+  {
+   "id": "unm-fs",
+   "name": "UNM Fakulteta za strojništvo",
+   "domain": "fs.uni-nm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/UNMFS_Navodila_za_izdelavo_in_oblikovni_izgled_Magistrskega_dela.pdf",
+    "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/2024/02_UNM_FS_Pravilnik_o_pripravi_in_zagovoru_magistrskega_dela_23012024.pdf"
+   ]
+  },
+  {
+   "id": "unm-fzv",
+   "name": "UNM Fakulteta za zdravstvene vede",
+   "domain": "fzv.uni-nm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://fzv.uni-nm.si/uploads/_custom/FZV_pripone/Pravni%20akti/navodila_za_pisanje_pisnih_izdelkov_16_4_2019_1.pdf",
+    "https://uni-nm.si/uploads/uni/public/document/71-apa_7_unm_cistopis_29102025_sl.pdf"
+   ]
+  },
+  {
+   "id": "unm-vup",
+   "name": "UNM Visoka šola za upravljanje podeželja Grm",
+   "domain": "vsgrm.unm.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  },
+  {
+   "id": "ung",
+   "name": "Univerza v Novi Gorici, krovno i članice",
+   "domain": "ung.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://ung.si/documents/475/dipl_mag_zagovor_2013_pravila.pdf",
+    "https://ung.si/documents/2730/Diplomski_postopek_pojasnila_navodila_SLO_februar_2024.pdf",
+    "https://www.ung.si/documents/416/Pravila_prijava_zagovor_dipl_mag_FH_apr.2016_final_7dQtm9C.pdf",
+    "https://ung.si/documents/361/navodila_za_pisanje_magistrske.pdf"
+   ]
+  },
+  {
+   "id": "nu-epf",
+   "name": "NU Evropska pravna fakulteta",
+   "domain": "epf.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.nova-uni.si/wp-content/uploads/2026/06/TEHNICNA-NAVODILA-2025.pdf",
+    "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf"
+   ]
+  },
+  {
+   "id": "nu-fds",
+   "name": "NU Fakulteta za državne in evropske študije",
+   "domain": "fds.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.nova-uni.si/wp-content/uploads/2026/06/TEHNICNA-NAVODILA-2025.pdf",
+    "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf"
+   ]
+  },
+  {
+   "id": "nu-fsms",
+   "name": "NU Fakulteta za slovenske in mednarodne študije",
+   "domain": "fsms.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.nova-uni.si/wp-content/uploads/2026/06/TEHNICNA-NAVODILA-2025.pdf",
+    "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf"
+   ]
+  },
+  {
+   "id": "nu-fp",
+   "name": "NU Fakulteta za psihoterapijo",
+   "domain": "fp.nova-uni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": [
+    "https://www.nova-uni.si/wp-content/uploads/2026/06/TEHNICNA-NAVODILA-2025.pdf",
+    "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf"
+   ]
+  },
+  {
+   "id": "emuni",
+   "name": "Evro-sredozemska univerza EMUNI",
+   "domain": "emuni.si",
+   "queries": [
+    "pravilnik zaključno delo",
+    "navodila izdelavo zaključnega dela",
+    "predloga zaključno delo docx",
+    "navodila pisanje oblikovanje magistrsko delo",
+    "navodila pisanje pisnih izdelkov",
+    "smernice izdelavo zaključnih del",
+    "pravilnik diplomiranje magistrsko delo"
+   ],
+   "seeds": []
+  }
+ ]
+}

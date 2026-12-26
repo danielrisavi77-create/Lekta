@@ -1,0 +1,4948 @@
+[
+ {
+  "id": "up",
+  "name": "Univerza na Primorskem, krovno",
+  "domain": "upr.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "up-fhs",
+  "name": "UP Fakulteta za humanistične študije",
+  "domain": "fhs.upr.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "up-fm",
+  "name": "UP Fakulteta za management",
+  "domain": "fm.upr.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "up-famnit",
+  "name": "UP FAMNIT",
+  "domain": "famnit.upr.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "up-pef",
+  "name": "UP Pedagoška fakulteta",
+  "domain": "pef.upr.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "up-fts",
+  "name": "UP Fakulteta za turistične študije Turistica",
+  "domain": "turistica.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "up-fvz",
+  "name": "UP Fakulteta za vede o zdravju",
+  "domain": "fvz.upr.si",
+  "dokumenti": [
+   {
+    "ustanova": "up-fvz",
+    "url": "https://fvz.upr.si/wp-content/uploads/2025/10/Pravilnik-o-prirpavi-in-zagovoru-zakljucnega-dela-na-2.stopnji-1.pdf",
+    "bodovi": 24,
+    "via": "bfs",
+    "datum": "2026-12-25T19:04:24.691562+00:00",
+    "ok": true,
+    "kanal": "wayback:20260513220046",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 3892971,
+    "hash": "267a00dad3034dbeed02bcbceb14a6732eddd55951fc657a06a77d71ac773b62",
+    "datoteka": "up-fvz-267a00dad303.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "up-fvz",
+    "url": "https://fvz.upr.si/wp-content/uploads/2024/04/Navodila_citiranje_navajanje_APA_7_20240325.pdf",
+    "bodovi": 23,
+    "via": "bfs",
+    "datum": "2026-12-25T19:04:28.735371+00:00",
+    "ok": true,
+    "kanal": "wayback:20260519093709",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 790140,
+    "hash": "273afaf0c9e42c22a054ff50f4b8caf247fd18c24ae2087c7fdea147b79d5fa9",
+    "datoteka": "up-fvz-273afaf0c9e4.pdf"
+   },
+   {
+    "ustanova": "up-fvz",
+    "url": "https://fvz.upr.si/wp-content/uploads/2025/09/2_Pravilnik_zakljucna-naloga-na-UNI_1.st_._1.10.2025_podp-1.pdf",
+    "bodovi": 21,
+    "via": "bfs",
+    "datum": "2026-12-25T19:04:33.801843+00:00",
+    "ok": true,
+    "kanal": "wayback:20260519103329",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1791702,
+    "hash": "3d4c9000bb24a4db81dda26bf6f661201c5062d7663c18f05cf3ee583cc8c1cf",
+    "datoteka": "up-fvz-3d4c9000bb24.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "verzijo APA (angl.",
+    "stranica": 1,
+    "url": "https://fvz.upr.si/wp-content/uploads/2024/04/Navodila_citiranje_navajanje_APA_7_20240325.pdf",
+    "hash": "273afaf0c9e42c22"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "vede o zdravju – APA 7 (Slovenščina).",
+    "stranica": 10,
+    "url": "https://fvz.upr.si/wp-content/uploads/2024/04/Navodila_citiranje_navajanje_APA_7_20240325.pdf",
+    "hash": "273afaf0c9e42c22"
+   }
+  ],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://fvz.upr.si/wp-content/uploads/2025/10/Pravilnik-o-prirpavi-in-zagovoru-zakljucnega-dela-na-2.stopnji-1.pdf",
+   "skenirani PDF bez teksta, treba OCR: https://fvz.upr.si/wp-content/uploads/2025/09/2_Pravilnik_zakljucna-naloga-na-UNI_1.st_._1.10.2025_podp-1.pdf"
+  ]
+ },
+ {
+  "id": "up-ftpo",
+  "name": "UP Fakulteta za tehnologijo polimerov",
+  "domain": "ftpo.eu",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm",
+  "name": "Univerza v Novem mestu, krovno",
+  "domain": "unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-fei",
+  "name": "UNM Fakulteta za ekonomijo in informatiko",
+  "domain": "fei.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-fini",
+  "name": "UNM Fakulteta za industrijski inženiring",
+  "domain": "fini-unm.si",
+  "dokumenti": [
+   {
+    "ustanova": "unm-fini",
+    "url": "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:03:50.920154+00:00",
+    "ok": true,
+    "kanal": "wayback:20240720051634",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 385807,
+    "hash": "bd850e3e4b319d80eebb0b9da0a3710e4877c8f4d2c10f3ae4b3b6bfd045fae8",
+    "datoteka": "unm-fini-bd850e3e4b31.pdf"
+   },
+   {
+    "ustanova": "unm-fini",
+    "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
+    "bodovi": 13,
+    "via": "bfs",
+    "datum": "2026-12-25T19:03:52.300534+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 236560,
+    "hash": "464950da7b31d48541225f61adc104d9b85263c3706606e2533d2c406e5f49c5",
+    "datoteka": "unm-fini-464950da7b31.pdf"
+   },
+   {
+    "ustanova": "unm-fini",
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "bodovi": 9,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:04:02.432396+00:00",
+    "ok": true,
+    "kanal": "wayback:20240720034458",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 584651,
+    "hash": "a5a72bfc259d6a769bd94399b3139a8f429172067569d8e264829ae283334a7f",
+    "datoteka": "unm-fini-a5a72bfc259d.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "90.000 150.000",
+    "citat": "Diplomska naloga praviloma obsega 90.000 do 150.000 znakov (brez presledkov), magistrska",
+    "stranica": 5,
+    "url": "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+    "hash": "bd850e3e4b319d80"
+   },
+   {
+    "pravilo": "opseg_znakova",
+    "vrijednost": "120.000 180.000",
+    "citat": "naloga pa 120.000 do 180.000 znakov (brez presledkov) in mora biti jezikovno in oblikovno",
+    "stranica": 5,
+    "url": "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+    "hash": "bd850e3e4b319d80"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "Velikost pisave 14 točk (4 mm na platnici).",
+    "stranica": 7,
+    "url": "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+    "hash": "bd850e3e4b319d80"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "velikosti 18 točk (5 mm na platnici), vse ostalo je velikosti 14 točk (4 mm na platnici).",
+    "stranica": 7,
+    "url": "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+    "hash": "bd850e3e4b319d80"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "spodnjega roba je sledeča: Novo mesto (3 cm), ime in priimek (10,5 cm), naslov v dveh",
+    "stranica": 7,
+    "url": "http://www.fini-unm.si/wp-content/uploads/2019/04/Pravilnik_o_diplomski_in_magistrski_nalogi_05.pdf",
+    "hash": "bd850e3e4b319d80"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "15 20",
+    "citat": "Dispozicija disertacije je osnutek disertacije, ki obsega od 15 do 20 strani in vsebuje:",
+    "stranica": 6,
+    "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
+    "hash": "464950da7b31d485"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "20",
+    "citat": "Dispozicija disertacije je osnutek disertacije, ki obsega od 15 do 20 strani in vsebuje:",
+    "stranica": 6,
+    "url": "https://www.fini-unm.si/wp-content/uploads/2024/12/Pravilnik-o-doktorskem-studiju_sprejeto.pdf",
+    "hash": "464950da7b31d485"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "ABI/INFORM Global, EBSCO, IEEE Xplore, Agency’s (ARRS) List of International",
+    "stranica": 5,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "IEEE",
+    "citat": "Z oziroma v drugih ekvivalentnih mednarodnih ABI/INFORM Global, EBSCO, IEEE Xplore,",
+    "stranica": 5,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "bibliografijo v zadnjih petih letih doseže 100 točk po the general criteria, is achieving within the last five",
+    "stranica": 5,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "SICRIS-u, ki se kvantitativno dokazuje po metodologiji years according to SICRIS 100 points for basic",
+    "stranica": 5,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "40",
+    "citat": "raziskav 40 točk.",
+    "stranica": 5,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "40",
+    "citat": "prve kategorije (revija s seznama SCI ali SSCI ali or in the case of applicative research 40 points.",
+    "stranica": 5,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "8 15",
+    "citat": "(3) Celotna dispozicija obsega 8-15 strani, brez  list of main references that the dissertation is",
+    "stranica": 7,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "študija, predstavi svojo dispozicijo v okviru Seminarja font Arial)",
+    "stranica": 8,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "Velikost pisave 14 točk(4 mm na platnici).",
+    "stranica": 13,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "velikosti 18 točk (5 mm na platnici), vse ostalo je On the cover page, the inscription DOCTORAL",
+    "stranica": 13,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "velikosti 14 točk (4 mm na platnici).",
+    "stranica": 13,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "Mesec je napisan DISSERTATION is 18 points (5mm on the cover",
+    "stranica": 13,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "page), everything else is 14 points (4 mm on the",
+    "stranica": 13,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "times",
+    "citat": "may request corrections up to two times.",
+    "stranica": 14,
+    "url": "https://www.fini-unm.si/media/pdf/37_02_FINI_PRAVILNIK_DOKTORSKI_sTUDIJ_SLO_ANG.pdf",
+    "hash": "a5a72bfc259d6a76"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "unm-fis",
+  "name": "UNM Fakulteta za informacijske študije",
+  "domain": "fis.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-fos",
+  "name": "UNM Fakulteta za organizacijske študije",
+  "domain": "fos.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-fpuv",
+  "name": "UNM Fakulteta za poslovne in upravne vede",
+  "domain": "fpuv.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-fs",
+  "name": "UNM Fakulteta za strojništvo",
+  "domain": "fs.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-fzv",
+  "name": "UNM Fakulteta za zdravstvene vede",
+  "domain": "fzv.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "unm-vup",
+  "name": "UNM Visoka šola za upravljanje podeželja",
+  "domain": "vup.unm.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "ung",
+  "name": "Univerza v Novi Gorici, krovno i članice",
+  "domain": "ung.si",
+  "dokumenti": [
+   {
+    "ustanova": "ung",
+    "url": "https://ung.si/media/news/attachments/2025/10/01/07/57/25/sklep_imenovanje_MBM_dekanja_FPS_2025.pdf",
+    "bodovi": 6,
+    "via": "bfs",
+    "datum": "2026-12-25T19:05:17.994645+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 227191,
+    "hash": "3a07fbb8c868d5373fbc11281a12e056964bd67533ae3ce45d5f683102890342",
+    "datoteka": "ung-3a07fbb8c868.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "nu",
+  "name": "Nova univerza, krovno",
+  "domain": "nova-uni.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "nu-epf",
+  "name": "NU Evropska pravna fakulteta",
+  "domain": "epf.nova-uni.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "nu-fds",
+  "name": "NU Fakulteta za državne in evropske študije",
+  "domain": "fds.nova-uni.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "nu-fsms",
+  "name": "NU Fakulteta za slovenske in mednarodne študije",
+  "domain": "fsms.nova-uni.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "nu-fp",
+  "name": "NU Fakulteta za psihoterapijo",
+  "domain": "fp.nova-uni.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "uameu",
+  "name": "Univerza Alma Mater Europaea",
+  "domain": "almamater.si",
+  "dokumenti": [
+   {
+    "ustanova": "uameu",
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:07:00.995990+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1251687,
+    "hash": "9c695924d90e53e8744c93c89eb7c9e96da2c1fafe4278dc3d9d6bbe3909afcf",
+    "datoteka": "uameu-9c695924d90e.pdf"
+   },
+   {
+    "ustanova": "uameu",
+    "url": "https://www.almamater.si/_file/pravilnik-za-dodelitev-posebnega-statusa-studenta.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:07:03.061807+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 55492,
+    "hash": "8a3013ec2ea4b684ef3778c46bbaed9748a38ec70e6a66210a7d0d3a7e3eae34",
+    "datoteka": "uameu-8a3013ec2ea4.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,15",
+    "citat": "‒ razmik med vrsticami je 1,15,",
+    "stranica": 5,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,0 cm",
+    "citat": "‒ širina robov: znotraj 3,0 cm, zgoraj 2,5 cm, na dnu 2,5 cm, zunaj 2,5 cm (slika 1).",
+    "stranica": 6,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "‒ pisava je Times New Roman, besedilo se piše z velikostjo 12 točk;",
+    "stranica": 6,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "‒ pisava je Times New Roman, besedilo se piše z velikostjo 12 točk;",
+    "stranica": 6,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "‒ naslovi poglavij se pišejo z velikimi tiskanimi črkami, velikost 14 točk, krepko (1",
+    "stranica": 6,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "velikost 12 točk, krepko (1.1 Vzorec), naslovi podpoglavij na drugem, tretjem in",
+    "stranica": 6,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "nadaljnjih nivojih se pišejo z malimi tiskanimi črkami, 12 točk, navaden slog (1.1.1",
+    "stranica": 6,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "vseh slogih naslovov nastaviti razmik med vrsticami 0 pt (slika 3a);",
+    "stranica": 7,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "pri čemer nastavite razmik “Po” 12 pt (slika 3b).",
+    "stranica": 7,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "interaktivna in imajo obojestransko poravnavo, pisava Times New Roman, velikost 12 točk.",
+    "stranica": 8,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "interaktivna in imajo obojestransko poravnavo, pisava Times New Roman, velikost 12 točk.",
+    "stranica": 8,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "8 10",
+    "citat": "Obseg Do 8 strani Do 10 strani Do 15 strani",
+    "stranica": 8,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "8",
+    "citat": "Obseg Do 8 strani Do 10 strani Do 15 strani",
+    "stranica": 8,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "35 50",
+    "citat": "Obseg 35–50 strani 60–80 strani 150–250 strani",
+    "stranica": 9,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "50 80",
+    "citat": "Obseg 35–50 strani 60–80 strani 150–250 strani",
+    "stranica": 9,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "150 200",
+    "citat": "Povzetek 150–200 besed 200–250 besed 250–450 besed",
+    "stranica": 9,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "200",
+    "citat": "Povzetek 150–200 besed 200–250 besed 250–450 besed",
+    "stranica": 9,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "črto v nogi dokumenta z velikostjo 10 točk in pisavo Times New Roman.",
+    "stranica": 11,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "10",
+    "citat": "črto v nogi dokumenta z velikostjo 10 točk in pisavo Times New Roman.",
+    "stranica": 11,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "načine citiranja (The University of Chicago Press 2017, Razdelek 14.2) Razdelek 14.2 poudarja pomen",
+    "stranica": 11,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago Manual of Style, v",
+    "stranica": 13,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Psychological Association), način »Author–Date« (v nadaljnjem besedilu: APA), zadnja",
+    "stranica": 13,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA, študent sledi Navodilom",
+    "stranica": 13,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA, ki v teh navodilih niso opredeljena, so dostopna na: https://apastyle.apa.org/.",
+    "stranica": 13,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "izvoda navodil za CMoS in APA sta za uporabo, po predhodnem dogovoru, na voljo v",
+    "stranica": 13,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Avtorji del v slovenskem jeziku so, ne glede na določila o uporabi CMoS ali APA stila",
+    "stranica": 13,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "11",
+    "citat": "‒ Če je citat daljši od petih vrstic, ga prepišemo v pomanjšanem tisku (velikost 11 točk)",
+    "stranica": 14,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Primeri zapisov CMoS APA",
+    "stranica": 15,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Primeri: pravic, 1948) ali (Chicago Tribune,",
+    "stranica": 17,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "izvorna navodila APA oziroma CMoS.",
+    "stranica": 18,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "CMoS APA",
+    "stranica": 19,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Primeri CMoS APA",
+    "stranica": 19,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago Tribune.",
+    "stranica": 22,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "The University of Chicago Press.",
+    "stranica": 35,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "The Chicago manual of style: the essential",
+    "stranica": 35,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago: The University of Chicago",
+    "stranica": 35,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman)",
+    "stranica": 36,
+    "url": "https://www.almamater.si/_file/navodila-za-izdelavo-urejanje-strokovnih-znanstvenih-besedil-na-ameu.pdf",
+    "hash": "9c695924d90e53e8"
+   }
+  ],
+  "status": "verified-oblik"
+ },
+ {
+  "id": "emuni",
+  "name": "Evro-sredozemska univerza EMUNI",
+  "domain": "emuni.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-ava",
+  "name": "Akademija za vizualne umetnosti",
+  "domain": "ava.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-arema",
+  "name": "AREMA Visoka šola Rogaška Slatina",
+  "domain": "arema.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-arema",
+    "url": "https://www.arema.si/Files/Images/3422/Priloga_3__Prijava_teme_diplomskega_dela.doc",
+    "bodovi": 8,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:06:55.618593+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 69632,
+    "hash": "22d29ba01d5dcadbe1cf78558312517186d51b6b900a26ee8f23a878ab8e07b6",
+    "datoteka": "sam-arema-22d29ba01d5d.doc"
+   },
+   {
+    "ustanova": "sam-arema",
+    "url": "https://www.arema.si/Files/Images/1100/Pravilnik_o_izvajanju_strokovne_prakse.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:06:57.920952+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 674943,
+    "hash": "cda542b2740833584f5b5c5190fc35b7323c1b166cbdb290fd4e62fbcb909945",
+    "datoteka": "sam-arema-cda542b27408.pdf"
+   },
+   {
+    "ustanova": "sam-arema",
+    "url": "https://www.arema.si/Files/Images/1101/Pravilnik_o_nac%CC%8Cinu_volitev_v_s%CC%8Ctudentski_svet_07072014.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:07:01.204665+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 585894,
+    "hash": "5d771a59dc23987361c2bf6505a43f8698ee6afe39c71ba700e416c09ed37c10",
+    "datoteka": "sam-arema-5d771a59dc23.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-b2",
+  "name": "B2 Visoka šola za poslovne vede",
+  "domain": "vspv.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-doba",
+  "name": "DOBA Fakulteta",
+  "domain": "fakulteta.doba.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-erudio",
+  "name": "ERUDIO Visokošolsko središče",
+  "domain": "erudio.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-fd",
+  "name": "Fakulteta za dizajn",
+  "domain": "fd.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2025/09/Pravilnik-o-zakljucnih-delih-na-FD-spremembe-september-2025.pdf",
+    "bodovi": 21,
+    "via": "bfs",
+    "datum": "2026-12-25T19:07:33.046920+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 340771,
+    "hash": "013ab487574dcb2b21ed41e7d2726a5d8d7e2ea7b0fe043182c6750b0b232806",
+    "datoteka": "sam-fd-013ab487574d.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "bodovi": 19,
+    "via": "bfs",
+    "datum": "2026-12-25T19:07:34.531437+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 506112,
+    "hash": "6646c0f9dea308caede546eed61f27b8fac1361b7e25f4e2a2f0191dc625b2d6",
+    "datoteka": "sam-fd-6646c0f9dea3.pdf"
+   },
+   {
+    "ustanova": "sam-fd",
+    "url": "https://fd.si/wp-content/uploads/2026/09/pravilnik-o-preizkusu-posebne-nadarjenosti_sprejemni-izpit-fd_sa_11_2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:07:36.565637+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 332652,
+    "hash": "29069bb0854c4ca3a735e32547474a72e4a4f48a3eb185ebd0ec9d7ff3cb6635",
+    "datoteka": "sam-fd-29069bb0854c.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "margina",
+    "vrijednost": "35 mm",
+    "citat": "Robove besedila nastavimo: zgornji rob - 35 mm, spodnji rob - 25",
+    "stranica": 4,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "mm, notranji rob - 30 mm, zunanji rob - 25 mm.",
+    "stranica": 4,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava besedila je skozi celotno nalogo Times New Roman v navadnem slogu (normal/reguar),",
+    "stranica": 5,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava besedila na naslovni strani je Times New Roman, slog pisave je navaden, velikost 12 z",
+    "stranica": 8,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "Tekst v hrbtu naj bo izpisan z velikimi tiskanimi črkami, krepko, velikost 14 pt.",
+    "stranica": 8,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Pisava je Times New Roman.",
+    "stranica": 9,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Fakulteta za dizajn je prevzela način navajanja virov po APA 7 in natančno definira način",
+    "stranica": 16,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "Ker APA ne ločuje po spolu avtorja, moramo pri tem načinu, v delih pisanih v slovenščini,",
+    "stranica": 18,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "APA Style.",
+    "stranica": 24,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "apa",
+    "citat": "American Psychological Association https://apastyle.apa.org/",
+    "stranica": 24,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "APA",
+    "citat": "(APA style, s.",
+    "stranica": 25,
+    "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+    "hash": "6646c0f9dea308ca"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "30",
+    "citat": "(5) Predložena dokumentacija se oceni z največ 30 točkami, razgovor pa z največ 50 točkami.",
+    "stranica": 3,
+    "url": "https://fd.si/wp-content/uploads/2026/09/pravilnik-o-preizkusu-posebne-nadarjenosti_sprejemni-izpit-fd_sa_11_2026.pdf",
+    "hash": "29069bb0854c4ca3"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "od 100 točk, če veljavni študijski program ne določa drugače.",
+    "stranica": 4,
+    "url": "https://fd.si/wp-content/uploads/2026/09/pravilnik-o-preizkusu-posebne-nadarjenosti_sprejemni-izpit-fd_sa_11_2026.pdf",
+    "hash": "29069bb0854c4ca3"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-fkpv",
+  "name": "Fakulteta za komercialne in poslovne vede",
+  "domain": "fkpv.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "bodovi": 17,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:08:00.403184+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 83472,
+    "hash": "80e375a2952190fc5e33dd3bd01a31d8e7acb16c8e5f79f69155ccd5ccb7a546",
+    "datoteka": "sam-fkpv-80e375a29521.docx"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "bodovi": 17,
+    "via": "sitemap",
+    "datum": "2026-12-25T19:08:01.571918+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 80927,
+    "hash": "0e00c5332218b9a78afa04b6dfcafb5df7a163978f9c6e3aa82a3373bb8f0c17",
+    "datoteka": "sam-fkpv-0e00c5332218.docx"
+   },
+   {
+    "ustanova": "sam-fkpv",
+    "url": "https://www.fkpv.si/wp-content/uploads/2023/03/pravilnik-o-mer-zad-deleznikov-in-dajanju-predlogov-za-izboljsave-14-11-2022.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:08:03.058618+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 178131,
+    "hash": "7b9836238602697c9730df70c62360cf9e5f90864ce8a980a1c3e6c881be0976",
+    "datoteka": "sam-fkpv-7b9836238602.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Naslov referata [pisava Arial , velikost 20 , krepko ] Povzetek [pisava Arial , velikost 16] Povzetek [pisava Arial , velikost 11, obojestranska poravnava besedila] je sestavni del referata.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "rob levo, desno in zgoraj naj bo 2,5 cm , spodaj 3 cm .",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "[pisava Arial , velikost 11, obojestranska poravnava besedila] Naslov podpoglavja [pisava Arial , velikost 16] Besedilo poglavij in podpoglavij strukturirajte na največ dveh nivoj ih.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Citatnost naj pomaga le ločiti izvirno od neizvirnega.« Naslov poglavja [pisava Arial , velikost 20] Naslov in vir slike/ grafa napišemo pod sli ko/ graf ;",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Slika/ Graf 1: Naslov slike/grafa (vir) [pisava Arial , velikost 11 , sredinska poravnava ] Primer : Slika/Graf 1 : Neto plača zaposlenih (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Tabela 1: N aslov tabele (vir) [pisava Arial , velikost 11, sredinska poravnava] Primer : Tabela 1: Izračun plač (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Literatura in viri [pisava Arial , velikost 20] Literaturo in vire naved ite kot samostojno končno poglavje.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "acs",
+    "citat": "2012 s spletne strani http://porocila.acs.si/datoteke/CELOTA18.pdf.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "500",
+    "citat": "Povzetek naj vsebuje od 200 do 500 besed.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "rob levo, desno in zgoraj naj bo 2,5 cm , spodaj 3 cm .",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "[pisava Arial, velikost 11, obojestranska poravnava besedila] Naslov podpoglavja [pisava Arial, velikost 16] Besedilo poglavij in podpoglavij strukturirajte na največ dveh nivojih.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Citatnost naj pomaga le ločiti izvirno od neizvirnega.« Naslov poglavja [pisava Arial, velikost 20] Naslov in vir slike/grafa napišemo pod sliko/graf;",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Slika/ Graf 1: Naslov slike/grafa (vir) [pisava Arial, velikost 11 , sredinska poravnava ] Primer : Slika/Graf 1 : Neto plača zaposlenih (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Tabela 1: Naslov tabele (vir) [pisava Arial, velikost 11, sredinska poravnava] Primer : Tabela 1: Izračun plač (Kovač, 2005, str.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "20) Literatura in viri [pisava Arial, velikost 20] Literaturo in vire navedite kot samostojno končno poglavje.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "acs",
+    "citat": "2012 s spletne strani http://porocila.acs.si/datoteke/CELOTA18.pdf.",
+    "stranica": 1,
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7"
+   }
+  ],
+  "status": "partial",
+  "predlozak": [
+   {
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-referatov-konferenca-fkpv.docx",
+    "hash": "80e375a2952190fc",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 30.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "MS Gothic",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     16.0,
+     20.0,
+     8.0
+    ],
+    "prored": []
+   },
+   {
+    "url": "https://www.fkpv.si/wp-content/uploads/2022/03/predloga-za-oblikovanje-koncnih-referatov-konferenca-fkpv.docx",
+    "hash": "0e00c5332218b9a7",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 30.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "Calibri",
+     "Cambria",
+     "MS Gothic",
+     "Tahoma",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     10.5,
+     11.0,
+     12.0,
+     16.0,
+     20.0,
+     8.0
+    ],
+    "prored": []
+   }
+  ]
+ },
+ {
+  "id": "sam-fpe",
+  "name": "Fakulteta za pravo in ekonomijo",
+  "domain": "katoliski-institut.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-sfu",
+  "name": "SFU Ljubljana",
+  "domain": "sfu-ljubljana.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-sfu",
+    "url": "http://sfu-ljubljana.si/sites/default/files/sfu_public_files/pages/sfu_ljubljana/legal%20documents/Pravilnik_o_dodiplomskem_in_magistrskem_studiju.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:08:06.707027+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 824193,
+    "hash": "8de392f65f5a6fdc14bd4b05a14e625188cf63bc7cae0a0401b96ae30aee4a0d",
+    "datoteka": "sam-sfu-8de392f65f5a.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/sfu_public_files/pages/sfu_ljubljana/legal%20documents/Psihologija/Pravilnik_o_dodiplomskem_in_magistrskem_studiju_PSIHOLOGIJA.pdf",
+    "bodovi": 13,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:08:10.463103+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 752452,
+    "hash": "776faec344c30f4c78ffb5ef80ea6ac579be18bf81b131a7c8fb3eec2bd2709d",
+    "datoteka": "sam-sfu-776faec344c3.pdf"
+   },
+   {
+    "ustanova": "sam-sfu",
+    "url": "https://sfu-ljubljana.si/sites/default/files/1-sfu-datoteke/2025_26/Navodila%20za%20priznanje%20poklicne%20kvalifikacije%20s%20podro%C4%8Dja%20psihoterapije.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:08:11.872313+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 163240,
+    "hash": "aabe51610093b155c9a8f816adf619d4e087467436ecae6fb7f55d706e5763af",
+    "datoteka": "sam-sfu-aabe51610093.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-fuds",
+  "name": "Fakulteta za uporabne družbene študije Nova Gorica",
+  "domain": "fuds.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fuds",
+    "url": "https://www.fuds.si/wp-content/uploads/2025/12/TEME-DIPLOMSKIH-IN-MAGISTRSKIH-NALOG-FUDS-2025-2026.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:09:43.772138+00:00",
+    "ok": true,
+    "kanal": "wayback:20260212122518",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 779170,
+    "hash": "b15799a3c7aa563f6212a55f45ea953f101211decf04d3c83243389e4b509fee",
+    "datoteka": "sam-fuds-b15799a3c7aa.pdf"
+   },
+   {
+    "ustanova": "sam-fuds",
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:09:52.008276+00:00",
+    "ok": true,
+    "kanal": "wayback:20260510183335",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 613889,
+    "hash": "5da02bf6ad64006819935d11ecd41e5bfd0e02f7eaef36f7e677694b6b8b7cd9",
+    "datoteka": "sam-fuds-5da02bf6ad64.pdf"
+   },
+   {
+    "ustanova": "sam-fuds",
+    "url": "https://www.fuds.si/wp-content/uploads/2026/10/preklic-diplomske-listine.docx",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:10:01.209921+00:00",
+    "ok": true,
+    "kanal": "wayback:20261014202442",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 184072,
+    "hash": "fa801dc1cdc33feb25eb3b59a0116a531743d52e48f6f64a9f73e3bbaed69f16",
+    "datoteka": "sam-fuds-fa801dc1cdc3.docx"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "praviloma 40-60 strani (font Times New Roman, velikost črk v tekstu 12, razmik med",
+    "stranica": 6,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "40 60",
+    "citat": "praviloma 40-60 strani (font Times New Roman, velikost črk v tekstu 12, razmik med",
+    "stranica": 6,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Obseg magistrske naloge je praviloma 60-80 strani (font Times New Roman, velikost črk",
+    "stranica": 6,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "60 80",
+    "citat": "Obseg magistrske naloge je praviloma 60-80 strani (font Times New Roman, velikost črk",
+    "stranica": 6,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "v tekstu 12, razmik med vrsticami 1,5), pri čemer za obseg štejemo samo številčene strani",
+    "stranica": 6,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "200 300",
+    "citat": "Obseg povzetka naj bi bil od 200 do 300 besed (v vseh vrstah pisnih izdelkov).",
+    "stranica": 8,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Celotno kazalo mora biti napisano v Times New Roman pisavi.",
+    "stranica": 9,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Uporabljeni tip pisave je Times",
+    "stranica": 10,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "1,5 cm",
+    "citat": "od levega roba (1,5 cm) in ga izpisati v pomanjšanem (pisava v velikosti 11) ali poševnem tisku.",
+    "stranica": 12,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "čl.) ali (Chicago Tribune 1994);",
+    "stranica": 14,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ISO 690",
+    "citat": "ISO 690-2.",
+    "stranica": 16,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago: University of Chicago.",
+    "stranica": 17,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Chicago Tribune.1994.",
+    "stranica": 17,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "Chicago",
+    "citat": "Vse dodatne primere in navodila lahko preverite na spletni strani The Chicago Manual of",
+    "stranica": 21,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "2,5 cm",
+    "citat": "• Robovi strani: v nastavitvah nastavite zgornji rob 2,5 cm, spodnji rob 2,5 cm, nižje v",
+    "stranica": 22,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "nastavitvah izberite za več strani zrcalne robove in nato robove nastavite na znotraj 3 cm,",
+    "stranica": 22,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "• Pisava: Times New Roman, velikost pisave 12 točk.",
+    "stranica": 22,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "• Pisava: Times New Roman, velikost pisave 12 točk.",
+    "stranica": 22,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "• Razmik med vrsticami je 1,5.",
+    "stranica": 22,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velike tiskane črke, velikost 18 točk,",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "(Times New Roman, velike tiskane črke, velikost 18 točk,",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(12 cm od gornjega roba) Times New Roman, velike tiskane črke, velikost 20 točk, krepko",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "20",
+    "citat": "(12 cm od gornjega roba) Times New Roman, velike tiskane črke, velikost 20 točk, krepko",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, velikost 24 točk, krepko,",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "24",
+    "citat": "Times New Roman, velike tiskane črke, velikost 24 točk, krepko,",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, velikost 18 točk, krepko",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "Times New Roman, velike tiskane črke, velikost 18 točk, krepko",
+    "stranica": 25,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, male pisane črke, velikost 20 točk,",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "20",
+    "citat": "Times New Roman, male pisane črke, velikost 20 točk,",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, velikost 20 točk,",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "20",
+    "citat": "Times New Roman, velike tiskane črke, velikost 20 točk,",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, velikost 24 točk, krepko",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "24",
+    "citat": "Times New Roman, velike tiskane črke, velikost 24 točk, krepko",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, male tiskane črke, velikost 20 točk, navadno",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "20",
+    "citat": "Times New Roman, male tiskane črke, velikost 20 točk, navadno",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "20",
+    "citat": "(sredinska poravnava s presledki 20 točk med vrsticami)",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, male tiskane črke, velikost 20 točk, krepko",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "20",
+    "citat": "Times New Roman, male tiskane črke, velikost 20 točk, krepko",
+    "stranica": 27,
+    "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+    "hash": "5da02bf6ad640068"
+   }
+  ],
+  "status": "verified-oblik",
+  "predlozak": [
+   {
+    "url": "https://www.fuds.si/wp-content/uploads/2026/10/preklic-diplomske-listine.docx",
+    "hash": "fa801dc1cdc33feb",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial"
+    ],
+    "velicine_pt": [
+     10.0,
+     12.0,
+     14.0,
+     16.0,
+     20.0,
+     28.0
+    ],
+    "prored": [
+     1.0,
+     1.15,
+     1.1583333333333334
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sam-fvo",
+  "name": "Fakulteta za varstvo okolja",
+  "domain": "fvo.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "bodovi": 21,
+    "via": "bfs",
+    "datum": "2026-12-25T19:08:51.565684+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1128053,
+    "hash": "d158f6dd70e1b63b116424b903b307a2ad29eff3f2402ba610f54d49507e3bcd",
+    "datoteka": "sam-fvo-d158f6dd70e1.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "bodovi": 12,
+    "via": "bfs",
+    "datum": "2026-12-25T19:08:53.365762+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 682128,
+    "hash": "e1f0a16992d638360a355231d736547ebb82f8db4e82f088a286641d324e059b",
+    "datoteka": "sam-fvo-e1f0a16992d6.pdf"
+   },
+   {
+    "ustanova": "sam-fvo",
+    "url": "https://fvo.si/wp-content/uploads/2026/10/2022-05-izjava-o-avtorstvu-2.pdf",
+    "bodovi": 12,
+    "via": "bfs",
+    "datum": "2026-12-25T19:08:55.031142+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 451078,
+    "hash": "f039959ee624071f666589d585d1b15a08ecb60848cddfb326847f5144196284",
+    "datoteka": "sam-fvo-f039959ee624.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Uporabimo proporcionalno obliko pisave Arial.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "30 mm",
+    "citat": "Stran oblikujemo tako, da sta spodnji in levi rob široka 30 mm ter desni in zgornji rob 25 mm.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "45 mm",
+    "citat": "prvi strani naj bo zgornji rob širok 45 mm.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "48",
+    "citat": "novega poglavja na novi strani (razmik: pred 48 pt, po 18 pt).",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "6",
+    "citat": "vrstica, med odstavki pa 6 pt.",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "30",
+    "citat": "poglavja naj bo dve prazni vrstici nad naslovom in eno prazno vrstico pod njim (razmik: pred 30 pt,",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "18",
+    "citat": "po 18 pt).",
+    "stranica": 9,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "naslov in vir uporabimo pisavo Arial, velikost 10, ne krepko, začnemo z veliko začetnico brez",
+    "stranica": 10,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/navodila-za-izdelavo-seminarske-naloge.pdf",
+    "hash": "d158f6dd70e1b63b"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "35 45",
+    "citat": "Obsega naj 35 – 45 strani na dodiplomski stopnji oz.",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "65 75",
+    "citat": "65 – 75 strani na podiplomski stopnji.",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Tip pisave je Arial, velikost črk",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Širina robov: notranji 3 cm, zunanji 2 cm, zgornji in",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "temno zeleni osnovi, tipografija Arial, z obliko in velikostjo:",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "VISOKA ŠOLA ZA VARSTVO OKOLJA (Arial, 16, velike tiskane črke, krepko);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "DIPLOMSKO DELO (Arial, 14, velike tiskane črke, navadno);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "NASLOV DIPLOMSKEGA DELA (Arial, 16, velike tiskane črke, krepko);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "IME IN PRIIMEK (Arial, 14, velike tiskane črke, navadno);",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "KRAJ, LETO (Arial, 14, velike tiskane črke, navadno).",
+    "stranica": 7,
+    "url": "https://fvo.si/wp-content/uploads/2026/10/diplomski-red.pdf",
+    "hash": "e1f0a16992d63836"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-fzsv",
+  "name": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+  "domain": "fzsv.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-fzvce",
+  "name": "Fakulteta za zdravstvene vede v Celju",
+  "domain": "fzvce.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2025/05/Pravilnik-o-izvedbi-diplomskega-izpita-na-FZVCE_sprejet_9.4.25.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:09:30.703258+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 57126,
+    "hash": "11eab0f4486e879bb84a1a86f0b89ce130fa44025ace4a825ef4b07fe9ef96a2",
+    "datoteka": "sam-fzvce-11eab0f4486e.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:09:32.531006+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 133499,
+    "hash": "9f6ee4bed344f9b5b4bcc45c456cc155114640d52e5042abcafddfffc0f6647a",
+    "datoteka": "sam-fzvce-9f6ee4bed344.pdf"
+   },
+   {
+    "ustanova": "sam-fzvce",
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-o-diplomiranju-FZVCE_26.11.24_final.pdf",
+    "bodovi": 14,
+    "via": "bfs",
+    "datum": "2026-12-25T19:09:34.044159+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 170161,
+    "hash": "d88a32a3cb7ecb51c9e0183530049d4578ee20a9ef3ed2a6ff7e57173a5fa113",
+    "datoteka": "sam-fzvce-d88a32a3cb7e.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "- Kratek opis raziskovalnega problema (do 5 strani).",
+    "stranica": 4,
+    "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+    "hash": "9f6ee4bed344f9b5"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-fzab",
+  "name": "Fakulteta za zdravstvo Angele Boškin",
+  "domain": "fzab.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-fzab",
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "bodovi": 19,
+    "via": "bfs",
+    "datum": "2026-12-25T19:10:17.322439+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 1491719,
+    "hash": "17c208b47db94580b0d868e94b2c667a5cfbac1f3ab78e7020a8fa996803a0ab",
+    "datoteka": "sam-fzab-17c208b47db9.pdf"
+   },
+   {
+    "ustanova": "sam-fzab",
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:10:19.720211+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 942671,
+    "hash": "42556422580a01932f88e433da24e0db4181dcdcb9234824e95a726cae9952ab",
+    "datoteka": "sam-fzab-42556422580a.pdf"
+   },
+   {
+    "ustanova": "sam-fzab",
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "bodovi": 13,
+    "via": "bfs",
+    "datum": "2026-12-25T19:10:21.470107+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 611981,
+    "hash": "2a85090921eaf1a475074717bdac2730765f244a56e3c574a66a4e1fe30403c3",
+    "datoteka": "sam-fzab-2a85090921ea.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "10",
+    "citat": "najmanj 8 in največ 10 strani.",
+    "stranica": 4,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "20",
+    "citat": "do literature znaša največ 20 strani.",
+    "stranica": 30,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 14, sredinska poravnava",
+    "stranica": 31,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, velikost 20, krepko, sredinska poravnava",
+    "stranica": 31,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 14, leva poravnava",
+    "stranica": 31,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 14, desna poravnava",
+    "stranica": 31,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov: Times New Roman, velike tiskane črke, velikost 14, leva poravnava, krepko",
+    "stranica": 32,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Besedilo: Times New Roman, velikost 12",
+    "stranica": 32,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Povzetek Besedilo: Times New Roman, velikost 12",
+    "stranica": 32,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kazalo slik Besedilo: Times New Roman, velikost 12",
+    "stranica": 32,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "Razmik vrstic je celotnem delu 1,5-vrstični (0pt pred in 0pt po).",
+    "stranica": 33,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "Enojni razmik (0pt pred, 0pt po) se uporablja le znotraj tabel, pri",
+    "stranica": 33,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Vrsta pisave v celotnem delu je Times New Roman.",
+    "stranica": 33,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Levi rob 3 cm, desni rob 3 cm, zgornji rob 3 cm, spodnji rob 3 cm.",
+    "stranica": 34,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, krepko, velikost 14",
+    "stranica": 34,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, krepko, velikost 13",
+    "stranica": 34,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, male tiskane črke, velikost 12",
+    "stranica": 34,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 8 da / ne da / ne",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 12, krepko, 1,5 vrstični razmik (0pt pred, 0pt po) da / ne da / ne",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "Times New Roman, velikost 12, krepko, 1,5 vrstični razmik (0pt pred, 0pt po) da / ne da / ne",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 10, krepko, sredinska poravnava, enojni razmik da / ne da / ne",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 10, enojni razmik",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Če ima tabela Times New Roman, velikost 12, krepko, leva",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov slike se Times New Roman, velikost 12, krepko, sredinska",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 12, sredinska",
+    "stranica": 35,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, male tiskane črke, sredinska poravnava)",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, sredinska poravnava)",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, krepko, velikost 20, velike tiskane črke, sredinska poravnava)",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, male tiskane črke)",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "1 UVOD IN OPREDELITEV RAZISKOVALNEGA PROBLEMA (Times",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Razen naslovov se ves čas uporablja pisava New Times Roman, velikost 12, male",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "tiskane črke, obojestranska poravnava, razmik med vrsticami je 1,5.",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Za glavo in nogo se uporabi pisava Times",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "Obseg teoretičnega dela je najmanj 3 do največ 5 strani, čimbolj strnjenega",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "koncu odstavkov naj bo nastavljen na 0 pt.",
+    "stranica": 63,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2 NAMEN IN CILJI DIPLOMSKEGA DELA (Times New Roman, velikost 14, krepko,",
+    "stranica": 64,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3 RAZISKOVALNA VPRAŠANJA (Times New Roman, velikost 14, krepko, velike tiskane",
+    "stranica": 65,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 PREDVIDENA RAZISKOVALNA METODOLOGIJA (Times New Roman,",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.1 METODE IN TEHNIKE ZBIRANJA PODATKOV (Times New Roman, velikost 13,",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.2 OPIS MERSKEGA INSTRUMENTA (Times New Roman, velikost 13, krepko, velike tiskane",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.3 OPIS VZORCA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "4.4 OPIS POTEKA RAZISKAVE IN OBDELAVE PODATKOV (Times New",
+    "stranica": 67,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "5 PREDVIDENA VSEBINA DIPLOMSKEGA DELA (Times New Roman, velikost",
+    "stranica": 68,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6 SEZNAM PREDVIDENE LITERATURE (Times New Roman, velikost 14, krepko,",
+    "stranica": 69,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "7 PRILOGE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 70,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 73,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Sledi besedilo (New Times Roman, velikost 12 točk, male tiskane črke, obojestranska",
+    "stranica": 73,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Sledi besedilo (New Times Roman, velikost 12 točk, male tiskane črke, obojestranska",
+    "stranica": 73,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami je 1,5, razmik med odstavki je ena prazna vrstica).",
+    "stranica": 73,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2 EMPIRIČNI DEL (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi besedilo (Times New Roman, velikost 12, male tiskane črke, obojestranska",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "poravnava, razmik med vrsticami 1,5, razmik med odstavki prazna vrstica 12 točk).",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami 1,5, razmik med odstavki prazna vrstica 12 točk).",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.1 NAMEN IN CILJI RAZISKOVANJA (Times New Roman, velikost 13, krepko, velike tiskane",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.2 RAZISKOVALNA VPRAŠANJA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3.1 Metode pregleda literature (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 75,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3.2 Strategija pregleda zadetkov (Times New Roman, velikost12, navadno, male tiskane črke)",
+    "stranica": 76,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3.3 Opis obdelave podatkov pregleda literature (Times New Roman, velikost 12, navadno , male",
+    "stranica": 76,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3.4 Ocena kakovosti pregleda literature (Times New Roman, velikost12, navadno, male tiskane črke)",
+    "stranica": 76,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3 PREDVIDENA VSEBINA DIPLOMSKEGA DELA (Times New Roman, velikost",
+    "stranica": 77,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 SEZNAM PREDVIDENE LITERATURE (Times New Roman, velikost 14, krepko,",
+    "stranica": 78,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "ZAHVALA (Times New Roman, velikost 14, velike tiskane črke, leva poravnava)",
+    "stranica": 81,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi zahvala (Times New Roman, velikost 12, male tiskane črke, obojestranska",
+    "stranica": 81,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami 1,5, odstavki so ločeni z eno prazno vrstico).",
+    "stranica": 81,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "POVZETEK (diplomsko delo, ki temelji na aplikativni raziskavi)(Times New Roman,",
+    "stranica": 82,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami 1,5, navadni tisk.",
+    "stranica": 82,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "250 300",
+    "citat": "Povzetek naj ima od 250 do 300 besed.)",
+    "stranica": 82,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "300",
+    "citat": "Povzetek naj ima od 250 do 300 besed.)",
+    "stranica": 82,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "1",
+    "citat": "Ključne besede: ključna beseda 1, ključna beseda 2, ključna beseda 3, ključna beseda 4",
+    "stranica": 82,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "SUMMARY (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 83,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Povzetek iz slovenskega jezika prevedemo v angleški jezik (Times New Roman, velikost",
+    "stranica": 83,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "12, male tiskane črke, obojestranska poravnava, razmik med vrsticami 1,5, odstavki so",
+    "stranica": 83,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "KAZALO (diplomsko delo, ki temelji na aplikativni raziskavi) (Times New",
+    "stranica": 84,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi kazalo (Times New Roman, velikost 12 za glavno poglavje, krepki tisk, velike",
+    "stranica": 84,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 12, velike tiskane črke, navadni tisk.",
+    "stranica": 84,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.2.1, 4.1.3) se uporabi Times New Roman, velikost 12, male tiskane",
+    "stranica": 84,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Razmik med vrsticami 1,5.).",
+    "stranica": 84,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Uporabi se pisava Times New Roman.",
+    "stranica": 84,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO SLIK (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 86,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam slik (Times New Roman, velikost 12, male tiskane črke, navadni tisk,",
+    "stranica": 86,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "obojestranska poravnava, razmik med vrsticami 1,5).",
+    "stranica": 86,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO TABEL (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 86,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam tabel (Times New Roman, velikost 12, male tiskane črke, navadni tisk,",
+    "stranica": 86,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "SEZNAM KRAJŠAV (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 87,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam krajšav (Times New Roman, velikost 12, male tiskane črke, navadni tisk,",
+    "stranica": 87,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "razmik med vrsticami 1,5).",
+    "stranica": 87,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "1 UVOD (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 88,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Za glavo in nogo se uporabi pisava Times New",
+    "stranica": 88,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi besedilo (Times New Roman, velikost 12, navadno, male tiskane črke, razmik med",
+    "stranica": 88,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "nastavljen na 0 pt.",
+    "stranica": 88,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2 TEORETIČNI DEL (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 89,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3 EMPIRIČNI DEL (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 90,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.1 NAMEN IN CILJI RAZISKOVANJA (Times New Roman, velikost 13, krepko, velike tiskane",
+    "stranica": 90,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.2 RAZISKOVALNA VPRAŠANJA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 90,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3 RAZISKOVALNA METODOLOGIJA (Times New Roman, velikost 13, krepko, velike",
+    "stranica": 90,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.1 Metode in tehnike zbiranja podatkov (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 90,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.2 Opis merskega instrumenta (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 91,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.3 Opis vzorca (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 91,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.4 Opis poteka raziskave in obdelave podatkov (Times New Roman, velikost 12, navadno, male",
+    "stranica": 91,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.4 REZULTATI (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 92,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.5 RAZPRAVA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 92,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.5.1 Omejitve raziskave (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 92,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.5.2 Doprinos za stroko ter priložnosti za nadaljnje raziskovalno delo (Times New Roman,",
+    "stranica": 92,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 ZAKLJUČEK (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 93,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "5 LITERATURA (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 94,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam uporabljene literature (Times New Roman, velikost 12, navadno, male",
+    "stranica": 94,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6 PRILOGE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 95,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6.1 MERSKI INSTRUMENT (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 95,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6.2 REZULTATI ANALIZE PODATKOV (Times New Roman, velikost 13, krepko, velike",
+    "stranica": 95,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "POVZETEK (diplomsko delo, ki temelji na pregledu literature) (Times New Roman, velikost",
+    "stranica": 99,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "300",
+    "citat": "Povzetek naj ima največ 300 besed.)",
+    "stranica": 99,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "12, male tiskane črke, obojestranska poravnava, razmik med vrsticami 1,5, razmik med",
+    "stranica": 100,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "odstavki prazna vrstica 12 točk, nepoudarjene črke.",
+    "stranica": 100,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 101,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 11, ležeče.",
+    "stranica": 105,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3 RAZISKOVALNA METODOLOGIJA (Times New Roman, velikost 13, krepko, velike",
+    "stranica": 107,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3.2 Strategija pregleda zadetkov (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 108,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.3.4 Ocena kakovosti pregleda literature (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 109,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.4 REZULTATI (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 110,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.4.1 PRISMA diagram (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 110,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.4.2 Prikaz rezultatov po kodah in kategorijah (Times New Roman, velikost 12, navadno, male tiskane",
+    "stranica": 111,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.5 RAZPRAVA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 112,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.5.1 Omejitve raziskave (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 112,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.5.2 Doprinos za stroko ter priložnosti za nadaljnje raziskovalno delo (Times New Roman,",
+    "stranica": 113,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3 ZAKLJUČEK (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 114,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 LITERATURA (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 115,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "tiskane črke, razmik med vrsticami je 1,5, odstavki so ločeni z eno prazno vrstico).",
+    "stranica": 115,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Preko cele dispozicije se v besedilu uporablja pisava New Times Roman,",
+    "stranica": 119,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,0",
+    "citat": "velikost 12, male tiskane črke, obojestranska poravnava, razmik med vrsticami 1,0.",
+    "stranica": 119,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "5",
+    "citat": "Dispozicija je lahko (brez predlagane literature) dolga največ 5 strani.",
+    "stranica": 119,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "na 0 pt.",
+    "stranica": 120,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 PREDVIDENE RAZISKOVALNE METODE (Times New Roman, velikost 14,",
+    "stranica": 123,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "5 SEZNAM PREDVIDENE LITERATURE (Times New Roman, velikost 14, krepko,",
+    "stranica": 125,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi navajanje literature (Times New Roman, velikost 12, male tiskane črke,",
+    "stranica": 125,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,0",
+    "citat": "obojestranska poravnava, razmik med vrsticami 1,0, viri so ločeni z eno prazno vrstico).",
+    "stranica": 125,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Priložiti je potrebno merski instrument (Times New Roman, velikost 12, male tiskane",
+    "stranica": 126,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,0",
+    "citat": "črke, obojestranska poravnava, razmik med vrsticami 1,0).",
+    "stranica": 126,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "POVZETEK (Times New Roman, velikost 14, velike tiskane črke, leva poravnava)",
+    "stranica": 130,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "250 300",
+    "citat": "Povzetek naj ima od 250 do 300 besed).",
+    "stranica": 130,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "300",
+    "citat": "Povzetek naj ima od 250 do 300 besed).",
+    "stranica": 130,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 132,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "za odstavki je nastavljen na 0 pt.",
+    "stranica": 134,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "20",
+    "citat": "literature naj znaša največ 20 strani.",
+    "stranica": 134,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3 RAZISKOVALNE METODE (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 136,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "3.5.2 Doprinos za stroko ter priložnosti za nadaljnje raziskovalno delo (Times New",
+    "stranica": 138,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "tiskane črke, medvrstični razmak 1,5, vsaka enota literature je ločena z eno prazno",
+    "stranica": 140,
+    "url": "https://www.fzab.si/uploads/file/2025-2026/71_09_Pravilnik_o_postopku_priprave_in_zagovora_DIPL_in_PODIPL_03092025(2).pdf",
+    "hash": "17c208b47db94580"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "0",
+    "citat": "in po 0 pt.",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "delu je Times New Roman.",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Robovi Levi rob 3 cm, desni rob 3 cm, zgornji rob 3 cm,",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "spodnji rob 3 cm.",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovi na prvem nivoju Times New Roman, velike tiskane črke, krepko,",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovi na drugem nivoju Times New Roman, velike tiskane črke, krepko,",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovi na tretjem nivoju Times New Roman, male tiskane črke, velikost",
+    "stranica": 24,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Magistrsko delo Times New Roman, velikost 14, sredinska",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Times New",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost da / ne da / ne",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kandidat Times New Roman, velikost 14, desna poravnava da / ne da / ne",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kraj, mesec, leto oddaje Times New Roman, velikost 14, sredinska",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov: Times New Roman, velike tiskane črke, da / ne da / ne",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Besedilo: Times New Roman, velikost 12",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Povzetek Naslov: Times New Roman, velike tiskane črke,",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Summary Naslov: Times New Roman, velike tiskane črke,",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kazalo Naslov: Times New Roman, velike tiskane črke,",
+    "stranica": 25,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kazalo slik, Kazalo tabel Naslov: Times New Roman, velike tiskane črke,",
+    "stranica": 26,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Opombe pod tabelo/sliko Times New Roman, velikost 8",
+    "stranica": 26,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov tabele se nahaja Times New Roman, velikost 12, krepko, leva",
+    "stranica": 26,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Glava tabele Times New Roman, velikost 10, krepko,",
+    "stranica": 26,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Jedro tabele Times New Roman, velikost 10, besedilo leva",
+    "stranica": 26,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov slike se nahaja pod Times New Roman, velikost 12, krepko,",
+    "stranica": 26,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, sredinska poravnava)",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, krepko, velikost 20, velike tiskane črke, sredinska poravnava)",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, male tiskane črke, sredinska poravnava)",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, male tiskane črke)",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "(Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 46,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Uporablja se pisava New Times Roman, velikost 12, male tiskane črke, obojestranska",
+    "stranica": 46,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami je 1,5.",
+    "stranica": 46,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "Za glavo in nogo se uporabi pisava Times",
+    "stranica": 46,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2 NAMEN IN CILJI MAGISTRSKEGA DELA (Times New Roman, velikost 14,",
+    "stranica": 48,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi besedilo (Times New Roman, velikost 12, male tiskane črke, obojestranska",
+    "stranica": 48,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami 1,5, odstavki so ločeni z eno prazno vrstico).",
+    "stranica": 48,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "pristop) (IZBERITE) (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 49,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 PREDVIDENE METODE RAZISKOVANJA (Times New Roman, velikost 14,",
+    "stranica": 50,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.1 NAČRT RAZISKAVE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 50,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.2 INSTRUMENT RAZISKAVE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 50,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.3 UDELEŽENCI RAZISKAVE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 50,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4.5 OBDELAVE PODATKOV (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 50,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "5 PREDVIDENA VSEBINA MAGISTRSKEGA DELA (Times New Roman,",
+    "stranica": 51,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6 SEZNAM PREDVIDENE LITERATURE (Times New Roman, velikost 14, krepko,",
+    "stranica": 52,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi navajanje literature (Times New Roman, velikost 12, male tiskane črke,",
+    "stranica": 52,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "obojestranska poravnava, razmik med vrsticami 1,5, viri so ločeni z eno prazno vrstico).",
+    "stranica": 52,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "7 PRILOGE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 53,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Priložite vprašalnik (Times New Roman, velikost 12, male tiskane črke, obojestranska",
+    "stranica": 53,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "ZAHVALA (Times New Roman, velikost 14, velike tiskane črke, leva poravnava))",
+    "stranica": 56,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi zahvala (Times New Roman, velikost 12, male tiskane črke, obojestranska",
+    "stranica": 56,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "POVZETEK (Times New Roman, velikost 14, velike tiskane črke, leva poravnava))",
+    "stranica": 57,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami 1,5, odstavki so ločeni z eno prazno vrstico, navadni",
+    "stranica": 57,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "250 300",
+    "citat": "Povzetek naj ima od 250 do 300 besed.)",
+    "stranica": 57,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "300",
+    "citat": "Povzetek naj ima od 250 do 300 besed.)",
+    "stranica": 57,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "SUMMARY (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava, za naslovom",
+    "stranica": 58,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Povzetek iz slovenskega jezika prevedemo v angleški jezik (Times New Roman, velikost",
+    "stranica": 58,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "12, male tiskane črke, obojestranska poravnava, razmik med vrsticami 1,5, razmik med",
+    "stranica": 58,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "odstavki prazna vrstica 12 točk, nepoudarjene črke.",
+    "stranica": 58,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava, za naslovom sledi",
+    "stranica": 59,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi kazalo (Times New Roman, velikost 12 za glavno poglavje, krepki tisk, velike",
+    "stranica": 59,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 12, velike tiskane črke, navadni tisk.",
+    "stranica": 59,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2.2.1, 4.1.3) se uporabi pisava Times New Roman, velikost 12, male",
+    "stranica": 59,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "Razmik med vrsticami je 1,5).",
+    "stranica": 59,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO SLIK (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam slik (Times New Roman, velikost 12, male tiskane črke, navadni tisk,",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "KAZALO TABEL (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam tabel (Times New Roman, velikost 12, male tiskane črke, navadni tisk,",
+    "stranica": 61,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "SEZNAM KRAJŠAV (Times New Roman, velikost 14, velike tiskane črke, krepki tisk, leva poravnava)",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam krajšav (Times New Roman, velikost 12, male tiskane črke, navadni tisk,",
+    "stranica": 62,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "1 UVOD (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 63,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "strani je pokončna, z nastavitvijo robov zgoraj, spodaj, levo in desno 3 cm.",
+    "stranica": 63,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times",
+    "citat": "pisava New Times Roman, velikost 12, male tiskane črke, obojestranska poravnava,",
+    "stranica": 63,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "razmik med vrsticami je 1,5, odstavki so ločeni z eno prazno vrstico.",
+    "stranica": 63,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 11, ležeče.",
+    "stranica": 63,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "2 PREGLED LITERATURE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 65,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3 RAZISKAVA (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.1 NAMEN IN CILJI RAZISKOVANJA (Times New Roman, velikost 13, krepko, velike tiskane",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "pristop) (izberite) (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3 METODE RAZISKOVANJA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.1 Načrt raziskave (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.2 Instrument raziskave (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 66,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.3 Udeleženci raziskave (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 67,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.3.5 Obdelave podatkov (Times New Roman, velikost 12, navadno, male tiskane črke)",
+    "stranica": 67,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.4 REZULTATI (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 67,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "3.5 RAZPRAVA (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 67,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "4 ZAKLJUČEK (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 68,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "5 LITERATURA (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 69,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Sledi seznam uporabljene literature (Times New Roman, velikost 12, navadno, male",
+    "stranica": 69,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6 PRILOGE (Times New Roman, velikost 14, krepko, velike tiskane črke)",
+    "stranica": 70,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "poravnava, razmik med vrsticami 1,5, razmik med odstavki prazna vrstica 12 točk).",
+    "stranica": 70,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "poravnava, razmik med vrsticami 1,5, razmik med odstavki prazna vrstica 12 točk).",
+    "stranica": 70,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6.1 INSTRUMENT (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 70,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "6.2 MATRIKA PODATKOV (Times New Roman, velikost 13, krepko, velike tiskane črke)",
+    "stranica": 70,
+    "url": "https://www.fzab.si/uploads/file/72_09_Pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_na_FZAB_02092026.pdf",
+    "hash": "42556422580a0193"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "00",
+    "citat": "aplikativnih projektov po pravilniku ARRS, kar pomeni najmanj 100 točk po SICRIS-u v zadnjih petih",
+    "stranica": 6,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "40",
+    "citat": "doseči najmanj 40 točk po SICRIS-u v zadnjih petih letih.",
+    "stranica": 7,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "opseg_stranica_max",
+    "vrijednost": "9",
+    "citat": "največ 9 strani) kjer predstavi rezultate in glavne ugotovitve.",
+    "stranica": 9,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "4000 5000",
+    "citat": "slovenskem jeziku (od 4000 do 5000 besed), ki mora uporabljati ustrezno slovensko strokovno",
+    "stranica": 11,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "4000 5000",
+    "citat": "jeziku (4000 do 5000 besed),",
+    "stranica": 12,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "2 3",
+    "citat": "Ocena doktorske disertacije (priloga 13) obsega 2–3 strani in vključuje:",
+    "stranica": 13,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "40",
+    "citat": "doseči najmanj 40 točk po SICRIS-u v zadnjih petih letih in ima dokazila o uspešnosti prenosa",
+    "stranica": 19,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "600 800",
+    "citat": "Priloga: Izhodišča in opis teme doktorske disertacije (600–800 besed) (5.",
+    "stranica": 19,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman.",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Robovi Levi rob 3 cm, desni rob 3 cm, zgornji rob 3 cm, spodnji",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "rob 3 cm.",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovi na prvem nivoju Times New Roman, velike tiskane črke, krepko, velikost 14 da / ne",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovi na drugem nivoju Times New Roman, velike tiskane črke, krepko, velikost 13 da / ne",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslovi na tretjem nivoju Times New Roman, male tiskane črke, velikost 12 da / ne",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Doktorska disertacija doktorskega Times New Roman, velikost 14, sredinska poravnava",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velike tiskane črke, velikost 20, da / ne",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 14, leva poravnava",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kandidat Times New Roman, velikost 14, desna poravnava da / ne",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kraj, mesec, leto oddaje dela Times New Roman, velikost 14, sredinska poravnava da / ne",
+    "stranica": 44,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov: Times New Roman, velike tiskane črke, velikost da / ne",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Besedilo: Times New Roman, velikost 12",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Povzetek Naslov: Times New Roman, velike tiskane črke, velikost",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Summary Naslov: Times New Roman, velike tiskane črke, velikost",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kazalo Naslov: Times New Roman, velike tiskane črke, velikost",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Kazalo slik, Kazalo tabel Naslov: Times New Roman, velike tiskane črke, velikost",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Opombe pod tabelo/sliko Times New Roman, velikost 8",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Naslov tabele se nahaja nad Times New Roman, velikost 12, krepko, leva poravnava",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Glava tabele Times New Roman, velikost 10, krepko, sredinska",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Jedro tabele Times New Roman, velikost 10, besedilo leva poravnava,",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Times New Roman",
+    "citat": "Times New Roman, velikost 12, krepko, sredinska",
+    "stranica": 45,
+    "url": "https://www.fzab.si/uploads/file/2026_2027/62_09_Pravilnik_o_postopku_pridobitve_naslova_doktor_znanosti_na_FZAB_07102026(1).pdf",
+    "hash": "2a85090921eaf1a4"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-gea",
+  "name": "Gea College Fakulteta za podjetništvo",
+  "domain": "gea-college.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-iam",
+  "name": "IAM Visoka šola za multimedije",
+  "domain": "iam.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-ibs",
+  "name": "IBS Mednarodna poslovna šola Ljubljana",
+  "domain": "ibs.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-iedc",
+  "name": "IEDC Poslovna šola Bled",
+  "domain": "iedc.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-mfdps",
+  "name": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+  "domain": "mfdps.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2025/12/27-2025_Pravilnik-o-doktorskem-studiju-v26.11.2025-1.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:06.594910+00:00",
+    "ok": true,
+    "kanal": "wayback:20260712021438",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 198644,
+    "hash": "67992ffdecea665744e3c767138567fdb18dae547293f93cfad2ad2d1f22545e",
+    "datoteka": "sam-mfdps-67992ffdecea.pdf"
+   },
+   {
+    "ustanova": "sam-mfdps",
+    "url": "https://mfdps.si/wp-content/uploads/2023/01/24-2022_Pravilnik-o-doktorskem-studiju.pdf",
+    "bodovi": 15,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:20.957780+00:00",
+    "ok": true,
+    "kanal": "wayback:20260715042047",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 233276,
+    "hash": "947237aa15d4ac87891498e7b4b7b175d04b2b2eba29f900189b4031d32f2bcb",
+    "datoteka": "sam-mfdps-947237aa15d4.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-mps",
+  "name": "Mednarodna podiplomska šola Jožefa Stefana",
+  "domain": "mps.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-mps",
+    "url": "https://www.mps.si/documents/155/Navodila_KOC_3.0-verzija_2.0-koncna-verzija.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:11:26.767781+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 569011,
+    "hash": "88d3cb27a8584c6dad3ec9fcd4e7a1f30e1795480f47f0ea6ea8fcd43bd6316a",
+    "datoteka": "sam-mps-88d3cb27a858.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial"
+ },
+ {
+  "id": "sam-noa",
+  "name": "NOA visoka šola",
+  "domain": "mynoa.com",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-zrc",
+  "name": "Podiplomska šola ZRC SAZU",
+  "domain": "ps-zrc-sazu.org",
+  "dokumenti": [
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:02.863477+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 304655,
+    "hash": "fbcde09daa7b0a30d3a5c40d127f8483ea696c30375b69e8cb410054033d4d42",
+    "datoteka": "sam-zrc-fbcde09daa7b.pdf"
+   },
+   {
+    "ustanova": "sam-zrc",
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2025/09/PS_ZRC_SAZU_NES_2025-2028-2.pdf",
+    "bodovi": 6,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:07.194322+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 950914,
+    "hash": "1f211668e109b7e2d0d2d8cbdd0074dce4b2877ac34f6ec35688b113a2566dd8",
+    "datoteka": "sam-zrc-1f211668e109.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "8 15",
+    "citat": "8 in 15 stranmi (na strani je približno 1.800 znakov s presledki), brez literature",
+    "stranica": 12,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "hash": "fbcde09daa7b0a30"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "160 350",
+    "citat": "Disertacija praviloma ni krajša od 160 strani in ne daljša od 350 strani brez prilog",
+    "stranica": 17,
+    "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+    "hash": "fbcde09daa7b0a30"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-arthouse",
+  "name": "Šola za risanje in slikanje Arthouse",
+  "domain": "arthouse-si.art",
+  "dokumenti": [
+   {
+    "ustanova": "sam-arthouse",
+    "url": "https://www.arthouse-si.art/wp-content/uploads/2026/12/Predstavitveni-zbornik-dodiplomskega-studija-I.-stopnja-1.docx",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:11:44.688116+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 50846,
+    "hash": "289e213103fc1da348a6f7d04d62f053919b4b6d79579fc93ffddc8c5115b124",
+    "datoteka": "sam-arthouse-289e213103fc.docx"
+   },
+   {
+    "ustanova": "sam-arthouse",
+    "url": "https://www.arthouse-si.art/wp-content/uploads/2026/09/Kako-se-izvaja-dodiplomski-studij.docx",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:11:45.853583+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 42854,
+    "hash": "8f924a181282472b7c5d1f13a5cc7dc5fdd903ffd069f6b164852d3e51d1e643",
+    "datoteka": "sam-arthouse-8f924a181282.docx"
+   },
+   {
+    "ustanova": "sam-arthouse",
+    "url": "https://www.arthouse-si.art/wp-content/uploads/2026/12/Predstavitveni-zbornik-magistrskega-studija.docx",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:11:47.014135+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 33884,
+    "hash": "50b4214aa6c48aafe8a586a1ff69b7149ff3b77ea620caa84c2fd7bffcb5b3ee",
+    "datoteka": "sam-arthouse-50b4214aa6c4.docx"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "predlozak": [
+   {
+    "url": "https://www.arthouse-si.art/wp-content/uploads/2026/12/Predstavitveni-zbornik-dodiplomskega-studija-I.-stopnja-1.docx",
+    "hash": "289e213103fc1da3",
+    "margine_mm": {
+     "gore": 20.0,
+     "dolje": 22.5,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Calibri",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     12.0,
+     20.0
+    ],
+    "prored": []
+   },
+   {
+    "url": "https://www.arthouse-si.art/wp-content/uploads/2026/09/Kako-se-izvaja-dodiplomski-studij.docx",
+    "hash": "8f924a181282472b",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 35.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Calibri",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     11.0,
+     12.0,
+     14.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     1.15
+    ]
+   },
+   {
+    "url": "https://www.arthouse-si.art/wp-content/uploads/2026/12/Predstavitveni-zbornik-magistrskega-studija.docx",
+    "hash": "50b4214aa6c48aaf",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 30.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Calibri",
+     "Times New Roman"
+    ],
+    "velicine_pt": [
+     12.0,
+     8.0
+    ],
+    "prored": []
+   }
+  ]
+ },
+ {
+  "id": "sam-vsom",
+  "name": "Visoka strokovna šola za oblikovanje materialov Sežana",
+  "domain": "vsom.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-ptuj",
+  "name": "Visoka šola na Ptuju",
+  "domain": "scptuj.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-ptuj",
+    "url": "https://www.scptuj.si/vss/dokumenti/navodila06.doc",
+    "bodovi": 9,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:13:42.741731+00:00",
+    "ok": true,
+    "kanal": "wayback:20071016055403",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 61440,
+    "hash": "7ae4735cd66e036c8f1347b034b23957c50e2f23c6220dead3c4b2f54b5fe510",
+    "datoteka": "sam-ptuj-7ae4735cd66e.doc"
+   },
+   {
+    "ustanova": "sam-ptuj",
+    "url": "https://scptuj.si/wp-content/uploads/2021/06/navodila_ravnanje_ukrepanje_krsitve_varstva_osebnih_podatkov.pdf",
+    "bodovi": 7,
+    "via": "wayback-cdx",
+    "datum": "2026-12-25T19:13:44.468546+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 717851,
+    "hash": "9adc82eb808710555cf699aef47754936fabb5b8939d0d6bd5be80179d6c2fb1",
+    "datoteka": "sam-ptuj-9adc82eb8087.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "sam-ptuj",
+    "url": "https://scptuj.si/wp-content/uploads/2021/06/pr_mala_narocila_2004.pdf",
+    "bodovi": 7,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:45.842178+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 264135,
+    "hash": "2f9365cf3dfa216dd673b238bb901b54b2a518bedb3d5a502ea0203a989ac1d3",
+    "datoteka": "sam-ptuj-2f9365cf3dfa.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://scptuj.si/wp-content/uploads/2021/06/navodila_ravnanje_ukrepanje_krsitve_varstva_osebnih_podatkov.pdf"
+  ]
+ },
+ {
+  "id": "sam-vsgi",
+  "name": "Visoka šola za gradbeno inženirstvo Kranj",
+  "domain": "vsgi.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-vsgi",
+    "url": "http://vsgi.si/wp-content/uploads/2026/02/Pravilnik-o-izdelavi-diplomske-naloge-in-poteku-diplomskega-izpita-2026.pdf",
+    "bodovi": 17,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:43.745355+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 200485,
+    "hash": "7e704323d5ee65dda2c3a57bead0b0d1b795e8aef4236f6ec4cf2cb3a12ddfcc",
+    "datoteka": "sam-vsgi-7e704323d5ee.pdf"
+   },
+   {
+    "ustanova": "sam-vsgi",
+    "url": "http://vsgi.si/wp-content/uploads/2026/02/Izpitni-pravilnik-2026.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:45.968490+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 222047,
+    "hash": "b7d4bc361ad2d446c26b41675be6b5c8acda08bbdf04cfabc86577a4e2a4c90e",
+    "datoteka": "sam-vsgi-b7d4bc361ad2.pdf"
+   },
+   {
+    "ustanova": "sam-vsgi",
+    "url": "http://vsgi.si/wp-content/uploads/2019/10/Pravilnik-o-disciplinski-odgovornosti.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:48.258257+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 177234,
+    "hash": "1f62982bad307a04844032e69fbc2f5446cc1f23392f1c148b614a0e275a820f",
+    "datoteka": "sam-vsgi-1f62982bad30.pdf"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "- pisava – Arial ali Times New Roman,",
+    "stranica": 5,
+    "url": "http://vsgi.si/wp-content/uploads/2026/02/Pravilnik-o-izdelavi-diplomske-naloge-in-poteku-diplomskega-izpita-2026.pdf",
+    "hash": "7e704323d5ee65dd"
+   },
+   {
+    "pravilo": "prored",
+    "vrijednost": "1,5",
+    "citat": "- razmik med vrsticami – 1,5.",
+    "stranica": 5,
+    "url": "http://vsgi.si/wp-content/uploads/2026/02/Pravilnik-o-izdelavi-diplomske-naloge-in-poteku-diplomskega-izpita-2026.pdf",
+    "hash": "7e704323d5ee65dd"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-vmbled",
+  "name": "Visoka šola za management Bled",
+  "domain": "vm-bled.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-vmbled",
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "bodovi": 16,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:57.178434+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 522220,
+    "hash": "55a6d49df98437d9debc030585467ba0a0fb811e5b3f666d5e96ee20eb73cde4",
+    "datoteka": "sam-vmbled-55a6d49df984.pdf"
+   },
+   {
+    "ustanova": "sam-vmbled",
+    "url": "https://vm-bled.si/wp-content/uploads/2025/02/Pravilnik-o-diplomskem-delu-VM-Bled.pdf",
+    "bodovi": 10,
+    "via": "bfs",
+    "datum": "2026-12-25T19:12:58.563756+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 168646,
+    "hash": "77d942c224d3488fa011870bc1ae6162b175d647d2dc7892654d5965f7f15d46",
+    "datoteka": "sam-vmbled-77d942c224d3.pdf"
+   },
+   {
+    "ustanova": "sam-vmbled",
+    "url": "https://vm-bled.si/wp-content/uploads/2023/04/Izjava-o-avtorstvu.docx",
+    "bodovi": 8,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:01.337103+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "bajtova": 152503,
+    "hash": "de4f2e3149b23799921de7ce405066fc730459b7707759f3ff86d0d0f6c96455",
+    "datoteka": "sam-vmbled-de4f2e3149b2.docx"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "30 50",
+    "citat": "Obseg Od 30 – 50 strani",
+    "stranica": 3,
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "hash": "55a6d49df98437d9"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3,0 cm",
+    "citat": "Robovi Levi 3,0 cm, desni 2,5 cm;",
+    "stranica": 3,
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "hash": "55a6d49df98437d9"
+   },
+   {
+    "pravilo": "pismo",
+    "vrijednost": "Arial",
+    "citat": "Pisava Celotno delo je napisano z isto obliko pisave (običajno Arial velikosti 11 (preglednice",
+    "stranica": 3,
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "hash": "55a6d49df98437d9"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "Razmik med Razmik nad naslovom je 12 pt, po naslovom je 6 pt.",
+    "stranica": 4,
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "hash": "55a6d49df98437d9"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "150",
+    "citat": "Povzetek Povzetek v slovenskem in angleškem jeziku (največ 150 besed).",
+    "stranica": 4,
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "hash": "55a6d49df98437d9"
+   },
+   {
+    "pravilo": "citiranje",
+    "vrijednost": "ISO 690",
+    "citat": "standardu ISO 690 za klasične in ISO 690-2 za elektronske vire.",
+    "stranica": 8,
+    "url": "https://vm-bled.si/wp-content/uploads/2024/11/Tehnicna-navodila-za-oblikovanje-diplomskega-dela-VM-Bled.pdf",
+    "hash": "55a6d49df98437d9"
+   },
+   {
+    "pravilo": "opseg_stranica",
+    "vrijednost": "30 50",
+    "citat": "- diplomsko delo praviloma obsega od 1,5 do 3 avtorske pole (30-50 strani) in mora biti",
+    "stranica": 3,
+    "url": "https://vm-bled.si/wp-content/uploads/2025/02/Pravilnik-o-diplomskem-delu-VM-Bled.pdf",
+    "hash": "77d942c224d3488f"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "100",
+    "citat": "- povzetek v slovenskem jeziku (80 -100 besed) in ključne besede (5 -10 ključnih besed);",
+    "stranica": 4,
+    "url": "https://vm-bled.si/wp-content/uploads/2025/02/Pravilnik-o-diplomskem-delu-VM-Bled.pdf",
+    "hash": "77d942c224d3488f"
+   },
+   {
+    "pravilo": "kljucne_besede",
+    "vrijednost": "5",
+    "citat": "- povzetek v slovenskem jeziku (80 -100 besed) in ključne besede (5 -10 ključnih besed);",
+    "stranica": 4,
+    "url": "https://vm-bled.si/wp-content/uploads/2025/02/Pravilnik-o-diplomskem-delu-VM-Bled.pdf",
+    "hash": "77d942c224d3488f"
+   }
+  ],
+  "status": "partial",
+  "predlozak": [
+   {
+    "url": "https://vm-bled.si/wp-content/uploads/2023/04/Izjava-o-avtorstvu.docx",
+    "hash": "de4f2e3149b23799",
+    "margine_mm": {
+     "gore": 25.0,
+     "dolje": 25.0,
+     "lijevo": 25.0,
+     "desno": 25.0
+    },
+    "pisma": [
+     "Arial",
+     "Calibri",
+     "Verdana"
+    ],
+    "velicine_pt": [
+     10.0,
+     11.0,
+     14.0
+    ],
+    "prored": [
+     1.0,
+     1.0791666666666666,
+     2.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sam-vspi",
+  "name": "Visoka šola za proizvodno inženirstvo Celje",
+  "domain": "vspi.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-vspi",
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "bodovi": 21,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:25.803960+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 241775,
+    "hash": "840c8437590b22fc3a492f8bd2a68b35cebb47ee4be818cbbb7ccbdc3451fe1e",
+    "datoteka": "sam-vspi-840c8437590b.pdf"
+   },
+   {
+    "ustanova": "sam-vspi",
+    "url": "https://vspi.si/wp-content/uploads/2025/05/NAVODILA_ZA_PRIPRAVO_SEMINARSKE_NALOGE_VSPI.doc",
+    "bodovi": 19,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:27.387941+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/msword",
+    "bajtova": 205312,
+    "hash": "72bd5bce3c27350772781ef90f2f501227f9b3295014b7a4652d3c84f95ef40a",
+    "datoteka": "sam-vspi-72bd5bce3c27.doc"
+   }
+  ],
+  "pravila": [
+   {
+    "pravilo": "opseg_besed",
+    "vrijednost": "100 150",
+    "citat": "- povzetek v slovenščini in angleščini (100–150 besed v vsakem jeziku, kjer se povzame",
+    "stranica": 2,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   },
+   {
+    "pravilo": "povzetek_besed",
+    "vrijednost": "150",
+    "citat": "- povzetek v slovenščini in angleščini (100–150 besed v vsakem jeziku, kjer se povzame",
+    "stranica": 2,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "9",
+    "citat": "strani zapišemo v nogi desno s pisavo Tahoma, velikost 9 pt, od ostalega besedila pa je ločena",
+    "stranica": 5,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   },
+   {
+    "pravilo": "margina",
+    "vrijednost": "3 cm",
+    "citat": "Levi rob mora biti širok 3 cm, ostali robovi pa",
+    "stranica": 5,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "9",
+    "citat": "glavi strani naj bo na sredini strani, pisava Tahoma, velikost 9 pt.",
+    "stranica": 6,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "14",
+    "citat": "(IZGLED NASLOVNICE DIPLOMSKEGA DELA - pisava Tahoma, velikost 14 pt.)",
+    "stranica": 9,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   },
+   {
+    "pravilo": "velicina_pisma_pt",
+    "vrijednost": "12",
+    "citat": "(IZGLED PRVE STRANI DIPLOMSKEGA DELA - pisava Tahoma, velikost 12 pt.)",
+    "stranica": 10,
+    "url": "https://vspi.si/wp-content/uploads/2026/12/NAVODILA-ZA-PRIPRAVO-DIPLOMSKEGA-DELA.pdf",
+    "hash": "840c8437590b22fc"
+   }
+  ],
+  "status": "partial"
+ },
+ {
+  "id": "sam-vsr",
+  "name": "Visoka šola za računovodstvo in finance",
+  "domain": "vsr.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-bb",
+  "name": "Visoka šola za trajnostni razvoj B&B Kranj",
+  "domain": "bb.si",
+  "dokumenti": [
+   {
+    "ustanova": "sam-bb",
+    "url": "https://bb.si/f/docs/dokumenti-in-pravilniki-ss/Solski-red-BB.pdf",
+    "bodovi": 11,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:40.695142+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 58495,
+    "hash": "0ff051b15c13cad39b97a3a67deb1a38b295319f5a84f1fa75b158fb095f49e0",
+    "datoteka": "sam-bb-0ff051b15c13.pdf",
+    "napomena": "skenirani PDF bez teksta, treba OCR"
+   },
+   {
+    "ustanova": "sam-bb",
+    "url": "https://bb.si/f/docs/dokumenti-in-pravilniki-vstr/AKT-O-USTANOVITVI.pdf",
+    "bodovi": 7,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:42.167749+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 429806,
+    "hash": "c6cc705b3cc473b09326ec82e49ba9200e59f4b8da9b14bc059eaed8243e6d92",
+    "datoteka": "sam-bb-c6cc705b3cc4.pdf"
+   },
+   {
+    "ustanova": "sam-bb",
+    "url": "https://bb.si/f/docs/dokumenti-in-pravilniki-vstr/Statut-Visoke-sole-za-trajnostni-razvoj.pdf",
+    "bodovi": 7,
+    "via": "bfs",
+    "datum": "2026-12-25T19:13:44.005817+00:00",
+    "ok": true,
+    "kanal": "izravno",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bajtova": 982888,
+    "hash": "7bf0c6d1aeb498a83ee43dbf53911440c0ec0b14561e5da3bd4500add1ea755c",
+    "datoteka": "sam-bb-7bf0c6d1aeb4.pdf"
+   }
+  ],
+  "pravila": [],
+  "status": "partial",
+  "napomene": [
+   "skenirani PDF bez teksta, treba OCR: https://bb.si/f/docs/dokumenti-in-pravilniki-ss/Solski-red-BB.pdf"
+  ]
+ },
+ {
+  "id": "sam-fizioterapija",
+  "name": "Visokošolski zavod Fizioterapevtika",
+  "domain": "fizioterapevtika.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ },
+ {
+  "id": "sam-vist",
+  "name": "VIST Fakulteta za aplikativne vede",
+  "domain": "vist.si",
+  "dokumenti": [],
+  "pravila": [],
+  "status": "nepoznato"
+ }
+]

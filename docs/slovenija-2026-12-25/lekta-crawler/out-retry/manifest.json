@@ -1,0 +1,44 @@
+[
+ {
+  "ustanova": "nu",
+  "url": "https://nova-uni.si/attachments/article/80/Tehnicna_navodila_za_izdelavo_zakljucnih_nalog%20(4.%207.%202017).pdf",
+  "bodovi": 17,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:21:43.304967+00:00",
+  "ok": true,
+  "kanal": "wayback:20190608041542",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 900322,
+  "hash": "ba86a68693426b7516c58b2a70cc0016739aa2beae3f0d4cb7e0a757c74649ef",
+  "datoteka": "nu-ba86a6869342.pdf"
+ },
+ {
+  "ustanova": "nu",
+  "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG-1.pdf",
+  "bodovi": 12,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:22:00.768564+00:00",
+  "ok": true,
+  "kanal": "wayback:20220106235657",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 1697937,
+  "hash": "8596c0bb5b024d91fa994bf3f65c3f9c89b25fe9032de53173816a0c44c4e0d4",
+  "datoteka": "nu-8596c0bb5b02.pdf"
+ },
+ {
+  "ustanova": "nu",
+  "url": "https://www.nova-uni.si/nova/wp-content/uploads/2019/12/TEHNIC%CC%8CNA-NAVODILA-predlog-2018-ENG.pdf",
+  "bodovi": 12,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:22:12.467033+00:00",
+  "ok": true,
+  "kanal": "wayback:20220106225953",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 1697937,
+  "hash": "8596c0bb5b024d91fa994bf3f65c3f9c89b25fe9032de53173816a0c44c4e0d4",
+  "datoteka": "nu-8596c0bb5b02.pdf"
+ }
+]

@@ -1,0 +1,313 @@
+[
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2024/04/Pravilnik_in_navodila_za_pisanje_magistrskega_dela.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:02.936678+00:00",
+  "ok": true,
+  "kanal": "wayback:20250612001648",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 360991,
+  "hash": "b09e2389708a1c170167b07e9175ebbbb9eb6033de58dcdfb5618abbc842cb19",
+  "datoteka": "sam-ava-b09e2389708a.pdf"
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2022/12/Navodila_pravilnik_diploma_2022-1.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:09.950207+00:00",
+  "ok": true,
+  "kanal": "wayback:20231013215247",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 489261,
+  "hash": "46342547631146cb86e073f8f05b9cd17178ff3016576eadbc9e8008cb1b4bae",
+  "datoteka": "sam-ava-463425476311.pdf"
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-in-navodila-za-pisanje-diplomskega-dela.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:40.843516+00:00",
+  "ok": true,
+  "kanal": "wayback:20260710195808",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 1483828,
+  "hash": "82edc64d57b844b34a3809387ab6723c9371f977171847f2c63150b1a6dd4061",
+  "datoteka": "sam-ava-82edc64d57b8.pdf"
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2019/01/LA-%C5%A1tudij-SMS-navodila.docx",
+  "bodovi": 9,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:50:47.644350+00:00",
+  "ok": true,
+  "kanal": "wayback:20231013223952",
+  "status": 200,
+  "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "bajtova": 88588,
+  "hash": "2ec72bad98481730f44808a279c6d3d979bf01445903ec72eb5b2a9ea179354e",
+  "datoteka": "sam-ava-2ec72bad9848.docx"
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2019/01/LA-praksa-SMT-navodila.docx",
+  "bodovi": 9,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:05.618780+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: RemoteDisconnected Remote end closed connection without response"
+  ]
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2018/11/prijavni_list_-_dodiplomski_studij.doc",
+  "bodovi": 8,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:11.827867+00:00",
+  "ok": true,
+  "kanal": "wayback:20231014043513",
+  "status": 200,
+  "content_type": "application/msword",
+  "bajtova": 235008,
+  "hash": "14f4ffd92ade9376b1f19a9de581e64c6cfa3892a74d0fe1623925370045782e",
+  "datoteka": "sam-ava-14f4ffd92ade.doc"
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-o-preverjanju-in-ocenjevanju-znanja.pdf",
+  "bodovi": 7,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:15.873701+00:00",
+  "ok": true,
+  "kanal": "wayback:20201029224142",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 1048576,
+  "hash": "69cac7545914b2d8ac62e714b411d1fd18134469f2fa411bcbe7f8c37604e231",
+  "datoteka": "sam-ava-69cac7545914.pdf",
+  "napomena": "skenirani PDF bez teksta, treba OCR"
+ },
+ {
+  "ustanova": "sam-ava",
+  "url": "https://www.ava.si/wp-content/uploads/2018/11/Pravilnik-za-zagotavljanje-kakovosti.pdf",
+  "bodovi": 7,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:22.406824+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:26.561535+00:00",
+  "ok": true,
+  "kanal": "wayback:20250805063443",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 1488069,
+  "hash": "cf5ee91239645581174d7d10005e85bd079ddaed31475dca0c6c9a666ccda80e",
+  "datoteka": "sam-doba-cf5ee9123964.pdf"
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "https://www.fakulteta.doba.si/upload/akti_df/prirocnik_za_pisanje_magistrskih_nalog.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:39.847195+00:00",
+  "ok": true,
+  "kanal": "wayback:20250810000150",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 294152,
+  "hash": "e9bbdce3c9abc0d53fc58c55a8f656dcb93599fc831b8025fe3c9b59a3f266d6",
+  "datoteka": "sam-doba-e9bbdce3c9ab.pdf"
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_prvostopenjskih_visokosolskih_strokovnih_studijskih_programih.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:59.321000+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: URLError <urlopen error Tunnel connection failed: 403 Forbidden>",
+   "wayback: RemoteDisconnected Remote end closed connection without response"
+  ]
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "https://www.fakulteta.doba.si/upload/akti_df/pravilnik_o_diplomiranju_v_drugostopenjskih_magistrskih_studijskih_programih.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:51:07.203993+00:00",
+  "ok": true,
+  "kanal": "wayback:20240914005429",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 260954,
+  "hash": "9d143d30bd0009e4c0261492822854dbfac402520a6b76da5de5a8cbe170298d",
+  "datoteka": "sam-doba-9d143d30bd00.pdf"
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "http://www.fakulteta.doba.si/assets/Akti-in-pravilniki/Pravilnik-o-diplomiranju-v-drugostopenjskih-magistrskih-studijskih-programih-SLO-28-9-2016.pdf",
+  "bodovi": 10,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:15.059077+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: RemoteDisconnected Remote end closed connection without response",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "http://www.fakulteta.doba.si/assets/Akti-in-pravilniki/Pravilnik-o-mobilnosti-studentov-29-8-2016.pdf",
+  "bodovi": 7,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:19.155140+00:00",
+  "ok": true,
+  "kanal": "wayback:20170709041930",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 239543,
+  "hash": "d00bc11578dd38f2dbb8feebbc4b0a77099a05cb6f4ba4a028eb23cb249c43e1",
+  "datoteka": "sam-doba-d00bc11578dd.pdf"
+ },
+ {
+  "ustanova": "sam-doba",
+  "url": "http://www.fakulteta.doba.si/assets/Akti-in-pravilniki/Pravilnik-o-preverjanju-in-ocenjevanju-znanja-in-kompetenc-na-DOBA-Fakulteti-28-9-2016-SLO.pdf",
+  "bodovi": 7,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:22.937990+00:00",
+  "ok": true,
+  "kanal": "wayback:20170709063502",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 297365,
+  "hash": "aedf9b39039721ef2246daa0823def2b9d716014488c5615f93bc38844b3da63",
+  "datoteka": "sam-doba-aedf9b390397.pdf"
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/11/1188/PRAVILNIK_zakljucne_naloge.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:03.673146+00:00",
+  "ok": true,
+  "kanal": "wayback:20241125081403",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 383049,
+  "hash": "c0166546097dfe81b188319ca76a8105e96f1883086d704fae11f1b4c8ba19ff",
+  "datoteka": "sam-fpe-c0166546097d.pdf"
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/12/1292/PRAVILNIK%20-%20zaklju%C4%8Dne.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:04.772623+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: HTTPError HTTP Error 404: Not Found",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/6/614/Tehni%C4%8Dna%20navodila%20zaklju%C4%8Dne%20naloge%20FPPV%20%2B%20obrazci.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:05.783454+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: HTTPError HTTP Error 404: Not Found",
+   "wayback: nema snapshota"
+  ]
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/files/diplomski%20red%20fpv.pdf",
+  "bodovi": 99,
+  "via": "seed",
+  "datum": "2026-12-25T19:50:13.437058+00:00",
+  "ok": true,
+  "kanal": "wayback:20240719011844",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 827482,
+  "hash": "eb00fd15315feea899712a0cefb3f966ea978f23505de985729c15da437f218a",
+  "datoteka": "sam-fpe-eb00fd15315f.pdf",
+  "napomena": "skenirani PDF bez teksta, treba OCR"
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/6/625/PRAVILNIK_zaklju%C4%8Dne_naloge.pdf",
+  "bodovi": 12,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:50:29.744727+00:00",
+  "ok": false,
+  "greske": [
+   "izravno: HTTPError HTTP Error 404: Not Found",
+   "wayback: RemoteDisconnected Remote end closed connection without response"
+  ]
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/7/704/Obrazci%20-%20zaklju%C4%8Dne%20naloge.docx",
+  "bodovi": 10,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:50:31.806949+00:00",
+  "ok": true,
+  "kanal": "wayback:20210418231619",
+  "status": 200,
+  "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "bajtova": 106437,
+  "hash": "cc1e8c62dd53030da992baba9d6084dc86c61917e66d61e37ae6181ecd4d0308",
+  "datoteka": "sam-fpe-cc1e8c62dd53.docx"
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/public_resources_cache/files/original/original/7/769/Zakljucno%20porocilo_GG%20Bled.pdf",
+  "bodovi": 8,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:08.300041+00:00",
+  "ok": true,
+  "kanal": "wayback:20251014105204",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 3550995,
+  "hash": "5c2fc1b02f834f8cad94e38f12d20295eb3db9111885ec80ac36d45d388c539c",
+  "datoteka": "sam-fpe-5c2fc1b02f83.pdf"
+ },
+ {
+  "ustanova": "sam-fpe",
+  "url": "https://www.katoliski-institut.si/files/sis_navodila%20za%20uporabo%20-%20studenti.pdf",
+  "bodovi": 7,
+  "via": "wayback-cdx",
+  "datum": "2026-12-25T19:51:11.433463+00:00",
+  "ok": true,
+  "kanal": "wayback:20240612032507",
+  "status": 200,
+  "content_type": "application/pdf",
+  "bajtova": 97369,
+  "hash": "d24a79e5a8d827083173bedb0b388d48f8ed9727895f855edeabb578c5e082ba",
+  "datoteka": "sam-fpe-d24a79e5a8d8.pdf",
+  "napomena": "skenirani PDF bez teksta, treba OCR"
+ }
+]
