@@ -5738,86 +5738,191 @@
     }
   },
   {
-    "id": "fizos-graduate",
+    "id": "fizos-final",
     "unitId": "fizos",
-    "level": "graduate",
-    "name": "Odjel za fiziku, Sveučilište u Osijeku: diplomski rad",
+    "level": "final",
+    "name": "Odjel za fiziku, Sveučilište u Osijeku: završni rad",
     "provenance": {
-      "status": "derived",
-      "sourceNote": "Raspored izveden konsenzusom 3 javnih radova; nije sluzbeni predlozak.",
-      "evidencePids": [
-        "fizos:1",
-        "fizos:3",
-        "fizos:4"
+      "status": "official",
+      "sourceIds": [
+        "fizos-upute-zavrsni-2024"
       ],
-      "verifiedAt": "2026-07-10"
+      "sourceUrl": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf",
+      "sourceNote": "T. 1. i 2. propisuju sadržaj, a Prilog 1. donosi primjer s veličinama slova.",
+      "quote": "Naslovna stranica sadrži isti tekst kao i korice.",
+      "sourcePage": 1,
+      "verifiedAt": "2026-12-25"
     },
     "status": "verified",
     "elements": [
       {
         "role": "university",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 0,
-        "confidence": 1,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "fixedText": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
         "bold": true,
         "uppercase": true
       },
       {
-        "role": "study",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 0,
-        "confidence": 1,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "fixedText": "Odjel za fiziku",
         "bold": true,
         "uppercase": true
       },
       {
         "role": "author",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 1
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "bold": true
       },
       {
         "role": "title",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 1,
-        "confidence": 1,
         "font": "Times New Roman",
-        "sizePt": 18,
-        "bold": true,
-        "uppercase": true
+        "sizePt": 14,
+        "align": "center",
+        "bold": true
       },
       {
         "role": "worktype",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 1,
-        "confidence": 1,
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "fixedText": "Završni rad",
         "bold": true
       },
       {
         "role": "placeyear",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 2,
-        "confidence": 1,
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "bold": true
+      }
+    ],
+    "derivation": {
+      "samples": 0,
+      "conflicts": []
+    },
+    "defaultFont": "Times New Roman",
+    "notes": "Između naziva odjela i imena studenta u primjeru stoji znak Odjela."
+  },
+  {
+    "id": "fizos-graduate",
+    "unitId": "fizos",
+    "level": "graduate",
+    "name": "Odjel za fiziku, Sveučilište u Osijeku: diplomski rad",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "fizos-upute-diplomski-2024"
+      ],
+      "sourceUrl": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf",
+      "sourceNote": "T. 1. i 2. propisuju sadržaj, a Prilog 1. donosi primjer s veličinama slova.",
+      "quote": "Naslovna stranica sadrži isti tekst kao i korice.",
+      "sourcePage": 1,
+      "verifiedAt": "2026-12-25",
+      "evidencePids": [
+        "fizos:1",
+        "fizos:3",
+        "fizos:4"
+      ]
+    },
+    "status": "verified",
+    "elements": [
+      {
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "fixedText": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "fixedText": "Odjel za fiziku",
+        "bold": true,
+        "uppercase": true
+      },
+      {
+        "role": "author",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 16,
+        "align": "center",
+        "bold": true
+      },
+      {
+        "role": "title",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "bold": true
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "fixedText": "Diplomski rad",
+        "bold": true
+      },
+      {
+        "role": "placeyear",
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
         "bold": true
       }
     ],
     "derivation": {
       "samples": 3,
       "conflicts": []
-    }
+    },
+    "defaultFont": "Times New Roman",
+    "notes": "Između naziva odjela i imena studenta u primjeru stoji znak Odjela."
   },
   {
     "id": "fizri-final",
@@ -9469,96 +9574,115 @@
     "level": "graduate",
     "name": "Katolički bogoslovni fakultet u Splitu: diplomski rad",
     "provenance": {
-      "status": "derived",
-      "sourceNote": "Raspored izveden konsenzusom 3 javnih radova; nije sluzbeni predlozak.",
+      "status": "official",
+      "sourceIds": [
+        "kbfst-tehnicke-postavke"
+      ],
+      "sourceUrl": "https://www.kbf.unist.hr/images/dok/pravilnici/Izgled_diplomskog_rada_napomene.pdf",
+      "sourceNote": "Druga stranica dokumenta donosi raspored naslovne stranice; korica (prva stranica) ima veća, podebljana slova.",
+      "quote": "(obično — sva slova pisati velika, veličina slova 14)",
+      "sourcePage": 2,
+      "verifiedAt": "2026-12-25",
       "evidencePids": [
         "kbfst:14",
         "kbfst:15",
         "kbfst:17"
-      ],
-      "verifiedAt": "2026-07-10"
+      ]
     },
     "status": "verified",
     "elements": [
       {
         "role": "university",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 0,
-        "confidence": 1,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "fixedText": "Sveučilište u Splitu",
         "uppercase": true
       },
       {
         "role": "faculty",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 0,
-        "confidence": 1,
         "font": "Times New Roman",
         "sizePt": 14,
-        "bold": true,
+        "align": "center",
+        "fixedText": "Katolički bogoslovni fakultet",
         "uppercase": true
       },
       {
         "role": "study",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
+        "required": true,
+        "elementProvenance": "official-template",
         "group": 0,
-        "confidence": 1,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "label": "Naziv studija",
         "uppercase": true
       },
       {
         "role": "author",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 0
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "label": "Ime i prezime",
+        "uppercase": true
       },
       {
         "role": "title",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 0,
-        "confidence": 1,
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 2,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "label": "Naslov rada",
         "uppercase": true
       },
       {
         "role": "worktype",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 1,
-        "confidence": 1,
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
         "font": "Times New Roman",
         "sizePt": 14,
+        "align": "center",
+        "fixedText": "Diplomski rad",
         "uppercase": true
       },
       {
         "role": "mentor",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 1,
-        "confidence": 0.67,
-        "font": "Times New Roman"
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 3,
+        "font": "Times New Roman",
+        "sizePt": 14,
+        "align": "center",
+        "label": "kod"
       },
       {
         "role": "placeyear",
-        "required": false,
-        "elementProvenance": "thesis-consensus",
-        "group": 2,
-        "confidence": 1,
+        "required": true,
+        "elementProvenance": "official-template",
+        "group": 4,
         "font": "Times New Roman",
-        "sizePt": 14
+        "sizePt": 14,
+        "align": "center"
       }
     ],
     "derivation": {
       "samples": 3,
       "conflicts": []
-    }
+    },
+    "defaultFont": "Times New Roman",
+    "notes": "Razmaci od gornjeg ruba i godina 2010. u dokumentu su primjer. Uz vrstu rada navodi se disciplina i mentor: „iz ... kod prof. (doc.) dr. sc. Ime Prezime”."
   },
   {
     "id": "kemos-final",
@@ -10625,6 +10749,106 @@
         "align": "center"
       }
     ]
+  },
+  {
+    "id": "medri-final",
+    "unitId": "medri",
+    "level": "final",
+    "name": "Medicinski fakultet u Rijeci: završni rad",
+    "provenance": {
+      "status": "official",
+      "sourceIds": [
+        "medri-mld-upute-zavrsni-2024"
+      ],
+      "sourceUrl": "https://medri.uniri.hr/wp-content/uploads/2024/06/3.-Upute-o-pisanju-zavrsnog-rada-MLD-2023-24.pdf",
+      "sourceNote": "Pogl. 1. propisuje sadržaj i raspored ovitka, a pogl. 2. isti sadržaj traži na drugoj stranici. Upute su za studij Medicinsko laboratorijska dijagnostika.",
+      "quote": "Naziv sveučilišta, fakulteta i naslov rada pišu se velikim tiskanim slovima, a svi ispisi centriraju se na stranici.",
+      "sourcePage": 3,
+      "verifiedAt": "2026-12-25"
+    },
+    "status": "verified",
+    "elements": [
+      {
+        "role": "university",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "fixedText": "Sveučilište u Rijeci",
+        "uppercase": true
+      },
+      {
+        "role": "faculty",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "fixedText": "Medicinski fakultet",
+        "uppercase": true
+      },
+      {
+        "role": "study",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 0,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "label": "Sveučilišni prijediplomski studij i naziv studija",
+        "uppercase": true
+      },
+      {
+        "role": "author",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "label": "Ime i prezime"
+      },
+      {
+        "role": "title",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "label": "Naslov rada",
+        "uppercase": true
+      },
+      {
+        "role": "worktype",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 1,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "fixedText": "Završni rad"
+      },
+      {
+        "role": "placeyear",
+        "required": true,
+        "elementProvenance": "official-rules",
+        "group": 2,
+        "font": "Times New Roman",
+        "sizePt": 12,
+        "align": "center",
+        "label": "Mjesto, godina"
+      }
+    ],
+    "derivation": {
+      "samples": 0,
+      "conflicts": []
+    },
+    "defaultFont": "Times New Roman",
+    "notes": "Prva dva retka i studij su pri vrhu, ime, naslov i vrsta rada u sredini, a mjesto i godina pri dnu. Veličina slova na naslovnici nije zasebno propisana; vrijedi 12 pt za cijeli rad."
   },
   {
     "id": "medri-graduate",
