@@ -1,0 +1,348 @@
+{
+ "krug": "52024324403",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-26",
+ "nacin": "jedna osoba-model, naslov i pocetak teksta; sporni ponovno otvoreni i pretrazeni",
+ "zbroj": {
+  "upute": "25/28",
+  "mozda": "0/11",
+  "sve": "25/39",
+  "nijeOtvoreno": 1,
+  "razlicitihTocnihDokumenata": 24,
+  "razlicitihProvjerenihDokumenata": 38
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "00965bg92",
+   "sha": "530e097bda4a2e1b0ef5852a",
+   "url": "https://www.pmf.ni.ac.rs/sr/?wpfb_dl=80",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 2,
+   "ustanova": "05he7vj96",
+   "sha": "663c3541116552186f9b1173",
+   "url": "https://mbs.edu.rs/studentski-servis/zavrsni-radovi/",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "00965bg92",
+   "sha": "0a5851d5a4537cda308628a7",
+   "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%A1%D0%9C%D0%A2%D0%B8%D0%9B.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "02qsmb048",
+   "sha": "712222dce11fb4654249c70b",
+   "url": "http://arhiva.rect.bg.ac.rs/files/sr/studije/studije-uni/UPUTSTVO_ZA_PRIJAVU_I_IZRADU_MASTER_RADA_EPUK_2017.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "00ewfne71",
+   "sha": "5c401913f49a7c8833791226",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 6,
+   "ustanova": "00ewfne71",
+   "sha": "10696e53757e370f5eefb3ee",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 7,
+   "ustanova": "05he7vj96",
+   "sha": "04e75062e0481d8751caf507",
+   "url": "https://mbs.edu.rs/studentski-servis/master-radovi/",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "00965bg92",
+   "sha": "0ced2eaebc15e529b246092d",
+   "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%9F%D0%98%D0%A2.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "04hwwj593",
+   "sha": "c28572b05413800468026689",
+   "url": "https://www.uskolavrsac.edu.rs/wp-content/uploads/2012/09/UPUTSTVA-ZA-DIPLOMSKE-I-SPECIJALISTICKE-RADOVE1.pdf",
+   "crawler": "upute",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 10,
+   "ustanova": "02ffca462",
+   "sha": "429faf13199ac32fbc6e0461",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2021/03/Obavestenje-o-odbrani-master-rada-Dusan-Nikolin.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  },
+  {
+   "n": 11,
+   "ustanova": "00965bg92",
+   "sha": "f8bef3defdb123e7686ab287",
+   "url": "https://www.pmf.ni.ac.rs/?wpfb_dl=6160",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  },
+  {
+   "n": 12,
+   "ustanova": "02qsmb048",
+   "sha": "d4cd69280f8c00305a3674d0",
+   "url": "http://arhiva.rect.bg.ac.rs/files/sr/univerzitet/univ-propisi/Uputstvo-disertacija.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 13,
+   "ustanova": "04hwwj593",
+   "sha": "a307fc62ffc5a6f513ee7102",
+   "url": "https://uskolavrsac.edu.rs/info/wp-content/uploads/2026/10/Vodic-za-izradu-seminarskog-i-zavrsnog-rada-10-2026.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 14,
+   "ustanova": "02ffca462",
+   "sha": "f21f6ef1a7ca50252ffc5990",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Obavestenje-o-zavrsenoj-izradi-magistarskog-rada-1-1.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  },
+  {
+   "n": 15,
+   "ustanova": "05he7vj96",
+   "sha": "d377bf9a18b75ce999f7a5c3",
+   "url": "https://mbs.edu.rs/diplomski-radovi/",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 16,
+   "ustanova": "00965bg92",
+   "sha": "ec4564acbccf978340706d25",
+   "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%9C%D0%B8%D0%A3.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 17,
+   "ustanova": "00ewfne71",
+   "sha": "972f0192ffe3362f4afafc20",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "studentski rad"
+  },
+  {
+   "n": 18,
+   "ustanova": "02ffca462",
+   "sha": "674a149f4d3de96574c9c691",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Spisak-tema-i-clanova-komisije-za-ocenu-master-rada-1-1.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  },
+  {
+   "n": 19,
+   "ustanova": "02ffca462",
+   "sha": "959b9297d364546c96596c4e",
+   "url": "http://international.megatrend.edu.rs/wp-content/uploads/2015/02/Obavestenje-o-zavrsenoj-izradi-magistarskog-rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  },
+  {
+   "n": 20,
+   "ustanova": "02ffca462",
+   "sha": "49ace2a5f26bda5fa64902c3",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Q3.01.02-UPUTSTVO-ZA-IZRADU-SEMINARSKOG-RADA-Izdanje-1-1-1.pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "seminarski rad"
+  },
+  {
+   "n": 21,
+   "ustanova": "037vhb936",
+   "sha": "a4f29e4b6146364d75d07ec0",
+   "url": "https://educons.edu.rs/wp-content/uploads/2019/05/Template-za-izradu-seminarskog-i-zavr%C5%A1nog-rada.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "02ffca462",
+   "sha": "6f61c2b563088b2f8d00d654",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Postupak-vodjenja-zavrsnog-rada-na-studijama-drugog-stepena-1-1.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "00965bg92",
+   "sha": "5a1a5c6fc771dfdba3b1da71",
+   "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2023/04/Uputstvo-autorima-za-pripremu-rada-QTL.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "upute autorima casopisa"
+  },
+  {
+   "n": 24,
+   "ustanova": "00nr90x53",
+   "sha": "c54e59a5e4ef1dc2db830612",
+   "url": "https://www.akademijajs.edu.rs/wp-content/uploads/2026/07/Pravilnik-o-prijavi-pripremi-i-odbrani-zavrsnog-rada-1.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "01p8d4t94",
+   "sha": "450ec1b4d68f5e48b680edef",
+   "url": "https://union.edu.rs/data/akti/opsti-akti/vazeci/Pravilnik-o-obaveznim-elementima-i-postupku-provere-originalnosti-doktorskih-disertacija-i-doktorskih-umetnickih-projekata-koji-se-brane-na-Univerzitetu-Union-u-Beogradu.pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "pravilnik o provjeri izvornosti"
+  },
+  {
+   "n": 26,
+   "ustanova": "02ffca462",
+   "sha": "27227161208d2301841818cf",
+   "url": "http://international.megatrend.edu.rs/wp-content/uploads/2015/02/Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 27,
+   "ustanova": "02ffca462",
+   "sha": "1c5edee9322de5f0e892f2f6",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2022/03/Prilog-2.3.-Uputstvo-o-izradi-zavrsnog-rada-prvog-stepena.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "02ffca462",
+   "sha": "7db7c4e34a40ab5b985ec353",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena-1.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 29,
+   "ustanova": "00965bg92",
+   "sha": "8cd846284bca64ca84a456fb",
+   "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%A5%D0%A5%D0%B8%D0%9F.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 30,
+   "ustanova": "02ffca462",
+   "sha": "ee589e6d7210f9900d09af3a",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2022/03/Prilog-2.3.a-Postupak-vodenja-zavrsnog-rada-na-studijama-drugog-stepena.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "02ffca462",
+   "sha": "88f2d8f9a74755ee228dd961",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/06/Uputstvo-za-izradu-zavrsnog-rada-na-studijama-prvog-stepena-1-1.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "01emts431",
+   "sha": "f201ec8347043db45ffc9246",
+   "url": "http://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Pravilnik_Zavrsni_rad_PreciscenText24.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "02ffca462",
+   "sha": "562f910f3ab06c1c11c58846",
+   "url": "https://megatrend.edu.rs/wp-content/uploads/2018/12/Q3.01.02-UPUTSTVO-ZA-IZRADU-SEMINARSKOG-RADA-Izdanje-1-1-1.pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "seminarski rad"
+  },
+  {
+   "n": 34,
+   "ustanova": "037vhb936",
+   "sha": "b8cf0981c535a1556f1e0a0f",
+   "url": "https://educons.edu.rs/wp-content/uploads/2022/01/Pravilnik-o-prijavi-izradi-i-odbrani-z-rada-word.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "00965bg92",
+   "sha": "530e097bda4a2e1b0ef5852a",
+   "url": "https://www.pmf.ni.ac.rs/?wpfb_dl=80",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 36,
+   "ustanova": "01emts431",
+   "sha": "59110c4cd0bb95340e6d3129",
+   "url": "http://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Pravilnik_Master_rad_PreciscenText24.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 37,
+   "ustanova": "00965bg92",
+   "sha": "a5f22949e348c39741283b54",
+   "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%A2%D0%A2%D0%B8%D0%9F%D0%A2.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "02ffca462",
+   "sha": "34417404544700bfa46ea484",
+   "url": "http://international.megatrend.edu.rs/wp-content/uploads/2015/02/Postupak-vodjenja-zavrsnog-rada-na-studijama-drugog-stepena.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 39,
+   "ustanova": "01dv2a529",
+   "sha": "5e05f5a65403e8171cd633db",
+   "url": "https://uninp.edu.rs/wp-content/uploads/2025/10/Zahtjev-za-formiranje-komisije-za-odbranu-diplomskog-rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  },
+  {
+   "n": 40,
+   "ustanova": "00965bg92",
+   "sha": "9c39b9f8b25ee66b62c3986b",
+   "url": "https://www.pmf.ni.ac.rs/?wpfb_dl=6157",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac, obavijest ili popis tema"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "krug": "52024324403",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-26",
+ "nacin": "jedna osoba-model, naslov i pocetak teksta; sporni ponovno otvoreni i pretrazeni",
+ "zbroj": {
+  "upute": "26/30",
+  "mozda": "3/7",
+  "sve": "29/37",
+  "nijeOtvoreno": 3,
+  "razlicitihTocnihDokumenata": 25,
+  "razlicitihProvjerenihDokumenata": 33
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "005q8d646",
+   "sha": "3542c20e34c89fd82299cf77",
+   "url": "https://epf.nova-uni.si/wp-content/uploads/2025/10/Students-Handbook.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "opci prirucnik za studente"
+  },
+  {
+   "n": 2,
+   "ustanova": "03pmgn266",
+   "sha": "b8bdbb30fbfc47190fea9d92",
+   "url": "https://www.fuds.si/wp-content/uploads/2026/08/Pravilnik-o-diplomski-in-magistrski_final-14.8.2026.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "054ywmw83",
+   "sha": "7e998c79a261aad1955782b7",
+   "url": "https://www.vgs-bled.si/wp-content/uploads/2014/04/Tehnina-navodila-15.4.2014.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "04bw0hg47",
+   "sha": "6646c0f9dea308caede546ee",
+   "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "00mw0tw28",
+   "sha": "43ccbc49a1012e3953ccf41c",
+   "url": "https://ung.si/documents/2402/Vzorec_mag_dela_z_navodili_slo_K2Z3g3c.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 6,
+   "ustanova": "044b9hy83",
+   "sha": "1b92afa39a5732519943c726",
+   "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-mn-24-3-2022-st-18-1.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "01d5jce07",
+   "sha": "001fe711691cfdd409027d5a",
+   "url": "https://fl.um.si/wp-content/uploads/2024/03/Predloga-za-dispozicijo_06.03.2024.docx",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "predlozak ili upute za dispoziciju"
+  },
+  {
+   "n": 8,
+   "ustanova": "04bmtez11",
+   "sha": "ecd0481b2d17e636d47ddba8",
+   "url": "https://www.fakulteta.doba.si/upload/akti_df/prirocnik_za_pripravo_dispozicije_in_doktorske_disertacije.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "019rh9q73",
+   "sha": "fd957c8fd8892a0d96c66d81",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/2024/02_UNM_FS_Pravilnik_o_pripravi_in_zagovoru_magistrskega_dela_23012024.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 10,
+   "ustanova": "00ak23720",
+   "sha": "fd957c8fd8892a0d96c66d81",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/2024/02_UNM_FS_Pravilnik_o_pripravi_in_zagovoru_magistrskega_dela_23012024.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "054ywmw83",
+   "sha": "4a7e31fa3bb504569d241407",
+   "url": "https://www.vgs-bled.si/wp-content/uploads/2021/10/interna_navodila_za_diplomiranje_okt-21.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 12,
+   "ustanova": "01d5jce07",
+   "sha": "5433d818486df97f49d7044b",
+   "url": "https://pef.um.si/wp-content/uploads/2022/03/Skupne-usmeritve-za-pripravo-zakljucnih-del_janura-2022.pdf?x89843",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 13,
+   "ustanova": "011aefy29",
+   "sha": "483d68b62fe086ab9b4c281f",
+   "url": "https://www.fzvce.si/wp-content/uploads/2023/04/Navodila-za-izvajanje-meril-za-izvolitve-v-nazive.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "mjerila za izbor u zvanja"
+  },
+  {
+   "n": 14,
+   "ustanova": "03pmgn266",
+   "sha": "5da02bf6ad64006819935d11",
+   "url": "https://www.fuds.si/wp-content/uploads/2025/07/7_Sprememba-Navodila-za-pisanje-znanstvenih-in-strokovnih-del-FUDS_31.5.2023.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 15,
+   "ustanova": "01d5jce07",
+   "sha": "9f2e09f714ba483f05f905dd",
+   "url": "https://www.ft.um.si/wp-content/uploads/ZD17_NAVODILO-ZA-PRIPRAVO-DISPOZICIJE-DIPLOMSKIH-DEL-IN-MAGISTRSKIH-DEL.pdf",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "predlozak ili upute za dispoziciju"
+  },
+  {
+   "n": 16,
+   "ustanova": "01d5jce07",
+   "sha": "c1017b797a3ab5ecdfc23bf7",
+   "url": "https://moja.um.si/student/Documents/Rules/Rules_and_Regulations_on_Doctoral_Studies_at_the_UM_NPB_3.pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "opci pravilnik doktorskog studija, granicno"
+  },
+  {
+   "n": 17,
+   "ustanova": "01d5jce07",
+   "sha": "fb6f1f7bb66e02ecd9d775ff",
+   "url": "https://www.fvv.um.si/wp-content/uploads/2026/09/navodila_26.09.23.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 18,
+   "ustanova": "019rh9q73",
+   "sha": "9ff24ecd936820990274199a",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/2024/01_UNM_FS_pravilnik_o_pripravi_in_zagovoru_diplomske_naloge_23012024.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "00ak23720",
+   "sha": "9ff24ecd936820990274199a",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/2024/01_UNM_FS_pravilnik_o_pripravi_in_zagovoru_diplomske_naloge_23012024.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 20,
+   "ustanova": "019rh9q73",
+   "sha": "2bde4f1fe3d34dbbd2e9c139",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/00___Pravilnik_o_postopku_priprave_in_zagovora_diplomske_naloge_po_tudijskih_programih_prve_stopnje_podpisano.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 21,
+   "ustanova": "00ak23720",
+   "sha": "2bde4f1fe3d34dbbd2e9c139",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/00___Pravilnik_o_postopku_priprave_in_zagovora_diplomske_naloge_po_tudijskih_programih_prve_stopnje_podpisano.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 22,
+   "ustanova": "00mw0tw28",
+   "sha": "8dda1e7d38af438091ca60af",
+   "url": "https://ung.si/documents/374/PTF_-_dipl-vzorec-navodila-ptf_16_spremembe_RUNG-1.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "00mw0tw28",
+   "sha": "37ebcf66c54647f06821f157",
+   "url": "https://ung.si/documents/2409/Masters_thesis_sample_with_instructions_HRfpLGY.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 24,
+   "ustanova": "044b9hy83",
+   "sha": "c74f199448604e691c2a0e55",
+   "url": "https://www.fkpv.si/wp-content/uploads/2016/09/pravilnik-o-izvajanju-doktorskega-studija-14-5-2025-st-30.pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "opci pravilnik doktorskog studija, granicno"
+  },
+  {
+   "n": 25,
+   "ustanova": "054ywmw83",
+   "sha": "b1901e92ba796c758cf8fcd7",
+   "url": "https://www.vgs-bled.si/wp-content/uploads/2019/09/interna_navodila_za_diplomiranje_29-03-16-.pdf",
+   "crawler": "mozda",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 26,
+   "ustanova": "00mw0tw28",
+   "sha": "aaa504807018287ed262cc27",
+   "url": "https://ung.si/documents/2408/Masters_thesis_sample_with_instructions_Su7FTaf.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 27,
+   "ustanova": "01j157486",
+   "sha": "8870d4b2390d43be4566dd8a",
+   "url": "https://vspi.si/wp-content/uploads/2025/05/NAVODILA_ZA_PRIPRAVO_DIPLOMSKEGA_DELA_NOVA_GG_31FBE.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "01d5jce07",
+   "sha": "4145045d9d1358c4089c271f",
+   "url": "https://pef.um.si/studij/studij/zakljucno-delo/",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "stranica s postupkom i poveznicama, bez pravila oblikovanja"
+  },
+  {
+   "n": 29,
+   "ustanova": "011aefy29",
+   "sha": "1bc38e2bc8866f95e96e4ed9",
+   "url": "https://www.fzvce.si/wp-content/uploads/2023/06/Navodila-za-izvajanje-meril-za-izvolitve-v-nazive-FZVCE.pdf",
+   "crawler": "mozda",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 30,
+   "ustanova": "019rh9q73",
+   "sha": "057581077f7ad9768daede54",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/Pravilnik_o_pripravi_in_zagovoru_doktorske_disertacije_s_prilogami_18_2_2026__podpisano.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "00ak23720",
+   "sha": "057581077f7ad9768daede54",
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/Pravilnik_o_pripravi_in_zagovoru_doktorske_disertacije_s_prilogami_18_2_2026__podpisano.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "04bmtez11",
+   "sha": "28416066d5cbebc12b5dfdd4",
+   "url": "https://www.doba.si/ftp/dokumenti/Pravilniki-DF/Mag/Pravilnik_o_diplomiranju_na_drugostopenjskih_magistrskih_studijskih_programih.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "01d5jce07",
+   "sha": "0a27d5470fdd73616aa4750f",
+   "url": "https://www.fvv.um.si/wp-content/uploads/2026/09/navodila_26.09.20.docx",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 34,
+   "ustanova": "03pmgn266",
+   "sha": "69eb2f8e119d7d54d76ddc4d",
+   "url": "https://www.fuds.si/wp-content/uploads/2025/10/Pravilnik-o-diplomski-in-magistrski-nalogi-ter-o-zakljucku-studija_cistopis_september-2025.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "01d5jce07",
+   "sha": "440e38f378ac233a5d2a000d",
+   "url": "https://moja.um.si/student/Documents/Pravilniki/Pravilnik_o_doktorskem_studiju_na_UM_(UPB2).pdf",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "opci pravilnik doktorskog studija, granicno"
+  },
+  {
+   "n": 36,
+   "ustanova": "04bmtez11",
+   "sha": "cf5ee91239645581174d7d10",
+   "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 37,
+   "ustanova": "00mw0tw28",
+   "sha": "212a2d6dc5d07e2d1252e666",
+   "url": "https://ung.si/documents/375/PTF_-_dipl-vzorec-navodila-ptf_16_spremembe_RUNG-1.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "01d5jce07",
+   "sha": "f7091a176652e32000318490",
+   "url": "https://www.fvv.um.si/wp-content/uploads/2026/11/navodila_26.09.23.docx",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 39,
+   "ustanova": "04bmtez11",
+   "sha": "ca698b8224bc99ea37210dd8",
+   "url": "https://www.doba.si/ftp/dokumenti/Pravilniki-DF/Mag/Novo/Pravilnik-o-diplomiranju-v-drugostopenjskih-magistrskih-studijskih-programih_SLO.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 40,
+   "ustanova": "01j157486",
+   "sha": "78bc6fb3593d68fa1b2050e8",
+   "url": "https://vspi.si/wp-content/uploads/2025/05/Navodila_za_izvajaje_meril_za_izvolitve_v_nazive_VVPI_17_6_14_C7DD2.pdf",
+   "crawler": "mozda",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  }
+ ]
+}

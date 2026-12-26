@@ -1,0 +1,343 @@
+{
+ "krug": "52024324403",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-26",
+ "nacin": "jedna osoba-model, naslov i pocetak teksta; sporni ponovno otvoreni i pretrazeni",
+ "zbroj": {
+  "upute": "27/29",
+  "mozda": "5/8",
+  "sve": "32/37",
+  "nijeOtvoreno": 3,
+  "razlicitihTocnihDokumenata": 26,
+  "razlicitihProvjerenihDokumenata": 31
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "ba-ues-sf",
+   "sha": "4f73ae0a7132e27e3291f2ff",
+   "url": "https://sf.ues.rs.ba/documents/uis-pravilnik-o-studiranju-na-doktorskim-studijama.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 2,
+   "ustanova": "022mv6k27",
+   "sha": "4f73ae0a7132e27e3291f2ff",
+   "url": "https://sf.ues.rs.ba/documents/uis-pravilnik-o-studiranju-na-doktorskim-studijama.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "ba-sum-aptf",
+   "sha": "d4b5b9ee31ba55b70df220ca",
+   "url": "https://aptf.sum.ba/images/preuzimanje/diplomski/Obr_MSc_1_naputak_za_diplomski_rad.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 4,
+   "ustanova": "ba-ius-sve",
+   "sha": "d93c5ee8793fa97fae530b90",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_cse_2025.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 5,
+   "ustanova": "0282m7c06",
+   "sha": "5f24f7fb55e72ff2a2cebc42",
+   "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/Pravilnik.doktorska.disertacija.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 6,
+   "ustanova": "ba-ius-sve",
+   "sha": "e9bd7793d6aeb952b562bfb0",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/eee_master_thesis_template_manual.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 7,
+   "ustanova": "ba-unsa-fzs",
+   "sha": "d93e58e83309e81fcfa61512",
+   "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/Uputstvo-za-pisanje-Zavrsnog-rada-II-ciklusa-studija.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "00ta7wy41",
+   "sha": "3800cd7d12b0f55480ad98c3",
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2024/07/Izrada-zavrsnog-rada-tehnicka-uputstva.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "ba-ues-mef",
+   "sha": "1301b9f20b5cb61b9874b886",
+   "url": "https://www.mef.ues.rs.ba/wp-content/uploads/2016/10/uis-medicinski-fakultet-2-ciklus-studija-prijava-master-rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 10,
+   "ustanova": "ba-ues-tfzv",
+   "sha": "7a8bb203c9ddb6441cf7e883",
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/1-Prijava-teme-magistarskog-master-rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 11,
+   "ustanova": "ba-untz-ftos",
+   "sha": "f5005756dc5a64e508ceb1a8",
+   "url": "http://sportspa.ftos.untz.ba/index.php/sportspa/libraryFiles/downloadPublic/4",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "upute autorima casopisa"
+  },
+  {
+   "n": 12,
+   "ustanova": "ba-ues-ffvis",
+   "sha": "ab2da63f3089dccafc7eb627",
+   "url": "https://ffvis.ues.rs.ba/docs/studijski_program/phd/pravilnici_i_dokumentacija_doktorske/prilog-5.-uputstvo-za-izradu-doktorske-disertacije.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 13,
+   "ustanova": "022mv6k27",
+   "sha": "ab2da63f3089dccafc7eb627",
+   "url": "https://ffvis.ues.rs.ba/docs/studijski_program/phd/pravilnici_i_dokumentacija_doktorske/prilog-5.-uputstvo-za-izradu-doktorske-disertacije.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 14,
+   "ustanova": "ba-sinergija-sve",
+   "sha": "23b6a50fab9e4dfbb69b51e9",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2026/10/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 15,
+   "ustanova": "ba-ius-sve",
+   "sha": "99d2d38e991051ac1cfd1c3d",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/ma_project_and_thesis_template_psy_2025.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 16,
+   "ustanova": "03pveep22",
+   "sha": "230f4423b22a6d9b64289cea",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Uputstvo-za-izradu-diplomskog-rada.doc",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 17,
+   "ustanova": "ba-ius-sve",
+   "sha": "670e2a9ee3b0f2817d83e3ea",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/eee_phd_thesis_template_manual.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 18,
+   "ustanova": "ba-ius-sve",
+   "sha": "84051d15af386f67c5f6ab0b",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/gbe_phd_dissertation_template_2025.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "ba-unsa-kbf",
+   "sha": "2a045dc0254aea801fbc823f",
+   "crawler": "upute",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 20,
+   "ustanova": "ba-sinergija-sve",
+   "sha": "dcf99db7e78b1802ec1e7a86",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2023/11/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 21,
+   "ustanova": "03pveep22",
+   "sha": "1e987fc62a845b3659e625b9",
+   "url": "https://privrednaakademija.edu.ba/wp-content/uploads/2025/08/Uputstvo-za-izradu-zavrsnog-magistarskog-rada.pdf",
+   "crawler": "upute",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 22,
+   "ustanova": "ba-sum-fzs",
+   "sha": "439a5df24444d95ea6d35d8a",
+   "url": "https://fzs.sum.ba/wp-content/uploads/2023/04/Upute-za-oblikovanje-doktorske-disertacije.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 23,
+   "ustanova": "ba-sinergija-sve",
+   "sha": "733c7459e791f2d72800d6e6",
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2022/08/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "crawler": "mozda",
+   "tocno": true
+  },
+  {
+   "n": 24,
+   "ustanova": "ba-unmo-mf",
+   "sha": "45786049d4ea7b26e49b125e",
+   "url": "https://mf.unmo.ba/media/1227/uputstvo_za_pisanje_zavr%C5%A1nog_rada.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "ba-sum-mef",
+   "sha": "0e1f3bc1e1d1e5af5845df77",
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/10/Uputa-za-pisanje-diplomskog-rada_v2026.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 26,
+   "ustanova": "ba-ues-pfb",
+   "sha": "118299da257ab303986ac2e4",
+   "url": "https://www.pfb.ues.rs.ba/OglasnaTablaSlike/f2415-izvjestaj-o-ocjeni-uradjene-doktorske-disertacije-nevena-stupar.doc",
+   "crawler": "upute",
+   "tocno": false,
+   "razlog": "izvjestaj povjerenstva"
+  },
+  {
+   "n": 27,
+   "ustanova": "ba-ius-sve",
+   "sha": "50afe6899d7fb13cab9978dd",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/gbe_msc_project_and_thesis_template_2025.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 28,
+   "ustanova": "03pveep22",
+   "sha": "aa8d3d24a494bb8c74ffa503",
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Uputstvo-za-izradu-diplomskog-rada1.pdf",
+   "crawler": "upute",
+   "tocno": null,
+   "razlog": "zastita od robota, nije otvoreno"
+  },
+  {
+   "n": 29,
+   "ustanova": "ba-unibl-sf",
+   "sha": "954a3388ed461b3e43b90427",
+   "url": "https://www.sf.unibl.org/wp-content/uploads/2026/05/Prilog-1-Prijava_zavrsnog_rada.doc",
+   "crawler": "mozda",
+   "tocno": false,
+   "razlog": "obrazac ili prijava"
+  },
+  {
+   "n": 30,
+   "ustanova": "ba-ius-sve",
+   "sha": "76145bf6169b532655e6bcd8",
+   "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 31,
+   "ustanova": "ba-unsa-fasto",
+   "sha": "851e4ff1bb54c0f31ff81920",
+   "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Pravila_izrade_master_rada.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "ba-ues-ekofis",
+   "sha": "b7812ee4f6af0ee0e2062820",
+   "url": "https://ekofis.ues.rs.ba/images/dokumenti/Treci%20ciklus/Doktorska%20disertacija/Uputstvo-za-izradu-doktorske-disertacije.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "022mv6k27",
+   "sha": "b7812ee4f6af0ee0e2062820",
+   "url": "https://ekofis.ues.rs.ba/images/dokumenti/Treci%20ciklus/Doktorska%20disertacija/Uputstvo-za-izradu-doktorske-disertacije.docx",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 34,
+   "ustanova": "ba-ues-fpm",
+   "sha": "ec0dcb937fe6ef55449be7d5",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2026/04/uputstvo-za-izradu-zavrsnog-rada-i-ciklus.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 35,
+   "ustanova": "022mv6k27",
+   "sha": "ec0dcb937fe6ef55449be7d5",
+   "url": "https://fpm.ues.rs.ba/wp-content/uploads/2026/04/uputstvo-za-izradu-zavrsnog-rada-i-ciklus.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 36,
+   "ustanova": "ba-ipi-sve",
+   "sha": "060d122534ea6b5fe1836164",
+   "url": "https://ipi-akademija.ba/file/pravilnik-zavrsni-rad-precisceni-tekst/24",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 37,
+   "ustanova": "ba-ues-pfb",
+   "sha": "000fc631fae5824ed43b2da0",
+   "url": "https://www.pfb.ues.rs.ba/StraniceFajlovi/4_10-uputstvo-za-pisanje-diplomskog-rada.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 38,
+   "ustanova": "022mv6k27",
+   "sha": "000fc631fae5824ed43b2da0",
+   "url": "https://www.pfb.ues.rs.ba/StraniceFajlovi/4_10-uputstvo-za-pisanje-diplomskog-rada.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 39,
+   "ustanova": "ba-sum-ff",
+   "sha": "8c49bc9b38ca29902e7e307d",
+   "url": "https://ff.sum.ba/wp-content/uploads/sites/20/2026/10/Prilog-1.-Upute-za-izradu-rada.pdf",
+   "crawler": "upute",
+   "tocno": true
+  },
+  {
+   "n": 40,
+   "ustanova": "ba-sum-mef",
+   "sha": "0e1f3bc1e1d1e5af5845df77",
+   "url": "https://mef.sum.ba/dentalna/wp-content/uploads/2026/06/Uputa-za-pisanje-diplomskog-rada_v2026.pdf",
+   "crawler": "upute",
+   "tocno": true
+  }
+ ]
+}
