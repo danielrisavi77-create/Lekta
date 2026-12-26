@@ -12,32 +12,11 @@ Akademska godina: 2026/2027.
 | nestalo | 11 |
 | nedostupno | 43 |
 
-Prijedlozi rokova: 4. Dokumenti za novu godinu: 81. Za ručni pregled: 130.
+Prijedlozi rokova: 0. Dokumenti za novu godinu: 81. Za ručni pregled: 130.
 
 ## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)
 
-Svi prijedlozi odjednom, Veleučilište u Virovitici: `vuv-svi-d86dbb6d`
-
-- **Veleučilište u Virovitici**, diplomski, 2026/2027: **12. 5. 2027.**
-  - oznaka: `vuv-diplomski-2027-05-12-651f4a`
-  - citat: `Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 10.9.2027. u 12:00` (`stranica 1`)
-  - izvor: <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
-  - pazi: `vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta`; `uvjet u izvoru: u 12:00`
-- **Veleučilište u Virovitici**, diplomski, 2026/2027: **10. 9. 2027.**
-  - oznaka: `vuv-diplomski-2027-09-10-651f4a`
-  - citat: `Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 10.9.2027. u 12:00` (`stranica 1`)
-  - izvor: <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
-  - pazi: `vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta`; `uvjet u izvoru: u 12:00`
-- **Veleučilište u Virovitici**, zavrsni, 2026/2027: **12. 5. 2027.**
-  - oznaka: `vuv-zavrsni-2027-05-12-651f4a`
-  - citat: `Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00` (`stranica 1`)
-  - izvor: <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
-  - pazi: `vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta`; `uvjet u izvoru: u 12:00`
-- **Veleučilište u Virovitici**, zavrsni, 2026/2027: **3. 9. 2027.**
-  - oznaka: `vuv-zavrsni-2027-09-03-651f4a`
-  - citat: `Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00` (`stranica 1`)
-  - izvor: <https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf>
-  - pazi: `vrsta rada nije uz datum, nego je uzeta iz ostatka dokumenta`; `uvjet u izvoru: u 12:00`
+Nema prijedloga koje je alat mogao pročitati bez pogađanja.
 
 ## 2. Promijenjeni ili uklonjeni dokumenti na kojima počivaju bodovana pravila
 

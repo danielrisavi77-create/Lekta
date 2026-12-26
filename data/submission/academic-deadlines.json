@@ -633,5 +633,45 @@
     "source": "\"Datum predaje završnog rada | 20. i 21. 9. 2027.\" (tablica 2, redak 4, stupac 3); https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti",
     "fetchedAt": "2026-12-26",
     "confirmed": true
+  },
+  {
+    "facultyId": "vuv",
+    "programId": null,
+    "workType": "zavrsni",
+    "academicYear": "2026/2027",
+    "deadlineDate": "2027-05-12",
+    "source": "\"Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00\" (stranica 1); uvjet u izvoru: u 12:00; https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+    "fetchedAt": "2026-12-26",
+    "confirmed": true
+  },
+  {
+    "facultyId": "vuv",
+    "programId": null,
+    "workType": "zavrsni",
+    "academicYear": "2026/2027",
+    "deadlineDate": "2027-09-03",
+    "source": "\"Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00\" (stranica 1); uvjet u izvoru: u 12:00; https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+    "fetchedAt": "2026-12-26",
+    "confirmed": true
+  },
+  {
+    "facultyId": "vuv",
+    "programId": null,
+    "workType": "diplomski",
+    "academicYear": "2026/2027",
+    "deadlineDate": "2027-05-12",
+    "source": "\"Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 10.9.2027. u 12:00\" (stranica 1); uvjet u izvoru: u 12:00; https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+    "fetchedAt": "2026-12-26",
+    "confirmed": true
+  },
+  {
+    "facultyId": "vuv",
+    "programId": null,
+    "workType": "diplomski",
+    "academicYear": "2026/2027",
+    "deadlineDate": "2027-09-10",
+    "source": "\"Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 10.9.2027. u 12:00\" (stranica 1); uvjet u izvoru: u 12:00; https://vuv.hr/wp-content/uploads/2026/10/RokoviZaZavrsneRadove_2026-2027.pdf",
+    "fetchedAt": "2026-12-26",
+    "confirmed": true
   }
 ]
