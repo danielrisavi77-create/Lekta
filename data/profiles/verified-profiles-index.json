@@ -4262,6 +4262,20 @@
     }
   },
   {
+    "id": "medri-mld-zavrsni",
+    "unitId": "medri",
+    "programs": [
+      "Medicinsko laboratorijska dijagnostika"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "vancouver"
+    }
+  },
+  {
     "id": "medri-sanitarno-diplomski",
     "unitId": "medri",
     "programs": [
@@ -4546,10 +4560,23 @@
     }
   },
   {
+    "id": "kbfst-zavrsni",
+    "unitId": "kbfst",
+    "programs": [
+      "Studij teološko-religijskih znanosti"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "kbfst-diplomski",
     "unitId": "kbfst",
     "programs": [
-      "Diplomski studij (Katolički bogoslovni fakultet, Split)"
+      "Diplomski studij (Katolički bogoslovni fakultet, Split)",
+      "Studij teološko-religijskih znanosti",
+      "Integrirani filozofsko-teološki studij"
     ],
     "workTypes": [
       "graduate"
@@ -5623,10 +5650,27 @@
     }
   },
   {
+    "id": "foozos-zavrsni",
+    "unitId": "foozos",
+    "programs": [
+      "Prijediplomski studij Edukacijska rehabilitacija",
+      "Rani i predškolski odgoj i obrazovanje",
+      "Logopedija"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial",
+    "rules": {
+      "recommendedCitation": "apa7"
+    }
+  },
+  {
     "id": "foozos-diplomski",
     "unitId": "foozos",
     "programs": [
-      "Diplomski/integrirani studiji FOOZOS"
+      "Diplomski/integrirani studiji FOOZOS",
+      "Diplomski studij Edukacijska rehabilitacija"
     ],
     "workTypes": [
       "graduate"
@@ -5720,10 +5764,22 @@
     }
   },
   {
+    "id": "fizos-zavrsni",
+    "unitId": "fizos",
+    "programs": [
+      "Fizika"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "fizos-diplomski",
     "unitId": "fizos",
     "programs": [
-      "Diplomski studij Fizika i informatika (Osijek)"
+      "Diplomski studij Fizika i informatika (Osijek)",
+      "Fizika i informatika"
     ],
     "workTypes": [
       "graduate"

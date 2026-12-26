@@ -4,14 +4,14 @@
   "summary": {
     "rowCount": 790,
     "unitCount": 140,
-    "withoutFacultyProfile": 459,
+    "withoutFacultyProfile": 458,
     "defaultWordTarget": 783,
-    "substituteProgram": 179,
+    "substituteProgram": 177,
     "totalWords": 4930750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
-        "bezProfila": 46
+        "bezProfila": 45
       },
       "graduate/diplomski": {
         "ukupno": 140,
@@ -10136,9 +10136,48 @@
           "bottom": 2.5,
           "left": 2.5
         },
+        "paperSizes": [
+          "A4"
+        ],
         "requireA4": true,
-        "requireToc": false,
-        "requirePageNumbers": true
+        "requireToc": true,
+        "requirePageNumbers": true,
+        "requiredSections": [
+          {
+            "key": "uvod",
+            "label": "Uvod",
+            "terms": [
+              "uvod",
+              "introduction"
+            ]
+          },
+          {
+            "key": "zakljucak",
+            "label": "Zaključak",
+            "terms": [
+              "zakljucak",
+              "zakljucci",
+              "conclusion",
+              "conclusions"
+            ]
+          },
+          {
+            "key": "literatura",
+            "label": "Literatura",
+            "terms": [
+              "literatura",
+              "popis literature",
+              "references"
+            ]
+          },
+          {
+            "key": "zivotopis",
+            "label": "Životopis",
+            "terms": [
+              "zivotopis"
+            ]
+          }
+        ]
       }
     },
     {
@@ -11282,34 +11321,26 @@
       "family": "social",
       "workType": "final",
       "level": "prijediplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
-      "programSource": "fallback",
-      "routedProfileId": null,
+      "program": "Prijediplomski studij Edukacijska rehabilitacija",
+      "programSource": "level-match",
+      "routedProfileId": "foozos-zavrsni",
       "variant": null,
-      "fallbackFamily": "social",
+      "fallbackFamily": null,
       "wordTarget": 5500,
       "wordTargetSource": "default",
       "rules": {
         "font": [
-          "Times New Roman",
-          "Arial",
-          "Calibri"
+          "Times New Roman"
         ],
         "size": [
-          12,
-          11
+          12
         ],
         "spacing": 1.5,
-        "margins": {
-          "top": 2.5,
-          "right": 2.5,
-          "bottom": 2.5,
-          "left": 2.5
-        },
-        "requireA4": false,
+        "requireA4": true,
         "justify": true,
-        "requireToc": true,
-        "requirePageNumbers": true
+        "requireToc": false,
+        "requirePageNumbers": true,
+        "recommendedCitation": "apa7"
       }
     },
     {
@@ -11319,7 +11350,7 @@
       "family": "social",
       "workType": "graduate",
       "level": "diplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
+      "program": "Diplomski studij Edukacijska rehabilitacija",
       "programSource": "level-match",
       "routedProfileId": "foozos-diplomski",
       "variant": null,
@@ -11348,7 +11379,7 @@
       "family": "social",
       "workType": "seminar",
       "level": "diplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
+      "program": "Diplomski studij Edukacijska rehabilitacija",
       "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
@@ -11422,8 +11453,8 @@
       "family": "social",
       "workType": "seminar",
       "level": "prijediplomski",
-      "program": "Diplomski/integrirani studiji FOOZOS",
-      "programSource": "fallback",
+      "program": "Prijediplomski studij Edukacijska rehabilitacija",
+      "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
       "fallbackFamily": "social",
@@ -16817,6 +16848,7 @@
         ],
         "spacing": 1.5,
         "requireA4": false,
+        "justify": true,
         "requireToc": false,
         "requirePageNumbers": false
       }
@@ -34466,7 +34498,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T03:39:32.236Z",
-  "generatedFromCommit": "46d8aee84c563ef04c15dabf56781a836c70e9bc",
+  "generatedAt": "2026-12-25T03:58:49.061Z",
+  "generatedFromCommit": "9815efa27b60a533e79864fc4dbcbb97279f97f9",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

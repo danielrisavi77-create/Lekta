@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "audited": 3482,
+  "audited": 3531,
   "unreadable": 88,
   "findings": [
     {
@@ -309,6 +309,17 @@
       "quote": "prored: 1,5",
       "problems": [
         "citat odsjecen, recenica se nastavlja:  uvlaka prvog retka u odlomku: 1,25 cm Vrsta i veličina slova u bilješkama:  Times New Roman, 10  poravnanj"
+      ]
+    },
+    {
+      "profileId": "kbfst-zavrsni",
+      "ruleId": "kbfst-zavrsni--footnote-size",
+      "checkId": "footnote-size",
+      "sourceId": "kbfst-pravila-citiranja-2026",
+      "snapshot": "data/sources/kbfst/kbfst-pravila-citiranja-2026.pdf",
+      "quote": "12 (osnovni tekst); 11 (sažetci, ključne riječi i izdvojeni citati); 10 (bilješke)",
+      "problems": [
+        "citat odsjecen, recenica se nastavlja: Prored 1,5 (osnovni tekst); 1 (bilješke i izdvojeni citati) Poravnanje obostrano Bilješke na dnu stranice, num"
       ]
     },
     {
