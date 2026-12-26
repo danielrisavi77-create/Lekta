@@ -60,6 +60,8 @@ const INTRO = new Set(['uvod', 'introduction']);
 /** Dijelovi izmedju naslovnice i sadrzaja: njihov naslov nije pocetak rada. */
 const PRELIMINARY = /^(?:zahval|posvet|predgovor|izjava|acknowledg|preface|foreword)/;
 
+export const isPreliminary = (text: string): boolean => PRELIMINARY.test(sectionName(text));
+
 /** Oznaka koja sama po sebi zapocinje rad: poglavlje (uvod, broj, `w:numPr`) ili sazetak odnosno sadrzaj. */
 function startKind(p: FrontParagraph): 'chapter' | 'section' | null {
   if (!p.text) return null;
