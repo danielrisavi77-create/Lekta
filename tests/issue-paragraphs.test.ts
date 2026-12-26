@@ -106,7 +106,8 @@ const CASES: Case[] = [
     spec: { paragraphs: [...PREFIX, okHeading('1. Uvod'), p(TEXT), okHeading('KVAR bez broja'), p(TEXT)] } },
   { id: 'structure.heading.align', profile: HEADING_RULES, defect: has('KVAR'),
     spec: { paragraphs: [...PREFIX, okHeading('1. Uvod'), p(TEXT), okHeading('2. KVAR', { jc: 'center' }), p(TEXT)] } },
-  { id: 'structure.heading.uncertain', profile: HEADING_RULES, defect: has('KVAR'),
+  // Drugi naslov nema propisani broj ni isticanje, pa i on trazi rucnu provjeru.
+  { id: 'structure.heading.uncertain', profile: HEADING_RULES, defect: (x) => /KVAR|Drugi naslov/.test(x.text),
     spec: { paragraphs: [...PREFIX, okHeading('KVAR naslov nejasnog položaja', { jc: 'center' }), h('Drugi naslov'), p(TEXT), okHeading('1. Uvod'), p(TEXT)] } },
   { id: 'structure.heading.word-styles', defect: has('KVAR'),
     spec: { paragraphs: [...PREFIX, h('1. Uvod'), p(TEXT), p('2. KVAR ručni naslov'), p(TEXT), p('2.1 KVAR ručni podnaslov')] } },

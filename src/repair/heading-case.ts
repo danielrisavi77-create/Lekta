@@ -107,14 +107,17 @@ export function paragraphHeadingLevel(paragraph: string, styleLevels: ReadonlyMa
  * RE-08: `stylesXml` je OPCIONALAN (bez njega ponasanje ostaje doslovni "Heading{n}", kao prije),
  * ali kad je zadan, prepoznaje i lokalizirani/vlastiti styleId (npr. hrvatski Word/LibreOffice
  * "Naslov1"), koji analiza i patchHeadingFormat vec prepoznaju preko id-ili-ime pretrage.
+ *
+ * `skipStarts` su pocetci odlomaka u `documentXml` koji se ne diraju (naslov rada na naslovnici).
  */
-export function upperCaseHeadings(documentXml: string, levels: number[], stylesXml = ''): HeadingCaseResult {
+export function upperCaseHeadings(documentXml: string, levels: number[], stylesXml = '', skipStarts: ReadonlySet<number> = new Set()): HeadingCaseResult {
   const wantedLevels = new Set(levels);
   if (!wantedLevels.size) return { xml: documentXml, applied: false, changed: 0 };
   const styleLevels = stylesXml ? headingStyleLevels(stylesXml) : new Map<string, number>();
 
   let changed = 0;
-  const xml = documentXml.replace(PARAGRAPH_RE, (paragraph) => {
+  const xml = documentXml.replace(PARAGRAPH_RE, (paragraph, start: number) => {
+    if (skipStarts.has(start)) return paragraph;
     const resolvedLevel = paragraphHeadingLevel(paragraph, styleLevels);
     if (resolvedLevel === null || !wantedLevels.has(resolvedLevel)) return paragraph;
 

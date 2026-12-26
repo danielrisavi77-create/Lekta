@@ -25,7 +25,7 @@ import { HEADING_STYLE_NAME_RE, headingStyleLevels, paragraphHeadingLevel } from
 import { isFrontMatterHeading } from '../audits/metrics.ts';
 import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver } from './fixed-box-guard.ts';
 import { elementTokens } from './ooxml-child-order.ts';
-import { coverParagraphIndices, isPreliminary, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
+import { coverParagraphIndices, coverTitleIndices, isPreliminary, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
@@ -1656,6 +1656,13 @@ export function coverIndicesOfXml(documentXml: string, stylesXml: string): Set<n
 }
 const coverOf = (paragraphs: readonly HeadingScan[]): Set<number> =>
   coverParagraphIndices(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })));
+
+/** Pocetci odlomaka u zapisu ciji je tekst naslov rada ili bi to mogao biti. */
+export function coverTitleStarts(documentXml: string, stylesXml: string): Set<number> {
+  const paragraphs = scanHeadingParagraphs(documentXml, stylesXml);
+  const titles = coverTitleIndices(paragraphs.map((p) => ({ index: p.index, text: p.text, ...p.front })));
+  return new Set(paragraphs.filter((p) => titles.has(p.index)).map((p) => p.start));
+}
 
 /** Odlomak bez ugnijezdenih okvira (zamjenske oznake) i funkcija koja ih vraca netaknute. */
 function withoutTextBoxes(xml: string): { block: string; restore: (out: string) => string } {
