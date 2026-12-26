@@ -16,7 +16,7 @@ svoju, pecenu vrijednost iz ovog istog recepta (`data/generated/repair-params-by
 vidi `src/repair/param-authority.ts`) i klijentovu ignorira. Klijentov `params` vrijedi jos
 samo tamo gdje fakultetskog pravila nema (univerzalna higijena), i to se biljezi u odgovoru
 (`paramSources`). Zato je recept po fakultetu izrazen kao PODACI, ne kao tekst:
-jedna masina, `511` skupova vrijednosti.
+jedna masina, `512` skupova vrijednosti.
 
 Vrijednosti dolaze iz onoga sto zivi engine stvarno cita (`rules` profila; ciljane
 vrijednosti racuna `paramsForCheck` u `src/ui/repair-items.ts`), a provenijencija
@@ -25,10 +25,10 @@ pravilo nije vezano uz potvrdjen izvor - ne nagadja se.
 
 ## Opseg
 
-- profila: **511**
+- profila: **512**
 - s popravkom po UPUTI FAKULTETA: **464**
-- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **47**
-- ukupno stavki recepta: **3438**
+- samo univerzalna higijena (prazni odlomci), bez potvrdjenih tehnickih pravila: **48**
+- ukupno stavki recepta: **3440**
 
 Sto se NE popravlja automatski: sadrzaj, argument, citati i literatura (osim provjere
 postojanja izvora), numeriranje naslova i svaka odluka koja je autorska.
@@ -6911,6 +6911,7 @@ nametali vrijednost koju fakultet nije propisao.
 - `ebus-diplomski` (Europska poslovna skola Zagreb, diplomski (specijalisticki) rad)
 - `ebus-zavrsni` (Europska poslovna skola Zagreb, zavrsni rad)
 - `efri-specijalisticki` (EFRI · sveučilišni specijalistički rad)
+- `efst-doktorski` (EFST · doktorski rad)
 - `fer-seminarski` (Fakultet elektrotehnike i računarstva (kolegij Seminar), seminarski rad)
 - `ffri-pedagogija-seminarski` (FFRI, Odsjek za pedagogiju, seminarski rad)
 - `fpzg-novinarstvo-zavrsni-av` (FPZG · prijediplomsko Novinarstvo · završni rad · audiovizualni)

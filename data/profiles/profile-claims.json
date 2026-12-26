@@ -9,14 +9,14 @@
     "E": "nema bodovanih pravila iz službenog izvora"
   },
   "counts": {
-    "E": 38,
+    "E": 39,
     "D": 42,
     "B": 371,
     "C": 29,
     "A": 34
   },
   "countsByRegistry": {
-    "E": 38,
+    "E": 39,
     "D": 39,
     "B": 371,
     "C": 29,
@@ -175,6 +175,7 @@
     "efri-specijalisticki": "D",
     "efri-zavrsni": "B",
     "efst-diplomski": "B",
+    "efst-doktorski": "E",
     "efst-opci-akademski-rad": "B",
     "efst-seminarski": "B",
     "efst-specijalisticki": "B",

@@ -2044,6 +2044,10 @@
     {
       "profileId": "efzg-integrirani-seminarski",
       "offeredOptionCount": 6
+    },
+    {
+      "profileId": "efst-doktorski",
+      "offeredOptionCount": 0
     }
   ],
   "rows": [
@@ -19390,7 +19394,7 @@
     }
   ],
   "summary": {
-    "profileCount": 511,
+    "profileCount": 512,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

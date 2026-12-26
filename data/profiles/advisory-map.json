@@ -338,6 +338,17 @@
     "toc",
     "page-numbers"
   ],
+  "efst-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers",
+    "required-sections"
+  ],
   "efst-opci-akademski-rad": [
     "paper-size",
     "toc",
