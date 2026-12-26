@@ -37,7 +37,7 @@ impl Zapis {
 }
 
 #[derive(Serialize, Default, Debug)]
-pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub sekundi: f64, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
+pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub sekundi: f64, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
 
 #[derive(PartialEq, Eq, PartialOrd, Ord, Clone)]
 struct Zadatak { ocjena: u32, plitko: u32, veza: Veza, skokova: u8, ponovno: bool }
@@ -106,7 +106,8 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             if h.zauzet || h.slobodan > sada { if !h.zauzet { ceka = Some(ceka.map_or(h.slobodan, |c: Instant| c.min(h.slobodan))) } odgodjeni.push(z); if odgodjeni.len() > 400 { break } continue }
             if h.robots.is_some() && z.veza.vrsta == Vrsta::Stranica && z.veza.ocjena < 9 {
                 let n = odjeljci.entry(odjeljak(&url)).or_default();
-                if *n >= if url.path().len() > 1 { 6 } else { 12 } { continue }
+                // WordPress drzi sve stranice u korijenu, pa korijen smije dati vise od pojedinog odjeljka.
+                if *n >= match (odjeljak(&url).contains(['/', '?']), z.veza.ocjena) { (false, _) => 60, (_, 5..) => 12, _ => 6 } { continue }
                 *n += 1;
             }
             h.zauzet = true;
@@ -188,12 +189,12 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 s.veze.retain(|v| Url::parse(&v.url).is_ok_and(|x| pripada(&x, &domene, p.proba)));
                 if s.vrsta == Vrsta::Mapa { s.veze.retain(|v| v.vrsta != Vrsta::Mapa || { mapa += 1; mapa <= 8 }) }
                 if wordpress && trazeno.insert(ime.clone()) && trazeno.len() <= 6 {
-                    if let Some(rijec) = o.rjecnik.trazi(&u.jezik) {
+                    for rijec in o.rjecnik.trazi(&u.jezik).into_iter().flat_map(|r| r.split('|')) { for (sto, polja) in [("media", "source_url,title"), ("pages", "link,title")] {
                         let mut w = url.clone();
-                        w.set_path("/wp-json/wp/v2/media");
-                        w.query_pairs_mut().clear().append_pair("per_page", "50").append_pair("_fields", "source_url,title").append_pair("search", rijec);
+                        w.set_path(&format!("/wp-json/wp/v2/{sto}"));
+                        w.query_pairs_mut().clear().append_pair("per_page", "50").append_pair("_fields", polja).append_pair("search", rijec);
                         s.veze.push(Veza { ocjena: 9, vrsta: Vrsta::Wordpress, url: w.into(), naziv: String::new() });
-                    }
+                    } }
                 }
                 dodaj_veze(&s.veze, z.plitko, &mut red, &mut vidjeno);
                 ishod.zapisi.push(*s);
@@ -207,7 +208,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     ishod.hostova = hostovi.len();
     ishod.sekundi = pocetak.elapsed().as_secs_f64();
     let broj = |p| ishod.zapisi.iter().filter(|z| z.presuda == Some(p)).map(|z| &z.sha).collect::<HashSet<_>>().len();
-    (ishod.upute, ishod.mozda) = (broj(Presuda::Upute), broj(Presuda::Mozda));
+    (ishod.upute, ishod.mozda, ishod.skenova) = (broj(Presuda::Upute), broj(Presuda::Mozda), broj(Presuda::Sken));
     ishod
 }
 
@@ -223,7 +224,7 @@ fn dodaj_veze(veze: &[Veza], plitko: u32, red: &mut BinaryHeap<Zadatak>, vidjeno
 async fn robots(o: &Okolina, url: &str, host: &str, znano: &ETagCache) -> Obrada {
     let (mut url, mut skokova) = (url.to_string(), 0);
     loop {
-        match o.mreza.dohvati(&url, host, znano, 512_000).await {
+        match o.mreza.dohvati(&url, host, "", znano, 512_000).await {
             Odgovor::Tijelo { vrsta, bajtovi, .. } => return Obrada::Robots(Ok(if vrsta.contains("html") { Robots::default() } else { Robots::procitaj(&String::from_utf8_lossy(&bajtovi)) })),
             // RFC 9309: 4xx znaci bez ogranicenja, 5xx i mrezni kvar potpunu zabranu.
             Odgovor::Kvar(429, ..) => return Obrada::Robots(Err("robots.txt: HTTP 429".into())),
@@ -237,7 +238,7 @@ async fn robots(o: &Okolina, url: &str, host: &str, znano: &ETagCache) -> Obrada
 
 async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustanova, znano: &ETagCache) -> Obrada {
     let granica = match z.veza.vrsta { Vrsta::Dokument => 20 << 20, Vrsta::Mapa => 12 << 20, _ => 4 << 20 };
-    let (vrsta, bajtovi, etag, izmjena) = match o.mreza.dohvati(url.as_str(), host, znano, granica).await {
+    let (vrsta, bajtovi, etag, izmjena) = match o.mreza.dohvati(url.as_str(), host, &u.jezik, znano, granica).await {
         Odgovor::Tijelo { vrsta, bajtovi, etag, izmjena } => (vrsta, bajtovi, etag, izmjena),
         Odgovor::Isto => return Obrada::Isto,
         Odgovor::Preusmjeren(c) => return Obrada::Skok(c),
@@ -248,21 +249,23 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
     if matches!(z.veza.vrsta, Vrsta::Stranica | Vrsta::Dokument | Vrsta::Pocetna) && (bajtovi.starts_with(b"%PDF") || bajtovi.starts_with(b"PK\x03\x04") || bajtovi.starts_with(&[0xd0, 0xcf, 0x11, 0xe0])) {
         s.vrsta = Vrsta::Dokument;
         let tekst = if bajtovi.starts_with(b"%PDF") { citaj::pdf(bajtovi).await } else { tokio::task::spawn_blocking(move || if bajtovi.starts_with(b"PK") { citaj::docx(&bajtovi) } else { Some(citaj::doc(&bajtovi)) }).await.ok().flatten() };
-        s.presuda = Some(tekst.map_or(Presuda::Necitljivo, |t| o.rjecnik.za(&u.jezik).presudi(&t, z.veza.ocjena)));
+        // Sken s nazivom upute je nalaz koji treba procitati covjek; ostali skenovi nisu.
+        s.presuda = Some(match tekst.map_or(Presuda::Necitljivo, |t| o.rjecnik.za(&u.jezik).presudi(&t, z.veza.ocjena)) { Presuda::Sken if z.veza.ocjena < 10 => Presuda::Necitljivo, p => p });
         return Obrada::Gotovo(Box::new(s), false);
     }
     if z.veza.vrsta == Vrsta::Dokument && !vrsta.contains("html") { s.presuda = Some(Presuda::Necitljivo); return Obrada::Gotovo(Box::new(s), false) }
     let (o, url, ocjena, u) = (o.clone(), url.clone(), z.veza.ocjena, u.clone());
     // Citanje stranice trosi procesor, pa ide izvan mreznih niti.
     tokio::task::spawn_blocking(move || {
-        let r = o.rjecnik.za(&u.jezik);
+        let (r, ovdje) = (o.rjecnik.za(&u.jezik), url.host_str().map(str::to_string));
+        // Poveznica bez poznate rijeci na istom webu dolazi na red zadnja: trosi samo zahtjeve koje bolje nisu potrosile.
         let veza = |url: &Url, naziv: &str, o_radu: bool, pocetna: bool| -> Option<Veza> {
-            if preskoci_datoteku(url) || url.as_str().len() > 600 { return None }
+            if preskoci_datoteku(url) || prijava(url) || url.as_str().len() > 600 { return None }
             let (c, mjesto) = naziv_i_mjesto(naziv, url);
             let (vrsta, ocjena) = if dokument(url) { (Vrsta::Dokument, r.dokument(&c, &mjesto, o_radu)) } else {
                 let b = r.stranica(&c, &mjesto);
                 // S pocetne se obilaze i poddomene bez poznate rijeci: ondje su fakulteti.
-                (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && pocetna && url.path().len() <= 1 { 1 } else { b })
+                (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && !r.odbijeno(&c) && (pocetna && url.path().len() <= 1 || url.host_str() == ovdje.as_deref()) { 1 } else { b })
             };
             let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) { ocjena.saturating_sub(4) } else { ocjena };
             (ocjena > 0).then(|| Veza { ocjena, vrsta, url: url.to_string(), naziv: naziv.to_string() })
@@ -273,13 +276,13 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 let (popis, adrese) = citaj::mapa(&bajtovi);
                 for a in adrese.iter().filter_map(|a| Url::parse(a).ok()) {
                     if popis { if !["news", "post_tag", "image", "event", "author", "category"].iter().any(|x| a.path().contains(x)) { s.veze.push(Veza { ocjena: 6, vrsta: Vrsta::Mapa, url: a.into(), naziv: String::new() }) } }
-                    else if let Some(v) = veza(&a, "", false, false).filter(|v| v.ocjena >= 6) { s.veze.push(v) }
+                    else if let Some(v) = veza(&a, "", false, false).filter(|v| v.ocjena >= 3) { s.veze.push(v) }
                 }
             }
             Vrsta::Wordpress => {
                 let j: serde_json::Value = serde_json::from_slice(&bajtovi).unwrap_or_default();
                 for x in j.as_array().into_iter().flatten() {
-                    let (Some(a), t) = (x["source_url"].as_str().and_then(|a| Url::parse(a).ok()), x["title"]["rendered"].as_str().unwrap_or("")) else { continue };
+                    let (Some(a), t) = (x["source_url"].as_str().or(x["link"].as_str()).and_then(|a| Url::parse(a).ok()), x["title"]["rendered"].as_str().unwrap_or("")) else { continue };
                     if let Some(v) = veza(&a, t, true, false) { s.veze.push(v) }
                 }
             }
@@ -290,7 +293,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 let o_radu = r.o_radu(&format!("{} {}", d.naslov, url.path()));
                 // Skriveni kod stranice mijenja se pri svakom dohvatu; promjenu mjeri vidljivi tekst.
                 s.sha = citaj::sazmi(d.tekst.split_whitespace().collect::<Vec<_>>().join(" ").as_bytes());
-                if ocjena >= 5 && ocjena < 100 { s.presuda = Some(match r.presudi(&d.tekst, ocjena) { Presuda::Sken => Presuda::Ne, p => p }) }
+                if ocjena < 100 { s.presuda = Some(match r.presudi(&d.tekst, ocjena) { Presuda::Sken => Presuda::Ne, p => p }) }
                 if !d.naslov.is_empty() && s.presuda.is_some() { s.naziv = d.naslov.clone() }
                 s.veze = d.veze.iter().filter_map(|(u, n)| veza(u, n, o_radu, s.vrsta == Vrsta::Pocetna)).collect();
             }
