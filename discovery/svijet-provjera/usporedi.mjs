@@ -1,0 +1,106 @@
+/**
+ * Koliko poznatih uputa iz mjerila crawler nalazi i zasto propusta ostale. Bez modela i bez mreze.
+ *   node discovery/svijet-provjera/usporedi.mjs <mapa-kruga> <sjeme.jsonl> [--propusti]
+ * Mapa kruga: upute.jsonl, webovi.jsonl (izlaz scripts/svijet-crawler); stranice.jsonl je neobvezan.
+ */
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { jsonl } from './uzorak.mjs';
+
+/** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru (dovoljno za sest zemalja). */
+export function domena(url) {
+  let host;
+  try { host = new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; }
+  const d = host.split('.');
+  const n = /^(ac|edu|co|org|gov|in)\.(rs|me|ba|hu|si|hr)$/.test(d.slice(-2).join('.')) ? 3 : 2;
+  return d.slice(-n).join('.');
+}
+
+const gazdina = (url) => { try { return new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; } };
+
+function kljuc(url) {
+  try {
+    const u = new URL(url);
+    let put = u.pathname.replace(/\/+$/, '');
+    try { put = decodeURIComponent(put); } catch { /* ostaje kodirano */ }
+    return `${u.hostname.toLowerCase().replace(/^www\./, '')}${put}${u.search}`;
+  } catch { return url; }
+}
+
+const RAZLOZI = ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'web nedostupan', 'fakultet nije u popisu', 'nije poznato'];
+
+function indeks({ upute, webovi, stranice, sjeme }) {
+  const nalazi = new Map(upute.flatMap((x) => [[kljuc(x.url), x], [`sha:${x.sha}`, x]]));
+  const procitano = new Map(stranice.flatMap((z) => [[kljuc(z.url), z], [`sha:${z.sha}`, z]]));
+  const vidjeno = new Set(stranice.flatMap((z) => (z.veze ?? []).map((v) => kljuc(v.url))));
+  const propusteno = new Set(webovi.flatMap((w) => (w.propusteno ?? []).map(([url]) => kljuc(url))));
+  const stanje = new Map(webovi.map((w) => [w.id, w.stanje]));
+  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0 };
+}
+
+/** Ishod jedne poznate upute. `sha` hvata isti dokument na drugoj adresi. */
+function presudi(uputa, fakultet, i) {
+  const k = kljuc(uputa.url);
+  const s = uputa.sha ? `sha:${uputa.sha}` : null;
+  if (i.nalazi.has(k) || (s && i.nalazi.has(s))) return 'nadjeno';
+  if (i.procitano.has(k) || (s && i.procitano.has(s))) return 'krivo presudjeno';
+  if (i.vidjeno.has(k) || i.propusteno.has(k)) return 'vidjeno, nije procitano';
+  // Fakultet je obidjen ako ga sjeme ima izravno ili preko zajednicke domene sveucilista.
+  const adrese = [fakultet.web, uputa.url].filter(Boolean);
+  const domene = new Set(adrese.map(domena));
+  const izravno = i.sjeme.filter((u) => adrese.map(gazdina).includes(gazdina(u.url)));
+  const ustanove = izravno.length ? izravno : i.sjeme.filter((u) => domene.has(domena(u.url)));
+  if (!ustanove.length) return 'fakultet nije u popisu';
+  if (!ustanove.some((u) => i.stanje.get(u.id) === 'u redu')) return 'web nedostupan';
+  // Bez stranice.jsonl ne zna se je li poveznica vidjena ni je li dokument procitan.
+  return i.saStranicama ? 'poveznica nije vidjena' : 'nije poznato';
+}
+
+export function usporedi(mjerila, podaci) {
+  const i = indeks(podaci);
+  return mjerila.map(({ zemlja, fakulteti }) => {
+    const redovi = fakulteti.flatMap((f) => (f.upute ?? []).filter((u) => u.oblikovanje).map((u) => ({ fakultet: f.id, url: u.url, razlog: presudi(u, f, i) })));
+    const po = Object.fromEntries(RAZLOZI.map((r) => [r, redovi.filter((x) => x.razlog === r).length]));
+    const saUputom = new Set(redovi.map((x) => x.fakultet));
+    const pogodjeni = new Set(redovi.filter((x) => x.razlog === 'nadjeno').map((x) => x.fakultet));
+    const ishodi = {};
+    for (const f of fakulteti) ishodi[f.ishod] = (ishodi[f.ishod] ?? 0) + 1;
+    return { zemlja, fakulteta: fakulteti.length, ishodi, uputa: redovi.length, po, fakultetaSaUputom: saUputom.size, fakultetaPogodjeno: pogodjeni.size, redovi };
+  });
+}
+
+function ispisi(rezultati, propusti = false) {
+  const postotak = (a, b) => (b ? `${a}/${b} (${Math.round((100 * a) / b)} %)` : `0/0 (nema mjere)`);
+  const redci = [];
+  for (const r of rezultati) {
+    redci.push(`${r.zemlja}: upute ${postotak(r.po.nadjeno, r.uputa)}, fakulteti s barem jednom ${postotak(r.fakultetaPogodjeno, r.fakultetaSaUputom)}; uzorak ${r.fakulteta} fakulteta ${JSON.stringify(r.ishodi)}`);
+    for (const razlog of RAZLOZI.slice(1)) if (r.po[razlog]) redci.push(`  propusteno, ${razlog}: ${r.po[razlog]}`);
+    if (propusti) for (const x of r.redovi.filter((y) => y.razlog !== 'nadjeno')) redci.push(`    ${x.razlog} | ${x.fakultet} | ${x.url}`);
+  }
+  return redci.join('\n');
+}
+
+function mjerila(mapa = new URL('./mjerilo/', import.meta.url)) {
+  return readdirSync(mapa).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(readFileSync(new URL(f, mapa), 'utf8')));
+}
+
+/** Drugo, ranije slozeno mjerilo za BiH (discovery/svijet/mjerilo/ba.json): ispisuje se zasebno, nije slucajan uzorak. */
+function dodatnoBa(put = new URL('../svijet/mjerilo/ba.json', import.meta.url)) {
+  if (!existsSync(put)) return [];
+  const { dokumenti } = JSON.parse(readFileSync(put, 'utf8'));
+  return [{ zemlja: 'BA-dodatno', fakulteti: dokumenti.map((d) => ({ id: d.id, web: d.url, ishod: 'nadjeno', upute: [{ url: d.url, oblikovanje: true }] })) }];
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  const [krug, sjeme, opcija] = process.argv.slice(2);
+  if (!krug || !sjeme) throw new Error('node discovery/svijet-provjera/usporedi.mjs <mapa-kruga> <sjeme.jsonl> [--propusti]');
+  const ulaz = (ime) => {
+    const put = join(krug, ime);
+    // Djelomican krug mora srusiti mjerenje, ne dati postotak.
+    if (!existsSync(put)) throw new Error(`nema ${put}`);
+    return jsonl(put);
+  };
+  const podaci = { upute: ulaz('upute.jsonl'), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme) };
+  console.log(ispisi(usporedi([...mjerila(), ...dodatnoBa()], podaci), opcija === '--propusti'));
+}

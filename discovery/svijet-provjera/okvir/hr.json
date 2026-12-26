@@ -1,0 +1,848 @@
+{
+ "izvori": [
+  "data/catalog/zagreb-catalog.json",
+  "data/source-watch/faculty-pages.json"
+ ],
+ "fakulteti": [
+  {
+   "id": "adu",
+   "naziv": "Akademija dramske umjetnosti",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.adu.hr/"
+  },
+  {
+   "id": "agr",
+   "naziv": "Agronomski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.agr.unizg.hr/"
+  },
+  {
+   "id": "alu",
+   "naziv": "Akademija likovnih umjetnosti",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.alu.unizg.hr/"
+  },
+  {
+   "id": "arh",
+   "naziv": "Arhitektonski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.arhitekt.unizg.hr/"
+  },
+  {
+   "id": "efzg",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.efzg.unizg.hr/"
+  },
+  {
+   "id": "erf",
+   "naziv": "Edukacijsko-rehabilitacijski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.erf.unizg.hr/"
+  },
+  {
+   "id": "fbf",
+   "naziv": "Farmaceutsko-biokemijski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://fbf.pharma.hr/"
+  },
+  {
+   "id": "fer",
+   "naziv": "Fakultet elektrotehnike i računarstva",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fer.unizg.hr/"
+  },
+  {
+   "id": "ffrz",
+   "naziv": "Fakultet filozofije i religijskih znanosti",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ffrz.unizg.hr/"
+  },
+  {
+   "id": "ffzg",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ffzg.unizg.hr/"
+  },
+  {
+   "id": "fhs",
+   "naziv": "Fakultet hrvatskih studija",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fhs.unizg.hr/"
+  },
+  {
+   "id": "fkit",
+   "naziv": "Fakultet kemijskog inženjerstva i tehnologije",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fkit.unizg.hr/"
+  },
+  {
+   "id": "foi",
+   "naziv": "Fakultet organizacije i informatike",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.foi.unizg.hr/"
+  },
+  {
+   "id": "fpz",
+   "naziv": "Fakultet prometnih znanosti",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fpz.unizg.hr/"
+  },
+  {
+   "id": "fpzg",
+   "naziv": "Fakultet političkih znanosti",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fpzg.unizg.hr/"
+  },
+  {
+   "id": "fsb",
+   "naziv": "Fakultet strojarstva i brodogradnje",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fsb.unizg.hr/"
+  },
+  {
+   "id": "geof",
+   "naziv": "Geodetski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.geof.unizg.hr/"
+  },
+  {
+   "id": "grad",
+   "naziv": "Građevinski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.grad.unizg.hr/"
+  },
+  {
+   "id": "grf",
+   "naziv": "Grafički fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.grf.unizg.hr/"
+  },
+  {
+   "id": "kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.kbf.unizg.hr/"
+  },
+  {
+   "id": "kif",
+   "naziv": "Kineziološki fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.kif.unizg.hr/"
+  },
+  {
+   "id": "mef",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://mef.unizg.hr/"
+  },
+  {
+   "id": "muza",
+   "naziv": "Muzička akademija",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.muza.unizg.hr/"
+  },
+  {
+   "id": "pbf",
+   "naziv": "Prehrambeno-biotehnološki fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.pbf.unizg.hr/"
+  },
+  {
+   "id": "pmf",
+   "naziv": "Prirodoslovno-matematički fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.pmf.unizg.hr/"
+  },
+  {
+   "id": "pravo",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.pravo.unizg.hr/"
+  },
+  {
+   "id": "rgnf",
+   "naziv": "Rudarsko-geološko-naftni fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.rgn.unizg.hr/"
+  },
+  {
+   "id": "sfzg",
+   "naziv": "Stomatološki fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.sfzg.unizg.hr/"
+  },
+  {
+   "id": "simet",
+   "naziv": "Metalurški fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.simet.unizg.hr/"
+  },
+  {
+   "id": "sumfak",
+   "naziv": "Fakultet šumarstva i drvne tehnologije",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.sumfak.unizg.hr/"
+  },
+  {
+   "id": "ttf",
+   "naziv": "Tekstilno-tehnološki fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ttf.unizg.hr/"
+  },
+  {
+   "id": "ufzg",
+   "naziv": "Učiteljski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ufzg.unizg.hr/"
+  },
+  {
+   "id": "vef",
+   "naziv": "Veterinarski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.vef.unizg.hr/"
+  },
+  {
+   "id": "cps",
+   "naziv": "Centar za poslijediplomske studije",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": null
+  },
+  {
+   "id": "mvi",
+   "naziv": "Teološki fakultet Matija Vlačić Ilirik",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://mvi.unizg.hr/"
+  },
+  {
+   "id": "geoteh",
+   "naziv": "Geotehnički fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.gfv.unizg.hr/"
+  },
+  {
+   "id": "hks",
+   "naziv": "Hrvatsko katoličko sveučilište",
+   "sveuciliste": "Hrvatsko katoličko sveučilište",
+   "web": "https://www.unicath.hr/"
+  },
+  {
+   "id": "algebra",
+   "naziv": "Sveučilište Algebra Bernays",
+   "sveuciliste": "Sveučilište Algebra Bernays",
+   "web": "https://www.algebra.hr/"
+  },
+  {
+   "id": "libertas",
+   "naziv": "Sveučilište Libertas",
+   "sveuciliste": "Sveučilište Libertas",
+   "web": "https://www.libertas.hr/"
+  },
+  {
+   "id": "vern",
+   "naziv": "Sveučilište VERN'",
+   "sveuciliste": "Sveučilište VERN'",
+   "web": "https://vern.hr/"
+  },
+  {
+   "id": "zsem",
+   "naziv": "Zagrebačka škola ekonomije i managementa",
+   "sveuciliste": "Zagrebačka škola ekonomije i managementa",
+   "web": "https://zsem.hr/"
+  },
+  {
+   "id": "tvz",
+   "naziv": "Tehničko veleučilište u Zagrebu",
+   "sveuciliste": "Tehničko veleučilište u Zagrebu",
+   "web": "https://www.tvz.hr/"
+  },
+  {
+   "id": "zvu",
+   "naziv": "Zdravstveno veleučilište",
+   "sveuciliste": "Zdravstveno veleučilište",
+   "web": "https://www.zvu.hr/"
+  },
+  {
+   "id": "effectus",
+   "naziv": "EFFECTUS veleučilište",
+   "sveuciliste": "EFFECTUS veleučilište",
+   "web": "https://effectus.com.hr/"
+  },
+  {
+   "id": "pvzg",
+   "naziv": "Poslovno veleučilište Zagreb",
+   "sveuciliste": "Poslovno veleučilište Zagreb",
+   "web": "https://pvzg.hr/"
+  },
+  {
+   "id": "rrif",
+   "naziv": "Veleučilište RRiF",
+   "sveuciliste": "Veleučilište RRiF",
+   "web": "https://rvs.hr/"
+  },
+  {
+   "id": "vsite",
+   "naziv": "Veleučilište suvremenih informacijskih tehnologija",
+   "sveuciliste": "Veleučilište suvremenih informacijskih tehnologija",
+   "web": "https://www.vsite.hr/"
+  },
+  {
+   "id": "rit",
+   "naziv": "RIT Croatia — Zagreb",
+   "sveuciliste": "RIT Croatia — Zagreb",
+   "web": "https://www.rit.edu/croatia/"
+  },
+  {
+   "id": "vkjs",
+   "naziv": "Veleučilište kriminalistike i javne sigurnosti",
+   "sveuciliste": "Veleučilište kriminalistike i javne sigurnosti",
+   "web": "https://policijska-akademija.gov.hr/"
+  },
+  {
+   "id": "apuri",
+   "naziv": "Akademija primijenjenih umjetnosti u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://apuri.uniri.hr/"
+  },
+  {
+   "id": "biotech",
+   "naziv": "Fakultet biotehnologije i razvoja lijekova, Rijeka",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://biotech.uniri.hr/"
+  },
+  {
+   "id": "efri",
+   "naziv": "Ekonomski fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://efri.uniri.hr/"
+  },
+  {
+   "id": "fdmri",
+   "naziv": "Fakultet dentalne medicine Rijeka",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://fdmri.uniri.hr/"
+  },
+  {
+   "id": "ffri",
+   "naziv": "Filozofski fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://ffri.uniri.hr/"
+  },
+  {
+   "id": "fizri",
+   "naziv": "Fakultet za fiziku u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://phy.uniri.hr/"
+  },
+  {
+   "id": "fmtu",
+   "naziv": "Fakultet za menadžment u turizmu i ugostiteljstvu, Opatija",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://fthm.uniri.hr/"
+  },
+  {
+   "id": "fzsri",
+   "naziv": "Fakultet zdravstvenih studija u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://www.fzsri.uniri.hr/"
+  },
+  {
+   "id": "gradri",
+   "naziv": "Građevinski fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://gradri.uniri.hr/"
+  },
+  {
+   "id": "inf",
+   "naziv": "Fakultet informatike i digitalnih tehnologija, Rijeka",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://www.inf.uniri.hr/"
+  },
+  {
+   "id": "logri",
+   "naziv": "Fakultet za logopediju Rijeka",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://logri.uniri.hr/"
+  },
+  {
+   "id": "matematika",
+   "naziv": "Fakultet za matematiku u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://math.uniri.hr/"
+  },
+  {
+   "id": "medri",
+   "naziv": "Medicinski fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://medri.uniri.hr/"
+  },
+  {
+   "id": "pfri",
+   "naziv": "Pomorski fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://www.pfri.uniri.hr/"
+  },
+  {
+   "id": "pravri",
+   "naziv": "Pravni fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://pravri.uniri.hr/"
+  },
+  {
+   "id": "riteh",
+   "naziv": "Tehnički fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://riteh.uniri.hr/"
+  },
+  {
+   "id": "ufri",
+   "naziv": "Učiteljski fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://www.ufri.uniri.hr/"
+  },
+  {
+   "id": "efst",
+   "naziv": "Ekonomski fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.efst.unist.hr/"
+  },
+  {
+   "id": "fesb",
+   "naziv": "Fakultet elektrotehnike, strojarstva i brodogradnje (FESB)",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.fesb.unist.hr/"
+  },
+  {
+   "id": "ffst",
+   "naziv": "Filozofski fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.ffst.unist.hr/"
+  },
+  {
+   "id": "fgag",
+   "naziv": "Fakultet građevinarstva, arhitekture i geodezije u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://gradst.unist.hr/"
+  },
+  {
+   "id": "forenzika",
+   "naziv": "Fakultet za forenzičke znanosti",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://forenzika.unist.hr/"
+  },
+  {
+   "id": "kbfst",
+   "naziv": "Katolički bogoslovni fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.kbf.unist.hr/"
+  },
+  {
+   "id": "kifst",
+   "naziv": "Kineziološki fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://web.kifst.unist.hr/"
+  },
+  {
+   "id": "ktfst",
+   "naziv": "Kemijsko-tehnološki fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.ktf.unist.hr/"
+  },
+  {
+   "id": "mefst",
+   "naziv": "Medicinski fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://neuron.mefst.hr/"
+  },
+  {
+   "id": "more",
+   "naziv": "Fakultet znanosti o moru",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": null
+  },
+  {
+   "id": "oss",
+   "naziv": "Sveučilišni odjel za stručne studije (Split)",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.oss.unist.hr/"
+  },
+  {
+   "id": "ozs",
+   "naziv": "Fakultet zdravstvenih znanosti (Split)",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://fzz.unist.hr/"
+  },
+  {
+   "id": "pfst",
+   "naziv": "Pomorski fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.pfst.unist.hr/"
+  },
+  {
+   "id": "pmfst",
+   "naziv": "Prirodoslovno-matematički fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.pmfst.unist.hr/"
+  },
+  {
+   "id": "pravst",
+   "naziv": "Pravni fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.pravst.unist.hr/"
+  },
+  {
+   "id": "umas",
+   "naziv": "Umjetnička akademija u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.umas.unist.hr/"
+  },
+  {
+   "id": "agromed",
+   "naziv": "Agromediteranski fakultet",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": null
+  },
+  {
+   "id": "hig",
+   "naziv": "Samostalni sveučilišni studij Hotelijerstvo i gastronomija",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": null
+  },
+  {
+   "id": "biolos",
+   "naziv": "Odjel za biologiju, Sveučilište u Osijeku",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.biologija.unios.hr/"
+  },
+  {
+   "id": "efos",
+   "naziv": "Ekonomski fakultet u Osijeku",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.efos.unios.hr/"
+  },
+  {
+   "id": "fazos",
+   "naziv": "Fakultet agrobiotehničkih znanosti Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.fazos.unios.hr/"
+  },
+  {
+   "id": "fdmz",
+   "naziv": "Fakultet za dentalnu medicinu i zdravstvo Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.fdmz.hr/"
+  },
+  {
+   "id": "ferit",
+   "naziv": "Fakultet elektrotehnike, računarstva i informacijskih tehnologija Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.ferit.unios.hr/"
+  },
+  {
+   "id": "ffos",
+   "naziv": "Filozofski fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.ffos.unios.hr/"
+  },
+  {
+   "id": "fizos",
+   "naziv": "Odjel za fiziku, Sveučilište u Osijeku",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.fizika.unios.hr/"
+  },
+  {
+   "id": "foozos",
+   "naziv": "Fakultet za odgojne i obrazovne znanosti Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.foozos.hr/"
+  },
+  {
+   "id": "ftrr",
+   "naziv": "Fakultet turizma i ruralnog razvoja u Požegi",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.ftrr.hr/"
+  },
+  {
+   "id": "grafos",
+   "naziv": "Građevinski i arhitektonski fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.gfos.unios.hr/"
+  },
+  {
+   "id": "kbfdj",
+   "naziv": "Katolički bogoslovni fakultet u Đakovu",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.djkbf.unios.hr/"
+  },
+  {
+   "id": "kemos",
+   "naziv": "Odjel za kemiju, Sveučilište u Osijeku",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.kemija.unios.hr/"
+  },
+  {
+   "id": "kifos",
+   "naziv": "Kineziološki fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.kifos.hr/"
+  },
+  {
+   "id": "mathos",
+   "naziv": "Fakultet primijenjene matematike i informatike (Osijek)",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.mathos.unios.hr/"
+  },
+  {
+   "id": "mefos",
+   "naziv": "Medicinski fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.mefos.unios.hr/"
+  },
+  {
+   "id": "pravos",
+   "naziv": "Pravni fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.pravos.unios.hr/"
+  },
+  {
+   "id": "ptfos",
+   "naziv": "Prehrambeno-tehnološki fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.ptfos.unios.hr/"
+  },
+  {
+   "id": "uaos",
+   "naziv": "Akademija za umjetnost i kulturu u Osijeku",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.uaos.unios.hr/"
+  },
+  {
+   "id": "unizd",
+   "naziv": "Sveučilište u Zadru",
+   "sveuciliste": "Sveučilište u Zadru",
+   "web": "https://www.unizd.hr/"
+  },
+  {
+   "id": "fetpu",
+   "naziv": "Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://fet.unipu.hr/"
+  },
+  {
+   "id": "foozpu",
+   "naziv": "Fakultet za odgojne i obrazovne znanosti, Pula",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://fooz.unipu.hr/"
+  },
+  {
+   "id": "tfpu",
+   "naziv": "Tehnički fakultet u Puli",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://tfpu.unipu.hr/"
+  },
+  {
+   "id": "fpzpu",
+   "naziv": "Fakultet prirodnih znanosti u Puli",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://www.unipu.hr/"
+  },
+  {
+   "id": "ffpu",
+   "naziv": "Filozofski fakultet u Puli",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://ffpu.unipu.hr/"
+  },
+  {
+   "id": "mapu",
+   "naziv": "Muzička akademija u Puli",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://mapu.unipu.hr/"
+  },
+  {
+   "id": "fipu",
+   "naziv": "Fakultet informatike u Puli",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://fipu.unipu.hr/"
+  },
+  {
+   "id": "mfpu",
+   "naziv": "Medicinski fakultet u Puli",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://mfpu.unipu.hr/"
+  },
+  {
+   "id": "unidu",
+   "naziv": "Sveučilište u Dubrovniku",
+   "sveuciliste": "Sveučilište u Dubrovniku",
+   "web": "https://www.unidu.hr/"
+  },
+  {
+   "id": "unin",
+   "naziv": "Sveučilište Sjever",
+   "sveuciliste": "Sveučilište Sjever",
+   "web": "https://www.unin.hr/"
+  },
+  {
+   "id": "veleri",
+   "naziv": "Veleučilište u Rijeci",
+   "sveuciliste": "Veleučilište u Rijeci",
+   "web": "https://www.veleri.hr/"
+  },
+  {
+   "id": "vub",
+   "naziv": "Veleučilište u Bjelovaru",
+   "sveuciliste": "Veleučilište u Bjelovaru",
+   "web": "https://vub.hr/"
+  },
+  {
+   "id": "mev",
+   "naziv": "Međimursko veleučilište u Čakovcu",
+   "sveuciliste": "Međimursko veleučilište u Čakovcu",
+   "web": "https://www.mev.hr/"
+  },
+  {
+   "id": "vvg",
+   "naziv": "Veleučilište Velika Gorica",
+   "sveuciliste": "Veleučilište Velika Gorica",
+   "web": "https://vvg.hr/"
+  },
+  {
+   "id": "vevu",
+   "naziv": "Veleučilište Lavoslav Ružička u Vukovaru",
+   "sveuciliste": "Veleučilište Lavoslav Ružička u Vukovaru",
+   "web": "https://www.vevu.hr/"
+  },
+  {
+   "id": "vuv",
+   "naziv": "Veleučilište u Virovitici",
+   "sveuciliste": "Veleučilište u Virovitici",
+   "web": "https://vuv.hr/"
+  },
+  {
+   "id": "veleknin",
+   "naziv": "Veleučilište Marko Marulić u Kninu",
+   "sveuciliste": "Veleučilište Marko Marulić u Kninu",
+   "web": "https://www.veleknin.hr/"
+  },
+  {
+   "id": "vhzk",
+   "naziv": "Veleučilište Hrvatsko zagorje Krapina",
+   "sveuciliste": "Veleučilište Hrvatsko zagorje Krapina",
+   "web": "https://www.vhzk.hr/"
+  },
+  {
+   "id": "vus",
+   "naziv": "Veleučilište u Šibeniku",
+   "sveuciliste": "Veleučilište u Šibeniku",
+   "web": "https://www.vus.hr/"
+  },
+  {
+   "id": "vuka",
+   "naziv": "Veleučilište u Karlovcu",
+   "sveuciliste": "Veleučilište u Karlovcu",
+   "web": "https://www.vuka.hr/"
+  },
+  {
+   "id": "bak",
+   "naziv": "Veleučilište Baltazar Zaprešić",
+   "sveuciliste": "Veleučilište Baltazar Zaprešić",
+   "web": "https://www.bak.hr/"
+  },
+  {
+   "id": "vguk",
+   "naziv": "Veleučilište u Križevcima",
+   "sveuciliste": "Veleučilište u Križevcima",
+   "web": "https://www.vguk.hr/"
+  },
+  {
+   "id": "aspira",
+   "naziv": "Veleučilište Aspira",
+   "sveuciliste": "Veleučilište Aspira",
+   "web": "https://www.aspira.hr/"
+  },
+  {
+   "id": "par",
+   "naziv": "Veleučilište PAR",
+   "sveuciliste": "Veleučilište PAR",
+   "web": "https://par.hr/"
+  },
+  {
+   "id": "vss",
+   "naziv": "Veleučilište studija sigurnosti",
+   "sveuciliste": "Veleučilište studija sigurnosti",
+   "web": "https://www.vss.hr/"
+  },
+  {
+   "id": "sfsb",
+   "naziv": "Strojarski fakultet u Slavonskom Brodu",
+   "sveuciliste": "Sveučilište u Slavonskom Brodu",
+   "web": "https://sfsb.unisb.hr/"
+  },
+  {
+   "id": "teho",
+   "naziv": "Tehnički odjel (UNISB)",
+   "sveuciliste": "Sveučilište u Slavonskom Brodu",
+   "web": "https://www.unisb.hr/"
+  },
+  {
+   "id": "btho",
+   "naziv": "Biotehnički odjel (UNISB)",
+   "sveuciliste": "Sveučilište u Slavonskom Brodu",
+   "web": "https://www.unisb.hr/"
+  },
+  {
+   "id": "odhz",
+   "naziv": "Odjel društveno-humanističkih znanosti (UNISB)",
+   "sveuciliste": "Sveučilište u Slavonskom Brodu",
+   "web": "https://www.unisb.hr/"
+  },
+  {
+   "id": "vnt",
+   "naziv": "Veleučilište Nikola Tesla u Gospiću",
+   "sveuciliste": "Veleučilište Nikola Tesla u Gospiću",
+   "web": "https://www.velegs-nikolatesla.hr/"
+  },
+  {
+   "id": "iv",
+   "naziv": "Istarsko veleučilište (Universita Istriana), Pula",
+   "sveuciliste": "Istarsko veleučilište (Universita Istriana), Pula",
+   "web": "https://www.iv.hr/"
+  },
+  {
+   "id": "vsig",
+   "naziv": "Veleučilište Ivanić-Grad",
+   "sveuciliste": "Veleučilište Ivanić-Grad",
+   "web": "https://vsig.hr/"
+  },
+  {
+   "id": "arca",
+   "naziv": "Veleučilište Arca (Split)",
+   "sveuciliste": "Veleučilište Arca (Split)",
+   "web": "https://velarca.hr/"
+  },
+  {
+   "id": "securus",
+   "naziv": "Veleučilište menadžmenta i sigurnosti Securus (Pula)",
+   "sveuciliste": "Veleučilište menadžmenta i sigurnosti Securus (Pula)",
+   "web": "https://www.vs-securus.hr/"
+  },
+  {
+   "id": "evtos",
+   "naziv": "Evanđeosko teološko veleučilište (Osijek)",
+   "sveuciliste": "Evanđeosko teološko veleučilište (Osijek)",
+   "web": "https://www.etvos.hr/"
+  },
+  {
+   "id": "sois-ft",
+   "naziv": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
+   "sveuciliste": "Sveučilište obrane i sigurnosti \"Dr. Franjo Tuđman\"",
+   "web": "https://www.sois-ft.hr/"
+  },
+  {
+   "id": "ebus",
+   "naziv": "Europska poslovna škola Zagreb",
+   "sveuciliste": "Europska poslovna škola Zagreb",
+   "web": "http://ebus.hr/"
+  }
+ ]
+}

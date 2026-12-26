@@ -1,0 +1,324 @@
+{
+ "zemlja": "ME",
+ "fakulteti": [
+  {
+   "id": "me-um-ftht",
+   "naziv": "Fakultet za turizam (Montenegro Tourism School)",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://ftht.unimediteran.net/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Sveučilišna pravila; web fakulteta iza provjere posjetitelja. Tehnička pravila delegirana jedinici.",
+   "upute": [
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila_studiranja_na_osn_studijama.pdf",
+     "sha": "4b7a323dc31281684ed1f11f",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila_mag_studija_prec_tekst_novembar_2018.pdf",
+     "sha": "ffadf444bd43d1e4dfe8aa92",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "me-ua-fmhn",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null,
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Web univerziteta traži provjeru posjetitelja; upute tražilicom nisu nađene.",
+   "upute": []
+  },
+  {
+   "id": "me-ucg-gf",
+   "naziv": "Građevinski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/gf",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetske upute nisu nađene; vrijede sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1247/objava_198115/fajlovi/Pravila studiranja na master studijama.pdf",
+     "sha": "0a75e4d34674c7c8acece9d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_623227/objava_189768/fajlovi/Pravila doktorskih studija.pdf",
+     "sha": "aab0a2c9ae1c52d0394d6e60",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/623227/objava/189768-propisi-i-dokumenta"
+    }
+   ]
+  },
+  {
+   "id": "me-ucg-fil",
+   "naziv": "Filološki fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fil",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetske upute nisu nađene; vrijede sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1247/objava_198115/fajlovi/Pravila studiranja na master studijama.pdf",
+     "sha": "0a75e4d34674c7c8acece9d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_623227/objava_189768/fajlovi/Pravila doktorskih studija.pdf",
+     "sha": "aab0a2c9ae1c52d0394d6e60",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/623227/objava/189768-propisi-i-dokumenta"
+    }
+   ]
+  },
+  {
+   "id": "me-udg-fptbhe",
+   "naziv": "Fakultet za prehrambenu tehnologiju, bezbjednost hrane i ekologiju",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fptbhe.udg.edu.me/",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Na webu fakulteta i tražilicom nisu nađene upute.",
+   "upute": []
+  },
+  {
+   "id": "me-sam-fpm",
+   "naziv": "Fakultet za poslovni menadžment Bar",
+   "sveuciliste": "samostalni fakultet",
+   "web": null,
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "fpm.me vraća praznu stranicu; upute tražilicom nisu nađene.",
+   "upute": []
+  },
+  {
+   "id": "me-ua-fpep",
+   "naziv": "Fakultet za poslovnu ekonomiju i pravo Bar",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null,
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Web univerziteta traži provjeru posjetitelja; upute tražilicom nisu nađene.",
+   "upute": []
+  },
+  {
+   "id": "me-ucg-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fpn",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetska pravila formatiranja (2009) i sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_18403/objava_9620/fajlovi/Pravila formatiranja rada.pdf",
+     "sha": "35e1e21dd7891a9914be4e17",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1247/objava_198115/fajlovi/Pravila studiranja na master studijama.pdf",
+     "sha": "0a75e4d34674c7c8acece9d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_623227/objava_189768/fajlovi/Pravila doktorskih studija.pdf",
+     "sha": "aab0a2c9ae1c52d0394d6e60",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/623227/objava/189768-propisi-i-dokumenta"
+    }
+   ]
+  },
+  {
+   "id": "me-udg-fkt",
+   "naziv": "Fakultet za kulturu i turizam",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fkt.udg.edu.me/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravilnik o master radu s tehničkim uputama.",
+   "upute": [
+    {
+     "url": "https://fkt.udg.edu.me/download/master/1210/preuzimanje",
+     "sha": "bd3f33616e7d0b0231b48a37",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "me-ucg-fdu",
+   "naziv": "Fakultet dramskih umjetnosti",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fdu",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Izvod pravila s naslovnicom i strukturom; sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1255/objava_217518/fajlovi/Izvod iz Pravila studiranja na master studijama PO FAZAMA  - procedura od prijave do odbrane MA rada.doc",
+     "sha": "01bbc3a4800f222e68f8d3e6",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/1255/objava/217518-vodic-za-studente-master-studija-od-prijave-teme-do-odbrane-master-rada"
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1247/objava_198115/fajlovi/Pravila studiranja na master studijama.pdf",
+     "sha": "0a75e4d34674c7c8acece9d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_623227/objava_189768/fajlovi/Pravila doktorskih studija.pdf",
+     "sha": "aab0a2c9ae1c52d0394d6e60",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/623227/objava/189768-propisi-i-dokumenta"
+    }
+   ]
+  },
+  {
+   "id": "me-ucg-etf",
+   "naziv": "Elektrotehnički fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/etf",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetske upute nisu nađene; vrijede sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1247/objava_198115/fajlovi/Pravila studiranja na master studijama.pdf",
+     "sha": "0a75e4d34674c7c8acece9d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_623227/objava_189768/fajlovi/Pravila doktorskih studija.pdf",
+     "sha": "aab0a2c9ae1c52d0394d6e60",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/623227/objava/189768-propisi-i-dokumenta"
+    }
+   ]
+  },
+  {
+   "id": "me-ucg-ff",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/ff",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetska pravila za završni rad i sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_18327/objava_5249/fajlovi/OSNOVNA PRAVILA PISANJA DIPLOMSKOG RADA _1_.pdf",
+     "sha": "a05f47e0d84ba3d6a2eb5582",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_1247/objava_198115/fajlovi/Pravila studiranja na master studijama.pdf",
+     "sha": "0a75e4d34674c7c8acece9d0",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ucg.ac.me/skladiste/blog_623227/objava_189768/fajlovi/Pravila doktorskih studija.pdf",
+     "sha": "aab0a2c9ae1c52d0394d6e60",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.ucg.ac.me/objava/blog/623227/objava/189768-propisi-i-dokumenta"
+    }
+   ]
+  },
+  {
+   "id": "me-um-fsj",
+   "naziv": "Fakultet za strane jezike",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://fsj.unimediteran.net/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Sveučilišna pravila; tehnička pravila delegirana jedinici, nisu nađena.",
+   "upute": [
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila_studiranja_na_osn_studijama.pdf",
+     "sha": "4b7a323dc31281684ed1f11f",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila_mag_studija_prec_tekst_novembar_2018.pdf",
+     "sha": "ffadf444bd43d1e4dfe8aa92",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "me-ua-fpst",
+   "naziv": "Fakultet za pomorske studije i turizam Bar",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null,
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Web univerziteta traži provjeru posjetitelja; upute tražilicom nisu nađene.",
+   "upute": []
+  },
+  {
+   "id": "me-udg-fsm",
+   "naziv": "Fakultet za sportski menadžment",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fsm.udg.edu.me/",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Na webu fakulteta i tražilicom nisu nađene upute.",
+   "upute": []
+  }
+ ]
+}

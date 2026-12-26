@@ -1,0 +1,607 @@
+{
+ "izvori": [
+  "https://www.uni-lj.si/univerza/clanice-ul",
+  "https://www.um.si/",
+  "https://www.ung.si/sl/",
+  "https://www.uni-nm.si/",
+  "https://www.nova-uni.si/",
+  "https://www.almamater.si/",
+  "https://www.student.si/studij/samostojni-visokosolski-zavodi/"
+ ],
+ "fakulteti": [
+  {
+   "id": "si-ul-ag",
+   "naziv": "Akademija za glasbo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.ag.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-agrft",
+   "naziv": "Akademija za gledališče, radio, film in televizijo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.agrft.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-aluo",
+   "naziv": "Akademija za likovno umetnost in oblikovanje",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.aluo.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-bf",
+   "naziv": "Biotehniška fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.bf.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-ef",
+   "naziv": "Ekonomska fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.ef.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fa",
+   "naziv": "Fakulteta za arhitekturo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fa.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fdv",
+   "naziv": "Fakulteta za družbene vede",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fdv.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fe",
+   "naziv": "Fakulteta za elektrotehniko",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://fe.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-ffa",
+   "naziv": "Fakulteta za farmacijo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.ffa.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fgg",
+   "naziv": "Fakulteta za gradbeništvo in geodezijo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fgg.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://fkkt.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fmf",
+   "naziv": "Fakulteta za matematiko in fiziko",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fmf.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fpp",
+   "naziv": "Fakulteta za pomorstvo in promet",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fpp.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fri",
+   "naziv": "Fakulteta za računalništvo in informatiko",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fri.uni-lj.si/sl"
+  },
+  {
+   "id": "si-ul-fsd",
+   "naziv": "Fakulteta za socialno delo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fsd.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fs",
+   "naziv": "Fakulteta za strojništvo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fs.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fsp",
+   "naziv": "Fakulteta za šport",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fsp.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-fu",
+   "naziv": "Fakulteta za upravo",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.fu.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-ff",
+   "naziv": "Filozofska fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.ff.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-mf",
+   "naziv": "Medicinska fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.mf.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-ntf",
+   "naziv": "Naravoslovnotehniška fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.ntf.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-pef",
+   "naziv": "Pedagoška fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.pef.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-pf",
+   "naziv": "Pravna fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.pf.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-teof",
+   "naziv": "Teološka fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.teof.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-vf",
+   "naziv": "Veterinarska fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.vf.uni-lj.si/"
+  },
+  {
+   "id": "si-ul-zf",
+   "naziv": "Zdravstvena fakulteta",
+   "sveuciliste": "Univerza v Ljubljani",
+   "web": "https://www.zf.uni-lj.si/"
+  },
+  {
+   "id": "si-um-epf",
+   "naziv": "Ekonomsko-poslovna fakulteta",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.epf.um.si/"
+  },
+  {
+   "id": "si-um-feri",
+   "naziv": "Fakulteta za elektrotehniko, računalništvo in informatiko",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://feri.um.si"
+  },
+  {
+   "id": "si-um-fe",
+   "naziv": "Fakulteta za energetiko",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fe.um.si"
+  },
+  {
+   "id": "si-um-fgpa",
+   "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fgpa.um.si"
+  },
+  {
+   "id": "si-um-fkkt",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fkkt.um.si"
+  },
+  {
+   "id": "si-um-fkbv",
+   "naziv": "Fakulteta za kmetijstvo in biosistemske vede",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fkbv.um.si"
+  },
+  {
+   "id": "si-um-fl",
+   "naziv": "Fakulteta za logistiko",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://fl.um.si"
+  },
+  {
+   "id": "si-um-fnm",
+   "naziv": "Fakulteta za naravoslovje in matematiko",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fnm.um.si"
+  },
+  {
+   "id": "si-um-fov",
+   "naziv": "Fakulteta za organizacijske vede",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://fov.um.si/sl"
+  },
+  {
+   "id": "si-um-fs",
+   "naziv": "Fakulteta za strojništvo",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fs.um.si"
+  },
+  {
+   "id": "si-um-ft",
+   "naziv": "Fakulteta za turizem",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.ft.um.si"
+  },
+  {
+   "id": "si-um-fvv",
+   "naziv": "Fakulteta za varnostne vede",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fvv.um.si"
+  },
+  {
+   "id": "si-um-fzv",
+   "naziv": "Fakulteta za zdravstvene vede",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fzv.um.si"
+  },
+  {
+   "id": "si-um-ff",
+   "naziv": "Filozofska fakulteta",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://ff.um.si"
+  },
+  {
+   "id": "si-um-mf",
+   "naziv": "Medicinska fakulteta",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.mf.um.si"
+  },
+  {
+   "id": "si-um-pef",
+   "naziv": "Pedagoška fakulteta",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.pef.um.si"
+  },
+  {
+   "id": "si-um-pf",
+   "naziv": "Pravna fakulteta",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.pf.um.si"
+  },
+  {
+   "id": "si-up-famnit",
+   "naziv": "Fakulteta za matematiko, naravoslovje in informacijske tehnologije",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.famnit.upr.si/"
+  },
+  {
+   "id": "si-up-fhs",
+   "naziv": "Fakulteta za humanistične študije",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.fhs.upr.si/"
+  },
+  {
+   "id": "si-up-fm",
+   "naziv": "Fakulteta za management",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.fm-kp.si/"
+  },
+  {
+   "id": "si-up-fts",
+   "naziv": "Fakulteta za turistične študije Portorož - Turistica",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.turistica.si/"
+  },
+  {
+   "id": "si-up-pef",
+   "naziv": "Pedagoška fakulteta",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.pef.upr.si/"
+  },
+  {
+   "id": "si-up-fvz",
+   "naziv": "Fakulteta za vede o zdravju",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.fvz.upr.si/"
+  },
+  {
+   "id": "si-ung-fzo",
+   "naziv": "Fakulteta za znanosti o okolju",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-znanosti-o-okolju/"
+  },
+  {
+   "id": "si-ung-ptf",
+   "naziv": "Poslovno-tehniška fakulteta",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/poslovno-tehniska-fakulteta/"
+  },
+  {
+   "id": "si-ung-fn",
+   "naziv": "Fakulteta za naravoslovje",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-naravoslovje/"
+  },
+  {
+   "id": "si-ung-fh",
+   "naziv": "Fakulteta za humanistiko",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-humanistiko/"
+  },
+  {
+   "id": "si-ung-fvv",
+   "naziv": "Fakulteta za vinogradništvo in vinarstvo",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-vinogradnistvo-in-vinarstvo/"
+  },
+  {
+   "id": "si-ung-au",
+   "naziv": "Akademija umetnosti",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/akademija-umetnosti/"
+  },
+  {
+   "id": "si-ung-fps",
+   "naziv": "Fakulteta za podiplomski študij",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-podiplomski-studij/"
+  },
+  {
+   "id": "si-unm-fei",
+   "naziv": "Fakulteta za ekonomijo in informatiko",
+   "sveuciliste": "Univerza v Novem mestu",
+   "web": "https://fei.uni-nm.si/"
+  },
+  {
+   "id": "si-unm-fpuv",
+   "naziv": "Fakulteta za poslovne in upravne vede",
+   "sveuciliste": "Univerza v Novem mestu",
+   "web": "https://fpuv.uni-nm.si/"
+  },
+  {
+   "id": "si-unm-fzv",
+   "naziv": "Fakulteta za zdravstvene vede",
+   "sveuciliste": "Univerza v Novem mestu",
+   "web": "https://fzv.uni-nm.si/"
+  },
+  {
+   "id": "si-unm-fs",
+   "naziv": "Fakulteta za strojništvo",
+   "sveuciliste": "Univerza v Novem mestu",
+   "web": "https://fs.uni-nm.si/"
+  },
+  {
+   "id": "si-nu-epf",
+   "naziv": "Evropska pravna fakulteta",
+   "sveuciliste": "Nova univerza",
+   "web": "https://www.nova-uni.si/clanice/"
+  },
+  {
+   "id": "si-nu-fds",
+   "naziv": "Fakulteta za državne in evropske študije",
+   "sveuciliste": "Nova univerza",
+   "web": "https://www.nova-uni.si/clanice/"
+  },
+  {
+   "id": "si-nu-fsms",
+   "naziv": "Fakulteta za slovenske in mednarodne študije",
+   "sveuciliste": "Nova univerza",
+   "web": "https://www.nova-uni.si/clanice/"
+  },
+  {
+   "id": "si-nu-fpt",
+   "naziv": "Fakulteta za psihoterapijo",
+   "sveuciliste": "Nova univerza",
+   "web": "https://www.nova-uni.si/clanice/"
+  },
+  {
+   "id": "si-ameu-ecm",
+   "naziv": "Fakulteta ECM",
+   "sveuciliste": "Univerza Alma Mater Europaea",
+   "web": "https://www.almamater.si/"
+  },
+  {
+   "id": "si-ameu-ish",
+   "naziv": "Fakulteta ISH (Institutum Studiorum Humanitatis)",
+   "sveuciliste": "Univerza Alma Mater Europaea",
+   "web": "https://www.almamater.si/"
+  },
+  {
+   "id": "si-ameu-ap",
+   "naziv": "Akademija za ples",
+   "sveuciliste": "Univerza Alma Mater Europaea",
+   "web": "https://www.almamater.si/"
+  },
+  {
+   "id": "si-sam-doba",
+   "naziv": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "sveuciliste": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "web": "https://www.doba.si/"
+  },
+  {
+   "id": "si-sam-fd",
+   "naziv": "Fakulteta za dizajn",
+   "sveuciliste": "Fakulteta za dizajn",
+   "web": "https://www.fd.si/"
+  },
+  {
+   "id": "si-sam-fis",
+   "naziv": "Fakulteta za informacijske študije v Novem mestu",
+   "sveuciliste": "Fakulteta za informacijske študije v Novem mestu",
+   "web": "https://www.fis.unm.si/"
+  },
+  {
+   "id": "si-sam-fos",
+   "naziv": "Fakulteta za organizacijske študije v Novem mestu",
+   "sveuciliste": "Fakulteta za organizacijske študije v Novem mestu",
+   "web": "https://www.fos-unm.si/"
+  },
+  {
+   "id": "si-sam-fuds",
+   "naziv": "Fakulteta za uporabne družbene študije v Novi Gorici",
+   "sveuciliste": "Fakulteta za uporabne družbene študije v Novi Gorici",
+   "web": "https://www.fuds.si/"
+  },
+  {
+   "id": "si-sam-gea",
+   "naziv": "GEA College - Fakulteta za podjetništvo",
+   "sveuciliste": "GEA College - Fakulteta za podjetništvo",
+   "web": "https://www.gea-college.si/"
+  },
+  {
+   "id": "si-sam-fkpv",
+   "naziv": "Fakulteta za komercialne in poslovne vede Celje",
+   "sveuciliste": "Fakulteta za komercialne in poslovne vede Celje",
+   "web": null
+  },
+  {
+   "id": "si-sam-fppv",
+   "naziv": "Fakulteta za pravo in poslovne vede",
+   "sveuciliste": "Fakulteta za pravo in poslovne vede",
+   "web": null
+  },
+  {
+   "id": "si-sam-ftpo",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "sveuciliste": "Fakulteta za tehnologijo polimerov",
+   "web": "https://www.ftpo.eu/"
+  },
+  {
+   "id": "si-sam-fvo",
+   "naziv": "Fakulteta za varstvo okolja Velenje",
+   "sveuciliste": "Fakulteta za varstvo okolja Velenje",
+   "web": null
+  },
+  {
+   "id": "si-sam-fzsv",
+   "naziv": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "sveuciliste": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "web": null
+  },
+  {
+   "id": "si-sam-fzab",
+   "naziv": "Fakulteta za zdravstvo Angele Boškin",
+   "sveuciliste": "Fakulteta za zdravstvo Angele Boškin",
+   "web": "https://www.fzab.si/"
+  },
+  {
+   "id": "si-sam-mfdps",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije",
+   "sveuciliste": "Mednarodna fakulteta za družbene in poslovne študije",
+   "web": "https://www.mfdps.si/"
+  },
+  {
+   "id": "si-sam-mlc",
+   "naziv": "MLC Fakulteta za management in pravo Ljubljana",
+   "sveuciliste": "MLC Fakulteta za management in pravo Ljubljana",
+   "web": null
+  },
+  {
+   "id": "si-sam-ava",
+   "naziv": "AVA Akademija za vizualne umetnosti",
+   "sveuciliste": "AVA Akademija za vizualne umetnosti",
+   "web": null
+  },
+  {
+   "id": "si-sam-mps",
+   "naziv": "Mednarodna podiplomska šola Jožefa Stefana",
+   "sveuciliste": "Mednarodna podiplomska šola Jožefa Stefana",
+   "web": "https://www.mps.si/"
+  },
+  {
+   "id": "si-sam-zrc",
+   "naziv": "Podiplomska šola ZRC SAZU",
+   "sveuciliste": "Podiplomska šola ZRC SAZU",
+   "web": null
+  },
+  {
+   "id": "si-sam-emuni",
+   "naziv": "EMUNI univerza",
+   "sveuciliste": "EMUNI univerza",
+   "web": "https://emuni.si/"
+  },
+  {
+   "id": "si-sam-iedc",
+   "naziv": "IEDC - Poslovna šola Bled",
+   "sveuciliste": "IEDC - Poslovna šola Bled",
+   "web": "https://www.iedc.si/"
+  },
+  {
+   "id": "si-sam-ibs",
+   "naziv": "IBS Mednarodna poslovna šola Ljubljana",
+   "sveuciliste": "IBS Mednarodna poslovna šola Ljubljana",
+   "web": null
+  },
+  {
+   "id": "si-sam-arema",
+   "naziv": "AREMA - visoka šola za regionalni razvoj",
+   "sveuciliste": "AREMA - visoka šola za regionalni razvoj",
+   "web": null
+  },
+  {
+   "id": "si-sam-b2",
+   "naziv": "B2 Visoka šola za poslovne vede",
+   "sveuciliste": "B2 Visoka šola za poslovne vede",
+   "web": null
+  },
+  {
+   "id": "si-sam-erudio",
+   "naziv": "Visoka poslovna šola Erudio",
+   "sveuciliste": "Visoka poslovna šola Erudio",
+   "web": null
+  },
+  {
+   "id": "si-sam-vsp",
+   "naziv": "Visoka šola na Ptuju",
+   "sveuciliste": "Visoka šola na Ptuju",
+   "web": null
+  },
+  {
+   "id": "si-sam-vsgi",
+   "naziv": "Visoka šola za gradbeno inženirstvo Kranj",
+   "sveuciliste": "Visoka šola za gradbeno inženirstvo Kranj",
+   "web": null
+  },
+  {
+   "id": "si-sam-vsht",
+   "naziv": "Visoka šola za hotelirstvo in turizem Bled",
+   "sveuciliste": "Visoka šola za hotelirstvo in turizem Bled",
+   "web": null
+  },
+  {
+   "id": "si-sam-vspi",
+   "naziv": "Visoka šola za proizvodno inženirstvo",
+   "sveuciliste": "Visoka šola za proizvodno inženirstvo",
+   "web": null
+  },
+  {
+   "id": "si-sam-vsrf",
+   "naziv": "Visoka šola za računovodstvo in finance",
+   "sveuciliste": "Visoka šola za računovodstvo in finance",
+   "web": null
+  },
+  {
+   "id": "si-sam-vss",
+   "naziv": "Visoka šola za storitve",
+   "sveuciliste": "Visoka šola za storitve",
+   "web": null
+  },
+  {
+   "id": "si-sam-vstr",
+   "naziv": "Visoka šola za trajnostni razvoj",
+   "sveuciliste": "Visoka šola za trajnostni razvoj",
+   "web": null
+  },
+  {
+   "id": "si-sam-vzsce",
+   "naziv": "Visoka zdravstvena šola v Celju",
+   "sveuciliste": "Visoka zdravstvena šola v Celju",
+   "web": null
+  },
+  {
+   "id": "si-sam-fizio",
+   "naziv": "Visokošolski zavod Fizioterapevtika",
+   "sveuciliste": "Visokošolski zavod Fizioterapevtika",
+   "web": null
+  }
+ ]
+}

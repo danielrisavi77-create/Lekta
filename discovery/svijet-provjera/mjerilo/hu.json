@@ -1,0 +1,335 @@
+{
+ "zemlja": "HU",
+ "fakulteti": [
+  {
+   "id": "hu-ekke-ttk",
+   "naziv": "Természettudományi Kar",
+   "sveuciliste": "Eszterházy Károly Katolikus Egyetem",
+   "web": null,
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute po institutima i sveučilišni sažetak; web stranica traži JavaScript.",
+   "upute": [
+    {
+     "url": "https://uni-eszterhazy.hu/api/media/file/e04e03645035d58611af5b90cc9bd02177634490",
+     "sha": "e6b50e9d95256b8068e7eaa1",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://uni-eszterhazy.hu/api/media/file/f909f34466854c8d3d8a178b40cfe463f44eca4a",
+     "sha": "5cec030dcee6ea63b03ccece",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://uni-eszterhazy.hu/api/media/file/3ef8ba64e89adaee36a06865754fbdf3efd04aac",
+     "sha": "233380ac459d43e4f748a350",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://uni-eszterhazy.hu/api/media/file/85a4f12a5f22af7d26104c95827c88dc1deb386e",
+     "sha": "47f86404c683f0a93ae719e7",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-ppke-htk",
+   "naziv": "Hittudományi Kar",
+   "sveuciliste": "Pázmány Péter Katolikus Egyetem",
+   "web": "https://ppke.hu/hittudomanyi-kar-2",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetske upute za szakdolgozat i diplomamunka.",
+   "upute": [
+    {
+     "url": "https://htk.ppke.hu/storage/tinymce/uploads/Hallgatoinknak/Zarovizsgak/Szakdolgozat-utmutato/Szakdolgozat-utmutato-jav.docx?u=1f30UD",
+     "sha": "0a0340fdda68a73d4fd11885",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-bme-gpk",
+   "naziv": "Gépészmérnöki Kar",
+   "sveuciliste": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "web": "https://www.gpk.bme.hu",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute katedri; fakultetska stranica gpk.bme.hu pada na TLS provjeri.",
+   "upute": [
+    {
+     "url": "https://www.pt.bme.hu/Diploma-szakdolgozat%20k%C3%B6vetelm%C3%A9nyek_20180205.pdf",
+     "sha": "37991a658772e7510f818cb6",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://galilei.mm.bme.hu/edu/spec/gepfejl/szd_style.pdf",
+     "sha": "a14c1391f1bc2a92e3c15df5",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-bbmk",
+   "naziv": "Bartók Béla Művészeti Kar",
+   "sveuciliste": "Szegedi Tudományegyetem",
+   "web": "http://www.music.u-szeged.hu",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Nađen samo kari studijski pravilnik; pravila oblikovanja rada nisu uočena.",
+   "upute": [
+    {
+     "url": "https://www.music.u-szeged.hu/download.php?docID=164905",
+     "sha": "07f1e4db2fc4236f2cd89084",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.music.u-szeged.hu/karunkrol/dokumentumok/tanulmanyi-ugyrend-2024"
+    }
+   ]
+  },
+  {
+   "id": "hu-bme-emk",
+   "naziv": "Építőmérnöki Kar",
+   "sveuciliste": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "web": "https://epito.bme.hu",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute na razini katedri, ne fakulteta.",
+   "upute": [
+    {
+     "url": "https://edu.epito.bme.hu/pluginfile.php/175251/mod_resource/content/3/Diplomamunka%20formai%20%C3%A9s%20tartalmi%20k%C3%B6vetelm%C3%A9nyei%20EMK%20HSZ%20v3.pdf",
+     "sha": "79a2dc8668d35c0c0173e9db",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://gmt.bme.hu/sites/default/files/pictures/vkkt/VKKT%20Diplomamunka%20formai%20k%C3%B6vetelm%C3%A9nyek%20%28%C3%89p%C3%ADt%C5%91m%C3%A9rn%C3%B6k%29%202016.pdf",
+     "sha": "474f9dd4852a591d8f755acc",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-se-fok",
+   "naziv": "Fogorvostudományi Kar",
+   "sveuciliste": "Semmelweis Egyetem",
+   "web": "https://semmelweis.hu/fok",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetski pravilnik i prilog o sadržaju i obliku.",
+   "upute": [
+    {
+     "url": "https://semmelweis.hu/fok/files/2025/12/1.-sz.-melleklet.docx",
+     "sha": "5f7e1dfdac27789ffb831175",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://semmelweis.hu/fok/files/2025/12/FOK_Szakdolgozat_Eljarasrend_2025_december_5_V2.pdf",
+     "sha": "6441863a8b3b6b8d66e8f72d",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-gfe-tk",
+   "naziv": "Teológiai Kar",
+   "sveuciliste": "Gál Ferenc Egyetem",
+   "web": null,
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute teološkog fakulteta nisu nađene; kari stranica iza provjere preglednika.",
+   "upute": []
+  },
+  {
+   "id": "hu-bme-ttk",
+   "naziv": "Természettudományi Kar",
+   "sveuciliste": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "web": "https://ttk.bme.hu",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute po studijima matematike i fizike.",
+   "upute": [
+    {
+     "url": "https://www.ttk.bme.hu/sites/default/files/dokumentumok/kepzes/alapkepzes/matematika/bsc_szakdolg_taj.pdf",
+     "sha": "f9f8922530edae609066e322",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ttk.bme.hu/sites/default/files/dokumentumok/kepzes/alapkepzes/fizika/Fiz_BSc_szakdolgozat_tartalmi_kovetelmenyei-2022.pdf",
+     "sha": "7c2d734e5e00d98eb09085fe",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://math.bme.hu/~andaia/oldgyak/202dip/Melleklet_BSc_MSc.pdf",
+     "sha": "22c0cb5bad9875600affd7e2",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-ybl",
+   "naziv": "Ybl Miklós Építéstudományi Kar",
+   "sveuciliste": "Óbudai Egyetem",
+   "web": null,
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Formalne upute su u ZIP prilogu koji alat ne čita.",
+   "upute": [
+    {
+     "url": "https://ybl.uni-obuda.hu/wp-content/uploads/2025/06/ESZI-ZAROVIZSGA-TAJEKOZTATO-2025.pdf",
+     "sha": "a6e0b9b35bbc90cca83fb2ef",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-aub-all",
+   "naziv": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+   "sveuciliste": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+   "web": "https://www.andrassyuni.eu",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute jednog master programa; za doktorski nisu tražene zasebno.",
+   "upute": [
+    {
+     "url": "https://aub.eu/wp-content/uploads/2025/04/Leitfaden_Abschlussarbeiten_MML_4.0_final.pdf",
+     "sha": "a59bab8867c224d9eac7e4dd",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-sze-mk",
+   "naziv": "Művészeti Kar",
+   "sveuciliste": "Széchenyi István Egyetem",
+   "web": null,
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Na fakultetskoj stranici i tražilicom nisu nađene upute.",
+   "upute": []
+  },
+  {
+   "id": "hu-me-gtk",
+   "naziv": "Gazdaságtudományi Kar",
+   "sveuciliste": "Miskolci Egyetem",
+   "web": "https://www.uni-miskolc.hu/egyetemunk/szervezeti-egysegek/karok/gazdasagtudomanyi-kar/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetski pravilnik o izradi rada iz 2013.",
+   "upute": [
+    {
+     "url": "https://web.uni-miskolc.hu/files/1083/GTK%20szakdolgozatk%C3%A9sz%C3%ADt%C3%A9si%20szab%C3%A1lyzat%20323_2013.pdf",
+     "sha": "fd9a6d55d38c2f348b7b11e1",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://web.uni-miskolc.hu/files/15532/GTK.pdf",
+     "sha": "ed40ace5275d02c67d577dec",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-de-gyfk",
+   "naziv": "Gyermeknevelési és Gyógypedagógiai Kar",
+   "sveuciliste": "Debreceni Egyetem",
+   "web": "https://gygyk.unideb.hu",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Stranica Szakdolgozat daje samo upute o predaji.",
+   "upute": []
+  },
+  {
+   "id": "hu-vefk-all",
+   "naziv": "Veszprémi Érseki Főiskola",
+   "sveuciliste": "Veszprémi Érseki Főiskola",
+   "web": null,
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Nađene upute za MA socijalnog rada; za BA nisu nađene.",
+   "upute": [
+    {
+     "url": "https://ersekifoiskola.hu/wp-content/uploads/2025/11/szakdolgozati-tajekoztato_formai-es-tartalmi-kovetelmenyek_2025_szocmma.pdf",
+     "sha": "7cd1ae9510c8fe5f6747d132",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "hu-de-zk",
+   "naziv": "Zeneművészeti Kar",
+   "sveuciliste": "Debreceni Egyetem",
+   "web": "https://zene.unideb.hu",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetske upute za 2026/27.",
+   "upute": [
+    {
+     "url": "https://music.unideb.hu/sites/default/files/inline-files/SZAKDOLGOZAT_U%CC%81TMUTATO%CC%81_VE%CC%81GLEGES_2026_27.pdf",
+     "sha": "49b2039092753d56c014de9a",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  }
+ ]
+}

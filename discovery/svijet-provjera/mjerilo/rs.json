@@ -1,0 +1,301 @@
+{
+ "zemlja": "RS",
+ "fakulteti": [
+  {
+   "id": "rs-upr-uf",
+   "naziv": "Učiteljski fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "https://uf.pr.ac.rs",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Na službenom webu i tražilicom nisu nađene upute za radove.",
+   "upute": []
+  },
+  {
+   "id": "rs-ukg-ekf",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": "https://ekfak.kg.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za završni rad; doktorski pravilnik bez oblikovanja; master upute nisu nađene.",
+   "upute": [
+    {
+     "url": "https://ekfak.kg.ac.rs/sr/studije/oas/oas-zavrsni-radovi/oas-zavrsni-uputstvo-za-izradu",
+     "sha": "a4e54588fc2f88d91fd469b7",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ekfak.kg.ac.rs/sr/studije/oas/oas-zavrsni-radovi"
+    },
+    {
+     "url": "https://www.ekfak.kg.ac.rs/images/dokumenta/EkFak-Pravilnik_o_doktorskim_studijama_2021.pdf",
+     "sha": "dcda849d9878521ed68b184b",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "rs-union-flv",
+   "naziv": "Fakultet za pravne i poslovne studije dr Lazar Vrkatić",
+   "sveuciliste": "Univerzitet Union",
+   "web": "https://flv.edu.rs",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pregledane stranice fakulteta i tražilica; upute za radove nisu nađene.",
+   "upute": []
+  },
+  {
+   "id": "rs-ubg-matf",
+   "naziv": "Matematički fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.matf.bg.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Master predložak u ZIP arhivi i sveučilišna doktorska uputa; master pravilnik skeniran.",
+   "upute": [
+    {
+     "url": "https://tezefiles.matf.bg.ac.rs/master_files/wp-content/uploads/2022/11/teze.zip",
+     "sha": "6c17a0d22f6e79c8deed1807",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.matf.bg.ac.rs/nastava/master-radovi/"
+    },
+    {
+     "url": "https://www.matf.bg.ac.rs/wp-content/uploads/Uputstvo-disertacija-20.11.2019.pdf",
+     "sha": "d4cd69280f8c00305a3674d0",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.matf.bg.ac.rs/nastava/doktorske-disertacije/standardi-za-doktorske-disertacije/"
+    },
+    {
+     "url": "https://www.matf.bg.ac.rs/wp-content/uploads/Pravilnik-o-master-studijama_oktobar2026.pdf",
+     "sha": "83c688a79e94082c689b8f24",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.matf.bg.ac.rs/nastava/master-radovi/"
+    }
+   ]
+  },
+  {
+   "id": "rs-mega-fpsv",
+   "naziv": "Fakultet za poslovne studije Vršac",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-poslovne-studije-vrsac/",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Samo sveučilišni akti bez propisanog oblikovanja; stranica fakulteta bez uputa.",
+   "upute": [
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2018/10/Pravila-studija-Megatrend-univerzitet-1.docx",
+     "sha": "b3fb927aa2439f202005b544",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://megatrend.edu.rs/sr/o-univerzitetu/osnovna-dokumenta/"
+    },
+    {
+     "url": "https://megatrend.edu.rs/stari/wp-content/uploads/2015/06/02aPravilnik-o-postupku-pripreme-i-uslovima-za-odbranu-doktorske-disertacije.pdf",
+     "sha": "9f8936a68fffec754a8dd7ac",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://megatrend.edu.rs/sr/o-univerzitetu/osnovna-dokumenta/"
+    }
+   ]
+  },
+  {
+   "id": "rs-union-raf",
+   "naziv": "Računarski fakultet",
+   "sveuciliste": "Univerzitet Union",
+   "web": "https://raf.edu.rs",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Web i tražilica bez uputa; studentski radovi namjerno nisu otvarani.",
+   "upute": []
+  },
+  {
+   "id": "rs-sing-fir",
+   "naziv": "Fakultet za informatiku i računarstvo",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://fir.singidunum.ac.rs",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute postoje kao ZIP u repozitoriju, ali robots.txt zabranjuje dohvat.",
+   "upute": []
+  },
+  {
+   "id": "rs-uni-elfak",
+   "naziv": "Elektronski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.elfak.ni.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Predložak diplomskog rada; fakultetske doktorske upute nisu nađene.",
+   "upute": [
+    {
+     "url": "https://sip.elfak.ni.ac.rs/downloads/obrasci/forma-diplomski-rad-2025.pdf",
+     "sha": "59b959b15ed15156024be4c7",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "rs-uni-prafak",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.prafak.ni.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Tehnička uputa za master rad je sken, pročitana sa slika stranica.",
+   "upute": [
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/tehnicko_uputstvo_za_izradu_master_rada_mart_2015.pdf",
+     "sha": "104c04ffbeaadde688085f51",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.prafak.ni.ac.rs/studije/master-studije/normativa-master-studije.html"
+    }
+   ]
+  },
+  {
+   "id": "rs-educons-ffbg",
+   "naziv": "Farmaceutski fakultet u Beogradu",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://ffbg.edu.rs",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravila studija (sken, pregledano 16 od 22 stranice) upućuju na posebne akte.",
+   "upute": [
+    {
+     "url": "https://ffbg.edu.rs/wp-content/uploads/2026/11/Pravila-studija.pdf",
+     "sha": "0b5a1cf0836f71a23f19d23b",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://ffbg.edu.rs/dokumentacija/"
+    }
+   ]
+  },
+  {
+   "id": "rs-ukg-fht",
+   "naziv": "Fakultet za hotelijerstvo i turizam u Vrnjačkoj Banji",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": "https://hit-vb.kg.ac.rs",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravilnik o završnim radovima na Google Driveu nečitljiv alatom; master stranica blokirana provjerom.",
+   "upute": []
+  },
+  {
+   "id": "rs-ubg-fil",
+   "naziv": "Filološki fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.fil.bg.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za master rad i doktorsku disertaciju.",
+   "upute": [
+    {
+     "url": "https://www.fil.bg.ac.rs/uploads/files/Strane/Studije/%D0%9C%D0%90%D0%A1/Uputstvo%20-%20master%20rad.pdf",
+     "sha": "f2a285a7f2730028b529b434",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://fil.bg.ac.rs/uploads/files/Strane/Studije/DAS/DAS%20-%20obrasci/5%20-%20%D0%A3%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%BE%20%D0%BE%D0%B1%D0%BB%D0%B8%D0%BA%D1%83%20%D0%B8%20%D1%81%D0%B0%D0%B4%D1%80%D0%B6%D0%B0%D1%98%D1%83%20%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B5%20%D0%B4%D0%B8%D1%81%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%98%D0%B5%20%D0%BA%D0%BE%D1%98%D0%B0%20%D1%81%D0%B5%20%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%20%D0%BD%D0%B0%20%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D0%B7%D0%B8%D1%82%D0%B5%D1%82%D1%83%20%D1%83%20%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%83.pdf",
+     "sha": "d4cd69280f8c00305a3674d0",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.fil.bg.ac.rs/sr/studije/doktorske-akademske-studije/doktorske-akademske-studije-obrasci"
+    }
+   ]
+  },
+  {
+   "id": "rs-mega-fbio",
+   "naziv": "Fakultet za biofarming",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-biofarming-backa-topola/",
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Samo sveučilišni akti bez propisanog oblikovanja; stranica fakulteta bez uputa.",
+   "upute": [
+    {
+     "url": "https://megatrend.edu.rs/wp-content/uploads/2018/10/Pravila-studija-Megatrend-univerzitet-1.docx",
+     "sha": "b3fb927aa2439f202005b544",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://megatrend.edu.rs/sr/o-univerzitetu/osnovna-dokumenta/"
+    },
+    {
+     "url": "https://megatrend.edu.rs/stari/wp-content/uploads/2015/06/02aPravilnik-o-postupku-pripreme-i-uslovima-za-odbranu-doktorske-disertacije.pdf",
+     "sha": "9f8936a68fffec754a8dd7ac",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://megatrend.edu.rs/sr/o-univerzitetu/osnovna-dokumenta/"
+    }
+   ]
+  },
+  {
+   "id": "rs-upr-med",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "https://med.pr.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravilnik je sken; članak 10 propisuje margine, font i prored.",
+   "upute": [
+    {
+     "url": "https://med.pr.ac.rs/wp-content/uploads/2024/04/Pravilnik-o-polaganju-zavrsnog-diplomskog-ispita-.pdf",
+     "sha": "de3254aa9658eb0bc612c8f1",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "rs-ubg-sfb",
+   "naziv": "Šumarski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.sfb.bg.ac.rs",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Sveučilišna doktorska uputa; master dokument uređuje samo predaju.",
+   "upute": [
+    {
+     "url": "https://www.sfb.bg.ac.rs/wp-content/uploads/2019/11/Uputstvo_o_obliku_i_sadrzaju_doktorske_disertacije_koja_se_brani_na_Univerzitetu_u_Beogradu.pdf",
+     "sha": "5eb65e32b6f45c46e130a445",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.sfb.bg.ac.rs/studenti/doktorske-studije/doktorska-disertacija/uputstvo-o-obliku-i-sadrzaju-doktorske-disertacije/"
+    },
+    {
+     "url": "https://www.sfb.bg.ac.rs/wp-content/uploads/2023/03/uputstvo_za_predaju_izradjenog_master_rada.pdf",
+     "sha": "8bd10cc12956b17a59b57043",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  }
+ ]
+}

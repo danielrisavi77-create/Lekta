@@ -1,0 +1,293 @@
+{
+ "izvori": [
+  "https://www.ucg.ac.me/",
+  "https://www.udg.edu.me/fakulteti/",
+  "https://fit.unimediteran.net/",
+  "https://pf.unimediteran.net/index.php/mne/",
+  "https://fps.unimediteran.net/index.php/mne/",
+  "https://fvu.unimediteran.net/index.php/mne/",
+  "https://fsj.unimediteran.net/index.php/mne/",
+  "https://www.eqar.eu/qa-results/search/by-institution/institution/?id=5227",
+  "https://fcjk.ac.me/",
+  "https://www.fdes.me/",
+  "https://data.deqar.eu/institution/1696"
+ ],
+ "fakulteti": [
+  {
+   "id": "me-ucg-af",
+   "naziv": "Arhitektonski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/af"
+  },
+  {
+   "id": "me-ucg-btf",
+   "naziv": "Biotehnički fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/btf"
+  },
+  {
+   "id": "me-ucg-ef",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/ef"
+  },
+  {
+   "id": "me-ucg-etf",
+   "naziv": "Elektrotehnički fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/etf"
+  },
+  {
+   "id": "me-ucg-fdu",
+   "naziv": "Fakultet dramskih umjetnosti",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fdu"
+  },
+  {
+   "id": "me-ucg-flu",
+   "naziv": "Fakultet likovnih umjetnosti",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/flu"
+  },
+  {
+   "id": "me-ucg-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fpn"
+  },
+  {
+   "id": "me-ucg-sport",
+   "naziv": "Fakultet za sport i fizičko vaspitanje",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/sport"
+  },
+  {
+   "id": "me-ucg-fth",
+   "naziv": "Fakultet za turizam i hotelijerstvo",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fth"
+  },
+  {
+   "id": "me-ucg-fil",
+   "naziv": "Filološki fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/fil"
+  },
+  {
+   "id": "me-ucg-ff",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/ff"
+  },
+  {
+   "id": "me-ucg-gf",
+   "naziv": "Građevinski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/gf"
+  },
+  {
+   "id": "me-ucg-mf",
+   "naziv": "Mašinski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/mf"
+  },
+  {
+   "id": "me-ucg-med",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/med"
+  },
+  {
+   "id": "me-ucg-ma",
+   "naziv": "Muzička akademija",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/ma"
+  },
+  {
+   "id": "me-ucg-pfkotor",
+   "naziv": "Pomorski fakultet Kotor",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/pfkotor"
+  },
+  {
+   "id": "me-ucg-pf",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/pf"
+  },
+  {
+   "id": "me-ucg-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/pmf"
+  },
+  {
+   "id": "me-ucg-mtf",
+   "naziv": "Tehnološki fakultet",
+   "sveuciliste": "Univerzitet Crne Gore",
+   "web": "https://www.ucg.ac.me/mtf"
+  },
+  {
+   "id": "me-udg-fmefb",
+   "naziv": "Fakultet za međunarodnu ekonomiju, finansije i biznis",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fmefb.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-fkt",
+   "naziv": "Fakultet za kulturu i turizam",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fkt.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-fist",
+   "naziv": "Fakultet za informacione sisteme i tehnologije",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fist.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-pt",
+   "naziv": "Politehnika",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://politehnika.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-fpn",
+   "naziv": "Fakultet pravnih nauka",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fpn.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-hs",
+   "naziv": "Humanističke studije",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://www.udg.edu.me/fakulteti/HS"
+  },
+  {
+   "id": "me-udg-fuk",
+   "naziv": "Fakultet umjetnosti",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fu.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-fptbhe",
+   "naziv": "Fakultet za prehrambenu tehnologiju, bezbjednost hrane i ekologiju",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fptbhe.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-fsm",
+   "naziv": "Fakultet za sportski menadžment",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fsm.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-fdm",
+   "naziv": "Fakultet za dizajn i multimediju",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fdm.udg.edu.me/"
+  },
+  {
+   "id": "me-udg-ff",
+   "naziv": "Filološki fakultet",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://www.udg.edu.me/ff/"
+  },
+  {
+   "id": "me-udg-fprn",
+   "naziv": "Fakultet primijenjene nauke",
+   "sveuciliste": "Univerzitet Donja Gorica",
+   "web": "https://fprn.udg.edu.me/"
+  },
+  {
+   "id": "me-um-fit",
+   "naziv": "Fakultet za informacione tehnologije",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://fit.unimediteran.net/"
+  },
+  {
+   "id": "me-um-fps",
+   "naziv": "Fakultet za ekonomiju i biznis (Montenegro Business School)",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://fps.unimediteran.net/"
+  },
+  {
+   "id": "me-um-pf",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://pf.unimediteran.net/"
+  },
+  {
+   "id": "me-um-fvu",
+   "naziv": "Fakultet vizuelnih umjetnosti",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://fvu.unimediteran.net/"
+  },
+  {
+   "id": "me-um-fsj",
+   "naziv": "Fakultet za strane jezike",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://fsj.unimediteran.net/"
+  },
+  {
+   "id": "me-um-ftht",
+   "naziv": "Fakultet za turizam (Montenegro Tourism School)",
+   "sveuciliste": "Univerzitet Mediteran",
+   "web": "https://ftht.unimediteran.net/"
+  },
+  {
+   "id": "me-ua-fbt",
+   "naziv": "Fakultet za biznis i turizam Budva",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null
+  },
+  {
+   "id": "me-ua-fmps",
+   "naziv": "Fakultet za mediteranske poslovne studije Tivat",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null
+  },
+  {
+   "id": "me-ua-fmhn",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null
+  },
+  {
+   "id": "me-ua-fpep",
+   "naziv": "Fakultet za poslovnu ekonomiju i pravo Bar",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null
+  },
+  {
+   "id": "me-ua-fskl",
+   "naziv": "Fakultet za saobraćaj, komunikacije i logistiku",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null
+  },
+  {
+   "id": "me-ua-fpst",
+   "naziv": "Fakultet za pomorske studije i turizam Bar",
+   "sveuciliste": "Univerzitet Adriatik",
+   "web": null
+  },
+  {
+   "id": "me-sam-fcjk",
+   "naziv": "Fakultet za crnogorski jezik i književnost",
+   "sveuciliste": "samostalni fakultet",
+   "web": "https://fcjk.ac.me/"
+  },
+  {
+   "id": "me-sam-fdes",
+   "naziv": "Fakultet za državne i evropske studije",
+   "sveuciliste": "samostalni fakultet",
+   "web": "https://www.fdes.me/"
+  },
+  {
+   "id": "me-sam-fpm",
+   "naziv": "Fakultet za poslovni menadžment Bar",
+   "sveuciliste": "samostalni fakultet",
+   "web": null
+  }
+ ]
+}

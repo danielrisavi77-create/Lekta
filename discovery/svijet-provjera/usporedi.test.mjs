@@ -1,0 +1,49 @@
+// npx vitest run discovery/svijet-provjera
+import assert from 'node:assert/strict';
+import { test } from 'vitest';
+import { signali } from './dohvat.mjs';
+import { uzorak } from './uzorak.mjs';
+import { domena, usporedi } from './usporedi.mjs';
+
+const u = (ime) => ({ url: `https://${ime}`, oblikovanje: true });
+const mjerilo = [{
+  zemlja: 'XX',
+  fakulteti: [
+    { id: 'a', web: 'https://fa.uni.hr/', ishod: 'nadjeno', upute: [u('fa.uni.hr/1.pdf'), u('fa.uni.hr/2.pdf'), u('fa.uni.hr/3.pdf'), u('fa.uni.hr/4.pdf'), { ...u('fa.uni.hr/5.pdf'), sha: 'abc' }] },
+    { id: 'b', web: 'https://b.hr/', ishod: 'nadjeno', upute: [u('b.hr/1.pdf')] },
+    { id: 'c', web: 'https://c.hr/', ishod: 'nadjeno', upute: [u('c.hr/1.pdf'), { url: 'https://c.hr/postupak.pdf', oblikovanje: false }] },
+  ],
+}];
+const podaci = {
+  upute: [{ url: 'https://www.fa.uni.hr/1.pdf', sha: 'x' }, { url: 'https://fa.uni.hr/drugdje.pdf', sha: 'abc' }],
+  stranice: [{ url: 'https://fa.uni.hr/2.pdf', sha: 'y', veze: [{ url: 'https://fa.uni.hr/3.pdf' }] }],
+  webovi: [{ id: 'r1', stanje: 'u redu' }, { id: 'r2', stanje: 'isteklo vrijeme' }],
+  sjeme: [{ id: 'r1', url: 'https://uni.hr/' }, { id: 'r2', url: 'https://www.b.hr/' }],
+};
+
+test('svaki propust dobiva svoj razlog, a postupovnik ne ulazi u mjeru', () => {
+  const [r] = usporedi(mjerilo, podaci);
+  assert.deepEqual(r.redovi.map((x) => x.razlog), ['nadjeno', 'krivo presudjeno', 'vidjeno, nije procitano', 'poveznica nije vidjena', 'nadjeno', 'web nedostupan', 'fakultet nije u popisu']);
+  assert.equal(r.fakultetaPogodjeno, 1);
+});
+
+test('bez nalaza nista nije nadjeno', () => {
+  const [r] = usporedi(mjerilo, { ...podaci, upute: [] });
+  assert.equal(r.po.nadjeno, 0);
+});
+
+test('bez stranice.jsonl razlog se ne izmislja', () => {
+  const [r] = usporedi(mjerilo, { ...podaci, stranice: [] });
+  assert.deepEqual(r.redovi.slice(1, 4).map((x) => x.razlog), ['nije poznato', 'nije poznato', 'nije poznato']);
+});
+
+test('domena i ponovljiv uzorak', () => {
+  assert.equal(domena('https://www.etf.bg.ac.rs/x'), 'bg.ac.rs');
+  const sve = ['a', 'b', 'c', 'd'];
+  assert.deepEqual(uzorak(sve, (x) => x, 2), uzorak([...sve].reverse(), (x) => x, 2));
+});
+
+test('signali oblikovanja', () => {
+  assert.deepEqual(signali('Font Times New Roman, prored 1,5'), ['font', 'prored']);
+  assert.deepEqual(signali('Raspored ispita'), []);
+});
