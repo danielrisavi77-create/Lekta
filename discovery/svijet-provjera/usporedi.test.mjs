@@ -47,3 +47,9 @@ test('signali oblikovanja', () => {
   assert.deepEqual(signali('Font Times New Roman, prored 1,5'), ['font', 'prored']);
   assert.deepEqual(signali('Raspored ispita'), []);
 });
+
+test('pregledano.jsonl razlikuje krivu presudu, sken i neprocitano', () => {
+  const z = (url, presuda) => ({ url: `https://fa.uni.hr/${url}`, presuda });
+  const [r] = usporedi(mjerilo, { ...podaci, stranice: [], pregledano: [z('2.pdf', 'ne'), z('3.pdf', 'sken')] });
+  assert.deepEqual(r.redovi.slice(1, 4).map((x) => x.razlog), ['krivo presudjeno', 'sken, nije ocitan', 'nije procitano']);
+});
