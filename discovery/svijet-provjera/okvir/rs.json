@@ -1,0 +1,903 @@
+{
+ "izvori": [
+  "https://prosveta.gov.rs/wp-content/uploads/2022/03/Spisak-visokoskolskih-ustanova-SRP.pdf",
+  "https://www.bg.ac.rs/fakulteti/",
+  "https://www.ni.ac.rs/univerzitet/fakulteti",
+  "https://www.uns.ac.rs",
+  "https://pr.ac.rs/fakulteti/",
+  "https://www.arts.bg.ac.rs",
+  "https://singidunum.ac.rs/",
+  "https://union.edu.rs/sr/",
+  "https://unt.edu.rs",
+  "https://educons.edu.rs/fakulteti-2/",
+  "https://www.metropolitan.ac.rs",
+  "https://alfa.edu.rs",
+  "https://www.privrednaakademija.edu.rs/fakulteti.html",
+  "https://megatrend.edu.rs/sr/fakulteti/",
+  "https://n1info.rs/biznis/privatni-univerziteti-u-srbiji-prihod-u-2025/"
+ ],
+ "fakulteti": [
+  {
+   "id": "rs-ubg-arh",
+   "naziv": "Arhitektonski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.arh.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-grf",
+   "naziv": "Građevinski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.grf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-etf",
+   "naziv": "Elektrotehnički fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.etf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-mas",
+   "naziv": "Mašinski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.mas.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-rgf",
+   "naziv": "Rudarsko-geološki fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://rgf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-sf",
+   "naziv": "Saobraćajni fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.sf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-tmf",
+   "naziv": "Tehnološko-metalurški fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.tmf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-tfbor",
+   "naziv": "Tehnički fakultet u Boru",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.tfbor.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-fon",
+   "naziv": "Fakultet organizacionih nauka",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.fon.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-agrif",
+   "naziv": "Poljoprivredni fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.agrif.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-sfb",
+   "naziv": "Šumarski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.sfb.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-ekof",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.ekof.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-ius",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.ius.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-f",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.f.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-fil",
+   "naziv": "Filološki fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.fil.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.fpn.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-fb",
+   "naziv": "Fakultet bezbednosti",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.fb.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-uf",
+   "naziv": "Fakultet za obrazovanje učitelja i vaspitača",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.uf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-bfspc",
+   "naziv": "Pravoslavni bogoslovski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://bfspc.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-dif",
+   "naziv": "Fakultet sporta i fizičkog vaspitanja",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.dif.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-med",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "http://med.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-stomf",
+   "naziv": "Stomatološki fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.stomf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-pharmacy",
+   "naziv": "Farmaceutski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.pharmacy.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-fasper",
+   "naziv": "Fakultet za specijalnu edukaciju i rehabilitaciju",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.fasper.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-vet",
+   "naziv": "Fakultet veterinarske medicine",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://vet.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-matf",
+   "naziv": "Matematički fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.matf.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-ff",
+   "naziv": "Fizički fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.ff.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-chem",
+   "naziv": "Hemijski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.chem.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-ffh",
+   "naziv": "Fakultet za fizičku hemiju",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.ffh.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-bio",
+   "naziv": "Biološki fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://www.bio.bg.ac.rs"
+  },
+  {
+   "id": "rs-ubg-gef",
+   "naziv": "Geografski fakultet",
+   "sveuciliste": "Univerzitet u Beogradu",
+   "web": "https://gef.bg.ac.rs"
+  },
+  {
+   "id": "rs-uua-fmu",
+   "naziv": "Fakultet muzičke umetnosti",
+   "sveuciliste": "Univerzitet umetnosti u Beogradu",
+   "web": "http://www.fmu.bg.ac.rs"
+  },
+  {
+   "id": "rs-uua-flu",
+   "naziv": "Fakultet likovnih umetnosti",
+   "sveuciliste": "Univerzitet umetnosti u Beogradu",
+   "web": "https://flu.bg.ac.rs"
+  },
+  {
+   "id": "rs-uua-fpu",
+   "naziv": "Fakultet primenjenih umetnosti",
+   "sveuciliste": "Univerzitet umetnosti u Beogradu",
+   "web": "http://www.fpu.bg.ac.rs"
+  },
+  {
+   "id": "rs-uua-fdu",
+   "naziv": "Fakultet dramskih umetnosti",
+   "sveuciliste": "Univerzitet umetnosti u Beogradu",
+   "web": "http://www.fdu.edu.rs"
+  },
+  {
+   "id": "rs-uns-ff",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.ff.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-polj",
+   "naziv": "Poljoprivredni fakultet",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.polj.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-pf",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.pf.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-tf",
+   "naziv": "Tehnološki fakultet",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.tf.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-ef",
+   "naziv": "Ekonomski fakultet u Subotici",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.ef.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-ftn",
+   "naziv": "Fakultet tehničkih nauka",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.ftn.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-mf",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.mf.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.pmf.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-au",
+   "naziv": "Akademija umetnosti",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://akademija.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-gf",
+   "naziv": "Građevinski fakultet u Subotici",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.gf.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-tfzr",
+   "naziv": "Tehnički fakultet \"Mihajlo Pupin\"",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.tfzr.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-fsfv",
+   "naziv": "Fakultet sporta i fizičkog vaspitanja",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": null
+  },
+  {
+   "id": "rs-uns-pef",
+   "naziv": "Pedagoški fakultet u Somboru",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.pef.uns.ac.rs"
+  },
+  {
+   "id": "rs-uns-magister",
+   "naziv": "Učiteljski fakultet na mađarskom nastavnom jeziku",
+   "sveuciliste": "Univerzitet u Novom Sadu",
+   "web": "https://www.magister.uns.ac.rs"
+  },
+  {
+   "id": "rs-uni-gaf",
+   "naziv": "Građevinsko-arhitektonski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "http://www.gaf.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-eknfak",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "http://www.eknfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-elfak",
+   "naziv": "Elektronski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.elfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-masfak",
+   "naziv": "Mašinski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.masfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-medfak",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.medfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-pfvr",
+   "naziv": "Pedagoški fakultet u Vranju",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.pfvr.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-poljfak",
+   "naziv": "Poljoprivredni fakultet u Kruševcu",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://poljfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-prafak",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.prafak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.pmf.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-tf",
+   "naziv": "Tehnološki fakultet u Leskovcu",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.tf.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-znrfak",
+   "naziv": "Fakultet zaštite na radu",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.znrfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-fsfv",
+   "naziv": "Fakultet sporta i fizičkog vaspitanja",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://fsfv.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-artf",
+   "naziv": "Fakultet umetnosti",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "http://www.artf.ni.ac.rs"
+  },
+  {
+   "id": "rs-uni-filfak",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Univerzitet u Nišu",
+   "web": "https://www.filfak.ni.ac.rs"
+  },
+  {
+   "id": "rs-ukg-fin",
+   "naziv": "Fakultet inženjerskih nauka",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-mfkv",
+   "naziv": "Fakultet za mašinstvo i građevinarstvo u Kraljevu",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-ftn",
+   "naziv": "Fakultet tehničkih nauka u Čačku",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-ekf",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-jura",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-pefja",
+   "naziv": "Fakultet pedagoških nauka u Jagodini",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-pfu",
+   "naziv": "Pedagoški fakultet u Užicu",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-fmn",
+   "naziv": "Fakultet medicinskih nauka",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-afc",
+   "naziv": "Agronomski fakultet u Čačku",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-filum",
+   "naziv": "Filološko-umetnički fakultet",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-ukg-fht",
+   "naziv": "Fakultet za hotelijerstvo i turizam u Vrnjačkoj Banji",
+   "sveuciliste": "Univerzitet u Kragujevcu",
+   "web": null
+  },
+  {
+   "id": "rs-upr-ekf",
+   "naziv": "Ekonomski fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "http://ekonomski.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-med",
+   "naziv": "Medicinski fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "https://med.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-agr",
+   "naziv": "Poljoprivredni fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "http://agr.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-prav",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "https://pravni.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-pmf",
+   "naziv": "Prirodno-matematički fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "https://www.pmf.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-uf",
+   "naziv": "Učiteljski fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": null
+  },
+  {
+   "id": "rs-upr-fsfv",
+   "naziv": "Fakultet za sport i fizičko vaspitanje",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "http://fsfv.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-ftn",
+   "naziv": "Fakultet tehničkih nauka",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "https://ftn.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-fil",
+   "naziv": "Filozofski fakultet",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "http://fifa.pr.ac.rs"
+  },
+  {
+   "id": "rs-upr-art",
+   "naziv": "Fakultet umetnosti",
+   "sveuciliste": "Univerzitet u Prištini (Kosovska Mitrovica)",
+   "web": "http://art.pr.ac.rs"
+  },
+  {
+   "id": "rs-dunp-dunp",
+   "naziv": "Državni univerzitet u Novom Pazaru (departmani)",
+   "sveuciliste": "Državni univerzitet u Novom Pazaru",
+   "web": "https://www.np.ac.rs"
+  },
+  {
+   "id": "rs-uo-va",
+   "naziv": "Vojna akademija",
+   "sveuciliste": "Univerzitet odbrane",
+   "web": null
+  },
+  {
+   "id": "rs-uo-vma",
+   "naziv": "Medicinski fakultet Vojnomedicinske akademije",
+   "sveuciliste": "Univerzitet odbrane",
+   "web": null
+  },
+  {
+   "id": "rs-kpu-kpu",
+   "naziv": "Kriminalističko-policijski univerzitet",
+   "sveuciliste": "Kriminalističko-policijski univerzitet",
+   "web": "https://www.kpu.edu.rs"
+  },
+  {
+   "id": "rs-sing-fir",
+   "naziv": "Fakultet za informatiku i računarstvo",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://fir.singidunum.ac.rs"
+  },
+  {
+   "id": "rs-sing-fmk",
+   "naziv": "Fakultet za medije i komunikacije",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://fmk.singidunum.ac.rs"
+  },
+  {
+   "id": "rs-sing-fthm",
+   "naziv": "Fakultet za turistički i hotelijerski menadžment",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://fthm.singidunum.ac.rs"
+  },
+  {
+   "id": "rs-sing-ffkms",
+   "naziv": "Fakultet za fizičku kulturu i menadžment u sportu",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://ffkms.singidunum.ac.rs"
+  },
+  {
+   "id": "rs-sing-pfb",
+   "naziv": "Poslovni fakultet u Beogradu",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://pfb.singidunum.ac.rs"
+  },
+  {
+   "id": "rs-sing-tf",
+   "naziv": "Tehnički fakultet",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://tf.singidunum.ac.rs"
+  },
+  {
+   "id": "rs-sing-fdsl",
+   "naziv": "Fakultet \"Despot Stefan Lazarević\"",
+   "sveuciliste": "Univerzitet Singidunum",
+   "web": "https://fdsl.edu.rs"
+  },
+  {
+   "id": "rs-union-bba",
+   "naziv": "Beogradska bankarska akademija",
+   "sveuciliste": "Univerzitet Union",
+   "web": null
+  },
+  {
+   "id": "rs-union-pf",
+   "naziv": "Pravni fakultet Univerziteta Union",
+   "sveuciliste": "Univerzitet Union",
+   "web": null
+  },
+  {
+   "id": "rs-union-raf",
+   "naziv": "Računarski fakultet",
+   "sveuciliste": "Univerzitet Union",
+   "web": null
+  },
+  {
+   "id": "rs-union-flv",
+   "naziv": "Fakultet za pravne i poslovne studije dr Lazar Vrkatić",
+   "sveuciliste": "Univerzitet Union",
+   "web": "https://flv.edu.rs"
+  },
+  {
+   "id": "rs-unt-fgm",
+   "naziv": "Fakultet za graditeljski menadžment",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://unt.edu.rs/o-univerzitetu/fakulteti/fakultet-za-graditeljski-menadzment/"
+  },
+  {
+   "id": "rs-unt-fezzs",
+   "naziv": "Fakultet za ekologiju i zaštitu životne sredine",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://unt.edu.rs/o-univerzitetu/fakulteti/fakultet-za-ekologiju-i-zastitu-zivotne-sredine/"
+  },
+  {
+   "id": "rs-unt-fef",
+   "naziv": "Fakultet za ekonomiju i finansije",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://unt.edu.rs/o-univerzitetu/fakulteti/fakultet-za-ekonomiju-i-finansije/"
+  },
+  {
+   "id": "rs-unt-fir",
+   "naziv": "Fakultet za informatiku i računarstvo",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://unt.edu.rs/o-univerzitetu/fakulteti/fakultet-za-informatiku-i-racunarstvo/"
+  },
+  {
+   "id": "rs-unt-fmpb",
+   "naziv": "Fakultet za međunarodnu politiku i bezbednost",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://unt.edu.rs/o-univerzitetu/fakulteti/fakultet-za-medunarodnu-politiku-i-bezbednost/"
+  },
+  {
+   "id": "rs-unt-fpbmn",
+   "naziv": "Fakultet za preduzetnički biznis i menadžment nekretnina",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://unt.edu.rs/o-univerzitetu/fakulteti/fakultet-za-preduzetnicki-biznis-i-menadzment-nekretnina/"
+  },
+  {
+   "id": "rs-unt-fpsp",
+   "naziv": "Fakultet za poslovne studije i pravo",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": null
+  },
+  {
+   "id": "rs-unt-fzs",
+   "naziv": "Fakultet za sport",
+   "sveuciliste": "Univerzitet Union - Nikola Tesla",
+   "web": "https://fzs.edu.rs"
+  },
+  {
+   "id": "rs-educons-fpe",
+   "naziv": "Poslovna ekonomija",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://educons.edu.rs/fakulteti/poslovna-ekonomija2/"
+  },
+  {
+   "id": "rs-educons-fit",
+   "naziv": "Informacione tehnologije",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://educons.edu.rs/fakulteti/informacione-tehnologije-2/"
+  },
+  {
+   "id": "rs-educons-fsb",
+   "naziv": "Studije bezbednosti",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://educons.edu.rs/fakulteti/studije-bezbednosti/"
+  },
+  {
+   "id": "rs-educons-fzzs",
+   "naziv": "Zaštita životne sredine",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://educons.edu.rs/fakulteti/zastita-zivotne-sredine/"
+  },
+  {
+   "id": "rs-educons-fep",
+   "naziv": "Ekološka poljoprivreda",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://educons.edu.rs/fakulteti/ekoloska-poljoprivreda/"
+  },
+  {
+   "id": "rs-educons-uf",
+   "naziv": "Učiteljski fakultet",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://educons.edu.rs/fakulteti/uciteljski-fakultet/"
+  },
+  {
+   "id": "rs-educons-tims",
+   "naziv": "Fakultet za sport i psihologiju TIMS",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "http://www.tims.edu.rs"
+  },
+  {
+   "id": "rs-educons-ffbg",
+   "naziv": "Farmaceutski fakultet u Beogradu",
+   "sveuciliste": "Univerzitet Educons",
+   "web": "https://ffbg.edu.rs"
+  },
+  {
+   "id": "rs-metro-fit",
+   "naziv": "Fakultet informacionih tehnologija",
+   "sveuciliste": "Univerzitet Metropolitan",
+   "web": "https://www.metropolitan.ac.rs/osnovne-studije/fakultet-informacionih-tehnologija/"
+  },
+  {
+   "id": "rs-metro-fam",
+   "naziv": "Fakultet za menadžment",
+   "sveuciliste": "Univerzitet Metropolitan",
+   "web": "https://www.metropolitan.ac.rs/osnovne-studije/fakultet-za-menadzment/"
+  },
+  {
+   "id": "rs-metro-fdu",
+   "naziv": "Fakultet digitalnih umetnosti",
+   "sveuciliste": "Univerzitet Metropolitan",
+   "web": "https://www.metropolitan.ac.rs/fakultet-digitalnih-umetnosti-2/"
+  },
+  {
+   "id": "rs-metro-fsj",
+   "naziv": "Fakultet za strane jezike",
+   "sveuciliste": "Univerzitet Metropolitan",
+   "web": null
+  },
+  {
+   "id": "rs-alfa-ffbr",
+   "naziv": "Fakultet za finansije, bankarstvo i reviziju",
+   "sveuciliste": "Alfa BK Univerzitet",
+   "web": "https://alfa.edu.rs/?page_id=10809"
+  },
+  {
+   "id": "rs-alfa-fms",
+   "naziv": "Fakultet za menadžment u sportu",
+   "sveuciliste": "Alfa BK Univerzitet",
+   "web": "https://alfa.edu.rs/?page_id=11413"
+  },
+  {
+   "id": "rs-alfa-fsj",
+   "naziv": "Fakultet za strane jezike",
+   "sveuciliste": "Alfa BK Univerzitet",
+   "web": "https://alfa.edu.rs/?page_id=11946"
+  },
+  {
+   "id": "rs-alfa-fit",
+   "naziv": "Fakultet informacionih tehnologija",
+   "sveuciliste": "Alfa BK Univerzitet",
+   "web": "https://alfa.edu.rs/?page_id=12703"
+  },
+  {
+   "id": "rs-alfa-fmrn",
+   "naziv": "Fakultet za matematiku i računarske nauke",
+   "sveuciliste": "Alfa BK Univerzitet",
+   "web": "https://alfa.edu.rs/?page_id=12372"
+  },
+  {
+   "id": "rs-alfa-au",
+   "naziv": "Akademija umetnosti",
+   "sveuciliste": "Alfa BK Univerzitet",
+   "web": "https://alfa.edu.rs"
+  },
+  {
+   "id": "rs-upa-pfpp",
+   "naziv": "Pravni fakultet za privredu i pravosuđe",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/pravni-fakultet-za-privredu-i-pravosudje-u-novom-sadu.html"
+  },
+  {
+   "id": "rs-upa-fimek",
+   "naziv": "Fakultet za ekonomiju i inženjerski menadžment",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-za-ekonomiju-i-inzenjerski-menadzment-u-novom-sadu.html"
+  },
+  {
+   "id": "rs-upa-sfp",
+   "naziv": "Stomatološki fakultet u Pančevu",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/stomatoloski-fakultet-u-pancevu.html"
+  },
+  {
+   "id": "rs-upa-mef",
+   "naziv": "Fakultet za primenjeni menadžment, ekonomiju i finansije",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-za-primenjeni-menadzment-ekonomiju-i-finansije-u-beogradu.html"
+  },
+  {
+   "id": "rs-upa-farm",
+   "naziv": "Farmaceutski fakultet Novi Sad",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/farmaceutski-fakultet-novi-sad.html"
+  },
+  {
+   "id": "rs-upa-fsu",
+   "naziv": "Fakultet savremenih umetnosti",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-savremenih-umetnosti.html"
+  },
+  {
+   "id": "rs-upa-fepps",
+   "naziv": "Fakultet za evropske pravno-političke studije",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-za-evropske-pravno-politicke-studije-u-beogradu.html"
+  },
+  {
+   "id": "rs-upa-fdn",
+   "naziv": "Fakultet društvenih nauka",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-drustvenih-nauka.html"
+  },
+  {
+   "id": "rs-upa-fpn",
+   "naziv": "Fakultet primenjenih nauka u Nišu",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-primenjenih-nauka-u-nisu.html"
+  },
+  {
+   "id": "rs-upa-eduka",
+   "naziv": "Fakultet organizacionih studija Eduka",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/fakultet-organizacionih-studija-eduka-u-beogradu.html"
+  },
+  {
+   "id": "rs-upa-kallos",
+   "naziv": "Evropski fakultet Kallos",
+   "sveuciliste": "Univerzitet Privredna akademija u Novom Sadu",
+   "web": "https://www.privrednaakademija.edu.rs/fakulteti/evropski-fakultet-kallos-beograd.html"
+  },
+  {
+   "id": "rs-mega-fbio",
+   "naziv": "Fakultet za biofarming",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-biofarming-backa-topola/"
+  },
+  {
+   "id": "rs-mega-fcv",
+   "naziv": "Fakultet za civilno vazduhoplovstvo",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-civilno-vazduhoplovstvo/"
+  },
+  {
+   "id": "rs-mega-fkn",
+   "naziv": "Fakultet za kompjuterske nauke",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-kompjuterske-nauke/"
+  },
+  {
+   "id": "rs-mega-fmz",
+   "naziv": "Fakultet za menadžment Zaječar",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-menadzment-zajecar/"
+  },
+  {
+   "id": "rs-mega-fpsp",
+   "naziv": "Fakultet za poslovne studije Požarevac",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-poslovne-studije-pozarevac/"
+  },
+  {
+   "id": "rs-mega-fpsv",
+   "naziv": "Fakultet za poslovne studije Vršac",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-poslovne-studije-vrsac/"
+  },
+  {
+   "id": "rs-mega-fpev",
+   "naziv": "Fakultet za poslovnu ekonomiju Valjevo",
+   "sveuciliste": "Megatrend univerzitet",
+   "web": "https://megatrend.edu.rs/sr/fakultet-za-poslovnu-ekonomiju-valjevo/"
+  },
+  {
+   "id": "rs-mb-ppf",
+   "naziv": "Poslovni i pravni fakultet",
+   "sveuciliste": "Univerzitet MB",
+   "web": null
+  },
+  {
+   "id": "rs-uninp-uninp",
+   "naziv": "Univerzitet u Novom Pazaru (departmani)",
+   "sveuciliste": "Univerzitet u Novom Pazaru (privatni)",
+   "web": "https://uninp.edu.rs"
+  },
+  {
+   "id": "rs-vss-sve",
+   "naziv": "Visoke škole i akademije strukovnih studija (jedna jedinica)",
+   "sveuciliste": "Visoke škole i akademije strukovnih studija",
+   "web": null
+  }
+ ]
+}

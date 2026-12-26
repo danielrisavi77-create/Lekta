@@ -1,0 +1,376 @@
+{
+  "zemlja": "BA",
+  "fakulteti": [
+    {
+      "id": "ba-unibl-rudf",
+      "naziv": "Rudarski fakultet",
+      "sveuciliste": "Univerzitet u Banjoj Luci",
+      "web": "https://www.rf.unibl.org/",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Fakultetske upute nisu nađene; vrijede sveučilišni pravilnici.",
+      "upute": [
+        {
+          "url": "https://etf.unibl.org/attachments/article/620/Digitalni%20repozitorijum.pdf",
+          "sha": "1b8f796cd9f9bc4f1b4958c7",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://etf.unibl.org/studiranje/2-ciklus/z-vrshni-r-d-ii-ci-lus.html"
+        },
+        {
+          "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/Pravilnik.doktorska.disertacija.pdf",
+          "sha": "5f24f7fb55e72ff2a2cebc42",
+          "vrsta": "doktorski",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-sin-fri",
+      "naziv": "Fakultet za računarstvo i informatiku",
+      "sveuciliste": "Univerzitet Sinergija",
+      "web": "https://sinergija.edu.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Sveučilišne upute za master; predložak naslovljen za drugi fakultet.",
+      "upute": [
+        {
+          "url": "https://sinergija.edu.ba/wp-content/uploads/2021/11/Metodoloska-uputstva.pdf",
+          "sha": "2b0e19e5599a3695a0ff7305",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://sinergija.edu.ba/uputstva-za-studente-master-studija/"
+        },
+        {
+          "url": "https://sinergija.edu.ba/wp-content/uploads/2021/11/Uputstvo-za-pisanje-master-rada.doc",
+          "sha": "b24257469bf404fff1c99e9e",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://sinergija.edu.ba/uputstva-za-studente-master-studija/"
+        },
+        {
+          "url": "https://sinergija.edu.ba/wp-content/uploads/2024/07/Pravilnik-o-polaganju-zavrsnog-rada-na-I-i-II-ciklusu-studija.pdf",
+          "sha": "91abbb466024e687081a607c",
+          "vrsta": "vise",
+          "oblikovanje": false,
+          "nacin": "web",
+          "nadjenoNa": "https://sinergija.edu.ba/osnovna/akti-univerziteta/"
+        }
+      ]
+    },
+    {
+      "id": "ba-herc-herc",
+      "naziv": "Sveučilište Hercegovina (jedna jedinica)",
+      "sveuciliste": "Sveučilište Hercegovina",
+      "web": "https://hercegovina.edu.ba",
+      "ishod": "nema",
+      "provjereno": "2026-12-26",
+      "biljeska": "Samo pravilnik o studiranju bez oblikovanja; kasnije anti-bot stranica.",
+      "upute": [
+        {
+          "url": "https://hercegovina.edu.ba/hr/wp-content/uploads/Pravilnik-o-studiranju-OV-1.pdf",
+          "sha": "c5984d339f3dfee0b313cdf7",
+          "vrsta": "vise",
+          "oblikovanje": false,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-unibl-etf",
+      "naziv": "Elektrotehnički fakultet",
+      "sveuciliste": "Univerzitet u Banjoj Luci",
+      "web": "https://etf.unibl.org",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Preporuke ETF-a te sveučilišni pravilnici za master i doktorat.",
+      "upute": [
+        {
+          "url": "https://etf.unibl.org/images/akta/ostali/Preporuke-za-pisanje-diplomskih-radova.pdf",
+          "sha": "f8562876ca146c79ccdb51cc",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        },
+        {
+          "url": "https://etf.unibl.org/attachments/article/620/Digitalni%20repozitorijum.pdf",
+          "sha": "1b8f796cd9f9bc4f1b4958c7",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://etf.unibl.org/studiranje/2-ciklus/z-vrshni-r-d-ii-ci-lus.html"
+        },
+        {
+          "url": "https://etf.unibl.org/attachments/article/620/Pravilnik-o-zavrsnim-radovima-drugog-ciklusa-etf.pdf",
+          "sha": "182a5742ecc1eabbf00048ce",
+          "vrsta": "diplomski",
+          "oblikovanje": false,
+          "nacin": "web",
+          "nadjenoNa": "https://etf.unibl.org/studiranje/2-ciklus/z-vrshni-r-d-ii-ci-lus.html"
+        },
+        {
+          "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/Pravilnik.doktorska.disertacija.pdf",
+          "sha": "5f24f7fb55e72ff2a2cebc42",
+          "vrsta": "doktorski",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-sum-farf",
+      "naziv": "Farmaceutski fakultet",
+      "sveuciliste": "Sveučilište u Mostaru",
+      "web": "https://farf.sum.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Upute za završni i diplomski rad.",
+      "upute": [
+        {
+          "url": "https://farf.sum.ba/wp-content/uploads/2025/04/Prilog-4.-Upute-za-pisanje-zavrsnog-i-diplomskog-rada.docx",
+          "sha": "9f3974cfcc930430d9e9f9b9",
+          "vrsta": "vise",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        },
+        {
+          "url": "https://farf.sum.ba/wp-content/uploads/2025/04/PRAVILNIK-O-ZAVRSNOM-I-DIPLOMSKOM-RADU-NA-FARMACEUTSKOM-FAKULTETU-SVEUCILISTA-U-MOSTARU.pdf",
+          "sha": "c2f8c3b54165f129c748629b",
+          "vrsta": "vise",
+          "oblikovanje": false,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        },
+        {
+          "url": "https://farf.sum.ba/wp-content/uploads/2025/04/PRAVILNIK-PDS-FZ-SUM.pdf",
+          "sha": "eacee94dfc981164c96bbc0c",
+          "vrsta": "doktorski",
+          "oblikovanje": false,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-unt-edf",
+      "naziv": "Edukacijski fakultet",
+      "sveuciliste": "Univerzitet u Travniku",
+      "web": "https://unt.edu.ba",
+      "ishod": "nema",
+      "provjereno": "2026-12-26",
+      "biljeska": "Na stranici dokumentacije sveučilišta nema uputa za radove.",
+      "upute": []
+    },
+    {
+      "id": "ba-unbi-pf",
+      "naziv": "Pravni fakultet",
+      "sveuciliste": "Univerzitet u Bihaću",
+      "web": "https://unbi.ba/fakultet/pravni-fakultet/5",
+      "ishod": "nema",
+      "provjereno": "2026-12-26",
+      "biljeska": "Pravila drugog ciklusa skenirana, nečitljiva; fakultetske upute nisu nađene.",
+      "upute": [
+        {
+          "url": "https://unbi.ba/files/media/pdf/616d398f8e0d94.59304306_Pravila drugog ciklusa studija Univerziteta u BihaÄ‡u_okt2021.pdf",
+          "sha": "646d16eb253f9112ce070f3f",
+          "vrsta": "diplomski",
+          "oblikovanje": false,
+          "nacin": "web",
+          "nadjenoNa": "https://unbi.ba/dokumenti/propisi-univerziteta-u-bihacu/7"
+        }
+      ]
+    },
+    {
+      "id": "ba-vs-prometej",
+      "naziv": "Visoka škola Prometej Banja Luka",
+      "sveuciliste": "Visoke škole",
+      "web": null,
+      "ishod": "nema",
+      "provjereno": "2026-12-26",
+      "biljeska": "Pretraga bez rezultata; pretpostavljene domene nisu se otvorile.",
+      "upute": []
+    },
+    {
+      "id": "ba-spu-pa",
+      "naziv": "Poreska akademija",
+      "sveuciliste": "Slobomir P Univerzitet",
+      "web": "https://pa.spu.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Fakultetska stranica HTTP 410; vrijede sveučilišna pravila studiranja.",
+      "upute": [
+        {
+          "url": "https://spu.ba/wp-content/uploads/2025/06/%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%90-%D0%A1%D0%A2%D0%A3%D0%94%D0%98%D0%A0%D0%90%D0%8A%D0%90-%D0%9D%D0%90-I-%D0%B8-II-%D0%A6%D0%98%D0%9A%D0%9B%D0%A3%D0%A1%D0%A3-%D0%A1%D0%A2%D0%A3%D0%94%D0%98%D0%88%D0%90.pdf",
+          "sha": "f07df07e811a6ff191df70ce",
+          "vrsta": "vise",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://spu.ba/izrada-diplomskog-rada/"
+        }
+      ]
+    },
+    {
+      "id": "ba-ues-etf",
+      "naziv": "Elektrotehnički fakultet",
+      "sveuciliste": "Univerzitet u Istočnom Sarajevu",
+      "web": "http://www.etf.ues.rs.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Samo sveučilišna uputa za doktorat; za niže cikluse ništa.",
+      "upute": [
+        {
+          "url": "https://www.pof.ues.rs.ba/Dokumenti/Pravilnik-o-studiranju-na-trecem-ciklusu-studija-UIS.pdf",
+          "sha": "f016a74d4c4ba2ba2d81f3ec",
+          "vrsta": "doktorski",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-sum-alu",
+      "naziv": "Akademija likovnih umjetnosti",
+      "sveuciliste": "Sveučilište u Mostaru",
+      "web": "https://alu.sum.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Upute za završni i diplomski rad.",
+      "upute": [
+        {
+          "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/1.-Pravilnik-za-pisanje-zavrsnog-rada-ALU.doc",
+          "sha": "f25f003e80177a7fa5708a04",
+          "vrsta": "zavrsni",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://alu.sum.ba/dokumenti/"
+        },
+        {
+          "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/Pravilnik-za-pisanje-diplomskog-rada-ALU.doc",
+          "sha": "c77610c2823842b0b76dae7f",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://alu.sum.ba/dokumenti/"
+        },
+        {
+          "url": "https://alu.sum.ba/wp-content/uploads/sites/5/2023/09/Pravilnik-o-doktorskoj-umjetnickoj-disertaciji.pdf",
+          "sha": "81860f4c67351a8ba2845242",
+          "vrsta": "doktorski",
+          "oblikovanje": false,
+          "nacin": "web",
+          "nadjenoNa": "https://alu.sum.ba/dokumenti/"
+        }
+      ]
+    },
+    {
+      "id": "ba-vs-blc",
+      "naziv": "Banja Luka College",
+      "sveuciliste": "Visoke škole",
+      "web": "https://blc.edu.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Uputstvo za diplomski rad.",
+      "upute": [
+        {
+          "url": "https://blc.edu.ba/wp-content/uploads/2024/03/Uputstvo-za-izradu-diplomskog-rada-2023-24.pdf",
+          "sha": "72547b4ac42acd7f34017546",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://blc.edu.ba/dokumenti-za-izradu-diplomskog-rada/"
+        },
+        {
+          "url": "https://blc.edu.ba/wp-content/uploads/2026/12/Pravila-o-postupku-prijave-teme-mentorstvu-i-predaji-dipl-radova.pdf",
+          "sha": "667874c5450d4b4a2e72bd20",
+          "vrsta": "diplomski",
+          "oblikovanje": false,
+          "nacin": "web",
+          "nadjenoNa": "https://blc.edu.ba/dokumenti-za-izradu-diplomskog-rada/"
+        }
+      ]
+    },
+    {
+      "id": "ba-ues-pedf",
+      "naziv": "Pedagoški fakultet",
+      "sveuciliste": "Univerzitet u Istočnom Sarajevu",
+      "web": "https://pfb.ues.rs.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Uputstvo za master rad i sveučilišna uputa za doktorat.",
+      "upute": [
+        {
+          "url": "https://www.pfb.ues.rs.ba/StraniceFajlovi/3_11-uputstvo-za-pisanje-master-rada.pdf",
+          "sha": "e6e4ed8ef7d2ae70c25e4bf2",
+          "vrsta": "diplomski",
+          "oblikovanje": true,
+          "nacin": "web",
+          "nadjenoNa": "https://pfb.ues.rs.ba/master-rad.php"
+        },
+        {
+          "url": "https://www.pof.ues.rs.ba/Dokumenti/Pravilnik-o-studiranju-na-trecem-ciklusu-studija-UIS.pdf",
+          "sha": "f016a74d4c4ba2ba2d81f3ec",
+          "vrsta": "doktorski",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-ius-fms",
+      "naziv": "Faculty of Medical Sciences",
+      "sveuciliste": "International University of Sarajevo",
+      "web": "https://fms.ius.edu.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Sveučilišni priručnik za master i doktorske radove.",
+      "upute": [
+        {
+          "url": "https://www.ius.edu.ba/sites/default/files/docs/graduate_manual_2025_2026.pdf",
+          "sha": "21162a20c78edd8ce37b3711",
+          "vrsta": "vise",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    },
+    {
+      "id": "ba-ius-fass",
+      "naziv": "Faculty of Arts and Social Sciences",
+      "sveuciliste": "International University of Sarajevo",
+      "web": "https://fass.ius.edu.ba",
+      "ishod": "nadjeno",
+      "provjereno": "2026-12-26",
+      "biljeska": "Fakultetski priručnik za teze i disertacije.",
+      "upute": [
+        {
+          "url": "https://fass.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+          "sha": "f9fe8cee78d6e61cf6269559",
+          "vrsta": "vise",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        },
+        {
+          "url": "https://www.ius.edu.ba/sites/default/files/docs/graduate_manual_2025_2026.pdf",
+          "sha": "21162a20c78edd8ce37b3711",
+          "vrsta": "vise",
+          "oblikovanje": true,
+          "nacin": "trazilica",
+          "nadjenoNa": null
+        }
+      ]
+    }
+  ]
+}

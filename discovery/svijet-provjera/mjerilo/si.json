@@ -1,0 +1,294 @@
+{
+ "zemlja": "SI",
+ "fakulteti": [
+  {
+   "id": "si-sam-fd",
+   "naziv": "Fakulteta za dizajn",
+   "sveuciliste": "Fakulteta za dizajn",
+   "web": "https://www.fd.si/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za oblikovanje i pravilnik o završnim radovima.",
+   "upute": [
+    {
+     "url": "https://fd.si/wp-content/uploads/2026/05/NAVODILA-ZA-OBLIKOVANJE-PISNIH-IZDELKOV-sprejeto-25.-9.-2025-.pdf",
+     "sha": "6646c0f9dea308caede546ee",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://fd.si/akti-in-pravilniki"
+    },
+    {
+     "url": "https://fd.si/wp-content/uploads/2025/09/Pravilnik-o-zakljucnih-delih-na-FD-spremembe-september-2025.pdf",
+     "sha": "013ab487574dcb2b21ed41e7",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://fd.si/akti-in-pravilniki"
+    }
+   ]
+  },
+  {
+   "id": "si-nu-fsms",
+   "naziv": "Fakulteta za slovenske in mednarodne študije",
+   "sveuciliste": "Nova univerza",
+   "web": "https://www.nova-uni.si/clanice/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Zajedničke tehničke upute Nove univerze; primjena na doktorat nije potvrđena.",
+   "upute": [
+    {
+     "url": "https://www.nova-uni.si/wp-content/uploads/2025/10/TEHNICNA-NAVODILA-2025.pdf",
+     "sha": "4d20e148281f28b95d2f59ca",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "si-um-pef",
+   "naziv": "Pedagoška fakulteta",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.pef.um.si",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Priručnik za diplomske radove, prvi i drugi stupanj.",
+   "upute": [
+    {
+     "url": "https://pef.um.si/wp-content/uploads/2026/03/NOVI-PRIROCNIK-O-IZDELAVI-DIPLOMSKEGA-DELA.pdf",
+     "sha": "e70d386e938cb0704036bfa7",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "si-sam-vsht",
+   "naziv": "Visoka šola za hotelirstvo in turizem Bled",
+   "sveuciliste": "Visoka šola za hotelirstvo in turizem Bled",
+   "web": null,
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "vs-bled.si i vm-bled.si vraćaju provjeru protiv botova; nije zaobiđeno.",
+   "upute": []
+  },
+  {
+   "id": "si-ung-fh",
+   "naziv": "Fakulteta za humanistiko",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-humanistiko/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Fakultetski pravilnik za magistarske i opća sveučilišna pravila.",
+   "upute": [
+    {
+     "url": "https://ung.si/documents/3604/FH_UNG_Pravilnik_-_magistrska_dela_-_za_Senat_FH_28-08-24_CaJEGHO.pdf",
+     "sha": "5bb2a540eb623199f80fae28",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://ung.si/documents/475/dipl_mag_zagovor_2013_pravila.pdf",
+     "sha": "f88f11ca1f6c1d8406a0edc2",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://ung.si/en/schools/school-of-arts/study/diploma-master-thesis/"
+    }
+   ]
+  },
+  {
+   "id": "si-um-fvv",
+   "naziv": "Fakulteta za varnostne vede",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fvv.um.si",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za završna djela na sva tri stupnja.",
+   "upute": [
+    {
+     "url": "https://www.fvv.um.si/wp-content/uploads/2022/02/Navodila-za-izdelavo-ZD_2022.pdf",
+     "sha": "8a84758ccb33f0e5cd9c9542",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "si-sam-fzab",
+   "naziv": "Fakulteta za zdravstvo Angele Boškin",
+   "sveuciliste": "Fakulteta za zdravstvo Angele Boškin",
+   "web": "https://www.fzab.si/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravilnici su popisani, ali robots.txt ne dopušta dohvat datoteka.",
+   "upute": []
+  },
+  {
+   "id": "si-up-fts",
+   "naziv": "Fakulteta za turistične študije Portorož - Turistica",
+   "sveuciliste": "Univerza na Primorskem",
+   "web": "https://www.turistica.si/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Samo koraci postupka; upute za oblikovanje nisu nađene.",
+   "upute": [
+    {
+     "url": "https://plazma.turistica.si/wp-content/uploads/2023/10/GDI-3.4_objava-navodil_UNITUR.pdf",
+     "sha": "60f9087ec85a309a7d9ca100",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.turistica.si/si/studij/info-za-studente/"
+    },
+    {
+     "url": "https://plazma.turistica.si/wp-content/uploads/2023/10/GDI-3.4_objava-navodil_MET.pdf",
+     "sha": "28f3937ead314f01c9ea4169",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.turistica.si/si/studij/info-za-studente/"
+    },
+    {
+     "url": "https://plazma.turistica.si/wp-content/uploads/2023/10/GDI-3.4_objava-navodil_10-ECTS.pdf",
+     "sha": "cbd98cb354b5484ac07b22ae",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.turistica.si/si/studij/info-za-studente/"
+    }
+   ]
+  },
+  {
+   "id": "si-sam-doba",
+   "naziv": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "sveuciliste": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "web": "https://www.doba.si/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za pisane radove na preddiplomskom i magistarskom studiju.",
+   "upute": [
+    {
+     "url": "https://www.fakulteta.doba.si/upload/akti_df/navodila_za_pripravo_pisnih_nalog_na_dodiplomskem_in_magistrskem_studiju.pdf",
+     "sha": "cf5ee91239645581174d7d10",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "si-sam-fppv",
+   "naziv": "Fakulteta za pravo in poslovne vede",
+   "sveuciliste": "Fakulteta za pravo in poslovne vede",
+   "web": null,
+   "ishod": "nema",
+   "provjereno": "2026-12-26",
+   "biljeska": "Dvije tražilice bez rezultata; službeni web nije utvrđen.",
+   "upute": []
+  },
+  {
+   "id": "si-nu-fds",
+   "naziv": "Fakulteta za državne in evropske študije",
+   "sveuciliste": "Nova univerza",
+   "web": "https://www.nova-uni.si/clanice/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Zajedničke tehničke upute Nove univerze; primjena na doktorat nije potvrđena.",
+   "upute": [
+    {
+     "url": "https://www.nova-uni.si/wp-content/uploads/2025/10/TEHNICNA-NAVODILA-2025.pdf",
+     "sha": "4d20e148281f28b95d2f59ca",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "si-um-fkbv",
+   "naziv": "Fakulteta za kmetijstvo in biosistemske vede",
+   "sveuciliste": "Univerza v Mariboru",
+   "web": "https://www.fkbv.um.si",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-26",
+   "biljeska": "robots.txt vraća HTTP 503, i pri ponovljenom pokušaju.",
+   "upute": []
+  },
+  {
+   "id": "si-ung-fn",
+   "naziv": "Fakulteta za naravoslovje",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-naravoslovje/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Samo opća sveučilišna pravila postupka; fakultetske upute nisu nađene.",
+   "upute": [
+    {
+     "url": "https://ung.si/documents/475/dipl_mag_zagovor_2013_pravila.pdf",
+     "sha": "f88f11ca1f6c1d8406a0edc2",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://ung.si/en/schools/school-of-arts/study/diploma-master-thesis/"
+    }
+   ]
+  },
+  {
+   "id": "si-sam-zrc",
+   "naziv": "Podiplomska šola ZRC SAZU",
+   "sveuciliste": "Podiplomska šola ZRC SAZU",
+   "web": "https://ps-zrc-sazu.org/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravilnik o studiju propisuje strukturu, naslovnicu i citiranje.",
+   "upute": [
+    {
+     "url": "https://ps-zrc-sazu.org/wp-content/uploads/2026/03/Pravilnik-o-studiju-na-programih-2-3-stopnje-2026.pdf",
+     "sha": "fbcde09daa7b0a30d3a5c40d",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ps-zrc-sazu.org/pravilniki/"
+    }
+   ]
+  },
+  {
+   "id": "si-ung-fps",
+   "naziv": "Fakulteta za podiplomski študij",
+   "sveuciliste": "Univerza v Novi Gorici",
+   "web": "https://www.ung.si/sl/fakultete/fakulteta-za-podiplomski-studij/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Stranica pravila i postupak disertacije; skenirani pravilnik nečitljiv.",
+   "upute": [
+    {
+     "url": "https://ung.si/sl/fakultete/fakulteta-za-podiplomski-studij/studij/pravila-fakultete/",
+     "sha": "78eb832cc086bad915c098fb",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://ung.si/documents/691/Graduate_school_regulations_Dissertation_2020.pdf",
+     "sha": "9877f3db77446afa7db0d207",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  }
+ ]
+}

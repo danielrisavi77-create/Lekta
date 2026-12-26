@@ -1,0 +1,386 @@
+{
+ "zemlja": "HR",
+ "fakulteti": [
+  {
+   "id": "pravo",
+   "naziv": "Pravni fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.pravo.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Opće upute preporučene; zasebne za socijalni rad.",
+   "upute": [
+    {
+     "url": "https://www.pravo.unizg.hr/wp-content/uploads/2024/05/Upute-za-oblikovanje-i-uredenje-teksta-i-navodenje-izvora_diplomski_zavrsni_rad.pdf",
+     "sha": "1917a74d113d9b60dd587395",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.pravo.unizg.hr/wp-content/uploads/2025/01/Upute-za-izradu-zavrsnog-rada-2024-25.pdf",
+     "sha": "f23d811384c5e80415aaf498",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute_za_izradu_diplomskog_rada_2021-22_1.pdf",
+     "sha": "278bacc828637eec754614af",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute1_poslijediplomski.pdf",
+     "sha": "8ba1b9167a5b0e03ad0cfcc3",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "fesb",
+   "naziv": "Fakultet elektrotehnike, strojarstva i brodogradnje (FESB)",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://www.fesb.unist.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "ZIP; alat ne čita sadržaj, oblikovanje prema snimci u data/.",
+   "upute": [
+    {
+     "url": "https://data.fesb.unist.hr/public/documents/merlin/Dokumentacija_za_izradu_zavrsnih_radova.zip",
+     "sha": "69cd3dcc37f2d9686e881b37",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://data.fesb.unist.hr/public/documents/merlin/Dokumentacija_za_izradu_diplomskih_radova.zip",
+     "sha": "8dd20f6821bc6c2c9fe5aeb1",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "kbf",
+   "naziv": "Katolički bogoslovni fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.kbf.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Prijedlog uputa 2017; stara adresa iz data traži provjeru posjetitelja.",
+   "upute": [
+    {
+     "url": "https://www.kbf.unizg.hr/wp-content/uploads/2024/04/Prijedlog-uputa-za-pisanje-zavrsnoga-i-diplomskoga-rada.pdf",
+     "sha": "79774e3286f33d654387e2f1",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "kifst",
+   "naziv": "Kineziološki fakultet u Splitu",
+   "sveuciliste": "Sveučilište u Splitu",
+   "web": "https://web.kifst.unist.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Zasebne upute za stručni i znanstveni rad te disertaciju.",
+   "upute": [
+    {
+     "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-STRUCNA-TEMA.docx",
+     "sha": "2f750f7792e7e01c0e9e16d0",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://web.kifst.unist.hr/wp-content/uploads/2026/03/UPUTE-ZA-IZRADU-ZAVRSNOG-DIPL.-RADA-ZNANSTV.-TEMA.docx",
+     "sha": "836c53e7a91e2fa8de1ef985",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "http://web.kifst.unist.hr/wp-content/uploads/2020/09/Upute.docx",
+     "sha": "65e640df80fb6ad26b39ffe7",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "fetpu",
+   "naziv": "Fakultet ekonomije i turizma Dr. Mijo Mirković, Pula",
+   "sveuciliste": "Sveučilište Jurja Dobrile u Puli",
+   "web": "https://fet.unipu.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Jedan naputak za završni i diplomski.",
+   "upute": [
+    {
+     "url": "https://fet.unipu.hr/_download/repository/Naputak_o_zavrsnom_i_diplomskom_radu.pdf",
+     "sha": "68059a4cab8cfba53cccd017",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "fbf",
+   "naziv": "Farmaceutsko-biokemijski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://fbf.pharma.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Samo specijalistički; diplomske upute iza Merlina, pharma.unizg.hr nedostupan.",
+   "upute": [
+    {
+     "url": "https://fbf.pharma.hr/UserDocsImages/Dokumenti/Studiji/PSS/Dokumenti-i-upute/Upute-spec_2014_v20140219.pdf",
+     "sha": "f9442b886142e2ea476ec458",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://fbf.pharma.hr/UserDocsImages/Dokumenti/Akti-Farmaceutsko-biokemijskog-fakulteta/Pravilnici/Pravilnik%20o%20doktorskom%20studiju.pdf",
+     "sha": "38b7ee520dea775395fa8ec8",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "trazilica",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "ttf",
+   "naziv": "Tekstilno-tehnološki fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ttf.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Jedne upute za završni i diplomski.",
+   "upute": [
+    {
+     "url": "https://api.ttf.hr/documents/2jkTqCAb3q90sHtmCP6YSBKg40rbo1mHCTrqdwwWKt9Y4aYZMqpiLuOVdsdi/upute-za-oblikovanje-zavrsnog-i-diplomskog-rada-ttf.pdf",
+     "sha": "a56354fe4ac7435f101d47bd",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "riteh",
+   "naziv": "Tehnički fakultet u Rijeci",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://riteh.uniri.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za završni i diplomski, 2025.",
+   "upute": [
+    {
+     "url": "https://riteh.uniri.hr/wp-content/uploads/Upute_za_izradu-i-samoarhiviranje_zavrsnog-i-diplomskog-rada-2025.pdf",
+     "sha": "017dda8a9896c3a7e61d4d44",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "kif",
+   "naziv": "Kineziološki fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.kif.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Diplomske/završne i sveučilišne doktorske upute.",
+   "upute": [
+    {
+     "url": "https://www.kif.unizg.hr/_download/repository/Kinezioloski-upute-diplomskizavrsni-rad.pdf",
+     "sha": "aa87190f7f1f28ff1aabcff1",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.kif.unizg.hr/_download/repository/DR.SC.-08_formalno_oblikovanje_rada%5B3%5D.doc",
+     "sha": "fceee5de0245a45ee633e7fa",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "ffrz",
+   "naziv": "Fakultet filozofije i religijskih znanosti",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ffrz.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Zasebne upute po razini.",
+   "upute": [
+    {
+     "url": "https://www.ffrz.unizg.hr/wp-content/uploads/2021/12/Upute-za-formalno-oblikovanje-bakalaureatskog-rada.pdf",
+     "sha": "4e0e81a72bdadd5bb0e216c4",
+     "vrsta": "zavrsni",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.ffrz.unizg.hr/wp-content/uploads/2021/12/Upute-za-formalno-oblikovanje-diplomskog-rada.pdf",
+     "sha": "224b21163df97c8c9c5a11f9",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "inf",
+   "naziv": "Fakultet informatike i digitalnih tehnologija, Rijeka",
+   "sveuciliste": "Sveučilište u Rijeci",
+   "web": "https://www.inf.uniri.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Pravilnici skenirani, tipografija iza Merlina; doktorske upute UNIRI.",
+   "upute": [
+    {
+     "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_zavrsnom_radu_INF_2024.pdf",
+     "sha": "e0c27537c7257f2bc818b3cf",
+     "vrsta": "zavrsni",
+     "oblikovanje": false,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_diplomskom_radu_INF_2024.pdf",
+     "sha": "4b95064c1ebf2c84ac7dc061",
+     "vrsta": "diplomski",
+     "oblikovanje": false,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.inf.uniri.hr/images/Doktorski/Upute_doktorski_studij/2024_Upute_za_izradu_i_opremanje_doktorskih_radova.pdf",
+     "sha": "ec78e920d90d13e7adb0ca0b",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://www.inf.uniri.hr/studiji/doktorski-studij/obrasci-doktorskog-studija"
+    }
+   ]
+  },
+  {
+   "id": "fhs",
+   "naziv": "Fakultet hrvatskih studija",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.fhs.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Novije diplomske upute 2025/26 na fhs.hr vraćaju HTTP 403.",
+   "upute": [
+    {
+     "url": "https://www.fhs.hr/_download/repository/2021_2023__Nove_upute_za_prijavu_i_pisanje_zavrsnoga_i_diplomskoga_rada.doc.pdf",
+     "sha": "91726744ca26a6363a89cb6c",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "ufzg",
+   "naziv": "Učiteljski fakultet",
+   "sveuciliste": "Sveučilište u Zagrebu",
+   "web": "https://www.ufzg.unizg.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za završni i diplomski, 2026.",
+   "upute": [
+    {
+     "url": "https://www.ufzg.unizg.hr/wp-content/uploads/2026/05/Upute-za-izradu-zavrsnog-odnosno-diplomskog-rada.pdf",
+     "sha": "83f5b025467e448db1ec530e",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "kifos",
+   "naziv": "Kineziološki fakultet Osijek",
+   "sveuciliste": "Sveučilište Josipa Jurja Strossmayera u Osijeku",
+   "web": "https://www.kifos.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za završni i diplomski, 2024.",
+   "upute": [
+    {
+     "url": "https://www.kifos.hr/wp-content/uploads/2024/01/Upute-za-pisanje-zavrsnog-i-diplomskog-rada_2024.pdf",
+     "sha": "990e30dedf4c88dd47cde5ca",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  },
+  {
+   "id": "unin",
+   "naziv": "Sveučilište Sjever",
+   "sveuciliste": "Sveučilište Sjever",
+   "web": "https://www.unin.hr/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-26",
+   "biljeska": "Upute za završni/diplomski i doktorski.",
+   "upute": [
+    {
+     "url": "https://www.unin.hr/wp-content/uploads/Upute-za-oblikovanje-zavr%C5%A1nog-i-diplomskog-rada_22.1.1.docx",
+     "sha": "53d0ff0b8b1859985329170d",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    },
+    {
+     "url": "https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx",
+     "sha": "e0e48490642c613ac0f498cf",
+     "vrsta": "doktorski",
+     "oblikovanje": true,
+     "nacin": "data",
+     "nadjenoNa": null
+    }
+   ]
+  }
+ ]
+}
