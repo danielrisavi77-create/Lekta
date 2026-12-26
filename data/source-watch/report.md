@@ -12,27 +12,11 @@ Akademska godina: 2026/2027.
 | nestalo | 11 |
 | nedostupno | 39 |
 
-Prijedlozi rokova: 3. Dokumenti za novu godinu: 76. Za ručni pregled: 72.
+Prijedlozi rokova: 0. Dokumenti za novu godinu: 76. Za ručni pregled: 72.
 
 ## 1. Prijedlozi rokova predaje (čekaju tvoju potvrdu)
 
-Svi prijedlozi odjednom, Fakultet strojarstva i brodogradnje: `fsb-svi-1e5abd25`
-
-- **Fakultet strojarstva i brodogradnje**, diplomski, 2026/2027: **28. 1. 2027.**
-  - oznaka: `fsb-diplomski-2027-01-28-cabcd6`
-  - citat: `Datum predaje diplomskog rada ¦ 28. 1. 2027.` (`tablica 3, redak 3, stupac 4`)
-  - izvor: <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
-  - pazi: `uvjet u izvoru: isključivo na dan, do 13 h`
-- **Fakultet strojarstva i brodogradnje**, diplomski, 2026/2027: **13. 5. 2027.**
-  - oznaka: `fsb-diplomski-2027-05-13-cabcd6`
-  - citat: `Datum predaje diplomskog rada ¦ 13. 5. 2027.` (`tablica 3, redak 4, stupac 4`)
-  - izvor: <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
-  - pazi: `uvjet u izvoru: isključivo na dan, do 13 h`
-- **Fakultet strojarstva i brodogradnje**, diplomski, 2026/2027: **15. 7. 2027.**
-  - oznaka: `fsb-diplomski-2027-07-15-cabcd6`
-  - citat: `Datum predaje diplomskog rada ¦ 15. 7. 2027.` (`tablica 3, redak 5, stupac 4`)
-  - izvor: <https://www.fsb.unizg.hr/index.php?alias=diplomski_ispiti>
-  - pazi: `uvjet u izvoru: isključivo na dan, do 13 h`
+Nema prijedloga koje je alat mogao pročitati bez pogađanja.
 
 ## 2. Promijenjeni ili uklonjeni dokumenti na kojima počivaju bodovana pravila
 
