@@ -19,6 +19,7 @@ import {
 import { mentionedYears, quoteForm, sha256, targetYears, yearLabel } from './extract.mjs';
 import { createFetcher, resolveUrl } from './fetcher.mjs';
 import { readResult, readUnits, ROOT, writeResult } from './files.mjs';
+import { createOcr } from './ocr.mjs';
 import { documentFormat, zipMember } from './read.mjs';
 import { createReader } from './reader.mjs';
 
@@ -131,6 +132,9 @@ async function checkFaculty(id, entry, ctx) {
     carryProposals(url);
     out.manual.push(...ctx.previous.manual.filter((m) => m.url === url && m.facultyId === id));
   };
+  // Sto ceka rucni pregled cita se svaki put cijelo: 304 bi zadrzao staru ocjenu i kad citac u medjuvremenu nauci vise.
+  const waiting = new Set(ctx.previous.manual.filter((m) => m.facultyId === id).map((m) => m.url));
+  const getAgain = (url, known) => ctx.get(url, waiting.has(url) ? undefined : known);
   // Izvori koji su ovaj put stvarno procitani ili uklonjeni; prijedlozi ostalih prezive kvar mreze.
   const settled = new Set();
   let partial = false;
@@ -164,7 +168,7 @@ async function checkFaculty(id, entry, ctx) {
 
   for (const page of out.pages.filter((p) => p.status !== 'odbaceno')) {
     const known = ctx.state.pages[page.url];
-    const result = await ctx.get(page.url, known);
+    const result = await getAgain(page.url, known);
     if (result.kind === 'isto' && known) {
       ctx.next.pages[page.url] = known;
       propose(known.documents, page.url);
@@ -206,7 +210,7 @@ async function checkFaculty(id, entry, ctx) {
   for (const d of toRead.slice(DOCUMENTS_PER_FACULTY)) { partial = true; flag(d.url, 'previše dokumenata u jednom krugu'); }
   for (const d of toRead.slice(0, DOCUMENTS_PER_FACULTY)) {
     const known = ctx.state.documents[d.url];
-    const result = await ctx.get(d.url, known);
+    const result = await getAgain(d.url, known);
     if (result.kind === 'isto' && known) { ctx.next.documents[d.url] = known; settled.add(d.url); carry(d.url); continue; }
     if (result.kind !== 'dohvaceno') {
       if (known) ctx.next.documents[d.url] = known;
@@ -216,9 +220,19 @@ async function checkFaculty(id, entry, ctx) {
       continue;
     }
     ctx.next.documents[d.url] = remember(result, {});
-    const { value: doc, reason } = await ctx.read({ input: result, today: ctx.today, docYears: d.years.length ? d.years : null });
+    const job = { today: ctx.today, docYears: d.years.length ? d.years : null };
+    let { value: doc, reason } = await ctx.read({ input: result, ...job });
+    const scan = doc?.scanned ? await ctx.ocr?.(result.bytes) : null;
+    // Slika bez iscitanog teksta ostaje "skenirani dokument bez teksta".
+    if (scan && scan.pages.join('').replace(/\s/g, '').length > 200) ({ value: doc, reason } = await ctx.read({ input: { url: d.url, pages: scan.pages }, ...job }));
     if (!doc) { partial = true; flag(d.url, reason); }
     else if (doc.scanned) { settled.add(d.url); flag(d.url, 'skenirani dokument bez teksta'); }
+    else if (doc.ocr) {
+      const { reasons, empty } = read(d.url, doc, sha256(result.bytes));
+      if (scan.cut) reasons.push('skenirani dokument je predug, pročitan je samo početak');
+      if (empty && !reasons.length && (doc.found.mentioned || d.kind === 'rokovi')) reasons.push('skenirani dokument bez jednoznačno očitanog datuma predaje rada');
+      if (reasons.length) flag(d.url, ...reasons);
+    }
     else {
       const { reasons, empty } = read(d.url, doc, sha256(result.bytes));
       if (reasons.length) flag(d.url, ...reasons);
@@ -233,7 +247,7 @@ async function checkFaculty(id, entry, ctx) {
 }
 
 /** Cijeli krug nad zadanim ulazom; `get` je ubaciv radi testa bez mreze. */
-export async function runWatch({ get, today, pages, state, accepted = state, previous, registry, sources, rules, only = null, explore: forced = false, log = () => {}, reader = createReader() }) {
+export async function runWatch({ get, today, pages, state, accepted = state, previous, registry, sources, rules, only = null, explore: forced = false, log = () => {}, reader = createReader(), ocr = null }) {
   const ids = Object.keys(pages).filter((id) => !only || only.includes(id));
   const bySite = new Map(Object.entries(pages).flatMap(([id, e]) => (e.homepage ? [[siteOf(new URL(e.homepage).hostname), id]] : [])));
   const facultyOf = (s) => {
@@ -246,7 +260,7 @@ export async function runWatch({ get, today, pages, state, accepted = state, pre
   const next = { sources: {}, pages: {}, documents: {} };
   if (only) Object.assign(next, structuredClone(state));
   const ctx = {
-    get, read: reader.read, today, state, accepted, next, previous, rules, facultyOf, explore: forced, years: targetYears(today),
+    get, read: reader.read, ocr, today, state, accepted, next, previous, rules, facultyOf, explore: forced, years: targetYears(today),
     hostsOf: (id) => [...hosts.get(id)], sourceUrls: new Set(sources.map((s) => s.url)),
   };
   let done = 0;
@@ -286,7 +300,7 @@ async function main(argv) {
   const fetcher = createFetcher();
   const started = Date.now();
   const result = await runWatch({
-    get: fetcher.get, today: new Date().toISOString().slice(0, 10), pages: faculties,
+    get: fetcher.get, ocr: createOcr(), today: new Date().toISOString().slice(0, 10), pages: faculties,
     state: start.state ?? accepted, accepted, previous: start.file ?? EMPTY, registry: start.registry,
     sources: readJson('data/sources/source-registry.json'), rules: scoredRulesBySource(), only,
     explore: argv.includes('--istrazi'), log: (line) => console.error(line),

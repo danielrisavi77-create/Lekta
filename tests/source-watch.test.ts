@@ -16,6 +16,7 @@ import { gitIn, readBranch, BOT_EMAIL } from '../scripts/source-watch/grana.mjs'
 import { readHtml } from '../scripts/source-watch/html.mjs';
 import { buildBody, hasNews, publish, pushResult, resultProblems, weeklyResult } from '../scripts/source-watch/objavi.mjs';
 import { FILES, writeResult } from '../scripts/source-watch/files.mjs';
+import { createOcr } from '../scripts/source-watch/ocr.mjs';
 import { runWatch } from '../scripts/source-watch/pregled.mjs';
 import { readDocument, zipMember } from '../scripts/source-watch/read.mjs';
 import { createReader } from '../scripts/source-watch/reader.mjs';
@@ -179,6 +180,8 @@ describe('prijedlozi rokova', () => {
 
   it.each([
     ['raspon', 'Predaja diplomskog rada: 15. - 19. 2. 2027.'],
+    ['dva dana koja nisu uzastopna', 'Predaja diplomskog rada: 15. i 18. 2. 2027.'],
+    ['tri dana', 'Predaja diplomskog rada: 15., 16. i 17. 2. 2027.'],
     ['bez godine', 'Predaja diplomskog rada najkasnije do 15. veljače.'],
     ['dva datuma', 'Predaja diplomskog rada 15. 2. 2027. ili 19. 2. 2027.'],
     ['drugi korak', 'Prijava obrane i predaja diplomskog rada do 15. 2. 2027.'],
@@ -197,6 +200,35 @@ describe('prijedlozi rokova', () => {
     const { proposals, reasons } = await propose(`<p>${sentence}</p>`);
     expect(proposals).toEqual([]);
     expect(reasons.length).toBeGreaterThan(0);
+  });
+
+  it('dva uzastopna dana predaje: vrijedi zadnji, uz napomenu i citat obaju dana', async () => {
+    const { proposals } = await propose('<table><tr><th>Rok</th><th>Datum predaje završnog rada</th></tr><tr><td>1.</td><td>17. i 18. 2. 2027.</td></tr></table><p>Predaja diplomskog rada: 17. - 18. veljače 2027.</p>');
+    expect(proposals).toMatchObject([
+      { workType: 'diplomski', deadlineDate: '2027-02-18', quote: 'Predaja diplomskog rada: 17. - 18. veljače 2027.' },
+      { workType: 'zavrsni', deadlineDate: '2027-02-18', quote: 'Datum predaje završnog rada | 17. i 18. 2. 2027.', notes: ['predaja traje dva dana, upisan je zadnji'] },
+    ]);
+  });
+
+  it('redak samo s datumima predaje daje rok po datumu, a vrstu rada uzima iz najblizeg naslova', () => {
+    const read = (text: string) => proposeDeadlines({ format: 'pdf', text, blocks: [{ text, locator: 'stranica 1' }], tables: [] }, { todayIso: TODAY });
+    const row = 'Predaja radova: 13.11. 2026. u 12:00 12.5.2027. u 12:00 3.9.2027. u 12:00';
+    const both = read(`a) završni radovi\nPrijava do: 9.4.2027.\n${row}\nb) diplomski radovi\n${row}`);
+    expect(both.proposals.map((p: { workType: string; deadlineDate: string }) => `${p.workType} ${p.deadlineDate}`)).toEqual(['zavrsni 2027-05-12', 'zavrsni 2027-09-03', 'diplomski 2027-05-12', 'diplomski 2027-09-03']);
+    expect(both.past).toBe(2);
+    expect(both.proposals[0].notes).toEqual([expect.stringContaining('vrsta rada nije uz datum'), 'uvjet u izvoru: u 12:00']);
+    // Negativne kontrole: dvojben naslov, i redak s icim osim datuma.
+    expect(read(`završni i diplomski radovi\n${row}`)).toMatchObject({ proposals: [], reasons: ['nije jasno na koju se vrstu rada rok odnosi'] });
+    expect(read('a) završni radovi\nPredaja radova: 12.5.2027. Osobac 3.9.2027.')).toMatchObject({ proposals: [], reasons: ['redak s datumima predaje nije jednoznačan'] });
+  });
+
+  it('tekst ocitan sa slike nosi napomenu, a sumnjivo ocitan dan ne postaje prijedlog', () => {
+    const read = (body: string, ocr = true) => { const text = `Rokovi za diplomske radove. Mentoru se dostavlja završna radna verzija.\n${body}`; return proposeDeadlines({ format: 'pdf', ocr, text, blocks: [{ text, locator: 'stranica 1' }], tables: [] }, { todayIso: TODAY }); };
+    const lock = 'Na dan 29. siječnja 2027. godine u 13:00 sati zaključava se popis radova koji se brane u veljači\n2027. godine.';
+    expect(read(lock).proposals).toMatchObject([{ workType: 'diplomski', deadlineDate: '2027-01-29', notes: ['datum je očitan sa slike, usporedi ga s dokumentom', expect.stringContaining('vrsta rada'), 'uvjet u izvoru: u 13:00 sati'] }]);
+    expect(read('Predaja diplomskog rada do 1/7. rujna 2027.')).toMatchObject({ proposals: [], reasons: ['datum na slici nije jasno očitan'], mentioned: true });
+    // Bez vrste rada u dokumentu nema ni prijedloga.
+    expect(proposeDeadlines({ format: 'pdf', text: lock, blocks: [{ text: lock, locator: 'stranica 1' }], tables: [] }, { todayIso: TODAY }).proposals).toEqual([]);
   });
 
   it('ime iz celije ni iz ostatka odlomka ne ulazi u citat ni u razlog', async () => {
@@ -484,6 +516,45 @@ describe('cijeli krug bez mreze', () => {
     const result = await run(fakeWeb({ ...routes, [PAGE]: { body: html(`<a href="${scan}">Odluka</a>`, 'Rokovi obrane') }, [scan]: { body: pdf(['']) as Uint8Array } }).get, { sources: [{ ...sources[0], url: scan }] });
     expect(result.documents.map((d: { url: string }) => d.url)).toEqual([scan]);
     expect(result.file.manual).toContainEqual({ facultyId: 'ftest', url: scan, reasons: ['skenirani dokument bez teksta'] });
+  });
+
+  it('sken se cita sa slike; kalendar bez predaje rada vise ne ceka, a nejasan datum ceka', async () => {
+    const seen: number[] = [];
+    const scan = (text: string, cut = false) => async (bytes: Uint8Array) => { seen.push(bytes.length); return { pages: [`${text} ${'Ostali tekst odluke. '.repeat(15)}`], cut }; };
+    const calendar = await run(fakeWeb(routes).get, { ocr: scan('Nastava počinje 1. listopada 2026.') });
+    expect(seen).toHaveLength(1);
+    expect(calendar.file.manual).toEqual([]);
+    const found = await run(fakeWeb(routes).get, { ocr: scan('Rok za predaju završnog rada je 12. veljače 2027.') });
+    expect(found.file.proposals.map((p: { workType: string; notes: string[] }) => [p.workType, p.notes[0]])).toContainEqual(['zavrsni', expect.stringContaining('sa slike')]);
+    const reasons = async (ocr: unknown) => (await run(fakeWeb(routes).get, { ocr })).file.manual.map((m: { reasons: string[] }) => m.reasons);
+    expect(await reasons(scan('Predaja završnog rada mentoru prema dogovoru.'))).toEqual([['skenirani dokument bez jednoznačno očitanog datuma predaje rada']]);
+    expect(await reasons(scan('Nastava počinje.', true))).toEqual([['skenirani dokument je predug, pročitan je samo početak']]);
+    expect(await reasons(async () => ({ pages: ['mrlja'], cut: false }))).toEqual([['skenirani dokument bez teksta']]);
+    expect(await reasons(async () => null)).toEqual([['skenirani dokument bez teksta']]);
+  });
+
+  it('ono sto ceka rucni pregled cita se ponovno cijelo, a ostalo uvjetno', async () => {
+    const calendar = 'https://f.example.hr/kalendar-2026-2027.pdf';
+    const tagged = { ...routes, [calendar]: { ...routes[calendar], headers: { 'content-type': 'application/pdf', etag: '"2"' } } };
+    const first = await run(fakeWeb(tagged).get);
+    const web = fakeWeb(tagged);
+    await run(web.get, { pages: first.pages, state: first.state, previous: first.file });
+    const sent = (url: string) => web.calls.find((c) => c.url === url)?.headers['if-none-match'];
+    expect([sent(calendar), sent(PAGE)]).toEqual([undefined, '"1"']);
+  });
+
+  it('citanje slike: jedna mapa po dokumentu, bez okoline posla, i null kad alata nema', async () => {
+    const calls: { file: string; env: object; cwd: string }[] = [];
+    const exec = async (file: string, args: string[], options: { cwd: string; env: object }) => {
+      calls.push({ file, env: options.env, cwd: options.cwd });
+      if (file === 'pdftoppm') for (const n of [1, 2, 3]) writeFileSync(join(options.cwd, `p-${n}.pgm`), '');
+      return { stdout: `tekst ${args[0]}` };
+    };
+    expect(await createOcr({ exec, maxPages: 2 } as never)(enc('x'))).toEqual({ pages: ['tekst p-1.pgm', 'tekst p-2.pgm'], cut: true });
+    expect(calls.map((c) => c.file)).toEqual(['pdftoppm', 'tesseract', 'tesseract']);
+    expect(Object.keys(calls[0].env).sort()).toEqual(['OMP_THREAD_LIMIT', 'PATH']);
+    expect(() => readdirSync(calls[0].cwd)).toThrow();
+    expect(await createOcr({ exec: async () => { throw new Error('ENOENT'); } } as never)(enc('x'))).toBeNull();
   });
 
   it('dokument koji se ne moze obraditi ide na rucni pregled, a krug se nastavlja', async () => {

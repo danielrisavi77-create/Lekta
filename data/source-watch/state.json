@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22",
+ "checkedAt": "2026-12-26",
  "sources": {
   "agr-predlozak-diplomski-2026": {
    "etag": "\"3159e-652a3e7175910\"",
@@ -226,6 +226,12 @@
    "sha": "ba5b786114e83db3df96ae9994c4a00bce4ff2197f6ac43e1a68821d64402896",
    "status": "isto"
   },
+  "erf-upute-sazetak-diplomski": {
+   "etag": null,
+   "lastModified": "Thu, 14 Dec 2023 14:03:45 GMT",
+   "sha": "83ef61bce799cbe94074f4b5555908c28571106045a66e63b9edede1a0556290",
+   "status": "isto"
+  },
   "evtos-pravilnik-zavrsni-diplomski": {
    "etag": "\"18694-61060c74ed0c0\"",
    "lastModified": "Fri, 02 Feb 2024 07:08:27 GMT",
@@ -296,6 +302,12 @@
    "etag": "\"5d581-5f6c4ba833b6a\"",
    "lastModified": "Mon, 13 Mar 2023 09:28:06 GMT",
    "sha": "853f096a6496ccb2a838f46bbf26a78bd57c0ca841cc7702261f2e4acfa4a188",
+   "status": "isto"
+  },
+  "ferit-pravilnik-zavrsni-diplomski-2024": {
+   "etag": "\"197b42-65ebbc60e86c0\"",
+   "lastModified": "Mon, 26 Oct 2026 10:27:15 GMT",
+   "sha": "2b1400e9375251a1cb3487c99657997e7091bb4cbb68e0bcc660dec1763f40c0",
    "status": "isto"
   },
   "ferit-upute-diplomski": {
@@ -416,6 +428,12 @@
    "etag": "\"5eb2d-5d09634f9a100\"",
    "lastModified": "Fri, 12 Nov 2021 12:00:36 GMT",
    "sha": "5497e20bc8b063fce733ab100671956ea835898eaa8dd38ca43c2f1e9a9ca4dd",
+   "status": "isto"
+  },
+  "ffri-kulturalni-upute-2026": {
+   "etag": "\"42667-64bbab6ba7dab\"",
+   "lastModified": "Thu, 26 Feb 2026 14:12:41 GMT",
+   "sha": "20ccaeab2d6a40bbca621483bad9b1947fd2cd5103ba089e86956e8b23495357",
    "status": "isto"
   },
   "ffri-ped-upute-pisani-radovi-2017": {
@@ -619,6 +637,36 @@
   "fizos-opce-upute-diplomski": {
    "status": "nestalo"
   },
+  "fizos-pravilnik-diplomski-2026": {
+   "etag": "\"723be-65c54570e39b0\"",
+   "lastModified": "Fri, 25 Sep 2026 20:12:47 GMT",
+   "sha": "ebcbcd541d476018accf42635dcc445a4135ac951c01a04006683c8b92ac3680",
+   "status": "isto"
+  },
+  "fizos-pravilnik-zavrsni-2026": {
+   "etag": "\"8e842-65c545c8bd4be\"",
+   "lastModified": "Fri, 25 Sep 2026 20:14:19 GMT",
+   "sha": "6f9e83fba28037a4039e77a57b5dfa2e4f890f62a781c8a246e3ed99dfa98275",
+   "status": "isto"
+  },
+  "fizos-upisi-prijediplomski-2026": {
+   "etag": null,
+   "lastModified": null,
+   "sha": "66e38d07562e600fa273712eb4aa02c0516cad5ed06adef12bf9c48867f07f44",
+   "status": "isto"
+  },
+  "fizos-upute-diplomski-2024": {
+   "etag": "\"4b7db-65c5513544898\"",
+   "lastModified": "Fri, 25 Sep 2026 21:05:26 GMT",
+   "sha": "6eb31c5c251f87a492a6f3de1467900eac3005403973b7f63e5fc7ee778ebd24",
+   "status": "isto"
+  },
+  "fizos-upute-zavrsni-2024": {
+   "etag": "\"4d337-65c5513392f43\"",
+   "lastModified": "Fri, 25 Sep 2026 21:05:24 GMT",
+   "sha": "b60f7265a7e959ab049cff4e37b40f02a19b29a32e3469c68d26b65633ba5288",
+   "status": "isto"
+  },
   "fizri-pravilnik-radovi-2023": {
    "etag": "\"6606d-6003090eac880\"",
    "lastModified": "Tue, 11 Jul 2023 06:54:10 GMT",
@@ -649,6 +697,12 @@
    "sha": "700b66c3100a84cfe078b3144359aaba609ef27f5f4d12feb43d931c2f8bd7cd",
    "status": "isto"
   },
+  "foi-pravilnik-izmjene-2026": {
+   "etag": "\"1a9b6-66234a16c00f8\"",
+   "lastModified": "Wed, 09 Dec 2026 14:54:06 GMT",
+   "sha": "d36e616407e5c60c8f2810219c623736f6c71a358a5f9393b64c7e7f5531d4dc",
+   "status": "isto"
+  },
   "foi-pravilnik-zavrsni-diplomski-2021": {
    "etag": "\"2a412-66234a16c7df9\"",
    "lastModified": "Wed, 09 Dec 2026 14:54:06 GMT",
@@ -660,6 +714,12 @@
    "lastModified": "Wed, 09 Dec 2026 14:54:06 GMT",
    "sha": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
    "status": "promijenjeno"
+  },
+  "foi-predlozak-zavrsni-diplomski-2026": {
+   "etag": "\"c73a-66234a16cdbba\"",
+   "lastModified": "Wed, 09 Dec 2026 14:54:06 GMT",
+   "sha": "a016a04193a3d14b5d32490ab509abf675ffef4601799f352fead7bfa547531c",
+   "status": "isto"
   },
   "foi-preporuke-citiranja-apa": {
    "etag": "\"11204c-66234a16eb07e\"",
@@ -690,6 +750,12 @@
    "lastModified": "Thu, 14 Nov 2024 12:34:46 GMT",
    "sha": "4807bc1444338745744004dc0411fd34e9010c0e1333e7d4ba24fe5f7ac343a3",
    "status": "isto"
+  },
+  "foozos-studijski-programi-2026": {
+   "etag": "\"29b9f-6638e9afa6eb1-gzip\"",
+   "lastModified": "Sat, 26 Dec 2026 19:39:56 GMT",
+   "sha": "a05b176a7ba058bdc1e96a99a1977126ad90c3976056fe86a3b3ede7f7fac583",
+   "status": "promijenjeno"
   },
   "foozos-upute-doktorski-2026": {
    "etag": "\"44cdf3-64eee45b71432\"",
@@ -791,6 +857,18 @@
    "etag": "\"27d45c-598668e754c0a\"",
    "lastModified": "Thu, 28 Nov 2019 11:38:47 GMT",
    "sha": "d8dc556c614135f1f347ed2c705b3b8202ce67cbe3404b9ec81de4e256b9f758",
+   "status": "isto"
+  },
+  "fsb-predlozak-diplomski-2026": {
+   "etag": "\"80ad6-65264a3aa8173\"",
+   "lastModified": "Fri, 22 May 2026 09:27:36 GMT",
+   "sha": "ebd7f214241310f50da960d4f6460cd1e7434f8a7bf587e4953d6056ae0ab4cb",
+   "status": "isto"
+  },
+  "fsb-predlozak-zavrsni-2026": {
+   "etag": "\"80cdb-652648cc74f69\"",
+   "lastModified": "Fri, 22 May 2026 09:21:12 GMT",
+   "sha": "086171203ca319d2c260761c0f6c0d4dc5dd625df951b75c2bb39ed1c2460257",
    "status": "isto"
   },
   "fsb-upute-izrada-diplomskog": {
@@ -988,6 +1066,18 @@
    "sha": "5da56e41ec69a6c6e5fcf56ee100e43c6f67b8d4cc30f47446d1c66f9dcc5f33",
    "status": "isto"
   },
+  "kbfst-fts-integrirani-2026": {
+   "etag": null,
+   "lastModified": "Sat, 26 Dec 2026 19:53:07 GMT",
+   "sha": "631bf686f7c4a832e83a5be6e726432efec7c0373967276fffa3c3d8266ecba2",
+   "status": "promijenjeno"
+  },
+  "kbfst-pravila-citiranja-2026": {
+   "etag": "\"1ed26-662e7051e4f3d\"",
+   "lastModified": "Fri, 18 Dec 2026 11:43:43 GMT",
+   "sha": "fd73c5e3abcb1ab5cbff426e3f997742eefe42d90709be88b23259efc542eb5b",
+   "status": "isto"
+  },
   "kbfst-pravilnik-pds-izmjene-2022": {
    "etag": "\"17f520-6196dc300c080\"",
    "lastModified": "Mon, 27 May 2024 11:24:34 GMT",
@@ -998,6 +1088,18 @@
    "etag": "\"7404-6196dc300c080\"",
    "lastModified": "Mon, 27 May 2024 11:24:34 GMT",
    "sha": "f26ab82db48de3e7a94b580f4321ec163963bf9783cba2d6f41721df4f567f2d",
+   "status": "isto"
+  },
+  "kbfst-trz-diplomski-2026": {
+   "etag": null,
+   "lastModified": "Sat, 26 Dec 2026 19:52:56 GMT",
+   "sha": "4225dee3c7189f31c063b71d1d694fc408c9d41491c14cca635805d20367870e",
+   "status": "promijenjeno"
+  },
+  "kbfst-trz-prijediplomski-elaborat-2026": {
+   "etag": "\"37505d-6196dc2f17e40\"",
+   "lastModified": "Mon, 27 May 2024 11:24:33 GMT",
+   "sha": "e679c71103dff785ec02ec812b7c6f14f4c0a229d696fd0d81fcd289c48ef8cf",
    "status": "isto"
   },
   "kemos-upute-radovi-2024": {
@@ -1054,6 +1156,18 @@
    "sha": "65e640df80fb6ad26b39ffe7ab89e04f263f08aede48b2ad07dd88cdd03f73a9",
    "status": "isto"
   },
+  "kifst-upute-strucna-tema-2026": {
+   "etag": "\"633c9-64e37b1740500\"",
+   "lastModified": "Mon, 30 Mar 2026 06:09:27 GMT",
+   "sha": "2f750f7792e7e01c0e9e16d0352e40848accdab69a35a4f607143c88cb20bb82",
+   "status": "isto"
+  },
+  "kifst-upute-znanstvena-tema-2026": {
+   "etag": "\"6659c-64e37b181ff0e\"",
+   "lastModified": "Mon, 30 Mar 2026 06:09:28 GMT",
+   "sha": "836c53e7a91e2fa8de1ef985b5c0affc4344c3285bd0bf6d373ac9e0abab28d7",
+   "status": "isto"
+  },
   "ktf-prilog3-zavrsni": {
    "etag": "\"ad48-5e95234dc5bc0\"",
    "lastModified": "Fri, 23 Sep 2022 06:22:47 GMT",
@@ -1106,6 +1220,18 @@
    "etag": "\"e60bf-64ff37ef1e442\"",
    "lastModified": "Tue, 21 Apr 2026 07:38:05 GMT",
    "sha": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7",
+   "status": "isto"
+  },
+  "medri-mld-naputak-zavrsni-2025-26": {
+   "etag": "\"332a1-65574583759fe\"",
+   "lastModified": "Tue, 30 Jun 2026 08:27:24 GMT",
+   "sha": "9de951f20f4ccd02e4a61529a9a5f74c1f75a2b24dd0edeb3abc891752edc290",
+   "status": "isto"
+  },
+  "medri-mld-upute-zavrsni-2024": {
+   "etag": "\"2bb92-61bdb1acdc322\"",
+   "lastModified": "Thu, 27 Jun 2024 08:42:01 GMT",
+   "sha": "e3b71218b4508c630df6066191f46d3dcd039351bc49391e7dad74603368cbbf",
    "status": "isto"
   },
   "medri-naputak-diplomski-2026": {
@@ -1270,8 +1396,44 @@
    "sha": "4cdcd0c16988092d2247bbcb2b108f74e2aca6f32fbf182a486866aaed28fc39",
    "status": "isto"
   },
+  "pbf-predlozak-diplomski-2026": {
+   "etag": null,
+   "lastModified": "Fri, 15 May 2026 12:34:34 GMT",
+   "sha": "97216b80c5c25688330a9bbe2e247c8f4b7969a98b37390727e480656432511b",
+   "status": "isto"
+  },
+  "pbf-predlozak-zavrsni-eksperimentalni-2026": {
+   "etag": null,
+   "lastModified": "Fri, 15 May 2026 12:34:34 GMT",
+   "sha": "5ea964410702d9dde12380e0069334698816f25f790a3cf1359898c6ac3da493",
+   "status": "isto"
+  },
+  "pbf-predlozak-zavrsni-engleski-2026": {
+   "etag": null,
+   "lastModified": "Fri, 15 May 2026 12:34:33 GMT",
+   "sha": "c05811e809fc2f624634bffe1310aee4c5e22629cef4ca143ebac1a15a06d246",
+   "status": "isto"
+  },
+  "pbf-predlozak-zavrsni-teorijski-2026": {
+   "etag": null,
+   "lastModified": "Fri, 15 May 2026 12:34:33 GMT",
+   "sha": "4e9a0722c13751966aa004229d0dfc48d43e2c6ef55d693fc2805ba04dd1beef",
+   "status": "isto"
+  },
   "pbf-upute-diplomski-2018": {
    "status": "nestalo"
+  },
+  "pbf-upute-diplomski-2025": {
+   "etag": null,
+   "lastModified": "Fri, 15 May 2026 12:34:33 GMT",
+   "sha": "3ce7686f5c2a4bbffc2897f980993f05753e08af881de555c455b6846f05780c",
+   "status": "isto"
+  },
+  "pbf-upute-zavrsni-2025": {
+   "etag": null,
+   "lastModified": "Fri, 15 May 2026 12:34:33 GMT",
+   "sha": "939406d5d1d4f100816a8cdf8c5c8128b9c50ab012119a1b6880a52be833d51f",
+   "status": "isto"
   },
   "pfri-upute-diplomski-2025": {
    "etag": "\"c4247-631a2b9724280\"",
@@ -1400,8 +1562,8 @@
    "status": "isto"
   },
   "pravo-katedra-sociologija-upute": {
-   "etag": "\"99be-6633289441fdc;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 05:49:22 GMT",
+   "etag": "\"4898d2be672e5ad545e7c93385d32bc1\"",
+   "lastModified": "Sat, 26 Dec 2026 19:54:06 GMT",
    "sha": "9b10b5de3433a995f1e7a68bec9b722d6536169f9b77ed2a54d02c2edbe5fbe0",
    "status": "promijenjeno"
   },
@@ -1436,27 +1598,27 @@
    "status": "isto"
   },
   "pravo-studij-integrirani-pravo": {
-   "etag": "\"9e3b-66331594d49fd;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 04:24:23 GMT",
-   "sha": "e7a6dbf011b382f5cb1e45c5ede22f956278ee243cfa6028abe578cb522d9ded",
+   "etag": "\"285b08950833c844c2691db771031a82\"",
+   "lastModified": "Sat, 26 Dec 2026 19:53:14 GMT",
+   "sha": "e7c5ec303c2ed97f1e12c67f8c8271c88091dd22a713d811d944124c78d59fc0",
    "status": "promijenjeno"
   },
   "pravo-studij-javna-uprava-diplomski": {
-   "etag": "\"779e-663315b32e109;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 04:24:54 GMT",
-   "sha": "fb059a621132cb0130d758d8f9dcafa7f316888df65fa10d50a3738b6ce66772",
+   "etag": "\"7769-6638e7667921f;6630e859898fa",
+   "lastModified": "Sat, 26 Dec 2026 19:29:43 GMT",
+   "sha": "67e321448c695ff32edead740eafaa83ed27fe6b104dd3334efcc32a538d6c38",
    "status": "promijenjeno"
   },
   "pravo-studij-javna-uprava-prijediplomski": {
-   "etag": "\"7bb6-663315a62ef48;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 04:24:41 GMT",
-   "sha": "04d8d2a50eb3026b7c79886b3bbb6e5d25d4f24a2440c8fd68a0417ccccd12bf",
+   "etag": "\"7b7c-6638da8210b64;6630e859898fa",
+   "lastModified": "Sat, 26 Dec 2026 18:32:02 GMT",
+   "sha": "c1fd04e7fc9b06ef977ce0f1784c5679ea2e1d9080b08e37fe9732c372d189e4",
    "status": "promijenjeno"
   },
   "pravo-studij-porezni-prijediplomski": {
-   "etag": "\"77af-663315c29272d;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 04:25:11 GMT",
-   "sha": "cfd78670d18a695fef7a0657b00e23be4d7a61938670881dd6d28fb6db51b15c",
+   "etag": "\"7772-6638db9d3b163;6630e859898fa",
+   "lastModified": "Sat, 26 Dec 2026 18:36:59 GMT",
+   "sha": "5adc717c70c51e28d551faad9836e814f3154e8d7c070e1f0f20c107d3b0f5c2",
    "status": "promijenjeno"
   },
   "pravo-upute-oblikovanje-2024": {
@@ -1466,9 +1628,9 @@
    "status": "isto"
   },
   "pravo-zavrsni-diplomski-postupak": {
-   "etag": "\"5bfd-6633282dc7eb9;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 05:47:35 GMT",
-   "sha": "e914e381ad91838945416418e9808484d0748d9d79086478ae147cdd7f7a8b37",
+   "etag": "\"3381bf13490697b040836dc179833e54\"",
+   "lastModified": "Sat, 26 Dec 2026 19:53:04 GMT",
+   "sha": "fbdee2d2d72e06c6a3811b361df7e0c2ad72fbe2b8c0bfc29a952ba0ee81caec",
    "status": "promijenjeno"
   },
   "pravos-radno-pravo-seminar-2025": {
@@ -1495,10 +1657,34 @@
    "sha": "a9846b060f0ce3611c24e7a03552e5290d5c42d47a28ea44114c7128e94a6932",
    "status": "isto"
   },
+  "ptfos-pravilnik-zavrsni-diplomski-2024": {
+   "etag": "\"2589e-61ce870757440\"",
+   "lastModified": "Wed, 10 Jul 2024 18:01:45 GMT",
+   "sha": "46bc61cab73412ada2509e79702bc97c53efb9802d0350e4542cc0294e22ac70",
+   "status": "isto"
+  },
+  "ptfos-studij-diplomski-2026": {
+   "etag": null,
+   "lastModified": "Sat, 26 Dec 2026 19:52:56 GMT",
+   "sha": "301010205d8ea9494e4d9c904e9624a02a5742f71edb8bfbae902d55e199e608",
+   "status": "isto"
+  },
+  "ptfos-studij-prijediplomski-2026": {
+   "etag": null,
+   "lastModified": "Sat, 26 Dec 2026 19:52:44 GMT",
+   "sha": "fba62e23b60dbd06c5065c36cb27dcb1aef3bcff3db51f2586a6e98aa8ef185c",
+   "status": "isto"
+  },
   "ptfos-upute-diplomski-2020": {
    "etag": "\"66a2f-5a7a0ec9ef680\"",
    "lastModified": "Tue, 09 Jun 2020 06:34:50 GMT",
    "sha": "7f31be75164ca9ded88b432fabbc6e2fb639a4766875ac7698159cccbceca94d",
+   "status": "isto"
+  },
+  "ptfos-upute-zavrsni-diplomski-2024": {
+   "etag": "\"7098e-638da3c1fb1c0\"",
+   "lastModified": "Tue, 01 Jul 2025 08:50:23 GMT",
+   "sha": "85f80e892c136ff52e2fe39a07a00989abd88e07520a736d4b3f5a07aa3beb78",
    "status": "isto"
   },
   "pvzg-pravilnik-zavrsni-2018": {
@@ -1634,6 +1820,12 @@
    "etag": "\"33a00-5853cda42700c\"",
    "lastModified": "Fri, 29 Mar 2019 14:54:49 GMT",
    "sha": "9c6dc810f8a860695e7c8671ec8e449c6b93a7ef64d22f4c3c9b14338a75533c",
+   "status": "isto"
+  },
+  "tvz-pravilnik-studiranje-2026": {
+   "etag": "\"edc9aa-660fe19123582\"",
+   "lastModified": "Tue, 24 Nov 2026 04:25:18 GMT",
+   "sha": "28e4f99a60181c01e4ac025a3100af213bbef03534eaa631d1714e06196a0be3",
    "status": "isto"
   },
   "uaos-izvadak-specijalisticki-opr-2024": {
@@ -2116,10 +2308,22 @@
    "sha": "153ebd3a4ca91368779de04f2c583c0facb08ef141c4f25587aef3ecfb517def",
    "status": "isto"
   },
+  "vub-sestrinstvo-upute-zavrsni": {
+   "etag": null,
+   "lastModified": "Wed, 16 Jul 2025 12:03:04 GMT",
+   "sha": "8a7313e1f4aada0b0c5d567c6408187fb4c2c117f71e037a344fc80deb9ff559",
+   "status": "isto"
+  },
   "vub-tehnicki-upute-zavrsni": {
    "etag": null,
    "lastModified": "Wed, 16 Jul 2025 12:03:03 GMT",
    "sha": "7f8f563f810296031468437757e51393a0a567abb672a076f96393574d6d939c",
+   "status": "isto"
+  },
+  "vub-upute-diplomski-2025": {
+   "etag": null,
+   "lastModified": "Mon, 03 Nov 2025 11:58:54 GMT",
+   "sha": "bd6702cb3ca775fb6f967f0a684f99cea9f48b15c05b1b82993ce0f95ad10773",
    "status": "isto"
   },
   "vuka-lovstvo-upute-2022": {
@@ -2198,6 +2402,12 @@
    "etag": null,
    "lastModified": "Tue, 27 Oct 2026 08:20:17 GMT",
    "sha": "4f171b8ed92a9f80fe5400ba81e1f5797aa494317fd635f25ce611243c29dcea",
+   "status": "isto"
+  },
+  "zvu-pravilnik-zavrsni-diplomski-2023": {
+   "etag": null,
+   "lastModified": "Tue, 27 Oct 2026 08:20:17 GMT",
+   "sha": "a7ad9e664b250241a8e71521514465b7c16cfabbc7d7bf20ff889eabea8d73ef",
    "status": "isto"
   }
  },
@@ -2461,7 +2671,8 @@
       2022
      ]
     }
-   ]
+   ],
+   "withheld": 3
   },
   "https://ffri.uniri.hr/studiranje/postojeci-studenti/nastava/": {
    "etag": null,
@@ -2510,8 +2721,8 @@
    ]
   },
   "https://forenzika.unist.hr/studenti/upute-za-obranu-diplomskih-radova/": {
-   "etag": "\"16ef8b-66246f10dd7b5-gzip\"",
-   "lastModified": "Thu, 10 Dec 2026 12:44:51 GMT",
+   "etag": "\"16ef8a-6634ca2f52922-gzip\"",
+   "lastModified": "Wed, 23 Dec 2026 12:57:42 GMT",
    "documents": [
     {
      "url": "https://forenzika.unist.hr/wp-content/uploads/2026/10/UPUTE-DIPLOMSKI-RADOVI.pdf",
@@ -2525,7 +2736,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://fthm.uniri.hr/studenti/sveucilisni-diplomski-studij/kalendar-nastave/": {
    "etag": null,
@@ -2731,7 +2943,8 @@
       2026
      ]
     }
-   ]
+   ],
+   "withheld": 3
   },
   "https://gradst.unist.hr/ustroj-fakulteta/referada/kalendar-nastavne-djelatnosti": {
    "etag": null,
@@ -2887,7 +3100,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 3
   },
   "https://logri.uniri.hr/obrana-diplomskog-rada/": {
    "etag": null,
@@ -3024,7 +3238,8 @@
      ],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://phy.uniri.hr/nastava/kalendar-nastave/": {
    "etag": null,
@@ -3090,7 +3305,8 @@
       2025
      ]
     }
-   ]
+   ],
+   "withheld": 4
   },
   "https://pravri.uniri.hr/studiji/": {
    "etag": null,
@@ -3178,7 +3394,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://rvs.hr/hr/studij/diplomski-studij/diplomski-rad/": {
    "etag": null,
@@ -3296,7 +3513,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://ufri.uniri.hr/studiranje/studenti/": {
    "etag": null,
@@ -3305,22 +3523,22 @@
   },
   "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-lipnju-poslovni-odjel-strucni-prijediplomski-studij/": {
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 14:57:16 GMT",
+   "lastModified": "Sat, 26 Dec 2026 00:37:19 GMT",
    "documents": []
   },
   "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-poslovni-odjel-poduzetnistvo-u-turizmu/": {
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 15:55:54 GMT",
+   "lastModified": "Fri, 25 Dec 2026 20:59:02 GMT",
    "documents": []
   },
   "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova-u-rujnu-upravni-odjel-4/": {
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 08:40:21 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:45:26 GMT",
    "documents": []
   },
   "https://velegs-nikolatesla.hr/obrane-zavrsnih-radova/": {
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 10:10:46 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:56 GMT",
    "documents": []
   },
   "https://vern.hr/prijediplomski/odnosi-s-javnoscu-i-studij-medija/": {
@@ -3343,7 +3561,8 @@
      ],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://vsig.hr/web/zavrsni-ili-diplomski-rad/": {
    "etag": null,
@@ -3373,10 +3592,11 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://vub.hr/akademski-kalendar/": {
-   "etag": "\"11843-1797856336;br\"",
+   "etag": "\"12654-1797931450;gz\"",
    "lastModified": null,
    "documents": [
     {
@@ -3390,7 +3610,7 @@
    ]
   },
   "https://vub.hr/mehatronika-zavrsni-rad/": {
-   "etag": "\"11926-1797856571;br\"",
+   "etag": "\"12755-1797933741;gz\"",
    "lastModified": null,
    "documents": [
     {
@@ -3417,10 +3637,11 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://vub.hr/sestrinstvo-zavrsni-rad/": {
-   "etag": "\"11901-1797856501;br\"",
+   "etag": "\"12770-1797934054;gz\"",
    "lastModified": null,
    "documents": [
     {
@@ -3471,7 +3692,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://vuv.hr/nastava/kalendar-nastave/": {
    "etag": null,
@@ -3554,12 +3776,57 @@
       2023
      ]
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://vuv.hr/smjernice-za-zavrsne-i-diplomske-radove-u-izvanrednim-situacijama/": {
    "etag": null,
    "lastModified": null,
    "documents": []
+  },
+  "https://vvg.hr/savjetovaliste-za-studente/": {
+   "etag": null,
+   "lastModified": null,
+   "documents": [
+    {
+     "url": "https://vvg.hr/app/uploads/2025/09/AKADEMSKI-KALENDAR-2025.2026..pdf",
+     "kind": "kalendar",
+     "years": [
+      2025
+     ],
+     "named": []
+    },
+    {
+     "url": "https://vvg.hr/app/uploads/2026/06/AKADEMSKI-KALENDAR-NASTAVE-2026-2027.pdf",
+     "kind": "kalendar",
+     "years": [
+      2026
+     ],
+     "named": []
+    }
+   ]
+  },
+  "https://vvg.hr/studenti/": {
+   "etag": null,
+   "lastModified": null,
+   "documents": [
+    {
+     "url": "https://vvg.hr/app/uploads/2025/09/AKADEMSKI-KALENDAR-2025.2026..pdf",
+     "kind": "kalendar",
+     "years": [
+      2025
+     ],
+     "named": []
+    },
+    {
+     "url": "https://vvg.hr/app/uploads/2026/06/AKADEMSKI-KALENDAR-NASTAVE-2026-2027.pdf",
+     "kind": "kalendar",
+     "years": [
+      2026
+     ],
+     "named": []
+    }
+   ]
   },
   "https://web.kifst.unist.hr/studenti/kalendar-nastave/": {
    "etag": null,
@@ -3568,21 +3835,33 @@
   },
   "https://www.agr.unizg.hr/hr/group/129/Zavr%C5%A1ni+rad+-+Hodogram+aktivnosti": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:30 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:53:02 GMT",
    "documents": []
   },
   "https://www.agr.unizg.hr/hr/group/135/Diplomski+rad+-+Hodogram+aktivnosti": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:46 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:53:11 GMT",
    "documents": []
   },
+  "https://www.algebra.hr/sveuciliste/zavrsni-i-diplomski-rad/": {
+   "etag": null,
+   "lastModified": null,
+   "documents": [
+    {
+     "url": "https://www.algebra.hr/sveuciliste/wp-content/uploads/2023/12/Pravilnik-o-zavrsnom-radu-1.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": []
+    }
+   ]
+  },
   "https://www.alu.unizg.hr/aktualnosti/rokovi-za-prijavu-diplomskog-rada-te-pristup-ocjeni-i-obrani-diplomskog-rada-u-akademskoj-godini-2026-2027": {
-   "etag": "W/\"f63c780be2de8037f618a4b103af0994-gzip\"",
+   "etag": "W/\"ee178700802fc38238fabdb648acd12a-gzip\"",
    "lastModified": null,
    "documents": []
   },
   "https://www.alu.unizg.hr/studenti/nastava": {
-   "etag": "W/\"99131273c21b152c2bb1f5d8e9fbf4ea-gzip\"",
+   "etag": "W/\"3f4d4fd0dac7182a29423d0e60aae379-gzip\"",
    "lastModified": null,
    "documents": [
     {
@@ -3791,7 +4070,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.etvos.hr/nastavni-kalendar/": {
    "etag": null,
@@ -3897,7 +4177,7 @@
   },
   "https://www.ferit.unios.hr/studenti/diplomski-zavrsni-radovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:40 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:53 GMT",
    "documents": []
   },
   "https://www.fesb.unist.hr/studenti/": {
@@ -3976,12 +4256,14 @@
      ],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.ffos.unios.hr/studiji-i-nastava/nastavni-kalendar/": {
    "etag": null,
    "lastModified": null,
-   "documents": []
+   "documents": [],
+   "withheld": 1
   },
   "https://www.ffst.unist.hr/za_studente/studentska_sluzba": {
    "etag": null,
@@ -3989,6 +4271,12 @@
    "documents": [
     {
      "url": "https://www.ffst.unist.hr/_download/repository/Obrazac%20Izjava%20o%20izvornosti%20zavrsnog_diplomskog%20rada.docx",
+     "kind": "upute",
+     "years": [],
+     "named": []
+    },
+    {
+     "url": "https://www.ffst.unist.hr/_download/repository/Obrazac%20Izjava%20o%20akademskoj%20cestitosti.docx",
      "kind": "upute",
      "years": [],
      "named": []
@@ -4011,7 +4299,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.ffzg.unizg.hr/hr/akademski-kalendar": {
    "etag": null,
@@ -4051,6 +4340,103 @@
      "named": []
     }
    ]
+  },
+  "https://www.fizika.unios.hr/index.php/dokumenti/": {
+   "etag": null,
+   "lastModified": null,
+   "documents": [
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu_procisceni-tekst-2026.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": [
+      2026
+     ]
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-radu-procisceni-tekst-2026.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": [
+      2026
+     ]
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Nastavni-kalendar-2026_2027.pdf",
+     "kind": "kalendar",
+     "years": [
+      2026
+     ],
+     "named": []
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Odluka-o-nastavnom-kalendaru.pdf",
+     "kind": "kalendar",
+     "years": [
+      2025
+     ],
+     "named": []
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Odluka-Senata-nastavni-kalendar.pdf",
+     "kind": "kalendar",
+     "years": [
+      2024
+     ],
+     "named": []
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-radu-procisceni-tekst-2026-1.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": [
+      2026
+     ]
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-i-diplomskom-ispitu_procisceni-tekst-2026-1.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": [
+      2026
+     ]
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-zavrsnog-rada.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": [
+      2024
+     ]
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Upute-za-pisanje-diplomskog-rada.pdf",
+     "kind": "upute",
+     "years": [],
+     "named": [
+      2024
+     ]
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Obrasci_zavrsni-rad-1.docx",
+     "kind": "upute",
+     "years": [],
+     "named": []
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Obrasci_diplomski-rad.docx",
+     "kind": "upute",
+     "years": [],
+     "named": []
+    },
+    {
+     "url": "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Obrazac-prijave-za-diplomski-1.doc",
+     "kind": "upute",
+     "years": [],
+     "named": []
+    }
+   ],
+   "withheld": 4
   },
   "https://www.fkit.unizg.hr/studenti": {
    "etag": null,
@@ -4135,8 +4521,8 @@
    ]
   },
   "https://www.foozos.hr/hr/nastavni-kalendar/diplomski-i-zavrsni-radovi-upute/": {
-   "etag": "\"28d42-6633286edc7b9-gzip\"",
-   "lastModified": "Tue, 22 Dec 2026 05:48:43 GMT",
+   "etag": "\"28cca-6638e7e706d18-gzip\"",
+   "lastModified": "Sat, 26 Dec 2026 19:31:58 GMT",
    "documents": [
     {
      "url": "https://www.foozos.hr/wp-content/uploads/2024/11/UPUTE-ZA-PRIJAVU-I-OBRANU-DIPLOMSKOG-RADA-24.6.pdf",
@@ -4156,11 +4542,12 @@
       2023
      ]
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.foozos.hr/hr/nastavni-kalendar/nastavni-materijali/": {
-   "etag": "\"293ba-66332860f9dd8-gzip\"",
-   "lastModified": "Tue, 22 Dec 2026 05:48:28 GMT",
+   "etag": null,
+   "lastModified": null,
    "documents": []
   },
   "https://www.fpz.unizg.hr/hr/naslovna/novost/akademski-kalendar-fakulteta-za-akademsku-godinu-20262027-9680": {
@@ -4229,7 +4616,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.fpzg.unizg.hr/studenti/obrane_diplomskih_radova": {
    "etag": null,
@@ -4442,7 +4830,7 @@
   },
   "https://www.ftrr.hr/component/gridbox/propisi/pravilnik-o-zavrsnom-diplomskom-radu?Itemid=101": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:36 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:36 GMT",
    "documents": [
     {
      "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/pravilnik-o-zavrsnom-diplomskom-radu---24-11-2026.pdf",
@@ -4458,11 +4846,12 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.ftrr.hr/studenti/zavrsni-i-diplomski-radovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:17 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:23 GMT",
    "documents": [
     {
      "url": "https://www.ftrr.hr/images/Dokumenti/2026/15-10/Odluka_o_prihva%C4%87anju_rokova_za_prijavu_i_obranu_zavr%C5%A1nih_radova_za_26-27.pdf",
@@ -4472,7 +4861,8 @@
      ],
      "named": []
     }
-   ]
+   ],
+   "withheld": 34
   },
   "https://www.geof.unizg.hr/diplomski-radovi/": {
    "etag": null,
@@ -4547,7 +4937,8 @@
       2026
      ]
     }
-   ]
+   ],
+   "withheld": 3
   },
   "https://www.gfos.unios.hr/zavrsni-radovi": {
    "etag": null,
@@ -4750,7 +5141,7 @@
   },
   "https://www.inf.uniri.hr/nastava/kalendar-nastave": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:32 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:45 GMT",
    "documents": [
     {
      "url": "https://www.inf.uniri.hr/images/nastava/kalendar/Kalendar_nastave_2026_2027.pdf",
@@ -4772,7 +5163,7 @@
   },
   "https://www.inf.uniri.hr/nastava/zavrsni-i-diplomski-radovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:49 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:58 GMT",
    "documents": [
     {
      "url": "https://www.inf.uniri.hr/images/dokumenti/pravilnici/Pravilnik_o_zavrsnom_radu_INF_2024.pdf",
@@ -4810,7 +5201,7 @@
   },
   "https://www.inf.uniri.hr/studiji/doktorski-studij/pravilnik-i-program": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:55:18 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:53:10 GMT",
    "documents": [
     {
      "url": "https://www.inf.uniri.hr/images/studiji/poslijediplomski/pravilnik/Pravilnik_o_doktorskom_studiju_Informatika_FIDIT_2024.pdf",
@@ -4910,7 +5301,7 @@
    ]
   },
   "https://www.iv.hr/nastava/": {
-   "etag": "\"1579-1797912348;br\"",
+   "etag": "\"1748-1798258184;gz\"",
    "lastModified": null,
    "documents": [
     {
@@ -4985,7 +5376,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 4
   },
   "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/icg-zavrsni-rad-i-zavrsni-ispit/": {
    "etag": null,
@@ -5051,7 +5443,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 10
   },
   "https://www.kbf.unizg.hr/studenti-i-studiranje/prijediplomski-i-diplomski-studij/ispiti/": {
    "etag": null,
@@ -5165,7 +5558,7 @@
      "named": []
     },
     {
-     "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/12/Obrazac-TRZ3-5-Zapisnik-zavrsnoga-ispita.pdf",
+     "url": "https://www.kbf.unizg.hr/wp-content/uploads/2026/12/Obrazac-TRZ3-5-Zapisnik-zavrsnoga-ispita-2.pdf",
      "kind": "upute",
      "years": [],
      "named": []
@@ -5280,7 +5673,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.kifos.hr/studenti/nastavni-kalendar/": {
    "etag": null,
@@ -5327,8 +5721,15 @@
      "kind": "upute",
      "years": [],
      "named": []
+    },
+    {
+     "url": "https://www.kifos.hr/wp-content/uploads/2025/03/Upute-za-prijavu-obrane-diplomskog-rada.docx",
+     "kind": "upute",
+     "years": [],
+     "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.kifos.hr/studenti/upute-za-prijavu-zavrsnih-radova/": {
    "etag": null,
@@ -5356,17 +5757,17 @@
   },
   "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:40 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:42 GMT",
    "documents": []
   },
   "https://www.ktf.unist.hr/za-studente/referada_menu/datumi-obrana-zavr%C5%A1nih-i-diplomskih-radova/9506-vizija-kemijsko-tehnolo%C5%A1kog-fakulteta": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:56:33 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:54 GMT",
    "documents": []
   },
   "https://www.mefos.unios.hr/index.php/hr/studenti/zavrsetak-studija": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:55:26 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:17 GMT",
    "documents": [
     {
      "url": "https://www.mefos.unios.hr/images/studenti/zavrsetak-studija/05102026/datum-predaje-materijala-na-ozzid-2026-27.pdf",
@@ -5384,11 +5785,12 @@
       2025
      ]
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.mefos.unios.hr/index.php/hr/studijski-programi/akademski-kalendar": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:26 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:30 GMT",
    "documents": [
     {
      "url": "https://www.mefos.unios.hr/images/studijski_programi/Akademski_kalendari/2026_2027_nastavni_kalendar.pdf",
@@ -5652,8 +6054,8 @@
    "documents": []
   },
   "https://www.pravo.unizg.hr/fakultet/akademski-kalendar/": {
-   "etag": "\"5b60-6633223dbf9fa;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 05:21:01 GMT",
+   "etag": "\"07ff891075d9a08f39521c7cea37163f\"",
+   "lastModified": "Sat, 26 Dec 2026 19:54:13 GMT",
    "documents": [
     {
      "url": "https://www.pravo.unizg.hr/wp-content/uploads/2026/07/Akademski-kalendar-2026-27.pdf",
@@ -5666,13 +6068,14 @@
    ]
   },
   "https://www.pravo.unizg.hr/studenti/zavrsni-diplomski-rad/": {
-   "etag": "\"5bfd-6633282dc7eb9;6630e859898fa",
-   "lastModified": "Tue, 22 Dec 2026 05:47:35 GMT",
-   "documents": []
+   "etag": "\"5bc1-6638ec9f3a075;6630e859898fa",
+   "lastModified": "Sat, 26 Dec 2026 19:53:04 GMT",
+   "documents": [],
+   "withheld": 3
   },
   "https://www.ptfos.unios.hr/index.php/studenti/pravilnici-i-upute": {
    "etag": "\"e54117ce70eae7e54dff43a60b9f89a7-gzip\"",
-   "lastModified": "Tue, 22 Dec 2026 04:34:12 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:45:24 GMT",
    "documents": [
     {
      "url": "https://www.ptfos.unios.hr/images/dokumenti/studenti/obrazac-priznavanje_akademskog_naziva.pdf",
@@ -5702,11 +6105,12 @@
       2025
      ]
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.rgn.unizg.hr/hr/naslovnica/rgnf/kalendar-akademski-kalendar": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:34 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:27 GMT",
    "documents": [
     {
      "url": "https://www.rgn.unizg.hr/images/akademski_kalendar/26-27/Akademski_kalendar_RGNf_2026-2027.pdf",
@@ -5728,7 +6132,7 @@
   },
   "https://www.rgn.unizg.hr/hr/studiji/preddiplomski-studij/zavrsni-radovi/upute-i-predlosci": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:50 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:40 GMT",
    "documents": [
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/2025/Uputa_za_izradu_i_obranu_zavr%C5%A1nog_i_diplomskog_rada_202511.pdf",
@@ -5752,7 +6156,7 @@
   },
   "https://www.rgn.unizg.hr/hr/studiji/studenti-i-nastavnici/studentska-referada/upute-pravilnici-i-odluke": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:56:20 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:53 GMT",
    "documents": [
     {
      "url": "https://www.rgn.unizg.hr/images/studentska_referada/Pravilnik_o_dodiplomskom_studiju.doc",
@@ -5802,7 +6206,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.sfzg.unizg.hr/studenti/akademski_kalendar": {
    "etag": null,
@@ -5926,7 +6331,8 @@
      ],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.sfzg.unizg.hr/studiji/sveucilisni_integrirani_studij/diplomski_rad": {
    "etag": null,
@@ -5979,16 +6385,17 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-metalurgija/kalendar-nastave-i-ispita-pds-metalurgija": {
-   "etag": "\"1797918430-gzip\"",
-   "lastModified": "Tue, 22 Dec 2026 05:47:10 GMT",
+   "etag": "\"1798132863-gzip\"",
+   "lastModified": "Thu, 24 Dec 2026 17:21:03 GMT",
    "documents": []
   },
   "https://www.simet.unizg.hr/hr/nastava/sveucilisni-prijediplomski-sigurnost-zdravlje-na-radu-i-radni-okolis/kalendar-nastave-i": {
-   "etag": "\"1797918449-gzip\"",
-   "lastModified": "Tue, 22 Dec 2026 05:47:29 GMT",
+   "etag": "\"1798273406-gzip\"",
+   "lastModified": "Sat, 26 Dec 2026 08:23:26 GMT",
    "documents": []
   },
   "https://www.sumfak.unizg.hr/hr/studiji/studij-sumarstva/diplomski-smjer-uzgajanje-i-uredjivanje-suma-s-lovnim-gospodarenjem/akademski-kalendar/": {
@@ -6037,12 +6444,12 @@
   },
   "https://www.tvz.hr/akademski-kalendar/": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:47:09 GMT",
+   "lastModified": "Sat, 26 Dec 2026 15:58:33 GMT",
    "documents": []
   },
   "https://www.tvz.hr/bs/akademski-kalendar-bs/": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 03:53:21 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:33 GMT",
    "documents": []
   },
   "https://www.ufzg.unizg.hr/nadolazece-obrane-zavrsnih-i-diplomskih-radova/": {
@@ -6107,8 +6514,8 @@
    ]
   },
   "https://www.unicath.hr/aktivnosti-profesora": {
-   "etag": "W/\"1797910687\"",
-   "lastModified": "Tue, 22 Dec 2026 03:38:07 GMT",
+   "etag": "W/\"1798294004\"",
+   "lastModified": "Sat, 26 Dec 2026 14:06:44 GMT",
    "documents": [
     {
      "url": "https://www.unicath.hr/sites/default/files/2026-09/Akademski%20kalendar%202026-2027_web.pdf",
@@ -6121,8 +6528,8 @@
    ]
   },
   "https://www.unicath.hr/o-sveucilistu/dokumenti/strateski-dokumenti-sveucilista": {
-   "etag": "W/\"1797905367\"",
-   "lastModified": "Tue, 22 Dec 2026 02:09:27 GMT",
+   "etag": "W/\"1798303225\"",
+   "lastModified": "Sat, 26 Dec 2026 16:40:25 GMT",
    "documents": [
     {
      "url": "https://www.unicath.hr/sites/default/files/2025-04/Pravilnik%20o%20radu%20Hrvatskoga%20katoli%C4%8Dkog%20sveu%C4%8Dili%C5%A1ta_0.pdf",
@@ -6172,7 +6579,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.unin.hr/category/diplomski-rad/": {
    "etag": null,
@@ -6294,7 +6702,8 @@
       2024
      ]
     }
-   ]
+   ],
+   "withheld": 1
   },
   "https://www.vef.unizg.hr/studiranje/integrirani-preddiplomski-i-diplomski-sveucilisni-studij/kalendar-nastave/": {
    "etag": null,
@@ -6352,7 +6761,8 @@
      "years": [],
      "named": []
     }
-   ]
+   ],
+   "withheld": 2
   },
   "https://www.vevu.hr/kalendar-nastave/": {
    "etag": "\"be96-662fdad168baa\"",
@@ -6421,22 +6831,22 @@
   },
   "https://www.vguk.hr/hr/1919/Zavr%C5%A1ni+rad+-+ispitni+rokovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:55:15 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:20 GMT",
    "documents": []
   },
   "https://www.vguk.hr/hr/1921/Diplomski+rad+-+ispitni+rokovi": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:55:43 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:33 GMT",
    "documents": []
   },
   "https://www.vguk.hr/hr/group/113/Zavr%C5%A1ni+rad": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:12 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:46 GMT",
    "documents": []
   },
   "https://www.vguk.hr/hr/group/72/Diplomski+rad": {
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 05:54:31 GMT",
+   "lastModified": "Sat, 26 Dec 2026 19:52:57 GMT",
    "documents": []
   },
   "https://www.vhzk.hr/Static.aspx?categoryId=76&staticId=82": {
@@ -6452,6 +6862,11 @@
      "named": []
     }
    ]
+  },
+  "https://www.vs-securus.hr/kalendar-nastave/": {
+   "etag": null,
+   "lastModified": null,
+   "documents": []
   },
   "https://www.vss.hr/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-i-diplomskom-radu-procisceno-2026-1.html": {
    "etag": "\"9bd0e-65af46537dc07\"",
@@ -6680,6 +7095,10 @@
    "etag": "\"6ac8c7e4-2bf7c\"",
    "lastModified": "Fri, 09 Oct 2026 10:54:28 GMT"
   },
+  "https://vvg.hr/app/uploads/2026/06/AKADEMSKI-KALENDAR-NASTAVE-2026-2027.pdf": {
+   "etag": "\"76748-6555f2d4a1c9e\"",
+   "lastModified": "Mon, 29 Jun 2026 07:12:10 GMT"
+  },
   "https://www.alu.unizg.hr/akademija/dokumenti/685/Kalendarij_2026_2027.pdf": {
    "etag": null,
    "lastModified": null
@@ -6699,6 +7118,10 @@
   "https://www.fhs.unizg.hr/_news/45662/5.3.%20odluka_prijave%20diplomskih%20radova.pdf": {
    "etag": null,
    "lastModified": "Mon, 21 Sep 2026 12:50:23 GMT"
+  },
+  "https://www.fizika.unios.hr/wp-content/uploads/2026/09/Nastavni-kalendar-2026_2027.pdf": {
+   "etag": "\"1c29d-65c54b34a9216\"",
+   "lastModified": "Fri, 25 Sep 2026 20:38:35 GMT"
   },
   "https://www.fkit.unizg.hr/_download/repository/Kalendar_nastave_2026-2027[1].pdf": {
    "etag": null,

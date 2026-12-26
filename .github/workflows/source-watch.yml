@@ -49,6 +49,12 @@ jobs:
       # Namjerno mimo setup-deps: posao cita tudje datoteke pa ne smije puniti dijeljeni node_modules kes.
       - run: npm ci --ignore-scripts
 
+      # Citanje skeniranih odluka (poppler i tesseract). Bez njih krug i dalje radi, samo skenovi cekaju rucni pregled.
+      - name: Citac skenova
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-hrv \
+            || echo "::warning::citac skenova nije instaliran, skenirani dokumenti idu na rucni pregled"
+
       # Stanje otvorene grane (potvrde, odbijanja, oznake stranica) spojeno s masterom. Ako se grana ne
       # moze procitati, posao pada: krug bez tih odluka bi ih kasnije prepisao.
       - name: Polaziste
