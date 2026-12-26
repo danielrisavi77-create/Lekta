@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { planIntroNumbering } from './intro-numbering';
+import { findParagraphEndAfterMatch, locateBodyHeading } from './xml-patch';
 
 const NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"';
 const PAGE = '<w:p><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText> PAGE </w:instrText></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>';
@@ -142,5 +143,38 @@ describe('planIntroNumbering: samo dodaj broj (continuous)', () => {
   it('postojeci broj: nema sto dodati; razlicite parne i neparne stranice: ne dira se', () => {
     expect(dodaj(rad(ref('footer', 1), { 'footer1.xml': PAGE })).status).toBe('done');
     expect(dodaj(rad('', {}, { settings: '<w:settings><w:evenAndOddHeaders/></w:settings>' })).status).toBe('blocked');
+  });
+});
+
+describe('naslov na razini tijela u velikom radu', () => {
+  const jeUvod = (tekst: string) => tekst === 'Uvod';
+  const omoti = [
+    `<w:tbl><w:tr><w:tc>${par('Uvod')}</w:tc></w:tr></w:tbl>`,
+    `<w:sdt><w:sdtContent>${par('Uvod')}</w:sdtContent></w:sdt>`,
+    `<w:p><w:r><w:t>Okvir</w:t><w:pict><w:txbxContent>${par('Uvod')}</w:txbxContent></w:pict></w:r></w:p>`,
+    `<w:tbl><w:tr><w:tc><w:tbl><w:tr><w:tc>${par('a')}</w:tc></w:tr></w:tbl>${par('Uvod')}</w:tc></w:tr></w:tbl>`,
+    `<!-- <w:tbl> -->`,
+  ];
+
+  it('preskace isti naslov u tablici, ugnijezdenoj tablici, kontroli sadrzaja i okviru', () => {
+    const prije = `<w:body>${omoti.join(par('tekst'))}`;
+    const xml = `${prije}${par('Uvod')}${par('kraj')}</w:body>`;
+    expect(locateBodyHeading(xml, jeUvod)?.start).toBe(prije.length);
+    expect(findParagraphEndAfterMatch(xml, jeUvod)).toBe(prije.length + par('Uvod').length);
+    expect(locateBodyHeading(`<w:body>${omoti.join('')}</w:body>`, jeUvod)).toBeNull();
+  });
+
+  it('trajanje raste s duljinom rada, ne s njezinim kvadratom', () => {
+    const rad = (n: number) => `<w:body>${`<w:tbl><w:tr><w:tc>${par('celija')}</w:tc></w:tr></w:tbl>${par('x'.repeat(400))}`.repeat(n)}</w:body>`;
+    const trajanje = (xml: string) => {
+      const pocetak = performance.now();
+      expect(locateBodyHeading(xml, jeUvod)).toBeNull();
+      expect(findParagraphEndAfterMatch(xml, jeUvod)).toBe(-1);
+      return performance.now() - pocetak;
+    };
+    trajanje(rad(500));
+    const mali = Math.min(...[1, 2, 3].map(() => trajanje(rad(1000))));
+    // Osam puta dulji rad: linearno oko 8, kvadratno oko 64.
+    expect(trajanje(rad(8000)) / mali).toBeLessThan(30);
   });
 });

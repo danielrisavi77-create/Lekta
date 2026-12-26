@@ -521,13 +521,20 @@ function scoreOf(result: { score?: unknown }): number | null {
   return typeof result.score === 'number' && Number.isFinite(result.score) ? result.score : null;
 }
 
-function textFingerprint(entries: Array<{ name: string; data: Uint8Array }>): string {
+/**
+ * Otisak vidljivog teksta. Odlomak samo od razmaka nije tekst: `empty-paragraph-fixer` ga smije ukloniti, pa se
+ * takvi odlomci preskacu. Razmak u odlomku koji ima ijedan drugi znak i dalje se broji.
+ */
+export function corpusTextFingerprint(entries: Array<{ name: string; data: Uint8Array }>): string {
   const text = entries
     .filter((entry) => entry.name === 'word/document.xml' || entry.name === 'word/footnotes.xml')
     .map((entry) => new TextDecoder().decode(entry.data))
     .join('\n')
     .replace(/<w:t\b[^>]*>([\s\S]*?)<\/w:t>/g, '$1')
-    .replace(/<[^>]+>/g, '')
+    .split('</w:p>')
+    .map((paragraph) => paragraph.replace(/<[^>]+>/g, ''))
+    .filter((paragraph) => paragraph.trim() !== '')
+    .join('')
     .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"').replace(/&apos;/g, "'");
   return createHash('sha256').update(text, 'utf8').digest('hex');
@@ -626,7 +633,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
     const selected = defaultSelectedItems(items);
     const requests: FixerRequest[] = buildDefaultRepairRequests(items);
     const beforeEntries = await readZip(bytes);
-    const beforeText = textFingerprint(beforeEntries);
+    const beforeText = corpusTextFingerprint(beforeEntries);
     const applied = await applyFixers(bytes, requests);
     const afterEntries = await readZip(applied.docxBytes);
     const afterNames = new Set(afterEntries.map((item) => item.name));
@@ -645,7 +652,7 @@ async function runOneDetailed(entry: RealCorpusManifestEntry, root: string, outp
       .map((part) => `${part.part}: ${part.problem} (offset ${part.offset})`);
     const afterFile = new File([applied.docxBytes], `${entry.documentId}-repaired.docx`, { type: DOCX_MIME });
     const after = await analyzeFixture(afterFile, { profileId: entry.profileId });
-    const afterText = textFingerprint(afterEntries);
+    const afterText = corpusTextFingerprint(afterEntries);
     // ISTI izracun koji koristi sucelje (src/repair/repair-outcome.ts), da se dva prikaza
     // istog ishoda ne mogu razici.
     const outcome = summarizeRepairOutcome({

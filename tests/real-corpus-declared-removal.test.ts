@@ -10,7 +10,7 @@
  * bilo koji dio a da mjera to ne vidi).
  */
 import { describe, expect, it } from 'vitest';
-import { classifyMissingEntries } from './real-corpus/harness';
+import { classifyMissingEntries, corpusTextFingerprint } from './real-corpus/harness';
 
 const PRIJE = ['[Content_Types].xml', 'word/document.xml', 'word/comments.xml', 'word/media/image1.png'];
 
@@ -41,5 +41,27 @@ describe('classifyMissingEntries', () => {
     const r = classifyMissingEntries(PRIJE, poslije, []);
     expect(r.dropped).toEqual(['word/comments.xml', 'word/media/image1.png']);
     expect(r.removedByFixers).toEqual([]);
+  });
+});
+
+/**
+ * Izmjereno 2026-12-26 na 300 javnih Wordovih dokumenata: 10 od 12 padova bio je isti potpis. `empty-paragraph-fixer`
+ * ukloni odlomak u kojem su samo razmaci, a otisak teksta je te razmake brojao kao promijenjen vidljivi tekst.
+ */
+describe('corpusTextFingerprint', () => {
+  const p = (text: string) => `<w:p><w:r><w:t xml:space="preserve">${text}</w:t></w:r></w:p>`;
+  const otisak = (...odlomci: string[]) => corpusTextFingerprint([{
+    name: 'word/document.xml',
+    data: new TextEncoder().encode(`<w:document><w:body>${odlomci.join('')}</w:body></w:document>`),
+  }]);
+
+  it('uklonjen odlomak samo od razmaka nije promjena teksta', () => {
+    expect(otisak(p('Prvi'), p('Drugi'))).toBe(otisak(p('Prvi'), p('   '), p('Drugi'), p(' ')));
+  });
+
+  it('NEGATIVNA KONTROLA: razmak ili znak u odlomku s tekstom i dalje je promjena', () => {
+    expect(otisak(p('Prvi red'))).not.toBe(otisak(p('Prvired')));
+    expect(otisak(p('Prvi '))).not.toBe(otisak(p('Prvi')));
+    expect(otisak(p('Prvi'), p('.'))).not.toBe(otisak(p('Prvi')));
   });
 });
