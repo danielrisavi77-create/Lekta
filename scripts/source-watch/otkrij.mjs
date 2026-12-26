@@ -38,7 +38,8 @@ export function guideScore(text, url, onThesisPage = false) {
   const [guide, thesis] = [GUIDE.test(t), THESIS.test(t)];
   if (guide && thesis) return /pravilnik/.test(t) ? 9 : 10;
   if (guide && onThesisPage) return 7;
-  return thesis && onThesisPage ? 4 : 0;
+  // Popisi obrana, termini i obrasci na istoj stranici nisu upute.
+  return thesis && onThesisPage && !/\bobran|\bdatum|\bobrazac|\bobrasc/.test(t) ? 4 : 0;
 }
 
 /** Red obilaska stranica: prvo one o izradi radova, zatim one na kojima fakulteti drze dokumente za studente. */

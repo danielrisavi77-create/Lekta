@@ -610,6 +610,8 @@ describe('upute i predlosci kojih nema u registru', () => {
     for (const name of ['popis-tema-diplomskih-radova.pdf', 'natjecaj-upute-za-prijavu-rada.pdf', 'upute-za-studente.pdf', 'pravilnik-o-radu.pdf']) expect(guideScore('', at(name)), name).toBe(0);
     // Isti opci naziv vrijedi kad poveznica stoji na stranici o radovima.
     expect(guideScore('Upute', at('dokument.pdf'), true)).toBeGreaterThan(0);
+    expect(guideScore('', at('zavrsni-rad.pdf'), true)).toBeGreaterThan(0);
+    expect(guideScore('', at('obrane-diplomskih-radova'), true)).toBe(0);
     expect(guidePageScore('Završni i diplomski radovi', at('radovi'))).toBeGreaterThan(guidePageScore('Studiji', at('studiji')));
     expect(guidePageScore('Diplomski rad', at('novosti/diplomski-rad'))).toBe(0);
   });
