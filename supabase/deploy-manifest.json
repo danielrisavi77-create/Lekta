@@ -486,7 +486,7 @@
       "reason": null
     }
   ],
-  "generatedAt": "2026-12-26T19:15:41.956Z",
-  "generatedFromCommit": "840d865872f42743c2a4983da1fa77fda473709e",
+  "generatedAt": "2026-12-26T19:15:58.638Z",
+  "generatedFromCommit": "0a29ea38fd1ca52a33c7dd157fe2cd159f5e790c",
   "generator": "npm run deploy-manifest"
 }
