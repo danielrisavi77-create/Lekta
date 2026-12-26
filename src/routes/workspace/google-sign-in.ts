@@ -10,6 +10,7 @@
  * racuna s Google identitetom je zaseban tok koji ovdje ne postoji, pa bi nova prijava ostavila
  * anonimne popravke na starom racunu. Takav korisnik i dalje ima prijavu e-mailom, koja povezuje.
  */
+import type { ToastTone } from '../../ui/toast';
 import { googleAuthEnabled } from '../../auth/google-flag';
 import type { AuthConfig, Session, SessionResult } from '../../auth/session';
 import { callbackFrom, cleanedCallbackUrl, clearExpiredPkce, GOOGLE_PKCE_STORAGE_KEY, readPending, type PkceStore } from '../../auth/google-callback';
@@ -27,7 +28,7 @@ export interface GoogleSignInDeps {
   loadSession: () => Session | null;
   saveSession: (s: Session) => void;
   pkce: { load(): unknown; save(v: unknown): boolean | void };
-  toast: (msg: string) => void;
+  toast: (msg: string, tone: ToastTone) => void;
   setStatus: (type: string, msg?: string) => void;
   track: (event: string, data: Record<string, unknown>) => void;
   afterSignIn: () => void;
@@ -107,7 +108,7 @@ export async function mountGoogleSignIn(deps: GoogleSignInDeps): Promise<void> {
     store.save(null);
     deps.toast(deps.loadSession()?.isAnonymous === true
       ? 'Prijava Googleom nije moguća dok traje anonimna sesija s popravcima. Prijavi se e-mailom da se popravci sačuvaju.'
-      : 'Prijava Googleom nije moguća uz trenutnu sesiju bez e-maila. Prijavi se e-mailom.');
+      : 'Prijava Googleom nije moguća uz trenutnu sesiju bez e-maila. Prijavi se e-mailom.', 'warn');
   };
   if (anonymousToLink(deps.loadSession())) { odbijAnonimnu(); return; }
 
@@ -122,11 +123,11 @@ export async function mountGoogleSignIn(deps: GoogleSignInDeps): Promise<void> {
   if (out.ok) {
     if (anonymousToLink(deps.loadSession())) { odbijAnonimnu(); return; }
     deps.saveSession(out.session);
-    deps.toast('Prijava uspješna.');
+    deps.toast('Prijava uspješna.', 'ok');
     deps.track('auth_signed_in', { method: 'google' });
     deps.afterSignIn();
   } else {
-    deps.toast(out.message);
+    deps.toast(out.message, 'error');
   }
 }
 
