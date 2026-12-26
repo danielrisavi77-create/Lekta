@@ -1,0 +1,3533 @@
+{
+ "zemlja": "RS",
+ "pregledano": "2026-12-26",
+ "nalazi": [
+  {
+   "id": "rs-fis-sve",
+   "naziv": "FIS",
+   "web": "https://www.fis.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-visoka-skola-za-komunikacije-sve",
+   "naziv": "Visoka škola za komunikacije",
+   "web": "https://www.viskom.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-beogradu-sve",
+   "naziv": "Универзитет у Београду",
+   "web": "http://www.bg.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-megatrend-univerzitet-sve",
+   "naziv": "Мегатренд универзитет",
+   "web": "http://megatrend.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-umetnosti-u-beogradu-sve",
+   "naziv": "Универзитет уметности у Београду",
+   "web": "http://www.arts.bg.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-pazaru-sve",
+   "naziv": "Универзитет у Новом Пазару",
+   "web": "http://www.uninp.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://uninp.edu.rs/procedura-prijave-i-odbrane-master-rada/",
+     "naslov": "Procedura prijave i odbrane master rada - Univerzitet u Novom Pazaru",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://uninp.edu.rs/procedura-prijave-i-odbrane-diplomskog-rada/",
+     "naslov": "Procedura prijave i odbrane diplomskog rada - Univerzitet u Novom Pazaru",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://uninp.edu.rs/srp/procedura-prijave-i-odbrane-master-rada/",
+     "naslov": "Procedura prijave i odbrane master rada - Univerzitet u Novom Pazaru",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://uninp.edu.rs/eng/procedura-prijave-i-odbrane-master-rada/",
+     "naslov": "Procedura prijave i odbrane master rada - Univerzitet u Novom Pazaru",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://uninp.edu.rs/srp/procedura-prijave-i-odbrane-diplomskog-rada/",
+     "naslov": "Procedura prijave i odbrane diplomskog rada - Univerzitet u Novom Pazaru",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://uninp.edu.rs/eng/procedura-prijave-i-odbrane-diplomskog-rada/",
+     "naslov": "Procedura prijave i odbrane diplomskog rada - Univerzitet u Novom Pazaru",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2026/04/Pravilnik-o-izradi-zavrsnih-radova-na-osnovnim-akademskim-studijima-2026.pdf",
+     "naslov": "Pravilnik o izradi završnih radova na osnovnim akademskim studijima 2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "29a345e006a105bc18ae0cae09251674ef7e9dc2f3dca2f45ae1196adbbb7a38"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2026/04/Pravilnik-o-master-akademskim-studijama-2026.pdf",
+     "naslov": "Pravilnik-o-master-akademskim-studijama 2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "57528d0d29aa3dd5f59cc90f5d5d0bd700ce386532fcaa99dd308a75bb3c827d"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2025/09/Pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Pravilnik o doktorskim studijama",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6fc42d3589a4868308a6d4546041e19e2b740a73692ad84e7c8d7df50b967150"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2024/12/Pravilnik-o-doktorskim-studijama-jun-2024.pdf",
+     "naslov": "Pravilnik-o-doktorskim-studijama-jun-2024",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f4bc639e944d1a97cdfd895146e32ad9f7a0b04b6a7b672e28780399a601eef3"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2024/10/PRAVILNIK-O-DOKTORSKIM-AKADEMSKIM-STUDIJAMA-IZMENE-I-DOPUNE-2022.pdf",
+     "naslov": "PRAVILNIK-O-DOKTORSKIM-AKADEMSKIM-STUDIJAMA-IZMENE-I-DOPUNE-2022",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ff2f6dc4c691438f88fe1e5c437e2aed2626d7acb8a5b706e083e2b6f99ae21a"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2025/01/Obrazac-prijava-teme-master-rada.docx",
+     "naslov": "Obrazac &#8211; prijava teme master rada",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "9c7d2115dffd781122403793bdd2f47bfa93f8df2af5366400c08050618e412c"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2024/10/Obrazac-Zahtjev-za-promjenu-teme-ili-mentora-master-rada.docx.pdf",
+     "naslov": "Obrazac &#8211; Zahtjev za promjenu teme ili mentora master rada.docx",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "0952e2aafe5e8a29fabaef752680bbd570ee4288b09c0ef5fc09d67de2c8d39a"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2024/10/Obrazac-prijava-teme-master-rada.docx.pdf",
+     "naslov": "Obrazac &#8211; prijava teme master rada.docx",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "b486fff8ebf627612ab9b3131963926a0c42110ab70b6b46f83f6132598cefc2"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2025/01/Obrazac-Ocjena-rada.docx",
+     "naslov": "Procedura prijave i odbrane master rada - Univerzitet u Novom Pazaru",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "7635c69c6a6c1497abe46e58585badfac08244616778b10b433f015496d0f0f2"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2025/01/Obrazac-Zahtjev-za-promjenu-teme-ili-mentora-disertacije.docx",
+     "naslov": "Procedura prijave i odbrane disertacije - Univerzitet u Novom Pazaru",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c3f1246da8e522f1df1f59793c00aa1f554760d81fad81b35b31f0be3ebfcb2e"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2025/01/Obrazac-prijava-teme-disertacije.docx",
+     "naslov": "Procedura prijave i odbrane disertacije - Univerzitet u Novom Pazaru",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "48ce137aebe1a5e6a2ad489e1df7fa922ad8baa2ecbab5064e01471c7c4a568a"
+    },
+    {
+     "url": "https://uninp.edu.rs/wp-content/uploads/2025/03/Naslov_doktorske.docx",
+     "naslov": "Procedura prijave i odbrane disertacije - Univerzitet u Novom Pazaru",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "d2ce7ff211305ead775337383c5f9ce284375454d2af8399562babb7d2cc6f8a"
+    }
+   ],
+   "izostavljeno": 5,
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-novosadski-otvoreni-univerzitet-sve",
+   "naziv": "Новосадски отворени универзитет",
+   "web": "https://vojvodinaictcluster.org/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-technical-college-of-applied-sciences-sve",
+   "naziv": "Technical College of Applied Sciences",
+   "web": "http://www.vts-zr.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_26052022/pravilnik_o_predmetu_zavrsnog_rada_osnovnih_strukovnih_studija_sa_uputstvom_za_realizaciju_26052022.pdf",
+     "naslov": "ovde",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "mreža: ENOTFOUND"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_24062025/pravilnik_o_zavrsnom_radu_mss_sa_izmenama_i_dopunama_vtssszr_24062025.pdf",
+     "naslov": "ovde",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_08042026/pravilnik_o_zavrsnom_radu_osnovnih_studija_sa_izmenama_i_dopunama_vtssszr_08042026.pdf",
+     "naslov": "PDF",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_08112017/18_pravilnik_o_zavrsnom_radu_specijalistickih_studija_vtssszr_08112017.pdf",
+     "naslov": "PDF",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_08112017/prilog_2_pravilnika_o_zavrsnom_radu_specijalistickih_studija_vtssszr_08112017.doc",
+     "naslov": "Prilog 2",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_08112017/prilog_3_pravilnika_o_zavrsnom_radu_specijalistickih_studija_vtssszr_08112017.doc",
+     "naslov": "Prilog 3",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_08042026/pravilnik_o_zavrsnom_radu_mss_sa_izmenama_i_dopunama_vtssszr_08042026.pdf",
+     "naslov": "PDF",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_23012013/13_pravilnik_o_specijalistickim_strukovnim_studijama_vtssszr_23012013.PDF",
+     "naslov": "PDF",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_24062025/pravilnik_o_master_strukovnim_studijama_sa_izmenama_i_dopunama_vtssszr_24062025.pdf",
+     "naslov": "PDF",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    },
+    {
+     "url": "https://vts-zr.edu.rs/images/stories/DokumentiSkole/pravilnici_vtssszr_08042026/Pravilnik-o-primenjenom-istrazivackom-radu-master-strukovnih-studija-sa-upustvom-za-realizaciju.PDF",
+     "naslov": "PDF",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "robots.txt ne dopušta"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-sportska-akademija-beograd-sve",
+   "naziv": "Sportska Akademija Beograd",
+   "web": "http://sportsacademy.edu.rs/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-beogradska-otvorena-skola-sve",
+   "naziv": "Beogradska Otvorena Skola",
+   "web": "http://www.bos.rs/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-evropski-univerzitet-sve",
+   "naziv": "Evropski Univerzitet",
+   "web": "http://www.eu.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-metropolitan-sve",
+   "naziv": "Univerzitet Metropolitan",
+   "web": "http://www.metropolitan.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-institut-za-reumatologiju-sve",
+   "naziv": "Institut za Reumatologiju",
+   "web": "http://www.reumatologija.org.rs/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-institut-za-noviju-istoriju-sve",
+   "naziv": "Институт за новију историју",
+   "web": "http://www.inisbgd.co.rs/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-mathematical-institute-of-the-serbian-academy-of-sciences-an-sve",
+   "naziv": "Mathematical Institute of the Serbian Academy of Sciences and Arts",
+   "web": "http://www.mi.sanu.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-union-university-sve",
+   "naziv": "Union University",
+   "web": "http://union.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-kpu-sve",
+   "naziv": "KPU",
+   "web": "https://www.kpu.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.kpu.edu.rs/cms/data/akademija/akta/Uputstvo_za_zavrsni_rad.pdf",
+     "naslov": "Упутство за израду завршног рада на студијама другог степена",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina"
+     ],
+     "godine": [],
+     "sha256": "40de85c10a62997ede2305c0f482be8af79eb3b1424f4c19950d02de41699c90"
+    },
+    {
+     "url": "https://www.kpu.edu.rs/cms/data/akademija/akta/%D0%A3%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%81%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D1%92%D0%B5%D1%9A%D0%B5%20%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BC%D0%BD%D0%BE%D0%B3%20%D0%B8%D1%81%D0%BF%D0%B8%D1%82%D0%B0%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%BC%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20-%202022.pdf",
+     "naslov": "Упутство за спровођење пријемног испита на мастер академским студијама 2022",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e9b11facddfd9bc98ef41945b94a37378cbf921f688efe30f61cbdb2e4d06191",
+     "sken": true
+    },
+    {
+     "url": "https://www.kpu.edu.rs/cms/data/akademija/akta/Pravilnik%20o%20doktorskim%20studijama%202019.pdf",
+     "naslov": "Правилник о докторским студијама",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "bc913b7ddbd6caefde19b9fd3d9ea260a83e7517b7652511a835f1e3beab3dbd",
+     "sken": true
+    },
+    {
+     "url": "https://www.kpu.edu.rs/cms/data/akademija/akta/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%BC%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20-2022.pdf",
+     "naslov": "Правилник о докторским студијама 2022",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "a0ede98a3fea884ab8fbf58b52eb039a8b0f95cf5105e55a8ce14bc9825b460b",
+     "sken": true
+    },
+    {
+     "url": "https://www.kpu.edu.rs/cms/data/akademija/akta/%D0%A3%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%81%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D1%92%D0%B5%D1%9A%D0%B5%20%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BC%D0%BD%D0%BE%D0%B3%20%D0%B8%D1%81%D0%BF%D0%B8%D1%82%D0%B0%20%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%BC%20%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%BC%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20-%202022.pdf",
+     "naslov": "Упутство за спровођење пријемног испита на докторским академским студијама 2022",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "0dc5ca09ec0c07591abefa1e72ccea3917c12f2dc353bffdd7d73ea180dca329",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-kpu-fbn",
+   "naziv": "Факултет безбједносних наука",
+   "web": "https://fbn.unibl.org/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fbn.unibl.org/wp-content/uploads/2023/06/prilozi-pravilniku.doc",
+     "naslov": "Прилози: Правилник о пријави и изради завршног рада на другом циклусу студија (word)",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2ade814edaed1e38cdc89b3c3a4692d30db43bb866014a1b3a93f8761e6884d5"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-ibiss-sve",
+   "naziv": "IBISS",
+   "web": "https://www.ibiss.bg.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-inep-sve",
+   "naziv": "INEP",
+   "web": "https://www.inep.co.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-imi-sve",
+   "naziv": "IMI",
+   "web": "https://imi.bg.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-visoka-skola-modernog-biznisa-sve",
+   "naziv": "Visoka škola modernog biznisa",
+   "web": "https://mbs.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://mbs.edu.rs/wp-content/uploads/2017/11/pravilnik-o-nacinu-i-postupku-izrade-i-odbrane-zavrsnog-rada.pdf",
+     "naslov": "pravilnik-o-nacinu-i-postupku-izrade-i-odbrane-zavrsnog-rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "64695d3d4540f24fafc29e89a7fdca4510a0baab437329de7b21547478739c0f"
+    },
+    {
+     "url": "https://mbs.edu.rs/wp-content/uploads/2025/10/Uputstvo-za-pisanje-seminarskog-rada.pdf",
+     "naslov": "Uputstvo za pisanje seminarskog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "53558c346e64f164ed24eedef437adc41aca54fcc01a6a574ef9b9b3dfc39f13"
+    },
+    {
+     "url": "https://mbs.edu.rs/wp-content/uploads/2023/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B5-%D0%B7%D0%B0%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%B3-%D1%80%D0%B0%D0%B4-%D0%9E%D0%90%D0%A1-%D0%9C%D0%90%D0%A1-%D1%81%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B7%D0%B8%D0%BC%D0%B0%D0%BD%D0%B0%D1%98-19-06.pdf",
+     "naslov": "Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "101f1cb91c5ad13858d759d79cd0994acc68ce444a106758aeabe5b17872e901"
+    },
+    {
+     "url": "https://mbs.edu.rs/wp-content/uploads/2024/03/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B3-7.1.-%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D1%83%D0%BF%D0%B8%D1%81%D1%83-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B5-%D0%B8-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%81%D0%BA%D0%B5-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B5.pdf",
+     "naslov": "Preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "81a5282d8f697b370b966f5d1f6df98f4e85d7eec8fc423e7465655bc92c9628"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-sve",
+   "naziv": "Универзитет Привредна академија",
+   "web": "https://www.privrednaakademija.edu.rs/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-eukallos",
+   "naziv": "Evropski fakultet “Kallos”, Beograd",
+   "web": "https://eukallos.edu.rs/",
+   "stranica": 7,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://eukallos.edu.rs/wp-content/uploads/2025/11/Uputstvo-o-postupku-prijave-i-odbrane-zavrsnog-diplomskog-rada.pdf",
+     "naslov": "Uputstvo o postupku prijave i odbrane završnog-diplomskog rada",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "df162dff0a145b2da00cd97759ff3a26e3469d754dbf4b8c5cadb78c22f94f92"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-faculty-pharmacy",
+   "naziv": "Početna - Farmaceutski fakultet Novi Sad",
+   "web": "https://faculty-pharmacy.com/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://faculty-pharmacy.com/wp-content/uploads/2026/03/Pravilnik-o-doktorskim-akademskim-studijama.pdf",
+     "naslov": "Pravilnik o doktorskim akademskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c59afd8f0145e0bcc0be3722e9c8c63dbff02588fd91bfae89ae6c273522c554",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-fdn",
+   "naziv": "Fakultet društvenih nauka u Beogradu",
+   "web": "https://www.fdn.edu.rs/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://siteapi.fdn.edu.rs/sites/default/files/2026-08/Pravilnik%20o%20osnovnim%20i%20master%20akademskim%20studijama.pdf",
+     "naslov": "Pravilnik o osnovnim akademskim studijama i master akademskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "bd3aabd0c02694705643dc6ced12695e43e4a9c6b210fbd769488c2077002580",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-fepps",
+   "naziv": "Fakultet za evropske pravno-političke studije u Beogradu",
+   "web": "http://www.fepps.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-fimek",
+   "naziv": "Fakultet za ekonomiju i inženjerski menadžment u Novom Sadu",
+   "web": "https://www.fimek.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fimek.edu.rs/downloads/studenti/obrasci/osnovne/Procedura-za-izradu-zavrsnog-rada.pdf",
+     "naslov": "Preuzmi dokument",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "31140b7d0d8c430ee2356782a4b294ce0cdaf1e8452b366e70d1c5ddab0aa0ff"
+    },
+    {
+     "url": "https://fimek.edu.rs/downloads/studenti/obrasci/master/Pravilnik-o-zavrsnom-ispitu.doc",
+     "naslov": "Preuzmi dokument",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "01804d2907c421b5d1ac97828be5b2ac74409e42791b8cd74f52b87723f30bc4"
+    },
+    {
+     "url": "https://fimek.edu.rs/downloads/studenti/obrasci/master/Obrazac-za-prijavu-zavrsnog-master-rada.docx",
+     "naslov": "Preuzmi dokument",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2e8e5737f3a8aedaf2b3ca83dc4cf5dcc124b6e13cc5f7f6d54a13f7911295de"
+    },
+    {
+     "url": "https://fimek.edu.rs/downloads/studenti/obrasci/master/Uputstvo-za-pisanje-seminarskog-na-masteru.doc",
+     "naslov": "Preuzmi dokument",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a209b8c57dc4daf288db454244a085a4d412245d2edbce43791904448d4485e3"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-fpn",
+   "naziv": "Fakultet primenjenih nauka u Nišu",
+   "web": "https://fpn.co.rs/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-fsu",
+   "naziv": "Fakultet savremenih umetnosti u Beogradu",
+   "web": "https://www.fsu.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fsu.edu.rs/wp-content/uploads/2024/02/Uputstvo-o-izradi-završnog-rada.pdf",
+     "naslov": "Uputstvo o izradi završnog rada",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "b388905d8cf6d1a42667662760591e693bb7450db4592643fa4a6fc943abe51f",
+     "sken": true
+    },
+    {
+     "url": "https://www.fsu.edu.rs/wp-content/uploads/2023/06/Uputstvo-za-izradu-zavrsnog-rada.pdf",
+     "naslov": "Uputstvo za izradu zavrsnog rada",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "cb6b1477686c6ab323d557c70ec6381dd8613419683ccc1ec16160f18fb83621",
+     "sken": true
+    },
+    {
+     "url": "https://www.fsu.edu.rs/wp-content/uploads/2023/06/Uputstvo-za-izradu-master-rada.pdf",
+     "naslov": "Uputstvo za izradu master rada",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ef2fe6120c5a4fe2ef378c05a729724ab95629ec3e4e95471f8f4034df1384c1",
+     "sken": true
+    },
+    {
+     "url": "https://www.fsu.edu.rs/wp-content/uploads/2025/08/Pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Pravilnik o doktorskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "5eb0b0a508d5dc37840784d63b2c97055a5e909d850660aba8581713338553f0",
+     "sken": true
+    },
+    {
+     "url": "https://www.fsu.edu.rs/wp-content/uploads/2023/06/Pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Pravilnik o doktorskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "aa52e247881712ffe86b194f9350ed4374f4e337d97ed1a423388ca8f5badcb6",
+     "sken": true
+    },
+    {
+     "url": "https://www.fsu.edu.rs/wp-content/uploads/2021/03/Pravilnik-o-upisu-na-master-studije.pdf",
+     "naslov": "Pravilnik o upisu na master studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ce2633ad3243d46f9eabc2b3efc03292569631d3a525eee7b1b9ba7db5018f1c",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-mef",
+   "naziv": "Fakultet za primenjeni menadžment, ekonomiju i finansija u Beogradu",
+   "web": "https://mef.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-pravni-fakultet",
+   "naziv": "www.pravni-fakultet.edu.rs",
+   "web": "https://www.pravni-fakultet.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/o-nama/pravilnici/Pravilnik_o_zavrsnom_ispitu_master_17_09_2018.pdf",
+     "naslov": "Preuzimanje",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "65cb97404c1163be0995fffc45fc090868066b7c50e3c8d08ebb80ccdeab752f"
+    },
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/o-nama/pravilnici/Pravilnik_o_pravilima_i_organizaciji_master_akademskih_studija.pdf",
+     "naslov": "Preuzimanje",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "bc640adab88db44ccbc9f7b19fae35028064cde8fa8c3d4c223d593fb841641f",
+     "sken": true
+    },
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/o-nama/pravilnici/Pravilnik_o_doktorskim_akademskim_studijama_do_2024.pdf",
+     "naslov": "Preuzimanje",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9db8b241914a68fd3fb2e89bc352019e800fddff662256e3e9051b1422450e60"
+    },
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/o-nama/pravilnici/Pravilnik_o_doktorskim_akademskim_studijama_od_2025.pdf",
+     "naslov": "Preuzimanje",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "172c2b6b78fb7e41c3b0b3828586cf39c3925c88f8a5c3ad42dbc4ea28d566d7",
+     "sken": true
+    },
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/o-nama/pravilnici/Pravilnik_o_skoli_doktorskih_studija_2025.pdf",
+     "naslov": "Preuzimanje",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "85bbd5843a9305536c699938c152309e6a7ff10e61acbfd95dfdd530ef7e4e68",
+     "sken": true
+    },
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/studenti/obrasci/mas/Uputstvo_za_izradu_seminarskog_rada.pdf",
+     "naslov": "Preuzimanje",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "963fc99b89f6e1e5bf950e43a9cf7876aecf36cc6ae5c1ac7e593dc27e838297"
+    },
+    {
+     "url": "https://www.pravni-fakultet.edu.rs/downloads/studenti/obrasci/mas/Obrazac_za_prijavu_zavrsnog_master_rada_za_javnu_odbranu.docx",
+     "naslov": "Preuzimanje",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ced6d3ec89a12b44e730236caaaa658318dbd7d961043cbe7b55c407bf422fbb"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-stomatoloskifakultet",
+   "naziv": "Stomatološki fakultet u Pančevu",
+   "web": "https://stomatoloskifakultet.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-vos",
+   "naziv": "Fakultet organizacionih studija „Eduka“ u Beogradu",
+   "web": "https://www.vos.edu.rs/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-educons-university-sve",
+   "naziv": "Educons University",
+   "web": "https://educons.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2020/12/Tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenata.pdf",
+     "naslov": "Tehničko uputstvo za izradu i odbranu master radova studenata",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c9c8fca82f56c9ab49141efe9150e53d8ef3e4f41140729a35dc1e0db754f457",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2015/11/uputstvo-za-izradu-seminarskog-rada.pdf",
+     "naslov": "uputstvo za izradu seminarskog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1cf11cbdf04018b1fb273f569c0720285a2e376a02c765a6077ab36322b15acd"
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2019/05/Template-za-izradu-seminarskog-i-završnog-rada.doc",
+     "naslov": "Template-za-izradu-seminarskog-i-završnog-rada",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a4f29e4b6146364d75d07ec0fa495f0ed63d195cd7559ac082de7bbdd7adb259"
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2020/07/Pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Pravilnik o doktorskim studijama",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "86cc0475a985bcd9cb525b32a6044ffdf46391037dd1d847ac06e50550c14ff3"
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2020/07/II-izmene-pravilnika-o-doktorskim-studijama.pdf",
+     "naslov": "II izmene pravilnika o doktorskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "6ae122c2640ca978aa479137cd2aaa512797c2393fc5ffa0a26166d7deb41db9",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2020/07/I-Izmene-Pravilnika-o-doktorskim-studijama.pdf",
+     "naslov": "I Izmene Pravilnika o doktorskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "dbac7dbd8070d44f9ec528e4cb05b9e3bc3da212a0c02034e22cd8f1df23ba46",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2022/03/Pravilnik-o-prijavi-izradi-i-odbrani-master-radova.pdf",
+     "naslov": "Pravilnik o prijavi izradi i odbrani master radova",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "41e9fb760fb89c80c026185c0872481d32455681ab0ef7810fd97846573a26b6",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2022/02/Pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada-2022.-v2.pdf",
+     "naslov": "Pravilnik o prijavi izradi i odbrani završnog rada 2022. v2",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "7162d6f82dd79a0142a8806aa6ff44499fb7862584f783fbe6be978bebe55d8c",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2022/01/Pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada-2022..pdf",
+     "naslov": "Pravilnik o prijavi izradi i odbrani završnog rada 2022.",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "72d3a5d6fd9070ca63a8752f34514693d8a27a1f52e74d541d0d28f78f8a0021",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2020/07/Pravilnik-o-prijavi-izradi-i-odbrani-master-radova-.pdf",
+     "naslov": "Pravilnik o prijavi izradi i odbrani master radova",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "9fb62d7a17aeb877127e3e1de9a23498762ca9fce706ad7d97a52421ea94af66",
+     "sken": true
+    },
+    {
+     "url": "https://educons.edu.rs/wp-content/uploads/2021/02/Uputstvo-obrazac-7-Izjava-o-unosenju-u-Repozitorijum-i-koriscenju-doktorske-disertacije_0.pdf",
+     "naslov": "Uputstvo obrazac 7 &#8211; Izjava o unosenju u Repozitorijum i korišćenju doktorske disertacije_0",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "becff3cda5781bdfaaa667a96eb428a27c76acda0421df1769557d5f611df457"
+    }
+   ],
+   "izostavljeno": 2,
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-educons-university-ffbg",
+   "naziv": "Farmaceutski Fakultet u Beogradu | FFBG",
+   "web": "https://ffbg.edu.rs/",
+   "stranica": 11,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-educons-university-tims",
+   "naziv": "Fakultet za sport i psihologiju TIMS",
+   "web": "http://www.tims.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-gulf-university-sve",
+   "naziv": "Gulf University",
+   "web": "https://www.gulfuniversity.edu.bh/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.gulfuniversity.edu.bh/wp-content/uploads/2025/07/Graduation-Project-Procedures-2025.pdf",
+     "naslov": "26 Graduation Project Procedures",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "75c7524cdbeb26bcec28a20ea2dc868bbb95f7509882ab649c4fbaaad2734c2a"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-politehnika-sve",
+   "naziv": "Akademija strukovnih studija Politehnika",
+   "web": "https://politehnika.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-politehnika-alumni",
+   "naziv": "ALUMNI | Akademija Politehnika",
+   "web": "https://alumni.politehnika.edu.rs/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-politehnika-obuke",
+   "naziv": "Обуке Академије – Обуке Академије струковних студија Политехника",
+   "web": "https://obuke.politehnika.edu.rs/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-politehnika-polihem",
+   "naziv": "HOME - POLIHEM LABORATORIJA | AKADEMIJA POLITEHNIKA",
+   "web": "https://polihem.politehnika.edu.rs/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-politehnika-privreda",
+   "naziv": "Home - AKADEMIJA POLITEHNIKA I PRIVREDA",
+   "web": "https://privreda.politehnika.edu.rs/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-odbrane-sve",
+   "naziv": "Универзитет одбране",
+   "web": "http://www.uo.mod.gov.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-sve",
+   "naziv": "Visoka strukovna vaspitačka i medicinska škola u Vršcu",
+   "web": "https://www.uskolavrsac.edu.rs/",
+   "stranica": 14,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.uskolavrsac.edu.rs/wp-content/uploads/2023/09/Pravilnik-o-polaganju-ispita-i-zavrsnog-rada_23_2_2023.pdf",
+     "naslov": "Pravilnik o polaganju i ocenjivanju na ispitu i završnom radu",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "8c2ec2670c11ac671c6a879f48b13b39e5f7d03a2f21fe19988fc79db364c061"
+    },
+    {
+     "url": "https://www.uskolavrsac.edu.rs/wp-content/uploads/2018/04/Pravilnik-o-polaganju-i-ocenjivanju-na-ispitu-i-zavrsnim-radovima.pdf",
+     "naslov": "Pravilnik-o-polaganju-i-ocenjivanju-na-ispitu-i-zavrsnim-radovima",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-sao",
+   "naziv": "Srpska akademija obrazovanja",
+   "web": "http://www.sao.org.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-beopolis-sve",
+   "naziv": "Univerzitet Beopolis",
+   "web": "https://www.beopolis.edu.rs/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://beopolis.edu.rs/wp-content/uploads/2025/12/Pravilnik_o_oceni_doktorske_disertacije.pdf",
+     "naslov": "Pravilnik_o_oceni_doktorske_disertacije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "9976a131507b019185d5fca0e16f3864eac2337f4877d3dee7e8cee45c5a40f1",
+     "sken": true
+    },
+    {
+     "url": "https://beopolis.edu.rs/wp-content/uploads/2025/12/Pravilnik_o_doktorskim_studijama.pdf",
+     "naslov": "Pravilnik_o_doktorskim_studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c0a497733d6646f3a0ddf97316cd59e347d639a903ca09e9c0aaec418d15206c",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-beopolis-fim",
+   "naziv": "Факултет за инжењерски менаџмент",
+   "web": "https://fim.edu.rs/",
+   "stranica": 7,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-drzavni-univerzitet-u-novom-pazaru-sve",
+   "naziv": "Државни универзитет у Новом Пазару",
+   "web": "https://www.dunp.np.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.dunp.np.ac.rs/assets/docs/propisi/pravilnici/pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Документ.pdf",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e0eeed98f3a0a9818aaac6db0283a5cab7b3fee9beff9657933acb46779c9b47",
+     "sken": true
+    },
+    {
+     "url": "https://www.dunp.np.ac.rs/assets/docs/propisi/pravilnici/pravilnik-o-master-akademskim-studijama.pdf",
+     "naslov": "Документ.pdf",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "6b169a9b696ac50171edfa96db62eee97e6d73b4930cc612b6d67ce90d4609b7",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-toplicka-akademija-strukovnih-studija-sve",
+   "naziv": "Toplička akademija strukovnih studija",
+   "web": "https://toplicka.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-juzna-srbija-sve",
+   "naziv": "Akademija Južna Srbija",
+   "web": "https://www.akademijajs.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.akademijajs.edu.rs/wp-content/uploads/2026/07/Pravilnik-o-prijavi-pripremi-i-odbrani-zavrsnog-rada-1.pdf",
+     "naslov": "Правилник о пријави, припреми и одбрани завршног рада",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c54e59a5e4ef1dc2db830612bbe9e368b3b1f500453f61239db843880848007e"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-akademija-juzna-srbija-vpsle",
+   "naziv": "Одсек Висока пословна школа Лесковац",
+   "web": "https://vpsle.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-juzna-srbija-vsov-gbr",
+   "naziv": "Одсек Висока школа за васпитаче Бујановац",
+   "web": "https://vsov-gbr.edu.rs/",
+   "stranica": 14,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srbija-sve",
+   "naziv": "Akademija strukovnih studija Zapadna Srbija",
+   "web": "https://akademijazs.edu.rs/",
+   "stranica": 13,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://akademijazs.edu.rs/fajlovi/dokumenta/Pravilnik%20o%20izradi%20zavrsnog%20master%20rada.pdf",
+     "naslov": "PREUZMI",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "3e3b46002e25951787dc3a21f3ab4daff05020a66ff49f4a5326cdfc3b8d852c",
+     "sken": true
+    },
+    {
+     "url": "https://akademijazs.edu.rs/fajlovi/dokumenta/Pravilnik%20o%20zavr%C5%A1nom%20radu.pdf",
+     "naslov": "PREUZMI",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "067be8428517c6b686e0efc97cdc0767a90e55e87bfff9937df2c8a3fa18ec3d",
+     "sken": true
+    },
+    {
+     "url": "https://akademijazs.edu.rs/fajlovi/dokumenta/Pravilnik%20o%20master%20strukovnim%20studijama.pdf",
+     "naslov": "PREUZMI",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ab6ba3378c60806e9fd2dd3f12802de5fa87348c909d9e0e03c4b7d3e03327b8",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srbija-infopress",
+   "naziv": "Info press \"Dan Akademije strukovnih studija Zapadna Srbija\"",
+   "web": "https://www.infopress.rs/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srbija-ue",
+   "naziv": "Program Svečane akademije",
+   "web": "https://ue.akademijazs.edu.rs/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ue.akademijazs.edu.rs/fajlovi/seminarski/Uputstvo%20za%20izradu%20SEM.%20RADA%20AZS%20ver4.pdf",
+     "naslov": "Uputstvo o prijavi, izradi i odbrani seminarskog rada na osnovnim strukovni studijama",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8616fffb7911ba42ce77ebed6cc74a23f79782af3f6eb11ed922eb6400bf217e"
+    },
+    {
+     "url": "https://ue.akademijazs.edu.rs/fajlovi/nastavne/obrasci/Obrazac%20za%20upis%20Master%20studije.pdf",
+     "naslov": "Preuzmi",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "5fe1e9e622697a1fcb3959d2e46a32f17ea03196b58a883bfb6ed7c72e6eef6b",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srbija-uzice",
+   "naziv": "Grad Užice \"Akademija Zapadna Srbija obeležila pet godina postojanja\"",
+   "web": "https://uzice.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srbija-va",
+   "naziv": "Akademija strukovnih studija Zapadna Srbija - Odsek Valjevo",
+   "web": "https://va.akademijazs.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://va.akademijazs.edu.rs/index.php/2010/05/11/uputstvo-za-izradu-seminarskog-rada-iz-menadmenta49/",
+     "naslov": "Uputstvo za izradu seminarskog rada iz Menadžmenta - Akademija strukovnih studija Zapadna Srbija - Odsek Valjevo",
+     "format": "html",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": null
+    },
+    {
+     "url": "https://va.akademijazs.edu.rs/index.php/download/pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-zavrsnog-rada/?wpdmdl=6089",
+     "naslov": "Završni rad",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "728928e0ab52cea6ebfb16736d1525cb59246f01796bda3165597d30e5842182"
+    },
+    {
+     "url": "https://va.akademijazs.edu.rs/wp-content/uploads/2025/09/pravilnik-o-izradi-zavrsnog-master-rada.pdf",
+     "naslov": "Pravilnik o izradi završnog master rada",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c4bcebd1e310e8dc056b2eae961299468bef69ebfde0b3682325f808f281324b"
+    },
+    {
+     "url": "https://va.akademijazs.edu.rs/wp-content/uploads/2025/09/pravilnik-o-master-strukovnim-studijama.pdf",
+     "naslov": "Pravilnik o master studijama",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "6c7477d88b6577dd0385e103b0c167cb535994a54d8ca61157fc69772e151845"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srbija-vpts",
+   "naziv": "Foto galerija, Proslava Dana Akademije 2021",
+   "web": "http://vpts.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-its-visoka-skola-strukovnih-studija-za-informacione-tehnolog-sve",
+   "naziv": "ITS - Visoka škola strukovnih studija za informacione tehnologije",
+   "web": "https://www.its.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.its.edu.rs/wp-content/uploads/2023/11/Uputstvo-o-izradi-master-strukovnog-rada.pdf",
+     "naslov": "Uputstvo o izradi master strukovnog rada",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "73b5678fedd3d6dcc3b4653b2eb30b1661bc62a9887418ce96e5835be8b2a683",
+     "sken": true
+    },
+    {
+     "url": "https://www.its.edu.rs/wp-content/uploads/2023/11/Uputstvo-za-izradu-završnog-rada.pdf",
+     "naslov": "Uputstvo za izradu završnog rada",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ff7a6f1d5e638363a2681da167b3cd39223da6d4a127eca82c886fd9389cb8fa",
+     "sken": true
+    },
+    {
+     "url": "https://www.its.edu.rs/wp-content/uploads/2016/06/dokument5_uputstvo_zavrsni_rad.pdf",
+     "naslov": "dokument5_uputstvo_zavrsni_rad",
+     "format": "pdf",
+     "oblik": [
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8bf4887a78c209f20701b79eb9c590c120e3f35fa55aafd4148c93a2fa7c8b44"
+    },
+    {
+     "url": "https://www.its.edu.rs/wp-content/uploads/2023/11/Pravilnik-o-upisu-studenata-na-specijalističke-strukovne-studije-prvog-stepena.pdf",
+     "naslov": "Pravilnik o upisu studenata na specijalističke strukovne studije prvog stepena",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "2fdd7bdab54e40dbd542ab9103fc55b8aa42a6ae3e45a68c92f24ac36adb23c5",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-atuss-sve",
+   "naziv": "АТУСС",
+   "web": "https://www.atuss.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-atuss-ict",
+   "naziv": "Висока школа за информационе и комуникационе технологије",
+   "web": "https://www.ict.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ict.edu.rs/sites/default/files/static/strane/primeri/uputstvo_za_studente_zavrsni_rad.pdf",
+     "naslov": "Упутство за израду завршног рада",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b7fabc5e1511eaba149f9c364c3bf2983a0c233ef15d7f61e21661aa727ace1d"
+    },
+    {
+     "url": "https://ict.edu.rs/sites/default/files/static/strane/formulari/master_studije/master_rad/uputstvo_master_rad.doc",
+     "naslov": "Упутство за израду мастер рада",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a784e5d027a4c79689952673642921bb017e1c4bb7bb022afd54b92503785750"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-atuss-upis",
+   "naziv": "Висока школа за информационе и комуникационе технологије",
+   "web": "https://upis.ict.edu.rs/",
+   "stranica": 7,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-atuss-viser",
+   "naziv": "Висока школа електротехнике и рачунарства",
+   "web": "https://www.viser.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.viser.edu.rs/download/7551",
+     "naslov": "Шаблон за израду специјалистичког рада ВИШЕР, 15.06.2021.",
+     "format": "other",
+     "oblik": [],
+     "godine": [],
+     "sha256": "f2ad423c77de0e9a016777e036f6ce2323260a8b4f95233d44aae9b02fa47156",
+     "zapreka": "sadržaj se ne može pročitati"
+    },
+    {
+     "url": "https://www.viser.edu.rs/download/9429",
+     "naslov": "Шаблон за израду мастер рада ВИШЕР, 15.06.2021.",
+     "format": "other",
+     "oblik": [],
+     "godine": [],
+     "sha256": "31836138a786babfd5a227612f659d9e3d958a28d5543219aa4a23a23d26e6b6",
+     "zapreka": "sadržaj se ne može pročitati"
+    },
+    {
+     "url": "https://www.viser.edu.rs/download/3834",
+     "naslov": "Упутство за израду стручних (завршних, специјалистичких и мастер) радова ВИШЕР, 18.06.2016.",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "123f9c0eefaae2ca1187e07d4e2cab48c1ab9c4319a578e9962e232c7f326f53"
+    },
+    {
+     "url": "https://www.viser.edu.rs/download/9431",
+     "naslov": "Шаблон за израду звршног рада на основним студијама ВИШЕР, 15.12.2023.",
+     "format": "other",
+     "oblik": [],
+     "godine": [],
+     "sha256": "3961adffaa47bec6aad332ebd0a3b4e0046d3735b5d9816a1bb3f9f02469df13",
+     "zapreka": "sadržaj se ne može pročitati"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-atuss-vtts",
+   "naziv": "Висока текстилна школа за дизајн, технологију и менаџмент",
+   "web": "http://vtts.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-atuss-vzs",
+   "naziv": "Висока железничка школа",
+   "web": "http://www.vzs.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-assb-sve",
+   "naziv": "ASSB",
+   "web": "https://assb.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://assb.edu.rs/wp-content/uploads/2024/06/Pravilnik-o-master-strukovnim-studijama.pdf",
+     "naslov": "Pravilnik o master strukovnim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "a7a8b611d1638f188a07b77295f19e0c29161fca0da746f7a5f4762a82c9a789",
+     "sken": true
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-assb-vhs",
+   "naziv": "Одсек Висока хотелијерска школа",
+   "web": "https://vhs.assb.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: 0",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-assb-vzs",
+   "naziv": "Одсек Висока здравствена школа",
+   "web": "https://vzs.assb.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: 0",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-uunt-sve",
+   "naziv": "UUNT",
+   "web": "https://unt.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://unt.edu.rs/wp-content/uploads/2026/10/Pravilnik_o_doktorskim_studijama_2026-v2.pdf",
+     "naslov": "Pravilnik_o_doktorskim_studijama_2026 v2",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3fb24082164c83b87e202f8ba6295f5bbcc7b9a3aa3df719998d9f367a6693d3"
+    },
+    {
+     "url": "https://unt.edu.rs/wp-content/uploads/2026/10/Pravilnik-o-doktorskim-studijama-i-odbrani-teme-2026.pdf",
+     "naslov": "Pravilnik-o-doktorskim-studijama-i-odbrani-teme-2026",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3f3a319701446349969a1adbee7def3f639795156c9b94731bc312697220f857"
+    },
+    {
+     "url": "https://unt.edu.rs/wp-content/uploads/2025/09/Pravilnik-o-doktorskim-studijama-i-odbrani-teme-2024-МАЈ-1-Copy.pdf",
+     "naslov": "Pravilnik-o-doktorskim-studijama-i-odbrani-teme-2024-МАЈ (1) &#8211; Copy",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ab57982a4ba135ce01a276f56cb9cf2cf61f8bd477da2768444332133798afcb"
+    },
+    {
+     "url": "https://unt.edu.rs/wp-content/uploads/2024/05/Pravilnik-o-doktorskim-studijama-i-odbrani-teme-2024-МАЈ.pdf",
+     "naslov": "Pravilnik o doktorskim studijama i odbrani teme 2024 МАЈ",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "524fa1d53d240055bc5e263d18c7e116298b2240a77f22115c31f6c62db9b8a9"
+    },
+    {
+     "url": "https://unt.edu.rs/wp-content/uploads/2024/03/Pravilnik-o-doktorskim-studijama-i-odbrani-teme.pdf",
+     "naslov": "Pravilnik o doktorskim studijama i odbrani teme",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f19775045bf88f4257d977e6133c050b8d67f19d3a67f84787f8b8c0571993e4"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-uunt-diplomatija",
+   "naziv": "Fakultet diplomatije i bezbednosti",
+   "web": "https://diplomatija.fdb.edu.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-uunt-famns",
+   "naziv": "Fakultet za menadžment",
+   "web": "https://famns.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2026/02/pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-master-rada-2026.pdf",
+     "naslov": "Pravilnik o načinu i postupku pripreme i odbrane master rada &#8211; 2026",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c1f6c182a501dbddb6ab99b54bb0dadd0a8d6972bbcb3ed422bdf2c920f5176f"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2022/03/Pravilnik-o-nacinu-i-postupku-pripreme-i-odbrane-zavrsnog-rada-na-diplomskim-akademskim-studijama-–-master-8.6.2009.pdf",
+     "naslov": "Pravilnik o načinu i postupku pripreme i odbrane završnog rada na diplomskim akademskim studijama – master &#8211; 8.6.2009",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "97ceb6bb6f8d092cd7c034444231f8347869e5dad361023ac1244aec891b66d7"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2022/03/Pravilnik-o-diplomskom-radu-19.11.2012.pdf",
+     "naslov": "Pravilnik o diplomskom radu &#8211; 19.11.2012",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b23118c570264b7df4aeeaa5b58b870fabcb8eb18b2804a12bd5e40f48029561"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2022/03/Pravilnik-o-doktorskim-akademskim-studijama-i-postupku-izrade-i-odbrane-doktorske-disertacije-27.10.2020.pdf",
+     "naslov": "Pravilnik o doktorskim akademskim studijama i postupku izrade i odbrane doktorske disertacije &#8211; 27.10.2020",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "95128b49c71284e961496781c9b7b945988ef2c27d5440d2593a798e35f843a9"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2026/07/uputstvo-za-izradu-zavrsnog-rada-2026.doc",
+     "naslov": "Uputstvo za izradu završnog rada &#8211; 2026",
+     "format": "word",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c677fdddba6cc34a2358b149a55b0e043619cb2ff3f53ea8b43b9adf03a67402"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2026/07/uputstvo-za-izradu-master-rada-2026.doc",
+     "naslov": "Uputstvo za izradu master rada &#8211; 2026",
+     "format": "word",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "676e265ac1e39119c6ddf59bd90b4ecd7cb8fc426e550611a32477de6bfb0037"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2022/03/Uputstvo-za-izradu-diplomskog-rada-mart2022.doc",
+     "naslov": "Uputstvo za izradu diplomskog rada &#8211; mart2022",
+     "format": "word",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "99b632e07a3a263706c680a2e5652b4bcc9b9d3272d3511b2093f2bb3495bfb7"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2026/03/pravilnik-o-doktorskim-studijama-2025-11-05.pdf",
+     "naslov": "Pravilnik o doktorskim studijama &#8211; 2025-11-05",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5cc8759e85a50ae2604a59aa69c0c91fbbac4294697564ca9d1c4aac80725b64"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2026/02/pravilnik-o-master-akademskim-studijama-2025-11-05.pdf",
+     "naslov": "Pravilnik o master akademskim studijama &#8211; 2025-11-05",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a80e67d93eae3261f86211ae091558a1492bd319d679f68b97c107f79e8d389e"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2022/03/Pravilnik-o-master-akademskim-studijama-18.12.2020.pdf",
+     "naslov": "Pravilnik o master akademskim studijama &#8211; 18.12.2020",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6b5bb4be058ca53c9cc7f8fcdf6177c3f9094b099941040f02090d4ac1b5d90c"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2026/02/pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada-2026.pdf",
+     "naslov": "Pravilnik o prijavi izradi i odbrani završnog rada &#8211; 2026",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "45c6e17f784d9dbb5514a8da0539f62ac7a7e2da8af265d7b48084787c16d533"
+    },
+    {
+     "url": "https://famns.edu.rs/wp-content/uploads/2022/04/obrazac-za-prijavu-master-rada-9.4.2013.doc",
+     "naslov": "Obrazac-za-prijavu-master-rada-9.4.2013",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c5f1936e9689a1ead1bc14b08384c6e8cc3d2649fd8b7115fbe4bda97d010465"
+    }
+   ],
+   "izostavljeno": 7,
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-uunt-fiti",
+   "naziv": "Fakultet informacionih tehnologija i inženjerstva",
+   "web": "https://www.fiti.edu.rs/",
+   "stranica": 19,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-uunt-fpsp",
+   "naziv": "Fakultet za poslovne studije i pravo",
+   "web": "https://www.fpsp.edu.rs/",
+   "stranica": 18,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fpsp.edu.rs/sites/default/files/2026-10/Pravilnik%20o%20izradi%20zavr%C5%A1nih%20radova%20OAS%20i%20MAS%20FPSP%202026%20-%20%28pre%C4%8Di%C5%A1%C4%87en%20tekst%29.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1a2025e4fdc6c5f8e6bbe0dba677ca324a26e8cdf6101c459ed5ae1a1ccbb424"
+    },
+    {
+     "url": "https://www.fpsp.edu.rs/sites/default/files/2024-12/Pravilnik%20o%20izradi%20zavr%C5%A1nih%20radova%20OAS%20i%20MAS%20FPSP%202024%20-%20E-indeks.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "77e8ce06e830d896af8df02c4b849fbae1646035f5d10e88ef4c68683e216271"
+    },
+    {
+     "url": "https://www.fpsp.edu.rs/sites/default/files/2022-02/Prilog%2015.1.%20Pravilnik%20o%20doktorskim%20akademskim%20studijama.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d99cf6f87aa4a4890ccfe61f3c5002689c605cf083fff3b35eb54dcc56e6ce0d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-uunt-fzs",
+   "naziv": "Fakultet za sport",
+   "web": "http://www.fzs.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fzs.edu.rs/wp-content/uploads/2021/10/Obrasci-za-diplomski-rad.doc",
+     "naslov": "Obrazac 1 – Prijava teme diplomskog rada",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "mreža: ENOTFOUND"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-studi-sve",
+   "naziv": "Beogradska akademija poslovnih i umetničkih strukovnih studija",
+   "web": "https://www.bpa.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-aass-sve",
+   "naziv": "AASŠ",
+   "web": "https://www.akademijasabac.edu.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2020/06/Pravilnik-o-master-radu.pdf",
+     "naslov": "Pravilnik o master radu",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "c005d762c214d5757e508af920b300ff2a1617228b1a0e0ffc49b41a10efbaab",
+     "sken": true
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2020/06/Pravilnik-o-zavrsnom-radu.pdf",
+     "naslov": "Pravilnik o zavrsnom radu",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "acc7ffdaf3d13384c26ffa61e6eab16b07aefcbbf49f5aa7ead10ba1e8df3d08",
+     "sken": true
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/Akta/Pravilnik_izmene_dopune_prav_zavrsni_rad24.pdf",
+     "naslov": "Правилник о изменама и допунама правилника о завршном раду",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "1d92a48d148bc765135cfe5fc6a58d031d51a05078d977849a24d33ab363a692",
+     "sken": true
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Pravilnik_Zavrsni_rad_PreciscenText24.pdf",
+     "naslov": "Правилник о завршном раду - Пречишћен текст",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f201ec8347043db45ffc9246fccffb34d2a29845611c74d6e18d7bc8adf7e5b0"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Uputstvo1OS.docx",
+     "naslov": "Упутство за израду завршног рада",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina"
+     ],
+     "godine": [],
+     "sha256": "bd528d6c85f8c9bda1fb707d1737a5572ed873e2f13c348b5e0da7e547803083"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/Akta/Pravilnik_izmene_dopune_master_rad24.pdf",
+     "naslov": "Правилник о изменама и допунама правилника о мастер раду",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "1f9c97977bd11b4489f44a38e3267d1b64336bc1976ddec41c1ae7b0184b4e84",
+     "sken": true
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Pravilnik_Master_rad_PreciscenText24.pdf",
+     "naslov": "Правилник о мастер раду - Пречишћен текст",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "59110c4cd0bb95340e6d31295228c7105d46241a52e4cb58aa8c336f741ece08"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Uputstvo1MS.docx",
+     "naslov": "Упутство за израду мастер рада",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina"
+     ],
+     "godine": [],
+     "sha256": "7807d06415d64ecbb60de3f5652d8be505104d7f249298f6ac22a519c1ab2880"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Obrazac1OS.docx",
+     "naslov": "--Образац 1: Пријава за одобрење теме и ментора завршног рада",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ee93451bc69ff5bbfb0b0d50a35599eb035f871a9f825f597a5c0a25d345bf90"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/07/Obrazac6OS.docx",
+     "naslov": "--Образац 6: Евиденција одбрањених завршних радова",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "17bb695c73f4eb9d4f82d91edeceb35972d800e7b0cfc2eb2276af25ff292c0b"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/09/Obrazac2MS.docx",
+     "naslov": "--Образац 2: Захтев за одобрење теме мастер рада",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "236b2f69e4df4b98cd401ee62dfdea3f1e5db702004ac80971c110dd68c67f29"
+    },
+    {
+     "url": "https://www.akademijasabac.edu.rs/wp-content/uploads/2024/09/Obrazac4MS.docx",
+     "naslov": "--Образац 4: Захтев за приступ одбрани завршног мастер рада",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "470375088c2837d8ba174bfc6835625a616275024fce81e9135252d7c563648a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-sumarski-institut-sve",
+   "naziv": "Шумарски институт",
+   "web": "https://forest.org.rs/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-institute-of-public-health-of-vojvodina-sve",
+   "naziv": "Institute of Public Health of Vojvodina",
+   "web": "https://izjzv.org.rs/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-sve",
+   "naziv": "Универзитет Сингидунум",
+   "web": "https://www.singidunum.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://repository.singidunum.ac.rs/files/2023/10/%C5%A1ablon-za-pisanje-master-rada-2023.doc",
+     "naslov": "Šablon za Master rad",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dd8f35e25bad87d6f8a493fe1e664b6e598a3f9698fa7a27c85bfa49856a26ee"
+    },
+    {
+     "url": "https://repository.singidunum.ac.rs/files/2026/07/Uputstvo-master-studije.pdf",
+     "naslov": "Vodič kroz Master studije",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1c6ba4e11da5babb0b1b583863690e2762ac2ed88b228050bfe471ae0742541c"
+    },
+    {
+     "url": "https://repository.singidunum.ac.rs/files/2018/05/pravilnik-o-nacinu-i-postupku-prijave-i-odbrane-zavrsnih-radova-na-mas-i-dokt-akad-stud.pdf",
+     "naslov": "Pravilnik o načinu i postupku prijave i odbrane završnih radova na master i doktorskim akademskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "a90e14591e73ffc5866c52ec2b1455322f54ddbb224e7799a7c0ee45fbf2bba4",
+     "sken": true
+    },
+    {
+     "url": "https://repository.singidunum.ac.rs/files/2020/09/Izmene-i-dopune-pravilnika-o-nacinu-i-postupku-prijave-i-odbrane-zavrsnih-radova-na-master-i-doktorskim-akademskim-studijama-drugi-i-treci-stepen-studija-na-us.pdf",
+     "naslov": "Izmene i dopune pravilnika o načinu i postupku prijave i odbrane završnih radova na master i doktorskim akademskim studijama (drugi i treći stepen studija) na U",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "174c712e3326329097f05d3206262ada8e4f1fca4b1bbd7789e5034d300c989d",
+     "sken": true
+    },
+    {
+     "url": "https://repository.singidunum.ac.rs/files/2022/12/pravilnik-o-izmenama-pravilnika-o-nacinu-i-postupku-prijave-i-odbrane-zavrsnih-radova-na-master-i-doktorskim-akademskim-studijama.pdf",
+     "naslov": "Pravilnik o izmenama - načinu i postupku prijave i odbrane završnih radova na master i doktorskim akademskim studijama",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "7794c61ca00a0ed3e82bb0bb1539f1d80273b976b557af745832f3fc4fa067c4",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-fdsl",
+   "naziv": "Fakultet \"Despot Stefan Lazarević\"",
+   "web": "https://fdsl.edu.rs/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fdsl.edu.rs/wp-content/uploads/2026/07/%D0%9C%D0%90%D0%A1-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-2026.pdf",
+     "naslov": "Правилник о упису на мастер академске студије",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "4c7cf8c193132fccd99da7d2cf6ce3b35052094accb8b211c4f9bfc1f08f02bc",
+     "sken": true
+    },
+    {
+     "url": "https://fdsl.edu.rs/wp-content/uploads/2026/06/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D1%83%D0%BF%D0%B8%D1%81%D1%83-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B5-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B5.pdf",
+     "naslov": "Правилник о упису на докторске студије",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "7ea24475b3188faf14fb75805a9331779cea81b73f3f355447e3ecd838822d6a",
+     "sken": true
+    },
+    {
+     "url": "https://fdsl.edu.rs/wp-content/uploads/2026/06/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%BC-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%D0%BC%D0%B0.pdf",
+     "naslov": "Правилник о докторским студијама",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "8ae3f4d20705280b1e567a3a9f0e4997f8b3a597a957c05c5da150375a1cec2e",
+     "sken": true
+    },
+    {
+     "url": "https://fdsl.edu.rs/wp-content/uploads/2024/07/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B7%D0%B0%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC-%D1%80%D0%B0%D0%B4%D1%83-%D0%9E%D0%90%D0%A1-%D0%9A%D0%9E%D0%9D%D0%90%D0%A7%D0%9D%D0%9E-t.doc",
+     "naslov": "Правилник о пријави, изради , предаји и оцени завршног рада на оас",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c13173fbae603aa0fe9a23750aa601e3e70b6f4b5512b495a60b290827cda101"
+    },
+    {
+     "url": "https://fdsl.edu.rs/wp-content/uploads/2025/02/%D0%9A%D0%9E%D0%9D%D0%90%D0%A7%D0%9D%D0%9E-2025-%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%9D%D0%98%D0%9A-%D0%9E-%D0%9F%D0%A0%D0%98%D0%88%D0%90%D0%92%D0%98-%D0%9F%D0%98%D0%A1%D0%90%D0%8A%D0%A3-%D0%98-%D0%9E%D0%94%D0%91%D0%A0%D0%90%D0%9D%D0%98-%D0%97%D0%90%D0%92%D0%A0%D0%A8%D0%9D%D0%9E%D0%93-%D0%9C%D0%90%D0%A1%D0%A2%D0%95%D0%A0-%D0%A0%D0%90%D0%94%D0%90.doc",
+     "naslov": "Правилник о пријави, писању и одбрани завршног мастер рада",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "563ca7232d3f7a7ac4c98f211d0da43c6741adfc314e3d433ff01414cc79e2ad"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-ffkms",
+   "naziv": "Fakultet za fizičku kulturu i menadžment u sportu",
+   "web": "https://ffkms.singidunum.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-fir",
+   "naziv": "Fakultet za informatiku i računarstvo",
+   "web": "https://fir.singidunum.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-fmk",
+   "naziv": "Fakultet za medije i komunikacije",
+   "web": "https://fmk.singidunum.ac.rs/",
+   "stranica": 16,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-fthm",
+   "naziv": "Fakultet za turistički i hotelijerski menadžment",
+   "web": "https://fthm.singidunum.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-pfb",
+   "naziv": "Poslovni fakultet u Beogradu",
+   "web": "https://pfb.singidunum.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-singidunum-tf",
+   "naziv": "Tehnički fakultet",
+   "web": "https://tf.singidunum.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-naucni-institut-za-prehrambene-tehnologije-sve",
+   "naziv": "Научни институт за прехрамбене технологије",
+   "web": "https://fins.uns.ac.rs/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-sve",
+   "naziv": "Univerzitet u Nišu",
+   "web": "https://www.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-artf",
+   "naziv": "Факултет уметности основан 2002",
+   "web": "https://www.artf.ni.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ECONNRESET",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-eknfak",
+   "naziv": "Економски факултет основан 1960",
+   "web": "https://www.eknfak.ni.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: ERR_SSL_UNSUPPORTED_PROTOCOL",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-elfak",
+   "naziv": "Електронски факултет основан 1960",
+   "web": "https://www.elfak.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-filfak",
+   "naziv": "Филозофски факултет основан 1971",
+   "web": "https://www.filfak.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-fsfv",
+   "naziv": "Факултет спорта и физичког васпитања основан 1971",
+   "web": "https://fsfv.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-gaf",
+   "naziv": "Грађевинско-архитектонски факултет основан 1960",
+   "web": "https://www.gaf.ni.ac.rs/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-izdanja",
+   "naziv": "Издања Филозофског факултета | Издавачки центар Филозофског факултета у Нишу",
+   "web": "https://izdanja.filfak.ni.ac.rs/",
+   "stranica": 19,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-masfak",
+   "naziv": "Машински факултет основан 1960",
+   "web": "https://www.masfak.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/Knjiga_predmeta_OAS/uputstva/uputstvo-diplomski__rad.pdf",
+     "naslov": "Упутство о форми дипломских радова - Машински факултет у Нишу",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2ba0d7dd3a53cdd94ae9f59a14cd8eed0abf1993e2a87dd728645e7ec8648fa4"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%98%D0%9C.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "bfc25b58e82eadccb1e768c66b34da3d6401202cb390663ef3bfd69d397859eb"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%A5%D0%A5%D0%B8%D0%9F.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8cd846284bca64ca84a456fb7bfb7ceb039d3eabc0d67f545f4b83b8dea1f271"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%9C%D0%B8%D0%A3.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ec4564acbccf978340706d25cf6331aa6df78952601388a806a64af5664f05c8"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%9C%D0%9A%D0%A0%D0%98.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "cc1f771b3695373496211dff3515f94c345815a68a0f06cf5f037188150cd2fc"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%9F%D0%98%D0%A2.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0ced2eaebc15e529b246092d9cdeb26400b6fbeda133dae3e3308f3a48efab6f"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%A1%D0%9C%D0%A2%D0%B8%D0%9B.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0a5851d5a4537cda308628a72044fafddb00d973887c56f60c752f3716645176"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/MAS/UputstvazaizraduMasterradova/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC_%D0%A2%D0%A2%D0%B8%D0%9F%D0%A2.doc",
+     "naslov": "Упутство за израду мастер радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a5f22949e348c39741283b54bfccc7cc474e9ef2bbe9b73c27b86869bbbab28f"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/%D0%9E%D0%90%D0%A1/Uputstvo_i_informativni_list_za_izradu_DIPLOMSKOG_rada_MI.doc",
+     "naslov": "Упутство за израду дипломских радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3e8971faf4f4c8ba0233324c64e1836802694409c18cdeb4c91af195a8da8977"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/%D0%9E%D0%90%D0%A1/Uputstvo_i_informativni_list_za_izradu_DIPLOMSKOG_rada_IM.doc",
+     "naslov": "Упутство за израду дипломских радова - Машински факултет у Нишу",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fdcbde050cba19a06057dfb45b6da0de1f92b56df03307a4cce49d3a816a12e0"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/%D0%9E%D0%90%D0%A1/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA_%D1%81%D1%82%D1%80%D1%83%D1%87%D0%BD%D0%B5_%D0%BF%D1%80%D0%B0%D0%BA%D1%81%D0%B5_%D0%91_%D0%9E%D0%90%D0%A1_%D0%98%D0%9C.pdf",
+     "naslov": "Упутство за израду дипломских радова - Машински факултет у Нишу",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "06edcef0526e682f3f52619add19f5b1cb72f7a0ac2f66bfb8262bf64193d6f0"
+    },
+    {
+     "url": "https://www.masfak.ni.ac.rs/images/upload/DAS/uputstvaDisertacije/Uputstvo_za_oblikovanje_objavljivanje_i_dostavljanje_doktorskih_disertacija_za_digitalni_repozitorijum.pdf",
+     "naslov": "Упутство за обликовање, објављивање и достављање докторских дисертација - Машински факултет у Нишу",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "bd90dd4ffd02d44dcced2952cee839d0291e1cc5831114950d7f3a538309c068"
+    }
+   ],
+   "izostavljeno": 4,
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-medfak",
+   "naziv": "Медицински факултет основан 1960",
+   "web": "https://www.medfak.ni.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-pfvr",
+   "naziv": "Педагошки факултет основан 1993",
+   "web": "https://www.pfvr.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2022/05/Pravilnik_o_postupku_izrade_i_odbrane_zavrsnog_rada_na_MAS_i_IAS.pdf",
+     "naslov": "Pravilnik_o_postupku_izrade_i_odbrane_završnog_rada_na_MAS_i_IAS",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a97e0304405c0e5678de28e08583c9a8c845451432cf72d99aa58000fd2a3684"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2021/12/Pravilnik_master_rad.pdf",
+     "naslov": "Pravilnik_master_rad",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "75b985df211e29ffb2aa99dda3325f47cedf728f931cecc97762dd3774f325cd"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2022/10/Uputstvo-za-izradu-projekta-disertacije.pdf",
+     "naslov": "Uputstvo za izradu projekta disertacije",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d25cb580f57cc4092f5908aa8be63284553812ce742ddce032260cc986cb4053"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2022/05/Pravilnik_o_doktorskim_akademskim_studijama_preciscen_tekst.pdf",
+     "naslov": "Pravilnik_o_doktorskim_akademskim_studijama_prečišćen_tekst",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dc703d3efee11a27fcc98b58cbdf76b91810432b19af09b908ec80593f2c515c"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2021/12/Pravilnik_o_doktorskim_studijama_2016_-_za_sajt.pdf",
+     "naslov": "Pravilnik_o_doktorskim_studijama_2016_-_za_sajt",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2e7a4b1263dd8797cff7ea350f6ff27919ba6834dcc56b8fb2bafa7699101d6c"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2026/11/Uputstvo-za-upis-u-narednu-godinu-doktorske-studije.pdf",
+     "naslov": "Uputstvo za upis u narednu godinu &#8211; doktorske studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "17d0a85632ce382167b903395986ee49a3cc8ac3a8dfe8482665aa6afd10495c"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2026/11/Uputstvo-za-upis-u-narednu-godinu-master-studije-1.pdf",
+     "naslov": "Uputstvo za upis u narednu godinu &#8211; master studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "bcc42fa8f7370e874558119b3be1a6eb522f60bb908ab9f754fe6ccca160550f"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2025/11/Uputstvo-za-upis-u-narednu-godinu-master-studije.pdf",
+     "naslov": "Uputstvo za upis u narednu godinu &#8211; master studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "d7a62c1b235883f7bf85e2fb8a65751da0b1775a17483fd70995d33a245a73a3"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2024/11/Uputstvo-za-upis-u-narednu-godinu-master-studije.pdf",
+     "naslov": "Uputstvo za upis u narednu godinu &#8211; master studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "f098f9467c29c21a6d3aae098e72bc366b1940228e26b829e63f479a580589ef"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2023/11/Uputstvo-za-upis-u-narednu-godinu-master-studije.pdf",
+     "naslov": "Uputstvo za upis u narednu godinu &#8211; master studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "d847566e15741b166e5e63e4f0ccdb5900ea5dc9175cd831a4be026c30328d04"
+    },
+    {
+     "url": "https://www.pfvr.ni.ac.rs/wp-content/uploads/2022/11/Uputstvo-za-upis-u-narednu-godinu-master-studije.pdf",
+     "naslov": "Uputstvo za upis u narednu godinu &#8211; master studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "2c14df1d840037644ab99aec71b28de6b3d3b76db4b93b4433fd21290e0aa866"
+    }
+   ],
+   "izostavljeno": 7,
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-pmf",
+   "naziv": "Природно-математички факултет основан 1999",
+   "web": "https://www.pmf.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-poljfak",
+   "naziv": "Пољопривредни факултет основан 2017",
+   "web": "https://poljfak.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://poljfak.ni.ac.rs/wp-content/uploads/2022/03/Uputstvo-300322.pdf",
+     "naslov": "Званично упутство за писање и одбрану завршног рада",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e92b647a6e74f11433a62f869b40b46150eb5ac340acd4cdf2df1c566899f801",
+     "sken": true
+    },
+    {
+     "url": "https://poljfak.ni.ac.rs/wp-content/uploads/2026/09/%D0%A3%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%BE-%D0%B7%D0%B0%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC-%D1%80%D0%B0%D0%B4%D1%83-270326.docx",
+     "naslov": "Упутство о начину и поступку подношења захтева, израде и одбране завршног и мастер рада",
+     "format": "word",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c5e45bfab2dfe30287bed06b1f18089cf285fdeac28eed43392e27582497a7cd"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-prafak",
+   "naziv": "Правни факултет основан 1960",
+   "web": "https://www.prafak.ni.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/tehnicko_uputstvo_za_izradu_master_rada_mart_2015.pdf",
+     "naslov": "Техничким упутством за израду мастер рада (Билтен ПФ бр. 218/15)",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "104c04ffbeaadde688085f51d807898630042dc39cd871b4e075f80d1f66cc7a",
+     "sken": true
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/Pravilnik_master_25sep2014.pdf",
+     "naslov": "Правилника о мастер академским студијама права бр.01-1807/5-2014 од 25.09.2014.",
+     "format": "pdf",
+     "oblik": [
+      "margine"
+     ],
+     "godine": [],
+     "sha256": "425da81e01ebe7e5b3251607b8d14d011d334d796325b4de4d566f020487a8de"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/NOVI-Obrazac-Prijava-zavrsni_rad-master-TRI-2024.doc",
+     "naslov": "ОБРАЗАЦ пријаве завршног - мастер рада",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "003b0d31df51c486da28c58037f997a26e35248e5fbab867d1f9bd11cdbf333c"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/Obrazac-Izjave-mentora-o-ispunjenosti-uslova-za-odbranu-master-rada.doc",
+     "naslov": "ОБРАЗАЦ ИЗЈАВЕ МЕНТОРА о испуњености услова за одбрану мастер рада",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "75990bf5c70919fb75c18385b542f275d0457f05341d1ced0e8fe6e9e6de660a"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/doktorske/Obrazac_D1_Prijava_teme_doktorske_disertacije.doc",
+     "naslov": "(.DOC)",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3f06acde7c332d626f2fb94fdad7c6b7fc08f93043423ad6d8e3b115643a2d3c"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/doktorske/Obrazac_D1_Prijava_teme_doktorske_disertacije.pdf",
+     "naslov": "(.PDF)",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2a8dc36e9d2dc7a92067a68977a4a4235405c3db20bca19f6eb6342d907930fb"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/doktorske/Obrazac-za-ocenu-ispunjenosti-uslova-za-odbranu-doktorske-disertacije-3.10.2023.doc",
+     "naslov": "(.DOC)",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7c2365442ca04b577760bb35aade621f0b4aa3ac308fc3b1f79049ca27697d49"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/doktorske/Obrazac-za-ocenu-ispunjenosti-uslova-za-odbranu-doktorske-disertacije-3.10.2023.pdf",
+     "naslov": "(.PDF)",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "57679fd21168ed09aedb437552f9b55de3002c249125e5370aee2345bd64280e"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/2.NOVI_Obrazac-prijava_ispita-JP_NO_2021.doc",
+     "naslov": "Образац за пријаву испита - Јавно-правна научна област",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "1471cb999de8641c76767a6e77a56f5da0644e7ecaa3d532c5b1ddc871c8ec56"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/3.NOVI_Obrazac-prijava_ispita-KP_NO_2021.doc",
+     "naslov": "Образац за пријаву испита - Кривично-правна научна област",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "b286c5a0f631a36cfcbc72facd6adb6bbb46eeb9d27dafcb7f79a056c707b39d"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/6.NOVI_Obrazac-prijava_ispita-MP_NO_2021.doc",
+     "naslov": "Образац за пријаву испита - Међународно-правна научна област",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "0c11cab10e18f922adf9623e9832768459b8bbd47de4205c3f6c327ac192d8be"
+    },
+    {
+     "url": "https://www.prafak.ni.ac.rs/files/master/8.NOVI_Obrazac-prijava_ispita-PE_NO_2021.doc",
+     "naslov": "Образац за пријаву испита - Правно-економска научна област",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "91a81544aafaf8522fa482da3d4d74a4bc2021fe97d72b93fe74d3ddb7a178f9"
+    }
+   ],
+   "izostavljeno": 25,
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-tf",
+   "naziv": "Технолошки факултет основан 1979",
+   "web": "https://www.tf.ni.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-nisu-znrfak",
+   "naziv": "Факултет заштите на раду основан 1972",
+   "web": "https://www.znrfak.ni.ac.rs/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-kragujevcu-sve",
+   "naziv": "Univerzitet u Kragujevcu",
+   "web": "https://www.kg.ac.rs/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-sve",
+   "naziv": "Универзитет у Новом Саду",
+   "web": "https://www.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-akademija",
+   "naziv": "http://www.akademija.uns.ac.rs",
+   "web": "https://www.akademija.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/05/Pravilnik-o-načinu-pripr.i-post.-izrade-i-odb.master-rada-PREČ.TEKST-maj-2019.pdf",
+     "naslov": "Правилник о начину припр.и пост. израде и одб.мастер рада ПРЕЧ.ТЕКСТ мај 2019",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "91e731b2121a4f86425c41643ce56dcca532ab547247188c24c16c9b2ffc45b3"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/04/Pravilnik-o-načinu-pripr.i-post.-izrade-i-odb.specijalističkog-rada-2.pdf",
+     "naslov": "Правилник о начину припр.и пост. израде и одб.специјалистичког рада",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ee329e304fc015f32052952b0715a43d2ad473e98fd819788a95d85f639311d5"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/04/Pravilnik-o-načinu-pripr.i-post.-izrade-i-odb.specijalističkog-rada-1.pdf",
+     "naslov": "Правилник о начину припр.и пост. израде и одб.специјалистичког рада",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/04/Pravilnik-o-načinu-pripr.i-post.-izrade-i-odb.specijalističkog-rada.pdf",
+     "naslov": "Правилник о начину припр.и пост. израде и одб.специјалистичког рада",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2018/10/Uputstvo-za-izradu-zavrsnog-rada-iz-metodike.pdf",
+     "naslov": "Упутство за израду заврсног рада из методике",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c734666e7f3cb54985b87fa80d80b32a7ed5b893f464f6b41c5427f53a7bd5d2"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2018/02/Prilog-4.-Uputstvo-Završni-rad-metodikaa.pdf",
+     "naslov": "Прилог 4. Упутство Завршни рад методикаа",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "642e32d14ee96c94a37b538b65157abdcac2167a9a747b35db2bcc930b134e19"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2018/02/Prilog-8.-Uputstvo-Završni-rad-metodika.pdf",
+     "naslov": "Прилог 8. Упутство Завршни рад методика",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6f436f53bd585cf2f05399980834458436d927b64574241d6f817ea71fb3d7ac"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2016/08/Prilog-4-Uputstvo-za-pisanje-seminarskog-rada-AUNS-2016-2017.pdf",
+     "naslov": "Прилог 4 Упутство за писање семинарског рада АУНС 2016-2017",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [
+      2016
+     ],
+     "sha256": "f9cef4f68227ac5f1f95d5230da1fc4ab028e1ccba154fad0372b9dece19a73b"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/10/Pravilnik-o-upisu-na-specijalisticke-akademske-studije-jun-2022-na-snazi.pdf",
+     "naslov": "Правилник о упису на специјалистицке академске студије јун 2022 на снази",
+     "format": "pdf",
+     "oblik": [
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d35ea7b4158e877f4ef49848a239bc2c6cf83dfb0bf94b3e02da3209114847a8"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/06/Pravilnik-o-upisu-na-specijalisticke-akademske-studije-jun-2019-NA-SNAZI.pdf",
+     "naslov": "Правилник о упису на специјалистицке академске студије јун 2019 НА СНАЗИ",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ad316d3a75e786e3a586ec60e2e1664bd146260c9c830cd76748cc8c30ff497c"
+    },
+    {
+     "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/04/Pravilnik-o-upisu-na-specijalisticke-akademske-studije-NA-SNAZI-07062018.pdf",
+     "naslov": "Правилник-о-упису-на-специјалистицке-академске-студије-НА-СНАЗИ-07062018",
+     "format": "pdf",
+     "oblik": [
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f80d41afb41618efc51b9ab88dd8d74099bbcc98630604af55a6d9dfe2a8aace"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-ef",
+   "naziv": "Факултети",
+   "web": "https://www.ef.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/zavrsni-diplomski-master-radovi/2022-04-26-3-prilog-2a-tehnicko-uputstvo-za-izradu-zavrsnih-radova-cirilica.docx",
+     "naslov": "DOCX",
+     "format": "word",
+     "oblik": [
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "781b72d8c1efccb7c271b0cfd882068b6cd740b57185fecebd98ed72af23c1e9"
+    },
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/zavrsni-diplomski-master-radovi/2022-04-26-3-prilog-2b-tehnicko-uputstvo-za-izradu-zavrsnih-radova-latinica.docx",
+     "naslov": "DOCX",
+     "format": "word",
+     "oblik": [
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "335443b2d635886ba9dfc0d7d81c9510b1ef8ca0f38ea999509919832670e25c"
+    },
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2024-11-19-pravilnik-prijemni-master.pdf",
+     "naslov": "PDF",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "da20f82c5b1bcae309fed066d5d931bd92d28a72dd8a47ba4ec407883b549d8c"
+    },
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2023-05-23-pravilnik-doktorske-studije.pdf",
+     "naslov": "PDF",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "20c2cbabb3b9e71914b0c2ef52d82a965dee5af50e7baf31df29ac1b5aa93413"
+    },
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2024-11-19-pravilnik-doktorske.pdf",
+     "naslov": "PDF",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fd60e2157a4a29d174592d1db64cee31c5a01e81609b90402bb66a856aca0e15"
+    },
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2026-10-07-Pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada.pdf",
+     "naslov": "PDF",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7822d3be10009e1a54c544ae26556fc25df7556c82406780e57b8842eae3d086"
+    },
+    {
+     "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2026-12-24-Pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada-master.pdf",
+     "naslov": "PDF",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "aca6ba5f7e07208981b3e467f23009586c790b06b19c44ed800abe556580590d"
+    }
+   ],
+   "izostavljeno": 3,
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-ff",
+   "naziv": "Факултети",
+   "web": "https://www.ff.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://remaster.ff.uns.ac.rs/Uputstvo_za_izradu_zavrsnog_rada_MAS.pdf",
+     "naslov": "упутство",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+    },
+    {
+     "url": "https://ff.uns.ac.rs/uploads/files/Fakultet/Pravna%20akta/Pravna%20akta/Za%20studente/Pravilnici-Zakon%20o%20visokom%20obrazovanju/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA_%D0%BE_%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%BC_%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%D0%BC%D0%B0.pdf",
+     "naslov": "Правилник о упису | ФФ",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d019fbaba0b8211f4f938bc16738814b561d6aa5b94a1e380108c86794a43508"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-ftn",
+   "naziv": "Факултети",
+   "web": "https://www.ftn.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-gf",
+   "naziv": "Факултети",
+   "web": "https://www.gf.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-magister",
+   "naziv": "Факултети",
+   "web": "https://www.magister.uns.ac.rs/",
+   "stranica": 0,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-mf",
+   "naziv": "Факултети",
+   "web": "https://www.mf.uns.ac.rs/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/Pravilnik%20o%20izradi%20zavrsnih%20radova-master.pdf",
+     "naslov": "Правилник о изради завршних радова-мастер на Медицинском факултету",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "bed52750aa55887b6e69e3c305a74ee8a3be6c1077be06640ea60bb5fc1d267d",
+     "sken": true
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/Pravilnik%20o%20izradi%20diplomskih%20radova.pdf",
+     "naslov": "Правилник о изради дипломских радова на основним, основним академским и интегрисаним студијама на Медицинском факултету у Новом Саду (са изменама и допунама)",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "dad1b8661a6cb0f20033618e5998c855bff794be9f46c9b47b8d8fc47a9b55b4",
+     "sken": true
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/UPUTSTVO%20ZA%20IZRADU%20DIPLOMSKOG%20SVI%20SEM%20NEGE%20I%20SPEC.%20STUD.pdf",
+     "naslov": "Упутство студентима за израду дипломског рада",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "07ee11341c1ab588aac07821a2a279d0e9dcba618a080eb8c2915c3f3f44cc74",
+     "sken": true
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/%D0%A2%D0%B5%D0%BA%D1%81%D1%82%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B5%20-%20%D0%B7%D0%B0%20%D1%81%D0%B0%D1%98%D1%82.pdf",
+     "naslov": "Правилник о стицању научног назива доктора наука на Медицинском факултету Нови Сад",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b463368c0d714de90c01c9d97b8fe04eed47de98ea4257d2756441303d81f98a"
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/Pravilnik-doktorske-izmene%20i%20dopune.pdf",
+     "naslov": "Правилник о изменама и допунама Правилника о стицању научног назива доктора наука на Медицинском факултету Нови Сад",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d3173c53e5b3b7848754ddf927d12e1086fd5e3c4de0f88aaa0820c2b107128c"
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/PRAVILNIK-DOKTORSKE-izmene%20i%20dopune.pdf",
+     "naslov": "Правилник о изменама и допунама Правилника о стицању научног назива доктора наука на Медицинском факултету Нови Сад",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3500438a7e1d8238e141abef9ae1db283db1a561f13407bf30b1771bf8852e48"
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/PRAVILNIK-DOKTORSKE%20STUDIJE-pre%C4%8Di%C5%A1%C4%87en%20tekst.pdf",
+     "naslov": "Правилник о стицању научног назива доктора наука на Медицинском факултету Нови Сад-пречишћен текст",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6a370a56dc43958ea84f6a32b2a029cfa41686921e15bdda934cea73f4365ff0"
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%9D%D0%98%D0%9A-%D0%98%D0%97%D0%9C%D0%95%D0%9D%D0%95%20%D0%98%20%D0%94%D0%9E%D0%9F%D0%A3%D0%9D%D0%95%20%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%9D%D0%98%D0%9A%D0%90-%D0%94%D0%9E%D0%9A%D0%A2%D0%9E%D0%A0%D0%A1%D0%9A%D0%95%20%D0%A1%D0%A2%D0%A3%D0%94%D0%98%D0%88%D0%95.pdf",
+     "naslov": "Правилник о изменама и допунама Правилника о стицању научног назива доктора наука на Медицинском факултету Нови Сад– пречишћен текст бр. 05-14/42-2022/5 од 11. ",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f33c51919af9faf0bd80209cd68df54b25a69b7ba56f760580ee83f4f10583d4"
+    },
+    {
+     "url": "https://www.mf.uns.ac.rs/files/pravilnici/PRAVILNIK-DOKTORSKE%20STUDIJE-preciscen%20tekst%2007_%2011_%202016_.pdf",
+     "naslov": "Правилник о стицању научног назива доктора наука на Медицинском факултету у Новом Саду - пречишћен текст (престаје да важи 27. 07. 2021. године)",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a249df8d870457cf7f0b3e3a1f85aea3e442143b76ef993c041161106def291b"
+    }
+   ],
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-pef",
+   "naziv": "Факултети",
+   "web": "https://www.pef.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e0f218cf35483b6239fc9e17501bfa31998f181275d5dd9c0105dcffb0f3f79e"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada-2/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "b0dc7cf9cc592675547f9e0bacaddacd757aaa413b74ffa14c781cb67946da9d"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada-3/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "dd89e72984efe870f5fd8e9c17ec880939c5c69614c55828b47575dc2ac313c2"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada-4/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "39278948cb4b49c517164c0b679acfa7c238900cd2b406bc2317ce77f012a3f1"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada-5/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ce49fef606b26777289a5c009a41563cdfc8fc2dfc32d93004ecb14738c962e2"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada-6/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "fd0d8f0baf4ae5c74023f3afb390639d5f7f16ba1fcae68a3d154bb2e2a69cad"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/pravilnik-o-diplomskom-radu/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "43468907d57693de97a1bd79118955b03899ec3e667bd0859573b8d11fe66ff9"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/pravilnik-o-master-radu/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "dc50425ac0e0bfcbde5dd354cb44b22ad59b8c160c325c3f2a7caa83cc91cf29"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/uputstvo-za-izradu-seminarskog-rada1/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [
+      "velicina"
+     ],
+     "godine": [],
+     "sha256": "dab29f1990820d17912dee27c0b3d82f848d20422af311777330fdc6d0aec98b"
+    },
+    {
+     "url": "https://pef.uns.ac.rs/download/pravilnik-o-doktorskim-studijama/",
+     "naslov": "",
+     "format": "html",
+     "oblik": [],
+     "godine": [],
+     "sha256": "9b6c1fa34a65ea49159c06cdb4a6c737d149b24c285f32709ad056d57291416c"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-pf",
+   "naziv": "Факултети",
+   "web": "https://www.pf.uns.ac.rs/",
+   "stranica": 0,
+   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-pmf",
+   "naziv": "Факултети",
+   "web": "https://www.pmf.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.pmf.uns.ac.rs/wp-content/uploads/2024/11/Pravilnik-o-realizaciji-studijskog-programa-Doktorska-skola-matematike-2024.pdf",
+     "naslov": "Правилник-о-реализацији-студијског-програма-Докторска-скола-математике-2024",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6134095d97f892dfe6b13fc4746dc372569317c67c5789cc9598c84e42ab9edd"
+    },
+    {
+     "url": "https://www.pmf.uns.ac.rs/wp-content/uploads/2023/05/Pravilnik-o-realizaciji-zajednickih-doktorskih-akademskih-studija-matematike.pdf",
+     "naslov": "Правилник о реализацији заједницких докторских академских студија математике",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "dc8010343bd290397f76be5081063a0aff339466b07ed1d65355db125b61e395",
+     "sken": true
+    },
+    {
+     "url": "https://www.pmf.uns.ac.rs/wp-content/uploads/dokumenti/Pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Правилник о докторским студијама",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a561671320e9156862817a6c5891cb932ce24c0230544bde74389eb174a2c17a"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "sken"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-polj",
+   "naziv": "Факултети",
+   "web": "https://polj.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini.pdf",
+     "naslov": "Pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "85985ba02026696e4ba3c7e87103bdf71c50c1eb5fbf6c751fbb3548f458d1e0"
+    },
+    {
+     "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-zavrsnom-radu-na-OAS.pdf",
+     "naslov": "Pravilnik-o-zavrsnom-radu-na-OAS",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2ae613225c4fc1afb2d60d54f512acb3b7b07305650dd7849b25e4e819873ece"
+    },
+    {
+     "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-master-radu.pdf",
+     "naslov": "Pravilnik-o-master-radu",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "bfdf00e9934107c9d340b3bb8e428bf6e274de44c147705fd200d795deeaa9b5"
+    },
+    {
+     "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-doktorskim-studijama.pdf",
+     "naslov": "Pravilnik-o-doktorskim-studijama",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1e93363846f0791e285125557e4657b193e35e23cc645d4e7b5cf9dfe6a83a40"
+    },
+    {
+     "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-specijalistickim-studijama-veterinarske-medicine.pdf",
+     "naslov": "Pravilnik-o-specijalistickim-studijama-veterinarske-medicine",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7a52ab2edab3449a59b3287e8535eeb73fa109ab3ea2274df1e34e82e51f7b0d"
+    },
+    {
+     "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Strucno-Uputstvo-Master-Doktorske.pdf",
+     "naslov": "Strucno-Uputstvo-Master-Doktorske",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "111f497c3c4f9dee676173a2fe649a3c494efbabc64cf680a97405155316290a"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-tf",
+   "naziv": "Факултети",
+   "web": "https://www.tf.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-univerzitet-u-novom-sadu-tfzr",
+   "naziv": "Факултети",
+   "web": "https://www.tfzr.uns.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.tfzr.uns.ac.rs/uploads/documents/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%20%D0%B7%D0%B0%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%B3,%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%20%D0%B8%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D1%80%D0%B0%D0%B4%D0%B0.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "b07bdbc40aff45de01a61b2ec46c9f9f99d1df8f68091e4d6c2e860ed27de614",
+     "sken": true
+    },
+    {
+     "url": "https://www.tfzr.uns.ac.rs/uploads/documents/%D0%A3%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D0%B8%D0%B7%D1%80%D0%B0%D0%B4%D1%83%20%D0%B8%20%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D1%83%20%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%98%D1%81%D0%BA%D0%B8%D1%85%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B5%20%D0%B4%D0%B8%D1%81%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%98%D0%B5.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a0040e04120b3a73c82af8442fb829fc1f7deb90a8f843234e0812231e1aa98d"
+    },
+    {
+     "url": "https://www.tfzr.uns.ac.rs/uploads/documents/Uputstvo%20za%20tehni%C4%8Dku%20pripremu%20zavr%C5%A1nih%20radova%20-%20izmenjeno%20i%20dopunjeno%202026-1.doc",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0f3393efb30e91f39fa35b2bcbeb6d5bb221cebf7f154548be5afd84dbd0acd4"
+    },
+    {
+     "url": "https://www.tfzr.uns.ac.rs/uploads/documents/Pravilnik%20o%20na%C4%8Dinu%20i%20postupku%20izrade%20i%20odbrane%20master%20rada.docx",
+     "naslov": "",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1cc4945ceba2c32591dac0aa46154949637fc5b47e51279f648043213eab8245"
+    },
+    {
+     "url": "https://www.tfzr.uns.ac.rs/uploads/documents/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D1%83%D0%BF%D0%B8%D1%81%D1%83%20%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B5%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B8%D1%85%20%D0%B8%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0.pdf",
+     "naslov": "",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "ba6547df519403e71abeb693a7fc66e2b7db17f752f789a95b8eeb3e4abaf836",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "rs-imsi-sve",
+   "naziv": "IMSI",
+   "web": "https://www.imsi.bg.ac.rs/",
+   "stranica": 6,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-ifdt-sve",
+   "naziv": "IFDT",
+   "web": "https://ifdt.bg.ac.rs/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "rs-ihtm-sve",
+   "naziv": "IHTM",
+   "web": "https://ihtm.bg.ac.rs/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  }
+ ]
+}

@@ -69,7 +69,7 @@
    "id": "ba-unsa-af",
    "naziv": "Arhitektonski fakultet",
    "web": "https://www.af.unsa.ba/",
-   "stranica": 14,
+   "stranica": 22,
    "zapreka": null,
    "dokumenti": [
     {
@@ -265,7 +265,7 @@
    "id": "ba-unsa-fasto",
    "naziv": "Fakultet sporta i tjelesnog odgoja",
    "web": "https://www.fasto.unsa.ba/",
-   "stranica": 8,
+   "stranica": 17,
    "zapreka": null,
    "dokumenti": [
     {
@@ -275,6 +275,24 @@
      "oblik": [],
      "godine": [],
      "sha256": "aefea2d224978abf20a857e6a83c25847034ba91bd919b443ce8a53783481e92"
+    },
+    {
+     "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Obrazac_ZR1_2020_2021.doc",
+     "naslov": "ovdje",
+     "format": "word",
+     "oblik": [],
+     "godine": [
+      2020
+     ],
+     "sha256": "cfb767893f79b3b327ac0a42721a0608e6408c7aab2758ee9fc8c389d08b8b59"
+    },
+    {
+     "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Obrazac_ZR2.doc",
+     "naslov": "ovdje",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "3f1f8ad008cc020114e83a8d8d604102417b9af786c6a2f5be0071d7cd9864ea"
     }
    ],
    "stanje": "dokument bez pravila oblikovanja"
@@ -398,8 +416,8 @@
    "id": "ba-unsa-fzs",
    "naziv": "Fakultet zdravstvenih studija",
    "web": "https://www.fzs.unsa.ba/",
-   "stranica": 24,
-   "zapreka": null,
+   "stranica": 0,
+   "zapreka": "mreža: TimeoutError",
    "dokumenti": [
     {
      "url": "https://www.fzs.unsa.ba/wp-content/uploads/2026/10/Uputstvo-za-pisanje-Zavrsnog-rada-II-ciklusa-studija.docx",
@@ -455,7 +473,6 @@
      "sha256": "0e21c2b24a9b64ad78ae1c6926041c9af0f692355f1ccd6d5c2f69ec0fdf0eb7"
     }
    ],
-   "izostavljeno": 6,
    "stanje": "pravila"
   },
   {
@@ -1044,7 +1061,7 @@
    "id": "ba-unsa-sf",
    "naziv": "Stomatološki fakultet",
    "web": "https://www.sf.unsa.ba/",
-   "stranica": 24,
+   "stranica": 15,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -1103,6 +1120,15 @@
     }
    ],
    "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "ba-univerzitet-u-sarajevu-sve",
+   "naziv": "Univerzitet u Sarajevu",
+   "web": "https://unsa.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
   },
   {
    "id": "ba-sum-alu",
@@ -1688,6 +1714,15 @@
    "stanje": "ništa"
   },
   {
+   "id": "ba-univerzitet-u-mostaru-sve",
+   "naziv": "Univerzitet u Mostaru",
+   "web": "https://www.sum.ba/",
+   "stranica": 0,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
    "id": "ba-unibl-aggf",
    "naziv": "Arhitektonsko-građevinsko-geodetski fakultet",
    "web": "https://aggf.unibl.org/",
@@ -1800,18 +1835,40 @@
    "web": "https://fbn.unibl.org/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "izostavljeno": 1,
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://fbn.unibl.org/wp-content/uploads/2023/06/prilozi-pravilniku.doc",
+     "naslov": "Прилози: Правилник о пријави и изради завршног рада на другом циклусу студија (word)",
+     "format": "word",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2ade814edaed1e38cdc89b3c3a4692d30db43bb866014a1b3a93f8761e6884d5"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
   },
   {
    "id": "ba-unibl-ff",
    "naziv": "Filozofski fakultet",
    "web": "https://ff.unibl.org/",
-   "stranica": 1,
-   "zapreka": "stranica se slaže tek u pregledniku",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ff.unibl.org/wp-content/uploads/2026/01/pravilnik-o-prijavi-i-izradi-master-rada.pdf",
+     "naslov": "ПРАВИЛНИК о пријави, изради и одбрани завршног (мастер) рада на другом циклусу студија на Филозофском факултету Универзитета у Бањој Луци",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2d5926042bceb0f5a61dc7db374e7ebace6ed78a514ea54f76b38069a8f96887"
+    }
+   ],
+   "stanje": "dokument bez pravila oblikovanja"
   },
   {
    "id": "ba-unibl-ffvs",
@@ -2099,6 +2156,68 @@
    "stanje": "pravila"
   },
   {
+   "id": "ba-univerzitet-u-banja-luci-sve",
+   "naziv": "Univerzitet u Banja Luci",
+   "web": "https://unibl.org/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/Pravilnik.doktorska.disertacija.pdf",
+     "naslov": "Правилник о садржају, изгледу и дигиталном репозиторијуму докторских дисертација/ докторских умјетничких радова на Универзитету у Бањој Луци",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5f24f7fb55e72ff2a2cebc42cfa9fcc0b27bbcafdcdc1bd05e23b30295a14377"
+    },
+    {
+     "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/26.1Pravilnik%20o%20izmjenama%20pravilnika%20o%20sadrzaju%20digitalnom%20repozitorijumu%20doktorskih%20disertacija.pdf",
+     "naslov": "Правилник о измјени Правилника о садржају, изгледу и дигиталном репозиторијуму докторских дисертација/докторских умјетничких радова на Универзитету у Бањој Луци",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "2a27b43943e14532dfc06838235b2a88c947c490e1797c3a55a8c362614817ec"
+    },
+    {
+     "url": "https://unibl.org/uploads/files/strane/zakoni_i_interni_propisi/2017/Pravilnici/31.Pravilnik-repozitorijum-magistarski.pdf",
+     "naslov": "Правилник о садржају, изгледу и дигиталном репозиторијуму мастер/ магистарских радова на Универзитету у Бањој Луци",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "940ee4d8bdaa3d1e00859d151aa9c2f8d3c67439bf6508cafc71b147c3eb356b"
+    },
+    {
+     "url": "https://unibl.org/uploads/files/strane/pravilnici/2026/27.1%20Pravilnik%20o%20izmjenama%20pravilnika%20o%20sadrzaju%20izgledu%20digitalnom%20repozitorijumu%20master%20magistarskih%20radova.pdf",
+     "naslov": "Правилник о измјени Правилника о садржају, изгледу и дигиталном репозиторијуму мастер/магистарских радова на Универзитету у Бањој Луци",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [
+      2026
+     ],
+     "sha256": "43b158c722f6900ef80ed917a424bb2e3093a5b50f063861252f926e0f46692b"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
    "id": "ba-ues-alutb",
    "naziv": "Akademija likovnih umjetnosti Trebinje",
    "web": "https://alutb.ues.rs.ba/",
@@ -2238,7 +2357,7 @@
    "id": "ba-ues-ff",
    "naziv": "Filozofski fakultet",
    "web": "https://ff.ues.rs.ba/",
-   "stranica": 12,
+   "stranica": 24,
    "zapreka": null,
    "dokumenti": [
     {
@@ -2325,8 +2444,8 @@
    "id": "ba-ues-fpm",
    "naziv": "Fakultet za proizvodnju i menadžment",
    "web": "https://fpm.ues.rs.ba/",
-   "stranica": 24,
-   "zapreka": null,
+   "stranica": 0,
+   "zapreka": "mreža: TimeoutError",
    "dokumenti": [
     {
      "url": "https://fpm.ues.rs.ba/wp-content/uploads/2026/04/uputstvo-za-izradu-zavrsnog-rada-i-ciklus.pdf",
@@ -2681,8 +2800,44 @@
    "zapreka": null,
    "dokumenti": [
     {
+     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-diplomskog-rada.doc",
+     "naslov": "Упутство за израду дипломског рада",
+     "format": "word",
+     "oblik": [
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1798b4a068b7e62eb4b68ab0bee7f8d46b6d319330ac6f7492e08bad287d652f"
+    },
+    {
+     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-magistarskog-rada-821_2005.doc",
+     "naslov": "Упутство за израду магистарског рада 821_2005",
+     "format": "word",
+     "oblik": [
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "daf42166dc88b9c8ea37b1cc91b17ad40a4b3398e87810aea60e6d6de35741e5"
+    },
+    {
+     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-master-rada.doc",
+     "naslov": "Упутство за израду мастер рада",
+     "format": "word",
+     "oblik": [
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3f62deec302dd702a7644bb5429b3b424ce655a7764130dccb0f97924a46f473"
+    },
+    {
      "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2020/01/Prilog-5.-Uputstvo-za-izradu-doktorske-disertacije.docx",
-     "naslov": "Prilog 5. Uputstvo za izradu doktorske disertacije",
+     "naslov": "Прилог 5 – Упутство за израду докторске дисертације",
      "format": "word",
      "oblik": [
       "font",
@@ -2696,6 +2851,14 @@
      "sha256": "c91d3b3cd815c8b249cb96371ed0033530356bec757d6ea736cc08a0412fdf78"
     },
     {
+     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Prijava-diplomskog-ispita-obrazac.doc",
+     "naslov": "Пријава дипломског испита – образац",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e83b769aa21f8a66cd7239fca85974f525944141f89d9ddbcccefcee2629ca3c"
+    },
+    {
      "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-doktorskog-rada.doc",
      "naslov": "Uputstvo za izradu doktorskog rada",
      "format": "word",
@@ -2706,53 +2869,18 @@
      ],
      "godine": [],
      "sha256": "beb52279995f93109fcaf966e4e5bbd72a597a3311cfa6c1428910cc1fb56a4f"
-    },
-    {
-     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-master-rada.doc",
-     "naslov": "Uputstvo za izradu master rada",
-     "format": "word",
-     "oblik": [
-      "margine",
-      "citiranje",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "3f62deec302dd702a7644bb5429b3b424ce655a7764130dccb0f97924a46f473"
-    },
-    {
-     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-magistarskog-rada-821_2005.doc",
-     "naslov": "Uputstvo za izradu magistarskog rada 821_2005",
-     "format": "word",
-     "oblik": [
-      "margine",
-      "citiranje",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "daf42166dc88b9c8ea37b1cc91b17ad40a4b3398e87810aea60e6d6de35741e5"
-    },
-    {
-     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Uputstvo-za-izradu-diplomskog-rada.doc",
-     "naslov": "Uputstvo za izradu diplomskog rada",
-     "format": "word",
-     "oblik": [
-      "margine",
-      "citiranje",
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "1798b4a068b7e62eb4b68ab0bee7f8d46b6d319330ac6f7492e08bad287d652f"
-    },
-    {
-     "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2018/04/Prijava-diplomskog-ispita-obrazac.doc",
-     "naslov": "Пријава дипломског испита – образац",
-     "format": "word",
-     "oblik": [],
-     "godine": [],
-     "sha256": "e83b769aa21f8a66cd7239fca85974f525944141f89d9ddbcccefcee2629ca3c"
     }
    ],
    "stanje": "pravila"
+  },
+  {
+   "id": "ba-univerzitet-u-istocnom-sarajevu-sve",
+   "naziv": "Univerzitet u Istočnom Sarajevu",
+   "web": "https://ues.rs.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
   },
   {
    "id": "ba-untz-adu",
@@ -3032,6 +3160,15 @@
    "stanje": "sken"
   },
   {
+   "id": "ba-univerzitet-u-tuzli-rggf",
+   "naziv": "Faculty of Mining, Geology and Civil Engineering",
+   "web": "https://rggf.ba/",
+   "stranica": 0,
+   "zapreka": "mreža: 0",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
    "id": "ba-unze-mtf",
    "naziv": "Fakultet inženjerstva i prirodnih nauka",
    "web": "https://www.mtf.unze.ba/",
@@ -3111,16 +3248,6 @@
      "sha256": "87ef4e5271d0496ed31553d9ca992a2b5fd4a5d31afe71a587a160f861dd542e"
     },
     {
-     "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/2_B_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-magistarskog-rada.pdf",
-     "naslov": "2_B_Procedura za prijavu, odobrenje, izradu i odbranu magistarskog rada",
-     "format": "pdf",
-     "oblik": [
-      "opseg"
-     ],
-     "godine": [],
-     "sha256": "66359e1325ef03cb607e464b1de04561fa02dd02be3b666a1e818050d237f0ae"
-    },
-    {
      "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/2_A_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-magistarskog-rada.pdf",
      "naslov": "2_A_Procedura za prijavu, odobrenje, izradu i odbranu magistarskog rada",
      "format": "pdf",
@@ -3129,6 +3256,16 @@
      ],
      "godine": [],
      "sha256": "586b9d49d4c921dcac2b51936feacc8ac1a318bcb418599d8b6b3b903552eda0"
+    },
+    {
+     "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/2_B_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-magistarskog-rada.pdf",
+     "naslov": "2_B_Procedura za prijavu, odobrenje, izradu i odbranu magistarskog rada",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "66359e1325ef03cb607e464b1de04561fa02dd02be3b666a1e818050d237f0ae"
     },
     {
      "url": "https://www.prf.unze.ba/wp-content/uploads/2026/02/3_C_Procedura-za-prijavu-odobrenje-izradu-i-odbranu-doktorskog-rada.pdf",
@@ -3462,6 +3599,15 @@
    "stanje": "ništa"
   },
   {
+   "id": "ba-univerzitet-dzemal-bijedic-u-mostaru-sve",
+   "naziv": "Univerzitet \"Džemal Bijedić\" u Mostaru",
+   "web": "https://www.unmo.ba/",
+   "stranica": 11,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
    "id": "ba-unbi-btf",
    "naziv": "Biotehnički fakultet",
    "web": "https://www.btf.unbi.ba/",
@@ -3616,7 +3762,7 @@
    "id": "ba-herc-sve",
    "naziv": "Sveučilište Hercegovina",
    "web": "https://hercegovina.edu.ba/",
-   "stranica": 9,
+   "stranica": 7,
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
@@ -3783,6 +3929,15 @@
    "stanje": "pravila"
   },
   {
+   "id": "ba-univerzitetska-sinergija-mikrotik",
+   "naziv": "Mikrotik akademija Univerziteta Sinergija",
+   "web": "https://mikrotik.sinergija.edu.ba/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
    "id": "ba-ubn-sve",
    "naziv": "Univerzitet Bijeljina",
    "web": "https://www.ubn.rs.ba/",
@@ -3868,6 +4023,42 @@
    "stanje": "pravila"
   },
   {
+   "id": "ba-univerzitet-bijeljina-ff",
+   "naziv": "Farmaceutski fakultet",
+   "web": "https://ff.ubn.rs.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-univerzitet-bijeljina-fzp",
+   "naziv": "Fakultet za psihologiju",
+   "web": "https://fzp.ubn.rs.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-univerzitet-bijeljina-fzs",
+   "naziv": "Fakultet zdravstvenih studija",
+   "web": "https://fzs.ubn.rs.ba/",
+   "stranica": 14,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-univerzitet-bijeljina-pf",
+   "naziv": "Poljoprivredni fakultet",
+   "web": "https://pf.ubn.rs.ba/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
    "id": "ba-apeiron-sve",
    "naziv": "Panevropski univerzitet Apeiron",
    "web": "https://apeiron-uni.eu/",
@@ -3936,6 +4127,313 @@
    "stanje": "ništa"
   },
   {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-aide",
+   "naziv": "Fakulteti i programi",
+   "web": "https://aide.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-arch",
+   "naziv": "Fakulteti i programi",
+   "web": "https://arch.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
+   "naziv": "Fakulteti i programi",
+   "web": "https://ceit.ius.edu.ba/",
+   "stranica": 0,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-cse",
+   "naziv": "Fakulteti i programi",
+   "web": "https://cse.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-cult",
+   "naziv": "Fakulteti i programi",
+   "web": "https://cult.ius.edu.ba/",
+   "stranica": 17,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
+   "naziv": "Fakulteti i programi",
+   "web": "https://dmed.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-econ",
+   "naziv": "Fakulteti i programi",
+   "web": "https://econ.ius.edu.ba/",
+   "stranica": 18,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-ee",
+   "naziv": "Fakulteti i programi",
+   "web": "https://ee.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-elit",
+   "naziv": "Fakulteti i programi",
+   "web": "https://elit.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://elit.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+     "naslov": "1 - FASS THESIS/DISSERTATION MANUAL",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f9fe8cee78d6e61cf62695596756709bec6e552d89acf8d1e7722c55e3112333"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-elt",
+   "naziv": "Fakulteti i programi",
+   "web": "https://elt.ius.edu.ba/",
+   "stranica": 5,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+   "naziv": "Fakulteti i programi",
+   "web": "https://fass.ius.edu.ba/",
+   "stranica": 4,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+   "naziv": "Fakulteti i programi",
+   "web": "https://fba.ius.edu.ba/",
+   "stranica": 6,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+   "naziv": "Fakulteti i programi",
+   "web": "https://fedu.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+   "naziv": "Fakulteti i programi",
+   "web": "https://fens.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+   "naziv": "Fakulteti i programi",
+   "web": "https://flw.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "izostavljeno": 1,
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+   "naziv": "Fakulteti i programi",
+   "web": "https://fms.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
+   "naziv": "Fakulteti i programi",
+   "web": "https://gbe.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-htm",
+   "naziv": "Fakulteti i programi",
+   "web": "https://htm.ius.edu.ba/",
+   "stranica": 0,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
+   "naziv": "Fakulteti i programi",
+   "web": "https://ibf.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-ie",
+   "naziv": "Fakulteti i programi",
+   "web": "https://ie.ius.edu.ba/",
+   "stranica": 22,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-mac",
+   "naziv": "Fakulteti i programi",
+   "web": "https://mac.ius.edu.ba/",
+   "stranica": 8,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://mac.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+     "naslov": "1 - FASS THESIS/DISSERTATION MANUAL",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f9fe8cee78d6e61cf62695596756709bec6e552d89acf8d1e7722c55e3112333"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-man",
+   "naziv": "Fakulteti i programi",
+   "web": "https://man.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-me",
+   "naziv": "Fakulteti i programi",
+   "web": "https://me.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-med",
+   "naziv": "Fakulteti i programi",
+   "web": "https://med.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-psir",
+   "naziv": "Fakulteti i programi",
+   "web": "https://psir.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-psy",
+   "naziv": "Fakulteti i programi",
+   "web": "https://psy.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-se",
+   "naziv": "Fakulteti i programi",
+   "web": "https://se.ius.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
+   "naziv": "Fakulteti i programi",
+   "web": "https://tlt.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
+   "naziv": "Fakulteti i programi",
+   "web": "https://vacd.ius.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://vacd.ius.edu.ba/sites/default/files/docs/fass-thesis-dissertation-manual-2023.pdf",
+     "naslov": "1 - FASS THESIS/DISSERTATION MANUAL",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f9fe8cee78d6e61cf62695596756709bec6e552d89acf8d1e7722c55e3112333"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
    "id": "ba-ibu-sve",
    "naziv": "International Burch University",
    "web": "https://www.ibu.edu.ba/",
@@ -3961,6 +4459,756 @@
    "zapreka": null,
    "dokumenti": [],
    "stanje": "ništa"
+  },
+  {
+   "id": "ba-americki-univerzitet-u-bosni-i-hercegovini-sve",
+   "naziv": "Američki univerzitet u Bosni i Hercegovini",
+   "web": "http://www.aubih.edu.ba/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-slobomir-p-univerzitet-sve",
+   "naziv": "Slobomir P Univerzitet",
+   "web": "http://spu.ba/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-university-of-travnik-sve",
+   "naziv": "University of Travnik",
+   "web": "http://www.unt.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-internacionalni-univerzitet-travnik-sve",
+   "naziv": "Internacionalni univerzitet Travnik",
+   "web": "http://www.iu-travnik.com/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-eubd-sve",
+   "naziv": "EUBD",
+   "web": "https://eubd.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://eubd.edu.ba/03-OS/2-1.Uputstvo-za-praksu.pdf",
+     "naslov": "Search Results for “uputstvo završni rad” – EVROPSKI UNIVERZITET",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "39370900bd12e9dfbf5cecc262fcd3f664f9735dbade2c3b46daf40da6d59c62"
+    },
+    {
+     "url": "https://eubd.edu.ba/03-OS/2-4.Obrazac-Tehnicki.pdf",
+     "naslov": "Search Results for “uputstvo završni rad” – EVROPSKI UNIVERZITET",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "6291670766948b5442ed3b46de25e936bf7fd2afcc602a8be7bc221b0395b4fa"
+    },
+    {
+     "url": "https://eubd.edu.ba/03-OS/2-5.Obrazac-Pedagoski.pdf",
+     "naslov": "Search Results for “uputstvo završni rad” – EVROPSKI UNIVERZITET",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "7486bb0c916909db39f24b290e7c4f4af2156acf5887948c62890b746c839742"
+    }
+   ],
+   "izostavljeno": 8,
+   "stanje": "dokument bez pravila oblikovanja"
+  },
+  {
+   "id": "ba-eubd-ekonomski-fakultet",
+   "naziv": "Ekonomski fakultet",
+   "web": "https://eubd.edu.ba/ekonomski-fakultet/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-eubd-fakultet-politickih-nauka",
+   "naziv": "Fakultet politickih nauka",
+   "web": "https://eubd.edu.ba/fakultet-politickih-nauka/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-eubd-fakultet-zdravstvenih-nauka",
+   "naziv": "Fakultet za medicinu, farmaciju i zdravstvo",
+   "web": "https://eubd.edu.ba/fakultet-zdravstvenih-nauka/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-eubd-pedagoski-fakultet",
+   "naziv": "Pedagoski fakultet",
+   "web": "https://eubd.edu.ba/pedagoski-fakultet/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-eubd-pravni-fakultet",
+   "naziv": "Pravni fakultet",
+   "web": "https://eubd.edu.ba/pravni-fakultet/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-eubd-tehnicki-fakultet",
+   "naziv": "Tehnički fakultet",
+   "web": "https://eubd.edu.ba/tehnicki-fakultet/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-upa-sve",
+   "naziv": "UPA",
+   "web": "https://privrednaakademija.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-upa-e-nastava",
+   "naziv": "Univerzitet \"Privredna akademija\" Brčko distrikt BiH: Prijava u sustav",
+   "web": "https://e-nastava.privrednaakademija.edu.ba/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-upa-ekf",
+   "naziv": "Fakultet za ekonomiju biznis i menadžment",
+   "web": "https://ekf.privrednaakademija.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
+     "naslov": "Uputstvo za izradu seminarskog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "deb4e0a905c9bbb9fd1c385284d5d8cdbd97096987b4b33652f9296888c648a0"
+    },
+    {
+     "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/PA-PPF-Uputstvo-za-pisanje-diplomskog-rada.pdf",
+     "naslov": "Uputstvo za pisanje diplomskog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8b1b8ff91c81f90734f4bbfa9596181563af4afabe91f0245396cb7ce0ccc717"
+    },
+    {
+     "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
+     "naslov": "PRAVILNIK O FORMI, SADRŽAJU I NAČINU ARHIVIRANJA",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dee019a28202646478a3b3df6a4c108a96805fca0bdf21f103498808cc70bed2"
+    },
+    {
+     "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+     "naslov": "PRAVILNIK O FORMI, SADRŽAJU I NAČINU ARHIVIRANJA",
+     "format": "pdf",
+     "oblik": [
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28"
+    },
+    {
+     "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
+     "naslov": "PRAVILNIK O FORMI, SADRŽAJU I NAČINU ARHIVIRANJA",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dbd572f2a1746017fcd54bf053e41a1d21f34df87ecc3ce5f4fd01ecfa2149c9"
+    },
+    {
+     "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
+     "naslov": "OBRAZAC ZADATKA MASTER RADA",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "63ae7b8ca7ba4efaee7d50103bf21931c534ccf7b26b07d5b1294a86b86d3f34"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-upa-ftn",
+   "naziv": "Fakultet tehničkih nauka",
+   "web": "https://ftn.privrednaakademija.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-upa-fzn",
+   "naziv": "Fakultet zdravstvenih i biomedicinskih nauka",
+   "web": "https://fzn.privrednaakademija.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/06/INSTRUCTIONS-FOR-CREATING-A-DOCTORAL-DISSERTATION.pdf",
+     "naslov": "Guidelines and Resources for Writing a Doctoral Dissertation - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d7f31f44138f29e4cbc84149945c8a6ceb31cbe435d0d94f66fc7b0cc072afb3"
+    },
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Uputstvo-za-izradu-zavrsnog-magistarskog-rada.doc",
+     "naslov": "Uputstva i resursi za pisanje magistarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f963e1619412efc5cd9a9cd17006f04d81d448338acf8848e8863390e6f9f763"
+    },
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-creation-final-masters-work.pdf",
+     "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "6ef70679162ab40860279bf488c007233c06c84c52c8f09be2eb126c46299208"
+    },
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Instructions-for-writing-a-thesis.pdf",
+     "naslov": "Guidelines and resources for preparing a thesis - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0a59fdd5d2587a6d5b1818ad2d0f739fbb60644aeb75f59164cf54eaec5a74fd"
+    },
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/02/Uputstvo-za-izradu-seminarskog-rada.pdf",
+     "naslov": "Uputstvo i resursi za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ade97fe17dfb67f9992fbd6b7e2199b1bf457db9d833711b14bf07e2b356c73f"
+    },
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
+     "naslov": "Uputstvo i resuri za izradu seminarskog rada - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    },
+    {
+     "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/04/Regulations-on-the-form-and-method-of-archiving-the-masters.pdf",
+     "naslov": "Instructions and resources for preparing a master’s thesis - Fakultet zdravstvenih i biomedicinskih nauka",
+     "format": "pdf",
+     "oblik": [
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "63d213a4209708d27288347609f074aa7c05da98e981a801cf3219ebc3eb4ad1"
+    }
+   ],
+   "izostavljeno": 37,
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-upa-pef",
+   "naziv": "Fakultet pedagoških nauka i umjetnosti",
+   "web": "https://pef.privrednaakademija.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+     "naslov": "pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije 1",
+     "format": "pdf",
+     "oblik": [
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28"
+    },
+    {
+     "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
+     "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dee019a28202646478a3b3df6a4c108a96805fca0bdf21f103498808cc70bed2"
+    },
+    {
+     "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
+     "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski radova1",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dbd572f2a1746017fcd54bf053e41a1d21f34df87ecc3ce5f4fd01ecfa2149c9"
+    },
+    {
+     "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/Uputstvo-za-pisanje-pristupnog-rada.pdf",
+     "naslov": "Uputstvo za pisanje pristupnog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ee2661ea9be192ff2c3cf3cced69ee91efc9191c0d369c7e39b7e85aaca7f544"
+    },
+    {
+     "url": "https://pef.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
+     "naslov": "obrazac_zadatka_master_rada_2016",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "63ae7b8ca7ba4efaee7d50103bf21931c534ccf7b26b07d5b1294a86b86d3f34"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-upa-ppf",
+   "naziv": "Pravni fakultet Saznaj više →",
+   "web": "https://ppf.privrednaakademija.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.pdf",
+     "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dee019a28202646478a3b3df6a4c108a96805fca0bdf21f103498808cc70bed2"
+    },
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+     "naslov": "pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije 1",
+     "format": "pdf",
+     "oblik": [
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28"
+    },
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/Uputstvo-za-izradu-seminarskog-rada-.pdf",
+     "naslov": "Uputstvo za izradu seminarskog rada-",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "deb4e0a905c9bbb9fd1c385284d5d8cdbd97096987b4b33652f9296888c648a0"
+    },
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/PA-PPF-Uputstvo-za-pisanje-diplomskog-rada.pdf",
+     "naslov": "PA-PPF-Uputstvo za pisanje diplomskog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8b1b8ff91c81f90734f4bbfa9596181563af4afabe91f0245396cb7ce0ccc717"
+    },
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski-radova1.pdf",
+     "naslov": "pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_diplomski radova1",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "dbd572f2a1746017fcd54bf053e41a1d21f34df87ecc3ce5f4fd01ecfa2149c9"
+    },
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2023/11/PA-PPF-UPUTSTVO-ZA-IZRADU-PRISTUPNOG-RADA.pdf",
+     "naslov": "PA-PPF-UPUTSTVO ZA IZRADU PRISTUPNOG RADA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3ccda8b0ae6faa8f0451c65dbb958c68d1c6c29247879720ccfab63f7ab04f74"
+    },
+    {
+     "url": "https://ppf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/obrazac_zadatka_master_rada_2016.pdf",
+     "naslov": "obrazac_zadatka_master_rada_2016",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "63ae7b8ca7ba4efaee7d50103bf21931c534ccf7b26b07d5b1294a86b86d3f34"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-upa-prf",
+   "naziv": "Pravni fakultet",
+   "web": "https://prf.privrednaakademija.edu.ba/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-independent-university-banja-luka-sve",
+   "naziv": "Independent University Banja Luka",
+   "web": "https://nubl.org/",
+   "stranica": 0,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-sveuciliste-vitez-sve",
+   "naziv": "Sveučilište Vitez",
+   "web": "https://sveuciliste.unvi.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-sveuciliste-vitez-fakultet-informacionih-tehnologija",
+   "naziv": "Fakultet informacijskih tehnologija",
+   "web": "https://sveuciliste.unvi.edu.ba/fakultet-informacionih-tehnologija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-sveuciliste-vitez-fakultet-poslovne-ekonomije",
+   "naziv": "Fakultet poslovne ekonomije",
+   "web": "https://sveuciliste.unvi.edu.ba/fakultet-poslovne-ekonomije/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-sveuciliste-vitez-fakultet-zdravstvenih-studija",
+   "naziv": "Fakultet zdravstvenih studija",
+   "web": "https://sveuciliste.unvi.edu.ba/fakultet-zdravstvenih-studija/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-sveuciliste-vitez-pravni-fakultet",
+   "naziv": "Pravni fakultet",
+   "web": "https://sveuciliste.unvi.edu.ba/pravni-fakultet/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-univerzitet-pim-sve",
+   "naziv": "Univerzitet PIM",
+   "web": "https://univerzitetpim.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2024/08/Pravilnik-o-izradi-i-odbrani-zavrsnih-radova-2021.pdf",
+     "naslov": "Pravilnik o izradi i odbrani zavrsnih radova 2021",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3c7954ecacdf92bff61e2ee1949055f079ce17d271b733d112ced2adfeb48f94"
+    },
+    {
+     "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2023/07/Pravilnik-o-izradi-diplomskih-magistarskih-i-doktorskih-radova-tehnicka-uputstva.pdf",
+     "naslov": "Pravilnik-o-izradi-diplomskih-magistarskih-i-doktorskih-radova-tehnicka-uputstva",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "10047b32a96127f79c9752ef00f67be3dd36103e5166a745bff8c6b5df08b0e3"
+    },
+    {
+     "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2021/04/Pravilnik-o-izradi-i-odbrani-zavrsnih-radova-2021.pdf",
+     "naslov": "Pravilnik o izradi i odbrani zavrsnih radova 2021",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a2d400b0018da5f9ec40b8cee56d56c18cdccc84c26afcc95e423d072bb92fa8"
+    },
+    {
+     "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2024/07/Izrada-zavrsnog-rada-tehnicka-uputstva.pdf",
+     "naslov": "Izrada završnog rada &#8211; tehnička uputstva",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3800cd7d12b0f55480ad98c39e23c850b40a659d05234672889896f89036cdde"
+    },
+    {
+     "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2023/07/K2_18-Pravilnik-o-doktorskim-studijima.pdf",
+     "naslov": "K2_18-Pravilnik-o-doktorskim-studijima",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "05946cd4440b3a4d3489027290995eb7a82a228cd63a4c5eac3e3ef8d85fcb95"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-univerzitet-pim-fakultet-racunarskih-nauka",
+   "naziv": "Fakultet računarskih nauka",
+   "web": "https://univerzitetpim.edu.ba/fakultet-racunarskih-nauka/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ba-univerzitet-pim-frn",
+   "naziv": "Fakultet računarskih nauka",
+   "web": "https://frn.edu.ba/",
+   "stranica": 0,
+   "zapreka": "mreža: 0",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-univerzitet-pim-pravnifakultet",
+   "naziv": "Pravni fakultet",
+   "web": "https://pravnifakultet.edu.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pravnifakultet.edu.ba/wp-content/uploads/2017/04/Pravilnik-o-izradi-i-odbrani-završnih-radova.pdf",
+     "naslov": "Pravilnik o izradi i odbrani završnih radova",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "84003e2cfdca0a361fb9a6258db568dc9691dbe262a846561b3688af3b06caeb"
+    },
+    {
+     "url": "https://pravnifakultet.edu.ba/wp-content/uploads/2017/04/Tehničko-uputstvo-za-oblikovanje-završnog-rada.pdf",
+     "naslov": "Tehničko uputstvo za oblikovanje završnog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "01203086bb19c043f215099f39267f28b125edcedd87326c8a07d8f0952fe016"
+    },
+    {
+     "url": "https://pravnifakultet.edu.ba/wp-content/uploads/2017/04/Obrazac-Dispozicije-završnog-rada.doc",
+     "naslov": "Obrazac Dispozicije završnog rada",
+     "format": "word",
+     "oblik": [],
+     "godine": [],
+     "sha256": "6b1ce2a72251ca0b0c2a4d58b92ffc5c0d98b87ae85d168e03c8c3b4e320881d"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-vstim-sve",
+   "naziv": "VSTIM",
+   "web": "https://vstim.ba/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://vstim.ba/wp-content/uploads/2018/06/Pravilnik-završni-rad.docx.pdf",
+     "naslov": "Pravilnik završni rad.docx",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "194515af2e901b1b4afbdf89f48e21f676f00a59425e97056cb46fcea3b0fb0b"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ba-vstim-vstim-konjic",
+   "naziv": "Visoka škola za turizam i menadžment Konjic",
+   "web": "http://vstim-konjic.ba/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ba-visoka-skola-logos-centar-mostaru-sve",
+   "naziv": "Visoka škola \"Logos centar\" Mostaru",
+   "web": "https://www.logos-centar.com/",
+   "stranica": 20,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://logos-centar.com/Files/Pravilnici/Pravilnik_o_zavrsnom_radu_visoke_skole_Logos_centar_Mostar.pdf?123",
+     "naslov": "Pravilnik o završnom radu Visoke škole \"Logos centar\" u MostaruPDF",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3043565456abf8ee7459b00954df2c193fc23c4d27f499358428e393b1c514d7"
+    }
+   ],
+   "stanje": "pravila"
   }
  ]
 }

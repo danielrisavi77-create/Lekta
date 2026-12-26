@@ -22,6 +22,7 @@
     "svijet:ustanove": "node discovery/svijet/ustanove.mjs",
     "svijet:pretrazi": "node discovery/svijet/pretrazi.mjs",
     "svijet:izmjeri": "node discovery/svijet/izmjeri.mjs",
+    "svijet:pravila": "node discovery/svijet/pravila.mjs",
     "demand-signal": "node discovery/demand-signal.mjs",
     "notify-covered": "node discovery/notify-covered.mjs",
     "recompute-coverage": "node scripts/recompute-coverage.mjs",

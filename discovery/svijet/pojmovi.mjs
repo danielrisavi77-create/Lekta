@@ -3,7 +3,7 @@
  * dijakritike, pa "Упутство за мастер рад" i "Uputstvo za master rad" pogadjaju isti uzorak.
  * Nova zemlja dodaje svoj jezik ovdje, bez promjene pretrazivanja.
  */
-const CIRILICA = {
+export const CIRILICA = {
   а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', ђ: 'd', ѓ: 'g', е: 'e', ж: 'z', з: 'z', ѕ: 'dz', и: 'i', ј: 'j', к: 'k', ќ: 'k', л: 'l',
   љ: 'lj', м: 'm', н: 'n', њ: 'nj', о: 'o', п: 'p', р: 'r', с: 's', т: 't', ћ: 'c', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'c', џ: 'dz', ш: 's',
 };

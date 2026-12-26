@@ -3,6 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { bezPonavljanja, imaPravila, oblikovanje, pretraziSastavnicu } from '../discovery/svijet/pretrazi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { jePravilo, sastaviPojmove, svedi, vrijednost } from '../discovery/svijet/pojmovi.mjs';
+// @ts-expect-error alat je obican .mjs bez tipova
+import { urediJedinice } from '../discovery/svijet/jedinice.mjs';
 
 const pojmovi = sastaviPojmove(['bs', 'sr', 'sl', 'en']);
 const html = (naslov: string, tijelo: string) => ({ contentType: 'text/html', bytes: new TextEncoder().encode(`<title>${naslov}</title>${tijelo}`) });
@@ -54,6 +56,21 @@ describe('pretrazivac pravila za bilo koju zemlju', () => {
     expect(n).toMatchObject({ stranica: 0, zapreka: 'HTTP 404', dokumenti: [] });
   });
 
+  it('staru http adresu i ugasenu podstranicu iz registra zamjenjuje naslovnicom preko https', async () => {
+    const n = await pretraziSastavnicu({ ...jedinica, web: 'http://proba.example/en/' }, ['bs'], ustanova({ 'https://proba.example/': html('F', '<a href="/uputstvo-zavrsni-rad.pdf">Uputstvo za završni rad</a>'), 'https://proba.example/uputstvo-zavrsni-rad.pdf': PRAVILA }));
+    expect(n).toMatchObject({ zapreka: null, dokumenti: [{ url: 'https://proba.example/uputstvo-zavrsni-rad.pdf' }] });
+  });
+
+  it('fakultet bez vlastite domene ostaje u svojoj mapi sveucilista', async () => {
+    const u = ustanova({
+      'https://proba.example/ef': html('Ekonomski', '<a href="/ef/dokumenti">Dokumenti za završni rad</a><a href="/mf/pravila">Pravila za završni rad</a>'),
+      'https://proba.example/ef/dokumenti': html('Dokumenti', ''), 'https://proba.example/mf/pravila': html('Pravila', ''),
+    });
+    await pretraziSastavnicu({ ...jedinica, web: 'https://proba.example/ef', podstranica: true }, ['bs'], u);
+    expect(u.trazeno).toContain('https://proba.example/ef/dokumenti');
+    expect(u.trazeno.some((x) => x.includes('/mf/'))).toBe(false);
+  });
+
   it('dokument na tudjoj domeni ne uzima kao pravilo ustanove', async () => {
     const n = await pretraziSastavnicu(jedinica, ['bs'], ustanova({ 'https://proba.example/': html('F', '<a href="https://drugi.test/uputstvo-zavrsni-rad.pdf">Uputstvo za završni rad</a>'), 'https://drugi.test/uputstvo-zavrsni-rad.pdf': PRAVILA }));
     expect(n.dokumenti).toEqual([]);
@@ -66,5 +83,16 @@ describe('pretrazivac pravila za bilo koju zemlju', () => {
   it('spomen opsega ili citiranja nije pravilo oblikovanja', () => {
     expect(imaPravila(oblikovanje('Naslov (Times New Roman, 14)'))).toBe(true);
     expect(imaPravila(oblikovanje('Rad ima 40 stranica, a citira se prema APA stilu.'))).toBe(false);
+  });
+});
+
+describe('popis jedinica', () => {
+  const s = (id: string, web: string, ostalo = {}) => ({ id, naziv: id, web, ...ostalo });
+  it('fakultet drugog sveucilista ide svojoj ustanovi, a svaka oznaka je jedinstvena', () => {
+    const uredeno = urediJedinice([
+      { id: 'xx-a', sastavnice: [s('xx-a-sve', 'https://www.a.xx/'), s('xx-a-fk', 'https://www.fk.a.xx/'), s('xx-a-fk', 'https://fk.b.xx/'), s('xx-a-fs', 'https://fs.b.xx/'), s('xx-a-fk', 'https://fk.edu.xx/')] },
+      { id: 'xx-b', sastavnice: [s('xx-b-sve', 'https://b.xx/'), s('xx-b-fk', 'https://www.fk.b.xx/'), s('stara', 'https://b.xx/%D0%BF%D1%80%D0%B0%D0%B2%D0%BE/', { podstranica: true })] },
+    ]) as { id: string; sastavnice: { id: string; web: string }[] }[];
+    expect(uredeno.map((u) => u.sastavnice.map((x) => x.id))).toEqual([['xx-a-sve', 'xx-a-fk', 'xx-a-fk-2'], ['xx-b-sve', 'xx-b-fk', 'xx-b-pravo', 'xx-b-fs']]);
   });
 });

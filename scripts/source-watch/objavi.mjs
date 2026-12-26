@@ -64,10 +64,10 @@ export function buildBody({ file, report, names, lines, repo, confirmed }) {
 }
 
 /** Otvara ili azurira nacrt PR-a; na odbijanje prelazi na jedan issue. Svaki drugi kvar rusi posao. */
-export async function publish({ api, repo, body }) {
+export async function publish({ api, repo, body, branch = BRANCH, title = TITLE }) {
   const [owner] = repo.split('/');
   const update = async () => {
-    const open = await api('GET', `/repos/${repo}/pulls?state=open&head=${owner}:${encodeURIComponent(BRANCH)}`);
+    const open = await api('GET', `/repos/${repo}/pulls?state=open&head=${owner}:${encodeURIComponent(branch)}`);
     if (open.status !== 200) throw new Error(`popis PR-ova: HTTP ${open.status}`);
     if (!open.data.length) return null;
     const { status } = await api('PATCH', `/repos/${repo}/pulls/${open.data[0].number}`, { body });
@@ -76,22 +76,22 @@ export async function publish({ api, repo, body }) {
   };
   const existing = await update();
   if (existing) return existing;
-  const created = await api('POST', `/repos/${repo}/pulls`, { title: TITLE, head: BRANCH, base: 'master', body, draft: true });
+  const created = await api('POST', `/repos/${repo}/pulls`, { title, head: branch, base: 'master', body, draft: true });
   if (created.status === 201) return { kind: 'pr', number: created.data.number };
   if (created.status !== 403 && created.status !== 422) throw new Error(`otvaranje PR-a: HTTP ${created.status}`);
   // Odluka i tjedni krug mogu istodobno otvarati PR; drugi dobije 422 i azurira prvi.
   const raced = created.status === 422 ? await update() : null;
   if (raced) return raced;
-  const issueBody = `GitHub Actions u ovom repou ne smije otvoriti PR. Otvori ga jednim klikom: <https://github.com/${repo}/compare/master...${BRANCH}?expand=1>\n\n${body}`;
+  const issueBody = `GitHub Actions u ovom repou ne smije otvoriti PR. Otvori ga jednim klikom: <https://github.com/${repo}/compare/master...${branch}?expand=1>\n\n${body}`;
   const issues = await api('GET', `/repos/${repo}/issues?state=open&creator=${encodeURIComponent('github-actions[bot]')}&per_page=100`);
   if (issues.status !== 200) throw new Error(`popis issuea: HTTP ${issues.status}`);
-  const mine = issues.data.find((i) => i.title === TITLE && !i.pull_request);
-  const saved = mine ? await api('PATCH', `/repos/${repo}/issues/${mine.number}`, { body: issueBody }) : await api('POST', `/repos/${repo}/issues`, { title: TITLE, body: issueBody });
+  const mine = issues.data.find((i) => i.title === title && !i.pull_request);
+  const saved = mine ? await api('PATCH', `/repos/${repo}/issues/${mine.number}`, { body: issueBody }) : await api('POST', `/repos/${repo}/issues`, { title, body: issueBody });
   if (saved.status !== 200 && saved.status !== 201) throw new Error(`issue: HTTP ${saved.status}`);
   return { kind: 'issue', number: saved.data.number };
 }
 
-function githubApi(token) {
+export function githubApi(token) {
   return async (method, path, payload) => {
     const response = await fetch(`https://api.github.com${path}`, {
       method, headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'x-github-api-version': '2022-11-28' },

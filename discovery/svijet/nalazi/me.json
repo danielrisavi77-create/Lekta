@@ -1,0 +1,737 @@
+{
+ "zemlja": "ME",
+ "pregledano": "2026-12-26",
+ "nalazi": [
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Faculty for State and European Studies",
+   "web": "http://www.fdes.me/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-university-of-donja-gorica-sve",
+   "naziv": "University of Donja Gorica",
+   "web": "https://www.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fdm",
+   "naziv": "Fakultet za dizajn i multimediju",
+   "web": "https://fdm.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fist",
+   "naziv": "Fakultet za informacione sisteme i tehnologije",
+   "web": "https://fist.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fkt",
+   "naziv": "Fakultet za kulturu i turizam",
+   "web": "https://fkt.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fmefb",
+   "naziv": "Fakultet za međunarodnu ekonomiju, finansije i biznis",
+   "web": "https://fmefb.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fpn",
+   "naziv": "Fakultet pravnih nauka",
+   "web": "https://fpn.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fprn",
+   "naziv": "Fakultet primijenjene nauke",
+   "web": "https://fprn.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fptbhe",
+   "naziv": "Fakultet za prehrambenu tehnologiju, bezbjednost hrane i ekologiju",
+   "web": "https://fptbhe.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fsm",
+   "naziv": "Fakultet za sportski menadžment",
+   "web": "https://fsm.udg.edu.me/",
+   "stranica": 17,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-fu",
+   "naziv": "Fakultet umjetnosti",
+   "web": "https://fu.udg.edu.me/",
+   "stranica": 15,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-hs",
+   "naziv": "FakultetiFakulteti",
+   "web": "https://hs.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-donja-gorica-politehnika",
+   "naziv": "FakultetiFakulteti",
+   "web": "https://politehnika.udg.edu.me/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+   "naziv": "Fakultet za Poslovni Menadžment u Baru",
+   "web": "http://www.fpm.me/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-u-baru-dl",
+   "naziv": "Fakultet za poslovni menadžment: Prijavite se na sajt",
+   "web": "https://dl.fpm.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-sve",
+   "naziv": "University of Montenegro",
+   "web": "https://www.ucg.ac.me/",
+   "stranica": 6,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-af",
+   "naziv": "Arhitektonski fakultet",
+   "web": "https://www.ucg.ac.me/af",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-alumnipf",
+   "naziv": "Alumni akademija",
+   "web": "https://alumnipf.me/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-biocan",
+   "naziv": "Medicinski fakultet",
+   "web": "https://biocan.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-btf",
+   "naziv": "Biotehnički fakultet",
+   "web": "https://www.ucg.ac.me/btf",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-cabufal",
+   "naziv": "Capacity Building of the Faculty of Law",
+   "web": "http://cabufal.ac.me/",
+   "stranica": 0,
+   "zapreka": "mreža: ENOTFOUND",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-university-of-montenegro-digitalniherbarijum",
+   "naziv": "Prirodno-matematički fakultet",
+   "web": "https://digitalniherbarijum.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-dl",
+   "naziv": "Pomorski fakultet Kotor",
+   "web": "https://dl.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-ef",
+   "naziv": "Ekonomski fakultet",
+   "web": "https://www.ucg.ac.me/ef",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-eindex",
+   "naziv": "Pomorski fakultet Kotor",
+   "web": "https://eindex.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-university-of-montenegro-enemlos",
+   "naziv": "Pravni fakultet",
+   "web": "https://www.enemlos.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-fdu",
+   "naziv": "Fakultet dramskih umjetnosti",
+   "web": "https://www.ucg.ac.me/fdu",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-flu",
+   "naziv": "Fakultet likovnih umjetnosti",
+   "web": "https://www.ucg.ac.me/flu",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-folia",
+   "naziv": "Filološki fakultet",
+   "web": "https://www.folia.ucg.ac.me/",
+   "stranica": 4,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-fpn",
+   "naziv": "Fakultet političkih nauka",
+   "web": "https://www.ucg.ac.me/fpn",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-fth",
+   "naziv": "Fakultet za turizam i hotelijerstvo",
+   "web": "https://www.ucg.ac.me/fth",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-gea",
+   "naziv": "Filozofski fakultet",
+   "web": "https://www.gea.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-gnp",
+   "naziv": "Građevinski fakultet",
+   "web": "https://www.gnp.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-jee",
+   "naziv": "Elektrotehnički fakultet",
+   "web": "https://jee.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-jms",
+   "naziv": "Časopis Pomorskog fakulteta Kotor",
+   "web": "https://www.jms.ucg.ac.me/",
+   "stranica": 4,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-kimc",
+   "naziv": "Pomorski fakultet Kotor",
+   "web": "https://www.kimc.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-ll",
+   "naziv": "Filološki fakultet",
+   "web": "https://ll.ucg.ac.me/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-mail",
+   "naziv": "Pomorski fakultet Kotor",
+   "web": "https://mail.edu.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-mf",
+   "naziv": "Mašinski fakultet",
+   "web": "https://www.ucg.ac.me/mf",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-mleuim",
+   "naziv": "Pravni fakultet",
+   "web": "https://www.mleuim.ucg.ac.me/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://mleuim.ucg.ac.me/wafx_res/Files/Osnovne%20smjernice%20za%20izradu%20seminarskog%20rada%20MLEUIM.pdf",
+     "naslov": "Osnovne smjernice za izradu seminarskog rada MLEUIM",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c701470b3ed74559abe6752666306f1e187f02befca5c307c8434105276c132b"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-university-of-montenegro-mtf",
+   "naziv": "Tehnološki fakultet",
+   "web": "https://www.ucg.ac.me/mtf",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-old",
+   "naziv": "Fakultet za sport i fizičko vaspitanje - stari sajt",
+   "web": "https://old.fsnk.ucg.ac.me/",
+   "stranica": 0,
+   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-university-of-montenegro-rijec",
+   "naziv": "Filološki fakultet",
+   "web": "https://www.rijec.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-smartwb",
+   "naziv": "Građevinski fakultet",
+   "web": "https://www.smartwb.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-university-of-montenegro-socioloskaluca",
+   "naziv": "Filozofski fakultet",
+   "web": "https://www.socioloskaluca.ucg.ac.me/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-mediterranean-university-sve",
+   "naziv": "Mediterranean University",
+   "web": "https://unimediteran.net/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2024/01/UPUTSTVO_O_BLIZIM_PRAVILIMA_ZA_PISANJE_MASTER_RADA.pdf",
+     "naslov": "preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "b441254868b02380afb9fc3b222796c84c301bc2f16c075cd4a0f6b51ad7e52f"
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Bliza-Pravila-o-upisu-i-prepisu-na-master-studije-Fakultet-z.pdf",
+     "naslov": "Bliza-Pravila-o-upisu-i-prepisu-na-master-studije-Fakultet-z",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "36a844712c62c957b9f4fdf190cf48ab95e6b32a1415051577dc223ff824a3c1",
+     "sken": true
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Izmjene-i-dopune-Pravila-master-studije.pdf",
+     "naslov": "Izmjene-i-dopune-Pravila-master-studije",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "a533ceb87b72f7e86767aea38a622ee420aae8e2a9e884a0074400c7cacf5ec8",
+     "sken": true
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravilnik-o-blizim-uslovima-i-kriterijumima-upisa-i-prepisa-na-master-studije-FIT.pdf",
+     "naslov": "Pravilnik-o-blizim-uslovima-i-kriterijumima-upisa-i-prepisa-na-master-studije-FIT",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "a8c7ec10da52bec2bb6815ed273a55b099f5f3df8de13af2f6cbe10cf5aa34f0"
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila-o-upisu-i-prepisu-na-master-studije-FEB.pdf",
+     "naslov": "Pravila-o-upisu-i-prepisu-na-master-studije-FEB",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "e8b3d590fa033266fdd98b559bcd9562ace2f6944275eb43ac645a024d99c7c7",
+     "sken": true
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2014/01/Pravila-o-upisu-i-prepisu-na-master-primjenjenje-MBA-studije-FE.pdf",
+     "naslov": "Pravila-o-upisu-i-prepisu-na-master-primjenjenje-MBA-studije-FE",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "44ae30aafc076d035642554cb36abbf14f40b30aaca0cd80e08ea756e92070f2",
+     "sken": true
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2022/12/Pravila_o_upisu_studiranju_na_master_studijama.pdf",
+     "naslov": "preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "7bf5aab6f3c6893d5fd12ddbb1e57ce6f95b89b7927629a59cb559c8d9f525a8"
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2026/05/PRAVILA_DOKTORSKIH_STUDIJA_maj2026.pdf",
+     "naslov": "preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c00ec9bdf02bf9d9ab42a484e20b957a6d5ca66cb87dd70eef3ad84bf43bf1da"
+    },
+    {
+     "url": "https://unimediteran.net/wp-content/uploads/2026/08/Obrazac_prijave_master_rada_UM26.pdf",
+     "naslov": "preuzmi",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "c08eb5311a90fff58a1ba2920d5b6ba709e6a037b6d949cb467a3e2b9a842354"
+    }
+   ],
+   "izostavljeno": 1,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-mediterranean-university-e-fit",
+   "naziv": "Fakultet za informacione tehnologije",
+   "web": "https://e-fit.unimediteran.net/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-mediterranean-university-fit",
+   "naziv": "Fakultet za informacione tehnologije",
+   "web": "https://fit.unimediteran.net/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-mediterranean-university-fps",
+   "naziv": "Fakultet za ekonomiju i biznis",
+   "web": "https://fps.unimediteran.net/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-mediterranean-university-fsj",
+   "naziv": "Fakultet za strane jezike",
+   "web": "https://fsj.unimediteran.net/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-mediterranean-university-ftht",
+   "naziv": "Fakultet za turizam",
+   "web": "https://ftht.unimediteran.net/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://ftht.unimediteran.net/wp-content/uploads/2026/10/OBRAZAC%20PRIJAVE%20MASTER%20RADA%20(1).docx",
+     "naslov": "Uputstvo za pripremu magistarskog rada",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "47a50741be5e467599e1a577805380ace1d11ab1b4d1b6bab6912470405880a9"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-mediterranean-university-fvu",
+   "naziv": "Fakultet vizuelnih umjetnosti",
+   "web": "http://fvu.me/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-mediterranean-university-pf",
+   "naziv": "Pravni fakultet",
+   "web": "https://pf.unimediteran.net/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "web": "http://www.fm-hn.com/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2018/10/FMHN-Opšte-uputstvo-za-pisanje-seminarskog-rada.docx",
+     "naslov": "FMHN Opšte uputstvo za pisanje seminarskog rada",
+     "format": null,
+     "oblik": [],
+     "godine": [],
+     "sha256": null,
+     "zapreka": "HTTP 404"
+    },
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
+     "naslov": "UPUTSTVA ZA PISANJE ZAVRSNOG, SPECIJALISTICKOG I MAGISTARSKOG RADA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+    },
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf",
+     "naslov": "FMHN 38 &#8211; Pravila o organizovanju i izvodjenju master studijskog programa FMHN",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+    },
+    {
+     "url": "https://fm-hn.com/wp-content/uploads/2019/05/FMHN-29-Pravilnik-o-master-akademskim-studijama-2018.pdf",
+     "naslov": "FMHN 29 &#8211; Pravilnik o master akademskim studijama 2018",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-elearn",
+   "naziv": "elearn - Fakultet za menadžment Herceg Novi: Log in to the site",
+   "web": "https://elearn.fm-hn.com/",
+   "stranica": 1,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "me-adriatic-university-bar-sve",
+   "naziv": "Adriatic University Bar",
+   "web": "https://www.univerzitetadriatik.com/",
+   "stranica": 1,
+   "zapreka": "stranica se slaže tek u pregledniku",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "web": "http://www.fms-tivat.me/",
+   "stranica": 17,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf",
+     "naslov": "OVDJE",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+    },
+    {
+     "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019.pdf",
+     "naslov": "3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019",
+     "format": "pdf",
+     "oblik": [
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "143b25c371bd8d1817e38fbe52b687466687e8539baccdb12519aa609c4ef064"
+    },
+    {
+     "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.PRAVILA-STUDIRANJA-MASTER.pdf",
+     "naslov": "3.1.PRAVILA-STUDIRANJA-MASTER",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "3a8736b081623bb8406af2fb3572feac87eeabe8da1bd7759e919fd3b204bedf",
+     "sken": true
+    }
+   ],
+   "izostavljeno": 2,
+   "stanje": "pravila"
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-pfbar",
+   "naziv": "FAKULTET ZA POMORSTVO I TURIZAM BAR",
+   "web": "https://pfbar.me/",
+   "stranica": 9,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  }
+ ]
+}
