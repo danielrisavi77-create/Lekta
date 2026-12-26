@@ -3,11 +3,12 @@
  * samo "Natrag na nalaz". Ovdje dobiva razlog i sljedeci korak. Poruka NIJE ponuda, pa je
  * `imaPonuduPopravka` ne broji: inace bi rezultat nudio popravak kojeg nema.
  */
-const OZNAKA = 'data-repair-empty';
-
+import { repairBlockerMessage, type DocxRepairBlocker } from '../repair/docx-budget';
 import { latexPreamble, type LatexProfile } from '../import/latex-preamble';
 import type { ImportSource } from '../import/import-source';
 import { escapeHtml } from '../utils/helpers';
+
+export const OZNAKA = 'data-repair-empty';
 
 type RazlogBezPopravka = 'bez-profila' | 'pravila-nedostupna' | 'nema-popravaka' | 'iz-pdf-a' | 'iz-latexa';
 
@@ -63,4 +64,28 @@ export function imaPonuduPopravka(mount: Element | null | undefined): boolean {
 export function uvozBezPopravka(r: { details?: { importSource?: ImportSource | null } | null } | null | undefined): 'pdf' | 'latex' | null {
   const izvor = r?.details?.importSource;
   return izvor?.kind === 'pdf' ? (izvor.producer === 'latex' ? 'latex' : 'pdf') : null;
+}
+
+/**
+ * Smije li se popravak UOPCE ponuditi za ovaj dokument. Vraca `true` kad smije.
+ *
+ * Popravak ima uze granice od analize (cita CIJELI paket, analiza samo XML dijelove koje treba),
+ * pa dokument moze proci analizu a biti prevelik za popravak. `details.capability` je izracunat jos
+ * pri otvaranju zipa (docx-budget.docxCapability), bez ijedne dodatne dekompresije.
+ *
+ * Zove se PRIJE izbora panela, pa vrijedi i za serverski i za lokalni put. Kad je stajala samo u
+ * serverskom panelu, lokalni je i dalje obecavao popravak koji nije mogao izvesti.
+ */
+export function renderRepairCapabilityBlock(mount: HTMLElement, r: { details?: { capability?: { canRepair?: boolean; repairBlocker?: DocxRepairBlocker | null } | null } | null } | null): boolean {
+  const capability = r?.details?.capability;
+  if (!capability || capability.canRepair !== false) return true;
+  const wrap = document.createElement('div');
+  wrap.className = 'lekta-repair-panel';
+  wrap.dataset.testid = 'repair-workflow';
+  const blocked = document.createElement('p');
+  blocked.className = 'lekta-repair-panel__blocked';
+  blocked.innerHTML = `<strong>Automatski popravak nije moguć za ovaj dokument.</strong> ${capability.repairBlocker ? escapeHtml(repairBlockerMessage(capability.repairBlocker)) : ''} Analiza iznad vrijedi i možeš je koristiti za ručni ispravak.`;
+  wrap.appendChild(blocked);
+  mount.appendChild(wrap);
+  return false;
 }
