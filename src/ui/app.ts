@@ -1,5 +1,5 @@
 'use strict';
-import { DOCX_MAX_UPLOAD_BYTES, repairBlockerMessage } from '../repair/docx-budget';
+import { DOCX_MAX_UPLOAD_BYTES } from '../repair/docx-budget';
 import { escapeHtml, safeHref, clamp, fmt } from '../utils/helpers';
 import { focusResult } from '../shared/result-a11y'; // BL-P1-02: fokus + SR-najava rezultata
 import { createAnimationRegistry } from '../shared/animation-registry';
@@ -1630,9 +1630,11 @@ async function renderRepairSection(r: any){
  const mount=$('#repairPanelMount'); if(!mount) return; repairPanelHandle?.dispose(); mount.innerHTML=''; // C6: dispose skida pretplate pisca sesije; innerHTML sam ih ostavlja zive
  repairPanelForResult=null; repairPanelHandle=null; // dok se panel ne izgradi, nema sto pamtiti
  repairPanelItems=[]; repairPanelTextItems=[];
+ let poslan: any=null;
  try{
- const poslan=r===currentResult?await RP.sentRepairFor<any,RepairPanelHandle>(selectedDocx):null;
- if(poslan){if(r!==currentResult)return;RP.showSentRepair(poslan,mount,r,selectedDocx);({items:repairPanelItems,textItems:repairPanelTextItems,handle:repairPanelHandle}=poslan);repairPanelForResult=r;return}
+ poslan=r===currentResult?await RP.sentRepairFor<any,RepairPanelHandle>(selectedDocx):null;
+ if(poslan&&r!==currentResult)return;
+ if(poslan&&RP.showSentRepair(poslan,mount,r,selectedDocx)){({items:repairPanelItems,textItems:repairPanelTextItems,handle:repairPanelHandle}=poslan);poslan=null;repairPanelForResult=r;return}
  const defId=r.details?.profileDefinitionId; if(!defId) return;
  if(r!==currentResult||!analyzedProfile) return; // demo, zastarjeli rezultat ili nema snapshota
  await RP.ensureTemplatesHeavy();
@@ -1675,7 +1677,7 @@ async function renderRepairSection(r: any){
  // Prvotno je ova zastita stajala samo u serverskom panelu, pa je lokalni put (bez konfiguriranog
  // repairEndpointa) i dalje nudio popravak dokumenta koji se ne moze popraviti; padao bi tek u
  // readZip, dakle upravo ono lazno obecanje koje je zastita trebala ukloniti.
- if(!renderRepairCapabilityBlock(mount,r)){repairPanelForResult=r;return}
+ if(!RP.renderRepairCapabilityBlock(mount,r)){repairPanelForResult=r;return}
  const analyzed=analyzedProfile;
  if(repairServerConfigured()){repairPanelHandle=renderServerRepairPanel(mount,r,items,file,textItems);repairPanelForResult=r;emitRepairPanelReady({handle:repairPanelHandle,items});return}
  repairPanelHandle=RP.renderRepairPanel({items,getDocxBytes:async()=>new Uint8Array(await file.arrayBuffer()),originalFileName:r.file?.name||'rad.docx',mountEl:mount,sessionToken:`${file?.name}:${file?.size}:${file?.lastModified}`,trackEvent:(e: string,d?: Record<string,unknown>)=>{void trackEvent(e,d||{})},opportunityContext:RP.opportunityContextFor(r),beforeScore:{score:r.score,categories:r.categories,checks:r.checks},fieldRenderEndpoint:String(productionConfig?.fieldRenderEndpoint||'').trim(),getAccessToken:async()=>String(await resolveAccessToken()||''),reanalyze:async(bytes: Uint8Array)=>{const f=new File([bytes as Uint8Array<ArrayBuffer>],r.file?.name||'rad.docx',{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});const res: any=await analyzeDocxOffThread(f,analyzed,r.settings,()=>{});return res?{score:res.score,categories:res.categories,checks:res.checks,tocFieldWillRefresh:RP.tocFieldWillRefresh(res)}:null}});
@@ -1688,6 +1690,7 @@ async function renderRepairSection(r: any){
   // -> #repairEntry ostajao trajno skriven i kad panel ispod stvarno ima sadrzaj. try/finally hvata
   // SVAKI izlaz iz ove funkcije (i rane return-ove kad nema stavki, gdje ponovni izracun ostaje no-op).
   if(r===currentResult&&!r?.demo&&!mount.childElementCount)RP.renderRepairEmpty(mount,RP.razlogBezPopravka(r),()=>{backToWizardFromResult(2);openProfileSheet()},analyzedProfile);
+  if(poslan&&r===currentResult)RP.replaceSentRepair(poslan,mount);
   if(r===currentResult){renderRepairCta(r);renderResultsCockpitForResult(r);}
  }
 }
@@ -1705,26 +1708,6 @@ const REPAIR_MAX_UPLOAD_BYTES=DOCX_MAX_UPLOAD_BYTES;
 // bez njega zaglavljen zahtjev ostavlja gumb zauvijek u stanju "Saljem".
 const REPAIR_TIMEOUT_MS=180000;
 const REPAIR_AUTH_TIMEOUT_MS=30000;
-/**
- * Smije li se popravak UOPCE ponuditi za ovaj dokument. Vraca `true` kad smije.
- *
- * Popravak ima uze granice od analize (cita CIJELI paket, analiza samo XML dijelove koje treba),
- * pa dokument moze proci analizu a biti prevelik za popravak. `details.capability` je izracunat jos
- * pri otvaranju zipa (docx-budget.docxCapability), bez ijedne dodatne dekompresije.
- *
- * Zove se PRIJE izbora panela, pa vrijedi i za serverski i za lokalni put. Kad je stajala samo u
- * serverskom panelu, lokalni je i dalje obecavao popravak koji nije mogao izvesti.
- */
-function renderRepairCapabilityBlock(mount: any,r: any): boolean{
- const capability=r?.details?.capability;
- if(!capability||capability.canRepair!==false)return true;
- const wrap=document.createElement('div');wrap.className='lekta-repair-panel';wrap.dataset.testid='repair-workflow';
- const blocked=document.createElement('p');blocked.className='lekta-repair-panel__blocked';
- blocked.innerHTML=`<strong>Automatski popravak nije moguć za ovaj dokument.</strong> ${capability.repairBlocker?escapeHtml(repairBlockerMessage(capability.repairBlocker)):''} Analiza iznad vrijedi i možeš je koristiti za ručni ispravak.`;
- wrap.appendChild(blocked);mount.appendChild(wrap);
- return false;
-}
-
 function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textItems: any[]=[]): RepairPanelHandle{
  const analyzed=analyzedProfile; // popravak traje, a korisnik u medjuvremenu smije uzeti drugi rad
  const wrap=document.createElement('div');wrap.className='lekta-repair-panel';wrap.dataset.testid='repair-workflow';
@@ -1788,12 +1771,16 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
  // RE-20. Oba gumba blokiraju dvostruko slanje prije prvog awaita.
  let inFlight=false;
  let repairOutcomeUnknown=false;
- const poslan: any={file,wrap,items,textItems,result:r};
+ const poslan: any={file,wrap,items,textItems,origin:r,result:r,status:'failed'};
+ const noviPanel=()=>{if(poslan.result===currentResult&&RP.releaseSentRepair(poslan))void renderRepairSection(currentResult)};
+ const provjeriPoslove=async()=>{const ok=await openRepairHistory();if(ok!==false&&RP.repairSuperseded(poslan))noviPanel();return ok};
  const localRepairConfirmations=new Map<string,{confirmationText:string;confirmedAt:string}>();
  async function go(confirmedMismatch: boolean, recoveryRetry=false){
-  const noAccess=(code: string)=>RP.renderRepairRecovery(summary,RP.recoveryFor({kind:'access',code},repairOutcomeUnknown?'after-send':'before-send'),{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?openRepairHistory:null},escapeHtml);
+  const noAccess=(code: string)=>RP.renderRepairRecovery(summary,RP.recoveryFor({kind:'access',code},repairOutcomeUnknown?'after-send':'before-send'),{retry:()=>go(confirmedMismatch,repairOutcomeUnknown),openJobs:repairOutcomeUnknown?provjeriPoslove:null},escapeHtml);
   if(lockButton||inFlight||(repairOutcomeUnknown&&!recoveryRetry))return;
+  if(RP.repairSuperseded(poslan)){noviPanel();return}
   inFlight=true;
+  let stanje: any='';
   const orig=btn.textContent;
   const authController=new AbortController();
   const authTimer=setTimeout(()=>authController.abort(),REPAIR_AUTH_TIMEOUT_MS);
@@ -1835,7 +1822,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    // Kad provjeru vodi zaseban poziv, popis literature se uz dokument ne salje i server ju preskace.
    const meta=buildRepairMeta({references:refsForCorpus.map((x: any)=>({title:x.title,year:x.year})),sourceCheckSeparate,workType:toReportWorkType(r.settings?.workType||r.selection?.workType||'final'),requests,confirmations,words:r.stats?.officialWords||r.stats?.words||null,titleMarker:r.details?.titlePageWorkType||null,profileStatus:r.profileStatus||null,profileRef:r.details?.profileDefinitionId||null,fileName:r.file?.name||file.name||'rad.docx',confirmedMismatch,corpusConsent:corpusRow.checked()});
    const bytes=new Uint8Array(await file.arrayBuffer());
-   if(poslan.result!==currentResult||selectedDocx!==poslan.file)return; // rad je u medjuvremenu maknut: ne salje se
+   if(poslan.result!==currentResult||selectedDocx!==poslan.file||RP.repairSuperseded(poslan))return; // maknut rad ili druge postavke: ne salje se
    RP.holdSentRepair(poslan);
    // Krajnji rok: bez njega zaglavljen zahtjev drzi gumb u "Saljem" bez izlaza. Prekid se u
    // repair-clientu prevodi u citljivu poruku, ne u "mreznu gresku".
@@ -1858,7 +1845,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // T69: naslov kao na lokalnom putu; uz namjerno preskocenu akciju ne tvrdi "nije bilo potrebnih izmjena".
     setSummary(`${RP.serverNoChangeSummaryHtml(out,RP.labelLookup([...items,...textItems]),escapeHtml)}${unknownFixerNote(out)}`);
    } else if(out.kind==='ok'){
-    lockButton=true;
+    lockButton=true;stanje='delivered';
     // Preuzimanje NE krece automatski: a.click() nakon await-a preglednik cesto blokira (nema
     // korisnicke geste iza sebe), pa je preuzimanje IZRICIT gumb; klik je gesta koju preglednik postuje.
     const DOCX_MIME='application/vnd.openxmlformats-officedocument.wordprocessingml.document';
@@ -1979,7 +1966,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
     // ploca kao drugdje u izvjestaju nosi cijenu i put do placanja.
     setSummary(paywallCopy(paidOffersLive(),()=>paywallLockHtml('Automatski popravak dokumenta')));wireLockCtas();
    }
-   else if(out.kind==='unauthorized'){expire(openAuth,()=>go(confirmedMismatch))}
+   else if(out.kind==='unauthorized'){setSummary(escapeHtml(RP.recoveryFor(out,'after-send').message));expire(openAuth,()=>go(confirmedMismatch))}
    // RE-33: razlog razlikuje placeni dnevni strop (uopce ne spominje "besplatno") od besplatne
    // kvote (po korisniku ili po dijeljenom IP-u, gdje korisnik OSOBNO nije nuzno nista potrosio).
    else if(out.kind==='rate_limited'){setSummary(repairRateLimitMessage(out.reason))}
@@ -2000,7 +1987,7 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    else if(out.kind==='error'){
     const recovery=RP.recoveryFor(out,'after-send');
     if(recovery.action==='check-existing-job')repairOutcomeUnknown=true;
-    RP.renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,recovery.action==='check-existing-job'),openJobs:recovery.action==='check-existing-job'?openRepairHistory:(authSessionActive()?openRepairHistory:null)},escapeHtml)
+    RP.renderRepairRecovery(summary,recovery,{retry:()=>go(confirmedMismatch,recovery.action==='check-existing-job'),openJobs:recovery.action==='check-existing-job'?provjeriPoslove:(authSessionActive()?openRepairHistory:null)},escapeHtml)
    }
    else{setSummary('Popravak trenutačno nije dostupan. Pokušaj ponovno za koji trenutak.')}
    }catch(e: any){console.error('Server repair:',e);setSummary('Greška pri popravku na serveru. Ručne upute iznad i dalje vrijede.')}
@@ -2009,7 +1996,9 @@ function renderServerRepairPanel(mount: any,r: any,items: any[],file: any,textIt
    clearTimeout(authTimer);
    inFlight=false;
    if(!lockButton){btn.textContent=orig;binding.controller.backToPlan();btn.disabled=repairOutcomeUnknown}
-   RP.settleSentRepair(poslan,!repairOutcomeUnknown&&poslan.result===currentResult&&!$('#resultView').classList.contains('hidden'));
+   const ishod=stanje||(repairOutcomeUnknown?'unknown':'failed');
+   RP.settleSentRepair(poslan,ishod,poslan.result===currentResult&&!$('#resultView').classList.contains('hidden'));
+   if(ishod==='failed'&&RP.repairSuperseded(poslan))noviPanel();
   }
  }
  // Potvrdni korak i receipt stanje zive u lijeno ucitanom modulu.

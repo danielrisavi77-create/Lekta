@@ -113,6 +113,7 @@ describe('granice popravka vrijede za OBA puta, ne samo serverski', () => {
   });
 
   it('poruka o razlogu se ne umece u HTML bez escapea', () => {
-    expect(APP).toContain('escapeHtml(repairBlockerMessage(');
+    const prikaz = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', 'src/ui/repair-empty.ts'), 'utf8');
+    expect(prikaz).toContain('escapeHtml(repairBlockerMessage(');
   });
 });

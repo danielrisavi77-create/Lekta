@@ -22,7 +22,7 @@ import { repairedReportLabel, showRepairedReport } from './repaired-report';
 import { renderDeadlineReminderToggleIfAvailable } from './deadline-reminder-toggle';
 import { renderRepairPanel, advancedFormFor, DEEP_TOGGLE_HTML, DEEP_CAPABLE, buildRepairItemList, buildRepairPanelHandle } from './repair-panel';
 import { repairReferencesFrom, serverRepairRequest } from './server-repair-request';
-import { holdSentRepair, holdUnlockedReport, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport } from './same-paper-outcome';
+import { holdSentRepair, holdUnlockedReport, releaseSentRepair, repairSuperseded, replaceSentRepair, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport } from './same-paper-outcome';
 import { bindRepairWorkflow } from './repair-workflow-binding';
 import { recoveryFor } from '../repair/recovery-policy';
 import { renderRepairRecovery } from './repair-recovery-view';
@@ -50,7 +50,7 @@ import { buildCorpusConsentRow } from './corpus-consent-row';
 import { deskItems } from './results/desk-model';
 import { repairDoneHtml, repairDoneModel } from './results/repair-done';
 import { SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml } from './server-repair-delivery';
-import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty, uvozBezPopravka } from './repair-empty';
+import { imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty, uvozBezPopravka, renderRepairCapabilityBlock } from './repair-empty';
 import { mountMentorTasks } from './results/mentor-tasks';
 // Stilovi istog dijela; u pocetnom paketu blokirali su prvo crtanje stranice.
 import './repair-panel.css';
@@ -96,8 +96,8 @@ export const resultParts = {
   deskItems,
   repairDoneHtml, repairDoneModel,
   SERVER_DELIVERY_PENDING_HTML, labelLookup, renderServerRepairDelivery, serverNoChangeSummaryHtml, serverRepairReportHtml,
-  imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty, uvozBezPopravka,
+  imaPonuduPopravka, razlogBezPopravka, renderRepairEmpty, uvozBezPopravka, renderRepairCapabilityBlock,
   repairReferencesFrom,
-  holdSentRepair, holdUnlockedReport, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport,
+  holdSentRepair, holdUnlockedReport, releaseSentRepair, repairSuperseded, replaceSentRepair, sentRepairFor, settleSentRepair, showSentRepair, takeUnlockedReport,
 };
 export type ResultParts = typeof resultParts;
