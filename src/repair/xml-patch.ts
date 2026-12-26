@@ -29,6 +29,7 @@ import { coverParagraphIndices, coverTitleIndices, isPreliminary, TITLE_PAGE_MAX
 import { resolveTarget } from './target-constraint.ts';
 import { balancedRanges, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
+import { findStyleBlock } from './repeated-styles.ts';
 
 export interface PatchResult {
   /** Kratka prva sekcija zadržala je vlastite rubove, čak i kad tijelo već odgovara. */
@@ -643,21 +644,6 @@ function patchNormalParagraphProps(
 
   const newXml = stylesXml.slice(0, found.start) + res.inner + stylesXml.slice(found.end);
   return { xml: newXml, applied: true, before: res.before, after: res.after, found: foundAttrs };
-}
-
-// RE-24 (P-B): samozatvarajuci alternativa MORA doci PRIJE uparene u regexu ispod. Bez nje, kad je
-// CILJANI stil samozatvarajuci (`<w:style .../>`, npr. prazan LibreOffice placeholder), lazni
-// `[\s\S]*?<\/w:style>` nastavak "guta" kroz zatvarajuci tag SLJEDECEG (drukcijeg) stila, pa patch
-// zavrsi u pogresnom, susjednom stilu umjesto no-op/kreiranja na ciljanome (H-1 klasa korupcije).
-function findStyleBlock(stylesXml: string, styleId: string) {
-  const escapedId = escapeRegex(styleId);
-  return findBlock(
-    stylesXml,
-    new RegExp(
-      `<w:style\\b[^>]*w:styleId="${escapedId}"[^>]*/>` +
-        `|<w:style\\b[^>]*w:styleId="${escapedId}"[^>]*>[\\s\\S]*?<\\/w:style>`,
-    ),
-  );
 }
 
 /**
