@@ -57,6 +57,7 @@ async function uveziApp(izmjena?: Izmjena): Promise<App> {
 
 interface Otvaranje {
   vrsta?: string;
+  studij?: string;
   /** Rad je na redu za analizu, prije nego sto je rezultat prikazan. */
   tijekom?: () => Promise<void> | void;
   naknadno?: (f: File) => void;
@@ -79,7 +80,7 @@ async function digni(izmjena: Izmjena | undefined, konfiguracija: Record<string,
     mora((await app.loadAnalyzerDocument(file)).kind === 'accepted', `${ime} nije prihvacen`);
     await kad(() => mora(!$<HTMLButtonElement>('#analyzeBtn').disabled, 'gumb je zakljucan'));
     odaberi('#institutionSelect', 'unizg'); odaberi('#unitSelect', 'fpzg');
-    odaberi('#programSelect', 'Prijediplomski studij Novinarstvo'); odaberi('#workType', o.vrsta ?? 'final');
+    odaberi('#programSelect', o.studij ?? 'Prijediplomski studij Novinarstvo'); odaberi('#workType', o.vrsta ?? 'final');
     await o.tijekom?.();
     await vi.waitFor(() => {
       if (!skriven('#resultView')) return;
@@ -283,6 +284,42 @@ export const popravakIstogRada = (izmjena?: Izmjena, trenutak: Trenutak = 'posli
   await pusti();
   await vi.waitFor(() => mora(stigao(), 'ceka'), { timeout: 15_000 }).catch(() => { problemi.push('popravljeni rad nije stigao u panel'); });
   if (poslano !== 1) problemi.push('popravak je poslan dvaput');
+  return problemi;
+});
+
+const PROPALO = {
+  '500': { kind: 'error', status: 500, message: 'neocekivani odgovor 500' },
+  '401': { kind: 'unauthorized' },
+  'prekid veze': { kind: 'error', message: 'mrezna greska' },
+} as const;
+
+/**
+ * Popravak propadne nakon sto je isti rad analiziran po drugom studiju. Sljedece slanje smije ici samo po
+ * novim pravilima. Nakon prekida veze ishod je nepoznat, pa se do provjere popisa ne salje nista.
+ */
+export const propaoPopravakDrugogProfila = (izmjena: Izmjena | undefined, ishod: keyof typeof PROPALO, promijeni = true) => uOkruzenju(async () => {
+  const odgovor = zadrzano<unknown>(), profili: unknown[] = [];
+  const { r, posalji } = await posaljiNaPopravak(izmjena, (...a) => { profili.push((a[3] as { profileRef: unknown }).profileRef); return odgovor.obecanje; });
+  await r.otvori(RAD_A, 'prvi.docx');
+  await posalji();
+  await kad(() => mora(profili.length === 1, 'popravak nije poslan'));
+  await r.otvori(RAD_A, 'prvi.docx', promijeni ? { studij: 'Prijediplomski studij Politologija' } : {});
+  const sada = imeProfila(r.analize.at(-1));
+  mora(sada && promijeni === (sada !== profili[0]), 'profil nije kakav test trazi');
+  await kad(() => mora(paneli().length, 'panel nije izgraden'));
+  odgovor.pusti(PROPALO[ishod]);
+  await mirno(300);
+  await kad(() => mora(paneli().length, 'panel nije izgraden nakon neuspjeha'));
+  if (ishod === 'prekid veze') return gumbSlanja().disabled && profili.length === 1 ? [] : ['nepoznat ishod dopusta drugo slanje'];
+  const problemi: string[] = [];
+  if (paneli().length !== 1) problemi.push('dva panela');
+  if (promijeni && !document.querySelector('#repairPanelMount [data-repair-failed]')) problemi.push('nema poruke o neuspjelom popravku');
+  $('#authModal').classList.add('hidden');
+  if (promijeni) await posalji(); else gumbSlanja().click();
+  await mirno(200);
+  document.querySelector<HTMLButtonElement>('.lekta-repair-panel__confirm-box:not([hidden]) button')?.click();
+  await vi.waitFor(() => mora(profili.length === 2, 'ceka'), { timeout: 5_000 }).catch(() => { problemi.push('ponovni pokusaj nije poslan'); });
+  if (profili.length > 1 && profili[1] !== sada) problemi.push('poslano po starom profilu');
   return problemi;
 });
 

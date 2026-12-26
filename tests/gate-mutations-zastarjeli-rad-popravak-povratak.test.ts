@@ -12,10 +12,10 @@ vi.mock('../src/shared/ui-boot', () => ({}));
 
 const TOKOVI: ReadonlyArray<readonly [ime: string, tok: (i?: Izmjena) => Promise<string[]>, izmjena: Izmjena, problem: string | string[]]> = [
   ['isti rad ne dobiva drugi popravak dok prvi traje', popravakIstogRada,
-    [' const poslan=r===currentResult?await RP.sentRepairFor<any,RepairPanelHandle>(selectedDocx):null;', ' const poslan: any=null;'],
+    [' poslan=r===currentResult?await RP.sentRepairFor<any,RepairPanelHandle>(selectedDocx):null;', ' poslan=null;'],
     ['novi panel nudi slanje ispocetka']],
   ['popravak gotov tijekom nove analize ostaje dostupan', (i) => popravakIstogRada(i, 'tijekom nove analize'),
-    ["RP.settleSentRepair(poslan,!repairOutcomeUnknown&&poslan.result===currentResult&&!$('#resultView').classList.contains('hidden'));", 'RP.settleSentRepair(poslan,true);'],
+    ["RP.settleSentRepair(poslan,ishod,poslan.result===currentResult&&!$('#resultView').classList.contains('hidden'));", 'RP.settleSentRepair(poslan,ishod,true);'],
     ['novi panel nudi slanje ispocetka']],
 ];
 
