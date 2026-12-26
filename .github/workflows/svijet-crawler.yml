@@ -66,7 +66,7 @@ jobs:
           stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
           scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --zahtjeva 200 --po-hostu 100 --rok 360
           mkdir -p "$RAD/stanje" && cp "$RAD/izlaz/stranice.jsonl" "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
-          { echo '```json'; cat "$RAD/izlaz/sazetak.json"; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '```json'; jq 'del(.krivulja)' "$RAD/izlaz/sazetak.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       # Samo adrese i presude; tekst dokumenata alat ne sprema.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

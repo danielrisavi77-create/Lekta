@@ -44,6 +44,9 @@ srpskim rijecima). Naziv poveznice daje ocjenu 0 do 10 i
 time redoslijed. `presudi` zatim cita sadrzaj: kandidat mora govoriti o radu i o vise vrsta oblikovanja iz `oblik.json`,
 medju kojima su font, prored ili margine. U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.
 
+Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
+Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.
+
 ## Proba 26. 12. 2026.
 
 500 ustanova iz registra ROR, 20 drzava po 25, na 4 jezgre.
