@@ -20,6 +20,7 @@ import { mentionedYears, quoteForm, sha256, targetYears, yearLabel } from './ext
 import { createFetcher, resolveUrl } from './fetcher.mjs';
 import { readResult, readUnits, ROOT, writeResult } from './files.mjs';
 import { createOcr } from './ocr.mjs';
+import { documentUrl, findGuides, judgeGuides } from './otkrij.mjs';
 import { documentFormat, zipMember } from './read.mjs';
 import { createReader } from './reader.mjs';
 
@@ -246,8 +247,23 @@ async function checkFaculty(id, entry, ctx) {
   return out;
 }
 
+/** Upute i predlosci kojih u registru nema, i zamjene za izvore kojih na staroj adresi vise nema. */
+async function checkGuides(id, entry, sourceResults, ctx) {
+  const hosts = ctx.hostsOf(id);
+  if (!entry.homepage) return { guides: [], withheld: 0, waiting: 0 };
+  const own = [...ctx.sourceById.values()].filter((s) => ctx.facultyOf(s) === id);
+  const known = [...new Set([...entry.pages.filter((p) => p.status !== 'odbaceno').map((p) => p.url), ...own.map((s) => s.url).filter((url) => !documentUrl(url))])].slice(0, 8);
+  const links = Object.entries(ctx.next.pages).filter(([url]) => belongsTo(new URL(url).hostname, hosts)).flatMap(([, p]) => p.documents.filter((d) => d.kind === 'upute').map((d) => d.url));
+  const { candidates, withheld } = await findGuides({ homepage: entry.homepage, hosts, get: ctx.get, read: ctx.read, sitemaps: ctx.sitemaps, links, pages: known, sites: own.map((s) => s.url) });
+  const lost = sourceResults.filter((r) => r.facultyId === id && r.status === 'nestalo').map((r) => ctx.sourceById.get(r.id));
+  const gone = await Promise.all(lost.map(async (s) => ({ id: s.id, snapshotHash: s.snapshotHash, snapshot: (await readSnapshot(s, ctx))?.text, rules: ctx.rules.get(s.id) ?? [] })));
+  const { state, guides, waiting } = await judgeGuides({ candidates, known: ctx.state.guides ?? {}, accepted: ctx.accepted.guides ?? {}, registered: ctx.sourceKeys, hashes: ctx.sourceHashes, gone, get: ctx.get, read: ctx.read });
+  Object.assign(ctx.next.guides, state);
+  return { guides: guides.map((g) => ({ facultyId: id, ...g })), withheld: withheld.size, waiting };
+}
+
 /** Cijeli krug nad zadanim ulazom; `get` je ubaciv radi testa bez mreze. */
-export async function runWatch({ get, today, pages, state, accepted = state, previous, registry, sources, rules, only = null, explore: forced = false, log = () => {}, reader = createReader(), ocr = null }) {
+export async function runWatch({ get, today, pages, state, accepted = state, previous, registry, sources, rules, only = null, explore: forced = false, log = () => {}, reader = createReader(), ocr = null, sitemaps, guides: wantGuides = false }) {
   const ids = Object.keys(pages).filter((id) => !only || only.includes(id));
   const bySite = new Map(Object.entries(pages).flatMap(([id, e]) => (e.homepage ? [[siteOf(new URL(e.homepage).hostname), id]] : [])));
   const facultyOf = (s) => {
@@ -257,17 +273,22 @@ export async function runWatch({ get, today, pages, state, accepted = state, pre
   const wanted = sources.filter((s) => !only || only.includes(facultyOf(s)));
   const hosts = new Map(Object.entries(pages).map(([id, e]) => [id, new Set(e.homepage ? [siteOf(new URL(e.homepage).hostname)] : [])]));
   for (const s of sources) if (/\.hr$/.test(new URL(s.url).hostname)) hosts.get(facultyOf(s))?.add(siteOf(new URL(s.url).hostname));
-  const next = { sources: {}, pages: {}, documents: {} };
-  if (only) Object.assign(next, structuredClone(state));
+  const next = { sources: {}, pages: {}, documents: {}, guides: {} };
+  if (only) Object.assign(next, structuredClone({ guides: {}, ...state }));
   const ctx = {
     get, read: reader.read, ocr, today, state, accepted, next, previous, rules, facultyOf, explore: forced, years: targetYears(today),
     hostsOf: (id) => [...hosts.get(id)], sourceUrls: new Set(sources.map((s) => s.url)),
+    sitemaps, sourceById: new Map(sources.map((s) => [s.id, s])), sourceKeys: new Set(sources.map((s) => pageKey(s.url))), sourceHashes: new Set(sources.map((s) => s.snapshotHash)),
   };
   let done = 0;
   const [sourceResults, facultyResults] = await Promise.all([
     Promise.all(wanted.map((s) => checkSource(s, ctx))),
     Promise.all(ids.map(async (id) => { const r = await checkFaculty(id, pages[id], ctx); done += 1; log(`${done}/${ids.length} ${id}`); return [id, r]; })),
   ]);
+  // Fakultet kojem je pregled pao zadrzava ono sto se o njegovim uputama vec znalo.
+  if (!only) next.guides = { ...state.guides };
+  let searched = 0;
+  const guideResults = wantGuides ? await Promise.all(ids.map(async (id) => { const r = await checkGuides(id, pages[id], sourceResults, ctx); searched += 1; log(`upute ${searched}/${ids.length} ${id}`); return r; })) : [];
   await reader.close();
   const results = facultyResults.map(([, r]) => r);
   const nextPages = { ...pages };
@@ -282,7 +303,8 @@ export async function runWatch({ get, today, pages, state, accepted = state, pre
   const count = (status) => sourceResults.filter((s) => s.status === status).length;
   return {
     pages: nextPages, state: { checkedAt: today, ...next }, file, sources: sourceResults,
-    documents: results.flatMap((r) => r.documents),
+    documents: results.flatMap((r) => r.documents), guides: guideResults.flatMap((r) => r.guides),
+    guidesWithheld: Object.fromEntries(guideResults.flatMap((r, i) => (r.withheld ? [[ids[i], r.withheld]] : []))), guidesWaiting: guideResults.reduce((n, r) => n + r.waiting, 0),
     coverageGroups: coverage(nextPages, new Set(sources.map(facultyOf))),
     summary: { checkedAt: today, years: ctx.years.map(yearLabel), sources: Object.fromEntries(['isto', 'promijenjeno', 'nestalo', 'nedostupno'].map((s) => [s, count(s)])) },
   };
@@ -300,7 +322,7 @@ async function main(argv) {
   const fetcher = createFetcher();
   const started = Date.now();
   const result = await runWatch({
-    get: fetcher.get, ocr: createOcr(), today: new Date().toISOString().slice(0, 10), pages: faculties,
+    get: fetcher.get, sitemaps: fetcher.sitemaps, guides: true, ocr: createOcr(), today: new Date().toISOString().slice(0, 10), pages: faculties,
     state: start.state ?? accepted, accepted, previous: start.file ?? EMPTY, registry: start.registry,
     sources: readJson('data/sources/source-registry.json'), rules: scoredRulesBySource(), only,
     explore: argv.includes('--istrazi'), log: (line) => console.error(line),
@@ -312,7 +334,7 @@ async function main(argv) {
   // Registar rokova pregled samo cita; u njega pise iskljucivo korak odluke.
   writeResult(ROOT, { pages: { ...pagesFile, faculties: result.pages }, state: result.state, file: result.file, report });
   const groups = Object.entries(result.coverageGroups).map(([k, v]) => `${k} ${v.length}`).join(', ');
-  console.log(`izvori: ${JSON.stringify(result.summary.sources)}; prijedlozi ${result.file.proposals.length}; dokumenti ${result.documents.length}; rucno ${result.file.manual.length}; pokrivenost: ${groups}; zahtjeva ${fetcher.requestCount()}; ${Math.round((Date.now() - started) / 1000)} s`);
+  console.log(`izvori: ${JSON.stringify(result.summary.sources)}; prijedlozi ${result.file.proposals.length}; dokumenti ${result.documents.length}; rucno ${result.file.manual.length}; upute ${result.guides.length}; pokrivenost: ${groups}; zahtjeva ${fetcher.requestCount()}; ${Math.round((Date.now() - started) / 1000)} s`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

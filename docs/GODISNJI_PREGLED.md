@@ -19,6 +19,8 @@ U izvještaju ([data/source-watch/report.md](../data/source-watch/report.md)) pi
 5. što treba pogledati ručno, jer alat ne pogađa (raspon, datum bez godine, nejasno očitan sken, više vrsta rada)
 6. što je bilo nedostupno; to nije dokaz promjene
 7. pokrivenost: koji fakulteti imaju stranicu s rokovima, a koji samo kalendar ili upute
+8. upute i predlošci za završne i diplomske radove koje registar izvora još nema, i moguće zamjene za izvore
+   kojih na staroj adresi više nema
 
 ## Postavka na GitHubu (jednom)
 
@@ -59,6 +61,12 @@ a nastavlja čim ih vratiš na prethodno stanje.
 **Pravila oblikovanja.** Alat ih nikad ne mijenja. Kad u 2. poglavlju piše da citat nije pronađen ili
 da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
 
+**Upute i predlošci (8. poglavlje).** Alat ih traži na tri mjesta, sva na domeni fakulteta: u popisu datoteka
+WordPressa, u mapi stranica (sitemap) i obilaskom od početne stranice. Navodi samo dokument čiji tekst doista
+govori o oblikovanju rada. Pravila iz njega ne izvlači: zadaj provjeru profila prema tom dokumentu. Kad je izvor
+nestao, uz moguću zamjenu piše koliko citata iz tvojih pravila u njoj i dalje stoji. Spajanjem PR-a popis je
+viđen i iste se poveznice više ne javljaju.
+
 ## Granice
 
 - Prijedlog nastaje samo iz odlomka ili stupca koji govori o predaji rada, jedne vrste rada, s jednim
@@ -73,6 +81,8 @@ da je dokument uklonjen, zadaj provjeru tog profila prema novom dokumentu.
 - Poveznice i odlomci koji mogu imenovati osobu izostavljaju se iz javnog izvještaja. Za dokumente s
   nepoznatom riječju u nazivu 5. poglavlje navodi samo fakultet i broj takvih poveznica.
 - Dokument koji se ne može obraditi u 20 sekundi ili traži previše memorije ide na ručni pregled, a krug se nastavlja.
+- Upute se čitaju najviše osam novih po fakultetu u jednom krugu; ostale čekaju sljedeći tjedan, a izvještaj kaže
+  koliko ih je. Fakulteti čiji poslužitelj ne odgovara ili koji dokumente prikazuju samo kroz skriptu ostaju bez nalaza.
 - Tuđi dokumenti se ne spremaju, samo adresa, sažetak i kratak citat uz prijedlog.
 
 ## Pokretanje na računalu

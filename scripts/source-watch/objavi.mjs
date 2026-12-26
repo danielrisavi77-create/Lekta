@@ -32,6 +32,7 @@ function facts({ pages, state, file, registry }) {
     ...Object.entries(state?.sources ?? {}).filter(([, x]) => x.status !== 'isto').map(([id, x]) => ['izvor', id, x.status, x.sha ?? null]),
     ...Object.values(state?.pages ?? {}).flatMap((p) => p.documents.map((d) => ['dokument', d.url])),
     ...Object.keys(state?.documents ?? {}).map((url) => ['dokument', url]),
+    ...Object.entries(state?.guides ?? {}).filter(([, x]) => x.kind).map(([url]) => ['upute', url]),
     ...Object.entries(pages?.faculties ?? {}).flatMap(([id, e]) => e.pages.map((p) => ['stranica', id, p.url, p.status])),
     ...(file?.proposals ?? []).map((p) => ['prijedlog', p.id]),
     ...(file?.rejectedIds ?? []).map((id) => ['odbijeno', id]),

@@ -17,6 +17,7 @@ import { readHtml } from '../scripts/source-watch/html.mjs';
 import { buildBody, hasNews, publish, pushResult, resultProblems, weeklyResult } from '../scripts/source-watch/objavi.mjs';
 import { FILES, writeResult } from '../scripts/source-watch/files.mjs';
 import { createOcr } from '../scripts/source-watch/ocr.mjs';
+import { findGuides, guideKind, guidePageScore, guideScore, judgeGuides, readMedia, readSitemap } from '../scripts/source-watch/otkrij.mjs';
 import { runWatch } from '../scripts/source-watch/pregled.mjs';
 import { readDocument, zipMember } from '../scripts/source-watch/read.mjs';
 import { createReader } from '../scripts/source-watch/reader.mjs';
@@ -582,6 +583,131 @@ describe('cijeli krug bez mreze', () => {
   it('uklonjen izvor navodi pravila i profile', async () => {
     const result = await run(fakeWeb({ ...routes, [DOWN]: { status: 404 } }).get);
     expect(result.sources[0]).toMatchObject({ status: 'nestalo', rules: [{ profileId: 'p', ruleId: 'r' }] });
+  });
+});
+
+describe('upute i predlosci kojih nema u registru', () => {
+  const HOME = 'https://f.example.hr/';
+  const at = (path: string) => `https://f.example.hr/${path}`;
+  const RULES = 'Upute za izradu diplomskog rada. Font je Times New Roman, prored 1,5, a margine su 2,5 cm. Rad ima naslovnu stranicu, sazetak, uvod, zakljucak i popis literature.';
+  const page = (body: string, title = 'Studij'): Reply => ({ body: html(body, title) });
+  const file = (text: string): Reply => ({ body: pdf([text]), headers: { 'content-type': 'application/pdf' } });
+  const media = (rows: unknown): Reply => ({ body: JSON.stringify(rows), headers: { 'content-type': 'application/json' } });
+  const watch = (web: ReturnType<typeof fakeWeb>, over: Record<string, unknown> = {}) => runWatch({
+    get: web.get, sitemaps: web.sitemaps, guides: true, today: TODAY, pages: { ftest: { homepage: HOME, pages: [] } }, state: { sources: {}, pages: {}, documents: {}, guides: {} },
+    previous: { proposals: [], manual: [], rejectedIds: [] }, registry: [], sources: [], rules: new Map(), ...over,
+  });
+  const find = async (routes: Record<string, Reply>) => {
+    const web = fakeWeb(routes);
+    const reader = createReader();
+    const found = await findGuides({ homepage: HOME, hosts: ['f.example.hr'], get: web.get, read: reader.read, sitemaps: web.sitemaps });
+    await reader.close();
+    return { ...found, urls: found.candidates.map((c: { url: string }) => c.url).filter((url: string) => /\.\w{3,4}$/.test(url)), calls: web.calls };
+  };
+
+  it('naziv bira uputu, pravilnik i predlozak o radu; popis tema, natjecaj i opci dokument ne', () => {
+    for (const name of ['Upute-za-izradu-diplomskog-rada.pdf', 'predlozak_zavrsni_rad.docx', 'Pravilnik-o-zavrsnom-radu.pdf']) expect(guideScore('', at(name)), name).toBeGreaterThan(0);
+    for (const name of ['popis-tema-diplomskih-radova.pdf', 'natjecaj-upute-za-prijavu-rada.pdf', 'upute-za-studente.pdf', 'pravilnik-o-radu.pdf']) expect(guideScore('', at(name)), name).toBe(0);
+    // Isti opci naziv vrijedi kad poveznica stoji na stranici o radovima.
+    expect(guideScore('Upute', at('dokument.pdf'), true)).toBeGreaterThan(0);
+    expect(guidePageScore('Završni i diplomski radovi', at('radovi'))).toBeGreaterThan(guidePageScore('Studiji', at('studiji')));
+    expect(guidePageScore('Diplomski rad', at('novosti/diplomski-rad'))).toBe(0);
+  });
+
+  it('o vrsti odlucuje tekst: oblikovanje rada jest uputa, a pravilnik bez oblikovanja nije', () => {
+    expect(guideKind(RULES)).toBe('upute');
+    expect(guideKind('Pravilnik o diplomskom radu. Student prijavljuje temu, a mentor je odobrava. Uvod, literatura i zakljucak.')).toBeNull();
+    // Isti znakovi oblikovanja u dokumentu koji ne govori o radu.
+    expect(guideKind(RULES.replace('diplomskog rada', 'letka'))).toBeNull();
+    const form = 'Diplomski rad. Sazetak. Uvod. Zakljucak.';
+    expect(guideKind(form, { name: 'Predložak rada', word: true })).toBe('predložak');
+    expect(guideKind(form, { name: 'Predložak rada' })).toBeNull();
+  });
+
+  it('mapa stranica i popis datoteka: neispravan ulaz daje prazan popis, a ne pad', () => {
+    expect(readSitemap(enc('<sitemapindex><sitemap><loc>https://a.hr/x?a=1&amp;b=2</loc></sitemap></sitemapindex>'))).toEqual({ index: true, urls: ['https://a.hr/x?a=1&b=2'] });
+    expect(readSitemap(new Uint8Array([0x1f, 0x8b, 1, 2]))).toEqual({ index: false, urls: [] });
+    expect(readMedia(enc('[{"source_url":"https://a.hr/x.pdf","title":{"rendered":"<b>Upute</b>"}},{"source_url":7},null]'))).toEqual([{ url: 'https://a.hr/x.pdf', text: ' Upute ' }]);
+    for (const bad of ['{', '{"a":1}', 'null']) expect(readMedia(enc(bad))).toEqual([]);
+  });
+
+  it('nalazi dokument preko popisa datoteka, mape iz robots.txt i poveznica; tudja domena i ime osobe ne ulaze', async () => {
+    const result = await find({
+      'https://f.example.hr/robots.txt': { body: 'User-agent: *\nDisallow: /zatvoreno\nSitemap: https://f.example.hr/mapa.xml', headers: { 'content-type': 'text/plain' } },
+      [`${HOME}wp-json/wp/v2/media?search=uput&per_page=100&_fields=source_url,title`]: media([{ source_url: at('upute-za-izradu-zavrsnog-rada.pdf'), title: { rendered: 'Upute' } }]),
+      'https://f.example.hr/mapa.xml': { body: `<urlset><url><loc>${at('predlozak-diplomskog-rada.docx')}</loc></url><url><loc>https://drugi.example.com/upute-za-izradu-diplomskog-rada.pdf</loc></url></urlset>` },
+      [HOME]: page('<a href="/diplomski-rad">Diplomski rad</a>'),
+      [at('diplomski-rad')]: page('<a href="/a/smjernice-za-pisanje-rada.pdf">Smjernice</a><a href="/upute-za-diplomski-rad-izmisljena-osobic.pdf">Upute</a>'),
+    });
+    expect(result.urls.toSorted()).toEqual([at('a/smjernice-za-pisanje-rada.pdf'), at('predlozak-diplomskog-rada.docx'), at('upute-za-izradu-zavrsnog-rada.pdf')]);
+    expect(result.withheld.size).toBe(1);
+    expect(result.calls.every((c) => c.url.startsWith(HOME))).toBe(true);
+  });
+
+  it('stranice koje se razlikuju samo parametrom bez vrijednosti obilaze se obje, a obilazak ima granicu', async () => {
+    const many = Array.from({ length: 60 }, (_, i) => `<a href="/studij/${i}">Studij</a>`).join('');
+    const result = await find({
+      [HOME]: page(`<a href="/index.php?f&amp;zavrsni_rad=">Završni rad</a><a href="/index.php?f&amp;diplomski_rad=">Diplomski rad</a>${many}`),
+      [at('index.php?f&zavrsni_rad=')]: page('<a href="/upute-zavrsni-rad.pdf">Upute</a>'),
+      [at('index.php?f&diplomski_rad=')]: page('<a href="/upute-diplomski-rad.pdf">Upute</a>'),
+    });
+    expect(result.urls.toSorted()).toEqual([at('upute-diplomski-rad.pdf'), at('upute-zavrsni-rad.pdf')]);
+    expect(result.calls.length).toBeLessThan(25);
+  });
+
+  const LINKS = { [HOME]: page('<a href="/upute-za-diplomski-rad.pdf">Upute</a>') };
+  const GUIDE = at('upute-za-diplomski-rad.pdf');
+
+  it('javlja uputu izvan registra; onu iz registra, prihvacenu i dokument bez oblikovanja ne', async () => {
+    const routes = { ...LINKS, [GUIDE]: file(RULES) };
+    const first = await watch(fakeWeb(routes));
+    expect(first.guides).toEqual([{ facultyId: 'ftest', url: GUIDE, kind: 'upute' }]);
+    const report = renderReport({ ...first, proposals: [], manual: [], faculties: first.pages, names: {} });
+    expect(report).toContain('## 8. Upute i predlošci koji nisu u registru izvora (1)');
+    expect(reportProblems(report)).toEqual([]);
+    expect(report).not.toContain('Izostavljeno jer');
+    const named = await watch(fakeWeb({ [HOME]: page('<a href="/upute-za-diplomski-rad-izmisljena-osobic.pdf">Upute</a>') }));
+    const partial = renderReport({ ...named, proposals: [], manual: [], faculties: named.pages, names: { ftest: 'Probni fakultet' } });
+    expect(partial).toContain('Probni fakultet 1.');
+    expect(partial + JSON.stringify(named.state)).not.toContain('osobic');
+
+    const source = { id: 's1', url: GUIDE, snapshotPath: 'data/sources/ftest/nema.pdf', snapshotHash: sha256('x') };
+    expect((await watch(fakeWeb(routes), { sources: [source] })).guides).toEqual([]);
+    // Isti dokument u registru pod drugom adresom.
+    const same = { ...source, url: at('stara.pdf'), snapshotHash: sha256(pdf([RULES])) };
+    expect((await watch(fakeWeb({ ...routes, [same.url]: file(RULES) }), { sources: [same] })).guides).toEqual([]);
+    expect((await watch(fakeWeb({ ...LINKS, [GUIDE]: file('Prijava teme diplomskog rada.') }))).guides).toEqual([]);
+
+    // Nespojen nalaz ostaje u izvjestaju bez novog citanja; spojen se vise ne javlja.
+    const web = fakeWeb(routes);
+    expect((await watch(web, { state: first.state, accepted: { sources: {}, pages: {}, documents: {}, guides: {} } })).guides).toHaveLength(1);
+    expect(web.calls.some((c) => c.url === GUIDE)).toBe(false);
+    expect((await watch(fakeWeb(routes), { state: first.state })).guides).toEqual([]);
+  });
+
+  it('za nestali izvor prepoznaje isti dokument na novoj adresi i novu verziju u kojoj citati stoje', async () => {
+    const source = { id: 's1', url: at('stara.pdf'), snapshotPath: 'data/sources/ftest/nema.pdf', snapshotHash: sha256(pdf([RULES])) };
+    const rules = new Map([['s1', [{ profileId: 'p', ruleId: 'r1', quote: 'prored 1,5' }, { profileId: 'p', ruleId: 'r2', quote: 'margine su 3 cm' }]]]);
+    const moved = await watch(fakeWeb({ ...LINKS, [GUIDE]: file(RULES) }), { sources: [source], rules });
+    expect(moved.guides).toMatchObject([{ url: GUIDE, replaces: 's1', quotes: null }]);
+    // Negativna kontrola: izvor koji samo nije dostupan nije nestao, pa mu se zamjena ne predlaze.
+    const down = await watch(fakeWeb({ ...LINKS, [GUIDE]: file(RULES), [source.url]: netError() }), { sources: [source], rules });
+    expect(down.guides).toEqual([]);
+
+    const fresh = `Novo izdanje. ${RULES}`.repeat(3);
+    const gone = [{ id: 's1', snapshotHash: source.snapshotHash, snapshot: RULES.replace('2,5 cm', '3 cm').repeat(3), rules: rules.get('s1') }];
+    const reader = createReader();
+    const judge = (over = {}) => judgeGuides({ candidates: [{ url: GUIDE, text: 'Upute', score: 10 }], known: {}, accepted: {}, registered: new Set(), hashes: new Set(), gone, get: fakeWeb({ [GUIDE]: file(fresh) }).get, read: reader.read, ...over });
+    expect((await judge()).guides).toEqual([{ url: GUIDE, kind: 'upute', replaces: 's1', quotes: '1 od 2' }]);
+    // Preko granice citanja kandidat ceka sljedeci krug i broji se.
+    expect(await judge({ limit: 0 })).toEqual({ state: {}, waiting: 1, guides: [] });
+    await reader.close();
+  });
+
+  it('pad mreze ne brise ono sto se vec zna', async () => {
+    const known = { [GUIDE]: { sha: 'a', kind: 'upute' } };
+    const result = await watch(fakeWeb({ [HOME]: netError() }), { state: { sources: {}, pages: {}, documents: {}, guides: known }, accepted: { sources: {}, pages: {}, documents: {}, guides: {} } });
+    expect(result.state.guides).toEqual(known);
   });
 });
 

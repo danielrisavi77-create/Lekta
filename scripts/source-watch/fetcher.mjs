@@ -49,10 +49,12 @@ export function parseRobots(text) {
   const groups = [];
   let group = null;
   let open = false;
+  const sitemaps = [];
   for (const raw of text.split(/\r\n|\r|\n/)) {
     const m = /^\s*([A-Za-z-]+)\s*:\s*(.*?)\s*$/.exec(raw.replace(/#.*$/, ''));
     if (!m) continue;
     const key = m[1].toLowerCase();
+    if (key === 'sitemap') { if (m[2] && sitemaps.length < 5) sitemaps.push(m[2]); continue; }
     if (key === 'user-agent') {
       if (!open) { group = { agents: [], rules: [], delay: null }; groups.push(group); open = true; }
       group.agents.push(m[2].toLowerCase());
@@ -67,6 +69,7 @@ export function parseRobots(text) {
   const used = own.length ? own : groups.filter((g) => g.agents.includes('*'));
   const rules = used.flatMap((g) => g.rules);
   return {
+    sitemaps,
     delayMs: Math.max(0, ...used.map((g) => (g.delay ?? 0) * 1000)),
     allows(path) {
       let best = null;
@@ -256,7 +259,14 @@ export function createFetcher(options = {}) {
     return unavailable('previše preusmjerenja');
   }
 
-  return { get, requestCount: () => requests };
+  /** Mape stranica koje robots.txt navodi; prazno kad ih nema ili robots nije dostupan. */
+  async function sitemaps(url) {
+    if (!isPublicHttpUrl(url)) return [];
+    await robotsProblem(url);
+    return hostOf(url).robots?.sitemaps ?? [];
+  }
+
+  return { get, sitemaps, requestCount: () => requests };
 }
 
 export function resolveUrl(href, base) {
