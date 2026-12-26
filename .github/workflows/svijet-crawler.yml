@@ -1,0 +1,26 @@
+# Testovi svjetskog crawlera uputa (scripts/svijet-crawler). Ne obilazi nijedan tudji web: sve ide na lokalni posluzitelj.
+name: svijet-crawler
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/svijet-crawler/**'
+      - '.github/workflows/svijet-crawler.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: cargo test --locked --release
+        working-directory: scripts/svijet-crawler

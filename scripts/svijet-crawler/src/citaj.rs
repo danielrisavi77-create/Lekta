@@ -1,0 +1,120 @@
+//! Citanje preuzetog: poveznice i tekst HTML-a, mape stranica, tekst PDF-a i DOCX-a. Sve radi nad tudjim podacima.
+use scraper::{Html, Node, Selector};
+use sha2::{Digest, Sha256};
+use spider::url::Url;
+use std::io::Read;
+use std::process::Stdio;
+use std::time::Duration;
+use tokio::io::AsyncWriteExt;
+
+pub struct Stranica { pub naslov: String, pub tekst: String, pub veze: Vec<(Url, String)>, pub wordpress: bool }
+
+pub fn sazmi(b: &[u8]) -> String { Sha256::digest(b).iter().take(12).map(|x| format!("{x:02x}")).collect() }
+
+pub fn dekodiraj(b: &[u8], vrsta: &str) -> String {
+    let iz = |s: &str| s.split("charset=").nth(1).map(|x| x.trim_start_matches(['"', '\'']).split(|c: char| !(c.is_ascii_alphanumeric() || c == '-' || c == '_')).next().unwrap_or("").to_string());
+    let glava = String::from_utf8_lossy(&b[..b.len().min(2048)]).to_ascii_lowercase();
+    if std::str::from_utf8(b).is_ok() { return String::from_utf8_lossy(b).into_owned() }
+    let k = iz(vrsta).or_else(|| iz(&glava)).and_then(|k| encoding_rs::Encoding::for_label(k.as_bytes())).unwrap_or(encoding_rs::UTF_8);
+    k.decode(b).0.into_owned()
+}
+
+pub fn stranica(html: &str, osnova: &Url) -> Stranica {
+    let d = Html::parse_document(html);
+    let s = |x: &str| Selector::parse(x).expect("izbornik");
+    let osnova = d.select(&s("base[href]")).next().and_then(|b| osnova.join(b.value().attr("href")?).ok()).unwrap_or_else(|| osnova.clone());
+    let naslov = d.select(&s("title")).next().map(|t| t.text().collect::<String>()).unwrap_or_default();
+    let veze = d.select(&s("a[href]")).take(4000).filter_map(|a| {
+        let mut u = osnova.join(a.value().attr("href")?.trim()).ok()?;
+        if !matches!(u.scheme(), "http" | "https") { return None }
+        u.set_fragment(None);
+        let mut t: String = a.text().collect::<Vec<_>>().join(" ");
+        for k in ["title", "aria-label"] { if let Some(v) = a.value().attr(k) { t.push(' '); t.push_str(v) } }
+        Some((u, t.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(200).collect()))
+    }).collect();
+    let mut tekst = String::new();
+    for n in d.tree.nodes() {
+        if let Node::Text(t) = n.value() {
+            let skriven = n.ancestors().any(|p| p.value().as_element().is_some_and(|e| matches!(e.name(), "script" | "style" | "noscript" | "nav" | "header" | "footer")));
+            if !skriven { tekst.push_str(t); tekst.push(' ') }
+            if tekst.len() > 400_000 { break }
+        }
+    }
+    Stranica { naslov: naslov.trim().chars().take(200).collect(), tekst, veze, wordpress: html.contains("wp-content/") }
+}
+
+/// Adrese iz mape stranica i je li to popis drugih mapa.
+pub fn mapa(b: &[u8]) -> (bool, Vec<String>) {
+    let mut raspakirano = Vec::new();
+    let b = if b.starts_with(&[0x1f, 0x8b]) { let _ = flate2::read::GzDecoder::new(b).take(40_000_000).read_to_end(&mut raspakirano); &raspakirano[..] } else { b };
+    let t = String::from_utf8_lossy(b);
+    let adrese = t.split("<loc>").skip(1).take(50_000).filter_map(|x| x.split("</loc>").next()).map(|x| x.trim().trim_start_matches("<![CDATA[").trim_end_matches("]]>").replace("&amp;", "&")).collect();
+    (t.contains("<sitemapindex"), adrese)
+}
+
+pub fn docx(b: &[u8]) -> Option<String> {
+    let mut a = zip::ZipArchive::new(std::io::Cursor::new(b)).ok()?;
+    let mut x = String::new();
+    let ime = ["word/document.xml", "content.xml"].into_iter().find(|n| a.index_for_name(n).is_some())?;
+    a.by_name(ime).ok()?.take(30_000_000).read_to_string(&mut x).ok()?;
+    let mut out = String::with_capacity(x.len() / 4);
+    for dio in x.split('<').skip(1) { let (oznaka, t) = dio.split_once('>')?; if oznaka.starts_with("/w:p") || oznaka.starts_with("/text:") { out.push(' ') } out.push_str(t) }
+    Some(out)
+}
+
+/// Stari `.doc`: citljivi nizovi, jednobajtni ili UTF-16. Dovoljno za presudu, nije vjeran prijepis.
+pub fn doc(b: &[u8]) -> String {
+    let slovo = |c: char| c.is_alphanumeric() && matches!(c as u32, 0..0x530 | 0x3040..0xA000 | 0xAC00..0xD7A4) || matches!(c, '\u{3000}'..='\u{3002}' | '\u{FF00}'..='\u{FF5E}') || c.is_ascii_punctuation() || c == ' ';
+    // Dva latinicna bajta procitana kao UTF-16 lice na kineski znak: takav niz nije tekst.
+    let vrijedi = |niz: &str| {
+        let istocni: Vec<u32> = niz.chars().map(|c| c as u32).filter(|c| *c >= 0x3040).collect();
+        if istocni.is_empty() { return niz.chars().count() >= 12 }
+        istocni.len() >= 6 && istocni.iter().filter(|c| matches!(*c & 0xFF, 0x20..0x7F) && matches!(*c >> 8, 0x20..0x7F)).count() * 2 <= istocni.len()
+    };
+    let mut out = String::new();
+    let mut dodaj = |tok: &mut dyn Iterator<Item = char>| {
+        let mut niz = String::new();
+        for c in tok.chain(['\0']) {
+            if slovo(c) { niz.push(c) } else { if vrijedi(&niz) { out.push_str(&niz); out.push(' ') } niz.clear() }
+        }
+    };
+    let par: Vec<u16> = b.chunks_exact(2).map(|x| u16::from_le_bytes([x[0], x[1]])).collect();
+    dodaj(&mut char::decode_utf16(par).map(|c| c.unwrap_or('\0')));
+    dodaj(&mut encoding_rs::WINDOWS_1250.decode_without_bom_handling(b).0.chars());
+    out
+}
+
+/// Popplerov `pdftotext` u zasebnom procesu: los PDF ne moze srusiti ni zaustaviti crawler.
+pub async fn pdf(b: Vec<u8>) -> Option<String> {
+    let mut p = tokio::process::Command::new("pdftotext").args(["-q", "-l", "40", "-enc", "UTF-8", "-", "-"]).stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::null()).kill_on_drop(true).spawn().ok()?;
+    let mut ulaz = p.stdin.take()?;
+    let pisi = tokio::spawn(async move { let _ = ulaz.write_all(&b).await; });
+    let o = tokio::time::timeout(Duration::from_secs(20), p.wait_with_output()).await;
+    pisi.abort();
+    let o = o.ok()?.ok()?;
+    if o.status.success() { Some(String::from_utf8_lossy(&o.stdout).into_owned()) } else { None }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn stari_word() {
+        let mut b = vec![0xd0, 0xcf, 0x11, 0xe0, 0, 0];
+        b.extend("Upute za diplomski rad".encode_utf16().flat_map(u16::to_le_bytes));
+        b.extend([0, 0, 1]);
+        b.extend(b"Times New Roman 12 tocaka\0");
+        assert_eq!(doc(&b).trim(), "Upute za diplomski rad Times New Roman 12 tocaka");
+        let kineski: Vec<u8> = "学位论文封面使用宋体".encode_utf16().flat_map(u16::to_le_bytes).chain([0, 0]).collect();
+        assert!(doc(&kineski).contains("学位论文封面使用宋体"));
+    }
+    #[test]
+    fn html_mapa_i_kodna_stranica() {
+        let u = Url::parse("https://a.hr/x/").unwrap();
+        let s = stranica("<title> Upute </title><nav>izbornik</nav><p>tijelo</p><script>kod</script><a href='u.pdf#a' title='Upute'>PDF</a><a href='mailto:x'>m</a>", &u);
+        assert_eq!((s.naslov.as_str(), s.veze.len(), s.veze[0].0.as_str(), s.veze[0].1.as_str()), ("Upute", 1, "https://a.hr/x/u.pdf", "PDF Upute"));
+        assert!(s.tekst.contains("tijelo") && !s.tekst.contains("izbornik") && !s.tekst.contains("kod"));
+        assert_eq!(mapa(b"<urlset><url><loc> https://a.hr/?a=1&amp;b=2 </loc></url></urlset>"), (false, vec!["https://a.hr/?a=1&b=2".into()]));
+        assert_eq!(dekodiraj(&[0xef, 0xf0, 0xe8], "text/html; charset=windows-1251"), "при");
+    }
+}

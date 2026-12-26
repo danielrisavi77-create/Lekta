@@ -1,0 +1,82 @@
+//! Adrese: pripadnost ustanovi, zabranjena odredista i kljuc bez ponavljanja.
+use spider::url::{Host, Url};
+use std::net::IpAddr;
+
+pub fn domena(host: &str) -> Option<&str> { psl::domain_str(host) }
+
+/// Samo javno ime na uobicajenom portu: tudja poveznica ne smije voditi u privatnu mrezu.
+pub fn javna(url: &Url, proba: bool) -> bool {
+    if proba { return true }
+    matches!(url.scheme(), "http" | "https") && url.username().is_empty() && url.password().is_none() && url.port().is_none()
+        && matches!(url.host(), Some(Host::Domain(d)) if psl::suffix(d.as_bytes()).is_some_and(|s| s.is_known()) && domena(d).is_some())
+}
+
+pub fn privatna(ip: IpAddr) -> bool {
+    match ip {
+        IpAddr::V4(a) => { let o = a.octets(); a.is_private() || a.is_loopback() || a.is_link_local() || a.is_unspecified() || a.is_broadcast() || a.is_multicast() || a.is_documentation() || o[0] == 0 || o[0] >= 240 || (o[0] == 100 && (64..128).contains(&o[1])) || (o[0] == 192 && o[1] == 0 && o[2] == 0) || (o[0] == 198 && (18..20).contains(&o[1])) }
+        IpAddr::V6(a) => match a.to_ipv4_mapped() {
+            Some(v4) => privatna(IpAddr::V4(v4)),
+            None => { let s = a.segments(); a.is_loopback() || a.is_unspecified() || a.is_multicast() || (s[0] & 0xfe00) == 0xfc00 || (s[0] & 0xffc0) == 0xfe80 || (s[0] == 0x64 && s[1] == 0xff9b) }
+        },
+    }
+}
+
+/// Repozitoriji i katalozi cuvaju tudje radove, ne upute; prijava i posta nemaju javnog sadrzaja.
+pub fn preskoci_host(host: &str) -> bool {
+    host.split('.').any(|d| matches!(d, "repository" | "repositorio" | "repozitorij" | "repository2" | "eprints" | "dspace" | "etd" | "etheses" | "theses" | "opac" | "catalog" | "catalogue" | "katalog" | "mail" | "webmail" | "moodle" | "login" | "sso" | "auth" | "idp" | "journals" | "journal" | "ojs" | "digilib" | "archive" | "jobs" | "news" | "events" | "shop"))
+}
+
+const PRESKOCI: [&str; 26] = ["jpg", "jpeg", "png", "gif", "svg", "webp", "ico", "css", "js", "mp3", "mp4", "avi", "mov", "zip", "rar", "7z", "exe", "xls", "xlsx", "ppt", "pptx", "csv", "ics", "rss", "xml", "json"];
+
+pub fn nastavak(url: &Url) -> String {
+    let ime = url.path().rsplit('/').next().unwrap_or("");
+    ime.rsplit_once('.').map(|(_, n)| n.to_ascii_lowercase()).filter(|n| n.len() <= 5).unwrap_or_default()
+}
+pub fn dokument(url: &Url) -> bool {
+    matches!(nastavak(url).as_str(), "pdf" | "doc" | "docx" | "dotx" | "dot" | "odt" | "rtf")
+}
+pub fn preskoci_datoteku(url: &Url) -> bool { PRESKOCI.contains(&nastavak(url).as_str()) }
+
+pub fn kljuc(url: &Url) -> String {
+    let host = url.host_str().unwrap_or("").trim_start_matches("www.");
+    let mut k = format!("{host}{}", url.path().trim_end_matches('/'));
+    if let Some(p) = url.port() { k = format!("{p}:{k}") }
+    if let Some(q) = url.query() { let q: Vec<&str> = q.split('&').filter(|x| !x.starts_with("utm_") && !x.is_empty()).collect(); if !q.is_empty() { k.push('?'); k.push_str(&q.join("&")) } }
+    k
+}
+
+fn citljiv(put: &str) -> String { spider::percent_encoding::percent_decode_str(put).decode_utf8_lossy().into_owned() }
+
+/// Naziv za rjecnik (tekst poveznice i zadnji dio adrese) i mjesto (ostatak puta), bez domene.
+pub fn naziv_i_mjesto(tekst: &str, url: &Url) -> (String, String) {
+    let put = url.path().trim_end_matches('/');
+    let (mjesto, ime) = put.rsplit_once('/').unwrap_or(("", put));
+    (format!("{tekst} {} {}", citljiv(ime), citljiv(url.query().unwrap_or(""))), citljiv(mjesto))
+}
+
+/// Vijesti i objave s datumom u adresi rijetko su upute, a ima ih na tisuce.
+pub fn vijest(url: &Url) -> bool {
+    let dijelovi: Vec<&str> = url.path().split('/').collect();
+    dijelovi.windows(2).any(|w| w[0].len() == 4 && w[0].starts_with("20") && w[0].bytes().all(|b| b.is_ascii_digit()) && matches!(w[1].len(), 1..=4) && w[1].bytes().all(|b| b.is_ascii_digit()))
+        || dijelovi.iter().any(|d| ["news", "article", "event", "blog", "vijesti", "novosti", "novice", "aktuell", "actualite", "noticia", "notizie", "aktualnosci", "aktuality", "haber", "berita"].iter().any(|x| d.to_ascii_lowercase().starts_with(x)))
+}
+
+/// Dio weba kojem adresa pripada, da jedan popis radova ne pojede cijeli proracun ustanove.
+pub fn odjeljak(url: &Url) -> String {
+    let put = url.path().trim_end_matches('/');
+    format!("{}{}", url.host_str().unwrap_or(""), put.rsplit_once('/').map_or("", |x| x.0))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn odredista() {
+        for (u, da) in [("https://www.fpzg.unizg.hr/a", true), ("http://127.0.0.1/", false), ("http://localhost/", false), ("http://a.internal/", false), ("https://a.hr:8443/", false), ("https://x:y@a.hr/", false), ("http://[::1]/", false), ("ftp://a.hr/", false), ("http://metadata/", false)] {
+            assert_eq!(javna(&Url::parse(u).unwrap(), false), da, "{u}");
+        }
+        for ip in ["10.1.1.1", "169.254.169.254", "::ffff:127.0.0.1", "fd00::1", "100.64.0.1"] { assert!(privatna(ip.parse().unwrap()), "{ip}") }
+        assert!(!privatna("161.53.72.1".parse().unwrap()));
+        assert_eq!(domena("law.ox.ac.uk"), Some("ox.ac.uk"));
+    }
+}

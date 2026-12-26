@@ -124,6 +124,7 @@
     "verify:source-hashes": "node scripts/verify-source-hashes.mjs",
     "source-watch": "node scripts/source-watch/pregled.mjs",
     "source-watch:decide": "node scripts/source-watch/potvrdi.mjs",
+    "svijet:sjeme": "node scripts/svijet-crawler/sjeme.mjs",
     "completion-ledger": "vite-node scripts/generate-completion-ledger.mts",
     "gen-profile-claims": "vite-node scripts/gen-profile-claims.mts",
     "citation-claim-coverage": "vite-node scripts/gen-citation-claim-coverage.mts",
