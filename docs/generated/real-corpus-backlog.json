@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 511,
-  "profilesWithoutSample": 506,
+  "totalProfiles": 512,
+  "profilesWithoutSample": 507,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -2797,6 +2797,12 @@
       "profileId": "efri-specijalisticki",
       "unitId": "efri",
       "facultyLabel": "Ekonomski fakultet u Rijeci",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "efst-doktorski",
+      "unitId": "efst",
+      "facultyLabel": "Ekonomski fakultet u Splitu",
       "offeredOptionCount": 0
     },
     {

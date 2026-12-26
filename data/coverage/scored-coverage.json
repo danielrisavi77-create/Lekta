@@ -611,6 +611,16 @@
       "lastVerified": "2026-12-20"
     },
     {
+      "profileId": "efst-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 12,
+      "advisory": 12,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "efst-opci-akademski-rad",
       "scoredMachineCheckable": 7,
       "scoredTotal": 7,

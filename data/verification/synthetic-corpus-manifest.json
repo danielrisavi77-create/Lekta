@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "note": "Popis redaka sintetickog korpusa. Proza i generirani dokumenti zive IZVAN repozitorija (LEKTA_SYNTHETIC_CORPUS); ovdje su samo redci i njihova slozena pravila. Nijedan redak nije izvor bodovanog pravila i nijedan ne moze potkrijepiti razinu dokaza A.",
   "summary": {
-    "rowCount": 790,
+    "rowCount": 791,
     "unitCount": 140,
-    "withoutFacultyProfile": 458,
-    "defaultWordTarget": 783,
+    "withoutFacultyProfile": 459,
+    "defaultWordTarget": 784,
     "substituteProgram": 177,
-    "totalWords": 4930750,
+    "totalWords": 4950750,
     "byWorkTypeLevel": {
       "final/prijediplomski": {
         "ukupno": 140,
@@ -30,12 +30,12 @@
         "bezProfila": 122
       },
       "doctoral/poslijediplomski": {
-        "ukupno": 54,
+        "ukupno": 55,
         "bezProfila": 1
       },
       "specialist/poslijediplomski": {
         "ukupno": 20,
-        "bezProfila": 13
+        "bezProfila": 14
       },
       "article/diplomski": {
         "ukupno": 8,
@@ -4643,6 +4643,40 @@
       }
     },
     {
+      "id": "efst--doctoral--poslijediplomski",
+      "unitId": "efst",
+      "unitName": "Ekonomski fakultet u Splitu",
+      "family": "social",
+      "workType": "doctoral",
+      "level": "poslijediplomski",
+      "program": "Doktorski studij Ekonomije i poslovne ekonomije",
+      "programSource": "level-match",
+      "routedProfileId": "efst-doktorski",
+      "variant": null,
+      "fallbackFamily": null,
+      "wordTarget": 20000,
+      "wordTargetSource": "default",
+      "rules": {
+        "font": [
+          "Times New Roman"
+        ],
+        "size": [
+          12
+        ],
+        "spacing": 1.5,
+        "margins": {
+          "top": 2.5,
+          "right": 2.5,
+          "bottom": 2.5,
+          "left": 2.5
+        },
+        "requireA4": false,
+        "requireToc": false,
+        "requirePageNumbers": false,
+        "requiredSections": []
+      }
+    },
+    {
       "id": "efst--final--prijediplomski",
       "unitId": "efst",
       "unitName": "Ekonomski fakultet u Splitu",
@@ -4787,7 +4821,7 @@
       "family": "social",
       "workType": "seminar",
       "level": "poslijediplomski",
-      "program": "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu",
+      "program": "Doktorski studij Ekonomije i poslovne ekonomije",
       "programSource": "level-match",
       "routedProfileId": null,
       "variant": null,
@@ -4859,18 +4893,21 @@
       "family": "social",
       "workType": "specialist",
       "level": "poslijediplomski",
-      "program": "Sveučilišni specijalistički studiji Ekonomskog fakulteta u Splitu",
+      "program": "Doktorski studij Ekonomije i poslovne ekonomije",
       "programSource": "level-match",
-      "routedProfileId": "efst-specijalisticki",
+      "routedProfileId": null,
       "variant": null,
-      "fallbackFamily": null,
+      "fallbackFamily": "social",
       "wordTarget": 10000,
       "wordTargetSource": "default",
       "rules": {
         "font": [
+          "Times New Roman",
+          "Arial",
           "Calibri"
         ],
         "size": [
+          12,
           11
         ],
         "spacing": 1.5,
@@ -4880,14 +4917,10 @@
           "bottom": 2.5,
           "left": 2.5
         },
-        "paperSizes": [
-          "A4"
-        ],
         "requireA4": false,
         "justify": true,
-        "requireToc": false,
-        "requirePageNumbers": true,
-        "recommendedCitation": "apa7"
+        "requireToc": true,
+        "requirePageNumbers": true
       }
     },
     {
@@ -34498,7 +34531,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-26T19:04:18.824Z",
-  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
+  "generatedAt": "2026-12-26T20:59:27.881Z",
+  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
   "generator": "npx vite-node scripts/corpus-gen/plan-rows.mts -- --write"
 }

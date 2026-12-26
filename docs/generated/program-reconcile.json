@@ -741,6 +741,12 @@
       "programIds": []
     },
     {
+      "profileId": "efst-doktorski",
+      "unitId": "efst",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "efst-opci-akademski-rad",
       "unitId": "efst",
       "state": "unit-not-in-registry",
@@ -3641,7 +3647,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 514,
+    "profileCount": 515,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3653,12 +3659,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 488,
+      "unit-not-in-registry": 489,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-26T19:04:03.966Z",
-  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
+  "generatedAt": "2026-12-26T20:58:57.847Z",
+  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
   "generator": "npm run reconcile-programs"
 }

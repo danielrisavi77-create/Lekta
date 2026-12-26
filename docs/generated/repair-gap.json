@@ -162,6 +162,12 @@
       "gates": []
     },
     {
+      "profileId": "efst-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
       "profileId": "fer-seminarski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
@@ -426,13 +432,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 31,
+    "no-scored-rules": 32,
     "assisted-profile-gated": 10,
     "not-repairable-by-nature": 6,
     "rule-shape-unusable": 9,
-    "total": 56
+    "total": 57
   },
-  "generatedAt": "2026-12-26T19:04:07.579Z",
-  "generatedFromCommit": "ef2fec5c60fbc1890d9c46d7ab0cfb104b924bf0",
+  "generatedAt": "2026-12-26T20:59:04.204Z",
+  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
   "generator": "npm run repair-gap"
 }

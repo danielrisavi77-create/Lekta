@@ -58580,5 +58580,57 @@
       "Stil citiranja"
     ],
     "fieldValidation": null
+  },
+  {
+    "id": "efst-doktorski",
+    "unitId": "efst",
+    "programs": [
+      "Doktorski studij Ekonomije i poslovne ekonomije"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial",
+    "profileLabel": "EFST · doktorski rad",
+    "verifiedAt": null,
+    "documentDate": "Split, 28. svibnja 2024.",
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "size": [
+        12
+      ],
+      "spacing": 1.5,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkFont": false,
+      "checkSize": false,
+      "checkSpacing": false,
+      "checkMargins": false,
+      "checkJustify": false
+    },
+    "facts": [],
+    "note": "Doktorski studij Ekonomije i poslovne ekonomije. Pravilnik o Doktorskom studiju (pročišćeni tekst, 13. ožujka 2025.), čl. 23. st. 3, oblikovanje rada prepušta posebnoj Uputi, pa Uputa iz 2024. i dalje vrijedi. Nacrt: bodovanje nije odobreno.",
+    "sources": [
+      {
+        "title": "Uputa o načinu prijave teme i oblikovanju doktorskog rada te objavi znanstvenih radova tijekom doktorskog studija (EFST, 28. svibnja 2024.)",
+        "url": "https://www.efst.unist.hr/Portals/0/Docs/pds/Uputa%20doktorski%20studij%202024.pdf?ver=bFg9qOjZEGZ74UiTQfXvAw%3D%3D"
+      }
+    ],
+    "sourceHierarchy": [
+      "Uputa o načinu prijave teme i oblikovanju doktorskog rada te objavi znanstvenih radova tijekom doktorskog studija (EFST, 28. svibnja 2024.)"
+    ],
+    "ruleAuthority": "official-program-guidelines",
+    "normativeScope": [],
+    "advisoryScope": [
+      "A4, margine 2,5 cm, Times New Roman 12, prored 1,5",
+      "Numeriranje stranica od Uvoda",
+      "Sažetak na jednoj kartici"
+    ]
   }
 ]

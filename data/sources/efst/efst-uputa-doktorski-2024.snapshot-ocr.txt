@@ -1,0 +1,48 @@
+# snapshotHash: be4f44929eb5a192919e144dae30e93b15d286d768903b99bb6bf8b93df5ce9b
+# ocrTextHash: d561bdbece3408a8d395f4765149652eeb5a2ecef68c34cfbf94df7cf2efb6eb
+===== PAGE 1/4 (izvod) =====
+UPUTU
+o načinu prijave teme i oblikovanju doktorskog rada
+te objavi znanstvenih radova tijekom doktorskog studija
+
+===== PAGE 2/4 (izvod) =====
+Članak 4.
+Oblikovanje doktorskog rada
+(1) Doktorski rad piše se na hrvatskom ili engleskom jeziku i treba biti gramatički i pravopisno ispravan i bez tiskarskih pogrešaka.
+(2) Doktorski rad treba biti ispisan na papiru formata A4 (210 x 297).
+(3) Preporučuje se nazive poglavlja pisati velikim podebljanim (bold) slovima, a nazive potpoglavlja malim podebljanim (bold) slovima. Tekst pojedinog poglavlja, odnosno potpoglavlja treba biti logično razdijeljen u odjeljke.
+(4) Stranice trebaju biti numerirane. Broje se sve stranice od Uvoda do kraja doktorskog rada, a numeracija se piše u donjem desnom kutu.
+(5) Predani primjerci doktorskog rada trebaju biti uvezani.
+
+Postavke teksta
+Tekst doktorskog rada temelji se na sljedećim postavkama:
+Font (tip pisma): obavezna potpora svih hrvatskih znakova – Times New Roman
+Veličina pisma: 12 tipografskih točaka
+
+===== PAGE 3/4 (izvod) =====
+Prored: 1,5 redak
+Lijeva i desna margina: 2,5 cm
+Gornja i donja margina: 2,5 cm.
+
+Ilustracije (tablice i slike)
+Tablice i slike kao ilustracije teksta doktorskog rada uređuje se sukladno sljedećim pravilima:
+Sve tablice i slike (grafikoni, fotografije, crteži, sheme, dijagrami, histogrami, karte i sl.) trebaju imati odgovarajući naslov i biti numerirane
+Brojevi i naslovi tablica nalaze se uvijek iznad tablica
+Brojevi i naslovi slika nalaze se uvijek ispod slika
+Ako ilustracija nije izvoran doprinos autora obvezno je navođenje izvora (ako je ilustracija već objavljena), odnosno autora (ako ilustracija još nije objavljena) od kojeg je preuzeta. Izvor se navodi neposredno ispod ilustracije
+
+Oprema doktorskog rada
+Doktorski rad treba opremiti na sljedeći način:
+Naslovnica doktorskog rada prema odgovarajućem obrascu
+Hrbat doktorskog rada sadržava: ime autora, godina obrane, vrsta rada (doktorski rad)
+Prva unutrašnja stranica s informacijama o mentoru prema odgovarajućem obrascu
+Zahvale (neobavezno)
+Sažetak mora biti napisan na jednoj kartici teksta (na hrvatskom i engleskom jeziku), sadržavati ključne riječi i omogućiti čitatelju razumijevanje cilja rada, metode istraživanja, rezultate s bitnim obrazloženjima te autorove zaključke
+Prošireni (strukturirani) sažetak (do 10 strana) (neobavezno)
+Ključne riječi (na hrvatskom i engleskom jeziku)
+Sadržaj
+Tekst rada (počevši s Uvodom)
+Zaključak
+Popis literature u kojemu se navode svi radovi koji su u doktorskom radu citirani, kao i oni na koje se autor poziva. Jednako tako, u popisu ne smiju biti radovi koji nisu citirani, niti oni na koje se u radu ne upućuje
+Prilozi (neobavezno), a ako se izradi doktorskog rada koriste određeni prilozi (primjerice objavljeni radovi, određene ankete, obrasci i sl.), njih treba dodati na kraju rada. Mogu se označiti PRILOG A, PRILOG B… ili PRILOG 1, PRILOG 2...;
+Životopis autora s popisom objavljenih djela. Životopis treba biti napisan u trećem licu jednine, a opsegom ne smije prelaziti 1800 znakova.

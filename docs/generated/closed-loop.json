@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "profileCount": 511,
+  "profileCount": 512,
   "byOutcome": {
     "no-rules": 45,
-    "pass": 466
+    "pass": 467
   },
   "rows": [
     {
@@ -2435,6 +2435,48 @@
         "font",
         "line-spacing",
         "justify",
+        "margins"
+      ],
+      "resolved": 5,
+      "regressions": 0,
+      "textPreserved": true
+    },
+    {
+      "profileId": "efst-doktorski",
+      "outcome": "pass",
+      "violated": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "empty-paragraphs",
+        "croatian-typography",
+        "link-doi",
+        "revision-metadata",
+        "element-caption",
+        "field-integrity",
+        "heading-style",
+        "margins"
+      ],
+      "requested": 2,
+      "axesResolved": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "heading-style",
+        "margins"
+      ],
+      "axesRemaining": [],
+      "axesApplied": [
+        "empty-paragraphs"
+      ],
+      "recommendationsApplied": [
+        "element-caption-fixer",
+        "table-figure-rescue-fixer"
+      ],
+      "profileAxesViolated": [
+        "font",
+        "font-size",
+        "line-spacing",
         "margins"
       ],
       "resolved": 5,
