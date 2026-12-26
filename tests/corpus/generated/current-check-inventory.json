@@ -155,11 +155,11 @@
       },
       {
         "file": "src/audits/structure.ts",
-        "line": 64
+        "line": 72
       },
       {
         "file": "src/audits/structure.ts",
-        "line": 64
+        "line": 72
       }
     ]
   },
@@ -171,7 +171,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 511,
+    "profiles": 512,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -1009,7 +1009,7 @@
       "sources": [
         {
           "file": "src/audits/structure.ts",
-          "line": 53,
+          "line": 61,
           "provenance": "emitter",
           "titleLiteral": "Naslov nesigurnog položaja"
         }
@@ -1921,7 +1921,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 897,
+          "line": 898,
           "provenance": "demo",
           "titleLiteral": "Dokument ne izgleda kao završni ili diplomski rad"
         }
@@ -2338,7 +2338,7 @@
       "sources": [
         {
           "file": "src/audits/structure.ts",
-          "line": 55,
+          "line": 63,
           "provenance": "emitter",
           "titleLiteral": "Provjeri ručno je li naslov poglavlje ili naslov rada"
         }
@@ -12780,6 +12780,26 @@
         "toc": 1,
         "pagenums": 1,
         "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "efst-doktorski",
+      "unitId": "efst",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
         "words": 0,
         "struktura": 1,
         "fusnote": 0

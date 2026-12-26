@@ -10023,5 +10023,16 @@
       "seminar"
     ],
     "status": "partial"
+  },
+  {
+    "id": "efst-doktorski",
+    "unitId": "efst",
+    "programs": [
+      "Doktorski studij Ekonomije i poslovne ekonomije"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
   }
 ]

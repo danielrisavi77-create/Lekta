@@ -7,17 +7,17 @@
     "realCorpusSource": "docs/generated/repair-real-corpus.json"
   },
   "summary": {
-    "cellCount": 15841,
-    "coveredCount": 3884,
-    "uncoveredCount": 11957,
-    "resolvedCount": 2343,
+    "cellCount": 15872,
+    "coveredCount": 3888,
+    "uncoveredCount": 11984,
+    "resolvedCount": 2344,
     "byReason": {
-      "profil-ne-propisuje-os": 7569,
-      "univerzalna-higijena-bez-dokaza": 2046,
+      "profil-ne-propisuje-os": 7588,
+      "univerzalna-higijena-bez-dokaza": 2050,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 298,
-      "ceka-ljudski-odabir": 1022,
-      "trazi-ulaz-izvan-dokumenta": 1022
+      "ceka-ljudski-odabir": 1024,
+      "trazi-ulaz-izvan-dokumenta": 1024
     }
   },
   "cells": [
@@ -118144,6 +118144,212 @@
     },
     {
       "profileId": "efzg-integrirani-seminarski",
+      "fixerId": "submission-metadata-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "margins-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "paper-size-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "font-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "line-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "paragraph-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "page-numbering-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "footer-page-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "section-insert-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "empty-paragraph-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efst-doktorski",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "footnote-spacing-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "page-number-alignment-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "toc-field-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "heading-format-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "heading-style-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "resolved",
+        "artifactId": "closed-loop:efst-doktorski",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "title-page-fixer",
+      "status": "nepokriveno",
+      "reason": "trazi-ulaz-izvan-dokumenta"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "footnote-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "heading-case-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "element-caption-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efst-doktorski",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "bibliography-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "citation-bibliography-sync-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "legal-footnote-repair-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "final-document-inspector-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "table-figure-rescue-fixer",
+      "status": "pokriveno",
+      "evidence": {
+        "kind": "closed-loop",
+        "strength": "applied",
+        "artifactId": "closed-loop:efst-doktorski",
+        "checkIds": []
+      }
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "section-surgery-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "field-integrity-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "croatian-typography-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "consistency-fixer",
+      "status": "nepokriveno",
+      "reason": "ceka-ljudski-odabir"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "required-section-fixer",
+      "status": "nepokriveno",
+      "reason": "profil-ne-propisuje-os"
+    },
+    {
+      "profileId": "efst-doktorski",
+      "fixerId": "link-doi-fixer",
+      "status": "nepokriveno",
+      "reason": "univerzalna-higijena-bez-dokaza"
+    },
+    {
+      "profileId": "efst-doktorski",
       "fixerId": "submission-metadata-fixer",
       "status": "nepokriveno",
       "reason": "trazi-ulaz-izvan-dokumenta"

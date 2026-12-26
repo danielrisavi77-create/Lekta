@@ -14,9 +14,9 @@
     "coverageByStatus": {
       "verified": 391,
       "component-unresolved": 0,
-      "profile-missing-for-component-level": 246,
+      "profile-missing-for-component-level": 245,
       "exact-name-candidate-needs-evidence": 29,
-      "identity-evidence-needed": 616,
+      "identity-evidence-needed": 617,
       "not-applicable": 28,
       "evidence-conflict": 2
     }
@@ -10864,13 +10864,15 @@
       "applicabilityDecisionEvidence": null,
       "profileBlockerEvidence": null,
       "exactCandidateProfileIds": [],
-      "componentWorkTypeProfileIds": [],
-      "coverageStatus": "profile-missing-for-component-level",
+      "componentWorkTypeProfileIds": [
+        "efst-doktorski"
+      ],
+      "coverageStatus": "identity-evidence-needed",
       "remainingHold": {
-        "code": "profile-for-study-level-needed",
-        "reason": "Za sastavnicu efst nije pronađen profil za vrstu rada doctoral.",
+        "code": "program-profile-identity-needed",
+        "reason": "Za Upisnik šifru 687 kandidat efst-doktorski odgovara razini, ali nedostaje dokaz da se njegove upute primjenjuju na ovaj program.",
         "missingEvidence": [
-          "Službeni dokaz završnog rada ili druge obvezne pisane predaje te potpune važeće upute za taj program i vrstu rada."
+          "Službeni aktualni izvor koji imenuje program 687 i potvrđuje primjenu uputa profila efst-doktorski te obveznu vrstu rada."
         ],
         "sources": []
       }
@@ -36450,7 +36452,7 @@
       }
     }
   ],
-  "generatedAt": "2026-12-25T04:49:04.617Z",
-  "generatedFromCommit": "60e1e6654c5a40decd5294d10888709eb4f51f45",
+  "generatedAt": "2026-12-26T21:07:41.104Z",
+  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
   "generator": "npm run match-upisnik-program-components"
 }

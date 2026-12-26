@@ -10,7 +10,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 - Jedinstveni naslovi nalaza (issue): **77**
 - Intake reject kodovi: **6** (+ suspicious signal)
 - COMPILED_CHECK_IDS: **39**
-- Profili u registru: **511**
+- Profili u registru: **512**
 - Provjere bez stabilnog ID-a (faza 1): **75** (svi; ID dolazi u fazi 2)
 
 ## Provjere
@@ -69,7 +69,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | structure | Hijerarhija naslova | da | pass/informational | (samo runtime) |
 | structure | Ključne riječi u samom radu | da | pass/warn | src/analysis/analyze-docx.ts:376 |
 | structure | Metodološka varijanta rada | dinamično | - | src/analysis/analyze-docx.ts:370 |
-| structure | Naslov nesigurnog položaja | dinamično | - | src/audits/structure.ts:53 |
+| structure | Naslov nesigurnog položaja | dinamično | - | src/audits/structure.ts:61 |
 | structure | Naslovi dokumenta ↔ sadržaj | dinamično | - | src/analysis/analyze-docx.ts:124 |
 | structure | Naslovnica bez broja stranice | info | informational | (samo runtime) |
 | structure | Numeriranje naslova | da | pass | src/audits/structure.ts:30 |
@@ -151,7 +151,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | formatting | Prored nije usklađen s profilom | error | (samo runtime) |
 | formatting | Veličina osnovnog teksta odstupa | error | (samo runtime) |
 | structure | Broj riječi je izvan raspona odabranog profila (uz ±10% toleranciju) | warning | src/analysis/analyze-docx.ts:383 |
-| structure | Dokument ne izgleda kao završni ili diplomski rad | error | src/ui/app.ts:897 |
+| structure | Dokument ne izgleda kao završni ili diplomski rad | error | src/ui/app.ts:898 |
 | structure | Elementi naslovnice nisu centrirani | warning | src/analysis/analyze-docx.ts:126 |
 | structure | Informativno: Broj stranice nije postavljen desno | info | (samo runtime) |
 | structure | Informativno: Nisu prepoznati svi osnovni dijelovi rada | info | (samo runtime) |
@@ -181,7 +181,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | structure | Profil ograničeno terenski testiran | info | src/analysis/analyze-docx.ts:333 |
 | structure | Provjeri ključne riječi u samom radu | warning | src/analysis/analyze-docx.ts:376 |
 | structure | Provjeri rimsku i arapsku numeraciju | info | src/analysis/analyze-docx.ts:362 |
-| structure | Provjeri ručno je li naslov poglavlje ili naslov rada | info | src/audits/structure.ts:55 |
+| structure | Provjeri ručno je li naslov poglavlje ili naslov rada | info | src/audits/structure.ts:63 |
 | structure | Provjeri sažetke u samom radu | warning | src/analysis/analyze-docx.ts:375 |
 | structure | Rad ima više glavnih poglavlja od katedarske preporuke | info | src/analysis/analyze-docx.ts:374 |
 | structure | Redoslijed naslovne stranice nije očekivan | warning | src/analysis/analyze-docx.ts:389 |

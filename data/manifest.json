@@ -2,7 +2,7 @@
   {
     "name": "VERIFIED_PROFILE_REGISTRY",
     "file": "data/profiles/verified-profiles.json",
-    "entries": 511
+    "entries": 512
   },
   {
     "name": "LEGAL_DEPARTMENT_REGISTRY",
@@ -72,7 +72,7 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 445
+    "entries": 446
   },
   {
     "name": "VERIFICATION_LEDGER",
@@ -87,7 +87,7 @@
   {
     "name": "SCORED_COVERAGE",
     "file": "data/coverage/scored-coverage.json",
-    "entries": 514
+    "entries": 515
   },
   {
     "name": "TITLE_PAGE_TEMPLATES",

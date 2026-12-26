@@ -5766,5 +5766,18 @@
     "validityClass": "stable",
     "lastChecked": "2026-12-09",
     "note": "Tekstni PDF, obvezujuci (stupa na snagu 10.3.2025.). Ne propisuje tehnicko oblikovanje; cl. 9 st. 2: \"Rad se piše računalom na hrvatskom jeziku prema Uputama za pisanje završnog i diplomskog rada\", cl. 10 st. 1 delegira oblik i sadrzaj na Upute. Dokaz da su odjelne Upute (npr. vuka-strojarski-upute-2025) fakultetski priznate; vrijednosti nema."
+  },
+  {
+    "id": "efst-uputa-doktorski-2024",
+    "kind": "guidelines",
+    "title": "Uputa o načinu prijave teme i oblikovanju doktorskog rada te objavi znanstvenih radova tijekom doktorskog studija (EFST, 28. svibnja 2024.)",
+    "url": "https://www.efst.unist.hr/Portals/0/Docs/pds/Uputa%20doktorski%20studij%202024.pdf?ver=bFg9qOjZEGZ74UiTQfXvAw%3D%3D",
+    "publisher": "Ekonomski fakultet u Splitu, Sveučilište u Splitu",
+    "fetchedAt": "2026-12-26",
+    "snapshotPath": "data/sources/efst/efst-uputa-doktorski-2024.pdf",
+    "snapshotHash": "be4f44929eb5a192919e144dae30e93b15d286d768903b99bb6bf8b93df5ce9b",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-26",
+    "note": "Skenirani PDF, 4 str., bez tekstnog sloja. Pratitelj snapshot-ocr.txt je izvod koji je agent prepisao sa slike stranica; ocrTranscript nije upisan, pa citati nisu dokaz dok vlasnik ne potvrdi prijepis. KLASA 643-01/24-05/04, URBROJ 2181-196-02-01-24-01. Doktorski studij Ekonomije i poslovne ekonomije. Pravilnik o Doktorskom studiju (pročišćeni tekst, 13. ožujka 2025.), čl. 23. st. 3, oblikovanje rada prepušta posebnoj Uputi, pa Uputa iz 2024. i dalje vrijedi."
   }
 ]

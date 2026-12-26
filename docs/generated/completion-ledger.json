@@ -2095,6 +2095,40 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "efst-doktorski",
+      "unitId": "efst",
+      "workType": "doctoral",
+      "programIds": [],
+      "program": "missing",
+      "rules": "advisory-only",
+      "repair": "manual-only",
+      "proof": "synthetic-pass",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "E",
+      "claimLabel": "nema bodovanih pravila iz službenog izvora",
+      "assetDetail": {
+        "titlePage": "exact-official",
+        "citation": "exact-official",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 0,
+        "scoredTotal": 0,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "strop: bez bodovanog pravila iz sluzbenog izvora razina A nije dostizna nijednim brojem radova",
+        "pravila postoje, ali nijedno nije bodovano (izvor ili verifikacija nedostaju)"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "efst-opci-akademski-rad",
       "unitId": "efst",
       "workType": "article",
@@ -17841,52 +17875,52 @@
     }
   ],
   "summary": {
-    "rowCount": 539,
-    "profileCount": 514,
+    "rowCount": 540,
+    "profileCount": 515,
     "byProgram": {
       "official": 0,
       "derived": 20,
-      "missing": 517,
+      "missing": 518,
       "unsupported": 2
     },
     "byRules": {
       "verified": 466,
       "bulk-pending": 29,
-      "advisory-only": 17,
+      "advisory-only": 18,
       "none": 27
     },
     "byRepair": {
       "faculty-specific": 448,
       "universal-hygiene": 23,
-      "manual-only": 68
+      "manual-only": 69
     },
     "byProof": {
       "real-docx-pass": 43,
-      "synthetic-pass": 439,
+      "synthetic-pass": 440,
       "review": 0,
       "not-run": 57
     },
     "byProofSource": {
       "profile": 19,
       "unit-work-type": 24,
-      "none": 496
+      "none": 497
     },
     "byAssets": {
       "exact-official": 14,
       "exact-derived": 6,
       "reused": 4,
-      "generic": 513,
+      "generic": 514,
       "unknown": 2
     },
     "byTitlePage": {
-      "exact-official": 226,
+      "exact-official": 227,
       "exact-derived": 131,
       "reused": 103,
       "generic": 77,
       "unknown": 2
     },
     "byCitation": {
-      "exact-official": 300,
+      "exact-official": 301,
       "exact-derived": 0,
       "reused": 0,
       "generic": 237,
@@ -17896,7 +17930,7 @@
       "exact-official": 53,
       "exact-derived": 0,
       "reused": 0,
-      "generic": 484,
+      "generic": 485,
       "unknown": 2
     },
     "byClaim": {
@@ -17904,20 +17938,20 @@
       "B": 379,
       "C": 29,
       "D": 47,
-      "E": 44
+      "E": 45
     },
     "byPdfClaim": {
       "A-pdf": 0
     },
-    "programGaps": 517,
+    "programGaps": 518,
     "programsWithoutProfile": [
       "fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi",
       "pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)"
     ],
     "nationalClaimBlockers": [
-      "517 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
+      "518 redaka nema evidentiran studijski program (sluzbeni Upisnik jos nije sinkroniziran)",
       "2 evidentiranih programa nema nijedan profil: fpzg: Združeni interdisciplinarni diplomski studij o jugoistočnoj Europi; pravo: Erasmus Mundus Joint Master – Redesigning the Post-Industrial City (MSc RePIC)",
-      "120 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
+      "121 redaka nije na razini A ili B (popravak nije dokazan na dokumentu)"
     ]
   }
 }
