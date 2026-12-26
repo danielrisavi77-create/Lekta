@@ -1093,6 +1093,7 @@
         "family": "biomed",
         "status": "partial",
         "programs": [
+          "Medicinsko laboratorijska dijagnostika",
           "Sveučilišni integrirani prijediplomski i diplomski studij Medicina",
           "Sveučilišni integrirani prijediplomski i diplomski studij Farmacija",
           "Sanitarno inženjerstvo",
@@ -1246,6 +1247,8 @@
         "family": "mixed",
         "status": "partial",
         "programs": [
+          "Studij teološko-religijskih znanosti",
+          "Integrirani filozofsko-teološki studij",
           "Diplomski studij (Katolički bogoslovni fakultet, Split)",
           "Doktorski studij Krscanstvo i suvremena kultura",
           "Doktorski studij Povijest teologije i krscanskih institucija"
@@ -1467,6 +1470,8 @@
         "family": "stem",
         "status": "partial",
         "programs": [
+          "Fizika",
+          "Fizika i informatika",
           "Diplomski studij Fizika i informatika (Osijek)"
         ]
       },
@@ -1476,6 +1481,10 @@
         "family": "social",
         "status": "partial",
         "programs": [
+          "Prijediplomski studij Edukacijska rehabilitacija",
+          "Diplomski studij Edukacijska rehabilitacija",
+          "Rani i predškolski odgoj i obrazovanje",
+          "Logopedija",
           "Diplomski/integrirani studiji FOOZOS",
           "Sveučilišni specijalistički studij Vođenje i upravljanje odgojno-obrazovnim ustanovama",
           "Poslijediplomski doktorski studij Obrazovne znanosti i perspektive obrazovanja"

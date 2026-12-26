@@ -75,7 +75,7 @@
       "ffst-zavrsni",
       "fesb-zavrsni",
       "ffos-germanistika-zavrsni",
-      "foozos-diplomski",
+      "foozos-zavrsni",
       "unizd-ekologija-diplomski",
       "unizd-geografija-diplomski",
       "unizd-zdravstvo-zavrsni",
@@ -171,7 +171,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 507,
+    "profiles": 511,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -6186,6 +6186,26 @@
       }
     },
     {
+      "profileId": "medri-mld-zavrsni",
+      "unitId": "medri",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "medri-sanitarno-diplomski",
       "unitId": "medri",
       "status": "partial",
@@ -6426,6 +6446,26 @@
       }
     },
     {
+      "profileId": "kbfst-zavrsni",
+      "unitId": "kbfst",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "kbfst-diplomski",
       "unitId": "kbfst",
       "status": "partial",
@@ -6436,7 +6476,7 @@
         "spacing": 1,
         "margins": 0,
         "paper": 0,
-        "justify": 0,
+        "justify": 1,
         "toc": 0,
         "pagenums": 0,
         "sections": 0,
@@ -7346,6 +7386,26 @@
       }
     },
     {
+      "profileId": "foozos-zavrsni",
+      "unitId": "foozos",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 1,
+        "justify": 1,
+        "toc": 0,
+        "pagenums": 1,
+        "sections": 0,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "foozos-diplomski",
       "unitId": "foozos",
       "status": "partial",
@@ -7426,6 +7486,26 @@
       }
     },
     {
+      "profileId": "fizos-zavrsni",
+      "unitId": "fizos",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 1,
+        "justify": 0,
+        "toc": 1,
+        "pagenums": 1,
+        "sections": 1,
+        "words": 0,
+        "struktura": 1,
+        "fusnote": 0
+      }
+    },
+    {
       "profileId": "fizos-diplomski",
       "unitId": "fizos",
       "status": "partial",
@@ -7437,9 +7517,9 @@
         "margins": 1,
         "paper": 1,
         "justify": 0,
-        "toc": 0,
+        "toc": 1,
         "pagenums": 1,
-        "sections": 0,
+        "sections": 1,
         "words": 0,
         "struktura": 1,
         "fusnote": 0

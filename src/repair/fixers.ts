@@ -724,7 +724,7 @@ export function headingStyleFixer(
   const paragraphs = patchHeadingParagraphs(parts.documentXml, numberedTargets.map((target) => {
     const style = headingStyleInfo(styles.xml, target.level);
     return { ...target, styleId: style.styleId, keepAutoColor: style.colored };
-  }));
+  }), styles.xml);
   // Sve mete u tekstualnim okvirima: nista za popraviti, pa ni stil ni numeracija ne ulaze u paket.
   if (!paragraphs.applied && paragraphs.inTextBox === unique.length) return NO_OP(parts, 'unsupported-structure');
   if (!paragraphs.applied && !styles.applied && !numbering.applied) return NO_OP(parts, 'already-ok');
