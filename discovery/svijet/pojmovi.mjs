@@ -1,0 +1,79 @@
+/**
+ * Pojmovi za trazenje pravila pisanja, neovisni o zemlji. Tekst se prvo svede na mala slova latinice bez
+ * dijakritike, pa "Упутство за мастер рад" i "Uputstvo za master rad" pogadjaju isti uzorak.
+ * Nova zemlja dodaje svoj jezik ovdje, bez promjene pretrazivanja.
+ */
+const CIRILICA = {
+  а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', ђ: 'd', ѓ: 'g', е: 'e', ж: 'z', з: 'z', ѕ: 'dz', и: 'i', ј: 'j', к: 'k', ќ: 'k', л: 'l',
+  љ: 'lj', м: 'm', н: 'n', њ: 'nj', о: 'o', п: 'p', р: 'r', с: 's', т: 't', ћ: 'c', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'c', џ: 'dz', ш: 's',
+};
+
+export const svedi = (tekst) => String(tekst ?? '').toLowerCase().replace(/[\u0400-\u04ff]/g, (z) => CIRILICA[z] ?? z)
+  .replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-_/+%.]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+/** `rad` = vrsta rada, `pravilo` = vrsta dokumenta. Kratice jezika su ISO 639-1; `cnr` je crnogorski. */
+export const JEZICI = {
+  hr: { rad: 'zavrs?n|diplomsk|doktorsk|disertacij|seminarsk|specijalistick|\\b(?:ma|ba|msc) rad|(?:pisanj|izrad)\\w* (?:\\w+ )?rada\\b', pravilo: 'pravilnik|uput|naput|smjernic|predloz|predlos|obraz(?:ac|ci)|citiranj|hodogram|tehnick\\w* odlik|forma i sad' },
+  bs: { rad: 'zavrs?n|diplomsk|magistarsk|master|doktorsk|disertacij|seminarsk|\\b(?:ma|ba|msc) rad|(?:pisanj|izrad)\\w* (?:\\w+ )?rada\\b', pravilo: 'pravilnik|uputstv|uput|smjernic|predloz|obraz(?:ac|ci)|citiranj|procedur|vodic|tehnick\\w* odlik|forma i sad' },
+  sr: { rad: 'zavrs?n|diplomsk|master|magistarsk|doktorsk|disertacij|seminarsk|specijalistick|\\b(?:ma|ba|msc) rad|(?:pisanj|izrad)\\w* (?:\\w+ )?rada\\b', pravilo: 'pravilnik|uputstv|smernic|smjernic|obraz(?:ac|ci)|sablon|citiranj|procedur|tehnick\\w* odlik|forma i sad' },
+  cnr: { rad: 'zavrs?n|diplomsk|master|magistarsk|doktorsk|disertacij|seminarsk|specijalistick|\\b(?:ma|ba|msc) rad|(?:pisanj|izrad)\\w* (?:\\w+ )?rada\\b', pravilo: 'pravilnik|pravila|uputstv|smjernic|obraz(?:ac|ci)|sablon|citiranj|tehnick\\w* odlik|forma i sad' },
+  sl: { rad: 'zakljucn|diplomsk|magistrsk|doktorsk|disertacij|seminarsk', pravilo: 'pravilnik|navodil|smernic|predlog|obrazec|citiranj' },
+  mk: { rad: 'zavrsn|diplomsk|magistersk|doktorsk|disertacij|seminarsk', pravilo: 'pravilnik|upatstv|nasok|obrazec|citiranj' },
+  en: { rad: 'thesis|theses|dissertation|final paper|graduation project|term paper', pravilo: 'guideline|guide|rulebook|regulation|template|instruction|manual|handbook|formatting' },
+};
+
+/** Upiti za trazilicu na stranici ustanove. */
+export const UPITI = {
+  hr: ['upute završni rad', 'pravilnik diplomski rad'], bs: ['uputstvo završni rad', 'pravilnik završni rad'], sr: ['uputstvo rad', 'упутство рад'], cnr: ['uputstvo rad', 'pravila master rad'],
+  sl: ['navodila zaključno delo', 'pravilnik magistrsko delo'], mk: ['упатство труд', 'правилник магистерски'], en: ['thesis guidelines'],
+};
+
+/** Rijeci za pretragu WordPressove knjiznice datoteka; ona trazi po nazivu, pa je jedna rijec dovoljna. */
+export const KNJIZNICA = {
+  hr: ['pravilnik', 'upute', 'rada'], bs: ['pravilnik', 'uputstv', 'rada'], sr: ['pravilnik', 'uputstv', 'rada'], cnr: ['pravil', 'uputstv', 'rada'],
+  sl: ['pravilnik', 'navodil', 'zaključn'], mk: ['правилник', 'упатство', 'pravilnik'], en: ['thesis', 'guidelines'],
+};
+
+const SUM = /natjecaj|konkurs|razpis|stipendij|izbor|imenovan|komisij|povjerenst|nabav|javna o[bd]?brana|raspored o[bd]?bran|obavijest o|obavjestenje o|spisak|lista tema|teme za|izvjestaj|izvestaj|zapisnik|odluk|rezultat|prijavljen/;
+
+/** Kako se sastavnica zove na stranici sveucilista. */
+export const SASTAVNICA = /(?:^|[^a-z])(?:fakultet|akademij|visok\w* (?:poslovn|medicinsk|tehnick|strukovn)?\w* ?skol|odjel za|fakultet[ai]\b|faculty of|school of|college of|facult[ae]|escuela|ecole|hochschule|wydzial|fakulta|fakultat|fachbereich|facolta|dipartimento)/;
+/** Stranica s popisom sastavnica. */
+export const POPIS = /fakultet|sastavnic|clanic|organizacijsk|organizaci|o univerzitet|o sveucilist|akademij|facult|schools|departments|institute|einrichtung|struktur|faculdade|facultad|wydzial/;
+
+export function sastaviPojmove(jezici) {
+  const nepoznat = jezici.find((j) => !JEZICI[j]);
+  if (nepoznat) throw new Error(`nema pojmova za jezik "${nepoznat}"`);
+  const spoji = (kljuc) => new RegExp(`\\b(?:${[...new Set(jezici.flatMap((j) => JEZICI[j][kljuc].split(/\|(?![^(]*\))/)))].join('|')})`);
+  return { rad: spoji('rad'), pravilo: spoji('pravilo') };
+}
+
+/** Sam rad, a ne razina studija: "diplomski rad" da, "diplomski studij" ne. */
+const DJELO = /(?:zavrsn|diplomsk|master|magist\w*sk|doktorsk|seminarsk|zakljucn|specijalistick)\w* (?:i |ili )?(?:\w+ )?(?:rad(?:a|u|om|ovi|ova|ovima)?|disertacij\w*|del[ao]|nalog\w*|trud\w*|ispit\w*)\b|disertacij|\bthes[ie]s\b|dissertation/;
+export const oRadu = (tekst, putanja) => { const t = svedi(`${tekst} ${putanja}`); return DJELO.test(t) && !SUM.test(t); };
+
+/**
+ * Je li poveznica dokument s pravilima pisanja; popis tema ili obrana nije. Na stranici koja je vec o radu
+ * (`naStraniciORadu`) dovoljna je vrsta dokumenta, jer se ondje zove samo "Pravilnik" ili "Upute".
+ */
+export function jePravilo(tekst, putanja, pojmovi, naStraniciORadu = false) {
+  const t = svedi(`${tekst} ${putanja}`);
+  return !SUM.test(t) && pojmovi.pravilo.test(t) && (naStraniciORadu || pojmovi.rad.test(t));
+}
+
+/** Objava o jednoj obrani ili kandidatu. "Pravilnik o izradi i odbrani rada" nije takva objava. */
+const DOGADAJ = /\bo[db]?bran|prezentacij|predstavljanj|kandidat|pod naslovom|pod nazivom|\bdr sci\b|promocij|popravn|raspored|termin|prijava|\bupis\w*|buduc\w* student|brucos|erasmus|posebnim potreb/;
+const PRVI_PUTOKAZ = /\bdokument|pravilni|pravni akti|propis|\bakti\b|obrasc|obrazc|za student|studentsk\w* (?:sluzb|kutak)|downloads?|regulations?|preuzim|zavrsetak studij/;
+const PUTOKAZ = /\bdokument|pravilni|pravni akti|propis|akti\b|obrasc|obrazc|formular|\bstud(?:ent|ij|ir)|nastav|ciklus|osnovne studije|master studije|downloads?|academics?|regulations?|za studente|studentsk|predmet/;
+const VIJEST = /novost|vijest|vest|news|obavijest|obavjest|obavest|dogadaj|event|kalendar|galerij|login|prijava na|\ben\b|feed|tag|category|author|page \d/;
+
+/** Red obilaska: veci broj znaci vjerojatniju stranicu s pravilima; 0 se ne otvara. */
+export function vrijednost(tekst, putanja, pojmovi) {
+  const t = svedi(`${tekst} ${putanja}`);
+  if (SUM.test(t)) return 0;
+  const rad = DJELO.test(t);
+  const pravilo = pojmovi.pravilo.test(t);
+  if (!pravilo && DOGADAJ.test(t)) return 0;
+  const osnovno = rad && pravilo ? 12 : pravilo ? 8 : rad ? 7 : PRVI_PUTOKAZ.test(t) ? 6 : PUTOKAZ.test(t) ? 3 : 0;
+  return VIJEST.test(svedi(putanja)) ? Math.max(0, osnovno - 5) : osnovno;
+}

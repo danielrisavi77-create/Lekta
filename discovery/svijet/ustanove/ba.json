@@ -1,0 +1,805 @@
+{
+ "zemlja": "BA",
+ "provjereno": "2026-12-26",
+ "napomena": "popisIzvor je službeni popis članica; null znači da popis nije potvrđen na stranici ustanove. Popis privatnih ustanova nije potpun: državni registar HEA nije se mogao pročitati.",
+ "ustanove": [
+  {
+   "id": "ba-unsa",
+   "naziv": "Univerzitet u Sarajevu",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "bs",
+    "hr"
+   ],
+   "popisIzvor": "https://www.unsa.ba/org-jedinica",
+   "sastavnice": [
+    {
+     "id": "ba-unsa-alu",
+     "naziv": "Akademija likovnih umjetnosti",
+     "web": "https://www.alu.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-asu",
+     "naziv": "Akademija scenskih umjetnosti",
+     "web": "https://www.asu.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-af",
+     "naziv": "Arhitektonski fakultet",
+     "web": "https://www.af.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-efsa",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://www.efsa.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-etf",
+     "naziv": "Elektrotehnički fakultet",
+     "web": "https://www.etf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-fin",
+     "naziv": "Fakultet islamskih nauka",
+     "web": "https://www.fin.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-fpn",
+     "naziv": "Fakultet političkih nauka",
+     "web": "https://fpn.unsa.ba/b/"
+    },
+    {
+     "id": "ba-unsa-fasto",
+     "naziv": "Fakultet sporta i tjelesnog odgoja",
+     "web": "https://www.fasto.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-fkn",
+     "naziv": "Fakultet za kriminalistiku, kriminologiju i sigurnosne studije",
+     "web": "https://www.fkn.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-fsk",
+     "naziv": "Fakultet za saobraćaj i komunikacije",
+     "web": "https://www.fsk.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-fu",
+     "naziv": "Fakultet za upravu",
+     "web": "https://www.fu.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-fzs",
+     "naziv": "Fakultet zdravstvenih studija",
+     "web": "https://www.fzs.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-ffsa",
+     "naziv": "Farmaceutski fakultet",
+     "web": "https://www.ffsa.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-ff",
+     "naziv": "Filozofski fakultet",
+     "web": "https://www.ff.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-gf",
+     "naziv": "Građevinski fakultet",
+     "web": "https://www.gf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-kbf",
+     "naziv": "Katolički bogoslovni fakultet",
+     "web": "https://www.kbf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-mef",
+     "naziv": "Mašinski fakultet",
+     "web": "https://www.mef.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-mf",
+     "naziv": "Medicinski fakultet",
+     "web": "https://www.mf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-mas",
+     "naziv": "Muzička akademija",
+     "web": "https://www.mas.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-pf",
+     "naziv": "Pedagoški fakultet",
+     "web": "https://www.pf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-ppf",
+     "naziv": "Poljoprivredno-prehrambeni fakultet",
+     "web": "https://www.ppf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-pfsa",
+     "naziv": "Pravni fakultet",
+     "web": "https://www.pfsa.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-pmf",
+     "naziv": "Prirodno-matematički fakultet",
+     "web": "https://www.pmf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-sf",
+     "naziv": "Stomatološki fakultet",
+     "web": "https://www.sf.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-sfsa",
+     "naziv": "Šumarski fakultet",
+     "web": "https://www.sfsa.unsa.ba/"
+    },
+    {
+     "id": "ba-unsa-vfs",
+     "naziv": "Veterinarski fakultet",
+     "web": "https://www.vfs.unsa.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-sum",
+   "naziv": "Sveučilište u Mostaru",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "hr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-sum-alu",
+     "naziv": "Akademija likovnih umjetnosti",
+     "web": "https://alu.sum.ba/"
+    },
+    {
+     "id": "ba-sum-aptf",
+     "naziv": "Agronomski i prehrambeno-tehnološki fakultet",
+     "web": "https://aptf.sum.ba/"
+    },
+    {
+     "id": "ba-sum-ef",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://ef.sum.ba/"
+    },
+    {
+     "id": "ba-sum-farf",
+     "naziv": "Farmaceutski fakultet",
+     "web": "https://farf.sum.ba/"
+    },
+    {
+     "id": "ba-sum-ff",
+     "naziv": "Filozofski fakultet",
+     "web": "https://ff.sum.ba/"
+    },
+    {
+     "id": "ba-sum-fgag",
+     "naziv": "Fakultet građevinarstva, arhitekture i geodezije",
+     "web": "https://fgag.sum.ba/"
+    },
+    {
+     "id": "ba-sum-fpmoz",
+     "naziv": "Fakultet prirodoslovno-matematičkih i odgojnih znanosti",
+     "web": "https://fpmoz.sum.ba/"
+    },
+    {
+     "id": "ba-sum-fsre",
+     "naziv": "Fakultet strojarstva, računarstva i elektrotehnike",
+     "web": "https://fsre.sum.ba/"
+    },
+    {
+     "id": "ba-sum-fzs",
+     "naziv": "Fakultet zdravstvenih studija",
+     "web": "https://fzs.sum.ba/"
+    },
+    {
+     "id": "ba-sum-mef",
+     "naziv": "Medicinski fakultet",
+     "web": "https://mef.sum.ba/"
+    },
+    {
+     "id": "ba-sum-pf",
+     "naziv": "Pravni fakultet",
+     "web": "https://pf.sum.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-unibl",
+   "naziv": "Univerzitet u Banjoj Luci",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "https://www.unibl.org/sr/univerzitet/kontakt/clanice",
+   "sastavnice": [
+    {
+     "id": "ba-unibl-aggf",
+     "naziv": "Arhitektonsko-građevinsko-geodetski fakultet",
+     "web": "https://aggf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-agro",
+     "naziv": "Poljoprivredni fakultet",
+     "web": "https://agro.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-au",
+     "naziv": "Akademija umjetnosti",
+     "web": "https://au.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-ef",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://ef.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-etf",
+     "naziv": "Elektrotehnički fakultet",
+     "web": "https://etf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-fbn",
+     "naziv": "Fakultet bezbjednosnih nauka",
+     "web": "https://fbn.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-ff",
+     "naziv": "Filozofski fakultet",
+     "web": "https://ff.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-ffvs",
+     "naziv": "Fakultet fizičkog vaspitanja i sporta",
+     "web": "https://ffvs.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-flf",
+     "naziv": "Filološki fakultet",
+     "web": "https://flf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-fpn",
+     "naziv": "Fakultet političkih nauka",
+     "web": "https://fpn.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-med",
+     "naziv": "Medicinski fakultet",
+     "web": "https://med.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-mf",
+     "naziv": "Mašinski fakultet",
+     "web": "https://mf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-pf",
+     "naziv": "Pravni fakultet",
+     "web": "https://pf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-pmf",
+     "naziv": "Prirodno-matematički fakultet",
+     "web": "https://pmf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-rf",
+     "naziv": "Rudarski fakultet",
+     "web": "https://rf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-sf",
+     "naziv": "Šumarski fakultet",
+     "web": "https://sf.unibl.org/"
+    },
+    {
+     "id": "ba-unibl-tf",
+     "naziv": "Tehnološki fakultet",
+     "web": "https://tf.unibl.org/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ues",
+   "naziv": "Univerzitet u Istočnom Sarajevu",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "https://www.ues.rs.ba/fakulteti/",
+   "sastavnice": [
+    {
+     "id": "ba-ues-alutb",
+     "naziv": "Akademija likovnih umjetnosti Trebinje",
+     "web": "https://alutb.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-bogoslovski",
+     "naziv": "Pravoslavni bogoslovski fakultet",
+     "web": "https://bogoslovski.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-efb",
+     "naziv": "Ekonomski fakultet Brčko",
+     "web": "https://efb.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-ekofis",
+     "naziv": "Ekonomski fakultet Pale",
+     "web": "https://ekofis.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-etf",
+     "naziv": "Elektrotehnički fakultet",
+     "web": "https://etf.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-ff",
+     "naziv": "Filozofski fakultet",
+     "web": "https://ff.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-ffvis",
+     "naziv": "Fakultet fizičkog vaspitanja i sporta",
+     "web": "https://ffvis.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-fpe",
+     "naziv": "Fakultet poslovne ekonomije",
+     "web": "https://fpe.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-fpm",
+     "naziv": "Fakultet za proizvodnju i menadžment",
+     "web": "https://fpm.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-maf",
+     "naziv": "Mašinski fakultet",
+     "web": "https://maf.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-mak",
+     "naziv": "Muzička akademija",
+     "web": "https://mak.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-mef",
+     "naziv": "Medicinski fakultet",
+     "web": "https://mef.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-pfb",
+     "naziv": "Pedagoški fakultet",
+     "web": "https://pfb.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-pof",
+     "naziv": "Poljoprivredni fakultet",
+     "web": "https://pof.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-pravni",
+     "naziv": "Pravni fakultet",
+     "web": "https://pravni.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-sf",
+     "naziv": "Saobraćajni fakultet",
+     "web": "https://sf.ues.rs.ba/"
+    },
+    {
+     "id": "ba-ues-tfzv",
+     "naziv": "Tehnološki fakultet",
+     "web": "https://tfzv.ues.rs.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-untz",
+   "naziv": "Univerzitet u Tuzli",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "bs"
+   ],
+   "popisIzvor": "https://untz.ba/studij-nastava/fakulteti-akademija/",
+   "sastavnice": [
+    {
+     "id": "ba-untz-adu",
+     "naziv": "Akademija dramskih umjetnosti",
+     "web": "https://www.adu.untz.ba/"
+    },
+    {
+     "id": "ba-untz-ef",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://www.ef.untz.ba/"
+    },
+    {
+     "id": "ba-untz-erf",
+     "naziv": "Edukacijsko-rehabilitacijski fakultet",
+     "web": "https://www.erf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-fe",
+     "naziv": "Fakultet elektrotehnike",
+     "web": "https://fet.ba/"
+    },
+    {
+     "id": "ba-untz-ff",
+     "naziv": "Filozofski fakultet",
+     "web": "https://www.ff.untz.ba/"
+    },
+    {
+     "id": "ba-untz-frmf",
+     "naziv": "Farmaceutski fakultet",
+     "web": "https://frmf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-ftos",
+     "naziv": "Fakultet za tjelesni odgoj i sport",
+     "web": "https://ftos.untz.ba/"
+    },
+    {
+     "id": "ba-untz-mf",
+     "naziv": "Mašinski fakultet",
+     "web": "https://www.mf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-med",
+     "naziv": "Medicinski fakultet",
+     "web": "https://mfuntz.edu.ba/"
+    },
+    {
+     "id": "ba-untz-pf",
+     "naziv": "Pravni fakultet",
+     "web": "https://www.pf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-pmf",
+     "naziv": "Prirodno-matematički fakultet",
+     "web": "https://www.pmf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-rggf",
+     "naziv": "Rudarsko-geološko-građevinski fakultet",
+     "web": "https://rggf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-tf",
+     "naziv": "Tehnološki fakultet",
+     "web": "https://www.tf.untz.ba/"
+    },
+    {
+     "id": "ba-untz-rektorat",
+     "naziv": "Pravilnici Univerziteta",
+     "web": "https://untz.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-unze",
+   "naziv": "Univerzitet u Zenici",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "bs"
+   ],
+   "popisIzvor": "https://unze.ba/organizacione-jedinice/fakulteti/",
+   "sastavnice": [
+    {
+     "id": "ba-unze-mtf",
+     "naziv": "Fakultet inženjerstva i prirodnih nauka",
+     "web": "https://www.mtf.unze.ba/"
+    },
+    {
+     "id": "ba-unze-mf",
+     "naziv": "Mašinski fakultet",
+     "web": "https://www.mf.unze.ba/"
+    },
+    {
+     "id": "ba-unze-ff",
+     "naziv": "Filozofski fakultet",
+     "web": "https://www.ff.unze.ba/"
+    },
+    {
+     "id": "ba-unze-ef",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://www.ef.unze.ba/"
+    },
+    {
+     "id": "ba-unze-prf",
+     "naziv": "Pravni fakultet",
+     "web": "https://www.prf.unze.ba/"
+    },
+    {
+     "id": "ba-unze-medf",
+     "naziv": "Medicinski fakultet",
+     "web": "https://www.medf.unze.ba/"
+    },
+    {
+     "id": "ba-unze-ptf",
+     "naziv": "Politehnički fakultet",
+     "web": "https://www.ptf.unze.ba/"
+    },
+    {
+     "id": "ba-unze-ipf",
+     "naziv": "Islamski pedagoški fakultet",
+     "web": "https://www.ipf.unze.ba/"
+    },
+    {
+     "id": "ba-unze-rektorat",
+     "naziv": "Pravilnici Univerziteta",
+     "web": "https://unze.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-unmo",
+   "naziv": "Univerzitet \"Džemal Bijedić\" u Mostaru",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "bs"
+   ],
+   "popisIzvor": "https://www.unmo.ba/univerzitet/fakulteti/",
+   "sastavnice": [
+    {
+     "id": "ba-unmo-af",
+     "naziv": "Agromediteranski fakultet",
+     "web": "https://af.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-ef",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://ef.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-fhn",
+     "naziv": "Fakultet humanističkih nauka",
+     "web": "https://fhn.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-gf",
+     "naziv": "Građevinski fakultet",
+     "web": "https://gf.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-mf",
+     "naziv": "Mašinski fakultet",
+     "web": "https://mf.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-nf",
+     "naziv": "Nastavnički fakultet",
+     "web": "https://nf.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-pf",
+     "naziv": "Pravni fakultet",
+     "web": "https://pf.unmo.ba/"
+    },
+    {
+     "id": "ba-unmo-fit",
+     "naziv": "Fakultet informacijskih tehnologija",
+     "web": "https://fit.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-unbi",
+   "naziv": "Univerzitet u Bihaću",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "bs"
+   ],
+   "popisIzvor": "https://unbi.ba/",
+   "sastavnice": [
+    {
+     "id": "ba-unbi-btf",
+     "naziv": "Biotehnički fakultet",
+     "web": "https://www.btf.unbi.ba/"
+    },
+    {
+     "id": "ba-unbi-efbi",
+     "naziv": "Ekonomski fakultet",
+     "web": "https://efbi.unbi.ba/"
+    },
+    {
+     "id": "ba-unbi-fzs",
+     "naziv": "Fakultet zdravstvenih studija",
+     "web": "https://fzs.unbi.ba/"
+    },
+    {
+     "id": "ba-unbi-ipf",
+     "naziv": "Islamski pedagoški fakultet",
+     "web": "https://ipf.unbi.ba/"
+    },
+    {
+     "id": "ba-unbi-tfb",
+     "naziv": "Tehnički fakultet",
+     "web": "https://tfb.unbi.ba/"
+    },
+    {
+     "id": "ba-unbi-pfb",
+     "naziv": "Pedagoški fakultet",
+     "web": "https://pfb.unbi.ba/"
+    },
+    {
+     "id": "ba-unbi-prf",
+     "naziv": "Pravni fakultet",
+     "web": "https://unbi.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-unvi",
+   "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+   "vrsta": "ostalo",
+   "jezici": [
+    "bs",
+    "hr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-unvi-sve",
+     "naziv": "Sveučilište/Univerzitet \"Vitez\"",
+     "web": "https://unvi.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-herc",
+   "naziv": "Sveučilište Hercegovina",
+   "vrsta": "ostalo",
+   "jezici": [
+    "hr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-herc-sve",
+     "naziv": "Sveučilište Hercegovina",
+     "web": "https://hercegovina.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-sinergija",
+   "naziv": "Univerzitet Sinergija",
+   "vrsta": "ostalo",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-sinergija-sve",
+     "naziv": "Univerzitet Sinergija",
+     "web": "https://sinergija.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ubn",
+   "naziv": "Univerzitet Bijeljina",
+   "vrsta": "ostalo",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-ubn-sve",
+     "naziv": "Univerzitet Bijeljina",
+     "web": "https://www.ubn.rs.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-apeiron",
+   "naziv": "Panevropski univerzitet Apeiron",
+   "vrsta": "ostalo",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-apeiron-sve",
+     "naziv": "Panevropski univerzitet Apeiron",
+     "web": "https://apeiron-uni.eu/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ups",
+   "naziv": "Univerzitet za poslovne studije",
+   "vrsta": "ostalo",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-ups-sve",
+     "naziv": "Univerzitet za poslovne studije",
+     "web": "https://univerzitetps.com/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ius",
+   "naziv": "International University of Sarajevo",
+   "vrsta": "ostalo",
+   "jezici": [
+    "en",
+    "bs"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-ius-sve",
+     "naziv": "International University of Sarajevo",
+     "web": "https://www.ius.edu.ba/en"
+    }
+   ]
+  },
+  {
+   "id": "ba-ibu",
+   "naziv": "International Burch University",
+   "vrsta": "ostalo",
+   "jezici": [
+    "en",
+    "bs"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-ibu-sve",
+     "naziv": "International Burch University",
+     "web": "https://www.ibu.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ssst",
+   "naziv": "Sarajevo School of Science and Technology",
+   "vrsta": "ostalo",
+   "jezici": [
+    "en",
+    "bs"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-ssst-sve",
+     "naziv": "Sarajevo School of Science and Technology",
+     "web": "https://www.ssst.edu.ba/"
+    }
+   ]
+  },
+  {
+   "id": "ba-ipi",
+   "naziv": "IPI Akademija",
+   "vrsta": "ostalo",
+   "jezici": [
+    "bs"
+   ],
+   "popisIzvor": null,
+   "sastavnice": [
+    {
+     "id": "ba-ipi-sve",
+     "naziv": "IPI Akademija",
+     "web": "https://ipi-akademija.ba/"
+    }
+   ]
+  }
+ ]
+}
