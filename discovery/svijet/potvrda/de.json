@@ -330,7 +330,8 @@
     }
    },
    "dokumenti": [
-    "https://www.evh-bochum.de/wissenschaftliches-arbeiten.html?_hash=N_a_r6yCbOpkUY-0VyqMf1hFEw2lq--m_Zs0iNpa66s&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2238%3B%7D&d=attachment&f=Handreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf&p=Dateiablage%2Fstudieren%2Fstudienorganisation%2Fstud_service_pruefamt%2FHandreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf"
+    "https://www.evh-bochum.de/wissenschaftliches-arbeiten.html?_hash=N_a_r6yCbOpkUY-0VyqMf1hFEw2lq--m_Zs0iNpa66s&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2238%3B%7D&d=attachment&f=Handreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf&p=Dateiablage%2Fstudieren%2Fstudienorganisation%2Fstud_service_pruefamt%2FHandreichung_zur+Anfertigung_wissenschaftlicher_Arbeiten.pdf",
+    "https://www.evh-bochum.de/serviceseite-studierendenservicepruefungsamt.html?_hash=JkT0usBjbGQbCQio3lGTqDSVYPL2TfkBcpxWwWNvedU&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1518%3B%7D&d=attachment&f=Hinweise_Erstellung_Abschlussarbeit.pdf&p=Dateiablage%2Fstudieren%2Fstudienorganisation%2Fstud_service_pruefamt%2FHinweise_Erstellung_Abschlussarbeit.pdf"
    ]
   },
   {
@@ -1940,7 +1941,6 @@
    "ustanova": "Hochschule Niederrhein",
    "jedinica": "Fachbereich Textil- und Bekleidungstechnik",
    "vrste": [
-    "završni",
     "magistarski",
     "seminarski"
    ],
@@ -3457,7 +3457,8 @@
     }
    },
    "dokumenti": [
-    "https://www.nbs.de/wp-content/uploads/2026/09/Leitfaden-Wissenschaftliches-Arbeiten.pdf"
+    "https://www.nbs.de/wp-content/uploads/2026/09/Leitfaden-Wissenschaftliches-Arbeiten.pdf",
+    "https://www.nbs.de/wp-content/uploads/2026/11/Leitfaden_Erstellung_wiss._Arbeiten.pdf"
    ]
   },
   {
@@ -3784,7 +3785,8 @@
    },
    "napomena": "Zeilenabstand in der Quelle als '1.5 Punkt' angegeben",
    "dokumenti": [
-    "https://www.soziologie.rwth-aachen.de/cms/soziologie/studium/~ovjqa/FAQ-zu-Haus-und-Abschlussarbeiten-V2/"
+    "https://www.soziologie.rwth-aachen.de/cms/soziologie/studium/~ovjqa/FAQ-zu-Haus-und-Abschlussarbeiten-V2/",
+    "https://www.soziologie.rwth-aachen.de/cms/soziologie/studium/~ovjqa/faq-zu-haus-und-abschlussarbeiten-v2/"
    ]
   },
   {
@@ -7117,6 +7119,3810 @@
    },
    "dokumenti": [
     "https://www.whz.de/fileadmin/fakultaeten/amb/docs/studium/Studienorganisation/Abschlussarbeit/4_Leitfaden_Wissenschaftliches_Arbeiten_neu.pdf"
+   ]
+  },
+  {
+   "id": "de-akademie-der-bildenden-kunste-nurnberg-sve",
+   "unos": "de-akademie-der-bildenden-kunste-nurnberg-sve-1",
+   "ustanova": "Akademie der Bildenden Künste Nürnberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Kunstgeschichte"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "SchriVgröße: 12 pt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-fach"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 3
+     },
+     "citat": "Rand: unten, oben, links: 2 cm; rechts: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://adbk-nuernberg.de/site/assets/files/3269/leitfaden_wissenschaftliches_arbeiten_kunstgeschichte.pdf"
+   ]
+  },
+  {
+   "id": "de-deutsche-hochschule-der-polizei-sve",
+   "unos": "de-deutsche-hochschule-der-polizei-sve-1",
+   "ustanova": "Deutsche Hochschule der Polizei",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "Calibri",
+      "Source Sans 3"
+     ],
+     "citat": "Schriftart Times New Roman, Arial, Calibri oder Source Sans 3"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße 11–12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5 (Fließtext)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 4.5
+     },
+     "citat": "Seitenränder Links 2,5 cm, rechts 4,5 cm, oben 2,5 cm, unten 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.dhpol.de/Mastermodul_Expos-und-Masterarbeit_19.MA_2025_2027.pdf"
+   ]
+  },
+  {
+   "id": "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-wirtschaft",
+   "unos": "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-wirtschaft-2",
+   "ustanova": "Duale Hochschule Baden Württemberg Mannheim",
+   "jedinica": "Fakultät Wirtschaft",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "RSW Accounting & Controlling"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "ist in Schriftgröße 12 Punkte mit den Randmaßen links 2 cm, rechts 4 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Zeilenabstand beträgt 1,5 Zeilen für die gesamte Arbeit"
+    }
+   },
+   "napomena": "Margine (L2, D4, G2, Do2 cm) prelaze preko zaglavlja stranice; citat predug, izostavljene.",
+   "dokumenti": [
+    "https://www.mannheim.dhbw.de/fileadmin/user_upload/Studienangebot/Wirtschaft/Rechnungswesen-Steuern-Wirtschaftsrecht/Accounting_Controlling/Wiss.-Arbeiten-Empfehlungen-formale-Gestaltung-RSW-AC-FakW-DHBW-MA-201911.pdf"
+   ]
+  },
+  {
+   "id": "de-duale-hochschule-gera-eisenach-sve",
+   "unos": "de-duale-hochschule-gera-eisenach-sve-1",
+   "ustanova": "Duale Hochschule Gera-Eisenach",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudiengang Soziale Arbeit"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Schriftgröße: Arial 11 / Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße: Arial 11 / Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand Text: 1 1⁄2 - zeiliger Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Ränder oben - 2,5 cm links - 3,0 cm 2,0 cm - rechts unten - 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.dhge.de/DHGE/dam/jcr:c0d25cfd-3e33-465a-bb17-ef4f0832dc16/Hinweise_Wissenschaftliches_Arbeiten_Soziales.pdf"
+   ]
+  },
+  {
+   "id": "de-duale-hochschule-sachsen-sve",
+   "unos": "de-duale-hochschule-sachsen-sve-4",
+   "ustanova": "Duale Hochschule Sachsen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Staatliche Studienakademie Bautzen"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "in Arial (Schriftgrad 11 Punkt) oder Times New Roman (Schriftgrad 12 Punkt)"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "in Arial (Schriftgrad 11 Punkt) oder Times New Roman (Schriftgrad 12 Punkt)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Schriftblock ist 1 1/2 zeilig (Grundzeilenabstand)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "Der linke Seitenrand beträgt 40 mm, die Ränder oben, unten und rechts jeweils 20 mm."
+    }
+   },
+   "dokumenti": [
+    "https://www.dhsn.de/fileadmin/mediamanager/002_bautzen/dokumente/Praxispartner/04012025_Richtlinien_f%C3%BCr_wissenschatliches_Arbeiten_DHSN_BZ.pdf"
+   ]
+  },
+  {
+   "id": "de-europa-universitat-viadrina-frankfurt-kuwi",
+   "unos": "de-europa-universitat-viadrina-frankfurt-kuwi-1",
+   "ustanova": "Europa-Universität Viadrina Frankfurt",
+   "jedinica": "Graduate Centre of the Faculty of Social and Cultural Sciences",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Kulturwissenschaftliche Fakultät, Department for Language and Media Studies"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in Schriftgröße 12 mit Zeilenabstand 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in Schriftgröße 12 mit Zeilenabstand 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.kuwi.europa-uni.de/de/professuren-mitarbeitende/wimi-vallentin/studium-lehre/dateien-studium-lehre-wimi/Leitfaden_Hausarbeiten_Vallentin_DE.pdf"
+   ]
+  },
+  {
+   "id": "de-europa-universitat-viadrina-frankfurt-kuwi",
+   "unos": "de-europa-universitat-viadrina-frankfurt-kuwi-2",
+   "ustanova": "Europa-Universität Viadrina Frankfurt",
+   "jedinica": "Graduate Centre of the Faculty of Social and Cultural Sciences",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Kulturwissenschaftliche Fakultät, Kulturphilosophie/Philosophie der Kulturen"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: i.d.R. Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Fließtext: Schriftgröße 12 Punkt, 1,5-Zeilenabstand. Bei Arial oder Helvetica: 11 Punkt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Fließtext: Schriftgröße 12 Punkt, 1,5-Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder links und rechts: 2,5 cm; Ränder oben und unten: 2,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.kuwi.europa-uni.de/de/professuren-mitarbeitende/kulturphilosophie/lehre/_dokumente-lehre/Leitfaden_Haus_und_Abschlussarbeiten_Kulturphilosophie-Wie_halte_ich_ein_kulturwissenschaftliches_Referat.pdf"
+   ]
+  },
+  {
+   "id": "de-evangelische-hochschule-berlin-sve",
+   "unos": "de-evangelische-hochschule-berlin-sve-1",
+   "ustanova": "Evangelische Hochschule Berlin",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Masterstudiengang Leitung – Bildung – Diversität"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Times New Roman / Calibri – Schriftgrad 12; Arial – Schriftgrad 11"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Ränder: links 4 cm, rechts 3 cm, oben 3 cm, unten 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.eh-berlin.de/fileadmin/Redaktion/2_PDF/STUDIUM_ab_2020/MA_Leitung-Bildung-Diversitaet/Masterthesis_Orientierungshilfe_Leitung_Bildung_Diversitaet.pdf"
+   ]
+  },
+  {
+   "id": "de-folkwang-universitat-der-kunste-fachbereich-1",
+   "unos": "de-folkwang-universitat-der-kunste-fachbereich-1-1",
+   "ustanova": "Folkwang Universität der Künste",
+   "jedinica": "Fachbereich 1",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Arial oder Times New Roman Schriftgröße: 12 pt Zeilenabstand: Einfach",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftart: Arial oder Times New Roman Schriftgröße: 12 pt Zeilenabstand: Einfach",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Schriftart: Arial oder Times New Roman Schriftgröße: 12 pt Zeilenabstand: Einfach",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 3
+     },
+     "citat": "Seitenränder: oben: 2,5 cm; links: 2,5 cm; rechts: 3 cm; unten: 2 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.folkwang-uni.de/fileadmin/medien/Die%20Hochschule/PDFs/Verwaltung/Pruefungsamt%20PDFs/FB_1_2/Leitlinien%20Abschlussarbeiten_FB1_Stand%20September%2015.pdf"
+   ]
+  },
+  {
+   "id": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil",
+   "unos": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-7",
+   "ustanova": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "jedinica": "Philosophische Fakultät und Fachbereich Theologie",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Fach Kunstgeschichte"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Schriftart und -größe: z. B. Arial 11 pt (oder vergleichbar)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5 Zeilen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Rand links und rechts: 3 cm • oben und unten: 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.kunstgeschichte.phil.fau.de/files/2026/10/richtform_hausarbeitsrichtlinien_2026-10_endv.pdf"
+   ]
+  },
+  {
+   "id": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil",
+   "unos": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-8",
+   "ustanova": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "jedinica": "Philosophische Fakultät und Fachbereich Theologie",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Alte Sprachen, Lehrstuhl für Klassische Philologie (Latein)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart Times New Roman, 12 pt. im Text"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftart Times New Roman, 12 pt. im Text"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Abstand im Text 1 1⁄2 zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 4
+     },
+     "citat": "Seitenränder oben und unten 2 cm, links 2,5 cm, rechts 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.klassische-philologie.phil.fau.de/files/2024/06/Schriftliche-Hausarbeit.pdf"
+   ]
+  },
+  {
+   "id": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil",
+   "unos": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-9",
+   "ustanova": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "jedinica": "Philosophische Fakultät und Fachbereich Theologie",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Politische Theorie und Ideengeschichte"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 p. für den Haupttext"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5 Zeilen für den Haupttext"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3.2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder rechts, links und oben: 2.5 cm; Seitenrand unten: 3.2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.pol.phil.fau.de/files/2024/04/Handreichung-Hausarbeiten_PTIG.pdf"
+   ]
+  },
+  {
+   "id": "de-friedrich-schiller-universitat-jena-sve",
+   "unos": "de-friedrich-schiller-universitat-jena-sve-1",
+   "ustanova": "Friedrich-Schiller-Universität Jena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Romanistik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Die Schriftgröße im fortlaufenden Text beträgt 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "der Zeilenabstand sollte 11⁄2-zeilig sein",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3
+     },
+     "citat": "Der linke Rand sollte ca. 2,5 cm, der rechte Korrekturrand ca. 3 cm breit sein; der obere sowie der untere Seitenrand sollten 2,5 cm betragen.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.gw.uni-jena.de/phifakmedia/191587/leitfaden-hausarbeiten-romanistik-jena-juni-2021c.pdf"
+   ]
+  },
+  {
+   "id": "de-friedrich-schiller-universitat-jena-sve",
+   "unos": "de-friedrich-schiller-universitat-jena-sve-2",
+   "ustanova": "Friedrich-Schiller-Universität Jena",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Germanistische Literaturwissenschaft"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Die Schriftgröße beträgt 12 Punkte, Zeilenabstand eineinhalbfach"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Die Schriftgröße beträgt 12 Punkte, Zeilenabstand eineinhalbfach"
+    }
+   },
+   "dokumenti": [
+    "https://www.gw.uni-jena.de/phifakmedia/108174/handreichung-hausarbeiten-aktuelle-version.pdf?download=1"
+   ]
+  },
+  {
+   "id": "de-friedrich-schiller-universitat-jena-fakultat-fur-sozial-und-verhaltenswissen",
+   "unos": "de-friedrich-schiller-universitat-jena-fakultat-fur-sozial-und-verhaltenswissen-1",
+   "ustanova": "Friedrich-Schiller-Universität Jena",
+   "jedinica": "Fakultät für Sozial- und Verhaltenswissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Soziologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Empfohlen wird Times New Roman.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "text ist in Schriftgröße 12 mit 1,5-fachen Zeilenabstand abzufassen"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße 12 mit 1,5-fachen Zeilenabstand abzufassen"
+    }
+   },
+   "dokumenti": [
+    "https://www.fsv.uni-jena.de/fsvmedia/42525/20260730-leitfaden-fuer-das-verfassen-wissenschaftlicher-arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-georg-august-universitat-gottingen-juristische-fakultat",
+   "unos": "de-georg-august-universitat-gottingen-juristische-fakultat-1",
+   "ustanova": "Georg-August-Universität Göttingen",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 (Fußnoten in Schriftgröße 10) und einem Zeilenabstand von 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße 12 (Fußnoten in Schriftgröße 10) und einem Zeilenabstand von 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://uni-goettingen.de/de/document/download/63f9afee052d34fdd3a4899c5e774aaa.pdf/Merkblatt%20Seminar_Studienarbeiten%202012%20und%202024_2026_08_24.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-bonn-rhein-sieg-sve",
+   "unos": "de-hochschule-bonn-rhein-sieg-sve-1",
+   "ustanova": "Hochschule Bonn-Rhein-Sieg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "BSc and MSc Biology"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "The manuscript must be typed in Arial, 12 points"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The manuscript must be typed in Arial, 12 points"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margins of 25 mm should be left at the right-hand side, top and bottom of each page. The left-hand margin will need 30 mm"
+    }
+   },
+   "napomena": "Prored proturječan (double i single), izostavljen.",
+   "dokumenti": [
+    "https://www.h-brs.de/sites/default/files/2023-08/Bachelor_Thesis_Guide_Version_2_2018-09-14.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-bremen-fakultat-5",
+   "unos": "de-hochschule-bremen-fakultat-5-1",
+   "ustanova": "Hochschule Bremen",
+   "jedinica": "Fakultät 5",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Abteilung Maschinenbau"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Der Schriftgrad sollte für den Fließtext auf 11pt oder 12pt, je nach Schriftart, gesetzt werden",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "standardmäßig eingestellten Seitenrändern (oben, links und rechts 2,5 cm und unten 2 cm)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.hs-bremen.de/assets/hsb/de/Dokumente/Fakult%C3%A4ten/Fakult%C3%A4t_5/Abteilung_1/Leitfaden_Stand_2026.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+   "unos": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-1",
+   "ustanova": "Hochschule Darmstadt",
+   "jedinica": "Fachbereich Soziale Arbeit",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Arial 11pt, Fußnoten mind. 9 pt; Times Roman 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5-zeilig mit Silbentrennung formatiert werden"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Ränder: links und rechts 3 cm, oben 2,5 cm, unten 2 cm."
+    }
+   },
+   "dokumenti": [
+    "https://sozarb.h-da.de/fileadmin/documents/Fachbereiche/Soziale_Arbeit/Unsortiert/FB_S_2024_-_Hinweise_schriftliche_wissenschaftliche_Arbeiten_Stand2024.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+   "unos": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-2",
+   "ustanova": "Hochschule Darmstadt",
+   "jedinica": "Fachbereich Soziale Arbeit",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Bachelorstudiengänge"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Times New Roman 12 oder Arial Schriftgröße 11pt; Zeilenabstand 1,5",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Times New Roman 12 oder Arial Schriftgröße 11pt; Zeilenabstand 1,5",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman 12 oder Arial Schriftgröße 11pt; Zeilenabstand 1,5",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://sozarb.h-da.de/fileadmin/documents/Fachbereiche/Soziale_Arbeit/Downloads/Bachelorarbeit/Hinweise_zur_Abfassung_der_Bachelorarbeit_Empfehlungen_der_Lehrenden_post_01.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-emden-leer-sve",
+   "unos": "de-hochschule-emden-leer-sve-1",
+   "ustanova": "Hochschule Emden / Leer",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "FB Technik, Maschinenbau, Produktionsplanung"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Font sizing − Text: Arial 11 pt.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font sizing − Text: Arial 11 pt.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 3.5
+     },
+     "citat": "Margins − Top: 2,0 cm − Down: 2,0 cm − Left: 2,5 cm − Right: 3,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.hs-emden-leer.de/fileadmin/user_upload/fbt/Labore/FB_M_Labor_Produktionsplannung/Dokumente/Templates/Guidline_for_projects_and_theses_en_20250717.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fulda-fachbereich-sozialwesen",
+   "unos": "de-hochschule-fulda-fachbereich-sozialwesen-1",
+   "ustanova": "Hochschule Fulda",
+   "jedinica": "Fachbereich Sozialwesen",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "BASA-online, BASA-dual"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftart entweder Times New Roman in 12 Punkt oder Arial in 11 Punkt."
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftart entweder Times New Roman in 12 Punkt oder Arial in 11 Punkt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5-zeilig.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 4
+     },
+     "citat": "Seiten- rand links 3 cm, Seitenrand rechts 4 cm, Rand oben und unten je 2 cm.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.hs-fulda.de/fileadmin/user_upload/FB_Sozialwesen/Studiengaenge/BASA-P/kurzfassung-grundlagen-wissenschaftlichen-arbeitens_stand_6.2021_.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-soziale-arbeit",
+   "unos": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-soziale-arbeit-1",
+   "ustanova": "Hochschule für angewandte Wissenschaften Landshut",
+   "jedinica": "Fakultät Soziale Arbeit",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 pt – Zeilenabstand: 1,5 zeilig"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße 12 pt – Zeilenabstand: 1,5 zeilig"
+    }
+   },
+   "dokumenti": [
+    "https://www.haw-landshut.de/static/Fakultaet_SozA/Dateien/Infos_laufender_Studienbetrieb/Masterarbeit/Hinweise_zu_MA_Arbeiten_Fakultaet_Soziale_Arbeit.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-soziale-arbeit",
+   "unos": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-soziale-arbeit-2",
+   "ustanova": "Hochschule für angewandte Wissenschaften Landshut",
+   "jedinica": "Fakultät Soziale Arbeit",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 pt – Zeilenabstand: 1,5 zeilig"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße 12 pt – Zeilenabstand: 1,5 zeilig"
+    }
+   },
+   "dokumenti": [
+    "https://www.haw-landshut.de/static/Fakultaet_SozA/Dateien/Infos_laufender_Studienbetrieb/Bachelorarbeit/Hinweise_zu_BA_Arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-bildende-kunste-dresden-sve",
+   "unos": "de-hochschule-fur-bildende-kunste-dresden-sve-1",
+   "ustanova": "Hochschule für Bildende Künste Dresden",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Kunstgeschichte"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftgröße: 12 pt. (Times New Roman) / 11 pt. (Arial) Zeilenabstand: 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße: 12 pt. (Times New Roman) / 11 pt. (Arial) Zeilenabstand: 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.hfbk-dresden.de/fileadmin/user_upload/Downloads/Lehre-Forschung/Lehrgebiete/Kunstgeschichte/Leitfaden_zum_wissenschaftlichen_Arbeiten_Kunstgeschichte_HfBK_Dresden.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-forstwirtschaft-rottenburg-sve",
+   "unos": "de-hochschule-fur-forstwirtschaft-rottenburg-sve-1",
+   "ustanova": "Hochschule für Forstwirtschaft Rottenburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengang SENCE"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "i.d.R.: Format A4; Schriftgröße 12 pt, Überschriften 14 pt; Zeilenabstand 1,5; in Arial, Calibri, Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "i.d.R.: Format A4; Schriftgröße 12 pt, Überschriften 14 pt; Zeilenabstand 1,5; in Arial, Calibri, Times New Roman",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "i.d.R.: Format A4; Schriftgröße 12 pt, Überschriften 14 pt; Zeilenabstand 1,5; in Arial, Calibri, Times New Roman",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "linker Seitenrand 3,5 cm, rechter Seitenrand 2,5 cm, oben/unten 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.hs-rottenburg.net/fileadmin/user_upload/Studierende/Abschlussarbeiten/SENCE/Leitfaden-wiss-Arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-gestaltung-offenbach-fachbereich-produktgestaltung",
+   "unos": "de-hochschule-fur-gestaltung-offenbach-fachbereich-produktgestaltung-1",
+   "ustanova": "Hochschule für Gestaltung Offenbach",
+   "jedinica": "Fachbereich Produktgestaltung",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      10,
+      11
+     ],
+     "citat": "Benutzen Sie für den Fließtext eine Schriftgröße von 10 - 11 Punkt"
+    }
+   },
+   "dokumenti": [
+    "https://www.hfg-offenbach.de/system/downloads/files/54c215e3686667600b3f0000/original/leitfadenhausarbeitpg_2013-01-24.pdf?1422005731"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-musik-franz-liszt-weimar-sve",
+   "unos": "de-hochschule-fur-musik-franz-liszt-weimar-sve-2",
+   "ustanova": "Hochschule für Musik Franz Liszt Weimar",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master of Education"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fließtext, Times New Roman 12 Punkt 1,5facher Zeilenabstand"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fließtext, Times New Roman 12 Punkt 1,5facher Zeilenabstand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Fließtext, Times New Roman 12 Punkt 1,5facher Zeilenabstand"
+    }
+   },
+   "dokumenti": [
+    "https://www.hfm-weimar.de/fileadmin/Ordnungen_Richtlinien_Regelungen/10_Formulare_und_Antraege/Studium_Pruefungen/Infoblatt_Abschlussarbeit_MEd.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-musik-und-theater-rostock-sve",
+   "unos": "de-hochschule-fur-musik-und-theater-rostock-sve-1",
+   "ustanova": "Hochschule für Musik und Theater Rostock",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Musikwissenschaft, Musikpädagogik und Musiktheorie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 Punkt."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1 1⁄2-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "2,5 cm Rand links, rechts, oben und unten."
+    }
+   },
+   "dokumenti": [
+    "https://www.hmt-rostock.de/storages/hmt-rostock/1_Studium/Studiengaenge/Lehramt_Musik/Leitfaden_wissenschaftliche_Hausarbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+   "unos": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-1",
+   "ustanova": "Hochschule für Technik und Wirtschaft Berlin",
+   "jedinica": "Fachbereich 1",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Verdana",
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Schriftgröße Verdana oder Arial: 10 bis 11pt, Times New Roman: 12pt",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      10,
+      11,
+      12
+     ],
+     "citat": "Schriftgröße Verdana oder Arial: 10 bis 11pt, Times New Roman: 12pt",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenrand: 2,5 cm,",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.f1.htw-berlin.de/fileadmin/HTW/Zentral/FB/FB1/Leitfaden_zur_Erstellung_einer_Wiss.-Arbeit_neu.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-fachbereich-allgemeine-verwaltung",
+   "unos": "de-hochschule-mei-en-fh-und-fortbildungszentrum-fachbereich-allgemeine-verwaltung-1",
+   "ustanova": "Hochschule Meißen (FH) und Fortbildungszentrum",
+   "jedinica": "Fachbereich Allgemeine Verwaltung",
+   "vrste": [
+    "završni",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Es ist die Schriftart Arial in der Schriftgröße 11 Pt. zu verwenden."
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Es ist die Schriftart Arial in der Schriftgröße 11 Pt. zu verwenden."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Zeilenabstand innerhalb eines Absatzes im Textteil beträgt im Regelfall 1,5",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Oberer Rand: 2,5 cm - Unterer Rand: 2,0 cm - Linker Rand: 3,0 cm - Rechter Rand: 3,0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.hsf.sachsen.de/fileadmin/hsf-meissen/3_Studium/4_Bachelorstudiengaenge/1_Allgemeine_Verwaltung/260204_FA_Handreichung_Wiss_Arbeiten_Stand_15.06.25.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-merseburg-fachbereich-soziale-arbeit",
+   "unos": "de-hochschule-merseburg-fachbereich-soziale-arbeit-1",
+   "ustanova": "Hochschule Merseburg",
+   "jedinica": "Fachbereich Soziale Arbeit",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Medien, Kultur, Professur für Medien- und Kulturwissenschaften"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "anderthalbfachem Zeilenabstand mit Schriftgröße 12 geschrieben."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "anderthalbfachem Zeilenabstand mit Schriftgröße 12 geschrieben."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Die Ränder links, rechts, oben und unten sollten jeweils 3 cm betragen.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.hs-merseburg.de/fileadmin/Extra/Meissner/Studierende/EF_wiss_arbeiten_meissner.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-niederrhein-fachbereich-textil-und-bekleidungstechni",
+   "unos": "de-hochschule-niederrhein-fachbereich-textil-und-bekleidungstechni-2",
+   "ustanova": "Hochschule Niederrhein",
+   "jedinica": "Fachbereich Textil- und Bekleidungstechnik",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße: 11-12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "im Textteil 1,5 Zeilen"
+    }
+   },
+   "dokumenti": [
+    "https://www.hs-niederrhein.de/fileadmin/dateien/FB07/Studium/Abschlussarbeiten/Vorgaben-Bachelorarbeit_PO2017-25.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-pforzheim-businesspf",
+   "unos": "de-hochschule-pforzheim-businesspf-1",
+   "ustanova": "Hochschule Pforzheim",
+   "jedinica": "Fakultät für Wirtschaft und Recht",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "Wir empfehlen die Ver- wendung der Schriftart Times New Roman 12 pt (Arial 11 pt oder Calibri 12 pt sind gute Alternativen",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Wir empfehlen die Ver- wendung der Schriftart Times New Roman 12 pt (Arial 11 pt oder Calibri 12 pt sind gute Alternativen",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "linksbündig oder voll ausgerichtet mit 1,5-fachem Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Es sollten typische Ränder verwendet werden (z. B. ca. 2,5 cm für alle Ränder).",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://businesspf.hs-pforzheim.de/fileadmin/user_upload/uploads_redakteur_wirtschaft/Fachgebiete/VWL/Dokumente/Richtlinien_f%C3%BCr_wissenschaftliches_Schreiben_Business_School_Pforzheim.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-trier-sve",
+   "unos": "de-hochschule-trier-sve-1",
+   "ustanova": "Hochschule Trier",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Campus Edelstein und Schmuck"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: Haupttext 12 pt / Fußnoten: 10 pt - Zeilenabstand: Haupttext 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße: Haupttext 12 pt / Fußnoten: 10 pt - Zeilenabstand: Haupttext 1,5"
+    }
+   },
+   "napomena": "Margine izostavljene: tekst navodi \"2,5 cm (offen)\", vjerojatno tipfeler.",
+   "dokumenti": [
+    "https://www.hochschule-trier.de/fileadmin/Campus_Gestaltung/Fachrichtung_Edelstein_und_Schmuck/Studium/Formulare/BFA_Hinweise_BFA-Arbeit_2601.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-wismar-fww",
+   "unos": "de-hochschule-wismar-fww-1",
+   "ustanova": "Hochschule Wismar",
+   "jedinica": "Fakultät für Wirtschaftswissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengang Betriebswirtschaftslehre"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "verwenden Sie bitte „Times New Roman“ in der Schriftgröße 12. Als serifenlose Schrift hat sich Arial in 11-Punkt bewährt.",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "verwenden Sie bitte „Times New Roman“ in der Schriftgröße 12. Als serifenlose Schrift hat sich Arial in 11-Punkt bewährt.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Es handelt sich um den in WORD voreingestellten Abstand 1,15.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Als Seitenränder haben sich bewährt: oben - 2,5, unten - 2, links - 3, rechts - 2,5.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.fww.hs-wismar.de/storages/hs-wismar/_FWW/Studium/Studienorganisation/Richtlinien_Vorlagen/Richtlinie_wissSchreiben_V14.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-wismar-fww",
+   "unos": "de-hochschule-wismar-fww-2",
+   "ustanova": "Hochschule Wismar",
+   "jedinica": "Fakultät für Wirtschaftswissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengänge Wirtschaftsinformatik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "(Schriftgröße 11). Wenn Sie eine Schrift mit Serifen bevorzugen, so verwenden Sie bitte „Times New Roman“ in der Schriftgröße 12.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "es handelt sich um den in WORD voreingestellten Abstand 1,15.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.fww.hs-wismar.de/storages/hs-wismar/_FWW/Studium/Studienorganisation/Richtlinien_Vorlagen/Hinweise-wissArbeiten-WI.pdf"
+   ]
+  },
+  {
+   "id": "de-hochschule-zittau-gorlitz-sve",
+   "unos": "de-hochschule-zittau-gorlitz-sve-1",
+   "ustanova": "Hochschule Zittau/Görlitz",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Biotechnologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße: 11 oder 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.2,
+     "citat": "Zeilenabstand: 1,2-zeilig",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://f-n.hszg.de/fileadmin/NEU/Redaktion-F-N/user_upload/Formulare_zum_Download/20260330_Hinweise_zur_Anfertigung_einer_Abschlussarbeit.pdf"
+   ]
+  },
+  {
+   "id": "de-htw-dresden-fakultat-informatik-mathematik",
+   "unos": "de-htw-dresden-fakultat-informatik-mathematik-1",
+   "ustanova": "HTW Dresden",
+   "jedinica": "Fakultät Informatik/Mathematik",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "12 Punkt, einzeilig, Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 Punkt, einzeilig, Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "12 Punkt, einzeilig, Times New Roman"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "linker Rand: 4 cm rechter Rand: 2 cm oberer Rand. 3 cm unterer Rand: 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.htw-dresden.de/fileadmin/HTW/Fakultaeten/Informatik_Mathematik/Dokumente/Studium/LayoutAbschlussarbeit.pdf"
+   ]
+  },
+  {
+   "id": "de-humboldt-universitat-zu-berlin-ub",
+   "unos": "de-humboldt-universitat-zu-berlin-ub-1",
+   "ustanova": "Humboldt-Universität zu Berlin",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Psychologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Arial (11 pt) oder Times New Roman (12 pt); 1.5 zeilig."
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Arial (11 pt) oder Times New Roman (12 pt); 1.5 zeilig."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Arial (11 pt) oder Times New Roman (12 pt); 1.5 zeilig."
+    }
+   },
+   "dokumenti": [
+    "https://www.psychologie.hu-berlin.de/de/studium/sonstiges/formulare/fuer-studierende/leitfaden-fuer-masterarbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-humboldt-universitat-zu-berlin-ub",
+   "unos": "de-humboldt-universitat-zu-berlin-ub-2",
+   "ustanova": "Humboldt-Universität zu Berlin",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Geschichtswissenschaften"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Die Schriftgröße ist 12pt (Fußnoten in 10pt)."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Im Haupttext inkl. Verzeichnisse ist anderthalbfacher Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 3
+     },
+     "citat": "Ein angemessener Seitenrand (3cm rechts und oben, 2cm unten und links)"
+    }
+   },
+   "dokumenti": [
+    "https://www.geschichte.hu-berlin.de/de/lehre-und-studium/termine-formulare-und-checklisten/allg/Merkblatt_sHA"
+   ]
+  },
+  {
+   "id": "de-humboldt-universitat-zu-berlin-ub",
+   "unos": "de-humboldt-universitat-zu-berlin-ub-3",
+   "ustanova": "Humboldt-Universität zu Berlin",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Kunst- und Bildgeschichte"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgrößen: Textkörper 12 pt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5-fach",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.kunstgeschichte.hu-berlin.de/wp-content/uploads/2026/07/HU-Leitfaden_3.5-2.pdf"
+   ]
+  },
+  {
+   "id": "de-humboldt-universitat-zu-berlin-theologie",
+   "unos": "de-humboldt-universitat-zu-berlin-theologie-1",
+   "ustanova": "Humboldt-Universität zu Berlin",
+   "jedinica": "Theologische Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master MRC"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Als Schriftgröße wählen Sie 12 Punkt (Times New Roman)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Als Schriftgröße wählen Sie 12 Punkt (Times New Roman)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "als Zeilenabstand 1,5 Zeilen."
+    }
+   },
+   "dokumenti": [
+    "https://www.theologie.hu-berlin.de/de/pruefungsamt/antraege/mrcaa"
+   ]
+  },
+  {
+   "id": "de-humboldt-universitat-zu-berlin-ub",
+   "unos": "de-humboldt-universitat-zu-berlin-ub-4",
+   "ustanova": "Humboldt-Universität zu Berlin",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Erziehungswissenschaften, Abteilung Erwachsenenbildung/Weiterbildung"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftart: Times New Roman (12pt) oder Arial (11pt)"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftart: Times New Roman (12pt) oder Arial (11pt)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5 Zeilen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3
+     },
+     "citat": "Seitenränder: rechts: 3 cm oben, unten und links: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.erziehungswissenschaften.hu-berlin.de/de/ebwb/studium_neu/dokumente-und-formulare/1-leitfaden_wissenschaftliches_arbeiten_2026-28-09.pdf"
+   ]
+  },
+  {
+   "id": "de-humboldt-universitat-zu-berlin-ub",
+   "unos": "de-humboldt-universitat-zu-berlin-ub-5",
+   "ustanova": "Humboldt-Universität zu Berlin",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Historische Musikwissenschaft"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fließtext Schriftgrad 12 pt",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3.5,
+      "lijevo": 2.5,
+      "desno": 4
+     },
+     "citat": "Ränder: oben 2,5 cm; unten 3,5 cm; links 2,5 cm; rechts (außen) 4 cm",
+     "preporuka": true
+    }
+   },
+   "napomena": "Vrijednosti iz primjera oblikovanja u prilogu (Hausarbeit)",
+   "dokumenti": [
+    "https://www.musikundmedien.hu-berlin.de/de/musikwissenschaft/Historische/leitfaden_revision-2023"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-biologie",
+   "unos": "de-julius-maximilians-universitat-wurzburg-biologie-1",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Fakultät für Biologie",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Fachgruppe Didaktik Biologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "Schriftart: Arial (11), Times New Roman (12), Calibri (12)"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftart: Arial (11), Times New Roman (12), Calibri (12)"
+    },
+    "prored": {
+     "vrijednost": 1.25,
+     "citat": "Zeilenabstand: 1,25"
+    }
+   },
+   "dokumenti": [
+    "https://www.biologie.uni-wuerzburg.de/fileadmin/07000030/Zulassungsarbeiten/Hinweise_Zulassungsarbeit_092022.pdf"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-chemie",
+   "unos": "de-julius-maximilians-universitat-wurzburg-chemie-1",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Fakultät für Chemie und Pharmazie",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Times New Roman in Schriftgröße 12 pt oder Arial 11 pt mit 1.5-fachen Zeilenabstand.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman in Schriftgröße 12 pt oder Arial 11 pt mit 1.5-fachen Zeilenabstand.",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "z.B. 2.0 cm oben und unten, 2.5 cm links und rechts",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.chemie.uni-wuerzburg.de/fileadmin/08000000/Vordrucke/Bachelor/Richtlinien_zur_Erstellung.pdf"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-phil",
+   "unos": "de-julius-maximilians-universitat-wurzburg-phil-1",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Philosophische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Indologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1,5facher Zeilenabstand, Schriftgröße 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5facher Zeilenabstand, Schriftgröße 12 pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "z.B. 2,0 cm oben und unten, 4,0 cm links, 2,5 cm rechts",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.phil.uni-wuerzburg.de/fileadmin/04050200/2021/Leitfaden_Hausarbeiten/Abfassung_von_Hausarbeiten_5-2021.pdf"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-theologie",
+   "unos": "de-julius-maximilians-universitat-wurzburg-theologie-1",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Katholisch-Theologische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftgröße/-art: 12 pt. / Times New Roman (Fließtext und Seitenzahlen)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße/-art: 12 pt. / Times New Roman (Fließtext und Seitenzahlen)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-fach oder 18 pt."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "oben: 2,5 cm; unten: 2,5 cm; links: 3 cm; rechts: 2,5cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.theologie.uni-wuerzburg.de/fileadmin/01040900/2022/Hinweise_wiss_Arbeiten_-_KThF_Wuerzburg.pdf"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-wiwi",
+   "unos": "de-julius-maximilians-universitat-wurzburg-wiwi-1",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Professur für Wirtschaftsjournalismus und Wirtschaftskommunikation"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftart: Times New Roman oder Arial"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 (Fußnoten: Größe 10)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand von 1 1⁄2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2,
+      "lijevo": 4.5,
+      "desno": 2
+     },
+     "citat": "Links von 4,5 cm  Rechts von 2 cm  Oben von 3 cm  Unten von 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.wiwi.uni-wuerzburg.de/fileadmin/12020033/2026/Hinweise_fuer_die_Anfertigung_von_Seminararbeiten_und_Thesen.docx"
+   ]
+  },
+  {
+   "id": "de-julius-maximilians-universitat-wurzburg-wiwi",
+   "unos": "de-julius-maximilians-universitat-wurzburg-wiwi-2",
+   "ustanova": "Julius-Maximilians-Universität Würzburg",
+   "jedinica": "Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für VWL, insb. Industrieökonomik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Use a 12pt font and 1.5 line spacing for the normal text."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Use a 12pt font and 1.5 line spacing for the normal text."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "All margins should be 2.5cm.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.wiwi.uni-wuerzburg.de/fileadmin/12010800/Seminare-Thesen-Praktikum/011226_Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "de-karlsruher-institut-fur-technologie-sve",
+   "unos": "de-karlsruher-institut-fur-technologie-sve-2",
+   "ustanova": "Karlsruher Institut für Technologie",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Angewandte Biowissenschaften, Lebensmittelchemie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße 11 oder 12, 1,5-zeilig mit 2 cm Rand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße 11 oder 12, 1,5-zeilig mit 2 cm Rand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Schriftgröße 11 oder 12, 1,5-zeilig mit 2 cm Rand"
+    }
+   },
+   "dokumenti": [
+    "https://lmclehre.iab.kit.edu/downloads/20260522_Allgemeine_Richtlinie_Bachelorarbeit.pdf"
+   ]
+  },
+  {
+   "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-und-sozialwis",
+   "unos": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-und-sozialwis-1",
+   "ustanova": "Katholische Hochschule Mainz",
+   "jedinica": "Fachbereich Soziale Arbeit und Sozialwissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "oder eine Serifenschrift wie z. B. Times, Times New Roman, Garamond, Cambria o.ä. mit einer Schriftgröße von 11 oder 12 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Üblich ist ein 1,5-facher Zeilenabstand",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.kh-mz.de/fileadmin/Daten/Downloads/Wissenschaftliches_Arbeiten/Leitfaden_f%C3%BCr_schriftliche_Pr%C3%BCfungsleistungen_Fachbereich_SoA_SW_Stand_Oktober_2026.pdf"
+   ]
+  },
+  {
+   "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-pflege",
+   "unos": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-pflege-1",
+   "ustanova": "Katholische Hochschule Mainz",
+   "jedinica": "Fachbereich Gesundheit und Pflege",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Wählen Sie die Schriftgröße je nach Grundschrift 11 oder 12 Punkte."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Absatz (Textkörper) ist mit einem 1,5-fachen Zeilenabstand einzustellen."
+    }
+   },
+   "dokumenti": [
+    "https://www.kh-mz.de/fileadmin/Daten/Downloads/Wissenschaftliches_Arbeiten/Wissenschaftl._Arbeiten_Gesundheit_und_Pflege/Leitfaden_zur_Erstellung_einer_wissenschaftlichen_Arbeit_Stand_25.09.26.pdf"
+   ]
+  },
+  {
+   "id": "de-kunsthochschule-kassel-sve",
+   "unos": "de-kunsthochschule-kassel-sve-1",
+   "ustanova": "Kunsthochschule Kassel",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Kunstwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Arial (Schriftgröße 11pt.) b Times New Roman (Schriftgröße 12pt.)",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Arial (Schriftgröße 11pt.) b Times New Roman (Schriftgröße 12pt.)",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5-facher Zeilenabstand",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://kunsthochschulekassel.de/fileadmin/presse/DOWNLOADS/Kunstwissenschaft/Leitfaden_KuWi_2026_mit_KI.pdf"
+   ]
+  },
+  {
+   "id": "de-leibniz-universitat-hannover-jura",
+   "unos": "de-leibniz-universitat-hannover-jura-1",
+   "ustanova": "Leibniz Universität Hannover",
+   "jedinica": "Juristische Fakultät",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Bürgerliches Recht, Deutsches, Europäisches und Internationales Zivilprozessrecht"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "eine 12-Punkt-Schrift mit einem 1,5-fachen Zeilenabstand zu wählen.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "eine 12-Punkt-Schrift mit einem 1,5-fachen Zeilenabstand zu wählen.",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.jura.uni-hannover.de/fileadmin/jura/Fakultaet/Professuren/Prof._Dr._Wolf/Aktuelles/Dokumente/Hinweise_zur_Anfertigung_einer_Studienarbeit_2026.pdf"
+   ]
+  },
+  {
+   "id": "de-leibniz-universitat-hannover-naturwissenschaften",
+   "unos": "de-leibniz-universitat-hannover-naturwissenschaften-3",
+   "ustanova": "Leibniz Universität Hannover",
+   "jedinica": "Naturwissenschaftliche Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Erdsystemwissenschaften, Abteilung Physische Geographie und Landschaftsökologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße Text: 11 pt (Arial) oder 12 pt (Times New Roman, Calibri)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder: 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.naturwissenschaften.uni-hannover.de/fileadmin/naturwissenschaften/NAT_Studium/Studienangebot/Geographie/Detail-Geographie-Bachelor/Phygeo_Richtlinien_schriftliche_Ausarbeitungen.pdf"
+   ]
+  },
+  {
+   "id": "de-ludwig-maximilians-universitat-munchen-en",
+   "unos": "de-ludwig-maximilians-universitat-munchen-en-1",
+   "ustanova": "Ludwig-Maximilians-Universität München",
+   "jedinica": "Faculty of History and the Arts",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Musikwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Haupttext: Times New Roman, 12pt oder Arial, 11pt"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Haupttext: Times New Roman, 12pt oder Arial, 11pt"
+    },
+    "prored": {
+     "vrijednost": 1.25,
+     "citat": "1,25 (typographisch anderthalbzeilig)"
+    }
+   },
+   "dokumenti": [
+    "https://cms-cdn.lmu.de/media/09-geschkunst/kunstwissenschaften/downloads/leitfaden_wiss_arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-ludwig-maximilians-universitat-munchen-en",
+   "unos": "de-ludwig-maximilians-universitat-munchen-en-2",
+   "ustanova": "Ludwig-Maximilians-Universität München",
+   "jedinica": "Faculty of History and the Arts",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Theaterwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Fließtext steht stets im Blocksatz, in der Schriftart Times New Roman und hat die Schriftgröße 12 pt."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fließtext steht stets im Blocksatz, in der Schriftart Times New Roman und hat die Schriftgröße 12 pt."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 3.5
+     },
+     "citat": "3 cm Randab- stand links 3,5 cm Randabstand rechts rechts Fußnoten- formatie- rung 2,5 cm Randab- stand oben und unten"
+    }
+   },
+   "dokumenti": [
+    "https://cms-cdn.lmu.de/media/09-geschkunst/kunstwissenschaften/downloads/tw_leitfaden-fuer-haus-und-abschlussarbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-ludwig-maximilians-universitat-munchen-kulturwissenschaften",
+   "unos": "de-ludwig-maximilians-universitat-munchen-kulturwissenschaften-1",
+   "ustanova": "Ludwig-Maximilians-Universität München",
+   "jedinica": "Fakultät für Kulturwissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Indologie und Tibetologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fließtext: Blocksatz, Schriftgröße 12 Punkt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3.5
+     },
+     "citat": "Wählen Sie für die Seitenränder folgende Einstellungen: oben 2,5 cm; unten 2,5 cm; links 2,5 cm; rechts 3,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://cms-cdn.lmu.de/media/12-kw/indotib/downloads/leitfaden_wiss_hausarbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-ludwig-maximilians-universitat-munchen-som",
+   "unos": "de-ludwig-maximilians-universitat-munchen-som-1",
+   "ustanova": "Ludwig-Maximilians-Universität München",
+   "jedinica": "Fakultät für Betriebswirtschaft",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "LMU Munich School of Management, Professorship for Strategic Organization Design"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman 12 pt, line spacing 1.5."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12 pt, line spacing 1.5."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman 12 pt, line spacing 1.5."
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "A4, margins 2.5 cm on all sides."
+    }
+   },
+   "dokumenti": [
+    "https://cms-cdn.lmu.de/media/04-som/sod/downloads/sod_thesis_guidelines.pdf"
+   ]
+  },
+  {
+   "id": "de-ludwig-maximilians-universitat-munchen-som",
+   "unos": "de-ludwig-maximilians-universitat-munchen-som-2",
+   "ustanova": "Ludwig-Maximilians-Universität München",
+   "jedinica": "Fakultät für Betriebswirtschaft",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Marketing"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman, Schriftgröße 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftart: Times New Roman, Schriftgröße 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenrand: links und rechts je 2,5 cm, oben und unten je 2,5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://cms-cdn.lmu.de/media/04-som/marketing/downloads/richtlinien-wissenschaftliche-arbeiten-lmu_september-2026.pdf"
+   ]
+  },
+  {
+   "id": "de-otto-friedrich-universitat-bamberg-sve",
+   "unos": "de-otto-friedrich-universitat-bamberg-sve-2",
+   "ustanova": "Otto-Friedrich-Universität Bamberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Political Science, International and European Politics"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Standard font (e.g. Times New Roman), font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 line spacing and standard margins"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-bamberg.de/fileadmin/uni/fakultaeten/sowi_professuren/politikwissenschaft_insb_int/Dateien/Lehre/Information_on_Bachelor_s_and_Master_s_Theses.pdf"
+   ]
+  },
+  {
+   "id": "de-padagogische-hochschule-freiburg-sve",
+   "unos": "de-padagogische-hochschule-freiburg-sve-3",
+   "ustanova": "Pädagogische Hochschule Freiburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Mathematische Bildung, Masterarbeit Mathematik"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Formatierungsvorschlag Schriftgröße 12 (Times New Roman), 1,5-facher Zeilenabstand, Seitenrand 2,5 cm",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Formatierungsvorschlag Schriftgröße 12 (Times New Roman), 1,5-facher Zeilenabstand, Seitenrand 2,5 cm",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Formatierungsvorschlag Schriftgröße 12 (Times New Roman), 1,5-facher Zeilenabstand, Seitenrand 2,5 cm",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Formatierungsvorschlag Schriftgröße 12 (Times New Roman), 1,5-facher Zeilenabstand, Seitenrand 2,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.ph-freiburg.de/fileadmin/shares/Institute/Mathe/Studium/Masterarbeit_Handreichung_IMBF_202101.pdf"
+   ]
+  },
+  {
+   "id": "de-padagogische-hochschule-freiburg-fakultat-fur-bildungswissenschaften",
+   "unos": "de-padagogische-hochschule-freiburg-fakultat-fur-bildungswissenschaften-1",
+   "ustanova": "Pädagogische Hochschule Freiburg",
+   "jedinica": "Fakultät für Bildungswissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Psychologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "Calibri",
+      "Helvetica"
+     ],
+     "citat": "Schriftart: Times New Roman, Arial, Calibri oder Helvetica",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Schriftgröße: 11 oder 12 Punkte",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-bildungswissenschaften/psychologie/studium.html"
+   ]
+  },
+  {
+   "id": "de-rheinisch-westfalische-technische-hochschule-aachen-faculty-of-civil-engineering",
+   "unos": "de-rheinisch-westfalische-technische-hochschule-aachen-faculty-of-civil-engineering-1",
+   "ustanova": "Rheinisch-Westfälische Technische Hochschule Aachen",
+   "jedinica": "Faculty of Civil Engineering",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      10.5,
+      12
+     ],
+     "citat": "for continuous text 10.5 to 12 point",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.fb3.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaddxjhmy&download=1"
+   ]
+  },
+  {
+   "id": "de-rheinisch-westfalische-technische-hochschule-aachen-sve",
+   "unos": "de-rheinisch-westfalische-technische-hochschule-aachen-sve-4",
+   "ustanova": "Rheinisch-Westfälische Technische Hochschule Aachen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Erziehungswissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Zeilenabstand 1,5-zeilig Schriftgröße 12 pt Schriftart Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeilenabstand 1,5-zeilig Schriftgröße 12 pt Schriftart Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5-zeilig Schriftgröße 12 pt Schriftart Times New Roman"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenränder Oben 2,5 cm Unten 2,0 cm Links 2,5 cm Rechts 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.ezw.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaaaowhxj"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-gs",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-gs-1",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Faculty of Modern Languages German Language and Literature",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Germanistisches Seminar, Master Germanistik: Literatur – Wissen – Sprache"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "bei 1,5 Zeilenabstand, Schriftart Times New Roman o.ä., Schriftgröße 12 Pkt, 3,5 cm Seitenrand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "bei 1,5 Zeilenabstand, Schriftart Times New Roman o.ä., Schriftgröße 12 Pkt, 3,5 cm Seitenrand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "bei 1,5 Zeilenabstand, Schriftart Times New Roman o.ä., Schriftgröße 12 Pkt, 3,5 cm Seitenrand"
+    }
+   },
+   "dokumenti": [
+    "https://backend.gs.uni-heidelberg.de/de/dokumente/ma-modulhandbuch-inkl-studienverlaufsplan/download"
+   ]
+  },
+  {
+   "id": "de-ruprecht-karls-universitat-heidelberg-gs",
+   "unos": "de-ruprecht-karls-universitat-heidelberg-gs-2",
+   "ustanova": "Ruprecht-Karls-Universität Heidelberg",
+   "jedinica": "Faculty of Modern Languages German Language and Literature",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Germanistisches Seminar, Polyvalenter Bachelor Germanistik"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "bei 1,5 Zeilenabstand, Schriftart Times New Roman o.ä., Schriftgröße 12 Pkt, 3,5 cm Seitenrand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "bei 1,5 Zeilenabstand, Schriftart Times New Roman o.ä., Schriftgröße 12 Pkt, 3,5 cm Seitenrand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "bei 1,5 Zeilenabstand, Schriftart Times New Roman o.ä., Schriftgröße 12 Pkt, 3,5 cm Seitenrand"
+    }
+   },
+   "dokumenti": [
+    "https://backend.gs.uni-heidelberg.de/de/dokumente/ba-germanistik-modulhandbuch-inkl-studienverlaufsplaene/download"
+   ]
+  },
+  {
+   "id": "de-staatliche-akademie-der-bildenden-kunste-stuttgart-sve",
+   "unos": "de-staatliche-akademie-der-bildenden-kunste-stuttgart-sve-1",
+   "ustanova": "Staatliche Akademie der Bildenden Künste Stuttgart",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Fachgruppe Architektur, Masterstudiengang"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "(Schriftgrad 11, Zeilenabstand: 1.15)"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "(Schriftgrad 11, Zeilenabstand: 1.15)"
+    }
+   },
+   "napomena": "Pisani znanstveni rad 3. semestra mastera (nije master teza).",
+   "dokumenti": [
+    "https://www.abk-stuttgart.de/wp-content/uploads/2024/11/abk_Arc_Ma_Wiss-Arbeit_Leitfaden_2022.pdf"
+   ]
+  },
+  {
+   "id": "de-technische-hochschule-brandenburg-wirtschaft",
+   "unos": "de-technische-hochschule-brandenburg-wirtschaft-1",
+   "ustanova": "Technische Hochschule Brandenburg",
+   "jedinica": "Fachbereich Wirtschaft",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Die Schriftgröße sollte 11 oder 12 pt betragen",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Auf beiden Seiten des Papiers ist ein Rand von ca. 3 cm zu lassen. Dieser Rand dient links als Heft- bzw. Binderand, rechts als Raum für Korrekturen. Oben und unten sind ebenfalls ca. 3 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://wirtschaft.th-brandenburg.de/fileadmin/user_upload/fb-wirtschaft/Fachbereich/Dokumente/FBW/1_Leitfaden_Erstellung_u_Gest_von_wissArbeiten_20170315.pdf"
+   ]
+  },
+  {
+   "id": "de-technische-hochschule-wildau-sve",
+   "unos": "de-technische-hochschule-wildau-sve-1",
+   "ustanova": "Technische Hochschule Wildau",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "üblicherweise Times New Roman, Arial oder Calibri",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 Punkt 16 Punkt 14 Punkt 10 Punkt 10 Punkt",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5 1,0 1,0 1,0 1,0",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "o oben: 2,5 cm o unten: 2,5 cm o rechts: 2,5 cm o links: 3 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.th-wildau.de/files/2_Dokumente/Formulare-Antraege/Studierende/Fachbereiche/Orientierungsrahmen_wissenschaftliche_Arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-theologische-hochschule-reutlingen-sve",
+   "unos": "de-theologische-hochschule-reutlingen-sve-1",
+   "ustanova": "Theologische Hochschule Reutlingen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeichensatz in einer Größe von 12 pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 4
+     },
+     "citat": "Die Ränder oben, unten und links sollen je- weils ca. 3 cm, der rechte Rand soll ca. 4,0 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.th-reutlingen.de/files/th-reutlingen/inhalt/Downloads-Dokumente-THR/Studienordnung-Vorlesungsverzeichnis/Wissenschaftliches_Arbeiten_2024.pdf"
+   ]
+  },
+  {
+   "id": "de-tu-bergakademie-freiberg-sve",
+   "unos": "de-tu-bergakademie-freiberg-sve-1",
+   "ustanova": "TU Bergakademie Freiberg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Text ist mit Zeilenabstand 1,5 zu schreiben"
+    }
+   },
+   "dokumenti": [
+    "https://tu-freiberg.de/sites/default/files/2024-05/Richtlinie%20Gestaltung%20wiss%20Arbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-bremen-sve",
+   "unos": "de-universitat-bremen-sve-2",
+   "ustanova": "Universität Bremen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Professur für Volkswirtschaftslehre, insbes. Innovations- und Strukturökonomik"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font und Schriftgröße des Haupttextes: Times New Roman 12 point"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font und Schriftgröße des Haupttextes: Times New Roman 12 point"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1 1⁄2 facher im Haupttext"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Ränder: oben / unten jeweils 2 cm, links / rechts jeweils 2.5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-bremen.de/guenther/lehre/abschluss-und-hausarbeiten"
+   ]
+  },
+  {
+   "id": "de-universitat-duisburg-essen-fakultat-fur-ingenieurwissenschaften",
+   "unos": "de-universitat-duisburg-essen-fakultat-fur-ingenieurwissenschaften-3",
+   "ustanova": "Universität Duisburg-Essen",
+   "jedinica": "Fakultät für Ingenieurwissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Abteilung Maschinenbau, Transportsysteme und -logistik"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Der Text ist in Arial mit einer Schriftgröße von 11pt bei 11⁄2fachem Zeilenab"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Der Text ist in Arial mit einer Schriftgröße von 11pt bei 11⁄2fachem Zeilenab"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Text ist in Arial mit einer Schriftgröße von 11pt bei 11⁄2fachem Zeilenab"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Die Seitenränder sollen drei cm auf der linken, zwei cm an der rechten Seite und jeweils zwei cm am oberen und unteren Seitenrand betragen."
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-due.de/imperia/md/content/tul/download/leitfaden_zur_erstellung_ma.docx"
+   ]
+  },
+  {
+   "id": "de-universitat-duisburg-essen-fakultat-fur-ingenieurwissenschaften",
+   "unos": "de-universitat-duisburg-essen-fakultat-fur-ingenieurwissenschaften-4",
+   "ustanova": "Universität Duisburg-Essen",
+   "jedinica": "Fakultät für Ingenieurwissenschaften",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für ABWL & Int. Automobilmanagement"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "in der Schriftart Arial (11 pt) mit 1,5-zeiligem Abstand"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "in der Schriftart Arial (11 pt) mit 1,5-zeiligem Abstand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in der Schriftart Arial (11 pt) mit 1,5-zeiligem Abstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "Links ist ein 4 cm breiter Rand freizulassen, rechts 3 cm, am oberen und unteren Blattende jeweils 2 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-due.de/imperia/md/content/iam/richtlinien_wissenschaftliche_arbeiten_ls_proff_v002.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-5",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Erziehungswissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "in einer Serifenschrift, vorzugsweise Times New Roman, Schriftgröße 12",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in einer Serifenschrift, vorzugsweise Times New Roman, Schriftgröße 12",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Doppelter Zeilenabstand; auch bei Zitaten"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Einheitliche Ränder mit 2,54 cm"
+    }
+   },
+   "dokumenti": [
+    "https://ews.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/erziehung/Studium/Mein_Studium/Leitfaden_wissenschaftliches_Arbeiten/APA7th_ed_Leitfaden_print.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-6",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Anglistik und Amerikanistik, Literary & Cultural Studies"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size 12, line spacing 1.5, justified or left-aligned"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "font size 12, line spacing 1.5, justified or left-aligned"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Page margins: 2.5 cm on the left, right, and top and 2 cm at the bottom"
+    }
+   },
+   "dokumenti": [
+    "https://ifaa.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/anglistik/studium/pruefungen/guidelines-lit-cult-2024_01.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-7",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Anglistik und Amerikanistik, English Linguistics"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font size should be 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Use 1.5 line spacing, justified text alignment"
+    }
+   },
+   "dokumenti": [
+    "https://ifaa.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/anglistik/allgemein/Guidelines_for_English_Linguistics.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-8",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Caspar-David-Friedrich-Institut, Kunstgeschichte"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Textkörper Times New Roman 12 pt. oder vergleichbare Schriftart bzw. -größe",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: Textkörper 1,5 Zeilen"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Rand: rechts und links jeweils 3 cm, oben und unten 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://cdfi.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/cdfi/Dateien/Leitfaden_zum_wissenschaftlichen_Arbeiten_September_2024.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-9",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Deutsche Philologie, Neuere deutsche Literatur und Literaturtheorie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeilenabstand 1,5, Schriftart Times New Roman o.ä. in Größe 12pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1,5, Schriftart Times New Roman o.ä. in Größe 12pt"
+    }
+   },
+   "dokumenti": [
+    "https://germanistik.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/germanistik/Institut/Arbeitsbereiche/Neuere_deutsche_Literatur/Leitfaden_NdL.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-10",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Deutsche Philologie, Sprachwissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Schriftgröße: 12pt (Times New Roman), 11pt (Arial)"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftgröße: 12pt (Times New Roman), 11pt (Arial)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Format Fließtext: Zeilenabstand: 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 3.5
+     },
+     "citat": "Rand links: 2,5 cm/ Rand rechts: 3,5 cm (Korrekturrand) Rand oben: 2,5 cm/ Rand unten: 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://germanistik.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/germanistik/Veranstaltungen/Arbeitsbereiche/Germanistische_Sprachwissenschaft/TemplateSchriftlicheArbeitenSpraWi.docx"
+   ]
+  },
+  {
+   "id": "de-universitat-greifswald-sve",
+   "unos": "de-universitat-greifswald-sve-11",
+   "ustanova": "Universität Greifswald",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Slawistik"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman • Schriftgrad: Grundtext in 12 pt"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftart: Times New Roman • Schriftgrad: Grundtext in 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "keine Kopfzeilen verwenden - Zeilenabstand 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3.5
+     },
+     "citat": "Seitenränder: links 2,5 cm, rechts 3,5 cm, oben 2,5 cm, unten 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://slawistik.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/slawistik/Studium/Studienmaterialien/Wissenschaftliche_Arbeiten_04.05.21.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hamburg-ew",
+   "unos": "de-universitat-hamburg-ew-1",
+   "ustanova": "Universität Hamburg",
+   "jedinica": "Fakultät für Erziehungswissenschaft",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Arbeitsbereich Sozialpädagogik"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "die drei Schriftarten „Calibri“, „Times New Roman“ und „Arial“ gängig",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "so ist der Standard eine 12-Punkt Schriftgröße bei 1,5-fachem Zeilenabstand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "so ist der Standard eine 12-Punkt Schriftgröße bei 1,5-fachem Zeilenabstand"
+    }
+   },
+   "dokumenti": [
+    "https://www.ew.uni-hamburg.de/einrichtungen/ew2/sozialpaedagogik/lehre/leitfaden-hausarbeit/arbeitsbereich-skj-leitfaden-zum-schreiben-einer-wissenschaftlichen-arbeit-stand-2026-04.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hamburg-ew",
+   "unos": "de-universitat-hamburg-ew-2",
+   "ustanova": "Universität Hamburg",
+   "jedinica": "Fakultät für Erziehungswissenschaft",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Studiengang Erziehungs- und Bildungswissenschaften"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "TheSans UHH"
+     ],
+     "citat": "Schriftart und -größe: Times New Roman (12), Arial (11), TheSans UHH (11) • Zeilenabstand: 1,5-zeilig"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schriftart und -größe: Times New Roman (12), Arial (11), TheSans UHH (11) • Zeilenabstand: 1,5-zeilig"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftart und -größe: Times New Roman (12), Arial (11), TheSans UHH (11) • Zeilenabstand: 1,5-zeilig"
+    }
+   },
+   "napomena": "Margine za završne radove (3 cm lijevo/desno) razlikuju se od općih na str. 22; izostavljene.",
+   "dokumenti": [
+    "https://www.ew.uni-hamburg.de/einrichtungen/ew1/erzwiss-historische-bildungsforschung/studium/leitfaden-wissenschaftliches-arbeiten-in-der-erziehungswissenschaft-mai-2026.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hamburg-ew",
+   "unos": "de-universitat-hamburg-ew-3",
+   "ustanova": "Universität Hamburg",
+   "jedinica": "Fakultät für Erziehungswissenschaft",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Arbeitsbereich Allgemeine Erziehungswissenschaft und Historische Bildungsforschung"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial",
+      "TheSans UHH"
+     ],
+     "citat": "Schrift: Times New Roman (12), Arial (11), TheSans UHH (11)"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schrift: Times New Roman (12), Arial (11), TheSans UHH (11)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5 • Rand: oben/unten/links je 2,5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3
+     },
+     "citat": "Rand: oben/unten/links je 2,5 cm, rechts 3 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.ew.uni-hamburg.de/einrichtungen/ew1/erzwiss-historische-bildungsforschung/studium/leitfaden-wissenschaftliches-arbeiten-in-der-erziehungswissenschaft-mai-2026.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hamburg-inf",
+   "unos": "de-universitat-hamburg-inf-1",
+   "ustanova": "Universität Hamburg",
+   "jedinica": "Fachbereich Informatik : Universität Hamburg",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Arbeitsbereich Wirtschaftsinformatik, Sozio-Technische Systemgestaltung"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "mit der Schriftgröße von 13 Punkten zu erstellen"
+    },
+    "prored": {
+     "vrijednost": 1.3,
+     "citat": "Der Textteil ist mit einem Zeilenabstand von 1,3 zu schreiben"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.35,
+      "dolje": 2.35,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Der linke und rechte Rand beträgt 2,5 cm und vom oberen und unteren Blattende 2,35 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.inf.uni-hamburg.de/inst/ab/wists/teaching/richtlinien.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hamburg-uke",
+   "unos": "de-universitat-hamburg-uke-1",
+   "ustanova": "Universität Hamburg",
+   "jedinica": "Medizinische Fakultät",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Zulässige Schriftarten: Arial, Calibri, Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "zulässig sind nur Größe 11 oder Größe 12 für den Fließtext"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "der Zeilenabstand im Fließtext soll 1,5 betragen"
+    }
+   },
+   "dokumenti": [
+    "https://www.uke.de/dateien/einrichtungen/medizinische-fakult%C3%A4t/promotion/leitfaden-promo-2010_stand-102024.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hamburg-wiso",
+   "unos": "de-universitat-hamburg-wiso-1",
+   "ustanova": "Universität Hamburg",
+   "jedinica": "Fakultät für Wirtschafts- und Sozialwissenschaften",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Fachbereich Sozialökonomie, Fachgebiet Soziologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in Größe 12 und einen Zeilenabstand von 1,5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in Größe 12 und einen Zeilenabstand von 1,5"
+    }
+   },
+   "dokumenti": [
+    "https://www.wiso.uni-hamburg.de/fachbereich-sozoek/professuren/zimmermann/archiv/katharina-zimmermann-hinweise-hausarbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hildesheim-sve",
+   "unos": "de-universitat-hildesheim-sve-1",
+   "ustanova": "Universität Hildesheim",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Politikwissenschaft"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Zeilenabstand beträgt in der Regel 1,5 und die Seitenränder sollten mind. 2,5 cm betragen",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Der Zeilenabstand beträgt in der Regel 1,5 und die Seitenränder sollten mind. 2,5 cm betragen",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-hildesheim.de/media/fb1/sozialwissenschaften/Dateien_Sozialwissenschaften/Politikwissenschaft/Studium___Lehre/Hinweise_wiss_Arbeiten/250129_Leitfaden_Bachelorarbeit_Powi.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hildesheim-sve",
+   "unos": "de-universitat-hildesheim-sve-2",
+   "ustanova": "Universität Hildesheim",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Psychologie, M.Sc."
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Arial"
+     ],
+     "citat": "Schrift Times 12 Punkt oder Arial 11 Punkt vor sowie einen Zeilenabstand von 1,5 Zeilen"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schrift Times 12 Punkt oder Arial 11 Punkt vor sowie einen Zeilenabstand von 1,5 Zeilen"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schrift Times 12 Punkt oder Arial 11 Punkt vor sowie einen Zeilenabstand von 1,5 Zeilen"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-hildesheim.de/media/fb1/psychologie/MSc_Psychologie/2025_11_26_merkblatt_masterarbeiten.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hildesheim-sve",
+   "unos": "de-universitat-hildesheim-sve-3",
+   "ustanova": "Universität Hildesheim",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Psychologie, B.Sc."
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Arial"
+     ],
+     "citat": "Schrift Times 12 Punkt oder Arial 11 Punkt vor sowie einen Zeilenabstand von 1,5 Zeilen"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Schrift Times 12 Punkt oder Arial 11 Punkt vor sowie einen Zeilenabstand von 1,5 Zeilen"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schrift Times 12 Punkt oder Arial 11 Punkt vor sowie einen Zeilenabstand von 1,5 Zeilen"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-hildesheim.de/media/fb1/psychologie/BSc_Psychologie/2025_09_25_Richtlinien_BA.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-hildesheim-sve",
+   "unos": "de-universitat-hildesheim-sve-4",
+   "ustanova": "Universität Hildesheim",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Geschichte"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(Schriftgröße 12, Zeilenabstand 1,5, Times New Roman)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(Schriftgröße 12, Zeilenabstand 1,5, Times New Roman)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Schriftgröße 12, Zeilenabstand 1,5, Times New Roman)"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-hildesheim.de/media/fb1/geschichte/studium_downloads/HB_IfG.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-mannheim-bwl",
+   "unos": "de-universitat-mannheim-bwl-6",
+   "ustanova": "Universität Mannheim",
+   "jedinica": "Fakultät für Betriebswirtschaftslehre",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Wirtschaftspädagogik"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Der Zeilenabstand ist 11⁄2-zeilig, Schriftgröße 11, Arial"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Der Zeilenabstand ist 11⁄2-zeilig, Schriftgröße 11, Arial"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Zeilenabstand ist 11⁄2-zeilig, Schriftgröße 11, Arial"
+    }
+   },
+   "dokumenti": [
+    "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Rausch/WiPaed_Rausch_Hinweise_zu_schriftlichen_Arbeiten_24Nov2026.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-mannheim-bwl",
+   "unos": "de-universitat-mannheim-bwl-7",
+   "ustanova": "Universität Mannheim",
+   "jedinica": "Fakultät für Betriebswirtschaftslehre",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Marketing & Innovation"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman o Schriftgröße 12 in Text"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 in Text, Verzeichnissen und Anhängen"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Doppelter Zeilenabstand (2-zeilig) für Bachelor- und Masterarbeiten"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenrand: alle vier Seitenränder (oben, unten, links, rechts) mit 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Kuester/Lehre/Wissenschaftliche_Arbeiten/Richtlinien_Sep2026_de.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-mannheim-bwl",
+   "unos": "de-universitat-mannheim-bwl-8",
+   "ustanova": "Universität Mannheim",
+   "jedinica": "Fakultät für Betriebswirtschaftslehre",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Lehrstuhl für Marketing & Innovation"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman o Schriftgröße 12 in Text"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße 12 in Text, Verzeichnissen und Anhängen"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1,5-zeiliger Abstand für Seminararbeiten"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Seitenrand: alle vier Seitenränder (oben, unten, links, rechts) mit 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Kuester/Lehre/Wissenschaftliche_Arbeiten/Richtlinien_Sep2026_de.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-mannheim-bwl",
+   "unos": "de-universitat-mannheim-bwl-9",
+   "ustanova": "Universität Mannheim",
+   "jedinica": "Fakultät für Betriebswirtschaftslehre",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Chair of Sales and Services Marketing"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman, 12 point"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman, 12 point"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line Spacing: 1.5 for main text"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "All four Margins: 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Kraus/FSS_26/20260526_Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-paderborn-kw",
+   "unos": "de-universitat-paderborn-kw-2",
+   "ustanova": "Universität Paderborn",
+   "jedinica": "Fakultät für Kulturwissenschaften",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Paderborner Institut für Islamische Theologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Calibri"
+     ],
+     "citat": "Schriftart: Times New Roman oder Calibri"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Fließtext 12 pt o Fußnoten 10 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: o Fließtext 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 4
+     },
+     "citat": "oben und links 2,5 cm o unten 2 cm o rechts 4 cm"
+    }
+   },
+   "dokumenti": [
+    "https://kw.uni-paderborn.de/fileadmin-kw/piit/Formulare/1._Hausarbeit_formale_Vorgaben_PIIT.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-paderborn-kw",
+   "unos": "de-universitat-paderborn-kw-3",
+   "ustanova": "Universität Paderborn",
+   "jedinica": "Fakultät für Kulturwissenschaften",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Psychologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 Punkt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 4.5
+     },
+     "citat": "oben: 2 cm; unten: 2 cm; links/innen: 2 cm; rechts/ außen: 4,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://kw.uni-paderborn.de/fileadmin-kw/fakultaet/Institute/psychologie/Kognitive_Psychologie/Aktuelles/VorlageHausarbeitenPsychologie.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-regensburg-fakultat-fur-katholische-theologie",
+   "unos": "de-universitat-regensburg-fakultat-fur-katholische-theologie-1",
+   "ustanova": "Universität Regensburg",
+   "jedinica": "Fakultät für Katholische Theologie",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Haupttext: Times New Roman (12 pt.) oder Arial (11 pt.); 1,5-facher Zeilenabstand"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Haupttext: Times New Roman (12 pt.) oder Arial (11 pt.)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "oder Arial (11 pt.); 1,5-facher Zeilenabstand"
+    }
+   },
+   "dokumenti": [
+    "https://www.uni-regensburg.de/fileadmin/sub-websites/theologie/user_upload/Studium/Diverses/Leitfaden_wissarb_2026_11_16.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-trier-theologie-trier",
+   "unos": "de-universitat-trier-theologie-trier-2",
+   "ustanova": "Universität Trier",
+   "jedinica": "Theologische Fakultät Trier",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Gängige empfohlene Schriftart ist Times New Roman",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeilenabstand von 1,5 im Haupttext, Schriftgröße 12 Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand von 1,5 im Haupttext, Schriftgröße 12 Punkt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 1.5,
+      "lijevo": 3,
+      "desno": 1.5
+     },
+     "citat": "3 cm auf der linken, 1,5 cm auf der rechten Seite vorzusehen. Die erste Zeile auf jeder Seite beginne mit 2,5 cm Abstand vom oberen Rand. Die letzte Zeile auf jeder Seite soll möglichst noch 1,5 cm",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://theologie-trier.de/fileadmin/theofak/allgemein/2023_und_neuer/MERKBlatt_Seminararbeit_NEU_2024.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-zu-koln-jura",
+   "unos": "de-universitat-zu-koln-jura-1",
+   "ustanova": "Universität zu Köln",
+   "jedinica": "Rechtswissenschaftliche Fakultät",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Neuere Privatrechtsgeschichte, Deutsche und Rheinische Rechtsgeschichte"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Times New Roman"
+     ],
+     "citat": "Als Schriftart für den Text sollte Arial oder Times New Roman gewählt werden",
+     "preporuka": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Verwenden Sie bitte im Text Schriftgröße 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Der Zeilenabstand ist im Text anderthalbzeilig"
+    }
+   },
+   "dokumenti": [
+    "https://inp.jura.uni-koeln.de/fileadmin/sites/inp/Dokumente/Hinweise_zur_Ausarbeitung.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-zu-koln-phil-fak",
+   "unos": "de-universitat-zu-koln-phil-fak-4",
+   "ustanova": "Universität zu Köln",
+   "jedinica": "Philosophische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Portugiesisch-Brasilianisches Institut"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Allgemein wird Schriftgröße 12 verwendet und der Text im eineinhalbzeiligen Abstand"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Allgemein wird Schriftgröße 12 verwendet und der Text im eineinhalbzeiligen Abstand"
+    }
+   },
+   "dokumenti": [
+    "https://pbi.phil-fak.uni-koeln.de/sites/pbi/user_upload/1909_Leitfaden-PBI_01.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-zu-koln-phil-fak",
+   "unos": "de-universitat-zu-koln-phil-fak-5",
+   "ustanova": "Universität zu Köln",
+   "jedinica": "Philosophische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Sprachen und Kulturen der islamisch geprägten Welt"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Schriftarten Calibri, Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße Fließtext in 12-Punkt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: Fließtext 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 3
+     },
+     "citat": "Seitenränder Oben, unten, links, oben und unten 2,5 cm, rechts 3cm"
+    }
+   },
+   "dokumenti": [
+    "https://iskiw.phil-fak.uni-koeln.de/sites/orientalistik/Downloads/Hausarbeiten_Formalia_04-21.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-zu-koln-phil-fak",
+   "unos": "de-universitat-zu-koln-phil-fak-6",
+   "ustanova": "Universität zu Köln",
+   "jedinica": "Philosophische Fakultät",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Evangelische Theologie"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman (auch Fußnoten, Seitenzahlen, Inhaltsverzeichnis)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schriftgröße: 12 • Zeilenabstand: 1,5-zeilig"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schriftgröße: 12 • Zeilenabstand: 1,5-zeilig"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 5
+     },
+     "citat": "Seitenränder: oben 2 cm, unten 2 cm, links 3 cm und rechts 5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://evtheol.phil-fak.uni-koeln.de/sites/evtheol/user_upload/2025-10-20_Richtlinien.pdf"
+   ]
+  },
+  {
+   "id": "de-universitat-zu-koln-phil-fak",
+   "unos": "de-universitat-zu-koln-phil-fak-7",
+   "ustanova": "Universität zu Köln",
+   "jedinica": "Philosophische Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Musikwissenschaftliches Institut"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schrift: 12-Punkt-Schrift (Time New Roman, Arial oder ähnlich)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand: 1,5-zeiliger Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2,
+      "desno": 4
+     },
+     "citat": "Seitenrand: oben und unten jeweils 3 cm, 2 cm links und 4 cm rechts"
+    }
+   },
+   "dokumenti": [
+    "https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/verfassen-wissenschaftlicher-arbeiten"
    ]
   }
  ]

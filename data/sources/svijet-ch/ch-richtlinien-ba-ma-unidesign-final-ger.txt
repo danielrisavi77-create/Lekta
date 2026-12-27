@@ -1,0 +1,253 @@
+Richtlinien für die Bearbeitung
+von Bachelor- und Masterarbeiten
+Version September 2026
+Philosophisch-humanwissenschaftliche Fakultät
+Institut für Erziehungswissenschaft
+Abteilung Bildungssoziologie
+
+Inhaltsverzeichnis
+1. Allgemeine Informationen ____________________________________________________ 4
+1.1 Bachelorarbeiten .................................................................................................................. 4
+1.2 Masterarbeiten ..................................................................................................................... 5
+2. Anmeldung und Betreuung ___________________________________________________ 6
+3. Ablauf der Betreuung ________________________________________________________ 6
+4. Checkliste _________________________________________________________________ 7
+4.1 Vorbereitung ........................................................................................................................ 7
+4.2 Thema und Fragestellung .................................................................................................... 7
+5. Daten _____________________________________________________________________ 8
+6. Aufbau und Umfang der Arbeit ________________________________________________ 8
+7. Formale Vorgaben _________________________________________________________ 10
+8. Einsatz von KI _____________________________________________________________ 10
+9. Selbstständigkeitserklärungen _______________________________________________ 10
+
+Bei Bachelor- und Masterarbeiten handelt es sich um wissenschaftliche Arbeiten, die den fachlichen
+und methodischen Ansprüchen des jeweiligen Studiengangs genügen müssen. Im Zentrum steht die
+eigenständige Bearbeitung einer klar formulierten Forschungsfrage. Dabei sind eine präzise und
+nachvollziehbare Argumentation, der korrekte und transparente Umgang mit wissenschaftlichen
+Quellen sowie ein logisch aufgebauter Gedankengang zentrale Bestandteile einer wissenschaftlichen
+Arbeit.
+Die folgenden Richtlinien geben Ihnen einen Überblick über die wesentlichen Anforderungen und
+Schritte bei der Erstellung einer Bachelor- oder Masterarbeit. Sie führen von allgemeinen
+Informationen und den Anmeldeprozessen über die Planung, Bearbeitung und formale Gestaltung der
+Arbeit bis hin zur Abgabe, zur Selbstständigkeitserklärung und zum Umgang mit KI.
+
+1. Allgemeine Informationen
+Voraussetzung für die Betreuung einer Bachelor- oder Masterarbeit in unserer Abteilung ist
+eine selbstständig entwickelte Forschungsfrage, die sich auf Grundlage empirischer Daten
+bearbeiten lässt und thematisch im Bereich der Bildungssoziologie angesiedelt ist. Eine
+qualitativ angelegte oder rein theoretisch-literaturbasierte Arbeit ist nur in begründeten
+Ausnahmefällen und nach ausdrücklicher Absprache mit der Betreuungsperson möglich. Die
+Arbeit kann in deutscher oder englischer Sprache verfasst werden.
+Für allgemeine Informationen und verbindliche Regelungen sind zusätzlich zu den hier
+aufgeführten Informationen folgende Dokumente zu konsultieren:
+1. Studienplan für Studienprogramme am Institut für Erziehungswissenschaften
+2. Reglement über das Studium und die Leistungskontrollen an der Philosophisch-
+humanwissenschaftlichen Fakultät
+1.1 Bachelorarbeiten
+• Die Bachelorarbeit wird in einem der Schwerpunktbereiche verfasst, die einen
+Masterabschluss anbieten (Allgemeine und Historische Erziehungswissenschaft,
+Pädagogische Psychologie, Bildungssoziologie oder Schul- und
+Unterrichtsforschung).
+• Der Umfang der Bachelorarbeit beträgt in der Regel 25 bis 30 Seiten, ohne Anhang
+und Verzeichnisse.
+• Die Arbeit wird in der Regel alleine verfasst (vgl. RSL Art. 26, Abs. 2).
+• Für die Bachelorarbeit werden 10 ECTS-Punkte vergeben. Dies entspricht einem
+erwarteten Arbeitsaufwand von rund 300 Arbeitsstunden.
+• Die ECTS-Punkte werden vergeben, wenn die Arbeit mindestens mit der Note 4
+angenommen wird. Ist die Arbeit ungenügend, so kann mit der betreuenden Person
+einmal ein neues Thema vereinbart werden (vgl. Studienplan Art. 13, Abs. 3).
+• Für die Bachelor-/Masterabschlussnote wird die Note der Arbeit nach ECTS-Punkten
+gewichtet (vgl. RSL Art. 56, Abs. 2).
+• Die Arbeit ist der betreuenden Person in einer gebundenen Version (keine
+Spiralbindung) mit zuhinterst eingebundener Selbständigkeitserklärung einzureichen
+(vgl. RSL Art. 30). Zusätzlich ist der Betreuungsperson eine elektronische Version der
+Masterarbeit in der Form einer einzigen pdf-Datei mit der eingescannten Erklärung
+vorzulegen.
+
+1.2 Masterarbeiten
+• Die Masterarbeit wird im gewählten Schwerpunkt verfasst. Mit ihrer Ausarbeitung
+kann nicht vor dem 3. Semester des Masterstudiums begonnen werden (vgl.
+Studienplan Art. 30).
+• Der Umfang der Masterarbeit beträgt 30–40 Seiten (ohne Anhang und
+Verzeichnisse).
+• Die Arbeit wird in der Regel alleine verfasst (vgl. RSL Art. 26, Abs. 2).
+• Für die Masterarbeit werden 30 ECTS-Punkte vergeben (vgl. RSL Art. 53, Abs. 1).
+Die ECTS-Punkte werden vergeben, wenn die Arbeit mindestens mit der Note 4
+angenommen wird. Ist die Arbeit ungenügend, so kann mit der betreuenden Person
+einmal ein neues Thema vereinbart werden (vgl. Studienplan Art. 13, Abs. 3).
+• Für die Bachelor-/Masterabschlussnote wird die Note der Arbeit nach ECTS-Punkten
+gewichtet (vgl. RSL Art. 56, Abs. 2).
+• Die Arbeit ist der betreuenden Person in einer gebundenen Version (keine
+Spiralbindung) mit zuhinterst eingebundener Selbständigkeitserklärung einzureichen
+(vgl. RSL Art. 30). Zusätzlich ist der Betreuungsperson sowie dem Dekanat der
+Philosophisch-humanwissenschaftlichen Fakultät je eine elektronische Version der
+Masterarbeit in der Form einer einzigen pdf-Datei mit der eingescannten Erklärung
+vorzulegen.
+• Vorlagen zu den zu unterschreibenden Formularen sind auf der Homepage des
+Dekanats zum Download bereit.
+• Die Masterarbeit ist im Dekanat anzumelden. Das für die Anmeldung der Masterarbeit
+ausgefüllte und von der Betreuungsperson unterschriebene Formular muss auf dem
+Dekanat abgegeben werden, gilt jedoch nicht als Prüfungsanmeldung.
+• Einzureichen ist die Masterarbeit spätestens zwölf Monate ab Zuteilung des Themas
+(vgl. RSL Art. 29, Abs. 3). Diese Frist kann bei Vorliegen eines wichtigen Grundes
+(vgl. RSL Art 29, Abs. 3) von der Dekanin oder vom Dekan um höchstens drei Monate
+verlängert werden. Wird die Arbeit innerhalb der Frist nicht eingereicht, gilt sie als
+nicht bestanden (vgl. RSL Art. 29, Abs. 4).
+• Der Termin für die Abgabe der Masterarbeit richtet sich nach den Prüfungssessionen
+und ist von der Fakultät verbindlich geregelt: Termine_Master_HS25-27
+
+2. Anmeldung und Betreuung
+Sobald Sie Ihre Bachelor-/Masterarbeit beginnen möchten, vereinbaren Sie einen
+Gesprächstermin mit einer betreuungsberechtigten Person der Abteilung Bildungssoziologie
+In diesem Gespräch werden Thema, Zuschnitt und Betreuung festgelegt.
+3. Ablauf der Betreuung
+Der Ablauf gliedert sich in drei Etappen.
+Erstgespräch
+Sie stellen Ihre Themenidee vor. In diesem Gespräch werden Thema und Betreuung
+festgelegt.
+Exposé
+Anschliessend erarbeiten Sie selbstständig ein schriftliches Exposé. Dieses ist
+Voraussetzung für die zweite Besprechung. Das Exposé umfasst maximal fünf Seiten und
+enthält folgende Bestandteile: Titelblatt: Angaben zur Person (Name, Schwerpunkt,
+Semester, Adresse, Telefon, E-Mail, Matrikelnummer), zur Institution und zur Betreuung
+sowie ein Arbeitstitel.
+• Problemlage, Ziel und Fragestellung: Die Fragestellung wird vorgestellt und
+begründet. Inwiefern trägt die Arbeit zum Erkenntnisgewinn in der Bildungssoziologie
+bei? Worin liegt ihre Originalität?
+• Theoretischer Hintergrund und Forschungsstand: Die relevanten Theorien und
+Begriffe sowie der aktuelle Forschungsstand werden knapp umrissen.
+• Methodisches Vorgehen: Geplanter Datensatz beziehungsweise Erhebungsform,
+Analysemethode und Operationalisierung der zentralen Merkmale.
+• Vorläufige Gliederung: ein vorläufiges Inhaltsverzeichnis.
+• Literatur: eine Liste der Literatur, die verarbeitet werden soll, soweit bereits bekannt.
+Im Konzept verwendete Quellen werden hervorgehoben. Zitation vollständig nach
+APA 7th ed.
+• Zeit- und Projektplan: die zentralen Projektschritte im Überblick, mit angestrebtem
+Abgabedatum und groben Zeitfenstern für Recherche, empirische Arbeit, Schreiben
+und Überarbeitung.
+Für Gestaltung und Formatierung des Konzepts gelten dieselben formalen Vorgaben wie für
+die Arbeit selbst (vgl. Abschnitt 7).
+
+Zweitgespräch und Zeitplan
+Auf Basis des Konzepts werden Fragestellung, theoretischer Zugang und Forschungsdesign
+geschärft. Sie schlagen einen Zeitplan vor, der verbindlich vereinbart wird.
+Danach können Sie Textteile mit der Bitte um Feedback vorlegen. Inhaltliche oder
+methodische Fragen, die während der Ausarbeitung auftreten, besprechen Sie mit Ihrer
+Betreuung.
+4. Checkliste
+Bevor Sie das Erstgespräch vereinbaren, sollten Sie folgende Punkte geklärt haben:
+4.1 Vorbereitung
+• Methodische Kenntnisse: Sie haben die methodischen Ausbildungsmodule des
+Studiums erfolgreich absolviert und verfügen über die für Ihr geplantes Vorgehen
+erforderlichen Kenntnisse. Methoden, die Sie in Ihrer Arbeit anwenden möchten,
+müssen Sie beherrschen oder sich die entsprechenden Kenntnisse eigenständig
+aneignen.
+• Thema und Fragestellung: Sie haben ein Thema, idealerweise bereits eine erste
+Fragestellung (vgl. Abschnitt 4.2).
+• Daten: Sie haben eine Vorstellung davon, mit welchen Daten Sie arbeiten möchten,
+und geprüft, ob diese für Studierende zugänglich sind (vgl. Abschnitt 4.2).
+• Formale Anforderungen: Sie kennen die Anforderungen an Umfang, Form und
+Bewertung der Arbeit (vgl. Abschnitte 6-9).
+• Zeitplanung: Sie haben eine realistische Vorstellung vom zeitlichen Aufwand und
+einen Zeitplan, der sich mit Ihrem übrigen Semesterprogramm vereinbaren lässt.
+4.2 Thema und Fragestellung
+Ein zentraler Anspruch an Ihre Bachelor- oder Masterarbeit besteht darin, dass Sie das
+Thema eigenständig entwickeln. Grundsätzlich werden daher keine Themen vergeben. Es ist
+Ihre Aufgabe, ausgehend von Studieninhalten – beispielsweise aus Seminaren der Abteilung,
+früheren schriftlichen Arbeiten oder laufenden Forschungsschwerpunkten der
+Bildungssoziologie – eine eigene Fragestellung zu entwickeln und empirisch zu bearbeiten.
+Diese Fragen helfen bei der Themenwahl:
+
+• Welche bildungssoziologischen Fragen interessieren mich, die sich empirisch
+bearbeiten lassen?
+• Auf welche theoretischen und methodischen Kenntnisse kann ich aufbauen?
+• Wo liegen meine Stärken — inhaltlich wie methodisch?
+Formulieren Sie die Fragestellung anschliessend so präzise wie möglich. Ertragreicher sind
+kleine, klar umrissene Forschungslücken, etwa:
+• unzureichend untersuchte Faktoren, die einen Zusammenhang vermitteln oder
+verändern (Mediation, Moderation),
+• unzureichend untersuchte Unterschiede zwischen Gruppen, Regionen, Kantonen
+oder Ländern,
+• veränderte Rahmenbedingungen wie Reformen im Bildungssystem, Digitalisierung
+oder die Covid-19-Pandemie.
+Prüfen Sie zum Schluss die empirische Umsetzbarkeit:
+• Lässt sich die Fragestellung in der Terminologie abhängiger und unabhängiger
+Merkmale formulieren?
+• Sind beide in einem verfügbaren Datensatz abgebildet?
+• Und ist die Frage im gegebenen Zeitrahmen und Umfang tatsächlich zu beantworten?
+5. Daten
+Die empirische Analyse stützt sich in der Regel auf Sekundärdaten. Prüfen Sie vor der
+Festlegung anhand von Codebooks, Fragebögen und Nutzungsbedingungen, ob die
+benötigten Variablen enthalten sind und ob das Datenschutzmodell eine Nutzung durch
+Studierende erlaubt. Der Bezug der Daten liegt in Ihrer Verantwortung; rechnen Sie für
+Registrierung und Freigabe mehrere Wochen ein.
+6. Aufbau und Umfang der Arbeit
+Die 25–30 (BA) resp. 30–40 (MA) Seiten werden ohne Titelblatt, Verzeichnisse,
+Literaturverzeichnis, Selbstständigkeitserklärung und Anhang gerechnet. Der Aufbau
+orientiert sich am internationalen Standard soziologischer Fachzeitschriften wie der Zeitschrift
+für Soziologie oder der European Sociological Review; deren Autorenhinweise sind zu
+konsultieren.
+
+Wird ausnahmsweise eine theoretisch-literaturbasierte Arbeit vereinbart, muss diese eine
+eigenständige, kritisch würdigende Auseinandersetzung mit dem Forschungsstand leisten
+und darf nicht in einer Aneinanderreihung von Zusammenfassungen bestehen
+Eine empirische Bachelor-/Masterarbeit besteht typischerweise aus:
+a) Abstract in Deutsch und Englisch, maximal eine halbe A4-Seite, mit Angaben zu
+Thema, Forschungsstand, methodischem Vorgehen und Ergebnissen.
+b) Einleitung, die in die Fragestellung einführt, ihren Hintergrund beleuchtet und ihre
+Relevanz begründet. — Worum geht es, und warum ist das wichtig?
+c) Forschungsstand, der ähnlich gelagerte empirische Arbeiten und deren Ergebnisse
+darstellt und zur eigenen Hypothese in Bezug setzt. Die Limitationen des
+Forschungsstandes werden mit dem eigenen Vorhaben verknüpft. — Was ist mein
+zusätzlicher Beitrag?
+d) Theoretischer Rahmen beziehungsweise Erklärungsmodell, das den
+Zusammenhang zwischen unabhängigem und abhängigem Merkmal theoriegestützt
+und stringent begründet. Die argumentativen Zwischenschritte werden explizit
+benannt. Theorien werden nicht referiert, sondern nur so weit dargestellt, wie sie dem
+Argument dienen. — Durch welche Mechanismen hängen die Merkmale zusammen?
+e) Hypothesen, die den vermuteten Zusammenhang formal und statistisch prüfbar
+darstellen. Sie können sich auf Haupteffekte, aber auch auf Moderation oder
+Mediation beziehen.
+f) Daten und Operationalisierung: Datenbasis, Stichprobendesign, Variablen und
+deren Messung. — Warum eignen sich diese Daten für meine Frage?
+g) Analysestrategie, die das Verfahren praktisch und formal-statistisch beschreibt und
+die Einbindung von Kontrollvariablen erläutert.
+h) Ergebnisse, tabellarisch und nach Möglichkeit grafisch aufbereitet. Beschreiben Sie
+nicht nur das formale Testergebnis, sondern vermitteln Sie einen verständlichen
+Eindruck von Grösse und inhaltlicher Bedeutung Ihrer Koeffizienten.
+i) Diskussion mit Einordnung der Implikationen, Erörterung der methodischen
+Limitationen und Rückbindung an das Erklärungsmodell.
+j) Fazit mit Beantwortung der Fragestellung und Ausblick auf weiterführende
+Forschung.
+k) Literaturverzeichnis, vollständig und korrekt nach APA 7th edition.
+l) Anhang mit der vollständigen Analysesyntax sowie ergänzenden Tabellen,
+Abbildungen und Dokumentationen. Die Arbeit soll nach Anpassung der Pfadangaben
+replizierbar sein.
+
+m) Selbstständigkeitserklärung, datiert und eigenhändig unterschrieben (vgl. Abschnitt
+9).
+Die Gewichtung der Abschnitte ist variabel. In vielen Arbeiten nehmen der theoretische
+Rahmen, die Ergebnisse und die Diskussion mehr Raum ein als die übrigen Teile.
+7. Formale Vorgaben
+Seitenformat: DIN A4, einseitig
+Seitenränder: Standard (links 2,5 cm, rechts 2,5 cm, oben 2,5 cm, unten 2,0 cm)
+Schrift: gängige Schrift und Schriftgrösse, z. B. Times New Roman, Cambria,
+Calibri 12pt oder Arial 11pt; in Fussnoten, Tabellen und Abbildungen
+mindestens 10pt resp. 9pt für weite Schriften
+Absatz: 1,5-facher Zeilenabstand, Blocksatz mit automatischer Silbentrennung.
+Fussnoten, Abbildungen, Tabellen und Literaturverzeichnis können
+einzeilig gesetzt werden.
+Hervorhebungen: sparsam kursiv; keine Unterstreichungen
+Zitation: APA 7th edition. Die Verwendung eines Literaturverwaltungsprogramms
+(Zotero, Citavi, EndNote) wird dringend empfohlen, um Konsistenz
+sicherzustellen.
+Die Nichteinhaltung der Formalien führt zu Notenabzügen oder in gravierenden Fällen zur
+Zurückweisung der Arbeit.
+8. Einsatz von KI
+Wenn Künstliche Intelligenz eingesetzt wird, muss der Einsatz klar dokumentiert werden,
+beispielsweise in Form einer Tabelle, die aufzeigt, welches Modell wozu verwendet wurde,
+und ergänzt durch Beispielprompts. Sämtliche Elemente, die von einer Künstlichen
+Intelligenz in die Arbeit übernommen werden, müssen als solche deklariert werden (vgl. 9
+Selbständigkeitserklärung).
+9. Selbstständigkeitserklärungen
+Selbständigkeitserklärung

@@ -2450,6 +2450,134 @@
       ]
     },
     {
+      "unitId": "at-anton-bruckner-privatuniversitat-sve",
+      "facultyLabel": "at-anton-bruckner-privatuniversitat-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+        "at-anton-bruckner-privatuniversitat-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+        "at-anton-bruckner-privatuniversitat-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "at-anton-bruckner-privatuniversitat-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
       "facultyLabel": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
       "catalogStatus": null,
@@ -2962,13 +3090,12 @@
       ]
     },
     {
-      "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
-      "facultyLabel": "at-paris-lodron-universitat-salzburg-fachbereich",
+      "unitId": "at-padagogische-hochschule-wien-sve",
+      "facultyLabel": "at-padagogische-hochschule-wien-sve",
       "catalogStatus": null,
-      "profileCount": 2,
+      "profileCount": 1,
       "profileIds": [
-        "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
-        "at-paris-lodron-universitat-salzburg-fachbereich-diplomski"
+        "at-padagogische-hochschule-wien-sve-zavrsni"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -2976,8 +3103,95 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
-        "at-paris-lodron-universitat-salzburg-fachbereich-diplomski"
+        "at-padagogische-hochschule-wien-sve-zavrsni"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "at-padagogische-hochschule-wien-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
+      "facultyLabel": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
+        "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
+        "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -3008,7 +3222,7 @@
       ],
       "profiles": [
         {
-          "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
+          "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -3048,7 +3262,135 @@
           ]
         },
         {
-          "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
+          "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
+      "facultyLabel": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
+        "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
+        "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -18699,6 +19041,562 @@
       ]
     },
     {
+      "unitId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+      "facultyLabel": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+        "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+        "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+      "facultyLabel": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+      "facultyLabel": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+        "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+        "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l",
+      "facultyLabel": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+      "facultyLabel": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+        "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+        "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "cps",
       "facultyLabel": "Centar za poslijediplomske studije",
       "catalogStatus": "partial",
@@ -18924,6 +19822,92 @@
         },
         {
           "profileId": "de-albert-ludwigs-universitat-freiburg-theologische-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-deutsche-hochschule-der-polizei-sve",
+      "facultyLabel": "de-deutsche-hochschule-der-polizei-sve",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-deutsche-hochschule-der-polizei-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-deutsche-hochschule-der-polizei-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-deutsche-hochschule-der-polizei-sve-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -19393,6 +20377,134 @@
       ]
     },
     {
+      "unitId": "de-folkwang-universitat-der-kunste-fachbereich-1",
+      "facultyLabel": "de-folkwang-universitat-der-kunste-fachbereich-1",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+        "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+        "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-freie-hochschule-stuttgart-sve",
       "facultyLabel": "de-freie-hochschule-stuttgart-sve",
       "catalogStatus": null,
@@ -19607,6 +20719,92 @@
       ]
     },
     {
+      "unitId": "de-georg-august-universitat-gottingen-juristische-fakultat",
+      "facultyLabel": "de-georg-august-universitat-gottingen-juristische-fakultat",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-heinrich-heine-universitat-dusseldorf-medizinische",
       "facultyLabel": "de-heinrich-heine-universitat-dusseldorf-medizinische",
       "catalogStatus": null,
@@ -19738,6 +20936,176 @@
       "profiles": [
         {
           "profileId": "de-hessische-lehrkrafteakademie-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+      "facultyLabel": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+        "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+        "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+        "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+        "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -20163,12 +21531,13 @@
       ]
     },
     {
-      "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshut",
-      "facultyLabel": "de-hochschule-fur-angewandte-wissenschaften-landshut",
+      "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
+      "facultyLabel": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
       "catalogStatus": null,
-      "profileCount": 1,
+      "profileCount": 2,
       "profileIds": [
-        "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni"
+        "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+        "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -20176,7 +21545,134 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni"
+        "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+        "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a",
+      "facultyLabel": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 1,
@@ -20207,12 +21703,98 @@
       ],
       "profiles": [
         {
-          "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
+          "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
           "workTypes": [
             "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-hochschule-fur-gestaltung-offenbach-fachbereich",
+      "facultyLabel": "de-hochschule-fur-gestaltung-offenbach-fachbereich",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
           ],
           "profileStatus": "partial",
           "offeredOptionCount": 0,
@@ -20471,6 +22053,176 @@
           ],
           "workTypes": [
             "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+      "facultyLabel": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+        "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+        "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+        "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+        "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
           ],
           "profileStatus": "partial",
           "offeredOptionCount": 0,
@@ -21061,6 +22813,134 @@
       ]
     },
     {
+      "unitId": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+      "facultyLabel": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+        "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+        "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
       "facultyLabel": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
       "catalogStatus": null,
@@ -21401,6 +23281,176 @@
       ]
     },
     {
+      "unitId": "de-hochschule-pforzheim-businesspf",
+      "facultyLabel": "de-hochschule-pforzheim-businesspf",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-hochschule-pforzheim-businesspf-seminarski",
+        "de-hochschule-pforzheim-businesspf-zavrsni",
+        "de-hochschule-pforzheim-businesspf-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-hochschule-pforzheim-businesspf-seminarski",
+        "de-hochschule-pforzheim-businesspf-zavrsni",
+        "de-hochschule-pforzheim-businesspf-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-hochschule-pforzheim-businesspf-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-pforzheim-businesspf-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-hochschule-pforzheim-businesspf-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-hochschule-schmalkalden-fakultat",
       "facultyLabel": "de-hochschule-schmalkalden-fakultat",
       "catalogStatus": null,
@@ -21571,6 +23621,220 @@
       ]
     },
     {
+      "unitId": "de-htw-dresden-fakultat-informatik-mathematik",
+      "facultyLabel": "de-htw-dresden-fakultat-informatik-mathematik",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+        "de-htw-dresden-fakultat-informatik-mathematik-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+        "de-htw-dresden-fakultat-informatik-mathematik-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-htw-dresden-fakultat-informatik-mathematik-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-julius-maximilians-universitat-wurzburg-chemie",
+      "facultyLabel": "de-julius-maximilians-universitat-wurzburg-chemie",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-julius-maximilians-universitat-wurzburg-med",
       "facultyLabel": "de-julius-maximilians-universitat-wurzburg-med",
       "catalogStatus": null,
@@ -21621,6 +23885,304 @@
           ],
           "workTypes": [
             "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-julius-maximilians-universitat-wurzburg-theologie",
+      "facultyLabel": "de-julius-maximilians-universitat-wurzburg-theologie",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+        "de-julius-maximilians-universitat-wurzburg-theologie-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+        "de-julius-maximilians-universitat-wurzburg-theologie-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+      "facultyLabel": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+        "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
+        "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+        "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
+        "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
           ],
           "profileStatus": "partial",
           "offeredOptionCount": 0,
@@ -21749,6 +24311,176 @@
           ],
           "workTypes": [
             "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+      "facultyLabel": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+        "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+        "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+        "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+        "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
           ],
           "profileStatus": "partial",
           "offeredOptionCount": 0,
@@ -22211,6 +24943,176 @@
       ]
     },
     {
+      "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+      "facultyLabel": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+        "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+        "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+        "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+        "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-technische-hochschule-brandenburg-informatik",
       "facultyLabel": "de-technische-hochschule-brandenburg-informatik",
       "catalogStatus": null,
@@ -22298,6 +25200,176 @@
         },
         {
           "profileId": "de-technische-hochschule-brandenburg-informatik-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
+      "facultyLabel": "de-technische-hochschule-brandenburg-wirtschaft",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+        "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+        "de-technische-hochschule-brandenburg-wirtschaft-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+        "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+        "de-technische-hochschule-brandenburg-wirtschaft-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-technische-hochschule-brandenburg-wirtschaft-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -22723,6 +25795,176 @@
       ]
     },
     {
+      "unitId": "de-technische-hochschule-wildau-sve",
+      "facultyLabel": "de-technische-hochschule-wildau-sve",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-technische-hochschule-wildau-sve-seminarski",
+        "de-technische-hochschule-wildau-sve-zavrsni",
+        "de-technische-hochschule-wildau-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-technische-hochschule-wildau-sve-seminarski",
+        "de-technische-hochschule-wildau-sve-zavrsni",
+        "de-technische-hochschule-wildau-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-technische-hochschule-wildau-sve-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-technische-hochschule-wildau-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-technische-hochschule-wildau-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
       "facultyLabel": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
       "catalogStatus": null,
@@ -22979,6 +26221,518 @@
       ]
     },
     {
+      "unitId": "de-theologische-hochschule-reutlingen-sve",
+      "facultyLabel": "de-theologische-hochschule-reutlingen-sve",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-theologische-hochschule-reutlingen-sve-seminarski",
+        "de-theologische-hochschule-reutlingen-sve-zavrsni",
+        "de-theologische-hochschule-reutlingen-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-theologische-hochschule-reutlingen-sve-seminarski",
+        "de-theologische-hochschule-reutlingen-sve-zavrsni",
+        "de-theologische-hochschule-reutlingen-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-theologische-hochschule-reutlingen-sve-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-theologische-hochschule-reutlingen-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-theologische-hochschule-reutlingen-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-tu-bergakademie-freiberg-chemie",
+      "facultyLabel": "de-tu-bergakademie-freiberg-chemie",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "de-tu-bergakademie-freiberg-chemie-seminarski",
+        "de-tu-bergakademie-freiberg-chemie-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-tu-bergakademie-freiberg-chemie-seminarski",
+        "de-tu-bergakademie-freiberg-chemie-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-tu-bergakademie-freiberg-chemie-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-tu-bergakademie-freiberg-chemie-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-tu-bergakademie-freiberg-sve",
+      "facultyLabel": "de-tu-bergakademie-freiberg-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "de-tu-bergakademie-freiberg-sve-seminarski",
+        "de-tu-bergakademie-freiberg-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-tu-bergakademie-freiberg-sve-seminarski",
+        "de-tu-bergakademie-freiberg-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-tu-bergakademie-freiberg-sve-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-tu-bergakademie-freiberg-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-universitat-hamburg-uke",
+      "facultyLabel": "de-universitat-hamburg-uke",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-universitat-hamburg-uke-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-universitat-hamburg-uke-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-universitat-hamburg-uke-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "de-universitat-leipzig-theologische-fakultat",
       "facultyLabel": "de-universitat-leipzig-theologische-fakultat",
       "catalogStatus": null,
@@ -23115,6 +26869,176 @@
           ],
           "workTypes": [
             "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
+      "facultyLabel": "de-universitat-regensburg-fakultat-fur-katholische",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+        "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+        "de-universitat-regensburg-fakultat-fur-katholische-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+        "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+        "de-universitat-regensburg-fakultat-fur-katholische-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "de-universitat-regensburg-fakultat-fur-katholische-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
           ],
           "profileStatus": "partial",
           "offeredOptionCount": 0,
@@ -23799,6 +27723,92 @@
           ],
           "workTypes": [
             "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "de-universitat-trier-theologie-trier",
+      "facultyLabel": "de-universitat-trier-theologie-trier",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "de-universitat-trier-theologie-trier-seminarski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "de-universitat-trier-theologie-trier-seminarski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "de-universitat-trier-theologie-trier-seminarski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "seminar"
           ],
           "profileStatus": "partial",
           "offeredOptionCount": 0,
@@ -112211,38 +116221,38 @@
     }
   ],
   "summary": {
-    "facultyCount": 755,
-    "profileCount": 1665,
+    "facultyCount": 786,
+    "profileCount": 1728,
     "offeredOptionCount": 2121,
     "mappedOptionCount": 2121,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
-    "facultiesWithoutRealDocx": 750,
-    "profilesWithoutRealDocx": 1660,
+    "facultiesWithoutRealDocx": 781,
+    "profilesWithoutRealDocx": 1723,
     "profileCoverageFailCount": 0,
     "realCorpusPassCount": 5,
     "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 467,
-    "syntheticClosedLoopNotRunCount": 1153,
-    "cellCount": 51615,
+    "syntheticClosedLoopNotRunCount": 1216,
+    "cellCount": 53568,
     "coveredCellCount": 3888,
-    "uncoveredCellCount": 47727,
+    "uncoveredCellCount": 49680,
     "resolvedCellCount": 2344
   },
   "cellSummary": {
-    "cellCount": 51615,
+    "cellCount": 53568,
     "coveredCount": 3888,
-    "uncoveredCount": 47727,
+    "uncoveredCount": 49680,
     "resolvedCount": 2344,
     "byReason": {
-      "profil-ne-propisuje-os": 28342,
-      "univerzalna-higijena-bez-dokaza": 12427,
+      "profil-ne-propisuje-os": 29476,
+      "univerzalna-higijena-bez-dokaza": 12994,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 298,
-      "ceka-ljudski-odabir": 3330,
-      "trazi-ulaz-izvan-dokumenta": 3330
+      "ceka-ljudski-odabir": 3456,
+      "trazi-ulaz-izvan-dokumenta": 3456
     }
   }
 }

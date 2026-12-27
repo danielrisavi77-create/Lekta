@@ -1,0 +1,2176 @@
+Leitfaden
+Historische Musikwissenschaft
+
+
+
+Inhalt
+Einleitung ...............................................................................................................3
+1. Zum Studium .....................................................................................................5
+1.1 Formalia ........................................................................................................5
+a) Studien- und Prüfungsordnung ............................................................... 5
+b) Lehrveranstaltungsnachweise ................................................................... 6
+c) Prüfungsanmeldung (MAP), -protokolle und -ergebnisse ...................... 6
+1.2 Lehre ..............................................................................................................8
+a) Vorlesungsverzeichnis ............................................................................... 8
+b) Lehrveranstaltungsformate ....................................................................... 9
+c) Moodle-Nutzung ....................................................................................... 12
+d) Kommunikation mit Lehrenden............................................................. 13
+1.3 Musikwissenschaft in Berlin .....................................................................15
+a) Institute..................................................................................................... 15
+b) Vortragsreihen ......................................................................................... 15
+c) Bibliotheken ............................................................................................. 16
+2. Recherche .........................................................................................................19
+2.1 Überblickswissen ........................................................................................19
+a) Lexika ........................................................................................................ 19
+b) Handbücher ............................................................................................. 20
+2.2 Vertiefende Recherche ...............................................................................20
+a) Literaturverzeichnisse .............................................................................. 20
+b) Bibliographien.......................................................................................... 21
+c) Online-Suchmaschinen ........................................................................... 21
+2.3 Über Quellen und Primärliteratur ............................................................23
+3. Referate .............................................................................................................25
+3.1 Herangehensweise .....................................................................................25
+3.2 PowerPoint-Präsentationen .......................................................................28
+3.3 Handouts .....................................................................................................30
+4. Hausarbeiten ....................................................................................................32
+4.1 Formalia ......................................................................................................32
+a) Umfang einer Hausarbeit ....................................................................... 32
+b) Bestandteile der Arbeit ............................................................................ 32
+c) Abgabe ...................................................................................................... 32
+
+2
+4.2 Text .............................................................................................................. 33
+a) Zeitdisposition .......................................................................................... 33
+b) «Verschriftlichung» eines Referats ......................................................... 34
+c) Wissenschaftliches Schreiben.................................................................. 35
+d) Textgliederung .......................................................................................... 37
+e) Korrektur ................................................................................................... 38
+4.3 Zitieren........................................................................................................ 39
+a) Zweck......................................................................................................... 39
+b) Plagiat ........................................................................................................ 40
+c) Grundsätze des Zitierens ......................................................................... 41
+d) Umfang einer Quellenangabe ................................................................. 42
+e) Methoden der Quellenangabe ................................................................. 43
+f ) Exemplarische Quellenangaben zu diversen Quellentypen .................. 45
+g) Verzeichnisse ............................................................................................ 50
+h) Zitieren mit Softwareunterstützung ....................................................... 51
+4.4 Typographie und Textverarbeitung ........................................................... 52
+a) Zweck......................................................................................................... 52
+b) Grundsätze ................................................................................................ 52
+5. Verzeichnis musikwissenschaftlicher Hilfsmittel ......................................... 54
+5.1 Lexika und Wörterbücher .......................................................................... 54
+5.2 Handbücher ................................................................................................ 55
+5.3 Periodika (Zeitschriften, Jahrbücher) ....................................................... 56
+5.4 Bibliographien ............................................................................................ 57
+5.5 Online-Portale und Web-Datenbanken .................................................... 58
+Anhang ................................................................................................................. 61
+Beispielformatierungen ................................................................................... 61
+Handout ........................................................................................................ 62
+Deckblatt einer Hausarbeit .......................................................................... 64
+Inhaltsverzeichnis......................................................................................... 66
+Haupttext ....................................................................................................... 68
+Fußnotenbereich .......................................................................................... 68
+Verzeichnisse ................................................................................................ 70
+Literaturempfehlungen .................................................................................... 71
+
+3
+Einleitung
+Dieser Leitfaden ist von Studierenden für Studierende geschrieben. Er richtet
+sich vor allem an Studienanfänger*innen, doch auch Studierende höherer Se-
+mester werden sicherlich die eine oder andere Anregung finden können. Un-
+sere Absicht war es, in kompakter Form grundlegende Informationen zum Stu-
+dium (an der Humboldt-Universität zu Berlin) zu geben und Methoden musik-
+wissenschaftlichen Arbeitens zu erklären. Den inhaltlichen Kern bilden die Ka-
+pitel 2–4, welche chronologisch den typischen Arbeitsprozess im Studium be-
+leuchten: Recherche, Referat und Hausarbeit. Dabei haben wir versucht, die
+Arbeitsstandards zusammen mit Erfahrungswerten aus dem Studienalltag zu
+vermitteln und an Beispielen anschaulich zu machen. Im Blick steht vorwie-
+gend das Studium der Historischen Musikwissenschaft, doch mag der Inhalt
+auch für Studierende der anderen musikwissenschaftlichen Teilgebiete nütz-
+lich sein.
+Zur Orientierung werden in Kapitel 1 allgemeine Informationen rund um
+das Musikwissenschaftsstudium an der Humboldt-Universität gegeben. Dabei
+beziehen sich alle Angaben zu den Studien- und Prüfungsmodalitäten auf die
+Studienordnungen des Bachelor- und Masterstudiengangs Musikwissenschaft
+von 2014 bzw. 2017. Das abschließende Kapitel 5 bietet in einem kommentier-
+ten Verzeichnis musikwissenschaftlicher Hilfsmittel eine Übersicht über die
+wichtigsten Anlaufstellen musikwissenschaftlicher Recherche.
+Die Kapitel und ihre Unterpunkte sind unabhängig voneinander lesbar. Zur
+schnellen Information ist jedem Abschnitt ein Kapitelüberblick vorangestellt.
+Es existiert sowohl eine Druckfassung als auch eine digitale Fassung mit inter-
+nen und externen Verlinkungen, welche als PDF auf der Homepage des Insti-
+tuts für Musikwissenschaft und Medienwissenschaft der Humboldt-Universi-
+tät zu finden ist.
+Wir danken dem Assistenten am Lehrstuhl Historische Musikwissenschaft,
+Christian Schaper, sowie Ullrich Scheideler für die engagierte Betreuung die-
+ses Projekts und die redaktionelle Mitarbeit.
+Dennis Gerlach & Lukas Michaelis (Oktober 2014)
+Patrick Becker (Überarbeitung Oktober 2017)
+Jasmin Goll (Überarbeitungen 2019/2020)
+Tilman Hinderling (Überarbeitung September 2023)
+
+4
+
+5
+1. Zum Studium
+1.1 Formalia
+– Studienordnungen informieren über den Aufbau und den Ablauf des
+Studiums, die Prüfungsordnungen über dessen rechtliche Modalitäten.
+– Zur Anerkennung von Studienleistungen muss das Formular «Lehrver-
+anstaltungsnachweis» ausgefüllt, von der Lehrperson unterzeichnet und
+im Prüfungsbüro eingereicht werden.
+– Modulabschlussprüfungen müssen fristgerecht über die Onlineplatt-
+form AGNES angemeldet werden; dort stehen auch die Prüfungster-
+mine, -protokolle und -ergebnisse.
+a) Studien- und Prüfungsordnung
+Über den Aufbau des Bachelor- bzw. Masterstudiums der Musikwissenschaft
+an der Humboldt-Universität zu Berlin informiert die jeweilige Studien- und
+Prüfungsordnung (SPO).
+In der Studienordnung werden die Ziele des Studiums, seine Einteilung in
+inhaltliche Teilbereiche (Module) und die zu erbringenden Leistungspunkte
+(LP) beschrieben. Um den Abschluss des Studiengangs zu erreichen, müssen
+120 LP (Kernfach Bachelor und Master) bzw. 60 LP (Zweitfach Bachelor) ge-
+sammelt werden. Diese Punkte sollen den im Studium erbrachten Arbeitsauf-
+wand nachvollziehbar machen und durch ihre Aufteilung auf unterschiedliche
+Module sicherstellen, dass ein breites Inhaltsspektrum des Faches studiert
+wurde (1 LP entspricht rechnerisch einem Zeitaufwand von 25 Stunden). Die
+Module setzen sich aus zwei bis drei Lehrveranstaltungen unterschiedlicher
+Formate zusammen, welche mit festgelegten Leistungspunktzahlen honoriert
+werden. Neben den Lehrveranstaltungen selbst muss auch eine Prüfung zum
+Modul absolviert werden, die sogenannte Modulabschlussprüfung (MAP). Im
+Fach Musikwissenschaft gibt es derzeit folgende Prüfungsformen: mündliche
+Prüfung, Klausur, Hausarbeit, Exkursionsbericht, Praktikumsbericht, Projekt-
+bericht, Präsentation eines Studienprojekts. Mit welchen Prüfungsformen die
+jeweiligen Module abgeschlossen werden können, regeln die Studienordnung
+und die Lehrenden.
+Die Prüfungsordnung informiert über die Regelstudienzeit, den Prüfungs-
+ausschuss, die MAPs und die Zusammensetzung der Abschlussnote. Bei den
+
+6
+Studien- und Prüfungsordnungen handelt es sich um fachspezifische Regle-
+ments, welche in Verbindung mit der fächerübergreifenden Satzung zur Rege-
+lung von Zulassung, Studium und Prüfung der Humboldt-Universität zu Ber-
+lin (ZSP-HU) gelten.
+b) Lehrveranstaltungsnachweise
+Die besuchten Lehrveranstaltungen müssen pro Modul auf je einem Formular
+(bereitgestellt auf der Website des Prüfungsbüros) selbst eingetragen werden.
+Am Ende des Semesters wird die erfolgreiche Lehrveranstaltungsteilnahme
+von der Lehrperson durch Unterschrift bestätitgt, wofür alle erforderlichen
+Leistungen erbracht sein müssen; bei Vorlesungen können die Studierenden
+selbst unterschreiben. Wenn alle für den Abschluss des Moduls erforderlichen
+Lehrveranstaltungen gesammelt sind, wird das Formular per E-Mail im Prü-
+fungsbüro zur Anrechnung der Studienleistung eingereicht.
+c) Prüfungsanmeldung (MAP), -protokolle und -ergebnisse
+Jede MAP muss innerhalb der online veröffentlichten Frist angemeldet werden
+(meist im Januar bzw. Juni). Dies geschieht über AGNES, die Onlineplattform
+für Lehre und Forschung. Man benötigt dazu die von der Humboldt-Universi-
+tät per Post zugesandten TANs. Anmeldungen sind rechtlich verbindlich; über
+Säumnis und Rücktritt sowie Verlängerungsmöglichkeiten bei Prüfungen in-
+formiert die ZSP-HU (§ 107). Die Prüfungstermine werden über AGNES oder
+die Lehrenden mitgeteilt; sie liegen in der Regel für Klausuren und mündliche
+Prüfungen am Ende der Vorlesungszeit sowie am Anfang der vorlesungsfreien
+Zeit; Hausarbeiten sind normalerweise am Ende der Monate März bzw. Sep-
+tember abzugeben. Ein Prüfungsprotokoll, welches über AGNES abrufbar ist,
+ist nur für mündliche Prüfungen und Drittversuche erforderlich. Hausarbeiten
+brauchen lediglich die Selbstständigkeitserklärung, die auf der Website des
+Prüfungsbüros zu finden ist. Es erfolgt keine Benachrichtigung per E-Mail über
+die Prüfungsergebnisse, diese sind in der Regel vier Wochen nach Abgabe der
+Hausarbeit oder dem Klausurtermin auf AGNES einzusehen.
+
+7
+Links
+Institut ‹http://www.muwi.hu-berlin.de›
+ZSP-HU ‹http://hu.berlin/zsp›
+SPO ‹http://www.hu-berlin.de/de/studium/
+beratung/angebot/sgb/Musikwissenschaft›
+Prüfungsbüro ‹http://fakultaeten.hu-berlin.de/de/ksb/studium
+lehre/pruefungsbueros/musik_medien›
+AGNES ‹http://www.agnes.hu-berlin.de›
+Moodle ‹http://www.moodle.hu-berlin.de›
+Praktikumsbörse ‹http://fakultaeten.hu-berlin.de/de/sprungbrett›
+Studienstart ‹http://hu.berlin/orientierung›
+Allgem. Studienberatung ‹http://hu.berlin/studienberatung›
+Fachschaftsinitiative ‹http://www.musikundmedien.hu-berlin.de/de/
+musikwissenschaft/fachschaft›
+Links zu Beratungsstellen ‹http://hu.berlin/HUcompass›
+
+8
+1.2 Lehre
+– Das Vorlesungsverzeichnis ist auf der Institutswebsite und über AGNES
+einsehbar.
+– Die Auswahl von Lehrveranstaltungen ist abhängig von: Modulpflichten,
+Themeninteresse, Arbeitspensum, Zeitplan; evtl. ist eine Online-Anmel-
+dung notwendig.
+– Die Onlineplattform Moodle begleitet die Lehrveranstaltungen; sie dient
+zur Kommunikation innerhalb des Kurses und zur Bereitstellung von
+Materialien. Die Moodle-Kurse müssen regelmäßig besucht und die dort
+hinterlegte E-Mail-Adresse regelmäßig abgerufen werden.
+– Die Kommunikation mit den Lehrenden findet außerhalb der Lehrver-
+anstaltungen vor allem in den Sprechstunden und per E-Mail statt;
+E-Mail-Korrespondenz orientiert sich stilistisch an der Briefform.
+a) Vorlesungsverzeichnis
+Sowohl über die Institutswebsite als auch über AGNES ist das Vorlesungsver-
+zeichnis einsehbar. Dort sind die Lehrveranstaltungen den Modulen zugeord-
+net. Man sollte sich bei der Wahl von Lehrveranstaltungen nicht nur von der
+Pflicht leiten lassen, bestimmte Module zu absolvieren, sondern natürlich auch
+vom eigenen Interesse. Als Entscheidungshilfe können die kurzen Kommen-
+tare zu den Veranstaltungen dienen. Nicht zuletzt sollte man das Arbeitspen-
+sum realistisch kalkulieren und einen funktionierenden Stundenplan entwer-
+fen. Hierbei können die in der Studienordnung veröffentlichten idealtypischen
+Studienverlaufspläne Hilfe bieten. Am besten besucht man in der ersten Se-
+mesterwoche alle in Frage kommenden Lehrveranstaltungen – auch jene, de-
+ren Titel und Kommentar noch keine klare Vorstellung vom Inhalt liefern.
+Diese Erfahrungen werden helfen, nicht nur die persönlichen Favoriten ausfin-
+dig zu machen, sondern auch den Stundenplan sinnvoll zusammenzustellen.
+Ist die Wahl der Lehrveranstaltungen getroffen, muss in vielen Studienfä-
+chern über AGNES bzw. die Lehrperson eine Anmeldung vorgenommen wer-
+den. In der Musikwissenschaft gibt es jedoch derzeit keine Online-Einschrei-
+bung (außer im überfachlichen Wahlpflichtbereich), so dass man die Veran-
+staltungen ohne jede Anmeldung besuchen kann. Man sollte sich mit der im
+Vorlesungsverzeichnis genannten Literatur möglichst schon im Vorfeld aus-
+
+9
+einandersetzen, um die Inhalte einer Veranstaltung von Beginn an zu verste-
+hen und mitreden zu können. Mitunter werden im AGNES-Kommentar zur
+Lehrveranstaltung auch Zugangsbedingungen genannt (z. B. ein «Motivations-
+Essay»), die bereits vor der ersten Sitzung erfüllt werden müssen.
+b) Lehrveranstaltungsformate
+In der ZSP-HU sowie in den Studienordnungen werden alle Typen von Lehr-
+veranstaltungen detailliert beschrieben. Im Folgenden geht es daher vor allem
+um Spezifika der musikwissenschaftlichen Studiengänge.
+Neben der Anwesenheit bei den einzelnen Sitzungen bedürfen alle Formate
+der selbständigen Vor- und Nachbereitung.
+Seminar (SE)
+In Seminaren findet eine diskussionsorientierte Auseinandersetzung mit eng
+umrissenen Themen statt. Grundlage hierfür können Ausführungen der Leh-
+renden, Lektüreaufgaben oder andere Arbeitsaufträge, Gruppenarbeiten oder
+studentische Referate sein. Unabhängig vom Thema werden zudem stets wis-
+senschaftliche Methoden vermittelt und angewandt. Da ein Seminar als Ge-
+sprächsformat nur durch eine Vielzahl von engagierten Diskutant*innen pro-
+duktiv sein kann, ist – abgesehen von der intensiven Vorbereitung auf jede Sit-
+zung – die Gesprächsbereitschaft der Teilnehmenden wichtig. Nur wer beizei-
+ten mögliche Hemmungen ablegt und sich aktiv beteiligt, wird einen nachhal-
+tigen Gewinn aus der Lehrveranstaltung ziehen: Das Hervorrufen und Beant-
+worten von Fragen unter Kommiliton*innen kann als aktives Lernen schlecht-
+hin bezeichnet werden, da hierbei neue Fragen und Probleme oftmals von
+selbst ans Licht kommen. Das Seminar ist das im Studium mit Abstand popu-
+lärste Lehrformat.
+Blockseminar (BS)
+Finden die Sitzungen des Seminars nicht im wöchentlichen oder 14-tägigen
+Turnus statt, sondern an einigen eng beieinanderliegenden ganztägigen Ter-
+minen (oft am Wochenende), so spricht man von einem Blockseminar. Dieses
+Lehrformat ermöglicht eine besonders intensive Auseinandersetzung mit dem
+jeweiligen Thema. Allerdings müssen die Studierenden hierzu auf den Punkt
+vorbereitet sein, weshalb meistens für die nötige Planung des Ablaufs und die
+Vergabe von Referaten kurze Vorbesprechungen zu Beginn des Semesters an-
+gesetzt werden.
+
+10
+Vorlesung (VL)
+In Vorlesungen werden größere Themengebiete und Zusammenhänge der
+Musikwissenschaft behandelt. Die Inhalte werden von einer habilitierten Per-
+son (Professor*in, Privatdozent*in) vorgetragen. Da es sich um ein Hörformat
+handelt, ist eine Diskussion mit den Studierenden normalerweise nicht vorge-
+sehen; dringende Fragen werden selbstverständlich trotzdem beantwortet.
+Praxisorientierte Lehrveranstaltung (PL)
+Neben den im engeren Sinne wissenschaftlichen Formaten existieren auch pra-
+xisorientierte Lehrveranstaltungen, in denen etwa der Umgang mit einem No-
+tensatzprogramm oder das Verfassen von Rezensionen eingeübt werden. Das
+Erlernen von Fähigkeiten, die für musikwissenschaftliche Berufsfelder relevant
+sind, steht hier im Vordergrund.
+Praktische Projektarbeit
+In der von den Studierenden selbständig organisierten Projektarbeit sollen, be-
+treut von einer Lehrperson, musikwissenschaftliche und fächerübergreifende
+Kenntnisse und Methoden zur Anwendung gelangen. Beispielsweise könnte
+man für ein aus Instrumentalstudierenden der Universität der Künste beste-
+hendes Streichquartett ein Konzert organisieren. Dafür müsste man nicht nur
+einen Veranstaltungsort suchen, sondern auch die Programmgestaltung disku-
+tieren, Werbung auf den Weg bringen, schließlich das Programmheft schrei-
+ben und einen Einführungsvortrag halten. Die praktische Projektarbeit soll also
+berufsvorbereitende Qualifikationen vermitteln und damit auch bei der weite-
+ren beruflichen Orientierung helfen. Die MAP besteht aus einem Projektbe-
+richt.
+Studienprojekt (SPJ)
+Auch im Studienprojekt sollen fachliche und methodische Kenntnisse ange-
+wandt und vertieft werden. Dabei entwickeln, organisieren, realisieren und prä-
+sentieren die Studierenden eine selbst gewählte oder auf einer Lehrveranstal-
+tung aufbauende Forschungsfrage eigenständig. Dazu könnte man sich z. B.
+mit einem Komponist*innen-Nachlass beschäftigen, der in der Staatsbiblio-
+thek zu Berlin aufbewahrt wird. Ein Projektbericht oder die Präsentation des
+Studienprojekts bildet die MAP.
+
+11
+Übung (UE)
+In Übungen werden musikwissenschaftliche Kenntnisse und Arbeitstechniken
+erworben, angewandt und diskutiert. Anders als im Seminar kommen hier
+keine Referate zum Einsatz, der Stoff wird vielmehr durchweg von einer Lehr-
+person unterrichtet. Vor allem das musiktheoretische Wissen (Allgemeine Mu-
+siklehre, Harmonielehre, Kontrapunkt, Gehörbildung) wird an der Humboldt-
+Universität in diesem Format vermittelt.
+Praktikum (PR)
+Im Rahmen eines Praktikums erkunden die Studierenden musikwissenschaft-
+liche Berufsfelder. Zwar ist das Praktikum laut Studienordnung nicht verpflich-
+tend, erfahrungsgemäß hilft es jedoch bei der beruflichen Orientierung unge-
+mein und kann den ersten Schritt in Richtung eines zukünftigen Arbeitsver-
+hältnisses darstellen. Ein Praktikum findet außerhalb der Universität statt
+(etwa an einem Opernhaus oder in einem Archiv) und muss selbständig orga-
+nisiert werden. Einen Überblick zu aktuellen Praktikumsausschreibungen bie-
+tet die fakultätseigene Praktikumsbörse Sprungbrett.
+Exkursion (EX)
+Exkursionen führen die Studierenden unter der Begleitung von Lehrenden an
+Orte mit musikwissenschaftlicher Relevanz, z. B. in Archive mit bedeutenden
+Originalquellen oder an Entstehungs- und Wirkungsorte von Werken oder
+Komponist*innen. Durch das Studium von Originalquellen oder die Erfahrung
+besonderer Orte kann Wissen vertieft werden. Exkursionen bieten auch eine
+Abwechslung zum Hörsaal und die Möglichkeit, mit anderen Institutionen
+und Wissenschaftler*innen in Kontakt zu treten. Im Kernfach BA ist die Teil-
+nahme an einer Exkursion verpflichtend; sie muss von der Lehrperson auf dem
+Exkursionsnachweis (Formular bereitgestellt auf der Website des Prüfungsbü-
+ros) bestätigt werden.
+Colloquium (CO)
+Hier werden studentische Forschungs- und Abschlussarbeiten von Wissen-
+schaftler*innen sowie Studierenden des Instituts vorgestellt und diskutiert. Die
+Diskussion soll auf mögliche Probleme des jeweiligen Vorhabens hinweisen
+und deren Lösung thematisieren. Neben dieser Vorstellung laufender Projekte
+steht in der Regel auch ein im Vorfeld benanntes musikwissenschaftliches
+Thema zur Diskussion. Das Colloquium ist vor allem für Studierende kurz vor
+
+12
+dem Masterabschluss und Promovierende konzipiert, aber auch Studierende
+im Bachelor sind nach Rücksprache willkommen.
+Tutorium (TU)
+Vor allem zu Einführungsseminaren und musiktheoretischen Kursen werden
+häufig Tutorien angeboten, die von Studierenden höherer Semester geleitet
+werden. Dazu zählt etwa die Einführung in das musikwissenschaftliche Arbei-
+ten. Zudem gibt es Tutorien zusätzlich zu Lehrveranstaltungen, in denen die
+erworbenen Kenntnisse vertiefend angewandt und eingeübt werden. Die An-
+leitung durch Kommiliton*innen soll ein hierarchieloseres Lernen ermög-
+lichen und durch den studentischen Blick Probleme besser verständlich ma-
+chen. Besonders für Studierende, welche über die verpflichtenden Lehrveran-
+staltungen hinaus unter Anleitung Wissen erwerben und trainieren wollen, ist
+dieses Angebot lohnend.
+Ringvorlesung «Collegium musicologicum» (RVL)
+siehe 1.3 b), Seite 15
+Das Mitschneiden von Lehrveranstaltungen etwa durch Smartphones oder an-
+dere Geräte ist untersagt.
+c) Moodle-Nutzung
+In vielen Lehrveranstaltungen wird begleitend zu den einzelnen Sitzungen ein
+elektronischer Kurs auf der Kommunikationsplattform Moodle angeboten. In-
+nerhalb eines Kurses bietet Moodle nicht nur die Möglichkeit, Materialien für
+jede Sitzung bereitzustellen; Moodle verfügt auch über ein offenes Diskussions-
+forum und eine Nachrichtenfunktion. Auf der Website sowie in der Begrü-
+ßungsbroschüre der Humboldt-Universität wird der Umgang mit Moodle de-
+tailliert erläutert.
+Um in einen Moodle-Kurs aufgenommen zu werden, benötigt man einen
+Einschreibeschlüssel, der meist in der ersten Sitzung der Lehrveranstaltung be-
+kanntgegeben wird. Die Nachrichtenfunktion ist oftmals der einfachste Weg
+für die Lehrenden, mit den Seminarteilnehmer*innen kurzfristig in Kontakt
+zu treten, um etwa letzte Informationen für die kommende Sitzung bekannt-
+zugeben. Es ist daher wichtig, regelmäßig die Moodle-Kurse zu besuchen. Be-
+
+13
+sonders praktisch sind die an die hinterlegte E-Mail-Adresse gesandten Tages-
+zusammenfassungen der Forenaktivität, welche über die Profileinstellungen
+aktivierbar sind.
+Wird statt einer privaten Adresse die vom Computer- und Medienservice
+(…@cms.hu-berlin.de) auf Moodle hinterlegt, so müssen die dort eintreffenden
+E-Mails entweder ebenfalls täglich abgerufen werden, oder es muss eine Wei-
+terleitung an die private E-Mail-Adresse installiert werden. Die auf Moodle hin-
+terlegte E-Mail-Adresse ermöglicht es Lehrenden und Studierenden, Kursteil-
+nehmer*innen direkt anzuschreiben, weshalb es empfehlenswert ist, sie für
+Personen im Kurs sichtbar zu machen (Profileinstellungen).
+d) Kommunikation mit Lehrenden
+Die Sprechstunden stellen die beste Möglichkeit dar, mit Lehrenden in Kontakt
+zu treten. Sie bieten regelmäßig Gelegenheit und ausreichend Zeit, Fragen zu
+Lehrveranstaltungen (z. B. das Thema einer Hausarbeit oder die Gliederung
+eines Referats) zu besprechen. Darüber hinaus ist die Sprechstunde einer der
+wenigen Orte im Universitätsbetrieb, an denen man sich vom Gegenüber ein
+persönlicheres Bild machen kann, was spätestens bei der Auswahl von Prü-
+fer*innen für eine Abschlussarbeit wichtig wird. Dies gilt für Sprechstunden
+von Professor*innen nicht weniger als für jene von wissenschaftlichen Mitar-
+beiter*innen sowie Lehrbeauftragten – die akademische Hierarchie sollte kein
+Grund für Hemmungen sein.
+Eine Voranmeldung per E-Mail ist (sofern sie nicht ohnehin gefordert wird)
+empfehlenswert, damit sich die Dozent*innen schon im Vorfeld Gedanken
+zum Anliegen machen können und die Antworten nicht aus dem Ärmel schüt-
+teln müssen. Die Kontaktdaten hierfür sind im Vorlesungsverzeichnis und auf
+der Institutswebsite hinterlegt. Die E-Mail-Korrespondenz mit Lehrenden un-
+terscheidet sich stilistisch generell nicht von der per Brief: Es ist auf eine aus-
+sagekräftige Betreffzeile sowie auf eine ordentliche Anrede und Grußformel zu
+achten. Antworten sind nur dann nötig und zu erwarten, wenn sie für den Fort-
+gang des Anliegens relevant sind.
+Da die akademische Lehre in einem hohen Maß vom Miteinander zwischen
+Studierenden und Lehrenden lebt, sollte man nicht nur seine eigenen Anliegen
+forcieren, sondern auch seinen studentischen Verpflichtungen nachkommen.
+Hierzu gehört, dass man einer Aufforderung zum Besuch der Sprechstunde
+ebenso folgt, wie man die Abwesenheit bei einzelnen Sitzungen im Vorhinein
+der Lehrperson mitteilt (Vorlesungen ausgenommen). Sollten Sprechstunden
+
+14
+terminbedingt nicht wahrnehmbar sein, kann man die Lehrperson um einen
+Alternativtermin bitten. Außerhalb der Sprechstunden sind persönliche Kurz-
+gespräche meist unmittelbar nach der Lehrveranstaltung möglich.
+
+15
+1.3 Musikwissenschaft in Berlin
+– Es lohnt sich, die umfangreiche Berliner Hochschullandschaft zu nut-
+zen, indem man auch außerhalb des eigenen Instituts (nicht-)musikwis-
+senschaftliche Lehrveranstaltungen besucht.
+– Einblicke in den aktuellen musikwissenschaftlichen Forschungsstand
+und Möglichkeiten zur fachlichen Kommunikation bieten die instituts-
+eigenen Gastvorträge und weitere Veranstaltungen im Raum Berlin.
+– Berlin besitzt mehrere Bibliotheken mit einem umfangreichen Bestand
+an Musikalien und musikwissenschaftlicher Sekundärliteratur.
+a) Institute
+Berlin zeichnet sich durch eine Vielzahl von Hochschulen aus, von denen ne-
+ben der Humboldt-Universität vier weitere Institutionen musikwissenschaft-
+liche Lehrveranstaltungen anbieten: die Freie Universität (FU), die Technische
+Universität (TU), die Universität der Künste (UdK) und die Hochschule für Mu-
+sik «Hanns Eisler». Aufgrund der breiten Auswahl von Lehrveranstaltungen
+und Lehrenden kann es gewinnbringend sein, auch dort musikwissenschaft-
+liche oder nicht-musikwissenschaftliche Veranstaltungen zu besuchen. Diese
+können in den entsprechenden Modulen bzw. im überfachlichen Wahlpflicht-
+bereich angerechnet werden, was allerdings im Vorfeld stets mit dem Studien-
+fachberater abzusprechen ist.
+b) Vortragsreihen
+Abwechslungsreiche musikwissenschaftliche Impulse geben die Gastvorträge
+(Collegium musicologicum) am Institut für Musikwissenschaft und Medienwis-
+senschaft der Humboldt-Universität. Sie sind im Grunde eine Pflichtveranstal-
+tung für alle Studierenden des Fachs, da sie Einblicke in die aktuelle Arbeit der
+musikwissenschaftlichen Community bieten und die wissenschaftliche Kom-
+munikation fördern. Im Anschluss an jeden Vortrag gibt es die Möglichkeit,
+die Diskussion zwischen Wissenschaftler*innen des Hauses, Gästen und den
+Vortragenden zu verfolgen und auch selbst Fragen zu stellen. Die Termine sind
+der Website des Instituts zu entnehmen. Neben diesen institutseigenen Gast-
+vorträgen wird selbstverständlich auch andernorts in Berlin der wissenschaft-
+liche Austausch gepflegt.
+
+16
+c) Bibliotheken
+Die auf der nächsten Seite aufgelisteten Berliner Bibliotheken besitzen einen
+umfangreichen Bestand an Musikalien und musikwissenschaftlicher Sekun-
+därliteratur. Ihre Nutzungsbedingungen sind den jeweiligen Websites zu ent-
+nehmen.
+Die im Musikwissenschaftlichen Institut der Humboldt-Universität lokali-
+sierte Zweigbibliothek Musikwissenschaft der Universitätsbibliothek eignet
+sich aufgrund ihres Bestandes und der kurzen Wege für einen Großteil der
+Arbeiten im Studienalltag. Im Eingangsbereich sind die Handapparate für das
+aktuelle Semester zu finden, sprich die grundlegende Literatur für die jeweili-
+gen Lehrveranstaltungen; diese Bücher sind nicht entleihbar und können somit
+während der Öffnungszeiten von allen Studierenden eingesehen werden. Ab-
+gesehen von den Handapparaten und einigen als «Präsenz» gekennzeichneten
+Beständen (wie in jeder Bibliothek sind dies vor allem Handbücher und Nach-
+schlagewerke) sind alle Medien mit dem Studierendenausweis kostenlos ent-
+leihbar. In der Mediathek stehen Computer zur Verfügung, auf denen etwa No-
+tensatzprogramme genutzt werden können. Technische Hilfe sowie Zugang zu
+Audio- und Videomaterial erhält man über den dort ansässigen Phonothekar.
+Weitere musikwissenschaftliche Medien sind zudem im Grimm-Zentrum zu-
+gänglich, u. a. auch grundlegende Literatur des Fachs in zahlreichen Exempla-
+ren (Lehrbuchsammlung).
+Da der Bestand der Zweigbibliothek bei weitem nicht alle musikwissen-
+schaftlichen Themengebiete vollständig abdecken kann (oder wenn die benö-
+tigten Medien gerade entliehen sind), ist es oft notwendig, auf andere Biblio-
+theken der Stadt auszuweichen oder gar Fernleihdienste zu nutzen. Die ergie-
+bigste Anlaufstelle ist die Musikabteilung der Staatsbibliothek, welche gleich-
+falls nahe beim Institut liegt. Aufgrund des umfangreichen Bestandes sind
+viele Medien hier nicht im Lesesaal untergebracht, sondern werden im Maga-
+zin gelagert oder befinden sich am Standort Potsdamer Straße und müssen
+somit über das Internet bestellt werden. Zudem können – wenn überhaupt –
+nur jüngere Medien entliehen werden, dann jedoch meist mit längeren Fristen
+als in der Universitätsbibliothek. Ab Oktober 2019 (für vorerst zwei Jahre) ist
+die Nutzung der Staatsbibliothek kostenlos möglich.
+
+17
+Zweigbibliothek Musikwissenschaft der Universitätsbibliothek der
+Humboldt-Universität zu Berlin (im Institut, mit Mediathek)
+Am Kupfergraben 5
+10117 Berlin-Mitte
+‹https://www.ub.hu-berlin.de/de/standorte/zwbmusikwissenschaft›
+Jacob-und-Wilhelm-Grimm-Zentrum
+Geschwister-Scholl-Straße 1/3
+10117 Berlin-Mitte
+‹http://www.ub.hu-berlin.de›
+Das Grimm-Zentrum bietet Führungen und Schulungen zu Bibliotheksnut-
+zung, Datenbanken und Literaturverwaltung an:
+‹http://hu.berlin/ub-fuehrungen_und_schulungen›
+Staatsbibliothek zu Berlin · Preußischer Kulturbesitz
+Haus 1, Musikabteilung mit Mendelssohn-Archiv
+Unter den Linden 8 (bzw. während des Umbaus: Dorotheenstraße 27)
+10117 Berlin-Mitte
+‹http://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/musik›
+Amerika-Gedenkbibliothek (Teil der Zentral- und Landesbibliotheken Berlins)
+Blücherplatz 1
+10961 Berlin-Kreuzberg
+‹http://www.zlb.de›
+Weitere Zweigbibliotheken des Stadtbibliotheksverbunds mit Musikabteilun-
+gen sind die Heinrich-Schulz-Bibliothek (Charlottenburg), die Pablo-Neruda-
+Bibliothek (Friedrichshain), die Bezirkszentralbibliothek Mark Twain (Mar-
+zahn), die Helene-Nathan-Bibliothek (Neukölln), die Ingeborg-Drewitz-Biblio-
+thek (Steglitz), die Mittelpunktbibliothek Köpenick Alter Markt und die Janusz-
+Korczak-Bibliothek (Pankow). Die Medien sind zentral recherchierbar über:
+‹http://www.voebb.de›
+Bibliothek des Seminars für Musikwissenschaft der Freien Universität Berlin
+Grunewaldstr. 35
+12165 Berlin-Steglitz
+‹http://www.ub.fu-berlin.de›
+
+18
+Universitätsbibliothek der Universität der Künste Berlin
+(4. Etage der Volkswagenbibliothek TU Berlin)
+Fasanenstr. 88
+10623 Berlin-Charlottenburg
+‹http://www.ub.udk-berlin.de›
+Archiv der Akademie der Künste
+Robert-Koch-Platz 10
+10115 Berlin-Mitte
+‹http://www.adk.de›
+(Bestellung der Medien vorab erforderlich)
+Staatliches Institut für Musikforschung · Preußischer Kulturbesitz
+Tiergartenstr. 1
+10785 Berlin-Tiergarten
+‹http://www.sim.spk-berlin.de›
+
+19
+2. Recherche
+2.1 Überblickswissen
+– Die MGG und der englische New Grove sind die Standardlexika der Mu-
+sikwissenschaft und die erste Anlaufstelle für Überblickswissen.
+– Handbücher bieten gegenüber Lexika detaillierteres Wissen zu enger
+eingegrenzten Themengebieten.
+a) Lexika
+Sei es für eine Seminarsitzung, ein Referat oder eine Hausarbeit: am Anfang
+der Recherchearbeit ist es sinnvoll, sich einen Überblick über das gegebene
+Thema zu verschaffen. Dafür sind die musikwissenschaftlichen Standardle-
+xika, Die Musik in Geschichte und Gegenwart (MGG) und The New Grove Dictio-
+nary of Music and Musicians (NGroveD), am tauglichsten, da ihre außerordent-
+liche Themenfülle in der Musikwissenschaft einzigartig ist. Sie erschienen erst-
+mals ab 1949 (MGG) bzw. 1980 (New Grove), doch existiert jeweils eine zweite
+und überarbeitete Ausgabe, welche den Erstausgaben aufgrund ihres aktuelle-
+ren Informationsstandes (1994–2008 bzw. 2001 ff.) vorzuziehen ist. In der Li-
+teratur wird bei Bezug auf die Zweitausgaben dieser Lexika häufig mit einer
+tiefgestellten «2» im Akronym (MGG2) bzw. im Kürzel (NGroveD2) von den
+Erstausgaben unterschieden, um Verwechslungen zu vermeiden. Neben den
+gedruckten Ausgaben sind über eine HU-Lizenz zudem Online-Versionen der
+Enzyklopädien zugänglich (via VPN-Client auch außerhalb des Campus). MGG
+Online basiert auf MGG2 und wird kontinuierlich aktualisiert und erweitert.
+Grove Music Online ist das Pendant zum englischsprachigen New Grove und
+beinhaltet zudem Artikel aus Speziallexika wie The New Grove Dictionary of
+Opera oder The New Grove Dictionary of Jazz. Der größte Vorteil beider Enzyk-
+lopädien gegenüber populären und allgemein zugänglichen Quellen (wie etwa
+Wikipedia) ist die Gewissheit, dass die Artikel von renommierten Musikwissen-
+schaftler*innen geschrieben wurden und entsprechende wissenschaftliche Au-
+torität besitzen. In beiden Lexika werden die belegten Fakten und gängigen Po-
+sitionen der Forschung relativ kompakt dargelegt.
+Es lohnt sich in der Regel, gleichnamige Artikel in unterschiedlichen Lexika
+anzusehen, da verschiedene Autor*innen auch in Lexikonartikeln verschiedene
+Schwerpunkte setzen – so universell und objektiv sie auch konzipiert sein mö-
+
+20
+gen. Die Musik von Johannes Brahms wird etwa im NGroveD2 strikt nach Gat-
+tungen beschrieben («Chamber music», «Choral works»), während in der
+MGG2 nach abstrakteren Zusammenhängen gegliedert wird («‹Dauernde Mu-
+sik›: Motivische Integration und Form», «Hoher Anspruch und große Dimen-
+sionen»).
+b) Handbücher
+Handbücher sind gegenüber Lexika als Nachschlagewerke nicht alphabetisch,
+sondern thematisch gegliedert und behandeln meist engere Themengebiete.
+So gibt es etwa Handbücher zu einzelnen Komponist*innen, musikalischen
+Gattungen oder musikgeschichtlichen Epochen. Auch hier ist es die Intention
+der Schreibenden, Überblickswissen zu vermitteln, wenngleich der Informa-
+tionsgehalt eines Handbuchs deutlich höher sein kann als der eines Lexikonar-
+tikels. Das bei Bärenreiter und Metzler erschienene Mozart-Handbuch etwa
+zählt rund 700 Seiten und enthält Artikel zu jedem seiner Werke; vom Laaber-
+Verlag gibt es eine ganze Reihe von Mozart-Handbüchern, darunter allein zwei
+Bände zu den Opern.
+Über eine HU-Lizenz können einige Handbücher auch als PDF herunterge-
+laden werden. Dafür muss man sich mit seiner Kennung an einem HU-Rech-
+ner einloggen oder, um von außerhalb des Campus zuzugreifen, den VPN-
+Client nutzen.
+2.2 Vertiefende Recherche
+– Weiterführende Literatur zu einem Thema findet man über Literaturver-
+zeichnisse in der Sekundärliteratur, Bibliographien, Online-Suchma-
+schinen, die Lehrenden und das Durchstöbern der Bibliothek.
+– Die Online-Suchmaschine sollte nicht dafür genutzt werden, an Über-
+blickswissen zu gelangen – dazu dienen Lexika und Handbücher –, son-
+dern zur Literaturrecherche für die Klärung spezieller Fragen.
+a) Literaturverzeichnisse
+Wenn man sich einen Überblick über ein Thema verschafft hat, ist das Ziel der
+anschließenden vertiefenden Recherche, relevante Monographien und Fachar-
+tikel ausfindig zu machen. Hierfür ist es zunächst empfehlenswert, die Lexika
+und Handbücher noch nicht wegzulegen, sondern ihre Literaturverzeichnisse
+
+21
+durchzusehen (jeder Lexikonartikel und jedes Handbuch hat eines). Natürlich
+sollte man auch auf die Literaturhinweise im Fließtext achten.
+Dieses «wilde Bibliographieren» lässt sich noch weiterführen: Auch die so
+gefundene Literatur wird über Literaturangaben verfügen, welche man wieder
+nach interessanten Monographien, Fachartikeln etc. durchsuchen kann. Hier
+gilt generell: je häufiger ein bestimmter Titel in den Literaturverzeichnissen
+der Sekundärliteratur auftaucht, desto dringender sollte man diesen selber le-
+sen – es könnte sich um ein Standardwerk der Forschungsliteratur handeln.
+Zudem sollte man von den jüngsten Titeln ausgehend «rückwärts» bibliogra-
+phieren, um den aktuellen Forschungsstand zu erfassen.
+b) Bibliographien
+Bibliographien sind eigenständige Literaturverzeichnisse, deren Ziel es ist, für
+bestimmte Themengebiete sämtliche existierende Forschungsliteratur aufzu-
+listen. So gibt es etwa eine Haydn-Bibliographie in drei Bänden, die alle Publi-
+kationen über den Komponisten erfasst, die zwischen 1973 und 2001 erschie-
+nen sind – Schriften nach 2001 und vor 1973 sind hier also nicht aufzufinden.
+Gerade die zeitliche Lücke in Richtung Gegenwart muss man durch das Hin-
+zuziehen weiterer Bibliographien schließen. Dafür bieten sich mit Répertoire
+International de Littérature Musicale (RILM) und Bibliographie des Musikschrift-
+tums (BMS) zwei wichtige und ständig aktualisierte Universal-Bibliographien
+der Musikwissenschaft an. RILM verzeichnet sämtliche musikwissenschaft-
+lichen Schriften, die seit 1967 erschienen sind, BMS jene ab 1950. Da beide
+inzwischen digitalisiert wurden, sind gedruckte Exemplare aus der Mode ge-
+kommen. Für die Suche von Literatur, die vor dem Erfassungszeitraum von
+RILM und BMS erschienen ist, muss jedoch auf andere Bibliographien zurück-
+gegriffen werden.
+c) Online-Suchmaschinen
+Die Vorzüge von Suchmaschinen liegen auf der Hand: Durch die Eingabe von
+Stichwörtern kann man zu jedem gewünschten Thema passende Literatur fin-
+den, auf die man über das Durchsehen von Literaturverzeichnissen weniger
+bequem oder überhaupt nicht gestoßen wäre. Doch Google ist kein wissen-
+schaftliches Findmittel; für wissenschaftliche Recherchen eignet sich allenfalls
+Google Scholar, oftmals kann man darüber sogar einige Volltexte einsehen. Das
+ist zwar bequem, jedoch sollte man immer mit einem kritischen Blick auf die
+Suchergebnisse schauen.
+
+22
+Die Suchmaschine ist zwar die mit Abstand präziseste Recherchemethode –
+dementsprechend präzise müssen aber auch die eigenen Literaturbedürfnisse
+sein. Ist die Suchanfrage noch recht unspezifisch, verliert man sich schnell in
+der Vielzahl an Treffern. Mittels Operatoren, Trunkierungen, Maskierungen
+und Phrasensuche kann die Recherche immer weiter eingegrenzt und spezifi-
+ziert werden.
+Zum Einstieg in ein Thema sei von der Suchmaschine abgeraten. Will man
+sich etwa ganz allgemein über Karlheinz Stockhausen informieren und gibt
+dessen Namen geradewegs in die Primus-Suchmaschine (den digitalen Biblio-
+thekskatalog der HU) ein, so ist man mit rund 1.500 Treffern konfrontiert, aus
+denen kaum sinnvoll zu selektieren ist. Statt dass man sich blind irgendeinen
+dieser Titel zur einführenden Lektüre heraussucht, konsultiert man lieber zu-
+erst MGG oder New Grove. Zur Online-Suche kann man zurückkehren, sobald
+sich die Fragestellungen spezifiziert haben und das Lexikon den inhaltlichen
+Ansprüchen nicht mehr genügt.
+Für die Musikwissenschaft relevante Suchmaschinen stellen vor allem On-
+line-Bibliographien und Online-Bibliothekskataloge mit Suchfunktion dar.
+Letztere sind für die umfassende Recherche nach Literatur allerdings ungeeig-
+net: Wer nur das Primus-Suchportal benutzt, wird eben nur auf Literatur und
+Medien stoßen, welche in einer universitätseigenen Bibliothek zu finden oder
+per Lizenz online einsehbar sind. Diese Einschränkung mag praktisch erschei-
+nen – man hat weniger Treffer, aus denen selektiert werden muss –, aber man
+verpasst dadurch auch anderweitig verfügbare und womöglich besonders nütz-
+liche Literatur, macht sich die Arbeit also nur schwerer.
+Die empfehlenswerte Herangehensweise ist es daher, zunächst in den On-
+line-Bibliographien RILM und BMS nach interessanten Titeln zu recherchie-
+ren, um diese dann auf ihre Verfügbarkeit in verschiedenen Bibliotheken per
+Katalogsuche zu überprüfen. Über den Kooperativen Bibliotheksverbund Berlin-
+Brandenburg (KOBV) kann man sich schnell einen Überblick über thematisch
+passende Bestände aller Bibliotheken in Berlin verschaffen. Literaturempfeh-
+lungen sollte man sich selbstverständlich auch von den Lehrenden holen. Und
+nicht zuletzt kann sich auch der spontane Gang in die Institutsbibliothek loh-
+nen, sobald man ihren Aufbau versteht (Regensburger Verbundklassifikation)
+und weiß, in welchem Regal die gewünschten Informationen zu finden sind.
+
+23
+2.3 Quellen und Primärliteratur
+– Dank Briefausgaben, Faksimilebänden und Online-Datenbanken ist es
+leicht, an Primärquellen zu kommen.
+– Bei Notentexten ist für die wissenschaftliche Auseinandersetzung stets
+eine historisch-kritische Ausgabe vorzuziehen.
+Man sollte seine Recherchearbeit keineswegs auf das Durchsehen von Sekun-
+därliteratur beschränken. Es lohnt sich in mehrfacher Hinsicht, einen Blick in
+die eigentlichen Forschungsgegenstände (Quellen) zu werfen und diese auch
+in das eigene Referat bzw. die eigene Hausarbeit einzubeziehen. Dadurch er-
+öffnet sich etwa die Möglichkeit, verschiedene Thesen und Analyseansätze aus
+der Literatur anhand der betrachteten Primärquelle zu beurteilen und zu ver-
+gleichen, also in einen Dialog mit der musikwissenschaftlichen Forschung zu
+treten, anstatt lediglich zu referieren, welche Meinungen es in der Forschung
+so gibt. Auf diese Weise eignet man sich kritisches Lesen an. Außerdem kann
+man nur auf eigene Gedanken und Fragestellungen kommen, wenn man sich
+mit den Quellen selbst auseinandersetzt.
+Im Zeitalter von Briefausgaben, Faksimilebänden und Online-Datenbanken
+ist der Zugriff auf Primärliteratur meistens unkompliziert. Es ist nicht nötig,
+zur Sichtung einiger Manuskriptblätter Arnold Schönbergs nach Wien zum
+Arnold-Schönberg-Center zu fahren, da die Quellen als Scans in einer Daten-
+bank auf der Website dieses Instituts zur Verfügung stehen. Aber nicht in allen
+Fällen hat man es so bequem, da die digitale Aufbereitung von Primärliteratur
+in der Musikwissenschaft noch in ihren Anfängen steckt. Umso mehr lohnt
+sich der Gang in die Bibliothek: Was noch nicht digitalisiert ist, findet man
+möglicherweise hier gedruckt, in Form von Reproduktionen und Transkriptio-
+nen. Gerade letztere sind unschätzbar: Wer schon einmal versucht hat, die
+Hand- oder Notenschrift Beethovens zu entziffern, ist für die ‹Übersetzung› in
+den Brief- und Skizzenbänden sehr dankbar.
+Wenn man nach relevanter Primärliteratur für das eigene Thema sucht, ist
+es die einfachste und effektivste Methode, sich von der Sekundärliteratur inspi-
+rieren zu lassen. Wer sich etwa in die Literatur über das Singspiel Die Entfüh-
+rung aus dem Serail einliest, wird in nahezu jedem Text auf die berühmte Brief-
+stelle stoßen, in welcher Mozart fordert, dass Musik «auch in der schaudervoll-
+sten lage, das Ohr niemalen beleidigen, sondern doch dabey vergnügen muß,
+folglich allzeit Musick bleiben Muß». Solche durch wiederholtes Auftreten in
+
+24
+der Forschungsliteratur offenbar schon obligatorisch gewordene Quellen – und
+davon gibt es viele – sollte man sich unbedingt einmal selbst angesehen haben,
+in diesem Fall also den kompletten Brief als Transkription in einer Mozart-
+Briefausgabe. Diese findet man mithilfe eines Literaturverzeichnisses, über
+eine Suchmaschine oder direkt im Regal der Bibliothek. Überhaupt ist dieser
+Schritt notwendig, wenn man den Brief etwa im Rahmen einer Hausarbeit er-
+wähnen will, da man Briefe nicht aus zweiter Hand – also als Übernahme aus
+einem Text der Sekundärliteratur – zitieren sollte, sondern direkt aus Briefaus-
+gabenbänden. Dies gilt natürlich nicht nur für Briefe, sondern auch für alle
+anderen Arten von Quellen.
+In der Musikwissenschaft hat man es bei Primärliteratur vor allem mit No-
+tentexten zu tun. Viele Werke liegen in unzähligen Ausgaben vor; für das wis-
+senschaftliche Arbeiten bevorzugt man die sogenannten historisch-kritischen
+Ausgaben, welche den Notentext am vertrauenswürdigsten wiedergeben. Man
+findet sie vor allem als großformatige Gesamtausgaben in der Bibliothek. Was
+eine historisch-kritische Notenausgabe auszeichnet, erfährt man am besten
+durch die Lektüre eines editorischen Kommentars, des sogenannten kritischen
+Berichts, welcher in jeder dieser Ausgaben enthalten sein bzw. als separater
+Band vorliegen sollte.
+Bei Scans der Online-Notentextbibliothek IMSLP, alten Studienpartituren
+oder kommerziellen Notenkompilationen («Die schönsten romantischen Kla-
+vierstücke») sollte man, was die Authentizität des Notentexts anbelangt, skep-
+tisch sein. Zwar erfüllen sie für einen schnellen Überblick durchaus ihren
+Zweck, für eine nähere Beschäftigung sollte man jedoch immer zur kritischen
+Ausgabe greifen. Moderne Studienpartituren hingegen, etwa die vom Henle-
+Verlag, von Bärenreiter oder der Universal-Edition, übernehmen den Notentext
+in der Regel aus den kritischen Ausgaben, sind also ebenfalls für die wissen-
+schaftliche Arbeit brauchbar. Man schaue also immer nach einem Kommentar,
+welcher über die Herkunft des Notentexts Auskunft gibt.
+Im Übrigen gibt es natürlich nicht zu jedem Werk eine kritische Ausgabe.
+In diesem Fall muss man sich mit der Partitur zufriedengeben, die man be-
+kommen kann, und gerade bei Detailanalysen immer im Hinterkopf behalten,
+dass den Noten möglicherweise nicht zu trauen ist.
+
+25
+3. Referate
+3.1 Herangehensweise
+– Referate sind ein zentraler Bestandteil des Studiums und ermöglichen
+es, verschiedenste Aspekte wissenschaftlichen Arbeitens zu erproben; in
+Seminaren dienen sie häufig als Vorstufe zur Hausarbeit.
+– Studentische Referate richten sich an die Studierenden im Seminar und
+sind anregend und diskussionsstiftend zu gestalten.
+– Anstelle allgemeiner Informationen sollten konkrete Beispielbetrach-
+tungen den Schwerpunkt eines Referats bilden.
+– Für die Vorbereitung von Referaten sind Probedurchgänge unerlässlich.
+Im Studium wird man kaum ein Seminar erleben, welches auf studentische
+Referate als Teil des Lehrkonzepts verzichtet. Zum Erarbeiten und Halten eines
+Referats muss man sich mit verschiedensten Aspekten wissenschaftlichen Ar-
+beitens auseinandersetzen (etwa Themenfindung und -formulierung, Recher-
+che, inhaltliche Gliederung, Visualisierung und schließlich auch Rhetorik). Re-
+ferate können außerdem als intensive Vorbereitung zur Modulabschlussprü-
+fung dienen (etwa einer Hausarbeit zum eigenen Referatsthema), so dass ihre
+gründliche Vorbereitung im laufenden Semester den Arbeitsaufwand für Prü-
+fungen erheblich reduzieren kann. An keiner anderen Stelle im Studium be-
+kommt man eine vergleichbare Chance, sich ohne Notendruck ausführliches
+Feedback über die eigene Leistung von Lehrenden und anderen Studierenden
+zu holen.
+Bevor man sich an die Themenwahl oder gar an die Ausarbeitung des eige-
+nen Referats macht, sollte man sich die Situation im Seminar vergegenwärti-
+gen. Die Dozent*innen haben verschiedene Vorstellungen davon, wie Referate
+in Seminare einzubinden sind – von strengen Kurzreferaten mit ca. zehn Mi-
+nuten Länge bis hin zu über einstündigen Gruppenbeiträgen ist alles vorstell-
+bar. So verhält es sich auch mit den möglichen Referatsthemen, welche je nach
+Seminarkonzept mehr oder weniger eingeschränkt sein können. Meistens wird
+verlangt, innerhalb eines größeren Themenfeldes nur einen Teilaspekt oder ein
+Beispiel zu bearbeiten, hierzu eine spezifischere Fragestellung zu formulieren
+und daraufhin eine sinnvolle Auswahl an Aspekten zu treffen, die für die Fra-
+gestellung relevant erscheinen. Häufig werden Themen vorgeschlagen, was je-
+doch nicht davon abhalten soll, im Laufe der Recherche eigene Fragestellungen
+
+26
+zu entwickeln. Wenn man sich in irgendeiner Weise unklar über die Anforde-
+rungen ist, sollte man Nachfragen nicht scheuen und diese direkt im Seminar,
+in einer Sprechstunde oder per E-Mail stellen.
+Nun ist die Konzeption des eigenen Referats nicht nur von den Rahmenbe-
+dingungen abhängig, die von der Seminarleitung vorgegeben werden, sondern
+auch von den Kommiliton*innen, an welche man sich vor allem richtet. Man
+sollte ein Referat nicht als Gelegenheit zur Selbstdarstellung oder als Übung in
+Selbstbehauptung vor den Lehrenden verstehen, sondern als einen Beitrag
+zum Seminargeschehen, an den alle Teilnehmenden anknüpfen können – es
+kommt eher darauf an, einen fruchtbaren Dialog zu ermöglichen, als einen
+brillanten Monolog zu halten. Im besten Fall knüpft man an vorherige Semi-
+narsitzungen an, indem man etwa vergangene Diskussionen inhaltlich auf-
+greift und durch die Einführung neuer Perspektiven wiederbelebt. Auch kann
+man seine eigene Position zum gewählten Thema einer fremden gegenüber-
+stellen oder beide direkt anhand der Primärquellen auf ihre Schlüssigkeit über-
+prüfen. Ob z. B. die Symphonie fantastique von Hector Berlioz als «psychede-
+lisch» gelten kann, wie es etwa Leonard Bernstein behauptet hat, könnte man
+anhand einer Notentextanalyse an den musikalischen Mitteln des Werks fest-
+machen oder widerlegen. Solche Untersuchungen müssen dabei nicht brillie-
+ren und gefestigte Ergebnisse liefern, sollten aber eine selbständige Auseinan-
+dersetzung mit Literatur und Quellen erkennen lassen. Als Idee für ein Referat
+käme auch in Frage, ausgehend von einem Text aus der Sekundärliteratur in
+eine Betrachtung der behandelten Primärquellen überzugehen, um eine eigene
+Position zu gewinnen – und die kann der Literatur durchaus widersprechen.
+Diesen Prozess so darzustellen, als würden die eigenen Thesen tatsächlich erst
+«live» in der Gegenüberstellung von Quelle und Literatur entstehen, kann das
+eigene Referat interessant und anregend machen. Ein positiver Nebeneffekt
+dieser Herangehensweise ist es, dass sich die anschließende Diskussion im Se-
+minar wie von selbst ergibt: Da man sowohl die Quellen selbst als auch ver-
+schiedene Blicke auf sie präsentiert, ist für genug Diskussionsstoff gesorgt.
+Würde man nur Lexikon- und Handbuchwissen referieren (und die Primär-
+quellen nur erwähnen, ohne auf sie genauer einzugehen), so gäbe es womög-
+lich kaum Anlass für weitere Auseinandersetzungen im Seminar. Es ist außer-
+dem ratsam, zusätzliches Material oder geeignete Fragen für eine Diskussion
+in der Hinterhand zu haben, sollte sich die Diskussion zäh gestalten.
+
+27
+Das bloße Aufzählen von Gliederungspunkten zu Beginn eines Referats
+oder überlange Auskünfte über «Allgemeines» zum Thema sind wenig über-
+zeugende Einstiege. Man sollte bemüht sein, so schnell wie möglich in die Tie-
+fen der Fragestellungen und Beispielbetrachtungen vorzudringen, und einen
+ausgedehnten Prolog vermeiden. Einer bloß erzählten Gliederung ist es vorzu-
+ziehen, die eigenen Intentionen hinter der Themenwahl kurz wiederzugeben
+und konkrete Fragen zu präsentieren, welche dann die Wegmarken während
+des Referats darstellen können. Ähnliches gilt für den Punkt «Allgemeines»:
+Zwar ist es meist nötig, einige Fakten zur Kontextualisierung des eigenen The-
+mas hinzuzuziehen (wobei immer zu beachten ist, was im Seminar schon be-
+handelt wurde und welcher Wissensstand vorausgesetzt werden kann), jedoch
+sollte dies nicht en bloc zum Referatsbeginn geschehen, sondern über den ge-
+samten Vortrag immer wieder in kleiner Dosierung verteilt. Beim Zuhören ver-
+liert man schnell die Geduld, wenn ein Referat anfangs lange an der Oberfläche
+klebt und nicht zügig zum Kern der Sache vordringt.
+Da allgemeine Fakten kein Selbstzweck sind, ist auch das beliebte Erzählen
+von Biographien zu vermeiden: Soll im Referat etwa ein musikalisches Werk
+behandelt werden, ist der Lebenslauf des Komponisten irrelevant, mit Aus-
+nahme vielleicht von biographischen Bezügen zu besagtem Werk, welche je-
+doch häufig nur anekdotisch sind und selten zu handfesten Einsichten führen
+– man sollte sie kennen, jedoch nicht das Referat daran ausrichten. Dies gilt für
+jede Art von Referatsthema, auch wenn tatsächlich nur eine einzelne Persön-
+lichkeit in den Fokus genommen werden soll. Die relevante Fragestellung ist
+nämlich nicht «Was hat diese Person alles gemacht?», sondern «Warum ist
+diese Person für das Seminar interessant?».
+Zur Vorbereitung eines Referats gehört auch eine genaue Zeitplanung. Man
+sollte genau wissen, wie viel Zeit jeder Abschnitt in Anspruch nimmt (inklusive
+Klang- und Videobeispielen), was nur durch Probedurchgänge herauszufinden
+ist.
+
+28
+3.2 PowerPoint-Präsentationen
+– Gut gewählte Referatsthemen begünstigen die Visualisierung; diese ist
+jedoch kein Selbstzweck, sondern sollte die Argumentation stützen.
+– Stichpunktfolien sind zu vermeiden; was man als Referent*in im eige-
+nen Vortrag spricht, muss nicht zusätzlich an der Wand stehen.
+– Das Foliendesign sollte schlicht gehalten werden; Schrift und Abbildun-
+gen müssen auch aus der Ferne gut erkennbar sein.
+– Auch in PowerPoint-Präsentationen müssen wissenschaftliche Formalia
+wie Quellennachweise beachtet werden.
+Eine PowerPoint-Präsentation (im Folgenden «PPP», selbstverständlich kön-
+nen auch andere Programme wie Keynote oder Prezi genutzt werden) ist für ein
+studentisches Referat keinesfalls Pflicht und für Formate wie das «Kurzreferat»
+sogar eher ungünstig. Unverzichtbar hingegen ist die überzeugende Visualisie-
+rung der Vortragsinhalte – ob dies nun mit Tafelbildern, Folien oder einem
+Handout geschieht, spielt keine Rolle. Eine PPP stellt allerdings insofern die
+attraktivste Lösung dar, als sie alle multimedialen Ansprüche erfüllt: In ihr
+kann mühelos Text-, Bild-, Klang- und Videomaterial eingebunden werden. Da-
+bei ist es wichtig, solche Medieneinsätze gut vorzubereiten und zu erproben,
+damit sie im Referat reibungslos ablaufen; in jedem Fall ist es ratsam, die PPP
+auch als PDF bereitzuhalten, sollte es beim Öffnen der Präsentationsdatei am
+Institutscomputer zu Problemen kommen. Bei Klangbeispielen ist auf eine
+gute Soundqualität zu achten, weshalb oftmals CDs oder Soundfiles mit hoher
+Codierungs-Bitrate gegenüber Klangbeispielen auf YouTube vorzuziehen sind.
+Visualisierung ist kein Selbstzweck, sondern ein Mittel zur Darstellung der
+inhaltlichen Argumentation. Doch begünstigt ein gut gewähltes Referatsthema
+Visualisierung, indem es den Schwerpunkt auf die Betrachtung von Beispielen
+richtet. Im Umkehrschluss handelt es sich meist dann um eine eher misslun-
+gene Präsentation, wenn zu viel Allgemeines erzählt und zu wenig veranschau-
+licht wird. Im letzteren Fall erlebt man häufig, dass die PPP nur aus Stich-
+punktfolien besteht – eine verbreitete, aber schlechte Form der Visualisierung.
+Wenn man durch das Überfliegen einer Stichpunktfolie (die im schlimmsten
+Fall auch noch in Gänze abgelesen wird) bereits über die nächsten fünf Minu-
+ten des Referats Bescheid weiß, wird die Bereitschaft sinken, sich das Ganze
+noch aufmerksam anzuhören. Was referiert wird, muss in der Regel nicht auch
+
+29
+noch an der Wand stehen. Und falls man die eigenen Inhalte ohne umfangrei-
+che Stichpunktfolien kaum für vermittelbar hält, sollte man vielleicht eher die
+eigene Schwerpunktsetzung noch einmal überdenken und sie zugunsten einer
+differenzierteren Visualisierung überarbeiten.
+Natürlich ist deshalb nicht jede Art von Text in einer PPP ausgeschlossen:
+Präzise formulierte Thesen etwa sind als Pointe besonders wirksam, wenn sie
+– festgehalten auf einer separaten Folie – ihre Bedeutung auch visuell zur Gel-
+tung bringen. Genauso lohnt es sich, längere Zitate abzubilden, wenn man sie
+nicht nur einmal vorliest, sondern auf sie ausführlicher eingeht. Generell sollte
+man die Beispiele, die man in sein Referat einbindet, auch gründlich erläutern
+und auswerten. Niemand hat etwas davon, wenn im Vortrag ein interessantes
+Beispiel zwar erwähnt, aber nicht weiter behandelt wird. Umgekehrt bedeutet
+dies auch, dass es nicht sinnvoll ist, inhaltliche Randbemerkungen mit eigenen
+Folien auszuschmücken, da man so nur vom eigentlichen Thema ablenkt.
+Dementsprechend sollte die PPP auch nicht zu kleinschrittig angelegt sein:
+Wird alle paar Sätze in eine neue Folie gesprungen, ist es sehr anstrengend,
+dem Referat zu folgen.
+Es empfiehlt sich, ab und zu leere Folien einzubauen bzw. die PPP auszu-
+blenden – etwa bei Überleitungen und überhaupt anstelle von Stichpunktfo-
+lien –, damit die Aufmerksamkeit der Zuhörenden wieder auf die referierende
+Person fällt und die Augen nicht nur an der PPP kleben. Generell ist für Ab-
+wechslung zu sorgen: Es gilt u. a. zu zeigen, erklären, hinterfragen, definieren,
+diskutieren, und man sollte niemals zu lange bei einem dieser Präsentations-
+modi stehenbleiben. Ob man mit einem ausformulierten Skript oder lediglich
+mit Stichpunkten als Gedankenstütze referiert, kann individuell entschieden
+werden – je nachdem, womit man sich wohler fühlt.
+Noch einige konkrete Empfehlungen zur Gestaltung einer PPP: Das Design
+sollte so schlicht wie möglich sein, am besten schwarze Schrift auf weißem
+Hintergrund oder umgekehrt. Ornamente und sonstige Ausschmückungen
+mögen zwar hübsch aussehen, sind aber unnötig, lenken ab und wirken oft
+unprofessionell. Aus demselben Grund verzichtet man am besten auf Spezial-
+effekte beim Folienübergang oder bei der Einblendung von Elementen. Für ab-
+gebildeten Text sollten eine serifenlose Schriftart sowie ein möglichst hoher
+Schriftgrad (mind. 24 pt) gewählt werden – auch in den hintersten Reihen
+sollte man alles klar erkennen können. Dementsprechend müssen auch einbe-
+zogene Bilder, Notenbeispiele und Videos so groß wie möglich dargestellt wer-
+den, am besten jeweils auf einer eigenen Folie – Collagen sind zu vermeiden.
+
+30
+Ausführliche Notenbeispiele und große Partiturausschnitte haben in einer PPP
+keinen Platz; sie sollten für die Zuhörenden in Form von Ausdrucken bereit-
+stehen, falls die Betrachtung des Notentexts ein Teil des Referats ist. Auf einer
+Folie ist höchstens noch ein vergrößerter Klavierauszug entzifferbar.
+Auch wenn es sich bei einem Referat im Vergleich zu einer Hausarbeit um
+ein weniger strenges Format handelt, müssen auch hier einige grundlegende
+wissenschaftliche Formalia umgesetzt werden. So sollte jede Abbildung, jedes
+Zitat, jedes Klangbeispiel in Form einer Quellenangabe nachgewiesen werden.
+Diese Angaben sollte man in der PPP unter die entsprechenden Abbildungen
+setzen, und zwar für alle gut lesbar, denn auch der Quellennachweis ist kein
+Selbstzweck, sondern bietet den Zuhörenden wichtige Angaben zur Eigen-
+recherche. Klangbeispiele kündigt man mündlich mit den Namen der Inter-
+pret*innen sowie dem Erscheinungsdatum an.
+3.3 Handouts
+– Anstelle einer Stichpunktsammlung ist die Form des Thesenpapiers
+empfehlenswert.
+– Notenbeispiele und andere Materialien können separat ausgeteilt wer-
+den.
+Für Handouts gilt zunächst genau wie für PowerPoint-Präsentationen, dass sie
+mehr als die bloße Reduktion des eigenen Stichpunktzettels sind. Für die Zu-
+hörenden eines Referats dienen Handouts dazu, auch zu späterer Zeit noch die
+wichtigsten Inhalte rekapitulieren zu können – ohne ihnen dabei die Notwen-
+digkeit des Mitschreibens zu ersparen. Dafür ist die Form des Thesenpapiers
+besonders geeignet, in dem man in einigen Sätzen versucht, das eigene Referat
+zusammenzufassen und die eigenen Thesen prägnant wiederzugeben. Diese
+können durch passende Zitate, Abbildungen oder kürzere Erläuterungen un-
+termauert werden, wobei ein Umfang von zwei DIN-A4-Seiten (idealerweise
+Vorder- und Rückseite eines einzigen Blatts) nicht überschritten werden sollte.
+Durch die Bereitstellung von Thesen ist auch für handfesten Diskussionsstoff
+gesorgt, sofern sie nicht nur Plattitüden darstellen.
+Abgesehen vom eigentlichen Handout kann es nützlich sein, noch weiteres
+Material in gedruckter Form bereitzustellen. Wird im Referat etwa auf ausführ-
+
+31
+liche Notenbeispiele, lange Zitate, umfangreiches Bildmaterial o. Ä. eingegan-
+gen, welche auf dem Handout keinen Platz finden, so kommt man den Zuhö-
+renden sehr entgegen, wenn man all dies auch unabhängig von der Power-
+Point-Präsentation zugänglich macht. In Absprache kümmert sich die Lehrper-
+son um die Vervielfältigung, sofern man ihr die Materialien rechtzeitig – am
+besten schon eine Woche vor dem Referat – zukommen lässt. Zusätzlich sollten
+Handout und Materialien auch im Moodle-Kurs hochgeladen werden (Texte im-
+mer als PDF).
+
+32
+4. Hausarbeiten
+4.1 Formalia
+– Umfang einer Hausarbeit: im Bachelor je nach Modul ca. 10–20 Seiten;
+im Master ca. 20 Seiten
+– Bestandteile: Deckblatt, Inhaltsverzeichnis, Text, Verzeichnisse, Anhang
+(Materialien, Eigenständigkeitserklärung)
+– Abgabe Ende März bzw. September als Druckexemplar im DIN-A4-For-
+mat (digitale Abgabe nur nach entsprechender Vereinbarung)
+a) Umfang einer Hausarbeit
+Laut Studienordnung beträgt der Umfang einer Hausarbeit im Bachelorstu-
+dium je nach Modul ca. 10–20 Seiten, im Masterstudium generell ca. 20 Seiten.
+Die Seitenangaben beziehen sich auf den Fließtext der Arbeit, also den Teil
+zwischen Inhalts- und Literaturverzeichnis.
+b) Bestandteile der Arbeit
+Idealtypisch setzt sich die Arbeit aus folgenden Teilen zusammen:
+– Deckblatt
+– Inhaltsverzeichnis
+– Haupttext
+– Verzeichnisse
+– Anhang
+– Notenbeispiele, Abbildungen, Tabellen, Schemata, Quellentexte
+(falls im Haupttext zu platzraubend)
+– unterschriebene Eigenständigkeitserklärung
+– ausgedrucktes Prüfungsprotokoll
+c) Abgabe
+Der Abgabetermin für Hausarbeiten liegt normalerweise am Ende der Monate
+März bzw. September und kann nach der Prüfungsanmeldung auch über
+AGNES eingesehen werden. Die Arbeit wird als Druckexemplar (DIN-A4-For-
+mat, einseitig bedruckt, lose oder eingespannt im Hefter) im Sekretariat oder
+
+33
+beim Phonothekar abgegeben oder in den weißen Briefkasten im Foyer des In-
+stituts eingeworfen. Weitere Möglichkeiten, etwa eine digitale Abgabe (immer
+als PDF), sind mit der jeweiligen Lehrperson abzustimmen.
+4.2 Text
+– Für Hausarbeiten sind zwei bis drei Wochen Arbeitszeit einzuplanen.
+– Ein Referat kann nicht so einfach «verschriftlicht» werden, wie der Be-
+griff glauben macht.
+– Wissenschaftliches Schreiben erfordert methodische Vorüberlegungen,
+eine klar formulierte und gut abgegrenzte Fragestellung bzw. These,
+nachvollziehbares und ausgewogenes Argumentieren sowie einen präzi-
+sen und verständlichen Sprachgebrauch.
+– Die Textgliederung richtet sich nach dem Inhalt; die Dreiteilung in Ein-
+leitung – Hauptteil – Schluss sollte erkennbar sein.
+– Korrekturdurchgänge sind unerlässlich, der Text soll vollkommen feh-
+lerfrei sein; hierzu müssen Rechtschreibung, Tippfehler und die Argu-
+mentation kontrolliert werden; das Korrekturlesen durch andere ist zu-
+sätzlich zu empfehlen.
+a) Zeitdisposition
+Die für eine Hausarbeit einzuplanende Zeit – von den ersten Rechercheschrit-
+ten bis zur Abgabe der Arbeit – hängt ab vom jeweiligen Arbeitstyp, den fach-
+lichen Vorkenntnissen, dem Thema und anderweitigen Verpflichtungen. Ei-
+nige Studierende machen sich bereits in den ersten Semesterwochen Gedan-
+ken zur Hausarbeit und sammeln Materialien, so dass die Hauptarbeit schnel-
+ler von der Hand geht. Andere brauchen den Zeitdruck des Abgabetermins, um
+kreativ zu werden. Die langfristige Auseinandersetzung mit einem Thema
+kann für das Gelingen der Arbeit hilfreich sein; doch sollte nicht vernachlässigt
+werden, dass selbst aus der letzten Lehrveranstaltungssitzung noch wichtige
+Anregungen hervorgehen können. Es empfiehlt sich, für die entscheidenden
+Überlegungen und die Niederschrift der Arbeit die vorlesungsfreie Zeit zu re-
+servieren, da diese im Gegensatz zum laufenden Semesterbetrieb den nötigen
+Freiraum für umfangreiche Recherche und konzentriertes Arbeiten bietet.
+Auch die fachlichen Vorkenntnisse und das Thema haben Einfluss auf die
+Arbeitszeit. Zum Beispiel fordert eine Arbeit, die das Ziel verfolgt, Johannes
+
+34
+Brahms’ Verhältnis zur Musikstadt Leipzig darzustellen – hierzu wären u. a.
+sämtliche Bände seines Briefwechsels zu konsultieren – andere Fähigkeiten als
+eine gattungstheoretische Untersuchung zum einzigen überlieferten Satz von
+Gustav Mahlers Klavierquartett a-Moll. Studierenden, die auf musiktheoreti-
+schem Terrain noch wenig bewandert sind, wird letzteres Thema einige
+Schwierigkeiten bereiten; Partituranalyse kann generell ein sehr zeitintensives
+Unterfangen sein. Umgekehrt wird jemand, der mit der musikalischen Land-
+schaft im Deutschland des 19. Jahrhunderts nicht vertraut oder im Umgang mit
+historischem Briefmaterial unerfahren ist, zunächst grundlegende Kompetenz-
+lücken füllen müssen, um Brahms’ Haltung zu Leipzig als Musikstadt retro-
+spektiv ermitteln und einordnen zu können.
+Nicht zuletzt sind Nebenjobs, Praktika und private Termine ebenso zu be-
+rücksichtigen wie die Dauer der vorlesungsfreien Zeit. Die Semesterferien sind
+im Winter (Mitte Februar bis Mitte April) meist einen Monat kürzer als im
+Sommer (Mitte Juli bis Mitte Oktober) und bieten somit weniger Zeit für Haus-
+arbeiten. Vor allem am Beginn des Studiums sollte man sich nicht selbst über-
+schätzen und etwas mehr Zeit für die ersten Hausarbeiten einkalkulieren.
+Bei Modulabschlussprüfungen in Seminaren ist es häufig möglich, ein dort
+gehaltenes Referat der Hausarbeit zugrunde zu legen. Dann ist weniger Ar-
+beitszeit zu veranschlagen (ca. zwei Wochen) als für eine von Grund auf zu
+erarbeitende Hausarbeit (ca. drei Wochen) – jeweils einschließlich Korrektur-
+durchläufen.
+b) «Verschriftlichung» eines Referats
+Soll aus dem Referat ein schriftlicher Text entstehen, so muss man bei der Um-
+und Ausarbeitung den Adressaten- und Medienwechsel berücksichtigen. Ein
+Referat richtet sich an die Seminargruppe, wohingegen die schriftliche Arbeit
+ideell die musikwissenschaftliche Forschung insgesamt adressiert, welche real
+durch die Lehrperson vertreten wird. Im Text können manche Fachbegriffe
+und Sachverhalte, die gegenüber der Seminargruppe möglicherweise erklärt
+werden mussten, vorausgesetzt werden. Auch kohärenzstiftende Formulierun-
+gen («wie gesagt …» usw.) entfallen in der schriftlichen Ausarbeitung. Im Ge-
+gensatz zum Publikum eines Referats können beim Lesen eigene Wissenslü-
+cken durch den Rückgriff auf bibliothekarische Ressourcen eigenständig besei-
+tigt, komplizierte Passagen mehrmals gelesen und zu früheren Textstellen zu-
+rückgeblättert werden.
+
+35
+Die auf einem Referat fußende Hausarbeit bietet die Chance, die präsentier-
+ten Resultate weiterzudenken und in angemessener Ausführlichkeit zu entfal-
+ten. Besonders die Seminardiskussion im Anschluss an das Referat kann
+fruchtbare Anregungen zur Vertiefung der Gedanken in der schriftlichen Ar-
+beit liefern. Umgekehrt wird eine leere Ausdehnung durch Textpassagen, die
+weder neue Erkenntnisse noch für das Verständnis der Thesen nützliche Bei-
+spiele liefern, bei der Lektüre als lediglich aufgeblähtes Referat ins Auge fallen.
+Oftmals ist es auch nötig, das Referatsthema für die Hausarbeit (noch weiter)
+einzuschränken, das methodische Vorgehen zu überdenken oder zu schärfen
+oder andere Schwerpunkte zu setzen. In jedem Fall sollte man den themati-
+schen Zuschnitt rechtzeitig mit der Lehrperson absprechen, z. B. in einer
+Sprechstunde. Manchmal wird vorab auch ein Exposé zur geplanten Hausar-
+beit von der Lehrperson angefragt. In einem Exposé soll das Vorhaben skizziert
+werden, ähnlich wie in der Einleitung der Hausarbeit selbst (siehe Weiteres
+dazu auf S. 37 (4.2 d)).
+c) Wissenschaftliches Schreiben
+In einer Hausarbeit setzt man sich vermittels einer These, einer Fragestellung
+oder mit dem Anspruch, einen Überblick über ein Thema zu liefern, mit einem
+Gegenstand auseinander und gelangt unter Einsatz wissenschaftlicher Metho-
+dik und unter Berücksichtigung von wissenschaftlicher Sekundärliteratur zu
+einem Ergebnis. Da sich eine Hausarbeit ideell an die musikwissenschaftliche
+Forschung insgesamt richtet, sollte der Text zudem bestimmten stilistischen
+Anforderungen gerecht werden.
+Einer jeden Argumentation gehen methodische Überlegungen voraus: Wel-
+che Arbeitsschritte werden in welcher Reihenfolge organisiert, und warum?
+Dies hilft, das eigene Vorgehen zu strukturieren und ein methodisch sauberes
+Arbeiten zu gewährleisten. Indem man seine Vorgehensweise zu Beginn des
+Textes kurz darlegt, verhilft man auch den Leser*innen zu einem besseren Ver-
+ständnis des Inhalts.
+Gedankengänge sollten verständlich und nachvollziehbar dargelegt werden.
+In jedem Textabschnitt muss der Bezug zum Thema erkennbar bleiben, und
+auch die einzelnen Überlegungen stehen idealerweise miteinander in Zusam-
+menhang. Nicht nur die Argumente sollten erklärt und an Beispielen erläutert,
+sondern nach Möglichkeit auch abweichende und gegenteilige Positionen ge-
+prüft werden.
+
+36
+Der Inhalt ist so angenehm wie möglich, aber so komplex wie nötig zu ver-
+mitteln. Allzu komplizierte Formulierungen und die gehäufte Nutzung von
+Schachtelsätzen können das Verständnis des Textes ebenso beeinträchtigen,
+wie ein Staccato kurzer Hauptsätze den Gedankengang und Lesefluss abreißen
+lässt.
+Bei der Verwendung von Fachbegriffen und Fremdwörtern sollte man sich
+stets von neuem über deren Sinn und adäquate Verwendung vergewissern. Da
+Wissenschaft auch von sprachlicher Eindeutigkeit lebt – die Eleganz des dop-
+peldeutigen Erzählens will gekonnt sein –, sind besonders gängige Ausdrücke
+auf ihre Konnotationen hin zu untersuchen. Mitunter ist es nötig, einen Begriff
+für den eigenen Text vorab klar und nach dem eigenen Verständnis bzw. in
+dem Sinn, wie er für die Arbeit relevant ist, zu definieren. So ist etwa der Ter-
+minus «Leitmotiv» dermaßen unscharf, dass der zugehörige Artikel in MGG2
+einen ganzen Abschnitt über die «Problematik des Begriffs» enthält. In der All-
+tagssprache gebrauchte Begriffe wie «klassisch» oder «modern» sind hinsicht-
+lich ihrer fachspezifischen Bedeutung zu hinterfragen. Hierbei kann z. B. das
+Handwörterbuch der musikalischen Terminologie hilfreich sein.
+In jedem wissenschaftlichen Text werden Positionen vertreten, die immer
+begründet werden müssen. Da sie naturgemäß an Personen gebunden sind, ist
+der Hinweis auf sich selbst («Ich bin der Meinung, dass …») im Grunde tauto-
+logisch und deswegen zu vermeiden. Das gilt auch für umständliche Formulie-
+rungen wie «Die Autorin der vorliegenden Arbeit …» und den mittlerweile
+überholten Pluralis auctoris («Wir gehen davon aus, dass …»). Da es in einem
+wissenschaftlichen Text stets um die Sache gehen sollte, ist das schlichte Kon-
+statieren in der dritten Person aufgrund seiner objektiven Wirkung am ge-
+bräuchlichsten. In wissenschaftlichen Texten ist zudem die Möglichkeit, mit
+seiner Position daneben zu liegen, immer schon vorausgesetzt (Prinzip der Fal-
+sifizierbarkeit), weshalb selbstrelativierende Einschiebsel der Art «meiner Mei-
+nung nach» überflüssig sind – was zählt, ist allein die Qualität der Argumenta-
+tion. Bevor man aber zu allzu umständlichen Passivkonstruktionen greift, kann
+man aus stilistischen Gründen auch hin und wieder «ich» schreiben.
+Die kritische Distanz zum Untersuchungsobjekt sollte in jedem Satzteil ge-
+wahrt werden. Dazu gehört zunächst der Verzicht auf Gemeinplätze, wie sie
+nicht selten in der Publizistik vorkommen. Falls man dennoch vom «verspiel-
+ten Mozart» schreiben will, so wäre die Berechtigung dieses Attributs jedenfalls
+zu diskutieren. Eine Symphonie kann im Text auch nicht ohne weiteres als
+
+37
+«Meisterwerk» tituliert werden, genauso wie ein Komponist nicht «der Meis-
+ter» ist. Möchte man solche Zuschreibungen und Geschmacksurteile zum Ge-
+genstand der eigenen Untersuchung machen, also die Art und Weise hervor-
+heben, wie über einen Gegenstand gesprochen wird, sich aber gleichzeitig da-
+von distanzieren, können z. B. einfache Anführungszeichen genutzt werden.
+Die Zeitform des Textes ist bei historischen Darstellungen das Präteritum:
+«Mozart arbeitete mit Lorenzo da Ponte zusammen.» Ist jedoch von Kunstwer-
+ken die Rede, werden sie aufgrund ihrer ästhetischen Präsenz im Präsens be-
+schrieben: «In Takt 26 beginnt die Modulation.» Dies gilt auch für Paraphrasen
+von (mitunter auch älterer) wissenschaftlicher Literatur, sofern man einen dort
+vertretenen Gedanken als noch immer aktuell kennzeichnen möchte: «Carl
+Dahlhaus stellt fest, dass …».
+Es ist möglich, in die Fußnoten nicht nur Quellenangaben, sondern auch
+Exkurse zu integrieren. Dies ist jedoch nur bei kurzen Zusatzinformationen
+ratsam: Der Verständnisfluss innerhalb des Textes soll gewahrt werden, anstatt
+ihn mit sekundären Informationen zu unterbrechen. Halbseitige Ausführun-
+gen innerhalb von Fußnoten machen sich verdächtig, für das Ziel der Arbeit
+irrelevantes Material zu enthalten.
+d) Textgliederung
+Die Gliederung des Textes wird im Wesentlichen vom Inhalt bestimmt; er-
+kennbar sollte jedoch stets die Dreiteilung Einleitung – Hauptteil – Schluss
+sein.
+Die Einleitung führt zum Thema der Arbeit hin und benennt deren Ziel.
+Hierbei kann es sich um die Beantwortung einer Frage, die Überprüfung einer
+These oder den Anspruch handeln, einen Überblick zu einem Sachverhalt zu
+geben. Außerdem ist es hier möglich, den Forschungsstand zum Thema der
+Arbeit darzulegen und das methodische Vorgehen bzw. den Aufbau der Arbeit
+zu erläutern. Eine anfangs entworfene Einleitung sollte man am Ende des
+Schreibprozesses noch einmal von Grund auf überarbeiten, denn erst dann
+kann auch ein zum Haupttext passender Ausblick auf die tatsächlichen Ergeb-
+nisse der Arbeit gegeben werden. Dadurch wird vermieden, dass Versprechun-
+gen in der Einleitung im nachfolgenden Text nicht eingelöst werden. Die Ein-
+leitung sollte bei einer Hausarbeit nicht mehr als 1–2 Seiten umfassen. Biogra-
+phische Abrisse von Komponist*innen sowie Inhaltsschilderungen etwa von
+behandelten Opern sind nur dann am Platze, wenn deren Kenntnis bei den
+Leser*innen nicht vorausgesetzt werden kann (was kaum einmal der Fall sein
+
+38
+dürfte). Aber auch dann sollten die nötigen Informationen nicht in der Einlei-
+tung oder gar in einem separaten Kapitel referiert, sondern möglichst geschickt
+in die eigentliche Abhandlung eingebaut werden – der Text soll von eigenen
+Erkenntnissen, nicht von Zusammenfassungen leben.
+Im Hauptteil werden sämtliche Überlegungen zu dem in der Einleitung for-
+mulierten Ziel der Arbeit dargelegt. Je nach inhaltlicher Struktur kann dieser
+Teil in einzelne Kapitel aufgeteilt werden; für geringere Textumfänge, wie sie
+bei Hausarbeiten gefordert werden, ist es aber durchaus auch möglich, einen
+zusammenhängenden, nicht weiter untergliederten Hauptteil zu schreiben.
+Letzteres erfordert ein erhöhtes Können bei der Verknüpfung von Sinnab-
+schnitten. Soweit sie den Lese- und Verständnisfluss nicht zu sehr aufhalten,
+können Zusatzmaterialien (etwa Notenbeispiele) in den Text integriert werden
+– andernfalls werden sie im Anhang bereitgestellt. In jedem Fall ist auf eine
+vollständige Beschriftung und Nummerierung zu achten (siehe Musterangabe
+S. 69). Zudem muss der Text mit genauer Takt- und ggf. auch Stimmennen-
+nung auf jedes Notenbeispiel eingehen. Das Beispiel selbst sollte Schlüssel so-
+wie Takt- und Stimmenmarkierungen enthalten und nicht rein illustrativen
+Zwecken dienen, sondern z. B. mit analytischen Eintragungen versehen sein.
+Der Schluss der Arbeit kann entweder die Kerngedanken des Hauptteils re-
+sümieren («Zusammenfassung»), den finalen Gedankenschritt vollziehen
+(«Schlussfolgerung») oder offen gebliebene Fragen und mögliche weitere An-
+sätze der wissenschaftlichen Forschung zur Weiterbearbeitung übergeben
+(«Ausblick»). In jedem Fall aber wird an dieser Stelle kein neues Argumenta-
+tionsmaterial mehr eingeführt. Sollte es sich herausstellen, dass das Ende der
+Arbeit schlecht vom Hauptteil zu separieren ist, so kann ein separater Schluss
+auch entfallen.
+e) Korrektur
+Die Notwendigkeit des Korrekturlesens ist nicht zu unterschätzen: Das Ziel
+muss sein, eine vollkommen fehlerfreie Arbeit abzugeben, wozu in der Regel
+mindestens zwei Korrekturdurchgänge nötig sind. Neben der Rechtschreibung
+und Grammatik (auf das Korrekturprogramm ist nicht immer Verlass!) sowie
+anderen Tippfehlern (Doppelleerzeichen usw.) steht hierbei besonders die in-
+nere Schlüssigkeit der Argumentation und als ihr sprachlicher Spiegel der Satz-
+bau unter Beobachtung. Dazu ist es wichtig, sich immer wieder vom eigenen
+Text zu distanzieren und sich selbst beim Wort zu nehmen, statt oberflächlich
+
+39
+darüber hinwegzulesen. Besonders hilfreich ist es, die Arbeit von jemand an-
+derem gegenlesen zu lassen, was einige Zeit in Anspruch nehmen kann und
+daher in der Zeitplanung entsprechend berücksichtigt werden muss. Handelt
+es sich bei der Sprache des Textes nicht um die eigene Muttersprache, so ist
+das Korrekturlesen durch eine Person mit muttersprachlicher Kompetenz un-
+erlässlich.
+4.3 Zitieren
+– Es ist erwünscht, die wissenschaftliche Literatur zum Thema in die ei-
+gene Darstellung einzubeziehen; wörtliches Zitieren von Sekundärlite-
+ratur muss aber inhaltlich motiviert sein und darf nicht bloßer Textver-
+längerung dienen. Durch Quellenangaben respektiert man dabei frem-
+des geistiges Eigentum.
+– Werden Quellenangaben weggelassen, missachtet man geistiges Eigen-
+tum und suggeriert die eigene Autorschaft; es handelt sich um Betrug
+(Plagiat). Bei Hausarbeiten mit Plagiaten gilt die Prüfung als nicht be-
+standen.
+– Direkte und indirekte Zitate müssen mittels doppelter Anführungszei-
+chen, Eingriffe in das Zitat durch eckige Klammern markiert werden.
+– Beim Referenzieren von Literatur sind einige Angaben obligatorisch;
+welche das sind, unterscheidet sich allerdings je nach Publikationstyp.
+– Die Methode der Quellenangabe muss innerhalb eines Textes einheitlich
+sein.
+– Jede Hausarbeit benötigt ein Literaturverzeichnis, in dem sämtliche zi-
+tierten bzw. paraphrasierten Texte aufgelistet werden; auch für Noten-
+beispiele oder Abbildungen sind entsprechende Verzeichnisse nötig.
+– Das Zitieren mit Softwareunterstützung lohnt sich für Hausarbeiten nur
+bedingt.
+a) Zweck
+Die Wissenschaft ist stets darum bemüht, neue Erkenntnisse zutage zu för-
+dern. Dafür ist es nötig, bereits beschriebene Sachverhalte aufzugreifen und
+mit ihnen oder gegen sie kritisch zu argumentieren. Zwar wird von einer stu-
+dentischen Hausarbeit nicht verlangt, eigene Forschungsergebnisse zu präsen-
+tieren – aber gerade auf das Einüben eines wissenschaftlichen Umgangs mit
+
+40
+Quellen und Sekundärliteratur kommt es hier an. Zudem bekommt man bei
+dieser Arbeit Einblick in den Forschungsstand des Faches und entwickelt ei-
+gene Fragestellungen. Jedoch soll das Zitieren aus der Sekundärliteratur keine
+bloße Strategie der Textverlängerung sein, mit der man sich bequem der gefor-
+derten Seitenzahl annähern kann. Man sollte immer überdenken, ob man eine
+Passage aus der Sekundärliteratur tatsächlich direkt zitiert oder ob sich eine
+Paraphrase nicht besser mit den eigenen Gedanken verbindet. Wörtliche Zitate
+sind vor allem dann angebracht, wenn es sich um besonders gelungene For-
+mulierungen oder kreative Begriffsprägungen handelt (also eine besondere in-
+haltlich-sprachliche Qualität vorliegt) oder wenn eine ausführlichere Auseinan-
+dersetzung mit dem Zitierten folgt.
+Damit nachvollziehbar bleibt, welche Teile des Textes eigene Erkenntnisse
+und welche fremdes geistiges Eigentum sind, müssen Übernahmen entspre-
+chend gekennzeichnet werden. Auch bei der Auseinandersetzung mit Quellen
+und Primärtexten muss man genau auf die besprochenen oder zitierten Stellen
+verweisen, etwa bei der Analyse von bestimmten Takten oder dem Zitieren von
+Versen. Der Achtung des geistigen Eigentums wird in der Wissenschaft ein
+hoher Stellenwert eingeräumt.
+b) Plagiat
+Werden fremde Erkenntnisse und Formulierungen nicht als solche gekenn-
+zeichnet, so handelt es sich um ein Plagiat, also um die Missachtung des geis-
+tigen Eigentums anderer sowie um die Vorspiegelung eigener Autorschaft –
+und damit um Betrug. Gelangt man in eigenständiger Arbeit zu einem bereits
+an anderer Stelle beschriebenen Ergebnis, so handelt es sich nicht um ein Pla-
+giat. Der Verweis auf ähnliche Erkenntnisse anderer Autor*innen sollte jedoch
+in einer Fußnote – z. B. mit der Wendung «Vgl. dazu auch …» – vorgenommen
+werden; so wird deutlich, dass man sich über diese Situation im Klaren ist.
+Bei Hausarbeiten mit Plagiaten gilt die Prüfung als nicht bestanden. Ferner
+darf dieselbe schriftliche Arbeit natürlich nicht für mehrere Prüfungen verwen-
+det werden. Bei wiederholter Täuschung droht der Ausschluss von Wiederho-
+lungen der Prüfungsleistung oder Prüfung, was im schlimmsten Fall das Ende
+des Studiums im betroffenen Fach bedeutet. Dies gilt auch für Täuschungen,
+die erst nach der Anrechnung der Leistung bzw. Prüfung erkannt werden, und
+kann bis zum Entzug des mit dem Plagiat erworbenen akademischen Grades
+führen. Näheres dazu in der fächerübergreifenden Satzung zur Regelung von
+Zulassung, Studium und Prüfung der Humboldt-Universität zu Berlin (§ 111).
+
+41
+c) Grundsätze des Zitierens
+Jede wörtliche Übernahme von fremden Formulierungen (direktes Zitat) muss
+als solche mittels doppelter Anführungszeichen im Text gekennzeichnet und
+mit einer Quellenangabe versehen werden. Enthält ein Zitat selbst bereits dop-
+pelte Anführungszeichen, so werden diese in einfache abgeändert, damit sie
+nicht mit den Anfangs- und Endmarkierungen des Zitats verwechselt werden
+können: «Er sagte: ‹Dieses Werk ist schlecht!› und ging.» Auch Paraphrasen
+von fremden Erkenntnissen (indirektes Zitat) müssen belegt werden, wobei der
+Quellennachweis entweder direkt dem paraphrasierten Gedanken folgt oder
+am Satzende steht; die Fußnote wird dann mit «Vgl. …» eröffnet. Folgen meh-
+rere Paraphrasen derselben Quelle aufeinander, so genügt eine eingangs ge-
+setzte Fußnote mit einer Formulierung wie «Die folgende Darstellung orien-
+tiert sich an …».
+Ein Zitat darf seiner ursprünglichen Bedeutung niemals entfremdet, also
+sinnentstellend aus dem Zusammenhang gerissen werden. Auch müssen alle
+Eingriffe in das Zitat markiert werden. Dies geschieht mittels eckiger Klam-
+mern: Auslassungen werden mit Auslassungspunkten gekennzeichnet ([…]),
+syntaktische Angleichungen («de[m] Komponist[en]») und Ergänzungen
+(«Diese Sonate [scil. op. 111] ist …») eingeklammert. Bei weggelassenen Flexio-
+nen am Wortende werden leere Klammern gesetzt (wenn es z. B. heißt, die
+Satzstruktur sei «polyphon[] und motivisch eigenartig[]», statt: «eine polyphone
+und motivisch eigenartige Satzstruktur»). Um zu kennzeichnen, dass man ei-
+nen Rechtschreibfehler, der tatsächlich so in einer Publikation auftaucht, beim
+Zitieren übernommen hat und es sich nicht um einen eigenen Tippfehler han-
+delt, ist direkt hinter das zitierte Wort «[sic]» zu setzen. (Dies gilt aber z. B. nicht
+bei alter Rechtschreibung.)
+Möchte man ein in der Sekundärliteratur auftauchendes Zitat wiederum in
+der eigenen Arbeit zitieren, so sollte man, statt das Zitat einfach aus der Sekun-
+därliteratur zu übernehmen, selbst nach dem Originaltext suchen. Ist dieser
+nicht verfügbar (etwa weil es sich um ein Zitat aus einem Brief handelt, der nur
+in einem schwer zugänglichen Archiv eingesehen werden kann), kann man das
+Zitat aus der Sekundärliteratur übernehmen und in einer Fußnote mit «zit.
+nach» auf die Fundstelle in der Sekundärliteratur verweisen.
+Möchte man fremdsprachige Quellen oder Sekundärliteratur zitieren, sollte
+man (sofern es sich nicht um Englisch handelt) in Erwägung ziehen, deutsche
+Übersetzungen in der Fußnote anzubieten; in der Fußnote wäre dann darauf
+hinzuweisen, von wem die Übersetzung stammt.
+
+42
+Musikwissenschaftliches Allgemeinwissen, wie es etwa einem Fachlexikon
+zu entnehmen ist, z. B. die Lebensdaten eines Komponisten oder das Entste-
+hungsjahr einer Oper, sind grundsätzlich nicht belegpflichtig.
+Für wissenschaftliche Arbeiten sind nicht alle Arten von Publikationen zi-
+tierbar. Da auch die zitierten Ansichten begründet sein sollten, kommen als
+Sekundärliteratur nur wissenschaftliche Publikationen in Betracht. Selbstver-
+ständlich kann aber etwa ein Video, in dem Pierre Boulez über seine Komposi-
+tionen spricht, als Quelle verwendet werden.
+d) Umfang einer Quellenangabe
+Unabhängig von den unter 4.3 e) vorgestellten Methoden der Quellenreferen-
+zierung müssen einige Angaben immer vorhanden sein. Der Mindestumfang
+einer Quellenangabe ist vom Publikationstyp abhängig, weshalb hier für vier
+Typen je eine Blankform angegeben wird.
+Die Angaben über eine Publikation werden – sofern es sich um ein Printme-
+dium handelt – nicht dem jeweiligen Einband oder Cover entnommen, sondern
+der Bibliographischen Information der Deutschen Nationalbibliothek (‹http://
+www.dnb.de›), welche meist auf der Rückseite des Innentitels zu finden ist.
+Existiert keine solche Angabe, so richtet man sich nach dem Innentitel der Pub-
+likation.
+Monographie in Reihe mit Bandzählung
+Vorname Name, Titel. Untertitel (Reihe, Bd. x), Ort Jahr, S. y.
+Monographie mit Hrsg. in Reihe mit Bandzählung
+Vorname Name, Titel. Untertitel, hrsg. von Vorname Name, Ort Jahr (Reihe,
+Bd. x), S. y.
+Aufsatz in Sammelband
+Vorname Name, «Aufsatztitel. Untertitel», in: Titel des Sammelbandes. Unter-
+titel, hrsg. von Vorname Name, Ort Jahr (Reihe, Bd. w), S. x–y, hier S. z.
+Die Position des Reihentitels kann flexibel gehandhabt werden (nach dem Titel
+der Monographie bzw. des Bandes; oder: nach dem Jahr; oder: nach Hrsg.),
+muss in der gewählten Zitierweise aber einheitlich beibehalten werden.
+Aufsatz in Periodikum
+Vorname Name, «Aufsatztitel. Untertitel», in: Titel des Periodikums Jahrgang
+(Jahr), S. x–y, hier S. z.
+
+43
+Die Heftnummer kann zusätzlich angegeben werden. Zwingend anzugeben ist
+sie, wenn es keine durchgehende Jahrgangspaginierung gibt, sondern die Sei-
+tenzählung in jedem Heft neu beginnt.
+e) Methoden der Quellenangabe
+Für Quellenangaben stehen unterschiedliche Methoden zur Auswahl; inner-
+halb desselben Textes darf nur mit einer Methode operiert werden. Im Zweifel
+empfiehlt sich eine Absprache über die Methode mit der jeweiligen Lehrper-
+son, die die Hausarbeit liest. Grundsätzlich gilt, dass die jeweilige Quellenan-
+gabe die Stelle, auf die sie verweist, eindeutig, unmissverständlich und so prä-
+zise wie möglich referenzieren muss (Seitenzahl, Takt, Vers etc.). Nachfolgend
+die drei gängigsten Methoden:
+Ausführliche Methode
+Hier werden die bibliographischen Informationen zu einer Quelle vollständig
+angegeben. Das Fußnotenzeichen verweist in den wissenschaftlichen Apparat
+am Seitenende (Fußnoten) oder am Ende der Arbeit (Endnoten). Die Fußno-
+tenzeichen werden bei direkten Zitaten sofort an deren Ende gesetzt, bei indi-
+rekten Zitaten am Satzende oder direkt nach dem paraphrasierten Gedanken.
+Adorno konstatiert: «Die Klaviersonate op. 1 ist Bergs Gesellenstück.»1
+1 Theodor W. Adorno, «Berg. Der Meister des kleinsten Übergangs», in: ders.,
+Die musikalischen Monographien, hrsg. von Gretel Adorno / Rolf Tiedemann,
+Frankfurt a. M. 1985 (Gesammelte Schriften, Bd. 13), S. 321–494, hier S. 374.
+Durch ihren Detailreichtum ist diese Methode besonders angenehm zu lesen:
+Man hat bei der ersten Nennung eines Titels sofort alle Angaben im Blick, ohne
+ins Literaturverzeichnis blättern zu müssen. Wird die Quelle an einer späteren
+Stelle des Textes nochmals zitiert und liegen andere Quellen dazwischen, so
+operiert man mit einem Kurztitel; zusätzlich kann man explizit auf die erste,
+vollständige Nennung verweisen.
+5 Adorno, «Berg» (siehe Anm. 1), S. 378.
+
+44
+Kurztitel-Methode
+Diese Methode gibt lediglich jene Informationen an, die zur Bestimmung der
+gemeinten Quelle innerhalb der Arbeit nötig sind. Wird in der gesamten Arbeit
+nur aus einem einzigen Text von Theodor W. Adorno zitiert, so genügt die An-
+gabe des Nachnamens und der Seitenzahl:
+1 Adorno, S. 374.
+Diese Vorgehensweise lässt den kompletten Quellentitel erst im Literaturver-
+zeichnis erkennen. Der Umgang mit den Fußnotenzeichen erfolgt wie bei der
+«ausführlichen Methode».
+Harvard-Methode
+Hier folgt die Quellenangabe dem Zitat unmittelbar im Fließtext.
+Adorno konstatiert: «Die Klaviersonate op. 1 ist Bergs Gesellenstück»
+(Adorno 1985, S. 374).
+Der Vorteil dieser Methode liegt in der platzsparenden Form, die ohne einen
+wissenschaftlichen Apparat am Seitenende bzw. ohne Endnoten auskommt.
+Nachteilig ist jedoch, dass der Lese- und somit Verständnisfluss unterbrochen
+und die vollständige Quellenangabe auch hier erst im Literaturverzeichnis be-
+reitgestellt wird, also geblättert werden muss. In der deutschsprachigen Histo-
+rischen Musikwissenschaft ist die Harvard-Methode nicht üblich.
+Quellenangaben nach der Kurztitel-Methode und der ausführlichen Methode
+werden als verkürzte Sätze aufgefasst; sie beginnen deshalb immer mit einem
+Großbuchstaben und enden immer mit einem Punkt.
+Für alle drei Methoden gilt, dass bei identischen Quellen in aufeinanderfol-
+genden Fußnoten statt der Quellenangabe einfach «Ebenda» (auch abgekürzt
+«Ebd.») gesetzt wird. Abweichende Seitenzahlen werden beigefügt (Ebd., S. x).
+Seitenzahlen (S. x), Spaltenzahlen (Sp. x) Taktzahlen (T. x) und Verse (V. x)
+werden eindeutig angegeben. Zwei aufeinanderfolgende Einheiten werden
+durch die Hinzufügung eines «f.» (= folgende) angegeben: «S. 7 f.». Bezieht
+man sich auf mehr als zwei Seiten, wird möglichst nicht «S. 7 ff.» angegeben,
+sondern besser das genaue Ende, also: «S. 7–14».
+
+45
+Für besonders oft genutzte musikwissenschaftliche Publikationen gibt es
+Standardkürzel (Sigel), welche bei Quellenangaben verwendet werden können
+(z. B. HmT für Handwörterbuch der musikalischen Terminologie). Eine Auflistung
+findet sich im jeweils ersten Band des Personen- und Sachteils der zweiten
+Ausgabe von Die Musik in Geschichte und Gegenwart. Auch die gängigsten Ab-
+kürzungen sind dort verzeichnet.
+f) Exemplarische Quellenangaben zu diversen Quellentypen
+Die hier gegebenen Beispiele folgen der ausführlichen Methode.
+Monographie
+Vorname Name, Titel. Untertitel, hrsg. von Vorname Name, Ort AuflageJahr
+(Reihe, Bd. x), S. y.
+Erwin Ratz, Einführung in die musikalische Formenlehre. Über Formprinzipien
+in den Inventionen und Fugen J. S. Bachs und ihre Bedeutung für die Komposi-
+tionstechnik Beethovens, Wien 31973, S. 21.
+Heinrich Christoph Koch, Versuch einer Anleitung zur Composition, hrsg. von
+Jo Wilhelm Siebert, Hannover 2007, S. 297.
+George Perle, The Operas of Alban Berg, 2 Bde., Bd. 2: ‹Lulu›, Berkeley 1985,
+S. 3.
+Besteht eine Publikation aus mehreren Bänden, so ist zunächst die Gesamtan-
+zahl der Bände und dann der Band, auf den man sich bezieht, samt seinem
+Erscheinungsjahr zu nennen; sind alle Bände im gleichen Jahr erschienen, ste-
+hen Ort/Jahr vor der Einzelbandangabe. Die Auflage wird in der Regel nur
+dann genannt, wenn verschiedene Auflagen desselben Buchs mit unterschied-
+lichem oder erweitertertem Inhalt existieren.
+Damit Werktitel noch als solche erkennbar sind, können sie in Aufsatztiteln
+kursiviert und in Monographien in Anführungszeichen wiedergegeben wer-
+den.
+
+46
+Text in Werkausgabe
+Vorname Name, «Texttitel. Untertitel», in: ders., Titel der Werkausgabe. Un-
+tertitel, Bd. w, hrsg. von Vorname Name, Ort Jahr, S. x–y, hier S. z.
+Carl Dahlhaus, «Historismus und Tradition», in: ders., Gesammelte Schriften
+in 10 Bänden, Bd. 1, hrsg. von Hermann Danuser u. a., Laaber 2000, S. 156–
+170, hier S. 158.
+Aufsatz in Sammelband
+Vorname Name, «Aufsatztitel. Untertitel», in: Titel des Sammelbandes. Unter-
+titel, hrsg. von Vorname Name, Ort Jahr (Reihe, Bd. w), S. x–y, hier S. z.
+Arno Forchert, «Scherings Beethovendeutung und ihre methodischen Vor-
+aussetzungen», in: Beiträge zur musikalischen Hermeneutik, hrsg. von Carl
+Dahlhaus, Regensburg 1975 (Studien zur Musikgeschichte des 19. Jahrhun-
+derts, Bd. 43), S. 41–52, hier S. 42.
+Judy Tsou, «Composing Racial Difference in Madama Butterfly: Tonal Lan-
+guage and the Power of Cio-Cio-San», in: Rethinking Difference in Music Schol-
+arship, hrsg. von Olivia Bloechl u. a., Cambridge 2015, S. 214–237, hier S. 220.
+Bei englischsprachigen Titeln werden Substantive, Verben und Adjektive groß-
+geschrieben.
+Sind mehrere Autor*innen bzw. Herausgeber*innen angegeben, so können
+sie mit Schrägstrich und Leerzeichen oder Kommata voneinander abgegrenzt
+oder mit «und» aufgelistet werden. Bei mehr als drei beteiligten Personen kann
+der erste aufgeführte Name genannt werden, gefolgt von «u. a.».
+Aufsatz in Festschrift
+Vorname Name, «Aufsatztitel. Untertitel», in: Titel der Festschrift. Untertitel,
+hrsg. von Vorname Name, Ort Jahr, S. x–y, hier S. z.
+Thomas Seedorf, «‹Prima la musica›. Über einige Sonderfälle musikalischer
+Lyrik», in: Ereignis und Exegese. Musikalische Interpretation – Interpretation der
+Musik. Festschrift für Hermann Danuser zum 65. Geburtstag, hrsg. von Camilla
+Bork u. a., Schliengen 2011, S. 459–467, hier S. 465.
+
+47
+Aufsatz in Periodikum
+Vorname Name, «Aufsatztitel. Untertitel», in: Titel des Periodikums Jahrgang
+(Jahr), S. x–y, hier S. z.
+James Webster, «Schubert’s Sonata Form and Brahms’s First Maturity», in:
+19th-Century Music 3 (1979), S. 52–71, hier S. 53.
+Lexikon-/Handbuchartikel
+Vorname Name, Artikel «Artikeltitel», in: Lexikon-/Handbuchtitel. Untertitel,
+nähere Angaben, hrsg. von Vorname Name, Teil, Bd. w, Ort Jahr, S. bzw.
+Sp. x–y, hier S. bzw. Sp. z.
+Rudolf Stephan, Artikel «Zwölftonmusik», in: Die Musik in Geschichte und
+Gegenwart. Allgemeine Enzyklopädie der Musik, begründet von Friedrich
+Blume, zweite, neubearbeitete Ausgabe, hrsg. von Ludwig Finscher, Sachteil,
+Bd. 9, Kassel u. a. 1998, Sp. 2505–2528, hier Sp. 2519.
+Notenausgabe
+Vorname Name [Komponist*in], Titel. Untertitel, hrsg. von Vorname Name,
+Notengattung, Ort Jahr (Reihe, Untergliederungen, Bd. y), S. z.
+Arnold Schönberg, Gurre-Lieder, hrsg. von Ulrich Krämer, Partitur,
+Mainz/Wien 2001 (Sämtliche Werke, Abteilung V: Chorwerke, Reihe A,
+Bd. 16,1), S. 117.
+Sind mehrere Erscheinungsorte angegeben, so werden diese mit Schrägstrich
+voneinander abgegrenzt, Leerzeichen entfallen; besteht mindestens einer der
+Ortsnamen jedoch aus mehr als einem Wort, so sind Leerzeichen einzufügen
+(«Mainz / New York»). Möchte man den Verlag nennen, so steht dieser zwi-
+schen Ort und Jahr (in obigem Beispiel: «Mainz: Schott / Wien: Universal Edi-
+tion, 2001»).
+Die Orte können auch mit Kommata abgetrennt oder mit «und» aufgelistet
+werden. Bei mehr als drei Erscheinungsorten kann der erste aufgeführte Ort
+genannt werden, gefolgt von «u. a.».
+
+48
+Historische Notenausgabe mit Plattennummer und ergänzter Jahreszahl
+Felix Mendelssohn Bartholdy, Trois Caprices, Leipzig: Breitkopf & Härtel,
+[1836], PN 5668 a–c.
+Bei historischen Notenausgaben sollten zwecks besserer Auffindbarkeit und
+leichterer Identifizierbarkeit der Verlag und die Plattennummer angegeben
+werden.
+Textteile in Notenausgaben
+Vorname Name [Komponist*in], Titel. Untertitel, hrsg. von Vorname Name,
+Notengattung, Art des Textteils, Ort Jahr (Reihe, Untergliederungen, Bd. y),
+S. z.
+Robert Schumann, Symphonie Nr. 3 op. 97, hrsg. von Linda Correll Roesner,
+Partitur, Kritischer Bericht, Mainz 1995 (Robert Schumann. Neue Ausgabe
+sämtlicher Werke, Serie I: Orchesterwerke, Werkgruppe 1: Symphonien,
+Bd. 3), S. 190.
+Aufsatz in Online-Quelle
+Hans-Ulrich Fuss, «Musik als Zeitverlauf. Prozeßorientierte Analyseverfah-
+ren in der amerikanischen Musiktheorie», in: Zeitschrift der Gesellschaft für
+Musiktheorie, veröffentlicht 1.4.2005, Stand: 1.12.2008, DOI: ‹https://doi.org/
+10.31751/205›, Zugriff: 28.9.2019.
+Damit Aufsätze, die ausschließlich im Internet veröffentlicht wurden, über län-
+gere Zeit hinweg auffindbar sind, sollten (statt den gängigen, aber änderungs-
+anfälligen URLs) nach Möglichkeit URN- (Uniform Resource Name) oder DOI-
+Adressen (Document Object Identifier) angegeben werden, wie sie häufig bei
+online publizierten Aufsätzen als dauerhafte Adresse (Permalink) angeboten
+werden. Dadurch sollen online publizierte Aufsätze auch dann gefunden wer-
+den können, wenn sich die Struktur der Website geändert hat.
+Programmhefttext
+Anselm Gerhard, «Zuflucht für meine Träume. Zum Exotismus in Meyer-
+beers letzter Oper», in: Programmheft zur Aufführung von Giacomo Meyer-
+beers Vasco da Gama, Deutsche Oper Berlin, 2015, S. 48–53, hier S. 48.
+
+49
+Briefausgabe
+Brief von W. A. Mozart an Leopold Mozart, 26.9.1781; zit. nach Wolfgang
+Amadeus Mozart, Briefe und Aufzeichnungen. Gesamtausgabe, hrsg. von Wil-
+helm Adolf Bauer / Otto Erich Deutsch, Bd. 3, Kassel u. a. 1963, S. 161–164,
+hier S. 162.
+Nachdruck
+Vorname Name, Titel. Untertitel, Jahr des Originaltitels, Art des Nachdrucks,
+hrsg. von Vorname Name, Ort Jahr des Nachdrucks, S. y.
+Leopold Mozart, Versuch einer gründlichen Violinschule, Augsburg 1756, Fak-
+simile-Reprint, hrsg. von Greta Moens-Haenen, Kassel u. a. 1995, S. 52.
+Artikel in Tageszeitung
+Helga de la Motte, «Wie abstrakt kann Musik sein? Möglichkeiten und Gren-
+zen eines musikalischen Surrealismus», in: Neue Zürcher Zeitung vom
+24./25.4.1982, S. 69.
+Internetseite
+Repertoire, veröffentlicht durch das Mandelring Quartett, URL: ‹http://
+mandelring.com/repertoire›, Zugriff: 28.9.2019.
+Audioquelle auf Datenträger
+Ferruccio Busoni, Doktor Faust (Symphonie-Orchester des Bayerischen
+Rundfunks, Dirigent: Ferdinand Leitner), Polydor / Deutsche Grammophon,
+1970, Verlagsnr. 427413-2 G C3.
+Audioquelle im Internet
+Ursula Adamski-Störmer (Interviewerin), «Die Dirigentin Joana Mallwitz im
+Gespräch», in: BR-KLASSIK, 25.9.2018, URL: ‹http://www.br-klassik.de/
+audio/krieg-und-frieden_pausenzeichen-3009-interview-mit-joana-
+mallwitz-100.html›, Zugriff: 28.9.2019.
+Audiovisuelle Quelle auf Datenträger
+Richard Wagner, Tristan und Isolde (Orchester der Bayreuther Festspiele, Di-
+rigent: Daniel Barenboim, Regisseur: Heiner Müller), DVD, Unitel / Deut-
+sche Grammophon, 2008, Verlagsnr. 004400734439 G H2.
+
+50
+Audiovisuelle Quelle im Internet
+«Pierre Boulez talks about his music», hochgeladen von Universal Edition
+am 14.5.2012, URL: ‹http://www.youtube.com/watch?v=ie5Ore2rjhk›, Zu-
+griff: 28.9.2019.
+Archivbestand mit RISM-Bibliothekssigel und nach Signatur
+Alban Berg, Skizzen zu Wozzeck (Wirtshausszene Akt II/iv), A-Wn,
+F21.Berg.13/vi Mus.
+Archivbestand online veröffentlicht
+Ludwig van Beethoven, Symphonie Nr. 9 d-Moll op. 125, Autograph online,
+Berlin: Staatsbibliothek zu Berlin, URL: ‹http://beethoven.staatsbibliothek-
+berlin.de/beethoven/de/sinfonien/9/3/2.html›, Zugriff: 28.9.2019.
+Mündliches
+Laurenz Lütteken, «Bella vita militar: Die Macht der Musik und die Schre-
+cken des Krieges im josephinischen Jahrzehnt», Gastvortrag am 15.5.2014,
+Berlin: Institut für Musikwissenschaft und Medienwissenschaft der Hum-
+boldt-Universität zu Berlin.
+Abbildungen
+Abbildungen werden mit einer Legende versehen und ihr Inhalt kurz be-
+schrieben; der Nachweis erfolgt im Abbildungsverzeichnis.
+g) Verzeichnisse
+Jeder Hausarbeit muss ein Literaturverzeichnis beigefügt werden, in dem
+sämtliche im Text zitierte oder paraphrasierte Literatur aufgelistet wird. Hier-
+bei ist es möglich, zwischen «Primärliteratur» bzw. «Quellen» einerseits und
+«Sekundärliteratur» andererseits zu unterscheiden. Zwecks schneller Orientie-
+rung werden die Angaben im Literaturverzeichnis alphabetisch geordnet, wozu
+der Autor*innen-Nachname an vorderste Stelle rückt. Damit dieser auch
+schnell gefunden werden kann, arbeitet man zudem mit hängendem Einzug
+(alle Zeilen sind eingerückt, nur die erste «hängt» hervor):
+Adorno, Theodor W., «Berg. Der Meister des kleinsten Übergangs», in: ders.,
+Die musikalischen Monographien, hrsg. von Gretel Adorno / Rolf Tiede-
+mann, Frankfurt a. M. 1985 (Gesammelte Schriften, Bd. 13), S. 321–494.
+
+51
+Sortiert wird nur nach dem ersten Nachnamen; bei mehreren Autor*innen
+werden die folgenden daher wieder mit «Vorname Name», also insgesamt nach
+dem Schema «Name, Vorname / Vorname Name» wiedergegeben.
+Wurden Notenbeispiele oder Abbildungen in den Text integriert bzw. im An-
+hang bereitgestellt, so müssen die Quellen hierfür in einem separaten Ver-
+zeichnis angegeben werden. Dazu wird auf die Nummerierung im Fließtext
+zurückgegriffen.
+Notenbeispiele
+Bsp. 1 Arnold Schönberg, Gurre-Lieder, hrsg. von Ulrich Krämer, Partitur,
+Mainz/Wien 2001 (Sämtliche Werke, Abteilung V: Chorwerke,
+Reihe A, Bd. 16,1), S. 117.
+Abbildung in Printmedium
+Abb. 1 Kurt Blaukopf, Mahler. Sein Leben, sein Werk und seine Welt in zeit-
+genössischen Bildern und Texten, Wien 1976, Bildteil, Nr. 325.
+Abbildung im Internet (folgt hier den Zitieranforderungen der Quelle)
+Abb. 1 © Salzburger Festspiele / Walz, von: Salzburger Festspiele Fo-
+toservice, Asmik Grigorian als Salome, 2018, URL:
+‹https://www.salzburgerfestspiele.at/fotoservice/salome-
+2019#&gid=1&pid=42›, #19797, Zugriff: 28.9.2019.
+Abbildung unter Creative-Commons-Lizenz
+Abb. 1 Bundesarchiv, Bild 183-19000-3018 / CC-BY-SA.
+h) Zitieren mit Softwareunterstützung
+Es befindet sich eine Reihe von sogenannten Literaturverwaltungsprogrammen
+auf dem Markt, die das Zitieren und das Erstellen von Literaturverzeichnissen
+erleichtern können. Am Grimm-Zentrum finden z. B. Einführungskurse zu Ci-
+tavi statt. Für den Umfang einer Hausarbeit lohnt sich die Arbeit mit einem
+solchen Programm jedoch nur begrenzt, da die Pflege der Daten zeitaufwendig
+ist und das Korrekturlesen trotz alledem unerlässlich bleibt. Für Arbeiten grö-
+ßeren Umfangs, etwa eine Abschlussarbeit, kann die Verwendung solcher Soft-
+ware jedoch in Betracht gezogen werden.
+
+52
+4.4 Typographie und Textverarbeitung
+– Gekonnte Typographie und Textverarbeitung dienen einer angenehmen
+und verständnisfördernden Lektüre des Textes.
+– Innerhalb eines Dokumententyps müssen typographische Gestaltung
+und Formatierung einheitlich vorgenommen werden.
+a) Zweck
+Das Ziel von Typographie und Textverarbeitung ist es, die Lektüre und das Ver-
+ständnis eines Textes so einfach und angenehm wie möglich zu gestalten. Auch
+sollte die äußere Form dem inneren Aufbau eines Textes Rechnung tragen.
+b) Grundsätze
+Der Text muss übersichtlich gestaltet, im Gesamtbild angemessen proportio-
+niert und beim Lesen frei von optischen Widerständen sein. Jegliche typogra-
+phische Gestaltung und Formatierung sollte innerhalb eines Dokumententyps
+einheitlich vorgenommen werden.
+In Lesetexten bieten sich Schriften mit Serifen an (z. B. Times, Garamond).
+Präsentationen oder Plakate sollten, um auch aus der Ferne gut lesbar zu sein,
+mit serifenloser Schrift (z. B. Arial) operieren. Eine Arbeit sollte mit einer ein-
+zigen Schriftart und drei bis vier unterschiedlichen Schriftgraden auskommen.
+Zur Hervorhebung von bestimmten Worten ist die kursive Auszeichnung
+empfehlenswert, da sie im Gegensatz zur fetten nicht aus dem Gesamtbild des
+Textes herausfällt und im Unterschied zur Unterstreichung die Lettern mit Un-
+terlänge (gyqjp) nicht zerstört. Hervorgehoben werden vor allem originale
+Werktitel (Schönbergs Erwartung) und Tonbuchstaben (c, des, d’’’, As’, B). Na-
+men von Personen, nummerierte Gattungsbezeichnungen (Symphonie) und
+Tonarten (C-Dur, g-Moll) werden nicht hervorgehoben. Eine Symphonie mit
+originalem Beinamen wird also folgendermaßen angegeben: Ludwig van Beet-
+hoven, Symphonie Nr. 3 Es-Dur op. 55 Eroica. Handelt es sich um keinen origi-
+nalen Beinamen, setzt man ihn in Anführungszeichen: Ludwig van Beethoven,
+Klaviersonate Nr. 21 C-Dur op. 53 «Waldstein-Sonate».
+Es gibt verschiedene Arten von Anführungszeichen, z. B. „deutsche“, “eng-
+lische” oder «französische». Die englischen Anführungszeichen sind hierzu-
+lande unüblich. Die französischen («Guillemets») haben gegenüber den deut-
+schen den Vorzug, dass sie sich besser in das Schrift- und Zeilenbild einfügen.
+
+53
+Die französischen Anführungszeichen können auch »umgedreht« (»Chev-
+rons«) gesetzt werden. Für alle Arten gibt es auch die einfachen Anführungs-
+zeichen: ‚deutsch‘, ‘englisch’, ‹französisch›; sie stehen bei Zitaten innerhalb
+von Zitaten. Auch hier muss die Einheitlichkeit gewahrt bleiben; Kombinatio-
+nen verschiedener Anführungszeichen sind nicht erlaubt.
+Der Apostroph (’) ist nur dort zu verwenden, wo es die deutsche Orthogra-
+phie vorsieht: «Strauss’ Opern», aber «Wagners Opern». Die Silbe «-sche»
+kann durch den Apostroph abgetrennt werden («Brahms’sche Werke»).
+Keine Apostrophe sind ‚einfache Anführungszeichen‘, `Akzente´ und 'Mi-
+nutenzeichen'. Auch Anführungszeichen dürfen keinesfalls durch ``Akzent-
+zeichen´´, "Zoll- bzw. Sekundenzeichen" oder gar <<Größer- bzw. Kleiner-als-
+Zeichen>> ersetzt werden.
+Der Bindestrich (-) wird für zusammengesetzte Worte, bei der Silbentren-
+nung und bei Tonartbezeichnungen verwendet. Der längere Gedankenstrich
+(Halbgeviertstrich) umschließt hingegen Parenthesen – und zwar so – und hat
+als Streckenstrich (ohne Leerzeichen) die Bedeutungen «bis» und «gegen»:
+«S. 103–108», «die Kontroverse Berg–Pfitzner». Der falsche Umgang mit Ge-
+danken- und Bindestrichen ist weitverbreitet – ein Grund hierfür dürfte in der
+Autokorrektur-Funktion von Textverarbeitungsprogrammen liegen, die man
+daher am besten gleich ganz ausschaltet.
+Im Fließtext sollten die Zeilenlänge und der Zeilenabstand in einem ange-
+nehmen Verhältnis zueinander stehen. Im Blocksatz muss die automatische
+Silbentrennung immer eingeschaltet werden, damit keine großen Lücken zwi-
+schen den Wörtern entstehen.
+Kopf- und Fußzeilen, in denen stets der eigene Name und der Titel der Ar-
+beit wiederholt werden, sind überflüssig. Nötig hingegen ist bei allen Doku-
+menten, die mehr als eine Seite umfassen, eine Seitenzählung; die Seitenzah-
+len stehen am besten unten außen und sind ebenfalls in der Schriftart des Tex-
+tes zu setzen.
+Selbstverständlich muss auch auf Tippfehler geachtet werden. Besonders
+häufig kommen Doppelleerzeichen vor; sie können durch die Suchfunktion
+(Strg+F) leicht herausgefiltert werden.
+
+54
+5. Verzeichnis musikwissenschaftlicher Hilfsmittel
+Im Folgenden eine Auswahl empfehlenswerter Hilfsmittel vor allem der His-
+torischen Musikwissenschaft. Alle angegebenen Materialien sind in der Zweig-
+bibliothek Musikwissenschaft der Universitätsbibliothek oder online zu finden.
+5.1 Lexika und Wörterbücher
+Die Musik in Geschichte und Gegenwart (MGG/MGG2 )
+Das Standardlexikon der deutschen Musikwissenschaft, erstmals 1949–1987
+von Friedrich Blume, inzwischen als zweite und neubearbeitete Ausgabe 1994–
+2008 von Ludwig Finscher herausgegeben. Die zweite Ausgabe besteht aus ei-
+nem Sachteil in neun und einem Personenteil in 17 Bänden, hinzu kommen
+Registerbände und Supplementband. In der Reihe MGG Prisma werden ein-
+zelne Artikel des Hauptlexikons in zum Teil überarbeiteter und erweiterter Fas-
+sung zu einem Spezialgebiet gebündelt herausgegeben. Neben der gedruckten
+Ausgabe ist über eine Campus-Lizenz zudem eine Online-Version zugänglich.
+Dafür muss man an einem HU-Rechner mit dem eigenen Account vom Com-
+puter- und Medienservice oder von zu Hause aus über VPN (nur Studierende
+und Mitarbeiter*innen der HU) angemeldet sein. MGG Online basiert auf der
+zweiten Ausgabe und wird kontinuierlich aktualisiert und erweitert.
+The New Grove Dictionary of Music and Musicians (NGroveD/NGroveD2 )
+Das englischsprachige Pendant zur MGG, ebenfalls in zwei Ausgaben heraus-
+gegeben: erstmals 1980 von Stanley Sadie, die «Second Edition» 2001 von sel-
+bigem und John Tyrrell. Es existieren ebenfalls Ableger, etwa The New Grove
+Dictionary of Opera und The New Grove Dictionary of Musical Instruments. Eine
+stetig aktualisierte Online-Version der «Second Edition» ist als Grove Music On-
+line verfügbar. Auch für den Zugriff auf Grove Music Online muss man an ei-
+nem HU-Rechner oder von zu Hause aus über VPN angemeldet sein.
+Handwörterbuch der musikalischen Terminologie (HmT)
+Erste Anlaufstelle zur Klärung musikalischer und musikwissenschaftlicher Be-
+griffe; herausgegeben zwischen 1971 und 1999 von Hans Heinrich Eggebrecht,
+nach dessen Tod weitergeführt von Albrecht Riethmüller (Projektende 2006).
+Auch online über die Suchfunktion von ViFaMusik einsehbar.
+
+55
+Riemann Musiklexikon (RiemannL)
+Der Sachteil der 1967 erschienenen Ausgabe des Riemann Musiklexikons (hrsg.
+von Hans Heinrich Eggebrecht) ist trotz seines Alters eine empfehlenswerte
+Anlaufstelle zur Klärung musikwissenschaftlicher Begriffe. Eine aus Sach- und
+Personenteil komprimierte populäre Ausgabe (Brockhaus Riemann) wurde in
+überarbeiteter Fassung 2012 von Wolfgang Ruf wieder unter dem Titel Rie-
+mann Musiklexikon herausgegeben.
+Pipers Enzyklopädie des Musiktheaters (PiperE)
+Werklexikon, herausgegeben zwischen 1986 und 1997 von Carl Dahlhaus und
+Sieghart Döhring. Enthält u. a. Artikel über Opern, Ballette und Musicals, ge-
+ordnet nach Komponist*innen bzw. Choreograph*innen. Als musikwissen-
+schaftlich fundierter Werkführer zu verstehen.
+Komponisten der Gegenwart (KdG)
+Enzyklopädie von Komponist*innen moderner Musik des 20. und 21. Jahrhun-
+derts (erscheint seit 1992). Die Anlage des Lexikons als Loseblattsammlung
+(also als Aktenordner) ermöglicht die stetige Aktualisierung dieses Druck-
+werks, da neue Artikel eingeheftet und veraltete Artikel erweitert oder ersetzt
+werden können.
+Darüber hinaus gibt es natürlich zahlreiche weitere Musikenzyklopädien, Spe-
+ziallexika und Wörterbücher, etwa: The Biographical Encyclopedia of Jazz
+(Feather/Gitler), Deutsche biographische Enzyklopädie der Musik (Jahn), The
+Oxford Companion to Musical Instruments (Baines), Lexikon der populären Musik
+(Wicke/Ziegenrücker/Ziegenrücker), Musical Terminology. A Practical Compen-
+dium in Four Languages (Boccagna), …
+5.2 Handbücher
+Neues Handbuch der Musikwissenschaft (NHdb)
+Bietet einen großen Abriss der Musikwissenschaft und -geschichte von Band 1
+Die Musik des Altertums bis Band 14 Volks- und Popularmusik in Europa. Heraus-
+gegeben seit 1980 von Carl Dahlhaus, nach dessen Tod weitergeführt von Her-
+mann Danuser bis zur Fertigstellung 1992 (Registerband 1995).
+
+56
+Handbuch der musikalischen Gattungen
+Informiert in 17 Bänden systematisch über musikalische Gattungen und Gat-
+tungstheorie. Herausgegeben von Siegfried Mauser; erschienen zwischen 1993
+und 2010.
+Handbuch der Musik im 20. Jahrhundert
+Eine detaillierte Musikgeschichte des 20. Jahrhunderts in 14 Bänden, welche
+auch Popmusik, Jazz und Musical einschließt. Erschienen zwischen 1999 und
+2011.
+Komponistenhandbücher
+Im Laaber-Verlag sowie bei Bärenreiter/Metzler werden Handbücher über ein-
+zelne Komponisten herausgegeben, welche ausführliche Informationen zu de-
+ren Leben, Werk und Wirkung enthalten.
+U. v. a. m., etwa: New Oxford History of Music (Westrup), Europäische Musikges-
+chichte (Ehrmann-Herfort/Finscher/Schubert), The Oxford History of Western
+Music (Taruskin), Cambridge Music Handbooks (Rushton), …
+5.3 Periodika (Zeitschriften, Jahrbücher)
+Archiv für Musikwissenschaft (AfMw)
+1918 gegründete, seit 1952 kontinuierlich erscheinende Fachzeitschrift mit Fo-
+kus auf Historischer Musikwissenschaft. Für den Online-Zugriff über JSTOR
+muss man an einem HU-Rechner mit dem eigenen Account vom Computer-
+und Medienservice oder von zu Hause aus über VPN angemeldet sein.
+Neue Zeitschrift für Musik (NZfM)
+1834 u. a. von Robert Schumann begründet, heute ein Organ des musikwissen-
+schaftlichen Austauschs über zeitgenössische Musik. Frei zugängliche Digita-
+lisate älterer Ausgaben findet man über Wikisource.
+Die Musikforschung (Mf )
+Zeitschrift der Gesellschaft für Musikforschung. Neben Fachartikeln erschei-
+nen hier auch Symposionsberichte (inzwischen nur noch online) und Rezen-
+sionen musikwissenschaftlicher Publikationen.
+
+57
+Musik & Ästhetik
+Sowohl wissenschaftlich als auch künstlerisch geprägte Zeitschrift mit fach-
+übergreifender Ausrichtung.
+U. v. a. m., etwa: Acta musicologica, Basler Jahrbuch für Historische Musikpraxis,
+Cambridge Opera Journal, Die Tonkunst, dissonance, Early Music, Journal of the
+American Musicological Society, MusikTexte, Musiktheorie, Nineteenth-Century
+Music, Positionen, Schweizerische Musikzeitung, The Journal of Musicology, …
+Weitere Periodika können auch durch die Zeitschriftendatenbank (ZDB) der
+Staatsbibliothek zu Berlin aufgefunden werden. Sie bündelt die Zeitschriften-
+und Zeitungsbestände aller wissenschaftlichen Bibliotheken in Deutschland
+und Österreich und bietet damit eine Bandbreite an fremdsprachigen und his-
+torischen Periodika, die je nach Fragestellung auch als Quellenmaterial dienen
+können.
+Über die Elektronische Zeitschriftenbibliothek (EZB) der Universität Re-
+gensburg können Zeitschriften – zum Teil nur über eine HU-Lizenz – als Voll-
+texte digital eingesehen werden.
+5.4 Bibliographien
+Répertoire International de Littérature Musicale (RILM)
+Die umfangreichste Bibliographie der Musikwissenschaft. Für den Zugriff auf
+die Online-Version (die Druckfassungen wurden inzwischen eingestellt) muss
+man an einem HU-Rechner mit dem eigenen Account vom Computer- und
+Medienservice oder von zu Hause aus über VPN angemeldet sein.
+Bibliographie des Musiksschriftums (BMS)
+Fachbibliographie für musikwissenschaftliche Literatur. Die Druckfassungen
+wurden inzwischen eingestellt, regelmäßig aktualisiert wird nur noch die frei
+zugängliche Online-Version.
+
+58
+5.5 Online-Portale und Web-Datenbanken
+Kooperativer Bibliotheksverbund Berlin-Brandenburg (KOBV)
+Verbundkatalog, durch den man sich schnell einen Überblick über die Verfüg-
+barkeit von Literatur (angezeigt über ein Ampelsystem) in allen wissenschaft-
+lichen Bibliotheken und im Stadtbibliotheksverbund in Berlin verschaffen
+kann. Es kann sinnvoll sein, für Literatur auf andere Bibliotheken auszuwei-
+chen, da sie dort evtl. länger ausleihbar ist.
+Primus
+Suchzugriff auf den Bibliothekskatalog der HU sowie auf zahlreiche lizenzierte
+Online-Volltexte. Für den Zugriff auf die lizenzierten Inhalte muss man an ei-
+nem HU-Rechner mit dem eigenen Account vom Computer- und Medienser-
+vice angemeldet sein oder von zu Hause aus (nur Studierende und Mitarbei-
+ter*innen der HU) über VPN auf das Primus-Suchportal zugreifen.
+DBIS
+Ein nach Fachrichtungen geordnetes Verzeichnis frei zugänglicher Datenban-
+ken und solcher, die die HU ihren Nutzer*innen mittels erworbener Lizenz zur
+Verfügung stellt.
+StaBiKat
+Online-Katalog der Staatsbibliothek zu Berlin, welche die größte Musiksamm-
+lung Deutschlands besitzt. Über stabikat+ kann zusätzlich auf Inhalte lizenzier-
+ter Datenbanken zugegriffen werden.
+Karlsruher Virtueller Katalog (KVK)
+Meta-Suchmaschine, ermöglicht den gleichzeitigen Zugriff auf zahlreiche Bib-
+liothekskataloge weltweit.
+Fachinformationsdienst Musikwissenschaft (musiconn)
+Ermöglicht den gleichzeitigen Zugriff auf zahlreiche bibliographische Daten-
+banken, Bibliothekskataloge und sonstige musikwissenschaftliche Internet-
+Ressourcen über die Suchfunktion. Enthält außerdem eine Digitalisierung des
+Handwörterbuchs der musikalischen Terminologie.
+
+59
+Google Scholar
+Speziell auf wissenschaftliche Inhalte zugeschnittene Suchmaschine von
+Google. Bei der Suche werden als wissenschaftlich eingestufte Dokumente nach
+dem Suchstichwort abgesucht. Die Reihenfolge der Treffer richtet sich nach
+der Häufigkeit der Zitation einer Publikation. Neben Literaturnachweisen sind
+zum Teil auch Volltexte einsehbar. Die Treffer bleiben jedoch hinsichtlich ihrer
+wissenschaftlichen Qualität zu prüfen.
+ProQuest
+Datenbank, über die vor allem unpublizierte Dissertationen und Abschlussar-
+beiten aus dem englischsprachigen Raum aufgefunden und eingesehen wer-
+den können.
+JSTOR
+Datenbank akademischer Literatur, vor allem von Zeitschriften. Für den Zu-
+gang zu Volltexten muss man an einem HU-Rechner mit dem eigenen Account
+vom Computer- und Medienservice angemeldet sein oder sich von zu Hause
+aus (nur Studierende und Mitarbeiter*innen der HU) über VPN verbinden, um
+auf JSTOR zugreifen zu können.
+International Music Score Library Project (IMSLP)
+Enthält Scans urheberrechtsfreier Musikalien (darunter Partituren, Klavieraus-
+züge und Skizzen) sowie musikbezogener Literatur.
+Répertoire International des Sources Musicales (RISM)
+Recherchewerkzeug zum Auffinden älterer musikalischer Quellen. Die Stand-
+orte der Quellen werden mittels sogenannter RISM-Sigeln angegeben.
+Kalliope
+Verbundkatalog, der Nachlass-Bestände aus deutschen Bibliotheken, Museen
+und Archiven auffindbar macht.
+Wikisource, Internet Archive, Zeno.org
+Sammlungen urheberrechtsfreier Quellentexte aller Art.
+
+60
+Links
+MGG Online ‹http://mgg-online.com›
+Grove Music Online ‹http://www.oxfordmusiconline.com›
+RILM Direktlink erreichbar über:
+‹http://www.ub.hu-berlin.de/de/faecher/
+musikwissenschaft›
+BMS ‹http://www.musikbibliographie.de›
+KOBV ‹http://www.kobv.de›
+Primus ‹http://primus.hu-berlin.de›
+DBIS ‹http://dbis.uni-regensburg.de›
+StaBiKat ‹http://stabikat.de›
+KVK ‹http://kvk.bibliothek.kit.edu›
+ZDB ‹http://www.zeitschriftendatenbank.de›
+EZB ‹http://ezb.uni-regensburg.de›
+musiconn ‹http://www.musiconn.de›
+Google Scholar ‹http://scholar.google.de›
+ProQuest ‹http://search.proquest.com›
+JSTOR ‹http://www.jstor.org›
+IMSLP ‹http://www.imslp.org›
+RISM ‹http://www.rism.info›
+Kalliope ‹http://kalliope.staatsbibliothek-berlin.de›
+Wikisource ‹http://wikisource.org›
+Internet Archive ‹http://archive.org›
+Zeno.org ‹http://www.zeno.org›
+HU VPN-Service ‹http://vpn.hu-berlin.de›
+
+61
+Anhang
+Beispielformatierungen
+
+62
+Handout
+– Kopfangaben oben linksbündig: Universität, Fakultät, Institut,
+Lehrveranstaltung, Dozent*in, Referent*in, Semester der Veranstaltung
+– darunter rechtsbündig: Datum und Ort
+– darunter zentriert: Referatstitel
+– Fließtext, Thesen und Zitate im Blocksatz (automatische Silbentrennung
+aktivieren)
+– Fußnoten und Literaturverzeichnis entweder im Blocksatz (automatische
+Silbentrennung einschalten) oder linksbündig (Zeilenfall und
+Silbentrennung nötigenfalls manuell nachbearbeiten)
+– Schriftgrad für Haupttext 12 pt, für den Titel größer (z. B. 14 pt und fett
+oder 16 pt und nicht fett), für Kopf, Fußnotenbereich und evtl. längere
+Zitate kleiner (z. B. 10 pt)
+– generell möglichst wenig verschiedene Schriftgrößen und
+Hervorhebungsweisen verwenden
+
+63
+Humboldt-Universität zu Berlin
+Kultur-, Sozial- und Bildungswissenschaftliche Fakultät
+Institut für Musikwissenschaft und Medienwissenschaft
+Seminar: Metamusikwissenschaft
+Dozent: Dr. Otto Jägermeier
+Referent: Johannes Kreisler
+Sommersemester 2014
+Berlin, 12.6.2014
+Thesenpapier: Referatsthema
+1. Hier steht die erste These.
+• Eingerückt und evtl. in kleinerem Schriftgrad steht hier ein Kommentar zur ersten These.
+Um sie zu stützen, kann man an dieser Stelle z. B. ein Zitat aus der Sekundärliteratur ein-
+bringen: «The quick brown fox jumps over the lazy dog.»1
+2. Thesen sollten niemals Fakten reproduzieren, sondern stets diskussionswürdige
+Statements liefern. Sie können auch mehrere Sätze umfassen, solange sie eindeutig
+und leicht verständlich bleiben.
+• Man sollte die Kommentare kurz halten. Ein gutes Handout zeichnet sich durch Prägnanz
+und Übersichtlichkeit aus, nicht durch Ausführlichkeit. Oft kann man gänzlich auf Kom-
+mentare verzichten.
+3. Für ein studentisches Referat ist eine Anzahl von drei bis fünf Thesen angemessen.
+• Auch kleinere Notenbeispiele und sonstige Abbildungen haben an dieser Stelle Platz. Was
+jedoch den Umfang einer Seite übersteigt, sollte separat vom Handout ausgeteilt werden.
+Die Mühe muss man sich natürlich nur machen, wenn das Material im Laufe des Referats
+oder der anschließenden Diskussion auch gründlich bearbeitet werden soll.
+Literatur:
+Adorno, Theodor W., «51. Hinter den Spiegel», in: Minima moralia. Reflexionen aus dem
+beschädigten Leben, hrsg. von Rolf Tiedemann, Frankfurt a. M. 1980 (Gesammelte Schriften,
+Bd. 4), S. 93–96.
+Domann, Andreas, «New Musicology», in: Historische Musikwissenschaft. Gegenstand –
+Geschichte – Methodik, hrsg. von Frank Hentschel, Laaber 2019 (Kompendien Musik, Bd. 2),
+S. 155–169.
+1 Hier steht eine Literaturangabe. Auch in Handouts sollten Quellennachweise per Fußnote oder im
+Text erbracht werden.
+
+64
+Deckblatt einer Hausarbeit
+– Ränder: oben 2,5 cm; unten 2,5 cm; links 2,5 cm; rechts 2,5 cm
+– Kopfangaben:
+Universität, Fakultät, Institut, Lehrveranstaltung, Dozent*in, Semester
+– Titel der Arbeit horizontal und vertikal zentriert
+– Fußangaben:
+Autor*in, Adresse, E-Mail, Studienfächer, Semesterzahl, Matrikelnummer
+– manueller Umbruch, keine automatische Silbentrennung
+– Kopf- und Fußangaben Schriftgrad 12 pt; Titel Schriftgrad 16 pt
+– hier noch keine Seitenzahl («Seite 0»)
+
+65
+Humboldt-Universität zu Berlin
+Kultur-, Sozial- und Bildungswissenschaftliche Fakultät
+Institut für Musikwissenschaft und Medienwissenschaft
+Seminar: Beethovens Klaviersonate op. 111
+Dozent: Prof. Dr. Wendell Kretzschmar
+Wintersemester 2014/15
+Beethovens Klaviersonate op. 111
+Zum Verhältnis von Form und Formkonvention
+Adrian Leverkühn
+Pfeifferingstr. 24
+06667 Kaisersaschern (Saale)
+Adrian.Leverkühn@cms.hu-berlin.de
+Kernfach: Musikwissenschaft (3. Fachsemester)
+Zweitfach: Evangelische Theologie (3. Fachsemester)
+Matrikelnr.: 08154711
+
+66
+Inhaltsverzeichnis
+– Es empfiehlt sich, mit einem «automatischen Inhaltsverzeichnis» zu
+arbeiten, welches die Abschnittsüberschriften und Seitenzahlen
+automatisch übernimmt. Evtl. müssen Layoutkorrekturen vorgenommen
+werden.
+– Text Schriftgrad 14 pt; Titel («Inhalt») Schriftgrad 14 pt fett
+– Seite 1, aber hier noch ohne Seitenzahl
+– Abschnittsüberschriften linksbündig, Seitenzahlen rechtsbündig;
+dazwischen gepunktete Linie
+
+67
+Inhalt
+1. Einleitung ....................................................................................................... 2
+2. Abschnittsüberschrift .................................................................................... 3
+3. Abschnittsüberschrift .................................................................................... 6
+3.1 Unterüberschrift ...................................................................................... 7
+3.2 Unterüberschrift ...................................................................................... 8
+4. Abschnittsüberschrift .................................................................................... 9
+5. Fazit/Ausblick .............................................................................................. 11
+Literaturverzeichnis ......................................................................................... 12
+Abbildungsverzeichnis .................................................................................... 13
+Anhang: Eigenständigkeitserklärung
+
+68
+Haupttext
+– Ränder: oben 2,5 cm; unten 3,5 cm; links 2,5 cm; rechts (außen) 4 cm
+– Text im Blocksatz (automatische Silbentrennung aktivieren)
+– Legenden zu Abbildungen/Notenbeispielen im Flattersatz (linksbündig)
+– Fließtext Schriftgrad 12 pt
+– Abschnittstitel Schriftgrad 14 pt, fett, Abstand davor 24 pt, danach 12 pt
+– Zeilenabstand min. 1,15fach, max. 1,5fach (je nach Zeilenlänge, Schriftart
+und Schriftgrad)
+– Seite 2 ff., mit Seitenzahlen
+– Einzug von 0,5 cm in erster Zeile nach Absatzumbruch
+(außer bei Absätzen nach Abschnittstiteln und Blockzitaten)
+– Abbildungen zentriert; linksbündig darunter entweder
+Beispielnummerierung mit Kurztitel oder komplette Quellenangabe in
+Schriftgrad 10 pt
+– Blockzitate (Umfang von mehr als drei kompletten Zeilen):
+– Ränder: zusätzlicher Einzug links und rechts je 1 cm
+– Text im Blocksatz (automatische Silbentrennung aktivieren)
+– Schriftgrad 10 pt
+– einfacher Zeilenabstand; darüber und darunter kann ein höherer
+Abstand eingefügt werden
+– Anführungszeichen können entfallen
+Fußnotenbereich
+– Ränder: zusätzlicher Einzug rechts 1 cm
+– Text im Blocksatz (automatische Silbentrennung einschalten) oder
+linksbündig (Zeilenfall und Silbentrennung nötigenfalls manuell
+nachbearbeiten)
+– Schriftgrad 10 pt
+– einfacher Zeilenabstand
+– Anmerkungen stehen bündig von der Fußnotenzahl getrennt
+(hängenden Einzug in der Formatvorlage festlegen und die
+Fußnotenanmerkung mit einem Tabstopp beginnen)
+– falls möglich: Fußnotenzahl in normaler Größe (also anders als im
+Haupttext nicht hochgestellt)
+
+69
+da hier jedoch zwei Zeilen auf der neuen Seite stehen, handelt es sich um kein
+«Hurenkind»; das ist optisch noch verträglich. Nun kann das Kapitel enden.
+4. Überschrift
+In diesem Text kommt es ausnahmsweise nicht primär auf den Inhalt an, sondern
+darauf, wie er optisch präsentiert wird. Deshalb kann man einfach mal herausra-
+gende Zitate bringen – wie etwa dieses von Carl Dahlhaus:
+den Gegensatz zum ‹Historismus› der Revolutionäre bildet der Traditionalismus der
+Konservativen: die Anhänglichkeit an das ‹alte Wahre›, das nicht allein wahr erscheint,
+weil es alt ist, sondern von dem man glaubt, daß es immer schon gegolten habe, weil
+es wahr ist.2
+Dieser so bestechend geschilderte Gedanke steht hier als Blockzitat. Seine sprach-
+liche Eleganz liegt maßgeblich in der verständlichen Pointierung begründet. Sol-
+cherlei Formulierungen wollen natürlich gekonnt sein und dürfen das Auszudrü-
+ckende nicht unnötig verkomplizieren – mit Adorno gesprochen: «Das Dickicht ist
+kein heiliger Hain.»3
+Dies war ein Absatz. Die Schriftart in diesem Text heißt Scala und liest sich recht
+angenehm. Übrigens habe ich gerade einen Ohrwurm:
+Bsp. 3: W. A. Mozart, Quartett g-Moll für Klavier, Violine, Viola und Violoncello KV 478, T. 1–4.
+Das Notenbeispiel bildet die ersten vier Takte von Mozarts 1785 komponiertem Kla-
+vierquartett g-Moll KV 478 ab.
+2 Carl Dahlhaus, «Grundlagen der Musikgeschichte», in: ders., Gesammelte Schriften in 10
+Bänden, Bd. 1, hrsg. von Hermann Danuser u. a., Laaber 2000, S. 11–155, hier S. 17.
+3 Theodor W. Adorno, «51. Hinter den Spiegel», in: Minima moralia. Reflexionen aus dem
+beschädigten Leben, hrsg. von Rolf Tiedemann, Frankfurt a. M. 1980 (Gesammelte Schrif-
+ten, Bd. 4), S. 93–96, hier S. 94.
+7
+
+70
+Verzeichnisse
+– Seitenränder: oben 2,5 cm; unten 3,5 cm; links 2,5 cm; rechts (außen) 4 cm
+– Text im Blocksatz (automatische Silbentrennung einschalten) oder
+linksbündig (Zeilenfall und Silbentrennung nötigenfalls manuell
+nachbearbeiten)
+– Einträge Schriftgrad 12 pt, Titel (z. B. «Literaturverzeichnis») 14 pt fett
+– Zeilenabstand wie im Haupttext
+– Seitenzahlen laufen weiter
+– hängender Einzug von 0,5 cm bei jeder Quellenangabe erneut
+
+71
+Literaturverzeichnis
+Bauer-Lechner, Natalie, «Erinnerungen an Gustav Mahler» [1923], in: Gustav
+Mahler in den Erinnerungen von Natalie Bauer-Lechner, hrsg. von Herbert Killian,
+Hamburg 1984.
+Birkin, Kenneth, «Appendix: Bülow Performance Chronology», in: ders., Hans von
+Bülow. A Life for Music, Cambridge 2011, S. 387–699.
+Borchard, Beatrix, Stimme und Geige. Amalie und Joseph Joachim, Wien 2005
+(Wiener Veröffentlichungen zur Musikgeschichte, Bd. 5).
+Brahms, Johannes, Briefwechsel. Neue Folge, 3 Bde., Tutzing 1991–1995.
+Danuser, Hermann, «Einleitung», in: Musikalische Interpretation, hrsg. von dems.,
+Laaber 1992 (Neues Handbuch der Musikwissenschaft, Bd. 11), S. 1–72.
+Forck, Gerhard [Red.], Variationen mit Orchester. 125 Jahre Berliner Philharmoniker,
+hrsg. von der Stiftung Berliner Philharmoniker, 2 Bde., Leipzig 2007.
+Hinrichsen, Hans-Joachim, Musikalische Interpretation. Hans von Bülow, Stuttgart
+1999 (Beihefte zum Archiv für Musikwissenschaft, Bd. 46).
+Mendelssohn Bartholdy, Felix, Violinkonzert e-Moll op. 64, hrsg. von Ullrich
+Scheideler, Klavierauszug, München 2003.
+Riethmüller, Albrecht, «Wagner, Brahms und die Akademische Fest-Ouvertüre»,
+in: AfMw 61 (2004), S. 97–105.
+Schmidt, Christian Martin, Artikel «Brahms, Johannes», in: MGG Online, hrsg.
+von Laurenz Lütteken, Kassel / Stuttgart / New York 2016 ff., Stand:
+November 2016, URL: ‹https://www.mgg-online.com/mgg/stable/11984›,
+Zugriff: 5.10.2020.
+Wagner, Richard, «Über das Dirigieren» in: ders., Sämtliche Schriften und
+Dichtungen, Bd. 8, Leipzig 1914, S. 261–337.
+Abbildungsverzeichnis
+Abb. 1 Neue Berliner Musik-Zeitung 45 (1891), 30.5.1891 (Nr. 21/22), S. 184.
+Abb. 2 Cornelius Loewe, Pharus-Plan. Berlin [1984], Stadtplan, Faksimile-
+Nachdruck, ca. 1:17000, Berlin 1903.
+Abb. 3 © Salzburger Festspiele / Walz, von: Salzburger Festspiele Fotoservice,
+Asmik Grigorian als Salome, 2018, URL:
+‹https://www.salzburgerfestspiele.at/fotoservice/salome-
+2019#&gid=1&pid=42›, #19797, Zugriff: 28.9.2019.
+Abb. 4 Ebd., #44720, Zugriff: 28.9.2019.
+15
+
+72
+Literaturempfehlungen
+Gardner, Matthew / Sara Springfeld, Musikwissenschaftliches Arbeiten. Eine
+Einführung, Kassel 2014 (Bärenreiter Studienbücher Musik, Bd. 19).
+Knaus, Kordula / Andrea Zedler (Hrsg.), Musikwissenschaft studieren.
+Arbeitstechnische und methodische Grundlagen, München 22019.
+Meischein, Burkhard, Einführung in die historische Musikwissenschaft, Köln
+2011.
+Schwindt-Gross, Nicole, Musikwissenschaftliches Arbeiten. Hilfsmittel –
+Techniken – Aufgaben, Kassel 72010 (Bärenreiter Studienbücher Musik,
+Bd. 1).
+Voss, Rödiger, Wissenschaftliches Arbeiten … leicht verständlich,
+Konstanz/München 32014.
+Willberg, Hans Peter / Friedrich Forssman, Erste Hilfe in Typografie. Ratgeber
+für Gestaltung mit Schrift, Mainz 2000.
+Impressum
+Leitfaden Musikwissenschaft
+Herausgegeben vom Lehrstuhl Historische Musikwissenschaft
+der Humboldt-Universität zu Berlin
+Autoren: Dennis Gerlach, Lukas Michaelis
+Durchsicht und Layout 2017: Patrick Becker
+Überarbeitungen 2019/20: Jasmin Goll
+Überarbeitungen 2023: Tilman Hinderling
+Redaktion: Christian Schaper, Ullrich Scheideler
+Stand: September 2023

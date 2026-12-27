@@ -124,6 +124,12 @@ impl Citac<'_> {
         match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, (true, ..) if z & STUDIJ != 0 => 6, _ => 0 }
     }
 
+    /// "Propisi i dokumenta" je popis akata i kad ga web drzi medu vijestima; "Dokumenti za upis kandidata na studij" je vijest.
+    pub fn popis_akata(&self, naziv: &str) -> bool {
+        let z = self.oznake(naziv);
+        z & AKTI != 0 && z & (NE | OBJAVA) == 0 && naziv.split_whitespace().count() <= 4
+    }
+
     pub fn stranica(&self, naziv: &str, mjesto: &str) -> u32 {
         let z = self.oznake(naziv);
         if Self::odbij(z) { return 0 }
@@ -197,6 +203,9 @@ mod tests {
         assert_eq!((h.dokument("Upute autorima", "/diplomski-rad", true), h.stranica("Obrana diplomskog rada", "")), (0, 0));
         assert_eq!((h.dokument("Obavijest o javnoj obrani teme doktorskog rada", "", true), h.stranica("Obavijest o javnoj obrani doktorske disertacije", "")), (0, 0));
         assert_eq!(h.dokument("Priručnik za izradu i obranu završnih radova", "", false), 10);
+        for (j, n) in [("hr", "Preporuke za pisanje diplomskih radova"), ("sr", "Metodološka uputstva"), ("sr", "Препоруке за израду завршног рада"), ("sl", "Priporočila za izdelavo diplomskega dela"), ("hu", "Ajánlások a szakdolgozat elkészítéséhez"), ("de", "Empfehlungen zur Erstellung einer Masterarbeit")] { assert_eq!(svi.za(j).dokument(n, "", false), 10, "{n}") }
+        // Preporuke su i dio gotovog rada, pa sama rijec nije uputa.
+        assert_eq!((h.dokument("Preporuke Vijeća Europe", "", true), svi.za("en").dokument("graduate_manual_2025_2026.pdf", "", false)), (0, 6));
         for n in ["DR.08 formalno oblikovanje rada", "Dokumentacija_za_izradu_zavrsnih_radova"] { assert_eq!(h.dokument(n, "", false), 10, "{n}") }
         // Predani rad na uvidu nosi ime studenta i nije uputa; oblikovanje i dokumentacija bez rada nisu nista.
         assert_eq!((h.dokument("Ana Anić (javni uvid do 15. prosinca)", "/zavrsni-rad", true), h.dokument("Oblikovanje web stranice", "", false), h.dokument("Natječajna dokumentacija", "", false)), (0, 0, 0));
@@ -226,6 +235,12 @@ mod tests {
         assert_eq!((n(u, false, "Upute za pisanje seminarskih radova", "/upute"), n(m, false, "Smjernice", "/diplomski-rad/smjernice")), (Some(u), Some(m)));
         assert_eq!(n(m, false, "Pravila za pisanje i izrada diplomskog rada", "/diplomandi"), Some(m));
         assert_eq!(r.za("sl").nalaz(u, true, "Skupne usmeritve za pripravo zaključnih del", &Url::parse("https://f.si/a.pdf").unwrap()), Some(u));
+    }
+    #[test]
+    fn popis_akata_nije_vijest() {
+        let r = Rjecnik::novi();
+        for (j, n) in [("cnr", "Propisi i dokumenta"), ("sr", "Прописи"), ("hr", "Pravilnici"), ("sl", "Pravilniki"), ("hu", "Szabályzatok")] { assert!(r.za(j).popis_akata(n), "{n}") }
+        for (j, n) in [("hr", "Studenti"), ("hr", "Potrebni dokumenti za upis kandidata na studij"), ("cnr", "Rektorka primila goste")] { assert!(!r.za(j).popis_akata(n), "{n}") }
     }
     /// Sto se nauci na jednoj zemlji vrijedi za sve: predlozak u Wordu prepoznaje se na svakom jeziku.
     #[test]

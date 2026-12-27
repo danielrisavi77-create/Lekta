@@ -97,8 +97,9 @@ jobs:
           node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVA"
           stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
           if [ "$ODMAH" = true ]; then stanje+=(--odmah); fi
+          # Vise zahtjeva po webu: s 300 umjesto 100 uzorak od 90 webova dao je 48 novih uputa, jednako pristojno (1 zahtjev u sekundi).
           # Zastoj treba javiti kvar odmah, a ne potrositi cijeli posao.
-          timeout 2400 scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --preglednik scripts/svijet-crawler/preglednik.mjs --zahtjeva 500 --po-hostu 100 --rok 720
+          timeout 2400 scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --preglednik scripts/svijet-crawler/preglednik.mjs --zahtjeva 500 --po-hostu 300 --ukupno 5000 --rok 1500
           mkdir -p "$RAD/stanje" && cp "$RAD"/izlaz/{stranice,odmor}.jsonl "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
@@ -139,6 +140,7 @@ jobs:
             ${{ runner.temp }}/izlaz/upute.jsonl
             ${{ runner.temp }}/izlaz/webovi.jsonl
             ${{ runner.temp }}/izlaz/inacice.jsonl
+            ${{ runner.temp }}/izlaz/vazece.jsonl
             ${{ runner.temp }}/izlaz/ocr.jsonl
             ${{ runner.temp }}/izlaz/rezerva.jsonl
             ${{ runner.temp }}/izlaz/pregledano.jsonl

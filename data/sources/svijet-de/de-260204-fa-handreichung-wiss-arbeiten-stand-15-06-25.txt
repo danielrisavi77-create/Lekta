@@ -1,0 +1,1060 @@
+HSF Meißen (FH) Fachbereich
+Allgemeine Verwaltung
+Handreichung
+Standards und Empfehlungen
+für wissenschaftliche Arbeiten
+im Fachbereich Allgemeine Verwaltung
+15. Juni 2025
+Beschlossen durch den Fachbereichsrat am 12. September 2018 und
+zuletzt geändert durch den Fachbereichsrat am 13. November 2024 sowie
+redaktionell in Umsetzung des Senatsbeschlusses vom 11. Juni 2025.
+Diese Handreichung ist für Studierende und Prüfende
+im Bachelorstudiengang Allgemeine Verwaltung bestimmt.
+
+2
+Inhaltsverzeichnis
+1 Aufbau und Gliederung ......................................................................................... 3
+1.1 Dreigliedriger Aufbau............................................................................................... 3
+1.2 Formale Gliederung................................................................................................. 4
+1.3 Verzeichnisse .......................................................................................................... 5
+1.3.1 Inhaltsverzeichnis .................................................................................................................. 5
+1.3.2 Darstellungsverzeichnis........................................................................................................ 6
+1.3.3 Abkürzungsverzeichnis ......................................................................................................... 7
+1.3.4 Literaturverzeichnis ............................................................................................................... 7
+1.3.5 KI-Tool-Verzeichnis ............................................................................................................... 8
+1.3.6 Sonstige Verzeichnisse ........................................................................................................ 9
+1.4 Anhang...................................................................................................................10
+1.5 Zusammenfassung .................................................................................................11
+2 Gestaltung .............................................................................................................11
+2.1 Seiten .....................................................................................................................12
+2.2 Text 12
+2.3 Fußnoten................................................................................................................13
+2.4 Sonstiges ...............................................................................................................14
+3 Zitationsregeln und Titelangaben im Literaturverzeichnis 14
+3.1 Arten von Zitaten ....................................................................................................14
+3.1.1 Direkte Zitate........................................................................................................................ 14
+3.1.2 Indirekte Zitate .................................................................................................................... 15
+3.1.3 Zitierter Teil .......................................................................................................................... 15
+3.1.4 Grundsätzliche Aussagen zum Zitieren .......................................................................... 16
+3.2 Zitierweisen ............................................................................................................17
+3.2.1 Kurzbeleg ............................................................................................................................. 17
+3.2.2 Langbeleg ............................................................................................................................ 18
+3.3 Titelangaben im Literaturverzeichnis ......................................................................20
+4 Zitationsregeln bei der Verwendung generativer KI 24
+4.1 Verwendung generativer KI 24
+4.2 Zitationsregeln bei der Verwendung generativer KI 24
+Glossar ...........................................................................................................................26
+DIN-Verzeichnis ..................................................................................................................27
+Anhang 28
+
+3
+Hinweise:
+- Wissenschaftliche Arbeiten im Sinne dieser Handreichung sind: Haus-, Seminar-, Projekt-
+und Bachelorarbeiten.
+- Begriffe, vor denen  steht, sind im Glossar erläutert.
+- Der Schwerpunkt dieser Handreichung liegt in der Erläuterung weniger formaler
+Standards für Gestaltung, Aufbau und Gliederung, Zitation und Titelangabe von Quellen in
+wissenschaftlichen Arbeiten. Mit den Grundsätzen, die beim wissenschaftlichen Arbeiten
+zu beachten sind, haben sich zahlreiche Autoren in verschiedenen Publikationen intensiv
+auseinandergesetzt. Einige dieser Publikationen finden Sie auch im Bestand der Biblio-
+thek der HSF Meißen unter AK 39660 und PC 5720.
+1 Aufbau und Gliederung
+1.1 Dreigliedriger Aufbau
+01 Eine wissenschaftliche Arbeit weist inhaltlich1 einen dreigliedrigen Aufbau auf:
+01a - Einleitungsteil (Orientierung: nicht mehr als 10 % der Textseiten): Heranführung an das
+Thema, kurze Einordnung des Themas in den aktuellen wissenschaftlichen Kontext
+und/oder die öffentliche Diskussion, Ausblick auf zentrale Fragestellungen der Arbeit,
+Kurzerläuterung der (methodischen) Vorgehensweise,2 Vorausschau über den inhaltlichen
+Aufbau (Kapitelfolge) der Arbeit (keine bloße Wiedergabe der Gliederung!).
+01b - Hauptteil: Klärung der themenrelevanten Begriffe, Darstellung der zugrunde gelegten
+Theorie(n)/Annahme(n),3 detaillierte Beschreibung der angewandten Methode bei empiri-
+schen Arbeiten, Behandlung des Themas, Darstellung der Ergebnisse. Der Aufbau ist nicht
+zwingend in theoretische Vorbetrachtungen und die „konkrete“ Untersuchung des Themas
+gegliedert, sondern hat sich an einer themengerechten Bearbeitung zu orientieren. Der
+Hauptteil selbst stellt kein Kapitel dar, sondern er gliedert sich in mehrere  Kapitel.
+1 Der dreigliedrige Aufbau findet sich nicht in Überschriften der Arbeit wieder.
+2 Implizit erfolgt somit auch eine Aussage, was nicht geprüft/angeschaut/herangezogen wird. Dieses
+Nicht-Betrachtete kann auch zur Eingrenzung des Untersuchungsgegenstandes in kurzer Form
+explizit geäußert werden.
+3 Auch hier gilt die Aussage der Fußnote 1. Im Übrigen wird darauf hingewiesen, dass Begriffe/Defi-
+nitionen/Theorien/Modelle oder grundlegende Annahmen nicht nur aneinandergereiht bzw. un-
+reflektiert aus der Fachliteratur übernommen werden, sondern die Darstellung dieser Aspekte hat
+stets im Hinblick auf die Frage-/Aufgaben-/Themenstellung der Arbeit zu erfolgen. Der „Theorieteil“
+der Arbeit darf somit nicht beziehungslos zu den anderen Aussagen der Arbeit verfasst sein.
+
+4
+01c Schlussteil:4 Zusammenfassung/-führung der im Hauptteil gemachten Aussagen (Fazit),5
+Bewertung bzw. kritische Reflexion der Aussagen bzw. der gewonnenen Ergebnisse,
+Darstellung möglicher Anschlussfragestellungen bzw. offen gebliebener Fragen, Ausblick.6
+02 Nach dem Schlussteil sollen die Haupterkenntnisse der Arbeit in kurzen durchnummerierten
+Kernsätzen dargestellt werden, wobei dies nicht mehr als eine Seite umfassen soll. Dieser
+Teil findet sich zwingend in der Bachelorarbeit.
+03 Um den Textteil gruppieren sich die Verzeichnisse (s. 1.3) und ggf. der Anhang (s. 1.4). Auf
+den Textteil beziehen sich die Seitenangaben, die für die konkrete wissenschaftliche Arbeit
+relevant sind. Erfahrungsgemäß sind Unter- und Überschreitungen von 10 % unproblematisch:
+Bei einer bspw. 40-seitigen Bachelorarbeit liegt somit die Spannbreite zwischen 36 und 44
+Seiten. Abweichungen, die über die 10-Prozent-Marke hinausgehen, sind bei allen Arbeiten
+mit den Prüfern zu klären. Als Textteil wird der beschriebene Teil einer Seite (ohne Fußnoten
+als Quellennachweis) gezählt. Übernommene Darstellungen, Abbildungen oder Tabellen aus
+anderen Quellen zählen nicht zum Textteil. Im Übrigen wird, wenn für eine Arbeit eine
+Zeichenanzahl verpflichtend vorgegeben wird, darauf verwiesen.
+04 Der Textteil enthält die Substanz der wissenschaftlichen Arbeit. Alle relevanten Inhalte müssen
+sich hier finden. Es ist auf einen angemessenen Schreibstil zu achten. Dies bezieht sich
+sowohl auf die Verwendung von Begriffen (Semantik) und ihre einheitliche Diktion als auch auf
+die Verknüpfung von Worten, Satzteilen und Sätzen (Syntax).
+1.2 Formale Gliederung
+05 Eine Arbeit gliedert sich formal in  Kapitel, die wiederum in  Abschnitte unterteilt sind. Die
+Gliederung der Kapitel/Abschnitte spiegelt sich im Inhaltsverzeichnis (siehe 1.3.1) wider. Für
+die Gliederung wird die numerische Gliederungsform empfohlen, wobei zu beachten ist, dass
+nach Kapitel-/Abschnittsnummern kein Punkt steht:
+1 Aaaaaa
+2 Bbbbbb
+2.1 Cccccc
+2.2 Dddddd
+2.3 Eeeeee
+2.3.1 Ffffff
+2.3.2 Gggggg
+3 Hhhhhh…
+4 Im Schlussteil dürfen keine Aussagen gemacht werden, die nicht im Hauptteil „belegt“ (d. h.
+entsprechend nachgewiesen/geklärt) wurden. Das gilt nicht für den Ausblick bzw. eine auf eigenen
+Schlussfolgerungen aufbauende Prognose.
+5 Im Hauptteil können die einzelnen Kapitel mit einer (Zwischen-)Zusammenfassung bzw. einem
+(Zwischen-)Fazit enden. Eine solche Vorgehensweise ist aber nur bei umfangreicheren Arbeiten mit
+entsprechend großen Kapiteln empfehlenswert. Von einer Überleitung zwischen den einzelnen
+Kapiteln, die sich in einer Beschreibung des jeweils weiteren Vorgehens der Verfasserin bzw. des
+Verfassers erschöpft, wird abgeraten.
+6 Einleitungsteil und Schlussteil entsprechen i. d. R. jeweils einem Kapitel (ggf. mit Untergliederungen);
+der Hauptteil umfasst zumeist mehrere Kapitel, die untergliedert sind.
+Ein guter Schlussteil ist auch für einen „oberflächlichen Schnell-Leser“ wichtig: Bekommt er das
+Wesentliche (in Verbindung mit dem Einleitungsteil) mitgeteilt?
+
+5
+06 In jeder Gliederungsebene müssen mindestens zwei Einheiten bestehen, also nur X.1 bilden,
+wenn auch X.2 gebildet wird. Das Beispiel im Kasten geht von drei Gliederungsebenen bzw.
+einer dreistelligen Gliederung aus. Die  Kapitel müssen nicht alle die gleiche Anzahl von
+Gliederungsebenen aufweisen. Die Gliederung darf nicht zu grob (mindestens zweistellige
+Gliederung) aber auch nicht zu feingliedrig erfolgen (empfehlenswert: nicht mehr als fünf
+Ebenen). Die Überschriften dürfen nicht sinnentstellend sein, weil sie bspw. zu kurz gewählt
+wurden, jedoch auch keine ganzen Sätze darstellen. Sie müssen für sich aussagekräftig sein
+und den konkreten Inhalt des nachfolgenden Gliederungsabschnitts erkennen lassen.
+Innerhalb der Gliederung dürfen keine logischen Brüche auftreten.
+07 Werden die Überschriften je nach Hierarchie der Gliederungsebene in unterschiedlicher
+Schriftgröße gewählt, so ist darauf zu achten, dass die gewählte Systematik einheitlich in der
+Arbeit durchgehalten wird.7 Überschriften sind nach 14.4 der DIN 5008 durch jeweils eine
+Leerzeile zum obigen und unteren Text abzusetzen.8 Steht eine Überschrift am Ende einer
+Seite (und folgen nur noch zwei Textzeilen), so ist die Überschrift auf die neue Seite zu setzen.
+08 Der Gliederung kommen mehrere Funktionen zu: Sie hilft dem Verfasser, ein Thema/ Problem
+zu strukturieren, informiert kurz und prägnant über den Inhalt der Arbeit, spiegelt den roten
+Faden der Arbeit wider, enthält die relevanten Schlüsselbegriffe, weckt beim Leser Interesse
+und dient seiner Orientierung.
+09 Textverarbeitungsprogramme geben Hilfe bei der Umsetzung einer Gliederung. Sie über-
+wachen die Gliederungshierarchie und -nummerierung. Mit ihnen lassen sich auch Inhalts-
+verzeichnisse (siehe 1.3.1) erstellen.
+1.3 Verzeichnisse
+10 Eine wissenschaftliche Arbeit weist mehrere Verzeichnisse auf, von denen einige jedoch
+optional, d. h. nicht in allen Fällen erforderlich sind.
+1.3.1 Inhaltsverzeichnis
+11 Es handelt sich um ein Pflichtverzeichnis. Es steht nach dem Titelblatt.9 Es gibt einen Überblick
+zur Gliederung der Arbeit. Es muss alle  Kapitel und  Abschnitte der Arbeit mit Sei-
+7 Das gilt selbstverständlich auch für andere Gestaltungsmerkmale, z. B. Fettdruck, die jedoch spar-
+sam zu verwenden sind.
+8 Werden entgegen dieser Normierung die Größe der Abstandsregelungen je nach Gliederungsebene
+variiert, so ist darauf zu achten, dass die gewählte Systematik ebenfalls einheitlich in der gesamten
+Arbeit erfolgt.
+9 Zwischen Titelblatt und Inhaltsverzeichnis kann die Seite eingefügt sein, die einen  Sperrvermerk
+enthält: Generell ist anzumerken, dass wissenschaftliche Arbeiten (insb. Bachelorarbeiten) öffentlich
+zugänglich sein sollen; öffentliche Zugänglichkeit ist Teil des wissenschaftlichen Arbeitens! Daher ist
+zu überlegen, ob mit Anonymisierungen gearbeitet werden kann; Bsp.: In einer Arbeit werden fünf
+sächsische kreisangehörige Städte verglichen. In der Arbeit kann dann von den Städten A, B, C, D
+und E geschrieben werden. Die Prüfer wissen, um welche Städte es sich handelt, die sonstigen
+Leser aber nicht. Wenn dann auch noch behördeninterne Dokumente anonymisiert werden (z. B.
+durch Auslassungen oder Schwärzungen), dann bedarf es keiner Sperrung dieser Arbeit oder ihres
+Anhangs für die Öffentlichkeit.
+
+6
+tenangaben enthalten. Die Kapitel-/Abschnittsnummern und -überschriften sowie die Seiten-
+angaben im Inhaltsverzeichnis müssen mit den entsprechenden Angaben im Textteil bzw. den
+anderen Seiten übereinstimmen.
+12 Das Inhaltsverzeichnis erhält die Überschrift „Inhaltsverzeichnis“ (in Fettdruck und größerer
+Schrift als der sonstige Text). Die erste Nennung unter dieser Überschrift ist dann in der Regel
+– sofern keines der unten genannten optionalen Verzeichnisse folgt – die Ziffer 1 zum Kapitel
+„Einleitung“. Das Inhaltsverzeichnis ist somit nicht selbst als eigener Gliederungspunkt im
+Inhaltsverzeichnis aufzunehmen.
+13 Das Inhaltsverzeichnis stellt das „Tor“ zur Arbeit dar. Zumeist wird durch den Leser der erste
+Blick darauf geworfen. Aus diesem Grund lohnt es sich, hier große Sorgfalt walten zu lassen!
+Dies sollte sich neben der Strukturierung der Arbeit als solche auch auf die inhaltliche
+Ausgestaltung der Überschriften (z. B. einheitliche Vorgehensweise im Hinblick auf die Ver-
+wendung von bestimmten/unbestimmten Artikeln, auf die Verwendung von Plural/ Singular)
+beziehen.10
+14 Beispiel für ein Inhaltsverzeichnis:
+Inhaltsverzeichnis
+1 Aaaaa …………………..…………………………………………… Z
+2 Bbbbb ………………………………………………………. Z
+2.1 Ccccc ………………………………………………….. Z
+2.2 Ddddd ………………………………………………………. ZZ
+2.3 Eeeee ……………………………………………………………….. ZZ
+2.3.1 Fffff ……………………………………………………………. ZZ
+2.3.2 Ggggg ………………………………………………. ZZ
+.
+3 Hhhhh ……………………………………………………………… ZZ
+…
+15 Die Nummern und Überschriften beginnen an ihrer jeweiligen Fluchtlinie, können nach
+einheitlichem Prinzip aber auch eingerückt werden. Zwischen Nummern und Überschriften
+muss der Abstand mindestens zwei Leerzeichen entsprechen. Kapitelüberschriften können
+drucktechnisch fett hervorgehoben werden.
+16 Im Inhaltsverzeichnis sind alle Teile der Arbeit, also auch sämtliche Verzeichnisse (s. u.),
+aufzunehmen. Die Verzeichnisse werden nicht durchnummeriert.
+1.3.2 Darstellungsverzeichnis
+17 Es handelt sich um ein optionales Verzeichnis. Es steht nach dem Inhaltsverzeichnis. Es gibt
+einen Überblick, wenn im Text mehrere Tabellen/Grafiken/Abbildungen enthalten sind. Diese
+werden in der Reihenfolge, in der sie im Text vorkommen, nummeriert (Darst. 1, Darst. 2) und
+10 Im in 14.5 der DIN 5008 abgebildeten Inhaltsverzeichnis werden keine unterschiedlichen Schrift-
+größen verwendet; bei der Abstandsgestaltung werden nur zwei Varianten unterschieden: einmal
+mit Leerzeile (zwischen den Kapiteln), ansonsten ohne Leerzeile.
+
+7
+mit der jeweiligen Bezeichnung und Seitenangabe in das Darstellungsverzeichnis aufge-
+nommen. Die Nummerierung der Darstellungen kann auch kapitelweise erfolgen,11 was den
+Vorteil mit sich bringt, dass bei Heraus- oder Hinneinnahme von Darstellungen sich nicht alle
+anderen Nummerierungen ändern.
+18 Wird mit sehr unterschiedlichen Darstellungen gearbeitet (durchaus denkbar in Bachelor-
+arbeiten), so bietet es sich an, das Darstellungsverzeichnis entsprechend zu gliedern, z. B. in
+Tabellen-, Abbildungsverzeichnis etc. In diesem Fall ist darauf zu achten, dass in der Arbeit
+konsequent richtig zwischen den verschiedenen Darstellungsformen unterschieden wird. Die
+Nummerierungen erfolgen dann für die einzelnen Darstellungsformen separat: Tab. 1, Tab. 2
+und Abb. 1, Abb. 2.
+1.3.3 Abkürzungsverzeichnis
+19 Es handelt sich um ein Pflichtverzeichnis. In dieses Verzeichnis gehören alle im Text
+verwendeten Abkürzungen. Es wird alphabetisch aufgebaut12, linksbündig steht die
+Abkürzung, rechts davon in einem deutlichen Abstand (ebenfalls bündig) die Erläuterung. Die
+Spalten sind entsprechend zu bezeichnen:
+Abkürzung Erläuterung
+ADF ausgeschrieben
+GIIKL ausgeschrieben
+20 Grundsätzlich ist darauf hinzuweisen, dass selbst gewählte „Faulheitsabkürzungen“ kritisch zu
+sehen sind, z. B. „HVB“ für „Hauptverwaltungsbeamter“. Entsprechende Abkürzungen sind
+nicht im Textteil zu verwenden; ggf. können sie in Abbildungen/Tabellen etc. genutzt werden,
+wenn dort kein ausreichender Platz für den ausgeschriebenen Begriff besteht. In solchen
+Fällen ist es jedoch erforderlich, unterhalb der Abbildung/Tabelle etc. eine Legende
+anzugeben, aus der ersichtlich wird, was die einzelnen Abkürzungen bedeuten. Dies hat un-
+abhängig von einem Abkürzungsverzeichnis zu erfolgen. Keine selbst gewählten „Faulheits-
+abkürzungen“ sind Abkürzungen, die in der jeweiligen Wissenschaftsdisziplin anerkannt sind
+wie z. B. BIP für Bruttoinlandsprodukt in der Volkswirtschaftslehre.
+1.3.4 Literaturverzeichnis
+21 Es handelt sich um ein Pflichtverzeichnis. In dieses Verzeichnis gehören alle  literarische
+Ressourcen, die in der Arbeit verwendet wurden, d. h. auf die in der Arbeit konkret Bezug
+genommen und auf die deshalb expressis verbis verwiesen wurde. Umgekehrt bedeutet dies:
+Auf eine Ressource, die im Literaturverzeichnis enthalten ist, muss mindestens einmal in der
+Arbeit verwiesen worden sein. Das Literaturverzeichnis soll dem Leser der Arbeit die
+Möglichkeit eröffnen, selbst auf die konkrete Quelle zugreifen zu können.
+11 Z. B. erhält die erste Abbildung im dritten Kapitel die Nummer 1; die konkrete Nummer sieht dann
+wie folgt aus: Darst. 3-1.
+12 Ggf. kann eine Abkürzung eine Mehrfachbedeutung haben. Dies trifft regelmäßig auf „s.“ bzw. „S.“
+zu: siehe, Seite, Satz (bei Fundstellennennung: § X, Abs. Y S. Z ABCG).
+
+8
+22 Das Literaturverzeichnis ist alphabetisch aufzubauen; Bezugspunkt ist dabei der (Nach-)Name
+des  Urhebers, der die Ressource, die zitiert wird, verfasst oder herausgegeben hat (siehe
+hierzu die Ausführungen im 3. Kap.). Für die Anordnung gelten folgende Regeln (im Detail
+siehe B.6 der DIN ISO 690):
+22a Bei mehreren Einträgen, die mit demselben Namen beginnen, steht der Eintrag eines
+einzelnen Urhebers vor dem Eintrag mit zwei oder mehreren Urhebern.
+ Bsp.: Der Autor Müller-Eintracht erscheint zweimal: einmal allein und einmal in Verbin-
+dung mit Maier-Zwietracht, dann wird im Literaturverzeichnis Müller-Eintracht vor Müller-
+Eintracht und Maier-Zwietracht gesetzt.
+22b Mehrere Einträge zu einem einzelnen Urheber werden chronologisch, beginnend mit der
+zeitlich zuerst erschienenen Ressource, angeordnet.
+ Bsp.: Der Autor Müller-Eintracht erscheint zweimal: mit einer Publikation von 2013 und
+einer von 2017, dann wird im Literaturverzeichnis Müller-Eintracht mit seiner Publikation
+von 2013 vor Müller-Eintracht mit seiner Publikation von 2017 gesetzt.
+23 Es erfolgt keine Untergliederung dieses Verzeichnisses bspw. in Monographien, Sam-
+melwerke, Zeitschriftenartikel und Internetquellen!
+24 Auch dieses Verzeichnis ist optisch ansprechend zu gestalten, z. B. indem der (erste)
+(Nach-)Name eines Urhebers in Fettdruck gesetzt ist oder indem mit linkem Zeilenzug
+gearbeitet wird, wenn die Nennung der Literaturquelle mehr als eine Zeile beansprucht.
+25 Für das Literaturverzeichnis (wie für jedes Verzeichnis!) gelten die folgenden Anforderungen:
+- Richtigkeit (fehlerfreie Angaben),
+- Vollständigkeit (Wiedergabe aller relevanten Angaben),
+- Einheitlichkeit (Beibehaltung einer bestimmten Systematik),
+- Übersichtlichkeit (äußere Gestaltung).
+1.3.5 KI-Tool-Verzeichnis
+26 Wird für die Arbeit  generative KI (nachfolgend bezeichnet als „KI-Tools“) verwendet, handelt
+es sich um ein Pflichtverzeichnis.13 Um die KI-Unterstützung transparent zu machen, hat das
+Verzeichnis Angaben zu treffen über:
+- Name/ Bezeichnung des KI-Tools;
+- Beschreibung der Einsatzform des KI-Tools für die Arbeit;
+- Angabe des betroffenen Teils der Arbeit unter Angabe von: Kapitel, Abschnitt, Absatz und
+Seitenzahl, bei Abbildungen ist zusätzlich die Darstellungsnummer gemäß Darstellungsver-
+zeichnis anzugeben;
+- gegebenenfalls ergänzende Anmerkungen.
+Die Angaben sind in sinnvollen Reihenfolge anzuführen, insoweit empfiehlt sich eine
+Darstellung in Anlehnung an das Inhaltsverzeichnis der Arbeit. Ein Beispiel zeigt die
+nachfolgende Tabelle:
+13 Zur Verwendung KI-basierter Programme vergl. Kapitel 4.
+
+9
+Lfd. Nr. KI-Tool Einsatzform Betroffene
+Teile der
+Arbeit
+Bemerkungen
+1 ChatGPT
+Version 3.5
+(OpenAI)
+Erstellung von Textvorschlägen,
+in Fußnoten gekennzeichnet
+Kapitel 1,
+Abschnitt 1.2,
+Absatz 1,
+Seite 3
+2 ChatGPT
+Version 3.5
+(OpenAI)
+ChatGPT wurde zum Thema
+der Arbeit befragt, die
+Ergebnisse mit eigener
+Recherche verglichen
+Kapitel 2,
+Abschnitte 2.1
+– 2.3,
+S. 5 – 7;
+Siehe Chat-
+Verlauf im
+Anhang
+3 Dream
+(Wombo)
+Version
+2.4.0
+Erstellung von Visualisierungen Kapitel 2,
+Abschnitt 2.2,
+Absatz 1,
+Darst. 2, S. 6
+Visualisierung
+stark überarbeitet,
+nur
+Visualisierungsidee
+übernommen
+4 Claude
+Version 2.1,
+Anthropic
+Hilfe bei der Erstellung der
+Textstruktur
+Kapitel 3
+Abschnitt 3.1
+5 ChatGPT
+Version 3.5
+(OpenAI)
+Literaturrecherche, Kapitel 5
+Abschnitt 5.1
+6 Elicit
+The AI
+Research
+Assistent,
+Version
+März 2024
+Erstellung der
+Zusammenfassung
+Kapitel 8
+Das KI-Tool-Verzeichnis ist hinter dem Literaturverzeichnis und vor sonstigen Verzeichnissen
+im Sinne des Abschnitts 1.3.6. aufzunehmen. Beachten Sie bei der Verwendung von KI-Tools
+auch die Ausführungen der Abschnitte 1.4. und 4.2.
+1.3.6 Sonstige Verzeichnisse
+27 Nach dem Literaturverzeichnis oder – sofern verwendet – dem KI-Tool-Verzeichnis können
+noch gesetzt werden:
+- Dokumentenverzeichnis,
+- Interviewverzeichnis,
+- Rechtsprechungsverzeichnis,
+- Rechtsquellenverzeichnis.
+28 Sollte die Besonderheit auftreten, dass in der wissenschaftlichen Arbeit sehr viele (behörden-
+interne oder sonstige) Dokumente (z. B. interne Schreiben, Aktenvermerke,
+Informationsmaterial von Verbänden oder gemeinnützigen Einrichtungen) ausgewertet
+werden, dann kann es sich als sinnvoll erweisen, diese durchzunummerieren. Entsprechend
+ist dann (ergänzend zum Literaturverzeichnis) ein Dokumentenverzeichnis anzufügen (im
+Textteil wird dann bspw. auf „Dokument Nr. …“ verwiesen). Ähnliches gilt, wenn sehr viele
+
+10
+Presseveröffentlichungen herangezogen wurden. Basiert die Arbeit auf vielen Interviews, so
+kann bspw. ein Interviewverzeichnis verfasst werden. All dies stellt die Ausnahme dar und es
+empfiehlt sich, das konkrete Vorgehen mit den Prüfern zu besprechen.
+29 In juristisch geprägten Arbeiten ist zumindest das Rechtsquellenverzeichnis ein Pflichtver-
+zeichnis. Zum Rechtsquellen- und Rechtsprechungsverzeichnis werden detaillierte Hinweise
+in der Lehrveranstaltung „Wissenschaftliches Arbeiten“ gegeben.
+1.4 Anhang
+30 Er ist optional. Er kann Tabellen/Grafiken/Abbildungen etc., die – aus welchen Gründen auch
+immer – nicht in den Textteil integriert sind, enthalten.
+Im Anhang können Ergebnisse eigener empirischer Untersuchungen (z. B. Transkriptionen
+von Interviewaufzeichnungen) aufgenommen werden. Wurde bspw. ein Fragebogen
+erarbeitet, so ist er dort wiederzugeben. Im Anhang kann auch kopiertes Material enthalten
+sein. Es ist nicht möglich, abstrakt bzw. generell eine abschließende Klärung vorzunehmen,
+was in einer wissenschaftlichen Arbeit an „Dokumenten“ aufzunehmen und was davon konkret
+im Textteil oder im Anhang unterzubringen ist.14 Ggf. ist hier eine Klärung mit den Prüfern
+vorzunehmen. Unbestritten ist: Der Anhang darf keine stille Reserve für übrig gebliebenen
+Text sein. Hier darf nur dokumentiert werden.
+31 Sind im Anhang mehrere Tabellen/Grafiken/Abbildungen/Dokumente enthalten, besteht also
+der Anhang aus mehreren Teilen, so ist ein Anhangsverzeichnis zu erstellen und dem
+Anhang voranzustellen. Die Teile des Anhangs sind durchzunummerieren (entweder mit
+Zahlen oder mit Buchstaben). Ein Teil kann aus mehreren Tabellen/Grafiken etc. bestehen, z.
+B. kann der Anhang C die drei Tabellen C-1, C-2 und C-3 umfassen.
+32 Sollten Sie sich für die Verwendung von  generativer KI (KI-Tools) entscheiden und die
+Ergebnisse in der Arbeit verwenden bzw. in den Text übernehmen, ist die gesamte
+Kommunikation mit der KI, d. h. Fragen/Prompts, Antworten/Ausgaben/Texte der KI)
+zwingend im Anhang der digitalisierten Version der wissenschaftlichen Arbeit zu
+dokumentieren (z. B. bezeichnet als „Kommunikation-KI-Tools“).
+33 Sollten Sie in Ihrer Arbeit Inhalte von Webseiten zitieren, ist die Website zwingend als PDF-
+Datei im Anhang der digitalisierten Version ihrer wissenschaftlichen Arbeit zu
+dokumentieren.
+14 In Nr. 15.8 der DIN 5008 heißt es dazu: „Geeignete Textteile dürfen ausgegliedert und als Anhänge
+beigefügt werden, wenn dadurch der Hauptteil übersichtlicher wird.“
+
+11
+1.5 Zusammenfassung
+34 Zusammenfassend ergibt sich die folgende Reihenfolge für die Teile einer wissenschaftlichen
+Arbeit (die fettgedruckten Teile sind Pflichtbestandteile):15
+- Titelblatt16
+- Seite mit Sperrvermerk – optional
+- Vorwort – optional17
+- Inhaltsverzeichnis
+- Darstellungsverzeichnis – optional
+- Abkürzungsverzeichnis – optional
+- Text der Arbeit (inhaltlich gegliedert in Einleitungsteil – Hauptteil – Schlussteil – Kernsätze; formal
+gegliedert in Kapitel/Abschnitte mit unterschiedlich vielen Gliederungsebenen; die Kernsätze werden
+nicht weiter untergegliedert)
+- Anhangsverzeichnis – optional
+- Anhang – optional
+- Literaturverzeichnis
+- KI-Tool-Verzeichnis
+- ggf. weitere Verzeichnisse
+- Eigenständigkeitserklärung18
+2 Gestaltung
+35 Grundsätzlicher Hinweis: Für die Gestaltung von Projekt- und Bachelorarbeiten werden ent-
+sprechende Dokumentvorlagen auf der ILIAS-Lernplattform zur Verfügung gestellt. Deren
+Verwendung wird empfohlen.
+Bachelorarbeiten sind als Hardcover zu binden, d. h. unter Verwendung eines Bucheinbandes.
+Bindungsarten, bei denen Seiten perforiert werden müssen oder ohne Beschädigung aus der
+Bindung herausgelöst werden können, sind bei Bachelorarbeiten unzulässig. Auf der
+Vorderseite des Einbands sind zwingend Vor- und Nachname der Verfasserin/des Verfassers
+anzugeben. Im Übrigen werden keine Standards festgelegt.
+15 Hier liegt eine Abweichung von der Nr. 15.8 der DIN 5008 vor, weil diese normiert, dass außer dem
+Literaturverzeichnis die anderen Verzeichnisse an das Ende der Arbeit angefügt werden.
+16 Das zu verwendende Muster für das Titelblatt ist dem Anhang zu entnehmen.
+Bei Bachelorarbeiten ist das Titelblatt die erste Seite innerhalb des Einbandes.
+17 Ein Vorwort dient der eher persönlichen Stellungnahme. Wenn davon überhaupt Gebrauch gemacht
+wird, dann am ehesten in Bachelorarbeiten. Vor dem Vorwort kann die Widmungsseite eingefügt
+sein (also eine Angabe, wem die Arbeit gewidmet wird); dies ist jedoch in den hier behandelten
+wissenschaftlichen Arbeiten unüblich.
+18 Der Arbeit ist die Eigenständigkeitserklärung der HSF in der gültigen Fassung beizufügen. Das
+entsprechende Formular für die Eigenständigkeitserklärung finden Sie bei ILIAS auf der Seite der
+HSF unter „Studiengang Allgemeine Verwaltung“ im Ordner „Fachbereich Allgemeine Verwaltung
+einschließlich Prüfungswesen“.
+
+12
+2.1 Seiten
+36 Der Ausdruck der Arbeit erfolgt auf Seiten im Format von DIN A 4. Der Text ist einspaltig zu
+gestalten. Die Seiten sind einseitig zu bedrucken. Folgende Seitenränder sind zu beachten:
+- Oberer Rand: 2,5 cm
+- Unterer Rand: 2,0 cm
+- Linker Rand: 3,0 cm
+- Rechter Rand: 3,0 cm
+37 Die Verwendung bzw. Gestaltung einer Kopfzeile, in der bspw. die jeweilige Kapitelüberschrift
+vermerkt ist, ist nicht erforderlich. Werden ausnahmsweise doch Kopf- und Fußzeilen
+verwendet, so sind diese deutlich vom sonstigen Text der Seite abzuheben.19
+38 Die Seiten sind zu nummerieren. Die Seitennummerierung erfolgt mittig oder rechtsbündig
+am unteren Seitenrand. Zwei Alternativen stehen zur Auswahl:
+38a Die Nummerierung der Seiten des Einleitungs-, Haupt- und Schlussteils und ggf. der Seite, die
+die Kernsätze enthält (s. o. bei 1.1), erfolgt in arabischen Ziffern, beginnend mit „1“. Die
+Nummerierung aller anderen Seiten erfolgt in römischen Ziffern, beginnend mit „II“ (Seite I ist
+das Titelblatt, das jedoch ohne Seitenzahl versehen wird). Im Regelfall ist also das
+Inhaltsverzeichnis (bzw. die erste Seite des Inhaltsverzeichnisses) die Seite II. Besteht dieses
+nur aus einer Seite und enthält die Arbeit vor dem Textteil keine weiteren Verzeichnisse sowie
+nach dem Textteil keinen Anhang, dann beginnt das Literaturverzeichnis mit der Seitenzahl III.
+38b Leere Seiten z. B. zwischen Einband und Titelblatt oder Titelblatt und Inhaltsverzeichnis sind
+nicht vorgesehen. Werden sie trotzdem eingefügt, so sind sie ebenfalls zu nummerieren,
+tragen aber keine sichtbare Seitenzahl.
+2.2 Text
+39 Es ist die Schriftart Arial in der Schriftgröße 11 Pt. zu verwenden. In Tabellen/Grafiken/
+Abbildungen kann eine kleinere Schriftgröße gewählt werden, wobei insb. in selbst erstellten
+Tabellen/Grafiken die Schriftgröße 9 Pt. nicht unterschritten werden soll.20 Die folgende
+Übersicht verdeutlicht die Schriftgrößen:
+- Arial in Schriftgröße 11 Pt.
+- Arial in Schriftgröße 10,5 Pt.
+- Arial in Schriftgröße 10 Pt.
+- Arial in Schriftgröße 9,5 Pt.
+- Arial in Schriftgröße 9 Pt.
+40 Die Absätze sind im Blocksatz zu gestalten. Bei Aufzählungspunkten sowie in Tabellen/
+Grafiken etc. kann davon abgewichen werden. Es ist durchgängig für die Worte eine Silben-
+trennung durchzuführen. Der Zeilenabstand innerhalb eines Absatzes im Textteil beträgt im
+Regelfall 1,5; in Aufzählungen und Tabellen/Grafiken etc. kann er geringer ausfallen.
+19 Werden Seiten im Querformat ausgedruckt, so sollten diese gegen den Uhrzeiger gedreht werden;
+Kopf- und Fußzeilen werden nicht gedreht.
+20 Abweichungen von der Normgröße von 11 Pt. können auch in Kopf- und Fußzeilen vorgenommen
+werden.
+
+13
+2.3 Fußnoten
+41 Eine Fußnote weist nach Nr. 14.6 der DIN 5008 zwei Bestandteile auf:
+41a Fußnoten-Hinweiszeichen (= hochgestellte Zahl aus arabischen Ziffern), kurz: Fußnoten-Nr.;
+sie ist für die gesamte Arbeit fortlaufend durchzuzählen (eine Neuzählung für jede Seite oder
+für jedes  Kapitel ist nicht vorzunehmen),21
+41b Fußnotenhinweis (kurz: Fußnotentext) am Ende derjenigen Seite, auf der im Fließtext auf die
+Fußnote hingewiesen wird. Fließtext und Fußnotentext sind durch einen Fußnotenstrich
+getrennt.
+42 Der Fußnotentext ist in der gleichen Schriftart zu verfassen wie der Fließtext (also Arial), je-
+doch in reduzierter Schriftgröße (9 Pt.). Für den Fußnotentext ist ein einfacher Zeilenabstand
+zu wählen; er kann in Blocksatz oder linksbündig gesetzt werden. Auch hier ist konsequent
+die Silbentrennung durchzuführen. Der Fußnotentext beginnt mit einem Großbuchstaben und
+endet mit einem Punkt.22
+43 Fußnoten haben zwei Funktionen, wobei innerhalb einer Fußnote beide Funktionen abgedeckt
+werden können:
+43a Sie sind der Ort für die Titelangaben der zitierten  Ressourcen, sofern sich die Verfasserin
+bzw. der Verfasser der Arbeit für die Zitierweise entscheidet, die in 3.2.2 beschrieben wird. In
+juristischen Arbeiten ist zwingend mit Fußnoten zu arbeiten.
+43b Sie sind der Ort für jene Informationen, die den Fließtext ergänzen sollen. Alles, was den
+Lesefluss des Fließtextes stört, kann in der Fußnote Platz finden. Meinungen, die von der im
+Fließtext geäußerten abweichen oder ihr entgegengesetzt sind, können in einer Fußnote
+wiedergegeben werden. In einer Fußnote kann eine weitergehende Erläuterung eines Begriffs
+vorgenommen werden, der im Fließtext nur sehr kurz erklärt wird. In ihr kann auf weitere
+Ressourcen verwiesen werden. Kurzum: Fußnoten sind vielfältig einsetzbar und der geeignete
+Platz für Zusatzinformationen. Für die Untersuchung bzw. das Verständnis der Arbeit
+wesentliche Informationen dürfen aber nicht in die Fußnoten aufgenommen werden.23
+44 Weder darf die einzelne Fußnote inhaltlich noch die gesamte Arbeit mit (langen) Fußnoten
+überfrachtet sein.
+21 Es ist die Anwendung der automatischen Fußnotenfunktion des jeweiligen Textverarbeitungspro-
+gramms zu empfehlen. Dort wird dann auch der Fußnotenstrich automatisch gesetzt. Die direkte
+Aneinanderreihung von zwei oder mehr Fußnoten-Nr. im Fließtext sollte vermieden werden. Die
+Fußnoten-Nr. im Fließtext wird direkt an das Wort gesetzt, das z. B. im Fußnotentext erläutert wird,
+ansonsten nach einem Interpunktionszeichen.
+Das Arbeiten mit Endnoten wird ausdrücklich nicht empfohlen, auch wenn sie manchmal in wis-
+senschaftlichen Werken zu finden ist. Sie ähneln Fußnoten, werden ebenso wie diese fortlaufend
+durchnummeriert, stehen jedoch nicht auf den Textseiten unten, sondern separat am Ende der
+Arbeit.
+22 Nr. 14.6 der DIN 5008 weist darauf hin, dass bei sehr kurzen Fußnoten auf einen Punkt verzichtet
+werden darf. Es wird jedoch empfohlen, durchgängig den abschließenden Punkt zu setzen.
+23 Nicht in eine Fußnote gehören z. B. Gesetzesangaben. Auch kurze Verweise wie z. B. „siehe Tab.
+34“ sollten direkt im Fließtext eingebaut werden.
+
+14
+2.4 Sonstiges
+45 Diese Handreichung hat nicht den Anspruch, sämtliche Schreib- und Gestaltungsregeln für
+wissenschaftliche Arbeiten vorzustellen. Es wird deshalb darauf verwiesen, dass zu folgenden
+Aspekten keine Aussagen getroffen werden, für diese jedoch entsprechende Normierungen
+vorliegen:
+- Aufzählungen,
+- Tabellen,
+- Abbildungen.
+46 Eingescannte Tabellen und Abbildungen müssen lesbar und beschriftet sein.
+3 Zitationsregeln und Titelangaben im Literaturverzeichnis
+3.1 Arten von Zitaten
+47 Innerhalb einer wissenschaftlichen Arbeit wird zitiert, d. h. es wird auf eine  Ressource ver-
+wiesen; es wird somit auf einen Dritten Bezug genommen. Diese Ressource muss so genau
+beschrieben werden (= Titelangabe), damit sie im Literaturverzeichnis identifiziert/lokalisiert
+werden kann. Unterschieden werden direkte (= wörtliche) und indirekte (= sinngemäße) Zitate.
+Zur Zitation bei der Verwendung  generativer KI siehe die Sonderregelungen in Kapitel. 4.
+3.1.1 Direkte Zitate
+48 Bei einem direkten Zitat wird eine Ressource, die auf einem Text basiert, originalgetreu, d. h.
+wort- und zeichengenau einschließlich typographischer Hervorhebungen übernommen.
+Sichtbar wird das wörtliche Zitat durch die Verwendung von Anführungszeichen, siehe
+nachfolgendes Beispiel: „Wissensquellen sind Belege für verschiedene Aspekte einer
+wissenschaftlichen Arbeit.“24 Ist innerhalb eines zitierten Textes ein Teil selbst in
+Anführungszeichen gesetzt, so wird hierfür das halbe Anführungszeichen verwendet, siehe
+nachfolgendes Beispiel: „Wissensquellen ‚sie liefern theoriebasiertes Wissen‘ sind Beleg für
+verschiedene Aspekte einer wissenschaftlichen Arbeit.“ Im Text sind direkte Zitate nicht kursiv
+zu setzen, dieses Mittel wurde hier lediglich zur besseren Visualisierung genutzt.
+49 Bis auf mögliche Trennungsstriche infolge der Silbentrennung wird das wörtliche Zitat so
+übernommen wie es im Original steht. Ist bspw. ein Rechtschreibfehler enthalten, so wird
+dieser wörtlich übernommen. In den zitierten Text wird dann hinter einem falsch geschrieben
+Wort „[sic!]“ eingefügt: „TEXT WORT [sic!] TEXT“. Die Verwendung alter Rechtschreibregeln
+stellt keine fehlerhafte Rechtschreibung in diesem Sinne dar.
+50 Sämtliche Veränderungen/Ergänzungen (z. B. grammatikalische Veränderungen, damit die
+zitierte Passage korrekt in den eigenen Satz eingebaut ist) werden in eckige Klammern [---]
+gesetzt. In diese Klammern kommen auch Kurzergänzungen; Bsp.: „TEXT [gemeint ist der
+Ball] TEXT“. Wird ein Satzteil des wörtlichen Zitats herausgenommen und beginnt damit der
+24 Endet das Zitat mit einem Punkt, so wird das Schlusszeichen nach dem Punkt gesetzt: „TEXT.“!
+
+15
+Satz im Fließtext, so wird wie folgt verfahren: „[W]ir sehen …“. Dieses Mittel ist sparsam
+einzusetzen und darf nicht zu Sinnentstellungen führen.
+51 Werden Teile innerhalb eines zitierten Satzes ausgelassen, so wird dies mit Auslassungs-
+punkten dokumentiert, die aus drei Punkten bestehen: „[…]“ (Ausnahme: Auslassungspunkte
+am Anfang und Ende). Bei Auslassungen/Verkürzungen ist stets zu beachten, dass dadurch
+der Sinn des direkten Zitates nicht verändert/entstellt wird.
+52 Werden Veränderungen an der Typographie vorgenommen (z. B. eigene Hervorhebung von
+Worten, die im Original nicht hervorgehoben sind, oder Wegnahme von Hervorhebungen, die
+im Original vorhanden sind), so ist dies anzugeben, z. B. durch den Zusatz „[Hervorhebungen
+durch Verf.]“ oder „[ohne Hervorhebungen d. Verf.]“.25
+53 Handelt es sich um ein längeres Zitat, so kann dieses auch als eigener Absatz – etwas
+eingerückt und mit kleiner Schriftgröße und engerem Zeilenabstand – geschrieben werden.
+54 Direkte Zitate sind zu belegen, d. h. es ist anzugeben, wer der  Urheber der  Ressource
+ist. Diese Pflicht trifft nicht nur für Textzitate zu, sondern auch für Tabellen und Abbildungen –
+unabhängig davon, ob sie sich im Textteil oder im Anhang befinden!
+3.1.2 Indirekte Zitate
+55 Bei einem indirekten Zitat wird eine fremde (textliche)  Ressource nicht wörtlich, sondern
+sinngemäß übernommen. Die Verfasserin bzw. der Verfasser der Arbeit gibt also den Inhalt
+einer fremden Ressource mit eigenen Worten wieder. Auch indirekte Zitate sind zu belegen
+(auch dies gilt für den Anhang!). Hier gilt das unter 3.1.1 Geschriebene ganz besonders: Es
+darf zu keinen Sinnveränderungen/-entstellungen kommen. Weil indirekte Zitate nicht durch
+besondere Zeichen gekennzeichnet sind, muss große Sorgfalt daraufgelegt werden, den
+Zitatumfang zu verdeutlichen: ein/zwei Sätze oder ein ganzer Absatz?
+3.1.3 Zitierter Teil
+56 Sowohl bei direktem als auch bei indirektem Zitieren ist stets der Teil der Vorlage anzugeben,
+der zitiert wird. Hierbei handelt es sich oft um Seitenzahlen, wobei sich drei Möglichkeiten
+ergeben: Der zitierte Teil steht auf
+- einer Seite, z. B. S. 10,
+- zwei Seiten, z. B. S. 10 – 11 oder 10 f.
+57 Die Abkürzung „f.“ steht für folgende; zwischen Zahl und f. ist ein Leerzeichen zu setzen.
+58 Vor allem in juristischen Lehrbüchen, Kommentaren und Sammlungen von
+Gerichtsentscheidungen werden in der Zwischenzeit häufig Randnummern verwendet. In
+diesen Fällen sind beim Zitieren die Randnummern anzugeben. Dabei ist darauf zu achten, ob
+zusätzlich das Kapitel oder der Paragraph genannt werden muss, weil die Nummerierung mit
+den Randnummern jeweils neu beginnt. Bei der Verwendung von Randnummern finden die
+25 Anstelle der Abkürzung „Verf.“ können auch die Initialen der Verfasserin bzw. des Verfassers der
+Arbeit verwendet werden, also bei Annette Braun: „A.B.“.
+
+16
+Seitenzahlen bei der Zitation grundsätzlich keine Verwendung. Beim Abdruck oder der
+digitalen Dokumentation von Gerichtsentscheidungen definieren die Herausgeber oftmals
+eigene Randnummern, so dass für eine Identifikation zwingend der Herausgeber angegeben
+werden muss (z.B. OVG Sachsen, Urteil vom …, Az. …, Rn. 1726 oder OVG Sachsen, Urteil
+vom …, Az. …, Rn. 25 [Juris]).
+59 Im Folgenden Abschnitt 3.1.4 ist die Aufforderung formuliert, – wenn möglich – stets die Origi-
+nalquelle (= Primärquelle) heranzuziehen. Unabhängig davon existiert das „Zitat im Zitat“;
+Bsp.: In einem Buch des Urhebers A werden drei Worte des Urhebers B wörtlich zitiert und die
+Verfasserin bzw. der Verfasser der Arbeit möchte nun (nur!) diese drei Worte ebenfalls als
+wörtliches Zitat übernehmen. In diesem Fall heißt es korrekt „B zit. nach A“ bzw. „B zit. bei A“.
+Nur A ist dann als  Ressource in das Literaturverzeichnis aufzunehmen!27 Werden hingegen
+bspw. von A zwei Sätze als wörtliches Zitat übernommen und in diesen zwei Sätzen sind die
+drei Worte von B enthalten, dann gilt das, was im letzten Satz des ersten Absatzes von 3.1.1
+steht; hier findet also keine „zit. nach“ bzw. „zit. bei“ statt.
+3.1.4 Grundsätzliche Aussagen zum Zitieren
+60 Die Zitate sind fremde Aussagen, auf die sich die eigenen fachlichen Erörterungen des Autors
+beziehen. Sie ersetzen diese Erörterungen nicht. Das reine Zusammentragen fremder
+Aussagen ist zu vermeiden. Es ist ein Gespür für das richtige Maß beim Zitieren zu entwickeln.
+Eine wissenschaftliche Arbeit darf weder unterzitiert (es finden sich zu wenig Zitate) noch
+überzitiert (es finden sich zu viele Zitate) sein. Es gibt selbstverständlich keine Faustregel z.
+B. in der Art und Weise, wie viele Zitate eine Seite minimal haben muss oder maximal
+aufweisen darf. Zitate müssen sich in den eigenen Text einfügen; eine (beziehungslose)
+Aneinanderreihung von Zitaten ist in jedem Fall kritikwürdig. Es gilt: Jede Fremdaussage ist
+kenntlich zu machen!
+61 Ein Zitat kann aus mehreren Sätzen bestehen, aber auch aus einem Wort. Ebenso kann ein
+Satz des Autors mehrere Zitate enthalten (z.B. Während A dieses Phänomen als „…“
+bezeichnet, beschreibt B es als „…“. In diesem Fall wäre jeweils am Ende des direkten Zitats
+(hinter dem Anführungszeichen) eine Fußnote anzubringen.
+62 Das, was zitiert wird (also die inhaltliche Dimension), muss zitierwürdig sein. Allgemeinwissen
+(z. B. dass Deutschland in 16 Länder aufgeteilt ist) braucht nicht mit Zitaten belegt werden.
+Allerdings sind die Grenzen fließend.
+63 Quellen, auf die Bezug genommen wird, müssen zitierfähig und zitierwürdig sein.28 Dabei gilt:
+Zum wissenschaftlichen Arbeiten gehören wissenschaftliche Quellen. Weiterhin: Die Quellen
+26 In diesem Fall ist mangels weiterem Hinweis auf den Herausgeber klar, dass es sich um die
+Randnummern handelt, welche das OVG Sachsen in seiner Originalentscheidung angegeben hat.
+27 Die Ressource von A ist dann die Sekundärquelle für das Zitat von B.
+28 Im juristischen Bereich sind z. B. Lernskripte (z. B. von Alpmann) nicht „zitabel“. Dies gilt im Übrigen
+auch für alle anderen Lernskripte.
+
+17
+sind auf das jeweilige Wissenschaftsgebiet auszurichten: Wird bspw. ein betriebs-
+wirtschaftliches Thema behandelt, dann sind betriebswirtschaftliche Handbücher/Lexika
+heranzuziehen, nicht allgemeine. Wenn möglich, ist stets die Ursprungsquelle ausfindig zu
+machen und sich auf diese zu beziehen; Bsp.: In einer Quelle wird auf eine andere Quelle
+verwiesen und die Verfasserin bzw. der Verfasser der Arbeit möchte diese andere Quelle
+nutzen, dann hat sie/er sich darum zu bemühen, diese andere Quelle zu beschaffen (z. B.
+mittels Fernleihe), so dass direkt aus dieser zitiert werden kann. In juristischen Arbeiten ist
+bspw. das Gesetz die Primärquelle, nicht der dazugehörende juristische Kommentar, soweit
+dieser keine den Normtext ergänzenden oder erläuternden Aussagen enthält, die in Bezug
+genommen werden. Aktuelle Quellen sowie die neueste Auflage sind grundsätzlich älteren
+Quellen und Auflagen vorzuziehen, sofern die Bearbeitung des Themas nicht die Verarbeitung
+historischer Quellen erfordert. Bei der Erörterung von Aspekten, die in der Fachwelt kontrovers
+diskutiert werden, müssen die angesprochenen Meinungen angemessen zitiert werden, um
+diese dann im Rahmen der Untersuchung zu bewerten.
+64 Wörtliche Zitate können für sich alleinstehen oder in den eigenen Text eingeordnet und
+positioniert werden. Ein starres, d. h. nicht abwechslungsreiches, Vorgehen ist nicht empfeh-
+lenswert. Auch nicht empfehlenswert ist das „Abarbeiten“ von Quellen, d. h. zuerst seitenlang
+Quelle A, dann Quelle B heranzuziehen.
+3.2 Zitierweisen
+65 Zwei Alternativen stehen zur Auswahl:
+- der Kurzbeleg, der auch als Name-Datum-System bezeichnet wird, und
+- der Langbeleg.
+66 Eine Zitierweise ist auszuwählen und dann konsequent in der Arbeit anzuwenden; es darf kein
+Sowohl-als-auch geben! Die Wissenschaftsdisziplinen haben unterschiedliche Zitiertraditionen
+entwickelt. Ggf. ist mit den Prüfern zu besprechen, welche Zitierweise diese präferieren.
+3.2.1 Kurzbeleg
+67 Der Name des  Urhebers und das Erscheinungsjahr der zitierten  Ressource werden im
+Fließtext (also nicht in einer Fußnote) angegeben (Harvard-System). Kommt der Name
+bereits im Text vor, wird das Jahr in runden Klammern dahinter angeben; ist dies nicht der
+Fall, dann stehen sowohl Name als auch Jahr in runden Klammern. Der zitierte Teil stellt im
+Regelfall eine Seite oder mehrere Seiten dar (s. o. bei 3.1.3). Die Seitenzahlen sind nach dem
+Jahr anzugeben; zwischen Jahr und Seitenzahl wird ein Doppelpunkt gesetzt.
+ Bsp.: Die Hochschule Meißen ist nach Auffassung von Müller-Eintracht29 „eine heraus-
+ragende Einrichtung zur Gewinnung innovationsfreudigen Verwaltungsnachwuchses“
+(2017: 34).
+ Bsp.: „Eine verwaltungsinterne Hochschule und hier insbesondere die Hochschule Meißen
+ist eine herausragende Einrichtung zur Gewinnung innovationsfreudigen Verwal-
+tungsnachwuchses“ (Müller-Eintracht 2017: 34).
+29 Es wird empfohlen, Namen von Urhebern im Fließtext kursiv zu drucken.
+
+18
+68 Wird ein Urheber mit mehr als einer Ressource desselben Jahres herangezogen, dann werden
+zur klaren Zuordnung direkt hinter das Jahr Kleinbuchstaben gesetzt:
+ Bsp.: (Müller-Eintracht 2017a), (Müller-Eintracht 2017b)
+69 Bei bis zu drei Urhebern wird der letzte mit einem „&“ verbunden: Maier, Mayr & Meier. Möglich
+ist auch die durchgehende Verwendung von Komma oder Schrägstrich: Maier/Mayr/Meier.
+70 Bei indirekten Zitaten wird entsprechend verfahren, vor den Namen wird im Regelfall jedoch
+ein „vgl.“ gesetzt. Zu Beginn einer Fußnote wird „Vgl. …“ geschrieben, als erstes Wort in der
+Klammer im Rahmen der Harvard-Zitierweise „vgl. …“.
+3.2.2 Langbeleg
+71 Hier wird mit Fußnoten gearbeitet: Hinter das Zitat (bei einem direkten Zitat direkt hinter dem
+Schlusszeichen) wird die fortlaufende Fußnoten-Nr. (s. o. bei 2.3) gesetzt; im Fußnotentext
+wird die  Ressource genannt. Die Titelangaben, die im Fußnotentext aufgenommen werden,
+entsprechen grundsätzlich den Angaben, die unter 3.3 beschrieben werden. Allerdings kann
+auch hier eine Kurzform gewählt und dadurch eine Reduzierung der Angaben vorgenommen
+werden (was auch empfohlen wird), weil die vollständige Titelangabe im (verpflichtenden)
+Literaturverzeichnis enthalten ist. Die Mindestangaben sind: Name, Titel (ggf. auch nur ein
+Schlagwort des Titels), Erscheinungsjahr (wenn zur Identifikation der Quelle nötig),
+Seitenzahl(en) bzw. Randnummer. Allerdings können sich die Angaben auch auf Name-Jahr-
+Seitenzahl wie bei 3.2.1 beschränken. Ggf. ist mit den Prüfern zu besprechen, welche
+Angaben diese präferieren.
+72 Beispiele für die Anwendung der Kurzform bei:
+a) juristischen Kommentaren:
+Fellenberger/Schiller in Landmann/Rohmer, Band I, UmwRG, § 2 Rn. 66.
+(zwischen Autor und Kommentarname kann – je nach Vorgabe im Werk – auch ein Schräg-
+oder Bindestrich stehen)
+Jarass/Pieroth Art. 2 Rn. 8.
+Kudlich, BeckOK-StGB, § 15 Rn. 20.30
+Lange, JurisPK-BGB, § 104 Rn. 17.31
+Herzog/Westphal § 96 BVFG Rn. 3 [Beck-Online].
+b) Lehrbüchern/Fachbüchern/Monographien:
+Hutzschenreuter, Allgemeine Betriebswirtschaftslehre, S. 119.32
+Nitschke, Einführung Politikwissenschaft, Kapitel 2, Abschnitt 2.2 [E-Book].33
+30 Beispiel für ein Datenbankzitat, der Bezug zu Beck-Online ist durch die Angabe „BeckOK“ hinreichend
+erkennbar.
+31 Der JurisPK ist ein Online-Kommentar und als Teil von Juris durch die Angabe „JurisPK“ hinreichend
+erkennbar.
+32 Werden unterschiedliche Auflagen eines Lehrbuchs als Ressource verwendet, ist jeweils klarstellend
+die Auflage des Werkes mit anzugeben.
+33 Bei E-Books ist nicht die Seite anzugeben, sondern Kapitel und Abschnitt, da sie Seitenzahl je nach
+verwendetem E-Book-Format unterschiedlich sein kann.
+
+19
+Maurer/Waldhoff, Allgemeines Verwaltungsrecht, 2. Teil, § 6 Rn. 8.
+c) Aufsätzen:
+Knauer, Wissen und Forschung 2016, S. 23.
+Hofmann, NVwZ 2018, S. 928 (929).
+Ehlers, VVDStRL 51 (1992), S. 243.
+Hecken/Schmuck, NJOZ 2020, S. 257 (259) [Beck-Online].
+d) Urteilen:
+SächsOVG, Urt. v. 21.03.2017 – 2 A 308/16, Rn. 8 [Juris].
+OLG Koblenz, NJW 2016, S. 331 (332).
+VG Schleswig, Beschl. v. 3.4.2020 – 1 B 35/20, BeckRS 2020, S. 4949, Rn. 8.34
+EuGH, Urt. v. 3.3.2020 – C-482/18, Rn. 24.
+e) Internetquellen:
+Huber, Sozialer Wandel in der Gesellschaft, S. 235 [Zugriff am: 16.12.2021].36
+73 Bei indirekten Zitaten wird „vgl.“ verwendet. Zu Beginn einer Fußnote geschrieben „Vgl. ..“, als
+erstes Wort in der Klammer im Rahmen der Harvard-Zitierweise „vgl. …“.
+74 Es sind alle Möglichkeiten auszuschöpfen, die zu einer Verkürzung des Fußnotentextes einen
+Beitrag leisten. Deshalb können folgende Vereinfachungen gewählt werden:
+74a Wird der Urheber auf genau derselben Seite mehrmals zitiert, kann ab der zweiten Nennung
+sein Name durch „Ders.“ (Derselbe) ersetzt werden.
+74b Wird auf derselben Seite unmittelbar nacheinander auch aus derselben Ressource zitiert,
+lassen sich ab der zweiten Nennung alle Angaben zu dieser Ressource durch „ebd.“ (ebenda)
+ersetzen. Beide Vereinfachungen können selbstverständlich nur angewendet werden, wenn
+zwischen der ersten und zweiten Nennung nicht eine Fußnote mit einem anderen Urheber
+bzw. mit einer anderen Ressource steht.
+74c Wird nach der ersten Nennung eines Urhebers dieser später wieder zitiert, so kann die
+Vereinfachung wie folgt aussehen: (Nach-)Name des Urhebers, a. a. O. (was für „am
+angegebenen Ort“ steht), ggf. mit (neuer) Seitenzahl. Eine eindeutige Zuordnung der Quelle
+ist zu gewährleisten, d. h. werden mehrere Ressourcen eines Urhebers zitiert, sind diese auch
+bei der Verwendung von „a. a. O.“ eindeutig zu benennen.
+34 Beispiel für die Zitation der Beck-Rechtsprechungssammlung; bei wiederholter Zitation: VG
+Schleswig, Beck-RS 2020, 4969, Rn. 8.
+35 Da es auf html-Seiten keine Seitenzahlen gibt, sollte man anhand von Zwischenüberschriften
+versuchen, eine Textstelle genauer zu lokalisieren.
+36 Weil Internet-Ressourcen Änderungen unterliegen können, ist das Datum, an dem die Ressource
+tatsächlich gesichtet wurde, am Ende des Zitats in eckigen Klammern anzugeben. Optional kann der
+Zeitpunkt des Zugriffs im Literaturverzeichnis angeführt werden (zu den Voraussetzungen siehe Rn.
+83a).
+
+20
+3.3 Titelangaben im Literaturverzeichnis
+75 Die Titelangaben der zitierten  wissenschaftlichen Ressourcen werden in Form einer Liste
+angeordnet (= Literaturverzeichnis, s. o. 1.3.4). Der Aufbau der Titelangaben sieht wie folgt
+aus, wobei die fettgedruckten Teile der nachfolgenden Randnummern den
+Mindeststandard darstellen (sie sind aber in der wissenschaftlichen Arbeit – bis auf die
+Ausnahme des ersten (Nach-)Namens – nicht in Fettdruck zu setzen!):37
+76 Titelangabe zu einem Buch als Monographie:38
+(Nach-)Name des Urhebers, Vorname39: Titel des Buches (kursiv). Auflage, Erschei-
+nungsort, Verlag40, Erscheinungsjahr/-datum, Reihentitel/-nummer,
+ Beispiele:
+Müller-Eintracht, Hans-Georg: Wissenschaftlicher Verwaltungsnachwuchs in
+Deutschland. Rückblick – Ausblick.41 2. Auflage,42 Dresden43 2017.
+Degenhart, Christoph: Staatsrecht I, Staatsorganisationsrecht mit Bezügen zum Europa-
+recht. 34. Auflage, Heidelberg 2018.
+Degenhart, Christoph: Staatsrecht I, Staatsorganisationsrecht mit Bezügen zum Europa-
+recht. (E-Book) 34. Auflage, Heidelberg 2018.44
+77 Titelangabe zu einem Beitrag innerhalb eines Buches:
+Nachname des Urhebers, Vorname: Titel des Beitrags. In: Nachname, Vorname des
+Urhebers/Herausgebers der Hauptvorlage: Titel der Hauptvorlage (kursiv). Auflage,
+Erscheinungsort, Verlag, Erscheinungsjahr/-datum, Reihentitel/-nummer,
+Seitenzahlenbereich des Beitrags
+ Beispiel:
+37 Die DIN ISO 690 stellt in Nr. 1 ausdrücklich fest, dass sie „keine bestimmte Form für Titelangaben
+oder Zitierungen fest[legt].“ In Nr. 3.5 wird betont: „Für alle Titelangaben … müssen eine einheitliche
+Form und Formatierung sowie ein einheitliches Interpunktionsschema verwendet werden“
+(Hervorhebungen d. Verf.). Die Einheitlichkeit wird auch unter 4.4 angemahnt. Des Weiteren gilt:
+„Die in einer Titelangabe verwendeten Daten sollten, wenn möglich, aus der zitierten Informations-
+ressource selbst übernommen werden“ (4.1.1).
+In der Nr. 4 der fakultativen Lehrveranstaltung „Einführung in das wissenschaftliche Arbeiten, Me-
+thoden der Empirie und Statistik“ wird „citavi“ vorgestellt. Benutzt die Verfasserin bzw. der Verfasser
+der Arbeit dies, so sind die dortigen Standards zu übernehmen.
+38 Eine Monographie ist eine Publikation, „die in sich abgeschlossen oder durch eine endliche Anzahl
+von Teilen vollständig ist“ (2.13 der DIN ISO 690).
+39 Einheitlich ausschreiben oder abkürzen.
+40 Es kann sich auch um eine herausgebende Organisation/Gruppe handeln.
+41 „Untertitel sollten dann angegeben werden, wenn sie grundlegende Informationen zum Inhalt der …
+[R]essource bereitstellen“ (6.1.5 der DIN ISO 690). Es wird empfohlen, sie im Literaturverzeichnis
+immer anzugeben, bei der Zitierweise in Form der fortlaufenden Anmerkungen im Fußnotentext
+jedoch darauf zu verzichten.
+42 So übernehmen, wie in der Ressource angegeben! Also z. B.: „3., überarb. Aufl.“.
+43 Bei mehreren Ortsnamen, die in Verbindung mit einem Verlag/Herausgeber als gleichbedeutend
+erscheinen, soll nur die erste Nennung angegeben werden (vgl. 9.2.1 der DIN ISO 690).
+44 Bei der Verwendung eines E-Books ist dies durch den Klammerzusatz „E-Book“ klarzustellen.
+
+21
+Müller-Eintracht, Hans-Georg: Die Absolventen der Hochschule Meißen. In: Maier-
+Zwietracht, Gabriele-Jasmin (Hrsg.):45 Die verwaltungsinternen Hochschulen in
+Deutschland.46 2. Auflage, Leipzig 2018, S. 76 – 102.
+78 Beachte:
+78a Es wird ersichtlich, dass stets das gleiche Schema einzuhalten ist:
+(1) Name des Urhebers – (2) Titel der Vorlage oder
+(1a) Name des Urhebers des Beitrags – (2a) Titel des Beitrags – (1b) Name des Urhebers
+der Hauptvorlage – (2b) Titel der Hauptvorlage.
+78b Von diesem Schema wird nur dann abgewichen, wenn das Harvard-System (s. o. bei 3.2.1)
+angewendet wird: In diesem Fall wird das Erscheinungsjahr nach dem Urheber eingefügt und
+braucht dann nicht noch einmal genannt werden: Müller-Eintracht, Hans-Georg, 2017: …
+78c In manchen Ressourcen (bspw. in juristischen Kommentaren) wird – zumeist ganz vorn im
+Werk – eine Empfehlung gegeben, wie die Titelangabe erfolgen soll. Diesem Zitiervorschlag
+sollte dann auch gefolgt werden (es sei denn, es stellt einen gravierenden Bruch zur eigenen
+Systematik dar).
+79 Titelangabe zu einem juristischen Kommentar:
+Nachname des Urhebers/Herausgebers, Vorname: Titel des Kommentars (kursiv).
+Angabe der neuesten Auflage bzw. Ergänzungslieferung, Erscheinungsort, Verlag,
+Erscheinungsjahr/-datum
+ Beispiele:
+Jarass, Hans; Pieroth, Bodo: Grundgesetz für die Bundesrepublik Deutschland.
+Kommentar, 15. Auflage, München 2018.
+Beckmann, Martin; Durner, Wolfgang; Mann, Thomas; Röckinghausen, Marc (Hrsg.):
+Landmann/Rohmer, Umweltrecht. Kommentar, Loseblatt, 85. Ergänzungslieferung,
+München Stand 01.12.2017.
+45 „Hrsg.“ steht für Herausgeber; möglich ist auch die Abkürzung „Hg“. Im Übrigen wird generell
+empfohlen, all die Zusätze zu übernehmen, die im Original auf der Quelle stehen (z. B. „Bearb.“,
+wenn bei einem Namen dieser Zusatz steht).
+46 6.4 der DIN ISO 690 normiert, dass der Titel des Beitrags typographisch sich vom Titel der
+Hauptvorlage unterscheidet.
+In diesem Fall darf Maier-Zwietracht nicht als eigene Ressource/Nennung in das Literaturverzeichnis
+aufgenommen werden! Eine solche Aufnahme ist nur statthaft, wenn in der Arbeit zusätzlich auf
+diesen Urheber verwiesen wird.
+
+22
+80 Titelangabe zu einem Beitrag innerhalb einer (Fach-)Zeitschrift:
+Nachname des Urhebers, Vorname: Titel des Beitrags. Name der Zeitschrift (kursiv).47
+Nummer des Jahrgangs, Band des Jahrgangs, Erscheinungsjahr/-datum,
+Seitenzahlenbereich des Beitrags.48
+ Bsp.: Frohgemut-Studiosus, Jan: Ach wie schön ist Meißen! Der Gemeinderat.49 Nr. 4 Jg.
+61 (2018), S. 24 – 30.
+81 Zeitungen sind mit Tagesdatum anzugeben. Hat eine Zeitung unterschiedliche Ausgaben, so
+ist die herangezogende Ausgabe, die sich im Regelfall auf einen Ort bezieht, anzugeben.
+ Bsp.: Klingner, Georg: Die Demokratie sie lebe hoch! Die Zeit.50 6.09.2022, S. 9
+82 Ergänzend zu den obigen Ausführungen gilt:51
+82a Die Urheber werden ohne akademische Grade und im Regelfall auch ohne Dienstgrade, Amts-
+/Berufsbezeichnungen genannt.
+82b Handelt es sich beim Urheber um eine Organisation oder eine Gruppe von Personen, so ist
+die amtliche bzw. anerkannte/übliche Bezeichnung zu wählen, z. B. ARD oder Deutscher
+Bundestag oder DIN e.V.
+82c Bei zwei oder drei Urhebern (desselben Status) sind alle Namen anzugeben (im Regelfall in
+der Reihenfolge, wie z. B. auf der Titelseite eines Buches angegeben): z. B. Müller-Eintracht,
+Hans-Georg; Maier-Zwietracht, Gabriele-Jasmin oder Müller-Eintracht, Hans-Georg / Maier-
+Zwietracht, Gabriele-Jasmin.52
+82d Bei mehr als drei Urhebern kann sich die Nennung auf den ersten Namen beschränken, wobei
+jedoch mit einem Zusatz gearbeitet werden muss: Löw, Joachim u. a. (für „und andere“) oder
+et al. (lateinisch für u. a.).
+83 Besondere Vorgaben sind bei elektronischen Ressourcen zu beachten. Die o. g. Grundsätze
+gelten auch hier: Angabe des Urhebers und Titel. Zusätzliche Erfordernisse:
+83a Da elektronische Ressourcen Änderungen unterliegen (können), ist das Datum, an dem die
+Ressource tatsächlich gesichtet wurde, in der Lokalisierungsinformation mit anzugeben, es sei
+denn, es wurde bereits im Kurzbeleg/Langbeleg angeführt (siehe Rn. 72, lit. e). Eine
+einheitliche Angabe des Datums im Literaturverzeichnis setzt voraus, dass alle zitierten
+Textstellen zum benannten Zeitpunkt elektronisch abrufbar sind. Für die Angabe des Zugriffs
+47 Auch hier ist auf die unterschiedliche Typographie zu achten, siehe Fußnote 37.
+48 Das Erscheinungsjahr kann auch direkt hinter der Nennung der Zeitschrift erfolgen, dann ohne
+Klammer.
+49 Wenn vorhanden, kann die übliche Abkürzung für die Zeitschrift benutzt werden.
+50 Wenn vorhanden, kann die übliche Abkürzung für die Zeitung benutzt werden.
+51 Es handelt sich um eine kleine Auswahl; die entsprechenden Aussagen der DIN ISO 690 erstrecken
+sich auf rd. 4 Seiten (5.1 bis 5.6).
+52 Es ist generell darauf zu achten, dass bei den Interpunktionszeichen eine Differenzierung vorge-
+nommen wird: Das Zeichen zwischen Nach- und Vorname kann nicht dasselbe sein wie zwischen
+dem ersten und zweiten Urheber.
+Wenn der Schrägstrich nicht (nur) zwei Wörter voneinander trennt, sondern eine Wortgruppe, ist es
+für die Lesbarkeit sinnvoll, Leerzeichen vor und hinter dem Schrägstrich zu setzen.
+
+23
+werden eckige Klammern verwendet, z. B. „[Zugriff am: 18.07.2018]“. Das Datum ist am Ende
+der Lokalisierungsinformation anzugeben.
+83b Erforderlich ist die Lokalisierungsinformation; hierzu wird angemerkt: Die
+Lokalisierungsinformation ist in der Titelangabe nach einem Zeilenumbruch an die letzte Stelle
+zu setzen. Z. B. „Verfügbar unter: http://www.abcdefghi...“. Wenn es bei sehr langen oder
+komplexen Lokalisierungsinformationen als zweckdienlich erachtet wird, darf auch der Pfad
+zur Ressource bereitgestellt werden. Die URL der elektronischen Quelle ist unbearbeitet (z. B.
+ohne manuellen Zeilenumbruch) in das Literaturverzeichnis aufzunehmen. Falls die Quelle
+über eine DOI-Angabe (Digital Objekt Identifier) verfügt, so ist anstelle der URL der DOI
+einheitlich in der Form „DOI: 10.xxxx/yyy“ anzugeben. Bei Aufnahme des DOI entfällt die
+Angabe des Zugriffsdatums. Die Umbrüche sind dem Textverarbeitungsprogramm
+Schreibprogramm (z. B. Word) zu überlassen.
+ Bsp. für eine elektronische Ressource im PDF-Format:
+Sächsische Staatskanzlei (Hrsg.): Strategie zur digitalen Transformation der
+Sächsischen Staatsverwaltung. Dresden 2023, verfügbar unter:
+https://publikationen.sachsen.de/bdb/artikel/43191 [Zugriff am 12.02.2024].
+ Bsp. für eine Webseite:
+Bayer, Heinz; Lévesque, Veronika; Theisohn, Elisabeth: Agil Schulen verwalten.
+20.09.2018, verfügbar unter: https://agile-verwaltung.org/2018/09/20/agil-schulen-
+verwalten [Zugriff am 27.09.2018].53
+ Bsp. für eine DOI-Angabe:
+Dobrich, Erik; Strippel, Christian: Deutsche Kommunikationswissenschaften 2024,
+doi.org/10.5771/2192-4007-2024-1-64, S. 67 - 70.
+84 Genereller Hinweis: In der Lehrveranstaltung „Wissenschaftliches Arbeiten“ werden weitere
+Erläuterungen gegeben, auch zu den Standards im Hinblick auf Rechtsvorschriften ein-
+schließlich Gesetzesbegründungen, Kommentare zu Rechtsvorschriften (ebenfalls in Form
+von Loseblattsammlungen) und Rechtsprechung.
+53 Sollte das Datum der Veröffentlichung bzw. der letzten Aktualisierung der Quelle nicht auf der zitierten
+Internet-Seite angezeigt werden, wird diese Angabe nicht weggelassen, sondern durch den Hinweis “o.
+J.” (d. h. ohne Jahr) ersetzt.
+
+24
+4. Zitationsregeln bei der Verwendung generativer KI
+4.1 Verwendung generativer KI
+85 Wenn und soweit die Verwendung  generativer KI für die Anfertigung der konkret zu
+erstellenden wissenschaftlichen Arbeit zugelassen ist, können generative KI-gestützte
+Programme (sog. KI-Tools) verwendet werden. Hierbei ist zu beachten, dass diese KI-Tools
+nicht nach wissenschaftlichen Prinzipien arbeiten und deshalb glaubhaft falsche Angaben
+treffen können. Außerdem lässt sich oft nicht nachvollziehen, woher generierte Informationen
+stammen. Literaturangaben werden durch KI-Tools oft frei erfunden. Wenn Sie
+zulässigerweise generative KI einsetzen, sollten Sie ihr deshalb grundsätzlich skeptisch
+begegnen. Es ist zwingend erforderlich, sich mit den Stärken und Schwächen der KI-Tools
+auseinanderzusetzen, um reflektierte Entscheidungen über ihre Nutzung zu treffen.
+86 Bei der Verwendung generativer KI dürfen weder personenbezogene Daten, noch
+Amtsgeheimnisse oder vertrauliche Informationen preisgegeben werden.
+Weitere Festlegungen für die Verwendung generativer KI regeln die Abschnitte 1.3.5, 1.4, und
+4.2 dieser Handreichung, auf welche ausdrücklich verwiesen wird.
+Offene Fragen bei der Verwendung von generativen KI-Tools richten Sie bitte an Ihre Prüferin
+oder Ihren Prüfer.
+4.2 Zitationsregeln bei der Verwendung generativer KI
+87 Kommt es in Arbeiten zum Einsatz von  generativer KI (KI-Tools), ist eine Zitation der
+generierten Inhalte erforderlich. Im Gegensatz dazu müssen digitale Tools, bei denen die
+spezifisch generative Funktion fehlt, wie Rechtschreib- oder Grammatikkorrektoren, Online-
+Wörterbücher, Bibliothekskataloge usw., nicht zitiert werden.
+88 Für KI-Tools gibt es verschiedene Zitationsmodelle, die nachfolgenden Festlegungen
+orientieren sich an den Regeln der Modern Language Association of America:54
+88a Zitieren Sie immer das generative KI-Tool, wenn Sie die Inhalte (Text, Bilder, Daten oder
+andere), die mit diesem Tool erstellt wurden, direkt anwenden, paraphrasieren oder in Ihre
+eigene Arbeit einbauen.
+Hier ist die Übernahme von durch KI-Tools erzeugten inhaltlichen Elementen gemeint, sei
+es im ursprünglichen Zustand oder nach Überarbeitung. Inhaltliche Elemente sind u.a.
+Ideen, Argumente, Interpretationen (inkl. Zusammenfassungen), Auswertungen,
+Textstrukturen, Code und Bilder (inkl. Diagrammen, Visualisierungen, usw). In solchen
+Fällen muss ein Verweis auf das Tool an der betroffenen Stelle eingefügt werden,
+entweder unter Verwendung einer Fußnote oder des Harvard-Systems.55
+54 How do I cite generative AI in MLA style?, Modern Language Association of America [Zugriff am
+1.11.2024].
+55 Die Zitierweise ist in der Arbeit einheitlich zu verwenden und ggf. mit dem Prüfer/der Prüferin
+abzustimmen.
+
+25
+88b Bei der Verwendung generativer KI-Tools müssen folgende Elemente im Zitat erwähnt
+werden:
+Name des Tools
+Titel (Bei Text-, Bild- und Multimediagenerierungs-Tools gilt der  Prompt als
+Titel, bei sehr langen Prompts kann auch nur der Anfang angeben werden.
+Anbieter (Firma, Organisation oder Person, die Tool anbietet/ programmiert hat)
+Version des Tools
+Datum der Generierung der Inhalte.
+Adresse (URL des Tools).
+ Bsp: ChatGPT, Antwort auf den Prompt „Welche EU-Förderprogramme
+verfolgen Ziele des Umweltschutzes“, OpenAI, Version 4.0, 7. März 2024,
+https://chat.openai.com/share/5ea85ee7-06a9-4760-ab5c- 65ee3e8f54aa.
+88c Achten Sie darauf, alle zitierten Sekundärquellen zu überprüfen. Literaturangaben
+werden durch KI-Tools oft frei erfunden.
+
+26
+Glossar
+Abschnitt Die DIN 5008 spricht in 14.4 von Abschnitten mit Abschnitts-
+nummern/-überschriften und meint damit alle Untergliederungen
+unabhängig von der hierarchischen Stufe. Die Abschnitte
+wiederum gliedern sich in Absätze56 und Aufzählungen. In dieser
+Handreichung werden Abschnitte als Untergliederungen von
+Kapiteln definiert.
+Generative KI KI steht für künstliche Intelligenz und die Fähigkeit einer
+Maschine, menschliche Fähigkeiten wie logisches Denken,
+Lernen, Planen und Kreativität zu imitieren.57 Nach der Definition
+der KI-VO ist KI eine besondere, insbesondere autonome und
+deshalb unbeherrschbare Technik, die sich ohne menschliches
+Zutun verändern kann.58
+Als generative KI werden Modelle der künstlichen Intelligenz
+bezeichnet, die darauf ausgelegt sind, neue Inhalte in Form von
+geschriebenem Text, Audio, Bildern oder Videos zu erzeugen.
+Kapitel Erste und hierarchisch höchste Untergliederung einer wissen-
+schaftlichen Arbeit. Kapitel haben Kapitelnummern sowie
+-überschriften und sind in  Abschnitte unterschiedlicher hier-
+archischer Ausprägung untergliedert.
+Prompt Ein Prompt ist ein Anweisungssignal oder eine Eingabe, die an
+ein KI-System gerichtet ist, um eine bestimmte Antwort oder
+Aktion zu initiieren.
+Ressource (Informations-)Quelle; sie kann Texte, Patente, kartographisches
+Material, Musik, Tonaufnahmen, Fotographien, graphi-
+sche/audiovisuelle Werke und Bewegtbilder, Computersoftware
+sowie Datenbanken umfassen.
+Sperrvermerk Festlegung, inwieweit die gesamte Arbeit oder Teile von ihr (zu-
+meist der Anhang oder Teile daraus) nicht für die Öffentlichkeit
+56 Die letzte Empfehlung: Vermeiden Sie Ein- und Zwei-Satz-Absätze. Vermeiden Sie aber auch, dass
+eine ganze Textseite aus nur einem Absatz besteht. Absätze dienen der Strukturierung sowohl für
+die Verfasser als auch für die Leser.
+57 Europäisches Parlament: Was ist künstliche Intelligenz und wie wird sie genutzt? 20.6.2023,
+verfügbar unter: https://www.europarl.europa.eu/topics/de/article/20200827STO85804/was-ist-
+kunstliche-intelligenz-und-wie-wird-sie-
+genutzt#:~:text=K%C3%BCnstliche%20Intelligenz%20ist%20die%20F%C3%A4higkeit,ein%20bestim
+mtes%20Ziel%20zu%20erreichen. [Zugriff am 31.10.2024].
+58 Vgl. Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates v. 13.7.2024 zur
+Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen
+(EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU)
+2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828 (Verordnung über
+künstliche Intelligenz), abgedruckt im Amtsblatt der Europäischen Union 2024 vom 12.7.2024.
+
+27
+bestimmt sind (z. B. weil datenschutzrelevantes Material enthal-
+ten ist). Möglicher Text für einen Sperrvermerk:
+„Die nachfolgende …arbeit enthält vertrauliche Daten der/des …
+Veröffentlichungen oder Vervielfältigungen – auch nur aus-
+zugsweise – sind ohne ausdrückliche Genehmigung der/des …
+nicht gestattet. Die …arbeit ist nur den Prüfern und den Mit-
+gliedern des Prüfungsausschusses zugänglich zu machen.“
+Urheber Verfasser, Komponist usw.; „Entität, die primär für die Erstellung
+der Ressource verantwortlich ist“ definiert (2.5 der DIN ISO 690).
+Urheber können Personen (eine oder mehrere) oder Or-
+ganisationen/Gruppen sein.
+DIN-Verzeichnis
+DIN 5008:2020 Schreib- und Gestaltungsregeln für die Textverarbeitung
+ISO 690:2021-06 Information und Dokumentation – Richtlinien für Titelangaben und
+Zitierung von Informationsressourcen (ISO 690:2021)
+
+28
+Anhang
+Thema der wissenschaftlichen Arbeit
+(Arial 16 Pt., Fettdruck, zentriert)
+Ggf. Untertitel
+(Arial 14 Pt., Fettdruck, zentriert)
+B a c h e l o r a r b e i t
+(14 Pt., 4 Pt. erweitert, Fettdruck, zentriert)
+an der Hochschule Meißen (FH) und Fortbildungszentrum
+zum Erwerb des Hochschulgrades
+Bachelor of Laws (LL. B.)
+(Arial 11 Pt., zentriert)
+Vorgelegt von
+Vorname Name
+(Arial 11 Pt., Name in Fettdruck, zentriert)
+Meißen, Abgabedatum
+(Arial 11 Pt., zentriert)

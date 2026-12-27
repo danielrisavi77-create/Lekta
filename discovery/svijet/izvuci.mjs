@@ -26,7 +26,9 @@ const STRANE = new RegExp(`${STRANA.source}|(\\d{1,2}(?:[.,]\\d{1,2})?) ?(cm|mm|
 const U_CM = { mm: 0.1, cm: 1 };
 /** Mjesto koje govori o necemu drugom, ne o glavnom tekstu rada. */
 const DRUGDJE = /naslov|\bv kazal|podnaslov|opomb|preglednic|poglavj|glav[aeiu]\b|poglavlj|koric|fusnot|napomen|broj\w* stran|numerac|tablic|tabel|slik|grafikon|ime i prezime|sveucilist|univerzitet|fakultet|zaglavlj|podnozj|header|footer|citat|sazet|heading|title|literatur|bibliograf|nadpis|kapitol|poznam|carou|\btabul|\btables?\b|\bfigures?\b|abstract|abstrakt|wykres|odstep\w* w\b|alfabetic|palavras|\bpreced|\bsuced|anteced|em branco|menor que|maiuscul|cabecalho|espacamento de\b(?! 1)|equation|rovnic|equac|rownan|denklem|\bspace of|\bseznam|\bwykaz|\bspis |obraz(?:e?k|c)|popisk|strankov|zahlavi|zapati|titul|\btytul|przypis|rozdzial|rysun|podpis|streszcz|naglow|stopk|numer\w* stron|\bnotas?\b|rodape|citac|\bcapa\b|resumo|referencia|figura|ilustrac|paginac|paragraf|recuo|alinea|baslik|basligi|dip ?not|ara not|cizelge|harita|tirnak|ozgecmis|tablo|\bsekil|kapak|\bozet|kaynak|alinti|sayfa numara|legend|izvor\b|sadrzaj|biografij|mjesto|mesto|godina|mentor|razmak|\b(?:velik(?:a|e|i|o|im|ih|imi)?|golemi) (?:slov|crk|bukv)|uppercase|\bbold\b|enacb|cambria math|formul|jednadz|komisij|motivacion|power ?point|__|xxx|tock\w* pis|podtoc|\d\.\d\.\d/;
-const drugdje = (t) => DRUGDJE.test(t) || DRUGDJE_JA.test(t);
+// Upute #635: primjer potpisa izvora, kljucne rijeci i iznimke za biljeske cesto ponavljaju font tijela rada.
+const PRIMJER = /\b(?:primjer|primer|example|sample)\b|\b(?:source states|author,? year|footnotes?|endnotes?|keywords?|references?)\b|\bkljucne (?:rijeci|reci|besede)\b/;
+const drugdje = (t) => PRIMJER.test(t) || DRUGDJE.test(t) || DRUGDJE_JA.test(t);
 const GLAVNI = /本文|tekst|\btext|\bmetin|\bmetn|\bprac\w* (?:powinn|nalezy|musi|je psan|ma byt)|corpo do (?:trabalho|texto)|rad (?:se |mora |treba )|pise se|pisan|otkucan|kucati|disertacij\w* (?:se|mora|treba)|body|main text|besedil|(?:nalog|delo|dela) (?:se |mora |naj )|trudot/;
 
 /** Granica ili opis zatecenog teksta ("ne vise od 1,5", "do ovdje je pisano bez proreda") nije propisana vrijednost. */

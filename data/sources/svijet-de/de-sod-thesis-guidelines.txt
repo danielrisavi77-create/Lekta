@@ -1,0 +1,198 @@
+1
+Thesis Guidelines – Structure, Formatting and
+Referencing
+Professorship for Strategic Organization Design (SOD), LMU Munich School of
+Management
+Version: November 2026
+These guidelines apply to bachelor's and master's theses (and, where useful, seminar papers)
+at our professorship. Official rules of the ISC and your examination regulations (PStO)
+always take precedence.
+1. Official framework (ISC)
+Bachelor's thesis Master's thesis
+Admission Mandatory seminar passed
+(BWL/WiPäd)
+No admission requirement
+Processing time 10 weeks (PStO 2024/2025); 8
+weeks (older PStO)
+22 weeks
+Colloquium Mandatory; pass/fail Mandatory from PStO 2024
+(presentation 20 min or oral
+exam 15 min); pass/fail.
+Optional and ungraded under
+PStO 2018
+Submission Digitally via the ISC website,
+by 12:00 noon on the due date
+same
+• Registration: we fill in and sign the ISC registration form together with you; the
+professorship sends it to the ISC at the start of the processing period.
+• The due date cannot fall on a weekend, a public holiday, or between 23 December and 2
+January.
+• Missing the deadline for reasons within your control means the thesis is graded 5.0.
+2. Language and length
+• All theses are written in English (American or British spelling, but consistent).
+• Length follows your examination regulations (PStO). Characters including spaces, figures
+and tables; excluding table of contents, list of abbreviations, lists of figures and tables,
+references and appendices:
+Examination regulations Length
+Bachelor's thesis PStO 2024/2025 80,000 characters
+Bachelor's thesis Older PStO 70,000 characters
+Master's thesis PStO 2018 and later 120,000–140,000 characters
+
+2
+Master's thesis PStO 2015 150,000–160,000 characters
+• A deviation of up to ±10% is fine. Longer is not better: quality, focus and a clear
+argument matter more than length.
+3. Structure of the thesis
+Front matter
+1. Title page – title, type of thesis (bachelor's/master's), study program, name, matriculation
+number, supervisor (Prof. Dr. Jörg Claussen; advisor if applicable), professorship,
+submission date.
+2. Abstract – max. 200 words: research question, data and method, main findings,
+contribution.
+3. Table of contents – with page numbers, max. three heading levels (1, 1.1, 1.1.1).
+4. Lists of figures, tables and abbreviations – only if the thesis contains them.
+Main text (empirical thesis)
+Typical share of the main text in brackets.
+1. Introduction (~10%) – motivation and relevance for practice and research; research
+question; short overview of approach and main findings; contribution; outline of the
+thesis.
+2. Literature review and theoretical background (~20–25%) – the relevant streams of
+literature, organized by argument, not by paper; the research gap your thesis addresses.
+3. Hypotheses / conceptual framework (~10%) – derive testable hypotheses (or
+propositions) from theory, each with a clear mechanism. Can be combined with section 2.
+4. Data and method (~20%) – empirical setting; data source and collection (e.g., crawling,
+APIs, partner data); sample construction and cleaning; variable definitions (dependent,
+independent, controls); estimation strategy and identification; descriptive statistics.
+5. Results (~20%) – main results; robustness checks; additional analyses. Report what the
+data show, interpretation comes in the discussion.
+6. Discussion (~10–15%) – interpretation of results in light of the literature; implications for
+theory and for managers; limitations; future research.
+7. Conclusion (~5%) – short answer to the research question and key takeaway. No new
+material.
+End matter
+• References
+• Appendix – additional tables and figures, variable descriptions, survey/interview guides,
+description of code and data sources.
+
+3
+• Declaration of honor – signed (see section 8).
+• Declaration on the use of AI tools – short list of tools and purposes (see section 8).
+Variant: master's thesis as a teaching case
+1. Introduction and learning objectives
+2. The case (narrative, 10–15 pages): company and industry background, the decision
+situation, key data in exhibits
+3. Teaching notes: target audience and course fit, learning objectives, theoretical frameworks,
+discussion questions with model answers, suggested teaching plan (timing, board plan),
+epilogue (what the company actually did)
+4. Methodology: sources (interviews, company material, public data), how evidence was
+collected and validated
+5. Reflection: link to the academic literature, limitations
+Confidentiality agreements with the company are clarified before work starts.
+4. Formatting
+Keep it simple:
+• A4, margins 2.5 cm on all sides.
+• Times New Roman 12 pt, line spacing 1.5.
+• Page numbers: none on the title page, Roman numerals for the front matter, Arabic from
+the introduction onward.
+• Decimally numbered headings (1, 1.1, 1.1.1), at most three levels.
+• No LMU logo on the title page (the thesis is not an official LMU publication).
+• Please use our thesis template (Word or LaTeX), available for download next to these
+guidelines. It already contains the title page, page numbering, heading levels and APA
+settings.
+5. Writing style
+• Define key terms when you first use them, and use the same name for a concept or
+variable throughout text, tables and appendix.
+• Spell out abbreviations the first time you use them; use them sparingly.
+• Write in the active voice; using "I" or "we" to describe what you did is fine.
+• One idea per paragraph; each section should lead to the next. Subsections on the same
+level should be of similar length.
+6. Citations and references (APA 7th edition)
+In the text – author–date:
+
+4
+• One author: (Claussen, 2016) or Claussen (2016) shows that …
+• Two authors: (Boudreau & Jeppesen, 2015)
+• Three or more authors: (Claussen et al., 2015)
+• Several sources: (Boudreau & Jeppesen, 2015; Claussen et al., 2015) – alphabetical order
+• Direct quotes: (Claussen, 2016, p. 12). Use direct quotes rarely; paraphrase instead.
+Reference list – alphabetical by first author, hanging indent, with DOI where available:
+• Journal article: Author, A. A., & Author, B. B. (Year). Title of the article. Journal Name,
+Volume(Issue), pages. https://doi.org/…
+• Book: Author, A. A. (Year). Title of the book (Edition). Publisher.
+• Working paper: Author, A. A. (Year). Title (Working Paper No. X). Institution. URL
+• Web source / data: Organization. (Year, Month Day). Title. Retrieved Month Day, Year,
+from URL
+Rules
+• Every source cited in the text appears in the reference list and vice versa.
+• Prefer peer-reviewed journal articles (e.g., Strategic Management Journal, Management
+Science, Organization Science, Research Policy). Use working papers, press articles and
+websites only where needed.
+• Use a reference manager (Zotero, Mendeley, EndNote) to keep citations consistent.
+• Plagiarism, including uncited paraphrasing and copying from AI output, leads to failing
+the thesis.
+7. Tables, figures and empirical reporting
+• Number all tables and figures consecutively (one series each), give each a title above it
+and a source/notes line below it (e.g., "Source: Author (Year)", "Adapted from: …" or
+"Own illustration").
+• Every table and figure is referred to and discussed in the text.
+• Regression tables: coefficients with standard errors in parentheses; state the type of
+standard errors (robust, clustered at …); significance stars defined in the notes ( p<0.10,
+p<0.05, ** p<0.01); number of observations; R² or another fit statistic; fixed effects and
+controls indicated.
+• Report descriptive statistics (mean, SD, min, max, N) and, where relevant, a correlation
+table.
+• Do not paste raw software output. Format tables yourself (e.g., with stargazer,
+esttab, modelsummary).
+• Replicability: document data sources, collection and cleaning so that the analysis can be
+reproduced. For quantitative theses, submit your code and, where possible, your dataset to
+your supervisor together with the thesis (mandatory).
+
+5
+8. Use of AI tools and declarations
+• Allowed: AI tools (e.g., ChatGPT, Copilot, DeepL) may support you in exploring a topic,
+understanding concepts, coding and debugging, and giving feedback on language and
+structure of text you wrote yourself.
+• Not allowed: letting AI write the thesis or substantial parts of it, or replacing your own
+reading of the literature with AI summaries.
+• You are fully responsible for all content. AI output is not a source; verify every fact,
+check that suggested references exist and say what you cite them for.
+• Declaration of honor: sign the declaration of honor (Ehrenwörtliche Erklärung) in the
+version required by the ISC, on the last page of your thesis.
+• Declaration on the use of AI tools: add a short list (max. one page) with each tool you
+used, what you used it for, and how you checked the output. A table with three columns
+(tool – purpose – how output was checked) is enough.
+• In the colloquium, you must be able to explain and defend every part of your thesis,
+including code.
+9. Colloquium
+• Bachelor's theses and master's theses (PStO 2024 onward) include a mandatory
+colloquium, graded pass/fail. Format and duration follow your PStO (master's: 20-minute
+presentation or 15-minute oral exam).
+• The colloquium takes place during the writing period, so that you can still use the
+feedback for your thesis. We schedule the date with you.
+• Content: research question, data, method, (preliminary) results, open questions and next
+steps. Presentation in English.
+10. Submission
+• Submit digitally via the ISC website by 12:00 noon on the due date: https://www.isc.uni-
+muenchen.de/abgabe_abschlussarbeiten/index.html
+• For quantitative theses, submit your code and, where possible, your dataset to your
+supervisor (see section 7).
+11. How we assess your thesis
+• Research question: relevant, clearly stated and answered
+• Theory and literature: key concepts defined, relevant literature covered, hypotheses well
+derived
+• Method and analysis: appropriate data and method, careful and transparent analysis
+• Interpretation: results interpreted critically, implications and limitations discussed
+
+6
+• Form: clear structure and language, correct citations, well-presented tables and figures
+12. Checklist before submission
+Research question clearly stated in the introduction and answered in the conclusion☐
+Hypotheses derived from theory, each with a mechanism☐
+Data, variables and method described so that others could replicate them☐
+All tables and figures numbered, titled, sourced and discussed☐
+All citations in the reference list, APA format, DOIs included☐
+Length within the agreed range☐
+Spell-checked and proofread☐
+Declaration of honor signed and AI-use declaration added☐
+Code and dataset ready for your supervisor (quantitative theses)☐
+Submitted on the ISC website before 12:00 noon☐

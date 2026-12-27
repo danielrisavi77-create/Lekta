@@ -1,0 +1,2931 @@
+Wissenschaftliches Arbeiten
+Richtlinie für wissenschaftliches Arbeiten an der Fakultät für Wirtschaftswissenschaf-
+ten der Hochschule Wismar für Studierende der Betriebswirtschaftslehre
+(zuletzt überarbeitet und ergänzt im Juni 2024)
+
+II
+Inhaltsverzeichnis
+Inhaltsverzeichnis ............................................................................................................... II
+Abbildungsverzeichnis ....................................................................................................... V
+Tabellenverzeichnis .......................................................................................................... VII
+Abkürzungsverzeichnis ................................................................................................... VIII
+Vorwort: Hinweise und Anwendungsbereiche der Richtlinie........................................... 1
+1 Vorgehen ...................................................................................................................... 3
+Themenfindung ..................................................................................................... 4
+Eingrenzung .......................................................................................................... 4
+Recherche .............................................................................................................. 6
+Software ................................................................................................................. 7
+2 Forschungsdesign ....................................................................................................... 9
+Ansatz an die Theorieentwicklung ....................................................................... 9
+Forschungsmethode ............................................................................................10
+2.2.1 Quantitative Methoden ....................................................................................10
+2.2.2 Qualitative Methoden ......................................................................................11
+2.2.3 Weitere Methoden ...........................................................................................11
+2.2.4 Sonderfälle: deskriptive Hausarbeiten und literature reviews...........................12
+Forschungsstrategie ............................................................................................13
+Zeithorizont...........................................................................................................13
+Datenerhebung und Analyse ...............................................................................14
+3 Argumentation und Formulierung .............................................................................15
+Formulierungen und Definitionen .......................................................................15
+Aufbau von Argumenten......................................................................................16
+Umgang mit Werkzeugen der generativen KI .....................................................18
+4 Zitieren .........................................................................................................................19
+Zitierfähigkeit........................................................................................................19
+Arten der Quellen .................................................................................................20
+Güte der Quellen ..................................................................................................20
+Direkte und indirekte Zitation ..............................................................................22
+Die Zitationsstile ..................................................................................................24
+4.5.1 Anmerkung zu beiden Stilen: Wiederholte Quellen ..........................................24
+4.5.2 APA-Standards ...............................................................................................25
+4.5.3 Chicago-Stil mit Fußnoten ...............................................................................32
+5 Bestandteile einer wissenschaftlichen Arbeit ...........................................................38
+
+III
+Titelblatt ................................................................................................................38
+Verzeichnisse .......................................................................................................39
+5.2.1 Inhaltsverzeichnis und Paginierung .................................................................39
+5.2.2 Abbildungsverzeichnis.....................................................................................42
+5.2.3 Tabellenverzeichnis ........................................................................................43
+5.2.4 Abkürzungsverzeichnis ...................................................................................43
+Fließtext ................................................................................................................44
+5.3.1 Einleitung ........................................................................................................44
+5.3.2 Hauptteil ..........................................................................................................46
+5.3.3 Schluss ...........................................................................................................46
+Literaturverzeichnis .............................................................................................46
+Ehrenwörtliche Erklärung ....................................................................................49
+Anhang..................................................................................................................50
+Abstract ................................................................................................................50
+6 Formale Kriterien ........................................................................................................51
+Umfang..................................................................................................................51
+Äußere Form .........................................................................................................51
+Sprachregelungen ................................................................................................52
+Gendergerechte und nichtdiskriminierende Sprache ........................................53
+7 Gestaltung von Tabellen und Abbildungen...............................................................55
+8 Einsatz von generativer KI .........................................................................................58
+Einleitung..............................................................................................................58
+Nutzung von Künstlicher Intelligenz (KI) ............................................................59
+8.2.1 Grenzen und unzulässiger Einsatz von generativer KI ....................................60
+8.2.2 Ghostwriting durch KI ......................................................................................60
+8.2.3 Ungeprüfte Faktenübernahme.........................................................................61
+8.2.4 Verbotene Hilfsmittelnutzung...........................................................................62
+8.2.5 Verstöße gegen rechtliche Vorgaben ..............................................................62
+Deklarations- und Kennzeichnungspflichten beim Einsatz von KI-Tools ........63
+8.3.1 KI-Verzeichnis und Ehrenwörtliche Erklärung..................................................63
+8.3.2 Kennzeichnung KI-generierter Texte ...............................................................63
+8.3.3 Kennzeichnung KI-generierter Abbildungen und Tabellen ...............................64
+8.3.4 Besonderheit: KI-generierte Inhalte als Forschungsgegenstand......................65
+8.3.5 Ein- und Ausgaben von KI-generierten Inhalten dokumentieren ......................66
+8.3.6 Persistente Chat-ID (URL) ..............................................................................66
+
+IV
+8.3.7 Bildschirmfotos oder Exporte als (elektronische) Anlagen ...............................67
+9 Tipps und Tricks .........................................................................................................69
+Häufige Fehler ......................................................................................................69
+Zeitplanung ...........................................................................................................69
+Abgabe ..................................................................................................................70
+Literaturverzeichnis ........................................................................................................... IX
+Anlagenverzeichnis ............................................................................................................ XI
+
+V
+Abbildungsverzeichnis
+Abbildung 1 Beispiel Forschungsprozesse .......................................................................... 3
+Abbildung 2 ......................................................................................................................... 5
+Abbildung 3 Beispiel Thementrichter ................................................................................... 6
+Abbildung 4 vereinfachte Forschungszwiebel ..................................................................... 9
+Abbildung 5 Syllogismus .....................................................................................................16
+Abbildung 6 Toulmin-Schema ............................................................................................17
+Abbildung 7 Beispiel Zitatauslässe, sog. Ellipsen ...............................................................22
+Abbildung 8 Beispiel Zitatunterbrechung.............................................................................23
+Abbildung 9 Beispiel Zitaterweiterung .................................................................................23
+Abbildung 10 Beispiel Hervorhebungen in Zitaten ..............................................................23
+Abbildung 11 Beispiel zitierte Zitate ....................................................................................24
+Abbildung 12 Beispiele für den Aufbau eines Kurzbelegs ...................................................25
+Abbildung 13 Beispiel Kurzbeleg zwei oder mehr Autor_innen ...........................................26
+Abbildung 14 Beispiel ein weiteres direktes Zitat aus derselben Quelle ..............................26
+Abbildung 15 Umgang mit Quellen über mehrere Seiten ....................................................27
+Abbildung 16 Beispiel zitiertes direktes Zitat .......................................................................27
+Abbildung 17 Beispiel indirektes Zitat .................................................................................28
+Abbildung 18 Beispiel indirektes Zitat aus mehreren Quellen .............................................28
+Abbildung 19 Gestaltung eines längeren, direkten Zitates ..................................................28
+Abbildung 20 Beispielhafte Angabe von Patenten im Literaturverzeichnis. .........................29
+Abbildung 21 Beispielhafte Angabe von Patenten im Text ..................................................29
+Abbildung 22 Beispielhafte Angabe von Gesetzen im Text .................................................29
+Abbildung 23 Beispielhafte Angabe von Dokumenten der Rechtsprechung im
+Literaturverzeichnis. .............................................................................................................29
+Abbildung 24 Beispielhafte Angabe von Dokumenten der Rechtsprechung im Text ...........30
+Abbildung 25 Beispielhafte Angabe von Parlamentsdokumenten im Literaturverzeichnis. ..30
+Abbildung 26 Beispielhafte Angabe von Parlamentsdokumenten Gesetzen im Text ...........30
+Abbildung 27 Beispielhafter Kurzbeleg einer persönlichen Kommunikation ........................31
+Abbildung 28 Beispielhafte Zitation aus Interviews, die Teil der Methodik sind, in Anlehnung
+an American Psychological Association, 2020, S. 278..........................................................32
+Abbildung 29 Beispiele für den Aufbau eines Kurzbelegs (eigene Darstellung). .................35
+Abbildung 30 Beispiel Kurzbeleg mehre Autor_innen (eigene Darstellung).........................35
+Abbildung 31: Beispiel direktes Zitat über mehrere Seiten (eigene Darstellung). ................36
+Abbildung 32 Beispiel ein weiteres direktes Zitat aus derselben Quelle bei Verwendung von
+ebda. ....................................................................................................................................36
+
+VI
+Abbildung 33 Beispiel zitiertes direktes Zitat .......................................................................36
+Abbildung 34 Beispiel indirektes Zitat .................................................................................37
+Abbildung 35 Beispiel indirektes Zitat aus mehreren Quellen (eigene Darstellung). ............37
+Abbildung 36 Bestandteile einer wissenschaftlichen Arbeit und ihre Reihenfolge ...............38
+Abbildung 37 Beispiel Gliederung .......................................................................................39
+Abbildung 38 Beispiel für die numerische Einteilung ...........................................................41
+Abbildung 39: Beispiel für die alphabetische Einteilung ......................................................41
+Abbildung 40 Beispiel für die alpha-numerische Einteilung .................................................42
+Abbildung 41 Beispiele Abbildungsverzeichnis ...................................................................42
+Abbildung 42 Beispiele Tabellenverzeichnis .......................................................................43
+Abbildung 43 Beispiel Abkürzungsverzeichnis ....................................................................44
+Abbildung 44 Beispiel 1 einer grafischen Darstellung des Aufbaus einer Arbeit ..................45
+Abbildung 45 Beispiel 2 einer grafischen Darstellung des Aufbaus einer Arbeit ..................45
+Abbildung 46 Differenzierung mehrerer Veröffentlichungen in einem Jahr ..........................48
+Abbildung 47 Wahl der Schriftgrößen je Kapitelebene bei Schriftart Arial ...........................52
+Abbildung 48 Negativ-Beispiel zu unbelegten und daher unangemessenen Formulierungen
+.............................................................................................................................................53
+Abbildung 49 Negativ-Beispiel zu Postulaten......................................................................53
+Abbildung 50 ......................................................................................................................55
+Abbildung 51 Beispiel Formatierung einer Abbildung gemäß den Standards der Hochschule
+Wismar Anmerkung. Eigene Darstellung ..............................................................................56
+Abbildung 52 Beispiel Formatierung einer Tabelle gemäß der APA-Standards ..................57
+Abbildung 53 Beispiel Formatierung einer Tabelle gemäß den Standards der Hochschule
+Wismar .................................................................................................................................57
+Abbildung 54 Teilnehmende an der Umfrage zu immersiven Technologien ........................64
+Abbildung 55 Generative KI-Inhalte als Primärquelle in Citavi anlegen ...............................67
+Abbildung 56 Zeitplanung für die Anfertigung einer wissenschaftlichen Arbeit ....................70
+
+VII
+Tabellenverzeichnis
+Tabelle 1: Autorenschaft bei audiovisuellen Medien ............................................................31
+
+VIII
+Abkürzungsverzeichnis
+APA American Psychological Association
+EZB Elektronische Zeitschriftenbibliothek
+DBIS Datenbank-Informationssystem
+MINT Mathematik, Ingenieurswissenschaften, Naturwissenschaften, Technik
+
+1
+Vorwort: Hinweise und Anwendungsbereiche der Richtlinie
+Mit Ihrer Immatrikulation an der Hochschule Wismar sind Sie zu einem Teil der wissenschaft-
+lichen Gemeinschaft geworden. Herzlichen Glückwunsch dazu! Die Texte, die Sie im Laufe
+Ihres Studiums erstellen werden, müssen bestimmten Ansprüchen genügen und unterliegen
+formalen Anforderungen. Die Einhaltung dieser Ansprüche und Anforderungen ist eine not-
+wendige Voraussetzung für die erfolgreiche wissenschaftliche Arbeit. Ein Grundmaß an stilis-
+tischer Sicherheit erwerben Sie während Ihres Studiums bereits durch häufiges Lesen wissen-
+schaftlicher Texte. Bei tiefergehenden Kompetenzen zur Formatierung, Formulierung und Ar-
+gumentation, wissenschaftlicher Methodik und richtigem Zitieren soll Sie diese Richtlinie un-
+terstützen.
+Fehlende Methodik oder unsaubere Argumentation führen zu einem schlechteren, vielleicht
+sogar Nicht-Bestehen einzelner Prüfungsleistungen. Ein Verstoß gegen die Regeln zur kor-
+rekten Zitation kann sogar noch weitreichendere Folgen haben: Idee, Gedanken, Argumente
+und Formulierungen, die nicht Ihre eigenen sind, müssen ausnahmslos als solche und samt
+der Quelle gekennzeichnet werden. Ein Verstoß gegen diese Grundregel wird als „Plagiat“
+bezeichnet; ein solches kann zum Nicht-Bestehen einer Prüfungsleistung und sogar zum rück-
+wirkenden Aberkennen eines akademischen Titels führen. Sie sollten Plagiate, auch unbe-
+wusste und solche ohne böse Absicht, daher unbedingt vermeiden.
+Die Richtlinie gilt vornehmlich für die Anfertigung der Bachelor- und der Master-Thesis an der
+Fakultät für Wirtschaftswissenschaften der Hochschule Wismar und wird mit entsprechenden
+Anpassungen auch für andere wissenschaftliche Arbeiten (Hausarbeiten, Praktikumsarbeiten
+u.a.) genutzt.1 Wissenschaftlichkeit bedeutet dabei auch Exaktheit: Wie in der Erhebung und
+Interpretation von Daten ist bei der Darstellung der Ergebnisse Genauigkeit Trumpf. Sowohl
+die sprachlichen als auch die formalen Regeln sind daher exakt einzuhalten. Eine fehlende,
+aber vorgeschriebene Kursivstellung bei einem Titel beispielsweise ist diesem Sinn ein Fehler.
+Spezielle, auf bestimmte Fachgebiete (Empirische Sozialforschung, Informatik, Statistik) be-
+zogene Präzisierungen, Modifikationen und Ergänzungen sind möglich und werden von Be-
+treuer_innen zusätzlich festgelegt. Für die Fachgebiete Wirtschaftsrecht und Wirtschaftsinfor-
+matik bedarf es in Teilen einer gesonderten Richtlinie. Zwar gelten die Grundregeln zum Bei-
+spiel der Formatierung und Formulierung auch in diesen Fachgebieten. Zitationsstile und Me-
+thodik können sich aber grundlegend unterscheiden.
+Die Richtlinie berücksichtigt die Festlegungen der jeweiligen style guides zur 17th Edition des
+Chicago- und 7th Edition des APA-Zitationsstils. Einige abweichende, aber noch recht verbrei-
+tete Gepflogenheiten werden als Optionen erwähnt. Die letztendliche Formulierung inhaltli-
+cher, methodischer und formaler Ansprüche liegt aber immer bei der prüfenden und betreuen-
+den Person. Im Rahmen des Betreuungsverhältnisses sollten also entsprechende Details an-
+und abgesprochen werden.
+1 Diese Richtlinie wird seit rund 25 Jahren in der Fakultät Wirtschaftswissenschaften angewendet und
+regelmäßig aktualisiert und überarbeitet. Wünsche für Veränderungen bzw. Verbesserungsvorschläge
+richten Sie bitte an guido.hoelker@hs-wismar.de.
+
+2
+In den Kapiteln 1 und 2 erhalten Sie Tipps rund um den richtigen Anfang bis hin zu der Auswahl
+der richtigen Methodik. In den Kapiteln 3 bis 7 lernen Sie alle wichtigen Bestandteile einer
+wissenschaftlichen Arbeit kennen, sowie die etablierten Regelungen der Formalien und Zitier-
+weisen. Ebenfalls stellen wir Ihnen die wichtigsten Vorgaben für die Gestaltung von Abbildun-
+gen, Tabellen und Grafiken vor. In Kapitel 8 möchten wir Ihnen noch einmal abschließend
+Tipps und Tricks rund um die Erstellung einer wissenschaftlichen Arbeit geben.
+Als zusätzliche Quellen (einschließlich den Links zu zahlreichen YouTube-Videos) empfehlen
+wir:
+Ebster, Claus; Stalzer, Lieselotte (2017): Wissenschaftliches Arbeiten für Wirtschafts- und
+Sozialwissenschaftler, 5. Aufl., facultas.
+Saunders, Mark; Lewis, Philip; Thornhill, Adrian (2019): Research methods for business
+students, 8. Aufl., Pearson.
+Bitte beachten Sie jedoch, dass diese Bücher in einigen Details der Zitation, vor allem bei
+Ebster & Stalzer im Kurzbeleg, von den an dieser Fakultät gängigen Standards abweichen.
+Sofern Sie einen Unterschied zwischen den Büchern und dieser Richtlinie finden, ist im Zweifel
+die Richtlinie, an erster Stelle aber die Sichtweise Ihrer Betreuer_innen maßgeblich.
+Eine weitere, unserer Einschätzung nach recht gelungene Playlist zum Thema finden Sie hier:
+Playlist wiss. Arbeiten
+Wir wünschen Ihnen viel Erfolg!
+
+3
+1 Vorgehen
+Zur Erstellung einer wissenschaftlichen Arbeit stehen die folgenden Arbeitsschritte an:
+• Themenfindung und -abgrenzung,
+• Recherche und Darstellung des relevanten Diskurses,
+• Auswahl und Durchführung der Methodik, Dokumentation und Darstellung im Text,
+• Auswertung, Beantwortung der Forschungsfrage samt entsprechendem Textteil,
+• Kritische Reflexion des Vorgehens und der Arbeit,
+• Formatieren,
+• Korrektur
+• und der finale Druck.
+Im Fall einer quantitativen Arbeit (siehe Kapitel 2.1) wäre der Ablauf wie dargestellt:
+Abbildung 1
+Beispiel Forschungsprozesse
+Anmerkung. Nach Ebster & Stalzer (2017)
+
+4
+Themenfindung
+Bei Seminar- oder Hausarbeiten ist die erste Themenfindung i.d.R. kein Problem, denn häufig
+wird das Thema der Arbeit vorgegeben. Im Falle einer Bachelor- oder Master-Thesis wird je-
+doch erwartet, dass Sie selbst ein Thema wählen. Dennoch kann es vorkommen, dass Sie
+einen Themenvorschlag von Ihrem_Ihrer Betreuer_in erhalten. Einen Vorschlag zu bekom-
+men, bringt einige Vorteile mit sich. So ist davon auszugehen, dass das vorgeschlagene
+Thema im Interessengebiet und/oder Forschungsgebiet des Betreuenden liegt. Nicht selten ist
+es daher möglich, dass Sie bereits konkrete Literaturhinweise erhalten. Es ist daher immer
+ratsam, im Vorfeld ein Gespräch zu führen und gegebenenfalls gemeinsam nach einem pas-
+senden Thema zu suchen und die formalen Ansprüche abzugleichen. Wir legen Ihnen ans
+Herz, zu diesem Gespräch vorbereitet zu erscheinen. Im besten Fall bereiten Sie eine Auswahl
+an Themen vor, welche Sie interessieren und zu denen Sie sich bereits einen groben Überblick
+verschafft haben.
+Um ein passendes Thema zu finden, stehen Ihnen folgende Suchstrategien zur Auswahl (Ebs-
+ter & Stalzer, 2017):
+• Persönliche Strategien,
+• Interpersonelle Strategien,
+• Literaturbasierte Strategien.
+Bei der persönlichen Strategie können eigene Erfahrungen und Interessen dabei helfen, ein
+Thema zu finden. Womöglich haben Sie bereits während Ihres Studiums Themengebiete ken-
+nengelernt, die Sie besonders interessieren und auf die Sie schon immer eine Antwort haben
+wollten. Beispielsweise begegnen Sie bereits im Alltag Phänomenen, welche sich in der Wirt-
+schaftswissenschaft für ein solches Thema eignen. Lassen Sie sich inspirieren! Persönliche
+Motivation und Lust auf ein Thema sind starke Motivatoren, die Ihnen helfen, den langen (und
+gelegentlich dunklen) Weg des Literaturstudiums aufmerksam durchzuhalten. Sie können an
+dieser Stelle auch Kreativitätstechniken für Einzelpersonen (morphologische Karten oder Käs-
+ten, Sechs-Hüte-Methode und andere) anwenden. Die damit gewonnenen ersten Ideen kön-
+nen Sie dann im Alleingang vertiefen und/oder mit anderen diskutieren (Ebster & Stalzer,
+2017).
+Ziel der interpersonellen Strategie ist es, durch den Austausch mit anderen Personen ge-
+eignete Themenansätze zu entwickeln. Diese Personen können Freunde, Kommiliton_innen,
+Tutor_innen und auch Professor_innen sein. Streben Sie eine Abschlussarbeit an, welche
+durch einen Betrieb, z. B. ihren Praktikumsbetrieb, begleitet wird, können auch Gespräche mit
+Ihren Vorgesetzten hilfreich sein, um ein Thema zu finden (Ebster & Stalzer, 2017).
+Wird ein Thema durch die Auswertung wissenschaftlicher Texte gefunden, zählt dies zu den
+literaturbasierten Strategien. Am Ende eines solchen Aufsatzes finden Sie i.d.R. noch offene
+Fragen, welche nicht beantwortet werden konnten. Auch die können Sie inspirieren, ein ge-
+eignetes Thema zu finden (Ebster & Stalzer, 2017).
+Eingrenzung
+Der möglicherweise wichtigste Punkt bei der Themenfindung ist die Eingrenzung. Nahezu alle
+Themenbereiche, denen Sie im Lauf Ihres Studiums begegnen werden, wurden bereits wie-
+derholt wissenschaftlich beleuchtet. Ein allgemeines Thema wie „Motivation durch Personal-
+führung“, „Vor- und Nachteile eines Home-Office“ oder „Einfluss von Steuerrecht auf Abschrei-
+bungen“ ist daher viel (!) zu groß, um es im Rahmen einer Thesis oder Hausarbeit gehaltvoll
+beleuchten zu können. Gute wissenschaftliche Texte gehen in die Tiefe, nicht in die Breite.
+
+5
+Beispiel
+Stellen Sie sich vor, dass Sie sich in einer Wüste befinden und auf der Suche nach einer
+Wasserquelle sind (dargestellt durch die linke Darstellung der Abbildung 2) – so weit, so un-
+klar. Glücklicherweise haben Sie aber eine Wünschelrute dabei, die Ihnen die Eingrenzung
+der richtigen Stelle zum Graben nach Wasser erleichtert. Sie suchen also zunächst ein Gebiet
+ab (dargestellt durch die mittlere Darstellung der Abbildung 2). Sie haben Glück – die Wün-
+schelrute schlägt an und Sie finden Wasser! Also: jetzt graben Sie in die Tiefe (dargestellt
+durch die rechte Darstellung der Abbildung 2). Mit anderen Worten: die Suche nach Wasser
+und die Suche nach der richtigen Themeneingrenzung haben vieles gemeinsam. Am Anfang
+steht die Idee, danach sichten Sie ein bestimmtes Gebiet an Quellen und sobald Sie die für
+Sie richtigen Quellen gefunden haben, arbeiten Sie sich tiefer in das Thema – wodurch Ihre
+Themenstellung präziser (also „tiefer“) wird.
+Abbildung 2
+In die Tiefe, nicht die Breite
+Anmerkung. Eigene Darstellung.
+Statt also bei einem allgemeinen Thema an der Oberfläche zu kratzen, sollten Sie sich auf
+einen kleinen Teilaspekt des Themas konzentrieren, Ihr Thema also eingrenzen. Dies ist ein
+iterativer (also sich wiederholender) Prozess: Sie recherchieren Literatur, lesen sich in den
+Diskurs, also die Darstellung unterschiedlicher und zum Teil widersprüchlicher Sichtweisen
+ein. Daraus ergibt sich ein neuer, vertiefter Blick auf einen Aspekt des Themas und Sie begin-
+nen eine neue Runde der Literaturrecherche. Diesen Prozess wiederholen Sie, bis ein hinrei-
+chend zugespitztes Thema erreicht ist, das Sie auch gehaltvoll bearbeiten können. Die Ein-
+grenzung kann ein Drittel oder mehr der gesamten Bearbeitungszeit ausmachen. Die Darstel-
+lung des dabei erarbeiteten, relevanten Diskurses ist ein wesentlicher Bestandteil einer wis-
+senschaftlichen Arbeit (und der zentrale Aspekt einer Hausarbeit). Ein Beispiel dieses The-
+mentrichters (hier im Bereich des Fachkräftemangels) hat Herr Striewe von der Hochschule
+Bielefeld erarbeitet:
+
+6
+Abbildung 3
+Beispiel Thementrichter
+Anmerkung. Aus Striewe (2008. o. S.).
+Recherche
+Sowohl bei der Themenfindung als auch bei der weiteren Erarbeitung werden Sie viel Zeit mit
+dem Lesen und davor dem Auffinden entsprechender wissenschaftlicher Literatur verbringen.
+Solche Literatur ist dadurch gekennzeichnet, dass sie selbst wissenschaftlichen Kriterien ge-
+nügt und einen objektiven Qualitätssicherungsprozess durchlaufen hat. Alle wissenschaftli-
+chen Publikationen werden vor Veröffentlichung unabhängig begutachtet; i.d.R. geschieht dies
+anonym im sogenannten peer review-Prozess. Hierbei wissen Autor_innen und Begutach-
+tende nicht voneinander. Kritik und Verbesserungsvorschläge tauschen sich indirekt durch ein
+vermittelndes Gremium aus, das schlussendlich auch über die Veröffentlichung entscheidet.
+Auf diese Art werden methodisch sauberes Arbeiten und Objektivität gesichert.2
+Für eine geeignete und angemessene Recherche ist es bei weitem (!) nicht ausreichend, das
+Thema in eine Suchmaschine einzugeben oder die Literaturempfehlungen oder gar Vorle-
+sungsskripte oder Folien aus Veranstaltungen zu verwenden. Vielmehr bedeutet es, alle not-
+wendigen Literaturdatenbanken und -verzeichnisse zu durchsuchen. An der Hochschule Wis-
+mar stehen Ihnen hierfür unterschiedliche Möglichkeiten für eine weitreichende Recherche zur
+Verfügung:
+2 Dennoch können einzelne Veröffentlichungen Fehler enthalten. Dass diese dann entdeckt und auch
+im Nachhinein noch korrigiert werden, ist kein Zeichen für Dysfunktionalität, sondern im Gegenteil für
+die Sinnhaftigkeit dieses Prozesses.
+
+7
+• Am ehesten der klassischen „Internet-Suche“ entspricht die Suche über Google
+Scholar. Die Texte, die Sie hier finden, sind überwiegend wissenschaftlicher Natur. Die
+mit Google verbundene Suchintelligenz hat allerdings nicht nur den Vorteil der Be-
+quemlichkeit, sondern den Nachteil der Bevormundung: Sie können sich weder sicher
+sein, auf diese Art alle relevanten Quellen zu erwischen, noch, diese auch mehr als
+nur in Auszügen lesen zu können. Weitere Quellenzugänge sind also ebenso zwingend
+erforderlich wie die Überprüfung der wissenschaftlichen Güte der Ergebnisse
+• Der Online-Katalog („OPAC“) der Hochschulbibliothek führt Sie zu den in der Bibliothek
+vorhandenen Werken: Enzyklopädien, Monografien, Fachzeitschriften, Lexika, Sam-
+melbände, Zeitungen und Magazine.
+• Ebenfalls haben Sie über die Hochschule Wismar Zugriff auf eine Auswahl an wissen-
+schaftlichen Datenbanken. So sind z. B. EBSCO/business source premier, Springer
+Link, Beck-Online, DATEV Students online, HANSER eLibary, Juris, NWB Datenbank
+und DeStatis (Statista ist teilweise verfügbar, aber als Aggregator mit mangelnder Qua-
+litätskontrolle ähnlich Wikipedia und daher zur Zitation oft ungeeignet. Selbst erstellte
+Statistiken mit transparenten Informationen zur Datenerhebung sind dagegen geeig-
+net.) verfügbar.
+• Kostenlosen Zugriff auf eine Vielzahl von Zeitschriften erhalten Sie über die Elektroni-
+sche Zeitschriftenbibliothek (EZB).
+• Über das Datenbank-Informationssystem (DBIS) gelangen Sie zu einer Vielzahl von
+Spezialdatenbanken.
+• Über die Bibliothek der Hochschule haben Sie Zugang zu weiteren Bibliotheken, z. B.
+über Fernleihen. Die Kolleg_innen vor Ort helfen Ihnen gern weiter.
+• Dazu kommen weitere open source-Datenbanken und communities wie z. B. Rese-
+archGate. Nicht alle dieser Datenbanken sind aber im wissenschaftlichen Sinn aus-
+reichend qualitätsgesichert, so dass sich ein zweiter Blick (und Rücksprache mit Ih-
+rem Betreuer oder Ihrer Betreuerin) lohnt.
+Datenbanken und Kataloge sind gewissermaßen das Gegenstück zu Google Scholar: feh-
+lende maschinelle Suchintelligenz bedeutet, dass die Ergebnisse Ihrer Suche allein davon ab-
+hängen, wie Sie die Suche gestalten. Dazu ist es hilfreich, wenn Sie
+• Englische Suchbegriffe verwenden: Englisch ist die Wissenschaftssprache Nummer 1.
+Sich auf die deutsche Sprache zu beschränken, reduziert Ihren Quellenzugang erheb-
+lich und wirkt sich entsprechend auf die Qualität der Arbeit aus.
+• Mit logischen (boolschen) Operatoren suchen: Eine „Und“-Verknüpfung zeigt die Titel,
+die alle Suchbegriffe enthalten, eine „oder“-Verknüpfung die Titel, die einen der Begriffe
+enthalten. Mit Trunktierungen (Platzhaltern, meistens einem *-Symbol) werden Teilbe-
+griffe gesucht etc. Welche boolschen Operatoren in einer Datenbank möglich sind und
+wie sie verwendet werden, ist im Detail unterschiedlich, aber in den Hilfe-Funktionen
+der Datenbanken erklärt.
+• Synonyme und Paraphrasen verwenden, also andere Worte und Formulierungen.
+Software
+Zwingend erforderlich ist die Verwendung einer Textverarbeitungs-Software. MS Office-Lizen-
+zen erhalten Sie dabei über die Hochschule; open office/libre office als open source-Alternative
+oder pages unter MacOS bieten im Wesentlichen denselben Funktionsumfang. Die korrekte
+Verwendung der Software erspart dabei in erheblichem Umfang Arbeit. Sie sollten sich also
+unbedingt von Anfang an den richtigen Umgang angewöhnen. Dies umfasst insbesondere die
+
+8
+Arbeit mit Formaten und Formatvorlagen sowie automatisierten Verzeichnissen (Inhalts-, Ab-
+bildungs-, Literaturverzeichnis sowie Fußnotenverwaltung).
+Spätestens bei Bachelor- oder Masterarbeiten ist eine geeignete Software für die Literaturver-
+waltung hilfreich. An der Hochschule Wismar steht Ihnen hierfür die Software Citavi (auch als
+cloudbasierte Version Citavi Web) kostenlos zur Verfügung. Mit Citavi können Sie recherchie-
+ren, analysieren, strukturieren, schreiben, kooperieren und organisieren. Mit einem Projekt,
+welches Sie lokal auf Ihrem Laptop bzw. Computer oder in einer Cloud anlegen, sammeln Sie
+die bibliographischen Angaben Ihrer Quellen praktisch nebenbei und können mit wenigen
+Klicks die endgültige Literaturliste erstellen. Diese kann jedoch im Detail fehlerhaft sein und ist
+nach den Regeln des gewählten Zitationsstils noch einmal zu überprüfen. Für Gruppenarbei-
+ten ist die Cloudlösung sehr vorteilhaft. Sie können entscheiden mit wem Sie Ihre Projekte
+teilen und wer welche Bearbeitungsrechte erhält. So können Sie und Ihre Kommiliton_innen
+unabhängig voneinander auf das Projekt zugreifen und je nach Berechtigung dieses gemein-
+sam pflegen und verwalten. Mit Hilfe des „Citavi Picker“ können Sie leicht Webseiten als PDF
+in Citavi sichern. Aber auch alle verfügbaren PDF-Volltexte können Sie speichern und jederzeit
+erneut aufrufen.3 Citavi unterscheidet die Literaturarten wie z. B. Monografien, Internetdoku-
+mente oder Zeitungsartikel. Für das Literaturverzeichnis sind für die Arten unterschiedliche
+Angaben relevant und notwendig. Welche für die jeweiligen Literaturen zwingend anzugeben
+sind, erfahren Sie in Kapitel 4.4. Citavi benötigt MS Windows als Betriebssystem. Sollten Sie
+ein Apple MacBook nutzen, müssen Sie Citavi unter Parallels oder via Bootcamp in einer vir-
+tuellen Windows-Maschine laufen lassen. Sowohl für MacOS als auch für Linux gibt es jedoch
+weitere, zum Teil cloudbasierte und zum Teil Open Source-Lösungen. Die Einarbeitung in eine
+solche Software ist anfänglich etwas aufwendig, lohnt sich aber schon bereits bei einer Haus-
+arbeit. Je früher im Studium Sie sich damit befassen, desto effizienter können Sie arbeiten
+(Swiss Academic Software GmbH, 2019).
+Weitere Software können und müssen Sie je nach Methodik nutzen. Bei quantitativen Metho-
+den sind statistische Auswertungen nötig. Tabellenkalkulationsprogramme wie MS Office ver-
+fügen hier nur über Grundfunktionen, so dass Sie auf spezialisierte Programme wie SPSS,
+Gretl und andere zurückgreifen müssen. Teilweise können Sie diese Software in den Poolräu-
+men nutzen, teilweise gibt es Open Source Alternativen wie PSPP. All dieser Software ist ge-
+mein, dass Sie einen erheblichen Einarbeitungsaufwand erfordert. Sie sollten dafür also ent-
+sprechende Zeit einplanen.
+Auch bei qualitativen Methoden ist eine softwaregestützte Auswertung oft sinnvoll. Bei der
+dafür genutzten QDA-Software gibt es ebenfalls Pool- und Open Source-Alternativen; auch
+hier erfordert die Nutzung eine entsprechende Einarbeitung. Unbedingt anzuraten ist die soft-
+warebasierte Transkription (Verschriftlichung) von Interview-Aufnahmen.
+3 Eine kurze Einführung und Erklärung für das Installieren und Verwenden von Citavi finden Sie hier:
+https://www1.citavi.com/service/de/docs/citavi_6_kurzeinfuehrung.pdf.
+
+9
+2 Forschungsdesign
+Wissenschaftliche Arbeiten zeichnen sich nicht nur durch Formalia aus, sondern vor allem
+durch ein reflektiertes und auf die konkrete Forschungsfrage passendes Forschungsdesign.
+Ein Forschungsdesign setzt sich aus verschiedenen Ebenen zusammen, die es zu durchden-
+ken gilt. Die Vorgehensweise im Laufe des Forschungsprozesses sollte vorab sorgfältig ge-
+plant sowie dokumentiert werden, damit Transparenz in der Vorgehensweise herrscht und so-
+mit die Erfüllung des Gütekriteriums Reliabilität gewährleistet werden kann.
+In einer Bachelor- oder Masterarbeit hat es sich etabliert, die Forschungsphilosophie wegzu-
+lassen und mit dem Ansatz an die Theorieentwicklung zu beginnen.
+Abbildung 4
+vereinfachte Forschungszwiebel
+Ansatz an die Theorieentwicklung
+Zu Beginn einer wissenschaftlichen Arbeit und nach dem thematischen Einlesen sollte geklärt
+werden, welche Rolle die bestehende Theorie in der konkreten Forschungsarbeit spielt.
+Case Study
+Cross-
+Sectional
+Datenerhebung
+und Analyse
+Forschungs-
+philosophie
+Ansatz an die Theo-
+rieentwicklung
+Forschungs-
+methode
+ForschungsstrategieZeithorizont
+Technik und Vor-
+gehensweise
+Qualitativ
+Quantitativ
+Mixed
+Method
+Deduktiv
+Induktiv
+Sozialkon-
+struktivismus
+Kritischer Ra-
+tionalismus
+Ausgedehnte
+Literaturanalyse
+Longitudinal
+Umfrage
+Experiment
+Beobachtung
+Cross-
+sectional
+Fallstudie
+Grounded
+Theory
+Anmerkung. Nach Saunders et al. (2019, S. 130).
+Positivismus
+
+10
+Sofern eine solide Theoriebasis vorliegt, kann die bestehende Theorie bspw. anhand eines
+konkreten Falls überprüft werden. Zunächst werden in diesem Zuge Prämissen aufgestellt
+(Theorie X besagt, dass Y passiert, wenn Z gegeben ist. Im konkreten Fall ist Z gegeben, also
+muss Y passieren). Im Zuge der weiteren Forschungsarbeit wird überprüft, ob die Prämissen
+im konkreten Fall bestätigt werden können. Falls die Prämissen widerlegt werden, ist somit die
+Theorie falsifiziert. Dieses Vorgehen nennt man Deduktion.
+Wenn aus Beobachtungen/Datenerhebungen neue Theorien gebildet werden, liegt Induktion
+vor. In diesem Fall existiert noch keine Theorie, die das Phänomen, das untersucht werden
+soll, beschreibt. Durch das Erheben von Daten und das Erkennen von Mustern in einer reprä-
+sentativen Stichprobe kann somit eine neue Theorie gebildet werden. (Saunders et al., 2019,
+S. 152-154)
+Forschungsmethode
+Wissenschaftliche Arbeiten zeichnen sich, neben einer systematischen Erschließung vorhan-
+dener Theorie, durch die Anwendung einer allgemein akzeptierten Methodik aus. Es ist weder
+nötig noch erwünscht (und i.d.R. auch nicht zielführend), dass Sie sich Ihrer Fragestellung mit
+eigens erdachter Methodik (wie z. B. einer selbst definierten statistischen Auswertung) nähern.
+Die Nutzung des gesunden Menschenverstandes ist als solche zwar absolut erstrebenswert
+und eine notwendige, für Wissenschaft jedoch keine hinreichende Bedingung.
+Welcher Natur Ihr Forschungsinteresse auch sein mag: es wird eine erprobte, akzeptierte Me-
+thodik dafür existieren. Mit diesem Thema lassen sich keine Bücher oder Regale, sondern
+ganze Bibliotheken füllen. Es wird an dieser Stelle also nur kurz auf ausgewählte, in der Be-
+triebswirtschaftslehre besonders häufige Methoden eingegangen. Für alle diese und weitere
+Methoden gilt, dass Sie der sorgfältigen Auswahl und vertieften Einarbeitung bedürfen! Auch
+wenn Ihnen das Führen z. B. eines Interviews banal erscheint: Für das wissenschaftliche Ziel
+von nachvollziehbarer Objektivität oder Intersubjektivität ist auch bei scheinbar alltäglichen
+Dingen die Einhaltung und Dokumentation der Methodik unerlässlich. (Saunders et al., 2019,
+S. 175-177)
+Grundsätzlich unterscheidet man drei Ziele wissenschaftlicher Methodik: Explanative Metho-
+den wollen ein „Warum“ erklären, deskriptive Methoden einen Zustand beschreiben und ex-
+plorative Methoden ganz neue Gebiete erschließen. Alle drei Ziele können quantitativ (also
+basierend auf Zahlen und deren statistischer Auswertung), qualitativ (inhaltsbezogen) oder
+hermeneutisch (textbasiert) verfolgt werden.
+2.2.1 Quantitative Methoden
+Als „quantitativ“ werden Methoden bezeichnet, deren Ergebnisse sich in Zahlen ausdrücken
+lassen. Entscheidend für eine gute Untersuchung ist die Herleitung einer Hypothese, also ei-
+nes vermuteten kausalen Zusammenhangs. Eine Hypothese wird als Aussage formuliert („Die
+Einführung von rückengerechten Stühlen ist geeignet, den Krankenstand zu senken.“) und
+muss zwingend theoriegestützt sein, also aus bereits vorhandener Forschung abgeleitet wer-
+den. Es werden dann Zahlen erhoben, deren Auswertung die Hypothese stützt (verifiziert) oder
+eben widerlegt (falsifiziert). Einige dieser Zahlen liegen bereits vor, z. B. in der unternehmens-
+internen Software. Laufzeiten in der Produktion, Krankheitstage der Belegschaft etc. sind i.d.R.
+direkt verfügbar (wiewohl ggf. datenschutzrechtlich heikel und mit dem Betriebsrat abzuspre-
+chen). In diesem Fall ist vor der Auswertung nur die Zuverlässigkeit („Reliabilität“) der Daten
+zu klären. Für allgemeingültige Daten wie z. B. volkswirtschaftliche oder demographische In-
+
+11
+formationen gibt es außerdem bereits erhobene und veröffentlichte, sogenannte „Sekundär-
+daten“, die z. B. von statistischen Landesämtern zur Verfügung gestellt werden. Andere Daten,
+die Sie benötigen, müssen Sie selbst erheben. In diesem Fall sprechen wir von Primärdaten,
+die z. B. aus Messungen (Produktionszeiten, Ausschüsse) oder auch Umfragen (Kundenzu-
+friedenheit, soziographische Informationen) stammen können. In diesem Fall müssen Sie nicht
+nur die Reliabilität aufzeigen, sondern auch die „Validität“, also die Tatsache, dass Ihre Mes-
+sung auch tatsächlich das misst, was sie messen soll. Aus diesem Grund ist es z. B. bei Um-
+fragen eine deutliche Erleichterung, sich auf bereits existierende und getestete Fragen zu stüt-
+zen, soweit das möglich ist. Quantitative Fragen werden mit statistischen Methoden ausge-
+wertet, die Sie im entsprechenden Modul kennenlernen. Die Tücke steckt dabei wie immer im
+Detail: auch große Zahlenmengen sind vor methodischen Fehlern in der Erhebung oder For-
+schungsdesign (z. B. Endogenität der Variablen, Fehler im Experimentdesign oder Fragebo-
+genaufbau), falscher Auswertung (z. B. mangelnde Beachtung des Skalenniveaus) oder gar
+klarem Pfusch (p-hacking, HARKing4) nicht gefeit.
+2.2.2 Qualitative Methoden
+Bei dieser Methodengruppe geht es um die Erfassung und Auswertung von Daten, die sich
+nicht oder nur unter großem Informationsverlust in Zahlen fassen lassen. Worte, Gesten,
+Handlungen etc. sind aber ebenso wie Messwerte systematisch erfass- und auswertbar.
+In der BWL häufig verwendete qualitative Methoden sind Interviews (Tiefen- und Expert_in-
+neninterviews, die als Methode auch kombiniert werden können), Beobachtungen im Labor
+oder im Feld (also z. B. in einem echten Supermarkt) sowie Diskussionsgruppen. All diesen
+Methoden ist gemein, dass sie auf die Beantwortung einer Forschungsfrage abzielen. Im Ge-
+gensatz zu einer Hypothese wird diese als Frage formuliert, muss aber ebenso zwingend the-
+oriegestützt sein.
+Im Vorfeld ist ein Leitfaden zu erstellen. Die Durchführung muss protokolliert, also z. B. als
+Ton- oder Filmaufnahme aufgezeichnet werden. Auch hier sind Datenschutzbelange und ge-
+gebenenfalls wissenschaftsethische Fragen zu beachten. Die Transkription, also Übertragung
+von etwa der Audioaufnahme in Text, folgt ebenfalls bestimmten Regeln, die wiederum von
+Ihrer Forschungsfrage abhängen. So ist ein „äh“ oder eine Geste bei eher sachorientierten
+Interviews oft nicht aussagekräftig, sondern nur ein Zeichen für Nachdenken, und müsste nicht
+transkribiert werden. Geht es aber um emotionale Befindlichkeiten im Zusammenhang mit der
+Personalführung, können Blickrichtungen oder Tonfall durchaus Informationen enthalten, müs-
+sen also verschriftlicht werden. Auch für die Auswertung der Daten gibt es etablierte Methoden
+wie die qualitative oder qualitativ orientierte Inhaltsanalyse. Die Nutzung entsprechender QDA-
+Software („qualitative Data Analysis“) kann dabei hilfreich sein.
+2.2.3 Weitere Methoden
+Quantitative und qualitative Methoden lassen sich auch kombinieren. In diesem Fall spricht
+man von einem mixed methods-Ansatz. So könnte man das Protokoll einer Gruppendiskussion
+einerseits durch eine qualitative Inhaltsanalyse auswerten, andererseits auch die statistische
+Auswertung von Worthäufigkeiten oder Verteilungen nutzen. Auch Fragebögen, die sowohl
+4 All diese möglicherweise geheimnisvollen Begriffe sollen Sie an dieser Stelle in erster Linie neugierig
+machen und für die Vielzahl an möglichen und leider oft übersehenen Fehlern sensibilisieren: Wenn Sie
+eine Abschlussarbeit schreiben, müssen Sie sich ja ohnehin in die Methodik einlesen.
+
+12
+geschlossene als offene Fragen enthalten, werden mit einem kombinierten Ansatz ausgewer-
+tet.
+Sollte der Stand der Forschung noch nicht ausgereift genug sein, eine theoriegestützte Hypo-
+these oder Forschungsfrage zu formulieren, sind explorative Methoden gefragt. Hierbei kön-
+nen empirische Daten (z. B. Umfragen zu einem komplett neuen Produkttyp) erhoben und zum
+Beispiel durch den grounded-theory-Ansatz ausgewertet werden.
+Grundsätzlich sind auch nicht-empirische Ansätze in der BWL möglich. Hierbei werden also
+keine Daten (seien sie nun sekundär oder selbst erhoben) aus der Wirklichkeit genutzt, son-
+dern basierend allein auf Argumenten und Literatur, oft benachbarter Disziplinen, geforscht.
+Methodisch bedient man sich dabei eher bei den Geistes- als bei den Sozialwissenschaften.
+Allerdings besteht die BWL aus Einzeldisziplinen, die ganz überwiegend bereits eine erhebli-
+che Reife in Theorien und Empirie erreicht hat. Eine solche Vorgehensweise ist aber nur als
+explorative Grundlagenforschung empfehlenswert, bei der weder ausreichende Theoriebasie-
+rung für Forschungsfrage oder Hypothese möglich ist noch belastbare (also valide und reli-
+able) empirische Daten im hinreichenden Umfang erhoben werden können. Methodisch sind
+außerdem besondere Ansprüche an Quellenrecherche und Texterschließung sowie Argumen-
+tation zu stellen, die im Rahmen eines wirtschaftswissenschaftlichen Studiums ganz überwie-
+gend nicht thematisiert werden. In den meisten Teilbereichen der BWL und insbesondere im
+Rahmen eines Bachelor- oder Master-Studiums ist eine solche nicht empirische Vorgehens-
+weise also nicht zu empfehlen.
+2.2.4 Sonderfälle: deskriptive Hausarbeiten und literature reviews
+Hausarbeiten müssen zwar formalen wissenschaftlichen Kriterien (Aufbau, Formulierung und
+Argumentation, Zitation und Quellenarbeit) genügen; sie sind jedoch eine Prüfungsleistung
+und keine wissenschaftliche Arbeit im engeren Sinn. Die genauen Ansprüche und Bewertungs-
+kriterien einer solchen Prüfungsleistung legen die Prüfenden fest. Allgemein gilt aber, dass
+solche Prüfungsleistungen selbst keine wissenschaftliche Methodik im engeren Sinn nutzen.
+Es wird also Literatur recherchiert und gesichtet, jedoch werden weder Daten erhoben noch
+ausgewertet. Sie sollen mit einer Hausarbeit unter Beweis stellen, dass Sie sich in eine kom-
+plexe Thematik einlesen können. Dazu wird i.d.R. die Darstellung des Diskurses, also eines
+Themas aus verschiedenen, jeweils als wissenschaftlich fundiert, akzeptierten Sichtweisen
+erwartet. Diese Übersicht wird häufig noch mit einer eigenen zusammenfassenden Bewertung
+und vielleicht Quintessenz ergänzt. Eine solche rein beschreibende, also deskriptive Vorge-
+hensweise ohne weitere Methodik kann aber die (begrenzte) Verallgemeinerbarkeit ihrer eige-
+nen Aussagen nicht belegen und erfüllt damit einen wesentlichen Anspruch an Wissenschaft-
+lichkeit nicht. Für eine Thesis ist eine solche deskriptive Vorgehensweise typischerweise un-
+geeignet.
+Ähnlich, aber oft kürzer als eine Hausarbeit ist das literature review (etwa: Literaturüberblick)
+gestaltet: Auch hier geht es um eine Darstellung des Diskurses im Überblick. Hauptsichtweisen
+sollen erfasst werden, es gibt aber weder einen Anspruch auf vollständige Darstellung noch
+auf Vollständigkeit bei der Literaturrecherche. Ein solches literature review kann als Teil einer
+wissenschaftlichen Arbeit dienen, in dem der aktuelle Diskurs (oder dessen Hauptströmungen)
+dargestellt und danach die Forschungsfrage herausgearbeitet wird. Ebenso kann es (dann in
+geringerem Umfang) als eigenständige Prüfungsleistung dienen. Wie auch die Hausarbeit ge-
+neriert ein solches Review aber kein neues, allgemeingültiges Wissen auf Basis einer aner-
+kannten Methodik. Es gelten also die Regeln wissenschaftlichen Schreibens, ein wissenschaft-
+licher Text im engeren Sinn ist es jedoch nicht.
+
+13
+Anders beim systematic literature review (also dem „systematischen Literaturüberblick“): Ein
+solches bietet einen systematisch und komplett erfassten Überblick über ein (meistens sehr
+eingegrenztes) Wissensgebiet. Sowohl die Recherche als auch die Auswertung der Literatur
+folgen daher vorgegebenen, systematischen Schritten und sind sorgfältig zu dokumentieren.
+Es werden beispielsweise detailliert die genutzten Datenbanken und Suchoperatoren darge-
+stellt und die Inhalte der gefundenen Quellen tabellarisch erfasst, beides mit Anspruch auf
+Vollständigkeit (bezogen auf den inhaltlichen Fokus des reviews, nicht auf jedes Detail der
+verwendeten Quellen). Der so gewonnene Überblick ist als solcher neu: Es ist nun allgemein-
+gültig zusammengefasst, was und mit welchem Ergebnis zu einem Thema bereits erforscht
+ist. Deshalb und weil dabei nach etablierter Methodik und entsprechender Transparenz vorge-
+gangen wird, handelt es sich beim Ergebnis um einen wissenschaftlichen Text.
+Forschungsstrategie
+Eine Strategie ist ein Handlungsplan, um ein Ziel zu erreichen. Eine Forschungsstrategie lässt
+sich somit als Handlungsplan definieren, der festlegt, wie eine Forschungsfrage beantwortet
+und die festgelegten Forschungsziele erreicht werden sollen. Nachdem in einer Forschungs-
+arbeit die Methodik gewählt wurde, gilt es somit eine geeignete Forschungsstrategie auszu-
+wählen. Gängige Forschungsstrategien in der Business- und Managementliteratur sind fol-
+gende:
+• Experiment
+• Umfrage
+• Fallstudie
+• Archival and documentary research
+• Ethnographie
+• Action Research
+• Grounded Theory
+• Narrative Inquiry
+• Beobachtung
+Diese Ansätze sollen an dieser Stelle nicht näher erläutert werden. Näheres können Sie unter
+anderem bei Saunders et al. (2019) nachlesen.
+Zeithorizont
+Prinzipiell können Studien zwei Zeithorizonte umfassen: Entweder cross-sectional oder lon-
+gitudinal. In einem cross-sectional Zeithorizont wird ein Forschungsgegenstand aus zwei oder
+mehr Perspektiven zu einem bestimmten Zeitpunkt betrachtet, ähnlich einer Fotographie von
+verschiedenen Orten. In einem longitudinalen Zeithorizont wird ein Forschungsgegenstand
+über einen Zeitraum hinweg betrachtet, ähnlich einem Video einer fest installierten Kamera.
+(Saunders et al., 2019)
+
+14
+Datenerhebung und Analyse
+Diese Schicht der Forschungszwiebel steht am Ende des Planungsprozesses eines For-
+schungsdesigns. Auch hier sollte die Vorgehensweise sorgfältig dokumentiert und somit nach-
+vollziehbar gemacht werden. Die konkrete Ausarbeitung des Instrumentes einer Datenerhe-
+bung kann Interviewleitfäden, Fragebögen, einen Versuchsaufbau und vieles mehr enthalten.
+Auch für die Auswertung und Analyse der erhobenen Daten bestehen verschiedene Tools, auf
+die zurückgegriffen werden kann. Alle aufzuzählen würde im konkreten Fall den Rahmen
+sprengen. Eine Zusammenfassung sowie weiterführende Literatur zu den entsprechenden
+Tools finden sie erneut bei Saunders et al. (2019).
+
+15
+3 Argumentation und Formulierung
+Wissenschaft ist kompliziert oder komplex und manchmal sogar beides. Es wäre aber ein Irr-
+tum, daraus abzuleiten, wissenschaftliche Texte müssten in abschreckender Unleserlichkeit
+formuliert sein. Zwar wenden sich solche Texte an Menschen mit entsprechender fachlicher
+Vorbildung, dürfen und sollen also im Inhalt durchaus anspruchsvoll sein. Klarheit und Ver-
+ständlichkeit in Formulierung, Aufbau und Argumentation sind dabei aber förderlich, kein Wi-
+derspruch. Betonter Fremdworteinsatz und überlange Sätze deuten also keineswegs auf be-
+sondere Klugheit der dahinterliegenden Gedanken.
+Formulierungen und Definitionen
+Wesentliches Kriterium eines wissenschaftlichen Textes ist seine Exaktheit. Diese erreichen
+Sie unter anderem durch den angemessenen Einsatz von Fachvokabular; solche Begriffe ha-
+ben den Vorteil, dass sie komplexe Sachverhalte allgemein akzeptiert zusammenfassen. So
+bezeichnet die häufig verwendete Abkürzung „KMU“ kleine und mittlere Unternehmen, deren
+Grenzen in Personal und Umsatz allgemeingültig akzeptiert sind. Mit diesem einfachen Kürzel
+können Sie also beispielsweise klarstellen, dass Sie in Ihrer Arbeit kein Unternehmen betrach-
+ten, das mehr als 50 Mio. Euro Jahresumsatz aufweist.
+Allerdings sind viele Begriffe weniger eindeutig definiert und auch innerhalb der Fachleser-
+schaft weniger allgemein bekannt. Wenn Sie, beispielsweise, eine Arbeit zu Themen der Per-
+sonalführung schreiben, können Sie nicht davon ausgehen, dass die von Ihnen genutzte Kon-
+zepte der Personalführung allen Lesenden klar sind. Fachtermini, wenn Sie nicht sehr populär
+sind, sind also im Text zu definieren. Wenn es zu einem Begriff (wie KMU) eine einheitliche
+Definition gibt, ist die Grenze fließend: Während Sie in einer ersten Hausarbeit gut daran tun,
+hier die Definition der europäischen Union zu nennen, wäre das in einem Artikel für die ZfKE
+(der „Zeitschrift für KMU und Entrepreneurship“) eher eine Leserbeleidigung. Anders liegt der
+Fall, wenn es verschiedene, im Detail unterschiedliche und vielleicht sogar widersprechende
+Definitionen gibt, wie etwa beim Begriff „Personalführung“. Hier tun Sie gut daran, verschie-
+dene, populäre Definitionen kurz vorzustellen und sich dann für den weiteren Verlauf der Arbeit
+begründet (!) für eine davon oder die Synthese einiger Definitionen zu entscheiden. Ob Sie die
+Definition aber nun nennen oder nicht: Ein solcher, definierter Begriff ist unbedingt exakt zu
+verwenden. So wird das M in KMU häufig fehlerhaft mit „mittelständisch“ übersetzt, was jedoch
+eine grundlegend andere Bedeutung hat.
+Eben diese geforderte sprachliche Exaktheit gebietet auch entsprechende Vorsicht bei Super-
+lativen. Wenn Sie beispielsweise in Ihrer Arbeit von der „Optimierung“ eines Prozesses schrei-
+ben, reicht es nicht aus, wenn Ihr neuer Prozess einfach nur besser5 ist als der alte: Sie müs-
+sen (i.d.R. mathematisch) nachweisen, dass dieser Prozess nun auch den bestmöglichen,
+eben optimalen, Zustand erreicht hat. Andernfalls hätten Sie eben nicht optimiert, sondern
+„nur“ verbessert und sollten das auch entsprechend benennen. Auch die Länge, sowohl eines
+Satzes als auch des gesamten Textes, ist kein Gütekriterium. Kurze Sätze sind oft leichter
+verständlich. Der Gesamtumfang einer Arbeit als Prüfungsleistung ist zwar vorgegeben und
+die Einhaltung dieser Vorgabe (mit gewissen Toleranzen) i.d.R. auch Bewertungskriterium.
+Dennoch sind knappe, stringente Formulierungen anzuraten: Sie bekommen auf die Art ein-
+fach mehr Inhalt in den vorgeschriebenen Umfang. Füllworte wie „quasi“ oder „eigentlich“ oder
+inhaltlich überflüssige Exkurse sollten Sie also ersatzlos streichen.
+5 Ob das nun „schneller“, „günstiger“, „fehlerärmer“ oder was auch immer bedeutet
+
+16
+Aufbau von Argumenten
+Neben der Exaktheit ist die Nachvollziehbarkeit von Aussagen das zweite, zentrale Kriterium
+eines wissenschaftlichen Textes. Relevante, nicht triviale6 Ist-Aussagen (und darunter fallen
+auch alle Wertungen) müssen also belegt werden. Dies gilt auch für Formulierungen, die „nur“
+als Einleitung oder zur Illustrierung gedacht sind. Eine in Einleitungen von Thesen häufige
+Formulierung wie „Der in der Branche zunehmende Wettbewerbsdruck hat zu einer größeren
+Relevanz der Markenbindung geführt, die im Folgenden …“ enthält in dieser Form sogar zwei
+Behauptungen ohne Beleg, nämlich zum Wettbewerbsdruck und zur erhöhten Relevanz. Sie
+ist damit zwar plausibel und deckt sich durchaus mit der Erfahrung von Marketingprofis; wis-
+senschaftlich ist sie aber nicht.
+Der in einer Arbeit häufigste Beleg ist ein Zitat, sei es direkt oder indirekt, mit dem entspre-
+chenden Kurzbeleg. Besonders relevante Aussagen, die zentral für Ihre Gedankengänge sind,
+können Sie durchaus auch mit mehreren Quellen vergleichbarer Aussagen unterstützen.
+Vor allem im weiteren Verlauf der Arbeit, wenn Sie sich der Beantwortung Ihrer Forschungs-
+frage oder Hypothesenprüfung nähern, finden sich Belege in den von Ihnen erhobenen Daten,
+die Sie dann ebenfalls als Quelle nutzen können.
+Die dritte Möglichkeit, Behauptungen zu vermeiden, ist der Aufbau eines Arguments. Ein sol-
+ches Argument muss zum ersten schlüssig, also in sich logisch aufgebaut und zum zweiten
+gültig, also auf zutreffende Prämissen aufgebaut sein:
+Abbildung 5
+Syllogismus
+Anmerkung. Eigene Darstellung.
+Einen solchen dreischrittigen Aufbau bezeichnet man als „Syllogismus“.
+Umfangreichere oder komplexere Argumente kann man mit dem Toulmin-Schema aufbauen:
+6 Die Relevanz einer Aussage ergibt sich aus dem Aufbau Ihrer Arbeit, wobei sich bei nicht-relevanten
+Aussagen ein zweiter Blick lohnt, ob sie überhaupt getätigt werden sollten. Trivialität ergibt sich aus
+Thema und Kontext: Dass die Sonne im Osten aufgeht, ist (falls relevant) eine Aussage, die in einer
+BWL-Arbeit sicher keiner Quelle bedarf, bei einer astrophysikalischen Untersuchung eines Exoplaneten
+aber dringend auf etwas gestützt werden muss.
+Prämisse 1: Sokrates ist ein Mensch. (Das sagte er selbst und er sollte es wissen. Diese
+Aussage ist gültig.)
+Prämisse 2: Alle Menschen sind sterblich. (Das ist zwar eine grundsätzlich eher betrübli-
+che Aussage, aber auch hier spricht alles dafür, dass sie gültig ist.)
+Schluss: Sokrates ist sterblich. (Dass der logische Aufbau gegeben ist, erkennen wir auch
+daran, dass der gute Mann schon lange tot ist.)
+
+17
+Abbildung 6
+Toulmin-Schema
+Anmerkung. Nach Yu & Zenker (2020).
+Nur Argument und Schlussfolgerung zu bringen, wäre wieder eine Behauptung und damit un-
+wissenschaftlich.
+Beispiel:
+A: Frau Yüksel ist eine interessierte und fleißige Studentin.
+SF: Sie wird beruflich wahrscheinlich erfolgreich sein.
+Diese Aussage ist zwar plausibel und intuitiv würden viele Menschen ihr wahrscheinlich zu-
+stimmen. Zu einem echten Argument wird sie aber durch eine Schlussregel (also einer Be-
+gründung, wie man von der Aussage zur Folgerung kam), einer Stützung (die empirisch oder
+logisch sein kann und die Schlussregel untermauert) sowie gegebenenfalls einer Ausnahme:
+SR: Denn gute Studentinnen sind (meist) auch gut im Job.
+STÜ: Wie die Befragung des Robert-Schmidt-Institutes drei Jahre nach Studium zeigt.
+AU: Es sei denn, sie möchte das gar nicht oder lässt nach oder wird krank …
+Bei ausreichend klarer Schlussregel kann auch die etwas kürzere Argumentationsfigur des
+„Modus Ponens“ verwendet werden: Wenn eine Schlussregel gilt (“wenn-Dann“) und die Be-
+dingung (das „Wenn“) zutrifft, kann direkt auf das „Dann“ geschlossen werden.
+Beispiel:
+1. Wenn 95% oder mehr der Punkte in einer Klausur erreicht werden, lautet die Note „1.0“.
+2. Frau Yüksel hat 97% erreicht.
+3. Sie bekommt folglich eine 1.0.
+Der Unterschied zum ebenfalls dreischrittigen Syllogismus liegt darin, dass in 1. Bereits eine
+Schlussregel enthalten ist, während beim Syllogismus stattdessen ein rein logischer Schritt
+erfolgt.
+
+18
+Umgang mit Werkzeugen der generativen KI
+Beim Verfassen eines wissenschaftlichen Textes an der Hochschule Wismar steht es frei, (ge-
+nerative) KI-Werkzeuge wie ChatGPT zu nutzen. Der Einsatz dieser Werkzeuge kann die Pro-
+duktivität erheblich steigern, falsch angewendet das Ergebnis aber auch ruinieren. KI kann die
+rasche Erstellung einer Grundstruktur oder eines Entwurfs ermöglichen oder die Erstellung
+einer Grafik deutlich beschleunigen. Anschließend lassen sich diese Entwürfe dann überar-
+beiten, verbessern und weiterentwickeln.
+Es ist dabei von entscheidender Bedeutung, die Ausgaben von KI-Werkzeugen mit einem kri-
+tischen Blick zu betrachten. Obwohl sie (oberflächlich) überzeugend sein können, sind sie po-
+tenziell fehlerhaft und/oder irreführend. Es ist daher essenziell, die generierten Ergebnisse
+sorgfältig zu prüfen. Insofern verschiebt der Einsatz dieser Werkzeuge die Beschäftigung mit
+Texten deutlich: Herkömmlich werden erst Informationen gesammelt und dann selbst Argu-
+mente und Aufbau generiert. Die Überarbeitung der Ergebnisse nimmt dann weniger Zeit in
+Anspruch als die Erstellung. Beim Einsatz von KI-Instrumenten ist es umgekehrt.
+Ein weiterer wichtiger Aspekt ist die Überprüfung der von der KI zitierten (Primär-) Quelle. Es
+gilt sicherzustellen, dass die verwendeten Quellen inhaltlich zutreffend und wissenschaftlich
+geeignet sind, sowie korrekt interpretiert und angegeben werden. Auch die sorgfältige Über-
+prüfung auf Plagiate ist unumgänglich, da KI-Werkzeuge dazu neigen können, ganze Sätze
+oder Absätze aus anderen Quellen zu kopieren. Die Verantwortung für den Text, eventuelle
+Fehler und Plagiate trägt dabei uneingeschränkt die menschliche Person.
+Transparenz spielt in der Wissenschaft weiterhin eine zentrale Rolle. Im Rahmen eines wis-
+senschaftlichen Textes muss daher erläutert werden, wie genau KI-Werkzeuge eingesetzt
+wurden. Es ist daher detailliert anzugeben, welche KI-Werkzeuge bei welchen Teilen Verwen-
+dung fanden und zu welchem Zweck (z. B. Informationsbeschaffung, Grobgliederung, Umfor-
+mulierung von Texten, etc.) dies geschah. Diese Darlegung sollte im Rahmen einer Vorbemer-
+kung eines Kapitels oder Abschnitts getätigt werden. Werden KI-Texte wörtlich übernommen,
+stellt dies nach derzeitiger Sicht7 ein wörtliches Zitat dar und ist entsprechend zu kennzeich-
+nen. Ähnliches gilt für unverändert übernommene Tabellen oder Abbildungen.
+Bevor Sie KI-Werkzeuge verwenden, empfiehlt es sich dringend, die Datenschutzrichtlinien
+dieser Werkzeuge zu lesen. Es ist ratsam, keine vertraulichen (Unternehmens-) Daten, z. B
+geschäftlichen Geheimnisse, an cloud-basierte KI-Werkzeuge zu senden, um die Sicherheit
+der Informationen zu gewährleisten.
+7 Obwohl eine exakte wörtliche Reproduktion in aller Regel nicht möglich sein wird, weil eine genera-
+tive Text-KI auf identische Prompts unterschiedliche Ergebnisse erzeugt.
+
+19
+4 Zitieren
+Zitate sind wörtlich oder sinngemäß übernommene Aussagen, Konzepte oder Ideen anderer
+Autor_innen, die in der eigenen Arbeit verwendet werden. Als Quelle wird der Fundort eines
+Zitates bezeichnet. Sämtliche Zitate sind als solche kenntlich zu machen. Die sinnvolle Anzahl
+von Zitaten hängt im Wesentlichen von der Themenstellung und von der Zahl der zu einem
+Problembereich bereits veröffentlichten Arbeiten ab. Der_die Verfasser_in hat als eigene Leis-
+tung die Meinungen verschiedener Autor_innen entsprechend geeignet zu erläutern, gegen-
+überzustellen, zu beurteilen und im ersten Schritt auszuwählen. Dementsprechend ist die
+Dichte von Zitaten in zusammenfassenden Artikeln oder dem ersten, theoretischen Teil einer
+Thesis höher als bei Texten und Textteilen, die sich mit der Erhebung und Interpretation eige-
+ner empirischer Daten befassen. Eine „Mindestzahl“ für notwendige Zitate und Quellen exis-
+tiert nicht.
+Zitierfähigkeit
+Zitierfähig ist grundsätzlich nur das, was von Lesenden nachvollzogen und überprüft werden
+kann. Dies ist bei (wissenschaftlichen) Veröffentlichungen automatisch der Fall. Unveröffent-
+lichte, nicht allgemein zugängliche Quellen (z. B. statistisches Material einer Unternehmung)
+sind als Anlagen einzureichen und gelten dann ebenfalls als zitierfähig.
+Nicht zitierfähig sind Repetitorien und Folien oder Skripte zu Vorlesungen, da diese nicht ex-
+tern qualitätsgesichert wurden. Dies gilt ebenfalls für Arbeiten von Kommiliton_innen (mit der
+Ausnahme von Dissertationen), selbst wenn Sie publiziert wurden. Das gleiche gilt für Wikipe-
+dia-Stichwortartikel. Unterschiedlich wird die Verwendung des Gabler-Wirtschaftslexikons dis-
+kutiert: Zwar werden die dortigen Definitionen grundsätzlich redaktionell qualitätsgesichert. Sie
+müssen aber keinesfalls einen Konsens darstellen, wie er gerade bei Definitionen wünschens-
+wert wäre. Für grundlegende Definitionen wäre damit eine andere oder zumindest ergänzende
+Quelle angezeigt.
+Der Nachweis von Zitaten erfolgt sowohl durch die Quellenangabe als (Kurz)Beleg im Text
+bzw. als Fußnote, als auch durch die Nennung der Quelle im Literaturverzeichnis. Dort sind
+die für die Arbeit genutzten Quellen vollzählig und mit allen bibliographischen Informationen
+aufzuführen. Jedes Mal, wenn im Text auf diese Quellen zurückgegriffen wird, muss dort eine
+erneute Quellenangabe erfolgen. Dies gilt genauso, wenn Quellen nicht im Wortlaut, sondern
+nur dem Sinne nach zitiert werden.
+Dieser (Kurz)Beleg kann an der Hochschule Wismar
+• in Klammern im Text („APA“-Style) oder
+• als Fußnote („Chicago-Fußnoten-Stil“)
+erfolgen. Die gewählte Form des Quellennachweises ist konsequent in der gesamten Arbeit
+einzuhalten. Ein Kurzbeleg kann je nach Stil den_die Namen der Autor_innen und des Textes,
+die Jahreszahl der Publikation und die Seitenzahl enthalten. Die genauen und exakt einzuhal-
+tenden Regeln dazu finden Sie in Kapitel 4.5., aber grundsätzlich sind beide Stile möglich. Da
+der APA-Stil in der BWL aber mittlerweile den internationalen Standard darstellt, fokussiert
+sich diese Handreichung darauf; für den Einsatz von Fußnoten ist daher an einigen Stellen ein
+gewisser Transfer erforderlich. Im Rahmen einer Prüfungsleistung kann durch Prüfende aber
+jederzeit eine andere Anforderung gestellt werden, so dass eine vorherige Absprache bei-
+spielswiese mit der_dem Betreuer_in sinnvoll ist.
+
+20
+Die wesentliche Kernidee des Kurzbelegs ist es, auf den ersten Blick unterscheiden zu kön-
+nen, welche Worte und Gedankengänge eigene Leistung und welche auf welche Art, also
+wörtlich oder zusammenfassend übernommen wurden. Alles, was dagegen verstößt, die Über-
+nahme verschleiert oder das Erkennen einer Übernahme auch nur erschwert, ist ein Plagiat.
+Ein Verstoß gegen die Zitierpflicht führt zum Plagiatsvorwurf, der unweigerlich die Bewertung
+der Arbeit mit der Note „nicht ausreichend“ (5,0) nach sich zieht. Es spielt dabei keine Rolle,
+ob es sich um größere Textteile (Kapitel), um eine einzelne Textpassage (längerer Satz, Ab-
+schnitt) oder auch nur ein Argument oder Konzept, auch ohne wörtliche und bildliche Über-
+nahme, handelt. Ebenso wird als Plagiat behandelt, wenn eine wörtliche Übernahme erfolgt
+und eine Quelle benannt, aber die Art der Übernahme nicht klar wird, also z. B. die Stelle als
+indirektes, nicht wörtliches Zitat ausgezeichnet wird
+Arten der Quellen
+Quellen können in drei unterschiedliche Arten eingeordnet werden. Hierbei handelt es sich um:
+• Primärquellen
+• Sekundärquellen und
+• Graue Literatur.
+Bei den Primärquellen handelt es sich um eigenständige wissenschaftliche Arbeiten, mit einem
+konkreten Betrachtungsstand, welche zum Zeitpunkt der Veröffentlichung neue Erkenntnisse
+liefern. Diese sind z. B. Monografien oder Aufsätze in Fachzeitschriften.
+Sekundärquellen sind wissenschaftliche Arbeiten, welche sich auf die Betrachtungsgegen-
+stände der Primärquelle beziehen und somit i.d.R. keine neuen Erkenntnisse liefern. Dies sind
+z. B. Lexika oder zusammenfassende Lehrbücher.
+Zu der grauen Literatur zählen Werke, welche nicht durch Buch- oder Fachjournale veröffent-
+licht wurden und somit der wissenschaftliche Charakter nicht durch Qualitätssicherung nach-
+gewiesen werden kann. Hierzu zählen z. B. Broschüren oder Firmenwebsites.
+Bei der Anfertigung Ihrer wissenschaftlichen Arbeit möchten wir Sie an dieser Stelle dazu er-
+muntern, vorzugsweise Primärquellen zu verwenden. Die Beschaffung ist nicht immer einfach,
+aber die Mühe lohnt sich und wird von den Betreuenden entsprechend gewürdigt. Sekundär-
+quellen sind nur unter bestimmten Bedingungen zu verwenden, wenn beispielsweise die Pri-
+märquelle veraltet ist und die Sekundärquelle neue Erkenntnisse addiert. Auch für Definitio-
+nen, bei denen weitgehender Konsens herrscht, können Lehrbücher eine verlässliche Quelle
+sein.
+Graue Quellen sind nur dann zulässig, wenn es keine Alternative gibt. Bei Verwendung ist der
+nicht gegebene wissenschaftliche Charakter entsprechend kritisch zu beachten.
+Güte der Quellen
+Quellen können anhand unterschiedlicher Kriterien ihrer Güte nach geordnet werden. Die Güte
+gibt Auskunft darüber, wie verlässlich die Quellen sind. Die Kriterien für die Einschätzung der
+Verlässlichkeit sind die Objektivität, die Repräsentativität, die Validität und die Reliabilität. So
+zählen zu den wissenschaftlichen Quellen (in absteigender Rangfolge) Paper, Monografien,
+Lehrbücher und Conference Paper/Dissertationen. Zu den Fachquellen gehören Fachzeit-
+schriften, Zeitungen und interne Medien und zu den eigenen Quellen z. B. Umfragen, Inter-
+views und Messwerte.
+
+21
+Wissenschaftliche Quellen zeichnen sich dadurch aus, dass Sie in einem aufwendigen Pro-
+zess anonym qualitätsgesichert („peer reviewd“) werden. Sie haben von diesem Prozess wahr-
+scheinlich unabhängig von Ihrem Studium rund um die Zulassung von Imfpstoffen gegen Co-
+vid-19 gehört. Sie erkennen solche Texte anhand ihres Verlags, der Aufmachung und der Titel.
+„Paper“ sind aktuelle kürzere Fachartikel zu einem Thema, die in einem „journal“, einem streng
+wissenschaftlichen Periodikum und meist von Teams, veröffentlicht werden. „Monografien“
+sind Bücher zu einem Thema, i.d.R. von zahlreichen Autor_innen, koordiniert von Herausge-
+benden. Monografien bündeln die Forschungserfahrung von zahlreichen Papern. Sie sind also
+oft etwas weniger aktuell, dafür meist gesicherter in den Erkenntnissen.
+Lehrbücher nehmen noch später weiter gesicherte Erkenntnisse und bereiten Sie auf. Sie ent-
+halten also neben einem Verlust an Aktualität auch bereits eine Wertung und Einschränkung
+und sind für Abschlussarbeiten nur eingeschränkt zu nutzen. Conference Paper und Disserta-
+tionen wiederum haben nur einen reduzierten Prozess der Qualitätssicherung durchlaufen,
+sind also oft noch aktueller und weniger gesichert als Paper.
+Die vorherrschende Sprache der Wissenschaft ist Englisch. In der BWL werden auch Texte
+deutscher Autorenteams mehrheitlich auf Englisch verfasst. Bei der Suche sollten Sie entspre-
+chend mit englischsprachigen Texten beginnen.
+Fachquellen sind Medien von Fachleuten und Wissenschaftler_innen für die Praxis. Für The-
+men rund um das Marketing wäre dies beispielsweise die „Absatzwirtschaft“, für Personalma-
+nagement das „Personal Magazin“ und zahlreiche weitere. Fachquellen sind i.d.R. sehr pra-
+xiskompetent, aber weniger rigide qualitätsgesichert. Für zum Beispiel aktuelle Trends oder
+Branchenzahlen sind sie jedoch gut geeignet.
+Zeitschriften und Tageszeitungen sind nur ausnahmsweise als Quellen verwendbar. Tagesak-
+tuelle politische Entscheidungen beispielsweise werden sie in Papern nicht finden können, da
+die Entstehung eines solchen Artikels mehrere Jahre in Anspruch nimmt. Sollten Sie tagesak-
+tuell zitieren wollen oder müssen, verwenden Sie ausschließlich Medien, die über eine eigene
+„Dokumentation“, also Qualitätssicherung im Haus, verfügen. In Deutschland sind das lediglich
+der Verlag Gruner und Jahr, der Süddeutsche Zeitungs-Verlag sowie bis 2021 eingeschränkt,
+da von einem Fälschungsskandal betroffen, der Spiegel-Verlag.
+Eigene Quellen wie Umfragen oder Messwerte sind uneingeschränkt zitierfähig. Sie müssen
+aber zwingend mit einer anerkannten Methodik (siehe Kapitel 2) und lückenloser Dokumenta-
+tion auch aller Rohdaten verwendet werden.
+Je nach Thema werden Sie weitere, nicht wissenschaftliche Quellen nutzen. Eine aktuelle
+praktische Arbeit zum Online-Marketing beispielsweise ist schwerlich ohne Verweis auf In-
+fluencer_innen möglich. Obwohl YouTube kein wissenschaftliches Medium und damit nicht
+zitierfähig ist, müssen Sie in so einem Fall natürlich Videos als Quelle nutzen und angeben.
+Beide hier skizzierten Zitationsstile halten zumindest in den Online-Ergänzungen Zitationsre-
+geln auch für solche Quellen bereit.
+Vorlesungsskripte oder Folien und Lehrunterlagen im Eigenverlag werden von Lehrenden in
+Eigenregie erstellt; eine Qualitätssicherung durch Dritte findet in aller Regel nicht statt. Solche
+Unterlagen sind daher als Quellen ungeeignet und nicht zitierfähig, nicht einmal dann, wenn
+sie von der Person stammen, die Ihre Arbeit begutachtet.
+
+22
+Direkte und indirekte Zitation
+Bei einem direkten Zitat ist der Satz, eine Aussage, eine Abbildung oder eine Tabelle Wort für
+Wort aus der eigentlichen Quelle zu übernehmen. Die übernommene Passage ist in Ihrer Ar-
+beit mit Anführungsstrichen zu kennzeichnen.
+Ein direktes Zitat muss nicht zwingend vollständig übernommen werden: inhaltlich nicht rele-
+vante Teile können ausgelassen und mit (…) ersetzt werden. Was aber übernommen wird,
+muss exakt übernommen werden; dies schließt Fehler z. B. der Rechtschreibung ein. Um als
+Verfasser_in nicht selbst in den Verdacht mangelhafter Orthografie zu geraten, sollten Sie in
+solchen Fällen diesen Fehler mit der Anmerkung [sic!], kursiv und in eckigen Klammern, kenn-
+zeichnen. Sic ist lateinisch für „so“ im Sinne von „steht da wirklich so“ und wird generell ver-
+wendet, um auf Auffälligkeiten in Zitaten hinzuweisen und dass man die Besonderheit oder
+den Fehler tatsächlich übernommen hat.
+Bei fremdsprachigen Zitaten hängt der Umgang von der Quellsprache ab: Englischsprachige
+direkte Zitate verwenden Sie ohne Übersetzung, auch wenn dies zu einem Sprachmix im lau-
+fenden Satz führt. Zitate aus anderen Sprachen werden in der BWL typischerweise übersetzt
+zitiert und der Originaltext zu Kontrollzwecken in Klammern und kursiv direkt dahinter einge-
+fügt.
+Bei einem indirekten Zitat übernehmen Sie nur den Inhalt an sich, geben diesen aber in eige-
+nen Worten wieder. Diese Passage wird nicht mit Anführungsstrichen versehen. Es war früher
+üblich, im Beleg ein „vgl.“ (für „vergleiche“) angeben, damit Lesende das direkte von dem in-
+direkten Zitat unterscheiden können. Dies ist nicht erforderlich, da sich der Unterschied schon
+aus den fehlenden An- und Abführungszeichen ergibt, wird aber gelegentlich noch genutzt.
+Gerade bei indirekten Zitaten ist es wichtig, genau nachvollziehen zu können, welcher Teil der
+Argumentation woher stammt. Die Argumentation eines gesamten Absatzes enthält dabei in
+aller Regel verschiedene gedankliche Schritte, so dass die abschließende Nennung einer
+Quelle erst am Ende, vor allem eines längeren Absatzes, dem in der Regel nicht gerecht wird.
+Eine solche Passage nur aus einer Quelle zu bestreiten ist außerdem ein Anzeichen für feh-
+lende Diskurs-Darstellung: Zu nahezu allen Fragen gibt es in der Wissenschaft unterschiedli-
+che Sichtweisen, die dem zufolge auch aus unterschiedlichen Quellen zusammengefügt wer-
+den sollten.
+Besonderheiten
+Bei der Verwendung von direkten Zitaten gibt es Ausnahmen, welche zu beachten sind. So ist
+es möglich, in sogenannten Ellipsen nur Teile eines Zitats zu übernehmen. Hierbei werden nur
+einzelne Textpassagen oder Wortgruppen übernommen. Im folgenden Beispiel wurden der
+Anfang und ein weiterer Verlauf des Satzes weggelassen:
+Abbildung 7
+Beispiel Zitatauslässe, sog. Ellipsen
+Anmerkung. Eigene Darstellung.
+Als Sortiment ist „(…) die Gesamtheit der Produkte, die die Unternehmungen am Markt
+anbietet (…)“ aufzufassen. (Schneider, 2006, S. 140).
+
+23
+Möglich ist ebenfalls eine Zitatunterbrechung. Befinden sich beispielsweise in einem Interview,
+welches Sie zitieren möchten, Inhalte, welche nicht Ihre Arbeit unterstützen, können diese
+ausgelassen werden. Auch hierfür soll zur Veranschaulichung ein Beispiel dienen:
+Abbildung 8
+Beispiel Zitatunterbrechung
+Anmerkung. Eigene Darstellung.
+Dritte Sonderform ist die Zitaterweiterung. Hier können Sie das direkte Zitat um erklärende
+Anmerkungen erweitern. Zu kennzeichnen ist dies mit [Anm. d. Verf.].
+Abbildung 9
+Beispiel Zitaterweiterung
+Anmerkung. Eigene Darstellung.
+Die hervorgehobenen Wörter sind ebenfalls in der Originalquelle fettgedruckt. Dies gilt ent-
+sprechend zu übernehmen sowie zu erläutern; andernfalls könnten Lesende denken, Ihnen
+selbst seien die heerausgehobenen Begriffe besonders wichtig.
+Wenn Sie genau das anstreben, können Sie entsprechend hervorheben und dadurch die
+Wichtigkeit einzelner Punkte noch einmal zu verdeutlichen. Die Markierungen sind mit dem
+Zusatz [Hervorhebung durch den_die Verfasser_in] kenntlich zu machen. Das nachfolgende
+Beispiel dient der Veranschaulichung:
+Abbildung 10
+Beispiel Hervorhebungen in Zitaten
+Anmerkung. Eigene Darstellung.
+Ist es Ihnen nicht möglich, die Originalquelle zu besorgen, da Sie keine Zugangsberechtigung
+zu bestimmten Plattformen haben oder die Literatur nicht über die Hochschule erhältlich ist,
+„Wer über die bankbetrieblichen Informationen verfügt, hat Macht. Die Handhabung dieser
+Macht darf nicht dem Zufall überlassen werden. Genauso (…) muss verhindert werden,
+dass die Informationsmacht nicht sachgerecht verwendet wird.“ (Hauschildt & Schewe,
+1993, S. 17).
+„Dauerhafte Aufrechterhaltung der Liquidität (von Bankbetrieben [Anm. d. Verf.] in dem
+Sinne, dass der Bankbetrieb allen Zahlungsanforderungen und Zahlungsverpflichtungen
+jederzeit sowie dem Betrage nach uneingeschränkt (Heraushebungen im Original) [Anm.
+d. Verf.] nachkommen kann, stellt die Grundvoraussetzung der bankbetrieblichen Betäti-
+gung schlechthin dar.“ (Eilenberger, 2003, S. 104).
+„Alle Mühe kann vergeblich sein, wird das Thema auch nur teilweise missverstanden.“
+(Deutsch, 1986, S. 17 [Hervorhebung durch den_die Verfasser_in]).
+
+24
+gibt es noch die Möglichkeit der zitierten Zitate. Dabei ist es Ihnen nicht möglich, die Original-
+quelle zu zitieren, deswegen zitieren Sie eine Sekundärquelle. Dies ist kenntlich zu machen.
+In dem Literaturverzeichnis ist die Sekundärquelle aufzuführen.
+Abbildung 11
+Beispiel zitierte Zitate
+Anmerkung. Eigene Darstellung.
+Sie sollten zitierte Zitate allerdings sehr sparsam verwenden und nur, wenn der Zugang zur
+Originalquelle in keinem Verhältnis zum Nutzen steht, also etwa bei weniger wichtigen Aussa-
+gen, wenn die Originale nur per Fernleihe erhältlich wären. Eine Fahrt in die Bibliothek der
+Nachbarstadt dagegen gilt nicht als „unverhältnismäßig“: Pfusch und Fehler gibt es auch in
+wissenschaftlichen Texten. Nur beim Original können Sie sicher sein, dass es auch richtig
+aufgeführt wird. So ist vor einiger Zeit ein zitiertes Zitat berühmt geworden, weil es über ein-
+hundert Mal in verschiedenen Quellen genannt wird, aber gar nicht existiert: Es handelt sich
+ursprünglich um ein fiktives Beispiel aus einer Richtlinie zum wissenschaftlichen Schreiben.
+Die Zitationsstile
+Zwei Stile möchten wir Ihnen an dieser Stelle vorstellen, welche sich für die Anfertigung einer
+wissenschaftlichen Arbeit bewährt haben. Es werden Ihnen die unterschiedlichen Schreibwei-
+sen der direkten und indirekten Zitation aufgezeigt und auf Besonderheiten der jeweiligen Stile
+hingewiesen. Die Reihenfolge entspricht dabei der Popularität: der APA-Stil ist der internatio-
+nal in der BWL übliche. Der Chicago-Stil mit Fußnoten ähnelt dem, was bis heute in Schulen
+vermittelt wird, ist in der Wissenschaft allerdings weniger gebräuchlich. Zu beachten ist, dass
+in anderen Disziplinen andere Stile verwendet werden, die sich zum Teil erheblich unterschei-
+den. Die in den Rechtswissenschaften oder MINT-Disziplinen üblichen Stile werden gelegent-
+lich auch in den entsprechenden Bindestrich-Disziplinen Wirtschaftsrecht und Wirtschaftsin-
+formatik angewandt. Sollten Sie entsprechende Texte verfassen, lohnt eine kurze Rückspra-
+che mit den entsprechenden Lehrkräften, welcher Stil oder welche Anpassung dieses Leitfa-
+dens gefordert ist.
+4.5.1 Anmerkung zu beiden Stilen: Wiederholte Quellen
+Wenn Sie mehrfach direkt hintereinander aus derselben Quelle zitieren, ändert dies nach bei-
+den Standards nichts an der Art des Kurzbelegs. (Bitte beachten Sie jedoch, dass es im Chi-
+cago-Stil mit Fußnoten entsprechende Regeln für eine erstmalige Nennung einer Quelle im
+gesamten Text gibt und dort kein Kurzbeleg verwendet wird; näheres dazu in Kapitel 4.5.3) Es
+wird also auch mehrfach nacheinander derselbe Kurzbeleg verwendet. Es war jedoch an deut-
+schen Hochschulen lange üblich, zur Vereinfachung ab der zweiten Nennung „ebda.“ für
+„ebenda“ zu schreiben. Damit wird angezeigt, dass dieser Kurzbeleg identisch mit dem direkt
+davor ist. Dies kann durchaus als sinnvolle Vereinfachung angesehen werden, ist formal aber
+in beiden Stilen nicht vorgesehen. Eine entsprechende Verwendung sollten Sie daher vorher-
+absprechen und sich im Zweifel dagegen entscheiden.
+Die protestantische Ethik ist der Schlüssel zum Erfolg. (Weber, 1922, S. 21-22, zitiert in
+Müller, 2008, S. 7).
+
+25
+4.5.2 APA-Standards
+Die APA-Standards wurden herausgebracht von der American Psychological Association
+(APA). Mit der Veröffentlichung Publication Manual of the American Psychological Association
+sind diese mittlerweile in der siebten Auflage erhältlich. Die Normen enthalten klar definierte
+Vorgaben zur Gestaltung wissenschaftlicher Arbeiten. Sie regeln unter anderem die Schriftart
+und -größe sowie den Zeilenabstand (American Psychological Association, 2020). Die Stan-
+dards gehören zu den am weitverbreitetsten Zitationsstilen und gelten international, aber auch
+in Deutschland für die BWL zunehmend als Standard (Heesen, 2014).
+Nicht alle Vorgaben der APA-Standards sind für Ihre Thesis, aber auch Hausarbeit oder an-
+dere Texte relevant. Der Satzspiegel beispielsweise wird von nahezu allen Hochschulen se-
+parat vorgegeben.
+Gemäß den APA-Standards erfolgt der Kurzbeleg im Text in Klammern und der vollständige
+Eintrag im Literaturverzeichnis. Im Kurzbeleg sind immer die Nachnamen der Autorenschaft
+und das Jahr der Veröffentlichung anzugeben. Dabei können Autoren sowohl Personen als
+auch Institutionen sein. Bezieht sich der Kurzbeleg auf einen bestimmten Teil der Quelle, so
+ist dieser ebenfalls anzugeben. Dies kann als Hinweis auf eine Seitenzahl, ein Kapitel, eine
+Tabelle, eine Folie o. ä. erfolgen. Bei einem direkten Zitat ist dementsprechend immer die
+Seitenzahl oder einer der anderen zuvor genannten Herkunftsverweise anzugeben, jeweils
+abgetrennt durch Kommata:
+(Nachname, Jahreszahl, Seitenzahl)
+Ist die Autorenschaft unbekannt, so wird der Titel der Arbeit an Stelle der Autorenschaft ge-
+nannt. Ist der Titel im Original kursiv gedruckt, übernehmen Sie diese Schreibweise in Ihrem
+Kurzbeleg, bspw.: (Interpersonal Skills, 2019). Ist der Originaltitel jedoch nicht kursiv gedruckt,
+setzen Sie diesen im Kurzbeleg in Anführungszeichen, bspw.: („Interpersonal Skills“, 2019).
+Wenn der Titel sehr lang ist, kann er für den Kurzbeleg gekürzt werden. Ist das Datum der
+Veröffentlichung unbekannt, geben Sie stattdessen folgendes an: o. D. (dies steht für ohne
+Datum).
+Der Aufbau eines Kurzbelegs soll Ihnen noch einmal mit den nachfolgenden Beispielen ver-
+deutlicht werden:
+Abbildung 12
+Beispiele für den Aufbau eines Kurzbelegs
+Anmerkung. Eigene Darstellung.
+Direktes Zitat
+„Ich studiere gerne BWL“ (Mustermann, 2020, S. 11).
+Mustermann (2020, S. 11) sagte: „Ich studiere gerne BWL“.
+Indirektes Zitat
+BWL gehört zu den beliebtesten Studiengängen, weil … (Mustermann, 2020, S. 11-12).
+
+26
+Der Kurzbeleg wird bei direkten Zitaten hinter die Anführungszeichen, bei indirekten Zitaten
+am Ende des Satzes, vor dem Punkt, platziert. In den APA-Standards ist Folgendes angeg-
+eben:
+If the citation appears at the end of a sentence, put the end punctuation after the closing
+parenthesis for the citation. […]. Place periods and commas within closing single or
+double quotation marks. Place other punctuation marks inside quotation marks only
+when they are part of the quoted material (American Psychological Association, 2020,
+S. 271).
+Steht ein Zitat am Ende eines Satzes, ist somit immer ein Punkt am Ende des Kurzbeleges zu
+setzen. Beinhaltet ein direktes Zitat weitere Satzzeichen, werden diese zusätzlich innerhalb
+der Anführungszeichen angegeben.
+Rechtschreibfehler im Original werden in direkten Zitaten übernommen. Im Kurzbeleg kann
+ein Hinweis darauf erfolgen, dass der Rechtschreibfehler aus dem Original übernommen
+wurde, bspw. (Autor, Jahr, Seite, Rechtschreibfehler im Original).
+Stammt die verwendete Literatur von zwei Autor_innen, so werden diese im Kurzbeleg mit
+einem Und-Zeichen voneinander getrennt. Bei drei oder mehr Autor_innen wird der Name des
+ersten Autors bzw. der ersten Autorin genannt und die weiteren Namen durch ein „et al.“ er-
+setzt. Dies geschieht bereits ab der ersten Angabe. Die nachfolgenden Beispiele sollen Ihnen
+zur Orientierung dienen:
+Abbildung 13
+Beispiel Kurzbeleg zwei oder mehr Autor_innen
+Anmerkung. Eigene Darstellung.
+Wenn Sie sich für eine Verwendung von „ebda.“ entschieden haben:
+Abbildung 14
+Beispiel ein weiteres direktes Zitat aus derselben Quelle
+Anmerkung. Eigene Darstellung.
+Quellen über mehrere Seiten werden nicht mehr mit „f.“ oder „ff.“ gekennzeichnet, sondern
+mit den genauen Seitenzahlen (von-bis):
+Zwei Autor_innen
+(Mustermann & Musterfrau, 2020)
+Drei oder mehr Autor_innen
+(Mustermann et al., 2020)
+„Das genau übernommene und originale Zitat, auch wörtliches Zitat genannt, wird dann
+verwendet, wenn Dinge nicht anders auszudrücken sind, ohne sie zu verfälschen.“ (Hahne,
+2014, S. 61). Dennoch empfiehlt er „(…) diese Zitierweise sparsam einzusetzen.“ (ebda.,
+S. 62).
+
+27
+Abbildung 15
+Umgang mit Quellen über mehrere Seiten
+Anmerkung. Eigene Darstellung.
+Kritisch diskutiert wird seit der aktuellen, siebten Auflage der mögliche Verzicht auf Seitenzah-
+len bei indirekten Zitaten: Die große Mehrheit wissenschaftlicher Publikationen sind Artikel,
+sogenannte papers (siehe Kapitel 6.3) mit eher kürzerem Umfang. Solche Papers werden wie-
+derum gerade im einleitenden Teil oft zusammenfassend zitiert. Wenn man aber ohnehin nur
+die Kernaussagen zahlreicher Artikel von etwa zehn Seiten Umfang aneinanderreiht, ist ein
+wiederholtes Angeben von „S. 1-10“ nicht zielführend. An anderer Stelle, beispielsweise bei
+Teilaussagen aus umfangreichen Texten wie Büchern, wäre eine Seitenangabe aber durchaus
+nützlich.
+Die Regel „indirekte Zitate ohne Seitenzahl bei Gesamtaussagen, sonst mit Seitenzahl“ ist
+wiederum inhaltlich sinnvoll, wird aber wegen der damit verbundenen Inkonsistenz (unter-
+schiedliche Angaben im selben Text) manchmal kritisch gesehen. Es ist daher ratsam, auch
+dieses Detail im Vorfeld abzusprechen. Grundsätzlich empfehlen wir aber „Klarheit vor Kon-
+sistenz“, also indirekte Zitation ohne Seitenzahlen, wo es sich auf ganze Artikel bezieht, und
+mit Seitenzahlen, wenn es um einzelne Aussagen geht.
+Bei einem zitierten Zitat ist der Kurzbeleg wie folgt zu gestalten. Bitte beachten Sie, dass nur
+die verwendete Quelle, hier also Meier, im Literaturverzeichnis anzugeben ist.
+Abbildung 16
+Beispiel zitiertes direktes Zitat
+Anmerkung. Eigene Darstellung.
+Abbildung 17
+Beispiel indirektes Zitat
+Anmerkung. Eigene Darstellung.
+Abbildung 18
+Beispiel indirektes Zitat aus mehreren Quellen
+Anmerkung. Eigene Darstellung.
+„Das genau übernommene und originale Zitat, auch wörtliches Zitat genannt, wird dann
+verwendet, wenn Dinge nicht anders auszudrücken sind, ohne sie zu verfälschen“ (Hahne,
+2014, S. 61-62).
+„Das genau übernommene und originale Zitat, auch wörtliches Zitat genannt, wird dann
+zwingend verwendet, wenn Dinge nicht anders auszudrücken sind, ohne sie zu verfäl-
+schen“ (Hahne, 2014, S. 61, hier in: Meier, 2018, S. 11).
+Ein indirektes Zitat gibt Gedanken sinngemäß wieder (Hahne, 2014).
+Ein indirektes Zitat gibt Gedanken sinngemäß wieder (Hahne, 2014; Mustermann, 2009).
+
+28
+Längere Zitate (drei oder mehr Zeilen bzw. mehr als 40 Wörter) sind gesondert darzustellen.
+Entsprechend der APA-Standards ist das Zitat in der Positionierung sowie im Zeilenabstand
+zu verändern. Die Tabulatoren sind um 0,5 Zentimeter nach rechts zu rücken und der Zeilen-
+abstand auf einfach zu stellen. Anführungsstriche sind dadurch nicht mehr notwendig. Der
+erste Teil des Beispiels zeigt eine falsche Darstellung: das direkte Zitat ohne Anpassungen
+gemäß des APA-Standards. Der zweite Teil zitiert dann korrekt, nachdem die Vorgaben be-
+rücksichtigt wurden. Längere direkte Zitate sind sparsam anzuwenden und müssen zwingend
+das Thema Ihrer wissenschaftlichen Arbeit besonders relevant unterstützen.
+Abbildung 19
+Gestaltung eines längeren, direkten Zitates
+Anmerkung. Eigene Darstellung.
+Werden juristische Quellen, Bild- oder Ton-Quellen zitiert, so sind nach den APA-Standards
+einige gesonderte Aspekte zu beachten.
+Patente
+Bei einem Patent gilt als Erscheinungsjahr das Jahr, in dem das Patent erteilt wurde. Falls
+verfügbar, fügen Sie die URL des Patents hinzu. Folgendes Format ist im Literaturverzeichnis
+einzuhalten: Erfindende Person (Jahr). Titel des Patents (Europäische Patentnummer
+XXXXXX). Name des Patentamts. https://xxxxxx
+Abbildung 20
+Beispielhafte Angabe von Patenten im Literaturverzeichnis.
+Anmerkung. Eigene Darstellung.
+Direktes Zitat, Schriftart Arial, Schriftgröße 11, Zeilenabstand 1,15
+„Das Studium verknüpft methodische Fächer und allgemeine wirtschaftsrelevante Inhalte
+mit Kernkompetenzen und Soft Sills. Dabei wird das Fachwissen nicht trocken, sondern
+immer praxisnah vermittelt. Wir bereiten Sie auf die Anforderungen einer unternehmeri-
+schen Führungstätigkeit vor und legen gleichzeitig das wirtschaftswissenschaftliche Grund-
+lagenwissen für einen eventuell nachfolgenden Masterstudiengang“ (Hochschule Wismar,
+2020, o. S.).
+Direktes Zitat, Schriftart Arial, Schriftgröße 11, Zeilenabstand 1,0
+Das Studium verknüpft methodische Fächer und allgemeine wirtschaftsrelevante Inhalte
+mit Kernkompetenzen und Soft Sills. Dabei wird das Fachwissen nicht trocken, sondern
+immer praxisnah vermittelt. Wir bereiten Sie auf die Anforderungen einer unternehmeri-
+schen Führungstätigkeit vor und legen gleichzeitig das wirtschaftswissenschaftliche
+Grundlagenwissen für einen eventuell nachfolgenden Masterstudiengang (Hochschule
+Wismar, 2020, o. S.).
+Eyl, G. & Keuschen, W. (2002) Fahrzeugrad in Leichtbauweise (DE 100 42 989.0). Deut-
+sches Patent- und Markenamt. https://register.dpma.de/DPMAregister/pat/regis-
+ter?AKZ=100429890&CURSOR=0
+
+29
+Abbildung 21
+Beispielhafte Angabe von Patenten im Text
+Anmerkung. Eigene Darstellung.
+Gesetze
+Gesetze sind grundsätzlich öffentlich zugänglich. Maßgeblich ist dabei nicht etwa ein Werk,
+Website oder Kommentar, in dem das Gesetz erwähnt wird, sondern der öffentliche Gesetzes-
+text selbst. Dementsprechend werden Gesetze mit Gesetzeswerk und Paragraph/Abschnitt
+belegt:
+Abbildung 22
+Beispielhafte Angabe von Gesetzen im Text
+Anmerkung. Eigene Darstellung.
+Die Angabe einer Seitenzahl ist nicht erforderlich. Ebenso wenig wird das Gesetzeswerk in
+das Literaturverzeichnis aufgenommen.
+Dokumente der Rechtsprechung
+Seit einigen Jahren besitzen Dokumente der Rechtsprechung in Deutschland einen Code (E-
+CLI), mit dem Entscheidungen eines nationalen oder internationalen Gerichts eindeutig ange-
+geben werden. Der ECLI dient zur Identifizierung der Quelle und wird in der Quellenangabe
+eingefügt. Folgendes Format ist im Literaturverzeichnis einzuhalten: Instanz der Rechtspre-
+chung. (Jahr). ECLI-Code. https://xxxxxx
+Abbildung 23
+Beispielhafte Angabe von Dokumenten der Rechtsprechung im Literaturverzeichnis.
+Anmerkung. Eigene Darstellung.
+Abbildung 24
+Beispielhafte Angabe von Dokumenten der Rechtsprechung im Text
+Anmerkung. Eigene Darstellung.
+Dem Patent für ein Fahrzeugrad in Leichtbauweise zufolge […] (Eyl & Keuschen, 2002).
+(BGB, 2002, § 37, Abs. 2).
+Europäischer Gerichtshof. (2008). ECLI:EU:C:2008:129. http://curia.europa.eu/ju-
+ris/document/document.jsf?docid=69434&mode=req&pageIn-
+dex=1&dir=&occ=first&part=1&text=&doclang=DE&cid=3795041l
+(Europäischer Gerichtshof, 2008).
+
+30
+Parlamentsdokumente
+Parlamentsdokumente werden in der Regel als ‚Drucksache‘ oder ‚Plenarprotokolle‘ bezeich-
+net. Die Quellenangabe beginnt mit dem Titel oder der Bezeichnung des Dokuments, gefolgt
+von der jeweiligen Kennnummer. Bei Parlamentsdokumenten handelt es sich oft um Anträge
+oder Verordnungen. Falls notwendig können Sie im Fließtext weitere Erklärungen angeben.
+Folgendes Format ist im Literaturverzeichnis einzuhalten: Bezeichnung des Dokuments,
+Kennnummer. (Jahr, Tag. Monat). https://xxxxxx
+Abbildung 25
+Beispielhafte Angabe von Parlamentsdokumenten im Literaturverzeichnis.
+Anmerkung. Eigene Darstellung.
+Abbildung 26
+Beispielhafte Angabe von Parlamentsdokumenten Gesetzen im Text
+Anmerkung. Eigene Darstellung.
+Audiovisuelle Medien
+Audiovisuelle Medien können visuelle Komponenten (bspw. Fotos, Foliensätze oder Kunst),
+auditive Komponenten (bspw. Lieder, Sprachaufzeichnungen oder Podcasts) oder beide Ele-
+mente (bspw. Filme oder YouTube Videos) umfassen.
+Die Autoren audiovisueller Werke werden je nach Medientyp bestimmt (siehe Tabelle 1)
+Tabelle 1
+Autorenschaft bei audiovisuellen Medien
+Medientyp Autor
+Film Regisseur
+Fernsehserie leitender Produzent
+Episode einer Fernsehserie Autor und Regisseur der Folge
+Podcast Gastgeber oder Produzent
+Podcast Episode Gastgeber der Episode
+Webinar Kursleiter_in
+Klassisches Album oder Stück Komponist_in
+Modernes Album oder Song Künstler_in
+Online-Videostreaming Person oder Gruppe, die das Video hochge-
+laden hat
+Foto Fotograf_in
+Anmerkung. Eigene Darstellung nach American Psychological Association (2020, S. 341)
+Drucksache, 19/23834. (2020, 30. Oktober). https://dserver.bundes-
+tag.de/btd/19/238/1923834.pdf
+(Drucksache, 19/23834, 2020).
+
+31
+Für das Literaturverzeichnis gilt folgendes: Nennen Sie Autor, Datum und Titel. Beschreiben
+Sie den Medientyp im Titelelement in eckigen Klammern, bspw. [Film], [Podcast] oder [Kunst-
+werk]. Geben Sie im Quellenelement den Namen der Produktionsfirma (bei Filmen, Serien
+oder Podcasts), den Namen des Labels (bei Musik), den Museumsnamen und Ort (bei Kunst)
+oder den Namen der Streaming Seite, die das gestreamte Video hostet, an. Zuletzt fügen Sie
+die URL ein, falls vorhanden. Bei Kurzbelegen im Text geben Sie Autor, Datum und ggf. die
+zitierte Stelle an (Minuten-Angabe).
+Wichtig ist zu beachten, dass bei Verwendung von audiovisuellem Material immer Quellen
+angegeben werden müssen. Dies gilt nicht nur, wenn Sie Bilder, Kunstwerke etc. von anderen
+übernehmen, sondern auch bei selbst erstellten Werken. Dadurch kann jeder nachvollziehen,
+woher die Abbildung stammt. Auch bei Werken mit Creative Common (CC) Lizenzen muss die
+Quelle aufgeführt werden. Somit kann sichergestellt werden, dass kein Urheberrecht verletzt
+wird.
+Weitergehende Informationen und Beispiele für die verschiedenen audiovisuellen Kategorien
+finden Sie im Publication Manual of the American Psychological Association (2020, S. 342-
+347), welches in der Hochschulbibliothek verfügbar ist.
+Selbst erhobene Daten
+Wenn Sie im Zuge von E-Mails, Chats, Telefonaten etc. Informationen erhalten, die Sie in Ihre
+Arbeit einbauen, müssen Sie als Herkunftsnachweis die persönliche Kommunikation angeben.
+Dies ist der Fall, da die Leserinnen und Leser diese Art von Information nicht nachvollziehen
+können. Verwenden Sie die Zitationsform der persönlichen Mitteilung nur, wenn sonst keine
+verwertbare Quelle zur Verfügung steht. Persönliche Mitteilungen werden nur im Text zitiert
+und finden sich nach den APA-Standards nicht im Quellenverzeichnis wieder. Dabei werden
+initialen des Vornamens, der Nachname, die Angabe „persönliche Kommunikation“ sowie das
+exakte Datum angegeben.
+Abbildung 27
+Beispielhafter Kurzbeleg einer persönlichen Kommunikation
+Anmerkung. Eigene Darstellung.
+Sind die Daten, die Sie zitieren Teil Ihrer Methodik, so müssen keine Kurzbelege angegeben
+werden. Dies ist der Fall, da Sie Ihre eigene Arbeit nicht in dem Artikel zitieren, in dem sie
+erstmals veröffentlicht wird. Wichtig an dieser Stelle ist, die Anonymität der Teilnehmenden zu
+wahren.
+Abbildung 28
+Beispielhafte Zitation aus Interviews, die Teil der Methodik sind
+Anmerkung. Nach American Psychological Association (2020, S. 278)
+(T. Nguyen, persönliche Kommunikation, 24.02.2024)
+Teilnehmerin 4, eine 32-jährige Frau aus Italien, beschrieb ihre Erfahrungen als Berufsein-
+steigerin in einer NGO als „anspruchsvoll und stressig, jedoch zugleich spannend und lehr-
+reich“. Einige andere Teilnehmende vertraten eine ähnliche Position und beschrieben die
+ersten Wochen des Berufseinstieges als „herausfordernd“, „neu“ und „vielfältig“.
+
+32
+4.5.3 Chicago-Stil mit Fußnoten
+Der Chicago-Stil lässt grundsätzlich zwei unterschiedliche Arten zu: die Zitation im Text („au-
+thor-date-system“) und die in Form einer Fußnote („notes and bibliography-system“). Für die
+Zitation im Text hat sich aber in den Wirtschaftswissenschaften der APA-Style durchgesetzt,
+so dass wir uns im Chicago-Style auf eine etwas vereinfachte Fußnotenvariante in deutscher
+Ausprägung beschränken. (The University of Chicago Press, 2017, S. 14.100-163). Englische
+Formulierungen und Beispiele finden Sie in der entsprechenden Kurzreferenz hier:
+https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html
+Dieser Stil schreibt vor, dass die Fußnoten im Text, an der jeweiligen Stelle, durch eine hoch-
+gestellte, kleinere, fortlaufende Zahl zu kennzeichnen sind. Am Ende der jeweiligen Seite wird
+der Quellenvermerk aufgeführt.
+Für die Platzierung der Fußnotenzahl sind folgende Hinweise zu beachten:
+• Nehmen Sie Bezug auf ein einzelnes Wort, platzieren Sie die Fußnote direkt hinter
+dem Wort,
+• nehmen Sie Bezug auf einen Satz, platzieren Sie die Fußnote hinter dem Satzzeichen,
+• nehmen Sie Bezug auf einen Absatz, platzieren Sie die Fußnote am Ende des Absat-
+zes.
+Hierbei ist nicht der Bezug auf die jeweilige Quelle gemeint, sondern der Ihres Textes. Haben
+Sie z. B. mehrere Sätze in Ihrem Text mit Hilfe einer einzelnen Quelle verfasst, setzen Sie
+hinter dem letzten Satzzeichen die Fußnote.
+Die Fußnote wird einen Punkt kleiner als der Fließtext und einzeilig gesetzt. Sie stellt einen
+Satz dar, weshalb sie mit einem Großbuchstaben beginnt und mit einem Punkt endet. Was
+genau die Fußnote enthält, hängt davon ab, welche Art Quelle verwendet und ob sie zum
+ersten Mal belegt wird (ob Sie sie also zum ersten Mal in Ihrer Arbeit zitieren).
+Für alle Kurzbelege nach diesem Stil werden bei mehreren Seiten die erste und die letzte
+Seite angegeben (S. 67-69). Die früher geläufigen Abkürzungen „f.“ und „ff.“ für „folgende“ und
+„fortfolgende“ Seite sind nicht mehr aktuell. Akademische Titel werden nicht benannt; „Titel“
+bezieht sich ausschließlich auf die der Texte. Beachten Sie bitte, auch die in der Folge ge-
+nannten Anführungszeichen und Schriftschnitt zu verwenden.
+Bei der ersten Verwendung gilt:
+• Bücher belegen Sie mit:
+Vorname Nachname, Titel, (Ort: Verlag, Jahr), Seitenzahl.
+wobei der Titel vollständig ausgeführt wird. Bei Ebooks folgt nach der Seitenzahl ein Komma
+und die URL (aber nicht als aktiver Link) oder die Datenbank.
+• Kapitel aus Sammelwerken werden belegt mit:
+Vorname Nachname, „Titel“, in Titel des Sammelwerks, Hrsg. Vorname Nachname, (Ort: Ver-
+lag, Jahr), Seitenzahl.
+• Artikel („papers“) aus wissenschaftlichen Periodika („journals“) zitieren Sie durch:
+Vorname Nachname, „Titel“, „Journal“, Nr. # (Monat oder Quartal Jahreszahl): Seitenzahl,
+DOI # (falls vorhanden).
+• Artikel aus nicht wissenschaftlichen Periodika oder internen Unterlagen werden belegt mit:
+Vorname Nachname, „Titel“, Medium, Datum, Seitenzahl, Link (soweit vorhanden.)
+
+33
+• Webseiten werden zitiert durch:
+Vorname Nachname, „Titel“, Datum, Link.
+Das Datum bezeichnet dabei entweder das der Erstellung oder des Uploads, das der letzten
+Änderung oder, wenn beides nicht ersichtlich ist, das Ihres Aufrufs. Es muss ersichtlich sein,
+um welche Art Datum es sich handelt, beispielsweise durch die Formulierung „letzter Aufruf“
+oder „aktualisiert am …“. Namen werden bei Webseiten nur genannt, wenn Sie dort auch ste-
+hen. Anders als bei anderen Quellen wird eine unklare Autorenschaft hier nicht mit „o.N.“ an-
+gezeigt, da dies bei Webseiten den Normalzustand darstellt. Analog werden weder Seitenzah-
+len genannt noch „o.S.“ für „ohne Seite“.
+Bei zwei oder drei Autor_innen werden alle genannt. Zwischen 1 und 2 wird ein Komma
+gesetzt, zwischen 2 und 3 ein „und“. Bei vier oder mehr Autor_innen wird in Belegen nur die
+erstgenannte Person aufgeführt und danach „et al.“ (für „et alii“, deutsch „und andere“) ange-
+hängt. Die Reihenfolge von Vor- und Nachnamen übernehmen Sie dabei aus dem Original, so
+dass dort neben
+Vorname Nachname
+auch
+Nachname, Vorname (und ggf. Mittelinitiale)
+stehen kann.
+Mehrzeilige (ab 3 Zeilen) direkte Zitate werden in um einen Punkt kleinerer Schriftgröße und
+einzeilig (1,0) gesetzt.
+Ab der zweiten Zitation in Ihrer Arbeit wird das Leben leichter, weil Sie dann für alle Arten
+von Quellen nur noch den Kurzbeleg verwenden:
+Nachname, Titel, Seitenzahl.
+und bei vier oder mehr Autor_innen
+Nachname et al., Titel, Seitenzahl
+Der Titel der Arbeit wird im Kurzbeleg ab der zweiten Zitation sinnvoll auf höchstens vier Wörter
+gekürzt. Die Nennung der Jahreszahl ist nicht erforderlich, Vornamen werden nicht verwendet.
+Die Formatierungen der einzelnen Elemente bleiben bei der zweiten Verwendung identisch.
+
+34
+Beispiele:
+Abbildung 29
+Beispiele für den Aufbau eines Kurzbelegs
+Anmerkung. Eigene Darstellung.
+Abbildung 30
+Beispiel Kurzbeleg mehre Autor_innen
+Anmerkung. Eigene Darstellung.
+Direktes Zitat
+„Ich studiere gerne BWL“.1
+Mustermann schreibt: „Häufig wird gern BWL studiert, da …“.2
+Indirektes Zitat
+BWL gehört nach Mustermann zu den beliebtesten Studiengängen, weil … .3
+___________________
+1 Hilde Mustermann, Gründe für Studienwahl im Sozialwissenschaftlichen Bereich, (Heidelberg:
+Springer, 2020), S. 11.
+2 Mustermann, Gründe für Studienwahl, S. 11.
+3 Mustermann, Gründe für Studienwahl, S. 11. ODER Vgl. Mustermann, Gründe für Studienwahl, S.
+11.
+Drei Autor_innen
+1 Hilde Mustermann, Bertha Kanon und Agatha Christie, Gründe für Studienwahl im Sozialwissen-
+schaftlichen Bereich, (Heidelberg: Springer, 2020), S. 11.
+Vier oder mehr Autor_innen
+1 Hilde Mustermann et al., Gründe für Studienwahl im Sozialwissenschaftlichen Bereich, (Heidel-
+berg: Springer, 2020), S. 11.
+
+35
+Abbildung 31: Beispiel direktes Zitat über mehrere Seiten
+Anmerkung. Eigene Darstellung.
+Abbildung 32
+Beispiel ein weiteres direktes Zitat aus derselben Quelle bei Verwendung von ebda.
+Anmerkung. Eigene Darstellung.
+Abbildung 33
+Beispiel zitiertes direktes Zitat
+Anmerkung. Eigene Darstellung.
+„Das genau übernommene und originale Zitat, auch wörtliches Zitat genannt, wird dann
+verwendet, wenn Dinge nicht anders auszudrücken sind, ohne sie zu verfälschen.“1
+ODER
+Hahne sagt, dass „das genau übernommene und originale Zitat, auch wörtliches Zitat ge-
+nannt, […] dann verwendet [wird], wenn Dinge nicht anders auszudrücken sind, ohne sie
+zu verfälschen.“1
+___________________
+1 Anton Hahne, Anleitung für das wissenschaftliche Schreiben (Wismar: Hochschulschriften, 2014),
+S. 61-62.
+„Das genau übernommene und originale Zitat, auch wörtliches Zitat genannt, wird dann
+verwendet, wenn Dinge nicht anders auszudrücken sind, ohne sie zu verfälschen.“1 Den-
+noch empfiehlt er „[…] diese Zitierweise sparsam einzusetzen“.2
+___________________
+1 Anton Hahne, Anleitung für das wissenschaftliche Schreiben (Wismar: Hochschulschriften, 2014),
+S. 61-62.
+2 ebda, S. 61.
+„Das genau übernommene und originale Zitat, auch wörtliches Zitat genannt, wird dann
+verwendet, wenn Dinge nicht anders auszudrücken sind, ohne sie zu verfälschen.“1
+___________________
+1 Hahne, Anleitung wissenschaftliches Schreiben, S. 61-62., hier in: Friedel Mustermann et al, Das
+Leben und Wirken Anton Hahnes (Berlin, autographia, 2022), S. 15.
+
+36
+Bei dem zitierten Zitat ist darauf zu achten, dass in das Literaturverzeichnis die sekundäre
+Quelle kommt, im konkreten Beispiel also Mustermann et al (2022).
+Abbildung 34
+Beispiel indirektes Zitat
+Anmerkung. Eigene Darstellung.
+Besonders wichtige Aussagen werden oft aus mehreren Quellen zusammengeführt, aber mit
+einer Formulierung dargestellt. Auf die Art wird deutlich, dass in diesem Thema eine gemein-
+same Sichtweise mehrerer Autor_innen herrscht, die die Validität der Aussage stützt.
+Abbildung 35
+Beispiel indirektes Zitat aus mehreren Quellen (eigene Darstellung).
+Anmerkung. Eigene Darstellung.
+Für weitere Dokumententypen (Gesetze, audiovisuelle Medien etc.) können Sie die Vorga-
+ben des APA-Styles entsprechend anpassen: Sie verwenden also inhaltlich Autor:innen und
+sonstige Angaben wie dort angegeben, ändern aber die Form entsprechend.
+Ein wörtliches Zitat muss genau übernommen werden.1
+___________________
+1 Hahne, Anleitung wissenschaftliches Schreiben, S. 61-62. ODER Vgl. Hahne, Anleitung wissen-
+schaftliches Schreiben, S. 61-62.
+Ein wörtliches Zitat muss genau übernommen werden.1
+___________________
+1 Hahne, Anleitung wissenschaftliches Schreiben, S. 61-62.; Berta Gockel, Wie schreibe ich wissen-
+schaftlich ohne Gekrähe? (Wiesbaden: Springer Gabler, 2018), S. 133.
+
+37
+5 Bestandteile einer wissenschaftlichen Arbeit
+An einer wissenschaftlichen Arbeit ist das Wichtigste der Inhalt. Daher kann auch der schönste
+formale Aufbau nicht über einen schwachen Inhalt hinwegtäuschen. Spätestens wenn die Le-
+serschaft sich mit dem Thema beschäftigt hat und die ersten Blendwirkungen verzogen sind,
+schlägt die Stunde der Wahrheit. Dennoch wird auch andersherum eine hervorragende Arbeit
+durch einen unübersichtlichen und umständlichen Aufbau in ein schlechteres Licht gerückt.
+Mit einem übersichtlichen und verständlichen Aufbau Ihrer wissenschaftlichen Arbeit vermit-
+teln Sie einen ersten Eindruck und wecken das Interesse.
+Aus welchen Elementen eine wissenschaftliche Arbeit besteht, soll Ihnen in diesem Kapitel
+näher erläutert werden. Einige Bestandteile müssen immer zwingend enthalten sein, andere
+wiederum jedoch nicht. In der nachfolgenden Grafik werden Ihnen diese dargestellt. Die wei-
+ßen Felder geben Ihnen die Bestandteile an, welche immer in einer wissenschaftlichen Arbeit
+enthalten sein müssen. Die grauen wiederum, sind nur unter bestimmten Voraussetzungen
+notwendig. Die Voraussetzungen werden Ihnen in den einzelnen Abschnitten dieses Kapitels
+näher erläutert.
+Abbildung 36
+Bestandteile einer wissenschaftlichen Arbeit und ihre Reihenfolge
+Anmerkung. Nach Heese, (2014); Ebster & Stalzer (2017).
+Zu beachten ist, dass die Pflichtigkeit der „ehrenwörtlichen Erklärung“ unterschiedlich gese-
+hen wird.
+Titelblatt
+Alle wichtigen Informationen sollen durch ein Titelblatt vermittelt werden. Daher müssen fol-
+gende Elemente zwingend enthalten sein:
+• Logo der Hochschule
+• Name der Hochschule und Fakultät
+• Art der Arbeit (Haus-, Projekt-, Seminararbeit etc.)
+• Titel der Arbeit (ggf. Untertitel)
+
+38
+• Name(n) aller Verfasser_innen
+• Matrikelnummer(n)
+• Studiengang und Fachsemester
+• Betreuer_in (ggf. Zweitbetreuer_in und Tutor_in)
+• Datum und Ort der Einreichung
+Eine Vorlage für ein gestaltetes Titelblatt finden Sie in Anlage 1.
+Sind alle Daten auf dem Titelblatt enthalten, ist ersichtlich wer Verfasser_in der Arbeit ist und
+worüber das Werk handelt. Zu beachten ist, dass das Titelblatt zu den Verzeichnissen zählt,
+was Auswirkungen auf die Paginierung (Seitenzählung) hat.
+Verzeichnisse
+Alle wissenschaftlichen Arbeiten enthalten Verzeichnisse. Einige von Ihnen sind Pflichtteil (wie
+z. B. das Literaturverzeichnis). Andere, etwa das Abkürzungsverzeichnis, müssen nur unter
+bestimmten Voraussetzungen Bestandteil Ihrer Arbeit sein. Dies wird in den nachfolgenden
+Unterpunkten näher erläutert.
+5.2.1 Inhaltsverzeichnis und Paginierung
+Die Begriffe „Inhaltsverzeichnis“ und „Gliederung“ werden hier synonym verwendet. Dem In-
+haltsverzeichnis einer Thesis kann ein Vorwort vorangestellt werden. Es bietet sich im Vorwort
+die Gelegenheit zu persönlichen Bemerkungen, wie z. B. über den Anlass und die Anregun-
+gen, die zur Abfassung der Arbeit geführt haben oder über Hilfen und Schwierigkeiten bei der
+Bearbeitung und ggf. erste Informationen über die Eingrenzung der Thematik. Danksagungen
+sind in Bachelor- und Master-Thesen unüblich, bei Dissertationen dagegen die Regel. Sofern
+personenbezogene Daten oder Betriebsgeheimnisse geschützt werden müssen, wird der Ar-
+beit ein Sperrvermerk vorangestellt. Damit wird die Weitergabe an Nichtangehörige der Hoch-
+schule untersagt.
+Die Gliederung vermittelt der Leserschaft einen Überblick. Sie liefert erste Informationen über
+den Inhalt und zeigt den logischen Aufbau der Arbeit. Dies soll Ihnen das nachfolgende Bei-
+spiel noch einmal aufzeigen. Bitte beachten Sie, dass es hier lediglich um den Aufbau und
+nicht um die Vollständigkeit geht.
+Abbildung 37
+Beispiel Gliederung
+Anmerkung. Eigene Darstellung.
+Abbildungsverzeichnis III
+Tabellenverzeichnis IV
+1 Einleitung 1
+2 Das Studium der Betriebswirtschaftslehre 2
+2.1 Das bisherige Diplomstudium 3
+2.2 Die gegenwärtig angebotenen Abschlüsse 4
+2.2.1 Das Bachelor-Studium 5
+2.2.2 Das Master-Studium 6
+3 Das Studium der Wirtschaftsinformatik 7
+Literaturverzeichnis V
+
+39
+Wichtig für den Aufbau der Gliederung ist, dass
+• Ein weiterer untergliederter Punkt mindestens zwei Unterpunkte enthalten muss,
+• Übergeordnete Punkte die gemeinsame Problemstellung der Unterpunkte zum Aus-
+druck bringen und
+• Inhaltlich gleichwertige Unterpunkte einer Gliederungsposition den gleichen formalen
+Rang innerhalb des Ordnungsschemas der Gliederung besitzen.
+Die Verzeichnisse sowie deren Seiten (Inhalts-, Abkürzungs-, Abbildungsverzeichnis etc.) wer-
+den fortlaufend mit römischen Zahlen nummeriert. Für den Text selbst und deren Seiten wer-
+den dagegen arabische Ziffern verwendet. Die erste Seite nach dem Titelblatt (i.d.R. das In-
+haltsverzeichnis) erhält die Seitenzahl II. Das Titelblatt selbst enthält keine Seitenzahl. Der
+Inhalt wird dann, beginnend bei Seite 1, arabisch nummeriert. Alles nach dem Inhalt, begin-
+nend mit dem Literaturverzeichnis, wird dann wieder römisch gezählt. Dabei zählt das Litera-
+turverzeichnis dort weiter, wo die römische Zählung vor dem Hauptteil geendet hat.
+Gemäß der APA-Standards sind die Seitenzahlen oben rechts zu platzieren; dies ist aber ame-
+rikanischen Standards geschuldet. In deutschen Arbeiten ist die Platzierung unten rechts üb-
+licher. Folgen Anlagen, so erhalten sie ebenfalls die fortlaufende römische Nummerierung.
+Grundsätzlich sollte man den Detaillierungsgrad der Gliederung abwägen:
+• Eine kurze, wenig detaillierte Gliederung ist übersichtlich und zeigt den logischen Ge-
+samtaufbau der Arbeit gut auf; sie hat aber für die Leserschaft weniger Aussagekraft
+bezüglich des Inhalts der Arbeit.
+• Eine lange, tief gestaffelte Gliederung bringt im Gegensatz den Inhalt der Arbeit gut
+zum Ausdruck, jedoch ist eine zu tiefe Untergliederung im Interesse der Übersicht-
+lichkeit zu vermeiden. Empfohlen wird deshalb eine 3-stellige, bei sehr langen Arbei-
+ten maximal 4-stellige Untergliederung. Jeder einzelne Gliederungspunkt sollte min-
+destens eine halbe Seite Text umfassen. Auf jeder Gliederungsebene muss es min-
+destens zwei Teile geben; wenn Sie 4.2.1 einführen, brauchen Sie also auch 4.2.2.
+• Die Gliederung selbst sollte insgesamt nicht mehr als zwei, besser nur eine Seite um-
+fassen.
+Für die Gestaltung des Inhaltsverzeichnisses gibt es verschiedene Möglichkeiten. Zum einen
+können die Gliederungspunkte numerisch, alphabetisch und alphanumerisch eingeteilt wer-
+den. Zum anderen kann das Inhaltsverzeichnis nach dem Linienprinzip oder dem Staffelprinzip
+angelegt werden.
+Die numerische Einteilung
+Die numerische Einteilung ist die Einteilung, welche am häufigsten verwendet wird. In einer
+Gliederung werden die Kapitel fortlaufend mit Zahlen gekennzeichnet. Diese werden je nach
+Gliederungstiefe immer länger. Die Einteilung mit Hilfe von Zahlen ist eine klare und übersicht-
+liche Möglichkeit. Der Leserschaft kann der sofortige Überblick über die Schwerpunkte der
+Arbeit vermittelt werden.
+
+40
+Abbildung 38
+Beispiel für die numerische Einteilung
+Anmerkung. Nach Brick (2013); Sohr & Burchert (2008).
+Bei der numerischen Gliederung folgt nach der letzten Ziffer kein Punkt.
+Die alphabetische Einteilung
+Bei der alphabetischen Einteilung werden die Kapitel ausschließlich mit Buchstaben bezeich-
+net. Im Gegensatz zu der vorherigen Einteilung wird diese recht selten verwendet.
+Abbildung 39:
+Beispiel für die alphabetische Einteilung
+Anmerkung. Nach Brick (2013); Sohr & Burchert (2008).
+Die numerische Einteilung ohne Ein-
+zug (Linienprinzip)
+1 …
+1.1 …
+1.2 …
+2 …
+2.1 …
+2.2 …
+2.2.1 …
+2.2.2 …
+2.2.3 …
+2.3 …
+2.4 …
+3 …
+Die numerische Einteilung mit Ein-
+zug (Abstufungsprinzip)
+1 …
+1.1 …
+1.2 …
+2 …
+2.1 …
+2.2 …
+2.2.1 …
+2.2.2 …
+2.2.3 …
+2.3 …
+2.4 …
+3 …
+Die alphabetische Einteilung ohne
+Einzug (Linienprinzip)
+A …
+aa) …
+ab) …
+B …
+ba) …
+bb) …
+bba) …
+bbb) …
+bbc) …
+bc) …
+bd) …
+C …
+Die alphabetische Einteilung mit
+Einzug (Abstufungsprinzip)
+A …
+aa) …
+ab) …
+B …
+ba) …
+bb) …
+bba) …
+bbb) …
+bbc) …
+bc) …
+bd) …
+C …
+
+41
+Die alphanumerische Einteilung
+Bei der ebenfalls seltenen alphanumerischen Einteilung werden die zwei zuvor genannten
+Einteilungen gemischt. Sie können hierbei frei entscheiden, ob Sie Nummern oder römische
+Zahlen verwenden und ob Sie die Buchstaben groß oder klein schreiben. Allerdings sollten
+Sie sich in der gesamten Arbeit an Ihre Auswahl halten.
+Abbildung 40
+Beispiel für die alpha-numerische Einteilung
+Anmerkung. Nach Brick (2013); Sohr & Burchert (2008).
+5.2.2 Abbildungsverzeichnis
+Das Abbildungsverzeichnis enthält die Überschriften und Seitenangaben aller Abbildungen
+und ist zu erstellen, sobald die Arbeit mindestens zwei Abbildungen enthält. Es hat, wie alle
+anderen Verzeichnisse eine römische Seitennummer. Für die Erstellung und Darstellung gibt
+es unterschiedliche Möglichkeiten.
+Abbildung 41
+Beispiele Abbildungsverzeichnis
+Anmerkung. Nach Ebster & Stalzer (2017).
+Die alphanumerische Einteilung
+ohne Einzug (Linienprinzip)
+A …
+I …
+II …
+B …
+I …
+II …
+a …
+b …
+c …
+III …
+IV …
+C …
+Die alphanumerische Einteilung mit
+Einzug (Abstufungsprinzip)
+A …
+I …
+II …
+B …
+I …
+II …
+a …
+b …
+c …
+III …
+IV …
+C …
+Möglichkeit 1
+Abbildung 1: Wissenschaftliches Arbeiten…………………..........…………………………10
+Möglichkeit 2
+Abb. 1: Wissenschaftliches Arbeiten…………………………………...………………10
+Möglichkeit 3
+Abbildung 1: Wissenschaftliches Arbeiten (Ebster & Stalzer, 2017)…………...…………10
+
+42
+Das Wort Abbildung kann ausgeschrieben oder abgekürzt werden. Die Angabe der Quelle ist
+im Abbildungsverzeichnis möglich, aber nicht notwendig, da der Quellenverweis unter der Ab-
+bildung zu erfolgen hat. Es ist darauf zu achten, dass die gewählte Form in der gesamten
+Arbeit beibehalten wird, auch bei Gruppenarbeiten. Stimmen Sie sich daher im Falle einer
+Gruppenarbeit im Vorfeld mit Ihren Kommiliton_innen ab. Die Nummerierung der Abbildungen
+ist fortlaufend.
+Werden in der Arbeit Formeln verwendet, werden diese genauso wie Abbildungen angegeben.
+Allerdings ist dann anstatt der Bezeichnung „Abbildung“ „Formel“ anzugeben. Die Formeln
+sind im Text zu nummerieren. Diese Nummerierung wird i.d.R. auf der rechten Seite neben
+der Formel platziert. Die Quellenangabe ist ebenfalls wie bei einer Abbildung anzugeben. Das
+Formelverzeichnis erhält eine eigene Seite und die Seitennummer wird römisch angegeben.
+5.2.3 Tabellenverzeichnis
+Mit dem Tabellenverzeichnis verhält es sich analog zum Abbildungsverzeichnis. Sobald die
+wissenschaftliche Arbeit zwei oder mehr Tabellen beinhaltet, ist das Verzeichnis anzulegen.
+Das Verzeichnis erhält ebenfalls eine römische Seitennummer und wird auf einer separaten
+Seite angegeben. Für die Datenangaben gibt es unterschiedliche Möglichkeiten. Zu empfehlen
+sind folgende zwei Arten:
+Abbildung 42
+Beispiele Tabellenverzeichnis
+Anmerkung. Eigene Darstellung
+Auch für das Tabellenverzeichnis stehen Ihnen in Word Funktionen zur Verfügung, die es
+Ihnen erleichtern bzw. gänzlich abnehmen, das Verzeichnis zu erstellen.
+5.2.4 Abkürzungsverzeichnis
+Grundsätzlich sind Abkürzungen sparsam zu verwenden: Solche aus der „Alltagssprache“ wie
+z. B. „insg.“ „etc.“ sollten vermieden werden. Gängige Fachspezifische Abkürzungen können
+verwendet werden. Bei der Verwendung von Abkürzungen ist zu beachten, dass das abzukür-
+zende Wort bei der Erstverwendung vollständig ausgeschrieben wird. Hinter dem Wort wird
+anschließend in Klammern die Abkürzung aufgezeigt. Im Verlauf der Arbeit kann dann mit der
+Abkürzung weitergearbeitet werden.
+Möglichkeit 1
+Tabelle 1: Berechnung des Break Even Points………………..…………………………11
+Möglichkeit 2
+Tab. 1: Berechnung des Break Even Points……………...……...…..………………..11
+
+43
+Abbildung 43
+Beispiel Abkürzungsverzeichnis
+Anmerkung. Eigene Darstellung.
+Analog zu den bereits aufgeführten Verzeichnissen, steht das Abkürzungsverzeichnis auf ei-
+ner eigenen Seite, welche mit einer römischen Seitenzahl nummeriert ist. Verwender die Arbeit
+sehr kurze Verzeichnisse, können Abbildungs- und Abkürzungsverzeichnis nach Absprache
+auf einer Seite zusammengefasst werden. Die Gliederung erhält jedoch immer ein oder zwei
+eigene Seite(n).
+Fließtext
+Mit dem Fließtext beginnt die Themenbearbeitung. Dieser lässt sich funktional in die drei Teile
+Einleitung, Hauptteil und Schluss gliedern. Diese Bezeichnungen dienen allerdings nicht als
+Kapitelüberschrift. Der Fließtext einer Arbeit kann in Deutsch oder Englisch verfasst werden,
+was entsprechende Folgen für die Sprache der Verzeichnisse hat.
+5.3.1 Einleitung
+In der Einleitung werden eine Begründung und Eingrenzung hinsichtlich des Themas und der
+Vorgehensweise erwartet. So sollen Sie an dieser Stelle die Relevanz des Themas verdeutli-
+chen und einen Einblick in Ihre Motivation und Vorgehensweise geben. Die Einleitung dient
+somit dazu, der Leserschaft einen Vorgeschmack für die Arbeit zu liefern und die Problemstel-
+lung zu verdeutlichen. Je nach Komplexität ist es ratsam den Aufbau zusätzlich grafisch dar-
+zustellen. Dies bietet dem Leser einen besseren Überblick.
+Abkürzungsverzeichnis
+AfA Absetzung für Abnutzung
+AHK Anschaffungs- und Herstellungskosten
+BGH Bundesgerichtshof
+EBIT Earnings before Interest and Taxes
+RAP Rechnungsabgrenzungsposten
+
+44
+Abbildung 44
+Beispiel 1 einer grafischen Darstellung des Aufbaus einer Arbeit
+Anmerkung. Eigene Darstellung.
+Abbildung 45
+Beispiel 2 einer grafischen Darstellung des Aufbaus einer Arbeit
+Anmerkung. Eigene Darstellung.
+Schenken Sie der Einleitung wie auch dem Fazit besondere Aufmerksamkeit, sowohl formal
+als auch inhaltlich Die Einleitung ist die Visitenkarte der gesamten Arbeit; wenn es sich nicht
+gerade um die Begutachtenden einer Abschlussarbeit handelt, entscheidet sich in der Einlei-
+tung, ob der Text überhaupt weitergelesen wird. Als Richtwert nimmt die Einleitung etwa zehn
+bis fünfzehn Prozent des gesamten Fließtextes ein. Obwohl sie am Anfang der Arbeit steht,
+wird sie in der Regel zum Schluss geschrieben, weil erst dann final feststeht, was sie enthalten
+soll.
+
+45
+5.3.2 Hauptteil
+An dieser Stelle sollen, i.d.R. in mehreren Kapiteln, die Fragestellungen weitläufig diskutiert
+werden. Hierfür ist es notwendig, den Diskurs im Thema umfassend zu erläutern, aufzuzeigen
+und entsprechend einzugrenzen. Auf eine ausgewogene Argumentation ist dabei zu achten.
+Es empfiehlt sich je nach Thema eine Gegenüberstellung von Vor- und Nachteilen. Ihre eigene
+Meinung ist hier nicht relevant und nicht erwünscht; stattdessen ist das Ziel, den Status des
+wissenschaftlichen Diskurses darzustellen Damit geht einher, dass auf das „Ich“ oder „Wir“ zu
+verzichten ist. Im weiteren Verlauf werden Methode und die Ergebnisse Ihrer Forschung dar-
+gestellt und interpretiert und schlussendlich Ihre Forschungsfrage beantwortet oder Ihre Hy-
+pothese(n) bestätigt oder widerlegt. Hierbei kommt dann Ihre eigene Sichtweise zum Tragen,
+aber nicht als persönliches Bauchgefühl, sondern als argumentativ hergeleitete und empirisch
+begründete Schlussfolgerung. Auch hier wird die erste Person sprachlich nicht verwendet.
+5.3.3 Schluss
+Im Schlussteil sind von Ihnen noch einmal alle wesentlichen Ergebnisse zusammenzufassen
+und zusammen mit Ihrer Methode und Vorgehensweise kritisch zu interpretieren. Hier sind
+auch individuelle Stellungnahmen möglich. Konnten Sie Fragestellungen (noch) nicht beant-
+worten, ist dies hier zu begründen. Auch ein Ausblick auf ein mögliches, weiteres Vorgehen
+gehört an diese Stelle.
+Auch der Schluss nimmt, wie die Einleitung ebenfalls, etwa zehn bis fünfzehn Prozent des
+gesamten Fließtextes ein.
+Literaturverzeichnis
+Mit dem Literaturverzeichnis führen Sie in alphabetischer Reihenfolge alle Literaturbelege und
+Datenquellen auf, welche Sie für Ihre Arbeit verwendet haben, aus denen Sie also direkt oder
+indirekt zitieren. Dazu zählen ebenfalls alle Belege und Quellen, die Sie für Abbildungen oder
+Tabellen verwendet haben. Haben Sie Quellen verwendet, die z. B. aus dem Betrieb stammen,
+bei welchem Sie ein Praktikum absolvieren oder Ihre Abschlussarbeit schreiben, die nicht frei
+zugänglich sind, sind diese ebenfalls im Literaturverzeichnis aufzuführen und als Anlage der
+Arbeit beizufügen.
+Im Literaturverzeichnis sind keine Quellen aufzuführen, die Sie nicht verwendet haben. Ver-
+wenden Sie zitierte Zitate, kommen nur die Quellen in das Verzeichnis, aus denen Sie den
+Text entnommen haben, nicht aber die ursprüngliche (primär) Quelle. Bei Sammelbänden wird
+das Kapitel samt den notwendigen Zusatzangaben aufgeführt, der Sammelband als solcher
+aber nicht erneut und separat. Durch den Verstoß gegen diese Regeln ließe sich eine Litera-
+turliste leicht umfangreicher gestalten als das, was sie wirklich gelesen haben; auch hierbei
+handelt es sich also um eine Form des Plagiats.
+An dieser Stelle möchten wir Ihnen noch einmal ans Herz legen, ein Literaturverwaltungspro-
+gramm z. B. Citavi oder Zotero zu nutzen. Mithilfe von Citavi können Sie das Literaturverzeich-
+nis mit wenigen Klicks automatisch erstellen. Eine anschließende Kontrolle ist erforderlich;
+Citavi arbeitet in einigen Details nicht fehlerfrei. Insgesamt ist diese Arbeitsweise jedoch die
+weitaus ökonomischere. Um bei der Erstellung der Thesis die Einarbeitung in die Software zu
+sparen, ist es empfehlenswert, dies bereits bei der Erstellung vorheriger Prüfungstexte, z. B.
+Hausarbeiten, zu tun.
+
+46
+Je nachdem welchen Zitierstil (siehe Kapitel 6.5) Sie verwenden, bestehen unterschiedliche
+Regeln. Aus den nachfolgenden Listen können Sie alle relevanten Angaben entnehmen, wel-
+che im Literaturverzeichnis aufgeführt werden müssen. Die Aufzählungen sind abschließend;
+was also nicht genannt wird, wird auch nicht aufgeführt.
+Literaturverzeichnis nach APA:
+• Notwendige Angaben für alle Literaturformen:
+- Autor_innen: „Nachname, Vorname“. Erste Vornamen können, zweite Vorna-
+men sollen als Initiale angegeben werden. Es werden bei bis zu 20 Personen
+ALLE Namen genannt. Bei mehr als 20 Pesonen werden die ersten 20 ge-
+nannt, danach […] als Auslassung und abschließend die letzte Person. Die
+Verwendung von „et al.“ (lateinisch für „et alii“, „und weitere“) mehr als zwei
+Autor_innen gilt nur für den Kurzbeleg.
+- Erscheinungsjahr
+- Titel und ggf. Untertitel (des Textes! Akademische Titel werden nicht angege-
+ben.)
+• für E-Books zusätzlich notwendig:
+- bevorzugt DOI, wenn nicht vorhanden, URL
+• für Monografien zusätzlich notwendig:
+- Verlag
+- Auflage (ab Auflage 2)
+• für Kapitel aus Sammelbänden zusätzlich notwendig:
+- Herausgeber_innen des Sammelwerkes
+- Titel des Sammelbands
+- Seitenbereich
+- Verlagsort
+- Auflage (ab Auflage 2)
+- Verlag
+- Seiten, auf denen der Beitrag im Sammelwerk zu finden ist
+• für Aufsätze (papers) aus Fachzeitschriften (journals) zusätzlich notwendig:
+- Zeitschriftentitel (wenn allgemein bekannt, reicht evtl. eine Abkürzung)
+- Band und/oder Jahrgang
+- Heftnummer (dieses wird in Klammern gesetzt)
+- Bei Online-Zugang bevorzugt DOI, wenn nicht vorhanden, URL
+• Für sonstige Internetquellen zusätzlich notwendig:
+- Jahr, Tag, Monat
+- Artikelname/Titel und ggf. Untertitel
+- Name der Website und ggf. Abrufdatum
+- Bei social media-Inhalten auch die Kürzel/nicks der Autor_innen. Bei kurzen
+Postings wie auf Instagram oder X ist der gesamte Post samt Hashtags und
+ggf. grafischen Symbolen aufzuführen. Bei audiovisuellen Medien ist die Art
+des Mediums in eckigen Klammern zu nennen.
+- Sofern vorhanden: S. X – S. Y. Keine Angabe von „o.S.“, wenn keine Seiten-
+zahlen vorliegen.
+- URL, jedoch nicht als aktiver Link.
+
+47
+Diese notwendigen Angaben sind in dem Literaturverzeichnis entsprechend einer vorgegebe-
+nen Reihenfolge anzugeben. Citavi erledigt dies gemäß dem eingestellten Zitationsstil auto-
+matisch. Erstellen Sie das Verzeichnis der Literatur selbst, sind pro Titel die folgenden Punkte
+zu beachten:
+• An erster Stelle Nachname und Vorname der Autor_innen oder Herausgeber_innen
+der Quelle zu nennen. Die Reihenfolge der Nennung entspricht dabei dem Original, die
+Sortierung des gesamten Verzeichnisses erfolgt aber immer nach dem ersten Nach-
+namen. Bei gleichen Nachnahmen in mehreren Quellen wird nach dem zugehörigen
+Vornamen sortiert.
+• Wurde die Quelle von einer Institution, Behörde oder Organisation verfasst und ist kein
+Personenname angegeben, wird diese als Herausgeber angegeben und anstelle des
+Namens genannt. Eine Kennzeichnung mit „Hrsg.“ oder „Hg.“ ist notwendig, welche in
+Klammern zu setzen ist, z. B. Bundesverband der Deutschen Industrie e.V. (Hrsg).
+• Nach dem Namen erfolgt die Angabe des Jahres der Veröffentlichung, welches in
+Klammern zu setzen ist. Erschien das Werk in mehreren Auflagen und demzufolge in
+mehreren Jahren, ist immer die der genutzten Auflage zu wählen, die nach Möglichkeit
+die jüngste Auflage sein sollte. Ist kein Jahr der Veröffentlichung bekannt, wird dies
+durch „o. J.“ angegeben. Selbes gilt, wenn der Autor nicht bekannt ist. Dies ist dann
+mit „o. V.“ zu benennen.
+• Im Anschluss erfolgt der Titel sowie wenn vorhanden der Untertitel. Die APA-Standards
+empfehlen dies in kursiv zu schreiben.
+• Je nach Art der Literatur folgt anschließend die Ausgabe, Jahrgang und laufende Num-
+mer, die Seitenzahl, der Verlagsort, die URL und der letzte Aufruf.
+• Es wird kein weiteres numerisches System als die DOI verwendet. Die ISBN beispiels-
+weise ist überflüssig.
+Haben Sie von einer Person mehrere unterschiedliche Literaturen aus einem Jahr, sind diese
+hinter der Jahresangabe mit einem kleinen Buchstaben zu ergänzen und alphabetisch zu sor-
+tieren. Die nachfolgende Grafik verdeutlicht Ihnen diese Angabe:
+Abbildung 46
+Differenzierung mehrerer Veröffentlichungen in einem Jahr
+Anmerkung. Eigene Darstellung.
+Das Literaturverzeichnisses nach dem Chicago-Stil mit Fußnoten ist etwas anders gestaltet.
+Die einzelnen bibliographischen Angaben ähneln dabei dem vollständigen Beleg in der Fuß-
+zeile (siehe Kapitel 6.5.3), weichen aber in Details wiederum davon ab. Beachten Sie die Ein-
+zelheiten von Anführungszeichen und Schriftschnitt!
+Literaturverzeichnis nach Chicago „Notes and Bibliography“:
+• Bei Büchern
+Wirtz, B. W. (2013a). Business Model Management. Design, Instrumente, Erfolgsfaktoren
+von Geschäftsmodellen. (3. Aufl.). Springer Gabler.
+Wirtz, B. W. (2013b). Electronic Business. (4. Aufl.). Springer Gabler.
+Wirtz, B. W. (2013c). Multi-Channel-Marketing. Grundlagen - Instrumente - Prozesse. (2.
+Aufl.). Betriebswirtschaftlicher Verlag Gabler.
+
+48
+- Autor_innen: Nachname, Vorname, und ggf. Initiale Es werden bei bis zu 10
+Personen ALLE Namen genannt. Bei mehr als 10 Personen werden die ers-
+ten sieben genannt, danach folgt „et al“.
+- Titel und ggf. Untertitel. (des Buchs! Akademische Titel werden nicht angege-
+ben.) Ortsname: Verlag, Jahr.
+- Bei einem Sammelband folgt nach dem Titel HG: Herausgeberschaft, abge-
+trennt durch ein Komma.
+• für E-Books zusätzlich notwendig:
+- nach der Jahresangabe bevorzugt die Datenbank, bei nicht wissenschaftli-
+chen Datenbanken oder anderer Quelle die URL, aber nicht als aktiver Link.
+-
+• Bei Artikeln aus wissenschaftlichen Zeitschriften:
+- Autor_innen: Nachname, Vorname, und ggf. Initiale nach denselben Regeln
+wie bei Büchern.
+- „Titel und ggf. Untertitel“,
+- Name des Periodikums, Nr., ggf. Jahrgang,
+- (ggf. Quartal, Jahr): Seitenzahlen.
+- Ggf. DOI.
+• Bei Artikeln aus nicht wissenschaftlichen Medien:
+- Autor_innen: Nachname, Vorname, und ggf. Initiale nach denselben Regeln
+wie bei Büchern.
+- „Titel und ggf. Untertitel“,
+- Name des Periodikums, Datum, Link.
+• Webseiten
+- Autor_innen: Nachname, Vorname. Wenn keine Namen angegeben sind,
+wird die Institution verwendet.
+- „Titel“.
+- Medientyp (wenn nicht Text), Datum der Aufnahme, Datum der letzten Än-
+derung (wenn dokumentiert) oder des letzten Abrufs.
+- URL, auch hier nicht als aktiver Link.
+• Social Media zusätzlich
+- Nicknames, jedoch keine Hashtags
+Die Regeln für die Reihenfolge der einzelnen Titel entspricht denen des APA-Stils.
+Ehrenwörtliche Erklärung
+Mit der ehrenwörtlichen Erklärung wird erklärt, dass Sie der_die Verfasser_in der Arbeit sind
+und diese selbst angefertigt haben. Des Weiteren, dass Sie alle Hilf6smittel, die Sie zur Erstel-
+lung der Arbeit benötigt haben, angeben haben und die Arbeit nicht bereits zu einem früheren
+Zeitpunkt dem Prüfungsamt vorgelegt haben, um einen anderen Leistungsnachweis zu erhal-
+ten. Eine Vorlage für die ehrenwörtliche Erklärung finden Sie in der Anlage 2. Juristisch ist
+dieser Teil jedoch ohne Belang. Ob eine solche Erklärung daher erwünscht ist, besprechen
+Sie mit Ihrer_Ihrem Betreuer_in.
+
+49
+Anhang
+Im Anhang werden Tabellen, Abbildungen und Berechnungen angegeben, welche im Fließtext
+den Lesefluss beeinträchtigen und nicht von zentraler Bedeutung sind. Dies muss immer indi-
+viduell entschieden werden. Ein Anlagenverzeichnis ist dem Anhang voranzustellen und wird,
+wie die vorherigen Verzeichnisse gehandhabt. Der Anhang enthält ebenfalls Kopien relevanter
+nicht öffentlicher Quellen (wie z. B. unternehmensinterne Präsentationen), Rohdaten und
+Transskripte, also alles, aus dem Sie zitieren und das nicht öffentlich zugänglich und im Lite-
+raturverzeichnis genannt ist.
+Abstract
+Das Abstract wird zweisprachig erstellt, ist insgesamt eine Seite lang – max. je ½ DIN A4-Seite
+deutsch und englisch – und wird folgendermaßen gegliedert:
+• Name,
+• Deutscher Titel,
+• Deutsches Abstract,
+• Title in English,
+• Abstract in English,
+• Abgabedatum.
+Ein informatives Abstract ist eine eigenständige, kurze und prägnante Beschreibung eines län-
+geren Textes. Es sollte das Ziel, den thematischen Umfang, die Methoden, zentrale Quellen
+sowie die Schlussfolgerungen des längeren Textes enthalten. Ein Abstract ist keine Rezen-
+sion, bewertet also den längeren Text nicht, sondern ermöglicht es dem Leser, rasch den Inhalt
+des längeren Textes zu erfassen und dessen Relevanz zu beurteilen.
+I.d.R. ist ein Abstract Bestandteil eines Papers, aber nicht einer Bachelor- oder Masterthesis.
+Es ist Ihnen daher zu empfehlen mit Ihrem_Ihrer Betreuer_in die Notwendigkeit zu besprechen
+und individuell zu entscheiden, ob ein Abstract anzufertigen ist.
+
+50
+6 Formale Kriterien
+In den nachfolgenden Kapiteln sollen Sie alle relevanten Informationen bezüglich des Umfangs
+der unterschiedlichen Arbeiten, die Anforderungen an die äußere Form einer wissenschaftli-
+chen Arbeit, der sprachlichen Erwartungen und dem Umgang mit einer gendergerechten Spra-
+che erhalten.
+Umfang
+Der Umfang einer wissenschaftlichen Arbeit hängt vom Thema, der Vorgehensweise und dem
+wissenschaftlichen Niveau ab. Eine stark formalisierte, quantitative Untersuchung benötigt
+meist weniger Seitenumfang als eine multiperspektivische qualitative Darstellung. Für alle wis-
+senschaftlichen Arbeiten wird der Umfang durch die betreuenden Hochschullehrer_innen fest-
+gelegt. Folgende Richtwerte für Texte – ohne Titelseiten, Verzeichnisse, größere Abbildungen
+und Anhang – finden sich in der Literatur:
+• ca. 1000 Wörter / 3 Seiten (kleines review)
+• ca. 2500 Wörter / 8 Seiten (kleine Hausarbeit)8
+• ca. 4000 Wörter / 15 Seiten (Haus-/ Seminararbeit)
+• ca. 7500 Wörter / 25 Seiten (Praxisarbeit)9
+• ab 12000 Wörter / 40 Seiten (Bachelor-Thesis)
+• ab 18000 Wörter / 60 Seiten (Master-Thesis).
+An der Hochschule Wismar beträgt der Umfang einer Bachelor-Thesis in den Studiengängen
+BW und WI 10.000 bis max. 15.000 Wörter; im Studiengang BW wird von mind. 15.000 Wör-
+tern bei der Master-Thesis ausgegangen, im Studiengang WI von mind. 18.000 Wörtern. Ab-
+weichungen von +/- 10% sind in der Regel unproblematisch. Relevant ist aber der Inhalt, nicht
+der reine Umfang. Es gilt daher, kurz und prägnant zu schreiben, um möglichst viel Gehalt in
+den formalen Umfang zu bekommen.
+Äußere Form
+Wenn Sie eine Schrift mit Serifen (die insgesamt bei Fließtext als lesbarer gelten) bevorzugen,
+so verwenden Sie bitte „Times New Roman“ in der Schriftgröße 12. Als serifenlose Schrift hat
+sich Arial in 11-Punkt bewährt. Beim Zeilenabstand orientieren Sie sich am hier vorliegenden
+Text. Es handelt sich um den in WORD voreingestellten Abstand 1,15. Es sind auch die Ab-
+stände 1,2 oder 1,25 möglich. Ein einzeiliger Zeilenabstand von 1,0 würde zu eng ausfallen;
+der früher geläufige Zeilenabstand in Schreibmaschinenschrift von 1,5 bewirkt deutlich zu viel
+Leerraum.
+Als Seitenränder haben sich bewährt: oben - 2,5, unten - 2, links - 3, rechts - 2,5. Dies gilt
+allerdings vor allem für ausgedruckte Versionen, auf denen zur Korrektur und Bewertung an-
+notiert wird. Bei rein digitaler Abgabe kann oft auf den größeren linken Seitenrand verzichtet
+werden; fragen Sie im Zweifel Ihre_n Dozent_in.
+Der Fließtext Ihrer wissenschaftlichen Arbeit wird als Blocksatz mit Silbentrennung formatiert.
+Letzteres muss für alle Textpassagen benutzt werden, um beim Blocksatz unschöne Wortzwi-
+schenräume zu vermeiden. Es ist andererseits darauf zu achten, dass nicht in mehr als drei
+8 Hausarbeit als Teil einer Alternativen Prüfungsleistung (APL)
+9 vgl. die Angaben in der Studienordnung des Bachelor-Studiengangs Betriebswirtschaft
+
+51
+aufeinander folgenden Zeilen Silben getrennt werden. Um dies und andere „unschöne“ Tren-
+nungen zu vermeiden, empfiehlt es sich, die automatische Silbentrennung der Textverarbei-
+tung am Ende der Bearbeitung durch eine manuelle Silbentrennung zu ergänzen und zu über-
+prüfen.
+Bei speziellen Darstellungen sind zusätzlich DIN-Vorschriften zu beachten: Variablen und
+fremdsprachliche Begriffe sind kursiv, Matrizen und Vektoren fett + kursiv zu drucken. Her-
+vorhebungen sind aber generell sparsam zu verwenden.
+Für die Schriftgrößen der Überschriften verwenden Sie für die unterste Ebene jene Schrift-
+größe, welche Sie auch für Ihren Text verwenden, jedoch dann in fett. Die Schriftgröße der
+Überschriften steigt um jede höherliegende Ebene um einen, auf die oberste Ebene um zwei
+pt. an. Haben Sie sich also für die serifenlose Schriftart Arial entschieden, schreiben Sie Ihren
+Text in Schriftgröße 11. Die Überschrift der untersten Ebene ist demnach ebenfalls in Schrift-
+größe 11, aber fett. Die Überschrift der nächsthöheren Ebene ist in Schriftgröße 12 und fett.
+Die oberste Ebene bekommt eine Überschrift in Schriftgröße 14 und fett. Die nachfolgende
+Grafik soll Ihnen die Handhabung der Überschriften am Beispiel Arial noch einmal verdeutli-
+chen:
+Abbildung 47
+Wahl der Schriftgrößen je Kapitelebene bei Schriftart Arial
+Anmerkung. Eigene Darstellung.
+Bei Verwendung von Times New Roman wird analog vorgegangen, nur die oberste Ebene
+bleibt ebenfalls bei 14pt.
+Sprachregelungen
+Die Fakultät erwartet eine angemessene Ausdrucksweise in Wort und Bild. Umgangssprach-
+liche Elemente sind zu vermeiden. Das betrifft auch Füllworte wie „bestimmte“, „eigentlich“,
+„gewisse“, „natürlich“ und „usw.“, die die Textmenge erhöhen, aber nicht die Aussagekraft.
+Vermeiden Sie Steigerungsformen (Komparative oder Superlative), die sie nicht klar belegen
+können. Übertreibungen und Aussagen mit Ausschließlichkeitscharakter („immer“, „nie“) ent-
+sprechen selten wissenschaftlicher Exaktheit.
+Kapitel 1 Schriftgröße 14, fett
+Kapitel 2 Schriftgröße 14, fett
+Kapitel 2.1 Schriftgröße 12, fett
+Kapitel 2.1.1 Schriftgröße 11, fett
+Kapitel 2.1.2 Schriftgröße 11, fett
+Fließtext Schriftgröße 11
+Kapitel 2.2 Schriftgröße 12, fett
+Kapitel 2.3 Schriftgröße 12, fett
+Kapitel 3 Schriftgröße 14, fett
+
+52
+Abbildung 48
+Negativ-Beispiel zu unbelegten und daher unangemessenen Formulierungen
+Anmerkung. Eigene Darstellung.
+Die bei inhaltlichen Ausblendungen bevorzugte Begründung, dies geschehe aus Zeitgründen
+oder um den Rahmen nicht zu sprengen, vermag i.d.R. nicht zu überzeugen. Stattdessen sind
+in der gebotenen Kürze die Relevanz der ausgeblendeten Aspekte zu verdeutlichen und die
+dadurch gegebenenfalls in Kauf genommene Unvollständigkeit und Unzulänglichkeit der Ana-
+lyse klar und ehrlich zu benennen.
+Während Sie sich im Hauptteil einer persönlichen Meinung enthalten sollten, darf die soge-
+nannte Verfassermeinung gut begründet im Fazit genannt werden. Die Fakultät begrüßt es
+sogar, wenn die Schlussbetrachtung eine persönliche Einschätzung und einen Ausblick aus
+Sicht der Studierenden beinhaltet. Die Verwendung der „Ich-“ oder „Wir-“Form wird unter-
+schiedlich diskutiert. Entsprechende Hinweise können mit Bezug auf den_die Verfasser_in
+oder den_die Autor_in gegeben werden, z. B. „Aus Sicht des Verfassers empfiehlt es sich,
+dass …“ oder „Die Autorin kann sich der Einschätzung aus folgendem Grund nicht anschlie-
+ßen: …“. Auf der Gegenseite wird jedoch argumentiert, dass ja auch so die individuelle Sicht-
+weise gegeben wird, eine sparsame Verwendung des Wortes „Ich“ also von identischem Inhalt
+und besserer Lesbarkeit wäre. Auch dieses Thema sollten Sie mit Ihrem_Ihrer Betreuer_in
+absprechen.
+Können Sie Bewertungen nicht sachlich begründen, so vermeiden Sie sie. Dies gilt auch für
+sogenannte Postulate, also Formulierungen mit „sollte“ und „müsste“.
+Abbildung 49
+Negativ-Beispiel zu Postulaten
+Anmerkung. Eigene Darstellung.
+Gendergerechte und nichtdiskriminierende Sprache
+Es entspricht nicht mehr dem aktuellen Stand von Rechtsprechung und Forschung zu Ge-
+schlechterrollen und sprachlicher Rezeption10, allein die männliche Form zu verwenden und
+als „generisches Maskulinum“ andere Geschlechter „mitzumeinen“.
+Es wird daher zunehmend allgemeingültig, alle Geschlechter sprachlich gleichermaßen sicht-
+bar zu machen. Daher gilt es eine Schreibweise für die Arbeit zu wählen, welche alle binären
+wie nicht binären Geschlechter berücksichtigt. Eine einheitliche Methodik dafür hat sich jedoch
+noch nicht etabliert. Sie können also aus einer ganzen Reihe von Möglichkeiten auswählen:
+10 und nach Meinung des Verfassers auch nicht den Höflichkeitsregeln wertschätzenden Umgangs
+Negativ-Beispiel:
+„Die heutige Wirtschaft beschleunigt sich immer mehr. Größte Marketingmaßnahmen wer-
+den angestrengt. Das kann niemals nützen bei derart exorbitanten Kostenexplosionen …“
+Negativ-Beispiel:
+„Ein Mitarbeitergespräch sollte einmal im Halbjahr stattfinden. Dies müsste genügen.“
+
+53
+• Verlaufsform (Studierende, Dozierende, Lesende…)
+• Geschlechterneutrale Bezeichnungen (Lehrkräfte, Angestellte, Leserschaft…)
+Diese Formen haben den Vorteil, dass Sie diese nach Belieben miteinander kombinieren kön-
+nen.
+• Doppelpunkt, der Vorteile bei manchem automatischen Vorlese-Moduls bieten soll
+(Student:in, Dozent:in, …)
+• „Gender*Sternchen (Student*innen, Professor*innen, Betreuer*in*innen, …)
+• „Gender_Gap“ (Student_innen, Professor_innen, Betreuer_innen, …), den wegen ei-
+ner existierenden Regel an der Hochschule Wismar auch dieser Leitfaden verwendet.
+Gebräuchlich, aber wegen des damit verbundenen binären Geschlechterbilds nicht mehr ganz
+zeitgemäß sind die nachfolgenden typographischen Markierungen:
+• Schrägstrich (Student/-in, Professor/-in, Betreuer/-in, … Achtung: der Duden schreibt
+hier einen Bindestrich vor)
+• „Majuskel-Binnen-I“ (StudentInnen, ProfessorInnen, BetreuerInnen, …)
+Diese typographischen Markierungen können Sie nach Belieben mit der Verlaufsform und
+neutralen Bezeichnungen kombinieren. An der Hochschule Wismar hat sich der „Gender_Gap“
+etabliert. Zu beachten gilt, dass eine gendersensible Schreibweise auch Auswirkungen auf die
+grammatische Form von Artikeln, Pronomen und Adjektiven nach sich zieht. Sprachlich unele-
+gante Formulierungen sind zu vermeiden. Achten Sie auf jeden Fall auf die grammatische
+Stimmigkeit von Nomen und Pronomen.
+Weitere, detaillierte Regeln zu nichtdiskriminierenden Formulierungen rund um die Themen
+sexuelle Orientierungen, körperliche oder geistige Einschränkungen, Ethnien etc. können Sie
+beispielsweise dem Kapitel 5 des aktuellen APA-Styleguides entnehmen.
+
+54
+7 Gestaltung von Tabellen und Abbildungen
+Mit der Veröffentlichung der siebten Auflage der APA-Standards wird empfohlen, grafische
+Darstellungen und Tabellen im Text abzubilden, sofern sie den Lesefluss nicht behindern und
+essenziell für das Verständnis des entsprechenden Aspektes sind. Sind die Darstellungen und
+Tabellen nicht essenziell oder länger als eine Seite, sollten sie als Anhang aufgeführt werden.
+Anhänge sind nicht in ihrem Umfang begrenzt. In beiden Fällen sollte an der entsprechenden
+Textstelle auf die Nummerierung der konkreten Abbildung oder Tabelle hingewiesen werden,
+bspw. (siehe Abb. 5) oder (siehe Anhang 2). Nach den APA-Standards sind Nummerierung
+und Titel über einer Tabelle oder Abbildung abzugeben. Weitere Anmerkungen, wie Quellen-
+belege erfolgen unterhalb einer Abbildung.
+Abbildungen erhalten eine Nummerierung in fett, welche als Überschrift zu platzieren ist. Eine
+zweizeilige Zeile darunter steht der Titel, welcher in kursiv zu schreiben ist. Anmerkungen und
+der Kurzbeleg stehen unterhalb der Abbildung. Falls es notwendig ist, können Erläuterungen
+und Legenden in die Abbildung integriert werden. Die Überschrift und der Titel sind in dersel-
+ben Schriftart und -größe wie der Text anzugeben. Anmerkungen und der Kurzbeleg sind um
+einen pt. zu verkleinern als der Text. Zwischen dem Text und der Abbildung bzw. Tabelle ist
+jeweils eine Zeile Abstand zu wählen.
+Abbildung 50
+Beispiel Formatierung einer Abbildung gemäß der APA-Standards
+Anmerkung. Nach American Psychological Association (2020, S. 225-226).
+An der Hochschule Wismar hat sich bewährt, dass Tabellen eine Überschrift und Abbildungen
+eine Unterschrift erhalten. Eine Nummerierung der Abbildungen und Tabellen ist zwingend
+notwendig. Es liegt ganz bei Ihnen, ob Sie die Bezeichnung „Abbildung“ bzw. „Tabelle“ aus-
+schreiben oder die Abkürzungen „Abb.“ bzw. „Tab.“ verwenden, solange Sie dabei auf eine
+einheitliche Verwendung achten. Sofern graphische Darstellungen und Tabellen Zitate dar-
+stellen oder KI-generiert sind, erfolgt ein Kurzbeleg unmittelbar unter der betreffenden Darstel-
+lung. Wurde die Abbildung eigenständig gestaltet bzw. verändert, so wird darauf hingewiesen:
+„(eigene Darstellung)“, „(modifiziert durch Verf.)“ oder „(in Anlehnung an ...)“. Nummerierung,
+Beschriftung und Kurzbeleg sind um einen pt. kleiner darzustellen als der Text. Bitte achten
+Sie auf eine einheitliche Verwendung.
+Abbildung 1
+Logo der Fakultät für Wirtschaftswissenschaften der Hochschule Wismar
+Quelle: Hochschule Wismar, 2021
+
+55
+In der vorliegenden Richtlinie haben wir bereits mit den vorhandenen Abbildungen eine Viel-
+zahl an Beispielen für den bewährten Standard an der Hochschule Wismar geliefert. Diese
+Vorgehensweise hat vor allem den Vorteil, in einschlägigen Textverarbeitungsprogrammen
+leicht ein automatisch erstelltes Verzeichnis zu generieren. Sie entspricht außerdem eher den
+Lesegewohnheiten aus Lehrbüchern und den meisten anderen Medien.
+Abbildung 51
+Beispiel Formatierung einer Abbildung gemäß den Standards der Hochschule Wismar
+Anmerkung. Eigene Darstellung
+Auch für die Gestaltung von Tabellen gibt es Vorgaben der APA-Standards. Mit der Numme-
+rierung und dem Titel wird genauso verfahren, wie bei den Abbildungen. Das gleiche gilt für
+relevante Erläuterungen und den Kurzbeleg, welche unter der Tabelle aufgeführt werden.
+Die Zahlen in den Spalten sind untereinander zu schreiben und die Spalten – und Zeilen-
+überschriften kurz zu wählen. Gemäß der APA-Standards werden Tabellen ohne vertikale
+Linien dargestellt. Horizontale Linien sind nur zu verwenden, wenn diese der Übersichtlich-
+keit dienen. Diese Meinung teilen nicht alle. Daher sprechen Sie die Gestaltung und Verwen-
+dung von horizontalen und vertikalen Linien mit Ihrem/Ihrer Betreuer/Betreuerin ab. Die zwei
+nachfolgenden Abbildungen von Tabellen dienen als Beispiel. Die erste Tabelle (Abb. 45)
+hält sich an die Vorgaben der APA-Standards, die zweite Tabelle (Abb. 46) ist eine Darstel-
+lung gemäß den Standards der Hochschule Wismar.
+Abbildung 1: Logo der Fakultät für Wirtschaftswissenschaften der Hochschule Wismar (Hoch-
+schule Wismar, 2021)
+
+56
+Abbildung 52
+Beispiel Formatierung einer Tabelle gemäß der APA-Standards
+Anmerkung. Nach American Psychological Association (2020, S. 199-200).
+Abbildung 53
+Beispiel Formatierung einer Tabelle gemäß den Standards der Hochschule Wismar
+Anmerkung. Eigene Darstellung.
+Tabelle 1
+Schönwetter-Tage in Deutschland
+Quelle: In Anlehnung an Mustermann, 2021, S. 99.
+Tabelle 1: Schönwetter-Tage in Deutschland
+Eigene Darstellung, in Anlehnung an Mustermann, 2021, S. 99.
+
+57
+8 Einsatz von generativer KI
+Einleitung
+Die zunehmende Verwendung von Tools der Künstlichen Intelligenz (KI) ist eine der zentralen
+Entwicklungstendenzen unserer Gegenwart. Sowohl generative (z. B. ChatGPT) als auch
+nicht-generative (z. B. Research Rabbit) KI-Tools finden somit auch im Studium immer häufi-
+ger Verwendung. Richtig genutzt, können sie Ideenfindung, Strukturierung und sprachliche
+Überarbeitung unterstützen. Sie ersetzen jedoch weder das eigene Denken noch die kritische
+Arbeit mit Fachliteratur. Ersetzende und unreflektierte Nutzung von KI kann den Kompetenz-
+erwerb hemmen, wohingegen bewusste und reflektierte Nutzung von KI diesen gezielt unter-
+stützt.
+Der verantwortungsvolle Umgang mit KI zählt zu den Kompetenzen, die im Studium erworben
+werden sollen. Die Anfertigung von wissenschaftlichen Arbeiten, wie Seminar- oder Projektar-
+beiten, bietet einen Rahmen, in dem diese Fähigkeit geübt und überprüft wird. Ein Bestandteil
+der Ausbildung in jedem Studiengang an der Fakultät für Wirtschaftswissenschaften der Hoch-
+schule Wismar ist die Befähigung zum wissenschaftlichen Arbeiten. Darunter wird die Fähig-
+keit verstanden, systematisch, kritisch und methodengeleitet eigenständig Erkenntnisse zu ge-
+nerieren, bestehendes und neues Wissen zu reflektieren sowie Argumente nachvollziehbar
+darzulegen.
+Generative KI-Tools bzw. KI-Modelle können dabei unterstützen, indem sie Bekanntes neu
+kombinieren. Sie ersetzen jedoch kein kreatives Denken. Der wissenschaftliche Wert einer
+Arbeit bemisst sich daher weniger am Umfang oder an der bloßen Verarbeitung von Daten
+und Informationen, sondern an der zielgerichteten Anwendung wissenschaftlicher Methoden
+und reflektierten sowie kritischen Nutzung von Technologien wie generativer KI.
+Dieser Leitfaden richtet sich an alle Studierenden der Fakultät für Wirtschaftswissenschaften
+und bietet eine Orientierung für den verantwortungsvollen und transparenten Einsatz von KI in
+wissenschaftlichen Arbeiten. Er ergänzt die bestehenden Hinweise zum wissenschaftlichen
+Arbeiten sowie die Ordnungen der Hochschule Wismar. Er bezieht sich im Folgenden vorran-
+gig auf öffentlich zugängliche generative KI-Tools (z. B. ChatGPT; online). Für lokal betriebene
+KI-Tools (z. B. mit LM Studio; offline), bei denen insbesondere keine Daten an Dritte übermittelt
+werden, können einzelne Hinweise, insbesondere zu Datenschutz sowie Verwendungsrecht,
+abweichen.
+Egal ob es sich um KI-Tools handelt, die online oder offline genutzt werden, die nachfolgenden
+Grundsätze gelten jedoch immer: KI-Nutzung transparent offenlegen, Eigenleistung sicherstel-
+len, KI-Ausgaben stets kritisch und fachlich prüfen und keine sensiblen/personenbezoge-
+nen/verwendungsrechtlich geschützten Daten/Dateien ohne Berechtigungen in öffentliche KI-
+Tools hochladen.
+Grundlage dieses Leitfadens sind die offiziellen Regelwerke der Hochschule Wismar, insbe-
+sondere die Rahmenprüfungsordnung (Hochschule Wismar, 2022), die Hinweise zum wissen-
+schaftlichen Arbeiten der Studiengänge Betriebswirtschaft, Wirtschaftsinformatik und Wirt-
+schaftsrecht (Hochschule Wismar, 2020, 2021, 2025) sowie die Grundsätze für den Einsatz
+
+58
+generativer KI an der Hochschule Wismar (Hochschule Wismar, 2024). Die folgenden Hin-
+weise gelten für alle Formen wissenschaftlicher Arbeiten, von Haus‑ und Seminararbeiten bis
+zu Bachelor- und Masterarbeiten.
+Auch dieser Teil des Leitfadens wird aufgrund der hohen Dynamik der Entwicklung von KI regel-
+mäßig aktualisiert und überarbeitet. Verbesserungsvorschläge oder Wünsche richten Sie bitte
+an:
+• Herrn Thomas Paetow (thomas.paetow@hs-wismar.de) und
+• Frau Prof. Dr. Marianne Schmolke (marianne.schmolke@hs-wismar.de).
+Nutzung von Künstlicher Intelligenz (KI)
+Künstliche Intelligenz (KI) bezeichnet die Fähigkeit einer Maschine, Aufgaben auszuführen,
+die wir mit dem menschlichen Verstand verbinden, z. B. Sprachverarbeitung, Textgenerierung,
+Bilderkennung oder Entscheidungsunterstützung (Kreutzer & Sirrenberg, 2019). Im Studium
+können sowohl generative als auch nicht‑generative KI‑Tools zum Einsatz kommen. Genera-
+tive KI-Tools erzeugen neue Inhalte (Text, Bild, Code etc.), nicht‑generative KI-Tools unter-
+stützen z. B. bei Transkriptionen von Interviews. Die Nutzung von generativen sowie nicht-
+generativen KI-Tools ist an der Hochschule Wismar grundsätzlich erlaubt, sofern sie unterstüt-
+zend erfolgt und transparent gemacht wird (Hochschule Wismar, 2024).
+Konkret erleichtern generative KI-Tools u. a. die Ideenfindung, indem sie automatische Glie-
+derungs- und Thesenvorschläge liefern. Sie unterstützen zudem die Literaturübersicht und Zi-
+tationsanalyse, indem sie relevante Publikationen identifizieren und deren Beziehungen visu-
+alisieren. Durch automatisierte Stil- und Grammatikprüfungen erhöhen sie die sprachliche Prä-
+zision von eigenen Fachtexten und mittels KI-basierter Transkriptionen kann die Aufbereitung
+qualitativer Daten beschleunigt werden. Außerdem bieten generative KI-Tools interaktive Re-
+flexionsimpulse für methodische Entscheidungen und können Prototypen von Diagrammen,
+Tabellen oder Programmierbeispielen, die die Anschaulichkeit verbessern, liefern. Neben dem
+wohl bekanntesten Beispiel der Gegenwart, ChatGPT (OpenAI), gibt es eine Vielzahl von wei-
+teren generativen als auch nicht-generativen KI-Tools mit teilweise unterschiedlichen Einsatz-
+möglichkeiten sowie unterschiedlicher Stärken und Schwächen im Rahmen wissenschaftlicher
+Arbeiten. Beispiele sind der Anlage 3 zu entnehmen, wobei die Liste keinen Anspruch auf
+Vollständigkeit und Aktualität erhebt.
+KI-Tools können somit eine Unterstützung bieten, jedoch ersetzen sie nicht das eigene Den-
+ken, die kritische Arbeit mit Fachliteratur oder die wissenschaftliche Verantwortung der Ver-
+fassenden. Bei KI-Tools handelt es sich ausschließlich um Werkzeuge, nicht um Autoren
+(COPE Council, 2024). Eine kritische Arbeit mit Fachquellen sowie eine eigene Auseinander-
+setzung mit dem Thema bleiben unerlässlich (Hochschule Wismar, 2024). Wir empfehlen ge-
+nerative KI für die Textgenerierung erst dann einzusetzen, wenn Sie über das notwendige
+Fachwissen verfügen, um die KI-Ausgaben auf Korrektheit prüfen und in den wissenschaftli-
+chen Diskurs einordnen zu können (siehe hierzu auch Kapitel 3.2). Sie sind jederzeit selbst
+dafür verantwortlich, die Inhalte Ihrer Arbeit zu verstehen und zu vertreten (Hochschule Wis-
+mar, 2024).
+
+59
+Sofern generative KI-Tools für das Erstellen von wissenschaftlichen Arbeiten verwendet wur-
+den, sind die folgenden, notwendigen Grundsätze stets zu erfüllen.
+Notwendig:
+• Generative KI-Tools sind vollständig zu dokumentieren und transparent zu kommunizieren.
+Dies beinhaltet: KI-Tool, Modell/Version, Datum, Verwendungszweck, betroffene Textstel-
+len und/oder Dateien (siehe Kapitel 4 sowie Anlage 2).
+• Generierte KI‑Inhalte (Ausgaben) sind stets kritisch zu prüfen und fachliche Aussagen aus-
+schließlich mit eigenständig eingesehener Fachliteratur zu belegen (siehe Kapitel 3.2), d.
+h. KI-Inhalte sind keine Quelle und somit nicht zitierfähig (siehe Kapitel 4.2; Ausnahme: KI-
+Ausgaben sind Forschungsgegenstand der wissenschaftlichen Arbeit und somit Primär-
+quellen, siehe Kapitel 4.4).
+• Es sind keine sensiblen/personenbezogenen/vertraulichen/nutzungsrechtlich geschützten
+Daten/Dateien (siehe Kapitel 3.4) in öffentlich zugängliche generative KI-Tools einzuge-
+ben/hochzuladen, sofern keine Berechtigungen hierfür vorliegen, da diese den Geltungs-
+bereich des Anwenders verlassen können (Nutzungsbedingungen erlauben teils Service-
+Verbesserung/Training der KI-Modelle).
+Zusätzlich, sofern es aus der Aufgabenstellung der Prüfungsleistung bzw. der Vorga-
+ben der Dozierenden resultiert oder KI-Ausgaben Forschungsgegenstand der wissen-
+schaftlichen Arbeit sind:
+• Die verwendeten KI-Eingaben („Prompts“) sowie generierten KI-Inhalte (Ausgaben) sind
+nachvollziehbar sowie prüfbar, z. B. mit repräsentativen Bildschirmfotos bzw. Exporten (z.
+B. PDF) oder persistenten Chat-IDs (URL), anzugeben. In welchem Umfang und in wel-
+chem Format Ein- und Ausgaben zu dokumentieren sind, ist mit den jeweiligen Dozieren-
+den abzusprechen und/oder der Aufgabenstellung der jeweiligen Prüfungsleistung zu ent-
+nehmen. Die Möglichkeiten der Dokumentation werden in Kapitel 4.5 thematisiert.
+8.2.1 Grenzen und unzulässiger Einsatz von generativer KI
+Bei aller Nützlichkeit gibt es klare Grenzen für den Einsatz von generativer KI. Jede Prüfungs-
+leistung muss überwiegend auf der eigenen Leistung der Studierenden beruhen (Hochschule
+Wismar, 2022). Es widerspricht dem Prinzip des selbstständigen wissenschaftlichen Arbei-
+tens, wenn generative KI-Tools dazu genutzt werden, die eigene Denkarbeit zu umgehen. Die
+folgenden Punkte beschreiben unzulässige oder problematische Formen sowie Grenzen der
+Nutzung von KI, die es zu vermeiden und/oder zu beachten gilt.
+8.2.2 Ghostwriting durch KI
+Die unhinterfragte Generierung einer wissenschaftlichen Arbeit (oder wesentlicher Teile da-
+von) durch eine KI, ohne die Angabe von überprüften Quellen, ist unzulässig. Wer seine Arbeit
+von einer KI schreiben lässt, verstößt gegen das Gebot der Eigenständigkeit. Gemäß Prü-
+fungsordnung wird die Abgabe eines von Dritten, und somit auch von einer KI verfassten und
+nicht gekennzeichneten Textes, als Täuschungsversuch gewertet, analog zum klassischen
+Ghostwriting, der mit „nicht ausreichend“ oder „nicht bestanden“ bewertet wird (Hochschule
+
+60
+Wismar, 2022). Dies gilt auch dann, wenn die Täuschung nachträglich bekannt wird (Hoch-
+schule Wismar, 2022).
+Hiervon abzugrenzen und zulässig ist hingegen die unterstützende Nutzung von KI-Tools, z. B.
+zur sprachlichen Überarbeitung oder als Formulierungshilfe, sofern die wissenschaftliche Ei-
+genleistung klar erkennbar bleibt. Maßgeblich ist, dass Studierende die inhaltliche Verantwor-
+tung tragen. Dazu gehört u. a. die Argumentation selbst zu entwickeln, Fachquellen stets ei-
+genständig zu prüfen und die Nutzung von generativen KI-Tools transparent, d. h. prüf- und
+nachvollziehbar darzulegen (siehe Kapitel 4). Das reine Überarbeiten von KI-Ausgaben genügt
+dabei nicht als Eigenleistung.
+8.2.3 Ungeprüfte Faktenübernahme
+Generative KI-Ausgaben (z. B. Texte, Bilder, Code, etc.) müssen im wissenschaftlichen Kon-
+text stets kritisch geprüft werden, was auf die Funktionsweise von KI-Modellen zurückzuführen
+ist. Die den generativen KI-Tools zugrundeliegenden KI-Modelle neigen u. a. zu „Halluzinatio-
+nen“, d. h. sie erfinden mitunter scheinbar plausible Inhalte, die aber falsch sind (etwa nicht
+existente Fakten oder erfundene Zitate und Quellen). Diese Phänomene entstehen, da große
+Sprachmodelle („Large Language Models“) Wortfolgen statistisch berechnen, ohne deren fak-
+tische Richtigkeit zu prüfen. Es ist ferner zu beachten, dass KI-Modelle auf sehr heterogenen
+Datenbeständen trainiert sind, deren wissenschaftliche Qualität teilweise nicht gegeben ist.
+Die Datensätze können bspw. aus unwissenschaftlichen Online-Quellen oder -Foren stammen
+und unterliegen keiner wissenschaftlichen Qualitätskontrolle. Dadurch ist es möglich, dass un-
+wissenschaftliche oder sogar falsche Informationen reproduziert und unzutreffende Zusam-
+menhänge hergestellt werden. Zudem verfügen generative KI-Tools über eine zeitlich be-
+grenzte Wissensbasis, d. h. sie wurden zu einem bestimmten Zeitpunkt trainiert und beinhalten
+keine Entwicklungen, Forschungsergebnisse oder rechtlichen Änderungen danach. Dadurch
+können Fakten oder Quellen veraltet sein, selbst wenn generative KI-Tools auf Internetquellen
+zugreifen, jedoch nicht auf aktuelle Bücher und Fachartikel. Besonders kritisch ist das bei dy-
+namischen Themenfeldern wie Wirtschaft, Technik oder Recht, in denen sich Wissensstände
+laufend verändern. Hinzu kommt, dass generative KI-Tools in der Regel keine Trennung zwi-
+schen Primär‑ und Sekundärquellen vornehmen, wodurch technisch Missverständnisse bei
+der Interpretation wissenschaftlicher Texte entstehen können. Ferner besteht auch die Gefahr
+von Verzerrungen („Biases“). Wenn Trainingsdaten geschlechtsspezifische, kulturelle oder ge-
+ografische Einseitigkeiten enthalten, werden diese auch in den generativen KI-Ausgaben fort-
+geschrieben. KI kann so unbewusst bestehende Stereotype oder dominante Sichtweisen ver-
+stärken.
+Zusammenfassend bedeutet dies, dass generative KI-Tools keine gesicherten Fakten erzeu-
+gen, sondern sprachlich kohärente Texte berechnen, deren Wahrheitsgehalt stets kritisch
+überprüft werden muss. Daher gilt, dass generierte Informationen erst dann wissenschaftlich
+relevant sind, wenn sie auf überprüfbare, eigenständig eingesehene und zitierfähige Fach-
+quellen zurückgeführt werden können.
+
+61
+8.2.4 Verbotene Hilfsmittelnutzung
+Allgemein können in Prüfungsleistungen (z. B. in Form einer Seminararbeit) die jeweiligen
+Dozierenden den Einsatz von Hilfsmitteln und damit auch von generativen KI-Tools festlegen.
+Ist der Einsatz von generativen KI-Tools in der Aufgabenstellung nicht ausdrücklich untersagt
+und ist dieser zudem hinsichtlich rechtlicher Aspekte uneingeschränkt möglich (siehe Kapitel
+3.4), ist die Nutzung unter den Grundsätzen dieses Leitfadens zulässig, was ebenfalls das
+Erstellen einer Bachelor- oder Masterarbeit betrifft. Sofern keine Regelung vorliegt, kontaktie-
+ren Sie dennoch vor Beginn der Bearbeitung die zuständigen Dozierenden und lassen sich die
+Zulässigkeit des Hilfsmittels bestätigen. Die Dozierenden werden für die jeweilige Prüfungs-
+leistung klare Vorgaben machen, welche Hilfsmittel zulässig sind.
+Ist der Einsatz von Hilfsmitteln, insbesondere generativer KI-Tools, hingegen ausdrücklich un-
+tersagt und Sie nutzen dennoch unerlaubt besagte Hilfsmittel, liegt ein Täuschungsversuch
+vor, der mit „nicht ausreichend“ oder „nicht bestanden“ bewertet wird (Hochschule Wismar,
+2022). Dies gilt auch dann, wenn die Täuschung erst nachträglich bekannt wird (Hochschule
+Wismar, 2022).
+8.2.5 Verstöße gegen rechtliche Vorgaben
+Unzulässig ist jede KI-Nutzung, die gegen geltende rechtliche Vorschriften verstößt. Zum Bei-
+spiel sollten personenbezogene oder vertrauliche Daten (etwa Probandendaten aus Umfragen
+oder interne Dokumente eines Unternehmens) nicht in öffentlich zugängliche KI-Tools hoch-
+geladen werden (außer es liegen Nutzungsberechtigungen vor), da dies gegen Datenschutz-
+und Geheimhaltungspflichten verstoßen kann. Die hochschuleigene KI stellt zwar grundsätz-
+lich sicher, dass keine personenbezogenen Daten gespeichert und an Dritte weitergeleitet
+werden. Da jedoch auch Microsoft-Dienste verwendet werden, sollten keine personenbezoge-
+nen Daten erfasst werden. Selbst wenn KI-Tools es ermöglichen, dass die Daten nicht für
+Trainingszwecke verwendet werden (Opt-out in den Einstellungen), besteht weiterhin ein Ri-
+siko. Auch bei KI-generierten Werken gelten die europäischen Regelungen zum Urheberrecht.
+Das gilt auch für die Erhebung und die Nutzung von sogenannten Trainingsdaten im Rahmen
+des Lernens der KI. KI-Diensteanbieter und Nutzer solcher Dienste müssen sich also bei der
+Nutzung fremder Inhalte an die geltenden Gesetze halten.
+Die Vervielfältigung, Verbreitung oder öffentliche Wiedergabe geschützter Inhalte, z. B. also
+die Veröffentlichung im Internet, ohne die Zustimmung des Rechtsinhabers, ist grundsätzlich
+nicht zulässig. Auch die Bearbeitung und Umgestaltung eines Werkes dürfen nur mit Zustim-
+mung des Urhebers veröffentlicht oder verwertet werden, sofern kein hinreichender Abstand
+zum benutzten Werk gewahrt wird. Sind die benutzten Werke im KI-generierten Inhalt aller-
+dings nicht mehr erkennbar, kann dieser frei verwendet werden.
+Gegen eine unrechtmäßige Verwendung können die Rechtsinhaber Unterlassungs- und Scha-
+densersatzansprüche geltend machen. So können z. B. Verleger aufgrund ihres Leistungs-
+schutzrechts gegen eine unrechtmäßige Verwendung ihrer Veröffentlichung im Ganzen oder
+in Teilen vorgehen (Bundesministerium der Justiz, 2024).
+Sie tragen allein die Verantwortung und das Risiko für rechtliche Verstöße bei der Nutzung
+öffentlich zugänglicher KI-Tools bzw. -Dienste. Stellen Sie daher vor jeder KI-Eingabe sicher,
+
+62
+ob eine rechtliche Erlaubnis vorliegt, und dokumentieren Sie im Zweifelsfall Ihre Abklärungen
+(z. B. E-Mail-Kommunikation mit Rechteinhabern oder Datenschutzbeauftragten).
+Deklarations- und Kennzeichnungspflichten beim Einsatz von KI-
+Tools
+Transparenz ist oberstes Gebot in wissenschaftlichen Arbeiten. Alle Stellen der wissenschaft-
+lichen Arbeit, die anderen Quellen im Wortlaut oder dem Sinn nach entnommen wurden, sind
+durch Angaben der Herkunft kenntlich zu machen. Das gilt ebenso für Zeichnungen, Skizzen,
+bildliche Darstellungen sowie für Online-Quellen (Hochschule Wismar, 2025). Das bedeutet,
+dass Inhalte, die durch generative KI‑Tools beeinflusst wurden, als solche eindeutig deklariert
+werden müssen und so zu kennzeichnen sind, dass sie prüf- und nachvollziehbar sind.
+8.3.1 KI-Verzeichnis und Ehrenwörtliche Erklärung
+Die transparente Darlegung von genutzten generativen KI-Tools erfolgt durch ein KI-Verzeich-
+nis in Form einer vollständigen Tabelle oder Liste, die nach der Ehrenwörtlichen Erklärung
+abgedruckt wird (siehe Anlage 3). In der Anlage sind je Zeile KI-Tool, Modell/Version, Datum,
+Verwendungszweck, betroffene Textstellen und/oder Dateien aufzuführen.
+Konkret besteht somit für jedes genutzte generative KI-Tool eine Deklarationspflicht und es ist
+anzugeben, wofür und in welchem Umfang es eingesetzt wurde, z. B. „ChatGPT (GPT-5): ver-
+wendet für sprachliche Überarbeitung der Einleitung (Kapitel 1), am 15.10.2025“. Durch eine
+solche Darlegung wird transparent, an welchen Stellen und in welchem Ausmaß KI-Unterstüt-
+zung in der Arbeit stattgefunden hat.
+Nicht-generative KI-Tools hingegen (z. B. Zitationsanalysen mit Research Rabbit) gelten als
+nicht kennzeichnungspflichtig, außer die Prüfungsleistung oder die Vorgaben der jeweiligen
+Dozierenden verlangen ausdrücklich die Angabe aller verwendeten Hilfsmittel oder aller KI-
+Tools.
+Für jede wissenschaftliche Arbeit (sofern von Prüfenden nichts anders dargestellt) ist eine Eh-
+renwörtliche Erklärung bzw. Selbstständigkeitserklärung abzugeben. Diese muss den Aspekt
+der Nutzung von generativer KI enthalten. Die Vorlage der Fakultät für Wirtschaftswissen-
+schaften ist der Anlage 1 zu entnehmen.
+8.3.2 Kennzeichnung KI-generierter Texte
+Für KI-generierte Texte gilt, dass es sich um keine wissenschaftlichen Texte handelt und somit
+nicht um zitierfähige Quellen. Eine Ausnahme bilden KI-Ausgaben, die selbst Forschungsge-
+genstand sind.
+Wenn Sie hingegen Texte auf Grundlage eigener Notizen/Stichpunkte, die auf selbst eingese-
+henen Fachquellen basieren, von generativer KI ausformulieren lassen, sind im Anschluss die
+KI-Ausgaben stets zu prüfen, da auch hier u. a. Halluzinationen, Verzerrungen, etc. auftreten
+können. Auch in diesem Fall kann generative KI nicht als wissenschaftliche Quelle zitiert wer-
+den, sondern es sind die Quellen anzugeben, die Sie für die Eingabe verwendet haben. Des
+Weiteren wird von einer wörtlichen 1:1‑Übernahme von generierten KI‑Texten („Copy‑Paste“)
+
+63
+dringend abgeraten, da unbeabsichtigt Plagiate entstehen können, die zum Nichtbestehen der
+Prüfungsleistung führen (Hochschule Wismar, 2022).
+8.3.3 Kennzeichnung KI-generierter Abbildungen und Tabellen
+Auch Abbildungen (z. B. Diagramme oder Bilder) und Tabellen können mithilfe von generativer
+KI (z. B. Midjourney; siehe Anlage 5) erstellt werden. Wenn generative KI als Hilfsmittel zur
+Erstellung von Abbildungen oder Tabellen eingesetzt wurde, die wissenschaftliche Grundlage
+(selbst eingesehene Fachquellen oder eigenen Daten und/oder Schlussfolgerungen; beachten
+Sie Kapitel 3.4) zitierfähig ist und die generierten Inhalte stets durch Sie geprüft werden, kön-
+nen diese im Rahmen einer wissenschaftlichen Arbeit genutzt werden. Wurden KI-generierte
+Abbildungen oder Tabellen jedoch ohne wissenschaftliche Grundlage erstellt, handelt es sich
+ebenfalls, wie bei KI-generierten Texten (siehe Kapitel 4.2), um keine zitierfähigen Quellen.
+Eine Ausnahme bilden, wie bereits dargelegt, KI-Ausgaben, die selbst Forschungsgegenstand
+sind und in Kapitel 4.4 thematisiert werden.
+Zur eindeutigen Kennzeichnung von KI-generierten Abbildungen und Tabellen muss der Titel
+der Abbildung um den Zusatz „(KI-generiert)“ ergänzt werden. Sofern die Abbildungen oder
+Tabellen auf Grundlage von eigenen Daten und/oder Schlussfolgerungen entstanden sind, ist
+dies in der Quellenangabe der Abbildungsunterschrift bzw. Tabellenüberschrift hervorzuge-
+ben. Dies gilt ebenfalls, wenn Inhalte auf Grundlage mindestens einer wissenschaftlichen
+Quelle visualisiert wurden. Das verwendete generative KI-Tool ist zudem in dem KI-Verzeich-
+nis (siehe Anlage 2), der vollständigen Liste der verwendeten generativen KI-Tools, aufzufüh-
+ren. Eine Bildunterschrift (im Folgenden eine fiktive Quellenangabe) könnte im Zitationsstil
+APA-7-DE wie folgt aussehen.
+Die nachfolgende Abbildung 1 wurde mithilfe von Perplexity AI erstellt und hierfür (fiktive) Da-
+ten in einen öffentlich zugänglichen KI-Dienst hochgeladen. Sofern Sie für die Erstellung einer
+wissenschaftlichen Arbeit mehrere generative KI-Tools verwenden, empfiehlt sich zudem die
+Nennung des jeweiligen generativen KI-Tools in der Quellenangabe in der entsprechenden
+Abbildungsunterschrift oder Tabellenüberschrift, wie das folgende Beispiel zeigt.
+Abbildung 54
+Teilnehmende an der Umfrage zu immersiven Technologien
+Abbildung x: Reifegradmodelle der digitalen Transformation (KI-generiert)
+Quelle: In Anlehnung an Grienitz (2025), S. 45 f.
+
+64
+Anmerkung. Eigene Darstellung basierend auf eigener Datenerhebung; erstellt mit Perplexity
+AI.
+Solche Hinweise schützen nicht nur vor dem Verdacht unsachgemäßer Hilfeleistung, sondern
+fördern zugleich die Nachvollziehbarkeit und Prüfbarkeit.
+Die Benennung der KI-Eingaben („Prompts“) sowie KI-Ausgaben ist nur bei ausdrücklicher
+Anforderung durch Prüfende/Dozierende erforderlich.
+8.3.4 Besonderheit: KI-generierte Inhalte als Forschungsgegenstand
+Ist in der Aufgabenstellung ausdrücklich vorgesehen, KI-Ausgaben (Texte, Abbildungen,
+Code, etc.) zu analysieren (z. B. Vergleich von Ausgaben verschiedener KI-Modelle bzw. -
+Tools oder Untersuchung von Verzerrungen in KI-Zusammenfassungen), gelten andere Krite-
+rien, als zuvor beschrieben. Solche KI-Ausgaben sind dann anzugebende Primärquellen. Das
+folgende Beispiel repräsentiert ein Zitat mit Verweis auf die dazugehörige Primärquelle (Per-
+plexity AI), die analog wie eine Internetquelle im Zitationsstil APA‑7‑DE dokumentiert werden
+kann:
+„Generative KI-Ausgaben sind grundsätzlich nur dann zitierwürdig, wenn sie transpa-
+rent nachvollziehbar, prüfbar und originär zur Bearbeitung der wissenschaftlichen Fra-
+gestellung beitragen; Voraussetzung ist stets eine eindeutige Angabe des verwendeten
+KI-Tools, der Version sowie des Erstellungszeitpunkts. Die Zitierfähigkeit ist jedoch da-
+rin beschränkt, dass KI keine eigenständige wissenschaftliche Autorität besitzt und ihre
+Ausgaben nicht als Primärquelle, sondern lediglich als Hilfsmittel oder Diskussions-
+grundlage dienen sollten. Aus Gründen der wissenschaftlichen Sorgfalt wird empfoh-
+len, KI-Ausgaben stets kritisch zu reflektieren, zu kontextualisieren und weiterführende
+Quellen zur Validierung heranzuziehen.“ (Perplexity AI, 2025)
+Im vorliegenden Beispiel ist die Quelle im Literaturverzeichnis wie folgt im Zitationsstil
+APA‑7‑DE abzudrucken.
+
+65
+Wie Sie dem Beispiel entnehmen können, ist in diesem Fall die eindeutige URL angegeben,
+so dass sichergestellt wird, dass die vollständigen KI-Eingaben und KI-Ausgaben durch die
+jeweiligen Dozierenden nachvollziehbar und prüfbar sind.
+Alternativ und immer, wenn das generative KI-Tool keine Möglichkeit der Bereitstellung der
+exakten URL ermöglicht, können repräsentative Bildschirmfotos (oder Exporte) im (elektroni-
+schen) Anhang der wissenschaftlichen Arbeit beigefügt werden. Auf das Abdrucken der URL
+im Literaturverzeichnis kann dann verzichtet werden. Stattdessen ist die Quelle adäquat als
+Dokument zu zitieren.
+8.3.5 Ein- und Ausgaben von KI-generierten Inhalten dokumentieren
+Das letzte Kapitel dieses Leitfadens widmet sich der Dokumentation von Ein- und Ausgaben
+(Prompts und Antworten) generativer KI-Tools. Diese erweiterte Dokumentationsebene kann
+ergänzend zur Deklarationspflicht von den jeweiligen Dozierenden gefordert werden, aus der
+Aufgabenstellung der Prüfungsleistung hervorgehen oder ist notwendig, wenn KI-Ausgaben
+selbst Forschungsgegenstand der wissenschaftlichen Arbeit sind.
+Das KI-Verzeichnis wird durch die Dokumentation von Ein- und Ausgaben keinesfalls ersetzt,
+d. h. das KI-Verzeichnis ist immer verpflichtend zu erstellen, sofern generative KI bei der Er-
+stellung der wissenschaftlichen Arbeit genutzt wurde. Die Dokumentation von Ein- und Aus-
+gaben ist als zusätzlicher, zweiter Schritt zu verstehen, der die Nachvollziehbarkeit und Prüf-
+barkeit erhöht.
+Die Dokumentation von Ein- und Ausgaben erfolgt entweder a) in Form von persistenten Chat-
+IDs, d. h. in Form einer URL oder b) durch repräsentative Bildschirmfotos oder Exporte (z. B.
+PDF) als (elektronische) Anlagen. Sie sollten sich für eine Form der Dokumentation entschei-
+den.
+Um den Dokumentationsaufwand nicht unverhältnismäßig zu erhöhen und gleichzeitig eine
+sinnvolle Nachvollziehbarkeit sowie Prüfbarkeit zu gewährleisten, empfiehlt es sich im Allge-
+meinen selektiv zu dokumentieren, d. h. nicht jede einzelne Ein- und Ausgabe sollte festge-
+halten werden. Vielmehr sind jene Ein- und Ausgaben zu dokumentieren, die einen substan-
+ziellen Einfluss auf den Inhalt der Arbeit hatten (z. B. bei der Entwicklung von ersten Entwürfen
+oder bei der Überarbeitung zentraler Textpassagen). Beachten Sie, dass Nachvollziehbarkeit
+und Prüfbarkeit stets gegeben sein müssen. Der geforderte Detailgrad kann sich zudem je
+nach Prüfungsleistung unterscheiden. Bei Unsicherheiten sollten Sie frühzeitig Rücksprache
+mit den jeweiligen Dozierenden halten.
+8.3.6 Persistente Chat-ID (URL)
+Die populärsten generativen KI-Tools, z. B. ChatGPT, bieten die Möglichkeit, einen Ge-
+sprächs- bzw. Chatverlauf über eine persistente URL (Chat-ID) bereitzustellen bzw. zu teilen.
+Sofern das verwendete generative KI-Tool diese Funktion bereitstellt, kann die Chat-ID im KI-
+Verzeichnis in der entsprechenden Spalte wie folgt dokumentiert werden.
+Perplexity AI (Hrsg.), 2025. Zitierfähigkeit und Zitierwürdigkeit von KI-Ausgaben in wissen-
+schaftlichen Arbeiten. [hier die persistente URL einfügen]
+
+66
+KI-Tool Modell/
+Version Verwendungszweck
+betroffene Text-
+stelle und/oder
+Dateien
+Datum der
+Verwendung
+Anhang/
+Chat-ID/
+Perplexity
+AI
+GPT-4
+Turbo
+Generieren von Abbil-
+dung 1 auf Basis eige-
+ner Daten.
+Abbildung 1: Teil-
+nehmende an der
+Umfrage zu immer-
+siven Technologien
+(KI-generiert).
+14.10.2025
+[hier die per-
+sistente URL
+einfügen]
+Sofern generative KI selbst Forschungsgegenstand ist (siehe Kapitel 4.4) und die KI-Ausgaben
+dementsprechend als Primärquellen zu zitieren sind, müssen diese ebenfalls im Literaturver-
+zeichnis angegeben werden.
+Abbildung 55
+Generative KI-Inhalte als Primärquelle in Citavi anlegen
+Anmerkung. Eigene Darstellung.
+Für umfangreiche wissenschaftliche Arbeiten empfehlen wir die Nutzung einer Literaturverwal-
+tungssoftware wie Citavi oder Zotero. Citavi steht Studierenden und Mitarbeitenden der Hoch-
+schule Wismar als kostenlose Campuslizenz zur Verfügung und kann sowohl als Desktop-
+Version als auch über Citavi Web im Browser genutzt werden. Um KI-generierte Inhalte als
+Primärquellen in Citavi aufzunehmen, empfehlen wir diese als Internetdokument (siehe Abbil-
+dung 2) anzugeben.
+8.3.7 Bildschirmfotos oder Exporte als (elektronische) Anlagen
+Aus technischer Sicht ist es nicht immer möglich, eine persistente URL (Chat-ID) anzugeben.
+Dies betrifft zum gegenwärtigen Zeitpunkt einige öffentlich zugängliche sowie vor allem lokal
+betriebene generative KI-Tools. In solchen Fällen sind repräsentative Bildschirmfotos oder Ex-
+porte (z. B. als PDF) der Ein- und Ausgaben als (elektronische) Anlagen der Arbeit bereitzu-
+stellen. Diese müssen mindestens folgende Informationen enthalten:
+• Den vollständigen Prompt (Eingabe)
+
+67
+• Die generierten Antworten/Inhalte (oder relevante Ausschnitte bei sehr langen Ausgaben)
+• Name des verwendeten generativen KI-Tools (sofern nicht enthalten manuell ergänzen)
+• Datum der Nutzung (sofern nicht enthalten manuell ergänzen)
+Ein Beispiel für eine Beschriftung der Anlage, sofern diese nicht elektronisch beigefügt ist,
+sieht wie folgt aus, ist im Anlagenverzeichnis aufzuführen und bezieht sich auf die Abbildung
+1. Die inhaltliche Ausgestaltung der Mindestanforderungen können Sie der Anlage 4 entneh-
+men.
+Ob Bildschirmfotos oder Exporte (z. B. PDF) als elektronische Anlage oder Anlage innerhalb
+der Arbeit (Printfassung) bereitzustellen, ist mit den jeweiligen Dozierenden abzustimmen. So-
+fern es keine verbindliche Vorgabe gibt, empfehlen wir die Ein- und Ausgaben der generativen
+KI-Tools stets als Anlagen in der wissenschaftlichen Arbeit (Printfassung) abzudrucken.
+Anhang 4: Perplexity AI – „Teilnehmende an der Umfrage zu immersiven Technologien“
+
+68
+9 Tipps und Tricks
+Abschließend möchten wir auf typische Fehler hinweisen. Ebenfalls möchten wir Ihnen eine
+Hilfestellung für die Zeitplanung bereitstellen sowie Buchempfehlungen aussprechen.
+Häufige Fehler
+Typische Formfehler
+• Auf dem Deckblatt befindet sich eine Seitenzahl.
+• Das Inhaltsverzeichnis beginnt mit der Seitenzahl eins.
+• Das Inhaltsverzeichnis enthält das Inhaltsverzeichnis.
+• Die Verzeichnisse haben keine oder arabische Seitenzahlen.
+• Das Inhaltsverzeichnis ist nicht vollständig.
+• Zu einem Gliederungspunkt einer Ebene existiert kein zweiter Gliederungspunkt.
+• In den Fußnoten werden Internetseiten als Link zitiert.
+• Zitierte Quellen fehlen im Literaturverzeichnis.
+• Eine Endkorrektur von Rechtschreibung, Zeichensetzung und Grammatik ist nicht
+erfolgt.
+Typische Fehler bei der Recherche
+• Bei der Recherche nach Literatur wird Google verwendet.
+• Datenbanken werden analog zu Google genutzt statt mit intelligenter Suche.
+• Es wird nur eine, weil leicht zugängliche, Datenbank verwendet.
+• Es wird ohne Not unwissenschaftliche Literatur verwendet oder aus Wikipedia
+oder Statista zitiert.
+• Die Literaturauswahl ist einseitig und beschränkt sich nur auf deutschsprachige
+Quellen.
+• Die Arbeit beschränkt sich auf nur eine Seite des Diskurses.
+Typische Fehler im Inhalt
+• Es werden Behauptungen aufgestellt, also Ist-Aussagen getroffen, die weder ar-
+gumentativ oder empirisch hergeleitet noch mit einer Quelle belegt werden.
+• Es fehlt eine formulierte Fragestellung oder Hypothese.
+• In der gesamten Arbeit fehlt der rote Faden.
+• Fachbegriffe werden nicht oder falsch verwendet oder nicht genauer erläutert.
+• Die Arbeit enthält Gedankensprünge.
+• Im Fazit wird die Fragestellung nicht noch einmal aufgegriffen.
+Zeitplanung
+Ein wichtiger Aspekt ist die zeitliche Einteilung der Arbeit, damit ein erfolgreiches Endresultat
+erreicht werden kann. Daher muss ein Zeitrahmen bekannt sein, um die Bearbeitungsschritte
+konkret planen zu können. Für gewöhnlich ist bei einer Abschlussarbeit, aber auch bei einer
+Seminar- oder Hausarbeit ein Abgabetermin bekannt. Anhand dessen kann eine konkrete Zeit-
+
+69
+planung erfolgen. Es ist zu empfehlen, die Bearbeitungszeit in drei Teilbereiche zu unterglie-
+dern. Beträgt die Bearbeitungszeit z. B. neun Wochen, planen Sie folgende Arbeitsschritte für
+die ersten drei Wochen ein:
+• Erhalt des Themas
+• Themenreflexion
+• Gedankensammlung
+• Grobgliederung
+• Stoffsammlung / Materialsuche.
+Die nachfolgenden drei Wochen sind dann für die Materialauswertung und Detailgliederung
+vorgesehen. In den letzten drei Wochen wird der Text verfasst, Korrektur gelesen und an-
+schließend die Arbeit finalisiert und abgegeben. Diese Zeitplanung stellt sich wie folgt grafisch
+dar:
+Abbildung 56
+Zeitplanung für die Anfertigung einer wissenschaftlichen Arbeit
+Anmerkung. Nach Sohr & Burchert (2008).
+Abgabe
+Wie viele Exemplare in welcher Form Sie einreichen müssen, entnehmen Sie für Abschluss-
+arbeiten bitte der für Sie maßgeblichen Prüfungsordnung. I.d.R. sind hier gebundene schriftli-
+che Exemplare sowie zusätzlich eine pdf-Version (kein softwarespezifisches Format wie z. B.
+.docx!) für die Plagiatskontrolle erforderlich. Bei Hausarbeiten, Protokollen und anderen Prü-
+fungsleistungen sprechen Sie die Abgabe mit den Lehrenden ab. Ob die ehrenwörtliche Erklä-
+rung in dieser Prüfungsleistung verlangt wird, könnten Sie im Einzelfall ebenfalls absprechen.
+Im Zweifel sollten Sie aber alle in dieser Richtlinie genannten Elemente einreichen.
+
+IX
+Literaturverzeichnis
+American Psychological Association. (2020). Publication manual of the American Psychologi-
+cal Association: The official guide to APA style (7. Auflage). American Psychological
+Association.
+Brink, A. (2013). Anfertigung wissenschaftlicher Arbeiten: Ein prozessorientierter Leitfaden
+zur Erstellung von Bachelor-, Master- und Diplomarbeiten (5. Auflage). Springer Gabler.
+https://doi.org/10.1007/978-3-658-02511-3
+Bundesministerium der Justiz (Hrsg.). (2024, 5. März). Künstliche Intelligenz und Urheber-
+recht: Fragen und Antworten. https://www.bmjv.de/SharedDocs/Downloads/DE/The-
+men/Nav_Themen/240305_FAQ_KI_Urheberrecht.pdf?__blob=publicationFile&v=2
+COPE Council (Hrsg.). (2024). Authorship and AI tools. https://doi.org/10.24318/cCVRZBms
+Ebster, C. & Stalzer, L. (2017). Wissenschaftliches Arbeiten für Wirtschafts- und Sozialwis-
+senschaftler (5. Auflage). facultas.
+Hahne, A. (2014). Soft Skills für Bachelor: Eine Arbeitshilfe für das gesamte Studium. Teil I:
+Vorarbeit und Erstellung wissenschaftlicher Arbeiten. Erasmus Verl.
+Heesen, B. (2014). Wissenschaftliches Arbeiten: Methodenwissen für das Bachelor-, Master-
+und Promotionsstudium (3. Auflage). Springer Gabler.
+Hochschule Wismar (Hrsg.). (2020). Hinweise zur Form und Gestaltung wissenschaftlicher
+Hausarbeiten im Studiengang Wirtschaftsrecht (August 2020).
+Hochschule Wismar (Hrsg.). (2021). Hinweise für Wissenschaftliche Arbeiten: in den Studi-
+engängen der Wirtschaftsinformatik der Fakultät für Wirtschaftswissenschaften der Hoch-
+schule Wismar.
+Hochschule Wismar (Hrsg.). (2022). Rahmenprüfungsordnung der Hochschule Wismar Uni-
+versity of Applied Sciences: Technology, Business and Design. https://www.hs-wis-
+mar.de/storages/hs-wismar/HSW_zentral/Organisation/Satzungen___Ordnungen/Prue-
+fungs_und_Studienordnungen/Rahmenpruefungsord-
+nung_19.10.2012_idF_7.AES_16.12.2022.pdf
+Kreutzer, R. T. & Sirrenberg, M. (2019). Was versteht man unter Künstlicher Intelligenz und
+wie kann man sie nutzen? In R. T. Kreutzer & M. Sirrenberg (Hrsg.), Künstliche Intelligenz
+verstehen (S. 1–71). Springer Fachmedien Wiesbaden. https://doi.org/10.1007/978-3-658-
+25561-9_1
+Bundesministerium der Justiz (Hrsg.). (2024, 5. März). Künstliche Intelligenz und Urheber-
+recht: Fragen und Antworten. https://www.bmjv.de/SharedDocs/Downloads/DE/The-
+men/Nav_Themen/240305_FAQ_KI_Urheberrecht.pdf?__blob=publicationFile&v=2
+COPE Council (Hrsg.). (2024). Authorship and AI tools. https://doi.org/10.24318/cCVRZBms
+Hochschule Wismar (Hrsg.). (2020). Hinweise zur Form und Gestaltung wissenschaftlicher
+Hausarbeiten im Studiengang Wirtschaftsrecht (August 2020).
+
+X
+Hochschule Wismar (Hrsg.). (2021). Hinweise für Wissenschaftliche Arbeiten: in den Studi-
+engängen der Wirtschaftsinformatik der Fakultät für Wirtschaftswissenschaften der Hoch-
+schule Wismar.
+Hochschule Wismar (Hrsg.). (2022). Rahmenprüfungsordnung der Hochschule Wismar Uni-
+versity of Applied Sciences: Technology, Business and Design. https://www.hs-wis-
+mar.de/storages/hs-wismar/HSW_zentral/Organisation/Satzungen___Ordnungen/Prue-
+fungs_und_Studienordnungen/Rahmenpruefungsord-
+nung_19.10.2012_idF_7.AES_16.12.2022.pdf
+Hochschule Wismar (Hrsg.). (2024). Grundsätze für den Einsatz von generativer KI im Be-
+reich von Lehre und Studium an der Hochschule Wismar. https://www.hs-wismar.de/stora-
+ges/hs-wismar/HSW_zentral/Einrichtungen/DEQ/E-Learning/Files/231218_Grund-
+saetze_generative_KI_Hochschule-Wismar.pdf
+Hochschule Wismar (Hrsg.). (2025). Hinweise für wissenschaftliche Arbeiten.
+https://www.fww.hs-wismar.de/studium/im-studium/wissenschaftliches-arbeiten/
+Kreutzer, R. T. & Sirrenberg, M. (2019). Was versteht man unter Künstlicher Intelligenz und
+wie kann man sie nutzen? In R. T. Kreutzer & M. Sirrenberg (Hrsg.), Künstliche Intelligenz
+verstehen (S. 1–71). Springer Fachmedien Wiesbaden. https://doi.org/10.1007/978-3-658-
+25561-9_1
+Perplexity AI (Hrsg.). (2025). Zitierfähigkeit und Zitierwürdigkeit von KI-Ausgaben in wissen-
+schaftlichen Arbeiten. Perplexity. https://www.perplexity.ai/search/zitierfahigkeit-und-zitier-
+wurd-mYwLNpxkQkWoAefohBvjCw#0
+Saunders, M.; Lewis, P.; Thornhill, A. (2019). Research methods for business students (8.
+Auflage). Pearson.
+Sohr, S. & Burchert, H. (2008). Praxis des wissenschaftlichen Arbeitens: Eine anwendungs-
+orientierte Einführung. Studien- und Übungsbücher der Wirtschafts- und Sozialwissen-
+schaften. http://www.degruyter.com/search?f_0=isbnissn&q_0=9783486846829&se-
+archTitles=true
+Striewe, Frank (2008). Wissenschaftliches Arbeiten. Foliensatz der FH Münster
+Swiss Academic Software GmbH. (2019). Citavi - Literaturverwaltung und Wissensorganisa-
+tion. https://link.springer.com/content/pdf/10.1007/s10503-020-09512-4.pdf
+Yu, S. & Zenker, F. (2020). Schemes, Critical Questions, and Complete Argument Evalua-
+tion. Argumentation, 34(4), S. 469–498. https://doi.org/10.1007/s10503-020-09512-4
+
+XI
+Anlagenverzeichnis
+Anlage 1: Vorlage Titelblatt ................................................................................................ XII
+Anlage 2: Vorlage ehrenwörtliche Erklärung ...................................................................... XIII
+Anlage 3: Vorlage Tabelle KI-Verzeichnis………………………………………………………….X
+
+XII
+Anlage 1: Vorlage Titelblatt
+Fakultät für Wirtschaftswissenschaften
+Bachelor-Thesis
+Titel der Arbeit
+Abschlussarbeit zur Erlangung des Grades eines
+Bachelor of Arts (B.A.) / Master of Arts (M.A.)
+in >Name Studiengang<
+der Hochschule Wismar
+eingereicht von: Marion Musterfrau
+Studiengang Betriebswirtschaftslehre
+Matrikelnummer: XXXXX
+Erstgutachterin: Prof. Dr. Erika Mustermann
+Zweitgutachter: Dr. Max Mustermann
+Wismar, den 30. Februar 2026
+
+XIII
+Anlage 2: Vorlage ehrenwörtliche Erklärung
+Ehrenwörtliche Erklärung
+Hiermit erkläre ich, dass ich die vorliegende Arbeit selbständig verfasst und keine anderen
+als die angegebenen Hilfsmittel benutzt habe.
+Die Stellen der Arbeit, die anderen Quellen im Wortlaut oder dem Sinn nach entnommen
+wurden, sind durch Angaben der Herkunft kenntlich gemacht. Dies gilt auch für Zeichnungen,
+Skizzen, bildliche Darstellungen sowie für Quellen aus dem Internet.
+Sofern generative KI-Tools als Hilfsmittel bei der Erstellung der Arbeit eingesetzt wurden, habe
+ich je verwendetem KI-Tool mindestens Modell und Version, Datum und Verwendungszweck,
+sowie die betroffenen Textstellen und/oder Dateien nachvollziehbar und prüfbar in der Anlage
+„KI-Verzeichnis“ dargelegt.
+Ich erkläre ferner, dass ich die vorliegende Arbeit in keinem anderen Prüfungsverfahren als
+Prüfungsarbeit eingereicht habe oder einreichen werde.
+Die eingereichte schriftliche Arbeit entspricht der elektronischen Fassung. Ich stimme zu, dass
+eine elektronische Kopie gefertigt und gespeichert werden darf, um eine softwaregestützte
+Überprüfung (z. B. mittels Anti-Plagiatssoftware) zu ermöglichen
+.
+Wismar, den ……. Unterschrift
+
+XIV
+Anlage 4: KI-Verzeichnis
+Hinweis: Je verwendetem generativen „KI-Tool“ eine Zeile anlegen. Bei mehrfacher Nutzung desselben
+Tools sind separate Zeilen anzulegen. Die Spalten „Verwendungszweck“, „betroffene Textstelle
+und/oder Dateien“ sowie „Datum der Verwendung“ sind stets und präzise ausfüllen.
+Zusätzlich, sofern es aus der Aufgabenstellung der Prüfungsleistung bzw. den Vorgaben der Dozieren-
+den resultiert oder KI-Ausgaben Forschungsgegenstand der wissenschaftlichen Arbeit sind, ist die
+Spalte „Anhang/Chat-ID“ ebenfalls auszufüllen. Wie in Kapitel 4.5 dargelegt, ist eine Form der Doku-
+mentation (Anhang oder Chat-ID) zu wählen.
+Die Tabelle kann ebenfalls im Querformat abgedruckt werden.
+KI-Tool Modell/
+Version Verwendungszweck
+betroffene Text-
+stelle und/oder
+Dateien
+Datum der
+Verwendung
+Anhang/
+Chat-ID
+ChatGPT
+GPT-5 Pro
+(Stable)
+Iterative sprachliche
+Überarbeitungen: Prü-
+fung und Vereinheitli-
+chung von Rechtschrei-
+bung und Stil, Formulie-
+rungsalternativen mit
+anschließender manu-
+eller Prüfung
+Kapitel 1 bis 4
+Anlage 5
+erstmalig am
+10.06.2025,
+letztmalig am
+16.10.2025
+-
+Perplexity
+AI
+GPT-4
+Turbo
+Forschungsgegenstand:
+KI-Antwort zur Frage
+„Sind KI-Ausgaben zi-
+tierfähig/-würdig?“ er-
+zeugt und als direktes
+Zitat übernommen.
+Seite 7, Abs. 2. 12.10.2025
+Vollständiger
+Chat-Verlauf
+s. Anlage 3
+GPT-4
+Turbo
+Generieren von Abbil-
+dung 1 auf Basis eige-
+ner Daten.
+Abbildung 1: Teil-
+nehmende an der
+Umfrage zu immer-
+siven Technologien
+(KI-generiert).
+14.10.2025
+Vollständiger
+Chat-Verlauf
+s. Anlage 4
+
+XV
+Anlage 5: KI-Tools und ihre Anwendungsmöglichkeiten
+(Achtung: Aktualität und in der
+Folge Qualität sind aufgrund der erheblichen Dynamik keinesfalls gesichert!)
+• ChatGPT (OpenAI) / Claude (Anthropic), Google Notebook und andere LLMs): Text-
+basierte Dialogsysteme (Chatbots) zur Ideenfindung, Gliederungserstellung, Formulie-
+rungshilfe oder zur Erklärung komplexer Sachverhalte. Mit gezielten Eingaben (Prompts)
+lassen sich Vorschläge für Gliederungen oder Aspekte eines Themas erhalten („Halluzi-
+nationen“ und „Bias“ möglich). https://chat.openai.com, https://claude.ai/ , https://note-
+booklm.google/
+• DALL·E / Stable Diffusion: Bildgenerierende KI-Modelle, die aus Texteingaben grafische
+Inhalte erzeugen. Während DALL·E von OpenAI bereitgestellt wird, ist Stable Diffusion
+quelloffen und auch lokal nutzbar. https://openai.com/dall-e, https://stablediffusion-
+web.com
+• DeepSeek: Fokus auf „Reasoning“, mathematische Berechnungen und Programmieren.
+Geeignet zur Lösung von Text-, Codierungs- und Analyseaufgaben, für wissenschaftliche
+Projekte im Bereich Mathematik, Logik und Datenanalyse verwendbar. https://deep-
+seek.com/
+• Perplexity: Recherche‑Chatbot mit Live-Anbindung ans Internet, direkten Quellennach-
+weisen und aktuellen Informationen für Literatur- und Quellenrecherche. https://www.per-
+plexity.ai
+• DeepL: Übersetzungen zwischen vielen Sprachen, insbesondere für Deutsch-Englisch ge-
+eignet. Die kostenpflichtige Pro-Version bietet zusätzliche Sicherheitsfunktionen wie sofor-
+tige Löschung hochgeladener Texte. https://www.deepl.com
+• Grammarly / Duden Mentor: Analyse von Grammatik, Rechtschreibung sowie Stil von
+selbstverfassten Texten. Grammarly ist für englischsprachige Texte optimiert, während
+Duden Mentor auf dem deutschen Regelwerk basiert. https://www.grammarly.com,
+https://mentor.duden.de
+• Iris.ai: Semantische Recherche, die auf Basis einer eingegebenen Fragestellung potenzi-
+ell passende wissenschaftliche Publikationen vorschlägt. Nützlich zur Orientierung in
+neuen Forschungsfeldern oder für systematische Literaturrecherchen. https://iris.ai
+• Research Rabbit: Visuelle Literatur-Verknüpfung, das Publikationen anhand von Zitati-
+onsbeziehungen verknüpft. Hilfreich für explorative Suchen und zum Aufbau thematischer
+Literaturlisten. https://www.researchrabbit.ai
+• ChatPDF / Humata: Frage‑Antwort‑Lesehilfe für PDF-Dokumente mithilfe eines textba-
+sierten Dialogsystems, die Verweise auf Textstellen liefern. Sensible oder urheberrechtlich
+geschützte Daten sollten nicht (ohne Rücksprache) verarbeitet werden.
+https://www.chatpdf.com, https://www.humata.ai
+
+XVI
+• Elicit: KI-gestützter „Forschungsassistent“, der konkrete Fragen mit Hilfe wissenschaftli-
+cher Publikationen beantwortet. Vor allem in frühen Projektphasen hilfreich, um einen
+Überblick über den Stand der Forschung zu erhalten. https://elicit.org
+MAXQDA mit AI-Assist / Transcribe (VERBI GmbH): Qualitative Data Analysis Software für
+Interviews, Fokusgruppen und offene Antworten. Bietet Import/Transkription von Audio/Video,
+Codieren, Visualisierungen und Intercoder-Abgleich. Mit generativer KI-Integration (AI-Assist)
+stehen Funktionen wie Zusammenfassungen, Paraphrasen und Code-/Subcode-Vorschläge
+zur Verfügung (DSGVO-konform). https://www.maxqda.com/de

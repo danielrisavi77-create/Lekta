@@ -1,0 +1,854 @@
+Orientierungsrahmen für die formale Gestaltung einer
+schriftlichen Beleg- oder Abschlussarbeit
+(unverbindlicher Vorschlag, Stand 07.03.2025)
+Autor(en): Johanna Gröpler, Dr. Rainer Stollhoff
+Projekt (Matrikelnr.): 123456
+Erster Gutachter: Kommission zur Sicherung guter wissenschaftlicher Praxis
+Zweiter Gutachter: Dr. Ariane Schröder
+
+1
+IInhaltsverzeichnis
+ABBILDUNGSVERZEICHNIS ............................................................................................................. 3
+TABELLENVERZEICHNIS ................................................................................................................. 3
+ABKÜRZUNGSVERZEICHNIS ............................................................................................................ 4
+1 EINLEITUNG......................................................................................................................... 5
+2 AUFBAU UND ROTER FADEN ................................................................................................... 5
+2.1 Abstract ................................................................................................................. 5
+2.2 Einleitung ............................................................................................................... 6
+2.3 Hauptteil ................................................................................................................ 6
+2.4 Schluss ................................................................................................................... 6
+3 LAYOUT .............................................................................................................................. 7
+3.1 Formatierung des Textes und Seitenlayout .......................................................... 7
+3.2 Nummerierung und Verzeichnisse ........................................................................ 9
+4 ZITATION UND QUELLENANGABEN ......................................................................................... 11
+4.1 Kriterien zur Quellenbewertung .......................................................................... 12
+4.1.1 Zitierfähigkeit ............................................................................................... 12
+4.1.2 Zitierwürdigkeit ............................................................................................ 13
+4.1.3 Themenrelevanz........................................................................................... 14
+4.2 Zitieren................................................................................................................. 14
+4.3 Quellenangaben und Literaturliste ..................................................................... 15
+4.4 Plagiat .................................................................................................................. 18
+4.5 Künstliche Intelligenz ........................................................................................... 19
+4.5.1 Angabe aller als Hilfsmittel eingesetzten KI-Tools....................................... 20
+4.5.2 Kennzeichnung von sinngemäßer oder wörtlicher Übernahme ................. 21
+4.5.3 Dokumentation von sinngemäßer und wörtlicher Übernahme .................. 22
+5 SPRACHGEBRAUCH ............................................................................................................. 23
+5.1 Wissenschaftlicher Stil......................................................................................... 23
+5.2 Orthografie und Grammatik ................................................................................ 24
+LITERATUR ............................................................................................................................... 25
+ANHANG ................................................................................................................................. 26
+I. Zeitplanung ............................................................................................................... 27
+II. Checkliste vor der Abgabe........................................................................................ 28
+III. Literatur zum wissenschaftlichen Arbeiten (Auswahl) ............................................ 29
+A) Ratgeber zum wissenschaftlichen Arbeiten ..................................................... 29
+
+2
+B) Zitieren .............................................................................................................. 29
+C) Sprachstil........................................................................................................... 30
+D) Grammatik, Orthografie, Typografie und Layout ............................................. 30
+
+3
+AAbbildungsverzeichnis
+Abbildung 1: Kapitelnummerierung in einer wissenschaftlichen Beleg-/Abschlussarbeit ... 9
+Abbildung 2: Seitennummerierung in einer wissenschaftlichen Beleg-/Abschlussarbeit .. 11
+Abbildung 3: “Pointillist painting of a sheep in a sunny field of blue flowers”, Bild generiert
+von DALL-E, 08.03.2023. ...................................................................................................... 22
+Tabellenverzeichnis
+Tabelle 1: Formatierungswerte ............................................................................................. 8
+Tabelle 2: Übersicht aller eingesetzten KI-Tools ................................................................. 20
+Tabelle 3: Auflistung verwendeter Prompts........................................................................ 21
+
+4
+AAbkürzungsverzeichnis
+DOI Digital Object Identifier
+HRZ Hochschulrechenzentrum
+LV Literaturverwaltung
+TVP Textverarbeitungsprogramm
+
+5
+11 Einleitung
+In einer wissenschaftlichen Beleg- oder Abschlussarbeit zeigen Sie, dass Sie selbstständig
+ein Thema bearbeiten, die Methoden Ihres Faches anwenden können und die Techniken
+des wissenschaftlichen Arbeitens kennen. Je nach Qualifikationsstufe einer Arbeit gibt es
+unterschiedliche inhaltliche und fachliche Anforderungen, die Sie mit Ihrer
+Betreuungsperson besprechen. Wenn diese keine konkreten Wünsche bezüglich der
+formalen Seite der Arbeit äußern, können Sie sich an der vorliegenden unverbindlichen
+Empfehlung orientieren.
+2 Aufbau und roter Faden
+Der rote Faden bezeichnet den logischen Aufbau der Argumentation und der Struktur Ihrer
+Arbeit und sollte sich durch den gesamten Text ziehen. Das beginnt bei der sinnvollen
+Anordnung der Hauptkapitel und setzt sich fort über die Abschnitte innerhalb eines Kapitels
+bis hin zu einzelnen Sätzen. Der Text sollte keine Ansammlung von erarbeitetem Material
+sein, sondern immer auf die Forschungsfrage und ihrer Beantwortung ausgerichtet sein.
+Eine wissenschaftliche Arbeit umfasst Einleitung, Hauptteil und Schluss. In einigen
+Studiengängen wird zusätzlich ein Abstract verlangt. Im Folgenden werden die Inhalte
+dieser Teileerläutert.
+2.1 Abstract
+Ein Abstract ist eine Zusammenfassung der gesamten Arbeit und wird zwischen Deckblatt
+und Inhaltsverzeichnis eingefügt. Gemäß § 26(3) der Rahmenordnung der TH Wildau sind
+sie verpflichtet, diesen Abstract sowohl in deutscher als auch in englischer Version
+einzureichen. Ein Abstract dient der ersten Orientierung über den Inhalt und sollte nicht
+mehr als eine halbe Seite umfassen. Folgende Punkte sollten aufgegriffen werden:
+x Forschungsfrage inklusive ihrer Relevanz
+x Methode, mithilfe derer die Forschungsfrage bearbeitet wurde
+x Gegenstand bzw. Material, das untersucht wurde
+x Untersuchungsergebnisse
+
+6
+x Hauptschlussfolgerungen
+22.2 Einleitung
+Die Einleitung dient als Einführung ins Thema und gibt einen Ausblick auf den Aufbau der
+wissenschaftlichen Arbeit. Sie sollte nicht mehr als 10 % des Gesamttextes ausmachen und
+folgende Punkte aufgreifen:
+x Einführung ins Thema und Begründung der Themenwahl
+x Forschungsfrage und deren Relevanz (z.B. für das Fach oder die Gesellschaft)
+x Gegenstand und Ziel der Arbeit
+x Methodisches Vorgehen zur Beantwortung der Forschungsfrage
+x Aufbau der Arbeit
+Die Einleitung kann als ein geschlossener Text verfasst oder in Unterkapitel untergliedert
+werden. Dies muss mit der Betreuungsperson abgesprochen werden.
+2.3 Hauptteil
+Der Hauptteil umfasst die konkrete Auseinandersetzung mit der eingangs formulierten
+Forschungsfrage und untergliedert sich meist grob in folgende Teile:
+x Forschungsstand bzw. theoretische Grundlagen
+x Methoden, v.a. bei empirischen Untersuchungen, oder Literaturanalyse
+x Darstellung und Diskussion der Untersuchungsergebnisse bzw. der Literaturanalyse
+x Benennung möglicher Limitationen der Untersuchung
+Der Aufbau des Hauptteils ist stark abhängig vom Studienfach und dem
+Untersuchungsgegenstand. Während bei einer empirischen Arbeit die Beschreibung des
+Forschungsdesigns, der Untersuchung sowie der Ergebnisse den größten Teil einnimmt,
+besteht der Hauptteil einer theoretischen Arbeit hauptsächlich aus der Literaturanalyse.
+2.4 Schluss
+Der Schluss gliedert sich in Fazit und Ausblick und umfasst ebenfalls nicht mehr als 10 %
+des Gesamttextes.
+
+7
+Fazit:
+x Beantwortung der Forschungsfrage
+x Prägnante Zusammenfassung der zentralen Ergebnisse; die Formulierung der
+Ergebnisse soll auf einem sinnvollen Abstraktionsniveau erfolgen: Achten Sie
+darauf, aus einer Einzelfallstudie keine allgemeingültigen Ergebnisse abzuleiten.
+x Relevanz der Ergebnisse, z.B. für das eigene Fach, für andere Fächer, regional,
+national, international und/oder global
+x Kritische Reflexion der eigenen Arbeit: Wo hat Ihre Arbeit Schwächen? Welche
+Schwächen nehmen Sie bewusst in Kauf? Warum?
+Ausblick:
+x Wie kann die Forschung an dem bearbeiteten Thema fortgesetzt werden?
+x Welche neuen Forschungsfragen ergeben sich aus den Ergebnissen?
+Im Schlussteil werden keine neuen Quellen oder Informationen mehr angeführt.
+33 Layout
+Die Text- und Bildgestaltung einer wissenschaftlichen Arbeit unterstützt nicht nur die
+Lesbarkeit, sondern spiegelt auch die inhaltliche und argumentative Struktur des Textes
+wider. Das Inhaltsverzeichnis bildet durch aussagekräftige Überschriften den roten Faden
+der Arbeit ab. Seitenzahlen und Verzeichnisse helfen den Lesenden, zum Beispiel
+Abbildungen oder Grafiken schnell wiederzufinden. Einzelne Fachdisziplinen nutzen
+unterschiedliche Layout-Vorgaben wie die von IEEE oder APA, die über die Zitationsregeln
+hinausgehen. Diese sind mit den Betreuenden abzustimmen.
+3.1 Formatierung des Textes und Seitenlayout
+Auch bei der Formatierung gilt, dass es je nach Betreuungsperson unterschiedliche
+Anforderungen geben kann. Sollten Sie auf Anfrage keine Vorgaben erhalten, können Sie
+sich an folgenden orientieren:
+x Seitenränder:
+
+8
+o oben: 2,5 cm
+o unten: 2,5 cm
+o rechts: 2,5 cm
+o links: 3 cm
+Im gesamten Text sollte durchgängig dieselbe Schrift verwendet werden, üblicherweise
+Times New Roman, Arial oder Calibri. Für die Formatierung vom Fließtext, den
+Überschriften, Fußnoten und eingerückten Zitaten ist es sinnvoll, jeweils Formatvorlagen
+zu verwenden bzw. anzulegen. Dabei können Sie folgende Werte verwenden:
+Tabelle 1: Formatierungswerte
+Fließtext Überschriften
+Ebene 1
+Überschriften
+ab Ebene 2 lange Zitate Fußnoten
+Schriftgröße 12 Punkt 16 Punkt 14 Punkt 10 Punkt 10 Punkt
+Schriftformatierung -- fett fett -- --
+Zeilenabstand 1,5 1,0 1,0 1,0 1,0
+Ausrichtung Blocksatz linksbündig linksbündig Blocksatz Blocksatz
+Abstand vor Absatz 0 Punkt 30 Punkt1 24 Punkt 0 Punkt 0 Punkt
+Abstand nach Absatz 9 Punkt 12 Punkt 12 Punkt 12 Punkt 12 Punkt
+Verwenden Sie die Absatzformatierung mit den Werten aus der Tabelle, um Abstände
+zwischen Absätzen einzufügen. Nutzen Sie hierfür keine Leerzeilen. Sowohl bei Blocksatz
+als auch bei einer linksbündigen Textausrichtung sollten Sie immer die Silbentrennung
+einschalten, um unregelmäßige Wortzwischenräume zu vermeiden.2 Hervorhebungen im
+Text werden entweder fett oder kursiv formatiert und sollten sparsam eingesetzt werden.
+1 Der Abstand vor einer Überschrift sollte immer größer sein als der nach einer Überschrift, damit die
+Einheit zwischen Überschrift und nachfolgendem Text auch im Layout sichtbar ist.
+2 Es ist wichtig, bei der Endkorrektur die automatischen Trennungen zu kontrollieren, um Fehler zu
+vermeiden. Nutzen Sie bedingte Trennstriche an der gewünschten Stelle des Wortes oder vor einem Wort,
+um eine Trennung zu verhindern. Bei den meisten TVPs fügt man den bedingten Trennstrich mit der
+Tastenkombination „Strg + -“ ein. Verwenden Sie LaTeX oder eine andere Software, recherchieren Sie im
+Internet, wie man einen bedingten Trennstrich einfügt.
+
+9
+33.2 Nummerierungg undd Verzeichnissee
+Ein Inhaltsverzeichnis ist für Beleg- und Abschlussarbeiten unverzichtbar, da es die Struktur
+des Dokumentes abbildet. Es ist sinnvoll, dies vom Textverarbeitungsprogramm (TVP)
+automatisch erstellen zu lassen, damit die Einträge des Inhaltsverzeichnisses mit den
+Überschriften im Text übereinstimmen. Dies sollte bei der Endkorrektur kontrolliert
+werden.
+Alle Kapitel und Unterkapitel werden mit einer Überschrift versehen. Die Überschriften
+werden mit arabischen Zahlen folgendermaßen durchnummeriert:
+Im Allgemeinen sollte eine wissenschaftliche Arbeit nicht mehr als drei Gliederungsebenen
+haben. Es kann aber je nach Thema notwendig sein, weitere Gliederungsebenen
+einzufügen, insbesondere in Studiengängen mit Rechtsbezug. Dann ist darauf zu achten,
+dass sich die Gliederungstiefe der Hauptkapitel nicht mehr als zwei Ebenen unterscheidet,
+Abbildung 1: Kapitelnummerierung in einer wissenschaftlichen Beleg-/Abschlussarbeit
+Einleitung
+Hauptteil
+Schluss
+
+10
+d.h. wenn die meisten Hauptkapitel drei Gliederungsebenen haben, sollte es kein Kapitel
+mit mehr als vier Gliederungsebenen geben. Die Überschriften können als solche
+formatiert automatisch ins Inhaltsverzeichnis übertragen werden. Dies ist bei allen
+gängigen TVPs und bei LaTeX möglich. Ins Inhaltsverzeichnis aufgenommen, aber nicht
+nummeriert wird jede Art von Verzeichnis, das Literaturverzeichnis sowie der Anhang.
+Meistens werden diese Verzeichnisse hinter dem Inhaltsverzeichnis eingefügt (wie in
+diesem Dokument), in einigen vor allem technischen Studiengängen ist es allerdings auch
+üblich, diese Verzeichnisse ans Ende der Arbeit zu stellen. Das Inhaltsverzeichnis selbst
+wird ebenfalls nicht nummeriert und nicht ins Inhaltsverzeichnis aufgenommen.
+Werden Elemente zur Veranschaulichung der Arbeit verwendet, müssen diese getrennt
+nach Abbildungen, Tabellen usw. fortlaufend beschriftet und jeweils in Verzeichnisse mit
+Verweis auf die Seite aufgenommen werden. Mit der Beschriftungsfunktion im TVP kann
+die Nummerierung ebenso automatisch erzeugt werden wie die Verzeichnisse. Wie im
+ersten Kapitel erwähnt, wird auch von Abkürzungen, die nicht im Duden aufgeführt sind,
+ein Verzeichnis erstellt, allerdings ohne Seitenzahl.
+Alle Seiten der Arbeit werden gezählt und alle Kapitel und Elemente der Arbeit ins
+Inhaltsverzeichnis übernommen. Deckblatt, eidesstattliche Erklärung und Abstract werden
+nicht nummeriert. Verzeichnisse erhalten römische Zahlen, also I, II, III, IV etc. Der
+Einleitung, Hauptteil, Schluss, Literaturverzeichnis und Anhang erhalten arabische Zahlen,
+also 1, 2, 3 etc.
+
+11
+Abbildung 2: Seitennummerierung in einer wissenschaftlichen Beleg-/Abschlussarbeit
+Die Seitenzahlen werden am Seitenende mittig eingefügt. Auch hier gilt, dass die Vorgaben
+Ihrer Betreuerin/Ihres Betreuers Vorrang haben.
+44 Zitation und Quellenangaben
+In Ihrer wissenschaftlichen Arbeit beziehen Sie sich auf Literatur, um ausgehend vom
+aktuellen Forschungsstand Ihre Forschungsfrage abzuleiten, indem Sie eine
+Forschungslücke schließen oder/und vorhandene Ergebnisse hinterfragen und aus einer
+neuen Perspektive betrachten. Darüber hinaus dient die Literatur dazu, für Ihre Arbeit
+zentrale Begriffe zu definieren bzw. widersprüchliche Definitionen und Aussagen
+gegenüberzustellen und Ihre Argumentation zu stützen. Um im Text deutlich kenntlich zu
+machen, welche Gedanken von Ihnen stammen und welche Gedanken und Argumente Sie
+der von Ihnen bearbeiteten Literatur entnommen haben, müssen Sie sie im Text direkt mit
+Anführungszeichen oder indirekt zitieren und Ihre Quellen im Literaturverzeichnis
+offenlegen. Übernehmen Sie Bilder, Grafiken usw., gelten dieselben Regeln, da auch diese
+dem Urheberrecht unterliegen. Allgemeinwissen und fachliches Allgemeinwissen müssen
+nicht zitiert werden. Dem Gedanken „Qualität vor Quantität“ Rechnung tragend beziehen
+Sie sich auf die für Ihre Arbeit notwendige Literatur.
+
+12
+44.1 Kriterien zur Quellenbewertung
+Die verwendete Literatur sollte immer nach den folgenden Kriterien bewertet und
+ausgewählt werden: Zitierfähigkeit, Zitierwürdigkeit und Themenrelevanz.
+4.1.1 Zitierfähigkeit
+Zitierfähigkeit ist ein formales Kriterium und bezieht sich auf die Überprüfbarkeit einer
+Quelle. Dies ist der Fall, wenn sie
+x durch Angabe eines oder mehrerer Personen bzw. herausgebenden
+Organisationen, eines Veröffentlichungsdatums/-jahres, eines Ortes sowie ggf.
+einer Auflage eindeutig identifizierbar ist. Bei elektronischen Ressourcen sind
+solche vorzuziehen, die über eine DOI (Digital Object Identifier) oder Ähnliches
+verfügen.
+x in einem wissenschaftlichen Kontext veröffentlicht wurde und daher über
+Recherchetools wie Bibliothekskataloge und Datenbanken auffindbar ist.
+x zugänglich ist. Das trifft zu auf öffentliche Bibliotheken, ist aber bei geschlossenen
+Archiven und internen Firmendokumenten, die zur Bearbeitung einer
+wissenschaftlichen Arbeit je nach Untersuchungsgegenstand erforderlich sein
+können, nur eingeschränkt der Fall.
+x dauerhaft nutz- und prüfbar ist. Dies trifft auf den Print- und auch meistens auf den
+lizenzierten Datenbankenbestand der Bibliotheken zu. Internetseiten dagegen sind
+dynamisch und sollten daher nur als Ressource herangezogen werden, wenn ihr
+Inhalt Untersuchungsgegenstand ist oder die Informationen absolut notwendig und
+nur dort zu finden sind. Um den jeweilig verwendeten Informationsstand zu sichern,
+sollte die Internetseite als PDF oder Screenshot gesichert werden. 3
+Literatur, die über die Bibliothek der TH Wildau zugänglich ist, sind üblicherweise
+zitierfähig, da sie veröffentlicht wurde und als Bestand in der Bibliothek oder über
+lizenzierte Datenbanken jederzeit abrufbar ist, z.B. Monografien und Zeitschriften
+3 Angelehnt an Träger (2018).
+
+13
+etablierter Verlage wie Wiley oder Springer Nature. Eine Orientierung, wie Literatur
+priorisiert werden sollte, gibt die „Publication Policy“ der TH Wildau.4
+44.1.2 Zitierwürdigkeit
+Zitierwürdigkeit bezeichnet die inhaltliche Qualität Ihrer Literatur. Im Allgemeinen sind
+folgende Kriterien wichtig:
+x Quellen unterstützen die Argumentation und bilden den aktuellen Forschungsstand
+ab.
+x Verwendete Quellen in der Literatur entsprechen wissenschaftlichen Standards.
+x Inhalt ist qualitätsgeprüft durch ein Begutachtungsverfahren (z.B. Peer Review)
+oder Lektorat. Bei Zeitschriften und Büchern von Fachverlagen ist das
+normalerweise der Fall, Sie sollten dies dennoch überprüfen, indem Sie in die
+Beschreibung des Journals bzw. in das Impressum eines Buches schauen.
+x Webseiten müssen über ein Impressum und idealerweise ein Aktualisierungsdatum
+verfügen.
+x Kommerzielle, ideologisch, politisch oder religiös ausgerichtete Quellen sind zu
+vermeiden. Das erkennt man zum Beispiel an Verkaufsabsichten oder auch an der
+Sprache, die nicht neutral ist.
+Ob eine Quelle zitierwürdig ist, hängt oft auch vom Untersuchungsziel der Arbeit ab. Nach
+den oben genannten Kriterien normalerweise nicht zitierwürdige Quellen wie Webseiten
+von kommerziellen Unternehmen müssen zitiert werden, wenn diese Webseiten an sich
+Untersuchungsgegenstand sind, weil Sie beispielsweise die Leitlinien von
+Kleidungsherstellern untersuchen, die nur auf den entsprechenden Internetpräsenzen zu
+finden sind.
+Weitere Hilfen für Zitationswürdigkeit bilden fachspezifische Positiv- (Rankings) oder
+Negativ-Listen. Deren Nutzung und Bezugsquellen sind mit den Betreuenden abzustimmen.
+4 Technische Hochschule Wildau 2017.
+
+14
+44.1.3 Themenrelevanz
+Verwenden Sie nur Quellen, die tatsächlich mit Ihrer Forschungsfrage zu tun haben. Halten
+Sie sich bei der Recherche und Auswertung der Literatur immer wieder Ihre
+Forschungsfrage vor Augen und überprüfen, ob das Material dazu passt. Ist dies nicht der
+Fall, verwenden Sie diese für das aktuelle Schreibprojekt nicht und speichern sie sie ggf. für
+einen späteren Zeitpunkt.
+4.2 Zitieren
+Zitate können direkt oder sinngemäß verwendet werden. Direkte, d.h. wörtliche, Zitate von
+bis zu drei Zeilen werden in Anführungszeichen gesetzt. Mögliche Fehler (grammatisch,
+orthografisch oder auch inhaltlich) werden als solche gekennzeichnet, indem hinter den
+Fehler [sic!] eingefügt wird: „Die Maßnahmen sind notwendig [sic!], um den Klimawandel
+aufzuhalten.“ (Müller 2020, S. 3)5 Wird ein Teil des Zitates ausgelassen, werden
+Auslassungspunkte in eckigen Klammern […] eingefügt: „Die Bundesregierung hat ein
+umfangreiches Gesetzespaket vorgestellt. […] Die Maßnahmen sind notwendig, um den
+Klimawandel aufzuhalten. “ (Müller 2020, S. 3) Soll nur ein Teil eines Satzes wörtlich zitiert
+werden, wird dieser grammatisch an den restlichen Satz angepasst und die Veränderung in
+eckigen Klammern kenntlich gemacht: Müller (2020) sieht die „umfangreiche[n]
+Gesetzesänderungen“ als unerlässlich an, um die Auswirkungen des CO2-Austoßes auf das
+Klima abzuschwächen (S. 3). Manchmal muss ein Wort im Zitat ergänzt werden, um den
+Kontext deutlich zu machen, dann werden ebenfalls eckige Klammern benutzt und durch
+die eigenen Initialen dahinter ergänzt: „Sie [die Maßnahmen; J. G.] sind notwendig, um den
+Klimawandel aufzuhalten.“ (Müller 2020, S. 3)
+Zitate von mehr als drei Zeilen oder mehr als 40 Wörtern werden in 10 Punkt Schriftgröße und
+einfachem Zeilenabstand formatiert sowie links und rechts 1 cm eingerückt. Hinter dem Zitat
+sollte ein Abstand von 12 Punkt zum nächsten Absatz sein. Da die Textstelle so optisch deutlich
+hervorgehoben ist, sind Anführungszeichen nicht mehr notwendig. Die Quellenangabe wird als
+Fußnote oder Kurzverweis am Ende des Zitates angegeben.
+5 Die Zitate von Müller (2020) dienen der Illustration und verweisen auf keine existierende Publikation.
+
+15
+Das Fußnotenzeichen wird im Fließtext ans Ende eines Zitates oder hinter ein einzelnes
+Wort hochgestellt angefügt. Fußnoten werden fortlaufend durchnummeriert und ebenfalls
+in Schriftgröße 10 formatiert.
+Im Unterschied dazu gibt ein indirektes Zitat den Inhalt eines Textabschnittes komprimiert
+in eigenen Worten wieder. Die Aussage des Originaltextes darf nicht verfälscht werden. Es
+genügt nicht, einzelne Wörter auszutauschen, sondern der Abschnitt muss komplett in
+eigenen Worten neu formuliert werden.
+Direkte Zitate aus dem Englischen werden wie oben erläutert behandelt und nicht
+übersetzt. Werden Zitate aus anderen Sprachen übernommen, muss in runden Klammern
+dahinter angegeben werden, wer die Übersetzung angefertigt hat. Das Originalzitat wird in
+einer Fußnote auch angegeben.
+Bei der Angabe von Quellen ist äußerste Sorgfalt geboten und an jeder Stelle, an der auf
+Literatur verwiesen wird, ist eine Quelle anzugeben.6
+44.3 Quellenangaben und Literaturliste
+Mit Literaturverwaltungsprogrammen wie Zotero, Mendeley, Citavi, Endnote oder der
+integrierten Literaturverwaltung (LV) von Word können Literaturliste und Quellenangaben
+im entsprechenden Zitierstil automatisch einheitlich erzeugt werden. Beachten Sie hierzu
+auch die Angebote des Hochschulrechenzentrums (HRZ) und der Hochschulbibliothek, die
+im Rahmen von Campuslizenzen LV-Programme und passende Schulungen anbieten.
+Es wird zwischen Kurz- und Vollbelegen unterschieden. Mithilfe von Kurzbelegen werden
+bei direkten und indirekten Zitaten die exakten Fundstellen in der hinzugezogenen
+Literatur als Kurzverweis (Müller 2020, S. 5)7 im Text, als Fußnote8 oder als Endnote [1]9
+angegeben. Verweise bestehen aus Nachnamen mit Jahr und Seitenzahl, nach
+6 Zu den Zweifelsfällen beim Zitieren wie z.B. bei einem längeren Absatz, der sich auf nur eine Quelle bezieht
+siehe Prexl (2019), S. 99 ff.
+7 Dieser Kurzverweis im Text wird auch amerikanische Zitierweise, Harvard-Kurzbeleg oder Author-Date-
+Form genannt.
+8 Zitierstile, die die Quellenangabe in den Fußnoten verlangen, werden auch unter dem Begriff deutsche
+Zitierweise zusammengefasst. Wie sich das auf die anzugebenden Informationen und deren Anordnung
+auch im Vollbeleg auswirkt, wird unterschiedlich gehandhabt.
+9 Dieser Zitierstil mit den Endnoten ist im technischen Bereich sehr verbreitet. Die Vollbelege finden sich
+dann in der Literaturliste in der nummerierten Reihenfolge wieder.
+
+16
+Quellenarten (z.B. Zeitschriftenartikel oder Monografie) wird bei den Kurzbelegen nicht
+unterschieden. Im Literaturverzeichnis werden die Quellen, die Sie verwendet haben,
+alphabetisch in einem einheitlichen Zitationsstil10 oder, wenn Sie Endnoten verwendet
+haben, entsprechend der Nummerierung aufgelistet. Gibt es mehre Werke einer
+Autorin/eines Autors oder einer Herausgeberin/eines Herausgebers, werden hinter die
+Jahreszahl kleine Buchstaben gesetzt:
+Müller, M. (2020a). Titel. Ort: Verlag.
+Müller, M. (2020b). Titel. Ort: Verlag.
+…
+Je nach Fachdisziplin werden unterschiedliche Zitationsstile genutzt, die mit den
+Betreuenden abzustimmen sind. An der TH Wildau werden meist der Zitierstil der American
+Psychological Association,11 der Chicago Reference Style12 und der Zitierstil IEEE13 genutzt,
+zu denen es umfassende Anleitungen gibt mit Beispielen für die unterschiedlichen
+Quellenarten. Im Folgenden sehen Sie einige Beispiele im APA-Stil in der 7. Auflage. Das
+Grundmuster einer Quellenangabe sieht folgendermaßen aus:
+Nachname, Initialen. (Jahr). Titel (ggf. Auflage). Verlag.
+Monografie mit einem Autor:
+Kerres, M. (2012). Mediendidaktik. Konzeption und Entwicklung mediengestützter
+Lernangebote (3. Auflage). Oldenburg Wissenschaftsverlag.
+Monografie mit mehreren Autoren:
+Niehues, N., Fischer, E. & Jeremias, C. (2014). Prüfungsrecht (6. Auflage). Verlag C.H.Beck.
+Beitrag im Sammelband mit Herausgeber:
+Reinmann, G. (2009). Wissensmanagement beim Online-Lernen. In L. J. Issing, P. Klimsa
+(Hrsg.), Online-Lernen. Handbuch für Wissenschaft und Praxis (S. 217-228). Oldenbourg
+Wissenschaftsverlag.
+10 Hier wird als Beispiel der APA-Stil benutzt: American Psychological Association. (2020).
+11 Vgl. American Psychological Association. (2020).
+12 Vgl. Murdoch University (2023, 13. März).
+13 Vgl. Victoria University (Hrsg.). (2023, 25. Februar).
+
+17
+Zeitschriftenaufsatz:
+Lischka, A. (2016). Erfolgreicher Wissenstransfer ist (auch) eine Frage der Kultur.
+Wissensmanagement, 5, 46-47.
+Gesetzestext:
+Strafgesetzbuch (StGB) idF vom 13.11.1998 (BGBl I, 3322) zuletzt geändert durch Artikel 1
+des Gesetzes vom 16. März 2011 (BGBl I, 418).
+Internetseite:
+Quellen von Internetseiten sollten genau nach ihrer Vertrauenswürdigkeit überprüft
+werden: Gibt es eine/n Autor/in, ein Impressum? Welche politischen oder monetären
+Interessen verfolgt der/die Betreiber/in? Ist der Stand der Informationen erkennbar?
+Internetseiten, auf denen weder Autor/in noch Impressum zu finden sind, dürfen nicht
+zitiert werden.
+Da Internetseiten nicht statisch sind, sondern ständig verändert werden, können
+Informationen, die Sie dort gefunden und zitiert haben, schon bald nicht mehr unter der
+URL auffindbar sein, die Sie in ihrer Literaturliste angegeben haben. Daher ist es sinnvoll,
+den Istzustand dieser Quelle als PDF oder Screenshot abzuspeichern und in digitaler Form
+bei der Abgabe der Arbeit mit hinzuzufügen bzw. aufzubewahren, sollte der/die
+Gutachter/in die Informationen überprüfen wollen. Zudem sind Internetseiten nicht wie
+ein gedruckter Text aufgebaut und verfügen nicht über Seitenzahlen. Um den Lesenden die
+Möglichkeit zu geben, die Informationen nachzuvollziehen, sollten Zwischenüberschriften,
+Abschnitte oder Paragrafen mitangegeben werden.
+Beispiel mit Autor
+Kubica, S. (o. J.). Forschungsgruppe Business Intelligence. Abschnitt Leistungsangebote.
+Abgerufen am 14.03.2020 über https://www.th-wildau.de/forschung-transfer/business-
+intelligence/
+Ohne Autor
+Technische Hochschule Wildau (o. J.). Innovation Hub. 2. Absatz. Abgerufen am 14.03.20
+über https://innohub13.de/innovation-hub/#
+Onlinedokument ohne DOI:
+Hochschulrektorenkonferenz (2016). Deutsches Aufenthaltsrecht für
+Wissenschaftler/innen aus Nicht-EU-Staaten. Abgerufen am 02.11.16 von
+
+18
+https://www.hrk.de/fileadmin/redaktion/hrk/02-Dokumente/02-10-
+Publikationsdatenbank/EVI-2016_Deutsches_Aufenthaltsrecht.pdf
+Onlinedokument mit DOI oder Handle:
+Ernest, G., Masciandaro, D. (2018). Do we need central bank digital currency? Economics,
+technology and institutions. SUERF Conference Proceedings. Wien: SUERF - The European
+Money and Finance Forum. Abgerufen am 15.12.19 von
+http://hdl.handle.net/10419/193957 (Alternativ Handle oder DOI in Klammern und dann
+Webseite)
+44.4 Plagiat
+Die Übernahme von Textteilen und die Paraphrasierung von bereits erschienener Literatur
+ist nicht nur erlaubt, sondern zur Stützung der Argumentation erforderlich. Dabei ist aber,
+wie in Kapitel 4.2 erläutert, die Markierung des Zitates als solches zwingend notwendig, da
+es sich sonst um ein Plagiat handelt und gegen das Urheberrechtsgesetz verstößt
+(Ausnahme ist das Selbstplagiat, s.u.). Es gibt verschiedene Arten von Plagiaten:
+x Vollplagiat: Der Text wurde eins zu eins übernommen und weder in
+Anführungsstriche gesetzt noch wurde eine Quelle angegeben. Bei Bildern oder
+Grafiken wurden diese unverändert übernommen und ebenfalls keine Quelle
+angegeben.
+x Teilplagiat: Ein Teil des Satzes wurde Wort für Wort übernommen und weder in
+Anführungsstriche gesetzt noch wurde eine Quelle angegeben. Bei Tabellen oder
+Abbildungen wurden Informationen in Teilen übernommen und nicht
+gekennzeichnet.
+x Selbstplagiat: Es wurden Teile aus einem eigenen früheren Text übernommen, ohne
+die Quelle anzugeben.
+x Übersetzungsplagiat: Es wurde Wort für Wort aus einer anderen Sprache übersetzt
+und ohne Quellenangabe in den eigenen Text integriert.
+Geläufige Formulierungen zur Strukturierung der Argumentation können ohne Verweis
+verwendet werden, weil sie selbst keinen neuen Beitrag zur Diskussion darstellen. Sie
+können aus Artikeln, die Sie lesen, solche Phrasen herausschreiben und sammeln, um sie
+in Ihrer Arbeit anzuwenden. Beispiele dafür sind:
+In der vorliegenden Arbeit wird untersucht …
+
+19
+Zusammenfassend kann man sagen, …
+Die Arbeit kann auch im Nachhinein noch auf Plagiate geprüft und die Note aberkannt
+werden.
+44.5 Künstliche Intelligenz
+Die Verwendung von Anwendungen auf Basis von künstlicher Intelligenz (KI) zur
+Textgenerierung wie z.B. ChatGPT sollten Sie mit der Betreuungsperson absprechen. Auch
+wenn die Verwendung von KI-Tools noch relativ neu ist, haben sich bereits einige wichtige
+Grundsatzregeln etabliert – im Folgenden wörtlich übernommen aus dem KI-Leitfaden der
+Universität Basel:
+1. „KI-Tools müssen genauso wie andere Hilfsmittel und Quellen immer angegeben
+werden. Studentische Arbeiten ohne vollständige Kennzeichnung von Quellen und
+Hilfsmitteln können als Betrugsversuch bzw. Täuschung gewertet werden.
+2. Die Produkte von KI-Tools sind keine wissenschaftlichen Quellen. Schreibtechnisch
+sind sie eher wie das Ergebnis einer üblichen Internetsuche zu behandeln. Auch bei
+korrekter Quellenangabe bleibt es die Verantwortung der Autor:innen, die
+Relevanz, den Wahrheitsgehalt oder die Genauigkeit der Produkte zu überprüfen
+3. Studentische Arbeiten und Prüfungen müssen nach wie vor eigenständige
+Leistungen der Studierenden sein. Darum dürfen KI-basierte Tools bei
+bewertungsrelevanten Leistungen höchstens unterstützend eingesetzt werden.
+Studierende müssen mit ihnen steuernd umgehen. Es geht darum, den eigenen Text
+im Rahmen wissenschaftlicher Arbeit verantworten zu können. Das gleiche gilt für
+andere Produkte wie Bilder, Diagramme, Bibliografien usw.“
+(Universität Basel, 2023)14
+Achten Sie zudem darauf, die von KI-Tools angegebenen bzw. zitierten Sekundärquellen zu
+überprüfen. Literaturangaben werden von KI-Tools oft frei erfunden!
+14 Universität Basel, Vizerektorat Lehre, Leitfaden „Aus KI zitieren“, CC BY-SA 4.0
+https://digitalskills.unibas.ch/fileadmin/user_upload/digital_skills/Leitfaden-KI-zitieren_Apr-2023.pdf
+
+20
+Bei Abgabe Ihrer Arbeit werden Sie eine Eigenständigkeitserklärung abgeben. Diese enthält
+in Bezug auf den Einsatz von KI-Tools die folgenden Aussagen:
+1. „Insbesondere habe ich alle von mir als Hilfsmittel eingesetzten Tools auf Basis von
+Künstlicher Intelligenz (KI-Tools) mit ihrem Produktnamen und einer Übersicht des
+im Rahmen dieser Prüfungs-/Studienarbeit genutzten Funktionsumfangs und
+Anwendungszwecks vollständig aufgeführt.“
+2. „Ich habe alle aus Quellen entnommenen oder von KI-Tools erzeugten unverändert
+oder sinngemäß übernommenen Inhalte als solche kenntlich gemacht und die
+entsprechenden Quellen angegeben bzw. den vollständigen Befehlsaufruf (z.B.
+verwendeten Prompt oder Chatverlauf) beigefügt.“
+Im Folgenden finden Sie Vorschläge, wie Sie den Einsatz von KI-Tools im Einklang mit der
+Eigenständigkeitserklärung an der TH Wildau kennzeichnen und dokumentieren können.
+44.5.1 Angabe aller als Hilfsmittel eingesetzten KI-Tools
+Grundsätzlich müssen Sie alle verwendeten Hilfsmittel angeben. Dies umfasst
+insbesondere auch alle verwendeten KI-Tools. Hierzu geben Sie an, welches KI-Tool Sie (ggf.
+in welcher Version, über welche URL bzw. App bzw. zu welchem Zeitpunkt), für welchen
+Zweck und an welcher Stelle der Arbeit verwendet haben. Am besten tabellarisch wie im
+nachfolgenden Beispiel:
+Tabelle 2: Übersicht aller eingesetzten KI-Tools
+KI-Tool Zweck
+Betroffene Teile d.
+Arbeit Bemerkungen
+DeepL
+(deepl.com,
+Mai/Juni
+2024)
+Übersetzungen von
+Textpassagen
+Ganze Arbeit siehe Quellenangaben
+im Text bzw. in den
+Fußnoten
+ChatGPT
+(App,
+GPT3.5)
+Erstellung von
+Textvorschlägen
+Kapitel 1, S. 3,
+AbschniƩ 2
+im Text bzw. In
+Fußnoten
+gekennzeichnet
+Elicit
+(elicit.com,
+ChatGPT wurde zum
+Thema der Arbeit
+befragt, die Ergebnisse
+Kapitel 2, S. 5-7 kompleƩer Chat-
+Verlauf im Anhang
+
+21
+April-
+Mai.2024)
+mit eigener Recherche
+verglichen
+Stable
+Diffusion
+(V. 3
+Medium,
+python)
+Erstellung einer
+Visualisierung
+Abb. 2, S. 6
+Abb. 9, S. 17
+Abb. 2, S. 7: stark
+überarbeitet, nur
+Visualisierungsidee
+von Stable Diffusion
+ChatGPT
+(App,
+GPT4o)
+Finale Version der Arbeit
+auf Rechtschreibung,
+GrammaƟk, SƟl und
+sprachliche Plausibilität
+prüfen (Lektorat)
+Ganze Arbeit Originaltext der
+ursprünglichen Arbeit
+vor Lektorat im Anhang
+Eine ergänzende und erweiterte Möglichkeit der Dokumentation bietet eine Tabelle im
+Anhang, die für jeden einzelnen Aufruf konkret erfasst, welche Prompts bei der Nutzung
+von KI-Tools zu Recherchezwecken für die Arbeit verwendet wurden:
+Tabelle 3: Auflistung verwendeter Prompts
+KI-Tool
+Zeitpunkt
+des Zugriffs Eingegebener Ausgangstext bzw. Anfangsphrase
+ChatGPT
+(App, GPT
+3.5)
+11.10.2023 “Analysiere die Auswirkungen von GPT-3 auf den Bereich des
+Content-MarkeƟngs. BerücksichƟge dabei posiƟve wie
+negaƟve Einflüsse”.
+Research
+Rabbit
+14.01.2024 “Welchen Vorteil haben Arraylist bzw. Generica in Java
+gegenüber normalen Array?”
+44.5.2 Kennzeichnung von sinngemäßer oder wörtlicher Übernahme
+Wenn Sie mittels KI-Tools erzeugte Inhalte, vollständig, sinngemäß oder wörtlich
+übernehmen, müssen Sie dies ebenso kenntlich machen, wie entsprechende Übernahmen
+aus anderen Quellen (siehe 4.2). Anstelle des Titels wird hier der Prompt angegeben,
+anstelle des Autors das verwendete Tool und anstelle des Publikationsdatums das
+Abrufdatum. Im Folgenden drei Beispiele:
+Beispiel 1: Wörtliche Übernahme von Text
+Geologie kann als Wissenschaft definiert werden, die „die oberen Schichten der Erde
+erforscht“ („Was ist Geologie?“, Ausgabe von ChatGPT, 23.03.2023)
+Beispiel 2: Paraphrase von Text
+Als Geologin erforscht Martina Musterfrau nicht das ganze Innere unseres Planeten,
+sondern nur seine oberen Schichten (vgl. „Was ist Geologie?“, Ausgabe von ChatGPT,
+23.03.2023).
+
+22
+Beispiel 3: Übersetzung
+“Not I, nor anyone else can travel that road for you. You must travel it by yourself. It is not
+far. It is within reach. Perhaps you have been on it since you were born, and did not know.
+Perhaps it is everywhere - on water and land”. (Walt Whitman, Leaves of Grass)
+“Weder ich noch sonst jemand kann diesen Weg für dich gehen. Du musst ihn selbst gehen.
+Er ist nicht weit. Er ist zum Greifen nah. Vielleicht bist du schon seit deiner Geburt auf ihm
+unterwegs und hast es nicht gewusst. Vielleicht ist er überall - zu Wasser und zu Lande.“
+(Übers. Von DeepL, 13.06.2024)
+Beispiel 4: Bild
+Abbildung 3: “Pointillist painting of a sheep in a sunny field of blue flowers”, Bild generiert von DALL-E, 08.03.2023.
+44.5.3 Dokumentation von sinngemäßer und wörtlicher Übernahme
+Sofern dies nicht explizit und verbindlich mit Betreuerin oder Betreuer anders
+abgesprochen wurde, muss bei sinngemäßer oder wörtlicher Übernahme von KI
+generierten Texten der komplette Chat-Verlauf bzw. bei Textüberarbeitungen der
+ursprüngliche Originaltext im Anhang der Arbeit komplett mitgeliefert werden. Um richtig
+und sicher zitieren zu können, empfiehlt sich daher, immer den gesamten Chat-Verlauf
+(Fragen/Eingaben und Antworten) auch außerhalb der KI-Anwendung zu speichern.
+Dies gilt sowohl für einzelne Textteile wie z.B. Übersetzungen oder übernommene
+Textantworten als auch für die ganze Arbeit betreffende Überarbeitungen wie z.B.
+Überarbeitungen hinsichtlich Rechtschreibung, Grammatik, Sprachstil, etc. Im Falle einer
+kompletten Überarbeitung ist im Anhang der Arbeit der gesamte vorangehende Chat-
+Verlauf anzugeben bzw. der ursprünglich erstellte und dann an das KI-Tool zur
+Überarbeitung übergebene Text.
+
+23
+55 Sprachgebrauch
+Wissenschaftliche Arbeiten sind in korrekter Rechtschreibung und Grammatik sowie im
+wissenschaftlichen Sprachstil zu verfassen. Nutzen Sie automatische Rechtschreib- und
+Grammatikprüfung und lassen Sie Ihre Arbeit gegenlesen, um einen fehlerfreien Text
+abzugeben.
+5.1 Wissenschaftlicher Stil
+Der wissenschaftliche Stil ist durch folgende Merkmale gekennzeichnet:
+x präzise und eindeutige Formulierungen
+x wertfreie Sprache: Verwenden Sie keine Begriffe, die positiv oder negativ gefärbt
+sind. Beachten Sie dies nicht nur bei Substantiven, sondern auch bei Verben und
+Adjektiven.
+Vermeiden Sie unausgesprochene, bewertende Vorannahmen. Benennen Sie
+stattdessen Ihre Vorannahmen explizit.
+x keine Schachtelsätze
+x keine Bandwurmwörter
+x keine Floskeln und Füllwörter
+x wenig Fremdwörter
+x korrekte Anwendung und Definition von Fachbegriffen
+x korrekte Bezeichnung von Unterschieden und Gegensätzen/Widersprüchen sowie
+Beziehungen (z.B. Kausalzusammenhang, Chronologie, Gleichzeitigkeit und
+Konflikt)
+x Verbalstil statt Nominalstil (z. B. etwas untersuchen statt eine Untersuchung
+durchführen)
+x keine Genitivhäufungen
+x geschlechtersensible Sprache entsprechend dem Leitfaden der TH Wildau15
+Im deutschsprachigen Raum verweist der/die Autor/in eines wissenschaftlichen Textes
+seltener das Pronomen „ich“. Stattdessen werden u.a. Passivformulierungen bevorzugt,
+15 TH Wildau (2028).
+
+24
+z.B. „es wird der Frage nachgegangen“ statt „ich bin der Frage nachgegangen“. Hier gibt es
+allerdings keine einheitliche Regelung, weswegen Sie das mit Ihrer Betreuungsperson
+besprechen sollten. Eine Auswahl an Literatur zum wissenschaftlichen Sprachstil finden Sie
+in Anhang III, Abschnitt C).
+55.2 Orthografie und Grammatik
+Orthografie und Grammatik richten sich nach der deutschen Rechtschreibung, wie sie in
+der jeweils aktuell geltenden Auflage16 oder der Onlineversion17 des Dudens
+nachzuschlagen ist. Es gibt einige Wörter, bei denen zwei Schreibungen nebeneinander
+existieren. Die von der Duden-Redaktion empfohlene Schreibung ist gelb markiert, z. B.
+Orthografie vs. Orthographie, mithilfe vs. mit Hilfe. Es ist möglich, dass im Fachbereich die
+andere, nicht gelb markierte Schreibung erwünscht ist, dann kann diese verwendet
+werden. Dabei ist immer auf Einheitlichkeit zu achten. Nutzen Sie auch die automatische
+Rechtschreibprüfung Ihres TVPs.
+Im Duden verzeichnete Abkürzungen können im Text verwendet, aber nicht im
+Abkürzungsverzeichnis aufgeführt werden. In diesem werden Abkürzungen wie
+Bundesgerichtshof (BGH) aufgelistet. Bei der ersten Erwähnung im Text wird der Begriff
+ausgeschrieben und die Abkürzung dahinter in Klammern genannt.
+16 Die Hochschulbibliothek besitzt mehrere Bände der Duden-Reihe, deren Benutzung hilfreich bei
+Unsicherheiten ist, z.B. das „Synonymwörterbuch“, „Stilwörterbuch“ und das „Wörterbuch der
+sprachlichen Zweifelsfälle“.
+17 Zu finden unter www.duden.de. Der Vorteil dieser Duden-Version ist, dass es bei Wörtern mit
+unregelmäßiger Deklination oder Konjugation eine Übersicht über die grammatischen Formen gibt, wie z.
+B. bei „Automat“ (https://www.duden.de/rechtschreibung/Automat, Zugriff am 27.02.2023) oder
+„fragen“ (https://www.duden.de/rechtschreibung/fragen, Zugriff am 27.02.2023).
+
+25
+LLiteratur
+American Psychological Association. (2020). Publication manual of the American
+psychological association: The official guide to APA style (Seventh edition).
+American Psychological Association. https://doi.org/10.1037/0000165-000
+Dudenredaktion (Hrsg.) (2017). Der Duden in zwölf Bänden: Vol. 1. Duden, die deutsche
+Rechtschreibung (27 Aufl.). Dudenverlag.
+McAdoo, T. (2023). How to cite ChatGPT. https://apastyle.apa.org/blog/how-to-cite-
+chatgpt
+Murdoch University (Hrsg.). (2023, 13. März). Chicago - Referencing Guide: Chicago Style.
+https://libguides.murdoch.edu.au/Chicago
+Prexl, L. (2019). Mit digitalen Quellen arbeiten: Richtig zitieren aus Datenbanken, E-Books,
+YouTube & Co (3., aktualisierte und überarbeitete Auflage). Ferdinand
+Schöningh.
+Technische Hochschule Wildau (2017). Richtlinie. Publication Policy der Technischen
+Hochschule Wildau: Amtliche Mitteilungen Nr. 6/2017. Abgerufen am 14.02.2020
+über https://www.th-wildau.de/files/2_Dokumente/Amtliche_Mitteilungen/
+2017_6_Richtlinie _PublicationPolicy.pdf
+Technische Hochschule Wildau (Hrsg.). (2018). Leitfaden für geschlechtersensiblen
+Sprachgebrauch an der TH Wildau (Amtliche Mitteilungen Nr. 11/2018).
+https://www.th-
+wildau.de/files/2_Dokumente/Amtliche_Mitteilungen/2018_11_Leitfaden-
+geschlechtersensiblenSprachgebauch.pdf
+Träger, T. (2016). Zitieren 2.0: Elektronische Quellen und Projektmaterialien korrekt
+zitieren. Vahlen eLibrary. Vahlen.
+Victoria University (Hrsg.). (2023, 25. Februar). Library Guides: IEEE Referencing: Getting
+started with IEEE referencing.
+https://libraryguides.vu.edu.au/ieeereferencing/gettingstarted
+
+AAnhang
+
+27
+II. Zeitplanung
+Es ist sinnvoll, sich vor Beginn des Schreibprozess, alle notwendigen Schritte
+aufzuschreiben und zu überlegen, ob diese gleichzeitig oder aufeinander aufbauend
+bearbeitet werden sollen. Sobald alle Fristen eingetragen sind, erhalten Sie einen Überblick
+über die verfügbare Zeit. Sollte es Verschiebungen geben, können Fristen der Folgeschritte
+jeweils angepasst werden. Die Liste ist hier verfügbar und kann angepasst werden.
+Projektphase bis √ Bemerkung
+Thema/Fragestellung
+Themenwunsch
+Thema mit Betreuer/in abgestimmt
+Thema mit Unternehmen
+abgestimmt
+Exposé
+Methode
+Einarbeiten in Methode
+Vorbereitung der Untersuchung
+Recherche und Materialsichtung
+Literaturrecherche
+Literatur lesen/exzerpieren
+Literaturverwaltung
+ggf. Datenerhebung
+Befragung, Laborversuche etc.
+Datenaufbereitung
+Strukturieren
+Gliederung
+Aufbau der Argumentation
+Rohtexte (Schreiben)
+Forschungsstand
+Ergebnisse
+Zusammenfassung
+Einleitung
+Überarbeitung (inhaltlich)
+Roter Faden/Struktur
+Sprachliche Überarbeitung
+Rückmeldung durch Dritte
+Korrektur (formal)
+Korrekturlesen (Rechtschreibung,
+Grammatik, Prüfung der Zitate)
+Korrekturlesen durch Dritte
+Layout
+Abgabe
+
+28
+III. Checkliste vor der Abgabe
+Bevor Sie Ihre Arbeit einreichen, sollten Sie noch einmal überprüfen, dass Sie nichts
+vergessen haben. Auf der Checkliste können Sie alle Punkte abhaken, die erledigt sind,
+sodass Sie den Überblick behalten. Die Liste ist besonders auf die formalen Aspekte
+ausgerichtet und kann beliebig erweitert werden.
+AUFGABE erledigt
+Inhalt
+Sie haben eine klare Forschungsfrage. ○
+Ihre Argumentation bezieht sich auf die Forschungsfrage (roter Faden). ○
+Ihr Fazit nimmt Bezug auf die Einleitung. ○
+Ihr Inhaltsverzeichnis gibt den Inhalt Ihrer Arbeit richtig wieder und lässt den roten
+Faden erkennen. ○
+Sie haben alle Ihre Quellen vollständig und einheitlich nachgewiesen. ○
+Sie haben alle eingesetzten KI-Tools vollständig aufgeführt. ○
+Sie haben für alle wörtlichen oder sinngemäßen Übernahmen von KI-Tools den
+Chat-Verlauf bzw. Originaltext im Anhang beigefügt ○
+Vollständigkeit der Arbeit ○
+Deckblatt ist vorhanden. ○
+Abstract ist vorhanden. ○
+Inhalts-, Abbildungs-, Tabellen- und Abkürzungsverzeichnis sind vorhanden. ○
+Literaturliste ist vorhanden. ○
+Formalia
+Das Inhaltsverzeichnis wurde synchronisiert, sodass die Einträge mit den
+Kapitelüberschriften übereinstimmen und die Seitenzahlen korrekt angegeben
+sind.
+○
+Sie haben Rechtschreibung, Grammatik und Stil überprüft. ○
+Alle Seiten sind korrekt nummeriert. ○
+Sie haben einheitlich entweder Fußnoten oder Kurzverweise im Text verwendet. ○
+Sie haben einen einheitlichen Zitationsstil verwendet. ○
+Die Literaturliste ist alphabetisch sortiert. ○
+Alle im Text verwendeten Quellen erscheinen auch in der Literaturliste. ○
+Alle Einträge der Literaturliste wurden im Text als Quelle verwendet und
+angegeben. ○
+Im Text wurde einheitlich dieselbe Schriftart und -farbe verwendet. ○
+Ihr Layout ist einheitlich (Seitenränder, Abstände usw.). ○
+Alle Abbildungen, Tabellen usw. sind beschriftet, durchnummeriert und im
+Verzeichnis aufgeführt. ○
+
+29
+IIII. Literatur zum wissenschaftlichen Arbeiten (Auswahl)
+A) Ratgeber zum wissenschaftlichen Arbeiten
+Balzert, H., Schröder, M. & Schäfer, C. (2017). Wissenschaftliches Arbeiten: Ethik, Inhalt &
+Form wissenschalftlicher Arbeiten, Handwerkszeug, Quellen,
+Projektmanagement, Präsentation (2. Auflage).
+Breuer, E., Güngör, N., Riesenweber, M., Klassen, M. & Vinnen, J. (Hrsg.). (2019).
+Wissenschaftlich schreiben - gewusst wie! Tipps von Studierenden für
+Studierende. wbv.
+Gußen, L. (2020). Wissenschaftliches Arbeiten im Jurastudium: Eine Einführung in die
+juristische Arbeitstechnik. Ferdinand Schöningh.
+Kunkel, C. & Schoewe, J. (2018). Wissenschaftliches Arbeiten für Wirtschaftsjuristen.
+epubli.
+Möllers, T. M. J. (2018). Juristische Arbeitstechnik und wissenschaftliches Arbeiten: Klausur,
+Hausarbeit, Seminararbeit, Studienarbeit, Staatsexamen, Dissertation (9. Aufl.).
+Vahlen Jura. Verlag Franz Vahlen.
+Oehlrich, M. (2022). Wissenschaftliches Arbeiten und Schreiben: Schritt für Schritt zur
+Bachelor- und Master-Thesis in den Wirtschaftswissenschaften (3., vollständige
+überarbeitete Auflage). Springer Gabler.
+Theisen, M. R. & Theisen, M. (2021). Wissenschaftliches Arbeiten: Erfolgreich bei Bachelor-
+und Masterarbeit (18., neu bearbeitete und gekürzte Auflage). Vahlen.
+Voss, R. (2017). Wissenschaftliches Arbeiten … leicht verständlich (5., überarbeitete
+Auflage). UVK Verlagsgesellschaft mbH.
+B) Zitieren
+American Psychological Association. (2020). Publication manual of the American
+psychological association: The official guide to APA style (Seventh edition).
+American Psychological Association. https://doi.org/10.1037/0000165-000
+Keiler, S., Bezemek, C. & Müller, A. T. (2010). leg cit2: Leitfaden für juristisches Zitieren
+(2., aktualisierte und erweiterte Auflage). Springer-Verlag.
+https://doi.org/10.1007/978-3-7091-0272-5
+Murdoch University (Hrsg.). (2023, 13. März). Chicago - Referencing Guide: Chicago Style.
+https://libguides.murdoch.edu.au/Chicago
+
+30
+Victoria University (Hrsg.). (2023, 25. Februar). Library Guides: IEEE Referencing: Getting
+started with IEEE referencing.
+https://libraryguides.vu.edu.au/ieeereferencing/gettingstarted
+Prexl, L. (2019). Mit digitalen Quellen arbeiten: Richtig zitieren aus Datenbanken, E-Books,
+YouTube & Co (3., aktualisierte und überarbeitete Auflage). Ferdinand
+Schöningh.
+Träger, T. (2018). Zitieren 2.0: Elektronische Quellen und Projektmaterialien richtig zitieren
+(2., überarbeitete und erweiterte Auflage). Verlag Franz Vahlen.
+CC) Sprachstil
+Esselborn-Krumbiegel, H. (2022). Richtig wissenschaftlich schreiben: Wissenschaftssprache
+in Regeln und Übungen (7., aktualisierte Auflage). Brill Schöningh.
+Kühtz, S. (2016). Wissenschaftlich formulieren: Tipps und Textbausteine für Studium und
+Schule (4. Auflage, Bd. 3471). Schöningh.
+Schimmel, R. (2020). Juristendeutsch? Ein Buch voll praktischer Übungen für bessere Texte
+(2., aktualisierte und erweiterte Auflage). Ferdinand Schöningh
+D) Grammatik, Orthografie, Typografie und Layout
+Bendix, M. (2008). Wissenschaftliche Arbeiten typografisch gestalten. Berlin, Heidelberg:
+Springer.
+Deutsches Institut für Normung (Ed.) (2011). Praxis: Information, Kommunikation. Schreib-
+und Gestaltungsregeln für die Textverarbeitung. Sonderdruck von DIN 5008:2011
+(5. Aufl.). Beuth.
+Hennig, M., Schneider, J. G., Osterwinter, R. & Steinhauer, A. (Hrsg.). (2016). Duden
+Bibliothek: Band 9. Duden - Das Wörterbuch der sprachlichen Zweifelsfälle:
+Richtiges und gutes Deutsch (8. Aufl.). Bibliographisches Institut; Duden.

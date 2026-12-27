@@ -1,4 +1,5 @@
-// Godisnje inacice istog dokumenta u izlazu crawlera: node inacice.mjs <mapa izlaza>. Samo predlaze, nista ne brise.
+// Godisnje inacice istog dokumenta u izlazu crawlera: node inacice.mjs <mapa izlaza>. `upute.jsonl` ostaje cijel, a
+// `vazece.jsonl` je isti popis bez izdanja za koja je sigurno da su starija; nejasna ostaju.
 // Pravilo je namjerno usko: isti host i mapa te isti skup rijeci u nazivu i imenu datoteke, bez datuma i oznaka verzije.
 // Time su vrsta, razina, odjel i studij jednaki bez popisa po jeziku. Sve sto nije jasno ostaje "nejasno".
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -27,7 +28,10 @@ const MJ = [...MJESECI.keys()].sort((a, b) => b.length - a.length).join('|');
 
 const G = '(?:19[89]\\d|20[0-4]\\d)';
 const datum = (g, m = 0, d = 0) => g * 10000 + m * 100 + d;
+const RIMSKI = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
 const DATUMI = [
+  // Madarski propisi pisu mjesec rimskim brojem: "hataly 2016. II. 1-tol", "2013_viii_01".
+  [`(?<!\\d)(${G})[./_ -]{1,3}([ivx]{1,4})[./_ -]{1,3}(0?[1-9]|[12]\\d|3[01])(?!\\d)`, (m) => (RIMSKI.includes(m[2]) ? datum(+m[1], RIMSKI.indexOf(m[2]) + 1, +m[3]) : null)],
   [`(?<!\\d)(${G})[./_ -]{1,2}(0?[1-9]|1[0-2])[./_ -]{1,2}(0?[1-9]|[12]\\d|3[01])(?!\\d)`, (m) => datum(+m[1], +m[2], +m[3])],
   [`(?<!\\d)(0?[1-9]|[12]\\d|3[01])[._ -]{1,2}(0?[1-9]|1[0-2])[._ -]{1,2}(${G})(?!\\d)`, (m) => datum(+m[3], +m[2], +m[1])],
   // Akademska godina 2025/26 ili 2025-2026 vrijedi od pocetne godine.
@@ -41,7 +45,7 @@ const DATUMI = [
 const SUM = new Set(('pdf doc docx odt rtf zip kb mb za na od do po iz ob of to in on de la le el se az es sz im zu und der die das the and for ' +
   'novo nova novi final finalna konacna konacno vegleges procisceni procisceno tekst cistopis vazeci aktualno aktualis hataly hatalyos ' +
   'ervenyes tol ig new updated version verzija copy kopija godina godinu god ak akad tanev evi ' +
-  'otvori dokument preuzmi download ovdje letoltes').split(' '));
+  'otvori dokument preuzmi download ovdje letoltes original').split(' '));
 /** Broj iza ovih rijeci je dio imena, ne kopija datoteke. */
 const DIO = /(?:prilog|priloga|dio|part|annex|appendix|anlage|teil|melleklet|resz|zalacznik|priloha)[-_ .]*\d$/;
 
@@ -161,11 +165,20 @@ export function inacice(nalazi) {
   return { redci, sazetak };
 }
 
+/** Nalazi bez sigurno starijih izdanja. Stariji Word uz stariji PDF je isto izdanje, pa odlaze sve njegove adrese. */
+export function vazece(nalazi, redci) {
+  const starije = new Set(redci.flatMap((r) => r.starije.flatMap((x) => [x.url, ...(x.oblici ?? [])]).map((u) => `${r.ustanova} ${u}`)));
+  const sha = new Set(nalazi.filter((n) => n.sha && starije.has(`${n.ustanova} ${n.url}`)).map((n) => `${n.ustanova} ${n.sha}`));
+  return nalazi.filter((n) => !starije.has(`${n.ustanova} ${n.url}`) && !sha.has(`${n.ustanova} ${n.sha}`));
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const mapa = process.argv[2];
   if (!mapa) throw new Error('node inacice.mjs <mapa izlaza>');
   const nalazi = readFileSync(join(mapa, 'upute.jsonl'), 'utf8').split('\n').filter((r) => r.trim()).map((r) => JSON.parse(r));
   const { redci, sazetak } = inacice(nalazi);
   writeFileSync(join(mapa, 'inacice.jsonl'), redci.map((r) => `${JSON.stringify(r)}\n`).join(''));
-  console.log(JSON.stringify(sazetak));
+  const ostaje = vazece(nalazi, redci);
+  writeFileSync(join(mapa, 'vazece.jsonl'), ostaje.map((n) => `${JSON.stringify(n)}\n`).join(''));
+  console.log(JSON.stringify({ ...sazetak, vazecih: ostaje.length }));
 }

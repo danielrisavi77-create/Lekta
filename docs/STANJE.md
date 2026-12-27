@@ -10,13 +10,13 @@
 
 ## Profili
 
-- Registriranih profila: 1665 (`data/profiles/verified-profiles.json`).
-- Jedinica s barem jednim profilom: 755.
+- Registriranih profila: 1728 (`data/profiles/verified-profiles.json`).
+- Jedinica s barem jednim profilom: 786.
 - Ustanova (naslovnica, `data/coverage/site-stats.json`): 43.
 
 | Status | Profila |
 | --- | --- |
-| partial | 1627 |
+| partial | 1690 |
 | research | 2 |
 | verified | 36 |
 
