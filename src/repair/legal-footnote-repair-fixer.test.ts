@@ -54,3 +54,28 @@ describe('legalFootnoteRepairFixer', () => {
     expect(legalFootnoteRepairFixer(result.parts, params).reason).toBe('already-ok');
   });
 });
+
+describe('potvrđeni broj op. cit. u zasebnom Word runu', () => {
+  const raw='Marić, I., op. cit. u bilj. 1, str. 17.';
+  const block='<w:footnote w:id="12"><w:p><w:bookmarkStart w:id="6" w:name="_Hlk123"/><w:r><w:t xml:space="preserve"> Marić, I., op. cit. u bilj. </w:t></w:r><w:r><w:t>1</w:t></w:r><w:r><w:t>, str. 17.</w:t></w:r><w:bookmarkEnd w:id="6"/></w:p></w:footnote>';
+  const xml='<w:footnotes><w:footnote w:id="10"><w:p><w:r><w:t>Marić, I., Naslov, 2022.</w:t></w:r></w:p></w:footnote>'+block+'</w:footnotes>';
+  const after=raw.replace('bilj. 1,','bilj. 10,');
+  function run(footnotesXml:string, replacementText=after) {
+    return legalFootnoteRepairFixer({...parts,footnotesXml},{version:1,markers:[],bibliographyLinks:[],operations:[{
+      id:'legal-op-12-renumber-test',footnoteId:12,kind:'replace-op-cit',confirmed:true,
+      anchorFingerprint:legalFootnoteAnchorFingerprint(12,raw),reason:'Potvrda broja',replacementText,
+    }]});
+  }
+  it('čuva sidra, razmake i granice runova pri ponovnoj primjeni',()=>{
+    const result=run(xml);
+    expect(result.applied).toBe(true);
+    expect(result.parts.footnotesXml).toBe(xml.replace('>1<','>10<'));
+    expect(run(result.parts.footnotesXml!).applied).toBe(false);
+  });
+  it('odbija promjenu autora, nepostojeći cilj, strani bookmark i oštećen par',()=>{
+    expect(run(xml,after.replace('Marić','Tomić')).applied).toBe(false);
+    expect(run(xml,after.replace('10,','9,')).applied).toBe(false);
+    expect(run(xml.replace('_Hlk123','MojBookmark')).applied).toBe(false);
+    expect(run(xml.replace('bookmarkEnd w:id="6"','bookmarkEnd w:id="8"')).applied).toBe(false);
+  });
+});

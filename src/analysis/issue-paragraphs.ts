@@ -11,7 +11,7 @@ import { els, attr } from '../utils/helpers.ts';
 import { paragraphText } from '../docx/parser.ts';
 import type { FootnoteMarkerMeasurement } from '../scoring/evaluate/measurements.ts';
 import { extractBodyParagraphs } from './typography-structure.ts';
-import { ANY_CAPTION, type TextMatcher } from './element-captions.ts';
+import { type TextMatcher } from './element-captions.ts';
 
 /** Odlomak (`w:p` cvor) -> 1-based indeks u osnovi pregleda; puni ga petlja analize. */
 export type ParagraphIndexMap = ReadonlyMap<unknown, number>;
@@ -74,22 +74,23 @@ export function bodyRangeParagraphs(documentXml: string, doc: Document, index: P
 }
 
 /** Sve sto prazan odlomak smije imati; slika, polje, jednadzba, prijelom ili sekcija ga cine zauzetim. */
-const BLANK_CONTENT = new Set(['w:r', 'w:t', 'w:proofErr', 'w:bookmarkStart', 'w:bookmarkEnd', 'w:lastRenderedPageBreak']);
+const BLANK_CONTENT = new Set(['w:r', 'w:t', 'w:proofErr', 'w:bookmarkStart', 'w:bookmarkEnd']);
 
 function blankContent(node: Element): boolean {
   for (const child of Array.from(node.childNodes)) {
     if (child.nodeType !== 1 || child.nodeName === 'w:rPr') continue;
     const n = child as Element;
     if (n.nodeName === 'w:pPr') {
-      if (els(n, 'w:sectPr').length) return false;
+      if (els(n, 'w:sectPr').length || els(n, 'w:pageBreakBefore').some((b: Element) =>
+        !/^(?:off|false|0)$/i.test(attr(b, 'w:val') ?? ''))) return false;
     } else if (!BLANK_CONTENT.has(n.nodeName) || !blankContent(n)) return false;
   }
   return true;
 }
 
 /**
- * Doslovno prazni odlomci izravno u tijelu. Uze od brojaca provjere, koji broji i odlomak sa slikom
- * bez teksta i praznu celiju tablice: na takav odlomak nalaz ne smije pokazati.
+ * Doslovno prazni odlomci izravno u tijelu. Brojac i mjesta koriste isti popis. Odlomak sa slikom
+ * bez teksta, prijelom i prazna celija tablice nisu prazni odlomci.
  */
 export function blankBodyParagraphs(nodes: readonly Element[]): number[] {
   return nodes.flatMap((p, i) => (p.parentNode?.nodeName === 'w:body' && !visible(p) && blankContent(p) ? [i + 1] : []));
@@ -136,15 +137,4 @@ export function elementsWithoutCaption(elements: readonly Element[], index: Para
     unpaired(elements, index, captionCount, (host) => own(host, caption) ?? matching(neighbour(host, side), caption)));
   if (below && above) return below.join() === above.join() ? below : [];
   return below ?? above ?? [];
-}
-
-/** Elementi bez izvora: retka "Izvor:" ispod sebe (odmah ili iza natpisa) ili natpisa koji ga vec nosi. */
-export function elementsWithoutSource(elements: readonly Element[], index: ParagraphIndexMap, caption: TextMatcher, source: TextMatcher, sourceCount: number): number[] {
-  return unpaired(elements, index, sourceCount, (host) => {
-    const next = neighbour(host, 'nextSibling');
-    const above = neighbour(host, 'previousSibling');
-    return own(host, source) ?? matching(next, source)
-      ?? (matching(next, caption) ? matching(neighbour(next!, 'nextSibling'), source) : null)
-      ?? (matching(above, ANY_CAPTION) ? matching(above, source) : null);
-  }) ?? [];
 }

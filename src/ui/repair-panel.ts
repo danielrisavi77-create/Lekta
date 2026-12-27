@@ -21,7 +21,7 @@ import { renderRepairLedgerModal, type AdvancedFormDescriptor } from './repair-p
 import type { Check } from '../scoring/checks';
 import { repairCeiling } from './result-readiness';
 import { detectPassRegressions, dropStaleFieldRegressions, splitTemplateFillRegressions } from '../analysis/repair-regression';
-import { DEEP_CAPABLE, selectedByDefault } from '../repair/default-selection';
+import { scopedRepairParams, DEEP_CAPABLE, selectedByDefault } from '../repair/default-selection';
 import { summarizeRepairOutcome, describeRepairOutcome, type RepairOutcome } from '../repair/repair-outcome';
 import { trackRepairResultOk } from '../analytics/repair-result';
 import { journeyContext } from '../analytics/journey-context';
@@ -666,7 +666,7 @@ export function renderRepairPanel(ctx: RepairPanelContext): RepairPanelHandle | 
         .map((item) => ({
           ruleId: item.ruleId,
           fixerId: item.fixerId,
-          params: deep && DEEP_CAPABLE.has(item.fixerId) ? { ...item.params, deep: true } : item.params,
+          params: scopedRepairParams(item, deep),
         }));
       const docxBytes = await ctx.getDocxBytes();
       return applyFixers(docxBytes, requests);
@@ -1622,13 +1622,17 @@ export function renderHeadingCandidateControls(li: HTMLElement, item: Repairable
         nextTargets.push({
           paragraphIndex,
           level: Number(select.value),
-          numbered: original.numbered,
-          removeManualNumbering: original.numbered && original.numberPrefix != null,
+          anchorText: original.text,
+          numbered: false,
+          removeManualNumbering: false,
           clearDirectFont: (item.params.targets as Array<Record<string, unknown>> | undefined)?.some((target) => target.clearDirectFont === true) ?? false,
           clearDirectSize: (item.params.targets as Array<Record<string, unknown>> | undefined)?.some((target) => target.clearDirectSize === true) ?? false,
           clearDirectAlignment: (item.params.targets as Array<Record<string, unknown>> | undefined)?.some((target) => target.clearDirectAlignment === true) ?? false,
         });
       });
+      // Promijenjen odabir više ne jamči isti slijed. Zadrži upisane brojeve.
+      const options = item.params.options as { numbering?: unknown } | undefined;
+      if (options?.numbering) delete options.numbering;
       item.params.targets = nextTargets;
     };
     checkbox.addEventListener('change', sync);

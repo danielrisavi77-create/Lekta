@@ -27,7 +27,7 @@ import { inheritedHeadingAlignments, styleAlignmentResolver, styleFrontResolver 
 import { elementTokens } from './ooxml-child-order.ts';
 import { coverParagraphIndices, coverTitleIndices, isPreliminary, TITLE_PAGE_MAX_PARAGRAPHS, type FrontParagraph } from '../shared/cover-section.ts';
 import { resolveTarget } from './target-constraint.ts';
-import { balancedRanges, readRunProperty } from './run-level.ts';
+import { balancedRanges, bodyProseRanges, protectedProseRun, readRunProperty } from './run-level.ts';
 import { displayedLatinFont, footnoteRunPattern } from './footnote-run.ts';
 import { findStyleBlock } from './repeated-styles.ts';
 
@@ -1407,6 +1407,7 @@ export function ensureHeadingNumbering(
   styleIdOf: (level: number) => string = (level) => `Heading${level}`,
 ): { xml: string; applied: boolean; numId: number | null } {
   let xml = numberingXml?.trim() || '<w:numbering xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"></w:numbering>';
+  xml = xml.replace(/<w:numbering\b([^>]*)\/>/, '<w:numbering$1></w:numbering>');
   if (!/<w:numbering\b/i.test(xml)) return { xml: numberingXml ?? '', applied: false, numId: null };
   const maxLevel = Math.max(1, Math.min(9, Math.trunc(options.maxLevel)));
   const format = options.format ?? 'decimal';
@@ -1438,7 +1439,8 @@ export function ensureHeadingNumbering(
     if (compatible) {
       const num = [...xml.matchAll(/<w:num\b[^>]*>[\s\S]*?<\/w:num>/g)]
         .map((match) => match[0])
-        .find((candidate) => candidate.includes(`w:val="${abstractNumId}"`));
+        .find((candidate) => !/<w:lvlOverride\b/.test(candidate) &&
+          candidate.match(/<w:abstractNumId\b[^>]*\bw:val="(\d+)"/)?.[1] === String(abstractNumId));
       const existingNumId = num?.match(/w:numId="(\d+)"/)?.[1];
       if (existingNumId) return { xml: numberingXml ?? xml, applied: false, numId: Number(existingNumId) };
     }
@@ -1455,7 +1457,12 @@ export function ensureHeadingNumbering(
   const num = `<w:num w:numId="${numId}"><w:abstractNumId w:val="${abstractNumId}"/></w:num>`;
   const close = xml.lastIndexOf('</w:numbering>');
   if (close < 0) return { xml: numberingXml ?? '', applied: false, numId: null };
-  return { xml: xml.slice(0, close) + abstract + num + xml.slice(close), applied: true, numId };
+  // CT_Numbering: definicije prethode instancama, a numIdMacAtCleanup ostaje zadnji.
+  const cleanup = xml.search(/<w:numIdMacAtCleanup\b/);
+  const end = cleanup < 0 ? close : cleanup;
+  const firstNum = xml.search(/<w:num\b/);
+  const at = firstNum < 0 ? end : firstNum;
+  return { xml: xml.slice(0, at) + abstract + xml.slice(at, end) + num + xml.slice(end), applied: true, numId };
 }
 
 /**
@@ -2663,4 +2670,65 @@ export function locateBodyHeading(
     pOpen.lastIndex = endPos; // preskoci ugnjezdene <w:p> ovog odlomka (tekstualni okvir)
   }
   return null;
+}
+
+/** Mijenjamo samo odabrana svojstva proze. Stilovi na kojima se temelje i
+ * naslovi, podnožja, ćelije ili fusnote ostaju identični. */
+export function patchBodyProse(xml: string, styles: string, target: {
+  font?: string; size?: number; line?: number; justify?: boolean; measuredSize?: number;
+  allowedFonts?: readonly string[]; allowedSizes?: readonly number[];
+}): { xml: string; changed: number } {
+  const ranges = bodyProseRanges(xml, resolveDefaultParagraphStyleId(styles), !!target.font && !target.size);
+  const chunks: string[] = [];
+  let cursor = 0;
+  let changed = 0;
+  // Veličina koja se ponavlja kroz tijelo može biti i daleko od cilja.
+  // Pojedinačni veliki ili sitni istaknuti dijelovi ne slijede tu promjenu.
+  const sizes = new Map<number, number>();
+  const runRe = /<w:r(?:\s[^>]*[^/>])?>[\s\S]*?<\/w:r>/g;
+  if (target.size !== undefined) for (const [start, end] of ranges) {
+    for (const [run] of xml.slice(start, end).matchAll(runRe)) {
+      if (protectedProseRun(run)) continue;
+      const n = Number(readRunProperty(run, 'size'));
+      const weight = [...run.matchAll(/<w:t\b[^>]*?>([^<]*)<\/w:t>/g)].reduce((s, m) => s + m[1].length, 0);
+      sizes.set(n, (sizes.get(n) ?? 0) + weight);
+    }
+  }
+  const dominant = target.measuredSize ?? [...sizes].sort((a, b) => b[1] - a[1])[0]?.[0];
+  const allowed = target.allowedFonts?.map(f => f.trim().toLowerCase());
+  for (const [start, end] of ranges) {
+    const original = xml.slice(start, end);
+    let p = original;
+    if (target.justify && !/<w:jc\b(?![^>]*w:val="(?:left|start)")|<w:(?:numPr|bidi|br|hyperlink)\b/.test(p)) {
+      p = withContainer(p, 'w:pPr', ['w:pPr', 'w:r'], [], inner =>
+        upsertChild(inner, 'w:jc', { 'w:val': 'both' }, CT_PPR_ORDER, ['w:rPr'])).inner;
+    }
+    if (target.line !== undefined && !/<w:spacing\b[^>]*w:lineRule="(?:exact|atLeast)"/.test(p)) {
+      const line = String(target.line);
+      p = withContainer(p, 'w:pPr', ['w:pPr', 'w:r'], [], inner =>
+        upsertChild(inner, 'w:spacing', { 'w:line': line, 'w:lineRule': 'auto' }, CT_PPR_ORDER, ['w:rPr'])).inner;
+    }
+    if (target.font || target.size !== undefined) p = p.replace(runRe, run => {
+      if (protectedProseRun(run)) return run;
+      let next = run;
+      const font = target.font;
+      const existing = readRunProperty(run, 'font');
+      if (font && !allowed?.includes(existing?.trim().toLowerCase() ?? '')) {
+        next = withContainer(next, 'w:rPr', ['w:rPr', 'w:t'], [], inner =>
+          upsertChild(inner, 'w:rFonts', { 'w:ascii': font, 'w:hAnsi': font }, CT_RPR_ORDER, [], ['w:asciiTheme', 'w:hAnsiTheme'])).inner;
+      }
+      const size = target.size;
+      const old = Number(readRunProperty(run, 'size'));
+      if (size !== undefined && (!old || old === dominant) && !target.allowedSizes?.includes(old / 2)) {
+        next = withContainer(next, 'w:rPr', ['w:rPr', 'w:t'], [], inner =>
+          upsertChild(inner, 'w:sz', { 'w:val': String(size) }, CT_RPR_ORDER, [])).inner;
+      }
+      return next;
+    });
+    if (p === original) continue;
+    chunks.push(xml.slice(cursor, start), p);
+    cursor = end;
+    changed++;
+  }
+  return { xml: chunks.join('') + xml.slice(cursor), changed };
 }

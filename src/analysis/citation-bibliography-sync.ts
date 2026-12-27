@@ -1,3 +1,4 @@
+import { confirmedAuthor } from '../citations/reference-context.ts';
 import { extractCitationOccurrences, type CitationOccurrenceDetail } from '../citations/author-year.ts';
 import type { CitationSyncRules } from '../profiles/profile-schema.ts';
 import { normalize } from '../utils/helpers.ts';
@@ -190,6 +191,25 @@ export function analyzeCitationBibliographySync(
   const links: CitationBibliographyLink[] = [];
   for (const citation of citations) {
     const { exact, sameYear } = citationCandidates(citation, structure.entries);
+    if (!exact.length && sameYear.length) {
+      const group = sameYear.filter(entry => {
+        const y = entryYear(entry);
+        return (y.suffix ?? '') === (citation.suffix ?? '');
+      }).map(entry => ({
+        author: String(entry.fields.authors || '').split(',')[0].trim(),
+        text: entry.rawText, year: citation.year, entry,
+      })).filter(r => r.author);
+      const paragraph = citationParagraphs.find(p => p.index === citation.paragraphIndex);
+      const matched = confirmedAuthor({author:citation.author,year:citation.year,raw:citation.rawText,
+        p:citation.paragraphIndex,kind:citation.form}, group, paragraph?.text ?? '');
+      const hits = group.filter(r => r.author === matched);
+      if (hits.length === 1) {
+        const id = hits[0].entry.id;
+        links.push({citationId:citation.id,bibliographyEntryId:id,status:'matched',confidence:'medium',
+          candidates:[id],reason:'Oblik navoda i godina odgovaraju jednom zapisu u literaturi.'});
+        continue;
+      }
+    }
     if (exact.length === 1) {
       links.push({ citationId: citation.id, bibliographyEntryId: exact[0].id, status: 'matched', confidence: 'high', candidates: [exact[0].id], reason: 'Autor i godina imaju jedno sigurno podudaranje u literaturi.' });
     } else if (exact.length > 1) {

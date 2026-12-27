@@ -1,3 +1,4 @@
+import { zemrisAdvice } from './zemris.ts';
 import { near } from '../../audits/metrics.ts';
 import { TITLE_PAGE_MAX_PARAGRAPHS } from '../../shared/cover-section.ts';
 import { issue, makeCheck, unmeasurableCheck } from '../checks.ts';
@@ -7,6 +8,8 @@ import type { SectionMeasurement } from './measurements.ts';
 const sides = ['top', 'right', 'bottom', 'left'] as const;
 type Margins = Record<(typeof sides)[number], number>;
 type MarginProfile = {
+  definitionId?: string;
+  explicitLayout?: boolean;
   checkMargins?: boolean;
   margins: Margins;
   marginsMinimum?: boolean;
@@ -33,6 +36,27 @@ export function evaluateMargins(sections: readonly SectionMeasurement[], profile
   const title = 'Margine dokumenta';
   const measured = sections.filter((s) => s?.margins).length;
   const issues: ReturnType<typeof issue>[] = [];
+  if (zemrisAdvice(profile)) {
+    const outside: string[] = [];
+    let incomplete = !sections.length;
+    sections.forEach(({ margins }, i) => {
+      for (const side of sides) {
+        const cm = margins?.[side];
+        if (cm == null || !Number.isFinite(cm)) { incomplete = true; continue; }
+        // Word rounds cm to twips. The binding edge may be wider than 3 cm.
+        if (measuredTwips(cm) < targetTwips(2.5) - 1 ||
+            (side !== 'left' && measuredTwips(cm) > targetTwips(3) + 1)) {
+          outside.push(`${i + 1}. sekcija, ${MARGIN_SIDE_LABEL[side]} ${hrNumber(cm, 2)} cm`);
+        }
+      }
+    });
+    const advice = 'ZEMRIS preporučuje 2,5–3 cm i dodatni prostor lijevo za uvez (primjerice 3 cm ili više).';
+    const detail = [advice, ...outside.slice(0, 8), incomplete ? 'Nisu očitani svi rubovi.' : ''].filter(Boolean).join(' ');
+    const check = incomplete && !outside.length ? unmeasurableCheck('formatting', title, detail)
+      : makeCheck('formatting', title, 'informational', 0, 0, detail);
+    if (outside.length) issues.push({ ...issue('info', 'formatting', 'Margine odstupaju od preporuke ZEMRIS-a', detail), checkId: check.id });
+    return { check, issues };
+  }
   if (profile.checkMargins === false) {
     const neobicne = neobicneMargine(sections);
     return { check: makeCheck('formatting', title, 'pass', 0, 0,

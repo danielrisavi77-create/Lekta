@@ -120,6 +120,7 @@ export function resolveParams(
   // Jedina iznimka je opseg: stroga istina (ne 'true' ni 1), samo za fixer koji je cita, i nikad
   // preko pecenog `deep` (footnote-typography ga nosi sam, klijent ga ne moze ni ukloniti).
   if (clientParams.deep === true && DEEP_SCOPE_FIXERS.has(fixerId) && !('deep' in params)) params.deep = true;
+  if (params.deep === true && clientParams.bodyOnly === true && (fixerId === 'font-fixer' || fixerId === 'line-spacing-fixer' || fixerId === 'alignment-fixer')) params.bodyOnly = true;
   return { params, source: 'profile' };
 }
 
@@ -233,6 +234,7 @@ export function resolveRequestParams(
   }
   // Opseg ostaje onakav kakav ga je razrijesio `resolveParams`.
   if (resolved.params.deep === true) params.deep = true;
+  if (resolved.params.bodyOnly === true) params.bodyOnly = true;
   return { params, source: 'mentor-override' };
 }
 

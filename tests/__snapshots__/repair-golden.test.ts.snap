@@ -6093,15 +6093,11 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
   },
   "mef-doktorski-disertacija.docx": {
     "__kombinirano": {
-      "applied": 3,
+      "applied": 2,
       "changelog": [
         {
           "after": "Format stranice: 21,00 cm x 29,70 cm",
           "before": "Format stranice: 21,00 cm x 29,70 cm",
-        },
-        {
-          "after": "Umetnut prijelom sekcije prije Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja",
-          "before": "Numeriranje od Uvoda nije postavljeno",
         },
         {
           "after": "Umetnuto automatsko TOC polje (Word ga osvježi pri otvaranju)",
@@ -6137,27 +6133,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
               "right": "1418",
               "top": "1418",
             },
-            "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
-            },
-            "pgSz": {
-              "h": "16838",
-              "w": "11906",
-            },
-            "titlePg": true,
-          },
-          {
-            "pgMar": {
-              "bottom": "1418",
-              "left": "1418",
-              "right": "1418",
-              "top": "1418",
-            },
-            "pgNumType": {
-              "fmt": "decimal",
-              "start": "1",
-            },
+            "pgNumType": null,
             "pgSz": {
               "h": "16838",
               "w": "11906",
@@ -6373,79 +6349,7 @@ exports[`Repair golden harness > baseline: svi fixeri x svi dokumenti (shallow +
       "params": "nema-stavke-za-ovaj-dokument",
     },
     "section-insert-fixer": {
-      "applied": true,
-      "changelog": [
-        {
-          "after": "Umetnut prijelom sekcije prije Uvoda: rimski na prednjim listovima, arapski od Uvoda (od 1), naslovnica bez broja",
-          "before": "Numeriranje od Uvoda nije postavljeno",
-        },
-      ],
-      "markers": {
-        "directFormatting": {
-          "directLeftJc": 0,
-          "directLine": 251,
-          "runFonts": 262,
-          "runSz": 262,
-        },
-        "docDefaults": {
-          "ascii": "Times New Roman",
-          "hAnsi": "Times New Roman",
-          "sz": "24",
-        },
-        "footer": {
-          "footerRefs": 0,
-          "parts": [],
-        },
-        "normal": {
-          "jc": null,
-          "line": null,
-          "lineRule": null,
-        },
-        "sectPr": [
-          {
-            "pgMar": {
-              "bottom": "1418",
-              "left": "1418",
-              "right": "1418",
-              "top": "1418",
-            },
-            "pgNumType": {
-              "fmt": "lowerRoman",
-              "start": "1",
-            },
-            "pgSz": {
-              "h": "16840",
-              "w": "11907",
-            },
-            "titlePg": true,
-          },
-          {
-            "pgMar": {
-              "bottom": "1418",
-              "left": "1418",
-              "right": "1418",
-              "top": "1418",
-            },
-            "pgNumType": {
-              "fmt": "decimal",
-              "start": "1",
-            },
-            "pgSz": {
-              "h": "16840",
-              "w": "11907",
-            },
-            "titlePg": false,
-          },
-        ],
-      },
-      "noOpBitIdentican": false,
-      "params": {
-        "target": {
-          "align": "right",
-          "introParagraphIndex": 5,
-        },
-      },
-      "skipped": [],
+      "params": "nema-stavke-za-ovaj-dokument",
     },
     "section-surgery-fixer": {
       "params": "nema-stavke-za-ovaj-dokument",

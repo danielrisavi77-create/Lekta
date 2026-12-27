@@ -9,7 +9,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-from lib import read_jsonl
+from lib import read_jsonl, write_jsonl
+from pagination import paginate
 
 ROOT = Path(__file__).resolve().parents[1]
 PIPELINE = ROOT / "training-pipeline"
@@ -125,11 +126,15 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--roots", nargs="+", required=True, type=Path)
     parser.add_argument("--mode", choices=("inventory", "build"), default="inventory")
-    parser.add_argument("--profile", default="fpzg-politologija-diplomski")
+    parser.add_argument("--profile", default="auto")
     parser.add_argument("--out-dir", type=Path, default=PIPELINE / "output")
+    parser.add_argument("--pagination", choices=("word", "word-online", "libreoffice"))
+    parser.add_argument("--word-online-dir", type=Path)
     parser.add_argument("--convert-pdf", action="store_true")
     parser.add_argument("--max-documents", type=int, default=10)
     args = parser.parse_args()
+    if args.pagination == "word-online" and not args.word_online_dir:
+        parser.error("--pagination word-online requires --word-online-dir")
     if not 1 <= args.max_documents <= 50:
         parser.error("--max-documents must be between 1 and 50")
 
@@ -144,6 +149,10 @@ def main() -> None:
     roots = [str(path.resolve()) for path in args.roots]
     discovery = [sys.executable, str(SCRIPTS / "discover_documents.py"), "--roots", *roots, "--out", str(manifest)]
     if args.mode == "build":
+        if args.profile == "auto":
+            if args.convert_pdf:
+                parser.error("--convert-pdf requires an explicit --profile")
+            discovery.append("--docx-only")
         discovery.extend(["--max-documents", str(args.max_documents)])
     run(discovery)
     if args.mode == "inventory":
@@ -156,16 +165,33 @@ def main() -> None:
     if args.convert_pdf:
         extraction.append("--convert-pdf")
     run(extraction)
-    run([sys.executable, str(SCRIPTS / "redact_text.py"), "--input", str(extracted), "--output", str(public_manifest)])
+    document_metadata = extracted
+    if args.profile == "auto":
+        document_metadata = private / "metadata.jsonl"
+        fields = ("id", "repository", "extension", "sizeBytes", "extractionStatus", "analysisStatus")
+        write_jsonl(document_metadata, ({key: row.get(key) for key in fields} for row in read_jsonl(extracted)))
+    run([sys.executable, str(SCRIPTS / "redact_text.py"), "--input", str(document_metadata), "--output", str(public_manifest)])
 
+    analysis_input = extracted
+    if args.pagination:
+        analysis_input = private / "paginated.jsonl"
+
+        def paginated():
+            for record in read_jsonl(extracted):
+                if record.get("_analysisDocxPath") and record.get("extension") == ".docx":
+                    record["_pageMeasurement"] = paginate(Path(record["_analysisDocxPath"]), args.pagination, args.word_online_dir)
+                yield record
+
+        write_jsonl(analysis_input, paginated())
     raw_analysis = private / "analysis.jsonl"
     sanitized_analysis = sanitized / "analysis.jsonl"
     run([
         npx_executable(),
         "vite-node",
         str(PIPELINE / "analyze_documents.mts"),
+        "--",
         "--input",
-        str(extracted),
+        str(analysis_input),
         "--output",
         str(raw_analysis),
         "--profile",
@@ -175,6 +201,14 @@ def main() -> None:
     pending_dataset = sanitized / "error-dataset.pending.jsonl"
     run([sys.executable, str(SCRIPTS / "build_error_dataset.py"), "--input", str(sanitized_analysis), "--output", str(pending_dataset)])
     summarize(public_manifest, sanitized / "summary.json")
+    summary_path = sanitized / "summary.json"
+    summary = json.loads(summary_path.read_text(encoding="utf-8"))
+    counts = {}
+    for result in read_jsonl(raw_analysis):
+        key = result.get("skip") or ("analysis-error" if "analysisError" in result else result["profileId"])
+        counts[key] = counts.get(key, 0) + 1
+    summary["profileOutcomes"] = counts
+    summary_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     add_pending_summary(pending_dataset, sanitized / "summary.json")
     print("Build complete. Every example remains pending until human review.")
 

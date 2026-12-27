@@ -110,3 +110,16 @@ describe('gate-mutations: ocjena ne boduje neizmjereno', () => {
     expect(await problemsWith('dominant-coverage.ts', "if (compliant && !(mode.share > MIN_DOMINANT_SHARE)) return 'no-majority';", '')).toEqual(['D2: uskladjena manjina prolazi']);
   });
 });
+
+import { evaluateMargins } from '../src/scoring/evaluate/margins';
+it('FER keeps the binding side exception only on the left', async () => {
+  const profile = { definitionId: 'fer-zavrsni', margins:{top:2.5,right:2.5,left:3,bottom:2.5} };
+  const measure = (fn: typeof evaluateMargins, left: number, right: number, explicitLayout = false) =>
+    fn([{margins:{top:3,bottom:3,left,right}}] as Parameters<typeof fn>[0], {...profile,explicitLayout}, 0.1);
+  expect(measure(evaluateMargins, 3.5, 3).issues).toHaveLength(0);
+  expect(measure(evaluateMargins, 2, 3).issues).toHaveLength(1);
+  expect(measure(evaluateMargins, 3, 3.5).issues).toHaveLength(1);
+  expect(measure(evaluateMargins, 3.5, 3, true).check.max).toBe(6);
+  const broken = await mutant('margins.ts', "side !== 'left'", "side !== 'right'");
+  expect(measure(broken.evaluateMargins as typeof evaluateMargins, 3.5, 3).issues).toHaveLength(1);
+});

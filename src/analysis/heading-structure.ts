@@ -1,3 +1,6 @@
+import { nonChapterRows } from './chapter-sequence';
+import { conclusionVariant } from './basic-section-variants';
+import { sectionName } from '../utils/helpers';
 import { buildHeadingNumberingPlan } from './heading-numbering';
 import type { HeadingNumberingPlan } from './heading-numbering';
 import { analyzeParagraphFormatting } from './paragraph-structure';
@@ -444,6 +447,7 @@ export function detectHeadingStructure(
   rules: HeadingStructureRules = {},
   /** Odlomci naslovnice: naslov rada nije poglavlje, pa nije ni kandidat. */
   titlePage: ReadonlySet<number> = new Set(),
+  kind?: string,
 ): HeadingStructureResult {
   /**
    * Osnovna velicina teksta, tezinski po DULJINI TEKSTA (isti kriterij kojim analiza racuna
@@ -495,12 +499,26 @@ export function detectHeadingStructure(
    * `isExcluded`, da ne pomakne `bodySize` iznad: mijenja se samo skup kandidata.
    */
   const styleRejects = headingStyleRejects(paragraphs);
+  for (const index of nonChapterRows(paragraphs,kind)) styleRejects.add(index);
   const candidates = paragraphs
     .filter((paragraph) => !styleRejects.has(paragraph.index) && !titlePage.has(paragraph.index))
     .map((paragraph) => candidateFor(paragraph, { ...rules, maxLevel }, bodySize))
     .filter((candidate): candidate is HeadingCandidate => candidate != null);
   demoteTypedLists(candidates, paragraphs);
   inferUnnumberedLevels(candidates, paragraphs, maxLevel);
+  // Završno poglavlje neposredno prije literature nije podnaslov zbog manjeg fonta.
+  const positions = new Map(paragraphs.map((p,i) => [p.index,i]));
+  for (const c of candidates) {
+    const at = positions.get(c.paragraphIndex)!;
+    if (c.numbered || !conclusionVariant(paragraphs, at) || runStats(paragraphs[at]).boldShare < 0.75) continue;
+    const tail = paragraphs.slice(at+1, at+12).filter(p => p.text.trim());
+    const end = tail.findIndex(p => !p.cell && ['literatura','popisliterature'].includes(sectionName(p.text)));
+    if (end < 1 || tail.slice(0,end).some(p => p.headingLevel || p.cell || p.text.length < 70)) continue;
+    c.proposedLevel = 1;
+    c.confidence = 'high';
+    c.selectedByDefault = true;
+    c.evidence.push('zaključno poglavlje prije literature');
+  }
   const existingCandidates = existing.map((heading) => ({
     paragraphIndex: heading.paragraphIndex,
     text: heading.text,
@@ -546,7 +564,9 @@ export function attachHeadingStructure(result: any, rules: HeadingStructureRules
     },
     cell: paragraph.cell ?? null,
   }));
-  const structure = detectHeadingStructure(paragraphs, rules, new Set<number>(result?.details?.titlePageIndices ?? []));
+  const kind = result?.details?.academicContext?.documentKind;
+  const structure = detectHeadingStructure(paragraphs, rules, new Set<number>(result?.details?.titlePageIndices ?? []),
+    kind?.limited ? kind.kind : undefined);
   const headingNumberingPlan = buildHeadingNumberingPlan(
     structure,
     rules.numbering,

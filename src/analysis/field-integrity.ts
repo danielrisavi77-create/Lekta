@@ -171,7 +171,7 @@ interface RawField {
 
 function scanFields(_part: string, xml: string): RawField[] {
   const found: RawField[] = [];
-  const simple = /<w:fldSimple\b[^>]*>[\s\S]*?<\/w:fldSimple>/gi;
+  const simple = /<w:fldSimple\b[^>]*?(?:\/>|>[\s\S]*?<\/w:fldSimple>)/gi;
   for (const match of xml.matchAll(simple)) {
     const raw = match[0];
     const instruction = attr(raw.slice(0, raw.indexOf('>') + 1), 'w:instr') || '';
@@ -257,23 +257,55 @@ function bookmarkStatus(parts: Record<string, string>): FieldIntegrity['bookmark
  * cijeli tekst tocno "Sadrzaj", pa je goli naslov bez ijedne stavke nosio punih 5 bodova.
  * Trazi STVARNE stavke, pa goli naslov ovdje ne prolazi.
  */
-export function manualTocCandidates(paragraphs: FieldIntegrityInput['paragraphs']): FieldIntegrity['manualTocCandidates'] {
+function compactContents(rows: NonNullable<FieldIntegrityInput['paragraphs']>, index: number): string[] {
+  const raw = rows[index].text.trim();
+  if (raw.length > 8000 || !/^sadržaj\s+1\.?\s*uvod\s+\d+\s/iu.test(raw)) return [];
+  let rest = raw.replace(/^sadržaj\s+/iu, '').replace(/\s+/g, ' ');
+  const entries: string[] = [];
+  let last = 0;
+  // Svaka stavka mora odgovarati idućem stvarnom naslovu istim redoslijedom.
+  for (let j = index + 1; j < rows.length && rest; j++) {
+    const row = rows[j];
+    if (!row.headingLevel || row.headingLevel > 3) continue;
+    const heading = row.text.trim().replace(/\s+/g, ' ');
+    if (!heading || !rest.startsWith(heading + ' ')) return [];
+    const page = /^ (\d{1,4})(?: |$)/.exec(rest.slice(heading.length));
+    if (!page || Number(page[1]) < Math.max(1, last)) return [];
+    last = Number(page[1]);
+    entries.push(heading + ' ' + page[1]);
+    rest = rest.slice(heading.length + page[0].length);
+  }
+  return !rest && entries.length >= 3 ? entries : [];
+}
+
+export function manualTocCandidates(paragraphs: FieldIntegrityInput['paragraphs'], mode: 'strict' | 'measurement' = 'strict'): FieldIntegrity['manualTocCandidates'] {
   if (!paragraphs?.length) return [];
   const out: FieldIntegrity['manualTocCandidates'] = [];
   for (let i = 0; i < paragraphs.length; i++) {
+    if (mode === 'measurement') {
+      const compact = compactContents(paragraphs, i);
+      if (compact.length) {
+        const index = paragraphs[i].index, rawText = compact.join('\n');
+        out.push({startParagraphIndex:index, endParagraphIndex:index, rawText, confidence:'high',
+          replacementAllowed:false, anchorFingerprint:manualTocAnchorFingerprint(index,index,rawText)});
+        continue;
+      }
+    }
     if (!/^\s*(?:sadr[žz]aj|contents|table of contents)\s*:?$/i.test(paragraphs[i].text)) continue;
     const entries: typeof paragraphs = [];
-    for (let j = i + 1; j < paragraphs.length; j++) {
+    // Count a separated list as evidence only, never expand the repair selection.
+    const gap = mode === 'measurement' && !paragraphs[i + 1]?.text.trim();
+    for (let j = i + (gap ? 2 : 1); j < paragraphs.length; j++) {
       const p = paragraphs[j];
       if (!p.text.trim() || (p.headingLevel && p.headingLevel <= 1)) break;
       if (/[.·…]{2,}\s*\d+\s*$/.test(p.text) || /\t\s*\d+\s*$/.test(p.text)) entries.push(p);
-      else if (entries.length) break;
+      else if (gap || entries.length) break;
     }
-    if (!entries.length) continue;
+    if (!entries.length || (gap && entries.length < 2)) continue;
     const start = entries[0].index;
     const end = entries[entries.length - 1].index;
     const rawText = entries.map((p) => p.text).join('\n');
-    out.push({ startParagraphIndex: start, endParagraphIndex: end, rawText, confidence: entries.length >= 2 ? 'high' : 'medium', replacementAllowed: entries.length >= 2, anchorFingerprint: manualTocAnchorFingerprint(start, end, rawText) });
+    out.push({ startParagraphIndex: start, endParagraphIndex: end, rawText, confidence: entries.length >= 2 ? 'high' : 'medium', replacementAllowed: !gap && entries.length >= 2, anchorFingerprint: manualTocAnchorFingerprint(start, end, rawText) });
   }
   return out;
 }

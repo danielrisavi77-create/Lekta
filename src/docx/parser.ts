@@ -528,7 +528,7 @@ export function parseStyles(xml: any): any {
  * `w:num` pokazuje na `w:abstractNum` preko `w:abstractNumId`; format je na `w:lvl` po `w:ilvl`.
  * Vraca null kad dijela nema ili je neispravan, pa se ponasanje vraca na "samo tekstualna dubina".
  */
-export function parseNumbering(xmlText: string | null | undefined): { fmtFor: (numId: string | null, ilvl: number) => string | null } | null {
+export function parseNumbering(xmlText: string | null | undefined): { rootStart: (numId:string|null)=>number|undefined; fmtFor: (numId: string | null, ilvl: number) => string | null } | null {
   if (!xmlText) return null;
   let xml: any;
   try { xml = parseXml(xmlText, 'Word numeriranje'); } catch { return null; }
@@ -544,13 +544,20 @@ export function parseNumbering(xmlText: string | null | undefined): { fmtFor: (n
     }
     abstractFmt.set(id, byLvl);
   }
+  const starts = new Map<string,number>();
   const numToAbstract = new Map<string, string>();
   for (const n of els(xml, 'w:num')) {
     const id = attr(n, 'w:numId'), a = attr(direct(n, 'w:abstractNumId'), 'w:val');
     if (id && a) numToAbstract.set(id, a);
+    for(const override of els(n,'w:lvlOverride')) {
+      if(attr(override,'w:ilvl')!=='0') continue;
+      const raw=attr(direct(override,'w:startOverride'),'w:val');
+      if(id && raw && /^\d+$/.test(raw)) starts.set(id,Number(raw));
+    }
   }
   if (!abstractFmt.size && !numToAbstract.size) return null;
   return {
+    rootStart(numId) { return starts.get(String(numId)); },
     fmtFor(numId, ilvl) {
       if (numId == null) return null;
       const a = numToAbstract.get(String(numId));

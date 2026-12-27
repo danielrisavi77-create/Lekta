@@ -52,3 +52,28 @@ export function evaluateKeywordLines(find: (terms: string[]) => Line, rules: Rul
     wrong: failed.flat().flatMap((label) => lines.get(label)?.index ?? []),
   };
 }
+
+/** Broji izraze, a ne pojedine riječi unutar višerječnog pojma. */
+export function keywordLine(paragraphs: readonly {text:string;index:number}[], terms:string[]): Line {
+  const pattern = new RegExp('^\\s*(?:\\d+(?:\\.\\d+)*\\.?\\s+)?(?:' +
+    terms.map(term => term.replace(/ /g, '\\s+')).join('|') + ')(?:\\s*[:–—-]\\s*|\\s*$)', 'iu');
+  let inBody = false, abstractAt = -Infinity;
+  for (let i = 0; i < paragraphs.length; i++) {
+    const p = paragraphs[i];
+    if (/^\s*(?:[\d.]+\s+)?(?:uvod|introduction)\s*$/i.test(p.text)) inBody = true;
+    if (/^\s*(?:[\d.]+\s+)?(?:sažetak|abstract|summary)\s*$/i.test(p.text)) abstractAt = i;
+    if (inBody && i - abstractAt > 25) continue;
+    const label = pattern.exec(p.text);
+    if (!label) continue;
+    let text = p.text.slice(label[0].length).trim(), index = p.index;
+    const next = paragraphs.slice(i + 1, i + 4).find(row => row.text.trim());
+    if (!text && next && !/^(?:abstract|summary|sažetak|uvod|introduction|sadržaj|key\s*words|ključne riječi)\b/i.test(next.text.trim())
+        && /[,;•]/.test(next.text)) {
+      text = next.text;
+      index = next.index;
+    }
+    const count = text.split(/[,;•]/).filter(item => /\p{L}/u.test(item)).length;
+    return count ? {count, index} : null;
+  }
+  return null;
+}

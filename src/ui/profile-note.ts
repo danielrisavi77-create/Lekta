@@ -2,6 +2,7 @@
  * KARTICA PROFILA u odabiru: status, izvori, pokrivenost i garancija za odabrani profil. Samo slaze
  * HTML iz vec slozenog profila; odabir, dohvat pravila i stanje potvrde ostaju u `app.ts`.
  */
+import { bakGuide } from '../profiles/bak-seminar';
 import { escapeHtml, reframeStatusNote, safeHref } from '../utils/helpers';
 import { PROFILE_AUTHORITY, PROFILE_STATUS } from '../profiles/profile-registry';
 import { guaranteeAppliesToStatus, guaranteeStatusNote } from '../report/guarantee';
@@ -47,7 +48,7 @@ export function profileNoteHtml(p: any, workTypeLabel: (id: any) => string): str
  const guaranteeApplies=guaranteeAppliesToStatus(p.statusKey);
  const guaranteeLine=`<div class="source-line"><strong>Garancija:</strong> ${escapeHtml(guaranteeStatusNote(p.statusKey))}</div>`;
  const guaranteeHtml=`<div class="source-stack profile-guarantee" style="border-left:3px solid var(--${guaranteeApplies?'ok':'warn'});padding-left:10px;margin-top:7px">${(p.statusKey!=='verified'&&sm.guarantee)?`<div class="source-line"><strong>Što je pokriveno:</strong> ${escapeHtml(sm.guarantee)}</div>`:''}${guaranteeLine}${p.statusKey!=='verified'?`<div class="source-line"><a href="${safeHref('#pricing')}" class="guarantee-cta">Pogledaj pakete provjere →</a></div>`:''}</div>`;
- const detailsBody=`${reframeStatusNote(p.note)?`<div class="source-line" style="color:var(--text)">${escapeHtml(reframeStatusNote(p.note))}</div>`:''}${facts}<div class="source-line"><strong>Autoritet pravila:</strong> ${escapeHtml(am.note)}</div>${hierarchy}<div class="source-line"><strong>Uloga repozitorija:</strong> ${escapeHtml(p.repositoryRole)}</div>${submission}${fieldValidation}${sourceHtml}<div class="source-line" style="opacity:.7">Pokrivenost mjeri koliko su pravila ovog studija provjerena prema službenom izvoru, nije jamstvo ocjene.</div><span class="profile-fingerprint">Otisak profila: ${escapeHtml(p.fingerprint)}</span>`;
+ const detailsBody=`${reframeStatusNote(p.note)?`<div class="source-line" style="color:var(--text)">${escapeHtml(reframeStatusNote(p.note))}</div>`:''}${facts}<div class="source-line"><strong>Autoritet pravila:</strong> ${escapeHtml(am.note)}</div>${hierarchy}<div class="source-line"><strong>Uloga repozitorija:</strong> ${escapeHtml(p.repositoryRole)}</div>${submission}${fieldValidation}${p.bakSeminarGuide ? `<div class="source-stack"><a href="${escapeHtml(safeHref(bakGuide.url))}" target="_blank" rel="noopener">${escapeHtml(bakGuide.title)}</a> · ${escapeHtml(bakGuide.note)}</div>` : ''}${sourceHtml}<div class="source-line" style="opacity:.7">Pokrivenost mjeri koliko su pravila ovog studija provjerena prema službenom izvoru, nije jamstvo ocjene.</div><span class="profile-fingerprint">Otisak profila: ${escapeHtml(p.fingerprint)}</span>`;
  /* Kartica profila = ISHOD odabira, ne ponavljanje odabranog: put (grad/ustanova/studij) vec stoji u
     selectima iznad i u sazetku koraka 3, pa ga ovdje ne dupliciramo. Oba nekadasnja "more" bloka
     (pokrivenost + izvor/metoda) spojena su u jedan, da korak 2 ostane kratak. */

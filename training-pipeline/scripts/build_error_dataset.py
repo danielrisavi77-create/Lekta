@@ -30,11 +30,15 @@ def examples(path: Path):
     for record in read_jsonl(path):
         document_id = str(record.get("sourceDocumentId") or record.get("id") or "unknown")
         analysis = record.get("analysis") or {}
+        # A newer rule or a layout-only comparison cannot label a historical paper as erroneous.
+        if record.get("diagnosticOnly") or record.get("layoutSourceId") or (analysis.get("details") or {}).get("academicContext", {}).get("predates"):
+            continue
         for index, issue in enumerate(analysis.get("issues") or []):
             title = str(issue.get("title") or issue.get("message") or "")
             yield {
                 "id": stable_id(document_id, index, title),
                 "sourceDocumentId": document_id,
+                "profileId": record.get("profileId"),
                 "category": CATEGORY_MAP.get(issue.get("category"), "other"),
                 "original": issue.get("excerpt") or issue.get("detail") or "",
                 "correction": issue.get("suggestedCorrection") or "",

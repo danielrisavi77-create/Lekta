@@ -223,6 +223,7 @@ import * as citationSyncModul from '../src/analysis/citation-bibliography-sync';
 import * as paragraphEnumerationModul from '../src/repair/paragraph-enumeration';
 import * as bibliographyStructureModul from '../src/analysis/bibliography-structure';
 import * as brojModul from '../src/scoring/broj';
+import * as referenceContextModul from '../src/citations/reference-context';
 import * as authorYearModul from '../src/citations/author-year';
 import * as parseReferenceModul from '../src/citations/parse-reference';
 import * as zapisDatumiModul from '../src/citations/zapis-datumi';
@@ -1269,6 +1270,7 @@ function z36FixerSBrojacem(od?: string, u?: string): { fixer: typeof citationBib
 
 /** Fixer s mutiranim uvjetom izvora predloska (`entryTemplateSource` u analizi sinkronizacije). */
 const z36FixerSAnalizom = (od: string, u = '') => z36Fixer(undefined, undefined, z36Izvrsi('src/analysis/citation-bibliography-sync.ts', {
+  '../citations/reference-context.ts': referenceContextModul,
   '../citations/author-year.ts': authorYearModul,
   '../utils/helpers.ts': helpersModul,
 }, od, u));

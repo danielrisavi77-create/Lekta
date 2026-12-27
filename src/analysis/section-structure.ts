@@ -1,3 +1,4 @@
+import { scanDocumentFields } from './field-integrity.ts';
 import { planIntroNumbering } from '../repair/intro-numbering.ts';
 import { broj } from '../scoring/broj.ts';
 import { attr } from '../utils/helpers.ts';
@@ -55,6 +56,8 @@ export interface SectionStructure {
   /** Moze li popravak postaviti numeriranje od Uvoda; isti izracun kao fixer (`intro-numbering.ts`). */
   introNumbering: 'ready' | 'done' | 'blocked';
   /** Moze li se dodati broj stranice koji nedostaje, bez promjene rasporeda sekcija. */
+  canShowFirst?: boolean;
+  numberingMode?: 'placeholder' | 'existing-intro';
   pageNumberInsert: 'ready' | 'done' | 'blocked';
   summary: {
     sections: number;
@@ -198,7 +201,7 @@ function pageFields(parts: Record<string, string> | undefined, relationshipIds: 
   if (!parts) return false;
   return relationshipIds.some((id) => {
     const part = parts[id];
-    return !!part && /(?:PAGE|NUMPAGES)\b/i.test(part);
+    return !!part && scanDocumentFields({ [id]: part }).some((field) => field.kind === 'page');
   });
 }
 
@@ -239,6 +242,7 @@ export function analyzeSectionStructure(input: SectionStructureInput): SectionSt
   const globalWarnings: string[] = [];
   const evenOdd = oddEvenEnabled(parts);
 
+  const effectiveRefs = new Map<string, string>();
   const sections = allSections.map(({ section, paragraph, bodyChildIndex }, ordinal) => {
     const header = refs(section, 'headerReference');
     const footer = refs(section, 'footerReference');
@@ -274,7 +278,13 @@ export function analyzeSectionStructure(input: SectionStructureInput): SectionSt
     const confidence = warnings.length ? 'low' : paragraph || ordinal === allSections.length - 1 ? 'high' : 'medium';
     const anchorFingerprint = sectionAnchorFingerprint(text, bodyChildIndex);
     const sectionFingerprint = sectionXmlFingerprint(serialize(section));
-    const hasPageField = pageFields(parts, [...headerParts, ...footerParts]);
+    for (const [kind, refsByType] of [['header', header], ['footer', footer]] as const) {
+      for (const type of ['default', 'first', 'even'] as const) {
+        const id = refsByType[type];
+        if (id) effectiveRefs.set(kind + '/' + type, relationships.get(id) ?? '');
+      }
+    }
+    const hasPageField = pageFields(parts, [...effectiveRefs.values()]);
     return {
       id: `section-${ordinal + 1}`,
       ordinal,
@@ -310,12 +320,18 @@ export function analyzeSectionStructure(input: SectionStructureInput): SectionSt
     headerFooterParts: Object.fromEntries(Object.entries(parts).filter(([name]) => /^word\/(?:header|footer)\d*\.xml$/.test(name))),
     existingNames: Object.keys(parts),
   };
+  const intro = planIntroNumbering(numberingInput);
+  const continuous = planIntroNumbering(numberingInput, {continuous:true});
+  const mode = (intro.status==='ready' && intro.mode) || (continuous.status==='ready' && continuous.mode);
   return {
     version: 1,
+    ...(mode ? {numberingMode:mode} : {}),
     sections,
     warnings: globalWarnings,
-    introNumbering: planIntroNumbering(numberingInput).status,
-    pageNumberInsert: planIntroNumbering(numberingInput, { continuous: true }).status,
+    introNumbering: intro.status,
+    ...(continuous.status === 'ready' && !mode && sections.length === 1 &&
+      planIntroNumbering(numberingInput, {continuous:true, showFirst:true}).status === 'ready' ? {canShowFirst:true} : {}),
+    pageNumberInsert: continuous.status,
     summary: {
       sections: sections.length,
       landscape: sections.filter((section) => section.geometry.orientation === 'landscape').length,

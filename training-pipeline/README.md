@@ -101,3 +101,74 @@ isključen po zadanim postavkama i retencija je sedam dana kada ga uključiš.
 - prije modela je obvezna ljudska provjera;
 - službena pravila dolaze isključivo iz verificiranih izvora u `data/**`;
 - korisnički uploadovi se ne uključuju bez zasebne, izričite privole.
+
+## Javni katalog i automatski odabir profila
+
+Za pregled do tri stranice javnih zapisa o ocjenskim radovima na Figshareu pokreni
+
+```bash
+python training-pipeline/scripts/figshare_inventory.py --pages 3 --output training-pipeline/output/.private/figshare.json
+```
+
+Skripta čita samo metapodatke i broji dostupne PDF i DOCX datoteke. Izdvaja
+DOCX kandidate za pregled i izostavlja neke česte priloge. Zapis može imati više
+datoteka ili skriven popis. Ručno provjeri glavni dokument, licencu i dopuštenje
+prije lokalne obrade. Lokalni CLI pretpostavlja da su prava za ulaznu mapu već
+provjerena. Figshare popis ne ulazi automatski u obradu.
+
+```bash
+python training-pipeline/run_pipeline.py --mode build --roots ../odobreni-radovi --profile auto
+```
+
+Zadani način `auto` obrađuje izvorni DOCX. U prvih 25 nepraznih redaka
+(do 1500 znakova) traži ustanovu, zaseban redak s vrstom rada i zaseban
+redak s nazivom programa iz kataloga. Prihvaća jedinstven verificiran
+profil. Npr. naziv programa „Diplomski studij Politologija” uz „Diplomski rad”
+i FPZG vodi do profila politologije. Nepotpune i drugačije napisane naslovnice
+mogu biti preskočene. Oznake predložaka i uputa služe kao dodatni filtar.
+Broj obrađenih radova po profilu i razlozi preskakanja su u `summary.json`
+pod `profileOutcomes`. Ograničenje broja datoteka vrijedi prije čitanja naslovnice.
+Za konverziju PDF-a treba zadati konkretan profil.
+
+Za poboljšanje analizatora pregledaj primjere po `profileId` i izvoru pravila.
+Ponovljene lažne nalaze reproduciraj na sintetičkom dokumentu i dodaj
+regresijski test prije promjene pravila. Prvi prolaz anonimizacije ne jamči
+uklanjanje svih osobnih podataka iz nalaza.
+
+Za oznake poput „ZAVRŠNI RAD br. 1234” prihvaća se i broj rada. Ako ustanova i
+vrsta upućuju na samo jedan profil, ali nedostaje potvrđen program ili je profil
+djelomičan, zapis u `analysis.jsonl` može sadržavati `reviewProfileId` i
+`reviewProfileStatus`. To je prijedlog za ručni pregled uz oznaku `skip`.
+Prije ručnog odabira provjeri program, godinu rada i područje primjene uputa.
+
+Usporedba datuma koristi datum naslovnice te datum izvora ili primjene uputa.
+Ako je rad stariji, rezultat je orijentacijski. Za FERIT je prijelaz na upute
+iz 2024. bio u lipnju. Za stariji završni rad s pouzdanim datumom u rasponu
+2011. – svibanj 2024. koristi se izdvojena provjera oblikovanja prema izvoru
+iz 2010. Za imenovane tehničke stručne studije OSS-a koristi se izdanje iz
+studenoga 2018. Te se izvedbe označavaju s `layoutSourceId`. Takve usporedbe
+i radovi koji prethode izvoru isključeni su iz skupa primjera grešaka.
+Za odabir izdanja pri izravnom pozivu analizatora manifest mora imati
+`extractedText`, koji redovni postupak ekstrakcije već isporučuje.
+
+Ako naslovnica izričito imenuje studij i postoji samo jedan odgovarajući
+djelomični profil za FER, FOI, FERIT, FESB ili OSS, obrada je dijagnostička
+(`diagnosticOnly`), bez dodavanja u skup za učenje. Proturječni programi
+zaustavljaju odabir. Datumi u `archive.ts` opisuju izdanje izvora. Za FOI i
+Pulu povijesna se pravila oblikovanja biraju samo između poznatih izdanja.
+
+### Provjera prijeloma stranica
+
+Za javno objavljene radove otvori izvornu poveznicu u Microsoft Word Online,
+odaberi **Download as PDF** i spremi izvoz u zasebnu mapu pod imenom
+`<sha256 izvornog DOCX-a>.pdf` (puni sažetak iz privatnog manifesta).
+Provjeri podudaranje izvora i ukupnog broja stranica s preglednikom. Dodaj
+`--pagination word-online --word-online-dir /putanja/do/izvoza` u način
+`build`. Lekta čita lokalni izvoz pomoću programa pdftotext bez slanja
+dokumenata na internet. Naziv veže datoteku uz verziju rada, ali sam po
+sebi ne potvrđuje podrijetlo PDF-a. Nedostupan izvoz ne zamjenjuje se procjenom.
+
+Druge mogućnosti su `--pagination word` (Windows, Word i pywin32) i
+`--pagination libreoffice` (soffice i pdftotext). Prijelomi se mogu razlikovati.
+Rezultat `analysis.details.academicContext.rendered` broji fizičke stranice
+uključivo. Dvosmisleni naslovi i prazni zaključci ostaju bez potvrđenog raspona.
