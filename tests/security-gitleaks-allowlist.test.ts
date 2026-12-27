@@ -62,4 +62,14 @@ describe('gitleaks allowlist za repair release fixturu', () => {
     // Sastavljeno, da skener ne prijavi sam test.
     expect(pattern.test(['apis": "sk', 'live', 'a1b2c3"'].join('_'))).toBe(false);
   });
+
+  it('kontrolni kod preuzimanja dopusten je samo kao cijela vrijednost iz javne poveznice', () => {
+    const kodovi = [...workflow.matchAll(/'''\^token=(.*)'''/g)].map((m) => m[1]);
+    expect(kodovi).toHaveLength(7);
+    const adrese = ['at', 'de'].map((k) => readFileSync(join(import.meta.dirname, '..', 'discovery', 'svijet', 'nalazi', `${k}.json`), 'utf8')).join('');
+    for (const kod of kodovi) {
+      expect(kod).toMatch(/^(?:[0-9a-f]{40}|[0-9a-f]{29}-)$/);
+      if (kod.length === 40) expect(adrese).toMatch(new RegExp(`eID=dumpFile&t=f&f=\\d+&token=${kod}"`));
+    }
+  });
 });
