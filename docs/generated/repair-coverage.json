@@ -6290,7 +6290,19 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-julius-maximilians-universitat-wurzburg-med-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6310,7 +6322,35 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-universitat-hamburg-uke-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-technische-hochschule-wildau-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-technische-hochschule-wildau-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-technische-hochschule-wildau-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-hessische-lehrkrafteakademie-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-pforzheim-businesspf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-pforzheim-businesspf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-pforzheim-businesspf-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6350,11 +6390,43 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-universitat-regensburg-fakultat-fur-katholische-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-deutsche-hochschule-der-polizei-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-zavrsni",
       "offeredOptionCount": 0
     },
     {
       "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski",
       "offeredOptionCount": 0
     },
     {
@@ -6375,6 +6447,10 @@
     },
     {
       "profileId": "de-heinrich-heine-universitat-dusseldorf-medizinische-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-universitat-trier-theologie-trier-seminarski",
       "offeredOptionCount": 0
     },
     {
@@ -6446,7 +6522,27 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-universitat-mannheim-bwl-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-chemie-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-chemie-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6463,6 +6559,14 @@
     },
     {
       "profileId": "de-hochschule-fur-musik-freiburg-fachbereich-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6483,6 +6587,26 @@
     },
     {
       "profileId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-theologische-hochschule-reutlingen-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-theologische-hochschule-reutlingen-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-theologische-hochschule-reutlingen-sve-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6507,6 +6631,18 @@
     },
     {
       "profileId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6546,6 +6682,18 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-wirtschaft-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-universitat-stuttgart-sve-doktorski",
       "offeredOptionCount": 0
     },
@@ -6574,11 +6722,31 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "de-hochschule-fur-judische-studien-sve-seminarski",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6587,6 +6755,38 @@
     },
     {
       "profileId": "de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "de-htw-dresden-fakultat-informatik-mathematik-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6618,6 +6818,10 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "at-padagogische-hochschule-wien-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "at-medizinische-universitat-innsbruck-sve-diplomski",
       "offeredOptionCount": 0
     },
@@ -6631,6 +6835,14 @@
     },
     {
       "profileId": "at-medizinische-universitat-innsbruck-skalpell-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "at-anton-bruckner-privatuniversitat-sve-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -6650,11 +6862,51 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -24006,7 +24258,7 @@
     }
   ],
   "summary": {
-    "profileCount": 1665,
+    "profileCount": 1728,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

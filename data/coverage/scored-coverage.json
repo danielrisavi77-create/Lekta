@@ -361,6 +361,26 @@
       "lastVerified": "2026-12-20"
     },
     {
+      "profileId": "at-anton-bruckner-privatuniversitat-sve-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -391,6 +411,46 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "at-karl-franzens-universitat-graz-sve-department-of-environmental-systems-sciences",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-bewegungswissenschaften-sport-und-gesundheit",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-geographie-und-raumforschung",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "at-karl-franzens-universitat-graz-sve-institut-fur-operations-und-information-systems",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -399,6 +459,36 @@
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
+    },
+    {
+      "profileId": "at-karl-franzens-universitat-graz-sve-lehramt-sekundarstufe-allgemeinbildung-bildungswissenschaftliche-grundlagen",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-karl-franzens-universitat-graz-sve-lehramt-sekundarstufe-allgemeinbildung-bildungswissenschaftliche-grundlagen-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-kirchliche-padagogische-hochschule-wien-bachelorstudium-elementarbildung",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "at-kirchliche-padagogische-hochschule-wien-bachelorstudium-lehramt-primarstufe",
@@ -425,6 +515,16 @@
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-kirchliche-padagogische-hochschule-wien-zentrum-fur-weiterbildung-masterarbeit",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -621,6 +721,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "at-padagogische-hochschule-tirol-sve-bachelorstudium-elementarpadagogik-verbund-west",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "at-padagogische-hochschule-tirol-sve-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -661,6 +771,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "at-padagogische-hochschule-viktor-frankl-hochschule-sve-lehramt-sekundarstufe-berufsbildung",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "at-padagogische-hochschule-viktor-frankl-hochschule-sve-masterstudium-lehramt-primarstufe",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -681,17 +801,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
-      "scoredMachineCheckable": 0,
-      "scoredTotal": 0,
-      "machineCheckable": 4,
-      "advisory": 4,
-      "ratio": 0,
-      "state": "advisory-only",
-      "lastVerified": null
-    },
-    {
-      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-verfassungs-und-verwaltungsrecht",
+      "profileId": "at-padagogische-hochschule-wien-sve-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -701,7 +811,57 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-germanistische-linguistik",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-verfassungs-und-verwaltungsrecht",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
       "machineCheckable": 4,
@@ -791,6 +951,16 @@
       "lastVerified": null
     },
     {
+      "profileId": "at-paris-lodron-universitat-salzburg-sve-rechtswissenschaften-strafrecht-und-strafverfahrensrecht",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "at-paris-lodron-universitat-salzburg-sve-strafrecht-und-strafverfahrensrecht",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -851,6 +1021,36 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "at-technische-universitat-graz-infbio-institute-of-biomedical-imaging-master-theses",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-technische-universitat-graz-maschinenbau-institut-fur-warmetechnik",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "at-technische-universitat-graz-maschinenbau-institute-of-general-management-and-organisation",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "at-umit-tirol-privatuniversitat-fur-bachelorstudium-wirtschaft-gesundheits-und-sporttourismus",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -881,6 +1081,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "at-universitat-fur-musik-und-darstellende-kunst-graz-sve-lehramtsstudium-musikerziehung-instrumentalmusikerziehung",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -895,6 +1105,16 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-mozarteum-salzburg-sve-bachelorarbeiten-unterrichtsfacher-me-ime",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -929,6 +1149,16 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-universitat-wien-sve-department-of-east-asian-studies-east-asian-economy-and-society-ecos-master",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
     },
     {
       "profileId": "at-universitat-wien-sve-forschungsgruppe-strategisches-management",
@@ -992,6 +1222,36 @@
     },
     {
       "profileId": "at-universitat-wien-sve-studiengang-sudasien-tibet-und-buddhismuskunde",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-wirtschaftsuniversitat-wien-sve-department-fur-marketing-bachelorarbeit",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-wirtschaftsuniversitat-wien-sve-department-fur-wirtschaftskommunikation-business-communication",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "at-wirtschaftsuniversitat-wien-sve-institut-fur-transportwirtschaft-und-logistik",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -3431,6 +3691,236 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-erziehungswissenschaft-abteilung-allgemeine-und-historische-erziehungswissenschaft",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-erziehungswissenschaft-abteilung-allgemeine-und-historische-erziehungswissenschaft-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-erziehungswissenschaft-abteilung-bildungssoziologie",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-psychologie",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-psychologie-abteilung-psychologie-der-digitalisierung",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-sve-institut-fur-politikwissenschaft-master-of-arts-in-political-science",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-bern-sve-institut-fur-psychologie-abteilung-fur-kognitive-psychologie-wahrnehmung-und-methodenlehre",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ch-universitat-lausanne-wwwfbm-master-es-sciences-en-sciences-infirmieres",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-d-archeologie-et-des-sciences-de-l-antiquite",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-d-histoire",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-de-langue-et-civilisation-francaises-master-enseignement-du-francais-langue-etrangere",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-de-litterature-francaise",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-sve-centre-de-sciences-cognitives-master-of-arts-in-cognitive-science",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-sve-centre-de-sciences-cognitives-master-of-science-in-cognitive-science",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "ch-universitat-neuenburg-sve-master-en-sociologie",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "ch-universitat-st-gallen-aca-lehrstuhl-fur-controlling-performance-management",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -3451,6 +3941,26 @@
       "lastVerified": null
     },
     {
+      "profileId": "ch-universitat-st-gallen-sve-institut-fur-systemisches-management-und-public-governance-lehrstuhl-fur-public-management",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "ch-universitat-st-gallen-sve-professorship-of-organization-studies",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "ch-universitat-zurich-medizinische-fakultat-masterarbeit",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -3469,6 +3979,16 @@
       "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-20"
+    },
+    {
+      "profileId": "de-akademie-der-bildenden-kunste-nurnberg-sve-lehrstuhl-fur-kunstgeschichte",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "de-albert-ludwigs-universitat-freiburg-theologische-diplomski",
@@ -3511,7 +4031,47 @@
       "lastVerified": null
     },
     {
+      "profileId": "de-deutsche-hochschule-der-polizei-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-rsw-accounting-controlling",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-studienrichtungen-bwl-industrial-business-management-und-digital-business-management",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-duale-hochschule-gera-eisenach-sve-bachelorstudiengang-soziale-arbeit",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-duale-hochschule-sachsen-sve-staatliche-studienakademie-bautzen",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -3565,6 +4125,36 @@
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-europa-universitat-viadrina-frankfurt-kuwi-kulturwissenschaftliche-fakultat-department-for-language-and-media-studies",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-europa-universitat-viadrina-frankfurt-kuwi-kulturwissenschaftliche-fakultat-kulturphilosophie-philosophie-der-kulturen",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-evangelische-hochschule-berlin-sve-masterstudiengang-leitung-bildung-diversitat",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -3641,6 +4231,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-freie-hochschule-stuttgart-sve-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -3691,6 +4301,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-fach-kunstgeschichte",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-alte-sprachen-lehrstuhl-fur-klassische-philologie-latein",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-padagogik",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -3715,6 +4345,16 @@
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
       "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-lehrstuhl-fur-politische-theorie-und-ideengeschichte",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -3747,6 +4387,16 @@
       "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-friedrich-schiller-universitat-jena-fakultat-fur-sozial-institut-fur-soziologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -3801,6 +4451,36 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-friedrich-schiller-universitat-jena-sve-institut-fur-germanistische-literaturwissenschaft",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-friedrich-schiller-universitat-jena-sve-institut-fur-romanistik",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 3,
+      "advisory": 2,
+      "ratio": 0.3333333333333333,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-georg-august-universitat-gottingen-psych-abteilung-padagogische-psychologie",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
@@ -3835,6 +4515,66 @@
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
       "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-bonn-rhein-sieg-sve-bsc-and-msc-biology",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-bremen-fakultat-5-abteilung-maschinenbau",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-bachelorstudiengange",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -3891,6 +4631,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-hochschule-emden-leer-sve-fb-technik-maschinenbau-produktionsplanung",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-fulda-fachbereich-sozialwesen-basa-online-basa-dual",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-hochschule-fur-angewandte-wissenschaften-kiel-seminarski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -3911,10 +4671,60 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-fur-bildende-kunste-dresden-sve-kunstgeschichte",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-fur-forstwirtschaft-rottenburg-sve-studiengang-sence",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -3932,6 +4742,16 @@
     },
     {
       "profileId": "de-hochschule-fur-musik-franz-liszt-weimar-sve-institut-fur-musikwissenschaft-weimar-jena",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-fur-musik-franz-liszt-weimar-sve-master-of-education",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -4011,6 +4831,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-hochschule-fur-musik-und-theater-rostock-sve-institut-fur-musikwissenschaft-musikpadagogik-und-musiktheorie",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve-studiengang-inklusive-bildung-im-elementar-und-primarbereich",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
@@ -4029,6 +4859,36 @@
       "ratio": 0.6666666666666666,
       "state": "scored",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
     },
     {
       "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-diplomski",
@@ -4131,6 +4991,36 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 4,
+      "advisory": 1,
+      "ratio": 0.75,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-merseburg-fachbereich-soziale-arbeit-medien-kultur-professur-fur-medien-und-kulturwissenschaften",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-hochschule-munchen-university-of-applied-sciences-studiengang-master-technische-berechnung-und-simulation",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -4192,11 +5082,41 @@
     },
     {
       "profileId": "de-hochschule-niederrhein-fachbereich-textil-und-zavrsni",
-      "scoredMachineCheckable": 3,
-      "scoredTotal": 3,
-      "machineCheckable": 3,
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
       "advisory": 0,
       "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-pforzheim-businesspf-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-pforzheim-businesspf-seminarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-pforzheim-businesspf-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 4,
+      "advisory": 3,
+      "ratio": 0.25,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -4281,6 +5201,46 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-hochschule-trier-sve-campus-edelstein-und-schmuck",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-hochschule-wismar-fww-studiengang-betriebswirtschaftslehre",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-wismar-fww-studiengange-wirtschaftsinformatik",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-hochschule-zittau-gorlitz-sve-biotechnologie",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-htw-dresden-fakultat-bauingenieurwesen-lehrgebiet-wasserwesen",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -4289,6 +5249,26 @@
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
+    },
+    {
+      "profileId": "de-htw-dresden-fakultat-informatik-mathematik-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "de-humboldt-universitat-zu-berlin-sve-berliner-institut-fur-islamische-theologie",
@@ -4361,6 +5341,86 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-humboldt-universitat-zu-berlin-theologie-master-mrc",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-humboldt-universitat-zu-berlin-ub-historische-musikwissenschaft",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-humboldt-universitat-zu-berlin-ub-institut-fur-erziehungswissenschaften-abteilung-erwachsenenbildung-weiterbildung",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-humboldt-universitat-zu-berlin-ub-institut-fur-geschichtswissenschaften",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-humboldt-universitat-zu-berlin-ub-institut-fur-kunst-und-bildgeschichte",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-humboldt-universitat-zu-berlin-ub-institut-fur-psychologie",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-biologie-fachgruppe-didaktik-biologie",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-julius-maximilians-universitat-wurzburg-jura-lehrprofessur-fur-offentliches-recht",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -4391,7 +5451,97 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-phil-lehrstuhl-fur-indologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-wiwi-lehrstuhl-fur-vwl-insb-industrieokonomik",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-wiwi-professur-fur-wirtschaftsjournalismus-und-wirtschaftskommunikation",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-karlsruher-institut-fur-technologie-sve-institut-fur-angewandte-biowissenschaften-abteilung-fur-lebensmittelchemie-und-phytochemie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-karlsruher-institut-fur-technologie-sve-institut-fur-angewandte-biowissenschaften-lebensmittelchemie",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
       "machineCheckable": 2,
@@ -4421,6 +5571,36 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-kunstakademie-munster-sve-seminarski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -4431,6 +5611,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-kunsthochschule-kassel-sve-kunstwissenschaft",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 3,
+      "advisory": 3,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-leibniz-universitat-hannover-jura-lehrstuhl-fur-burgerliches-recht-deutsches-europaisches-und-internationales-zivilprozessrecht",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-leibniz-universitat-hannover-naturwissenschaften-institut-fur-didaktik-der-naturwissenschaften",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -4439,6 +5639,16 @@
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
+    },
+    {
+      "profileId": "de-leibniz-universitat-hannover-naturwissenschaften-institut-fur-erdsystemwissenschaften-abteilung-physische-geographie-und-landschaftsokologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "de-leibniz-universitat-hannover-naturwissenschaften-institut-fur-wirtschafts-und-kulturgeographie",
@@ -4551,6 +5761,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-en-institut-fur-musikwissenschaft",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-en-institut-fur-theaterwissenschaft",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-ludwig-maximilians-universitat-munchen-evtheol-lehrstuhl-fur-religionswissenschaft-und-religionsgeschichte",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
@@ -4571,6 +5801,16 @@
       "lastVerified": null
     },
     {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-institut-fur-indologie-und-tibetologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-ludwig-maximilians-universitat-munchen-jura-zentrum-fur-arbeitsbeziehungen-und-arbeitsrecht",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -4585,6 +5825,26 @@
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-som-institut-fur-marketing",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-som-lmu-munich-school-of-management-professorship-for-strategic-organization-design",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -4721,6 +5981,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-otto-friedrich-universitat-bamberg-sve-political-science-international-and-european-politics",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-padagogische-hochschule-freiburg-fakultat-fur-psychologie",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
       "profileId": "de-padagogische-hochschule-freiburg-sve-institut-fur-deutsche-sprache-und-literatur",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -4739,6 +6019,56 @@
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
+    },
+    {
+      "profileId": "de-padagogische-hochschule-freiburg-sve-institut-fur-mathematische-bildung-masterarbeit-mathematik",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 1,
+      "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aachen-sve-institut-fur-erziehungswissenschaft",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "de-rheinisch-westfalische-technische-hochschule-aachen-sve-institut-fur-germanistische-und-allgemeine-literaturwissenschaft",
@@ -4781,6 +6111,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-gs-germanistisches-seminar-master-germanistik-literatur-wissen-sprache",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-ruprecht-karls-universitat-heidelberg-gs-germanistisches-seminar-polyvalenter-bachelor-germanistik",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-ruprecht-karls-universitat-heidelberg-ingwiss-studiengang-molekulare-biotechnologie",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -4816,6 +6166,36 @@
       "scoredTotal": 0,
       "machineCheckable": 1,
       "advisory": 1,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-wirtschaft-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
@@ -4896,6 +6276,36 @@
       "scoredTotal": 0,
       "machineCheckable": 2,
       "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-technische-hochschule-wildau-sve-diplomski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-technische-hochschule-wildau-sve-seminarski",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-technische-hochschule-wildau-sve-zavrsni",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 4,
+      "advisory": 4,
       "ratio": 0,
       "state": "advisory-only",
       "lastVerified": null
@@ -5081,6 +6491,76 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-theologische-hochschule-reutlingen-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-theologische-hochschule-reutlingen-sve-seminarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-theologische-hochschule-reutlingen-sve-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 2,
+      "advisory": 1,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-chemie-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-chemie-seminarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-sve-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-tu-bergakademie-freiberg-sve-seminarski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-augsburg-medizinische-fakultat-promotion-dr-med-dr-rer-biol-hum",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -5111,6 +6591,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-bremen-sve-professur-fur-volkswirtschaftslehre-insbes-innovations-und-strukturokonomik",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-elektro-und-informationstechnik-fachgebiet-systeme-der-medizintechnik",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -5131,6 +6621,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-duisburg-essen-fakultat-fur-lehrstuhl-fur-abwl-int-automobilmanagement",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-duisburg-essen-sve-professur-fur-abwl-und-produktionsmanagement",
       "scoredMachineCheckable": 0,
       "scoredTotal": 0,
@@ -5141,10 +6651,70 @@
       "lastVerified": null
     },
     {
+      "profileId": "de-universitat-greifswald-sve-caspar-david-friedrich-institut-kunstgeschichte",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-greifswald-sve-erziehungswissenschaft",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-greifswald-sve-historisches-institut",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-greifswald-sve-institut-fur-anglistik-und-amerikanistik-english-linguistics",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-greifswald-sve-institut-fur-anglistik-und-amerikanistik-literary-cultural-studies",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-greifswald-sve-institut-fur-deutsche-philologie-neuere-deutsche-literatur-und-literaturtheorie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-greifswald-sve-institut-fur-deutsche-philologie-sprachwissenschaft",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -5171,6 +6741,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-greifswald-sve-institut-fur-slawistik",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-greifswald-sve-lehrstuhl-germanistische-sprachwissenschaft",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -5187,6 +6767,36 @@
       "machineCheckable": 3,
       "advisory": 1,
       "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hamburg-ew-arbeitsbereich-allgemeine-erziehungswissenschaft-und-historische-bildungsforschung",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hamburg-ew-arbeitsbereich-sozialpadagogik",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hamburg-ew-studiengang-erziehungs-und-bildungswissenschaften",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -5212,6 +6822,16 @@
     },
     {
       "profileId": "de-universitat-hamburg-gw-studiengang-religion-dialog-und-bildung",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hamburg-inf-arbeitsbereich-wirtschaftsinformatik-sozio-technische-systemgestaltung",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -5285,6 +6905,66 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hamburg-uke-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hamburg-wiso-fachbereich-sozialokonomie-fachgebiet-soziologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hildesheim-sve-institut-fur-geschichte",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hildesheim-sve-politikwissenschaft",
+      "scoredMachineCheckable": 0,
+      "scoredTotal": 0,
+      "machineCheckable": 2,
+      "advisory": 2,
+      "ratio": 0,
+      "state": "advisory-only",
+      "lastVerified": null
+    },
+    {
+      "profileId": "de-universitat-hildesheim-sve-psychologie-b-sc",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-hildesheim-sve-psychologie-m-sc",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -5421,6 +7101,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-mannheim-bwl-chair-of-sales-and-services-marketing",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-mannheim-bwl-chair-of-sme-research-and-entrepreneurship",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -5435,6 +7125,36 @@
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-mannheim-bwl-lehrstuhl-fur-marketing-innovation",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-mannheim-bwl-lehrstuhl-fur-marketing-innovation-seminarski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-mannheim-bwl-lehrstuhl-fur-wirtschaftspadagogik",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -5531,6 +7251,26 @@
       "lastVerified": null
     },
     {
+      "profileId": "de-universitat-paderborn-kw-paderborner-institut-fur-islamische-theologie",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-paderborn-kw-psychologie",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-paderborn-sve-heinz-nixdorf-institut-fachgruppe-advanced-systems-engineering",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -5545,6 +7285,36 @@
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
       "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-regensburg-fakultat-fur-katholische-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -5731,6 +7501,26 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "de-universitat-trier-theologie-trier-seminarski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 4,
+      "advisory": 2,
+      "ratio": 0.5,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-zu-koln-jura-institut-fur-neuere-privatrechtsgeschichte-deutsche-und-rheinische-rechtsgeschichte",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 3,
+      "advisory": 1,
+      "ratio": 0.6666666666666666,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-zu-koln-mathnat-institut-fur-physikdidaktik",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -5761,10 +7551,40 @@
       "lastVerified": null
     },
     {
+      "profileId": "de-universitat-zu-koln-phil-fak-institut-fur-evangelische-theologie",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-zu-koln-phil-fak-institut-fur-sprachen-und-kulturen-der-islamisch-gepragten-welt",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "de-universitat-zu-koln-phil-fak-lehrstuhl-fur-arbeit-und-berufliche-rehabilitation",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "de-universitat-zu-koln-phil-fak-portugiesisch-brasilianisches-institut",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
@@ -19401,8 +21221,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 8208,
-  "scoredTotal": 8318,
+  "scoredMachineCheckable": 8582,
+  "scoredTotal": 8692,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

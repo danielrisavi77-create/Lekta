@@ -3436,6 +3436,70 @@
     ]
   },
   {
+    "id": "at-anton-bruckner-privatuniversitat-sve-diplomski",
+    "label": "Anton Bruckner Privatuniversität · magistarski rad",
+    "unitId": "at-anton-bruckner-privatuniversitat-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+    "label": "Anton Bruckner Privatuniversität · završni rad",
+    "unitId": "at-anton-bruckner-privatuniversitat-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski",
     "label": "Bertha von Suttner Privatuniversität St. Pölten GmbH · magistarski rad",
     "unitId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
@@ -3692,9 +3756,41 @@
     ]
   },
   {
-    "id": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
-    "label": "Fachbereich Öffentliches Recht, Paris-Lodron-Universität Salzburg · magistarski rad",
-    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+    "id": "at-padagogische-hochschule-wien-sve-zavrsni",
+    "label": "Pädagogische Hochschule Wien · završni rad",
+    "unitId": "at-padagogische-hochschule-wien-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski",
+    "label": "Fachbereich Germanistik, Paris-Lodron-Universität Salzburg · magistarski rad",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -3724,9 +3820,73 @@
     ]
   },
   {
-    "id": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
+    "label": "Fachbereich Germanistik, Paris-Lodron-Universität Salzburg · završni rad",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski",
+    "label": "Fachbereich Öffentliches Recht, Paris-Lodron-Universität Salzburg · magistarski rad",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
     "label": "Fachbereich Öffentliches Recht, Paris-Lodron-Universität Salzburg · završni rad",
-    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
     "status": "partial",
     "workTypes": [
       "final"
@@ -12126,6 +12286,262 @@
     ]
   },
   {
+    "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski",
+    "label": "Haute École Pédagogique du Canton de Vaud · magistarski rad",
+    "unitId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+    "label": "Haute École Pédagogique du Canton de Vaud · završni rad",
+    "unitId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski",
+    "label": "HES-SO HEMU - Hochschule für Musik · magistarski rad",
+    "unitId": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski",
+    "label": "Rechtswissenschaftliche Fakultät, Universität Bern · magistarski rad",
+    "unitId": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+    "label": "Rechtswissenschaftliche Fakultät, Universität Bern · završni rad",
+    "unitId": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski",
+    "label": "Faculté des géosciences et de l'environnement, Universität Lausanne · doktorski rad",
+    "unitId": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l",
+    "status": "partial",
+    "workTypes": [
+      "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski",
+    "label": "Wirtschaftswissenschaftliche Fakultät, Universität Luzern · magistarski rad",
+    "unitId": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+    "label": "Wirtschaftswissenschaftliche Fakultät, Universität Luzern · završni rad",
+    "unitId": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "cps-ekoinzenjerstvo-specijalisticki",
     "label": "CPS · Ekoinženjerstvo · završni rad",
     "unitId": "cps",
@@ -12247,6 +12663,38 @@
     "status": "partial",
     "workTypes": [
       "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-deutsche-hochschule-der-polizei-sve-diplomski",
+    "label": "Deutsche Hochschule der Polizei · magistarski rad",
+    "unitId": "de-deutsche-hochschule-der-polizei-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
     ],
     "items": [
       {
@@ -12465,6 +12913,70 @@
     ]
   },
   {
+    "id": "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski",
+    "label": "Fachbereich 1, Folkwang Universität der Künste · magistarski rad",
+    "unitId": "de-folkwang-universitat-der-kunste-fachbereich-1",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+    "label": "Fachbereich 1, Folkwang Universität der Künste · završni rad",
+    "unitId": "de-folkwang-universitat-der-kunste-fachbereich-1",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-freie-hochschule-stuttgart-sve-diplomski",
     "label": "Freie Hochschule Stuttgart · magistarski rad",
     "unitId": "de-freie-hochschule-stuttgart-sve",
@@ -12561,6 +13073,38 @@
     ]
   },
   {
+    "id": "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski",
+    "label": "Juristische Fakultät, Georg-August-Universität Göttingen · seminarski rad",
+    "unitId": "de-georg-august-universitat-gottingen-juristische-fakultat",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-heinrich-heine-universitat-dusseldorf-medizinische-doktorski",
     "label": "Medizinische Fakultät, Heinrich-Heine-Universität Düsseldorf · doktorski rad",
     "unitId": "de-heinrich-heine-universitat-dusseldorf-medizinische",
@@ -12599,6 +13143,102 @@
     "status": "partial",
     "workTypes": [
       "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski",
+    "label": "Fachbereich Soziale Arbeit, Hochschule Darmstadt · magistarski rad",
+    "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+    "label": "Fachbereich Soziale Arbeit, Hochschule Darmstadt · seminarski rad",
+    "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+    "label": "Fachbereich Soziale Arbeit, Hochschule Darmstadt · završni rad",
+    "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+    "status": "partial",
+    "workTypes": [
+      "final"
     ],
     "items": [
       {
@@ -12817,12 +13457,108 @@
     ]
   },
   {
-    "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
-    "label": "Fakultät Betriebswirtschaft, Hochschule für angewandte Wissenschaften Landshut · završni rad",
-    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshut",
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski",
+    "label": "Fakultät Soziale Arbeit, Hochschule für angewandte Wissenschaften Landshut · magistarski rad",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+    "label": "Fakultät Soziale Arbeit, Hochschule für angewandte Wissenschaften Landshut · završni rad",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
     "status": "partial",
     "workTypes": [
       "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni",
+    "label": "Fakultät Betriebswirtschaft, Hochschule für angewandte Wissenschaften Landshut · završni rad",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski",
+    "label": "Fachbereich Produktgestaltung, Hochschule für Gestaltung Offenbach · seminarski rad",
+    "unitId": "de-hochschule-fur-gestaltung-offenbach-fachbereich",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
     ],
     "items": [
       {
@@ -12916,6 +13652,102 @@
     "id": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve-zavrsni",
     "label": "Hochschule für Soziale Arbeit und Pädagogik · završni rad",
     "unitId": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski",
+    "label": "Fachbereich 1, Hochschule für Technik und Wirtschaft Berlin · magistarski rad",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+    "label": "Fachbereich 1, Hochschule für Technik und Wirtschaft Berlin · seminarski rad",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+    "label": "Fachbereich 1, Hochschule für Technik und Wirtschaft Berlin · završni rad",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
     "status": "partial",
     "workTypes": [
       "final"
@@ -13233,6 +14065,70 @@
     ]
   },
   {
+    "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+    "label": "Fachbereich Allgemeine Verwaltung, Hochschule Meißen (FH) und Fortbildungszentrum · seminarski rad",
+    "unitId": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni",
+    "label": "Fachbereich Allgemeine Verwaltung, Hochschule Meißen (FH) und Fortbildungszentrum · završni rad",
+    "unitId": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski",
     "label": "Fachbereich Oecotrophologie, Hochschule Niederrhein · magistarski rad",
     "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
@@ -13425,6 +14321,102 @@
     ]
   },
   {
+    "id": "de-hochschule-pforzheim-businesspf-diplomski",
+    "label": "Fakultät für Wirtschaft und Recht, Hochschule Pforzheim · magistarski rad",
+    "unitId": "de-hochschule-pforzheim-businesspf",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-pforzheim-businesspf-seminarski",
+    "label": "Fakultät für Wirtschaft und Recht, Hochschule Pforzheim · seminarski rad",
+    "unitId": "de-hochschule-pforzheim-businesspf",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-hochschule-pforzheim-businesspf-zavrsni",
+    "label": "Fakultät für Wirtschaft und Recht, Hochschule Pforzheim · završni rad",
+    "unitId": "de-hochschule-pforzheim-businesspf",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-hochschule-schmalkalden-fakultat-diplomski",
     "label": "Fakultät Wirtschaftswissenschaften, Hochschule Schmalkalden · magistarski rad",
     "unitId": "de-hochschule-schmalkalden-fakultat",
@@ -13521,12 +14513,268 @@
     ]
   },
   {
+    "id": "de-htw-dresden-fakultat-informatik-mathematik-diplomski",
+    "label": "Fakultät Informatik/Mathematik, HTW Dresden · magistarski rad",
+    "unitId": "de-htw-dresden-fakultat-informatik-mathematik",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+    "label": "Fakultät Informatik/Mathematik, HTW Dresden · završni rad",
+    "unitId": "de-htw-dresden-fakultat-informatik-mathematik",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni",
+    "label": "Fakultät für Chemie und Pharmazie, Julius-Maximilians-Universität Würzburg · završni rad",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-chemie",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-julius-maximilians-universitat-wurzburg-med-doktorski",
     "label": "Medizinische Fakultät, Julius-Maximilians-Universität Würzburg · doktorski rad",
     "unitId": "de-julius-maximilians-universitat-wurzburg-med",
     "status": "partial",
     "workTypes": [
       "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-theologie-diplomski",
+    "label": "Katholisch-Theologische Fakultät, Julius-Maximilians-Universität Würzburg · magistarski rad",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-theologie",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+    "label": "Katholisch-Theologische Fakultät, Julius-Maximilians-Universität Würzburg · završni rad",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-theologie",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski",
+    "label": "Fachbereich Gesundheit und Pflege, Katholische Hochschule Mainz · magistarski rad",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+    "label": "Fachbereich Gesundheit und Pflege, Katholische Hochschule Mainz · seminarski rad",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
+    "label": "Fachbereich Gesundheit und Pflege, Katholische Hochschule Mainz · završni rad",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+    "status": "partial",
+    "workTypes": [
+      "final"
     ],
     "items": [
       {
@@ -13588,6 +14836,102 @@
     "id": "de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni",
     "label": "Fachbereich Praktische Theologie, Katholische Hochschule Mainz · završni rad",
     "unitId": "de-katholische-hochschule-mainz-fachbereich-praktische",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski",
+    "label": "Fachbereich Soziale Arbeit und Sozialwissenschaften, Katholische Hochschule Mainz · magistarski rad",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+    "label": "Fachbereich Soziale Arbeit und Sozialwissenschaften, Katholische Hochschule Mainz · seminarski rad",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+    "label": "Fachbereich Soziale Arbeit und Sozialwissenschaften, Katholische Hochschule Mainz · završni rad",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
     "status": "partial",
     "workTypes": [
       "final"
@@ -13841,6 +15185,102 @@
     ]
   },
   {
+    "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski",
+    "label": "Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · magistarski rad",
+    "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+    "label": "Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · seminarski rad",
+    "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+    "label": "Faculty of Civil Engineering, Rheinisch-Westfälische Technische Hochschule Aachen · završni rad",
+    "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-technische-hochschule-brandenburg-informatik-diplomski",
     "label": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · magistarski rad",
     "unitId": "de-technische-hochschule-brandenburg-informatik",
@@ -13876,6 +15316,102 @@
     "id": "de-technische-hochschule-brandenburg-informatik-zavrsni",
     "label": "Fachbereich Informatik und Medien, Technische Hochschule Brandenburg · završni rad",
     "unitId": "de-technische-hochschule-brandenburg-informatik",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-wirtschaft-diplomski",
+    "label": "Fachbereich Wirtschaft, Technische Hochschule Brandenburg · magistarski rad",
+    "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+    "label": "Fachbereich Wirtschaft, Technische Hochschule Brandenburg · seminarski rad",
+    "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+    "label": "Fachbereich Wirtschaft, Technische Hochschule Brandenburg · završni rad",
+    "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
     "status": "partial",
     "workTypes": [
       "final"
@@ -14097,6 +15633,102 @@
     ]
   },
   {
+    "id": "de-technische-hochschule-wildau-sve-diplomski",
+    "label": "Technische Hochschule Wildau · magistarski rad",
+    "unitId": "de-technische-hochschule-wildau-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-technische-hochschule-wildau-sve-seminarski",
+    "label": "Technische Hochschule Wildau · seminarski rad",
+    "unitId": "de-technische-hochschule-wildau-sve",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-technische-hochschule-wildau-sve-zavrsni",
+    "label": "Technische Hochschule Wildau · završni rad",
+    "unitId": "de-technische-hochschule-wildau-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis-diplomski",
     "label": "Fakultät für Informatik und Ingenieurwissenschaften, TH Köln · magistarski rad",
     "unitId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
@@ -14225,6 +15857,262 @@
     ]
   },
   {
+    "id": "de-theologische-hochschule-reutlingen-sve-diplomski",
+    "label": "Theologische Hochschule Reutlingen · magistarski rad",
+    "unitId": "de-theologische-hochschule-reutlingen-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-theologische-hochschule-reutlingen-sve-seminarski",
+    "label": "Theologische Hochschule Reutlingen · seminarski rad",
+    "unitId": "de-theologische-hochschule-reutlingen-sve",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-theologische-hochschule-reutlingen-sve-zavrsni",
+    "label": "Theologische Hochschule Reutlingen · završni rad",
+    "unitId": "de-theologische-hochschule-reutlingen-sve",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-chemie-diplomski",
+    "label": "Fakultät für Chemie, Physik und Biowissenschaften, TU Bergakademie Freiberg · magistarski rad",
+    "unitId": "de-tu-bergakademie-freiberg-chemie",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-chemie-seminarski",
+    "label": "Fakultät für Chemie, Physik und Biowissenschaften, TU Bergakademie Freiberg · seminarski rad",
+    "unitId": "de-tu-bergakademie-freiberg-chemie",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-sve-diplomski",
+    "label": "TU Bergakademie Freiberg · magistarski rad",
+    "unitId": "de-tu-bergakademie-freiberg-sve",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-sve-seminarski",
+    "label": "TU Bergakademie Freiberg · seminarski rad",
+    "unitId": "de-tu-bergakademie-freiberg-sve",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-hamburg-uke-doktorski",
+    "label": "Medizinische Fakultät, Universität Hamburg · doktorski rad",
+    "unitId": "de-universitat-hamburg-uke",
+    "status": "partial",
+    "workTypes": [
+      "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "de-universitat-leipzig-theologische-fakultat-seminarski",
     "label": "Theologische Fakultät, Universität Leipzig · seminarski rad",
     "unitId": "de-universitat-leipzig-theologische-fakultat",
@@ -14260,6 +16148,102 @@
     "id": "de-universitat-mannheim-bwl-zavrsni",
     "label": "Fakultät für Betriebswirtschaftslehre, Universität Mannheim · završni rad",
     "unitId": "de-universitat-mannheim-bwl",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-regensburg-fakultat-fur-katholische-diplomski",
+    "label": "Fakultät für Katholische Theologie, Universität Regensburg · magistarski rad",
+    "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+    "label": "Fakultät für Katholische Theologie, Universität Regensburg · seminarski rad",
+    "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+    "label": "Fakultät für Katholische Theologie, Universität Regensburg · završni rad",
+    "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
     "status": "partial",
     "workTypes": [
       "final"
@@ -14583,6 +16567,38 @@
     "status": "partial",
     "workTypes": [
       "doctoral"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "de-universitat-trier-theologie-trier-seminarski",
+    "label": "Theologische Fakultät Trier, Universität Trier · seminarski rad",
+    "unitId": "de-universitat-trier-theologie-trier",
+    "status": "partial",
+    "workTypes": [
+      "seminar"
     ],
     "items": [
       {

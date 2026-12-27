@@ -2803,6 +2803,12 @@
      "id": "de-universitat-regensburg-spur",
      "naziv": "Faculty of Mathematics",
      "web": "https://spur.uni-regensburg.de/"
+    },
+    {
+     "id": "de-universitat-regensburg-fakultat-fur-katholische-theologie",
+     "naziv": "Fakultät für Katholische Theologie",
+     "web": "https://www.uni-regensburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -3870,6 +3876,12 @@
      "id": "de-georg-august-universitat-gottingen-stalke",
      "naziv": "Fakultät für Chemie",
      "web": "https://www.stalke.chemie.uni-goettingen.de/"
+    },
+    {
+     "id": "de-georg-august-universitat-gottingen-juristische-fakultat",
+     "naziv": "Juristische Fakultät",
+     "web": "https://www.uni-goettingen.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5459,6 +5471,12 @@
      "id": "de-padagogische-hochschule-freiburg-face-freiburg",
      "naziv": "School of Education FACE",
      "web": "https://www.face-freiburg.de/"
+    },
+    {
+     "id": "de-padagogische-hochschule-freiburg-fakultat-fur-bildungswissenschaften",
+     "naziv": "Fakultät für Bildungswissenschaften",
+     "web": "https://www.ph-freiburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5777,6 +5795,12 @@
      "id": "de-hochschule-fur-gestaltung-offenbach-sve",
      "naziv": "Hochschule für Gestaltung Offenbach",
      "web": "https://www.hfg-offenbach.de/"
+    },
+    {
+     "id": "de-hochschule-fur-gestaltung-offenbach-fachbereich-produktgestaltung",
+     "naziv": "Fachbereich Produktgestaltung",
+     "web": "https://www.hfg-offenbach.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -6852,6 +6876,12 @@
      "id": "de-folkwang-universitat-der-kunste-organizer",
      "naziv": "Fachbereich 2",
      "web": "https://organizer.folkwang-uni.de/"
+    },
+    {
+     "id": "de-folkwang-universitat-der-kunste-fachbereich-1",
+     "naziv": "Fachbereich 1",
+     "web": "https://www.folkwang-uni.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -7417,6 +7447,12 @@
      "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-sve",
      "naziv": "Hochschule Meißen (FH) und Fortbildungszentrum",
      "web": "https://www.hsf.sachsen.de/"
+    },
+    {
+     "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-fachbereich-allgemeine-verwaltung",
+     "naziv": "Fachbereich Allgemeine Verwaltung",
+     "web": "https://www.hsf.sachsen.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -7721,6 +7757,12 @@
      "id": "de-hochschule-fulda-sve",
      "naziv": "Hochschule Fulda",
      "web": "https://www.hs-fulda.de/"
+    },
+    {
+     "id": "de-hochschule-fulda-fachbereich-sozialwesen",
+     "naziv": "Fachbereich Sozialwesen",
+     "web": "https://www.hs-fulda.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -8080,6 +8122,12 @@
      "id": "de-hochschule-darmstadt-mediencampus",
      "naziv": "Faculty of Media",
      "web": "https://mediencampus.h-da.de/"
+    },
+    {
+     "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+     "naziv": "Fachbereich Soziale Arbeit",
+     "web": "https://h-da.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -8522,6 +8570,12 @@
      "id": "de-hochschule-bremen-stdplan",
      "naziv": "School of Electrical Engineering and Computer Science",
      "web": "https://stdplan.fk4.hs-bremen.de/"
+    },
+    {
+     "id": "de-hochschule-bremen-fakultat-5",
+     "naziv": "Fakultät 5",
+     "web": "https://www.hs-bremen.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -8538,6 +8592,12 @@
      "id": "de-hochschule-merseburg-sve",
      "naziv": "Hochschule Merseburg",
      "web": "https://www.hs-merseburg.de/"
+    },
+    {
+     "id": "de-hochschule-merseburg-fachbereich-soziale-arbeit",
+     "naziv": "Fachbereich Soziale Arbeit",
+     "web": "https://www.hs-merseburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -9499,6 +9559,12 @@
      "id": "de-rheinisch-westfalische-technische-hochschule-aachen-wiwi",
      "naziv": "Faculty 8 – School of Business and Economics",
      "web": "https://www.wiwi.rwth-aachen.de/"
+    },
+    {
+     "id": "de-rheinisch-westfalische-technische-hochschule-aachen-faculty-of-civil-engineering",
+     "naziv": "Faculty of Civil Engineering",
+     "web": "https://www.rwth-aachen.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -9846,6 +9912,12 @@
     {
      "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-betriebswirtschaft",
      "naziv": "Fakultät Betriebswirtschaft",
+     "web": "https://www.haw-landshut.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-soziale-arbeit",
+     "naziv": "Fakultät Soziale Arbeit",
      "web": "https://www.haw-landshut.de/",
      "izDokumenta": true
     }
@@ -10520,6 +10592,18 @@
      "naziv": "Fachbereich Praktische Theologie",
      "web": "https://www.kh-mz.de/",
      "izDokumenta": true
+    },
+    {
+     "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-und-sozialwis",
+     "naziv": "Fachbereich Soziale Arbeit und Sozialwissenschaften",
+     "web": "https://www.kh-mz.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-pflege",
+     "naziv": "Fachbereich Gesundheit und Pflege",
+     "web": "https://www.kh-mz.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -10655,6 +10739,12 @@
      "naziv": "Fakultät Bauingenieurwesen",
      "web": "https://www.htw-dresden.de/",
      "izDokumenta": true
+    },
+    {
+     "id": "de-htw-dresden-fakultat-informatik-mathematik",
+     "naziv": "Fakultät Informatik/Mathematik",
+     "web": "https://www.htw-dresden.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -10697,6 +10787,12 @@
     {
      "id": "de-friedrich-schiller-universitat-jena-wirtschaftswissenschaftliche-fakultat",
      "naziv": "Wirtschaftswissenschaftliche Fakultät",
+     "web": "https://www.uni-jena.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-friedrich-schiller-universitat-jena-fakultat-fur-sozial-und-verhaltenswissen",
+     "naziv": "Fakultät für Sozial- und Verhaltenswissenschaften",
      "web": "https://www.uni-jena.de/",
      "izDokumenta": true
     }

@@ -1,0 +1,888 @@
+Leitfaden für die
+Erstellung schriftlicher
+Prüfungsleistungen
+im Fachbereich Soziale Arbeit und Sozialwissenschaften
+(Hausarbeiten, BA- und MA-Thesis)
+Erarbeitet von Prof.in Dr. Nicole Biedinger
+Stand: 13.10.2026 – V.5.4
+Das Dokument wird in regelmäßigen Abständen überarbeitet. Rückmeldungen und
+Ergänzungswünsche können Sie direkt an die Autorin per E-Mail senden.
+
+Inhaltsverzeichnis
+Inhalt
+1 Grundlagen des wissenschaftlichen Arbeitens ......................................................................... 1
+1.1 Formale Gestaltung und Gliederung ................................................................................................ 1
+1.2 Wissenschaftliche Quellen ................................................................................................................... 4
+1.3 Zitationsregeln ......................................................................................................................................... 5
+1.3.1 Zitieren im Text .................................................................................................................................... 6
+1.3.2 Direkte bzw. wörtliche Zitate .......................................................................................................... 7
+1.3.3 Indirekte bzw. nicht-wörtliche Zitate .......................................................................................... 8
+1.3.4 Sekundärzitate ..................................................................................................................................... 8
+1.3.5 Fremdsprachige Zitate ...................................................................................................................... 9
+1.3.6 Zitate aus E-Books und anderen digitalen Quellen .............................................................. 9
+1.4 Literaturverzeichnis ................................................................................................................................... 9
+1.4.1 Angaben zu Monographien............................................................................................................... 10
+1.4.2 Angaben zu Beiträgen in Sammelwerken ................................................................................... 10
+1.4.3 Angaben zu Aufsätzen ........................................................................................................................ 11
+1.4.4 Angaben zu Handbüchern, Lehrbüchern etc. ............................................................................. 11
+1.4.5 Angaben zu KI ........................................................................................................................................ 12
+1.4.6 Angaben zu Internetquellen ............................................................................................................ 12
+1.5 Überarbeitung am Ende ........................................................................................................................ 14
+2 Besonderheiten bei Hausarbeiten ........................................................................................... 15
+2.1 Themenfindung, Betreuung, Anmeldung ........................................................................................ 15
+2.2 Abgabe ......................................................................................................................................................... 16
+2.3 Beurteilungskriterien ............................................................................................................................. 16
+3 Besonderheiten bei einer Abschlussarbeit ............................................................................. 16
+3.1 Themen einer Abschlussarbeit ........................................................................................................... 18
+3.2 Wie finde ich einen betreuenden Lehrenden? .............................................................................. 20
+3.3 Anmeldung und Abgabe der Abschlussarbeit ............................................................................... 21
+3.4 Beurteilungskriterien ............................................................................................................................. 22
+4 Literaturverzeichnis .................................................................................................................. 23
+5 Anhang ....................................................................................................................................... 24
+5.1 Muster: Deckblatt Hausarbeit ............................................................................................................. 24
+
+Inhaltsverzeichnis
+5.2 Muster: Deckblatt Abschlussarbeiten ............................................................................................... 25
+5.3 Eidesstattliche Erklärung ...................................................................................................................... 26
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 1
+1 Grundlagen des wissenschaftlichen Arbeitens
+Der vorliegende Leitfaden möchte Ihnen das notwendige Handwerkszeug zur Erstellung von
+schriftlichen Arbeiten zur Verfügung stellen. Die Grundlagen wurden Ihnen auch im Rahmen
+Ihres Studiums nähergebracht (z. B. Propädeutikum, Einführung in das wissenschaftliche Arbei-
+ten). Masterstudierende sollten diese Techniken des wissenschaftlichen Arbeitens ebenfalls aus
+ihrem Bachelorstudium kennen.
+Es gibt zahlreiche Lehrbücher zum Thema Erstellung wissenschaftlicher Arbeiten (Balzert et al.,
+2017; Kotthaus, 2014; Stickel-Wolf & Wolf, 2019). Da jedoch häufig unterschiedliche Anforde-
+rung von Verlagen, Dozent*innen und/oder Hochschulen gestellt werden, soll dieser Leitfaden
+die notwendige Basis zur Verfügung stellen, so dass nur noch wenige Details mit der betreuen-
+den Person geklärt werden müssen. Oberstes Prinzip für alle Fragen bezüglich der korrekten
+Zitation und der Gestaltung schriftlicher Arbeiten bleibt jedoch immer die Einheitlichkeit, also
+Ihre Entscheidung für ein wissenschaftliches korrektes Vorgehen.
+Der Unterschied zwischen Hausarbeiten und wissenschaftlichen Abschlussarbeiten (=Thesis) ist
+vor allem hinsichtlich des Inhaltes und des Umfangs zu sehen. Hausarbeiten beschäftigen sich
+mit einem abgegrenzten Aspekt und verlangen zumeist weniger Eigenleistung, wohingegen
+Abschlussarbeiten umfassender sind und häufig auch konkretere Praxisbezüge herstellen und
+somit mehr Eigenleistung erwarten lassen. Hausarbeiten stellen daher eine gute Übung für die
+spätere schriftliche Abschlussarbeit dar.
+Es können vor allem Theorie- bzw. Literaturarbeiten und Forschungsarbeiten (empirische Arbei-
+ten) unterschieden werden. Grundsätzlich sind die inhaltlichen und formalen Anforderungen
+mit der betreuenden Person zu besprechen. Allgemein basiert eine wissenschaftliche Arbeit auf
+einer klaren Fragestellung. Dabei wird ein klar erkennbarer roter Faden gemäß der formalen
+Gestaltung von schriftlichen Qualifikationsarbeiten abgearbeitet. Die Arbeit basiert auf aktuel-
+ler Fachliteratur und aktuellen Forschungsergebnissen und es müssen alle formalen Kriterien
+(z. B. logischer Aufbau, Rechtschreibung, Layout) eingehalten werden.
+1.1 Formale Gestaltung und Gliederung
+Die formale Gestaltung der schriftlichen Arbeit unterliegt klar definierten Vorgaben, die sich
+größtenteils nicht zwischen Hausarbeiten und Abschlussarbeiten unterscheiden. Ein großer Un-
+terschied liegt im Umfang (weitere Unterschiede siehe Kapitel 2 und 3).
+Üblich ist ein 1,5-facher Zeilenabstand sowie je nach Grundschrift - idealerweise „Arial“ in
+Schriftgröße 11pt (oder eine Serifenschrift wie z. B. Times, Times New Roman, Garamond,
+Cambria o.ä. mit einer Schriftgröße von 11 oder 12 Punkt (typographische Größenangabe). Bitte
+verwenden Sie Blocksatz und schalten Sie unbedingt die automatische Silbentrennung ein. Üb-
+lich sind ein linker und rechter Rand von 2,5 cm; die speziellen Wünsche bezüglich der
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 2
+Seitenformatierung und ggf. Vorlieben für Schriftarten besprechen Sie bitte mit der betreuen-
+den Person! Die Seiten sollen paginiert sein, wobei Seitenzahlen unten rechts üblich sind.1 In
+Bezug auf das Gendern verweisen wir auf den Leitfaden zur geschlechtergerechten Sprache2
+auf der Homepage der KH. Priorität hat auch hier die Einheitlichkeit. Das Bedrucken beider
+Seiten eines Blattes (beidseitig) ist nur in Ausnahmefällen angebracht und sollte mit der be-
+treuenden Person abgestimmt werden.
+Zu den formalen Elementen einer wissenschaftlichen, schriftlichen Arbeit zählen (in dieser Rei-
+henfolge):
+• Titelblatt
+• Inhaltsverzeichnis (ggf. gefolgt von einen Tabellen- und Abbildungsverzeichnis3)
+• Einleitung
+• Differenziert aufgebauter Hauptteil (ggf. mit mehreren Kapiteln und Unterkapiteln)
+• Fazit
+• Literaturverzeichnis
+• (Ggf.) Anhang
+• Eidesstattliche Erklärung
+Das Titelblatt enthält mindestens den vollständigen Titel und ggf. Untertitel der Arbeit, Ihren
+Vor- und Zunamen, sowie ihre Matrikelnummer und eine Kontaktmöglichkeit, den Namen der
+erstbetreuenden Person, den Namen der Hochschule, den Fachbereich sowie das Abgabedatum
+(siehe Muster für eine Abschlussarbeit (daher ohne Matrikelnummer und Kontaktmöglichkeit),
+Anlage 1). Eine Verwendung des Logos der KH Mainz ist nicht erlaubt, da dies offiziellen Publi-
+kationen der Hochschule vorbehalten ist.
+Das Inhaltsverzeichnis sollten Sie automatisiert erstellen lassen, um den formalen Anforderun-
+gen (z. B. Nennung der 1. Seite des Kapitels) gerecht zu werden. Das Inhaltsverzeichnis gibt den
+Aufbau der Arbeit wieder. Das Hauptkriterium bildet die Übersichtlichkeit. Es sollte nicht über-
+differenziert ausfallen; der Einblick ins Inhaltsverzeichnis soll den Leser*innen eine erste Ori-
+entierung über den logischen Gedanken- und Argumentationsstrang der Arbeit ermöglichen.
+Die Kapitelüberschriften müssen dabei mit denen im Text übereinstimmen und mit Seitenan-
+gaben versehen sein. Sie sollen jeweils den Kerngedanken des Kapitels wiedergeben und aus
+1 Die arabische Nummerierung beginnt mit der Einleitung der Abschlussarbeit, also oftmals erst ab dem 4. oder 5.
+Blatt. Zur Umsetzung dieser späteren Seitennummerierung empfiehlt es sich, auf Tutorials im Internet zum eigenen
+Textverarbeitungsprogramm zurückzugreifen. Bei Word kann man dies beispielsweise durch das Setzen eines Ab-
+schnitts und der Löschung der Verknüpfung zwischen Abschnitt 1 und 2 umsetzen. Vorherige Seiten werden mit
+römischen Seitenzahlen angegeben.
+2 https://www.kh-mz.de/fileadmin/Daten/Downloads/Gleichstellung/Merkblatt_zur_geschlechtergerechten_Spra-
+che.pdf
+3 Ein Tabellen- und Abbildungsverzeichnis macht erst ab mindestens fünf Tabellen bzw. Abbildungen Sinn.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 3
+stilistischen Gründen einheitlich formuliert sein (z. B. nur nominal, nur interrogativ usw.). Ein
+mögliches Beispiel stellt das Inhaltsverzeichnis dieses Leitfadens dar.4
+Bedenken Sie, dass eine Überschrift nicht zu lang sein sollte (idealerweise passt sie in eine
+Zeile). Zudem machen oft mehr als drei Gliederungsebenen keinen inhaltlichen Sinn. Ein ein-
+zelner Gliederungs-Unterpunkt ist i. d. R. nicht sinnvoll (z. B. 1.1 ohne 1.2); überprüfen Sie in
+einem solchen Fall ggf. Ihre Gliederung. Achten Sie bei der numerischen Aufzählung auch auf
+die korrekte Interpunktion (z. B. kein Punkt ab der 2. Gliederungsebene nach der letzten Zahl).
+Zu jedem Gliederungspunkt Ihrer Arbeit müssen Sie auch einen Text verfassen.
+Der Fließtext bestehend aus der Einleitung, dem Hauptteil und dem Fazit sollte einheitlich in
+der gleichen Schriftart und –größe gestaltet sein. Hervorhebungen werden z. B. durch kursive
+Schrift vorgenommen. Vermeiden Sie Hervorhebungen durch Anführungszeichen, da dies mit
+direkten Zitaten verwechselt werden kann. Der Fließtext sollte Absätze enthalten, die sinnhaft
+auf den Inhalt bezogen sind. Ein einzelner Satz oder auch zwei oder drei Sätze sind noch kein
+Absatz. Nach Absätzen folgt inhaltlich etwas Neues. Anmerkungen sind Erläuterungen, die über
+den inhaltlichen Kern der Argumentation hinausgehen, auf die man aber nicht verzichten will.
+Anmerkungen werden idealerweise in kurzen Fußnoten aufgeführt. Insgesamt sollte mit An-
+merkungen eher sparsam umgegangen werden. Aufzählungen wie Sie es von Präsentationen
+kennen, werden in schriftlichen Arbeiten nur sehr sparsam eingesetzt.
+Bei der Einbindung von Tabellen und Abbildungen achten Sie auf eine korrekte Bezeichnung (z.
+B. Tabelle 1: Verteilung der Arbeitslosigkeit seit 1990; Abbildung 1: Kreisdiagramm der Gründe
+für Schulabbruch). Zusätzlich sollten Sie die Quelle der Tabelle oder Abbildung benennen (z. B.
+eigene Berechnung oder eine Zitation). Auf Tabellen und Abbildungen muss im Fließtext ver-
+wiesen werden. Die Inhalte sollten erläutert werden.
+Die Einleitung erläutert die Problemstellung, skizziert den Gang der Argumentation – woraus
+sich i.d.R. die Gliederung der Arbeit ergibt - und kann auf die Gründe für das eigene Interesse
+am Thema verweisen. Vor allem sollten die Leitfragen für die Arbeit deutlich herausgearbeitet
+werden! Im Hauptteil werden der Stand der Forschung, Argumente und Ergebnisse entspre-
+chend der Gliederung in mehreren Kapiteln dargestellt und diskutiert. Das Fazit enthält zu-
+nächst eine Zusammenfassung der Ergebnisse; dabei muss ein Zusammenhang zwischen ur-
+sprünglicher Fragestellung und Resümee erkennbar sein. Zudem werden offen gebliebene Fra-
+gen und nicht berücksichtigte Nebenthemen ebenso wie mögliche weitere Forschungsbezüge
+aufgelistet. Eine persönliche Stellungnahme kann angefügt werden. Unterkapitel in der Einlei-
+tung und im Fazit sind in Hausarbeiten aufgrund des Umfangs eher unüblich, können bei Ab-
+schlussarbeiten aber ergänzt werden.
+4 Hier nutzen Sie am besten einen hängenden Einzug, um ein übersichtliches Verzeichnis zu erstellen.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 4
+Achten Sie bei der Erstellung des Literaturverzeichnisses genauestens auf die hier vorliegenden
+Vorgaben und auf die Anforderungen der betreuenden Person. Im Literaturverzeichnis werden
+alle Medien aufgeführt, die für die Erstellung der Arbeit verwendet wurden. Dabei darf nichts
+weggelassen und auch nichts hinzugefügt werden. Werke, auf die lediglich andere Autor*innen
+etwa in Handbüchern oder Standardartikeln verweisen und die man selbst nicht gelesen hat,
+dürfen nicht in das Verzeichnis aufgenommen werden (vgl. Sekundärzitate). Sofern bei Ihnen
+eine Literaturdatenbank zum Einsatz kommt, können Sie zur Zitation den aktuellsten APA-Style
+in der deutschen Version verwenden.5
+In den Anhang gehören erläuternde Darstellungen wie Bilder, Grafiken, Tabellen usw., die we-
+gen ihrer Größe oder weil sie nicht unmittelbar für den Gang der Argumentation bedeutsam
+sind, den Lesefluss stören würden. Bei empirischen Arbeiten müssen auch die verwendeten Ma-
+terialien (Interviewleitfaden; transkribierte Interviews, Fragebögen etc.) sowie die Ergebnis-
+übersichten in den Anhang aufgenommen werden.
+Und schließen Sie dann Ihre Arbeit mit der Eidesstattlichen Erklärung gemäß § 14, Nr. 8 Satz 3
+der Prüfungsordnung ab. In der eidesstattlichen Erklärung wird versichert, dass die Arbeit ei-
+genständig verfasst und nur die aufgeführten Hilfsmittel benutzt wurden. Dies darf auch mittels
+Plagiatserkennungssoftware geprüft werden. Die Erklärung ist handschriftlich zu unterzeichnen
+(siehe Muster im Anhang 5.3). Die Erklärung schließt die Verwendung von KI-basierten Anwen-
+dungen und Werkzeugen seit September 2026 unter bestimmten Bedingungen mit ein. Daraus
+ergibt sich eine grundsätzliche Kennzeichnungspflicht, Verantwortungsübernahme zu den KI-
+basierten Inhalten und eine Dokumentations- bzw. Offenlegungspflicht, sowie die Verpflichtung
+zu einer genauen Absprache mit den Personen, die die Arbeit betreuen vor der Nutzung von KI.
+Die Nutzung kann auch vollständig ausgeschlossen werden. Dies bedeutet auch, dass durch KI
+erzeugte Texte vergleichbar zu anderen wissenschaftlichen Quellen zitiert werden müssen. Hier
+gelten die in den folgenden Kapiteln ausführlich dargestellten Regelungen.
+1.2 Wissenschaftliche Quellen
+In schriftlichen Arbeiten sind wissenschaftliche Quellen zu verwenden. Als wissenschaftliche
+Quellen gelten insbesondere Fachbücher, Monografien, Beiträge in wissenschaftlichen Fach-
+zeitschriften, Sammelbänden sowie Veröffentlichungen wissenschaftlicher Forschungseinrich-
+tungen. Quellen ohne wissenschaftliches Begutachtungsverfahren, wie Wikipedia, Blogs oder
+soziale Medien, sind nicht als wissenschaftliche Literatur zitierfähig und sollten nicht zur Be-
+gründung wissenschaftlicher Argumentationen herangezogen werden. Sie können allenfalls als
+Ausgangspunkt für die Literatursuche oder als Untersuchungsgegenstand dienen.
+5 Wir empfehlen ausdrücklich die Verwendung einer Literaturdatenbank, um eine einheitliche Zitation zu gewähr-
+leisten und Fehler zu vermeiden.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 5
+Publikationen im Selbstverlag oder Publikationen in Verlagen, die kein wissenschaftliches Be-
+gutachtungsverfahren und Lektorat bieten, gelten auch nicht als wissenschaftliche Quellen.
+1.3 Zitationsregeln
+Die Kennzeichnung erfolgt standardmäßig nach den APA-Richtlinien mit der Harvard-Methode
+(American Psychological Association, 2019).6 Die Harvard Zitierweise ist ein Autor-Jahr-System,
+so dass die Quellen im Fließtext ausschließlich über Kurzbelege (Verfasser*in, Erscheinungsjahr
+und Seitenzahl) zitiert werden und die vollständige Quellenangabe im Literaturverzeichnis ge-
+funden wird. Der APA-Stil ist ebenfalls eine Autor-Jahr-System, das jedoch ursprünglich auf ein
+Fachgebiet begrenzt war. Der APA-Stil ist meist direkt in Literaturdatenbanken hinterlegt und
+kann verwendet werden, ebenso wie ein möglicher Harvard-Stil.
+Alle übernommenen Formulierungen oder Gedanken anderer Autor*innen müssen unter An-
+gabe der literarischen Quelle kenntlich gemacht werden. Die Zitation ermöglicht den Leser*in-
+nen, die Quelle im Original zu finden, was eine zentrale Voraussetzung für die Überprüfung Ihrer
+Argumentationen darstellt. Zitieren Sie so, dass die Quelle ohne große Mühe gefunden werden
+kann. Weder im Text noch im Literaturverzeichnis sind die Namen der Autor*innen in KAPITÄL-
+CHEN zu setzen!
+Sollten bibliographische Angaben fehlen, so können Sie die fehlenden Angaben durch folgende
+Kürzel angeben:
+• o. A. = ohne Autor*in
+• o. T. = ohne Titel
+• o. O. = ohne Ort
+• o. V. = ohne Verlag
+• o. J. = ohne Jahr
+• o. S. = ohne Seite(n)
+(bei allen Kürzeln steht ein Leerzeichen zwischen dem ersten Punkt und dem Folgebuchstaben)
+Diese Auslassungen deuten aber oftmals auf eine geringere Qualität der verwendeten Quelle
+hin und sollten in jedem Fall Ausnahmen darstellen.
+Auch bei Beiträgen aus dem Internet gelten die folgenden Ausführungen. Hier kommt es be-
+sonders häufig vor, dass bibliographische Angaben fehlen. Darüber hinaus müssen Sie zusätzli-
+che Informationen bei der Zitation mit aufnehmen, nämlich die URL und den Zeitpunkt des
+Abrufs. Die URL taucht ausschließlich im Literaturverzeichnis auf, nicht im Fließtext oder in
+einer Fußnote.
+6 Sowohl bei Arbeiten im Fachbereich Praktische Theologie (z. B. im Doppelstudium) als auch bei juristischen Ar-
+beiten können auch andere Zitationsregeln (z. B. Fußnotenzitation) Standard sein. Das sollte mit der jeweiligen
+betreuenden Person geklärt werden.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 6
+1.3.1 Zitieren im Text
+Formulierungen oder Gedanken anderer Autor*innen können entweder wörtlich oder sinnge-
+mäß zitiert werden. Die im Literaturverzeichnis ausführlich genannte Quelle wird im laufenden
+Text in abgekürzter, angelsächsischer Zitierweise – auch Harvard-Methode genannt – angezeigt.
+In dieser wird nach der Namensnennung das Jahr des Erscheinens der Publikation durch ein
+Komma oder einen Doppelpunkt oder durch „S.“ von der Seitenzahl abgetrennt. Möglich ist also:
+• (Petermann 2003, 4)
+• (Petermann 2003: 4)
+• (Bommes & Scherr 2012: 17)
+• (Jahoda et al. 1933: 13)
+• (OpenAI, 2026: Prompt#2)
+Generell reicht als Angabe der bzw. die Namen der Autor*innen, Jahreszahl und Seitenzahl, um
+die Literaturstelle im Literaturverzeichnis zweifelsfrei identifizieren zu können. Wenn Sie sich
+auf mehrere Seiten beziehen, dann nutzen Sie f. oder ff. um anzuzeigen, dass sich das Zitat im
+Original bzw. der paraphrasierte Inhalt über zwei oder mehr Seiten erstreckt. Bei direkten (wört-
+lichen Zitaten) ist die Seitenzahl zwingend anzugeben. Bei indirekten Zitaten ist die Seitenzahl
+sinnvoll, wenn man sich auf eine bestimmte Passage des Textes bezieht, den man paraphrasiert.
+Bezieht sich die Zitation auf den gesamten Text einer Person oder seine Grundidee, so muss
+keine Seitenzahl angegeben werden.7
+Sollten von einem*r Autor*in oder einem gleichen Autor*innenpaar mehrere Titel aus einem
+Jahr verwendet werden, ist die Jahreszahl durch Buchstaben zu ergänzen (z. B.: Petermann
+2003a, Petermann 2003b usw.). Sollten mehrere Autor*innen gleichen Namens zitiert werden,
+werden die Initialen des Vornamens hinzugefügt (z. B. F. Petermann 2003).
+Werden die gleichen Stellen wiederholt zitiert, dann können „a. a. O.“ (am angegebenen Ort) und
+„ebd.“ (ebenda) genutzt werden. ACHTUNG: „ebd.“ steht für Zitate von exakt derselben Seite einer
+Veröffentlichung und „a. a. O.“ für Zitate von unterschiedlichen Seiten!
+Mehrere Autor*innen werden durch Semikolon, & oder Schrägstrich getrennt. Es werden höchs-
+tens zwei Autor*innen genannt; falls es mehr gibt, schreibt man den*die erste*n Autor*in, er-
+gänzt um „u. a.“ oder „et al.“ (lat: et alios = und andere).
+Beispiel:
+Zwar werden digitale Kompetenzen der Schülerinnen und Schüler vorausgesetzt (Calmbach et al.
+2016, 208), doch nehmen Jugendliche besonders den Lernort Schule als „defensiven Akteur“ wahr
+(a. a. O., 200), der vor allem Zugänge verhindert und auf Gefahren hinweist (ebd.).
+7 Im Studiengang „Sozialwissenschaften Migration und Integration“ wird hinter jeder Quellenangabe eine Seiten-
+zahl erwartet, bei juristischen Arbeiten ebenfalls.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 7
+Die Quellenangaben sind stets unumgänglich. Behandeln Sie jedoch innerhalb eines Absatz ein
+klar zu erkennendes, zusammengehörendes Themenfeld, dann benötigt nicht jeder Satz eine
+Angabe. In diesem klaren Fall reicht eine Quellenangabe am Ende des Absatzes aus. Hierbei
+sollte auch stets an die Lesbarkeit des Textes gedacht werden.
+1.3.2 Direkte bzw. wörtliche Zitate
+Wörtliche Zitate sind wort-, buchstaben- und satzzeichengetreue Wiedergaben der Originalfas-
+sung eines Textes. Ein Kurzzitat beginnt ab 5 übernommenen Wörtern. Selbst Hervorhebungen,
+Sperrungen oder Kursivsetzungen müssen übernommen werden. Eigene Hervorhebungen,
+Sperrungen oder Kursivsetzung, die im übernommenen Text nicht vorhanden waren, müssen z.
+B. durch „[Hervorhebung v. Verf.]“ gekennzeichnet werden. Differenzen zwischen früherem und
+heutigem Sprachgebrauch dürfen nicht beim Zitieren eigenmächtig verändert werden. Auch of-
+fensichtliche Schreibfehler müssen mit übernommen, aber durch eine eckige Klammer mit Aus-
+rufezeichen „[!]“ oder „[sic!]“ gekennzeichnet werden.
+Wörtliche Zitate werden durch doppelte Anführungszeichen kenntlich gemacht, z. B.
+„Man muss normales Verhalten verstehen, um Auffälligkeiten definieren zu können.“ Diese These
+von Petermann (2003, 4) entspricht dem klassischen Verständnis.
+oder
+„Man muss normales Verhalten verstehen, um Auffälligkeiten definieren zu können.“ (Petermann
+2003, 4)
+Auslassungen im Text werden durch das Auslassungszeichen in eckigen Klammern deutlich ge-
+macht. Ausnahmen können hierbei Auslassung am Satzanfang oder Satzende und die Wieder-
+gabe von Begriffen oder Theorien sein:
+Nach Auffassung von Petermann (2003, 4) muss man „[…] normales Verhalten verstehen, um Auf-
+fälligkeiten definieren zu können.“
+Einfügungen in ein Zitat werden ebenfalls durch eckige Klammern gekennzeichnet:
+Auch Schmid (2008, 50) weist darauf hin, dass „[…] die Systemtheorie für die Soziale Arbeit nur
+von begrenzter Bedeutung [sein kann]“.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 8
+1.3.3 Indirekte bzw. nicht-wörtliche Zitate
+Auch sinngemäß Übernommenes muss kenntlich gemacht werden. Es wird durch die Nennung
+des Urhebers angezeigt:
+Ein wichtiger Gedanke der Entwicklungspsychologie ist, dass man zunächst normales Verhalten
+verstehen muss, um die Auffälligkeiten definieren zu können (Petermann 2003, 4).8
+oder
+Wie schon Petermann (2003, 4) deutlich gemacht hat, muss man erst normales Verhalten verste-
+hen, um Auffälligkeiten definieren zu können.
+Bei sinngemäßen Wiedergaben steht der Punkt erst nach der Quellenangabe. Die Quellenan-
+gabe ist somit immer Teil des Satzes.
+1.3.4 Sekundärzitate
+Wenn möglich, sollte stets aus der Primär- und nicht aus einer Sekundärquelle zitiert werden.
+Wenn die Originalquelle zugänglich ist, sollte sie auch benutzt werden. Ein Sekundärzitat ist
+nur vertretbar, wenn das Original mit vertretbarem Aufwand nicht zugänglich ist. Standard-
+werke sollten unbedingt immer aus dem Original zitiert werden.
+Bei einem zitierten Zitat müssen im Text Original- und Sekundärquelle ausgewiesen werden.
+Nach der Nennung der Primärquelle wird nach einem Komma vermerkt: „zit. n.“ („zitiert nach“).
+Dann folgen die Angaben, zu der Quelle, in der Sie das Zitat gefunden/gelesen haben:
+Petermann (2003, 4 zit. n. Meier 2004, 10) behauptet: „Man muss normales Verhalten verstehen,
+um Abweichungen definieren zu können.“
+8 Nach den aktuellen Vorgaben des APA-Styles ist die Verwendung von vgl. bei indirekten Zitaten nur noch bei
+besonderen Betonungen zu verwenden. Erkennungsmerkmale eines direkten Zitats sind demnach die Anführungs-
+zeichen in Verbindung mit einer Quellenangabe, indirekte Zitate erkennt man an der Quellenangabe ohne Anfüh-
+rungszeichen. Eine einheitliche Verwendung von vgl. ist prinzipiell zulässig, aber nicht mehr nötig.
+Hinweis: Zitieren und Interpunktion
+Ist das Zitat ein selbstständiger Satz, so steht der Punkt innerhalb der Anführungszeichen:
+„Zitate sollen das Wesentliche auf den Punkt bringen, aber nicht dazu dienen, der Arbeit die
+nötige Seitenzahl zu verschaffen.“ (Karmasin/Ribing 2007, 83; Hervorheb. im Orig.)
+Ist das Zitat Teil eines Satzes, so steht der Punkt erst nach der Klammer, z. B.
+Darüber herrscht inzwischen weitgehende Übereinkunft: „Soziale Arbeit schreitet im Profes-
+sionalisierungsprozess voran“ (Schmid 2008, 30).
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 9
+Hier wird Petermann nicht aus dem Original zitiert, sondern nach einem Text von Meier. In das
+Literaturverzeichnis wird nur die Sekundärquelle aufgenommen, also Meier 2004:
+Meier, Karl-Heinz (2004): Handbuch der Diagnostik. Wiesbaden: VS Verlag. 9
+1.3.5 Fremdsprachige Zitate
+Grundsätzlich sollte in der Sprache des Originals zitiert werden. Da es sich bei Englisch und
+Französisch um von der UNESCO anerkannte Wissenschaftssprachen handelt, müssen kürzere
+wörtliche Zitate aus diesen Sprachen theoretisch nicht übersetzt werden. Praktisch ist es üblich,
+in der Anmerkung die Übersetzung mitzuliefern, wenn es sich um eine andere Sprache als Eng-
+lisch handelt oder das englische Zitat zu schwierig erscheint.
+1.3.6 Zitate aus E-Books und anderen digitalen Quellen
+Generell sollten auch bei digitalen Quellen die allgemeinen Richtlinien der Harvard-Methode
+berücksichtigt werden. Sie sollten also weiterhin in der Form Autor*innenname, Jahreszahl und
+Seitenzahl (wenn möglich) zitieren. Im Text werden keine URL-Angaben gemacht.
+„Viele elektronische Medien verfügen über keine Seitenzahlen. Wenn Absatznummerierungen
+ersichtlich sind, sollten diese unter Verwendung des Symbols ¶ oder der Angabe Absatz anstelle
+von Seitenangaben verwendet werden. Wenn innerhalb des Dokumentenabschnitts Überschrif-
+ten angegeben sind, jedoch weder Seitenzahlen noch Absatznummern ersichtlich sind, sollten
+die Überschrift und die ¶-Nummer des Abschnitts angegeben werden, die dem Zitat folgt. Bei
+Dokumenten, die direkt im Webbrowser geöffnet werden, ist eine genaue Angabe nicht immer
+nötig, da interessierte Leserinnen und Leser auch direkt nach einer zitierten Stelle suchen kön-
+nen.“ (Deutsche Gesellschaft für Psychologie, 2019: 109).
+1.4 Literaturverzeichnis
+Das Literaturverzeichnis bildet den Abschluss einer jeden wissenschaftlichen Arbeit. Es führt
+alle - und nur die! - verwendeten Quellen in alphabetischer Reihenfolge auf. Bibliographien
+werden nicht nach Textarten (Nachschlagewerke, Monographien, Beiträge in Zeitschriften und
+Sammelwerken, etc.) zergliedert! Im Literaturverzeichnis müssen alle im Haupttext genannten
+Quellen wiederzufinden sein. Dabei sind sämtliche Angaben zum Werk aufzunehmen, die nötig
+sind, um das Original bibliographisch zu recherchieren. Im Schriftbild des Literaturverzeichnis-
+ses können die Namen der Autor*innen typographisch (z. B. durch Fettdruck) oder durch ent-
+sprechende Formatierung (hängender Einzug der ersten Zeile) hervorgehoben werden.
+Sollten von einer Person mehrere Titel verwendet worden sein, werden sie in der Reihenfolge
+ihres Erscheinungsjahrs aufgeführt. Sollten von einer Person mehrere Titel aus einem
+9 Bei juristischen Arbeiten ist eine andere Darstellung der Quellen im Literaturverzeichnis üblich. Daher sollte dies
+ebenfalls mit den Prüfenden abgesprochen werden.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 10
+Erscheinungsjahr verwendet worden sein, so ist die Jahreszahl durch Kleinbuchstaben zu er-
+gänzen und in alphabetischer Reihenfolge im Literaturverzeichnis aufzuführen. Zitiert man z. B.
+eine amerikanische Veröffentlichung, die hinter den Autor*innen „eds.“ für die Herausgeber*in-
+nen, „2nd ed.“ für die 2. Auflage oder „Vl.“ für den Jahrgang angibt, so werden diese Termini je-
+weils ins Deutsche übersetzt.
+Im Folgenden werden nun Beispiele zur korrekten Zitation der klassischen Quellenarten gege-
+ben. Bei Verwendung einer Literaturdatenbank kann ein gängiger Stil ausgewählt werden, ggf.
+müssen Anpassungen vorgenommen werden. Achten Sie bei automatisierten Übernahmen (vgl.
+Picker-Funktionen) von Quellen in eine Literaturdatenbank auf die korrekten Eintragungen und
+etwaige Tippfehler. Beachten Sie, dass hinter jeder Quellenangabe am Ende ein Punkt gesetzt
+wird.
+1.4.1 Angaben zu Monographien
+Für Bücher und selbständige Schriften gilt für die Angaben im Literaturverzeichnis: Nachname
+Autor*in (mehrere Autor*innennamen werden durch Kommata oder Schrägstrich getrennt), Ini-
+tiale[n] des Vornamens (optional auch der ausgeschriebene Vorname), Erscheinungsjahr (in
+Klammern), Vollständiger Titel (inkl. Untertitel), Auflagenangabe[n], Erscheinungsort: Verlagsan-
+gabe nach einem Doppelpunkt oder einem Komma. Es genügt die Angabe von einem Verlagsort.
+Beispiele:
+Petermann, F. (2003): Entwicklungspsychopathologie, Weinheim.
+oder
+Petermann, F. (2003): Entwicklungspsychopathologie, Weinheim: Beltz-Verlag.
+Angaben zum vollständigen Vornamen, zum Untertitel und zum Verlag sind nicht zwingend10.
+Wenn man sie aber macht, müssen sie konsequent über das gesamte Literaturverzeichnis hin-
+weg gemacht werden (Einheitlichkeit!).
+Herausgeber*innen werden durch den Zusatz „(Hg.)“ oder „(Hrsg.)“ gekennzeichnet, Redaktionen
+durch „(Red.)“, Bearbeiter*innen durch „(Bearb.)“.
+Auflagen werden ab der zweiten kenntlich gemacht durch „2. Aufl.“.
+1.4.2 Angaben zu Beiträgen in Sammelwerken
+Sammelbände werden häufig mit einfachen Monografien verwechselt. Ein Sammelband zeich-
+net sich dadurch aus, dass jedes Kapitel einem oder mehreren konkreten Personen zuzuordnen
+10 Bei juristischen Arbeiten gelten hierfür ebenfalls andere Regeln, z. B. ist die Angabe des vollständigen Vornamens
+zwingend erforderlich.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 11
+ist. Daher wird zunächst das relevante Kapitel angegeben mit: Nachname Autor*in (mehrere
+Autor*innennamen werden durch Kommata oder Schrägstrich getrennt), Initiale des Vornamens
+(optional auch der ausgeschriebene Vorname), Erscheinungsjahr (in Klammern), Titel des Kapi-
+tels (optional auch Untertitel).
+Dies reicht jedoch nicht aus, denn nun muss auch der Sammelband benannt werden. Es folgen
+dann alle Angaben zum Sammelband: Vorname[n] bzw. Initial[en] Nachname[n] des oder der
+Herausgeber*in (mehrere Herausgeber*innen werden durch Komma getrennt) mit dem Zusatz
+„(Hrsg. Ed.[s.])“, (Jahresangabe kann entfallen, da bereits nach dem*der Artikelautor*in genannt),
+Titel des Hauptwerkes/Sammelbandes (optional auch Untertitel), genaue Seitenangaben des
+Kapitels (S. xxx-xxx). Erscheinungsort (Verlagsangabe nach einem Doppelpunkt; ggf. Verlags-
+orte).
+Beispiel:
+Bernstein, F. (2004): Zur Bedeutung der Pädagogik für die Soziale Arbeit. In: Becker, H. (Hrsg.):
+Soziale Arbeit und ihre Bezugswissenschaften (S. 30-36), Frankfurt.
+1.4.3 Angaben zu Aufsätzen
+Sollte der benutzte Beitrag aus einer Zeitschrift stammen, sind folgende Angaben in das Lite-
+raturverzeichnis aufzunehmen: Nachname Autor*in (mehrere Autor*innennamen werden durch
+Komma getrennt), Initiale des Vornamens (optional auch der ausgeschriebene Vorname), Er-
+scheinungsjahr (in Klammern), Vollständiger Titel (optional auch Untertitel) des Beitrags, Titel
+der Zeitschrift (gegebenenfalls auch als Abkürzung, z. B. „KZfSS“ für „Kölner Zeitschrift für Sozi-
+ologie und Sozialpsychologie“), hinzu kommt eventuell die Heftnummer (Doppelnummern wer-
+den durch Schrägstrich getrennt, z. B. „Heft 5/6“) oder Band Nr. sowie vollständige Seitenanga-
+ben zu Anfang und Ende des Aufsatzes. Diese Angaben sind unbedingt erforderlich! Es reicht
+nicht die Angabe „S. 24 ff.“.
+Beispiel:
+Haimerl, Helmut (2006): Die Sinus-Milieustudie: Chance für künftige religiöse Kommunikation. In:
+Communicatio Socialis, 39. Jg., H. 3, 229-252.
+1.4.4 Angaben zu Handbüchern, Lehrbüchern etc.
+Soweit Autor*innen einzelner Abschnitte aufgeführt sind, werden Hand- und Lehrbücher wie
+Sammelwerke behandelt (siehe 1.1.1.2), andernfalls werden Sie wie Monografien ins Literatur-
+verzeichnis mit aufgenommen.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 12
+1.4.5 Angaben zu KI
+Sofern Sie wörtlich oder sinngemäß Antworten eines KI-Tools übernehmen, so muss auch diese
+Quelle im Literaturverzeichnis erscheinen. Hierzu sollten Sie folgendes Schema übernehmen:
+Entwickler-Organisation (Jahr). Name des KI-Modells / Version [Large Language Model]. Verfüg-
+bar unter: URL [Zugriffsdatum].
+Beispiel:
+OpenAI. (2026). ChatGPT (Version GPT-6 Luna) [Großes Sprachmodell]. https://chatgpt.com
+(09.10.2026).
+1.4.6 Angaben zu Internetquellen
+Autor*in und Titel sind wie gewohnt anzugeben. Hinzugefügt wird die URL (Uniform Resource
+Locator), und zwar - was wichtig ist - in der Form, in der die Internet-Adresse in der Adressleiste
+des Browsers erscheint. Wenn die Adresse sehr lang ist, lässt der Ausdruck Angaben entfallen
+und setzt Punkte (...). Übernehmen Sie nicht diese Punkte, da die Adresse auf diese Weise un-
+vollständig ist und nicht gefunden wird!
+Da sich diese Inhalte ständig im Wandel befinden, sind Datumsangaben Pflicht:
+Das Datum, an dem die Datei letztmalig revidiert oder an dem sie ins Netz gestellt wurde, fügen
+Sie nach dem Titel in runden Klammern ein. Meist ist dieses Datum am Ende der Datei ange-
+geben.
+Das Datum, an dem Sie die Datei benutzt bzw. zuletzt überprüft haben, fügen Sie nach der URL
+ein. Dies kann sowohl durch die Formulierung „Abgerufen am…“ als auch innerhalb einer (ecki-
+gen) Klammer geschehen. Erst ganz am Ende setzen Sie den Punkt.
+Oft wird nur ein Datum angegeben. Vorrang haben sollte - sofern vorhanden - das Datum der
+Textfassung.
+Beispiel:
+Damen, Jürgen (2007): Wie bleibt www.pfarrbriefservice.de ein Erfolgsmodell? Fachtagung nahm
+Zukunftsperspektiven in den Blick. Pressemitteilung vom 30.09.2007, online unter:
+https://www.pfarrbriefservice.de/article/wie-bleibt-wwwpfarrbriefservicede-ein-erfolgsmodell
+[04.11.2022].
+(Achtung: Sofern die nicht wie im Beispiel bereits vorhanden sind, sollten Sie keinesfalls Trenn-
+striche in eine lange URL einfügen, da sie damit verfälscht und nicht mehr im Browser erkannt
+wird; in diesem Fall sind bedingte Zeilenschaltungen (Tastenkombination Shift-Enter) besser!)
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 13
+Für genaue Angaben zur Zitation von Internetquellen schauen Sie in das Standardwerk von
+Bleuel (2000).
+Eine wissenschaftliche Arbeit kann unterschiedlich stark mit wörtlichen oder nicht-wörtlichen
+Zitaten arbeiten, aber in jedem Fall besteht eine Arbeit aus vielen Bezügen zu anderen Autor*in-
+nen. Ob diese Aussagen nun wörtlich oder indirekt wiedergegeben werden, ist schlussendlich
+Geschmackssache und sollte mit der betreuenden Person geklärt werden.
+Auch die Verwendung von Fuß- oder Endnoten wird unterschiedlich bewertet. Bei der Zitation
+nach der Harvard-Methode werden Fuß- oder Endnoten nicht ausschließlich zur Angabe von
+Referenzen verwendet. Eine Fußnote kann verschiedene Aufgaben erfüllen, dient aber in jedem
+Fall zur Unterstützung und Vertiefung des Fließtextes. Beispiele hierfür können sein: ergän-
+zende Zitate, Begriffsdefinitionen, die ggf. den Lesefluss zu stark gehemmt hätten, Anmerkungen
+zur Themenauswahl des*der Autor*in bei dieser Ausarbeitung. Es können aber auch Fragestel-
+lungen aus dem Text erweitert werden oder Einwände oder Kritik geäußert werden. All diese
+Beispiele zeigen dann, dass des*der Autor*in gründlich, gelehrt und mit großem Fleiß das
+Thema umfassend bedacht hat. Daher sind Fußnoten in jedem Fall zu empfehlen, es sollte da-
+mit aber auch nicht übertrieben werden.
+Um klassische (Anfänger*innen-)Fehler beim Bibliographieren zu vermeiden, beachten Sie:
+• Keine doppelte Nennung des Jahres bei Zeitungs-, Zeitschriften- oder Beiträgen aus
+Sammelbänden. Jede Information wird immer nur einmal gegeben.
+• Bei Sammelbandbeiträgen werden die Autor*innen des jeweiligen Kapitels im Text und
+im Literaturverzeichnis genannt.
+• Bei Sammelbandbeiträgen werden die Seiten des Kapitels benannt.
+• Ein gesamter Sammelband findet sich fast nie im Literaturverzeichnis, da dies voraus-
+setzt, dass sie jedes Kapitel an einer Stelle zwingend zitiert haben.
+• Im Literaturverzeichnis werden nicht die Seiten benannt, die man aus einer Monografie
+gelesen hat. Die bibliographische Information dient einzig dem Auffinden der verwen-
+deten Literatur als Ganzes.
+• Nach jeder Quellenangabe steht ein Punkt.
+• Juristische Kommentare werden im Literaturverzeichnis nicht wie Sammelbände be-
+handelt, sondern es wird nur der Kommentar aufgeführt, aus dem zitiert wird.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 14
+Das Verfassen von schriftlichen Arbeiten muss geübt werden, daher unterlaufen gerade uner-
+fahrenen Autor*innen gerne auch Fehler. Im Folgenden einige Hinweise, was stilistisch oder
+formal nicht passieren sollte:
+• Vornamen und akademische Titel/Grade oder Berufsbezeichnungen (Prof. Dr. PD) haben
+bei der Zitation im Fließtext nichts verloren.
+• Verweisen Sie nur auf die Texte, die Sie gelesen haben, andernfalls verwenden Sie die
+Sekundärzitation.
+• Die Zeitform einer wissenschaftlichen Arbeit ist das Präsens, weil Fakten berichtet wer-
+den.
+• Die Verwendung von Ich-Formulierung ist unüblich und sollte vermieden werden.
+Weitere hilfreiche Tipps zur wissenschaftlichen Formulierung finden Sie bei Kühtz (2018).
+1.5 Überarbeitung am Ende
+Bei der inhaltlichen Überarbeit ist vor allem auf die Komplettierung des Textes und die Markie-
+rung des roten Fadens zu achten. Stellen Sie sich folgende Fragen: Ist alles Wichtige zum Thema
+eingearbeitet? Ist die Argumentationslinie stimmig? Ist Überflüssiges getilgt? Alles, was nicht
+zur Erschließung des Themas beiträgt, ist zu eliminieren oder in Fußnoten zu verbannen. Be-
+sonders gelungene, gut ausgearbeitete Passagen lassen sich vielleicht noch als Exkurs unter-
+bringen. Können fremde Leser*innen die Darstellung nachvollziehen? Kann die Reihenfolge Ih-
+rer Kapitel durch die Leser*innen nachvollzogen werden? Sind Schluss und Einleitung aufei-
+nander bezogen? Schließt sich der Spannungsbogen? Achten Sie vor allem auf die Inhalte von
+Einleitung und Schlussteil. Alle Fragen, die Sie möglicherweise in der Einleitung stellen, müssen
+im Schlussteil beantwortet werden! Stimmen die Überleitungen? Was muss entsprechend des
+Themas im folgenden Kapitel aufgegriffen werden? Wird deutlich, in welcher Beziehung das
+Kapitel zur Fragestellung ihrer Arbeit steht? Wie klar ist das Ende eines Kapitels? Wird deutlich,
+inwiefern das Kapitel etwas Neues und zum Thema Beitragendes erbringt?
+Bei der editorischen Überarbeitung - Überprüfung der Arbeit nach wissenschaftlichem Stan-
+dards - sollten Sie vor allem die korrekte Wiedergabe von Zitaten und Literaturangaben prüfen.
+Achten Sie auf korrekte Seiten- und Jahreszahlen. Prüfen Sie, ob die verwendete Literatur im
+Literaturverzeichnis wiederzufinden ist. Achten Sie darauf, dass alle wichtigen Behauptungen
+begründet und ggf. belegt sind. Falls Sie nicht auf eine Datenbank zurückgreifen, dann führen
+Sie eine Vereinheitlichung von Quellenangaben, Fußnoten, Literaturverzeichnis, Gestaltung von
+Anmerkungen, von Tabellen und Graphiken durch. Achten Sie auf eine angemessene Numme-
+rierung der verwendeten Tabellen und Graphiken und erstellen Sie ggf. ein Verzeichnis dazu.
+Vereinheitlichen Sie zudem auch wissenschaftliche Begriffe und Argumentationen; unter-
+schiedliche Terminologie darf nicht zur Verwirrung führen!
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 15
+Zuallerletzt folgt die sprachliche Überarbeitung. Achten Sie dabei nicht nur auf Grammatik und
+Rechtschreibung, sondern auch auf klischeehafte Formulierungen sowie nichtssagende Füll-
+wörter und umständliche Formulierungen usw. Brechen Sie zu lange Sätze auseinander und
+verwenden Sie dabei möglichst immer nur einen Nebensatz. Vermeiden Sie Wortwiederholun-
+gen oder auch inhaltliche Wiederholungen. Prüfen Sie, ob verwendete Metaphern passen und
+zielführend sind. Überdenken Sie auch ihre Gliederung und die Absätze.
+2 Besonderheiten bei Hausarbeiten
+Alle Grundlagen aus Kapitel 1 gelten für die Hausarbeiten, darüber hinaus sollen im folgenden
+Kapitel einige Besonderheiten angesprochen werden.
+Der Umfang des Textteils (von Beginn der Einleitung bis Ende des Fazits) sollte als Einzelarbeit
+für eine Hausarbeit 30.000 Zeichen umfassen. Dies entspricht ungefähr 15 Seiten in den oben
+festgelegten Layout-Vorgaben. Eine Gruppenarbeit sollte höchstens das entsprechende Vielfa-
+che einer Einzelarbeit betragen. Der genaue Umfang sollte je nach Thema mit der betreuenden
+Person abgestimmt werden. In einzelnen Modulen kann von dem hier genannten Umfang ab-
+gewichen werden. Es gelten die Informationen zur Prüfungsform des jeweiligen Moduls.
+Es gibt keinen Zusammenhang zwischen dem Umfang der Arbeit und der Bewertung, entschei-
+dend ist hier einzig die Qualität! Die Mindestanforderungen an Zeichen muss jedoch für ein
+Bestehend zwingend erfüllt sein und darf auch nicht übermäßig überschritten werden.
+2.1 Themenfindung, Betreuung, Anmeldung
+In den meisten Modulen ist die Hausarbeit bei dem Lehrenden eines Seminars zu verfassen, d.h.
+es muss keine betreuende Person für eine Hausarbeit gesucht werden. Auch die Anmeldung
+erfolgt automatisiert über Kathinet sobald man sich in einer Veranstaltung eingeschrieben hat.
+Eine Abmeldung von der Modulprüfung in Form einer Enthebung von der Abgabefrist muss
+spätestens vier Wochen vor Abgabetermin beim Lehrenden und beim Prüfungsamt erfolgen.
+Eine erneute Anmeldung sollte zum 2. Durchgang erfolgen. Spätester Termin für die Wiederan-
+meldung ist der Termin der Notenbekanntgabe des 1. Durchgangs. Eine Anmeldung zum 3.
+Durchgang ist nicht mehr möglich. In diesem Fall muss die Anmeldung zum nächsten Erst-
+durchgang erfolgen.
+Häufig ist es möglich die Hausarbeit zu einem Wunschthema zu verfassen. Der inhaltliche Rah-
+men wird meist ausschließlich durch das Modul eingegrenzt. Achten Sie bei der Themenfindung
+darauf, dass das Thema eher spezifisch ist und nicht allzu allgemein. Schaffen Sie bei der For-
+mulierung der Fragestellung auch Klarheit (siehe Kasten mit Themenformulierungen). Ein Titel
+und die dazugehörige Fragestellung stehen in direkter Verbindung, so deutet ein Titel einer
+Hausarbeit wie zum Beispiel Vor- und Nachteile von asynchroner Lehre im Hochschulstudium
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 16
+darauf hin, dass Sie neben einer beschreibenden Darstellung zwingend eine Bewertung und
+Kritik einbinden.
+2.2 Abgabe
+Die einheitlichen Abgabetermine je nach Modul können Sie für die Bachelorstudiengänge ver-
+schiedenen Tabellen im Download-Bereich des Prüfungsamtes entnehmen bzw. Sie finden die
+Termine über Kathinet im jeweiligen Modul.
+Hausarbeiten werden in gedruckter einfacher Ausfertigung beispielsweise in einem Schnell-
+hefter und, in elektronischer Form bei der lehrenden Person abgegeben (pdf-Format).11 Haus-
+arbeiten werden innerhalb von acht Wochen bewertet. Die Bewertung wird in Kathinet zum
+verabredeten Termin veröffentlicht.
+2.3 Beurteilungskriterien
+Die Beurteilung erfolgt durch den Betreuenden und kann in unterschiedlicher Gewichtung vor-
+genommen werden. Neben den inhaltlichen Ansprüchen, spielen auch formale und stilistische
+Aspekte eine entscheidende Rolle und können in Extremfällen auch zum Nichtbestehen führen.
+3 Besonderheiten bei einer Abschlussarbeit12
+Abschlussarbeiten stellen den Abschluss Ihrer akademischen Leistung dar und sollten mit be-
+sonderer Sorgfalt bearbeitet werden. Auch wenn es sehr unüblich ist, dürfen Abschlussarbeiten
+11 Der Praxisbericht und die TP-Arbeit werden zusätzlich im Praxisreferat eingereicht.
+12 Viele Besonderheiten bei Abschlussarbeiten können Sie in der Prüfungsordnung (Prüfungsordnung des Fach-
+bereichs Soziale Arbeit – Prüfungsordnung BA/MA) nachlesen (https://www.kh-mz.de/studium/im-studium/ser-
+vices-und-studienorganisation/pruefungsamt/formulare-und-downloads-pruefungsamt). Die folgenden Ausfüh-
+rungen geben teilweise die dazugehörigen Paragraphen direkt mit an, um Ihnen das Auffinden zu erleichtern.
+Themenformulierungen
+Fragestellung Formulierung
+Beschreibung Darstellung der…; Überblick zu…
+Erklärung Analyse von…; Untersuchung zu…
+Prognose Chancen und Risiken von…; Entwicklung von…
+Gestaltung Vorschläge zu…; Lösungsansätze für….
+Kritik/Bewer-
+tung
+Kritische Stellungnahme zu…; Vor- und Nachteile des…
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 17
+unter bestimmten Bedingungen auch in Gruppen von maximal 3 Personen geschrieben werden.
+Hier müssen die Beiträge der Beteiligten deutlich erkennbar und damit einzeln bewertbar sein.
+Dies wird i. d. R. durch entsprechende Angabe der Verfasser*in im Inhaltsverzeichnis gekenn-
+zeichnet (§ 14, Nr. 3).
+Zur Bearbeitung Ihrer Abschlussarbeit stehen Ihnen für Bachelor-Arbeiten zwei und für Master-
+Arbeiten vier Monate zur Verfügung. Sollten Sie empirisch arbeiten dürfen Sie einen formlosen
+Antrag auf Verlängerung stellen und erhalten bis zu zwei Monate bei Bachelorarbeiten und bis
+zu vier Monate bei Masterarbeiten mehr Zeit. (§ 14, Nr. 5)
+Das Thema gilt als angenommen, wenn eine (schriftliche oder elektronische) Mitteilung des
+Prüfungsamtes an Sie, dass die Thesis aktenkundig gemacht wurde, erteilt wurde. Damit ist
+immer auch die Mitteilung des verbindlichen Abgabetermins verbunden!
+Darüber hinaus kann es in spezifischen Fällen zu Verlängerungen von Bearbeitungszeiten kom-
+men:
+„Machen Studierende glaubhaft, dass sie wegen länger andauernder oder ständiger Behinde-
+rung bzw. Beeinträchtigungen nicht in der Lage sind, die schriftliche Abschlussarbeit in der vor-
+gesehenen Form abzulegen, hat der Prüfungsausschuss zu gestatten, die schriftliche Abschluss-
+arbeit innerhalb einer verlängerten Bearbeitungszeit oder in anderer Form zu erbringen. Bei
+krankheitsbedingter Behinderung bzw. Beeinträchtigung ist ein ärztliches Attest gem. § 15, Nr.
+2 vorzulegen. Die Verlängerung der Bearbeitungszeit kann bei der Bachelor-Arbeit bis zu zwei
+Monate, bei der Master-Thesis bis zu vier Monate betragen.“ (§ 14, Nr. 7)
+1. Gründe im Sinne des o. g. § 14, Nr. 7 Satz 2, die Sie nicht zu vertreten haben, sind z. B. eigene
+Krankheit, Erkrankung der Kinder oder andere Krisensituationen. Es muss dabei umgehend
+im Prüfungsamt ein ärztliches Attest oder ein anderer verbindlicher Nachweis vorgelegt wer-
+den, um die Bearbeitungszeit um bis zu zwei Monate verlängern zu können.
+2. Eine Thesis mit Praxis- bzw. Forschungsbezug kann ebenfalls auf Antrag mit einer längeren
+Bearbeitungszeit versehen werden.
+In beiden Fällen ist ein formloser Antrag an den Vorsitzenden des Prüfungsausschusses (also
+den Dekan bzw. die Dekanin) zu stellen, der von der*dem Erstbetreuenden befürwortet sein
+muss.
+Entscheiden Sie sich für eine Forschungsarbeit, ist es sehr ratsam, die wissenschaftlichen Kri-
+terien für eine empirische Studie frühzeitig abzusprechen und einen genauen Zeitplan für Ent-
+wicklung der Instrumente, Erhebung und Auswertung abzustimmen. Wir empfehlen
+Verbindlich bleibt in jedem Fall die für Sie gültige Prüfungsordnung, dieser Leitfaden hat ausschließlich einen
+unterstützenden Charakter.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 18
+ausdrücklich, möglichst direkt zusammen mit oder bald nach Anmeldung der Thesis und nach
+Festlegung des Zeitplans mit Ihrem*Ihrer Betreuer*in den Antrag auf Verlängerung der Bearbei-
+tungszeit um zwei Monate zu stellen. Das erleichtert allen Beteiligten die Planung.
+Hinweis: Thesen werden oft in der vorlesungsfreien Zeit erstellt. Bitte stimmen sie mögliche
+Abwesenheitszeiten in der vorlesungsfreien Zeit mit der betreuenden Person ab.
+Sie müssen bei der Abgabe der Thesis und bis zur Festsetzung der Endnote immatrikuliert sein.
+Beachten Sie besonders bei Überschreiten der Semesterzeiten, dass sie sich noch rechtzeitig
+für das Folgesemester zurückmelden müssen, wenn die Festsetzung der Endnote nicht mehr
+innerhalb des Semesters erfolgen kann (Dauer des Sommersemesters: 01.03.-31.08.; Winterse-
+mester: 01.09.-28.02.) Nach Festsetzung der Endnote durch den Prüfungsausschuss werden Sie
+schriftlich über den erfolgreichen Abschluss Ihres Studiums informiert. Ihnen werden in diesem
+Schreiben auch die erforderlichen Schritte zur Exmatrikulation und zur Erlangung der staatli-
+chen Anerkennung mitgeteilt.
+Der Umfang des Textteils (von Beginn der Einleitung bis Ende des gesamten Textes) sollte als
+Einzelarbeit für eine Bachelorarbeit ca. 50 Seiten, für eine Masterthesis ca. 70 Seiten betragen.
+Stimmen Sie dies in jedem Fall mit der betreuenden Person ab.
+3.1 Themen einer Abschlussarbeit
+Mit dem Erstellen einer schriftlichen wissenschaftlichen Arbeit sollen Sie zeigen, dass Sie in
+der Lage sind, ein klar umrissenes Thema in einem gegebenen Zeitraum und mit einem vorge-
+gebenen Umfang systematisch zu bearbeiten und die Ergebnisse geordnet darzustellen. Dabei
+müssen wissenschaftliche Standards und Prinzipien eingehalten werden. Die Arbeit muss vom
+aktuellen Forschungsstand eines Gebietes ausgehen und so gestaltet sein, dass der Argumen-
+tationsgang und die Schlussfolgerungen für andere nachvollziehbar sind. Dazu gehört vor allem
+die genaue Dokumentation aller Quellen und Materialien, die Sie für Ihre Arbeit verwenden.
+In der Regel sollte der Themenbereich von Ihnen gemäß Ihren Arbeitsschwerpunkten oder In-
+teressen vorgeschlagen werden. Andererseits besteht auch die Möglichkeit, ein Thema zu wäh-
+len, das von einem Lehrenden in Zusammenhang mit einem Forschungsprojekt oder Praxiskon-
+takten entwickelt wurde. Wichtig ist in jedem Fall, dass Sie sich mit der Aufgabenstellung als
+für Sie bedeutungsvoll und interessant identifizieren können.
+Verwenden Sie besondere Sorgfalt auf die Formulierung Ihrer Leitfrage: „Familie im Wandel“
+oder „Medien im Kindergarten“ sind in dieser Form KEINE Themen für eine Thesis. Von einer
+solchen ersten Idee ausgehend müssen Sie eine Fragestellung entwickeln, die für ihren Studi-
+engang relevant und bearbeitbar ist: was wollen Sie mit der Bearbeitung in Ihrer Thesis über
+das Thema herausfinden? Was ist das inhaltliche Ziel Ihrer Arbeit? Bei der Findung Ihrer Leit-
+frage können Sie ruhig auch assoziative Techniken (Mind-Mapping o.ä.), nutzen, um Ihre Ideen
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 19
+festhalten und sortieren zu können. Dies ist ein guter erster Schritt zur Entwicklung Ihrer Glie-
+derung.
+Häufig bedarf es der Hilfestellung in der Sprechstunde der betreuenden Person, um das eigent-
+liche Thema der Thesis auf einen leistbaren, realistischen und realisierbaren Umfang einzu-
+grenzen und eine entsprechende Auswahl an Aspekten zu formulieren.
+Kennzeichen einer Thesis - in Abgrenzung zu einer Hausarbeit - ist ein Anteil an eigenständiger
+gedanklicher Leistung, der über das Wiedergeben bereits ausgearbeiteter Inhalte hinausgeht.
+Grundlage ist immer eine gründliche Auseinandersetzung mit dem aktuellen wissenschaftli-
+chen Diskussionsstand, wie er in der einschlägigen Literatur erörtert wird. Die eigenständige
+Leistung kann dabei in sehr verschiedener Form erarbeitet sein.
+• Vor allem bei der Master-Thesis, aber auch in entsprechendem Umfang bei der Bachelor-
+Thesis - als empirischer Teil, der eine eigene Datenerhebung, Auswertung und Interpreta-
+tion zu einer Frage erstellt.
+• Als Theoriearbeit mit Praxisbezug, in dem systematisch vorher erarbeitete Theorieaspekte
+auf Arbeitsbedingungen, Situationen, Interventionen o.ä. in einem Arbeitsfeld der Sozialen
+Arbeit hin reflektiert und/oder konzipiert werden.
+• Als Theoriearbeit, in der eine Fragestellung in kreativer Form (z. B. mit medialen Instru-
+menten) bearbeitet wird.
+• Als Theoriearbeit, die sich mit vorliegenden aktuellen Veröffentlichungen zu einem The-
+mengebiet bzw. zu einer spezifischen Fragestellung auseinandersetzt, d.h. eine rein theo-
+retische Arbeit ist als BA- bzw. MA-Thesis möglich!
+Hinweis zu 2.: Von praktischem Nutzen können Arbeiten sein, die in Kooperation mit einer Pra-
+xisstelle, einem Träger, einem Forschungsprojekt, einer Multiplikationsstelle, einer geplanten
+Innovation am Fachbereich o.ä. entstehen. Eine solche Kooperation kann durch eigene Aktivität
+oder über Kontakte der betreuenden Person hergestellt werden. In diesem Fall ist auf schriftli-
+chen Antrag eine Verlängerung der Bearbeitungszeit um bis zu zwei Monate möglich (vgl. § 15,
+Nr. 7). In jedem Fall muss die Arbeit Theorieanteile beinhalten und darf sich nicht auf die bloße
+Beschreibung einer konkreten Praxis beschränken.
+Darüber hinaus darf Ihre Arbeit nicht identisch zu einem bereits bearbeiteten Thema sein, wenn
+dieses bereits ausführlich behandelt wurde. Wenn es sich um ein Thema handelt, das von einem
+anderen Studierenden bereits behandelt wurde, dann muss ihre Ausarbeitung einen eigenstän-
+digen Ansatz mitbringen. Daher sollten Sie diese Frage genau mit der betreuenden Person ab-
+klären. Denn ein Themengebiet hat viele Facetten. Es gibt also immer wieder anders gelagerte
+Fragestellungen zu einem Themenkomplex.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 20
+3.2 Wie finde ich einen betreuenden Lehrenden?
+„Die schriftliche Abschlussarbeit des jeweiligen Studiengangs wird von zwei Lehrenden bewer-
+tet, von denen eine als Betreuende oder einer als Betreuender deren Erstellung begleitet. Die
+Betreuenden sollen hauptamtlich Lehrende sein. Lehrbeauftragte können nur gemeinsam mit
+einem hauptamtlichen Lehrenden eine Bachelor-Arbeit bzw. eine Master-Thesis betreuen.“ (§
+14, Nr. 2)
+In der Regel betreuen Lehrende Themen, die zu den eigenen Arbeitsschwerpunkten gehören,
+um Studierende fachlich nach dem aktuellen wissenschaftlichen Stand unterstützen zu können.
+Ob sich eine lehrende Person also für einen bestimmten Themenbereich zuständig fühlt, muss
+man jeweils erfragen. Für dieses Gespräch ist eine kurze Formulierung einer Fragestellung
+(erste Überlegungen zum Thema) hilfreich.
+Die Mitglieder des Fachbereichs unterscheiden sich in der Art und Weise, wie sie die Betreuung
+gestalten und welche Schwerpunkte sie setzen. Je nachdem, was Ihnen wichtig für eine Beglei-
+tung bei Ihrem Arbeitsprozess ist, sollten Sie auch diesen Aspekt bei der Wahl Ihrer Betreuung
+berücksichtigen und evtl. mit verschiedenen Lehrenden sprechen, bevor Sie sich entscheiden.
+Es ist ratsam, sich rechtzeitig mit einem Lehrenden in Verbindung zu setzen, den sie als betreu-
+ende Person für Ihre Abschlussarbeit vorsehen möchten. In der Regel geschieht dies für die BA-
+Thesis nach den Praxissemestern, also im 6. Sem. — vor allem dann, wenn ein Thema, eine zu
+bearbeitende Fragestellung aus der Praxis (manchmal auch aus einem Projekt) heraus erwächst
+oder die Praxisstelle signalisiert, eine bestimmte Themenstellung wissenschaftlich zu untersu-
+chen. Im Master-Studium sollte die Betreuung im Laufe des 2. Semesters geklärt werden. In
+jedem Fall sollte eine Festlegung, welches Thema Sie bearbeiten möchten - und damit auch
+eine Festlegung des Betreuenden - in ihrem eigenen Interesse spätestens erfolgen, wenn es
+bereits um die Gliederung und konkrete inhaltliche Fragen geht.
+Bedenken Sie, dass der Lehrende die Betreuung Ihrer Arbeit auch ablehnen kann. In der Regel
+sind dafür fachliche Gründe ausschlaggebend. Sie haben nur einen Anspruch auf die fachliche
+Betreuung Ihrer Thesis, nicht aber den Anspruch auf eine bestimmte Person.
+Zweitbetreuer*in kann jede Person werden, die prinzipiell die Erstellung einer Thesis begleiten
+darf (§ 14, Nr. 2). Die*Der Zweitbetreuer*in kann nicht von Ihnen gewählt werden, sie wird von
+dem*der Vorsitzenden des Prüfungsausschusses bestimmt. Sie können jedoch einen Vorschlag
+bei der Anmeldung Ihrer Arbeit machen. In der Regel wird dieser Vorschlag auch berücksichtigt.
+In der Regel ist er*sie jedoch nicht am Betreuungsprozess während der Erstellung der Arbeit
+beteiligt. Er*Sie kann aber bei bestimmten spezifischen Fragestellungen des Fachgebiets (z. B.
+rechtlichen oder theologischen Fragestellungen oder insbesondere Fragen der Empirie) hinzu-
+gezogen werden.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 21
+3.3 Anmeldung und Abgabe der Abschlussarbeit
+„Die*Der Betreuende erklärt sich in Absprache mit den Studierenden gegenüber dem Prüfungs-
+amt bereit, deren Bachelor-Arbeit bzw. Master-Thesis zu einem benannten Thema anzunehmen.
+Der Zeitpunkt der Annahme ist im Prüfungsamt aktenkundig zu machen. Er erfolgt im Falle der
+Bachelor-Arbeit frühestens im sechsten, spätestens in der letzten Semesterwoche des siebten
+Semesters, im Falle der Master-Thesis frühestens im achten, spätestens in der letzten Semes-
+terwoche des zehnten Semesters.“ (§ 14, Nr. 4)
+Wenn alle Fragen mit der betreuenden Person rechtzeitig geklärt sind, melden Sie die Thesis
+im Prüfungsamt an. Für den Antrag reicht ein vorläufiger Titel bzw. Arbeitstitel. Das Formular
+zur Anmeldung finden Sie online auf den Seiten des Prüfungsamtes.
+Der Antrag muss vom Lehrenden unterschrieben sein. Damit bestätigt er*sie dem Prüfungsaus-
+schuss gegenüber die Festlegung auf ein Thema und die Bereitschaft, die Thesis zu betreuen.
+Das Prüfungsamt bestätigt Ihnen danach schriftlich die Annahme der Thesis mit dem jeweiligen
+Abgabedatum.
+Die Arbeit wird in gebundener Form (Leim- oder Buchbindung, keine Spiralbindung!) im Format
+DIN A 4 hoch abgegeben, als vervielfältigtes Typoskript (Computer oder Schreibmaschine, min.
+Tintenstrahl-Ausdruck). Alle weiteren Angaben zu Zeilenabstand, Schriftgröße und Layout sind
+identische zu Hausarbeiten (siehe Kapitel 1.1, ein Muster des Deckblattes finden Sie in Anhang
+5.2) und Sie müssen ebenfalls versichern, dass die Arbeit selbständig verfasst wurde und aus-
+schließlich die angegebenen Quellen und Hilfsmittel benutzt wurden. (§ 14, Nr. 8)
+Der Abgabetermin wird Ihnen immer schriftlich vom Prüfungsamt mitgeteilt; nach einer ggf.
+beantragten und genehmigten Verlängerung erhalten Sie dann wieder eine schriftliche Mittei-
+lung des neuen Abgabetermins. Die fertig erstellten Arbeiten werden zum Abgabetermin in
+dreifacher Ausfertigung nur im Prüfungsamt abgegeben.
+Zusätzlich muss eine Abgabe einer WORD- und einer PDF-Version der Abschlussarbeit per Email
+an den*die Erstkorrektor*in erfolgen. Hiermit ist auch die Plagiatsüberprüfung gewährleistet.
+Ein USB-Stick bzw. eine CD müssen ab sofort nicht mehr mit abgegeben werden.
+Die Thesis kann auch vor Ablauf der Zwei- (Bachelorthesis) bzw. Vier-Monats-Frist (Masterthe-
+sis) abgegeben werden.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 22
+3.4 Beurteilungskriterien
+Die Bewertung erfolgt durch die Erst- und Zweitbetreuer*innen gemäß § 14, Nr. 2. Sollten sich
+beide Personen uneinig sein, so wird ein arithmetisches Mittel gebildet.13 In der Regel müssen
+die Abschlussarbeiten innerhalb von 2 Monaten bei Bachelorarbeiten und 3 Monaten bei Mas-
+terarbeiten bewertet werden (§ 14, Nr. 9). Sie erfahren Ihre Note in der Regel über das Prüfungs-
+amt (Kathinet) oder von der betreuenden Person. Vereinbaren Sie ggfs. einen Zeitpunkt, an dem
+sie nachfragen können.
+Hinweis: Sehr kurze Korrekturzeiten, z. B., wenn Sie eine Arbeitsstelle antreten wollen, müssen
+vorher mit der betreuenden Person abgesprochen werden.
+Bei einer verspäteten (nicht fristgemäßen) Abgabe haben Sie die Thesis automatisch nicht be-
+standen! Die andere Möglichkeit ist, dass die mit der Thesis erbrachte Leistung (analog zu allen
+anderen Studien- oder Prüfungsleistungen) von den Betreuenden als nicht ausreichend bewer-
+tet wird. In beiden Fällen gilt, dass sie einmalige die Abschlussarbeit erneut schreiben können.
+Da diese zweite Abschlussarbeit ein neues Thema behandeln muss, muss diese Arbeit innerhalb
+von sechs Wochen nach der Information über das Nichtbestehen angemeldet werden (§ 17, Nr.
+3).
+Die Beurteilung erfolgt auch bei Abschlussarbeiten anhand unterschiedlicher Gewichtungen
+von verschiedenen Kriterien durch die betreuenden Personen. Dabei wird ein besonderes Au-
+genmerk auf die Inhalte gelegt, die tiefgehend und entlang einer konkreten Fragestellung be-
+handelt werden müssen. Dabei sollte das Vorgehen und die Bedeutung des Themas klar be-
+schrieben sein, was die Verwendung von ausreichender, relevanter und aktueller Literatur vo-
+raussetzt. Alle aufgestellten Thesen und Behauptungen werden belegt. Neben der bloßen Dar-
+stellung der Thematik ist eine kritische Reflexion des Gegenstandes erfolgt. Bei der Bearbeitung
+der eigenen Fragestellung wird die Fachsprache angemessen verwendet. Am Ende muss die
+eigenständige Leistung klar zu erkennen sein. Dabei sind alle formalen Aspekte, vor allem die
+korrekte Zitation, obligatorisch.
+Für empirische Arbeiten muss zusätzlich das Forschungsdesign und die Methodik der Datener-
+hebung klar und fachlich korrekt dargestellt werden. Die Auswertung muss passenden zu den
+verwendeten Methoden korrekt durchgeführt werden und die Ergebnisse interpretiert und auf
+die Fragestellung bezogen werden.
+13 Der § 18 regelt im Detail die Bewertung von Prüfungsleistungen und Bildung von Noten; Nr. 2 regelt den Fall,
+dass mehrere Teilnoten zu verrechnen sind.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 23
+Ihre Gesamtnote wird gemäß § 18, Nr. 6 berechnet, wobei die Bachelor-Thesis doppelt und die
+Master-Thesis dreifach gewichtet wird.
+4 Literaturverzeichnis
+American Psychological Association. (2019). Concise Guide to APA Style: Seventh Edition. Ameri-
+can Psychological Association.
+Balzert, H., Schröder, M. & Schäfer, C. (2017). Wissenschaftliches Arbeiten: Ethik, Inhalt & Form
+wiss. Arbeiten, Handwerkszeug, Quellen, Projektmanagement, Präsentation (2. Aufl.). Soft
+skills. Springer Campus.
+Bleuel, J. (2000). Zitation von Internet-Quellen. online unter: http://www.bleuel.com/ip-zit.pdf
+[05.02.2023].
+Deutsche Gesellschaft für Psychologie (Hrsg.). (2019). Ciando library. Richtlinien zur Manuskript-
+gestaltung (5. Aufl.). DGPs Deutsche Gesellschaft für Psychologie; Hogrefe.
+Kotthaus, J. (2014). FAQ Wissenschaftliches Arbeiten: Für Studierende der Sozialen Arbeit (1. Aufl.).
+utb-studi-e-book: Bd. 4137.
+Kühtz, S. (2018). Wissenschaftlich formulieren: Tipps und Textbausteine für Studium und Schule (5.
+Aufl.). Utb: Bd. 3471.
+Stickel-Wolf, C. & Wolf, J. (2019). Wissenschaftliches Arbeiten und Lerntechniken: Erfolgreich stu-
+dieren - gewusst wie! (9. Aufl.). Lehrbuch. Springer Gabler.
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 24
+5 Anhang
+5.1 Muster: Deckblatt Hausarbeit
+(Da es sich um Ihr privates Werk und keine Veröffentlichung der KH Mainz handelt, ist die
+Verwendung des Logos der KH Mainz NICHT erwünscht. Sonstige optische Gestaltungsmittel
+bitte nur in Rücksprache mit dem*der Erstbetreuer*in)
+Katholische Hochschule Mainz
+Fachbereich Soziale Arbeit und Sozialwissenschaften
+Seminar/Modul: XXX
+Dozent*in: NN
+[Die Angabe der Titel Prof. bzw. Prof. Dr. – sofern vorhanden – reicht; eine Angabe aller akademi-
+schen Abschlüsse des*der Kolleg*in ist überflüssig!]
+Semester
+Titel der Arbeit
+Untertitel
+Vorgelegt von
+Vorname Nachname
+Matrikelnummer
+Kontaktmöglichkeit (z. B. Email)
+Studiengang
+Fachsemester
+Abgabedatum: TT.MM.JJJJ
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 25
+5.2 Muster: Deckblatt Abschlussarbeiten
+(Da es sich um Ihr privates Werk und keine Veröffentlichung der KH Mainz handelt, ist die
+Verwendung des Logos der KH Mainz NICHT erwünscht. Sonstige optische Gestaltungsmittel
+bitte nur in Rücksprache mit dem*der Erstbetreuer*in)
+Titel der Arbeit
+Untertitel
+Thesis
+zur Erlangung des BA-/MA-Abschlusses im
+Fachbereich Soziale Arbeit und Sozialwissenschaften
+der Katholischen Hochschule Mainz
+Vorgelegt von
+Vorname Nachname
+Matrikelnummer
+Kontaktmöglichkeit (z. B. Email)
+Erstbetreuer*in: NN
+Zweitbetreuer*in: NN
+[Die Angabe der Titel Prof. bzw. Prof. Dr. – sofern vorhanden – reicht; eine Angabe aller akademi-
+schen Abschlüsse des*der Kolleg*in ist überflüssig! Nennung des*der Zweitbetreuer*in nur nach
+Absprache mit dem*der Erstbetreuer*in und sofern er*sie schon feststeht!]
+Abgabedatum: TT.MM.JJJJ
+
+Leitfaden für die Erstellung schriftlicher Prüfungsleistungen | FB SoA/SW 26
+5.3 Eidesstattliche Erklärung
+Die aktuelle Eidesstattliche Erklärung finden Sie auf der Website der KHMainz unter folgen-
+dem Link:
+Downloads Prüfungen | Katholische Hochschule Mainz

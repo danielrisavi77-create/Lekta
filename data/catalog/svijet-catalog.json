@@ -87655,7 +87655,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-julius-maximilians-universitat-wurzburg-hw",
@@ -87709,7 +87709,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-julius-maximilians-universitat-wurzburg-wiwi",
@@ -88002,7 +88002,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-universitat-hamburg-wiso",
@@ -88225,7 +88225,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -88439,7 +88439,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-hochschule-pforzheim-designpf",
@@ -89947,6 +89947,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-universitat-regensburg-fakultat-fur-katholische",
+        "name": "Fakultät für Katholische Theologie",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -90082,7 +90091,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -91053,7 +91062,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2",
@@ -91196,6 +91205,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-georg-august-universitat-gottingen-juristische-fakultat",
+        "name": "Juristische Fakultät",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -91747,7 +91765,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -93010,6 +93028,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-padagogische-hochschule-freiburg-fakultat-fur",
+        "name": "Fakultät für Bildungswissenschaften",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
       }
     ]
   },
@@ -93390,6 +93417,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-hochschule-fur-gestaltung-offenbach-fachbereich",
+        "name": "Fachbereich Produktgestaltung",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -93520,7 +93556,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       },
       {
         "id": "de-tu-bergakademie-freiberg-chemie",
@@ -93529,7 +93565,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -94706,6 +94742,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-folkwang-universitat-der-kunste-fachbereich-1",
+        "name": "Fachbereich 1",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -95331,6 +95376,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+        "name": "Fachbereich Allgemeine Verwaltung",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -95418,7 +95472,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -95699,6 +95753,15 @@
       {
         "id": "de-hochschule-fulda-sve",
         "name": "Hochschule Fulda",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "de-hochschule-fulda-fachbereich-sozialwesen",
+        "name": "Fachbereich Sozialwesen",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -96097,6 +96160,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+        "name": "Fachbereich Soziale Arbeit",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -96614,6 +96686,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-hochschule-bremen-fakultat-5",
+        "name": "Fakultät 5",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
       }
     ]
   },
@@ -96626,6 +96707,15 @@
       {
         "id": "de-hochschule-merseburg-sve",
         "name": "Hochschule Merseburg",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "de-hochschule-merseburg-fachbereich-soziale-arbeit",
+        "name": "Fachbereich Soziale Arbeit",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -97234,7 +97324,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -97725,13 +97815,22 @@
         "status": "research"
       },
       {
-        "id": "de-rheinisch-westfalische-technische-hochschule-aachen",
+        "id": "de-rheinisch-westfalische-technische-hochschule-aac-72b897",
         "name": "Faculty 8 – School of Business and Economics",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+        "name": "Faculty of Civil Engineering",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -98110,8 +98209,17 @@
         "status": "research"
       },
       {
-        "id": "de-hochschule-fur-angewandte-wissenschaften-landshut",
+        "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a",
         "name": "Fakultät Betriebswirtschaft",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
+        "name": "Fakultät Soziale Arbeit",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -98911,6 +99019,24 @@
           "Opći profil fakulteta"
         ],
         "status": "generic"
+      },
+      {
+        "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+        "name": "Fachbereich Soziale Arbeit und Sozialwissenschaften",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+        "name": "Fachbereich Gesundheit und Pflege",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -99056,6 +99182,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "de-htw-dresden-fakultat-informatik-mathematik",
+        "name": "Fakultät Informatik/Mathematik",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -99103,6 +99238,15 @@
       {
         "id": "de-friedrich-schiller-universitat-jena",
         "name": "Wirtschaftswissenschaftliche Fakultät",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "de-friedrich-schiller-universitat-jena-fakultat-fur-sozial",
+        "name": "Fakultät für Sozial- und Verhaltenswissenschaften",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -99665,7 +99809,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -100636,7 +100780,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -101112,8 +101256,17 @@
         "status": "generic"
       },
       {
-        "id": "at-paris-lodron-universitat-salzburg-fachbereich",
+        "id": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
         "name": "Fachbereich Öffentliches Recht",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
+        "name": "Fachbereich Germanistik",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -101376,6 +101529,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+        "name": "Wirtschaftswissenschaftliche Fakultät",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -101439,6 +101601,15 @@
       {
         "id": "ch-universitat-neuenburg-sve",
         "name": "Universität Neuenburg",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences",
+        "name": "Faculté des lettres et sciences humaines",
         "family": "mixed",
         "programs": [
           "Opći profil fakulteta"
@@ -101574,6 +101745,15 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l",
+        "name": "Faculté des géosciences et de l'environnement",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },
@@ -101607,7 +101787,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -101941,7 +102121,7 @@
         "programs": [
           "Opći profil fakulteta"
         ],
-        "status": "research"
+        "status": "generic"
       }
     ]
   },
@@ -102139,6 +102319,24 @@
           "Opći profil fakulteta"
         ],
         "status": "research"
+      },
+      {
+        "id": "ch-universitat-bern-philosophisch-humanwissenschaftliche",
+        "name": "Philosophisch-humanwissenschaftliche Fakultät",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+        "name": "Rechtswissenschaftliche Fakultät",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
       }
     ]
   },

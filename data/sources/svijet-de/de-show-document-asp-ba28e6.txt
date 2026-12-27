@@ -1,0 +1,537 @@
+Richtlinien
+zur Gestaltung wissenschaftlicher Arbeiten am
+Institut für Erziehungswissenschaft
+der RWTH Aachen
+gültig ab dem WS 2015/2016
+Die Geschäftsführung des Instituts für Erziehungswissenschaft
+
+I
+Inhaltsverzeichnis
+1. Formale Struktur der Arbeit ................................................................................................. 1
+1.1 Bestandteile einer Hausarbeit .......................................................................................... 1
+1.2 Inhaltsverzeichnis (Kapitelbenennung und -nummerierung) ...................................... 1
+1.3 Seiteneinrichtung, Überschriften, Abbildungen und Tabellen ..................................... 2
+1.3.1 Tabellen und Abbildungen .............................................................................................. 3
+2. Gestaltung des Textteils .......................................................................................................... 4
+2.1 Roter Faden der Arbeit .................................................................................................... 5
+2.2 Problemstellung ................................................................................................................. 5
+2.3 Problembearbeitung ......................................................................................................... 6
+2.4 Diskussionsteil ................................................................................................................... 6
+3. Quellenverweise im Text ........................................................................................................ 7
+3.1 Grundsätzliches zum Zitieren ......................................................................................... 7
+3.2 Wörtliches Zitat im Text .................................................................................................. 7
+3.3 Sinngemäßes Zitat im Text............................................................................................... 8
+3.4 Blockzitate.......................................................................................................................... 9
+3.5 Fußnoten .......................................................................................................................... 10
+4. Quellenangaben im Literaturverzeichnis ........................................................................... 10
+4.1 Monografien .................................................................................................................... 11
+4.2 Sammelwerke .................................................................................................................. 11
+4.3 Beiträge aus Sammelwerken/ Handbüchern/ Enzyklopädien .................................... 11
+4.4 Zeitschriftenartikel ......................................................................................................... 11
+4.5 Zitieren von Webseiten ................................................................................................... 12
+4.6 Zu verwendende Abkürzungen ..................................................................................... 13
+5. Anhang ................................................................................................................................... 13
+6. Literaturhinweise zum wissenschaftlichen Arbeiten ......................................................... 14
+Anhang .......................................................................................................................................... 15
+Anhang 1: Muster für das Deckblatt ...................................................................................... 16
+Anhang 2: Selbstständigkeitserklärung ................................................................................. 17
+Anhang 3: Muster für eine Textseite ...................................................................................... 20
+Anhang 4: Beispiel für Abbildungsverzeichnis ..................................................................... 21
+Anhang 5: Beispiel für Tabellenverzeichnis .......................................................................... 21
+
+1
+1. Formale Struktur der Arbeit
+1.1 Bestandteile einer Hausarbeit
+Eine Hausarbeit besteht aus den folgenden Bestandteilen
+1. Deckblatt (Muster siehe Anhang)
+2. Inhaltsverzeichnis (inkl. Seitenzahlen)
+3. Evtl. Abbildungsverzeichnis (ab 3 Abbildungen, Muster siehe Anhang)
+4. Evtl. Tabellenverzeichnis (ab 3 Tabellen, Muster siehe Anhang)
+5. Textteil (Muster einer Textseite siehe Anhang)
+a. Problemstellung
+b. Problembearbeitung (= inhaltlicher Hauptteil)
+c. Abschließender Diskussionsteil
+6. Literaturverzeichnis
+7. Evtl. Anhang
+8. Selbstständigkeitserklärung (Muster siehe Anhang)
+Nachfolgend werden diese Bestandteile (mit Ausnahme des Deckblattes; Muster Deckblatt siehe
+Anhang) erläutert.
+1.2 Inhaltsverzeichnis (Kapitelbenennung und -nummerierung)
+Das Inhaltsverzeichnis verdeutlicht die Struktur der Arbeit. Jede Überschrift sollte den Inhalt des
+jeweiligen Abschnitts genau kennzeichnen. Sie soll keinen (halben) Satz, möglichst keine Fragen
+und keine Satzzeichen enthalten; Wörter werden nicht getrennt. Leerformeln wie „Schluss“ oder
+„Grundsätzliches“ sind zu vermeiden. Die Formatierung (Großbuchstaben etc.) des Inhaltsver-
+zeichnisses kann in Anlehnung an das Inhaltsverzeichnis dieser Richtlinien vorgenommen wer-
+den.
+Bitte beachten Sie:
+• Das Literaturverzeichnis erhält selbst keine Gliederungsnummer (weder 1 noch 0)
+• Die Verzeichnisse wie Inhaltsverzeichnis, Abbildungsverzeichnis und Tabellenver-
+zeichnis weisen eine römische Seitenzählung auf (I, II, III,...).
+• Die arabische Seitenzählung beginnt erst ab der ersten Textseite (1, 2, 3…) und setzt
+sich im Anhang fort (für diese Formatierung fügen Sie einen Abschnittsumbruch ein)
+• In der Regel sollten maximal drei Gliederungsebenen vorkommen (siehe Tabelle 1).
+
+2
+• Werden Kapitel in Unterkapitel unterteilt, muss der Inhalt für mehr als einen Unterab-
+schnitt ausreichen. Ein Kapitel mit nur einem Unterkapitel ist sinnlos und daher unzuläs-
+sig. Falls ein solcher Fall in Ihrer Arbeit auftritt, überdenken Sie noch einmal die Betite-
+lung der jeweiligen Kapitel.
+1.3 Seiteneinrichtung, Überschriften, Abbildungen und Tabellen
+Der Umfang der schriftlichen Ausarbeitung wird durch die Prüfungsordnung festgelegt.
+Der Text hat den folgenden Seitenformatierungen zu entsprechen:
+Tabelle 1: Werte für die Seitenformatierung
+Grundeinstellungen
+Ausrichtung Blocksatz mit Silbentrennung
+Zeilenabstand 1,5-zeilig
+Schriftgröße 12 pt
+Schriftart Times New Roman
+Seitenränder
+Oben 2,5 cm
+Unten 2,0 cm
+Links 2,5 cm
+Rechts 2,5 cm
+Überschriften
+Überschrift Ebene 1 (1) 14/Times New Roman/fett
+Überschrift Ebene 2 (1.1) 13/Times New Roman/fett
+Überschrift Ebene 3 (1.1.1) 12/Times New Roman/fett
+Fußnoten
+Ausrichtung Blocksatz mit Silbentrennung
+Zeilenabstand 1-zeilig
+Schriftgröße 10 pt
+
+3
+Blockzitate1
+Ausrichtung Blocksatz, linker Einzug bei 1 cm, Sil-
+bentrennung
+Zeilenabstand 1-zeilig
+Schriftgröße 11 pt
+Literaturverzeichnis
+Ausrichtung
+Hängender Einzug bei 0,5 cm, 6 pt Ab-
+stand nach dem Absatz
+Zeilenabstand 1-zeilig
+Schriftgröße 12 pt
+Hervorhebungen im Text sind kursiv zu formatieren. Versuchen Sie, Fußnoten so weit wie mög-
+lich zu vermeiden.
+1.3.1 Tabellen und Abbildungen
+Tabellen und Abbildungen gehören grundsätzlich nur in den Text, wenn sie das Verständnis er-
+leichtern. Zusätzliches Material wird im Anhang platziert. Tabellen und Abbildungen haben im-
+mer einen Titel und werden jeweils fortlaufend gezählt. Tabellen und Abbildungen sollten in den
+Text einbezogen werden („Abbildung 1 zeigt….“).
+Rahmen für Abbildungen sind dort zu setzen, wo fehlende Rahmen den Lesefluss behindern. Ein
+Abbildungs- bzw. Tabellenverzeichnis ist zu erstellen, wenn jeweils mehr als drei Elemente in der
+Arbeit enthalten sind.
+Tabellen erhalten eine Überschrift, welche die Nummerierung der Tabelle und den kursiv gesetz-
+ten Titel der Tabelle enthält. Tabellen enthalten keine Längsstriche; auch die Verwendung von
+Querstrichen sollte auf das Nötigste beschränkt bleiben (über und unter der Spaltenbeschriftung,
+unter der Tabelle; ggf. zur Verdeutlichung weiterer Abgrenzung, hier aber sparsam!).
+Abbildungen erhalten eine Unterschrift, mit der Nummerierung der Abbildung in kursiv und dem
+nicht kursiv gesetzten Titel der Abbildung. Die Quellenangaben stehen immer hinter dem Abbil-
+dungstitel (s. Tabelle 2). Fremde Quellen werden ins Literaturverzeichnis aufgenommen.
+1 Grundsätzliches zu Blockzitaten siehe Kapitel 3.4
+
+4
+Tabelle 2: Quellenangaben für Abbildungen
+Ursprung der Abbildung Abbildungstitel
+Die Abbildung wurde unverändert einer
+Quelle entnommen. Abbildung xx: Titel (Quelle: …)
+Die Abbildung ist an eine Quelle
+Angelehnt und wurde verändert/angepasst. Abbildung yy: Titel (nach: …)
+Die Abbildung wurde selbst erstellt. Abbildung xy: Titel (eigene Darstellung)
+Beispiel für eine Abbildung:
+Abbildung 1: Getäuschte Wahrnehmung (Quelle: Pikas, 1974, S. 8)
+Im Text muss stets auf die Tabelle oder Abbildung hingewiesen werden (auch wenn sie im An-
+hang steht).
+Beispiel: Um die Täuschung der Wahrnehmung zu illustrieren, verwendet Pikas die Grafik einer
+optischen Täuschung (siehe Abbildung 1).
+2. Gestaltung des Textteils
+Für formale Gestaltung des Textes gelten folgende Regelungen:
+Pro Gliederungspunkt (Unterkapitel) sollte mindestens eine dreiviertel Seite Text geschrieben
+werden. Aufzählungen, z. B. mit Spiegelstrichen, sind, so möglich, zu vermeiden und die Arbeit
+überwiegend im Fließtext zu verfassen. Es wird wissenschaftliche Schriftsprache in neutraler
+Formulierung verwendet, d.h. die Ich- Form sollte grundsätzlich vermieden werden. Nur wenn
+man eine persönliche Einschätzung vornimmt, ist das möglich (besser: „Nach Ansicht des Ver-
+fassers“/“…der Verfasserin“.). Auch der Diskussionsteil, in dem das Erarbeitete abgewogen und
+abschließend eingeschätzt wird, sollte objektiv formuliert werden, d.h. in sachlicher Rede. Rheto-
+rische Fragen sind zu vermeiden. Abkürzungen dürfen nur verwendet werden, wenn sie allge-
+
+5
+mein geläufig sind (z. B., usw., u. U., i. d. R.), oder wenn abzukürzende Begriffe sehr häufig in
+einer Arbeit vorkommen und zuvor eingeführt wurden (Beispiel: Berufsinformationszentrum der
+Bundesagentur für Arbeit (BiZ)).
+Eine Muster-Textseite finden Sie im Anhang dieser Richtlinien.
+2.1 Roter Faden der Arbeit
+Wichtig ist vor allem, dass die Fragestellung systematisch und verständlich, aber nicht redundant
+behandelt wird. In der gesamten Arbeit muss der „rote Faden“ erkennbar sein, d.h. es muss deut-
+lich werden, wie und warum der Autor von Abschnitt zu Abschnitt und von Kapitel zu Kapitel
+kommt. Auf gedankliche bzw. argumentative Verbindung der einzelnen Abschnitte ist zu achten.
+Dies muss nicht sprachlich explizit sein, sondern kann auch über eine geeignete inhaltliche Struk-
+turierung erfolgen.
+Der Fließtext innerhalb der einzelnen Abschnitte soll sinnvoll in Absätze gegliedert werden, die
+größere Sinneinheiten bzw. Gedankengänge zusammenfassen und jeweils durch eine Leerzeile
+vom vorausgehenden bzw. nachfolgenden Absatz abgehoben werden.
+2.2 Problemstellung
+Die Arbeit beginnt mit dem Kapitel Problemstellung, in dem folgende Punkte verdeutlicht wer-
+den:
+Problemaufriss
+Was ist das Problem und woraus ergibt es sich (Problemkontext, systematische Einleitung, Her-
+leitung)? Worin besteht die Wichtigkeit bzw. Bedeutung des Problems im erziehungswissen-
+schaftlichen Kontext und welche Fragen/Probleme verbinden sich mit dem Thema?
+Beschreiben Sie Ihre Fragestellung klar und deutlich; vermeiden Sie unbekanntere Fachbegriffe.
+Auch Laien sollten Ihr Thema und Ihre Fragestellung verstehen.
+Darstellung und Begründung der Vorgehensweise
+Wie wird die Fragestellung bearbeitet? Welche Schritte folgen welcher Reihenfolge und warum?
+Die systematische Erläuterung der Abfolge muss mit der Gliederung konsistent sein. Es ist auf
+Aspekte einzugehen, die für die Thematik relevant sind, aber im Rahmen der Hausarbeit nicht
+thematisiert werden. Dabei ist zu begründen, warum diese nicht aufgegriffen werden (ggf. mit
+Verweis auf einschlägige Literaturquellen).
+
+6
+2.3 Problembearbeitung
+Im inhaltlichen Hauptteil geht es um die problemorientierte Auseinandersetzung mit dem
+Thema auf der Basis der einschlägigen Literatur (ggf. auch auf der Grundlage einer eigenen
+Untersuchung). Die Abhandlung des Themas muss sich folgerichtig aus der Problemstellung
+ergeben. Fassen Sie nach der Einführung zunächst den aktuellen Wissensstand im untersuch-
+ten Gegenstandsbereich zusammen. Beschreiben Sie dabei bisherige verwandte Studien sowie
+zentrale Theorien des Phänomens. Dabei müssen/sollen Sie keinen vollständigen historischen
+Literaturüberblick über das Thema geben.
+Übernahmen aus der Literatur bzw. fremden Quellen (wörtliche und sinngemäße Zitate) sind
+zu kennzeichnen. Allgemeine Nachschlagewerke (Brockhaus, Duden sowie entsprechende
+Internetquellen wie z. B. Wikipedia) sind für Inhaltsfragen ungeeignet, da sie den Ansprüchen
+wissenschaftlichen Arbeitens nicht (ausreichend) genügen.
+Auf Formulierungen wie bspw. „selbstverständlich“, „wie jeder weiß“, „selbstredend“, „logi-
+scherweise" oder ,,Sprichwörter-Wissen“ sollte nicht zurückgegriffen werden. Stattdessen
+sollten die Ausführungen auf einer Auseinandersetzung mit der wissenschaftlichen Literatur
+beruhen und – soweit aus dieser übernommen – durch entsprechende Literaturverweise belegt
+sein.
+Sollte in der Arbeit eine empirische Untersuchung oder ein praktischer Teil gefordert sein,
+muss diese/r umfassend dargestellt und dokumentiert werden. Zentral ist dabei die Anbindung
+an den Theorieteil, ein nachvollziehbarer Methodenteil, in welchem Sie Ihr Vorgehen be-
+schreiben und einen Ergebnisteil zur Darstellung der Befunde.
+2.4 Diskussionsteil
+Der Hauptteil endet mit einem Diskussionsteil. Ziel der Diskussion ist es, die Hypothesen und
+Fragestellungen zu beantworten, die Sie in der Einleitung eingeführt haben. Achten Sie darauf,
+dass Ihre Diskussion auf Ihren in der Einleitung präsentierten theoretischen Rahmen aufbaut.
+Vermeiden Sie jedoch Wiederholungen.
+Stellen Sie dar, welche Ihrer Fragen möglicherweise unbeantwortet geblieben sind. Geben Sie
+ferner einen Ausblick auf Fragen, welche durch die gewonnenen Ergebnisse aufgeworfen werden.
+Diskutieren Sie abschließend die theoretischen und praktischen Implikationen Ihrer Studie sowie
+die Schlussfolgerungen, die Sie aus Ihrer Arbeit ziehen. Diese sollten bildungssprachlich formu-
+liert sein und auch für Laien ein interessantes Fazit ergeben.
+
+7
+3. Quellenverweise im Text
+Die folgenden Erläuterungen zur Form des Zitierens und der Erstellung eines Literaturverzeich-
+nisses beziehen sich auf die Vorgaben der Zeitschrift für Erziehungswissenschaft (ZfE).
+3.1 Grundsätzliches zum Zitieren
+Alle aus der Literatur übernommenen Gedanken müssen durch Quellen belegt werden. Dies gilt
+sowohl für wörtliche als auch für sinngemäße Zitate. Im Allgemeinen ist in eigenen Worten sinn-
+gemäß zu zitieren. Wörtliche Zitate sind nur dort zu verwenden, wo es auf den genauen Wortlaut
+ankommt oder falls etwas besonders prägnant formuliert wurde. Beachten Sie dabei, dass Zitate
+keine Argumente darstellen, sondern unterstützen diese.
+Die Zuordnung von Quellenangaben zum Text (auf welche Textstellen bezieht sich die Anga-
+be?) muss eindeutig sein. Gleiches gilt für die Zuordnung der Angaben im Literaturverzeich-
+nis.
+Quellenverweise werden direkt im Text in Klammern angegeben, nicht in Fußnoten. Das
+heißt, Autorinnen und Autoren werden (ohne Vornamen) in Klammern mit Erscheinungsjahr
+des Werkes, auf das Bezug genommen wird, und der Seitenzahl zitiert, die mit einem Komma
+abgetrennt wird, z.B. (Anderson 1983, S. 295). Zwei Autorinnen/Autoren einer Arbeit werden
+durch ein "und" verbunden, z.B. (Mandl und Fischer 1985). Bei mehr als zwei Autorin-
+nen/Autoren werden nach dem Erstautor die weiteren Autoren mit „et al.“ abgekürzt. (Lebart
+et al. 1984). Im Literaturverzeichnis sind alle Autorinnen und Autoren aufzuführen. Bei meh-
+reren Veröffentlichungen einer Autorin/eines Autors aus einem Jahr, wird das Erscheinungs-
+jahr durch a, b, c, usw., ergänzt, z.B. (Anderson 1983a). Es ist auf genaue Seitenangaben zu
+achten (nicht „S.15ff“, sondern z. B.: „S. 15-18“).
+Sekundärzitate sind nur im Ausnahmefall zu verwenden. Wenn eine Sekundärquelle genutzt
+wird, dann ist sie nach der (eigentlichen) Primärquelle anzugeben.
+Beispiel: „Schon zu Beginn des 19. Jahrhunderts wurde Preußen als ‚Fabrikenstaat‘ bezeich-
+net“ (Abraham 1955, S. 22, zit. n. Georg und Kunze 1981, S. 15).
+3.2 Wörtliches Zitat im Text
+Wörtlich Zitiertes muss in doppelten Anführungszeichen stehen; zu Beginn des Zitates unten und
+am Ende des Zitates oben. Die Quellenangabe (Autor(en) Jahr, Seite(n)) befindet sich direkt nach
+dem Zitat ohne den Zusatz „vgl.“ vor der Angabe.
+
+8
+Beispiel 1: „Die Didaktik ist die Theorie und Praxis des Lehrens und Lernens“ (Jank und Mey-
+er 1991, S. 14).
+Beispiel 2: Euler (1996) hat dies einmal auf die griffige Formel gebracht: „Denn sie tun nicht,
+was sie wissen“ (S. 350).
+Hervorhebungen in Zitaten sind in der Quellenangabe wie folgt zu kennzeichnen:
+Übernommene Hervorhebungen aus der Quelle werden mit dem Vermerk „Herv. i. Orig.“
+(steht für: Hervorhebung im Original) gekennzeichnet.
+Beispiel: „…so muss die Qualifikation so definiert sein, dass sie den Lehr-Lernprozess steuern
+kann und dass die Erreichung des Lehrziels überprüfbar ist“ (Klauer und Leutner 2007, S. 22,
+Herv. i. Orig.).
+Eigene (ergänzte) Hervorhebungen erhalten den Vermerk „Herv. [eigene Initialen]“ (steht für:
+„Hervorhebung und Anfangsbuchstaben des eigenen Namens“).
+Beispiel: „Die Unterrichtsvorbereitung ist eine jener Aufgaben des praktischen Schulmannes,
+in denen Grundprobleme der Schulpädagogik wie in einem Brennpunkt zusammentreffen.“
+(Klafki 1958, S. 450, Herv. XY)
+Fremdsprachige wörtliche Zitate sollten nicht in den fortlaufenden deutschen Text eingefügt
+werden; sie sind ggf. ins Deutsche zu übersetzen (mit dem Hinweis: Übers. [Initialen des
+Übersetzers]). Auslassungen in wörtlichen Zitaten sind durch (...) zu kennzeichnen. Nach
+Möglichkeit ist das wörtliche Zitat in Bezug auf Syntax und Semantik auf den eigenen Text
+anzupassen.
+Beispiel: Graumann fordert, dass "(...) Beobachtungsfehler zu minimieren [seien]" (Graumann
+1969, S. 25).
+3.3 Sinngemäßes Zitat im Text
+Bei der Überlegung, ob die verwendeten Gedankengänge eigene oder fremde sind, kann die Be-
+antwortung folgender Frage helfen: „Habe ich die Fakten selbst durch konkrete Untersuchungen
+oder allgemeine Erfahrungen oder Überlegungen gewonnen oder habe ich sie irgendwo gelesen?“
+Hier erfolgt am Ende des Gedankenganges die Quellenangabe mit vorgestelltem „vgl.“ (vgl. Au-
+tor(en) Jahr, Seite(n)).
+Beispiele: Die Auftretenswahrscheinlichkeit eines Konfliktes ist abhängig von der Relevanz der
+Beziehung zu anderen Individuen im sozialen Umfeld. So kann man davon ausgehen, dass Kon-
+
+9
+flikte umso wahrscheinlicher sind, je enger eine Beziehung definiert ist (vom Fremden in der U-
+Bahn, über Arbeitskollegen, bis hin zur Familie) (vgl. Delhees 1979, S. 20).
+Konstruktivismus sei, so Siebert, keine Theorie erster Ordnung, sondern eine Metatheorie (vgl.
+Siebert 20052).
+Werden in einem Text mehrere Publikationen eines Autors mit dem gleichen Erscheinungsjahr
+zitiert, so muss dies durch „(1991a)“, „(1991b)“, „(1991c)“ in alphabetischer Reihenfolge ge-
+kennzeichnet werden.
+Beispiel: Die erste Konvergenz der beiden Theorien besteht darin, dass sowohl die Phänomeno-
+logie als auch die Rational Choice Theorie Handeln als entworfenes Handeln definieren. Aus-
+gangspunkt sind die verfügbaren Alternativen. Das Handlungsergebnis ergibt sich jeweils als
+Prozess der Gewichtung der mögliche Folgen bestimmter Alternativen (vgl. Esser 1991b, S.
+435). Rational ist dabei dann lediglich die Selektionsregel: Der Akteur wählt die Alternative mit
+dem höchsten subjektiv erwarteten Nutzen. Dabei können nach Esser einzelne Bestandteile der
+Bewertung durchaus nicht rational sein (vgl. Esser 1991a, S. 78-80.)
+Im Literaturverzeichnis entsprechend in alphabetischer Reihenfolge der Titel:
+Esser, H. (1991a). Alltagshandeln und Verstehen. Zum Verhältnis von erklärender und verste-
+hender Soziologie am Beispiel von Alfred Schütz und „Rational Choice“. Tübingen:
+Mohr.
+Esser, H. (1991b). Die Rationalität des Alltagshandelns. Eine Rekonstruktion der Handlungsthe-
+orie von Alfred Schütz. Zeitschrift für Soziologie, 20(6), 430-445.
+3.4 Blockzitate
+Blockzitate sind längere wörtliche Zitate, die vom weiteren Text abgesetzt werden. Zitate, die 40
+oder mehr Worte beinhalten, werden im Block und ohne Anführungszeichen dargestellt. Aus
+Gründen der Lesbarkeit und Originalität sind sie jedoch eher zu vermeiden.
+Blockzitate sind nur zulässig, wenn in sich geschlossene Gedankengebäude wiedergegeben wer-
+den sollen, die für das Verständnis der Problembearbeitung zwingend notwendig sind und eigene
+Formulierungen es nur verfälschen oder redundant wiedergeben würden. Das Blockzitat wird
+eingerückt und mit einfachem Zeilenabstand formatiert.
+2 Dieser Quellenangabe liegt eine Internetquelle zugrunde, sodass eine Seitenangabe hier nicht möglich ist.
+
+10
+Beispiel für ein Blockzitat:
+Leitfadenorientierte und auf Erzählungen abzielende Interviews haben sich aus der Kritik
+an standardisierten Befragungssituationen entwickelt. Die Skepsis gegenüber standardi-
+sierten Befragungen wird teilweise mit ihrer Künstlichkeit begründet, da der Inter-
+viewpartner darin aus allen Alltagsbezügen gelöst werde und auch die Interaktion in kei-
+ner Weise mit alltäglichen Interaktionen vergleichbar sei (Flick 2010, S. 248).
+3.5 Fußnoten
+Fußnoten sind sparsam zu verwenden. Im Allgemeinen sollten nur solche Ergänzungen zum Text
+in Fußnoten gebracht werden, durch die eine andernfalls flüssige Lektüre des Textes unterbro-
+chen würde.
+Darüber hinaus gilt:
+• Quellenangaben gehören nicht in Fußnoten.
+• Fußnoten werden durch hochgestellte arabische Ziffern gekennzeichnet. Der Fußnotentext
+muss auf derselben Seite stehen, auf der sich das Fußnotenzeichen befindet.
+4. Quellenangaben im Literaturverzeichnis
+Das Literaturverzeichnis muss jegliche in der Arbeit aufgeführte Literatur beinhalten. Dabei ist
+zu beachten, dass wirklich nur die Literatur aufgelistet wird, auf die man sich in der Arbeit bezo-
+gen hat.
+Die Ordnung im Literaturverzeichnis orientiert sich:
+1. alphabetisch an den Nachnamen der Verfasser bzw. Hrsg. samt ihren nachgestellten Vorna-
+mensabkürzungen (Schmidt, H.P. vor Schmidt, J. B.). Hierbei gilt auch die Regel „Nichts
+steht vor Etwas“ (Schmied, K. vor Schmiedebach, A., obwohl e im Alphabet vor k kommt)
+2. an Ko-Autoren (zuerst solche mit 1, dann solche mit 2 Ko-Autoren usw.),
+3. an den Jahreszahlen der von Ihnen zitierten Ausgabe (sind es mehrere Publikationen eines
+Verfassers: die älteren zuerst, neuere danach in chronologischer Folge).
+Bei den Titelangaben im Literaturverzeichnis werden sämtliche Autoren bzw. Herausgeber ge-
+nannt. Vornamen werden abgekürzt und i.d.R. nachgestellt. Sind es zwei Autoren oder Heraus-
+geber, werden ihre Namen durch „&“ miteinander verbunden. Bei mehr als zwei Autoren- oder
+Herausgebernamen steht zwischen ihnen ein Komma und vor dem letzten ein „&“. Die Funkti-
+onsbezeichnung „(Hrsg.)“ wird nur nach dem letzten Herausgebernamen gesetzt.
+Die Angaben im Literaturverzeichnis am Schluss des Textes haben folgende Form:
+
+11
+4.1 Monografien
+Name des Autors, Initiale(n) des Vornamens (Erscheinungsjahr). Vollständiger Titel. Ggf. Unter-
+titel. (Auflage) [außer bei erster Auflage!]. Erscheinungsort: Verlag.
+Beispiel:
+Watzlawick, P., Beavin, J. H., & Jackson, D. D. (1985). Menschliche Kommunikation (7. Aufl.).
+Bern: Huber.
+4.2 Sammelwerke
+Name des Herausgebers, Initiale des Vornamens (Hrsg.) (Erscheinungsjahr). Titel des Bandes
+(Auflage). Erscheinungsort: Verlag.
+Beispiel:
+Borrelli, M., & Ruhloff, J. (Hrsg.) (1996). Deutsche Gegenwartspädagogik (2. Aufl.). Balt-
+mannsweiler: Schneider Hohengehren.
+4.3 Beiträge aus Sammelwerken/ Handbüchern/ Enzyklopädien
+Name des Autors, Initiale(n) des Vornamens (Erscheinungsjahr). Titel des Beitrags im Sammel-
+werk (Jahreszahl in Klammern falls vom Beitrag abweichend). In Initiale(n) der Vorna-
+men/Name(n) des/der Herausgeber/s (Hrsg.), Titel des Sammelbandes (Auflage[wenn nicht
+1. Auflage], Seitenangabe erste und letzte Seite). Erscheinungsort: Verlag.
+Beispiel:
+Kerres, M. (2002). Technische Aspekte multimedialer Lehr-Lernmedien. In L. J. Issing & P.
+Klimsa (Hrsg.), Information und Lernen mit Multimedia (5. Aufl., S. 19-28). Weinheim:
+Beltz.
+4.4 Zeitschriftenartikel
+Beachten Sie, dass Zeitschriften wie Aufsätze aus Büchern immer mit Seitenangaben zu versehen
+sind! Die Referenz ist folgendermaßen strukturiert:
+Name des Autors, Initiale(n) des Vornamens (Erscheinungsjahr des Artikels): Vollständiger Titel
+des Beitrags. Ausgeschriebener Name der Zeitschrift, Jahrgang, Seitenangabe (erste und letzte
+Seite).
+Beispiel:
+
+12
+Schurz, G. (1985). Denken, Sprache und Erziehung in genetisch-epistemologischer Perspektive.
+Ein kritischer Beitrag zur aktuellen Piaget-Kontroverse. Zeitschrift für Semiotik, 7, 335-
+366.
+Seidel, T., & Prenzel, M. (2003). Mit Fehlern umgehen – zum lernen motivieren. Praxis der Na-
+turwissenschaften – Physik in der Schule, 52(1), 30-34.
+Bei Zeitungsartikeln sieht die Quellenangabe nur geringfügig anders aus:
+Hengst, H. (1984). Kindheit als Fiktion oder das Verschwinden der Flügelkleider. Die Zeit, Nr.
+41 vom 5.10.1984, S. 38.
+4.5 Zitieren von Webseiten
+Internetseiten sind in der Regel keine wissenschaftlichen Publikationen und daher nur ein-
+geschränkt zitierfähig und belastbar.
+Hier gehören die folgenden Informationen in das Literaturverzeichnis:
+• Name, Initiale(n) des Vornamens des Autors oder Name der herausgebenden Institution
+• Jahreszahl bzw. Datum (Jahr) der Publikation oder letzten Revision, sofern ersichtlich
+• Titel und Untertitel
+• Die URL (Webadresse)
+• Datum des Besuchs bzw. Zugriffs auf die Quelle
+Es wird kein separates Internetquellenverzeichnis angelegt: Die Internetquellen werden in das
+Literaturverzeichnis integriert. Hyperlinks sind in der Arbeit insgesamt zu entfernen und als reine
+Texte abzuspeichern
+Beispiel:
+Statistisches Bundesamt Deutschland (2000). Bevölkerungsentwicklung Deutschlands bis zum
+Jahr 2050. Ergebnisse der 9. koordinierten Bevölkerungsvorausberechnung, Wiesbaden.
+http://www.destatis.de/download/veroe/bevoe.pdf. Zugegriffen: 20. Juni 2005.
+
+13
+4.6 Zu verwendende Abkürzungen
+Verwenden Sie folgende Abkürzungen im Literaturverzeichnis:
+Tabelle 3: Abkürzungen im Literaturverzeichnis
+5. Anhang
+Ein Anhang ist nicht zwingend erforderlich, jedoch empfiehlt es sich bei Fallbeispielen, größeren
+Tabellen, komplexen großformatigen Grafiken o. Ä. einen Anhang zu erstellen. Bei mehreren
+Anhängen empfiehlt sich ein Anhangsverzeichnis voran zu stellen. Der Anhang wird mit einer
+Zwischenseite (ohne Seitenzählung!) mit dem Titel „Anhang“ vom Rest des Textes getrennt (s.
+u.).
+2. Aufl. Zweite Auflage
+Aufl. Auflage
+Bd. Band
+Bde. Bände
+ders. derselbe / derselben
+dies. dieselbe / dieselben
+durchgs. durchgesehen
+erw. erweitert
+Hrsg. Herausgeber
+Kap. Kapitel
+Nr. Nummer
+S. Seite
+Suppl. Beiheft, Supplement
+überarb. überarbeitet(e)
+Übers. Übersetzer
+veränd. verändert
+vollst. vollständig
+
+14
+6. Literaturhinweise zum wissenschaftlichen Arbeiten
+Bänsch, A. (2002). Wissenschaftliches Arbeiten. Seminar- und Diplomarbeiten. (8. Aufl.). Mün-
+chen u. a.: Oldenbourg. [Zentralbib.]
+Bohl, T. (2005). Wissenschaftliches Arbeiten im Studium der Pädagogik. Arbeitsprozess, Refe-
+rate, Hausarbeiten, mündliche Prüfungen und mehr. Weinheim u. a.: Beltz. [Lehrbuch-
+sammlung oder Bib 2]
+Brauner, D. J. & Vollmer, H.-U. (2006). Erfolgreiches wissenschaftliches Arbeiten: Seminarar-
+beit - Diplomarbeit - Doktorarbeit. (2. überarb. und erw. Aufl.), Sternenfels: Wissenschaft
+& Praxis. [EZW: N 0975+2]
+Fromm, M. & Paschelke, S. (2006). Wissenschaftliches Denken und Arbeiten: Eine Einführung
+und Anleitung für pädagogische Studiengänge. Münster u. a.: Waxmann. [EZW: AP2616]
+Metzger, C. (2004). Lern- und Arbeitsstrategien (6.Aufl.). Oberentfelden: Sauerländer.
+[Fernleihe]
+
+Anhang
+
+Anhang 1: Muster für das Deckblatt
+RWTH Aachen
+Philosophische Fakultät: Institut für Erziehungswissenschaft
+Lehrstuhl/Lehr- und Forschungsgebiet xx
+Dozent/in
+Winter-/Sommersemester 20xx
+HAUSARBEIT/PORTFOLIO
+zum Seminar
+„Titel"
+„Thema“
+Name, Vorname:
+Straße und Hausnummer:
+PLZ und Ort:
+Telefon:
+E-Mail:
+Matrikelnr.:
+Studiengang:
+Studiensemester:
+Abgabetermin:
+
+Anhang 2: Selbstständigkeitserklärung
+Die Erklärung muss wie folgt aussehen:
+E r k l ä r u n g
+Hiermit erkläre ich, dass ich die vorgelegte
+O Hausarbeit
+O Bachelorarbeit
+O Masterarbeit
+O Portfolio
+O Schriftliche Hausarbeit (Staatsarbeit)
+selbständig verfasst und - einschließlich eventuell beigefügter Abbildungen und Skizzen keine
+anderen als die im Literaturverzeichnis angegebenen Quellen, Darstellungen und Hilfsmittel
+benutzt habe. Dies gilt in gleicher Weise für gedruckte Quellen wie für Quellen aus dem Inter-
+net.
+Ich habe alle Passagen und Sätze der Arbeit, die dem Wortlaut oder dem Sinne nach anderen
+Werken entnommen sind, in jedem einzelnen Fall unter genauer Angabe der Stelle ihrer Her-
+kunft (Quelle, Seitenangabe bzw. entsprechende Spezifizierung) deutlich als Entlehnung ge-
+kennzeichnet.
+Außerdem erkläre ich, dass die vorgelegte Arbeit zuvor weder von mir noch - soweit mir be-
+kannt ist - von einer anderen Person an dieser oder einer anderen Universität eingereicht wurde.
+Mir ist bekannt, dass Zuwiderhandlungen gegen diese Erklärung eine Benotung der Arbeit mit
+der Note "nicht ausreichend" zur Folge haben. Ich weiß, dass Verletzungen des Urheberrechts
+sowie Betrugsversuche strafrechtlich verfolgt werden können und dass, wer vorsätzlich gegen
+eine die Täuschung betreffende Regelung verstößt, ordnungswidrig handelt. Die Ordnungswid-
+rigkeit kann mit einer Geldbuße bis zu 50.000 Euro geahndet werden. Im Falle eines mehrfa-
+chen oder sonstigen schwerwiegenden Täuschungsversuches kann außerdem eine Exmatrikula-
+tion erfolgen.
+(Datum) (Unterschrift)
+
+Anhang 3: Muster für eine Textseite
+1. Das sollte man mal sagen
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invid-
+unt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo
+duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum
+dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et ac-
+cusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.
+1.1 Man beachte dies hier
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invid-
+unt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo
+duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum
+dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et ac-
+cusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.
+1.2 Das hier ist auch wichtig
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invid-
+unt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo
+duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dol-
+or sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et ac-
+cusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.
+2. Allgemein und Wichtig
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invid-
+unt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo
+duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum
+dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et ac-
+cusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.
+
+Anhang 4: Beispiel für Abbildungsverzeichnis
+Abbildungsverzeichnis (beachten Sie, dass dies nur ein Beispiel ist – ein Abbildungsver-
+zeichnis ist erst ab 3 Abbildungen vonnöten)
+Abbildung 1: Getäuschte Wahrnehmung ....................................................................... 3
+Anhang 5: Beispiel für Tabellenverzeichnis
+Tabellenverzeichnis
+Tabelle 1: Werte für die Seitenformatierung.................................................................. 3
+Tabelle 2: Quellenangaben für Abbildungen ................................................................. 3
+Tabelle 3: Abkürzungen im Literaturverzeichnis........................................................... 12

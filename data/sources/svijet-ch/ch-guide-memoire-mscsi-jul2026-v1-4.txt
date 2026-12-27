@@ -1,0 +1,698 @@
+1
+Master ès Sciences (MSc) en sciences infirmières/
+Master of Science (MSc) in nursing sciences
+Master conjoint
+UNIVERSITÉ DE LAUSANNE
+Faculté de biologie et de médecine, École de médecine
+et
+HAUTE ÉCOLE SPÉCIALISÉE DE SUISSE OCCIDENTALE
+Domaine santé
+Guide du mémoire
+Juillet 2026
+Version 1.4
+
+2
+Version 1.0 Septembre 2021
+Version 1.1 Octobre 2024 - Introduction de la section sur l’Utilisation de
+l’Intelligence Artificielle (IA) à l’UNIL.
+- La déclaration d’indépendance pour l’utilisation de l’IA
+est ajoutée à la structure du mémoire.
+- Augmentation de la limite du Résumé à 450 mots/1 page
+(au lieu de 300 mots).
+- Changement du format du manuscrit à interligne de 1,5
+(au lieu de double espace).
+- Ajout de la modalité "En binôme avec une question de
+recherche commune" (mémoire conjoint devant être, en
+principe, deux fois plus long).
+Version 1.2 Octobre 2024 - Ajout d'une section distincte dans la table des matières
+et dans le corps du guide intitulée Diffusion du Mémoire
+de Master.
+- Mise à jour des directives sur le Langage inclusif :
+Mention de l'entrée en vigueur de la Directive de la
+Direction 0.17 sur la communication inclusive (1er
+octobre 2024)
+Version 1.3 Décembre2025 - Modification et mise à jour de la partie « Dépenses pour
+le Mémoire de Master »
+Version 1.4 Juillet 2026 - Communication scientifique et publications
+
+3
+Table des matières
+Introduction ............................................................................................................................................ 4
+Objectifs ................................................................................................................................................. 4
+Choix du sujet de Mémoire ................................................................................................................. 4
+Modalités de réalisation du Mémoire de Master .............................................................................. 4
+Rôles et responsabilités....................................................................................................................... 5
+Responsabilités de l’étudiant∙e ....................................................................................................... 6
+Responsabilités des directeur∙trice∙s/co-directeur∙trice∙s ........................................................... 6
+Communication scientifique et publications.................................................................................. 7
+Rédaction du mémoire de Master ...................................................................................................... 8
+Généralités ........................................................................................................................................ 8
+Utilisation de l’Intelligence Artificielle (IA) à l’UNIL ...................................................................... 9
+Structure du mémoire de master .................................................................................................. 10
+Dépôt .................................................................................................................................................... 13
+Défense ................................................................................................................................................ 13
+Évaluation ............................................................................................................................................ 14
+Diffusion du Mémoire de Master ...................................................................................................... 14
+Dépenses pour le Mémoire de Master ............................................................................................ 15
+Calendrier récapitulatif et formulaires .............................................................................................. 16
+
+4
+Introduction
+Le mémoire de Master est un élément central pour l’obtention du diplôme de Master ès
+Science en sciences infirmières (MScSI). Il compte pour 30 crédits ECTS répartis sur trois
+semestres (6 semestres pour les temps partiel) sur un total de 90 crédits ECTS. Dès le premier
+mois d’études (3ème semestre pour les temps partiel), les étudiant∙e∙s choisissent un sujet et
+définissent une problématique de recherche dans le domaine des sciences infirmières. Sous
+la supervision d’un∙e directeur∙trice, ainsi que d’un∙e co-directeur∙trice éventuellement, ils ou
+elles conduisent leur mémoire de Master parallèlement au cours du MScSI, en suivant les
+étapes d’une recherche empirique. Les apprentissages réalisés tout au long du MScSI
+soutiennent directement et indirectement les phases de problématisation, de
+conceptualisation, de collecte et d’analyse du mémoire de Master qui prend la forme d’un
+travail écrit. L’étudiant∙e le présente oralement à un Jury à l’occasion d’une séance de défense.
+Le mémoire de Master est évalué sous l’angle de la pertinence du travail de recherche, de la
+qualité scientifique incluant la logique, la cohérence et la synthèse des connaissances, de la
+validité des résultats et de la valeur de la discussion du travail écrit, ainsi que sous l’angle de
+la qualité de sa présentation orale. La réussite de tous les modules et du mémoire aboutit à
+l’obtention du grade de Master ès Sciences en sciences infirmières.
+Ce guide s’adresse aux étudiant∙e∙s du MScSI ainsi qu’aux (co)directeur∙trice∙s du mémoire.
+Il reprend les dispositions du Règlement 2023 du MScSI et précise les objectifs du mémoire
+de Master, ses étapes ainsi que les rôles et responsabilités de chacun∙e.
+Objectifs
+Le mémoire de Master permet aux étudiant∙e∙s d’apprendre à :
+- Élaborer une question ou des objectifs de recherche en se basant sur les meilleurs
+résultats probants.
+- Identifier et appliquer la méthode quantitative et/ou qualitative la plus adaptée pour
+répondre aux objectifs de recherche.
+- Analyser les données obtenues.
+- Discuter les analyses et les résultats.
+- Rédiger le mémoire de Master selon les normes de rédaction scientifique.
+- Communiquer sur un travail de recherche de manière claire et efficace.
+Choix du sujet de Mémoire
+Pour contribuer à développer la discipline infirmière, l’IUFRS a décidé de regrouper les forces
+et les expertises en axant la recherche sur les soins directs aux patient∙e∙s. Les mémoires de
+Master sont donc réalisés en lien étroit avec les milieux de soins. Ils nécessitent un ancrage
+clinique et une collaboration étroite entre chercheur∙se∙s, étudiant∙e∙s et soignant∙e∙s. Les
+étudiant∙e∙s choisissent le sujet de leur mémoire durant le 1er mois d’étude (3ème semestre pour
+les temps partiel). À cet effet, une liste de sujets est proposée par l’IUFRS dès la première
+semaine de cours.
+Modalités de réalisation du Mémoire de Master
+Le mémoire de Master est un travail personnel et sera évalué individuellement. Le sujet
+du mémoire est discuté entre l’étudiant∙e∙s, le ou la directeur∙trice de mémoire et le ou la co-
+directeur∙trice éventuel∙le. Le mémoire de Master offre plusieurs modalités de réalisation.
+
+5
+‐ Individuelle : Plusieurs mémoires peuvent porter sur un même projet de recherche,
+mais chaque étudiant(e) doit avoir une question de recherche distincte et
+produire un travail indépendant. Ainsi, certaines étapes peuvent être communes (par
+exemple, le protocole pour la commission d’éthique, la collecte de données), tandis
+que d’autres doivent être distinctes (par exemple, la recension des écrits, l’analyse des
+résultats, la discussion).
+- En binôme avec une question de recherche commune, conformément à
+l’article 12.1 du RE2023. Cela est possible, par exemple, dans des projets
+d’implantation où la problématique est partagée au sein d’un même service, mais avec
+deux équipes ou contextes différents. Dans ce cas, certaines parties peuvent être
+communes, comme l’introduction, la recension des écrits ou la méthode. Chaque
+étudiant rédige ensuite une partie distincte du mémoire qui sera évaluée
+individuellement. Par exemple, la discussion, fondée sur une réflexion personnelle
+concernant la contextualisation des résultats par rapport à la question de recherche,
+au milieu clinique et à la recension des écrits, ainsi que sur la vision du rôle de l’ICLS,
+sera propre à chaque étudiant∙e. Les parties distinctes du mémoire sont discutées
+entre le binôme d’étudiant∙e∙s, le ou la directeur∙trice de mémoire et le ou la co-
+directeur∙trice éventuel∙le. Le mémoire conjoint doit être, en principe, deux fois plus
+long qu’un mémoire traditionnel.
+Pour les parties similaires, la fonction « copier/coller » n’est pas permise (commission de
+plagiat). L’ensemble du mémoire de Master, y compris les parties communes, doit être rédigé
+par chaque étudiant∙e, selon son propre style d’écriture.
+Il est toutefois important de noter que la défense orale demeure individuelle, quelle que soit
+la modalité choisie.
+Rôles et responsabilités
+Le mémoire de Master est accompagné et supervisé par un∙e directeur∙trice de mémoire,
+titulaire d’un doctorat ainsi que d’un titre académique de professeur ordinaire, professeur
+assistant ou associé, MER ou privat-docent d’une Haute École Suisse. Il ou elle dispose
+également d’une expérience en recherche et/ou clinique attestée par des publications
+reconnues dans le domaine d’intérêt de l’étudiant∙e. Dans tous les cas il ou elle doit être
+agréé∙e par le Responsable du programme MScSI (RE2023, art 10.1).
+Si le sujet de mémoire requiert des compétences dans un champ d’expertise qui ’n’est pas
+couvert par des enseignants UNIL et HES-SO, un∙e co-directeur∙trice peut être nommé∙e
+(RE2023, art. 10.2 et 10.3). Cette collaboration demande l’engagement aussi bien de
+l’étudiant∙e que de son ou ses superviseur∙e∙s pendant toute la durée du mémoire de Master.
+Les responsabilités respectives du ou de la directeur∙trice et du ou de la codirecteur∙trice ainsi
+que les modalités de réalisation du Mémoire de Master, que ce soit en travail individuel ou en
+binôme, sont identifiées, définies, documentées et consignées dans le formulaire F369 « Choix
+de la direction, codirection et du sujet de mémoire — Répartition du travail d’encadrement »,
+mis à disposition sur Moodle1.
+L’étudiant∙e et son ou sa directeur∙trice ainsi que codirecteur∙trice clarifient ensemble leurs
+attentes respectives lors de leur première rencontre dans le document D34 « Entente de
+1 http://moodle.unil.ch/
+
+6
+collaboration ». Ce document est destiné à être revu et adapté en fonction de l’avancement du
+mémoire de Master.
+Les documents F369 et D34 doivent être déposés sur Moodle, dûment complétés et signés
+par toutes les parties, au plus tard deux mois après le début du mémoire de Master. Cela
+correspond à mi-novembre (1er semestre temps plein / 3ème semestre temps partiel).
+Responsabilités de l’étudiant∙e
+L’étudiant∙e est le ou la premier∙e responsable de son cheminement. Il ou elle mène son
+mémoire de Master de façon autonome, sous la direction et avec le soutien du ou de la
+directeur∙trice du mémoire, et du ou de la co-directeur∙trice de mémoire s’il en a un∙e.
+L’étudiant∙e utilise les outils de gestion de projet pour conduire son mémoire de Master :
+• Les rencontres avec le ou les superviseur∙e∙s sont toujours préparées et documentées
+grâce au Formulaire F340 « Compte rendu de séance ».
+• Un échéancier est élaboré en collaboration avec le ou les superviseur∙e∙s (par exemple
+en utilisant un diagramme de Gantt).
+Responsabilités des directeur∙trice∙s/co-directeur∙trice∙s
+Le ou la directeur∙trice guide l’étudiant∙e dans la réalisation de son mémoire de Master jusqu’à
+l’attribution de sa note finale. Le rôle des directeur∙trice∙s/co-directeur∙trice∙s consiste donc à
+aider l’étudiant∙e à développer ses compétences en matière de travaux intellectuels,
+d’approche scientifique et de recherche.
+La direction des mémoires d’étudiant∙e∙s du MScSI représente un volume de travail estimé à
+50 heures par étudiant∙e. En cas de co-direction, ces heures de travail sont à répartir entre
+direction et co-direction.
+Le sujet du mémoire est précisé entre l’étudiant∙e et le ou la directeur∙trice de mémoire
+pressenti∙e et doit s’inscrire dans le programme de recherche de ce∙tte dernier∙e.
+Le ou la directeur∙trice organise une première rencontre avec tous les intervenants, soit les
+étudiant∙e∙s, l’éventuel∙e codirecteur∙trice et les représentant∙e∙s du milieu clinique concerné,
+durant le mois d’octobre du 1er semestre d’étude (3ème semestre pour les temps partiel).
+Les responsabilités des directeur∙trice∙s/codirecteur∙trice∙s sont les suivantes :
+• Il ou elle définit comment le mémoire de Master de l’étudiant∙e s’insère dans son
+programme de recherche et doit reconnaître l’étudiant∙e, en principe, comme
+principal∙e auteur∙e sur toutes les productions scientifiques et professionnelles
+réalisées à partir de son mémoire.
+• Si un protocole doit être déposé à une commission d’éthique cantonale, le ou la
+directeur∙trice de mémoire est responsable du dépôt du projet et de la
+communication avec la commission.
+• Il ou elle assume la responsabilité d’assigner les sujets de Mémoire de Master dans
+le cas de la modalité individuelle et de définir les parties distinctes du Mémoire de
+Master dans le cas de la modalité en binôme. Cette démarche s’effectue en veillant
+à une répartition équitable, garantissant ainsi une évaluation individuelle pour
+chaque étudiant∙e.
+• Il ou elle détermine avec l’étudiant∙e la fréquence et la modalité des rencontres,
+ainsi qu’un échéancier tenant compte des étapes de réalisation du mémoire de
+
+7
+Master. Au minimum, une rencontre mensuelle est attendue entre l’étudiant∙e et
+son ou sa directeur∙trice.
+• Il ou elle donne une rétroaction rapide et constructive sur les productions de
+l’étudiant∙e ; les délais sont à définir dans l’entente (Document D34).
+• Une évaluation sommative accompagnée par un retour écrit par le ou la
+directeur∙trice de mémoire est attendue à la fin du premier et deuxième semestre
+d’étude (3ème et 4ème pour les temps partiel). Une fiche d’évaluation est fournie.
+• Le ou la directeur∙trice de mémoire a la responsabilité de recommander, d’entente
+avec l’étudiant∙e, la composition d’un Jury de mémoire, au début du 3ème semestre
+(6ème semestre pour les temps partiel) (Formulaire F370 : « Recommandation pour
+la composition du Jury de mémoire »).
+• Pour le mémoire d’implantation, le ou la directeur∙trice et co-directeur∙trice∙s de
+mémoire guident les étudiant∙e∙s et accompagnent le travail scientifique et la
+réflexion. Les co-directeur∙trice∙s jouent le rôle de facilitateur∙trice∙s sur le terrain.
+• Si des changements de sujet ou des changements majeurs dans des projets de
+mémoire d’implantation ont lieux, ceux-ci nécessitent la validation du ou de la
+directeur∙trice∙s et du ou de la co-directeur∙trice∙s, qui s’assurent de la validation
+avec le terrain clinique.
+Communication scientifique et publications
+Toute communication ou publication découlant du mémoire de Master est planifiée et réalisée
+en concertation avec la direction du mémoire (formulaire D34). À ce titre, l'étudiant·e s'engage
+à :
+• respecter les principes d'intégrité scientifique et d'éthique de la recherche, ainsi que
+les critères internationaux de l'ICMJE relatifs à l'attribution de la qualité d'auteur dans
+les productions scientifiques ;
+• consulter le ou la directeur·trice (et le ou la co-directeur·trice le cas échéant), ainsi que
+les services ou institutions concernés, avant la soumission d'un résumé, d'une
+communication, d'une affiche ou d'un manuscrit en lien avec le mémoire (Formulaire
+F341 « Suivi de publication ») ;
+• s'engager, lorsque le projet s'y prête, à valoriser les résultats du mémoire sous la forme
+d'une publication scientifique ou professionnelle dans un délai convenu avec la
+direction du mémoire.
+➔ Affiliations institutionnelles
+Lorsqu'une publication scientifique découle directement d'un travail réalisé dans le cadre de la
+formation à l’Institut universitaire de formation et de recherche en soins (IUFRS) (notamment
+un mémoire de Master, stage de recherche ou un travail académique supervisé) l'étudiant·e
+mentionne l'IUFRS comme première affiliation, qu'il ou elle soit premier·ère auteur·trice ou
+coauteur·trice.
+L'affiliation à utiliser est la suivante :
+Institute of Higher Education and Research in Healthcare, Faculty of
+Biology and Medicine, University of Lausanne, Lausanne, Switzerland
+Si l'étudiant·e est également employé·e ou affilié·e à une autre institution ayant contribué au
+travail (p. ex. un établissement de soins), cette institution peut être mentionnée comme
+
+8
+deuxième affiliation, conformément aux exigences de la revue et aux règles de l'institution
+concernée.
+Lorsque la publication ne découle pas d'un travail réalisé dans le cadre de la formation à
+l'IUFRS, l'affiliation principale correspond à l'institution dans laquelle le travail a été réalisé,
+conformément aux usages en vigueur.
+Rédaction du mémoire de Master
+Généralités
+Le manuscrit est présenté en format Word ou PDF, police Times New Roman 12 avec un
+interligne de 1,5 et marges de 2,5 cm (marges par défaut sur Word). Des modèles sont mis à
+disposition sur Moodle.
+Le Mémoire de Master est en principe rédigé en français. Le manuscrit du mémoire peut être
+rédigé en anglais d’entente avec le∙la directeur∙rice de mémoire et le∙la co-directeur∙rice de
+mémoire et l’autorisation du Responsable du programme MScSI (RE2023, art 12.2).
+Langage inclusif
+L’Université de Lausanne s’est dotée d’une directive sur la communication inclusive. Elle
+entrera en vigueur le 1er octobre 2024 :
+Directive de la Direction 0.17 sur la communication inclusive.
+Pour ce qui est de la rédaction scientifique, la décision d’adopter ou non les
+principes d’écriture inclusive est laissée au choix des chercheuses et chercheurs,
+dans la marge de manœuvre accordée par les normes éditoriales des publications
+scientifiques ou des règlements des organismes externes de financement de la
+recherche.
+La «Directive de la Direction 0.17 sur la communication inclusive» ne s’applique
+donc pas aux écrits de recherche. Elle ne s’étend pas non plus aux supports
+pédagogiques, aux examens ou aux travaux d’étudiant·es. La Direction invite
+cependant les enseignantes et enseignants à privilégier une communication
+inclusive, tant écrite que visuelle, en particulier dans les supports pédagogiques.
+L’IUFRS, en accord avec les directives générales de l’UNIL, vous encourage fortement à
+privilégier l’utilisation du langage épicène. Le langage épicène désigne des pratiques qui
+cherchent à éviter toute discrimination sexiste par le langage ou l’écriture. Lorsque l’omission
+du genre n’impacte pas la compréhension de la situation, utiliser des expressions qui
+s’adressent pareillement aux deux sexes : les êtres humains, les personnes, les soignants,
+l’équipe infirmier, etc.
+Ci-dessous vous trouverez les liens les plus importants :
+➔ Guide sur la communication inclusive
+https://www.unil.ch/files/live/sites/egalite/files/UNIL_Guide_CommunicationInclusive.
+pdf (UNIL, 2024)
+➔ Liste des expressions épicènes et propositions pour s’adresser à tous les genres :
+https://www.unil.ch/egalite/home/menuinst/egalite-femmes-hommes/les-mots-de-
+legalite/guide-pratique/langage/les-mots-de-legalite/sadresser-a-tous-les-genres.html
+
+9
+➔ Ateliers proposés par le Bureau de l’égalité :
+https://www.unil.ch/egalite/fr/home/menuinst/evenements-et-
+formations/formations.html
+Utilisation de l’Intelligence Artificielle (IA) à l’UNIL
+Nous vous encourageons à consulter les recommandations concernant l'IA sur la page FAQ :
+FAQ : L’IA pour mes études - UNIL numérique
+FAQ : L’IA dans la recherche - UNIL numérique
+➔ Protection et confidentialité des données
+Une attention particulière doit être accordée à la protection et à la confidentialité des données.
+Les principes relatifs à la protection des données doivent être respectés en toute circonstance.
+Il est fortement recommandé aux utilisateurs d'éviter de transmettre des données
+personnelles, sensibles ou protégées par le secret de fonction via ces outils.
+Pour plus d'informations : Données personnelles devoir information personnes (unil.ch)
+➔ Citation ou reproduction de texte généré par IA dans un travail académique
+Bien que le plagiat ne s'applique pas à l'utilisation d'IA génératives pour la réalisation de
+travaux académiques, la directive 0.3 de l'UNIL stipule que tout travail doit être authentique.
+Il est donc essentiel de rappeler que soumettre un travail réalisé par une IA sans mentionner
+cet usage constitue une violation grave des principes d'intégrité académique.
+Lorsque l’étudiant∙e utilise l'IA générative ou des technologies assistées par IA dans le
+processus de rédaction, ces technologies doivent uniquement servir à améliorer la lisibilité et
+le langage du travail, et non à remplacer des tâches essentielles, telles que la production
+d'analyses scientifiques, la formulation de conclusions scientifiques ou la fourniture de
+recommandations cliniques. L'application de ces technologies doit être réalisée sous
+supervision humaine, et tout travail doit être soigneusement revu et édité, car l'IA peut générer
+des contenus apparemment fiables mais pouvant être incorrects, incomplets ou biaisés.
+L’étudiant∙e est entièrement responsable du contenu de son travail. Une déclaration sera
+incluse au début du mémoire de master sur l'utilisation d'IA générative ou d'autres
+technologies assistées par IA. Cette transparence permet de se conformer aux conditions
+d'utilisation de l'outil ou de la technologie concernée.
+Exemples de déclaration :
+- pour une utilisation limitée à des tâches non liées au contenu scientifique :
+« Dans le cadre de ce mémoire, l'intelligence artificielle générative, [nom de l'outil], a été utilisée
+uniquement pour des tâches de relecture et d'amélioration du style rédactionnel. Le contenu
+intellectuel, les analyses et les conclusions sont exclusivement le fruit de mon propre travail. »
+- pour un travail en collaboration avec une IA sur certaines sections :
+
+10
+« Des technologies d'IA générative [nom de l'outil] ont été utilisées dans certaines sections de ce
+mémoire pour aider à structurer et formuler certaines idées, mais toujours sous ma supervision. Tous
+les résultats et interprétations scientifiques restent entièrement de mon fait. L'IA a servi uniquement à
+clarifier la présentation des informations. »
+- pour une utilisation d'IA dans les recherches bibliographiques :
+« Pour faciliter la recherche de sources, un outil d'IA [nom de l'outil] a été utilisé pour générer une
+première sélection d'articles et de références. Toutefois, toutes les références incluses ont été
+revérifiées manuellement pour leur validité et pertinence. »
+Note : Chaque déclaration doit être adaptée en fonction du type et de l'étendue de l'utilisation
+de l'IA dans le travail, tout en soulignant la responsabilité humaine finale.
+Structure du mémoire de master
+Le mémoire de Master doit être rédigé de façon à permettre sa publication, lorsque c’est
+possible, dans un journal scientifique. Voici les éléments qu’il doit comprendre
+systématiquement :
+Page titre indiquant le titre du mémoire de Master, le nom et prénom de l’étudiant∙e, le nom,
+prénom et titre du ou de la directeur∙trice de mémoire et de son ou sa co-directeur∙trice le cas
+échéant, le lieu et la date du dépôt du mémoire.
+Page avec la composition du Jury de mémoire
+Déclaration d’indépendance et droits d’auteurs : page à signer dans le Mémoire final (cf.
+modèle de Mémoire)
+Déclaration des parties rédigées conjointement et individuellement : dans le cas d'un
+travail en binôme, cette déclaration doit être signée par les deux étudiants.
+Déclaration sur l’utilisation de l’IA
+Table des matières
+Liste des tableaux : par ordre d’apparition dans le texte
+Liste des figures : par ordre d’apparition dans le texte
+Liste des abréviations : par ordre d’apparition dans le texte ou ordre alphabétique
+Résumé du mémoire en français ET en anglais (Abstract) : le résumé est rédigé en français
+et en anglais (une page en allemand ou italien peut également être ajoutée par les étudiant∙e∙s
+qui le souhaitent). Il ne doit pas excéder 450 mots/1 page et doit refléter le contenu du
+manuscrit.
+Il est structuré de la manière suivante :
+- Introduction ; But et objectifs ; Devis ; Méthode ; Résultats ; Conclusions ; Implications
+pour la pratique ; Mots-clés (si possible, utiliser les descripteurs MeSH).
+- Introduction; Aims and objectives; Design; Methods; Results; Conclusions; Relevance
+to clinical practice; Keywords (use MeSH terms if possible).
+Manuscrit (25 pages) : le manuscrit n’excède pas les 25 pages ; 50 pages si le mémoire est
+fait en binôme, excluant la bibliographie et les annexes.
+
+11
+Le corps du manuscrit suit le format d’un article scientifique et est généralement composé des
+sections suivantes : l’introduction, la recension des écrits, la méthode, les résultats, la
+discussion, la conclusion et les remerciements. Cependant, selon le devis choisi, ces sections
+peuvent varier. Les guidelines de reporting pour chaque devis se trouvent sur :
+https://www.equator-network.org/ (ex : étude observationnelle : STROBE, étude qualitative :
+SRQR, étude d’implémentation : StaRI, etc.).
+Un exemple général est présenté ci-dessous.
+• Introduction (1 à 2 pages)2
+Cette section identifie le problème soulevé et son importance (impact) pour la population
+ciblée, le contexte, la solution envisagée pour résoudre le problème, la pertinence d’étudier ce
+sujet pour l’avancement des connaissances en sciences et/ou la pratique clinique infirmière
+en y précisant le rôle des infirmier∙e∙s. Le but, ainsi que les questions de recherche ou les
+objectifs terminent l’introduction. Il se peut qu’il n’y ait pas de questions de recherche si des
+hypothèses sont présentées à la fin de la recension des écrits.
+• Recension des écrits : Analyse critique des écrits, cadre théorique et ancrage
+disciplinaire (3 à 4 pages)3
+Cette section fait l’inventaire des connaissances théoriques et des études réalisées sur le
+sujet. Il s’agit de délimiter de façon critique et rigoureuse ce que l’on sait sur le sujet, afin de
+dégager les liens entre les éléments et de faire ressortir les lacunes. En d’autres termes, la
+recension des écrits permet de justifier la nécessité d’entreprendre l’étude ou le projet
+d’implantation proposé(e).
+La stratégie de recherche bibliographique est décrite et comprend :
+o Une description des bases de données utilisées, les mots-clés et leur
+combinaison, la période (selon l’abondance des écrits sur le sujet, la recension
+peut couvrir une période de publication limitée (par exemple, cinq ans), la
+langue, et les éventuels filtres utilisés.
+o En annexe, un tableau récapitulatif des études incluses dans la recension des
+écrits : auteur∙e∙s, devis, population, méthode, résultats, et éventuellement des
+commentaires.
+Tout travail de recherche nécessite d’être fondé sur une base théorique. Pour le mémoire du
+MScSI, il est possible de choisir une théorie infirmière ou une théorie empruntée. Dans les
+deux cas, la pertinence pour la discipline infirmière doit être explicitée. Le travail de mémoire
+d’implantation doit reposer sur une théorie, un modèle ou un cadre conceptuel d’implantation
+pertinent pour le contexte et l’innovation à implanter. Dans tous les cas, le cadre théorique ou
+modèle permet de situer la problématique dans le champ épistémologique, soutenir le choix
+du dispositif/des instruments de recherche ou d’implantation. La théorie choisie est décrite et
+mise en lien avec les variables à l’étude.
+Si l’étudiant∙e élabore des hypothèses, elles apparaissent à la fin de cette section. Pour
+émettre des hypothèses, le devis de l’étude doit être prédictif ou interventionnel et ces
+dernières doivent être appuyées par des écrits scientifiques antérieurs. Les hypothèses ne
+s’appliquent ni aux études d’observation ni aux études qualitatives.
+2 Le nombre maximum de pages est indicatif pour chaque section, le manuscrit ne devant pas
+dépasser 25 pages, 50 pages pour la modalité en binôme
+3 Dans certains cas, l’Introduction et la Recension des écrits peuvent être réunies en une seule partie
+
+12
+• Méthode (4 pages)
+Cette section concerne les étapes de l’opérationnalisation de la recherche et rassemble tous
+les éléments qui doivent être pris en considération pour obtenir les données de l’étude.
+- Quantitatif : devis, échantillonnage, population/échantillon (critères de sélection),
+recrutement, collecte de données, variables principales (dépendantes et
+indépendante), variables contrôlées/secondaires, instruments (traduction, validité,
+fidélité), pré-test, analyses statistiques, tests d’hypothèses (si besoin) et considérations
+éthiques.
+- Qualitatif : approche qualitative (recherche narrative, phénoménologie, théorie
+ancrée…) et paradigme de recherche (post positiviste, constructiviste…),
+caractéristiques et réflexivité du ou de la chercheu∙r∙se (expérience, présuppositions,
+relation aux participants, etc.), contexte, stratégie d’échantillonnage, collecte de
+données (type de données, triangulation, dates), instruments (guide d’entretien,
+questionnaires, etc.), unités d’étude (participants, documents inclus à l’étude),
+traitement des données (collecte, transcription, gestion des données, sécurité, codage,
+anonymisation, etc.), analyse des données (extraction des thèmes, personnes
+impliquées), techniques pour assurer la fiabilité et la crédibilité de l’analyse de données
+(triangulation, audit, vérification/validation des membres/répondants) et considérations
+éthiques.
+- Implantation : devis, contexte d’implantation, population cible, stratégies
+d’implantation, caractéristiques de l’innovation, résultats attendus des stratégies
+d’implantation, résultats attendus de l’innovation, méthode pour analyser les
+ressources nécessaires pour mettre en œuvre la stratégie d’implantation et
+l’innovation, instruments, méthode d’analyse, et considérations éthiques.
+• Résultats (7 à 8 pages)
+Cette section expose les résultats obtenus, lesquels sont présentés en fonction des questions
+de recherche et/ou des hypothèses élaborées. Ils sont présentés sous forme de texte, de
+tableaux et de figures, sans redondance entre eux. Pour faciliter la lecture, les tableaux sont
+présentés avec un interligne de 1,5.
+• Discussion (7 à 8 pages)
+La présentation de la discussion constitue le cinquième et dernier chapitre. Il suit le même
+ordre de présentation que celui des résultats. Ils sont discutés en regard des écrits présentés
+dans la recension et du cadre théorique. Les forces et limites de l’étude sont décrites de
+manière objective. Les implications pour la clinique et pour la recherche terminent cette
+section.
+En cas de binôme, et a minima, il est encouragé que la partie discussion soit rédigée
+distinctement par chaque étudiant.
+• Conclusion (1/2 page)
+La conclusion indique comment les résultats sont en lien avec les connaissances actuelles de
+la discipline infirmière et dans quelle mesure ils peuvent être généralisés. La conclusion ne
+doit pas apporter d’éléments nouveaux.
+• Remerciements
+
+13
+Citer toutes les personnes qui ont joué un rôle significatif dans la réalisation du mémoire de
+Master. Spécifier également toute source de soutien financier ou matériel pour la conduite de
+l’étude.
+Enfin, le mémoire de Master se termine en indiquant les éléments suivants :
+• Références : toutes les sources documentaires mentionnées dans le mémoire sont
+énumérées selon le style Vancouver de la bibliothèque universitaire de médecine
+(BIUM) : https://www.bium.ch/guide-vancouver/
+• Annexes : l’ordre des annexes suit l’ordre d’apparition dans le texte. Les annexes
+doivent inclure les éléments suivants :
+o Un tableau récapitulatif des études incluses dans la recension des écrits
+o Selon l’étude : copie de l’approbation de la commission cantonale d’éthique de
+la recherche sur l’être humain ou d’une autre commission d’évaluation
+compétente
+o Toute autre annexe pertinente (feuille d’information aux participants, formulaire
+de consentement, questionnaire/grille d’entretien ou d’observation utilisé, etc.).
+Dépôt
+• Formulaire de dépôt : Lorsque l’étudiant∙e et son ou sa directeur∙trice de mémoire
+estiment que le mémoire de Master répond aux exigences d’un mémoire de Master,
+l’étudiant∙e et son ou sa directeur∙trice/co-directeur∙trice de mémoire complètent et
+signent le formulaire F339 « Dépôt du mémoire de Master ».
+• Mémoire : l’étudiant∙e envoie son mémoire de Master à son ou sa directeur∙trice de
+mémoire et à son ou sa co-directeur∙trice ainsi qu’aux expert∙e∙s du Jury par courrier
+électronique (en format .pdf) en mettant le secrétariat de l’IUFRS en copie.
+• Délai : les membres du Jury doivent disposer de quatre semaines au minimum entre
+le dépôt du mémoire et la date de sa défense.
+Défense
+Prérequis : conformément à l’article 15.1 du RE2023, pour pouvoir défendre son mémoire de
+Master, l’étudiant∙e à temps plein doit avoir réussi l’ensemble des modules constituant les
+semestres 1 et 2 et s’être inscrit à l’ensemble des examens du semestre 3.
+L’étudiant∙e à temps partiel doit avoir réussi l’ensemble des modules constituant les
+semestres 1 à 5 et s’être inscrit à l’ensemble des examens du semestre 6.
+La composition du Jury doit être validée par le∙la Responsable du programme (Formulaire
+F370 : « Recommandation pour la composition du Jury de mémoire »). Lorsque le mémoire
+de Master est déposé, l’étudiant∙e avec son ou sa directeur∙trice/co-directeur∙trice de mémoire
+et les membres du Jury, décident la date de sa défense. Les séances de défenses sont
+généralement organisées pendant les sessions d’examen d’hiver et d’été selon le calendrier
+académique de l’Unil et durent environ une heure trente.
+Le secrétariat de l’IUFRS adresse à l’étudiant∙e et aux membres de son Jury de mémoire, en
+temps voulu, tous les documents et informations utiles au bon déroulement de la séance de
+défense de mémoire dont le document D336 « Informations sur le déroulement de la défense
+de Mémoire ».
+
+14
+Le∙la directeur∙trice du mémoire organise la séance de défense du mémoire de Master. La
+séance de défense de mémoire réunit l’étudiant·e et son Jury de mémoire. Le ou la président∙e
+du Jury de mémoire préside la séance. Outre le temps de délibération prévu pour les membres
+du Jury de mémoire, l’étudiant dispose de 30 minutes pour présenter son travail, suivi d’un
+maximum de 30 minutes pour échanger avec les membres de son Jury.
+Évaluation
+Le mémoire de Master est évalué par le Jury du mémoire de Master, qui complète les
+formulaires F337 « Évaluation du mémoire de Master » ; F338 « Défense de Mémoire,
+Évaluation de la présentation orale » et F349 « Procès-verbal d'évaluation globale du mémoire
+par le Jury », sous l’angle de :
+• La qualité scientifique et la pertinence du travail de recherche.
+• La logique, la cohérence et la synthèse des connaissances contenues dans le travail
+écrit.
+• La qualité de la présentation orale.
+Une seule note globale est attribuée à l’étudiant. Le mémoire de Master est réussi si la note
+globale est égale ou supérieure à 4. Les conditions de réussite du mémoire de Master sont
+décrites dans le Règlement 2023 du MScSI (Article 16).
+Si le Jury déclare le mémoire recevable sous réserve de modifications mineures, ces
+modifications doivent être apportées dans un délai maximum d’un mois. Ce délai inclut la
+réalisation des corrections demandées, la soumission du mémoire révisé au directeur∙trice/co-
+directeur∙trice de mémoire, l’obtention de leur approbation, et la soumission de la version finale
+accompagnée du Formulaire F438 « Évaluation du mémoire de Master suite à une demande
+de corrections mineures », dûment rempli, à l’IUFRS.
+Si le travail n’est pas recevable comme mémoire de Master, le Jury informe l’étudiant des
+conditions qu’il lui impose et fixe un délai pour les remplir, lequel ne doit pas excéder six
+mois. Le jury remplit le Formulaire F439 « Évaluation du mémoire de Master suite à une
+demande de corrections majeures ». L’étudiant doit alors déposer une version révisée de son
+mémoire de Master (seconde tentative) et le défendre oralement auprès du même Jury.
+L’échec définitif est prononcé en cas de non-acceptation de la version révisée du mémoire de
+Master (RE2023, art.16.3).
+Diffusion du Mémoire de Master
+Après l’évaluation globale du mémoire, le Jury détermine si la qualité académique et formelle
+du travail répond aux standards requis pour une diffusion publique. Cette décision est
+Attention, dans la programmation de la soumission et de la défense,
+l’étudiant∙e doit tenir compte du délai pour corrections mineures en
+lien avec la date de fin du semestre, sous peine de devoir payer un
+semestre d’études supplémentaires, voire de se retrouver en échec
+définitif en cas de dépassement de la durée maximale des études.
+
+15
+formalisée via le formulaire F349, « Procès-verbal d'évaluation globale du mémoire par le Jury
+». En cas d’approbation, le Jury coche la case appropriée sur ce formulaire pour autoriser la
+diffusion. L’étudiant∙e doit également consentir explicitement à cette diffusion en cochant la
+case d’autorisation correspondante.
+Les mémoires approuvés pour diffusion sont ensuite référencés et déposés sur le serveur
+interne de l’IUFRS. Si des corrections mineures sont nécessaires mais que la diffusion est
+jugée favorable, celle-ci est possible, à condition que les modifications soient apportées et
+validées par le directeur∙trice du mémoire avant la mise en ligne.
+Enfin, un mémoire ne sera pas diffusé si son contenu ne satisfait pas aux exigences de qualité
+ou si l’étudiant∙e en refuse la diffusion.
+Dépenses pour le Mémoire de Master
+Les frais et dépenses liées au mémoire de Master (soumission du protocole de travail de
+mémoire à la CER-VD, frais de déplacement, licence de programme informatique, envoi postal
+de questionnaires ou de consentements) sont à la charge des étudiant∙e∙s mais seront
+remboursés par l’IUFRS à concurrence d’un forfait de 300 CHF et seulement après envoi
+par courrier postal du formulaire F703 « Demande de remboursement des frais relatifs au
+travail de mémoire de Master MScSI ou MScIPS » rempli de façon détaillée ET de tous les
+justificatifs originaux (factures, tickets de caisse) ainsi que des copies des preuves de
+paiement (quittances si paiement en cash, récépissés BVR, avis de paiement e-banking) à :
+Madame Isabelle Brault —- Assistante en gestion comptable
+Institut universitaire de formation et de recherche en soins —– IUFRS
+Proline —- Rue de la Corniche10
+1010 Lausanne
+
+16
+Calendrier récapitulatif et formulaires
+Pour les dates de début et fin de semestre et les périodes d’examen, veuillez-vous référer au
+calendrier académique de l’Université de Lausanne sur www.unil.ch.
+Semestre Étapes du mémoire de Master Documents et délais
+1 Automne
+Sujet de mémoire
+(Co)direction
+Protocole de
+recherche
+/
+Mémoire de
+Master
+Choix d’un sujet de mémoire dans la
+liste proposée par l’IUFRS (Journées
+d’accueil)
+Dans les 2 semaines qui suivent le
+début des cours / début du 3ème
+semestre*
+Accord avec le∙la directeur∙trice et
+éventuel∙e co-directeur∙trice
+F369 « Choix de la direction, codirection
+et du sujet de mémoire Répartition du
+travail d’encadrement »
+Délai : Au plus tard deux mois après le
+choix du sujet de mémoire
+Première version de l’entente de
+collaboration entre étudiant∙e∙s, leur
+directeur∙trice/co-directeur∙trice
+D34 « Entente de collaboration »
+Délai : Au plus tard deux mois après le
+choix du sujet de mémoire
+Le∙la directeur∙trice organise une
+première rencontre avec tous∙te∙s les
+intervenant∙e∙s, soit les étudiant∙e∙s, le
+ou la directeur∙trice, l’éventuel∙le
+codirecteur∙trice et les représentant∙e∙s
+du milieu clinique concerné.
+Des séances régulières (au
+moins 1x/mois) permettent à
+l’étudiant∙e de rédiger le protocole.
+Utiliser des outils de gestion de projet
+(Ex. : diagramme de Gantt, PV de
+séance…)
+F340 « Compte rendu de séance »
+Rédaction des premières sections du
+mémoire de master (introduction,
+recension, cadre théorique, méthode)
+Élaboration du protocole de recherche
+(si nécessaire)
+Modèles sur Moodle
+Évaluation
+sommative
+Mémoire de Master I :
+Évaluation sommative par le∙la
+directeur∙trice/co-directeur∙trice
+Retour écrit par le∙la directeur∙trice/co-
+directeur∙trice
+Grilles d’évaluation à disposition sur
+Moodle
+2 Printemps
+Collecte et analyse
+des données
+Rédaction
+Élaboration du plan d’analyse
+Collecte des données
+Analyse des données
+Révision des sections du travail de
+Mémoire I
+Rédaction des sections suivantes du
+mémoire (méthode, résultats)
+Évaluation
+sommative
+Mémoire de Master II :
+Évaluation sommative par le∙la
+directeur∙trice/co-directeur∙trice
+Rapport d’avancement basé sur les
+commentaires et retours reçus du
+semestre 1/3*
+Canevas et Grilles d’évaluations à
+disposition sur Moodle
+
+17
+3 Automne
+Analyse (suite)
+Rédaction
+Dépôt
+Défense
+Analyse des données (suite)
+Finalisation du mémoire (suite et fin) Modèles sur Moodle
+Discussion avec le∙la directeur∙trice de
+mémoire pour la composition du Jury
+de mémoire
+Validation du Jury par le∙la
+Responsable du programme
+F370 « Recommandation pour la
+composition du Jury de mémoire »
+Délai : Début du semestre 3/6*
+Compléter le formulaire « Dépôt du
+mémoire de Master »
+F339 « Dépôt du mémoire »
+Dépôt du mémoire pour évaluation Délai : 4 semaines avant la date de
+défense orale
+Date de la défense : selon les
+disponibilités de tous les membres de
+Jury de mémoire.
+Défense orale du mémoire
+Éventuelles corrections du mémoire
+Envoi du mémoire final après
+corrections
+Validation par le∙la directeur∙trice
+Archivage et diffusion
+En principe, pendant la session
+d’examen du dernier semestre
+F337 « Évaluation du mémoire de
+Master »
+D336 « Informations sur le déroulement
+de la défense du mémoire »
+F338 « Défense de Mémoire, Évaluation
+de la présentation orale »
+F349 « Procès-verbal d'évaluation
+globale du mémoire par le Jury »
+F438 « Évaluation du mémoire à la suite
+d’une demande de corrections
+mineures »
+Délai de 1 mois pour rendre les
+corrections mineures
+F439 « Évaluation du mémoire à la suite
+d’une demande de corrections
+majeures »
+Délai de 6 mois maximum pour rendre
+les corrections majeures et refaire une
+défense
+F349 « Procès-verbal d'évaluation
+globale du mémoire par le Jury »
+Remboursement
+des frais liés au
+mémoire de Master
+Envoyer tous les justificatifs de
+paiements originaux au secrétariat de
+l’IUFRS
+F703 « Demande de remboursement
+des frais relatifs au travail de mémoire
+de Master MScSI ou MScIPS »
+* marque les délais spécifiques pour les temps partiel

@@ -1,0 +1,747 @@
+Universität Mannheim
+Lehrstuhl für Wirtschaftspädagogik – Lernen im Arbeitsprozess
+Prof. Dr. Andreas Rausch
+E-Mail: rausch@uni-mannheim.de
+Hinweise zur Anfertigung wissenschaftlicher
+Arbeiten am Lehrstuhl Rausch
+Bearbeitungsstand: 24.11.2026 1
+Über dieses Dokument:
+In diesem Dokument finden Sie Hinweise zum Anfertigen schriftlicher Arbeiten am Lehrstuhl
+für Wirtschaftspädagogik, Lernen im Arbeitsprozess (Prof. Dr. Andreas Rausch). Es handelt sich
+einerseits um formale Vorgaben wie bspw. Formatierungen, Zitationsweisen und Quellenangaben
+und andererseits um hilfreiche Tipps bspw. zu Formulierungen im Text, zur Strukturierung des
+Textes und zur Qualität von Quellen.
+Die hier zusammengetragenen Vorgaben und Tipps können von den diesbezüglichen Erwar-
+tungen anderer Lehrstühle abweichen. Sie sollten sich daher immer bei der für die jeweilige Arbeit
+zuständigen Organisationseinheit informieren. Zudem haben abweichende Angaben, die in einer
+spezifischen Lehrveranstaltung gemacht werden, immer Vorrang vor den allgemeinen Regelungen
+in diesem Dokument.
+Es wird vorausgesetzt, dass Sie sich mit zentralen Aspekten wissenschaftlichen Arbeitens
+selbstständig auseinandersetzen. Dies gilt insbesondere für den Tatbestand des Plagiats. Hier gilt:
+Unwissenheit schützt nicht vor Strafe. Plagiate haben prüfungsrechtliche Konsequenzen und kön-
+nen sogar strafrechtlich verfolgt werden.
+Das vorliegende Dokument wird regelmäßig überarbeitet und ergänzt. Für Hinweise auf Feh-
+ler, Unklarheiten oder Inkonsistenzen sind wir jederzeit dankbar.
+1 Letzte Änderungen: Hinweise zu Schriftart, Schriftgröße und Seitenrändern präzisiert. Ergänzung der Hinweise zur Nutzung von KI-Tools.
+Verpflichtende Angabe des DOI als aktivem Link. Überarbeitung der Hinweise zu KI-basierten Werkzeugen wie ChatGPT (Kapitel 7 und Tabel-
+lenvorlage). Löschen der Hinweise zur Bachelorarbeit, da diese Hinweise im Kolloquium besprochen werden.
+
+Inhaltsverzeichnis
+1 Titel, Aufbau, Gliederung und Strukturierung einer Arbeit ...................................... 1
+2 Sprachliche Gestaltung und Textformatierung ........................................................ 4
+3 Einbindung von Abbildungen und Tabellen ............................................................. 6
+4 Plagiate und Qualität von Quellen .......................................................................... 7
+4.1 Zitationspflicht und Plagiat .................................................................................................. 7
+4.2 Qualität von Quellen ............................................................................................................ 8
+5 Umgang mit Literatur.............................................................................................10
+5.1 Zitationsweise .................................................................................................................... 10
+5.2 Literaturverzeichnis ........................................................................................................... 13
+5.3 Stilvorlagen für Literaturverwaltungsprogramme ............................................................. 15
+6 Verwendung von KI-Tools (ChatGPT etc.) ...............................................................15
+7 Abstract .................................................................................................................17
+8 Elektronische Einreichung ......................................................................................17
+9 Besonderheiten von kooperativ erstellten Arbeiten ...............................................18
+10 Versicherung..........................................................................................................18
+11 Form und Abgabe der physischen Arbeit (Papierversion) .......................................19
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+1
+1 Titel, Aufbau, Gliederung und Strukturierung einer Arbeit
+Titel, Aufbau, Gliederung und Strukturierung sollten eine Einheit bilden. Bei Bachelor- und
+Masterarbeiten werden Titelvorschläge meist schon vorgegeben.
+Bei Hausarbeiten kann es sein, dass zwar das Thema grob vorgegeben ist, Sie aber einen kon-
+kreten Titel selbst finden müssen. Hierbei ist es wichtig, dass der Titel aussagekräftig ist, so dass
+aus dem Titel sehr gut auf den Inhalt der Arbeit geschlossen werden kann. Ein aussagekräftiger
+Titel wird selten nur vier oder fünf Wörter umfassen. Allzu lange Titel über mehr als zwei Zeilen
+sollten aber auch eher vermieden werden. Der Titel kann ggf. auch eine etwas journalistisch /
+rhetorisch anmutende Fragestellung beinhalten, sollte dann aber zusätzlich ergänzt werden (z. B.:
+„Dumm und faul oder schlau und fleißig? – Halo-Effekte bei der Wahrnehmung von Eigenschaften
+der Lernenden durch Lehrkräfte). Bei empirischen Arbeiten werden oft zusätzliche Hinweise zur
+Methode und/oder zur Stichprobe gegeben (z. B.: „Effekte von Selbstwirksamkeitserwartungen
+auf den Studienerfolg – Eine Längsschnittstudie bei Studierenden der Wirtschaftspädagogik“).
+Der Aufbau einer schriftlichen Arbeit umfasst ein einleitendes Kapitel (= Problemstellung),
+den Kern der Arbeit (= zwei bis drei Hauptkapitel) und ein Schlusskapitel. Aus der Problemstellung
+geht in möglichst prägnanter Form hervor,
+• in welchem Kontext sich die Arbeit bewegt (Hinführung zum Thema),
+• welche spezifischen Soll-Ist-Diskrepanzen zur Beschäftigung mit dem Thema anregen (bspw.
+spezifische Forschungslücken),
+• warum diese Auseinandersetzung bedeutsam ist (Erkenntnisgewinn),
+• welche (Teil-)Disziplinen sich üblicherweise mit Problemen dieser Art beschäftigen und mit
+welchen Methoden man das Problem bearbeiten kann und
+• welche thematischen Abgrenzungen und methodischen Schwerpunkte der vorliegenden Ar-
+beit zugrunde liegen.
+• Schließlich werden die der Arbeit zugrundeliegende/n Forschungsfrage/n oder ggf. auch Hy-
+pothesen explizit genannt und
+• der Aufbau der Arbeit erläutert.
+Die Problemstellung muss nachvollziehbar mit dem Titel der Arbeit korrespondieren, d. h.
+zentrale Begriffe des Titels tauchen auch in der Problemstellung schon auf. Die erste Textseite, auf
+der die Problemstellung beginnt, trägt die Seitennummer 1 (nicht etwa bereits das Deckblatt oder
+das Inhaltsverzeichnis). Seiten davor (Abstract und Gliederung) können Sie römisch nummerieren
+oder einfach ohne Nummerierung lassen.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+2
+Den Kern der Arbeit bilden die Kapitel zwischen Problemstellung und Schlusskapitel. Hier fin-
+det die eigentliche Bearbeitung des Themas statt, die sich wiederum nachvollziehbar aus der Prob-
+lemstellung ergeben sollte. So werden z. B. die in der Problemstellung nur grob angerissenen As-
+pekte i. d. R. zunächst vertieft erörtert. Eine bloße Aneinanderreihung von Inhalten im Stil eines
+Lehrbuchs oder eines Beitrags in einem Handwörterbuch oder einer Enzyklopädie ist dabei aber
+zu vermeiden. Stattdessen ist auf eine wissenschaftliche Argumentation zu achten, in der Argu-
+mente aufeinander aufbauen, auch Gegenargumente einfließen und diese vorsichtig abgewogen
+werden. Es sollte also ein „roter Faden“ erkennbar sein.
+Im Schlusskapitel sollte der/die Verfasser/in der Arbeit
+• die Zielstellung/Problemstellung der Arbeit erneut aufgreifen,
+• eine kurze Zusammenfassung der wichtigsten Argumente / Erkenntnisse bieten,
+• diese diskutieren / anhand von Kriterien (z. B. wiss. Gütekriterien) beurteilen,
+• den Stand der Diskussion und ihren möglichen Fortgang beurteilen,
+• dabei bspw. einen Ausblick auf Anschlussforschungen geben,
+• praktische Implikationen erörtern (ggf. Implikationen für die Forschungspraxis) und
+• das behandelte Thema ggf. in einen größeren Kontext einordnen.
+Jeder Arbeit liegt eine dezimale Gliederung zugrunde, die sich in Struktur und Formatierung
+am unten dargestellten Beispiel orientiert und zwischen Abstract (s. u.) und dem eigentlichen Text
+(beginnend mit der Problemstellung) eingeordnet ist. Abbildung 1 zeigt den Ausschnitt einer Glie-
+derung aus einer empirischen Masterarbeit zum Thema Werteinstellungen angehender Lehrkräfte
+(hier leicht abgewandelt und deutlich verkürzt).
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+3
+1 Problemstellung ....................................................... ......................................... 1
+2 Werte als Forschungsobjekt in der Lehrerbildungsforschung ......................... 3
+2.1 Diskussion des Wertbegriffs .............................................................................. 3
+2.2 Ausgewählte Arbeiten der empirischen Werteforschung ................................ .5
+2.2.1 Soziologischer und kulturanthropologischer Ansatz... ..................................... 10
+2.2.2 Sozialpsychologischer Ansatz ........................................................................... 13
+...
+3 Eckdaten der Interviewstudie mit angehenden Lehrkräften ........................ 25
+...
+4 Befunde der Interviewstudie ....................................................................... 32
+...
+5 Zusammenfassung und Diskussion .............................................................. 48
+Literatur ................................................................................................................................... 57
+Abbildungsverzeichnis...............................................................................................................69
+Tabellenverzeichnis ...................................................................................................................70
+Anhang ......................................................................................................................................71
+Versicherung gem. § ?............................................................................................................. ..80
+Abbildung 1: Ausschnitt der Gliederung einer empirischen Masterarbeit
+Die Kapitelüberschriften im Kern der Arbeit sollten aussagekräftig benannt sein und die In-
+halte des jeweiligen Kapitels bestmöglich beschreiben. Wichtige Fachbegriffe des Titels der Arbeit
+sollten sich in den Kapitelüberschriften wiederfinden. Abstrakte Überschriften wie „Theoretische
+Grundlagen“ sind im Kernbereich der Arbeit zu vermeiden. Bei empirischen Arbeiten sollten spe-
+zifische Bereiche wie Stichprobe, Instrumente etc. anhand der Kapitelüberschriften schnell auf-
+findbar sein. Im obigen Beispiel würde man diese im dritten Kapitel finden.
+Tipp zur Gliederungslänge: Im Kern der Arbeit sind allzu kurze Hauptkapitel zu vermeiden. Je
+nach Gesamtumfang der Arbeit sind hier zwei bis vier Hauptkapitel i. d. R. angemessen, so dass
+die Arbeit dann insgesamt (also inklusive Problemstellung und Schlusskapitel) vier bis sechs Kapitel
+umfasst (im obigen Beispiel sind es fünf).
+Tipp zur Gliederungstiefe: In Seminar- und Bachelorarbeiten sollte man i. d. R. nicht tiefer als
+bis in die dritte Ebene gliedern. Die Gesamtzahl aller Gliederungspunkte sollte nicht höher sein als
+die Seitenanzahl (bitte nur als ‚ungefähre Daumenregel’ verstehen). Andernfalls ist ein Teilkapitel
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+4
+im Durchschnitt kürzer als eine Seite. Hierdurch wird der Argumentations- und Lesefluss meist
+beeinträchtigt.
+Hinweis zur Gliederungslogik: Auf jeder Ebene gibt es mindestens zwei Kapitel, d. h. wenn im
+Teilkapitel 2.2 ein Teilkapitel 2.2.1 vorgesehen ist, dann muss es mindestens auch ein weiteres
+Teilkapitel 2.2.2 geben.
+Oft reichen auch Absätze, um thematisch abgrenzbare Bereiche zu kennzeichnen und den
+Text zu strukturieren. Keinesfalls ist aber nach jedem Zitat ein Absatz zu machen, es sei denn, es
+handelt sich um lange Blockzitate, die einen eigenen Absatz bilden (die aber ohnehin eher zu ver-
+meiden sind). Verwenden Sie Absätze ansonsten nur, wenn es inhaltlich sinnvoll ist. Fünf Absätze
+auf einer Seite dürften den Lesefluss bspw. merklich einschränken. Die Inhalte wirken dann sehr
+additiv und der „rote Faden“ droht verloren zu gehen. Andererseits wirken zwei Seiten Fließtext
+ohne einen einzigen Absatz zu wenig strukturiert.
+Jeder Absatz beginnt mit einer Einrückung der ersten Zeile. Nach einem Absatz folgt keine
+Leerzeile, sondern höchstens ein etwas größerer Abstand (so wie in diesem Dokument). Vor und
+nach Überschriften sind angemessene Abstände einzufügen, um die Struktur zu verdeutlichen.
+Allzu ausladende Formatierungen (z. B. Überschriften größer als 18 pt oder Abstände größer als
+30 pt bei Hauptkapiteln) sind zu vermeiden.
+Hauptkapitel beginnen nicht zwingend auf einer neuen Seite, d. h. allzu große Leerbereiche
+am Ende eines Kapitels sind zu vermeiden. Eine neue Überschrift steht andererseits aber nie ohne
+mindestens eine weitere Textzeile am Ende einer Seite. Die meisten Textverarbeitungsprogramme
+machen dies automatisch richtig. Erst das Literaturverzeichnis und alle weiteren Teile (bspw. An-
+hänge) beginnen jeweils auf einer neuen Seite.
+2 Sprachliche Gestaltung und Textformatierung
+Der Seitenrand soll üblich sein (z. B. links, rechts und oben jeweils 2,5 cm; unten 2 cm). Der
+Zeilenabstand ist 1½-zeilig, Schriftgröße 11, Arial. Bitte verwenden Sie Blocksatz und Silbentren-
+nung.
+Die Arbeit ist in deutscher Sprache zu verfassen (sofern nichts anderes vereinbart wurde).
+Rechtschreibung, Grammatik und Zeichensetzung müssen der jeweils aktuellen Duden-Ausgabe
+entsprechen (siehe auch www.duden.de). Rechtschreibungs-, Interpunktions- und
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+5
+Grammatikfehler beeinträchtigen die Lesbarkeit einer Arbeit und sind Ausdruck einer gewissen
+Gleichgültigkeit oder Flüchtigkeit des/r Verfassers/in.
+Neben der formalen Richtigkeit ist zudem auf eine präzise Ausdrucksweise zu achten, die
+weder zu umgangssprachlich oder journalistisch noch unnötig verkompliziert wirken sollte. Eine
+unvertretbare Häufung sprachlicher Mängel führt zu Abzügen bei der Bewertung.
+Ergänzungen, Zusatzinformationen und/oder Kommentare werden über die gesamte Ausar-
+beitung hinweg fortlaufend durchnummeriert und als Fußnoten auf der betreffenden Seite unten
+angebracht. Anhand gelegentlicher Fußnoten können Sie auf interessante Seitenaspekte oder
+Querverbindungen hinweisen, die Sie nicht unerwähnt lassen möchten, die aber den Fluss Ihrer
+Argumentation im Text unterbrechen würden.2 Formatierung von Fußnoten: Ebenfalls 1½-zeiliger
+Zeilenabstand; Schriftgröße 10 bei Times New Roman (oder vergleichbar).
+Es ist auf gendergerechte Formulierungen zu achten. Eine unkommentierte Beschränkung
+auf die männliche Form ist nicht zeitgemäß. Wann immer möglich sollten genderneutrale Formu-
+lierungen verwendet werden (bspw. „Studierende“ statt „Studentinnen und Studenten“). Andern-
+falls ist die Nennung beider Geschlechtsformen empfohlen.
+Üblicherweise werden in wissenschaftlichen Arbeiten unpersönliche Ausdrucksformen be-
+vorzugt (Passivformen, „man“). Zum Beispiel in der Metakommunikation über die Strukturierung
+des Textes: „Im Folgenden wird gezeigt, wie ... , bevor ein Zwischenfazit ...“.3 Will die Verfasserin
+ihre eigene Ansicht bekunden, so sollte sie nach wie vor eher unpersönliche Formulierungen ver-
+wenden. Geeignet sind z. B. „Hier ist festzuhalten ...“, „Dem wäre hinzuzufügen ...“, „Mit Nach-
+druck muss der Auffassung widersprochen werden ...“ (Letzteres wäre schon eine sehr harte For-
+mulierung). Weitere Möglichkeiten sind „meines Erachtens“ (auch kurz als „m. E.“ abgekürzt).
+Übliche Abkürzungen (z. B., usw., i. d. R., etc.) dürfen ohne Weiteres verwendet werden. Alle
+inhaltsspezifischen Abkürzungen müssen bei ihrer ersten Nennung erläutert werden (z. B. PISA,
+IHK, OECD) und dürfen danach ohne weitere Erläuterung verwendet werden. Ein Abkürzungsver-
+zeichnis ist nur bei längeren Arbeiten nötig, in denen sehr viele eigene Abkürzungen (bspw. im
+empirischen Bereich) verwendet werden.
+2 Gehen Sie insgesamt möglichst sparsam mit Fußnoten um.
+3 Bei gemeinschaftlichen Arbeiten wird die Aktivform mit „wir“ in Anlehnung an den englischen Schreibstil zu-
+nehmend üblicher, aber „ich“ wird im deutschen Stil weiterhin eher vermieden.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+6
+3 Einbindung von Abbildungen und Tabellen
+Abbildungen und Tabellen können sehr hilfreich sein. Da Abbildungen und Tabellen aber zum
+vorgegebenen Seitenumfang zählen und somit Platz für Text „wegnehmen“, sollte jeweils genau
+abgewogen werden, wie relevant und hilfreich sie sind. Elemente, die für das Verständnis der Ar-
+beit nicht zwingend erforderlich, aber dennoch interessant sind, können auch im Anhang unter-
+gebracht werden. In der Arbeit wird dann an geeigneter Stelle auf den Anhang verwiesen.
+Generell sollten Abbildungen und Tabellen – egal, ob eigene Darstellungen oder zitierte In-
+halte – aber immer einen Mehrwert liefern. Sie sollten also die Inhalte verständlicher und über-
+sichtlicher darstellen als es mit vergleichbarem Fließtext möglich wäre. Eine Tabelle mit deskripti-
+ven Angaben (z. B. Mittelwert, Standardabweichung, Minimum und Maximum) von fünf Variablen
+enthält schon 20 Werte, die in einem Fließtext sehr verwirrend wären. Die vier Werte zweier Kor-
+relationsanalysen (je ein Korrelationskoeffizient r und eine Fehlerwahrscheinlichkeit p) lassen sich
+im Text vermutlich viel platzsparender und ebenso übersichtlich darstellen. Konzeptuelle Abbil-
+dungen, die z. B. vier Begriffe enthalten, die alle durch Doppelpfeile miteinander in Beziehung
+stehen, bringen ebenfalls keinen Mehrwert. Man könnte die vier Begriffe in einem Satz aufführen
+und darin erwähnen, dass diese untereinander in Wechselwirkung stehen, statt eine Drittel Seite
+für eine nichtssagende Abbildung zu verschwenden. Komplexere Modellierungen sind aber oft nur
+mittels Abbildung gut darstellbar und stellen oft auch eine lobenswerte Eigenleistung der Verfas-
+serin dar.
+Abbildungen sind nach Möglichkeit schwarz/weiß bzw. in Graustufen zu gestalten. Farbe ist
+in wissenschaftlichen Arbeiten nur dann adäquat, wenn die Lesbarkeit einer Abbildung ohne Farbe
+stark eingeschränkt wäre. Dies ist mitunter bei Liniendiagrammen der Fall, wenn sehr viele Teil-
+stichproben dargestellt werden. Auch hier sollte aber zunächst versucht werden, diese mittels un-
+terschiedlicher Linienformen (gestrichelt, gepunktet etc.) und unterschiedlicher Grautöne darzu-
+stellen.
+Gescannte oder per Copy-and-paste eingesetzte Abbildungen oder Tabellen sind nach Mög-
+lichkeit zu vermeiden, weil die Qualität oft schlecht ist und die Vorgehensweise auch urheber-
+rechtlich problematisch ist. Besser ist es, die Abbildungen und Tabellen selbst zu gestalten (also
+bspw. in Powerpoint selbst „nachzubauen“). Wird eine Abbildung oder Tabelle originalgetreu an-
+gefertigt, erfolgt die Nennung der Quelle wie bei direkten Zitaten am Ende des Abbildungs- bzw.
+Tabellentitels z. B. durch den Zusatz „... (Schneider, 2016, S. 210). Wird eine Abbildung oder Ta-
+belle in irgendeiner Form ergänzt oder verändert oder wird eine eigene Abbildung oder Tabelle
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+7
+auf Basis von Inhalten einer Quelle erstellt, ist dem Titel der Zusatz „... (eigene Darstellung in An-
+lehnung an Schneider, 2016, S. 210)“ beizufügen. Lediglich grafische Darstellungen empirischer
+Befunde (z. B. Balkendiagramme, Liniendiagramme, Punktwolken etc.) können direkt übernom-
+men werden, weil ein „Nachbauen“ hier zu aufwändig und fehleranfällig ist. In jedem Fall ist auf
+eine korrekte Zitation zu achten.
+Abbildungen (z. B. Schaubilder, Diagramme, Grafiken) und Tabellen innerhalb der Arbeit sind
+durchgehend zu nummerieren sowie mit einem aussagekräftigen Titel und ggf. einer Quellenan-
+gabe zu versehen (Beispiele siehe unten). Tabellennummerierung und -bezeichnung stehen ober-
+halb der Tabelle, Abbildungsnummerierung und -bezeichnung hingegen unterhalb der Abbildung.
+Bei der Einbindung von vielen Tabellen und Abbildungen (jeweils mehr als drei; i. d. R. nur bei
+längeren Arbeiten der Fall) ist ein Abbildungs- und/oder Tabellenverzeichnis anzufertigen (Num-
+merierung, Titel mit Quelle und Seitenangabe), das der Arbeit im Anschluss an das Literaturver-
+zeichnis beizufügen ist.
+Achten Sie bei Tabellen, die empirische Ergebnisse enthalten, bitte darauf, dass diese alle
+relevanten und üblichen Inhalte im üblichen Format enthalten. Machen Sie hier auch von der Mög-
+lichkeit von „Hinweisen“ unterhalb einer Tabelle Gebrauch, so dass die Tabelle im Ganzen mög-
+lichst aussagekräftig ist. Hier gibt es enge Vorgaben (siehe bspw. APA oder DGPs). Die Einbindung
+von unübersichtlichem SPSS- oder R-Output per Copy-and-paste ist nicht angemessen.
+4 Plagiate und Qualität von Quellen
+4.1 Zitationspflicht und Plagiat
+Prinzipiell sind alle inhaltliche Aussagen anhand von Quellen zu belegen (siehe Kapitel 6: Um-
+gang mit Quellen) oder als eigene Aussagen kenntlich zu machen (siehe Hinweise in Kapitel 3:
+Sprachliche Gestaltung). Eine praktische Grenze findet die Zitierpflicht bei sprachlichem Allge-
+meingut. Ebenso wenig zu belegen sind sehr übliche Begriffe der Fachsprache. So muss bspw. im
+empirischen Bereich einer Arbeit der Begriff „Signifikanzniveau“ nicht geklärt werden, da dieser
+bei Lesenden einer wissenschaftlichen Arbeit als bekannt vorausgesetzt werden kann.
+Beim Verfassen von Seminar- und Abschlussarbeiten kommt es immer wieder vor, dass Texte
+willentlich ohne Angabe der Quelle teilweise oder ganz übernommen werden. Dabei ist vielen
+Studierenden nicht bewusst, dass es sich bei einem Plagiat nicht um ein Kavaliersdelikt handelt,
+sondern um eine "wissenschaftliche Todsünde" (Spoun, 2011, S. 100; Hervorh. nicht i. O.). Dabei
+werden verschiedene Formen unterschieden (Fröhlich, 2006, S. 81f., Weber, 2009, S. 49ff.):
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+8
+• Totalplagiat: unveränderte Übernahme fremder Texte; ggf. inklusive der dort aufgeführten
+Quellen, ohne dass diese selbstständig verarbeitet wurden
+• Teilplagiat: teilweise Übernahme sowie Verschnitt fremder Werke ohne Quellenangabe
+• Strukturplagiat: Übernahme der Struktur oder der Teile einer Argumentationskette einer
+fremden Arbeit
+• Übersetzungsplagiat: Übersetzung eines Werkes aus einer fremden Sprache ohne Angabe des
+Urhebers
+• Ideenplagiat: Übernahme von Ideen anderer ohne Kennzeichnung der Urheberin
+• Bildplagiate: totale oder partielle Übernahme von Abbildungen ohne Nennung der Urheber
+Eine Missachtung des geistigen Eigentums anderer kann weitreichende rechtliche Folgen
+nach sich ziehen – unabhängig davon, ob der Täuschungsversuch aus Bequemlichkeit, aus einer
+Notsituation heraus oder schlichtweg durch Unwissenheit erfolgte. Die Konsequenzen eines Ver-
+stoßes im hochschulrechtlichen Bereich hängen von dessen Ausmaß ab (Humenberger, Kozljanic,
+Pejrimovsky & Wagner, 2009, S. 173).
+4.2 Qualität von Quellen
+Zitierfähig sind grundsätzlich alle Inhalte, die irgendwo dauerhaft veröffentlicht worden sind.
+Die Quelle ist damit nachvollziehbar und kontrollierbar, was für sehr viele – auch schlechte – Quel-
+len zutreffen dürfte. Ein schwierigerer Bereich ist daher die Zitierwürdigkeit, d. h. die wissenschaft-
+liche Qualität einer Quelle. Die Passung und Qualität aller verwendeten Quellen ist sorgfältig zu
+prüfen, da diese durch das Zitieren quasi zu einem Bestandteil der eigenen Arbeit werden und
+man sich später ggf. der Kritik an diesen Quellen stellen muss. Literaturrecherche und Literatur-
+auswahl sind also wesentliche Bestandteile der Prüfungsleistung. Hier gilt das Bonmot „Garbage
+in, garbage out“, d. h. die Verwendung schlechter Quellen führt i. d. R. auch zu schlechten Ergeb-
+nissen.
+Zitierwürdig sind insbesondere Quellen, die in wissenschaftlichen Zeitschriften oder Sammel-
+bänden mit Peer-Review-Verfahren publiziert wurden. Zudem ist die Einschlägigkeit der Autorin
+oder des Autors – sofern man diese beurteilen kann – immer ein guter Indikator. Auch die Ein-
+schlägigkeit der Zeitschrift ist ein guter Indikator. Für Kernthemen der Berufs- und Wirtschaftspä-
+dagogik sind bspw. Zeitschriften wie ZBW (Zeitschrift für Berufs- und Wirtschaftspädagogik),
+bwp@ (Berufs- und Wirtschaftspädagogik online), ERVET (Empirical Research in Vocational Edu-
+cation and Training) oder die VOLE (Vocations and Learning) einschlägig. Hochrangige wissen-
+schaftliche Verlage, die Zeitschriften in verschiedensten Themenbereichen herausgeben, sind
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+9
+bspw. Elsevier, Routledge, Taylor & Francis, Springer4 und viele andere. In Deutschland ist zudem
+auch der W. Bertelsmann Verlag (wbv)5 interessant, der viele Publikationen des BIBB (Bundesin-
+stitut für Berufsbildung), des DIE (Deutsches Institut für Erwachsenenbildung) oder der OECD (Or-
+ganisation für wirtschaftliche Zusammenarbeit und Entwicklung) verlegt.
+Nicht zitierwürdig sind studentische Seminar- und Abschlussarbeiten – egal, ob publiziert
+oder nicht. Leider nehmen manche Verlage wie VDM oder grin vorzugsweise studentische Arbei-
+ten ohne eine inhaltliche Qualitätskontrolle in ihr Sortiment auf, solange der Titel Umsatz ver-
+spricht (an dem die Autorinnen und Autoren wiederum kaum beteiligt sind). Diese Quellen sind
+manchmal schwer als studentische Arbeiten zu identifizieren. Es hilft, wenn man sich im Internet
+über den Autor / die Autorin informiert. Ebenso wenig zitierwürdig sind Vorlesungsunterlagen
+oder auch Wikipedia-Beiträge, wenngleich beides bei der Recherche hilfreich sein kann. Auch Bei-
+träge aus Publikumszeitschriften (Spiegel, Stern, Fokus, FAZ, Süddeutsche etc.) und vergleichbaren
+Veröffentlichungen sollten nicht zitiert werden. Eine Ausnahme könnte die Zitation im Rahmen
+der Problemstellung sein. So könnte ein entsprechender Artikel als Beleg für das öffentliche Inte-
+resse an einem Thema dienen und somit die Relevanz des Themas verdeutlichen (z. B. titelte der
+„Spiegel“ nach Bekanntwerden der PISA-Ergebnisse: „Sind deutsche Schüler doof?“). Keinesfalls
+sollten solche Quellen aber für die wissenschaftliche Argumentation in den Kernkapiteln der Ar-
+beit herangezogen werden. Gleiches gilt für Ratgeberliteratur. Auch diese Literaturgattung ist für
+unerfahrene Studierende oft schwer auszumachen. Indizien sind fehlende oder geringe Zitationen
+im Text, eine einseitige Argumentation oder eine allzu journalistische Aufmachung. Verfasser sind
+oft Autorinnen und Autoren aus dem Wissenschaftsjournalismus oder der Beratungsbranche, die
+mit diesen Veröffentlichungen Geld verdienen wollen. Sie können in Ihrer Arbeit ggf. auf übliche
+Handlungsempfehlungen in der einschlägigen Ratgeberliteratur hinweisen, sollten diese aber
+nicht unreflektiert in Ihre Argumentation übernehmen.
+Während eine hohe Aktualität der Quellen gerade bei empirischen Ergebnissen und neuen
+Trends ein gutes Zeichen ist, empfiehlt es sich insbesondere zur Definition grundlegender Begriffe,
+auch auf ältere Originalquellen einschlägiger Autorinnen zurückzugreifen. Zur „Zwei-Faktoren-
+4 Springer Nature (Luxemburg) ist nach Elsevier (Amsterdam) der weltweit zweitgrößte Wissenschaftsverlag. Er
+wurde 1842 von Julius Springer in Berlin gegründet und hat nichts mit der nach dem zweiten Weltkrieg von
+Axel Springer gegründeten und in Deutschland als „Springer-Presse“ bekannten Organisation zu tun, die unter
+anderem die „BILD“-Zeitung herausgibt.
+5 Der 1864 gegründete W. Bertelsmann Verlag (wbv) ist nicht zu verwechseln mit dem Großkonzern Bertelsmann
+SE & Co. KGaA, zu dem unter anderem die RTL group gehört.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+10
+Theorie der Motivation“ sollte bspw. (auch) eine Originalquelle von Herzberg zitiert werden und
+nicht irgendein Lehrbuch.
+Als Faustregel für die Anzahl der verwendeten Quellen gilt: Pro Seitenzahl der Arbeit min-
+destens eine Quelle (was nicht bedeutet, dass pro Seite nur einmal zitiert wird). Allerdings: Bei
+einer empirischen Masterarbeit mit 60 Seiten sind 60 verwendete Quellen schon lobenswert viel,
+während eine literaturbasierte Seminararbeit mit 20 Seiten gerne auch 25 Quellen aufweisen darf.
+Auch hier gilt: Qualität geht vor Quantität. 20 gute wissenschaftliche Quellen in einer Hausarbeit
+sind besser als 30 Quellen, unter denen sich 10 zweifelhafte Quellen befinden.
+5 Umgang mit Literatur
+Für den Umgang mit Literatur haben sich im Laufe der Zeit verschiedene formale Vorschriften
+entwickelt, die sich zwischen verschiedenen Wissenschaftsdisziplinen stark unterscheiden kön-
+nen. In der Berufs- und Wirtschaftspädagogik lehnt man sich – wie in der gesamten Pädagogik
+üblich – an die Standards der Deutschen Gesellschaft für Psychologie (DGPs) an. Diese Regeln ba-
+sieren wiederum auf den Vorgaben der American Psychological Association (APA). Für beide Re-
+gelwerke gibt es im Internet und in Ratgeberwerken zum wissenschaftlichen Arbeiten zahlreiche
+Beispiele. Im Folgenden werden daher nur wenige Beispiele aufgeführt. Zudem werden einige vom
+APA-Style abweichende Vorgaben unsererseits hervorgehoben.
+5.1 Zitationsweise
+Jede aus einer Quelle direkt (= wörtlich) oder indirekt (= sinngemäß) übernommene Aussage
+muss durch eine Quellenangabe belegt werden. Dazu werden lediglich die Nachnamen der Auto-
+rinnen und Autoren, das Jahr der Publikation und die Seitenangabe in einem Klammerzusatz ge-
+nannt. Im Gegensatz zu den Vorgaben der DGPs/APA werden im Rahmen studentischer Arbeiten
+genaue Seitenangaben auch bei indirekten Zitaten verlangt.
+Ein fiktives Beispiel in vier Variationen:
+• Direktes Zitat: „Lernen erfordert einen aktiven Prozess auf Seiten des Lernenden“ (Meier,
+2015, S. 256).
+• Indirektes Zitat: Lernen basiert auf einer Aktivität des Lernenden (Meier, 2015, S. 256).
+• Direktes Zitat: Meier (2015) stellt heraus, dass Lernen „einen aktiven Prozess auf Seiten des
+Lernenden“ (S. 256) erfordere.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+11
+• Indirektes Zitat: Wie Meier (2015, S. 256) betont, ist für erfolgreiches Lernen eine Aktivität
+des Lernenden notwendig.
+Fiktive Beispiele für mehrere Autorinnen und Autoren oder mehrere Quellen:
+• ... (Müller, Meier & Schulz, 2016, S. 14), aber im Text: Müller, Meier und Schulz (2016, S. 14)
+... Das „und“ wird im Text ausgeschrieben, aber im Klammerzusatz als „&“ abgekürzt.
+• Ferner betonen Müller et al. (2016, S. 18), dass ... Bei erneuter Nennung der Quelle im späte-
+ren Verlauf der Arbeit darf diese mit „et al.“ abgekürzt werden.
+• ... (ebd., S. 20) ... ebd. = ebenda heißt immer, dass exakt die Quelle, die als letztes im Text
+zitiert wurde, noch einmal zitiert wird (also hier Müller et al., 2016), nur jetzt Seite 20. Dies
+empfiehlt sich jedoch nur, wenn die vollständige Nennung noch auf der gleichen Seite zu se-
+hen ist. Ein praktischer Tipp hierzu: Ersetzen Sie die zweite vollständige Nennung erst nach
+Fertigstellung der Arbeit durch „ebd.“. Andernfalls können sich Fehler einschleichen, wenn
+zwischen die erste Verwendung (Schneider, 2004, S. 207) und die zweite Verwendung (ebd.,
+S. 208) im Verlauf der Bearbeitung doch noch eine weitere Quelle rutscht (Meier, 2008, S.
+312), denn nun würde sich (ebd., S. 208) fälschlicherweise auf die Quelle von Meier (2008)
+beziehen.
+• ... (Müller, 2014, S. 54; Schulz & Huber, 2005, S. 565; Trumpf, Bauer & Schneider, 2003, S.
+678) ... Mehrere Quellen, in denen die vorangehenden Argumente in ähnlicher Weise zu fin-
+den sind, werden in alphabethischer Reihenfolge mit Semikolon getrennt in einer Klammer
+aufgeführt.
+• Müller (1999, S. 45; 2015, S. 456) stellt heraus, dass ... Zwei Quellen derselben Autorin.
+• Schneider (2009a, S. 45) ... Das „a“ zeigt an, dass in der Arbeit zwei Quellen von Schneider aus
+dem Jahr 2000 verwendet werden. Um Missverständnissen vorzubeugen, wird die eine Quelle
+durchgängig als „Schneider, 2009a“ und die andere als „Schneider, 2009b“ geführt.
+Fiktive Beispiele zu direkten Zitaten:
+• Auslassungen einzelner Worte in einem Zitat durch Punkte: „Will man das Schema verfesti-
+gen, ist es wohl … besser, mit Wiederholungen zu arbeiten“ (Knapp, 2016, S. 207).
+• Zusätze oder Ergänzungen durch eckige Klammern: „Will man das Schema [der Zinsberech-
+nung] verfestigen, ist es wohl … besser, mit Wiederholungen zu arbeiten“ (Knapp, 2016, S.
+207).
+• Eigene Hervorhebungen – beispielsweise Text in kursiv – müssen als eigener Zusatz im Zitat
+gekennzeichnet werden. „Will man das Schema [der Zinsberechnung] verfestigen, ist es wohl
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+12
+… besser, mit Wiederholungen zu arbeiten“ (Knapp, 2016, S. 207; Hervorhebung nicht im Ori-
+ginal).
+• Hervorhebungen im Original (z. B. fett, kursiv, unterstrichen), müssen als solche gekennzeich-
+net werden. „...“ (Knapp, 2016, S. 207; Hervorhebung im Original).
+Weitere Hinweise zur Zitationsweise:
+• Orthografische Fehler im Original sollten im eigenen Text mit einem [sic!] oder [!] gekenn-
+zeichnet werden, um zu zeigen, dass der Fehler bereits im Original bestand. Bei direktem Zi-
+tieren von Texten, die vor der Rechtschreibreform entstanden sind, sollte man zur besseren
+Lesbarkeit auf die Korrektur von Wörtern wie „daß“, „muß“ etc. aber unbedingt verzichten.
+• Eigene Übersetzungen fremdsprachlicher, direkter Zitate sind als solche zu kennzeichnen. „...“
+[Smith 2014, 320; Übersetzung des Autors]. In der Regel wird man hier aber ohnehin ein indi-
+rektes Zitat verwenden. In diesem Fall ist kein Hinweis auf die Übersetzung nötig.
+• Es ist in jedem Fall die exakte Seitenzahl anzugeben. Zieht sich ein Zitat über den Seitenum-
+bruch hinweg, wird die Seitenzahl durch „f.“ für „folgend“ ergänzt.
+Sekundärzitate: Als wissenschaftlich abgesichertes Zitat kann streng genommen nur die Original-
+quelle gelten. Ist trotz intensiver eigener Nachforschungen der Originaltext nicht verfügbar, so
+kann in Ausnahmefällen ersatzweise ein Sekundärzitat herangezogen werden. Dieses ist im Text
+als solches zu kennzeichnen. Beispiele:
+• Izard (1977 zitiert nach Sembill, 1992, S. 130) schreibt Emotionen adaptive Funktionen zu.
+• „Und so wirst du fortfahren, … damit Dein Hauptbuch wieder abgeschlossene Konten habe"
+(Pacioli, 1494 nach Penndorf, 1933, S. 136).
+Penndorf zitiert 1933 in seinem Beitrag auf S. 136 den Autor Pacioli. Dieses Zitat wird hier aus
+dem Beitrag von Penndorf übernommen und deshalb auch als Quelle der Arbeit angegeben (auch
+im Literaturverzeichnis; s. u.).
+Die gehäufte Verwendung von Sekundärzitaten prinzipiell verfügbarer Quellen lässt auf eine
+nicht ausreichende oder zu spät begonnene Literaturrecherche schließen und wird sich negativ
+auf die Beurteilung auswirken. Das erstgenannte Beispiel (Izard 1977 nach Sembill, 1992, S. 130)
+erweckt einen solchen Verdacht, während das Sekundärzitat im zweiten Fall (Pacioli, 1494 nach
+Penndorf, 1933, S. 136) aufgrund des enormen Alters der Originalquelle völlig in Ordnung ist.
+Ebenfalls verständlich sind Sekundärzitate, die sich auf Quellen beziehen, die nicht in deutsch oder
+englisch verfasst sind.
+Angemessene Zitationsdichte:
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+13
+Versuchen Sie möglichst deutlich zu machen, welche Aussagen welcher Quelle zuzuordnen
+sind. Zwei Seiten Fließtext, die von einer Quellenangabe am Ende des letzten Absatzes abgeschlos-
+sen werden, sind ungünstig, weil man als Leserin nicht wissen kann, welche der vorherigen Aussa-
+gen der Quelle zuzuordnen sind: (a) Alle oder (b) nur der letzte Satz? Zu (a): Lange Passagen, die
+aus nur einer einzigen Quelle stammen, sollten eher vermieden werden, weil hier die Eigenleis-
+tung recht gering ist. Zu (b): Woher stammen dann die vorherigen Aussagen? Natürlich ist es auch
+nicht nötig, jeden Satz mit einer Quellenangabe abzuschließen, wenn es sich stets um dieselbe
+Quelle handelt. Eine angemessene Quellenanzahl und Zitationsdichte zeigt, dass Sie präzise arbei-
+ten und die Aussagen verschiedener Autorinnen und Autoren in Bezug zueinander setzen können.
+5.2 Literaturverzeichnis
+Am Ende jeder Arbeit werden in alphabetischer Reihenfolge alle im Text angeführten Quellen
+(und nur diese!) angegeben. Quellen, die bei der Recherche vielleicht hilfreich waren, aber nicht
+in der Arbeit zitiert werden, gehören nicht ins Literaturverzeichnis. Die Quellen werden nicht nach
+Quellentypen geordnet.
+Es sind stets alle Autorinnen und Autoren zu nennen und in Abweichung von den Vorgaben
+der DGPs/APA ist jeweils der erste Vorname jeder Autorin bzw. jedes Herausgebers auszuschrei-
+ben. Niemals wird die so genannte „Autorenleiste“ einer Quelle verändert. Wenn bspw. ein Artikel
+unter „Winther, Esther & Achtenhagen, Frank (2007). ...“ veröffentlicht wird, so ist er im Literatur-
+verzeichnis unter „W“ einzusortieren. Unter keinen Umständen darf daraus „Achtenhagen, Frank
+& Winther, Esther (2007). ...“ werden, denn das wäre evtl. eine andere Quelle.
+Falls auf einer Quelle ein Digital Object Identifier (DOI) angegeben ist, dann ist der DOI als
+aktiver Link am Ende der Quelle anzugeben (so wie unten bei der Quelle von Decuyper et al. (2010)
+mit an. Der DOI-Link führt direkt zum Beitrag. Der Link setzt sich zusammen aus https://doi.org/
+gefolgt von dem eigentlich DOI: 10.1016/j.edurev.2010.02.002.
+Die allgemeinen Vorgaben zur Angabe von Quellen im Literaturverzeichnis richten sich wieder
+nach den Vorgaben der DGPs (Deutsche Gesellschaft für Psychologie) bzw. der APA (American
+Psychological Association). Hierzu finden Sie zahlreiche Beispiele im Internet.
+Abweichend von den allgemeinen Vorgaben der DGPs / APA sollen Sekundärquellen im Lite-
+raturverzeichnis deutlich gemacht werden, indem an den vollständigen Quellennachweis folgen-
+der Klammerzusatz angehängt wird: „... (SEKUNDÄR ZITIERT nach Müller, 2004, S. 202)“. Die
+Quelle Müller (2004) ist in diesem Beispiel natürlich ebenfalls im Literaturverzeichnis zu finden.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+14
+Spezifische Vorgaben im vorliegenden Dokument (bspw. die Seitenangabe bei indirekten Zi-
+taten, die volle Nennung des ersten Vornamens im Literaturverzeichnis, die Kenntlichmachung
+von Sekundärquellen im Literaturverzeichnis sowie die Angabe des DOI als aktivem Link) haben
+Vorrang vor den allgemeinen Angaben der DGPs / APA.
+Exemplarische Einträge im Literaturverzeichnis einer studentischen Arbeit:
+Achtenhagen, Frank (2012). The curriculum-instruction-assessment triad. Empirical Research in Voca-
+tional Education and Training, 4(1), 5–25. DOI: https://doi.org/10.1007/BF03546504
+Decuyper, Stefan, Dochy, Filip, & Van den Bossche, Piet (2010). Grasping the dynamic complexity of
+team learning: An integrative model for effective team learning in organisations. Educational Re-
+search Review, 5(2), 111–133. DOI: https://doi.org/10.1016/j.edurev.2010.02.002
+Dörner, Dietrich (1987). Denken und Wollen. Ein systemtheoretischer Ansatz. In Heinz Heckhausen,
+Peter M. Gollwitzer & Franz E. Weinert (Hrsg.), Jenseits des Rubikon: Der Wille in den Humanwis-
+senschaften (S. 238–250). Springer.
+Duncker, Karl (1945). On problem solving. Washington, DC: American Psychological Association. (SE-
+KUNDÄR ZITIERT nach Rausch & Wuttke, 2016, S. 172)
+Klotz, Viola (2015). Diagnostik beruflicher Kompetenzentwicklung – Eine wirtschaftsdidaktische Model-
+lierung für die kaufmännische Domäne. Springer Gabler. DOI: https://doi.org/10.1007/978-3-658-
+10681-2
+Kultusministerkonferenz (KMK) (2017). Handreichungen für die Erarbeitung von Rahmenlehrplänen der
+Kultusministerkonferenz (KMK) für den berufsbezogenen Unterricht in der Berufsschule und ihre
+Abstimmung mit Ausbildungsordnungen des Bundes für anerkannte Ausbildungsberufe. Bonn: Kul-
+tusministerkonferenz (aktualisierte Auflage). Zugriff am 18.05.2018. Verfügbar unter:
+https://www.kmk.org/fileadmin/veroeffentlichun-gen_beschluesse/2011/2011_09_23_GEP-
+Handreichung.pdf
+Organisation for Economic Cooperation and Development (OECD) (2006). Assessing scientific, reading
+and mathematical literacy: A framework for PISA 2006. OECD. Zugriff am 18.05.2018. Verfügbar
+unter: http://www.sel-gipes.com/uploads/1/2/3/3/ 12332890/assessing_scientific _read-
+ing_and_mathematical_literacy.pdf
+Seifried, Jürgen, Rausch, Andreas, Kögler, Kristina, Brandt, Steffen, Eigenmann, Rebecca, Schley,
+Thomas, Siegfried, Christin, Egloffstein, Marc, Küster, Jan, Wuttke, Eveline, Sembill, Detlef, Mar-
+tens, Thomas & Wolf, Karsten D. (2016). Problemlösekompetenz angehender Industriekaufleute
+– Konzeption des Messinstruments und ausgewählte empirische Befunde (DomPL-IK). In Klaus
+Beck, Maria Landenberger & Fritz Oser (Hrsg.), Technologiebasierte Kompetenzmessung in der
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+15
+beruflichen Bildung – Ergebnisse aus der BMBF-Förderinitiative ASCOT (S. 119–138). W. Bertels-
+mann.
+Rausch, Andreas & Wuttke, Eveline (2016). Development of a multi-faceted model of domain-specific
+problem-solving competence and its acceptance by different stakeholders in the business domain.
+Unterrichtswissenschaft, 44(2), 164–189.
+Wildemeersch, Danny, Jansen, Theo, Vandenabeele, Joke & Jans, Marc (1997). Paradoxen van sociaal
+leren. Een bijdrage tot de sociaal-agogische theorievorming. Sociale interventie: tijdschrift voor de
+wetenschap van sociale professies, 6(4), 198–208. (SEKUNDÄR ZITIERT nach Decuyper et al., 2010,
+S. 117)
+5.3 Stilvorlagen für Literaturverwaltungsprogramme
+Seit Januar 2020 finden Sie auf der Website des Lehrstuhls für Wirtschaftspädagogik – Lernen
+im Arbeitsprozess (Professor Rausch) unter der Rubrik „Abschlussarbeiten“ auch Stilvorlagen für
+die Literaturverwaltungsprogramme CITAVI und ZOTERO. Wenn Sie diese Stilvorlagen verwenden,
+sollten die Zitationen im Text und das Literaturverzeichnis den o. a. Vorgaben entsprechen. Dies
+sollten Sie aber sorgfältig prüfen, da wir keine Gewähr für die Richtigkeit der Vorlagen überneh-
+men. Für Hinweise auf verbliebene Abweichungen in den Vorlagen sind wir jederzeit dankbar.
+Bitte beachten Sie auch die Hinweise zu den Stilvorlagen, die Sie ebenfalls auf der Website finden.
+6 Verwendung von KI-Tools (ChatGPT etc.)
+Ob die Verwendung und welche Art der Verwendung von KI-Tools ein erlaubtes Hilfsmittel
+ist oder nicht, kann von Leistungsnachweis zu Leistungsnachweis variieren und wird in der Lehr-
+veranstaltung besprochen. In der Regel ist die Verwendung solcher Werkzeuge in Lehrveranstal-
+tungen des Lehrstuhls Rausch erlaubt und wird auch ausdrücklich empfohlen. Sie dürfen aber kei-
+nesfalls einen kompletten Leistungsnachweis durch KI-Werkzeuge erstellen lassen (was meistens
+sowieso nicht gut funktioniert). Sie dürfen KI-Werkzeuge in den verschiedenen Phasen verwenden
+(Recherchieren, Zusammenfassen, Strukturieren, Datenanalyse, R-Code erzeugen, sprachliches
+Glätten), aber Sie bleiben in jedem Fall selbst verantwortlich für die eingereichte Leistung.
+Sie sind verantwortlich für eine transparente Angabe der Verwendung von KI-Tools. Wenn
+Sie KI-basierte Hilfsmittel verwenden, aber nicht angeben, dann geben Sie eine Leistung als Ihre
+eigene aus, die nicht oder nur teilweise von Ihnen erbracht wurde. Dies stellt somit einen Täu-
+schungsversuch dar. Ist die über die angegebene Verwendung hinausgehende Verwendung offen-
+sichtlich, wird dies im Rahmen der Prüfungsordnung sanktioniert. Geben Sie die Verwendung von
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+16
+KI-basierten Hilfsmitteln dagegen ordnungsgemäß dar, zeigen Sie damit, dass Sie mit KI-Tools im
+Rahmen wissenschaftlichen Arbeitens verantwortungsvoll umgehen. Dies ist eine wichtige Kom-
+petenz, die Sie nicht ‚verstecken‘ sollten. Bei komplexerer Verwendung (bspw. im Rahmen von
+Datenauswertungen) beschreiben Sie bitte besonders detailliert, wie Sie die Tools genutzt haben.
+Bitte beachten Sie dazu auch direkte Hinweise in den Lehrveranstaltungen oder in der Betreuung
+von Abschlussarbeiten! Weitere Hinweise finden Sie in den Handreichungen des Zentrums für Ler-
+nen und Lehren (ZLL) der Universität Mannheim; zuletzt unter diesem Link.
+Verwenden Sie bei wissenschaftlichen Arbeiten am Lehrstuhl Rausch, sofern in der Lehrver-
+anstaltung nichts anderes angegeben wird, bitte die folgende Tabelle, um die Verwendung von KI-
+basierten Hilfsmitteln anzugeben. Die Tabelle sollte direkt vor der Versicherung der eigenständi-
+gen Anfertigung (siehe Abschnitt 11) in der Arbeit eingefügt werden.
+Tool Verwendungszweck Beitrag / Ergebnis
+ChatGPT Rechercheunterstützung So fand ich insbesondere noch die Beiträge von Mil-
+ler & Brown (2024) und Li & Kim (2022).
+ChatGPT Kürzen und Verdichten Insbesondere Kapitel 2.1 und 2.2 mussten noch ge-
+kürzt werden.
+ChatGPT Strukturierung &
+Gliederung
+Daraufhin habe ich Kapitel 3 überarbeitet und die
+Stichprobenbeschreibung an den Anfang des Kapitels
+gezogen.
+Nutzen Sie unter Verwendungszweck bitte die folgenden Begriffe (linke Spalte):
+Unterstützte Tätig-
+keit / Schreibphase Erlaubter / erwünschter Einsatz von AI-Tools
+Themenfindung &
+Präzisierung
+Nutzung zur Klärung, Eingrenzung oder Schärfung eines selbst gewähl-
+ten Themas (z. B. Rückfragen, Alternativen, Perspektiven). Die The-
+menentscheidung bleibt vollständig bei den Studierenden.
+Begriffs- und
+Konzeptklärung
+Erläuterung fachlicher Begriffe, Theorien oder Modelle zur eigenen Ver-
+ständnissicherung; dient der Vorbereitung des Schreibens, nicht der
+Textübernahme.
+Rechercheunter-
+stützung
+Unterstützung bei der Identifikation relevanter Suchbegriffe, Datenban-
+ken oder Autor:innen. Keine automatische Literaturlisten ohne eigen-
+ständige Prüfung; Quellen müssen selbst recherchiert und verifiziert
+werden!
+Strukturierung &
+Gliederung
+Feedback zu oder Vorschläge für mögliche Textstrukturen (z. B. Kapitel-
+abfolge, Argumentationslogik, Formulierung von Überschriften) auf Ba-
+sis eigener Entwürfe. Endgültige Gliederung wird selbst festgelegt.
+Argumentations-
+prüfung
+Spiegelung der eigenen Argumentationslogik (z. B. „Ist der rote Faden
+konsistent?“), Aufzeigen möglicher Brüche oder Unklarheiten, ohne
+neue Argumente einzuführen.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+17
+Feedback auf
+Entwürfe
+Rückmeldung zu selbst verfassten Textpassagen hinsichtlich Verständ-
+lichkeit, Kohärenz oder Stringenz (ähnlich einem kritischen Peer-Feed-
+back).
+Kürzen &
+Verdichten
+Unterstützung beim Straffen selbst geschriebener Textpassagen (z. B.
+Reduktion von Redundanzen).
+Zusammenfassen
+eigener Texte
+Erstellen von Kurzfassungen oder Abstract-Entwürfen auf Grundlage ei-
+gener Texte, z. B. zur Überprüfung, ob Kernaussagen klar werden.
+Erstellen von Lehr-
+oder Testmaterial
+Erstellen von authentischen Materialien bei der Entwicklung von Tests
+(z. B. im Modul „DiKo“) oder im Rahmen einer Unterrichtsplanung etc.
+Sprachliche
+Überarbeitung
+Unterstützung bei Stil, Lesbarkeit und sprachlicher Präzision (z. B. Um-
+formulierungen), ohne inhaltliche Erweiterung oder Neuschreibung.
+Formale
+Unterstützung
+Hilfe bei Zitierregeln, formalen Anforderungen (APA o. Ä.) oder Layout-
+fragen, nicht jedoch beim Generieren inhaltlicher Textbestandteile.
+Reflexion des
+Schreibprozesses
+Nutzung von AI zur Meta-Reflexion (z. B. „Wo sind meine Schwächen im
+Text?“ oder „Welche Teile sollte ich noch überarbeiten?“).
+Bei empirischen Arbeiten können weitere Nutzungsarten hinzukommen (Code-Generierung, In-
+haltsanalyse), die Sie mit ihrem/r Betreuer/in absprechen.
+7 Abstract
+Der Arbeit ist ein möglichst aussagekräftiger Abstract voranzustellen (noch vor dem Inhalts-
+verzeichnis, d. h. noch außerhalb der Seitenzählung). Der Abstract sollte eine Kurzversion der Ar-
+beit sein und dabei alle wichtigen Inhalte – wenn auch nur mit je einem oder zwei Sätzen – wie-
+dergeben. Über Aufbau und Inhalt eines guten Abstracts informieren ebenfalls die Richtlinien der
+DGPs oder APA. Wichtig: Der Abstract ist keine Einleitung, der neugierig macht, sondern er fasst
+auch die Ergebnisse zusammen. Der maximale Umfang von 200 Wörtern darf nicht überschritten
+werden.
+Es wird dringend empfohlen, den Abstract als allerletztes zu schreiben, auch wenn er in der
+fertigen Arbeit ganz vorne steht. KI-Tools können hier i. d. R. gutes Feedback geben.
+8 Elektronische Einreichung
+Die Einreichung enthält die folgenden Bestandteile in möglichst übersichtlicher Form:
+• Den kompletten Text der Arbeit in der finalen Version als PDF (inklusive Titelblatt, Gliederung,
+Literatur-, Abbildungs- und Tabellenverzeichnis, ggf. ein Anhang zur Verwendung KI-basierter
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+18
+Werkzeuge und die Versicherung der eigenständigen Anfertigung mit digitaler / gescannter
+Unterschrift),
+• Weitere Anhänge, die zur erbrachten Leistung gehören (Fragebogen, Interviewtranskripte, Ko-
+dierleitfäden, zusätzliche Auswertungen etc.).
+• Bei empirischen Arbeiten: Alle Datensätze, die der Arbeit zugrunde liegen (Rohdatensatz nach
+Eingabe, aufbereitete Datensätze etc.), und alle Verfahren der Auswertung (bspw. gut kom-
+mentierter R Code, SPSS-Syntax, MaxQDA-Dateien etc.) in nachvollziehbarer Weise.
+Die elektronische Version kann per E-Mail (oder USB-Stick) eingereicht werden. Bei Hausarbeiten
+erfolgt oft ein Upload in ILIAS. Näheres erfahren Sie bei Ihrem/r Betreuer/in.
+9 Besonderheiten von kooperativ erstellten Arbeiten
+Seminararbeiten, die in Gruppen erstellt werden, weisen am Ende der Arbeit eine Übersicht auf,
+aus der eindeutig hervorgeht, welche/r einzelne Autor/in für welchen Teil verantwortlich ist.
+Bei der Anfertigung ist eine enge Zusammenarbeit dennoch dringend angeraten, damit die Arbeit
+„wie aus einem Guss“ und nicht wie „Patchwork“ wirkt. Das Gesamtergebnis der Arbeit verant-
+worten Sie gemeinsam, es sei denn es liegen triftige Gründe vor, die gegen diese Vorgehensweise
+sprechen. Abbildung 3 zeigt ein Beispiel einer entsprechenden Übersicht.
+1 Problemstellung ....................................................... .................................. Frau Müller
+2 Werte als Forschungsobjekt ....................................................................... Herr Mayer
+3 Wertorientierung als Gegenstand des Messens ...................................... Frau Schmidt
+3.1 .... ............................................................................................................... Frau Schmidt
+3.2 ... .................................................................................................................. Frau Müller
+4 Das theoretische Rahmenkonzept ..............................................................Herr Mayer
+Abbildung 3: Ausschnitt einer Übersicht der verantwortlichen Autorinnen und Autoren einer
+kooperativen Hausarbeit
+10 Versicherung
+Alle schriftlichen Arbeiten müssen einen Vermerk aufweisen, mit dem die eigenständige An-
+fertigung der vorgelegten Arbeit versichert wird. Diese Erklärung ist von allen Autorinnen und
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+19
+Autoren mit Orts- und Datumsangabe zu versehen und mit Vor- und Nachnamen handschriftlich
+zu unterzeichnen und findet sich auf der letzten Seite des Dokuments.
+Bitte verwenden Sie den folgenden Wortlaut den Prüfungsordnungen des Bachelorstudien-
+gangs Wirtschaftspädagogik bzw. des Masterstudiengangs Wirtschaftspädagogik: „Hiermit versi-
+chere ich, dass diese Arbeit von mir persönlich verfasst ist und dass ich keinerlei fremde Hilfe in
+Anspruch genommen habe. Ebenso versichere ich, dass diese Arbeit oder Teile daraus weder von
+mir selbst noch von anderen als Leistungsnachweise andernorts eingereicht wurden. Ausnahmen
+von Satz 2 sind kenntlich gemacht. Wörtliche oder sinngemäße Übernahmen aus anderen Schrif-
+ten und Veröffentlichungen in gedruckter oder elektronischer Form sind gekennzeichnet. Sämtli-
+che Sekundärliteratur und sonstige Quellen sind nachgewiesen und in der Bibliografie aufgeführt.
+Das Gleiche gilt für graphische Darstellungen und Bilder sowie für alle Internet-Quellen. Mir ist
+bekannt, dass im Fall einer falschen Versicherung die Arbeit mit „nicht ausreichend“ bewertet
+wird. Ich bin ferner damit einverstanden, dass meine Arbeit zum Zwecke eines Plagiatsabgleichs
+in elektronischer Form anonymisiert versendet und gespeichert werden kann. Mir ist bekannt,
+dass von der Korrektur der Arbeit abgesehen und die Prüfungsleistung mit „nicht ausreichend“
+bewertet werden kann, wenn das Einverständnis nicht erteilt wird.
+Denken Sie auch an die Übersicht zur Verwendung KI-basierter Werkzeuge (siehe oben), die
+direkt vor dieser Versicherung in der Arbeit einzufügen ist.
+11 Form und Abgabe der physischen Arbeit (Papierversion)
+Bitte reichen Sie Bachelor- und Masterarbeiten in DIN A4 gebunden, einseitig bedruckt, in
+einfacher Ausfertigung6 beim jeweiligen Sekretariat ein. Beachten Sie bitte die Öffnungszeiten.
+Eingereichte Arbeiten können nicht zurückgezogen werden. Fristwahrend ist die Einreichung der
+elektronischen Version, aber die Papierversion sollte ebenfalls zeitnah vorliegen und darf selbst-
+verständlich nicht von der elektronisch eingereichten Fassung abweichen.
+Hausarbeiten werden in der Regel nur noch elektronisch eingereicht (E-Mail oder Upload).
+Näheres erfahren Sie bei Ihrem/r Betreuer/in.
+Auf der nächsten Seite finden Sie einen Vorschlag zur Gestaltung des Deckblatts einer Haus-
+arbeit (Angaben in eckigen Klammern sind entsprechend zu ergänzen).
+6 In den Prüfungsordnungen wird die Abgabe in zweifacher Ausfertigung vorgeschrieben. Nach interner Rück-
+sprache genügt aber die einfache Ausfertigung.
+
+Prof. Dr. Andreas Rausch
+Hinweise zur Anfertigung wissenschaftlicher Arbeiten im Studium der Wirtschaftspädagogik
+20
+Universität Mannheim
+[Professur / Lehrstuhl]
+[Name des Moduls] / [Semester; z. B. „HWS 2026“]
+[Name des/r Lehrveranstaltungsleiters/in]
+Titel der Arbeit
+Vorname und Name (Matrikelnummer):
+Studiengang (Fachsemester):
+Email-Adresse:
+Bitte diese Angaben im Fall mehrerer
+Autoren/innen möglichst platzsparend
+unterbringen.

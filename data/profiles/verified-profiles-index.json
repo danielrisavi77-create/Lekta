@@ -21742,6 +21742,17 @@
     "status": "partial"
   },
   {
+    "id": "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-chemie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "de-julius-maximilians-universitat-wurzburg-med-doktorski",
     "unitId": "de-julius-maximilians-universitat-wurzburg-med",
     "programs": [
@@ -21749,6 +21760,28 @@
     ],
     "workTypes": [
       "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-theologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-julius-maximilians-universitat-wurzburg-theologie-diplomski",
+    "unitId": "de-julius-maximilians-universitat-wurzburg-theologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
     ],
     "status": "partial"
   },
@@ -21797,8 +21830,85 @@
     "status": "partial"
   },
   {
+    "id": "de-universitat-hamburg-uke-doktorski",
+    "unitId": "de-universitat-hamburg-uke",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-technische-hochschule-wildau-sve-seminarski",
+    "unitId": "de-technische-hochschule-wildau-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-technische-hochschule-wildau-sve-zavrsni",
+    "unitId": "de-technische-hochschule-wildau-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-technische-hochschule-wildau-sve-diplomski",
+    "unitId": "de-technische-hochschule-wildau-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "de-hessische-lehrkrafteakademie-sve-diplomski",
     "unitId": "de-hessische-lehrkrafteakademie-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-pforzheim-businesspf-seminarski",
+    "unitId": "de-hochschule-pforzheim-businesspf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-pforzheim-businesspf-zavrsni",
+    "unitId": "de-hochschule-pforzheim-businesspf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-pforzheim-businesspf-diplomski",
+    "unitId": "de-hochschule-pforzheim-businesspf",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -21907,6 +22017,83 @@
     "status": "partial"
   },
   {
+    "id": "de-universitat-regensburg-fakultat-fur-katholische-seminarski",
+    "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-universitat-regensburg-fakultat-fur-katholische-zavrsni",
+    "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-universitat-regensburg-fakultat-fur-katholische-diplomski",
+    "unitId": "de-universitat-regensburg-fakultat-fur-katholische",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-deutsche-hochschule-der-polizei-sve-diplomski",
+    "unitId": "de-deutsche-hochschule-der-polizei-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski",
+    "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f1",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-zavrsni",
     "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2",
     "programs": [
@@ -21925,6 +22112,17 @@
     ],
     "workTypes": [
       "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski",
+    "unitId": "de-georg-august-universitat-gottingen-juristische-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
     ],
     "status": "partial"
   },
@@ -21980,6 +22178,17 @@
     ],
     "workTypes": [
       "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-universitat-trier-theologie-trier-seminarski",
+    "unitId": "de-universitat-trier-theologie-trier",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
     ],
     "status": "partial"
   },
@@ -22171,6 +22380,17 @@
     "status": "partial"
   },
   {
+    "id": "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski",
+    "unitId": "de-hochschule-fur-gestaltung-offenbach-fachbereich",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "de-universitat-mannheim-bwl-zavrsni",
     "unitId": "de-universitat-mannheim-bwl",
     "programs": [
@@ -22178,6 +22398,50 @@
     ],
     "workTypes": [
       "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-sve-seminarski",
+    "unitId": "de-tu-bergakademie-freiberg-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-sve-diplomski",
+    "unitId": "de-tu-bergakademie-freiberg-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-chemie-seminarski",
+    "unitId": "de-tu-bergakademie-freiberg-chemie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-tu-bergakademie-freiberg-chemie-diplomski",
+    "unitId": "de-tu-bergakademie-freiberg-chemie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
     ],
     "status": "partial"
   },
@@ -22222,6 +22486,28 @@
     ],
     "workTypes": [
       "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni",
+    "unitId": "de-folkwang-universitat-der-kunste-fachbereich-1",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski",
+    "unitId": "de-folkwang-universitat-der-kunste-fachbereich-1",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
     ],
     "status": "partial"
   },
@@ -22272,6 +22558,61 @@
   {
     "id": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve-diplomski",
     "unitId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski",
+    "unitId": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni",
+    "unitId": "de-hochschule-mei-en-fh-und-fortbildungszentrum",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-theologische-hochschule-reutlingen-sve-seminarski",
+    "unitId": "de-theologische-hochschule-reutlingen-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-theologische-hochschule-reutlingen-sve-zavrsni",
+    "unitId": "de-theologische-hochschule-reutlingen-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-theologische-hochschule-reutlingen-sve-diplomski",
+    "unitId": "de-theologische-hochschule-reutlingen-sve",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -22338,6 +22679,39 @@
   {
     "id": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-diplomski",
     "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski",
+    "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni",
+    "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski",
+    "unitId": "de-hochschule-darmstadt-fachbereich-soziale-arbeit",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -22446,6 +22820,39 @@
     "status": "partial"
   },
   {
+    "id": "de-technische-hochschule-brandenburg-wirtschaft-seminarski",
+    "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-wirtschaft-zavrsni",
+    "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-technische-hochschule-brandenburg-wirtschaft-diplomski",
+    "unitId": "de-technische-hochschule-brandenburg-wirtschaft",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "de-universitat-stuttgart-sve-doktorski",
     "unitId": "de-universitat-stuttgart-sve",
     "programs": [
@@ -22523,6 +22930,39 @@
     "status": "partial"
   },
   {
+    "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski",
+    "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni",
+    "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski",
+    "unitId": "de-rheinisch-westfalische-technische-hochschule-aac-28190a",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "de-hochschule-fur-judische-studien-sve-seminarski",
     "unitId": "de-hochschule-fur-judische-studien-sve",
     "programs": [
@@ -22534,13 +22974,35 @@
     "status": "partial"
   },
   {
-    "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
-    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshut",
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a",
     "programs": [
       "Opći profil fakulteta"
     ],
     "workTypes": [
       "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski",
+    "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshu-551070",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
     ],
     "status": "partial"
   },
@@ -22563,6 +23025,94 @@
     ],
     "workTypes": [
       "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski",
+    "unitId": "de-katholische-hochschule-mainz-fachbereich-gesundheit-und",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-htw-dresden-fakultat-informatik-mathematik-zavrsni",
+    "unitId": "de-htw-dresden-fakultat-informatik-mathematik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "de-htw-dresden-fakultat-informatik-mathematik-diplomski",
+    "unitId": "de-htw-dresden-fakultat-informatik-mathematik",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
     ],
     "status": "partial"
   },
@@ -22644,6 +23194,17 @@
     "status": "partial"
   },
   {
+    "id": "at-padagogische-hochschule-wien-sve-zavrsni",
+    "unitId": "at-padagogische-hochschule-wien-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "at-medizinische-universitat-innsbruck-sve-diplomski",
     "unitId": "at-medizinische-universitat-innsbruck-sve",
     "programs": [
@@ -22684,6 +23245,28 @@
     ],
     "workTypes": [
       "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "at-anton-bruckner-privatuniversitat-sve-zavrsni",
+    "unitId": "at-anton-bruckner-privatuniversitat-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "at-anton-bruckner-privatuniversitat-sve-diplomski",
+    "unitId": "at-anton-bruckner-privatuniversitat-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
     ],
     "status": "partial"
   },
@@ -22732,8 +23315,8 @@
     "status": "partial"
   },
   {
-    "id": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
-    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -22743,8 +23326,118 @@
     "status": "partial"
   },
   {
-    "id": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
-    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski",
+    "unitId": "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni",
+    "unitId": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski",
+    "unitId": "ch-universitat-luzern-wirtschaftswissenschaftliche",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski",
+    "unitId": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni",
+    "unitId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski",
+    "unitId": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski",
+    "unitId": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni",
+    "unitId": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski",
+    "unitId": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
     "programs": [
       "Opći profil fakulteta"
     ],

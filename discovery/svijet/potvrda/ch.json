@@ -196,6 +196,805 @@
    "dokumenti": [
     "https://pscm.unisg.ch/fileadmin/user_upload/form_csv/PSCM/Supply_Chain_Management/Fuer_Studenten/PSCM-HSG_Leitfaden_fuer_studentische_Abschlussarbeiten_im_Bereich_SCM_Stand_August_2026_2.pdf"
    ]
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+   "unos": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-1",
+   "ustanova": "Haute École Pédagogique du Canton de Vaud",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "police Arial, taille 11 pts, interligne de 1.5"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "police Arial, taille 11 pts, interligne de 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "police Arial, taille 11 pts, interligne de 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Les marges haut, bas, droite et gauche sont fixées à 2.5 cm."
+    }
+   },
+   "dokumenti": [
+    "https://www.hepl.ch/documents/comite-direction/directives/directive-05-08-realisation-valorisation-memoires-2018-cd-hep-vaud.pdf"
+   ]
+  },
+  {
+   "id": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+   "unos": "ch-hes-so-hemu-hochschule-fur-musik-sve-1",
+   "ustanova": "HES-SO HEMU - Hochschule für Musik",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Arial"
+     ],
+     "citat": "Police : times 12 ou arial 11, • interligne : 1, • largeur des marges : 2.5cm"
+    },
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Police : times 12 ou arial 11, • interligne : 1, • largeur des marges : 2.5cm"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Police : times 12 ou arial 11, • interligne : 1, • largeur des marges : 2.5cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Police : times 12 ou arial 11, • interligne : 1, • largeur des marges : 2.5cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.hemu.ch/fileadmin/documents/pdf/Ra_D/Enseignement/Master_interpretation/guide_redaction_travaux_ba_et_ma_2014_03_26.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak",
+   "unos": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak-1",
+   "ustanova": "Universität Bern",
+   "jedinica": "Philosophisch-humanwissenschaftliche Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Erziehungswissenschaft, Abteilung Bildungssoziologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "Times New Roman, Cambria, Calibri 12pt oder Arial 11pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Absatz: 1,5-facher Zeilenabstand"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Standard (links 2,5 cm, rechts 2,5 cm, oben 2,5 cm, unten 2,0 cm)"
+    }
+   },
+   "dokumenti": [
+    "https://www.edu.unibe.ch/unibe/portal/fak_humanwis/philhum_institute/inst_paed/content/e66/e507334/e650306/pane650312/e1842547/Richtlinien_BA_MA_UniDesign_final_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+   "unos": "ch-universitat-bern-rechtswissenschaftliche-fakultat-1",
+   "ustanova": "Universität Bern",
+   "jedinica": "Rechtswissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "vernünftige Darstellung bezüglich Schriftgrösse (mindestens 12 Punkte)",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.rechtswissenschaft.unibe.ch/unibe/portal/fak_rechtwis/content/e6024/e6025/e35629/e35630/pane35631/e190247/files190248/RL_Masterarbeit_BeschlussFak_15_12_2022_def_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak",
+   "unos": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak-2",
+   "ustanova": "Universität Bern",
+   "jedinica": "Philosophisch-humanwissenschaftliche Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Psychologie, Abteilung Psychologie der Digitalisierung"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "12 pt for serif fonts such as Times New Roman, 11 pt for sans serif fonts such as Arial. Line spacing: 1.5 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "12 pt for serif fonts such as Times New Roman, 11 pt for sans serif fonts such as Arial. Line spacing: 1.5 pt"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Margins (top/bottom/left/right): 2.5 cm or 1 inch."
+    }
+   },
+   "dokumenti": [
+    "https://www.dig.psy.unibe.ch/unibe/portal/fak_humanwis/philhum_institute/inst_psych/psy_pdig/content/e1312192/e1354611/e1729312/DIGIP_GuidelinesforBachelorsandMasterstheses_sep2026_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak",
+   "unos": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak-3",
+   "ustanova": "Universität Bern",
+   "jedinica": "Philosophisch-humanwissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Psychologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "bei einem Zeilenabstand von 1.5 und einer Schriftgrösse\nvon 12 Pt.",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Eine Ausnahme von den APA-Richtlinien ist der Zeilenabstand\nvon 1.5"
+    }
+   },
+   "napomena": "veličina je navedena uz okvirni opseg rada",
+   "dokumenti": [
+    "https://www.dig.psy.unibe.ch/unibe/portal/fak_humanwis/philhum_institute/inst_psych/psy_pdig/content/e1312192/e1354611/e1719875/RichtlinienfuerdasVerfassenderMasterarbeitenamInstitutfuerPsychologie_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-sve",
+   "unos": "ch-universitat-bern-sve-1",
+   "ustanova": "Universität Bern",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Psychologie, Abteilung für kognitive Psychologie, Wahrnehmung und Methodenlehre"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      11,
+      12
+     ],
+     "citat": "Zeilenabstand von 1.5 und eine Schriftgrösse von 11-12 Pt. gewählt werden"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand von 1.5 und eine Schriftgrösse von 11-12 Pt. gewählt werden"
+    }
+   },
+   "dokumenti": [
+    "https://www.kog.psy.unibe.ch/unibe/portal/fak_humanwis/philhum_institute/inst_psych/psy_kog/content/e48276/e223368/e1563776/RichtlinienfurdasVerfassenvonMasterarbeiten_KWM_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak",
+   "unos": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak-4",
+   "ustanova": "Universität Bern",
+   "jedinica": "Philosophisch-humanwissenschaftliche Fakultät",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Erziehungswissenschaft, Abteilung Allgemeine und Historische Erziehungswissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Zeilenabstand 1.5, Times New Roman Pt. 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeilenabstand 1.5, Times New Roman Pt. 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1.5, Times New Roman Pt. 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.edu.unibe.ch/unibe/portal/fak_humanwis/philhum_institute/inst_paed/content/e66/e507320/e618569/pane618591/e1835482/MerkblattfuerdasVerfassenderMasterarbeit2026_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak",
+   "unos": "ch-universitat-bern-philosophisch-humanwissenschaftliche-fak-5",
+   "ustanova": "Universität Bern",
+   "jedinica": "Philosophisch-humanwissenschaftliche Fakultät",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Erziehungswissenschaft, Abteilung Allgemeine und Historische Erziehungswissenschaft"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Zeilenabstand 1.5, Times New Roman Pt. 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeilenabstand 1.5, Times New Roman Pt. 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1.5, Times New Roman Pt. 12"
+    }
+   },
+   "dokumenti": [
+    "https://www.edu.unibe.ch/unibe/portal/fak_humanwis/philhum_institute/inst_paed/content/e66/e507320/e618569/pane618591/e1825277/MerkblattfuerdasVerfassenderBachelorarbeit2026_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-rechtswissenschaftliche-fakultat",
+   "unos": "ch-universitat-bern-rechtswissenschaftliche-fakultat-2",
+   "ustanova": "Universität Bern",
+   "jedinica": "Rechtswissenschaftliche Fakultät",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size in the text 12 points; line spacing 1.5; margins: left 2.5 cm, right 4 cm, top/bottom 2.5 cm each"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "font size in the text 12 points; line spacing 1.5; margins: left 2.5 cm, right 4 cm, top/bottom 2.5 cm each"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 4
+     },
+     "citat": "font size in the text 12 points; line spacing 1.5; margins: left 2.5 cm, right 4 cm, top/bottom 2.5 cm each"
+    }
+   },
+   "dokumenti": [
+    "https://www.rechtswissenschaft.unibe.ch/unibe/portal/fak_rechtwis/content/e6024/e6025/e653101/e653120/pane653121/e653124/files653125/RL_Bachelorarbeit_30Apr20_EN_eng.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-bern-sve",
+   "unos": "ch-universitat-bern-sve-2",
+   "ustanova": "Universität Bern",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Politikwissenschaft, Master of Arts in Political Science"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Zeilenabstand 1.5, Blocksatz, Times New Roman mit Schriftgrösse 12 (oder vergleichbar)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Zeilenabstand 1.5, Blocksatz, Times New Roman mit Schriftgrösse 12 (oder vergleichbar)"
+    }
+   },
+   "dokumenti": [
+    "https://www.wiso.unibe.ch/unibe/portal/fak_wiso/content/e8/e20617/e35446/e35447/pane35458/e252837/files252851/RichtlinienzumVerfassenderMasterarbeit_2024_04_ger.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-luzern-wirtschaftswissenschaftliche-fakultat",
+   "unos": "ch-universitat-luzern-wirtschaftswissenschaftliche-fakultat-1",
+   "ustanova": "Universität Luzern",
+   "jedinica": "Wirtschaftswissenschaftliche Fakultät",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Schrift: Schriftgrösse 12, Zeilenabstand 1.5 • Seitenränder: 2.5 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Schrift: Schriftgrösse 12, Zeilenabstand 1.5 • Seitenränder: 2.5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Schrift: Schriftgrösse 12, Zeilenabstand 1.5 • Seitenränder: 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.unilu.ch/fileadmin/fakultaeten/wf/Dekanat/Dok/Reglemente_Merkblaetter/LF_BA-_und_MA-Arbeit_V9.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-lausanne-wwwfbm",
+   "unos": "ch-universitat-lausanne-wwwfbm-1",
+   "ustanova": "Universität Lausanne",
+   "jedinica": "Faculté de biologie et de médecine",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master ès Sciences en sciences infirmières"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "police Times New Roman 12 avec un interligne de 1,5 et marges de 2,5 cm"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "police Times New Roman 12 avec un interligne de 1,5 et marges de 2,5 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "police Times New Roman 12 avec un interligne de 1,5 et marges de 2,5 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "police Times New Roman 12 avec un interligne de 1,5 et marges de 2,5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.unil.ch/files/live/sites/fbm/files/02-formation/04-sciences-infirmieres/MScSI/guide-memoire-mscsi_jul2026_v1.4.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-environn",
+   "unos": "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-environn-1",
+   "ustanova": "Universität Lausanne",
+   "jedinica": "Faculté des géosciences et de l'environnement",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "taille de police d'au moins 11 points",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interligne au\nplus 1,5 (recommandé)",
+     "preporuka": true
+    }
+   },
+   "napomena": "vrijedi za rukopis teze s uključenim člancima",
+   "dokumenti": [
+    "https://www.unil.ch/files/live/sites/fgse/files/01-faculte/reglements/1415/reglement-doctorat-2015.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-sve",
+   "unos": "ch-universitat-neuenburg-sve-1",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master en sociologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "par exemple, Arial de taille 12 avec interligne 1,5",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "par exemple, Arial de taille 12 avec interligne 1,5",
+     "preporuka": true
+    }
+   },
+   "napomena": "navedeno kao primjer; margine samo lijevo i desno",
+   "dokumenti": [
+    "https://www.unine.ch/socio/wp-content/uploads/sites/101/Consignes-et-demarches-pour-memoire-et-soutenance-26-27.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-sve",
+   "unos": "ch-universitat-neuenburg-sve-2",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Centre de Sciences Cognitives, Master of Science in Cognitive Science"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman 12 pt o Spacing: 1.5 lines o Margins: 2 cm"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman 12 pt o Spacing: 1.5 lines o Margins: 2 cm"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font: Times New Roman 12 pt o Spacing: 1.5 lines o Margins: 2 cm"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "Font: Times New Roman 12 pt o Spacing: 1.5 lines o Margins: 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.unine.ch/iscc/wp-content/uploads/sites/93/Directives-Memoire-EN-FS-V2.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-sve",
+   "unos": "ch-universitat-neuenburg-sve-3",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Centre de Sciences Cognitives, Master of Arts in Cognitive Science"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "in Times New Roman 12 pt, with 1.5 line spacing, 2 cm margins"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in Times New Roman 12 pt, with 1.5 line spacing, 2 cm margins"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in Times New Roman 12 pt, with 1.5 line spacing, 2 cm margins"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "in Times New Roman 12 pt, with 1.5 line spacing, 2 cm margins"
+    }
+   },
+   "dokumenti": [
+    "https://www.unine.ch/iscc/wp-content/uploads/sites/93/Directives-Memoire-EN-FLSH-v2.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines",
+   "unos": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines-1",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Faculté des lettres et sciences humaines",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut de littérature française"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times",
+      "Times New Roman",
+      "Palatino",
+      "Helvetica",
+      "Arial"
+     ],
+     "citat": "Polices de caractères : Times, Times New Roman, Palatino, Helvetica, Arial."
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Corps des caractères : 12 points pour le texte principal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne : 1,5. * Laisser des marges importantes"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Laisser des marges importantes (3 cm de chaque côté au minimum).",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.unine.ch/ilf/wp-content/uploads/sites/91/Consignes-pour-le-memoire-de-Master3-1.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines",
+   "unos": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines-2",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Faculté des lettres et sciences humaines",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut de langue et civilisation françaises, Master Enseignement du français langue étrangère"
+   },
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "interligne 1,5, marges de 2 sur les quatre bords",
+     "preporuka": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "interligne 1,5, marges de 2 sur les quatre bords",
+     "preporuka": true
+    }
+   },
+   "napomena": "naslovljeno kao preporuke",
+   "dokumenti": [
+    "https://www.unine.ch/ilcf/wp-content/uploads/sites/90/consignes_redac_memoire_master_web.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines",
+   "unos": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines-3",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Faculté des lettres et sciences humaines",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut d'Archéologie et des Sciences de l'Antiquité"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri",
+      "Cambria",
+      "Times New Roman"
+     ],
+     "citat": "Corps du texte : Arial, Calibri, Cambria ou Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 points pour le texte et 10 pour les notes en bas de page"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Interligne : 1,5 points"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Marges : standard (soit 2,5 cm de chaque côté)"
+    }
+   },
+   "dokumenti": [
+    "https://www.unine.ch/ia/wp-content/uploads/sites/88/Seminaires_Memoires-Consignes-redactionnelles-AMA-2025.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines",
+   "unos": "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-humaines-4",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Faculté des lettres et sciences humaines",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "Institut d'histoire"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "la police de caractère Times New Roman, taille 12, interligne 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "la police de caractère Times New Roman, taille 12, interligne 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "la police de caractère Times New Roman, taille 12, interligne 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://www.unine.ch/histoire/wp-content/uploads/sites/87/Indications-pour-travaux-ecrits-et-memoire-BA.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg-sve",
+   "unos": "ch-universitat-neuenburg-sve-4",
+   "ustanova": "Universität Neuenburg",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut d'ethnologie"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "une police de 12 points et un interligne 1,5 sont conseillés",
+     "preporuka": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "une police de 12 points et un interligne 1,5 sont conseillés",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://www.unine.ch/ethno/wp-content/uploads/sites/85/guide_pour_travaux_ecrits.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-st-gallen-sve",
+   "unos": "ch-universitat-st-gallen-sve-2",
+   "ustanova": "Universität St.Gallen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Institut für Systemisches Management und Public Governance, Lehrstuhl für Public Management"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": [
+      12,
+      11
+     ],
+     "citat": "erachten wir eine Schriftgrösse von 12 oder 11",
+     "preporuka": true
+    }
+   },
+   "dokumenti": [
+    "https://imp.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_IMP/Studium/Downloads/Leitfaden_zum_Verfassen_einer_Bachelor-_oder_Masterarbeit.pdf"
+   ]
+  },
+  {
+   "id": "ch-universitat-st-gallen-sve",
+   "unos": "ch-universitat-st-gallen-sve-3",
+   "ustanova": "Universität St.Gallen",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "seminarski"
+   ],
+   "opseg": {
+    "odsjek": "Professorship of Organization Studies"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman − Font size: 12pt − Spacing: 1,5 lines − Margins: 2,5cm top, bottom, left, and right"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman − Font size: 12pt − Spacing: 1,5 lines − Margins: 2,5cm top, bottom, left, and right"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font: Times New Roman − Font size: 12pt − Spacing: 1,5 lines − Margins: 2,5cm top, bottom, left, and right"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Font: Times New Roman − Font size: 12pt − Spacing: 1,5 lines − Margins: 2,5cm top, bottom, left, and right"
+    }
+   },
+   "dokumenti": [
+    "https://faa.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_FAA/03_Lehre/Guideline_HSG.pdf"
+   ]
   }
  ]
 }

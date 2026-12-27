@@ -211,6 +211,22 @@
     "margins",
     "toc"
   ],
+  "at-anton-bruckner-privatuniversitat-sve-diplomski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-anton-bruckner-privatuniversitat-sve-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski": [
     "justify",
     "paper-size",
@@ -231,10 +247,76 @@
     "toc",
     "page-numbers"
   ],
+  "at-karl-franzens-universitat-graz-sve-department-of-environmental-systems-sciences": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-karl-franzens-universitat-graz-sve-institut-fur-bewegungswissenschaften-sport-und-gesundheit": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-karl-franzens-universitat-graz-sve-institut-fur-erziehungs-und-bildungswissenschaft-masterstudien": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-karl-franzens-universitat-graz-sve-institut-fur-geographie-und-raumforschung": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-karl-franzens-universitat-graz-sve-institut-fur-operations-und-information-systems": [
     "font",
     "font-size",
     "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-karl-franzens-universitat-graz-sve-lehramt-sekundarstufe-allgemeinbildung-bildungswissenschaftliche-grundlagen": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-karl-franzens-universitat-graz-sve-lehramt-sekundarstufe-allgemeinbildung-bildungswissenschaftliche-grundlagen-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-kirchliche-padagogische-hochschule-wien-bachelorstudium-elementarbildung": [
     "margins",
     "justify",
     "paper-size",
@@ -256,6 +338,12 @@
   ],
   "at-kirchliche-padagogische-hochschule-wien-masterstudium-lehramt-primarstufe": [
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-kirchliche-padagogische-hochschule-wien-zentrum-fur-weiterbildung-masterarbeit": [
     "justify",
     "paper-size",
     "toc",
@@ -422,6 +510,12 @@
     "toc",
     "page-numbers"
   ],
+  "at-padagogische-hochschule-tirol-sve-bachelorstudium-elementarpadagogik-verbund-west": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-padagogische-hochschule-tirol-sve-diplomski": [
     "justify",
     "paper-size",
@@ -448,6 +542,16 @@
     "toc",
     "page-numbers"
   ],
+  "at-padagogische-hochschule-viktor-frankl-hochschule-sve-lehramt-sekundarstufe-berufsbildung": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-padagogische-hochschule-viktor-frankl-hochschule-sve-masterstudium-lehramt-primarstufe": [
     "font",
     "justify",
@@ -462,7 +566,13 @@
     "toc",
     "page-numbers"
   ],
-  "at-paris-lodron-universitat-salzburg-fachbereich-diplomski": [
+  "at-padagogische-hochschule-wien-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski": [
     "font",
     "font-size",
     "line-spacing",
@@ -472,13 +582,40 @@
     "toc",
     "page-numbers"
   ],
-  "at-paris-lodron-universitat-salzburg-fachbereich-verfassungs-und-verwaltungsrecht": [
+  "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-germanistische-linguistik": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni": [
+  "at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-verfassungs-und-verwaltungsrecht": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni": [
     "font",
     "font-size",
     "line-spacing",
@@ -568,6 +705,13 @@
     "toc",
     "page-numbers"
   ],
+  "at-paris-lodron-universitat-salzburg-sve-rechtswissenschaften-strafrecht-und-strafverfahrensrecht": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-paris-lodron-universitat-salzburg-sve-strafrecht-und-strafverfahrensrecht": [
     "line-spacing",
     "justify",
@@ -612,6 +756,36 @@
     "toc",
     "page-numbers"
   ],
+  "at-technische-universitat-graz-infbio-institute-of-biomedical-imaging-master-theses": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-technische-universitat-graz-maschinenbau-institut-fur-warmetechnik": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-technische-universitat-graz-maschinenbau-institute-of-general-management-and-organisation": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-umit-tirol-privatuniversitat-fur-bachelorstudium-wirtschaft-gesundheits-und-sporttourismus": [
     "font",
     "font-size",
@@ -634,6 +808,12 @@
     "toc",
     "page-numbers"
   ],
+  "at-universitat-fur-musik-und-darstellende-kunst-graz-sve-lehramtsstudium-musikerziehung-instrumentalmusikerziehung": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen": [
     "justify",
     "paper-size",
@@ -641,6 +821,13 @@
     "page-numbers"
   ],
   "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung-institut-fur-fachdidaktik-bereich-didaktik-der-sprachen-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-mozarteum-salzburg-sve-bachelorarbeiten-unterrichtsfacher-me-ime": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -662,6 +849,16 @@
   ],
   "at-universitat-wien-ktf-fachbereich-liturgiewissenschaft-und-sakramententheologie": [
     "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-universitat-wien-sve-department-of-east-asian-studies-east-asian-economy-and-society-ecos-master": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
     "justify",
     "paper-size",
@@ -721,6 +918,26 @@
   ],
   "at-universitat-wien-sve-studiengang-sudasien-tibet-und-buddhismuskunde": [
     "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-wirtschaftsuniversitat-wien-sve-department-fur-marketing-bachelorarbeit": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-wirtschaftsuniversitat-wien-sve-department-fur-wirtschaftskommunikation-business-communication": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "at-wirtschaftsuniversitat-wien-sve-institut-fur-transportwirtschaft-und-logistik": [
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
@@ -2477,6 +2694,176 @@
     "toc",
     "page-numbers"
   ],
+  "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-erziehungswissenschaft-abteilung-allgemeine-und-historische-erziehungswissenschaft": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-erziehungswissenschaft-abteilung-allgemeine-und-historische-erziehungswissenschaft-zavrsni": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-erziehungswissenschaft-abteilung-bildungssoziologie": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-psychologie": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-philosophisch-humanwissenschaftliche-institut-fur-psychologie-abteilung-psychologie-der-digitalisierung": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-sve-institut-fur-politikwissenschaft-master-of-arts-in-political-science": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-bern-sve-institut-fur-psychologie-abteilung-fur-kognitive-psychologie-wahrnehmung-und-methodenlehre": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-lausanne-wwwfbm-master-es-sciences-en-sciences-infirmieres": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-d-archeologie-et-des-sciences-de-l-antiquite": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-d-histoire": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-de-langue-et-civilisation-francaises-master-enseignement-du-francais-langue-etrangere": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-faculte-des-lettres-et-sciences-institut-de-litterature-francaise": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-sve-centre-de-sciences-cognitives-master-of-arts-in-cognitive-science": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-sve-centre-de-sciences-cognitives-master-of-science-in-cognitive-science": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-neuenburg-sve-master-en-sociologie": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "ch-universitat-st-gallen-aca-lehrstuhl-fur-controlling-performance-management": [
     "justify",
     "paper-size",
@@ -2488,6 +2875,22 @@
     "font-size",
     "line-spacing",
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-st-gallen-sve-institut-fur-systemisches-management-und-public-governance-lehrstuhl-fur-public-management": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "ch-universitat-st-gallen-sve-professorship-of-organization-studies": [
     "justify",
     "paper-size",
     "toc",
@@ -2505,6 +2908,13 @@
     "line-spacing",
     "margins",
     "justify",
+    "toc",
+    "page-numbers"
+  ],
+  "de-akademie-der-bildenden-kunste-nurnberg-sve-lehrstuhl-fur-kunstgeschichte": [
+    "font",
+    "justify",
+    "paper-size",
     "toc",
     "page-numbers"
   ],
@@ -2548,7 +2958,33 @@
     "toc",
     "page-numbers"
   ],
+  "de-deutsche-hochschule-der-polizei-sve-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-rsw-accounting-controlling": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-studienrichtungen-bwl-industrial-business-management-und-digital-business-management": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-duale-hochschule-gera-eisenach-sve-bachelorstudiengang-soziale-arbeit": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-duale-hochschule-sachsen-sve-staatliche-studienakademie-bautzen": [
     "justify",
     "paper-size",
     "toc",
@@ -2583,6 +3019,29 @@
   ],
   "de-europa-universitat-viadrina-frankfurt-juristische-seminarski": [
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-europa-universitat-viadrina-frankfurt-kuwi-kulturwissenschaftliche-fakultat-department-for-language-and-media-studies": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-europa-universitat-viadrina-frankfurt-kuwi-kulturwissenschaftliche-fakultat-kulturphilosophie-philosophie-der-kulturen": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-evangelische-hochschule-berlin-sve-masterstudiengang-leitung-bildung-diversitat": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
@@ -2635,6 +3094,26 @@
     "toc",
     "page-numbers"
   ],
+  "de-folkwang-universitat-der-kunste-fachbereich-1-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-freie-hochschule-stuttgart-sve-diplomski": [
     "font",
     "justify",
@@ -2670,6 +3149,20 @@
     "toc",
     "page-numbers"
   ],
+  "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-fach-kunstgeschichte": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-alte-sprachen-lehrstuhl-fur-klassische-philologie-latein": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-institut-fur-padagogik": [
     "justify",
     "paper-size",
@@ -2691,6 +3184,12 @@
     "toc",
     "page-numbers"
   ],
+  "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-lehrstuhl-fur-politische-theorie-und-ideengeschichte": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-friedrich-alexander-universitat-erlangen-nurnberg-phil-lehrstuhl-fur-sinologie": [
     "line-spacing",
     "margins",
@@ -2707,6 +3206,14 @@
     "page-numbers"
   ],
   "de-friedrich-alexander-universitat-erlangen-nurnberg-rw-lehrstuhl-wirtschaftsinformatik-1": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-friedrich-schiller-universitat-jena-fakultat-fur-sozial-institut-fur-soziologie": [
+    "font",
     "margins",
     "justify",
     "paper-size",
@@ -2747,6 +3254,31 @@
     "toc",
     "page-numbers"
   ],
+  "de-friedrich-schiller-universitat-jena-sve-institut-fur-germanistische-literaturwissenschaft": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-friedrich-schiller-universitat-jena-sve-institut-fur-romanistik": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-georg-august-universitat-gottingen-juristische-fakultat-seminarski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-georg-august-universitat-gottingen-psych-abteilung-padagogische-psychologie": [
     "font",
     "margins",
@@ -2776,6 +3308,54 @@
     "font",
     "font-size",
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-bonn-rhein-sieg-sve-bsc-and-msc-biology": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-bremen-fakultat-5-abteilung-maschinenbau": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-darmstadt-fachbereich-soziale-arbeit-bachelorstudiengange": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni": [
+    "font",
     "justify",
     "paper-size",
     "toc",
@@ -2819,6 +3399,24 @@
     "toc",
     "page-numbers"
   ],
+  "de-hochschule-emden-leer-sve-fb-technik-maschinenbau-produktionsplanung": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fulda-fachbereich-sozialwesen-basa-online-basa-dual": [
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-hochschule-fur-angewandte-wissenschaften-kiel-seminarski": [
     "justify",
     "paper-size",
@@ -2831,8 +3429,51 @@
     "toc",
     "page-numbers"
   ],
-  "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni": [
+  "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski": [
     "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-bildende-kunste-dresden-sve-kunstgeschichte": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-forstwirtschaft-rottenburg-sve-studiengang-sence": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski": [
+    "font",
+    "line-spacing",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -2845,6 +3486,13 @@
     "page-numbers"
   ],
   "de-hochschule-fur-musik-franz-liszt-weimar-sve-institut-fur-musikwissenschaft-weimar-jena": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-musik-franz-liszt-weimar-sve-master-of-education": [
     "margins",
     "justify",
     "paper-size",
@@ -2910,6 +3558,13 @@
     "toc",
     "page-numbers"
   ],
+  "de-hochschule-fur-musik-und-theater-rostock-sve-institut-fur-musikwissenschaft-musikpadagogik-und-musiktheorie": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-hochschule-fur-soziale-arbeit-und-padagogik-sve-studiengang-inklusive-bildung-im-elementar-und-primarbereich": [
     "font",
     "margins",
@@ -2920,6 +3575,36 @@
   ],
   "de-hochschule-fur-soziale-arbeit-und-padagogik-sve-zavrsni": [
     "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
     "margins",
     "justify",
     "paper-size",
@@ -3003,6 +3688,28 @@
     "toc",
     "page-numbers"
   ],
+  "de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-merseburg-fachbereich-soziale-arbeit-medien-kultur-professur-fur-medien-und-kulturwissenschaften": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-hochschule-munchen-university-of-applied-sciences-studiengang-master-technische-berechnung-und-simulation": [
     "font",
     "justify",
@@ -3046,6 +3753,34 @@
     "page-numbers"
   ],
   "de-hochschule-niederrhein-fachbereich-textil-und-zavrsni": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-pforzheim-businesspf-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-pforzheim-businesspf-seminarski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-pforzheim-businesspf-zavrsni": [
+    "font",
+    "font-size",
     "margins",
     "justify",
     "paper-size",
@@ -3106,11 +3841,61 @@
     "toc",
     "page-numbers"
   ],
+  "de-hochschule-trier-sve-campus-edelstein-und-schmuck": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-wismar-fww-studiengang-betriebswirtschaftslehre": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-wismar-fww-studiengange-wirtschaftsinformatik": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-hochschule-zittau-gorlitz-sve-biotechnologie": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-htw-dresden-fakultat-bauingenieurwesen-lehrgebiet-wasserwesen": [
     "font",
     "font-size",
     "line-spacing",
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-htw-dresden-fakultat-informatik-mathematik-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-htw-dresden-fakultat-informatik-mathematik-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -3175,6 +3960,70 @@
     "toc",
     "page-numbers"
   ],
+  "de-humboldt-universitat-zu-berlin-theologie-master-mrc": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-humboldt-universitat-zu-berlin-ub-historische-musikwissenschaft": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-humboldt-universitat-zu-berlin-ub-institut-fur-erziehungswissenschaften-abteilung-erwachsenenbildung-weiterbildung": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-humboldt-universitat-zu-berlin-ub-institut-fur-geschichtswissenschaften": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-humboldt-universitat-zu-berlin-ub-institut-fur-kunst-und-bildgeschichte": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-humboldt-universitat-zu-berlin-ub-institut-fur-psychologie": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-biologie-fachgruppe-didaktik-biologie": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-chemie-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-julius-maximilians-universitat-wurzburg-jura-lehrprofessur-fur-offentliches-recht": [
     "justify",
     "paper-size",
@@ -3196,8 +4045,73 @@
     "toc",
     "page-numbers"
   ],
+  "de-julius-maximilians-universitat-wurzburg-phil-lehrstuhl-fur-indologie": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-theologie-diplomski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-theologie-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-wiwi-lehrstuhl-fur-vwl-insb-industrieokonomik": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-julius-maximilians-universitat-wurzburg-wiwi-professur-fur-wirtschaftsjournalismus-und-wirtschaftskommunikation": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-karlsruher-institut-fur-technologie-sve-institut-fur-angewandte-biowissenschaften-abteilung-fur-lebensmittelchemie-und-phytochemie": [
     "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-karlsruher-institut-fur-technologie-sve-institut-fur-angewandte-biowissenschaften-lebensmittelchemie": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni": [
+    "font",
     "margins",
     "justify",
     "paper-size",
@@ -3220,7 +4134,57 @@
     "toc",
     "page-numbers"
   ],
+  "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-kunstakademie-munster-sve-seminarski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-kunsthochschule-kassel-sve-kunstwissenschaft": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-leibniz-universitat-hannover-jura-lehrstuhl-fur-burgerliches-recht-deutsches-europaisches-und-internationales-zivilprozessrecht": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -3231,6 +4195,14 @@
     "font-size",
     "line-spacing",
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-leibniz-universitat-hannover-naturwissenschaften-institut-fur-erdsystemwissenschaften-abteilung-physische-geographie-und-landschaftsokologie": [
+    "font",
+    "line-spacing",
     "justify",
     "paper-size",
     "toc",
@@ -3312,6 +4284,20 @@
     "toc",
     "page-numbers"
   ],
+  "de-ludwig-maximilians-universitat-munchen-en-institut-fur-musikwissenschaft": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ludwig-maximilians-universitat-munchen-en-institut-fur-theaterwissenschaft": [
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-ludwig-maximilians-universitat-munchen-evtheol-lehrstuhl-fur-religionswissenschaft-und-religionsgeschichte": [
     "font",
     "margins",
@@ -3330,6 +4316,14 @@
     "toc",
     "page-numbers"
   ],
+  "de-ludwig-maximilians-universitat-munchen-institut-fur-indologie-und-tibetologie": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-ludwig-maximilians-universitat-munchen-jura-zentrum-fur-arbeitsbeziehungen-und-arbeitsrecht": [
     "font",
     "font-size",
@@ -3342,6 +4336,18 @@
   ],
   "de-ludwig-maximilians-universitat-munchen-kaththeol-professur-fur-bayerische-kirchengeschichte": [
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ludwig-maximilians-universitat-munchen-som-institut-fur-marketing": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ludwig-maximilians-universitat-munchen-som-lmu-munich-school-of-management-professorship-for-strategic-organization-design": [
     "justify",
     "paper-size",
     "toc",
@@ -3447,6 +4453,24 @@
     "toc",
     "page-numbers"
   ],
+  "de-otto-friedrich-universitat-bamberg-sve-political-science-international-and-european-politics": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-padagogische-hochschule-freiburg-fakultat-fur-psychologie": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-padagogische-hochschule-freiburg-sve-institut-fur-deutsche-sprache-und-literatur": [
     "font",
     "font-size",
@@ -3462,6 +4486,52 @@
     "font-size",
     "line-spacing",
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-padagogische-hochschule-freiburg-sve-institut-fur-mathematische-bildung-masterarbeit-mathematik": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-rheinisch-westfalische-technische-hochschule-aachen-sve-institut-fur-erziehungswissenschaft": [
     "justify",
     "paper-size",
     "toc",
@@ -3496,6 +4566,20 @@
     "toc",
     "page-numbers"
   ],
+  "de-ruprecht-karls-universitat-heidelberg-gs-germanistisches-seminar-master-germanistik-literatur-wissen-sprache": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-ruprecht-karls-universitat-heidelberg-gs-germanistisches-seminar-polyvalenter-bachelor-germanistik": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-ruprecht-karls-universitat-heidelberg-ingwiss-studiengang-molekulare-biotechnologie": [
     "justify",
     "paper-size",
@@ -3523,6 +4607,36 @@
     "page-numbers"
   ],
   "de-technische-hochschule-brandenburg-informatik-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-technische-hochschule-brandenburg-wirtschaft-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-technische-hochschule-brandenburg-wirtschaft-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-technische-hochschule-brandenburg-wirtschaft-zavrsni": [
     "font",
     "font-size",
     "line-spacing",
@@ -3598,6 +4712,36 @@
     "page-numbers"
   ],
   "de-technische-hochschule-mannheim-et-zavrsni": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-technische-hochschule-wildau-sve-diplomski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-technische-hochschule-wildau-sve-seminarski": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-technische-hochschule-wildau-sve-zavrsni": [
     "font",
     "font-size",
     "line-spacing",
@@ -3739,6 +4883,69 @@
     "toc",
     "page-numbers"
   ],
+  "de-theologische-hochschule-reutlingen-sve-diplomski": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-theologische-hochschule-reutlingen-sve-seminarski": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-theologische-hochschule-reutlingen-sve-zavrsni": [
+    "font",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-tu-bergakademie-freiberg-chemie-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-tu-bergakademie-freiberg-chemie-seminarski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-tu-bergakademie-freiberg-sve-diplomski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-tu-bergakademie-freiberg-sve-seminarski": [
+    "font",
+    "font-size",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-augsburg-medizinische-fakultat-promotion-dr-med-dr-rer-biol-hum": [
     "font",
     "justify",
@@ -3754,6 +4961,12 @@
     "page-numbers"
   ],
   "de-universitat-bremen-sve-ma-english-speaking-cultures": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-bremen-sve-professur-fur-volkswirtschaftslehre-insbes-innovations-und-strukturokonomik": [
     "justify",
     "paper-size",
     "toc",
@@ -3775,6 +4988,18 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-transportsysteme-und-logistik": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-duisburg-essen-fakultat-fur-lehrstuhl-fur-abwl-int-automobilmanagement": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-duisburg-essen-sve-professur-fur-abwl-und-produktionsmanagement": [
     "font",
     "font-size",
@@ -3785,8 +5010,53 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-greifswald-sve-caspar-david-friedrich-institut-kunstgeschichte": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-greifswald-sve-erziehungswissenschaft": [
+    "font",
+    "font-size",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-greifswald-sve-historisches-institut": [
     "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-greifswald-sve-institut-fur-anglistik-und-amerikanistik-english-linguistics": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-greifswald-sve-institut-fur-anglistik-und-amerikanistik-literary-cultural-studies": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-greifswald-sve-institut-fur-deutsche-philologie-neuere-deutsche-literatur-und-literaturtheorie": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-greifswald-sve-institut-fur-deutsche-philologie-sprachwissenschaft": [
     "justify",
     "paper-size",
     "toc",
@@ -3807,6 +5077,12 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-greifswald-sve-institut-fur-slawistik": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-greifswald-sve-lehrstuhl-germanistische-sprachwissenschaft": [
     "justify",
     "paper-size",
@@ -3816,6 +5092,27 @@
   "de-universitat-hamburg-aai-department-of-languages-and-cultures-of-southeast-asia": [
     "font",
     "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hamburg-ew-arbeitsbereich-allgemeine-erziehungswissenschaft-und-historische-bildungsforschung": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hamburg-ew-arbeitsbereich-sozialpadagogik": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hamburg-ew-studiengang-erziehungs-und-bildungswissenschaften": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -3834,6 +5131,13 @@
     "page-numbers"
   ],
   "de-universitat-hamburg-gw-studiengang-religion-dialog-und-bildung": [
+    "font",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hamburg-inf-arbeitsbereich-wirtschaftsinformatik-sozio-technische-systemgestaltung": [
     "font",
     "justify",
     "paper-size",
@@ -3883,6 +5187,52 @@
     "page-numbers"
   ],
   "de-universitat-hamburg-sve-institut-fur-marketing": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hamburg-uke-doktorski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hamburg-wiso-fachbereich-sozialokonomie-fachgebiet-soziologie": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hildesheim-sve-institut-fur-geschichte": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hildesheim-sve-politikwissenschaft": [
+    "font",
+    "font-size",
+    "line-spacing",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hildesheim-sve-psychologie-b-sc": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-hildesheim-sve-psychologie-m-sc": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -3988,6 +5338,12 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-mannheim-bwl-chair-of-sales-and-services-marketing": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-mannheim-bwl-chair-of-sme-research-and-entrepreneurship": [
     "justify",
     "paper-size",
@@ -3995,6 +5351,25 @@
     "page-numbers"
   ],
   "de-universitat-mannheim-bwl-lehrstuhl-fur-finanzierung": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-mannheim-bwl-lehrstuhl-fur-marketing-innovation": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-mannheim-bwl-lehrstuhl-fur-marketing-innovation-seminarski": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-mannheim-bwl-lehrstuhl-fur-wirtschaftspadagogik": [
+    "margins",
     "justify",
     "paper-size",
     "toc",
@@ -4071,6 +5446,20 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-paderborn-kw-paderborner-institut-fur-islamische-theologie": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-paderborn-kw-psychologie": [
+    "font",
+    "line-spacing",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-paderborn-sve-heinz-nixdorf-institut-fachgruppe-advanced-systems-engineering": [
     "line-spacing",
     "justify",
@@ -4080,6 +5469,27 @@
   ],
   "de-universitat-passau-sobi-lehrstuhl-fur-soziologie-mit-schwerpunkt-techniksoziologie-und-nachhaltige-entwicklung": [
     "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-regensburg-fakultat-fur-katholische-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-regensburg-fakultat-fur-katholische-seminarski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-regensburg-fakultat-fur-katholische-zavrsni": [
     "margins",
     "justify",
     "paper-size",
@@ -4240,6 +5650,22 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-trier-theologie-trier-seminarski": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-zu-koln-jura-institut-fur-neuere-privatrechtsgeschichte-deutsche-und-rheinische-rechtsgeschichte": [
+    "font",
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-zu-koln-mathnat-institut-fur-physikdidaktik": [
     "justify",
     "paper-size",
@@ -4264,7 +5690,27 @@
     "toc",
     "page-numbers"
   ],
+  "de-universitat-zu-koln-phil-fak-institut-fur-evangelische-theologie": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-zu-koln-phil-fak-institut-fur-sprachen-und-kulturen-der-islamisch-gepragten-welt": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "de-universitat-zu-koln-phil-fak-lehrstuhl-fur-arbeit-und-berufliche-rehabilitation": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "de-universitat-zu-koln-phil-fak-portugiesisch-brasilianisches-institut": [
+    "font",
+    "margins",
     "justify",
     "paper-size",
     "toc",
