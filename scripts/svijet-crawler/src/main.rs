@@ -27,7 +27,7 @@ async fn main() -> std::io::Result<()> {
     let odmori: Arc<HashMap<String, Odmor>> = Arc::new(opcija("--stanje").map(|s| citaj::<Odmor>(&Path::new(&s).join("odmor.jsonl"))).unwrap_or_default().into_iter().map(|o| (o.id.clone(), o)).collect());
     if let Some(s) = opcija("--stanje") {
         let mut kandidati = HashMap::<String, Vec<String>>::new();
-        for k in citaj::<Kandidat>(&Path::new(&s).join("rezerva.jsonl")).into_iter().filter(|k| !k.rucno && k.ocjena >= 12) { kandidati.entry(k.ustanova).or_default().push(k.url) }
+        for k in citaj::<Kandidat>(&Path::new(&s).join("rezerva.jsonl")).into_iter().filter(|k| !k.rucno && k.ocjena >= 8) { kandidati.entry(k.ustanova).or_default().push(k.url) }
         for u in &mut ustanove { u.kandidati = kandidati.remove(&u.id).unwrap_or_default() }
     }
     let istodobno = broj("--istodobno", 1000);
