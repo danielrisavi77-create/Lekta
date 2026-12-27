@@ -1,0 +1,1051 @@
+Leitfaden für Abschlussarbeiten
+Fakultät für Ingenieurwissenschaften
+Abteilung Elektro- und Informationstechnik
+Fachgebiet Systeme der Medizintechnik
+herausgegeben im November 2026
+
+Inhaltsverzeichnis
+Abbildungsverzeichnis ........................................................................................... IV
+1 Vorgaben und Verhalten bei Abschlussarbeiten ................................................ 3
+1.1 Plagiarismus ..................................................................................................... 4
+1.2 Nutzung von KI-Tools........................................................................................ 7
+2 Inhaltliche Gestaltung ........................................................................................... 8
+2.1 Umfang ............................................................................................................. 8
+2.2 Grundprinzipien für die Gliederung ................................................................... 8
+2.3 Inhaltliche Gliederung ....................................................................................... 8
+2.3.1 Einleitung ................................................................................................. 9
+2.3.2 Theorieteil / Stand der Technik ................................................................ 9
+2.3.4 Arbeitsplanung und Begründung der geplanten Versuche (falls vorhanden)
+......................................................................................................................... 9
+2.3.3 Verwendete Methoden und Material ...................................................... 11
+2.3.5 Ergebnisse und Diskussion ................................................................... 13
+2.3.6 Zusammenfassung und Fazit ................................................................ 14
+3 Formale Gestaltung ............................................................................................. 14
+3.1 Formale Gliederung ........................................................................................ 14
+3.2 Textgestaltung ................................................................................................ 16
+3.2.1 Schriftart ................................................................................................ 17
+3.2.2 Schriftgrad ............................................................................................. 17
+3.2.3 Seitengestaltung .................................................................................... 17
+3.2.4 Kopf- und Fußzeile ................................................................................ 17
+3.2.5 Zeilenabstände ...................................................................................... 17
+3.2.6 Absätze ................................................................................................. 17
+3.2.7 Hervorhebungen .................................................................................... 18
+3.2.8 Überschriften ......................................................................................... 18
+3.3 Formale Einzelheiten ...................................................................................... 18
+3.3.1 Rechtschreibung.................................................................................... 18
+3.3.1 Fremd- und Fachwörter ......................................................................... 18
+3.3.2 Abkürzungen ......................................................................................... 19
+3.3.3 Zitate ..................................................................................................... 19
+3.3.4 Literaturverzeichnis ............................................................................... 20
+4 Allgemeine Tipps ................................................................................................. 20
+4.1 Sprache und Inhalt .......................................................................................... 20
+
+4.2 Abschlussarbeit und Textverarbeitung ............................................................ 21
+4.2.1 Mit dem Inhalt anfangen, nicht mit der Form ......................................... 22
+4.2.2 Platz schaffen durch Platz schaffen ....................................................... 22
+4.2.3 Gliedern statt Formatieren ..................................................................... 22
+4.2.4 Nicht zählen – zählen lassen ................................................................. 22
+4.2.5 Bilder und Grafiken ................................................................................ 23
+4.2.6 Querverweise ........................................................................................ 23
+4.2.7 Kopf- / Fußzeilen beherrschen – Abschnitte .......................................... 23
+4.2.8 Last but not least ................................................................................... 24
+Literaturverzeichnis................................................................................................ 25
+Anhang .................................................................................................................... 26
+Plagiatsbeispiel ..................................................................................................... 27
+
+IV
+Abbildungsverzeichnis
+Abbildung 1: Beispiel für ein Deckblatt ..................................................................... 26
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+3
+1 Vorgaben und Verhalten bei Abschlussarbeiten
+In diesem aller ersten Kapitel soll es darum gehen, welche Dinge Mitarbeiter an un-
+serem Lehrstuhl in den letzten Jahren erlebt haben, die als kompliziert oder auch in-
+akzeptabel empfunden wurden. Das mag unterschiedliche Gründe und Intentionen
+haben, dennoch soll davon berichtet werden, um das in Zukunft zu vermeiden. Das
+folgende Kapitel hat keinen Anspruch auf Vollständigkeit, mitdenken und hinterfragen
+des eigenen Handelns ist jeder Zeit erwünscht!
+An dieser Stelle sollte gesagt sein, dass kein Betreuer versuchen wird gegen den
+Studierenden zu arbeiten. Es ist allen ein Anliegen, dass die Abschlussarbeiten fair
+und mit guten Ergebnissen über die Bühne gebracht werden. Jedoch ist es leider
+nicht möglich, dass die Betreuer die gesamte Arbeit für die Studierenden überneh-
+men, denn immerhin erlangt ihr mit dieser Arbeit einen der höchsten Bildungsab-
+schlüsse und qualifiziert euch für zukünftige Jobs. Ein gewisses Maß an Selbststän-
+digkeit ist daher zu erwarten.
+Dazu gehört zum Beispiel sowas wie das Einhalten von Absprachen und Uhrzeiten.
+Ebenfalls gehört dazu auch Rücksicht. Wir lassen euch so viel Freiraum wie möglich,
+aber wir sind wirklich auch alle dankbar, wenn unsere Arbeitstage nicht 12 Stunden
+und länger dauern, weil Probanden plötzlich und OHNE Absprache erst nach 16 Uhr
+auftauchen. Hier gilt das Motto: Redenden Menschen kann geholfen werden. Natür-
+lich kann das in Einzelsituationen immer passieren, dass Probanden erst so spät zur
+Verfügung stehen, aber Sprechen ist hier das A und O. Da wird keiner böse sein.
+Wenn es um generelle Arbeiten vor Ort geht, erwarten wir generell, dass wenn ihr
+euch an die ungefähren Arbeitszeiten eurer Betreuer haltet. Meistens hat man die
+ganz schnell raus und ansonsten kann man auch das einfach fragen.
+Wenn ein Betreuer zum Inhalt eurer Arbeit, zum Versuchsaufbau, zum Zeitplan oder
+sonst irgendwas einen Änderungsvorschlag macht, dann niemals in der Absicht ei-
+nem Studierenden mehr Arbeit aufzubrummen, sondern weil er in diesem Themen-
+bereich mehr Erfahrung hat oder selbst auch schon in der Position war eine Ab-
+schlussarbeit zu schreiben und auch die Bewertungskriterien kennt. In Stichpunkten
+bedeutet dies:
+- Wenn der Betreuer vorschlägt frühzeitig mit dem schriftlichen und/oder prakti-
+schen Teil der Arbeit zu beginnen, kann dies nur von Vorteil sein!
+- Änderungsvorschläge beim Korrekturlesen sollten unbedingt beachtet werden,
+sonst braucht sich auch keiner die Mühe geben und die Arbeit abschnittsweise
+zu lesen.
+- Wenn der Betreuer darum bittet Absprachen mit anderen Studierenden zu tref-
+fen, zum Beispiel in Bezug auf die Labornutzung, dann ist das auch anzura-
+ten, damit niemand wartend vor der Tür steht. Hier beißt niemand!
+- Generell dürfen IMMER ALLE Mitarbeiter angesprochen werden, die über die
+Flure laufen oder sich sonst wo auf der Etage aufhalten. Die meisten kennen
+entsprechende Passwörter zu Rechnern oder wissen zumindest eine andere
+Person, die es weiß.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+4
+- Der Kundensupport von Messsystemen und Software ist dazu da, um den
+Kunden zu supporten. Benutzt ihr ein Messsystem, seid ihr Kunden und dürft
+da auch liebend gerne anrufen, wenn wir nicht weiterwissen. Keiner telefoniert
+besonders gerne mit fremden Menschen, aber auch das gehört dazu! Aus un-
+serer Erfahrung konnte bisher auch wirklich immer weitergeholfen werden und
+den meisten Firmen ist klar, dass ihre Bedienungsanleitungen nicht jede Even-
+tualität abdecken.
+1.1 Plagiarismus
+Was Plagiarismus ist und warum dies strengstens zu unterlassen ist, sollte eigentlich
+allen bekannt und bewusst sein. Wir möchten diesen Begriff jedoch der Vollständigkeit
+wegen und aufgrund seiner großen Wichtigkeit hier nochmal klar definieren und mit
+Beispielen versehen, sodass ihr eine klare Idee davon bekommt. Bitte schaut euch
+dazu auch folgende Seite der Uni an: https://www.uni-due.de/de/gute-wissenschaftli-
+che-praxis/plagiate.php
+Ein Plagiat ist im Allgemeinen eine Anmaßung fremder geistiger Leistung als seine
+eigene. Das Plagiat beschränkt sich dabei nicht auf die Kopie von Texten, sondern auf
+sämtliches Format, dass geschützte Ideen beinhaltet, so z.B. auch Erfindungsanmel-
+dungen, Designmuster oder auch Musik. Das Plagiat kann wohl als schwerwiegends-
+tes Verbrechen der Wissenschaft angesehen werden und ist tatsächlich eine Straftat,
+die dementsprechend auch als solche bestraft wird!
+Ein wichtiger Hinweis ist des Weiteren, dass ein Plagiat nicht von der original verfass-
+ten Sprache zu verstehen ist. Wird ein Originaltext bspw. aus dem Englischen ins
+Deutsche übersetzt, ohne die Originalquelle anzugeben, so handelt es sich ebenfalls
+um ein Plagiat. Dies gilt offensichtlich für sämtliche Sprachen. Eine genauere Unter-
+teilung der Plagiate ist auf den Seiten der UDE wie folgt definiert:
+1. Textplagiat oder wörtliches Plagiat: wörtliche Übernahmen aus fremden
+Texten, ohne auf die Quelle zu verweisen
+2. Ideenplagiat: Wiedergabe fremder Gedankengänge in eigenen Worten ohne
+Verweis auf deren Herkunft
+3. Übersetzungsplagiat: Übersetzung von Textpassagen und Gedankengänge
+aus einem fremdsprachigen Werk, ohne die Quelle anzugeben
+4. Strukturplagiat: Übernahme der Gliederung eines anderen Textes als eigene
+Gliederung
+5. Bildplagiat: Übernahme einer fremden Abbildung oder Tabelle als eigene
+Darstellung
+6. Selbstplagiat: Wiederverwendung eigener Texte, für die in früheren Semina-
+ren, Arbeiten oder Veranstaltungen bereits Leistungspunkte vergeben wurden
+7. Ghostwriting: Einreichung von Texten, die von anderen auftragsmäßig gegen
+Honorar erstellt wurden.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+5
+Was sind jetzt nun die Folgen
+für uns ….
+• einen riesigen Aufwand für Betreuer und Prüfer
+und für dich ….
+• , dass sich die Bewertung deiner Arbeit stark verzögert, oder
+• , dass du evtl. durchfällst, oder
+• , dass du evtl. exmatrikuliert wirst, oder
+• , dass du evtl. sogar in ein Strafverfahren gelangst.
+Unschön für uns beide also … aber noch viel unschöner für dich. Also fänden wir es
+schön, wenn das nicht vorkommt. Und natürlich gilt auch hier: Unwissenheit
+schützt vor Strafe nicht!
+Ein Hinweis am Rande:
+Wir sind gezwungen, einem initialen Plagiatsverdacht nachzugehen. Erhalten wir also
+beim Lesen deiner Arbeit denn Eindruck, dass an einigen Stellen etwas nicht stimmt,
+beginnen wir mit der Suche nach expliziten Plagiaten.
+Das ist ja alles schön und gut, aber es gibt so viele Texte auf der Erde, ich kann doch
+nicht sicherstellen, dass meiner nicht zufällig identisch zu einem anderen ist?
+Das wissen wir natürlich, deswegen wird ein Text im Verdachtsfall auch äußerst akri-
+bisch überprüft. Phrasen, die dabei sehr allgemein formuliert sind, werden von uns
+natürlich nicht als Plagiat gewertet, auch wenn die Formulierung so aus anderer Lite-
+ratur bekannt ist. Handelt es sich jedoch um ganze Textpassagen (z.B. ein ganzer
+Absatz/Paragraph), der wortwörtlich der Originalquelle entspricht, so ist es äußerst un-
+wahrscheinlich, dass es sich hierbei um ein Versehen handelt.
+Was muss ich alles zitieren? Vieles was ich geschrieben habe ist doch allgemein be-
+kannt und klar?
+Die Frage was alles zu zitieren ist und was als allgemein bekannt vorausgesetzt wer-
+den kann, ist eine schwierige Frage, mit der jeder Verfasser von Texten zu kämpfen
+hat. Allgemein kann man sagen, dass alles, was nicht der eigenen Leistung, bzw. den
+eigenen Ergebnissen entspricht, mit einer Quelle versehen werden sollte. Dabei gilt,
+besser vollständig, als zu wenig.
+Ich habe meine Arbeit jetzt sicherheitshalber durch einen Plagiatssoftware auswerten
+lassen und ich habe teilweise hohe Ähnlichkeiten in manchen Textpassagen. Ist das
+jetzt schlimm?
+Plagiatssoftware stumpf als Indikator für Plagiate zu nutzen ist keine gute Idee. Viele
+frei verfügbare Plagiatsprüfungen schlagen schon aus, sobald kleinste Nebensätze
+Ähnlichkeit zu anderer Literatur haben. Wie oben beschrieben, werden diese von uns
+natürlich alle manuell überprüft und entsprechend ihrer Schwere einzeln betrachtet.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+6
+Sollte die Plagiatsprüfung jedoch für ganze Textpassagen hohe Ähnlichkeiten erken-
+nen, solltest du dir überlegen dieses vielleicht doch ein wenig umzuformulieren oder
+mit einem wörtlichen Zitat zu belegen. Eine Plagiatsprüfung ist nur dann sinnvoll, wenn
+du dir unsicher bist, ob du Plagiat begangen hast oder nicht. Und wenn du dir diese
+Frage überhaupt stellst, kennst du die Antwort bereits. Tatsächlich ist bei einiger kos-
+tenloser und frei verfügbarer Plagiatssoftware auch Vorsicht geboten. Es gibt Anbieter,
+die die Texte missbrauchen und für „Ghost writing“ nutzen. Und dann habt ihr ggf. ein
+Plagiat, obwohl Euer Text missbraucht wurde. Es steht dann Aussage gegen Aussage.
+Wer hat von wem abgeschrieben?
+Im Anhang haben wir dir noch ein Beispiel wie ein Plagiat in einer Arbeit tatsächlich
+aussehen könnte.
+Zusammenfassend hier noch einmal die Hinweise der UDE dazu, wie man Plagiate
+vermeiden kann:
+• wörtliche (direkte) Zitate, die als solche in der Regel durch Anführungszei-
+chen und einen vollständigen Beleg gekennzeichnet werden,
+• sinngemäße (indirekte) Zitate, die als nicht wörtliche Bezugnahmen durch
+den Hinweis auf ihre Herkunft bzw. als textnahe, referierende Wiedergaben
+durch den Konjunktiv angezeigt werden oder
+• weiterführende Verweise, die Texte benennen, die im Zusammenhang mit
+einer Aussage betrachtet werden können.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+7
+1.2 Nutzung von KI-Tools
+Da die Nutzung von KI-Tools sowohl im Alltag als auch in der Wissenschaft ein immer
+präsenteres Thema wird, erwarten wir im Anhang jeder Abschlussarbeit eine Erklärung
+zur Verwendung von KI-Tools im Rahmen der abgegebenen Arbeit.
+Folgende Punkte müssen aufgegriffen werden:
+- Welche KI-Tools wurden zum Erstellen der Arbeit verwendet?
+- Wozu wurden die Tools verwendet? Beispielsweise zum Erzeugen von Code,
+zum Erstellen von Textabschnitten, zum Übersetzen großer Textpassagen in
+die Schriftsprache, …
+- In welchem Umfang wurden die Tools verwendet? Hier ist eine Prozentangabe
+der jeweiligen Verwendungsbereiche gewünscht, z.B. „50% des Codes wurden
+mit Hilfe von ChatGPT erzeugt“, „Die gesamte Arbeit (100%) wurde in Englisch
+geschrieben und anschließend mit Hilfe von ChatGPT ins Deutsche übersetzt.“
+Tipp: Falls KI-Tools Erzeugung von Textpassagen verwendet werden, sind die mitge-
+lieferten Quellen immer händisch zu überprüfen und im Zweifelsfall zu korrigieren
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+8
+2 Inhaltliche Gestaltung
+Die inhaltliche Gestaltung ist sehr stark von der Art der Arbeit und dem Thema selbst
+abhängig. Es kann an dieser Stelle also nur eine grobe Richtlinie für die grundsätzliche
+inhaltliche Gestaltung gegeben werden. Grundsätzlich ist zu Entwicklungsarbeiten zu
+erwähnen, dass die Beschreibung der vier Phasen Anforderungsstudie, Analyse, Ent-
+wurf und ggf. Implementierung erfolgen muss. Diese werden sinnvoll auf die Grunde-
+lemente des Textes der Arbeit verteilt. Detaillierte Schilderungen der Implementierung
+sollten im Text nur erscheinen, wenn sie für die Abhandlung von echter Wichtigkeit
+sind – im Zweifelsfall gehören sie eher in den Anhang. Der Quellcode einer Software
+sollte, von kurzen Abschnitten abgesehen, überhaupt nicht auf Papier erscheinen
+(auch nicht im Anhang!), sondern auf einem beigelegten Datenträger verfügbar sein.
+Sind im Rahmen der Arbeit Versuche geplant, muss zwischen Versuchen mit und ohne
+Probanden (also Testpersonen) unterschieden werden. Im Falle der Testung mit Pro-
+banden muss vor Beginn der Untersuchung ein Ethikvotum eingeholt werden.
+2.1 Umfang
+Der Umfang der Abschlussarbeit ist der aktuellen Prüfungsordnung Ihres Studien-
+gangs zu entnehmen. Die angegebene Seitenzahl bezieht sich dabei auf den reinen
+Text, wobei Verzeichnisse und der Anhang NICHT mitgezählt werden.
+2.2 Grundprinzipien für die Gliederung
+Die grobe Gliederung sollte vor Beginn der eigentlichen Schreibarbeit festgelegt wer-
+den. Dadurch wird sichergestellt, dass der Text einen roten Faden hat und das Schrei-
+ben fällt meist leichter. Außerdem kann die grundsätzliche Arbeitsweise überprüft wer-
+den und alle Bereiche werden abgearbeitet.
+Die Gliederung sollte regelmäßig vom Betreuer überprüft werden, um großen Fehlern
+vorzubeugen.
+Die folgende Aufzählung der Grundprinzipien sollte während des Schreibens regelmä-
+ßig überprüft werden:
+• Überschriften fassen Unterüberschriften zusammen
+• Unterüberschriften sind homogen zueinander
+• Reihenfolge ist logisch (keine Gedankensprünge)
+• Keine „einsamen“ Unterüberschriften (z.B.: Kapitel mit nur einem Unterkapitel)
+• Einheitliche Sprachebene
+• Keine zu tief verschachtelte Gliederung → maximal 4 Gliederungsebenen
+• Nach einer Überschrift folgt erst Text und nicht sofort eine Unterüberschrift
+2.3 Inhaltliche Gliederung
+Im Allgemeinen sollte eine Abschlussarbeit folgende Teile beinhalten, wobei ein Teil
+nicht notwendigerweise einem Kapitel entspricht:
+• Einleitung
+• Theorieteil / Stand der Technik
+• Begründung und Beschreibung der geplanten Arbeiten und Versuche (falls vor-
+handen)
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+9
+• Verwendetes Material und Methoden
+• Ergebnisse und Auswertung
+• Zusammenfassung und Fazit
+2.3.1 Einleitung
+Die Einleitung führt in das Thema der Arbeit ein. Dazu spezifiziert sie die Fragestellung
+und gibt das Untersuchungs- / Arbeitsziel vor. Sie stellt außerdem den Kontext der
+Fragestellung vor und gibt Auskunft über die technisch wissenschaftliche Relevanz
+des Themas. Die Einleitung sollte so gehalten sein, dass Leser, die nicht in das ent-
+sprechende Themengebiet eingearbeitet sind, die Fragestellung und Problematik ver-
+stehen können. Trotzdem sollte die Einleitung kurz und prägnant sein.
+2.3.2 Theorieteil / Stand der Technik
+Im Theorieteil werden bereits existierende Lösungsansätze bzw. wissenschaftliche
+Beiträge zur Fragestellung untersucht. Dabei werden außerdem die zugrundeliegen-
+den theoretischen Grundlagen dargestellt. Zu diesem Zweck sollen existierende An-
+sätze, Verfahren und Ideen erläutert, verglichen und bewertet werden.
+Folgt die ganze Arbeit einer in der Fachliteratur explizit formulierten Arbeitsmethode,
+sollte auch diese (kurz) erläutert werden – die Ausgiebigkeit richtet sich nach dem
+allgemeinen Bekanntheitsgrad der Arbeitsweise. Je bekannter, desto kürzer kann ein
+Gebiet dargestellt werden. Wichtig ist hierbei der offensichtliche Verweis auf Fachlite-
+ratur!
+2.3.4 Arbeitsplanung und Begründung der geplanten Versuche (falls
+vorhanden)
+Hier wird unter Rückgriff auf die im vorherigen Teil dargestellte Theorie die ursprüng-
+liche Fragestellung bearbeitet. Es sollte dazu beschrieben werden, woraus der Eigen-
+beitrag besteht und wie zur Bearbeitung der Fragestellung vorgegangen wurde. Au-
+ßerdem sollte das Vorgehen gründlich begründet werden.
+Die Gestaltung dieses Kapitels ist abhängig von der Art der Arbeit (die hier genannten
+Inhalte sind also nur als Vorschläge anzusehen!)
+Bei Arbeiten, die eine Fragestellung durch praktische Untersuchungen (z.B. Messun-
+gen an der entwickelten Hardware, Datenaufnahme von Probanden zur anschließen-
+den Untersuchung dieser) bearbeiten, muss der Aufbau dieser Versuche ebenfalls er-
+läutert werden. Hierbei kann grob in zwei unterschiedliche Versuchskategorien unter-
+teilt werden:
+Studie mit Probandenbeteiligung
+Hierbei kann es sich um eine reine Datenaufnahme handeln, wobei die Daten benötigt
+werden, um eine umfangreiche Auswertung vorzunehmen. Es kann sich aber ebenfalls
+um die Testung entwickelter Hardware oder Software mit Probanden handeln.
+Auch hierbei gilt, wie im vorherigen Abschnitt beschrieben, dass der Versuchsaufbau
+und die Versuchsdurchführung detailliert beschrieben und mit Bildern dokumentiert
+werden müssen. Das bedeutet, dass erläutert wird, welche Experimente (Paradigmen)
+und Prozeduren verwendet wurden, wie der Versuchsaufbau umgesetzt wurde und
+warum dies so gewählt wurde.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+10
+Außerdem gilt es zu beachten, dass die Studie durch einen Antrag bei der Ethikkom-
+mission genehmigt werden muss (s. dazu auch Kapitel 1.3.3). Daher sollte an dieser
+Stelle bereits erwähnt werden, dass die Studie von der Ethikkommission genehmigt
+wurde und alle Probanden informiert wurden, sowie eine Einverständniserklärung un-
+terschrieben haben (z.B.: „Die Studie wurde in Übereinstimmung mit der Deklaration
+von Helsinki durchgeführt und mit schriftlicher Zustimmung der Ethikkommission xxx
+der UDE genehmigt. Die Probanden wurden informiert und haben eine schriftliche Ein-
+willigung zur Studienteilnahme unterschrieben.“). Der Ethikantrag ist entweder schon
+vorliegend oder muss im Rahmen der Abschlussarbeit vor Beginn der Studien mit Pro-
+banden bei der zuständigen Ethikkommission gestellt werden. Hierbei unterstützt der
+Betreuer bzw. die Betreuerin der Arbeit, die die Vorgehensweise kennen. Zudem müs-
+sen alle Teilnehmer der Studie sowohl eine Einwilligungserklärung zum Versuch un-
+terschreiben als auch eine Datenschutzerklärung. Dies muss (!!!) ebenfalls in der
+schriftlichen Ausarbeitung in einem eigenen Unterkapitel erläutert und erklärt werden.
+Bei der Verwendung von Bildern in der schriftlichen Ausarbeitung, auf denen Proban-
+den zu sehen sind, bedarf es einer zusätzlichen schriftlichen Zustimmung zur Nutzung
+des Fotos der zu sehenden Person!
+Nach diesen Abhandlungen muss in einem getrennten Absatz klar eine Hypothese
+gestellt werden, die mit den Versuchen validiert bzw. falsifiziert wird. Ziel ist generell
+eine Falsifizierung, weswegen es hilfreich ist, eine Hypothese aufzustellen, die wider-
+legt werden kann, z.B. „Laufen und Rennen benötigen gleich viel Energie“ – Hier kann
+dann mit Messungen z.B. der Atemfrequenz und Anstieg der Körpertemperatur gezeigt
+werden, dass dem nicht so ist. Die Hypothese darf aber nicht unsinnig sein (wie im
+gewählten Beispiel) sondern muss sich z.B. auf Vorarbeiten beziehen, wo vermutet
+wird, dass die Ergebnisse nicht korrekt sind, oder deren Interpretation nicht korrekt ist.
+Basierend auf einer guten Hypothese ist es dann ein leichtes, ggf. eine statistische
+Untersuchung der Ergebnisse zum Widerlegen der Hypothese zu designen.
+Folgenden Angaben sind notwendig:
+• Experimentelles Design und Vorgehen
+o Warum wurden die Studien durchgeführt? (Testung der entwickelten
+Hardware oder (reine) Beantwortung einer speziellen Fragestellung oder
+beides?)
+o Generelle Begründung der Herangehensweise und des Versuchsauf-
+baus
+o Bei Beantwortung einer speziellen Fragestellung: Welche Paradigmen
+wurden verwendet und wie wurden diese abgewandelt (Abbildungen sind
+hilfreich!)?
+o Verweis auf Ethikvotum
+• Hypothesen
+o Was sind die Grundannahmen, die mit den Versuchen falsifiziert wer-
+den?
+Hard- und Softwareentwicklung
+In diesem Fall wird beschrieben, welche Hardware oder Software konkret entwickelt
+werden soll und was die Unterschiede zum Stand zuvor sind (falls vorhanden) oder
+warum diese (Neu-) Entwicklung notwendig erscheint. Außerdem sollte hier beschrie-
+ben werden, wie die entwickelte Hardware bzw. Software getestet wird, um zu bele-
+gen, dass sie Ergebnisse liefert, die zu erwarten sind. Erfolgt diese Datenaufnahme
+bzw. Testung ohne die aktive Beteiligung von Personen muss kein Ethikvotum
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+11
+eingeholt werden! Trotzdem muss die Überprüfung der Funktion hier genau erläutert
+werden.
+Hierbei sollte deutlich gemacht werden, wie der Versuchsaufbau zur Testung aussieht
+und wie er zustande gekommen ist. Am besten ist dies anhand von Bildern zu argu-
+mentieren. Außerdem sollte die Versuchsdurchführung detailliert geschildert werden,
+so dass der Leser den Versuch auf die gleiche Art und Weise wiederholen könnte.
+Dazu gehört auch die Beschreibung, welche Geräte verwendet wurden, welche Strom-
+stärke oder was für eine Abtastrate verwendet wurde, sofern dies dem Verständnis
+des Versuchsaufbaus oder der angestrebten Entwicklung dient. Auch hier kann es hilf-
+reich sein, zur Validierung der Funktionalität eine Hypothese aufzustellen, die statis-
+tisch falsifiziert werden kann.
+Folgende Angaben sind notwendig:
+• Generelles Hardware- und Softwaredesign
+o Stellt die Soft- oder Hardware eine Weiterentwicklung dar? Worin besteht
+diese? Wurde sie neu entwickelt? Nach welchen Kriterien? Wie wurden
+die Kriterien identifiziert?
+▪ Zu entwickelnde Hardware
+o Theoretische Herangehensweise (Konzept, das auf verschie-
+dene theoretische Möglichkeiten eingeht)
+o Geplante praktische Umsetzung (grundlegende Auswahl von
+Komponenten bzw. Erläuterung, welche theoretisch möglichen
+Komponenten pragmatisch nicht nutzbar sind – in der Theorie
+ist oft mehr möglich, als dann in einer Abschlussarbeit umge-
+setzt werden kann)
+▪ Zu entwickelnde Software
+o Theoretische Herangehensweise (Konzept, das auf verschie-
+dene theoretische Möglichkeiten eingeht)
+o Geplante praktische Umsetzung (z.B. für welches Betriebssys-
+tem, für welche Hardware etc. pragmatisch nutzbar - in der
+Theorie ist oft mehr möglich, als dann in einer Abschlussarbeit
+umgesetzt werden kann)
+• Wie soll die Funktionalität überprüft werden?
+o Beschreibung des Versuches zur Überprüfung
+o Es sollte deutlich gemacht werden, welches Ziel die Untersuchung im
+Einzelnen verfolgt und wie die möglichen Ergebnisse aussehen könnten.
+Allerdings wird hier noch keine Auswertung der Ergebnisse vorgenom-
+men.
+o (Erfolgt die Testung der Funktionalität mit Probanden, siehe Abschnitt
+zuvor!)
+• Hypothesen (falls sinnvoll)
+o Was sind die Grundannahmen, die mit den Versuchen falsifiziert wer-
+den?
+2.3.3 Verwendete Methoden und Material
+Bei der Beschreibung der verwendeten Methoden und Material muss wieder unter-
+schieden werden, ob z.B. der Fokus der Arbeit auf der Entwicklung von Soft- und Hard-
+ware gelegen hat oder eine spezifische Fragestellung mittels Probandenstudie unter-
+sucht wurde.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+12
+Studie mit Probandenbeteiligung
+Wird in der Arbeit eine reine Studie mit Probanden durchgeführt, müssen hier konkrete
+Angaben zu den Methoden erfolgen. Dazu gehört:
+• Welche Geräte wurden verwendet (z.B.: actiCap 64 Elektrodensystem von
+MES, Germany)
+• Welche Daten (z.B. EEG) wurden erhoben und wie:
+o z.B.: 64 Kanäle mit Nasselektroden und Bandpass - gefiltert zwischen 0
+und 10 Hz nach einem erweiterten 10-20 System
+o Jede Art der erhobenen Daten wird getrennt beschrieben
+• Welche Auswertungen wurden durchgeführt:
+o z.B.: Wird die Analyse der Verhaltensdaten beschrieben? Hier werden
+auch verwendete oder abgewandte Methoden genau beschrieben.
+o Für jeden Datensatz wird die durchgeführte Analyse getrennt beschrie-
+ben.
+o Eventuell werden bestimmte Analysen eines Datensatzes durchgeführt,
+damit andere Daten überhaupt erst ausgewertet werden können. Dies
+muss nachvollziehbar beschrieben werden.
+o Auch eine gemeinsame Auswertung der Daten ist möglich und wird ggf.
+hier entsprechend dargestellt.
+o Zu den Auswertungen gehören auch Statistiken. Hier wird beschrieben,
+wie welche Daten (getrennt oder zusammen) statistisch evaluiert wer-
+den. Dazu gehört, ggf. das statistische Modell zu beschreiben. Zwei Bei-
+spiele seien gegeben:
+▪ Um die Topographie der erwarteten parietalen Positivität für jede
+Aufgabe zu untersuchen und darüber hinaus herauszufinden, wie
+die beiden unterschiedlichen Aufgaben (einfache Aufgabe und
+duale Aufgabe) die erwartete parietale Positivität beeinflussen,
+wurden die durchschnittlichen Amplitudenwerte über die Proban-
+den hinweg durch ANOVA mit wiederholten Messungen analy-
+siert, wobei der Stimulustyp (Standards, Ziele, Abweichungen),
+das Zeitfenster (früh: 350 ms-600 ms vs. spät: 600 ms-850 ms)
+als Faktoren innerhalb der Probanden berücksichtigt wurden
+[SPSS, Version 20, SPSS Inc. spät: 600 ms-850 ms), Elektrode
+(CPz, Pz, POz) und Aufgabe (einfache Aufgabe und doppelte Auf-
+gabe) als Faktoren innerhalb der Probanden [SPSS, Version 20,
+SPSS Inc, Chicago, IL, USA]. Falls erforderlich, wurde eine
+Greenhouse-Geisser-Korrektur vorgenommen. Bei paarweisen
+Vergleichen wurde die Bonferroni-Korrektur angewendet.
+▪ Um die Reaktionszeit auf die Zielreize zu bewerten, wurde der
+Median der Reaktionszeit für jeden Probanden auf der Grundlage
+der Buzzer-Ereignisse geschätzt. Man beachte, dass der Median
+der Reaktionszeit berechnet werden musste, da die Reaktionszei-
+ten innerhalb eines Probanden nicht normalverteilt waren. Der
+Medianwert jedes Probanden wurde für jede Aufgabe über alle
+Probanden gemittelt, und der Unterschied zwischen den Aufga-
+ben wurde mittels eines gepaarten t-Tests getestet.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+13
+Hard- und Softwareentwicklung
+Wird im Rahmen der Abschlussarbeit Hardware oder Software entwickelt, so werden
+die verwendeten Methoden und das verwendete Material in diesem Teil beschrieben.
+Bei der Entwicklung von Hardware wird z.B. genau erläutert, welche Bauteile (auch
+von welcher Firma) verwendet wurden. Für die Softwareentwicklung werden auch die
+verwendeten Entwicklungsumgebungen genannt und wichtige Bibliotheken referen-
+ziert.
+Außerdem wird innerhalb dieses Teils ebenfalls dargestellt und begründet, welche An-
+sätze übernommen wurden. Die konkreten Modifikationen bzw. Neuentwicklung eines
+Lösungsansatzes werden ebenfalls begründet. Die tatsächliche praktische Vorge-
+hensweise, die begründet von der geplanten abweichen kann, wird (nicht zu detailliert)
+beschrieben.
+Gegebenenfalls folgt eine Validierung mit Versuchen. Hierfür muss jetzt konkret ange-
+geben werden, wie diese durchgeführt wurden, wie z.B. Anzahl der Tests, mit oder
+ohne Probanden, wie viele Probanden nahmen an den Tests teil. Wurden alle Tests
+an einem Tag durchgeführt, wenn nicht, gab es Gründe diese zu verteilen. Skizzen
+zum Ablauf der Tests mit z.B. Zeitangaben, Unterteilung der Abschnitte der Tests hel-
+fen oft!
+Außerdem sollte erläutert werden, wie die Daten (Messdaten aus dem Test der Soft-
+und Hardware ohne Probandenbeteiligung oder Daten aus dem Test mit Probanden)
+ausgewertet wurden (z.B.: mit Hilfe des t-Tests, RMSE, Mittelwert, ANOVA (bei kom-
+plexeren Statistiken)) und welche Korrekturen wo nötig waren (siehe Beispiele zuvor).
+Folgende Angaben sind notwendig:
+• Bestandteile der Hardware- und/oder Software, unter
+o Verweis auf übernommene Codeabschnitte (auch hierbei sind Zitate un-
+erlässlich, da auch Code plagiiert werden kann) und
+o Angabe zur Nutzung von bestimmten Entwicklungsumgebungen inklu-
+sive Bibliotheken und vorgefertigter Funktionen (falls vorhanden)
+• Prüfung Funktionalität
+o Anzahl und Art der Tests und Testpersonen
+o Beschreibung der aufgenommenen Messdaten
+o Erläuterung zur Auswertung der Daten (ggf. Statistik)
+2.3.5 Ergebnisse und Diskussion
+In diesem Teil werden die Ergebnisse der Arbeit dokumentiert. Hierzu gehört bei Hard-
+ware- und/oder Softwareentwicklung:
+• Abbildungen des fertigen Prototyps
+• Abbildungen der Benutzeroberfläche ggf. mit Beschreibung der Bedienungs-
+möglichkeiten, aber niemals des gesamten Quelltextes
+Bei Versuchen mit und ohne Probanden entweder zur Testung der Soft- oder Hard-
+ware oder in Probandenstudien werden die Ergebnisse nicht nur im Text systematisch
+beschrieben, sondern die einzelnen Ergebnisse übersichtlich in Tabellen und Graphi-
+ken dargestellt. Hierbei geht es nicht darum, den einzelnen Messwert darzustellen (au-
+ßer dies ist im Ausnahmefall sinnvoll oder wichtig für das Ergebnis), sondern geeignete
+Darstellungsmöglichkeiten zu wählen, wie Durchschnittswerte und Streuung pro
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+14
+Probanden und/oder Test unter bestimmten Bedingungen etc. Ggf. sollte hier auch die
+statistische Signifikanz angegeben werden. Sollte keine Statistik durchgeführt worden
+sein, sind Aussagen wie „Statistisch signifikant“ verboten! Signifikanzaussagen sind
+nur erlaubt, wenn dies eine Statistik belegt. Statistische Angaben müssen erfolgen, um
+die Validität solcher Aussagen zu stützen.
+Generell werden die Ergebnisse zunächst noch ohne eine Wertung vorgestellt. Die
+Ergebnisse sollten für den Leser übersichtlich und verständlich dargestellt werden. Au-
+ßerdem ist es besonders wichtig, diesen Teil gut zu strukturieren, so dass der Leser
+alles nachvollziehen kann.
+Anschließend werden die Ergebnisse diskutiert. Dies kann, je nach Umfang im selben
+Kapitel erfolgen, oder Ergebnisse und Diskussionen werden getrennt beschrieben. Es
+muss dem Leser aber immer klar sein, auf welche Ergebnisse sich die Diskussion be-
+zieht! In der Diskussion werden die Ergebnisse kritisch bewertet. Außerdem sollte er-
+klärt werden, ob, inwieweit und warum die erarbeiteten Ergebnisse bzw. die in der
+Probandenstudie getestete Hard- oder Software die Zielsetzung erfüllt und ob die Hy-
+pothese bestätigt oder widerlegt wurde.
+Es sollten ebenfalls Vergleiche zu in der Fachliteratur vorgestellten Ergebnissen aus
+dem Grundlagenteil gezogen werden.
+2.3.6 Zusammenfassung und Fazit
+Nach der ausführlichen Vorstellung der Ergebnisse und deren Diskussion sollte zum
+Schluss eine Zusammenfassung dieser erstellt werden. Hierbei sollten die wichtigsten
+Punkte kurz und prägnant (!) dargestellt werden. Besonders ist auf die Relevanz der
+Ergebnisse hinsichtlich bekannter Theorien oder Stand der Forschung und Entwick-
+lung einzugehen, ohne (generelle) Aussagen zu machen, die die Ergebnisse nicht
+belegen! Anschließend wird die Arbeit mit einem kleinen Ausblick in die Zukunft been-
+det. Mögliche Punkte für einen Ausblick sind Ideen zur möglichen Weiterentwicklung,
+Anregung zur Verbesserung der eigenen Methode oder des Versuchsaufbaus etc. Da-
+bei ist zu beachten, dass dieser Teil nur einen runden Abschluss darstellt und deswe-
+gen nicht zu ausführlich und ausschweifend geschrieben werden sollte.
+3 Formale Gestaltung
+Bei der formalen Gestaltung eines Textes gibt es grundsätzliche zwei Ziele:
+• Erfüllung der allgemeinen Anforderungen an einen (ingenieurs)wissenschaftli-
+chen Text
+• Erstellung eines ansprechenden und gut lesbaren Dokuments
+Als grundlegende Regel des Formatierens sollte hier das geläufige „Weniger ist mehr“
+berücksichtigt werden, was sich auf Dinge wie die Anzahl verwendeter Schriftarten,
+Schriftgrößen, Schriftformen, Kopf- und Fußzeilenelemente, Absätze, Gliederungs-
+ebenen, usw. beziehen lässt.
+3.1 Formale Gliederung
+Der folgende Aufbau des Abschlussarbeitstextes ist bindend. Textteile, die wahlweise
+weggelassen werden können, sind mit „(optional)“ gekennzeichnet.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+15
+Deckblatt
+Das Deckblatt nennt Thema, Name und Matrikelnummer des Bearbeiters, Fakultät,
+Abteilung und Fachgebiet, an welchem die Arbeit verfasst wurde, Namen des Erst-
+und Zweitprüfers, Name des Betreuers und das Abgabedatum (Datum, an welchem
+die Arbeit tatsächlich abgegeben wurde, nicht letztmöglicher Termin). Ein Beispiel hier-
+für ist in Abbildung 1 im Anhang zu finden.
+Aufgabenstellung
+Eine Kopie der Aufgabenstellung muss hinter dem Deckblatt in die Arbeit mit aufge-
+nommen werden. Dies gilt sowohl für die gedruckten Exemplare als auch die digitale
+Version.
+Abstract (optional)
+Ein Abstract ist eine auf eine Seite komprimierte Darstellung der Arbeit, die normaler-
+weise in englischer Sprache verfasst wird, auch wenn die restliche Ausarbeitung in
+deutscher Sprache verfasst wurde.
+Versicherung an Eides Statt
+Hiermit versichert der Student, die Arbeit nur mit den zugelassenen Hilfsmitteln durch-
+geführt zu haben. Ein Fehlen dieser Erklärung kann zum Nichtbestehen der vorgeleg-
+ten Arbeit führen.
+Der Text ist festgelegt und kann übernommen werden:
+„Ich versichere an Eides Statt durch meine Unterschrift, dass ich die vorste-
+hende Arbeit selbstständig und ohne fremde Hilfe angefertigt und alle Stellen,
+die ich wörtlich oder annähernd wörtlich aus Veröffentlichungen entnommen
+habe, als solche kenntlich gemacht habe, mich auch keiner anderen als der
+angegebenen Literatur oder sonstiger Hilfsmittel bedient habe.
+Ich versichere an Eides Statt, dass ich die vorgenannten Angaben nach bestem
+Wissen und Gewissen gemacht habe und dass die Angaben der Wahrheit ent-
+sprechen und ich nichts verschwiegen habe.
+Die Strafbarkeit einer falschen eidesstattlichen Versicherung ist mir bekannt,
+namentlich die Strafandrohung gemäß § 156 StGB bis zu drei Jahren Freiheits-
+strafe oder Geldstrafe bei vorsätzlicher Begehung der Tat bzw. gemäß § 161
+StGB bis zu einem Jahr Freiheitsstrafe oder Geldstrafe bei fahrlässiger Bege-
+hung.“
+Zum Abschluss muss die Erklärung mit Datum unterschrieben werden.
+Inhaltsverzeichnis
+Das Inhaltsverzeichnis enthält alle Gliederungspunkte des Textes bis zur 3. Gliede-
+rungsebene mit den zugehörigen Seitenzahlen. Die Gliederungsebenen werden durch
+Einrücken gekennzeichnet.
+Sämtliche Verzeichnisse müssen ebenfalls im Inhaltsverzeichnis auftauchen. Die Sei-
+tenzahlen werden hierbei mit römischen Ziffern angegeben, wobei das Deckblatt als
+erste Seite gezählt wird.
+Ab der Seite der Einleitung wird in arabischen Zahlen beginnend mit der Ziffer 1 ge-
+zählt.
+Abbildungsverzeichnis
+Eine Liste aller im Text verwendeten Abbildungen mit Seitenzahl und Quellenangabe
+für nicht selbst erzeugte Abbildungen. Die Abbildungen sind entweder fortlaufend num-
+meriert oder nach dem Schema <Kapitel><Nummer>.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+16
+Tabellenverzeichnis
+Eine Liste aller im Text verwendeten Tabellen mit Seitenzahl und Quellenangabe für
+nicht selbst erzeugte Tabellen. Die Tabellen sind analog zu den Abbildungen zu num-
+merieren. Ein Tabellenverzeichnis wird auch erstellt, wenn es nur eine einzige Tabelle
+gibt.
+Gibt es keine Tabelle, ist das Verzeichnis redundant.
+Abkürzungsverzeichnis
+Im Abkürzungsverzeichnis werden verwendete Abkürzungen alphabetisch sortiert auf-
+geführt und knapp erläutert. Abkürzungen sollten eher spärlich verwendet werden.
+Ausgenommen sind allgemein gebräuchliche Abkürzungen wie o.g., z.B., usw., etc.
+Formelverzeichnis (optional)
+Wenn in der Arbeit Formeln verwendet werden, tauchen im Formelverzeichnis die ver-
+wendeten Formelzeichen mit kurzer Erläuterung auf (z.B. t = Zeit, fs = samplerate).
+Haupttext
+Der eigentliche Abschlussarbeitstext mit allen zuvor vorgestellten Kapiteln.
+Literaturverzeichnis
+Das Literaturverzeichnis ist eine Liste aller Textquellen, die in der Arbeit verwendet
+wurden und auf die im Haupttext verwiesen wird.
+Zum Zitieren wird der IEEE-Standard für Ingenieure verwendet. Im Fließtext kommt
+das Zitat nach einem Satz und darauf folgt erst der, den Satz beendende Punkt.
+Wie die Zitierweise im Detail funktioniert, ist in [1] erläutert.
+Anhang
+Im Anhang ist eine Erklärung zur Verwendung von KI-Tools abzugeben. Folgende
+Punkte müssen aufgegriffen werden:
+- Welche KI-Tools wurden zum Erstellen der Arbeit verwendet?
+- Wozu wurden die Tools verwendet? Beispielsweise zum Erzeugen von Code,
+zum Erstellen von Textabschnitten, zum Übersetzen großer Textpassagen in
+die Schriftsprache, …
+- In welchem Umfang wurden die Tools verwendet? Hier ist eine Prozentangabe
+der jeweiligen Verwendungsbereiche gewünscht, z.B. „50% des Codes wurden
+mit Hife von ChatGPT erzeugt“, „Die gesamte Arbeit (100%) wurde in Englisch
+geschrieben und anschließend mit Hilfe von ChatGPT ins Deutsche übersetzt.“
+Optional können im Anhang ebenfalls ergänzende Materialien untergebracht werden,
+die zur Vollständigkeit der Arbeit wichtig erscheinen und nicht in den Hauptteil gehö-
+ren. Dazu können Baupläne, Auszüge aus dem Quelltext, o.ä. gehören. An dieser
+Stelle sei nochmals erwähnt, dass der Quelltext auch im Anhang NICHT vollständig
+abgedruckt werden soll!
+3.2 Textgestaltung
+Die Anforderungen an die Textgestaltung werden häufig über- oder unterschätzt. Ein
+gut formatiertes Dokument steigert die Lesbarkeit zwar enorm, aber trotzdem sollte der
+Aufwand für die Textformatierung einen gewissen Rahmen nicht überschreiten, denn
+auch wenn die Form den Inhalt aufwerten kann, ist ein guter Inhalt durch nichts zu
+ersetzen.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+17
+3.2.1 Schriftart
+Ein Dokument sollte nach Möglichkeit nur eine Schriftart enthalten, die sowohl für
+Überschriften als auch für den Text und die Abbildungsbeschriftungen genutzt wird.
+Gängige Schriftarten zum Verfassen wissenschaftlicher Texte sind dabei Arial und
+Times New Roman. Welche davon gewählt wird, obliegt der eigenen Präferenz.
+3.2.2 Schriftgrad
+Schriftgrößen zwischen 10pt und 12pt gelten als gut lesbar in gedruckter Form. Zu
+beachten ist, dass unterschiedliche Schriftarten bei gleicher Größenangabe unter-
+schiedlich wirken.
+Empfehlung: Schriftgröße 12pt
+3.2.3 Seitengestaltung
+Die gesamte Arbeit sollte einseitig formatiert werden, da sie am Ende auch einseitig
+gedruckt werden muss. Sinnvolle Seitenränder sind ein maßgebliches Element zur gu-
+ten Lesbarkeit von Texten. Trotzdem gibt es nicht die eine Regel für das Seitenlayout.
+Bei einseitiger Formatierung gilt grundsätzlich:
+• Linker und rechter Rand sind gleich groß, jedoch muss am linken Rand noch
+ein Bundsteg von 1cm hinzugefügt werden, damit die Ränder nach dem Binden
+auch wirklich gleich groß sind
+• Der untere Rand ist etwas größer als der obere Rand, da die optische Mitte
+höher liegt als die geometrische
+• Seitenränder sollten großzügig gewählt werden
+• Der Rand sollte vor dem Schreiben festgelegt werden und auch anschließend
+nicht mehr geändert werden
+Empfehlung: links: 3,0 – 3,5 cm
+rechts: 2,0 – 2,5 cm
+oben: 1,5 cm
+unten: 2,0 cm
+3.2.4 Kopf- und Fußzeile
+Die Kopf- und Fußzeilen sollen das Arbeiten mit einem Dokument erleichtern. Dafür
+enthalten sie nützliche Informationen wie z.B. Seitenzahl, Urhebername, Kapitelnum-
+mern und/oder Überschriften.
+Die Seitennummern befinden sich am besten unten rechts, da dies das schnelle Durch-
+blättern erleichtert und damit das schnelle Auffinden bestimmter Textstellen ermög-
+licht.
+3.2.5 Zeilenabstände
+Der Zeilenabstand hilft dem Leser dabei, die einzelnen Zeilen beim Lesen voneinander
+zu trennen. Hierbei reicht ein einfacher Zeilenabstand völlig aus.
+3.2.6 Absätze
+Neue Absätze werden durch Absatzabstände oder eine eingerückte erste Zeile ge-
+kennzeichnet. Soll ein Abstand verwendet werden, sollte keine extra Leerzeile hinzu-
+gefügt werden. Bei Bedarf kann ein etwas größerer Zeilenabstand eingefügt werden.
+Dies sollte dann das gesamte Dokument lang konsistent verwendet werden.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+18
+Außerdem sollten alle Absätze im Blocksatz verfasst werden. Um unnötig große Ab-
+stände zwischen einzelnen Wörtern zu vermeiden, sollte für das gesamte Dokument
+eine automatische Silbentrennung eingefügt werden.
+3.2.7 Hervorhebungen
+Einzelne Wörter im Text lassen sich durch Kursivschrift hervorheben. Hierbei wird der
+Lesefluss nicht unterbrochen. Wenn der Lesefluss bewusst unterbrochen werden soll
+oder die Hervorhebung zur Gliederung des Dokumentes dient, kann auch Fettschrift
+verwendet werden. Auf ganze Wörter in Großbuchstaben sollte wenn möglich verzich-
+tet werden, es sei denn es handelt sich um Eigennamen.
+3.2.8 Überschriften
+Eine einheitliche Schriftart für alle Überschriftenebenen garantiert ein übersichtliches
+Layout. Mehr als vier Gliederungsebenen sollten nicht verwendet werden, wobei auch
+die vierte Ebene nicht mehr im Inhaltsverzeichnis auftaucht und auch keine Numme-
+rierung hierfür genutzt werden sollte.
+Um ihren Sinn als roten Faden durch den Text zu erfüllen, benötigen Überschriften
+keine besonderen Formatierungen, sondern in erster Linie Platz. Eine Überschrift
+muss sich deutlich vom vorhergehenden Textblock abgrenzen und darf natürlich auch
+nicht mit dem neuen verschmelzen.
+Empfehlung: Alle Überschriften fett und mit arabischen Ziffern nummerieren (wie in
+diesem Dokument).
+SchriftgrößeEbene4 = SchriftgrößeHaupttext
+SchriftgrößeEbene3 = SchriftgrößeEbene4 + 2pt usw.
+→ bei Textgröße 12pt: Überschrift 4 = 12pt
+Überschrift 3 = 14pt
+Überschrift 2 = 16pt
+Überschrift 1 = 18pt
+Vor jeder Überschrift sollte ein Abstand in der Größe der Überschrift eingestellt wer-
+den, nach der Überschrift ein etwas kleinerer, mindestens aber in der Größe der Schrift
+des Haupttextes. Nach der Überschrift 4 sollte ein einfacher Zeilenabstand verwendet
+werden.
+3.3 Formale Einzelheiten
+Neben den Fragen der Textformatierung gibt es weitere formale Merkmale, die bei der
+Erstellung eines wissenschaftlichen Textes bzw. einer Abschlussarbeit zu berücksich-
+tigen sind.
+3.3.1 Rechtschreibung
+Natürlich sind (deutschsprachige) Arbeiten nach der neuen deutschen Rechtschrei-
+bung abzufassen. Wird die Arbeit in Englisch verfasst, so ist es wichtig, festzulegen,
+ob die amerikanische oder britische Schreibweise verwendet wird. Auf keinen Fall darf
+eine Vermischung erfolgen.
+3.3.1 Fremd- und Fachwörter
+Fremdwörter sollten in angemessener Anzahl verwendet werden, da zu viele Fremd-
+wörter einen Text unverständlich werden lassen. Sinnvoll sind Fremdwörter, wenn
+• es kein gängiges deutschen Wort für den Sachverhalt gibt
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+19
+• ein Sachverhalt ohne Fremdwort mühsam umschrieben werden müsste
+• es sich um ein Fachwort handelt
+Im Ingenieurwesen sind englische Fachwörter weit verbreitet und sollten entsprechend
+ihrer Gebräuchlichkeit durchaus eingesetzt werden. In vielen Fällen können durch Ver-
+wendung des gleichbedeutenden deutschen Wortes (wenn existent und allgemein ge-
+bräuchlich) häufige Wiederholungen im Text vermieden werden (Benutzeroberfläche
+↔ User Interface). Tatsächlich ist im Umgang mit Fachausdrücken etwas Fingerspit-
+zengefühl gefragt, um herauszufinden, wie geläufig diese sind. Sie bringen nämlich
+nichts, wenn der Leser danach nicht mehr weiß, worum es eigentlich geht.
+Unzulässig ist in jedem Fall aber die Konjugation und Deklination von englischen Wör-
+tern nach deutschen Regeln, wie z.B. „updaten“ und „downloaden“, auch wenn sie
+umgangssprachlich häufig verwendet werden.
+3.3.2 Abkürzungen
+Abkürzungen sollten sparsam verwendet werden, sofern es sich nicht um die allge-
+mein gängigen handelt (z.B. „z.B.“, „usw.“, „bzw.“, „etc.“). Alle anderen Abkürzungen
+sind bei der ersten Verwendung hinter dem ausgeschriebenen Wort in Klammern an-
+zuführen und in das Abkürzungsverzeichnis aufzunehmen. Bei einer einmal eingeführ-
+ten Abkürzung sollte für den Lesefluss im Anschluss lediglich die Abkürzung verwen-
+det werden und nicht mehr das ausgeschrieben Wort (Ausnahme sind Überschriften).
+Beispiel: „Ich schreibe meine Abschlussarbeit am Fachgebiet Systeme der Medi-
+zintechnik (SMT). Das Fachgebiet SMT hat seine Büros im Gebäude
+BB.“
+3.3.3 Zitate
+Mit Zitaten wird die Richtigkeit von Informationen nachgewiesen und Meinungen ge-
+stützt. Nach einem Zitat folgt in Klammern der Verweis auf die Quelle (siehe auch „Li-
+teraturverzeichnis“). In ingenieurwissenschaftlichen Arbeiten ist es üblich, den IEEE-
+Standard zu verwenden. Eine genauere Erklärung ist in [1] zu finden.
+Der Autor sollte selbst einschätzen können, wie wichtig die Auffindbarkeit einer ge-
+nauen Textstelle ist oder ob es ausreichend ist, ein gesamtes Kapitel als Quelle anzu-
+geben. Handelt es sich bei dem Text um eine argumentierende Schrift, ist es sicherlich
+unerlässlich, dem Leser die Möglichkeit zu geben, die zur Stützung der eigenen Aus-
+sage angegebene Textstelle leicht zu finden. Bei der Beschreibung eines Praxispro-
+jektes hingegen dienen Literaturquellen häufig nur als Referenz für allgemein bekann-
+tes und unstrittiges Wissen, so dass lediglich wichtig ist, aufzuweisen, welchem Werk
+dieses Wissen entnommen wurde.
+Direkte Zitate
+Ein direktes Zitat ist eine Textstelle, welche Wort für Wort aus dem Originaltext über-
+nommen wird. Wörtlich übernommene Textstellen werden durch Anführungszeichen
+gekennzeichnet.
+Auslassungen innerhalb eines wörtlichen Zitates werden durch „[…]“ gekennzeichnet.
+Eigene Einfügungen (zur Einpassung des Zitates in einen eigenen Satz) werden in
+eckige Klammern gesetzt. Natürlich dürfen Auslassungen und Einfügungen den Sinn
+des Originalsatzes nicht verändern!
+Beginnt oder endet ein Zitat innerhalb eines Originalsatzes, so wird das Zitat mit „…“
+ein- bzw. ausgeleitet, außer das Zitat wird in einen eigenen Satz eingebettet.
+Anführungszeichen in Zitaten werden durch einfache Hochkommata ersetzt.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+20
+Wörtliche Zitate sollen sparsam verwendet werden, da nicht seitenweise zitiert wird,
+sondern nur ein bis zwei kurze Sätze, wenn genau diese Formulierung benötigt wird.
+Eine nicht als Zitat gekennzeichnete, wörtlich übernommene Stelle ist eine der
+schlimmsten Verstöße gegen die Regeln des wissenschaftlichen Arbeitens sowie die
+meisten gängigen Prüfungsordnungen. Dies führt zwingend zum Durchfallen eines Ab-
+solventen!
+Indirekte Zitate
+Unter indirekten Zitaten versteht man Umformulierungen von Textstellen ebenso wie
+die Übernahme fremder Gedanken und Argumentationen sowie im technischen Be-
+reich von Spezifikationen. Die Zitierquelle wird nach der betreffenden Aussage ange-
+geben. Der Verweis auf den Autor kann auch im Text geschehen, trotzdem muss die
+Quelle am Ende des Satzes / Abschnittes eingefügt werden.
+3.3.4 Literaturverzeichnis
+Das Literaturverzeichnis enthält die vollständige Liste aller in der Arbeit zitierten Quel-
+len (Bücher, Zeitschriften, Konferenzartikel, Paper, Internetseiten, usw.). Das Litera-
+turverzeichnis wird chronologisch nach der Verwendung der Quellen sortiert und ent-
+hält für jeden Eintrag mindestens den Titel des Quellwerks, den Autor, den Verlag und
+das Erscheinungsjahr.
+Da Dokumente, die dem Internet entnommen wurden, nach einiger Zeit nicht mehr
+erreichbar sein könnten, sollte für derartige Quellen das Datum des Zugriffs angege-
+ben werden (siehe Literaturverzeichnis dieses Dokumentes).
+Des Weiteren sollte ein Bewusstsein dafür vorhanden sein, dass die Nachvollziehbar-
+keit von Quellen das wichtigste Element ist. Sollte eine Argumentation an einer Stelle
+maßgeblich oder ausschließlich auf einer Internetquelle beruhen, so liegt es am Stu-
+denten nachzuprüfen, ob diese Quelle auch in dem Zeitraum noch verfügbar ist, in
+dem die Arbeitet bewertet wird. Eine wichtige, nicht mehr aufzufindende Quelle wird
+seitens der Prüfer sicherlich keine Begeisterung hervorrufen. Im Zweifel sollte diese
+anderweitig abgespeichert werden.
+4 Allgemeine Tipps
+Zum Ende dieses Leitfadens sollen noch einige allgemeingültige Hinweise gemacht
+sowie die wichtigsten Stolperfallen beschrieben werden.
+4.1 Sprache und Inhalt
+• Der Leser sollte durch den Text geführt werden, d.h. neue Gliederungspunkte
+mit Einleitungen versehen und Absätze durch Überleitungen verbunden wer-
+den.
+• Kurze, prägnante Sätze sind aussagekräftiger als lange, komplizierte und ver-
+schachtelte Satzkonstruktionen. Wissenschaftliches Können wird dadurch be-
+wiesen, dass ein komplexer Sachverhalt verständlich erklärt werden kann.
+• Die „Ich“-Form gehört ebenso wenig in eine Abschlussarbeit wie Umgangsspra-
+che oder Passivumschreibungen („Man hat sich darauf geeinigt“). Ausnahme
+(bzgl. „Ich“) betreffen das bewusste Beziehen eines eigenen (zu anderen kont-
+rären) Standpunktes oder das Hervorheben einer Entscheidung im Rahmen
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+21
+einer Entwicklung. Aber auch hier sollte weitestgehend versucht werden, im
+Passiv zu bleiben.
+• Der Text sollte in seinen Gestaltungsmerkmalen einheitlich sein. Das betrifft die
+immer gleiche Verwendung von einmal eingeführten Abkürzungen genauso wie
+z.B. ein einheitliches Layout für Aufzählungen (erster Buchstabe klein oder
+groß, Punkt am Ende oder nicht, etc.).
+• In jedem Fall weiß der Verfasser mehr über das Thema, als in den Text ge-
+schrieben werden kann. In den Abschlussarbeitstext gehört nur das Wissen,
+das für das Verständnis der Arbeit wichtig ist und auch nur die Erkenntnisse,
+die etwas mit der Aufgabenstellung zu tun haben. Es sollte von Beginn an die
+Angst unterdrückt werden, dass der Text nicht lang genug werden könnte und
+der daraus resultierende Drang, diesen mit interessanten, jedoch irrelevanten
+Kapiteln künstlich zu verlängern. In der Regel reicht das relevante Material voll-
+kommen aus, um einen Text von viel zu großem Umfang zu produzieren.
+• Die Verständlichkeit des Textes steht und fällt mit einer sinnvollen Gliederung.
+Lassen sich bestimmte Kapitel trotz intensiven Versuchens nicht sinnvoll ein-
+ordnen, ist eine Umstrukturierung möglicherweise sinnvoll.
+• Die Arbeit richtet sich an Fachleute, die allgemeine Grundkenntnisse und einen
+Überblick über die Problemstellung haben. Dementsprechend müssen nur Be-
+griffe und Sachverhalte erklärt werden, die sich eingehender mit dem Thema
+befassen (bei Unsicherheit ggf. Rücksprache mit dem Betreuer halten, was er-
+klärt werden sollte und was vorausgesetzt werden kann).
+• Gerade ingenieurwissenschaftliche Texte leben von Visualisierungen durch Bil-
+der, Tabellen, Diagramme und Aufzählungen. Deren Einsatz sollte ein vernünf-
+tiges Maß allerdings nicht überschreiten.
+• Um mit den Quellen und beim Zitieren nicht durcheinander zu kommen, emp-
+fiehlt es sich mit einem Literaturverwaltungsprogramm zu arbeiten. Die Uni Du-
+isburg-Essen stellt z.B. kostenlose Citavi-Lizenzen zur Verfügung. Dieses Pro-
+gramm zur Literaturverwaltung besitzt sogar ein eigenes Word-Add-in, mit dem
+das Zitieren während des Schreibprozesses stark vereinfacht wird.
+4.2 Abschlussarbeit und Textverarbeitung
+Neben dem allseits bekannten Microsoft Word kann ebenso LaTeX als Textverarbei-
+tungsprogramm genutzt werden. LaTeX erzeugt mit Hilfe der gängigen typographi-
+schen Regeln quasi automatisch einen Text. Die Anwendung ist dafür gewöhnungs-
+bedürftiger, wenn noch nie damit gearbeitet wurde. Grundsätzlich ist der Einsatz von
+LaTeX sinnvoll, wenn innerhalb der Arbeit sehr viele mathematische Formeln verwen-
+det werden. Außerdem erzwingt die Betonung der Gliederungsstruktur den Schreiber
+zu klaren Strukturierungen des Textes.
+Bei richtiger Anwendung kann eine Textverarbeitung dem Autor dadurch viel Arbeit
+abnehmen. Bei falschem Umgang hingegen verursacht sie deutlich mehr Arbeit. Des-
+halb seien in den folgenden Abschnitten einige Hinweise zur Handhabung großer
+Texte gegeben.
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+22
+4.2.1 Mit dem Inhalt anfangen, nicht mit der Form
+Erst schreiben, dann formatieren. Wenn nach dem Schreiben jedes einzelnen Unter-
+kapitels zu viel Arbeit in die Formatierung in Form von Platzierungen von Abbildungen
+auf der Seite oder Ähnliches gesteckt wird, geht viel Zeit verloren, da diese Formatie-
+rungen mit Änderungen des Textes oder verschiedener Satzbauten obsolet sind.
+Während des Schreibens sollte sich auf selbiges konzentriert werden und lediglich da-
+rauf geachtet werden, dass Strukturinformationen wie Formatvorlagen, den richtigen
+Stellen zugeordnet werden, um zum Schluss einfach automatisierte Verzeichnisse zu
+erstellen. Die Grundformatierungen reichen in der Regel vorerst völlig aus. Detaillierte
+Formatierungen sollten zum Schluss vorgenommen werden. Lediglich die Seitenrän-
+der sollten unbedingt zu Beginn festgelegt werden, um nicht zum Schluss festzustel-
+len, dass viel zu wenig Platz für viel zu viel Text vorhanden ist.
+4.2.2 Platz schaffen durch Platz schaffen
+Die meisten Probleme bei der Formatierung entstehen am Ende dadurch, dass Ab-
+sätze oder Seitenumbrüche durch zusätzliche Leerzeilen herbeigeführt wurden. Dies
+gilt es unbedingt zu verhindern!
+Sowohl in Word als auch in LaTeX können Absätze durch bestimmte Befehle eingefügt
+werden, die nicht alles verschieben, wenn in der Mitte des Textes ein Satz verändert
+wird und erspart somit unfassbar viel Arbeit.
+Wer noch nie ein größeres Textdokument erstellt hat, wird im Internet Lösungen für
+jede Problemstellung finden. Auch wenn die Suche zuerst ein wenig Zeit kostet, spart
+es am Ende sehr viel Zeit.
+Auch ein Seitenwechsel sollte niemals mit mehreren Leerzeilen eingefügt werden.
+Hierzu gibt es in Word unter „Layout“ → „Seitenumbrüche“ sehr viele Möglichkeiten. In
+LaTeX reicht der einfache Befehl \newpage vollkommen aus.
+4.2.3 Gliedern statt Formatieren
+Um herauszufinden, ob ein Wort nun kursiv, fett oder größer geschrieben werden
+muss, sollte nicht auf das Bauchgefühl gehört werden, sondern immer die Frage ge-
+klärt werden zu welcher Struktur das Wort gehört. Ist es z.B. eine Überschrift, ein ein-
+facher Textteil, ein Zitat oder eine Bildunterschrift? Meistens lassen sich durch Beant-
+wortung dieser Frage alle weiteren klären.
+In Word bietet es sich an, für die Formatierung die Formatvorlagen zu nutzen, die von
+Word vorgeschlagen werden. Diese lassen sich durch einen Rechtsklick auf die Vor-
+lage auch nach eigenen Wünschen anpassen. Üblicherweise reicht es aus, folgende
+Formatvorlagen zu verwenden:
+• Überschriften 1 – 4
+• Textkörper
+• Kopf- und Fußzeile
+• Beschriftung
+• Aufzählungszeichen 1 – 4
+• Listennummer 1 – 4
+4.2.4 Nicht zählen – zählen lassen
+Die ohnehin knappe Bearbeitungszeit von Projekten sollte nicht mit dem manuellen
+Zählen von Abbildungen oder Tabellen verbracht werden. Um dies zu vermeiden,
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+23
+können Bilder, Tabellen, Diagramme, etc. mit einer Beschriftung versehen werden, die
+automatisch angepasst wird, sobald ein Bild entfernt oder hinzugefügt wird.
+Diese Beschriftung wird durch einen Rechtsklick auf das Element und das anschlie-
+ßende Auswählen des Punktes „Beschriftung“ erzeugt. Im nun erschienen Feld lässt
+sich ebenfalls festlegen, um was für eine Art Element (Abbildung, Tabelle, etc.) es sich
+handelt. Die entsprechenden Verzeichnisse werden dann über den Reiter „Referen-
+zen“ → „Beschriftungen“ → „Abbildungsverzeichnis einfügen“ erzeugt. Mit Hilfe dieses
+Buttons werden alle Abbildungsverzeichnisse erzeugt, die benötigt werden.
+Bei der Nummerierung der Überschriften muss darauf geachtet werden, dass diese
+nicht als Aufzählung erkannt werden und automatisch eingerückt werden.
+4.2.5 Bilder und Grafiken
+Um das Erscheinungsbild einheitlich zu gestalten, sollten beim Einfügen von Bildern
+und Grafiken einige Dinge beachtet werden:
+• Bilder und Grafiken immer mit dem gleichen Layout einfügen (Kontextmenü →
+Eigenschaften).
+• Am unproblematischsten ist meistens das Layout „Mit Text in Zeile“. Dabei wird
+das Bild an einen bestimmten Absatz gebunden, was ja auch inhaltlich in der
+Regel der Fall ist.
+• Wenn nicht unbedingt notwendig, sollte der Textfluss durch Bilder nicht unter-
+brochen werden. Das bedeutet, dass keine Bilder in den Text eingebettet wer-
+den oder neben dem Text stehen sollten.
+• Auf die genaue Positionierung der Bilder ist erst ganz zum Schluss zu achten,
+wenn im Text nichts mehr verändert wird.
+• Um Bilder zu bearbeiten kann z.B. PowerPoint benutzt werden und anschlie-
+ßend aus der einzelnen Folie eine *.jpg-Datei (Word) oder Vektorgrafik (LaTeX)
+erstellt werden, die anschließend zugeschnitten und eingefügt werden kann.
+4.2.6 Querverweise
+Wenn auf etwas verwiesen werden soll, kann in Word die Funktion „Einfügen“ →
+„Querverweise“ genutzt werden. Sämtliche Abbildungen können referenziert werden,
+so dass sich die Nummerierung ebenfalls im Text ändert und nicht am Ende auf eine
+falsche Abbildung verwiesen wird. In LaTeX ist dies mit dem Befehl \ref{} umzusetzen.
+Es kann ebenfalls auf einzelne Kapitel oder Seiten verwiesen werden, falls das ge-
+wünscht ist.
+4.2.7 Kopf- / Fußzeilen beherrschen – Abschnitte
+Es ist durchaus üblich, dass Deckblätter und Verzeichnisse anders nummeriert sind
+als der Haupttext (= Deckblatt überhaupt nicht, Verzeichnisse römisch). Ebenso kann
+der Bedarf entstehen, unterschiedliche Kopfzeilen zu verwenden. Um dies zu errei-
+chen, muss das Dokument in Word in unterschiedliche Abschnitte („Layout“ → „Seite
+einrichten“ → „Umbrüche“) unterteilt werden. Jedem Abschnitt kann anschließend eine
+eigene Nummerierung, Kopfzeile, Fußzeile, Seitenränder, etc. hinzugefügt werden.
+Um die Kopf- und Fußzeilen einzelnen Abschnitten zuzuordnen, muss darauf geachtet
+
+Systeme der Medizintechnik 11/2026 Leitfaden für Abschlussarbeiten
+24
+werden, dass im Reiter „Entwurf“ → „Navigation“ der Button „Mit vorheriger verknüp-
+fen“ deaktiviert ist. Ist dies nicht der Fall, werden die Änderungen automatisch für alle
+Abschnitte übernommen.
+4.2.8 Last but not least
+Während der Erstellung der schriftlichen Ausarbeitung sollte immer ein Backup-Doku-
+ment der aktuellen Fassung vorhanden sein, falls das Dokument mal kaputt geht oder
+der Computer abstürzt. Außerdem ist zu empfehlen, dass bei Word die automatische
+Speicherung über OneDrive aktiviert ist. Hier können die Vorgängerversionen wieder-
+hergestellt werden, falls aus Versehen etwas verstellt wurde, was nicht so einfach
+rückgängig gemacht werden kann oder der Fehler nicht gefunden wird. All das erspart
+sehr viel Arbeit und Nerven.
+
+25
+Literaturverzeichnis
+[
+1
+]
+Schreibzentrum - Technische hochschule Nürnberg, „Zitieren für Ingenieur:innen,“
+Juli 2021. [Online]. Available: https://www.th-
+nuernberg.de/fileadmin/abteilungen/sll/Dokumente/Schreibzentrum/Handouts/210
+602_Zitieren_in_den_Ingenieurwissenschaften.pdf. [Zugriff am 26 Januar 2022].
+
+26
+Anhang
+Abbildung 1: Beispiel für ein Deckblatt
+
+27
+Plagiatsbeispiel
+Im Folgenden möchte ich euch zwei Ausschnitte einer Arbeit zeigen, die tatsächlich
+2023 bei uns stattgefunden hat. Einmal eine Passage mit und einmal ohne Plagiat.
+…. Der Vorgang der Vorverarbeitung von Brustultraschallbildern mithilfe des bildge-
+führten Filteralgorithmus ist in drei Schritte unterteilt. Im ersten Schritt wurde die Kon-
+trastverstärkung des eingegebenen Brustultraschallbildes verarbeitet. Im zweiten
+Schritt erfolgte die Detailverstärkung des Brustultraschallbildes durch den bildgeführ-
+ten Filteralgorithmus. Im dritten Schritt wurde die räumliche Hochpassfilterung einge-
+setzt, um die Überschärfung der Brustultraschallbilder zu unterdrücken [35]. ….
+…. Die CNN Modelle sind sehr effektiv für Objekterkennung und werden oft in der
+Medizin verwendet. CNN Modelle sind auch sehr gut geeignet für die Brusttumorer-
+kennung. Sie können dazu verwendet werden, medizinische Bilder wie Mammogra-
+phien, Ultraschallbilder und MRT-Scans zu analysieren und Brusttumore zu erkennen.
+Sie können Tumore frühzeitig identifizieren, unregelmäßige Gewebeveränderungen
+erkennen und zwischen gutartigen und bösartigen Läsionen unterscheiden [22 - 28]
+….
+Kannst du erkennen welche Passage plagiiert wurde?
+Gar nicht so einfach für das untrainierte Auge nicht wahr?
+Übersetzen wir nun einfach mal die erste Passage mittels deepl.com/translator ins
+Englische erhalten wir
+…The process of pre-processing breast ultrasound images using the image-guided
+filter algorithm is divided into three steps. In the first step, the contrast enhancement
+of the input breast ultrasound image was processed. In the second step, the breast
+ultrasound image was enhanced in detail by the image-guided filter algorithm. In the
+third step, spatial high-pass filtering was used to suppress the over sharpening of the
+breast ultrasound images …
+Kopieren wir einfach mal diese ganze Passage in Google und schauen wir mal was
+raus kommt …..
+
+28
+…. Oje …. schon auf den ersten Blick zeigt Google fett markiert eine hohe Ähnlich-
+keit an. Gehen wir mal in das Paper selbst. Da finden wir dann im Kapitel 3.2
+… The operation of preprocessing breast ultrasound images using the image-guided
+filter algorithm is divided into three steps. In the first step, the contrast enhancement of
+the input breast ultrasound image is processed. In the second step, the detail enhance-
+ment of the breast ultrasound image is achieved by the image-guided filtering algo-
+rithm. In the third step, the spatial high-pass filtering is used to suppress the over
+sharpening of the breast ultrasound images. ….
+Jetzt sollte man sofort erkennen, dass die beiden Textpassagen praktisch identisch
+sind.
+Ist das jetzt ein Problem? …. Es steht ja eine Quelle hinter der verfassten Passage.
+Ja das ist ein Problem, denn es handelt sich um eine wörtliche (wenn auch über-
+setzte) Überlieferung derselben Formulierung. Hier hätte wörtlich Zitiert verwendet
+werden müssen, also unter Nutzung von „“. Ein Plagiat ist eine Kopie von Wissen
+und ist unabhängig der Sprache in der dieses Wissen formuliert wurde.
+Folglich ist diese Passage leider als Plagiat zu werten. Die Frage ob das ganze hier
+mit Absicht passiert ist oder vielleicht einfach Faulheit zu verdanken ist oder es viel-
+leicht schlichtweg Unwissenheit des Autors war, ist ab hier nicht weiter vor belang,
+denn schon ein einziger Plagiatsfall wie dieser ist absolut Inakzeptabel.

@@ -186,7 +186,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 1568,
+    "profiles": 1665,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -1936,7 +1936,7 @@
       "sources": [
         {
           "file": "src/ui/app.ts",
-          "line": 905,
+          "line": 909,
           "provenance": "demo",
           "titleLiteral": "Dokument ne izgleda kao završni ili diplomski rad"
         }
@@ -33929,6 +33929,1946 @@
         "font": 1,
         "size": 0,
         "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-freie-hochschule-stuttgart-sve-zavrsni",
+      "unitId": "de-freie-hochschule-stuttgart-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-freie-hochschule-stuttgart-sve-diplomski",
+      "unitId": "de-freie-hochschule-stuttgart-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-fachhochschule-fur-verwaltung-und-dienstleistung-seminarski",
+      "unitId": "de-fachhochschule-fur-verwaltung-und-dienstleistung",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-fachhochschule-fur-verwaltung-und-dienstleistung-zavrsni",
+      "unitId": "de-fachhochschule-fur-verwaltung-und-dienstleistung",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-julius-maximilians-universitat-wurzburg-med-doktorski",
+      "unitId": "de-julius-maximilians-universitat-wurzburg-med",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-dusseldorf-fachbereich-zavrsni",
+      "unitId": "de-hochschule-dusseldorf-fachbereich",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-dusseldorf-fachbereich-diplomski",
+      "unitId": "de-hochschule-dusseldorf-fachbereich",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-dusseldorf-fachbereich-sozial-und-zavrsni",
+      "unitId": "de-hochschule-dusseldorf-fachbereich-sozial-und",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-dusseldorf-fachbereich-sozial-und-diplomski",
+      "unitId": "de-hochschule-dusseldorf-fachbereich-sozial-und",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hessische-lehrkrafteakademie-sve-diplomski",
+      "unitId": "de-hessische-lehrkrafteakademie-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-kunstakademie-munster-sve-seminarski",
+      "unitId": "de-kunstakademie-munster-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-nbs-northern-business-school-hochschule-fur-management-seminarski",
+      "unitId": "de-nbs-northern-business-school-hochschule-fur-management",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-nbs-northern-business-school-hochschule-fur-management-zavrsni",
+      "unitId": "de-nbs-northern-business-school-hochschule-fur-management",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-nbs-northern-business-school-hochschule-fur-management-diplomski",
+      "unitId": "de-nbs-northern-business-school-hochschule-fur-management",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis-zavrsni",
+      "unitId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis-diplomski",
+      "unitId": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-seminarski",
+      "unitId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-zavrsni",
+      "unitId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-diplomski",
+      "unitId": "de-ostfalia-hochschule-fur-angewandte-wissenschaften",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-zavrsni",
+      "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2-diplomski",
+      "unitId": "de-hochschule-fur-technik-und-wirtschaft-berlin-f2",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-albert-ludwigs-universitat-freiburg-theologische-seminarski",
+      "unitId": "de-albert-ludwigs-universitat-freiburg-theologische",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-albert-ludwigs-universitat-freiburg-theologische-zavrsni",
+      "unitId": "de-albert-ludwigs-universitat-freiburg-theologische",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-albert-ludwigs-universitat-freiburg-theologische-diplomski",
+      "unitId": "de-albert-ludwigs-universitat-freiburg-theologische",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve-zavrsni",
+      "unitId": "de-hochschule-fur-soziale-arbeit-und-padagogik-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-heinrich-heine-universitat-dusseldorf-medizinische-doktorski",
+      "unitId": "de-heinrich-heine-universitat-dusseldorf-medizinische",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-textil-und-seminarski",
+      "unitId": "de-hochschule-niederrhein-fachbereich-textil-und",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-textil-und-zavrsni",
+      "unitId": "de-hochschule-niederrhein-fachbereich-textil-und",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-textil-und-diplomski",
+      "unitId": "de-hochschule-niederrhein-fachbereich-textil-und",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-seminarski",
+      "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-zavrsni",
+      "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski",
+      "unitId": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-deggendorf-sve-zavrsni",
+      "unitId": "de-technische-hochschule-deggendorf-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-deggendorf-sve-diplomski",
+      "unitId": "de-technische-hochschule-deggendorf-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-deggendorf-fakultat-angewandte-zavrsni",
+      "unitId": "de-technische-hochschule-deggendorf-fakultat-angewandte",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-deggendorf-fakultat-angewandte-diplomski",
+      "unitId": "de-technische-hochschule-deggendorf-fakultat-angewandte",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-europa-universitat-viadrina-frankfurt-juristische-seminarski",
+      "unitId": "de-europa-universitat-viadrina-frankfurt-juristische",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-schmalkalden-fakultat-seminarski",
+      "unitId": "de-hochschule-schmalkalden-fakultat",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-schmalkalden-fakultat-zavrsni",
+      "unitId": "de-hochschule-schmalkalden-fakultat",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-schmalkalden-fakultat-diplomski",
+      "unitId": "de-hochschule-schmalkalden-fakultat",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-mainz-fachbereich-wirtschaft-seminarski",
+      "unitId": "de-hochschule-mainz-fachbereich-wirtschaft",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-mainz-fachbereich-wirtschaft-zavrsni",
+      "unitId": "de-hochschule-mainz-fachbereich-wirtschaft",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-mainz-fachbereich-wirtschaft-diplomski",
+      "unitId": "de-hochschule-mainz-fachbereich-wirtschaft",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-mannheim-bwl-zavrsni",
+      "unitId": "de-universitat-mannheim-bwl",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-theologische-hochschule-friedensau-sve-zavrsni",
+      "unitId": "de-theologische-hochschule-friedensau-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-theologische-hochschule-friedensau-sve-diplomski",
+      "unitId": "de-theologische-hochschule-friedensau-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
+      "unitId": "de-eberhard-karls-universitat-tubingen-medizin",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-musik-freiburg-fachbereich-seminarski",
+      "unitId": "de-hochschule-fur-musik-freiburg-fachbereich",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-kiel-seminarski",
+      "unitId": "de-hochschule-fur-angewandte-wissenschaften-kiel",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-kiel-zavrsni",
+      "unitId": "de-hochschule-fur-angewandte-wissenschaften-kiel",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-leipzig-theologische-fakultat-seminarski",
+      "unitId": "de-universitat-leipzig-theologische-fakultat",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve-zavrsni",
+      "unitId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve-diplomski",
+      "unitId": "de-evangelische-hochschule-rheinland-westfalen-lippe-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-rostock-wsf-seminarski",
+      "unitId": "de-universitat-rostock-wsf",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-rostock-wsf-zavrsni",
+      "unitId": "de-universitat-rostock-wsf",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-rostock-wsf-diplomski",
+      "unitId": "de-universitat-rostock-wsf",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-seminarski",
+      "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-zavrsni",
+      "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-diplomski",
+      "unitId": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-harz-fachbereich-verwaltungswissenschaften-zavrsni",
+      "unitId": "de-hochschule-harz-fachbereich-verwaltungswissenschaften",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-westsachsische-hochschule-zwickau-fakultat-diplomski",
+      "unitId": "de-westsachsische-hochschule-zwickau-fakultat",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-westsachsische-hochschule-zwickau-fakultat-automobil-seminarski",
+      "unitId": "de-westsachsische-hochschule-zwickau-fakultat-automobil",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-westsachsische-hochschule-zwickau-fakultat-automobil-zavrsni",
+      "unitId": "de-westsachsische-hochschule-zwickau-fakultat-automobil",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-westsachsische-hochschule-zwickau-fakultat-automobil-diplomski",
+      "unitId": "de-westsachsische-hochschule-zwickau-fakultat-automobil",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-mannheim-et-zavrsni",
+      "unitId": "de-technische-hochschule-mannheim-et",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-mannheim-et-diplomski",
+      "unitId": "de-technische-hochschule-mannheim-et",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-informatik-zavrsni",
+      "unitId": "de-technische-hochschule-brandenburg-informatik",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-technische-hochschule-brandenburg-informatik-diplomski",
+      "unitId": "de-technische-hochschule-brandenburg-informatik",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-sve-doktorski",
+      "unitId": "de-universitat-stuttgart-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-gsame-doktorski",
+      "unitId": "de-universitat-stuttgart-gsame",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-informatik-doktorski",
+      "unitId": "de-universitat-stuttgart-informatik",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-fakultat-6-luft-und-doktorski",
+      "unitId": "de-universitat-stuttgart-fakultat-6-luft-und",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-fakultat-2-bau-und-zavrsni",
+      "unitId": "de-universitat-stuttgart-fakultat-2-bau-und",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-fakultat-2-bau-und-diplomski",
+      "unitId": "de-universitat-stuttgart-fakultat-2-bau-und",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski",
+      "unitId": "de-universitat-stuttgart-fakultat-2-bau-und",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-judische-studien-sve-seminarski",
+      "unitId": "de-hochschule-fur-judische-studien-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
+      "unitId": "de-hochschule-fur-angewandte-wissenschaften-landshut",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-praktische-seminarski",
+      "unitId": "de-katholische-hochschule-mainz-fachbereich-praktische",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni",
+      "unitId": "de-katholische-hochschule-mainz-fachbereich-praktische",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "de-friedrich-schiller-universitat-jena-physikalisch-doktorski",
+      "unitId": "de-friedrich-schiller-universitat-jena-physikalisch",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-padagogische-hochschule-tirol-sve-zavrsni",
+      "unitId": "at-padagogische-hochschule-tirol-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-padagogische-hochschule-tirol-sve-diplomski",
+      "unitId": "at-padagogische-hochschule-tirol-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-zavrsni",
+      "unitId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski",
+      "unitId": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-private-padagogische-hochschule-der-diozese-linz-sve-seminarski",
+      "unitId": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-private-padagogische-hochschule-der-diozese-linz-sve-zavrsni",
+      "unitId": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-medizinische-universitat-innsbruck-sve-diplomski",
+      "unitId": "at-medizinische-universitat-innsbruck-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-medizinische-universitat-innsbruck-sve-doktorski",
+      "unitId": "at-medizinische-universitat-innsbruck-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-medizinische-universitat-innsbruck-skalpell-diplomski",
+      "unitId": "at-medizinische-universitat-innsbruck-skalpell",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-medizinische-universitat-innsbruck-skalpell-doktorski",
+      "unitId": "at-medizinische-universitat-innsbruck-skalpell",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-sve-zavrsni",
+      "unitId": "at-paris-lodron-universitat-salzburg-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-sve-diplomski",
+      "unitId": "at-paris-lodron-universitat-salzburg-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-rechts-und-zavrsni",
+      "unitId": "at-paris-lodron-universitat-salzburg-rechts-und",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-rechts-und-diplomski",
+      "unitId": "at-paris-lodron-universitat-salzburg-rechts-und",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-zavrsni",
+      "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "at-paris-lodron-universitat-salzburg-fachbereich-diplomski",
+      "unitId": "at-paris-lodron-universitat-salzburg-fachbereich",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "ch-eth-lausanne-sti-diplomski",
+      "unitId": "ch-eth-lausanne-sti",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
         "margins": 1,
         "paper": 0,
         "justify": 0,

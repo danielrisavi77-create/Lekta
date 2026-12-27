@@ -175,19 +175,19 @@ const KORIJENI: Record<string, RegExp> = {
  * Zemlja koje ovdje nema cita se po zajednickim korijenima.
  */
 const NJEMACKI: Record<string, RegExp> = {
-  'seminarski': /seminararbeit|hausarbeit|studienarbeit|projektarbeit|proseminar|term paper|seminar paper/g,
-  // "Abschlussarbeit" i "wissenschaftliche Arbeit" obuhvacaju prvostupnicki i magistarski rad.
-  'završni': /bachelor|(?:abschluss|qualifikations|diplom|zulassungs)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit/g,
-  'magistarski': /master|magister|staatsexamen|(?:abschluss|qualifikations|diplom|zulassungs)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit/g,
+  'seminarski': /seminararbeit|hausarbeit|studienarbeit|projektarbeit|proseminar|term paper|seminar paper|seminar thesis|(?:wissenschaftlich|schriftlich)[a-z]* arbeit/g,
+  // "Abschlussarbeit" i "thesis" obuhvacaju prvostupnicki i magistarski rad, a "wissenschaftliche Arbeit" i seminarski.
+  'završni': /bachelor|(?:abschluss|qualifikations|diplom|zulassungs)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b/g,
+  'magistarski': /master|magister|staatsexamen|staatspr[uü]fung|wissenschaftliche hausarbeit|(?:abschluss|qualifikations|diplom|zulassungs)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b/g,
   'doktorski': /dissertation|doktor|promotion|\bph\.? ?d\b|doctoral/g,
 };
 const PO_ZEMLJI: Record<string, Record<string, RegExp>> = {
   de: NJEMACKI,
   at: NJEMACKI,
   ch: {
-    'seminarski': /seminararbeit|hausarbeit|proseminar|travaux? (?:de séminaire|écrit)|lavoro di seminario|term paper|seminar paper/g,
-    'završni': /bachelor|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit|travaux? de (?:bachelor|dipl[oô]me)|mémoire|lavoro di (?:bachelor|diploma)/g,
-    'magistarski': /master|maîtrise|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit|mémoire|lavoro di master/g,
+    'seminarski': /seminararbeit|hausarbeit|proseminar|travaux? (?:de séminaire|écrit)|lavoro di seminario|term paper|seminar paper|seminar thesis|(?:wissenschaftlich|schriftlich)[a-z]* arbeit/g,
+    'završni': /bachelor|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b|travaux? de (?:bachelor|dipl[oô]me)|mémoire|lavoro di (?:bachelor|diploma)/g,
+    'magistarski': /master|maîtrise|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b|mémoire|lavoro di master/g,
     'doktorski': /dissertation|doktor|promotion|doctorat|\bthèses?\b|dottorat|\bph\.? ?d\b|doctoral/g,
   },
   in: {

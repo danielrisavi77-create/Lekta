@@ -1,0 +1,309 @@
+Einheitliches Titelblatt der Montanuniversität verwenden 
+
+(bei Masterarbeiten, bei BA wBw-Titelblatt)
+
+Download in MU-Online unter Abschlussarbeiten!
+
+ (automatische Generierung des Titelblatts)
+
+Titel der MasterarbeitTitel der MasterarbeitDatumDatumVorname Nachname, TitelVorname Nachname, Titel
+
+Titel der Masterarbeit
+
+Titel der Masterarbeit
+
+Datum
+
+Datum
+
+Vorname Nachname, Titel
+
+Vorname Nachname, Titel
+
+(Beispielhaftes Titelblatt!)
+
+Aufgabenstellung
+
+Nur bei Master- und Bachelorarbeiten!
+
+Die Aufgabenstellung ist ein einseitiges, bei Masterarbeiten vom Lehrstuhlleiter, bei  Bachelorarbeiten vom Betreuer unterschriebenes Dokument. Die Erstellung erfolgt vom Betreuer und wird dem Verfasser noch vor Abschluss der wissenschaftlichen Arbeit ausgehändigt. Die Aufgabenstellung muss direkt nach dem Titelblatt bei jedem Exemplar der Arbeit in Original (Institutsexemplar) bzw. in Kopie mit eingebunden werden. (Siehe Richtlinie zur Erstellung wissenschaftlicher Arbeiten)
+
+Eidesstattliche Erklärung
+
+Download in MU-Online unter Abschlussarbeiten!
+
+ (automatische Generierung der Eidesstattlichen Erklärung)
+
+Ich erkläre an Eides statt, dass ich diese Arbeit selbständig verfasst, andere als die angegebenen Quellen und Hilfsmittel nicht benutzt und mich auch sonst keiner unerlaubten Hilfsmittel bedient habe. 
+
+I declare in lieu of oath, that I wrote this thesis and performed the associated research myself, using only literature cited in this volume.
+
+([Vorname] [Nachname])([Vorname] [Nachname])[Ort], [Datum][Ort], [Datum]
+
+([Vorname] [Nachname])
+
+([Vorname] [Nachname])
+
+[Ort], [Datum]
+
+[Ort], [Datum]
+
+Gleichheitsgrundsatz
+
+Aus Gründen der Lesbarkeit wurde in dieser Arbeit darauf verzichtet, geschlechtsspezifische Formulierungen zu verwenden. Es wird ausdrücklich festgehalten, dass die bei Personen verwendeten maskulinen Formen für beide Geschlechter zu verstehen sind.
+
+Danksagung
+
+Kurzfassung
+
+Abstract 
+
+Inhaltsverzeichnis
+
+1Einleitung1
+
+1.1Ausgangssituation und Problemstellung1
+
+1.2Zielsetzung und Forschungsfrage1
+
+1.3Methodische Vorgehensweise1
+
+1.4Aufbau der Arbeit1
+
+2Allgemeine Angaben zum Seitenlayout2
+
+3Theoretischer Teil3
+
+3.1....Text...3
+
+3.1.1...Text...…3
+
+3.1.2...Text...4
+
+3.2....Text...4
+
+4Praktische Fallstudie5
+
+5Zusammenfassung und Ausblick6
+
+Abbildungsverzeichnis
+
+Abbildung 1: Möglichkeiten der grafischen Darstellung von Daten3
+
+Tabellenverzeichnis
+
+Tabelle 1: Allgemeine Angaben zum Seitenlayout2
+
+Abkürzungsverzeichnis
+
+Diss. Dissertation 
+
+f.folgende Seite
+
+ff.folgende Seiten
+
+Hrsg.Herausgeber
+
+hrsg.herausgegeben
+
+o.V.ohne Verfasserangabe
+
+s. siehe
+
+S.Seite
+
+et al.et alteri oder et alii = und andere 
+
+vgl.Vergleiche
+
+zit. nach zitiert nach
+
+Die in dieser Vorlage angeführten Abkürzungen sind vor allem in Verbindung mit dem Zitieren von Literaturquellen von Bedeutung. Sie dienen nur der Veranschaulichung und sind nicht für das Abkürzungsverzeichnis der Arbeit zu verwenden, da es sich hier um allgemeine bekannte Definitionen für eine wissenschaftliche Arbeit handelt.
+
+Einleitung
+
+Nach einer Überschrift wird immer kurz erläutert, worum es im folgenden Kapitel geht. Es folgen nie zwei Überschriften direkt hintereinander.
+
+Die vorliegende Formatvorlage ist als Empfehlung für Seminar-, Bachelor-, und Masterarbeiten gedacht, die am Lehrstuhl Wirtschafts- und Betriebswissenschaften erstellt werden.
+
+Die Formatvorlage soll als Vorlage für die jeweilige Arbeit dienen und deren Erstellung in der Textverarbeitungssoftware MS Word erleichtern. Die notwendigen Formate für Text, Aufzählungen, Überschriften usw. sind bereits formatiert. Bei der Gestaltung wurde bereits auf möglichst gute Lesbarkeit geachtet. Es wird empfohlen, die definierten Formate nicht zu verändern und nur wo zwingend erforderlich zu erweitern.
+
+Im Anhang befindenden sich weitere Muster für Titelblätter. Diese sind unbedingt in der Form zu verwenden.
+
+Ausgangssituation und Problemstellung
+
+Zielsetzung und Forschungsfrage
+
+Ziel dieser Arbeit ist.... 
+
+Methodische Vorgehensweise
+
+Aufbau der Arbeit
+
+Allgemeine Angaben zum Seitenlayout
+
+Im Folgenden werden kurz die wesentlichen Parameter für das Seitenlayout dargestellt. (Siehe Tabelle 1)
+
+Tabelle 1: Allgemeine Angaben zum Seitenlayout 
+
+Papierformat
+
+A4, weißes Papier, einseitig beschrieben
+
+Seitenränder
+
+links
+
+35 mm
+
+rechts
+
+25 mm
+
+oben
+
+25 mm
+
+unten
+
+25 mm
+
+Zeilenabstand
+
+TextMehrfach 1,2 pt (vor 3pt, nach 3pt)
+
+Überschrift Ebene 1Einfach, (vor 30pt, nach 24 pt)
+
+Überschrift Ebene 2Einfach, (vor 24pt, nach 18 pt)
+
+Überschrift Ebene 3Einfach, (vor 18pt, nach 12 pt)
+
+Kopf- und FußzeileMehrfach 1,2 pt (vor 3pt, nach 3pt)
+
+Text in TabelleEinfach, (vor 3pt, nach 3 pt)
+
+Beschriftung Abb. u. Tab.Mehrfach 1,2 pt (vor 6pt, nach 6pt)
+
+FußnotenEinfach
+
+Schriftart und 
+
+Text
+
+Arial 11pt
+
+-größe
+
+Überschrift Ebene 1
+
+Arial 16pt fett
+
+Überschrift Ebene 2
+
+Arial 14pt fett
+
+Überschrift Ebene 3
+
+Arial 12pt fett
+
+Kopf- und Fußzeile
+
+Arial 11pt
+
+Text in Tabellen
+
+Arial 10pt
+
+Beschriftung von Abbildungen und Tabellen
+
+Arial 10pt fett, zentriert
+
+Fußnoten
+
+Arial 10pt
+
+Schriftsatz
+
+Blocksatz
+
+Kopfzeile
+
+Mit durchgezogener Linie als Abgrenzung zum Text
+
+Rechts: Angabe des jeweiligen Kapitels
+
+Fußzeile
+
+Ohne abgrenzende Linie
+
+Rechts: Angabe der Seitenzahl
+
+In MS Word lassen sich die unterschiedlichen Überschriften der Hauptkapitel in der Kopfzeile automatisch abbilden, indem nach jedem Kapitel ein Abschnittswechsel eingefügt.
+
+Theoretischer Teil
+
+…Text…. 
+
+....Text... 
+
+Text
+
+Text
+
+Text
+
+Text
+
+...Text... 
+
+…Text…. 
+
+Abbildung 1: Möglichkeiten der grafischen Darstellung von Daten
+
+....Text...
+
+...Text...
+
+Ab Überschriften der vierten Ordnung kann die Nummerierung entfernt werden. Diese Überschriften dienen für gewöhnlich zur kurzen Absetzung wichtiger Abschnitte. Sie sind nicht ins Inhaltsverzeichnis aufzunehmen.
+
+....Text...
+
+Praktische Fallstudie
+
+...Text
+
+Zusammenfassung und Ausblick
+
+Text....
+
+Literaturverzeichnis
+
+Anhang
+
+Muster für das Titelblatt einer Seminararbeit
+
+Titel der Seminararbeit
+
+Titel der Lehrveranstaltung
+
+[Monat] [Jahr]
+
+Vor- und Nachnamen der Ersteller
+
+Muster für das Titelblatt einer Bachelorarbeit
+
+[Titel der Bachelorarbeit]
+
+Bachelorarbeit
+
+von
+
+[Vorname] [Nachname]
+
+eingereicht am
+
+Lehrstuhl Wirtschafts- und Betriebswissenschaftender 
+
+Montanuniversität Leoben
+
+Leoben, [Monat] [Jahr]

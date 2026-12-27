@@ -1,0 +1,1588 @@
+
+
+Impressum:
+Inhalt:
+Layout:
+Marie Heyder, Christian Funk
+Nina Miriam Zebeljan,
+Hochschulkommunikation
+Bildnachweis: Titel: Donna und der Blitz
+Druck:
+Stand:
+Icons „Buch“ und „Merke“: Adobe Stock
+Dirk Kamp,
+Hausdruckerei der EvH Bochum,
+September 2026
+
+3
+Inhaltsverzeichnis
+1. Vorwort ...................................................................................................................... 4
+2. Grundsätze wissenschaftlichen Arbeitens .................................................................. 5
+3. Aller Anfang ist schwer – Hilfen im Arbeitsprozess ..................................................... 8
+3.1 Themenfindung .......................................................................................................... 8
+3.2 Arbeits- und Zeitplanung ...........................................................................................10
+3.2.1 Zeitplanung .......................................................................................................10
+3.2.2 Arbeitsplanung ..................................................................................................11
+3.3 Arbeitshilfen ..............................................................................................................13
+3.4 Literatursuche, Quellenrecherche und Internet..........................................................14
+4. Inhaltliche und formale Gestaltung ............................................................................15
+4.1 Gliederung von Haus-, Bachelor- und Masterarbeiten ...............................................16
+4.1.1 Untergliederung und Seitengestaltung ..............................................................17
+4.1.2 Seitenaufbau und Schrift ...................................................................................18
+4.2 Umgang mit fremden Gedankengut (Zitieren) ...........................................................19
+4.2.1 Umgang mit juristischer Fachliteratur ................................................................21
+4.2.2 Formate im Literaturverzeichnis ........................................................................23
+4.2.3 Einsatz von Künstlicher Intelligenz (KI) in wissenschaftlichen Arbeiten .............29
+4.3 Tabellen und Abbildungen.........................................................................................29
+4.4 Gendersensible Sprache in Studium und Forschung.................................................30
+4.4.1 Gendersensible Sprache – ein Standard wissenschaftlichen Arbeitens
+an der EvH Bochum ..........................................................................................30
+4.4.2 Umgang mit Geschlecht in Daten, Statistiken und empirischen Studien ............30
+4.5 Ethikkodex ................................................................................................................30
+Literaturverzeichnis ..............................................................................................................33
+Anhang .................................................................................................................................35
+A. Deckblatt für eine Bachelor- bzw. Masterarbeit .........................................................35
+B. Eidesstattliche Erklärung ...........................................................................................36
+C. Checkliste zum Abfassen einer wissenschaftlichen Arbeit (Selbstbefragung vor
+Abgabe der Arbeit) ....................................................................................................37
+D. Seitenformatierung ....................................................................................................38
+E. Mindmap mit dem Programm MindManager .............................................................39
+F. Richtlinien zur Sicherung guter wissenschaftlicher Praxis .........................................40
+Eigene Notizen .....................................................................................................................45
+
+4
+1. Vorwort
+Wenn Sie an der Evangelischen Hochschule Bochum (EvH Bochum) erstmals vor der Aufgabe
+stehen, eine schriftliche Arbeit anzufertigen, so soll Ihnen die folgende Handreichung Orien-
+tierung und Arbeitshilfe sein. Wenn Sie sich lediglich der Formalia bei einer Haus-, Bachelor-
+oder Masterarbeit versichern wollen, weil Sie z.B. bereits ein Seminar zu den Techniken wis-
+senschaftlichen Arbeitens besucht haben, dann steigen Sie gleich bei Kapitel 4 – „Inhaltliche
+und formale Gestaltung“ – ein. Auf Grundlagen und Techniken wissenschaftlichen Arbeitens
+und auf die Strukturierung des Arbeitsprozesses gehen die Kapitel 2 und 3 ein. Für eine Be-
+schäftigung mit weitergehenden Themen werden darüber hinaus im laufenden Text Literatur-
+hinweise gegeben.
+Bei der Anfertigung einer wissenschaftlichen Arbeit gibt es zahlreiche „Chancen“, Fehler zu
+machen. Zentrale Fehlerquellen bei der Anfertigung einer wissenschaftlichen Arbeit sind:
+• Eine unklare Fragestellung bzw. zu breite Themenwahl (z.B. „Probleme in der psycho-
+sozialen Arbeit“, „Die Soziologie des Erwachsenenalters“),
+• Inkongruenz im Aufbau (z.B. wenn eine Fragestellung oder Hypothese am Anfang auf-
+geworfen, dann aber nicht mehr weiterverfolgt wird; fehlender „Roter Faden“ in der Ar-
+gumentation),
+• Eine ungenügende Literaturbasis (z.B. mangelnde Gründlichkeit bei der Recherche,
+veraltete bzw. unwissenschaftliche Quellen, etwa aus „populärwissenschaftlichen“ Rat-
+gebern oder wenig seriösen Internet-Quellen), Informationsquellen nicht präzise nach-
+zuweisen,
+• Die eigene Meinung vor die gründliche Recherche von Fakten, empirischen Befunden
+u.ä. zu stellen,
+• Die Aneinanderreihung von Zitaten ohne eigenständige themenbezogene Kommentie-
+rung,
+• Unklarheit bzw. Vermischung von (Argumentations-)Ebenen: Unterschieden werden
+können und müssen die Beschreibung (Deskription), die Deutung (Interpretation), ei-
+gene Erfahrungen und die (kritische) Bewertung bzw. Formulierung des eigenen
+Standpunktes,
+• Formale Mängel (im Ausdruck, der Rechtschreibung, der Zitierweise u.a.; uneinheitli-
+che Quellenangaben und Formatierung).
+Die Erarbeitung dieser Handreichung resultiert auch aus den Erfahrungen einiger Dozent*in-
+nen, da sie bei Hausarbeiten, Bachelor- und Masterarbeiten immer wieder mit einer unter-
+schiedlichen Qualität von Ausarbeitungen konfrontiert sind. Mit dieser Handreichung wollen
+wir zu einer besseren Qualität und vergleichbaren Standards der Ausarbeitungen beitragen.
+Bezugspunkt hierfür ist die gültige Studienordnung, wonach das Studium auf wissenschaftli-
+cher Grundlage erfolgen soll (vgl. z.B. Studienordnung für den Studiengang Soziale Arbeit der
+EvH RWL v. 03. 2006 § 2). Wegen der Besonderheiten einzelner Fächer setzen Sie sich bitte
+mit den jeweiligen Dozent*innen in Verbindung.
+Studierende, die sich über die Handreichung hinaus intensiver mit einzelnen Themen der Ge-
+staltung des wissenschaftlichen Arbeitsprozesses, der Wissenschaftstheorie und allgemeinen
+Fragen der Studienorganisation beschäftigen möchten, seien – neben den Propädeutik-Semi-
+naren – für das Selbststudium auf die im Literaturverzeichnis mit ** markierten Bücher verwie-
+sen. Besonders empfehlenswert erscheinen uns das 2020 in fünfter Auflage erschienene Buch
+von Rudolf Bieker und Nina Westerholt zum Studium der Sozialen Arbeit und das 2023 er-
+schienene Buch von Petra Kolip und Bettina Schmidt zum Schreiben in Sozialarbeits- und
+Gesundheitswissenschaften.
+
+5
+2. Grundsätze wissenschaftlichen Arbeitens
+Wenn Sie sich vor Beginn einer schriftlichen Ausarbeitung fragen: „Was soll ich da eigentlich
+tun?“, so kommen Sie einer Antwort (auch) durch den Vergleich von wissenschaftlichem Ar-
+beiten im Unterschied zu anderen Tätigkeiten näher. Gegenstand wissenschaftlichen Arbei-
+tens kann alles sein. Der Unterschied zwischen Alltagserkenntnis und wissenschaftlichen Er-
+kenntnissen liegt darin, dass wissenschaftliches Arbeiten bestimmten Regeln unterliegt, die
+der Systematisierung und der Überprüfbarkeit von Erkenntniswegen dienen.
+Auf die Frage danach, was Wissenschaft ist, gehen wir in einem ersten Schritt näher ein. Im
+zweiten Schritt behandeln wir dann die Besonderheiten der Sprachformen und die Konventio-
+nen beim wissenschaftlichen Arbeiten.
+Umberto Eco (2010, S. 40ff.) verweist auf vier Anforderungen an eine wissenschaftliche Stu-
+die:
+1. ein klar abgrenzbarer Gegenstand,
+2. die Neuigkeit der Information,
+3. der Nutzen für Dritte,
+4. die Nachprüfbarkeit der Hypothesen.
+Das Kriterium eines klar umrissenen Gegenstandes ist nicht im materiellen Sinne zu verste-
+hen. Auch eine Primzahl, das Denken oder das Fühlen sind wissenschaftliche Gegenstände.
+Als Konsequenz aus dieser Anforderung werden (meist bereits in den ersten Kapiteln einer
+schriftlichen Ausarbeitung) die relevanten Gegenstände und Fachbegriffe geklärt. Dies gilt
+auch (und vielleicht insbesondere dann), wenn der Begriff auch in der Alltagssprache ge-
+bräuchlich ist (z.B. Jugend, Aggression, Stress). Begriffliche Klärungen können durch eine
+festgelegte Definition erfolgen oder durch eine Klarstellung des jeweiligen Begriffsverständnis-
+ses. Definitionen im wissenschaftlichen Diskurs müssen den Gegenstand präziser und umfas-
+sender beschreiben, als dies im Alltagssprachlichen üblich ist. Bei Begriffen, die komplexe
+Zusammenhänge betreffen und zu denen unterschiedliche Varianten der Interpretation üblich
+sind, ist eine begriffstheoretische Anstrengung nötig, denn nicht immer sind Begriffe im Sinne
+einer Definition festlegbar. So existieren meist unterschiedliche Bedeutungszuweisungen und
+Lesarten innerhalb der wissenschaftlichen Literatur, die Sie kennen und unterscheiden sollten
+(z.B. zu den Begriffen „Bildung“, „Integration“, „Devianz“, „Alter“). In diesen Fällen wird der
+Begriff, den es zu klären gilt, selbst zum Gegenstand Ihres wissenschaftlichen Nachdenkens
+und Sie sollten jeweils Ihr Begriffsverständnis für Ihre Fragestellung darlegen und begründen
+können.
+Das Kriterium der Neuigkeit ist bei Hausarbeiten im Rahmen des Studiums nicht immer zu
+erfüllen. Ein Weg, um sich dem Neuigkeitskriterium anzunähern, ist das In-Beziehung-Setzen
+oder Vergleichen z.B. von theoretischen Standpunkten. Auch durch kritische Reflexion und
+differenziertes Erarbeiten eines eigenen Standpunktes wird ein eigener Beitrag geleistet. Um
+dem Neuigkeitskriterium beim Schreiben von Abschlussarbeiten zu entsprechen, regen Do-
+zent*innen gelegentlich empirische Studien an. Durch Interviews mit Berufsvertreter*innen,
+Klient*innen u.a. werden neue Informationen z.B. zum besseren Verständnis des Hilfeprozes-
+ses gewonnen. Allerdings muss im Einzelfall genau geklärt werden, welche empirischen Me-
+thoden der Aufgabenstellung angemessen sind und über welches Know-how die Verfasser*in
+der Bachelor- bzw. Masterarbeit verfügen sollte. Dieses Know-how wird in Lehrveranstaltun-
+gen zu den Methoden empirischer Sozialforschung vermittelt.
+Der Nützlichkeit für Dritte lässt sich am ehesten durch die eigene Haltung und Schreibweise
+entsprechen. Stellen Sie sich während des Erarbeitungsprozesses und bei der abschließen-
+
+6
+den Korrektur immer vor, Sie hätten interessierte, aber nicht vollständig informierte Leser*in-
+nen vor sich, die Sie informieren wollen. Es muss Ihnen in der Arbeit gelingen, die Leser*innen
+von der Relevanz des Themas zu überzeugen, ihnen zentrale Begriffe und Theorien zu erklä-
+ren und bei ihnen zum Bilden einer eigenen Meinung beizutragen. Allerdings sind diese Hin-
+weise nicht so zu verstehen, dass Sie Ihre Arbeit im Stil eines Lehrbuchs verfassen!
+Unabhängig von Ecos (2010) Anforderungen geht es bei Ihrer Arbeit vor allem um einen Nut-
+zen für Sie selbst. Sie üben und dokumentieren damit das systematische Aufarbeiten von Wis-
+sen und dessen Vermittlung an andere.
+Dem vierten Kriterium Ecos – der Nachprüfbarkeit der Hypothesen – kommt eine besondere
+Bedeutung zu. Eine wissenschaftliche Ausarbeitung und die darin vertretenen Standpunkte
+sind erstens so gut wie möglich durch (Original-)Quellen zu belegen. Zweitens müssen die
+Behauptungen und Hypothesen mit Argumenten bzw. Beweisen untermauert werden, und die
+Leser*innen müssen drittens in die Lage versetzt werden, die Argumentation bzw. Beweisfüh-
+rung nachzuvollziehen, sowie sie u.U. selber weiterzuführen. Dieses Kriterium schlägt sich
+insbesondere beim Zitieren von (Original-)Quellen nieder. „Zitieren ist wie in einem Prozess
+etwas unter Beweis stellen. Ihr müsst die Zeugen immer beibringen und den Nachweis erbrin-
+gen können, dass sie glaubwürdig sind“ (Eco 2010, S. 204).
+Dies ist umso wichtiger, als im wissenschaftlichen Kommunikationsprozess die Kommunikati-
+onspartner*innen meistens abwesend sind. Sie haben lediglich ihre „Spuren“ in den von ihnen
+verfassten Texten hinterlassen und die Leser*innen müssen diese Spuren entziffern: Mit wem
+hat sich die Autor*in auseinandergesetzt, auf wen sich bezogen, an wem und warum Kritik
+geübt? Sobald Sie beginnen, Ihren Text zu verfassen, werden Sie selber zur Quelle für andere,
+in der Regel abwesende Gesprächspartner*innen und hinterlassen Ihrerseits eine eigene
+Spur.
+Um Wissenschaft lebendig zu halten und neue Erkenntnisse zu erzeugen, kommt dem selbst-
+ständigen Denken und eigenverantwortlichen Handeln im Studium besondere Bedeutung zu.
+Hier lässt sich mit Immanuel Kant (1784, S. 481) argumentieren: „Habe Muth dich deines ei-
+genen Verstandes zu bedienen!“ Sie verdeutlichen das gewonnene Verständnis für das
+Thema in einer wissenschaftlichen Arbeit, indem Sie (nach dem Darstellen der vorliegenden
+wissenschaftlichen Erkenntnisse) Ihre Bewertung des Gegenstandes bzw. – noch besser –
+eine eigene Einschätzung zur Ausgangsfrage Ihrer Arbeit geben. Insbesondere bei praxisbe-
+zogenen Themen kann dieser Handlungsgrundsatz helfen und sowohl bei der inhaltlichen
+Schwerpunktsetzung bzw. Gewichtung der einzelnen Kapitel, wie auch bei der abschließen-
+den Diskussion strukturierend wirken. Dabei gilt: Je präziser eine (Ausgangs-)Frage, umso
+konkreter kann die Antwort sein.
+Als wichtige Aufgaben wissenschaftlichen Arbeitens hebt Franck (1998, S. 19ff.) hervor:
+• das Begründen (von Hypothesen, Versuchsanordnungen u.a.),
+• das Erklären (von Entstehungsbedingungen, Zusammenhängen u.a.),
+• das Herstellen von Bezügen (zur Geschichte, anderen Wissenschaftsdisziplinen u.a.),
+• das Reflektieren von Standpunkten und Perspektiven (eigene Werte, ethische Grunds-
+ätze u.a.).
+Über die Frage nach dem Weg der Erkenntnis, nach der Objektivität und den Möglichkeiten
+und Grenzen von Wissenschaft bestehen unterschiedliche Vorstellungen. Diese werden im
+Rahmen der Wissenschaftstheorie – der Wissenschaft über die Wissenschaft – reflektiert.
+Ausführungen zu verschiedenen Wissenschaftsstandpunkten (z.B. Hermeneutik; positivisti-
+
+7
+sches Wissenschaftsverständnis) werden in dieser Handreichung nicht gemacht. Sie sind Ge-
+genstand von Lehrveranstaltungen zur Wissenschaftstheorie. Weiterführende Literaturhin-
+weise zum Thema Wissenschaftstheorie: Huppertz (1998, S. 15ff.); Poser (2012).
+Wissenschaften bedienen sich einzelner Fachsprachen. Im Unterschied zur Alltagssprache
+wird auf (wohl-)definierte Fachbegriffe gebaut. Angestrebt sind die Systematisierung, der logi-
+sche Aufbau und die Verallgemeinerbarkeit. Ein Beispiel hierfür ist das Internationale Ver-
+zeichnis der Erkrankungen ICD-11 (International Classification of Diseases; WHO 2025).
+Von großer Bedeutung für das Abfassen einer wissenschaftlichen Arbeit ist auch der Unter-
+schied zwischen Alltagssprache, poetischer und Wissenschaftssprache. Badry / Knapp / Sto-
+ckinger (2002, S. 80ff.) differenzieren beim Schreibstil zwischen subjektiv-erlebnisbetonter und
+objektiv-erkenntnisbetonter Darstellungsform. Beim subjektiv-erlebnisorientierten Schreiben
+basieren die Schilderungen wesentlich auf dem eigenen persönlichen Erleben (wie im Tage-
+buch), es besteht eine große Freiheit in der Wahl der sprachlichen Mittel (wie in einem Roman,
+einer Erzählung u.ä.) und der Stil ist durch das Verhältnis der Schreiber*in zum Gegenstand
+charakterisiert (Wahrnehmung, Bewertung, Gefühle u.a.).
+Beim objektiv-erkenntnisbetonten Schreiben tritt die schreibende Person mit ihren persönli-
+chen Bewertungen u.ä. selbst zurück, der sprachliche Ausdruck ist sachorientiert, und der Ge-
+genstand bestimmt den Schreibstil. Die eigene Meinung, Beurteilung und Bewertung folgen-
+den sachbezogenen Ausführungen und Argumentationen und in diesem Sinne ist die Darstel-
+lung der eigenen Meinung sachbezogen. Beispiele dieser Schreibformen sind das Fachbuch,
+das Protokoll und das Thesenpapier.
+Bei der Vorbesprechung einer Haus-, Bachelor- oder Masterarbeit gibt es neben formalen Fra-
+gen, z.B. nach dem Seitenumfang oder der Formatierung, oft Klärungsbedarf hinsichtlich der
+Zitationsweisen und der Literaturnachweise sowie in Bezug auf Form und Aufbau der Arbeit.
+Diese Konventionen sollen dem Umsetzen der oben formulierten Kriterien von Wissenschaft-
+lichkeit dienen.
+Merke:
+• Behauptungen ersetzen keine Argumente. Wissenschaft heißt Erklären, Sinnverste-
+hen, Argumentieren und Begründen.
+• Form und Inhalt gehören zusammen, wobei die Form der Klarheit von Inhalten dienen
+soll, mithin keinen Selbstzweck erfüllt.
+• Bandwurmsätze sind kein Zeichen von besonderer Wissenschaftlichkeit: Auch wenn
+sie in wissenschaftlichen Publikationen häufiger auftreten, ist dies kein Merkmal für
+deren wissenschaftlichen Wert.
+• In Anlehnung an Kurt Lewin, dem der Ausspruch „Nichts ist so praktisch wie eine gute
+Theorie“ zugeschrieben wird, gilt es, (auch komplexe) Zusammenhänge verständlich
+zu machen (u.a. durch Beispiele, Grafiken).
+• Aber: Manche komplexen Zusammenhänge bedürfen einer komplexen – nicht immer
+allgemeinverständlichen – Sprachform.
+Weiterführende Literaturhinweise zum Thema Wissenschaft:
+Bieker (2016, S. 46ff.);
+Franck (1998, S. 13ff.);
+
+8
+Rost (2004, S. 25ff.);
+Sesink (2012, S. 8ff.).
+3. Aller Anfang ist schwer – Hilfen im Arbeitsprozess
+Die Anfertigung einer wissenschaftlichen Haus-, Bachelor- oder Masterarbeit bedarf einer
+sorgfältigen Planung. Diese umfasst die Themenfindung, die inhaltliche Strukturierung der Ar-
+beit, die Arbeitsplanung und die Zeiteinteilung. Zu den Besonderheiten von Studiengängen
+des Sozialwesens gehört ihre Interdisziplinarität. Das bedeutet, dass Sie sich vor dem Verfas-
+sen Ihrer Haus-, Bachelor- oder Masterarbeit darüber klar werden müssen, mit welcher fachli-
+chen „Brille“ Sie Ihren Gegenstand betrachten werden: Stehen, beispielsweise, eher die sozi-
+ologischen oder eher die psychologischen Aspekte von Kommunikationsabläufen in Organi-
+sationen zur Debatte? Befassen Sie sich, wiederum beispielsweise, eher mit den sozialpoliti-
+schen Rahmenbedingungen oder eher mit den pädagogischen Konzepten familienergänzen-
+der Tageseinrichtungen für Kinder? Oder wollen Sie zwei oder mehrere disziplinäre Perspek-
+tiven gleichermaßen auf Ihre Fragestellung beziehen?
+3.1 Themenfindung
+Themen können Ihnen gestellt werden, Sie können Sie selber finden, vorschlagen und mitbe-
+stimmen. In jedem Falle stellen sich Ihnen einige Aufgaben der Klärung und Entscheidung:
+• Welches fachwissenschaftliche Interesse haben Sie an dem Thema bzw. in welchem
+Verhältnis steht es zu Ihren eigenen Vorerfahrungen?
+• Welche fachlichen und methodischen Voraussetzungen bringen Sie zur Erarbeitung
+des Themas mit?
+• Entspricht der voraussichtlich notwendige Umfang der Ausarbeitung den Vorgaben
+(minimaler und maximaler Umfang von Haus-, Bachelor- oder Masterarbeiten)?
+• „Passt“ das Thema zu dem Fach bzw. zu dem Modul, in dem die Arbeit geschrieben
+wird?
+• Wie lässt sich das Thema gegen verwandte Themen, Fragestellungen und Fächer ab-
+grenzen?
+• Welche Aspekte des Themas bedürfen der Recherche? Welche sollen im Rahmen ei-
+ner eigenständigen Fragestellung ausgearbeitet werden?
+• Welche zentrale Fragestellung (Forschungsfrage) ist mit dem Thema verknüpft?
+„Wer die Wahl hat, hat die Qual …“. Wissenschaftliches Arbeiten hat mit Neugier zu tun. Wis-
+senschaft fragt nach empirischen Grundlagen, theoretisch begründbaren Denkmodellen oder
+z.B. Lösungen von Kontroversen in Bezug auf einen Forschungsgegenstand. Dabei wird
+gründlich recherchiert und eine meist eingegrenzte wissenschaftliche Fragestellung, ein Prob-
+lem oder ein Thema möglichst widerspruchsfrei und umfassend anhand angemessener Me-
+thoden ausgearbeitet. Schriftliche Arbeiten im Rahmen Ihres Studienganges sollen zwar nach
+wissenschaftlichen Maßstäben verfasst werden, haben aber doch einen begrenzteren An-
+spruch als beispielsweise Forschungsprojekte oder Promotionsvorhaben. Die gründliche Re-
+cherche, Zusammenfassung und vergleichende Reflexion mehrerer relevanter Quellen zu ei-
+nem Thema, ihre Gewichtung und angemessene Zuordnung zu Ihrer speziellen Fragestellung
+sowie ggf. der Transfer in professionelle Handlungszusammenhänge stellen bereits eine ei-
+genständige Leistung dar.
+Wissenschaftliche Arbeiten sind somit weder langweilige Wiederholungen von bereits Bekann-
+tem in neuem Gewand noch singuläre Kunstwerke ohne Bezug zu vorhandenen wissenschaft-
+lichen Erkenntnissen. Es kommt darauf an, die oft umfangreichen Wissensbestände, Quellen
+
+9
+und Texte auf eine eigene Fragestellung, ein eigenes Erkenntnisinteresse, ein eigenes Thema
+oder Projekt hin zu befragen. Dabei müssen die „befragten“ Quellen nicht jeweils in vollem
+Umfang wiedergegeben, sondern nur diejenigen Aspekte herausgearbeitet werden, die für die
+eigene Fragestellung wichtig erscheinen. Dass dabei der ursprüngliche Sinn und Zusammen-
+hang nicht verfälscht werden darf, versteht sich von selbst.
+In diesem Sinn kann eine eigenständige Ausarbeitung an der Hochschule zum Beispiel bereits
+darin bestehen, sich ein bestimmtes Arbeitsfeld Sozialer Arbeit anzueignen, in mehreren Fa-
+cetten darzustellen, empirische Befunde auszuwerten, seine historischen, konzeptionellen,
+methodischen, evtl. politischen und rechtlichen Voraussetzungen oder Implikationen zu be-
+denken, in kritischer Betrachtung Grenzen und Möglichkeiten und evtl. Bezüge zu anderen
+Arbeitsfeldern zu diskutieren und mögliche Perspektiven aufzuzeigen. Das Kriterium der Ei-
+genständigkeit meint also keine rein private Vorliebe, sondern beschreibt die Erwartung, dass
+Sie sich eine studiengangbezogene Fragestellung zu eigen machen und begründen können.
+a) Anderes und „eigenes“ Wissen
+Das obige Beispiel macht deutlich, dass vor einer eigenständigen Beantwortung der
+zentralen Frage des gewählten Themas vorhandene Wissensbestände verfügbar ge-
+macht werden müssen. Deren Darstellung wird unter Umständen einen Großteil der
+Arbeit ausmachen und stellt bereits einen Wert im Sinne oben geforderter Eigenstän-
+digkeit dar, dennoch sollte die eigenständige Würdigung und Diskussion des Materials
+nicht auf ein kurzes Schlusswort reduziert werden (auch wenn am Ende einer solchen
+Bearbeitung oft Zeitknappheit herrscht). Bei der Abschlussdiskussion kann es sich u.U.
+herausstellen, dass eine Fragestellung möglicherweise „falsch gestellt“ wurde, was
+durchaus als Ertrag einer Arbeit gelten und als Erkenntnisfortschritt in neu bzw. präzi-
+ser gestellte Fragen umgemünzt werden kann.
+b) Persönlicher Bezug und nüchterne Distanz
+Zwischen eigenständiger Bearbeitung eines Themas und persönlicher Stellungnahme
+besteht ein Unterschied, der bereits bei der Themenwahl von Bedeutung sein kann:
+Eigenständigkeit setzt nicht unbedingt eine Verbindung zu persönlichen Präferenzen
+oder Meinungen von Autor*innen voraus. Persönliche Voten im Rahmen einer wissen-
+schaftlichen Ausarbeitung müssen nicht fehl am Platze sein, z.B. wenn es darum geht,
+bei vorliegenden Kontroversen eine eigene Position zu begründen. Insbesondere bei
+Themen, die soziale Berufe betreffen, wird die jeweils persönliche Haltung interessie-
+ren. Freilich ist darauf zu achten, dass auch hier nicht unbedingt ein persönliches Mei-
+nungsbild im Vordergrund des Interesses steht. Dies ist für die Themenwahl bedeut-
+sam, denn einerseits gilt: Ohne ein auch persönliches Interesse wird es schwerfallen,
+über einen längeren Zeitraum an einem Thema zu arbeiten und dies überzeugend in
+eine schriftliche Form zu bringen; andererseits: Ohne notwendige Distanz zum Thema
+besteht die Gefahr, eher persönliche „Glaubensbekenntnisse“ zu produzieren. Persön-
+liche oder praktische Erfahrungen können einen sinnvollen Anknüpfungspunkt für eine
+weitere reflexive Durchdringung darstellen; private ungelöste Aufgaben, persönliche
+Probleme oder eigene traumatische Erlebnisse haben sich aber eher als „Fallen“ bei
+der Themenwahl herausgestellt. Um ein zirkuläres Vorgehen („aus der Praxis für die
+Praxis“) zu vermeiden, ist es wichtig, auch kritische Distanz zum gewählten Gegen-
+stand herstellen zu können.
+c) Die richtige „Schuhgröße“
+Wer sein Thema gewählt und präzisiert hat, hat demnach schon einen wichtigen Teil
+der Arbeit geschafft, weiß aber zu diesem Zeitpunkt noch nicht, welche Ergebnisse
+erzielt werden und wie der Weg dorthin genau verläuft. Ergebnisse sollten ja auch gar
+
+10
+nicht bereits vorher feststehen, weshalb es hier nur darum gehen kann, eine einiger-
+maßen realistische Selbsteinschätzung vorzunehmen, über welche persönlichen Res-
+sourcen und forschungsmethodischen Kompetenzen Sie verfügen. Außerdem sind die
+notwendigen Rahmenbedingungen zu klären und ggf. herzustellen. Dazu gehören z.B.
+die eigene Lebens- und Arbeitssituation, der vorhandene zeitliche Rahmen, verfügbare
+Quellen, Unterstützung und Beratung durch Dozent*innen oder im privaten Umfeld,
+strukturelle Voraussetzungen wie PC-Verfügbarkeit, Finanzen usw.
+Je nach Themenstellung wird es nötig werden, das methodische Vorgehen vorab zu klären.
+Zur Klärung der mit dem Thema aufgeworfenen Fragestellung(en) ist das entsprechende Un-
+tersuchungsinstrumentarium auszuweisen: Handelt es sich um eine theoretische Reflexion,
+die Verarbeitung und Diskussion empirischer Befunde oder eine Kombination aus beidem? Im
+Rahmen Ihres Studiums können Sie in der Regel keine umfangreichen empirischen Studien
+durchführen, jedoch ist es durchaus möglich, nichtrepräsentatives empirisches Material
+exemplarisch zu erheben und z.B. im Rahmen einer Abschluss-arbeit auszuwerten. Dazu ist
+es erforderlich, um die eigene forschungsmethodische Kompetenz zu wissen oder sich die
+dafür notwendigen Ressourcen anzueignen (z.B. Interviewtechniken, Auswertungsmethoden).
+Merke:
+• Eigenständigkeit und Quellenverarbeitung stehen nicht im Widerspruch.
+• Die Themenwahl muss zu Ihren persönlichen Ressourcen passen.
+• Es gilt zu klären, welches „Instrumentarium“ zur angemessenen Behandlung eines
+Themas erforderlich ist (z.B. empirische Methoden oder Umfang der notwendigen Li-
+teraturrecherche).
+3.2 Arbeits- und Zeitplanung
+Dieses Unterkapitel vertieft noch einmal den Aspekt der Arbeits- und Zeitplanung, der oben
+bereits kurz angesprochen wurde.
+3.2.1 Zeitplanung
+Die Zeitplanung gibt Ihnen Klarheit darüber, wo Sie im Arbeitsprozess gerade stehen, was Sie
+schon geschafft haben und was noch vor Ihnen liegt. Die Zeitplanung kann Ihnen helfen, Ihr
+Stressniveau auf einem mittleren, die Arbeitsfähigkeit sichernden Niveau zu halten. Auch kön-
+nen Sie dabei etwas über sich lernen (Was kann ich gut und schnell erledigen? Wozu brauche
+ich länger? Wovor „drücke“ ich mich gerne?) und – wenn notwendig – leichter beurteilen, ob
+Änderungen im Arbeitsverhalten, den Zielsetzungen bzw. in der Zeiteinteilung notwendig sind.
+Für die tägliche Zeitplanung schlägt Seiwert (2000, S. 107ff.) die ALPEN-Methode vor:
+1. Aufgaben zusammenstellen (in einer Übersicht/Tabelle),
+2. Länge der Tätigkeiten schätzen (neben der Tätigkeit eintragen),
+3. Pufferzeit für Unvorhergesehenes einplanen (ca. 40% der Arbeitszeit),
+4. Entscheidungen über Prioritäten (Was ist besonders wichtig? Was u.U. verschiebbar?
+Was unnötig?),
+5. Nachkontrolle (Was ist gelungen? Was nicht? Warum? Was erledige ich morgen?).
+
+11
+Merke:
+• Setzen Sie sich Termine (Literatursuche bis ...; erste Gliederung bis ...).
+• Lassen Sie am Ende Ihrer Zeitplanung einen Zeitpuffer (nur 80% der Gesamtzeit ver-
+planen).
+• Überprüfen Sie (von Zeit zu Zeit) kritisch den Stand Ihrer Arbeit.
+• Kümmern Sie sich frühzeitig um Korrekturleser*innen. Diese müssen nicht vom „Fach“
+sein. Sie sollten sich tatsächlich auf Rechtschreibkorrektur und ggf. auf Verständnis-
+fragen und Formulierungshilfen beschränken.
+• Planen Sie für die Endredaktion hinreichend Zeit ein, um unnötige Formfehler zu ver-
+meiden und den „Abgabestress“ zu begrenzen.
+Weiterführende Literatur zum Zeitmanagement:
+Badry / Knapp / Stockinger (2002, S. 37ff.);
+Knigge-Illner (2006, S. 29ff.);
+Rost (2004, S. 101ff.).
+3.2.2 Arbeitsplanung
+In der zurückliegenden Schul- und Studienlaufbahn haben viele von Ihnen bereits relativ
+stabile Muster des Arbeitens entwickelt, die durch die folgenden Ausführungen ergänzt werden
+sollen.
+In dem nebenstehenden Kasten sind die wichtigen Ar-
+beitsphasen zusammengestellt.
+Zu Beginn einer wissenschaftlichen Arbeit steht die orientierende Themenfindung (s.o.). Wenn
+Sie über zentrale Fragen der Arbeit, formale Eckpunkte Klarheit gewonnen und einen ersten
+Gliederungsentwurf (s. auch Kap. 4) erarbeitet haben, gilt es an die Materialsammlung und
+weitere Themenstrukturierung zu gehen.
+Materialsammlung und weitere Themenstrukturierung setzt auf die Literatursuche und -bewer-
+tung. Zur Prüfung der Relevanz eines Buches dienen neben Titel, Erscheinungsjahr und An-
+gaben zu den Autor*innen und zum Verlag der Klappentext, die Gliederung und (wenn vor-
+handen) das Stichwortverzeichnis am Ende des Buches (s. dazu auch Rost 2004, S. 176ff.).
+Es gibt Primärliteratur (z.B. ein Buch von Sigmund Freud) und Sekundärliteratur (das Buch
+einer anderen Autor*in über die Theorien von Sigmund Freud). Suchen Sie insbesondere bei
+den für Ihre Arbeit sehr wichtigen Autor*innen Originalquellen auf.
+Im Gegensatz zum orientierenden Lesen (bei der ersten Themensuche) sollten Sie für das
+vertiefende Lesen eines Textes im Vorfeld Fragen formulieren, die Sie an den Text haben.
+Dabei handelt es sich um folgende „W-Fragen“:
+Arbeitsphasen
+1. Themenfindung
+2. Materialsammlung und
+Themenstrukturierung
+3. Lese- und Schreibphase
+4. Endredaktion
+
+12
+• Was versteht die Autor*in unter dem Gegenstand?
+• Welches Interesse verfolgt sie/er?
+• Welche Thesen vertritt sie/er dazu?
+• Mit wem bzw. welchen anderen Autor*innen setzt sie/er sich auseinander?
+• Wie untersucht die Autor*in den Gegenstand? usw.
+Nur so können Sie gezielt exzerpieren, d.h. die für Sie wesentlichen Inhalte (z.B. Definitionen,
+Theorien, empirische Befunde) in einem eigenen Text, auf Karteikarten oder am PC festhalten.
+Ausführliche Arbeitshinweise zum Lesen wissenschaftlicher Texte:
+Bohl (2008);
+Franck (1998, S. 29ff.);
+Rost (2004, S. 181ff.).
+Nun folgt die eigentliche Schreibphase. Anhand der von Ihnen überarbeiteten und präzisierten
+Gliederung und auf der Grundlage Ihrer Exzerpte schreiben Sie Kapitel für Kapitel. Sie sollten
+sich bei jedem (Teil-)Kapitel fragen: „Was ist mein Ziel dabei?“, „Was soll das Kapitel leisten?“
+und dabei immer Ihren „Roten Faden“ im Blick behalten. Dabei kann es sich durchaus erge-
+ben, dass Sie im Laufe Ihrer Arbeit Inhalt und Struktur modifizieren müssen. Ohnehin ist davon
+auszugehen, dass ein Text von Ihnen mehrfach durchgearbeitet und die Sätze „modelliert“
+werden müssen. Analogie: Nur wie ein gut durchgekneteter Hefeteig wird ein mehrfach über-
+arbeiteter Text den Leser*innen hinterher „munden“.
+Sie sollten genügend Zeit für die Endredaktion einplanen. Hier überprüfen Sie das Geschrie-
+bene und überarbeiten den Ausdruck und die Rechtschreibung. Sehr hilfreich sind dabei Kor-
+rekturleser*innen! Mit etwas Distanz (zu Ihrer Arbeit und zum Thema) lassen sich leichter Feh-
+ler, ungenaue Formulierungen und Argumentationsmängel ausfindig machen. Zur Endredak-
+tion gehört auch die Erstellung einer endgültigen Gliederung und des Deckblattes, die Aktua-
+lisierung des Literaturverzeichnisses und diverse Formatierungsarbeiten, sowie die Eidesstatt-
+liche Erklärung (s. Anhang B). Die Eidesstattliche Erklärung ist seit dem Sommersemester
+2015 auch für Hausarbeiten abzugeben.
+Merke:
+Entwerfen Sie die Einleitung zu Beginn Ihrer Arbeit, formulieren Sie sie aber erst zum Schluss
+präzise aus, denn erst am Ende wissen Sie, was Ihre Arbeit beinhaltet und welche Fragen Sie
+(wirklich) beantwortet haben.
+Dokumentieren Sie die Quellen während des Schreibprozesses kontinuierlich und vollständig.
+Das zahlt sich am Ende bei der Erstellung des Literaturverzeichnisses aus!
+Ausführliche Arbeitshinweise zum Schreiben wissenschaftlicher Texte:
+Badry / Knapp / Stockinger (2002, S. 79ff.);
+Kruse (2004, S. 185ff.);
+Rost (2003, S. 213ff.);
+Bünting / Bitterlich / Pospiech (2000).
+
+13
+3.3 Arbeitshilfen
+Der Lernprozess an einer wissenschaftlichen Hochschule baut auf das geschriebene und ge-
+sprochene Wort. In der Gedächtnisforschung hat sich jedoch gezeigt, dass Informationen, die
+über mehrere Informationskanäle übertragen werden (akustisch, visuell, taktil u.a.) besser er-
+innert werden (s. Metzig / Schuster 2003, S. 49ff.).
+Insbesondere die Arbeit mit visuellen Informationen bietet viele Möglichkeiten („Ein Bild sagt
+mehr als tausend Worte“). Aus guten Lehrbüchern sind uns Schaubilder, Grafiken und Tabel-
+len bekannt. Sie bilden wesentliche Prozesse ab und geben einen Überblick. Um den Leser*in-
+nen Ihrer Arbeit komplexere Zusammenhänge zu verdeutlichen, sollten Sie sich fragen: Wel-
+ches „Bild“ mache ich mir dazu, und wie lässt es sich für andere darstellen? Auch für den
+eigenen Arbeitsprozess lassen sich Visualisierungsstrategien nutzen. Dies beginnt beispiels-
+weise, indem Sie sich einen Arbeitsplan (z.B. in Tabellenform) anfertigen und/oder Ihre
+(Haupt-)Ziele für Ihre wissenschaftliche Arbeit auf verschiedenfarbige Zettel/Karteikarten
+schreiben. Arbeitsplan, Zettel/Karteikarten etc. sollten Sie gut sichtbar über Ihrem Arbeitsplatz
+anbringen.
+Eine weitere Möglichkeit zur Visualisierung ist die Mindmap-Technik. Ein Mindmap ist eine
+innere Landkarte, ein (individuelles) Netzwerk von Informationen, die jemand über ein Thema
+besitzt. So lässt sich beispielsweise das Mindmap nutzen, um zu Beginn der Strukturierung
+eines Themas die Aspekte zusammenzutragen, die in der Gliederung vorkommen sollen (ohne
+dass an dieser Stelle bereits nach wichtig/unwichtig unterschieden und bewertet wird). Bei der
+späteren Arbeit an einem wichtigen Text kann das Mindmap dazu dienen, die wesentlichen
+Inhalte z.B. der Argumentation zu beschreiben und die Zusammenhänge zwischen den Ein-
+zelaspekten sichtbar zu machen. Diese je individuelle und aus (Lern-)Erfahrungen gespeiste
+Karte ist beispielhaft für das Thema: „Meine Lernhilfen“ (beim Vorbereiten eines Referats) un-
+ten abgebildet.
+Dieses Mindmap erstellte eine Studentin in einer Propädeutik-Veranstaltung:
+
+14
+Wie ist vorzugehen?
+Von der Mitte eines quer gelegten Blattes aus – in die Mitte schreiben Sie das Thema – werden
+Linien gezogen. Auf diese schreiben Sie für das Thema zentrale Begriffe. Die Linien verzwei-
+gen sich weiter. Dort erscheinen konkretere Aspekte. Die Mindmaps werden durch Farben und
+Bilder „lebendig“.
+Ein Mindmap (z.B. über Ihr Abschlussarbeitsthema) kann auch wiederholt gezeichnet werden,
+um sich Entwicklungen/Veränderungen deutlich zu machen. Es gibt mit FreeMind ein kosten-
+loses Mindmap-Programm. Damit können Sie – sofern Sie Ihren zeichnerischen Talenten nicht
+trauen – Mindmaps erstellen (Beispiel mit dem Programm MindManager erstellt s. Anhang E).
+Weiterführende Literatur zu Visualisierung, Mindmaps, Gedächtnisstrategien:
+Buzan (2005);
+Knigge-Illner (2006, S. 49ff.);
+Metzig / Schuster (2003, S. 49ff.).
+3.4 Literatursuche, Quellenrecherche und Internet
+Wenn Sie Ihre Suche planen, steht neben den Printmedien (Bücher, Fachzeitschriften u.a.)
+das Internet als schneller Zugang zu Informationen zur Verfügung. Wann sind Printmedien und
+wann das Internet vorzuziehen? Die Frage ist als Entweder-oder-Frage sicher falsch gestellt.
+Beide Quellen können sich sehr gut ergänzen. So sind beispielsweise unter
+www.dnb.de/DE/Kataloge/kataloge_node.html die Bestände der Deutschen Nationalbibliothek
+durchsuchbar sowie unter www.buchhandel.de aktuelle Veröffentlichungen zum jeweiligen
+Thema im Buchhandel zu finden, und Printmedien geben Quellen im Internet an, unter denen
+aktuelles Informationsmaterial (z.B. zu Fachverbänden, Vereinen und Parteien) recherchiert
+werden kann. Das Internet liefert umfangreiche und aktuelle Informationen, aber auch Infor-
+mationen mit sehr unterschiedlicher Qualität. Insofern ist die Arbeit im Internet in besonderem
+Maße auf eine Selektion und Bewertung der jeweiligen Informationsquellen angewiesen. Für
+das Studium sind von besonderem Interesse:
+• Statistische Daten (z.B. zu Schul- und Berufsabschlüssen) des Statistischen Bundes-
+amtes, von Ämtern und Einrichtungen anderer Staaten,
+• Informationen zum Tagesgeschehen aus deutschen und internationalen Zeitungen
+und Nachrichtenmagazinen,
+• (Meta-)Suchmaschinen (z.B. www.metager.de; www.google.de;
+www.scholar.google.de),
+• Günstige Fachbücher sind bspw. recherchierbar unter www.zvab.com; www.bookloo-
+ker.de,
+• Fachportale wissenschaftlicher Einrichtungen (z.B. www.ulb.uni-muenster.de/ulb-tu-
+tor/lotse/; www.fachportal-paedagogik.de/start.html),
+• Bibliothekskataloge (z.B. der Gesamtkatalog der Bochumer Bibliotheken, www.bo-
+chumer-bibliotheken.de) und bibliothekarische Metasuchmaschinen (z.B. Karlsruher
+Virtueller Katalog: https://kvk.bibliothek.kit.edu; auch die Digitale Bibliothek: www.di-
+gibib.net/), die zahlreiche weitere Bibliothekskataloge integrieren,
+• Online-Zeitschriften (häufig gebührenpflichtig; s. auch die Elektronische Zeitschriften-
+bibliothek der EvH Bochum), Gesetzestexte und Dissertationen,
+
+15
+• Literaturverwaltungsprogramme z.B. Citavi (hierfür hat die EvH Bochum eine Lizenz)
+oder Zettelkasten (www.verzetteln.de/synapsen/).
+In Bachelor- und Masterarbeiten sind die Begriffsdefinition, die Darstellung von Theorien und
+die Diskussion verschiedener wissenschaftlicher Positionen wichtige Themen. Dafür ist die
+Suche in Fachbüchern und Zeitschriften unverzichtbar. Insbesondere kommt eine Begriffsbe-
+stimmung nicht mit einer Abfrage beispielsweise unter Wikipedia aus. Verschiedene Quellen
+gilt es hier kritisch zu prüfen und zu vergleichen und dabei die historischen sowie die Bezüge
+zu aktuellen Wissenschaftsquellen herzustellen.
+Merke:
+• Bei Internetrecherchen ist eine genaue Auswahl und Bewertung der jeweiligen Infor-
+mationsquellen notwendig, bevor diese in die eigene Ausarbeitung aufgenommen wer-
+den.
+• Es gilt, seriöse Internetquellen mit den in Fachbüchern zu findenden Angaben, Begriff-
+lichkeiten, Konzepten, Theorien u.a. zu vergleichen und in Beziehung zu setzen.
+• Das Kopieren von Inhalten aus dem Internet ohne Angabe der Quelle ist „geistiger
+Diebstahl“ und wird – bei prüfungsrelevanten Leistungen praktiziert – als Täuschungs-
+versuch gewertet und mit „nicht bestanden“ (5,0) zensiert.
+Weiterführende Literatur zur Internetsuche:
+Bieker (2016, S. 88ff.);
+Kornmeier (2016, S. 88ff.);
+Rost (2004, S. 131ff.);
+Sesink (2012, S. 68ff.).
+4. Inhaltliche und formale Gestaltung
+Formale Kriterien schriftlicher wissenschaftlicher Ausarbeitungen folgen bestimmten Konven-
+tionen. Diese sind nicht einfach nur „gute Sitten“, sondern sie dienen dazu, die wissenschaft-
+lichen Kriterien der Nachvollziehbarkeit und Überprüfbarkeit von Erkenntniswegen zu erfüllen
+und durch ihre Einheitlichkeit die wissenschaftliche Kommunikation zu erleichtern. In den fol-
+genden Abschnitten werden allgemeinverbindliche Grundsätze zum Aufbau und zur formalen
+Gestaltung ausgeführt. Darüber hinaus ist es sinnvoll, sich bei der Dozentin oder dem Dozen-
+ten, die Ihre Arbeit betreuen, über (weitergehende) spezifische Anforderungen zu informieren.
+Merke:
+Es ist von großer Bedeutung, dass wissenschaftliche Dokumente für alle zugänglich sind. Da-
+her sollten Sie bereits bei der formalen Gestaltung Ihrer Arbeit von Anfang an auf Barrierefrei-
+heit achten, um den Anforderungen an die gute Praxis des wissenschaftlichen Arbeitens ge-
+recht zu werden.
+Falls Sie Fragen zur Erstellung von barrierefreien Dokumenten haben, empfehlen wir Ihnen,
+die Angebote der Studierwerkstatt und des Bachelor-&-More-Programms zu nutzen. Zusätz-
+lich steht Ihnen der Selbstlernkurs „Workshop 6: Barrierefeiheit + Diversität“ auf der Moodle-
+
+16
+Plattform zur Verfügung (Einschreibeschlüssel: Workshop). Dieser Kurs bietet Ihnen hilfreiche
+Informationen und Anleitungen, um sicherzustellen, dass Ihre Dokumente barrierefrei gestaltet
+sind.
+4.1 Gliederung von Haus-, Bachelor- und Masterarbeiten
+Gliederungen erfüllen einen doppelten Zweck: Sie verhelfen Ihnen zu einem „Roten Faden“
+bei der Erarbeitung Ihres Themas, und sie dienen der Orientierung Ihrer Leser*innen. In aller
+Regel ist es sinnvoll, zu Beginn einer Haus- oder Abschlussarbeit eine vorläufige Gliederung
+zu erstellen, diese im Laufe der Erarbeitung immer wieder zu überprüfen und ggf. zu modifi-
+zieren und sie vor Abgabe der Arbeit nochmals an das tatsächlich Geschriebene anzupassen.
+Hilfreich ist es, sich bei der Entwicklung einer Gliederung in die Rolle der Leser*innen zu ver-
+setzen: In welcher Reihenfolge brauchen Ihre Leser*innen was von Ihnen? Wie müsste eine
+Arbeit aufgebaut sein, damit Sie selber als Leser*in dem Gedankengang gut folgen könnten?
+Aus diesem Perspektivwechsel ergibt sich meistens eine erste Vorstellung davon, welche As-
+pekte zu Ihrer Thematik gehören, und in welcher Reihenfolge die so entstehenden Kapitel
+dargestellt werden sollten.
+Grob lassen sich wissenschaftliche Arbeiten in Einleitung, Haupt- und Schlussteil gliedern.
+Zunächst sollten Ihre Leser*innen in der Einleitung erfahren, was Sie veranlasst hat, das
+Thema zu bearbeiten, von welchen Fragen und/oder Hypothesen Sie ausgehen. In die Einlei-
+tung gehören auch Aussagen zur Relevanz und Aktualität des Themas und ggf. zu persönli-
+chen Motiven für die Beschäftigung mit dem Thema. Auch eine kurze Darstellung Ihrer Vorge-
+hensweise und des weiteren Aufbaus der Arbeit empfiehlt sich an dieser Stelle.
+Für den Hauptteil der Arbeit ist es fast immer nötig, grundlegende Begriffe zu erläutern; empi-
+rische Grundlagen sowie Informationen zum Thema zusammenzustellen; evtl. historische Ent-
+wicklungen nachzuzeichnen; verschiedene Erklärungen und Theorien für das dargestellte
+Phänomen oder Problem vorzustellen und miteinander zu vergleichen; Bezüge zum jeweiligen
+Studiengang herzustellen. Dafür benötigen Sie in der Regel mehrere Kapitel, die Sie möglich-
+erweise nochmals untergliedern müssen. Bei umfangreichen Kapiteln kann es für die Lesen-
+den hilfreich sein, wenn Sie am Ende der einzelnen Kapitel kurze Zwischenbilanzen in einem
+Teilkapitel „Zusammenfassung“ ziehen.
+Die Formulierung der Kapitelüberschriften sollte angemessen sein. Unangemessen sind in der
+Regel überlange Sätze oder auch nur einzelne Stichworte. Kapitelüberschriften dürfen neu-
+gierig auf die Lektüre machen, und die Inhalte eines Kapitels sollen immer zur jeweiligen Über-
+schrift eines Kapitels passen. Kapitelüberschriften sind wie ein Versprechen, dass dann im
+Text auch eingelöst werden muss. Deshalb verbieten sich extrem kurze „Kapitel“, deren Um-
+fang z.B. nur einen Absatz oder wenige Sätze umfasst. Kapitel müssen nicht zwingend die-
+selbe Länge in einer Arbeit aufweisen, zu große Diskrepanzen sollten aber vermieden werden.
+Selbstverständlich möchten Ihre Leser*innen auch wissen, zu welchen Schlussfolgerungen
+Sie gekommen sind, ob Sie neue Erkenntnisse und/oder neue Fragen gewonnen haben, wo-
+rüber Ihres Erachtens weiter geforscht werden sollte (= Schlussteil).
+Nach dem eigentlichen Text folgen das Literaturverzeichnis, ggf. Anhänge und in jedem Fall
+Ihre Eidesstattliche Erklärung (s. Anhang B). Die Erklärung muss seit dem Wintersemester
+2015/16 auch für Hausarbeiten abgegeben werden.
+Der Aufbau der Argumentation ist insbesondere für die Gestaltung des Hauptteils wichtig. Bohl
+(2008) verweist auf folgende Wege der Argumentation:
+
+17
+• Vom Allgemeinen zum Besonderen (deduktiv) – z.B. nach der Vorstellung der Lernge-
+setze werden Beispiele ihrer Anwendung gegeben.
+• Vom Besonderen zum Allgemeinen (induktiv) – z.B. Sie schildern Fallbeispiele der Kri-
+senintervention und leiten anschließend allgemeine Grundsätze zum Vorgehen bei Pa-
+tienten in Lebenskrisen ab.
+• Chronologische Darstellung – z.B. Beschreibung der sich über die Zeit wandelnden
+Vorstellungen von Sozialer Arbeit.
+• Pro-Contra-Argumentation – z.B. Diskussion von Argumenten für und gegen die
+Vergabe von Drogen an Langzeitnutzer.
+In der Praxis der Sozialen Arbeit müssen Fragen oft mit Ja oder Nein beantwortet werden (z.B.
+Erhält eine Familie Hilfe oder nicht?). In der Wissenschaft gibt es diese Eindeutigkeit (von
+richtig oder falsch) häufig nicht. Insofern ist es auch nicht Ihre Aufgabe, diese (meist nicht
+vorhandene) Eindeutigkeit herzustellen. Dies enthebt Sie jedoch nicht der Aufgabe, nach
+gründlichem Abwägen der Argumente einen eigenen Standpunkt zu formulieren.
+Merke:
+Erst sorgfältig die wissenschaftlichen Standpunkte/Argumente darstellen, damit sich die Le-
+ser*innen ein eigenes Bild machen können, bevor Sie Ihre Bewertung vornehmen.
+Beim Schreiben des Hauptteils sich häufiger die Frage nach dem Aufbau bzw. Verlauf Ihrer
+Argumentation, dem „Roten Faden“ (bzw. den Hauptzielen) Ihrer Arbeit stellen. Dadurch wird
+klar, in welchem Umfang Sie ein jeweiliges Teilthema behandeln müssen. Mitunter kann es
+sinnvoll sein, zu weiterführenden Aspekten einen Literaturhinweis zu geben oder Hinweise
+hierzu in eine Fußnote auszulagern.
+4.1.1 Untergliederung und Seitengestaltung
+Eine grobe Gliederung von Haus-, Bachelor- bzw. Masterarbeiten wurde im Abschnitt 4.1 vor-
+gestellt. Die differenzierte Gliederung ermöglicht eine präzisere Orientierung beim inneren Auf-
+bau der Arbeit. Dieser wird in kleinere Einheiten aufgeteilt. Dies ist hilfreich für die Leser*innen,
+um die Vorgehensweise, Argumentation und Schlussfolgerungen der Autor*in nachzuvollzie-
+hen.
+Die einzelnen Teile (Unterpunkte) sind auf jeden Fall mit einer kurzen Überschrift zu versehen,
+um ersichtlich zu machen, welches Teilthema in dem jeweiligen (Teil-)Kapitel behandelt wird.
+Verwenden Sie dabei bitte Hauptworte bzw. Aussagesätze statt Fragen (Nicht: Wie wirksam
+ist die Systemische Therapie? Sondern: Wirksamkeit der Systemischen Therapie). Für die
+Ausgewogenheit der Gesamtstruktur ist es wichtig, die einzelnen Teilkapitel entsprechend ih-
+rer Bedeutung in der Haus- bzw. Abschlussarbeit zu behandeln.
+Empfohlen wird die numerische Gliederung, z.B.:
+1. Kapitel (Überschrift)
+2. Kapitel (Überschrift)
+2.1 Teilkapitel (Überschrift)
+2.2 Teilkapitel (Überschrift)
+3. Kapitel (Überschrift)
+
+18
+3.1 Teilkapitel (Überschrift)
+3.1.1 Unterpunkt (Überschrift)
+3.1.2 Unterpunkt (Überschrift)
+3.2 Teilkapitel (Überschrift)
+…
+Eine Untergliederung ist nur sinnvoll, wenn es mindestens zwei Gliederungspunkte gibt. Lite-
+raturverzeichnis, ggf. Anhang und Eidesstattliche Erklärung werden nicht als Kapitel numme-
+riert. Einleitung, Diskussion bzw. Fazit stellen hingegen normale Kapitel dar und werden ent-
+sprechend nummeriert.
+Bei der Seitengestaltung ist zu beachten, dass die erste Zeile eines Absatzes nicht am Ende
+einer Seite bzw. die letzte Zeile eines Absatzes nicht am Anfang einer Seite stehen darf. Bei
+Bachelor- und Masterarbeiten sollten außerdem die Oberkapitel jeweils auf einer neuen Seite
+oben beginnen.
+Jede Arbeit muss ein Inhaltsverzeichnis mit Seitenangaben enthalten. Dabei wird für jeden
+Gliederungspunkt nur die Anfangsseite angegeben. Abbildungs-, Tabellen- und Abkürzungs-
+verzeichnis sind in der Regel nicht notwendig. Will man sie dennoch anlegen, gelten dafür
+keine spezifischen Vorgaben.
+4.1.2 Seitenaufbau und Schrift
+Auf dem ersten Blatt der Haus-, Bachelor- oder Masterarbeit müssen folgende Angaben ge-
+macht werden: der Titel der Haus- bzw. Abschlussarbeit, die Hochschule und der Studiengang,
+die Angabe „Schriftliche Hausarbeit“ bzw. „Bachelor-“ oder „Masterarbeit“, bei schriftlichen
+Hausarbeiten auch die Bezeichnung des zugehörigen Moduls und evtl. auch der Lehrveran-
+staltung, der Name der Autor*in sowie die Matrikelnummer, sodann die Namen von Erstle-
+ser*in und Zweitleser*in bzw. der Name der Betreuungsperson und schließlich Ort (Bochum)
+und Datum der Abgabe (s. Anhang A).
+Verwenden Sie für das Titelblatt NICHT das Logo der EvH Bochum – Sie erwecken sonst den
+Eindruck, als handele es sich bei Ihrer Arbeit um eine offizielle Publikation der Hochschule.
+Das Seitenformat (Verhältnis vom beschriebenen Bereich zur Papierfläche) für Hausarbeiten
+kann sich an den geltenden Regelungen des Prüfungsamts für Abschlussarbeiten orientieren,
+s. hierfür auch die vom Prüfungsamt herausgegebenen Regelungen für die Anmeldung von
+Bachelor- und Masterarbeiten (auf der EvH-Homepage unter http://www.evh-bochum.de/in-
+dex.php/serviceseite-studierendenservicepruefungsamt.html zu finden) und Anhang D:
+• linker und rechter Rand 3,0 cm,
+• oberer und unterer Rand 3,0 cm,
+• Schriftzeichengröße 12 Pt. beim Schrifttyp Times New Roman (bzw. 11 Punkt beim
+Schrifttyp Arial), Zeilenabstand 1,5-zeilig, Blocksatztrennung, Silbentrennung,
+• die Seiten müssen durchgehend nummeriert werden (Seitennummer oben rechts ca.
+1,5 cm vom oberen Rand). Das Deckblatt zählt als erste Seite, die Seitenzahl wird aber
+auf dem Deckblatt nicht angegeben,
+• Kopf- und Fußnoten: Schriftgröße 10 Punkt (Times New Roman; Arial 9 Punkt; einzei-
+lig).
+
+19
+Die Hinweise auf die jeweils verwendete Literatur können direkt im Text erfolgen oder in Fuß-
+noten gemacht werden. Sie am Ende des Kapitels oder der Arbeit zu platzieren, ist leserun-
+freundlich, weil die Leser*innen dann immer wieder blättern müssen. Fußnoten, die keine
+Quellenangaben darstellen, sollten nur kurze Weiterführungen oder Erläuterungen enthalten,
+die nicht unmittelbar in den Text gehören, weil sie den Lesefluss stören würden. Sie müssen
+am Ende der jeweiligen Seite eingefügt und durchnummeriert werden. Die Fußnotenzahl soll
+an derjenigen Textstelle eingefügt und hochgestellt sein, auf die sie sich bezieht (ohne Klam-
+mer).
+Hinsichtlich des Umgangs mit Leerzeichen, Bindestrichen, Gedankenstrichen, Ersetzungsstri-
+chen, Satzzeichen, Klammern, Punkten usw. gilt die deutsche Rechtschreibung.
+Sowohl Abschluss- als auch Hausarbeiten bzw. andere schriftliche Prüfungsleistungen wäh-
+rend des Studiums müssen eine Eidesstattliche Erklärung beinhalten (s. Anhang B).
+Bachelor- bzw. Masterarbeiten müssen in zweifacher Ausfertigung mit Klebe- bzw. Festbin-
+dung abgegeben werden (keine Spiralbindung oder Klemmordner). Zusätzlich ist die Arbeit als
+Word-Datei auf CD beizufügen. Andere schriftliche Arbeiten reichen Sie bitte mit Heftstreifen
+oder im Klemmordner (keine Klebebindung) ein.
+4.2 Umgang mit fremden Gedankengut (Zitieren)
+Zum wissenschaftlichen Arbeiten gehört die Verwendung von fremdem Gedankengut. Es geht
+darum, Sachverhalte zu veranschaulichen, eigene Argumente zu belegen oder den eigenen
+Auffassungen gegensätzliche Standpunkte zu entkräften bzw. zu widerlegen. Dies gelingt
+dann gut, wenn nicht nur das Werk und die betreffende Seitenzahl angeführt werden – aus der
+Quelle sollte auch zitiert werden. Dies wird in der Regel in zwei Grundformen durchgeführt –
+als wörtliches Zitat oder als paraphrasierte, sinngemäße Wiedergabe der Inhalte. Beide Vor-
+gehensweisen haben gemeinsam, dass sich die Verfasser*innen an eine primäre oder sekun-
+däre Quelle anlehnen. Die Autor*innen sollen eine möglichst originelle Darstellung ihrer Aus-
+einandersetzung mit dem Thema vorlegen und deshalb nur aussagekräftige Zitate in den ei-
+genen Text aufnehmen. Eine Aneinanderreihung von wörtlichen Zitaten und Paraphrasierun-
+gen wird in der Regel als Mangel an Originalität und Qualität betrachtet und sollte vermieden
+werden.
+Formal sind bei der Verwendung von fremdem Gedankengut folgende Grundsätze zu beach-
+ten:
+• Wörtliches Zitieren in Form von wortwörtlicher Wiedergabe einer Äußerung ist in An-
+führungszeichen einzurahmen, z.B. „So entsteht durch die unzähligen Interaktionen
+des Alltags ganz allmählich die Fähigkeit des Kindes, sich von der unmittelbaren Er-
+fahrung, der unmittelbaren Reaktion anderer auf sein Verhalten zu lösen“ (Mogge-Grot-
+jahn 2011, S. 93). Bei einem wörtlichen Zitat am Ende eines Satzes steht der den Satz
+schließende Punkt hinter der schließenden Klammer der Quellenangabe. Der Wortlaut
+des Zitats muss der Vorlage genau entsprechen – auch hinsichtlich der Zeichenset-
+zung. Jede Veränderung des zitierten Textes, insbesondere Auslassungen sowie auch
+Ergänzungen, ist sichtbar zu machen, indem sie durch eckige Klammern angezeigt
+wird, wie z.B. „So entsteht […] allmählich die Fähigkeit des Kindes, sich von […] der
+unmittelbaren Reaktion anderer auf sein Verhalten zu lösen“ (Mogge-Grotjahn 2011,
+S. 93). Die drei Punkte in eckigen Klammern stehen für den ausgelassenen Textteil
+innerhalb (!) eines vollständig zitierten Satzes. Drei Punkte in eckigen Klammern zu
+
+20
+Beginn oder Ende eines zitierten Satzteils sind somit überflüssig. Einer vorgenomme-
+nen Hervorhebung im zitierten Text muss unmittelbar ein Hinweis in eckigen Klammern
+folgen, wie z.B. [meine Hervorhebung] oder [Hervorhebung des Verfassers]. – Sollte
+eine Hervorhebung bereits im Original vorhanden sein, empfiehlt sich ebenfalls ein ent-
+sprechender Hinweis: [Hervorhebung im Original].
+• Paraphrasieren. Dabei handelt es sich um die Wiedergabe der Inhalte eines verwen-
+deten Textabschnitts mit eigenen Worten, z.B.: Mogge-Grotjahn beschreibt als wesent-
+lichen Aspekt des Sozialisationsprozesses die allmählich entstehende Fähigkeit des
+Kindes, sich von unmittelbaren Erfahrungen und den Reaktionen anderer zu lösen (vgl.
+Mogge-Grotjahn 2011, S. 93).
+o Hinweis: Eine Anrede beim Paraphrasieren ist unüblich und gilt als stilistische
+Schwäche. (Also nicht: Frau Prof. Mogge-Grotjahn beschreibt als Gegenstand
+…)
+Beide Formen müssen mit Angaben zu der Quelle versehen werden, aus der sie entnommen
+wurden. Es geht dabei um das Prinzip der Nachvollziehbarkeit und Nachweisbarkeit. Zu ach-
+ten ist auch auf den ursprünglichen Sinngehalt der Aussage der Autor*in. Bei längeren wörtli-
+chen Zitaten (mehr als 40 Wörter) empfiehlt es sich, das Zitat optisch als Blockzitat abzuheben.
+Ein Blockzitat beginnt in einer neuen Zeile und wird zur Gänze (also jede Zeile) eingerückt.
+Eine Kursivsetzung von wörtlichen Zitaten wird generell nicht empfohlen.
+Der Quellennachweis erfolgt meist unmittelbar im Text (manchmal auch als Fußnote, insbe-
+sondere in juristischen Arbeiten). Der Kurznachweis besteht aus dem Nachnamen der Au-
+tor*in, dem Jahr der Publikation und der Seitenzahl. Dabei ist kein Komma zwischen dem
+Nachnamen der Autor*in und dem Jahr zu setzen, sondern zwischen Jahr und Seitenzahl.
+Mehrere Quellen werden mit einem Semikolon getrennt. Nachfolgend einige Beispiele für eine
+Zitation in Klammern bei einem, zwei und drei Autor*innen (Niederhäuser 2006, S. 57; Metzig
+/ Schuster 2003, S. 50; Badry / Knapp / Stockinger 2002, S. 77; s.o. für weitere Beispiele). Hat
+ein Werk mehr als drei Autor*innen, ist nur der Nachname der ersten Autor*in anzuführen,
+gefolgt von „u.a.“ sowie dem Erscheinungsjahr und der Seitenzahl, z.B.: (Zwingmann u.a.
+2015, S. 43). Sollten allerdings zwei Quellenangaben auf diese Weise zur gleichen Zitierung
+verkürzt werden, so sind so viele Autor*innen anzuführen, bis die Eindeutigkeit der Unterschei-
+dung erreicht ist (danach ist „u.a.“ anzugeben). Werden die Quellen im Text angegeben, wird
+der Sinnzusammenhang aus direktem oder indirektem Zitat sowie Quellenangabe stets mit
+einem Punkt nach der Klammer mit der Quellenangabe abgeschlossen.
+Wenn die paraphrasierten Inhalte aus zwei Seiten des Originaltextes stammen, wird hinter der
+Seitenangabe ein „f.“ gesetzt: z.B. (Niederhäuser 2006, S. 26f.). Wenn es sich um eine Inhalts-
+darstellung aus mehreren Seiten des Originaltextes handelt, dann stehen hinter der Seitenan-
+gabe „ff.“: z.B. (Niederhäuser 2006, S. 57ff.). In der Regel wird bei der Quellenangabe zum
+paraphrasierten Text das Kürzel „vgl.“ verwendet: z.B. (vgl. Niederhäuser 2006, S. 65f.). Ur-
+sprünglich war dies als Aufforderung an die Leser*innen gedacht, einen inhaltlichen Vergleich
+vorzunehmen. Heute wird es meist verwendet, um zwischen einem direkten Zitat und einer
+Paraphrasierung zu unterscheiden. Da der Gebrauch uneinheitlich ist, kann es ratsam sein,
+die jeweilige Betreuungsperson nach ihrer Meinung dazu zu fragen.
+Wird in aufeinanderfolgenden Sätzen oder Absätzen mehrmals auf dieselbe Quelle Bezug ge-
+nommen, wird empfohlen, jeweils den vollständigen Kurznachweis einzufügen. Abkürzungen
+wie „ebd.“ („ebenda“) oder „a.a.O.“ („am angegebenen Ort“) sollten also nicht verwendet wer-
+den. Wollen Sie von dieser Empfehlung abweichen, klären Sie dies bitte vorab mit der jeweili-
+gen Betreuungsperson.
+
+21
+Häufig müssen Sie sich in einer Hausarbeit auf Gedanken und Aussagen beziehen, die bereits
+wörtliche oder sinngemäße Zitate darstellen. Autor*innen benutzen also eine Quelle und zitie-
+ren aus ihr, ohne die Originalquelle selbst gelesen zu haben. Es handelt sich dann um sog.
+Sekundärzitate (auch Zitate aus zweiter Hand genannt). Diese sind zwar zulässig, haben je-
+doch eine Schwachstelle – man muss sich auf die Richtigkeit der Angaben der/des Zitierenden
+verlassen. Da in der wissenschaftlichen Arbeitsweise der Grundsatz eigener Augenschein-
+nahme über alles steht, sind die Sekundärzitate nur eine Notlösung. Wenn es sich also um
+grundlegend bedeutendes Gedankengut für das zu bearbeitende Thema der Haus- bzw. Ab-
+schlussarbeit handelt, ist es erforderlich, sich auf die Primärquellen zu stützen.
+Lässt sich die eigene Meinung nur mit einem Sekundärzitat belegen (da das Original nur unter
+großem Aufwand zu beschaffen wäre), müssen die Autor*innen die Quelle anzeigen, aus der
+es entliehen wurde. Das ist am deutlichsten durch die Angabe beider Quellen möglich – sowohl
+der sekundären als auch der primären Quelle, z.B. (Nissen 1989, S. 35, zitiert in Hülshoff 2006,
+S. 68). Die Originalquelle steht dabei an erster Stelle, und dann wird angegeben, wo man diese
+Inhalte gefunden hat. Im Literaturverzeichnis muss unbedingt aufgeführt werden, welche Quel-
+len Sie selbst verwendet haben. In der Regel wird im Literaturverzeichnis also nur die verwen-
+dete Sekundärquelle angegeben, sollte Ihnen die Primärquelle nicht vorgelegen haben. Ob im
+Einzelfall dann auch die Primärquelle aufgenommen werden muss, klären Sie bitte mit der
+jeweiligen Betreuungsperson.
+Merke:
+• Die aus fremden Werken verwendeten Inhalte dürfen nicht dazu verführen, sie unkri-
+tisch zu übernehmen.
+• Ein kompetenter Umgang mit fremdem Gedankengut verlangt danach, zuerst zu ihm
+eine (gedankliche und sprachliche) Distanz einzunehmen und die Aspekte als „Pro“
+und „Contra“ zu diskutieren.
+4.2.1 Umgang mit juristischer Fachliteratur
+Bei der Anfertigung von Hausarbeiten, Bachelor- und Masterarbeiten zu juristischen Themen
+müssen Sie häufig aus Gesetzen zitieren, auf Gerichtsentscheidungen verweisen bzw. Kom-
+mentare oder juristische Lehrbücher als verwendete Literatur angeben. Dabei sind die folgen-
+den Vorgaben zu beachten, die z.T. von den allgemeinen Zitierregeln abweichen:
+• Rechtsprechung
+Hier reicht regelmäßig die Angabe von Gericht und Fundstelle (in einer Zeitschrift oder
+Entscheidungssammlung).1
+Beispiel: BGH FamRZ 2002, 478.
+1 Wenn in einer anderen Quelle (z.B. in einem Aufsatz oder einem Kommentar) eine Gerichtsentscheidung als Nachweis für eine
+Aussage herangezogen wird, sollten Sie auch in Ihrer Arbeit auf diese Gerichtsentscheidung verweisen und nicht nur auf die
+Quelle, die Sie selbst gelesen haben. Wenn möglich, sollten Sie die Gerichtsentscheidung selbst einmal anschauen; falls Sie
+diese aber nicht finden können, müssten Sie die Gerichtsentscheidung als Zitat aus zweiter Hand (Sekundärzitat) angeben (also
+z.B. „BGH FamRZ 1956, 350, zitiert nach Goldberg BdW 4/2009, S. 137“).
+
+22
+Zitiert man die Entscheidung aus dem Internet (immer mehr Gerichte stellen ihre Ent-
+scheidung ins Netz), sollte auf jeden Fall das Entscheidungsdatum sowie das Akten-
+zeichen hinzugefügt werden, um Verwechslungen zu vermeiden.
+Beispiel: BVerfG, Beschluss vom 21.07.2010 – 1 BvR 420/09 –; zit. nach
+http://www.bverfg.de/entscheidungen/rs20100721_1bvr042009.html (Abruf am
+08.06.2012).
+• Kommentare
+Hier werden nicht die Seitenzahlen genannt, sondern die §§ und Randnummern; zu-
+dem ist darauf zu achten, dass die Autoren der Kommentierung genannt werden (meis-
+tens werden die verschiedenen Paragrafen von verschiedenen Autoren kommentiert).
+Beispiele: Palandt-Diederichsen § 1666 BGB, Rdn. 16 (oder Diederichsen in Palandt §
+1666 BGB, Rdn. 16); Meysen in FK-SGB VIII § 8a, Rdn. 9; Fieseler / Goldberg in GK-
+SGB VIII § 52, Rdn. 6. (Statt Rdn. können Sie auch Rn oder Rz benutzen.)
+• Juristische Lehrbücher
+Auch in vielen juristischen Lehrbüchern ist es üblich, das Buch mit Randnummern zu
+versehen. In diesem Falle sollten Sie auf diese Randnummern verweisen und nicht auf
+die Seitenzahlen.
+Beispiel: Deichsel in Brühl / Deichsel / Nothacker 2005, Rdn. 512.
+• Gesetzestexte
+Der Wortlaut von Paragrafen muss grundsätzlich nicht in der Arbeit wiedergegeben
+werden. Vielmehr kommt es auf die Anwendung der Paragrafen an bzw. auf die Erläu-
+terung, welche Tatbestandsmerkmale genannt sind, wie die benutzten unbestimmten
+Rechtsbegriffe ausgelegt werden, welche Besonderheiten es hinsichtlich der Rechts-
+folgen gibt. Nur wenn Sie einen Paragrafen sehr ausführlich beschreiben möchten,
+können Sie ihn zuvor einmal im Wortlaut niederschreiben (dann aber in kleinerer
+Schrift). Alternativ könnten Sie ggf. die verwendeten Paragrafen im Anhang aufführen
+(z.B. als Service für die nicht-juristischen Gutachter*innen). Im Text reicht es aus, wenn
+Sie den Paragrafen in Klammern nennen, eine Fußnote ist nicht erforderlich (und auch
+keine Nennung der Gesetzessammlung, aus der Sie den Paragrafen zitiert haben).
+Beispiel: „Bei gewichtigen Anhaltspunkten für eine Kindeswohlgefährdung müssen die
+MitarbeiterInnen des ASD eine Gefährdungseinschätzung vornehmen (§ 8a Abs. 1
+Satz 1 SGB VIII). Unter dem Begriff der gewichtigen Anhaltspunkte werden ‚konkrete
+Hinweise oder ernst zu nehmende Vermutungen für eine Gefährdung‘ verstanden.“
+(Meysen in FK-SGB VIII § 8a, Rdn. 12) oder „Aus § 8a Abs. 1 Satz 1 SGB VIII ergibt
+sich, dass vom Jugendamt eine Einschätzung des Gefährdungsrisikos erfolgen muss,
+sobald gewichtige Anhaltspunkte für eine Kindeswohlgefährdung vorliegen.“
+Bitte achten Sie unbedingt darauf, Ihrer Arbeit den aktuell gültigen Gesetzesstand zu-
+grunde zu legen; machen Sie sich bei allen einbezogenen Paragrafen wegen eventu-
+eller Änderungen kundig. Berichten Sie bei Bedarf auch über beabsichtigte Gesetzes-
+änderungen (und den Stand des Gesetzgebungsverfahrens).
+Bitte beachten Sie, dass Sie im Text häufig auch Quellen nennen müssen, die nicht im Litera-
+turverzeichnis aufzuführen sind (vgl. dazu den Exkurs am Ende des nächsten Abschnitts), z.B.
+Gesetzes- oder Amtsblätter (BGBl. I, S. 247) und Gesetzesmaterialien (BT-Drucks. 16/2285,
+S. 3). Diese Quellen sind insbesondere wichtig, wenn Sie über neue Gesetzesvorhaben
+schreiben oder über die Veränderungen von gesetzlichen Regelungen im Laufe der Zeit.2
+2 Wenn Sie bei der Erarbeitung der Arbeit mit einer alten Auflage der Gesetzestexte arbeiten, müssen Sie besonders aufpassen,
+dass Sie nicht mit einem nicht mehr gültigen Gesetzesstand arbeiten (doch selbst bei der Nutzung der neuesten Auflage kann es
+passieren, dass diese nicht mehr den aktuellen Stand wiedergibt). Vergleichen Sie im Zweifel den Gesetzestext noch einmal mit
+
+23
+4.2.2 Formate im Literaturverzeichnis
+Alle verwendeten Quellen (Primärliteratur) müssen im Literaturverzeichnis aufgeführt werden.
+Es dürfen keine Quellen im Literaturverzeichnis angegeben werden, die nicht in der Arbeit
+vorkommen – ein Literaturverzeichnis enthält keine allgemeinen Literaturhinweise zu einem
+bestimmten Thema. Im laufenden Text erscheint die Literatur-/Quellenangabe immer in Kurz-
+form wie in dieser Handreichung (s. auch Abschnitt 4.2).
+Kleinere Ausnahmen gibt es bei einzelnen juristischen Quellen (s. dazu den Exkurs am Ende
+dieses Abschnitts). Für die Form dieser Nachweise gilt die Norm DIN 1505-02 und 1505-03
+(Titelangaben von Dokumenten, Zitierregeln). Sie schreibt folgende Angaben verbindlich vor:
+• Verfasser*in (Nachname und Vorname),
+• natürliche/r bzw. körperschaftliche/r Herausgeber*in,
+• Sachtitel,
+• Auflage (ab der 2. Auflage),
+• Erscheinungsjahr der Publikation,
+• als zusätzliche Ergänzungen sind die Angaben zum Untertitel, Band bzw. Bandsachti-
+tel möglich.
+In der Reihenfolge und Gestaltung dieser Angaben gibt es geringfügige Spielräume (die Sie
+z.T. auch in den in dieser Handreichung verwendeten Beispielen erkennen können). In der
+Regel werden die Angaben wie folgt gemacht:
+• Zuerst wird immer der Nachname der Verfasser*in oder Herausgeber*in angegeben.
+Dann folgen ein Komma und der Vorname. Bei mehreren Verfasser*innen oder Her-
+ausgeber*innen sind alle Personen anzugeben. Berufstitel und akademische Grade
+werden weggelassen. Das Ausschreiben oder Abkürzen der Vornamen wird unter-
+schiedlich gehandhabt, muss jedoch innerhalb einer Arbeit einheitlich geschehen.
+• Dann folgen in Klammern bei Herausgeber*innen „(Hg.)“ oder „(Hrsg.)“ und das Er-
+scheinungsjahr. Achtung: Ein „(Hg.)“ oder „(Hrsg.)“ steht natürlich nur bei Herausge-
+berwerken, nicht bei Monografien, Zeitschriftenartikeln oder Buchkapiteln.
+• Nach einem Doppelpunkt werden der Titel und ggf. der Untertitel des Werkes angege-
+ben. Zwischen Titel und Untertitel steht immer ein Punkt.
+Bei Monografien und gesamten Herausgeberwerken geht es nach dem Titel des Werkes wie
+folgt weiter:
+• Durch einen Punkt von dem Titel/Untertitel getrennt, wird die verwendete Auflage an-
+gegeben (nur ab der 2. Auflage).
+• Wenn das Buch Teil einer Buchreihe ist, kann nach einem weiteren Punkt hinter der
+Auflage-Angabe der Titel der Reihe mit der Bandnummer (in arabischen Ziffern) ange-
+geben werden.
+• Abschließend werden der Verlagsort und nach einem Doppelpunkt der Verlag angege-
+ben. Bei mehreren Verlagsorten wird nur der zuerst genannte Ort angeführt.
+• Die Literaturangabe schließt mit einem Punkt.
+den im Internet unter www.gesetze-im-internet.de jederzeit aktuell abrufbaren Gesetzestexten. Den Stand von Gesetzgebungs-
+verfahren sowie zugehörige Materialien finden Sie unter www.bundestag.de – Dokumente – Dokumentations- und Informations-
+system (DIP) – Beratungsabläufe bzw. Dokumente.
+
+24
+Bei Zeitschriftenartikeln geht es nach dem Titel des Werkes wie folgt weiter:
+• Durch einen Punkt von dem Titel/Untertitel getrennt, folgt die Angabe „In:“ und danach
+der nicht abgekürzte Name der Zeitschrift.
+• Nach einem Komma folgt die Band- bzw. Jahrgangsangabe in der Form: „x. Jg.“.
+• Nach einem weiteren Komma folgt die Heftangabe in der Form: „Heft x“. Die Angabe
+des Heftes kann entfallen, wenn die Zeitschrift eine fortlaufende Paginierung aufweist
+(d.h. wenn nur das erste Heft eines Bandes mit der Seitenzahl Eins beginnt).
+• Nach einem weiteren Komma folgen die Seitenzahlen in der Form: „S. x-y“.
+• Inzwischen gibt es Zeitschriften, die ausschließlich im Internet erscheinen. Diese Zeit-
+schriften verfügen oft nicht über Hefte mit Seitenzahlen. Stattdessen gibt es eine Arti-
+kelnummer, die dann die entsprechenden Angaben ersetzt.
+• Die Literaturangabe schließt mit einem Punkt.
+Bei einzelnen Beiträgen (Buchkapiteln) in Herausgeberwerken geht es nach dem Titel des
+Werkes wie folgt weiter:
+• Durch einen Punkt von dem Titel/Untertitel getrennt, folgen die Angabe „In:“ und da-
+nach Nachname und Vorname der Herausgeber*in bzw. der Herausgeber*innen, ge-
+folgt von „(Hg.)“ oder „(Hrsg.)“.
+• Nach einem Doppelpunkt folgen der Titel und ggf. Untertitel des Buches, nach einem
+weiteren Punkt ggf. die verwendete Auflage (nur ab der 2. Auflage), nach einem wei-
+teren Punkt der Verlagsort, nach einem Doppelpunkt der Verlag und schließlich nach
+einem Komma die Seitenzahlen in der Form: „S. x-y“.
+• Die Literaturangabe schließt mit einem Punkt.
+Darüber hinaus können Kursivsetzungen vorgenommen werden wie folgt: bei Monografien und
+Herausgeberwerken der Titel des Buches, bei Zeitschriftenbeiträgen der Name der Zeitschrift
+und bei Beiträgen in Herausgeberwerken (Buchbeiträgen) ebenfalls der Titel des Buches (nicht
+der Titel des Beitrags).
+Beispiele für Monografien bzw. gesamte Herausgeberwerke:
+• Galuske, Michael (2013): Methoden der sozialen Arbeit: Eine Einführung. 10. Aufl.
+Weinheim: Beltz Juventa.
+• Watzlawick, Paul / Beavin, Janet H. / Jackson, Don D. (2011): Menschliche Kommuni-
+kation. Formen, Störungen, Paradoxien. 12. Aufl. Bern: Huber.
+• Zwingmann, Christian / Klein, Constantin / Jeserich, Florian (Hg.) (2017): Religiosität:
+Die dunkle Seite. Beiträge zur empirischen Religionsforschung. Münster: Waxmann.
+Beispiele für Zeitschriftenartikel:
+• Hurrelmann, Klaus (2003): Der entstrukturierte Lebenslauf. Die Auswirkungen der Ex-
+pansion der Jugendphase. In: Zeitschrift für Soziologie der Erziehung und Sozialisa-
+tion, 23. Jg., Heft 2, S. 115-126.
+• Lutz, Roland (2005): Erschöpfte Sozialarbeit? Eine Rekonstruktion ihrer Rahmungen.
+In: neue praxis, 35. Jg., Heft 2, S. 126-145.
+• Zwingmann, Christian / Berthold, Daniel / Gramm, Jan (2019): Dankschreiben an Pal-
+liativteams. Qualitative Analyse der Bedürfnisse von Angehörigen. In: Zeitschrift für
+Palliativmedizin, 20. Jg., Heft 6, S. 313-321.
+
+25
+Beispiele für einzelne Beiträge (Buchkapitel) in Herausgeberwerken:
+• Beck, Klaus / Jünger, Jakob (2019): Soziologie der Online-Kommunikation. In: Schwei-
+ger, Wolfgang / Beck, Klaus (Hg.): Handbuch Online-Kommunikation. 2. überarb. Aufl.
+Wiesbaden: Springer VS, S. 7-33.
+• Göhner, Wiebke (2007): Gruppenprogramme zum Aufbau eines körperlich-aktiven Le-
+bensstils. In: Fuchs, Reinhard / Göhner, Wiebke / Seelig, Harald (Hg.): Aufbau eines
+körperlich-aktiven Lebensstils. Theorie, Empirie und Praxis. Göttingen: Hogrefe, S.
+254-273.
+• Schröer, Wolfgang / Böhnisch, Lothar (2006): Die Entgrenzung der Jugend und die
+sozialbiografische Bedeutung des Junge-Erwachsenen-Alters. In: Tully, Claus (Hg.):
+Lernen in flexibilisierten Welten. Wie sich das Lernen der Jugend verändert. 3. Aufl.
+Weinheim: Juventa, S. 41-57.
+Ergänzende Anmerkung:
+• Manchmal wird für die Bezeichnung der Auflage nicht beispielsweise „(2. Aufl.)“, son-
+dern nach dem Namen: „(Erscheinungsjahr2)“ verwendet. Bitte klären Sie die Verwen-
+dung dieses Formats mit Ihrer Betreuungsperson.
+Beispiel: Buchholzer, Alois (20063): Förderdiagnostisches Sehen, Denken und Han-
+deln. Stuttgart: Kohlhammer. („20063“ steht für die dritte Auflage)
+Bei Verwendung von mehreren Arbeiten, die eine Autor*in im gleichen Jahr veröffentlicht hat,
+wird hinter der Angabe zum Erscheinungsjahr (sowohl im Text wie im Literaturverzeichnis) ein
+Buchstabe in der Reihenfolge des kleinen Alphabets (a, b, c usw.) angegeben.
+Beispiel:
+Schramme, Thomas (2003a): Behinderung. Absolute oder …
+Schramme, Thomas (2003b): Psychische Behinderung …
+Alle Quellenangaben werden im Literatur- und Quellenverzeichnis am Ende Ihrer Arbeit alpha-
+betisch nach den Nachnamen der Autor*innen gereiht. Die Reihung erfolgt Buchstabe für
+Buchstabe. Die Umlaute „ä“, „ö“, „ü“, „äu“ werden wie die nicht umgelauteten Vokale „a“, „o“,
+„u“, „au“ behandelt. Der Buchstabe „ß“ wird wie „ss“ eingeordnet. Aus den jeweiligen Angaben
+muss erkennbar sein, ob es sich um eine Monografie (= eine Autor*in, ein Buch), um eine
+gemeinsame Veröffentlichung mehrerer Autor*innen, um einen Sammelband (= ein oder meh-
+rere Herausgeber*innen, mehrere Autor*innen) oder um einen Zeitschriftenbeitrag handelt.
+Beispiele:
+Hurrelmann, Klaus (2010): Gesundheitssoziologie. 7. Aufl. Weinheim: Juventa.
+Hurrelmann, Klaus / Bründel, Heidrun (2003): Einführung in die Kindheitsforschung. 2. Aufl.
+Weinheim: Beltz.
+Hurrelmann, Klaus / Grundmann, Matthias / Walper, Sabine (Hg.) (2008): Handbuch Soziali-
+sationsforschung. 7. Aufl. Weinheim: Beltz.
+Hurrelmann, Klaus (2003): Der entstrukturierte Lebenslauf. In: Zeitschrift für Soziologie der
+Erziehung und Sozialisation, 23. Jg., Heft 2, S. 114-126.
+(Achtung: Im hier verwendeten Beispiel des Handbuchs für Sozialisationsforschung sind die
+Namen der Herausgeber*innen nicht in alphabetischer Reihenfolge aufgeführt; in einem sol-
+chen Fall dürfen Sie die Reihenfolge nicht verändern!).
+
+26
+Angaben bei Quellen aus dem Internet
+Die Regeln für die Verwendung von Internetquellen unterliegen einem stetigen Wandel. Inzwi-
+schen hat sich die Auffassung durchgesetzt, dass Internetquellen immer dann ebenso behan-
+delt werden können wie Printquellen, wenn sie eindeutige Verfasser*innen und/oder Heraus-
+geber*innen aufweisen. Das ist vor allem dann der Fall, wenn es sich um Internetquellen im
+PDF-Format handelt. Die Zitierweise orientiert sich an der korrespondierenden Printliteratur.
+Zusätzlich müssen die Internetadresse (mit dem notwendigen Link) und das Datum angeben
+werden, an dem Sie auf die Quelle zugegriffen haben („aufgerufen am …“).
+Zeitschriftenartikel und Beiträge (Buchkapitel) in Herausgeberwerken, auf die zusätzlich oder
+ausschließlich online zugegriffen werden kann, verfügen zunehmend über einen Digital Object
+Identifier (DOI). Der DOI gewährleistet eine dauerhafte Identifikation digitaler Objekte im Inter-
+net und ersetzt somit die Internetadresse. Da der DOI dauerhaft gilt, ist die Angabe des Zu-
+griffsdatums entbehrlich. Es wird empfohlen, einen verfügbaren DOI immer anzugeben, also
+auch bei Literaturangaben, die Sie als Hardcopy gelesen haben.
+Bei den folgenden Beispielen finden Sie am Ende auch eine Zitierweise für ein Rechercheer-
+gebnis aus der Datenbank GENESIS-Online des Statistischen Bundesamtes. Diese Zitier-
+weise orientiert sich an den Empfehlungen des Statistischen Bundesamtes.
+Beispiele:
+• Zitierweise in Form einer Monografie:
+Statistisches Bundesamt (2019): Statistisches Jahrbuch – Kapitel 2: Bevölkerung, Fa-
+milien, Lebensformen. Wiesbaden: Statistisches Bundesamt. https://www.desta-
+tis.de/DE/Themen/Querschnitt/Jahrbuch/jb-bevoelkerung.html – aufgerufen am
+08.03.2022.
+• Zitierweise in Form eines Buchkapitels in einem Herausgeberwerk:
+Lampert, Thomas / Michalski, Niels / Müters, Stephan / Wachtler, Benjamin / Hoebel,
+Jens (2021): Gesundheitliche Ungleichheit. In: Statistisches Bundesamt (Hg.): Daten-
+report 2021. Wiesbaden: Statistisches Bundesamt, S. 334-345. https://www.desta-
+tis.de/DE/Service/Statistik-Campus/Datenreport/Downloads/datenreport-2021-kap-
+9.html – aufgerufen am 08.03.2022.
+• Zitierweise in Form eines online verfügbaren Zeitschriftenartikels mit DOI:
+Pöge, Kathleen / Dennert, Gabriele / Koppe, Uwe / Güldenring, Annette / Matthigack,
+Ev B. / Rommel, Alexander (2020): Die gesundheitliche Lage von lesbischen, schwu-
+len, bisexuellen sowie trans- und intergeschlechtlichen Menschen. In: Journal of Health
+Monitoring, 5. Jg., Heft S1, S. 2-29. DOI: 10.25646/6448.
+• Zitierweise einer Internetquelle, die nicht als PDF verfügbar ist:
+Auch Internetquellen, die nicht im PDF-Format verfügbar sind, sondern lediglich auf
+einer Homepage publiziert sind, werden möglichst analog zu Printquellen zitiert. Solche
+Dokumente sollten Sie nur in Ausnahmefällen verwenden, wenn es keine vergleichbare
+Quelle im PDF-Format gibt.
+Deutsche Gesellschaft für Ernährung (o.J.): Gut essen und trinken – Die DGE-Emp-
+fehlungen. Bonn: Deutsche Gesellschaft für Ernährung. https://www.dge.de/gesunde-
+ernaehrung/gut-essen-und-trinken/dge-empfehlungen/ – aufgerufen am 07.08.2025.
+
+27
+Sie sehen an diesem Beispiel, dass die Quelle in Anlehnung an eine Buchpublikation
+so aussagekräftig wie möglich zitiert ist: Die Autorin wird genannt („Deutsche Gesell-
+schaft für Ernährung“), der Titel des Homepage-Abschnitts wird genannt („Vollwertig
+essen und trinken nach den 10 Regeln der DGE“). Als Verlag und Verlagsort werden
+die Institution und der Institutionsstandort angegeben („Bonn: DGE“). Das „o.J.“ in der
+Jahreszahlklammer steht für „ohne Jahr“, da die Homepage keinen Hinweis auf das
+Publikationsjahr enthält.
+• Internetquellen ohne Autoren- oder Herausgeberschaft:
+Bei Internetquellen, die keine Autoren- oder Herausgeberschaft erkennen lassen, ist
+besondere Vorsicht geboten, weil das ein Hinweis auf fehlende wissenschaftliche Be-
+lastbarkeit der Quelle darstellen kann. Möchten Sie sie dennoch verwenden, können
+Sie sie nicht in das alphabetische Literatur- und Quellenverzeichnis aufnehmen, son-
+dern müssen sie gesondert auflisten. Der Umfang der gesonderten Internet-Link-Lite-
+raturliste ist in der Regel sehr klein; nicht mehr als eine Handvoll Quellen sollte hier
+verzeichnet sein.
+Das gilt aber nur für Internetquellen ohne Autor*innen- bzw. Herausgeber*innenanga-
+ben. Alle anderen internetbasierten Quellen gehören in das einheitliche Standardlite-
+raturverzeichnis Ihrer Arbeit. Diese Quellen werden einfach alphabetisch einsortiert.
+• Rechercheergebnis aus der Datenbank GENESIS-Online des Statistischen Bun-
+desamtes:
+Statistisches Bundesamt (Destatis), GENESIS-Online, Datenlizenz by-2-0 – aufgeru-
+fen am 08.09.2024. bzw. bei eigener Berechnung/Darstellung: Statistisches Bundes-
+amt (Destatis), GENESIS-Online, Datenlizenz by-2-0 – aufgerufen am 08.09.2024; ei-
+gene Berechnung/Darstellung.
+Neben Print- und Internetquellen gibt es weitere mögliche Quellen, für die jeweils spezifische
+Angaben erforderlich sind (z.B. Filme, Vorträge, Arbeitsberichte, Flyer, …). Da dies aber nicht
+allzu häufig vorkommt und die Aufführung aller Details den Rahmen der Handreichung spren-
+gen würde, setzen Sie sich bitte ggf. mit den jeweiligen Betreuer*innen der Arbeit in Verbin-
+dung.
+Exkurs:
+Aufnahme juristischer Literatur in das Literaturverzeichnis
+Wichtig: Die nachfolgenden Literaturhinweise beziehen sich ausschließlich auf juristi-
+sche Literatur und sind dementsprechend regelhaft auch nur dann anzuwenden, wenn
+Sie bei einem Juristen eine Arbeit schreiben. Hintergrund ist, dass die juristische Zitier-
+weise sich von den anderen Zitierweisen unterscheidet, die sie ansonsten im Heft vor-
+finden. Sprechen Sie Ihre Betreuung ggf. nochmal an, wenn Sie unsicher sind, welche
+Zitierweise Verwendung finden soll.
+• Aufzunehmen sind alle in der Arbeit verwendeten Quellen, insbes. Monografien,
+Lehrbücher, Aufsätze, Kommentare, Zeitungsartikel, Internetquellen.
+• Bitte beachten Sie bei Internetquellen: Hier ist zu unterscheiden zwischen „ech-
+ter“ Literatur, die (auch oder ausschließlich) im Internet veröffentlicht wurde,
+und einfachen Internetquellen (wie z.B. Informationswebsites von Einrichtun-
+gen, Behörden, Rechtsanwälten). „Echte“ Literatur (also z.B. Aufsätze, Statisti-
+
+28
+ken, Sammelbände, Forschungsveröffentlichungen) bitte wie gedruckte Litera-
+tur zitieren und ins Literaturverzeichnis aufnehmen, aber zusätzlich die Inter-
+netquelle (und Datum des Zugriffs) angeben.
+Beispiele:
+• Bundeskriminalamt (Hrsg.): Polizeiliche Kriminalstatistik Bundesrepublik
+Deutschland 2011. Wiesbaden: Bundeskriminalamt 2012
+<http://www.bka.de> (Datum).
+• Statistisches Bundesamt (Hrsg.): Statistiken der Kinder- und Jugendhilfe.
+Pflegschaften, Vormundschaften, Beistandschaften, Pflegeerlaubnis, Sor-
+gerechtsentzug, Sorgeerklärungen. 2011. Wiesbaden: Statistisches Bun-
+desamt 2012 <http://www.destatis.de> (Datum).
+• Baier, Dirk / Pfeiffer, Christian / Simonson, Julia / Rabold, Susann: Jugend-
+liche in Deutschland als Täter und Opfer von Gewalt. Erster Forschungsbe-
+richt zum gemeinsamen Forschungsprojekt des Bundesministeriums des In-
+nern und des KFN. KFNForschungsbericht Nr. 107. Hannover: KFN 2009
+<http://www.kfn.de> (Datum).
+„Übersetzt“ in die Formatvorlage der EvH Bochum lauten die Beispiele:
+• Bundeskriminalamt (Hrsg.) (2012): Polizeiliche Kriminalstatistik Bundesre-
+publik Deutschland 2011. Wiesbaden: Bundeskriminalamt.
+<http://www.bka.de> (Datum).
+• Statistisches Bundesamt (Hrsg.) (2012): Statistiken der Kinder- und Jugend-
+hilfe. Pflegschaften, Vormundschaften, Beistandschaften, Pflegeerlaubnis,
+Sorgerechtsentzug, Sorgeerklärungen. 2011. Wiesbaden: Statistisches
+Bundesamt. http://www.destatis.de (Datum).
+• Baier, Dirk / Pfeiffer, Christian / Simonson, Julia / Rabold, Susann (2009):
+Jugendliche in Deutschland als Täter und Opfer von Gewalt. Erster For-
+schungsbericht zum gemeinsamen Forschungsprojekt des Bundesministe-
+riums des Innern und des KFN. KFN-Forschungsbericht Nr. 107. Hannover:
+KFN. <http://www.kfn.de> (Datum).
+Nicht ins Literaturverzeichnis aufgenommen werden:
+• Gerichtsentscheidungen (z.B. BVerfGE 7, 3773; VG Köln, ZKJ 2012,
+239), Gesetze (z.B. BGB, SGB VIII), Gesetzes- oder Amtsblätter (z.B.
+BGBl. I, S. 247)4, Gesetzesmaterialien (z.B. Bundestagsdrucksachen)5
+oder Gesetzessammlungen (z.B. der Stascheit oder die Nomos-Ge-
+setze für die Soziale Arbeit)6.
+• Vorgaben für juristische Literatur im Literaturverzeichnis:
+o Kommentare:
+Name des Kommentars oder Familienname und Vorname der Autor*in bzw.
+3 BVerfGE ist die Entscheidungssammlung für Entscheidungen des Bundesverfassungsgerichts; zitiert wird diese Sammlung
+nach dem Band und der Seitenzahl; Sie finden diese Sammlung in juristischen Bibliotheken.
+4 Das Bundesgesetzblatt ist kostenlos im Internet einsehbar unter www.bgbl.de.
+5 Bundestagsdrucksachen und andere Gesetzesmaterialien sind im Internet frei abrufbar unter www.bundestag.de – Dokumente
+– Dokumentations- und Informationssystem (DIP).
+6 Gesetzessammlungen werden nicht aufgenommen, denn es ist unerheblich, ob Sie die Paragrafen aus dem Stascheit, aus
+einer anderen Gesetzessammlung oder aus dem Internet oder woher auch immer zitieren – sie sind ja überall gleich.
+
+29
+Herausgeber*in, Titel des Kommentars, ggf. Band, Auflage, Erscheinungs-
+ort, Verlag und Erscheinungsjahr.
+o Beispiele:
+▪ Palandt, Otto (Hrsg.): Bürgerliches Gesetzbuch. Kommentar, 71.
+Aufl., München: Beck 2012. Münchener Kommentar zum Bürgerli-
+chen Gesetzbuch. Band 8: Familienrecht II, §§ 1589-1921, SGB VIII.
+6. Aufl. München: Beck 2012.
+▪ Münder, Johannes / Meysen, Thomas / Trenczek, Thomas (Hrsg.):
+Frankfurter Kommentar zum SGB VIII. Kinder- und Jugendhilfe. 7.
+Aufl. Baden-Baden: Nomos 2013 (zitiert FK-SGB VIII).
+Wiederum „übersetzt“ in die Formatvorlage der EvH Bochum:
+▪ Palandt, Otto (Hrsg.) (2012): Bürgerliches Gesetzbuch. Kommentar.
+71. Aufl. München: Beck. Münchener Kommentar zum Bürgerlichen
+Gesetzbuch (2012). Band 8: Familienrecht II, §§ 1589-1921, SGB
+VIII. 6. Aufl. München: Beck.
+▪ Münder, Johannes / Meysen, Thomas / Trenczek, Thomas (Hrsg.)
+(2013): Frankfurter Kommentar zum SGB VIII. Kinder- und Jugend-
+hilfe. 7. Aufl. Baden-Baden: Nomos (zitiert FK-SGB VIII).
+• Für juristische Aufsätze, Monografien und Lehrbücher gibt es keine Besonderheiten
+im Literaturverzeichnis.
+Ende des Exkurses
+4.2.3 Einsatz von Künstlicher Intelligenz (KI) in wissenschaftlichen Arbeiten
+Die Nutzung von KI-Tools wie ChatGPT, DeepL oder NotebookLM kann den wissenschaftli-
+chen Arbeitsprozess sinnvoll unterstützen – etwa bei der Strukturierung von Themen, beim
+sprachlichen Feinschliff oder bei der Literatursuche. Voraussetzung für einen regelkonformen
+Einsatz ist jedoch eine transparente, kritische und eigenverantwortliche Nutzung.
+Die EvH Bochum hat dazu eine verbindliche Regelung veröffentlicht, die definiert, welche For-
+men des KI-Einsatzes erlaubt, dokumentationspflichtig oder unzulässig sind. Diese Regelung
+enthält auch eine Vorlage zur Dokumentation genutzter Tools und Prompts sowie Beispiele
+aus der Praxis. Auf die konkrete Zitierweise und Dokumentationsform wird an dieser Stelle
+nicht im Detail eingegangen, da sich die Vorgaben voraussichtlich regelmäßig weiterentwi-
+ckeln. Maßgeblich ist daher stets die aktuell gültige Version der Regelung:
+https://www.evh-bochum.de/wissenschaftliches-arbeiten.html?file=files/Dateiablage/studie-
+ren/studienorganisation/Anwendung_KI_schriftliche_Pruefungen.pdf&cid=5643
+Diese Regelungen sind Bestandteil der wissenschaftlichen Eigenständigkeitserklärung und
+somit verpflichtend.
+4.3 Tabellen und Abbildungen
+Jede Tabelle und – davon getrennt – jede Abbildung erhält eine arabische Nummer in der
+Reihenfolge, auf der im Text auf sie Bezug genommen wird. Im Text sollte auf eine Tabelle
+oder Abbildung immer mit der jeweiligen Nummer verwiesen werden, z.B.: „Wie aus Tabelle 2
+zu ersehen, …“ oder „s. Abbildung 3“. Verweise dürfen nicht durch Lokalisationen wie „die
+folgende Tabelle“, „in obiger Tabelle“ oder „s. Abbildung auf S. 25“ erfolgen. Jede Tabelle
+
+30
+erhält eine aussagekräftige Überschrift, jede Abbildung eine ggf. stärker erläuternde Unter-
+schrift. Jede Tabelle bzw. Abbildung muss für sich allein verständlich sein, ohne dass die Le-
+ser*innen auf den Fließtext angewiesen sind. Sofern Tabellen und Abbildungen nicht von
+Ihnen selbst erstellt werden, müssen sie mit einem Quellennachweis versehen werden; die
+Quelle ist in das Literaturverzeichnis aufzunehmen. Beachten Sie unbedingt, dass Tabellen
+und Abbildungen in der Regel dem Urheberrecht unterliegen und nicht für alle Zwecke frei
+verwendet werden dürfen.
+4.4 Gendersensible Sprache in Studium und Forschung
+Im wissenschaftlichen Arbeiten an der Evangelischen Hochschule Bochum wird die Verwen-
+dung gendersensibler Sprache empfohlen. Sie ist Bestandteil eines professionellen, reflektier-
+ten Sprachgebrauchs und dient der Präzisierung, der Verständlichkeit und der Sichtbarkeit
+unterschiedlicher Personengruppen. Bei der Wahl der Sprachform sind die Standards der Bar-
+rierefreiheit zu beachten. Insbesondere bei komplexen Texten ist der Einsatz neutraler Begriffe
+sinnvoll und dient der sprachlichen Orientierung der Lesenden.
+4.4.1 Gendersensible Sprache – ein Standard wissenschaftlichen Arbeitens an der
+EvH Bochum
+Gendersensible Sprache wird nicht als Ausdruck persönlicher Haltung verstanden, sondern
+als arbeitspraktischer Standard im Studium. In dieser Handreichung wird die Verwendung
+neutraler Bezeichnungen und/oder des Plurals (z.B. Studierende, Lehrende) empfohlen. Sind
+neutrale Bezeichnungen oder die Nutzung des Plurals nicht möglich, wird angeregt, ergänzend
+das sog. Gendersternchen (*) zu nutzen (z.B. Student*innen, Autor*innen).
+4.4.2 Umgang mit Geschlecht in Daten, Statistiken und empirischen Studien
+Beim Zitieren, Auswerten und Interpretieren wissenschaftlicher Daten ist zwischen sprachli-
+cher Gestaltung und empirischer Datengrundlage zu unterscheiden. Veröffentlichte Daten dür-
+fen nicht nachträglich sprachlich oder inhaltlich vereinheitlicht werden.
+Werden Daten in einer Quelle binär (z.B. „männlich/weiblich“) erhoben und ausgewiesen, sind
+sie auch in dieser Form zu übernehmen. Eine nachträgliche Umformulierung, etwa durch Sam-
+melbezeichnungen oder Sonderzeichen, ist ohne erläuternden Kommentar nicht zulässig.
+Gleiches gilt umgekehrt: Werden Daten nicht-binär, offen oder differenziert erhoben, dürfen
+sie nicht vereinfachend binarisiert werden.
+Darüber hinaus ist – insbesondere bei empirischen Arbeiten – zu reflektieren, wie Geschlecht
+im jeweiligen Datensatz erfasst wurde, etwa durch Selbstauskunft der Befragten, durch Fremd-
+zuschreibung (z.B. durch Forschende oder Institutionen) oder durch administrative Kategorien.
+Diese Informationen sind, sofern für die Fragestellung relevant, im Methodenteil oder bei der
+Interpretation der Ergebnisse kurz zu benennen.
+Ziel ist eine präzise, transparente und wissenschaftlich korrekte Darstellung der Datengrund-
+lage, nicht die nachträgliche Anpassung empirischer Befunde an sprachliche Standards.
+4.5 Ethikkodex
+Zu den Grundsätzen des wissenschaftlichen Arbeitens an der Evangelischen Hochschule Bo-
+chum gehört, dass im Forschungsprozess die Einhaltung ethischer Standards beachtet wer-
+den. Dafür wurde von Forschenden und Lehrenden ein Ethikkodex entwickelt, welcher die
+
+31
+ethischen Aspekte der Forschung beleuchtet und der allen wissenschaftlichen Arbeiten zu-
+grunde gelegt werden sollte. Sie finden Ethikkodex unter folgendem Link:
+https://www.evh-bochum.de/ethik-kodex.html?file=files/Dateiablage/forschen/Ethik-Ko-
+dex/Ethik_Kodex.pdf&cid=8269
+Weiterführende Literatur zum Abfassen eines Manuskripts:
+Bieker (2016, S. 119ff.);
+Kornmeier (2016);
+Rost (2004, S. 213ff.);
+Sesink (2012, S. 129ff.).
+
+32
+
+33
+Literaturverzeichnis
+Badry, Elisabeth / Knapp, Rudolf / Stockinger, Hans-Gerhard (Hg.) (2002): Arbeitshilfen für Studium und
+Praxis der Sozialarbeit und Sozialpädagogik. 4. korrig. Aufl. Neuwied: Luchterhand.
+Bieker, Rudolf / Westerholt, Nina (2020): Soziale Arbeit studieren. Leitfaden für wissenschaftliches Ar-
+beiten und Studienorganisation. 5. erw. u. aktual. Aufl. Stuttgart: Kohlhammer.**7
+Bohl, Thorsten (2008): Wissenschaftliches Arbeiten im Studium der Pädagogik. 3. überarb. Aufl. Wein-
+heim: Beltz.**
+Bünting, Karl-Dieter / Bitterlich, Axel / Pospiech, Ulrike (2000): Schreiben im Studium mit Erfolg. Ein
+Leitfaden. Berlin: Cornelsen.
+Buzan, Tony (2005): Das Mind-Map-Buch. 7. aktual. Aufl. Landsberg: mvg.
+Eco, Umberto (2010): Wie man eine wissenschaftliche Abschlußarbeit schreibt. 13. Aufl. Heidelberg:
+Müller.
+Franck, Norbert (1998): Fit fürs Studium. München: dtv.
+Huppertz, Norbert (Hg.) (1998): Theorie und Forschung in der Sozialen Arbeit. Neuwied: Luchterhand.
+Kant, Immanuel (1784): Beantwortung der Frage: Was ist Aufklärung? In: Berlinische Monatsschrift.
+Band 4. Berlin: Haude und Spener, S. 481-494.
+http://www.digbib.org/Immanuel_Kant_1724/Was_ist_Aufklaerung – aufgerufen am 10.08.14.
+Knigge-Illner, Helga (2006): Ohne Angst in die Prüfung: Lernstrategien effizient einsetzen. Praktische
+Übungen und Tipps. 2. Aufl. Frankfurt am Main: Eichborn.
+Kolip, Petra / Schmidt, Bettina (2023): Schreiben in Sozialarbeits- und Gesundheitswissenschaften. Er-
+folgreich in interdisziplinären Studiengängen. Opladen: Barbara Budrich.**
+Kornmeier, Martin (2016): Wissenschaftliches Schreiben leicht gemacht für Bachelor, Master und Pro-
+motion. 7. Aufl. Bern: Haupt/UTB.**
+Kruse, Otto (2004): Keine Angst vor dem leeren Blatt. 10. Aufl. Frankfurt am Main: Campus.
+Metzig, Werner / Schuster, Martin (2003): Lernen zu Lernen. 6. Aufl. Berlin: Springer.**
+Mogge-Grotjahn, Hildegard (2011): Soziologie. Eine Einführung für soziale Berufe. 4. Aufl. Freiburg:
+Lambertus.
+Niederhäuser, Jürg (2006): Duden. Die schriftliche Arbeit kurz gefasst. 4. Aufl. Mannheim: Bibliografi-
+sches Institut.
+Poser, Hans (2012): Wissenschaftstheorie. 2. erw. u. überarb. Aufl. Stuttgart: Reclam.
+Rost, Friedrich (2004): Lern- und Arbeitstechniken für das Studium. 4. Aufl. Opladen: Leske & Budrich.
+Seiwert, Lothar J. (2000): Selbstmanagement. Persönlicher Erfolg, Zielbewußtsein, Zukunftsgestaltung.
+9. Aufl. Offenbach: GABAL.
+Sesink, Werner (2012): Einführung in das wissenschaftliche Arbeiten. 9. überarb. Aufl. München: Olden-
+bourg.**
+WHO (2025): International Classification of Diseases for Mortality and Morbidity Statistcs, Eleventh re-
+vision. https://icd.who.int/browse/2025-01/mms/en. – aufgerufen am 07.08.25.
+7 Für das Selbststudium besonders zu empfehlende Bücher sind mit ** gekennzeichnet.
+
+34
+Zwingmann, Christian / Raith, Nina / Schäfer, Gerhard K. / Wehn, M. (2015): Gemeindediakonie im
+Ruhrgebiet: Ergebnisse einer quantitativen Befragung. In: Schäfer, Gerhard K. / Deterding, Joachim /
+Montag, Barbara / Zwingmann, Christian (Hg.): Nah dran. Werkstattbuch für Gemeindediakonie. Neu-
+kirchen-Vluyn: Neukirchener Verlagsgesellschaft, S. 11-56.
+
+35
+Anhang
+A. Deckblatt für eine Bachelor- bzw. Masterarbeit
+(alle „...“ und das kursiv Geschriebene sind durch eigene Angaben zu ersetzen; alle Zeilen hier
+zentriert; Titel der Arbeit und der Name des Verfassers/der Verfasserin werden in Großbuch-
+staben geschrieben)
+
+36
+B. Eidesstattliche Erklärung
+Bachelor- und Masterarbeiten
+Für die Eidesstattliche Erklärung Ihrer Bachelor- oder Masterarbeit nutzen Sie bitte die Mus-
+terformulierung aus den „Formalen Hinweisen für die Erstellung und Abgabe einer Abschluss-
+arbeit“, die Ihnen vom Prüfungsamt mit der Themenausgabe in der jeweils aktuellen Fassung
+zugesandt werden. Die „Formalen Hinweise“ sind auch online zugänglich auf der „Serviceseite
+Studierendenservice/Prüfungsamt“ der EvH-Homepage (https://www.evh-bochum.de/ser-
+viceseite-studierendenservicepruefungsamt.html).
+Hausarbeiten und andere schriftliche Prüfungsleistungen während des Studiums
+Für Hausarbeiten und andere schriftliche Prüfungsleistungen während des Studiums nutzen
+Sie die untenstehende Formulierung. Bitte verwenden Sie diese Formulierung nicht für Ba-
+chelor- und Masterarbeiten.
+Textvorlage für die eidesstattliche Erklärung Ihrer Hausarbeit oder anderen schriftlichen Prü-
+fungsleistung:
+Eidesstattliche Erklärung
+Ich versichere hiermit, dass ich die vorstehende Arbeit oder gegebe-
+nenfalls meinen entsprechend gekennzeichneten Anteil der Gruppen-
+arbeit selbstständig angefertigt und keine anderen als die angegebenen
+Quellen benutzt habe. Ich habe diese Arbeit oder Teile davon bis heu-
+te noch nicht als Prüfungsleistung eingereicht.
+Bei der Nutzung von KI-Tools und deren Dokumentation habe ich
+mich an die Vorgaben zur KI-Nutzung in der „Handreichung zum
+wissenschaftlichen Arbeiten“ gehalten. Ich übernehme die volle Ver-
+antwortung für den vorliegenden Text, seine Argumentation und seine
+wissenschaftliche Nachvollziehbarkeit.
+Die, sofern verlangt, eingereichte elektronische Fassung der Arbeit
+stimmt mit der eingereichten gebundenen Fassung überein. Zur Ab-
+fassung der Arbeit habe ich die Version [Monat, Jahr] der Handrei-
+chung zur Anfertigung wissenschaftlicher Arbeiten verwendet.
+_______________________ __________________________
+(Ort), (Datum) (Unterschrift)
+
+37
+C. Checkliste zum Abfassen einer wissenschaftlichen Arbeit
+(Selbstbefragung vor Abgabe der Arbeit)
+Zur Einleitung
+• Habe ich die Zielsetzung der Arbeit dargestellt?
+• Ist dabei der besondere (thematische, methodische) Zugang
+meiner Arbeit deutlich geworden?
+• Bin ich auf die (aktuelle, fachliche) Bedeutung der Arbeit eingegangen?
+• Habe ich den Bezug zu meinem Studienfach (z.B. zur Sozialen Arbeit) deutlich ge-
+macht?
+• Ist der Aufbau der Arbeit (Kapitelabfolge) vorgestellt worden?
+• Habe ich persönliche Motive für die Arbeit, auf die ich kurz zu sprechen kommen
+möchte?
+Zum Hauptteil
+• Gibt es wichtige (geschichtliche) Entstehungszusammenhänge, die für meine Frage
+wichtig sind?
+• Habe ich die verwendeten zentralen Fachbegriffe definiert (und die Definitionen mit
+Quellen belegt)?
+• Habe ich unterschiedliche Verständnisse zentraler Begriffe erörtert?
+• Welche empirischen Daten sind wichtig zum Verständnis des Themas (z.B. Verbrei-
+tung einer Erkrankung in der Bevölkerung)?
+• Wurden die relevanten Theorien beschrieben und (z.B. mit Pro- und Contra-Argu-
+menten) diskutiert?
+• Wurde auf Anwendungsfragen der vorliegenden theoretischen Positionen im Hilfe-
+kontext (z.B. bei Prävention, Therapie) eingegangen?
+• Bin ich meinem „Roten Faden“ (meiner Zielsetzung/Fragestellung/Argumentationsli-
+nie) „treu“ geblieben?
+• Passen die Inhalte meiner Kapitel zu den jeweiligen Überschriften?
+Zum Schlussteil
+• Habe ich die zentralen Gedanken der Arbeit (nochmals) angesprochen bzw. zusam-
+mengefasst?
+• Sind weitergehende bzw. offene, ungeklärte Fragen zum Thema angesprochen?
+• Bin ich auf den Gewinn der Arbeit (für die praktische Arbeit, für mich individuell u.a.)
+eingegangen?
+• Gibt es weitergehende Fragen für die zukünftige wissenschaftliche Diskussion?
+Zu Formalia
+• Hat die Arbeit Deckblatt, Gliederung (mit Seitenzahlen), einheitliche Formate für
+Überschriften, Text und Zitate?
+• Sind die Literaturangaben vollständig?
+• Enthält die Arbeit alle vorgesehenen Abbildungen, Tabellen
+und Anhänge?
+• Ist die Eidesstattliche Erklärung unterschrieben?
+
+38
+D. Seitenformatierung
+Hinweis: Seit dem SoSe 2023 ist die Seitenformatierung für Hausarbeiten und für Bachelor-
+oder Masterarbeiten identisch.
+
+39
+E. Mindmap mit dem Programm MindManager
+
+40
+F. Richtlinien zur Sicherung guter wissenschaftlicher Praxis
+Hinweis: Richtlinien zur Sicherung guter wissenschaftlicher Praxis finden Sie immer in der ak-
+tuellen Fassung auf der Homepage der EvH.
+Hier abgedruckt ist die zur Erstellung dieser Auflage der Handreichung gültige Fassung.
+Richtlinien
+zur Sicherung guter wissenschaftlicher Praxis und zur Vermeidung wissenschaftli-
+chen Fehlverhaltens an der EvH RWL
+vom 28.01.2015
+(Amtl. Bekanntm. 2015 Nr. 4)
+Präambel
+Die EvH RWL weiß sich der Wahrung guter wissenschaftlicher Praxis verpflichtet. Diesem
+Zweck und zur Vermeidung wissenschaftlichen Fehlverhaltens dienen die folgenden Richtli-
+nien. Die Regelungen basieren auf den Empfehlungen der Hochschulrektorenkonferenz "Gute
+wissenschaftliche Praxis an deutschen Hochschulen" vom 14. Mai 2013 und den Empfehlun-
+gen zur Sicherung guter wissenschaftlicher Praxis sowie der Musterrichtlinie der Deutschen
+Forschungsgemeinschaft.
+Zur Wahrnehmung ihrer Verantwortung in der Forschung und der damit unmittelbar verknüpf-
+ten Aufgaben in Lehre und Nachwuchsförderung sind alle in Lehre und Forschung an der EvH
+RWL Beschäftigten verpflichtet, gute wissenschaftliche Praxis in ihrem Bereich sicherzustel-
+len.
+Durch die Richtlinien soll das vorhandene Bewusstsein für die Grundregeln wissenschaftlicher
+Praxis geschärft werden. Die Grundregeln wissenschaftlicher Praxis sollen insbesondere dem
+wissenschaftlichen Nachwuchs als selbstverständliche Bedingungen wissenschaftlicher Arbeit
+frühzeitig und stets aufs Neue vermittelt werden. Die Richtlinien gelten daher auch für den
+wissenschaftlichen Nachwuchs.
+§ 1 Regeln guter wissenschaftlicher Praxis
+(1) Jede*r Wissenschaftler*in der EvH RWL ist zur Einhaltung der Prinzipien guter wissen-
+schaftlicher Praxis verpflichtet. Oberstes Prinzip ist die Wahrhaftigkeit gegenüber sich
+selbst und anderen.
+(1) Die Grundsätze wissenschaftlichen Arbeitens und guter wissenschaftlicher Praxis sol-
+len allen wissenschaftlichen Beschäftigten, insbesondere auch den Nachwuchswis-
+senschaftlerinnen und -wissenschaftlern, vermittelt werden.
+(2) Prinzipien guter wissenschaftlicher Praxis sind insbesondere:
+• lege artis zu arbeiten,
+• Resultate zu dokumentieren,
+• die eigenen Ergebnisse konsequent selbst anzuzweifeln,
+• die Achtung fremden geistiges Eigentums,
+• die Einhaltung ethischer Standards bei der Durchführung von Erhebungen.
+
+41
+§ 2 Wissenschaftliches Fehlverhalten
+(1) Wissenschaftliches Fehlverhalten liegt vor, wenn bewusst oder grob fahrlässig ethi-
+sche Normen verletzt werden, Falschangaben gemacht werden, geistiges Eigentum
+anderer verletzt wird oder wenn die Forschungstätigkeit anderer beeinträchtigt wird.
+(2) Wissenschaftliches und ethisches Fehlverhalten stellen beispielsweise dar:
+1. Verletzung ethischer Regeln des Forschens
+• Forschung, die Menschen und Natur schadet
+• Forschung ohne Einwilligung der Betroffenen
+• Forschung ohne Informationen über die Forschungszielsetzungen
+2. Falschangaben durch Erfinden oder Verfälschen von Daten und/oder Quellen, wie
+z.B. durch
+• Unterdrücken von relevanten Quellen, Belegen oder Texten,
+• Manipulieren von Quellen, Darstellungen oder Abbildungen,
+• Auswählen und Zurückweisen unerwünschter Ergebnisse ohne Offenlegung,
+• Falschangaben in einem Bewerbungsschreiben oder einem Förderantrag,
+• Falschangaben zur wissenschaftlichen Leistung in Auswahl- oder Gutachter-
+kommissionen.
+3. Verletzung geistigen Eigentums in Bezug auf ein von einer/einem anderen geschaf-
+fenes urheberrechtliches Werk oder von anderen stammende wesentliche wissen-
+schaftliche Erkenntnisse, Hypothesen, Lehren oder Forschungsansätze durch
+• unbefugte Verwertung unter Anmaßung der Autorenschaft (Plagiat),
+• Ausbeutung von Forschungsansätzen und Ideen, insbesondere als Gutach-
+ter*in (Ideendiebstahl),
+• Anmaßung wissenschaftlicher Autoren- oder Mitautorenschaft ohne eigenen
+wissenschaftlichen Beitrag,
+• Verfälschung des Inhalts,
+• unbefugte Veröffentlichung oder unbefugtes Zugänglichmachen gegenüber
+Dritten, solange das Werk, die Erkenntnis, die Hypothese, der Lehrinhalt oder
+der Forschungsansatz noch nicht veröffentlicht ist,
+• Inanspruchnahme der (Mit-)Autorenschaft einer anderen Person ohne deren
+Einverständnis.
+4. Beeinträchtigungen der Forschungstätigkeit anderer durch
+• Beschädigen, Zerstören oder Manipulieren von Versuchsanordnungen, Gerä-
+ten, Unterlagen, Hardware, Software oder sonstiger Sachen, die ein anderer
+zur Durchführung eines Experiments benötigt,
+• arglistiges Verstellen oder Entwenden von Büchern, Archivalien, Handschriften,
+Datensätzen,
+• vorsätzliche Unbrauchbarmachung von wissenschaftlich relevanten Informati-
+onsträgern,
+• Beseitigung von Primärdaten, soweit damit gegen gesetzliche Bestimmungen
+oder fachspezifisch anerkannte Grundsätze wissenschaftlicher Arbeit versto-
+ßen wird,
+• unerlaubtes Vernichten oder unerlaubte Weitergabe von Forschungsmaterial.
+(3) Eine Mitverantwortung für Fehlverhalten kann sich unter anderem ergeben aus aktiver
+Beteiligung am Fehlverhalten anderer, dem Mitwissen um Fälschungen durch andere,
+der Mitautorenschaft an fälschungsbehafteten Veröffentlichungen sowie grober Ver-
+nachlässigung der Aufsichtspflicht.
+
+42
+§ 3 Organisatorische Maßnahmen und Zusammenwirken zur Vermeidung wissen-
+schaftlichen Fehlverhaltens
+(1) Gute wissenschaftliche Praxis lässt sich nur durch das Zusammenwirken aller Beschäf-
+tigten verwirklichen.
+(2) Die Einhaltung und Vermittlung der dafür maßgebenden Regeln obliegt in erster Linie
+den einzelnen Wissenschaftlern und Wissenschaftlerinnen. Dies gilt insbesondere
+auch, soweit sie in verantwortlich leitender Position, z.B. als Projektleiter*in, Leiter*in
+von Arbeitsgruppen oder Betreuer*in tätig sind.
+(3) Organisationseinheiten der EvH RWL, die selbstständig Aufgaben in der Ausbildung,
+in der Förderung des wissenschaftlichen Nachwuchses und in der Organisation des
+Forschungs- und Wissenschaftsbetriebes wahrnehmen, sind dafür verantwortlich, die
+organisatorisch-institutionellen Voraussetzungen für die Sicherung guter wissenschaft-
+licher Praxis zu schaffen.
+§ 4 Betreuung des wissenschaftlichen Nachwuchses
+Die Betreuung des wissenschaftlichen Nachwuchses ist sicherzustellen. Insbesondere Dokto-
+randinnen und Doktoranden im Rahmen von kooperativen Promotionen sind bei ihrer wissen-
+schaftlichen Tätigkeit angemessen zu betreuen. Die Betreuung schließt die Vermittlung der
+Standards guter wissenschaftlicher Praxis ein.
+§ 5 Leistungs- und Bewertungskriterien
+(1) Bei Leistungs- und Bewertungskriterien für Prüfungen, Verleihungen akademischer
+Grade, Beförderungen, Einstellungen, Berufungen und Mittelzuweisungen soll Origina-
+lität und Qualität stets Vorrang vor Quantität haben.
+(2) Gesichtspunkte des Diversity- und Disability-Managements sollen nach Möglichkeit
+Berücksichtigung finden. Die besonderen Belange von Personen mit Behinderung oder
+chronischer Erkrankung, mit Verantwortung für nahe Angehörige mit Pflege- oder Un-
+terstützungsbedarf sowie mit Kindern sind angemessen zu berücksichtigen.
+§ 6 Sicherung und Aufbewahrung von Primärdaten
+Die/der Projektleiter*in eines Forschungsprojekts stellt sicher, dass Originaldaten als Grund-
+lagen für Veröffentlichungen auf haltbaren und gesicherten Trägern 10 Jahre aufbewahrt wer-
+den. Weitergehende Aufbewahrungspflichten aufgrund gesetzlicher Bestimmungen sowie
+Maßnahmen zum Schutz personenbezogener Daten bleiben hiervon unberührt.
+§ 7 Autorenschaft
+(1) Es ist strikte Ehrlichkeit im Hinblick auf die Beiträge Dritter zu wahren.
+(2) Nur, wer einen wesentlichen Beitrag zu einer wissenschaftlichen Veröffentlichung ge-
+leistet hat, ist Autor*in und darf als (Mit-)Autor*in bezeichnet werden. Autorinnen und
+Autoren einer wissenschaftlichen Veröffentlichung tragen die Verantwortung für deren
+Inhalt gemeinsam. Die Ausnahmen sollten kenntlich gemacht werden. Koautorenschaft
+ehrenhalber ist ausgeschlossen.
+§ 8 Ombudsperson
+(1) Der Senat wählt für die Dauer von vier Jahren eine*n erfahrene*n Wissenschaftler*in
+aus der Gruppe der Professorinnen und Professoren im Senats-Ausschuss für For-
+
+43
+schung zur Ombudsperson sowie eine*n Stellvertreter*in, die oder der bei Befangen-
+heit oder Verhinderung der Ombudsperson an deren Stelle tritt. Eine einmalige Wie-
+derwahl ist möglich. Die Bestellung wird hochschulöffentlich auf der Homepage, durch
+Aushang und im Hochschulkompass der EvH RWL unter Angabe der Erreichbarkeit
+bekannt gemacht.
+(2) Die Ombudsperson nimmt als unabhängige Vertrauensperson Vorwürfe und Hinweise
+auf wissenschaftliches Fehlverhalten entgegen und steht in Fragen guter wissenschaft-
+licher Praxis als Ansprechpartner*in für alle Beschäftigten und Nachwuchswissen-
+schaftler*innen der EvH RWL zur Verfügung.
+(3) Alle Mitglieder und Angehörigen der EvH RWL können sich an die Ombudsperson um
+Vermittlung in einem Konfliktfall oder um Beratung über die für eine gute wissenschaft-
+liche Praxis zu beachtenden Regeln wenden.
+§ 9 Verfahren bei Verdacht auf wissenschaftliches Fehlverhalten
+(1) Die Ombudsperson prüft eventuelle Vorwürfe auf wissenschaftliches Fehlverhalten
+summarisch auf ihren Wahrheitsgehalt und ihre Bedeutung. Sie prüft auch Möglichkei-
+ten zur Ausräumung der Vorwürfe. Ratsuchende sind über weitere Vorgehensmöglich-
+keiten zu beraten.
+(2) Die Ombudsperson hat bei der Wahrnehmung ihrer Aufgaben strikte Vertraulichkeit zu
+wahren.
+(3) Stellt die Ombudsperson durch Tatsachen begründete Verdachtsmomente auf wissen-
+schaftliches Fehlverhalten fest, ist unverzüglich unter Vorlage der den Verdacht be-
+gründenden Belege und unter Wahrung der Vertraulichkeit zum Schutz der/des Infor-
+mantin/Informanten und der/des Betroffenen das Rektorat über die erhobenen An-
+schuldigungen zu informieren.
+(4) Stellt das Rektorat einen begründeten Verdacht auf einen schwerwiegenden Verstoß
+gegen die Regeln guter wissenschaftlicher Praxis fest, wird unverzüglich eine Untersu-
+chungskommission zur weiteren Untersuchung des Verdachtes eingerichtet.
+§ 10 Untersuchungskommission
+(1) Die Untersuchungskommission soll unter Wahrung aller rechtsstaatlichen Anforderun-
+gen aufklären, ob wissenschaftliches Fehlverhalten vorliegt. Sie wird vom Rektorat für
+einen Zeitraum von sechs Monaten eingerichtet und besteht aus drei Professorin-
+nen/Professoren, die aus ihrem Kreis eine*n Vorsitzende*n wählen.
+Die Ombudsperson gehört der Untersuchungskommission mit beratender Stimme an.
+(2) Die Untersuchungskommission kann bis zu drei weitere Personen als Sachkundige mit
+beratender Stimme hinzuziehen.
+(3) Die Untersuchungskommission tagt nichtöffentlich.
+(4) Die Untersuchungskommission ist berechtigt, die zur Aufklärung des Sachverhalts er-
+forderlichen Informationen und Stellungnahmen einzuholen und im Einzelfall auch
+Fachgutachter*innen aus dem betroffenen Wissenschaftsbereich sowie andere Exper-
+tinnen und Experten hinzuzuziehen. Die Untersuchungskommission prüft in freier Be-
+weiswürdigung, ob ein wissenschaftliches Fehlverhalten vorliegt.
+(5) Die Untersuchungskommission legt dem Rektorat über das Ergebnis ihrer Untersu-
+chung einen Abschlussbericht mit einer Empfehlung zum weiteren Verfahren vor. Zu-
+gleich unterrichtet sie die beschuldigte(n) Person(en) und die Informanten über das
+wesentliche Ergebnis ihrer Ermittlungen.
+(6) Das Rektorat entscheidet auf der Grundlage des Abschlussberichtes und der Empfeh-
+lung der Untersuchungskommission, ob das Verfahren einzustellen ist oder ob ein wis-
+senschaftliches Fehlverhalten hinreichend erwiesen ist. Im letzteren Fall entscheidet
+
+44
+es auch über die zu treffenden Maßnahmen. Ist der Verdacht eines wissenschaftlichen
+Fehlverhaltens zu Unrecht erhoben worden, sorgt es für eine Rehabilitation der be-
+schuldigten Personen.
+§ 11 In-Kraft-Treten
+Die Richtlinien zur Sicherung guter wissenschaftlicher Praxis und zur Vermeidung wissen-
+schaftlichen Fehlverhaltens an der EvH RWL treten am Tage nach ihrer Veröffentlichung in
+den „Amtlichen Bekanntmachungen“ in Kraft. Sie werden spätestens zwei Jahre nach In-Kraft-
+Treten evaluiert.
+
+45
+Eigene Notizen

@@ -10,7 +10,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 - Jedinstveni naslovi nalaza (issue): **77**
 - Intake reject kodovi: **6** (+ suspicious signal)
 - COMPILED_CHECK_IDS: **39**
-- Profili u registru: **1568**
+- Profili u registru: **1665**
 - Provjere bez stabilnog ID-a (faza 1): **75** (svi; ID dolazi u fazi 2)
 
 ## Provjere
@@ -151,7 +151,7 @@ Hibridni inventar: STATICKI (makeCheck/issue izvor) UNIJA RUNTIME (analyzeDocx n
 | formatting | Prored nije usklađen s profilom | error | (samo runtime) |
 | formatting | Veličina osnovnog teksta odstupa | error | (samo runtime) |
 | structure | Broj riječi je izvan raspona odabranog profila (uz ±10% toleranciju) | warning | src/analysis/analyze-docx.ts:395 |
-| structure | Dokument ne izgleda kao završni ili diplomski rad | error | src/ui/app.ts:905 |
+| structure | Dokument ne izgleda kao završni ili diplomski rad | error | src/ui/app.ts:909 |
 | structure | Elementi naslovnice nisu centrirani | warning | src/analysis/analyze-docx.ts:129 |
 | structure | Informativno: Broj stranice nije postavljen desno | info | (samo runtime) |
 | structure | Informativno: Nisu prepoznati svi osnovni dijelovi rada | info | (samo runtime) |

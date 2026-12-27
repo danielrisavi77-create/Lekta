@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "audited": 3556,
-  "unreadable": 3464,
+  "unreadable": 4153,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -477,6 +477,39 @@
       ]
     },
     {
+      "profileId": "at-private-padagogische-hochschule-der-diozese-linz-sve-zavrsni",
+      "ruleId": "at-private-padagogische-hochschule-der-diozese-linz-sve-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-index-php-57873e",
+      "snapshot": "data/sources/svijet-at/at-index-php-57873e.txt",
+      "quote": "Zeilenabstand: 1 1⁄2",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "at-kirchliche-padagogische-hochschule-wien-hochschullehrgange-mit-bachelorabschluss",
+      "ruleId": "at-kirchliche-padagogische-hochschule-wien-hochschullehrgange-mit-bachelorabschluss--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-01-kph-zfwb-handbuch-bachelorarbeit-2026-10",
+      "snapshot": "data/sources/svijet-at/at-01-kph-zfwb-handbuch-bachelorarbeit-2026-10.txt",
+      "quote": "1 1⁄2 Zeilenabstand für den Fließtext",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "at-universitat-wien-sve-forschungsgruppe-strategisches-management",
+      "ruleId": "at-universitat-wien-sve-forschungsgruppe-strategisches-management--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "at-masterarbeit",
+      "snapshot": "data/sources/svijet-at/at-masterarbeit.txt",
+      "quote": "Bitte verwenden Sie Times New Roman, 11 Punkt, doppelter Zeilenabstand.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
       "profileId": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
       "ruleId": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke--margins",
       "checkId": "margins",
@@ -494,6 +527,336 @@
       "sourceId": "ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt",
       "snapshot": "data/sources/svijet-ba/ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt.txt",
       "quote": "са размаком (проредом) од једне и по тачке",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-kaththeol-professur-fur-bayerische-kirchengeschichte",
+      "ruleId": "de-ludwig-maximilians-universitat-munchen-kaththeol-professur-fur-bayerische-kirchengeschichte--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-zur-form-wissenschaftlicher-arbeiten",
+      "snapshot": "data/sources/svijet-de/de-hinweise-zur-form-wissenschaftlicher-arbeiten.txt",
+      "quote": "mit eineinhalbfachem Zeilenabstand beschrieben",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-ludwig-maximilians-universitat-munchen-sprach-und-institut-fur-allgemeine-und-vergleichende-literaturwissenschaft",
+      "ruleId": "de-ludwig-maximilians-universitat-munchen-sprach-und-institut-fur-allgemeine-und-vergleichende-literaturwissenschaft--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-abschlussarbeiten",
+      "snapshot": "data/sources/svijet-de/de-abschlussarbeiten.txt",
+      "quote": "Anderthalbfacher Zeilenabstand",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-hamburg-sve-institut-fur-historische-musikwissenschaft",
+      "ruleId": "de-universitat-hamburg-sve-institut-fur-historische-musikwissenschaft--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-hausarbeiten-oktober-2019",
+      "snapshot": "data/sources/svijet-de/de-hinweise-hausarbeiten-oktober-2019.txt",
+      "quote": "Zeilenabstand: anderthalb Zeilen für den Fließtext",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-zu-koln-phil-fak-institut-fur-deutsche-sprache-und-literatur-ii",
+      "ruleId": "de-universitat-zu-koln-phil-fak-institut-fur-deutsche-sprache-und-literatur-ii--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-merkblatt-formatvorgabenidslii-abschlussarbeiten",
+      "snapshot": "data/sources/svijet-de/de-merkblatt-formatvorgabenidslii-abschlussarbeiten.txt",
+      "quote": "anderthalbzeilige Zeilenabstände",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-seminarski",
+      "ruleId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-seminarski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-onlineversion-farbig-hinweise-zur-gestaltung-wissenschaftlic",
+      "snapshot": "data/sources/svijet-de/de-onlineversion-farbig-hinweise-zur-gestaltung-wissenschaftlic.txt",
+      "quote": "Zeilen Abstand: grundsätzlich 1 1⁄2-zeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-zavrsni",
+      "ruleId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-onlineversion-farbig-hinweise-zur-gestaltung-wissenschaftlic",
+      "snapshot": "data/sources/svijet-de/de-onlineversion-farbig-hinweise-zur-gestaltung-wissenschaftlic.txt",
+      "quote": "Zeilen Abstand: grundsätzlich 1 1⁄2-zeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski",
+      "ruleId": "de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-onlineversion-farbig-hinweise-zur-gestaltung-wissenschaftlic",
+      "snapshot": "data/sources/svijet-de/de-onlineversion-farbig-hinweise-zur-gestaltung-wissenschaftlic.txt",
+      "quote": "Zeilen Abstand: grundsätzlich 1 1⁄2-zeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-technische-universitat-munchen-mgt-lehrstuhl-fur-controlling",
+      "ruleId": "de-technische-universitat-munchen-mgt-lehrstuhl-fur-controlling--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-20230411-formvorschriften-abschlussarbeiten-2023",
+      "snapshot": "data/sources/svijet-de/de-20230411-formvorschriften-abschlussarbeiten-2023.txt",
+      "quote": "Im Text ist ein eineinhalbzeiliger, innerhalb der Fußnoten ein einzeiliger Zeilenabstand einzuhalten.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-schmalkalden-fakultat-seminarski",
+      "ruleId": "de-hochschule-schmalkalden-fakultat-seminarski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-zur-gestaltung-wissenschaftlicher-arbeiten",
+      "snapshot": "data/sources/svijet-de/de-hinweise-zur-gestaltung-wissenschaftlicher-arbeiten.txt",
+      "quote": "der Zeilenabstand wird auf 1 1/2-zeilig gesetzt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-schmalkalden-fakultat-zavrsni",
+      "ruleId": "de-hochschule-schmalkalden-fakultat-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-zur-gestaltung-wissenschaftlicher-arbeiten",
+      "snapshot": "data/sources/svijet-de/de-hinweise-zur-gestaltung-wissenschaftlicher-arbeiten.txt",
+      "quote": "der Zeilenabstand wird auf 1 1/2-zeilig gesetzt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-schmalkalden-fakultat-diplomski",
+      "ruleId": "de-hochschule-schmalkalden-fakultat-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-hinweise-zur-gestaltung-wissenschaftlicher-arbeiten",
+      "snapshot": "data/sources/svijet-de/de-hinweise-zur-gestaltung-wissenschaftlicher-arbeiten.txt",
+      "quote": "der Zeilenabstand wird auf 1 1/2-zeilig gesetzt",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-mannheim-bwl-chair-of-sme-research-and-entrepreneurship",
+      "ruleId": "de-universitat-mannheim-bwl-chair-of-sme-research-and-entrepreneurship--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-masters-thesis-guidelines-may-2026",
+      "snapshot": "data/sources/svijet-de/de-masters-thesis-guidelines-may-2026.txt",
+      "quote": "Space: Double space",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski",
+      "ruleId": "de-eberhard-karls-universitat-tubingen-medizin-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-neu-merkblatt-betreuung-promotionsverfahren-dr-med-deutsch-2",
+      "snapshot": "data/sources/svijet-de/de-neu-merkblatt-betreuung-promotionsverfahren-dr-med-deutsch-2.txt",
+      "quote": "Zeilenabstand: 1 1⁄2-zeilig; Literaturverzeichnis einzeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-westsachsische-hochschule-zwickau-fakultat-diplomski",
+      "ruleId": "de-westsachsische-hochschule-zwickau-fakultat-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-vorlage-abschlussarbeit",
+      "snapshot": "data/sources/svijet-de/de-vorlage-abschlussarbeit.txt",
+      "quote": "Der Text wird in Maschinenschrift 1 1⁄2 - zeilig auf A4",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-institut-fur-produkt-engineering-transportsysteme-und-logistik",
+      "ruleId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-institut-fur-produkt-engineering-transportsysteme-und-logistik--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-leitfaden-abschlussarbeiten-20200301",
+      "snapshot": "data/sources/svijet-de/de-leitfaden-abschlussarbeiten-20200301.txt",
+      "quote": "Schriftgröße von 11pt bei 11⁄2fachem Zeilenab",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-institut-fur-produkt-engineering-transportsysteme-und-logistik",
+      "ruleId": "de-universitat-duisburg-essen-fakultat-fur-abteilung-maschinenbau-institut-fur-produkt-engineering-transportsysteme-und-logistik--margins",
+      "checkId": "margins",
+      "sourceId": "de-leitfaden-abschlussarbeiten-20200301",
+      "snapshot": "data/sources/svijet-de/de-leitfaden-abschlussarbeiten-20200301.txt",
+      "quote": "Die Seitenränder sollen drei cm auf der linken, zwei cm an der rechten Seite und jeweils zwei cm am oberen und unteren Seitenrand betragen.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2, 3)"
+      ]
+    },
+    {
+      "profileId": "de-technische-universitat-clausthal-sve-institut-fur-chemische-und-elektrochemische-verfahrenstechnik",
+      "ruleId": "de-technische-universitat-clausthal-sve-institut-fur-chemische-und-elektrochemische-verfahrenstechnik--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-2019-richtlinien-abschlussarbeiten",
+      "snapshot": "data/sources/svijet-de/de-2019-richtlinien-abschlussarbeiten.txt",
+      "quote": "Der Text sollte 11⁄2-zeilig mit einer Schriftgröße von 12 pt und der Schriftart Times New Roman geschrieben",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-technische-universitat-clausthal-sve-institute-of-petroleum-engineering",
+      "ruleId": "de-technische-universitat-clausthal-sve-institute-of-petroleum-engineering--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-ite-thesis-styleguide-and-latex-instructions",
+      "snapshot": "data/sources/svijet-de/de-ite-thesis-styleguide-and-latex-instructions.txt",
+      "quote": "The spacing should be set to one and a half for easy reading.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-sve-doktorski",
+      "ruleId": "de-universitat-stuttgart-sve-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-sve-doktorski",
+      "ruleId": "de-universitat-stuttgart-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "der Zeilenabstand soll 1 1/2 betragen",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-gsame-doktorski",
+      "ruleId": "de-universitat-stuttgart-gsame-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-gsame-doktorski",
+      "ruleId": "de-universitat-stuttgart-gsame-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "der Zeilenabstand soll 1 1/2 betragen",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-informatik-doktorski",
+      "ruleId": "de-universitat-stuttgart-informatik-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-informatik-doktorski",
+      "ruleId": "de-universitat-stuttgart-informatik-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "der Zeilenabstand soll 1 1/2 betragen",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski",
+      "ruleId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski--font-size",
+      "checkId": "font-size",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "Die Schriftgröße für den laufenden Text soll 12-14 Punkte betragen.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 13)"
+      ]
+    },
+    {
+      "profileId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski",
+      "ruleId": "de-universitat-stuttgart-fakultat-2-bau-und-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-promotionsordnung-22-02-2016-mit-merkblatt",
+      "snapshot": "data/sources/svijet-de/de-promotionsordnung-22-02-2016-mit-merkblatt.txt",
+      "quote": "der Zeilenabstand soll 1 1/2 betragen",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-rheinisch-westfalische-technische-hochschule-aachen-sve-institut-fur-germanistische-und-allgemeine-literaturwissenschaft",
+      "ruleId": "de-rheinisch-westfalische-technische-hochschule-aachen-sve-institut-fur-germanistische-und-allgemeine-literaturwissenschaft--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-show-document-asp-418003",
+      "snapshot": "data/sources/svijet-de/de-show-document-asp-418003.txt",
+      "quote": "12 pt (Times New Roman oder Garamond) bzw. 11 pt (Arial), Zeilenabstand anderthalbzeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni",
+      "ruleId": "de-hochschule-fur-angewandte-wissenschaften-landshut-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-leitfaden-bachelorarbeit-stand-25-06-2024",
+      "snapshot": "data/sources/svijet-de/de-leitfaden-bachelorarbeit-stand-25-06-2024.txt",
+      "quote": "Die Seiten sind einseitig 1 1⁄2-zeilig zu beschreiben.",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-praktische-seminarski",
+      "ruleId": "de-katholische-hochschule-mainz-fachbereich-praktische-seminarski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-richtlinien-zu-haus-und-seminararbeiten-und-zur-bachelorarbe",
+      "snapshot": "data/sources/svijet-de/de-richtlinien-zu-haus-und-seminararbeiten-und-zur-bachelorarbe.txt",
+      "quote": "Zeilenabstand: eineinhalb zeilig",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni",
+      "ruleId": "de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "de-richtlinien-zu-haus-und-seminararbeiten-und-zur-bachelorarbe",
+      "snapshot": "data/sources/svijet-de/de-richtlinien-zu-haus-und-seminararbeiten-und-zur-bachelorarbe.txt",
+      "quote": "Zeilenabstand: eineinhalb zeilig",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
       ]

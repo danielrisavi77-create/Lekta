@@ -340,6 +340,12 @@
      "id": "at-karl-franzens-universitat-graz-sve",
      "naziv": "Karl-Franzens-Universität Graz",
      "web": "https://www.uni-graz.at/"
+    },
+    {
+     "id": "at-karl-franzens-universitat-graz-rechtswissenschaftliche-fakultat",
+     "naziv": "Rechtswissenschaftliche Fakultät",
+     "web": "https://www.uni-graz.at/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1444,6 +1450,12 @@
      "id": "at-universitat-innsbruck-webconference",
      "naziv": "Fakultät",
      "web": "https://webconference.uibk.ac.at/"
+    },
+    {
+     "id": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung",
+     "naziv": "Fakultät für LehrerInnenbildung",
+     "web": "https://www.uibk.ac.at/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1514,6 +1526,18 @@
      "id": "at-paris-lodron-universitat-salzburg-sve",
      "naziv": "Paris-Lodron-Universität Salzburg",
      "web": "https://www.plus.ac.at/"
+    },
+    {
+     "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+     "naziv": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+     "web": "https://www.plus.ac.at/",
+     "izDokumenta": true
+    },
+    {
+     "id": "at-paris-lodron-universitat-salzburg-fachbereich-offentliches-recht",
+     "naziv": "Fachbereich Öffentliches Recht",
+     "web": "https://www.plus.ac.at/",
+     "izDokumenta": true
     }
    ]
   },

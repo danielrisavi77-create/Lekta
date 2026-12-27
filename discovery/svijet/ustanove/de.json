@@ -329,6 +329,12 @@
      "id": "de-fachhochschule-fur-verwaltung-und-dienstleistung-sve",
      "naziv": "Fachhochschule für Verwaltung und Dienstleistung",
      "web": "https://www.fhvd.de/"
+    },
+    {
+     "id": "de-fachhochschule-fur-verwaltung-und-dienstleistung-fachbereich-polizei",
+     "naziv": "Fachbereich Polizei",
+     "web": "https://www.fhvd.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -970,6 +976,18 @@
      "id": "de-hochschule-dusseldorf-sve",
      "naziv": "Hochschule Düsseldorf",
      "web": "https://www.hs-duesseldorf.de/"
+    },
+    {
+     "id": "de-hochschule-dusseldorf-fachbereich-wirtschaftswissenschaften",
+     "naziv": "Fachbereich Wirtschaftswissenschaften",
+     "web": "https://www.hs-duesseldorf.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-hochschule-dusseldorf-fachbereich-sozial-und-kulturwissenschaf",
+     "naziv": "Fachbereich Sozial- und Kulturwissenschaften",
+     "web": "https://www.hs-duesseldorf.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -1107,6 +1125,12 @@
      "id": "de-universitat-hamburg-wiso",
      "naziv": "Fakultät für Wirtschafts- und Sozialwissenschaften",
      "web": "https://www.wiso.uni-hamburg.de/"
+    },
+    {
+     "id": "de-universitat-hamburg-fakultat-fur-betriebswirtschaft",
+     "naziv": "Fakultät für Betriebswirtschaft",
+     "web": "https://www.uni-hamburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2152,6 +2176,12 @@
      "id": "de-hochschule-munchen-university-of-applied-sciences-wi",
      "naziv": "Fakultät für Wirtschaftsingenieurwesen (FK09)",
      "web": "https://wi.hm.edu/"
+    },
+    {
+     "id": "de-hochschule-munchen-university-of-applied-sciences-fakultat-03",
+     "naziv": "Fakultät 03",
+     "web": "https://www.hm.edu/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2232,6 +2262,12 @@
      "id": "de-th-koln-kisd",
      "naziv": "KISD – Köln International School of Design",
      "web": "https://kisd.de/"
+    },
+    {
+     "id": "de-th-koln-fakultat-fur-informatik-und-ingenieurwis",
+     "naziv": "Fakultät für Informatik und Ingenieurwissenschaften",
+     "web": "https://www.th-koeln.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2548,6 +2584,12 @@
      "id": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-opus",
      "naziv": "Fakultät Handel und Soziale Arbeit",
      "web": "https://opus.ostfalia.de/"
+    },
+    {
+     "id": "de-ostfalia-hochschule-fur-angewandte-wissenschaften-fakultat-fahrzeugtechnik",
+     "naziv": "Fakultät Fahrzeugtechnik",
+     "web": "https://www.ostfalia.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -2639,6 +2681,12 @@
      "id": "de-otto-friedrich-universitat-bamberg-hs-augsburg",
      "naziv": "Hochschule für angewandte Wissenschaften Augsburg",
      "web": "https://www.hs-augsburg.de/"
+    },
+    {
+     "id": "de-otto-friedrich-universitat-bamberg-fakultat-sozial-und-wirtschaftswissensch",
+     "naziv": "Fakultät Sozial- und Wirtschaftswissenschaften",
+     "web": "https://www.uni-bamberg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4034,6 +4082,12 @@
      "id": "de-albert-ludwigs-universitat-freiburg-unr",
      "naziv": "Faculty of Environment and Natural Resources",
      "web": "https://www.unr.uni-freiburg.de/"
+    },
+    {
+     "id": "de-albert-ludwigs-universitat-freiburg-theologische-fakultat",
+     "naziv": "Theologische Fakultät",
+     "web": "https://www.uni-freiburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4140,6 +4194,12 @@
      "id": "de-heinrich-heine-universitat-dusseldorf-sve",
      "naziv": "Heinrich-Heine-Universität Düsseldorf",
      "web": "https://www.hhu.de/"
+    },
+    {
+     "id": "de-heinrich-heine-universitat-dusseldorf-medizinische-fakultat",
+     "naziv": "Medizinische Fakultät",
+     "web": "https://www.hhu.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4298,6 +4358,18 @@
      "id": "de-hochschule-niederrhein-sve",
      "naziv": "Hochschule Niederrhein",
      "web": "https://www.hs-niederrhein.de/"
+    },
+    {
+     "id": "de-hochschule-niederrhein-fachbereich-textil-und-bekleidungstechni",
+     "naziv": "Fachbereich Textil- und Bekleidungstechnik",
+     "web": "https://www.hs-niederrhein.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-hochschule-niederrhein-fachbereich-oecotrophologie",
+     "naziv": "Fachbereich Oecotrophologie",
+     "web": "https://www.hs-niederrhein.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -4947,6 +5019,12 @@
      "id": "de-technische-hochschule-deggendorf-sve",
      "naziv": "Technische Hochschule Deggendorf",
      "web": "https://www.th-deg.de/"
+    },
+    {
+     "id": "de-technische-hochschule-deggendorf-fakultat-angewandte-naturwissenschaften",
+     "naziv": "Fakultät Angewandte Naturwissenschaften und Wirtschaftsingenieurwesen",
+     "web": "https://www.th-deg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5043,6 +5121,12 @@
      "id": "de-europa-universitat-viadrina-frankfurt-media02",
      "naziv": "Faculty of Law",
      "web": "https://media02.europa-uni.de/"
+    },
+    {
+     "id": "de-europa-universitat-viadrina-frankfurt-juristische-fakultat",
+     "naziv": "Juristische Fakultät",
+     "web": "https://www.europa-uni.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5123,6 +5207,12 @@
      "id": "de-hochschule-schmalkalden-sve",
      "naziv": "Hochschule Schmalkalden",
      "web": "https://www.hs-schmalkalden.de/"
+    },
+    {
+     "id": "de-hochschule-schmalkalden-fakultat-wirtschaftswissenschaften",
+     "naziv": "Fakultät Wirtschaftswissenschaften",
+     "web": "https://www.hs-schmalkalden.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -5310,6 +5400,12 @@
      "id": "de-hochschule-mainz-img",
      "naziv": "Fachbereich Gestaltung Entdecken",
      "web": "https://img.hs-mainz.de/"
+    },
+    {
+     "id": "de-hochschule-mainz-fachbereich-wirtschaft",
+     "naziv": "Fachbereich Wirtschaft",
+     "web": "https://www.hs-mainz.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -6468,6 +6564,12 @@
      "id": "de-hochschule-fur-musik-freiburg-sve",
      "naziv": "Hochschule für Musik Freiburg",
      "web": "https://www.mh-freiburg.de/"
+    },
+    {
+     "id": "de-hochschule-fur-musik-freiburg-fachbereich-musikpadagogik",
+     "naziv": "Fachbereich Musikpädagogik",
+     "web": "https://www.mh-freiburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -6884,6 +6986,12 @@
      "id": "de-hochschule-hannover-sve",
      "naziv": "Hochschule Hannover",
      "web": "https://www.hs-hannover.de/"
+    },
+    {
+     "id": "de-hochschule-hannover-fakultat-ii",
+     "naziv": "Fakultät II",
+     "web": "https://www.hs-hannover.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -6934,11 +7042,6 @@
      "web": "https://www.uni-augsburg.de/"
     },
     {
-     "id": "de-universitat-augsburg-assets",
-     "naziv": "Faculty of Philosophy and Social Sciences",
-     "web": "https://assets.uni-augsburg.de/"
-    },
-    {
      "id": "de-universitat-augsburg-jura",
      "naziv": "Faculty of Law",
      "web": "https://www.jura.uni-augsburg.de/"
@@ -6947,6 +7050,12 @@
      "id": "de-universitat-augsburg-www2",
      "naziv": "Faculty of Applied Computer Science",
      "web": "https://www2.uni-augsburg.de/"
+    },
+    {
+     "id": "de-universitat-augsburg-medizinische-fakultat",
+     "naziv": "Medizinische Fakultät",
+     "web": "https://www.uni-augsburg.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -7013,9 +7122,10 @@
      "web": "https://www.haw-kiel.de/"
     },
     {
-     "id": "de-hochschule-fur-angewandte-wissenschaften-kiel-modulanmeldung",
-     "naziv": "Faculty of Agriculture",
-     "web": "https://modulanmeldung.haw-kiel.de/"
+     "id": "de-hochschule-fur-angewandte-wissenschaften-kiel-fachbereich-gesundheit",
+     "naziv": "Fachbereich Gesundheit",
+     "web": "https://www.haw-kiel.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -7112,6 +7222,24 @@
      "id": "de-universitat-leipzig-sve",
      "naziv": "Universität Leipzig",
      "web": "https://www.uni-leipzig.de/"
+    },
+    {
+     "id": "de-universitat-leipzig-wirtschaftswissenschaftliche-fakultat",
+     "naziv": "Wirtschaftswissenschaftliche Fakultät",
+     "web": "https://www.uni-leipzig.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-universitat-leipzig-theologische-fakultat",
+     "naziv": "Theologische Fakultät",
+     "web": "https://www.uni-leipzig.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-universitat-leipzig-fakultat-fur-lebenswissenschaften",
+     "naziv": "Fakultät für Lebenswissenschaften",
+     "web": "https://www.uni-leipzig.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -7646,6 +7774,12 @@
      "id": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwigshafen-sve",
      "naziv": "Hochschule für Wirtschaft und Gesellschaft Ludwigshafen",
      "web": "https://www.hwg-lu.de/"
+    },
+    {
+     "id": "de-hochschule-fur-wirtschaft-und-gesellschaft-ludwigshafen-fachbereich-iii-dienstleistungen-consult",
+     "naziv": "Fachbereich III Dienstleistungen & Consulting",
+     "web": "https://www.hwg-lu.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -7662,22 +7796,6 @@
      "id": "de-universitat-koblenz-sve",
      "naziv": "Universität Koblenz",
      "web": "https://www.uni-koblenz.de/"
-    }
-   ]
-  },
-  {
-   "id": "de-hermann-staudinger-gymnasium",
-   "naziv": "Hermann Staudinger Gymnasium",
-   "ror": "https://ror.org/0436y2h42",
-   "jezici": [
-    "de",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "de-hermann-staudinger-gymnasium-sve",
-     "naziv": "Hermann Staudinger Gymnasium",
-     "web": "https://www.hsgerlenbach.de/"
     }
    ]
   },
@@ -8032,6 +8150,12 @@
      "id": "de-hochschule-harz-sve",
      "naziv": "Hochschule Harz",
      "web": "https://www.hs-harz.de/"
+    },
+    {
+     "id": "de-hochschule-harz-fachbereich-verwaltungswissenschaften",
+     "naziv": "Fachbereich Verwaltungswissenschaften",
+     "web": "https://www.hs-harz.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -8641,6 +8765,18 @@
      "id": "de-westsachsische-hochschule-zwickau-sve",
      "naziv": "Westsächsische Hochschule Zwickau",
      "web": "https://www.fh-zwickau.de/"
+    },
+    {
+     "id": "de-westsachsische-hochschule-zwickau-fakultat-kraftfahrzeugtechnik",
+     "naziv": "Fakultät Kraftfahrzeugtechnik",
+     "web": "https://www.fh-zwickau.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-westsachsische-hochschule-zwickau-fakultat-automobil-und-maschinenbau",
+     "naziv": "Fakultät Automobil- und Maschinenbau",
+     "web": "https://www.fh-zwickau.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -8705,6 +8841,12 @@
      "id": "de-universitat-duisburg-essen-nrwschool",
      "naziv": "NRW School of Governance",
      "web": "http://nrwschool.de/"
+    },
+    {
+     "id": "de-universitat-duisburg-essen-fakultat-fur-ingenieurwissenschaften",
+     "naziv": "Fakultät für Ingenieurwissenschaften",
+     "web": "https://www.uni-due.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -9027,6 +9169,12 @@
      "id": "de-fernuniversitat-in-hagen-sve",
      "naziv": "FernUniversität in Hagen",
      "web": "https://www.fernuni-hagen.de/"
+    },
+    {
+     "id": "de-fernuniversitat-in-hagen-fakultat-fur-kultur-und-sozialwissenscha",
+     "naziv": "Fakultät für Kultur- und Sozialwissenschaften",
+     "web": "https://www.fernuni-hagen.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -9136,6 +9284,18 @@
      "id": "de-universitat-stuttgart-informatik",
      "naziv": "Fachbereich Informatik",
      "web": "https://www.f05.uni-stuttgart.de/"
+    },
+    {
+     "id": "de-universitat-stuttgart-fakultat-6-luft-und-raumfahrttechnik-und",
+     "naziv": "Fakultät 6 Luft- und Raumfahrttechnik und Geodäsie",
+     "web": "https://www.uni-stuttgart.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-universitat-stuttgart-fakultat-2-bau-und-umweltingenieurwissen",
+     "naziv": "Fakultät 2: Bau- und Umweltingenieurwissenschaften",
+     "web": "https://www.uni-stuttgart.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -9280,6 +9440,12 @@
      "id": "de-duale-hochschule-baden-wurttemberg-mannheim-sve",
      "naziv": "Duale Hochschule Baden Württemberg Mannheim",
      "web": "https://www.mannheim.dhbw.de/"
+    },
+    {
+     "id": "de-duale-hochschule-baden-wurttemberg-mannheim-fakultat-wirtschaft",
+     "naziv": "Fakultät Wirtschaft",
+     "web": "https://www.mannheim.dhbw.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -9676,6 +9842,12 @@
      "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-sve",
      "naziv": "Hochschule für angewandte Wissenschaften Landshut",
      "web": "https://www.haw-landshut.de/"
+    },
+    {
+     "id": "de-hochschule-fur-angewandte-wissenschaften-landshut-fakultat-betriebswirtschaft",
+     "naziv": "Fakultät Betriebswirtschaft",
+     "web": "https://www.haw-landshut.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -10272,22 +10444,6 @@
    ]
   },
   {
-   "id": "de-holbein-gymnasium-augsburg",
-   "naziv": "Holbein-Gymnasium Augsburg",
-   "ror": "https://ror.org/05jghsy80",
-   "jezici": [
-    "de",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "de-holbein-gymnasium-augsburg-sve",
-     "naziv": "Holbein-Gymnasium Augsburg",
-     "web": "https://www.holbein-gymnasium.de/"
-    }
-   ]
-  },
-  {
    "id": "de-hochschule-der-polizei-des-landes-brandenburg",
    "naziv": "Hochschule der Polizei des Landes Brandenburg",
    "ror": "https://ror.org/05k17x772",
@@ -10358,6 +10514,12 @@
      "id": "de-katholische-hochschule-mainz-sve",
      "naziv": "Katholische Hochschule Mainz",
      "web": "https://www.kh-mz.de/"
+    },
+    {
+     "id": "de-katholische-hochschule-mainz-fachbereich-praktische-theologie",
+     "naziv": "Fachbereich Praktische Theologie",
+     "web": "https://www.kh-mz.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -10487,6 +10649,12 @@
      "id": "de-htw-dresden-sve",
      "naziv": "HTW Dresden",
      "web": "https://www.htw-dresden.de/"
+    },
+    {
+     "id": "de-htw-dresden-fakultat-bauingenieurwesen",
+     "naziv": "Fakultät Bauingenieurwesen",
+     "web": "https://www.htw-dresden.de/",
+     "izDokumenta": true
     }
    ]
   },
@@ -10519,6 +10687,18 @@
      "id": "de-friedrich-schiller-universitat-jena-sve",
      "naziv": "Friedrich-Schiller-Universität Jena",
      "web": "https://www.uni-jena.de/"
+    },
+    {
+     "id": "de-friedrich-schiller-universitat-jena-physikalisch-astronomische-fakultat",
+     "naziv": "Physikalisch-Astronomische Fakultät",
+     "web": "https://www.uni-jena.de/",
+     "izDokumenta": true
+    },
+    {
+     "id": "de-friedrich-schiller-universitat-jena-wirtschaftswissenschaftliche-fakultat",
+     "naziv": "Wirtschaftswissenschaftliche Fakultät",
+     "web": "https://www.uni-jena.de/",
+     "izDokumenta": true
     }
    ]
   },
