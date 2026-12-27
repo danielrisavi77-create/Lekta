@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { inacice, opisi } from '../scripts/svijet-crawler/inacice.mjs';
+import { inacice, opisi, vazece } from '../scripts/svijet-crawler/inacice.mjs';
 
 type Red = { najnovija: { url: string } | null; starije: { url: string }[] };
 /** Izmisljeni nalazi; sha je adresa osim kad test treba isti dokument. */
@@ -74,5 +74,16 @@ describe('inacice istog dokumenta', () => {
     const a = `${W}/2020/01/upute-diplomski.pdf`;
     expect(inacice([n(a, U, '1'), n(`${W}/2024/01/upute-diplomski.pdf`, U, '1')]).redci).toEqual([]);
     expect(inacice([n(a, U, '1'), n(`${W}/2024/01/upute-diplomski.pdf`, U, '2', 'druga')]).redci).toEqual([]);
+  });
+
+  it('vazeci popis gubi samo sigurno starija izdanja, i to na svim adresama', () => {
+    const M = 'Doktori Szabalyzat szakdolgozat';
+    const nalazi = [
+      n(`${W}/d-2013_ii_15-2013_vii_31.pdf`, `${M}, hataly: 2013.II.15 - 2013.VII.31.`, '1'), n(`${W}/kopija/d.pdf`, M, '1'),
+      n(`${W}/d-2016_-ii_-1-tol.original.pdf`, `${M}, hataly: 2016. II. 1-tol`, '2'), n(`${W}/u-2024.pdf`, U, '3'), n(`${W}/u-2024-1.pdf`, U, '4'),
+    ];
+    const { redci } = inacice(nalazi);
+    expect(vazece(nalazi, redci).map((x) => x.sha)).toEqual(['2', '3', '4']);
+    expect(vazece(nalazi, [])).toEqual(nalazi);
   });
 });
