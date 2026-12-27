@@ -22,9 +22,11 @@ import {
   type UnitLike,
 } from '../src/ui/work-selection';
 import { VERIFIED_PROFILE_REGISTRY } from '../src/profiles/profile-registry';
-import catalog from '../data/catalog/zagreb-catalog.json';
+import homeCatalog from '../data/catalog/zagreb-catalog.json';
+import worldCatalog from '../data/catalog/svijet-catalog.json';
 
 const REGISTRY = VERIFIED_PROFILE_REGISTRY as unknown as RoutableProfile[];
+const catalog = [...homeCatalog, ...worldCatalog];
 const WORK_TYPES = [...WORK_TYPE_PRIORITY];
 
 /** Sve jedinice kataloga, s institucijom radi citljive poruke. */

@@ -31,7 +31,7 @@ describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
     const dir = mkdtempSync(resolve(tmpdir(), 'lekta-coverage-'));
     const win = new Window({ url: 'https://lekta.test/pokrivenost.html', settings: { disableJavaScriptFileLoading: true } });
     try {
-      for (const name of [GENERATOR, 'scripts/site-origin.mjs', 'scripts/lib/theme-boot.mjs', 'scripts/lib/page-fonts.mjs', 'src/catalog/display-names.mjs', 'index.html', 'data/catalog/zagreb-catalog.json',
+      for (const name of [GENERATOR, 'scripts/site-origin.mjs', 'scripts/lib/theme-boot.mjs', 'scripts/lib/page-fonts.mjs', 'scripts/world-units.mjs', 'data/catalog/svijet-catalog.json', 'src/catalog/display-names.mjs', 'index.html', 'data/catalog/zagreb-catalog.json',
         'data/coverage/scored-coverage.json', 'data/work-type-labels.json', 'docs/generated/completion-ledger.json',
         'data/profiles/verified-profiles-index.json', 'data/profiles/legal-departments.json']) {
         const out = resolve(dir, name);
@@ -44,7 +44,10 @@ describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
       doc.write(readFileSync(resolve(dir, 'dist/pokrivenost.html'), 'utf8'));
       const units = catalog.flatMap((i) => i.units);
       expect(doc.querySelectorAll('details.unit')).toHaveLength(units.length);
-      const profiles = index.filter(p => p.workTypes.length);
+      // Stranica je o hrvatskim fakultetima; profili drugih zemalja u nju namjerno ne ulaze.
+      const domace = new Set(units.map(u => u.id));
+      const profiles = index.filter(p => p.workTypes.length && domace.has(p.unitId));
+      expect(profiles.length).toBeLessThan(index.length);
       expect(doc.querySelectorAll('tbody tr')).toHaveLength(profiles.length + departments.length);
       for (const u of units) {
         const block = doc.getElementById('jedinica-' + u.id);
@@ -56,8 +59,8 @@ describe('stranica pokrivenosti: tvrdnja dolazi iz ledgera', () => {
       }
       for (const p of index) {
         const row = doc.getElementById('profil-' + p.id);
-        expect(Boolean(row), p.id).toBe(p.workTypes.length > 0);
-        if (p.variantLabel) expect(row?.textContent).toContain(p.variantLabel);
+        expect(Boolean(row), p.id).toBe(p.workTypes.length > 0 && domace.has(p.unitId));
+        if (row && p.variantLabel) expect(row?.textContent).toContain(p.variantLabel);
       }
       for (const d of departments) expect(doc.getElementById('profil-' + d.id)?.textContent).toContain(d.name);
       const script = readFileSync(resolve(dir, 'dist/pokrivenost-pretraga.js'), 'utf8');

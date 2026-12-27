@@ -6,7 +6,7 @@ import type { BundleChunkLike, BundleLike } from './bundle-entry-graph';
 import { measureEntryGraphBytes } from './bundle-entry-graph';
 
 /** Imena komada iz `await import(...)` na vrhu modula; popis cuva `tests/awaited-chunks.test.ts`. */
-export const AWAITED_CHUNKS = ['verified-profiles-index', 'advisory-map', 'profile-claims'] as const;
+export const AWAITED_CHUNKS = ['verified-profiles-index', 'advisory-map', 'profile-claims', 'svijet-catalog', 'svijet-departments'] as const;
 
 type Chunk = BundleChunkLike & { readonly dynamicImports?: readonly string[] };
 

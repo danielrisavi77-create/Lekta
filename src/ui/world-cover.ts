@@ -37,7 +37,7 @@ function longestAt<T>(words: string[], at: number, names: ReadonlyArray<{ value:
   return tied ? null : best;
 }
 
-export function worldWorkType(latin: string, marker: string | null): string | null {
+function worldWorkType(latin: string, marker: string | null): string | null {
   const t = detectWords(latin).join(' ');
   if (marker === 'doctoral' || marker === 'seminar') return marker;
   if (/\b(magist(ar|er)sk\w*|master)( \w+)? (rad|teza)/.test(t)) return 'graduate';
