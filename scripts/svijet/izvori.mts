@@ -190,6 +190,14 @@ const PO_ZEMLJI: Record<string, Record<string, RegExp>> = {
     'magistarski': /master|maîtrise|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftlich|schriftlich)[a-z]* arbeit|thes[ie]s\b|mémoire|lavoro di master/g,
     'doktorski': /dissertation|doktor|promotion|doctorat|\bthèses?\b|dottorat|\bph\.? ?d\b|doctoral/g,
   },
+  hu: {
+    'seminarski': /szemin[aá]riumi|[eé]vfolyamdolgozat|h[aá]zi ?dolgozat|term paper|seminar paper/g,
+    // "Szakdolgozat" je zavrsni rad prvostupnickog studija, a na nedijeljenom studiju i magistarskog.
+    'završni': /szakdolgozat|z[aá]r[oó]dolgozat|alapk[eé]pz|bachelor|\bba\b|\bbsc\b|\bthes[ie]s\b/g,
+    'diplomski': /diploma(?:munk|terv|dolgozat)|mesterk[eé]pz|szakdolgozat|master|\bma\b|\bmsc\b|\bthes[ie]s\b/g,
+    'specijalistički': /szakir[aá]ny[uú]|szakdolgozat/g,
+    'doktorski': /doktori|doctoral|disszert[aá]ci|[eé]rtekez[eé]s|\bph\.? ?d\b|dissertation/g,
+  },
   in: {
     'seminarski': /seminar|term paper/g,
     'završni': /bachelor|undergraduate|\bug\b|\bb\.? ?(?:tech|sc|a|com|e|arch|b\.?a)\b|\bballb\b|\bbsw|dissert|project (?:report|work)/g,
@@ -218,6 +226,8 @@ const SKUPNI: [RegExp, (v: string) => boolean][] = [
 ];
 /** "Zavrsni rad na (osnovnim i) master studijama": dokument o zavrsnom radu ureduje i master. */
 const ZAVRSNI_NA_MASTERU = /(?:завршн|zavr[šs]n)\p{L}* (?:рад|rad)\p{L}* (?:на|na) (?:\p{L}+ (?:и|i) )?(?:мастер|master|магист|magist)/u;
+/** "Szakdolgozat/diplomamunka", "szakdolgozat (vagy) diplomaterv": madarski propis koji oba rada navodi zajedno ureduje i zavrsni i diplomski. */
+const ZAJEDNO_HU = /szakdolgozat\p{L}*(?:\s*[/,]\s*|\s+(?:\(?vagy\)?|és)\s+)diploma(?:munk|terv|dolgozat)/u;
 /** Toliko spomena u tekstu znaci da dokument vrstu rada ureduje, a ne da je samo spominje. */
 const UREDJUJE = 10;
 
@@ -231,7 +241,8 @@ export function pokrivaVrstu(vrsta: string, url: string, dijelovi: readonly stri
   const spomeni = Object.entries(PO_ZEMLJI[zemlja] ?? KORIJENI).map(([v, re]) => ({ v, uImenu: (ime.match(re) ?? []).length > 0 || Boolean(KRATICE[v]?.test(ime)), n: (tekst.match(re) ?? []).length }));
   const skupno = (v: string): boolean => SKUPNI.some(([re, vrijedi]) => re.test(ime) && vrijedi(v));
   const uredjuje = spomeni.filter((s) => s.uImenu || s.n >= UREDJUJE || (s.n > 0 && skupno(s.v))
-    || (s.v === 'magistarski' && ZAVRSNI_NA_MASTERU.test(tekst)));
+    || (s.v === 'magistarski' && ZAVRSNI_NA_MASTERU.test(tekst))
+    || (zemlja === 'hu' && (s.v === 'završni' || s.v === 'diplomski') && ZAJEDNO_HU.test(tekst)));
   // Kratka uputa bez vrste u imenu odnosi se na onu koju jedinu ili najcesce spominje.
   const najvise = Math.max(...spomeni.map((s) => s.n));
   // Uputa koja ne imenuje nijednu vrstu ("Uputstvo za pisanje rada") vrijedi za sve radove.

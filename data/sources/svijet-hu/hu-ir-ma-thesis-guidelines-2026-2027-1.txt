@@ -1,0 +1,1376 @@
+Thesis guide
+MA in International Relations
+for the 2026/2027 academic year
+Budapest, 2026
+
+Thesis guide 2026/2027 MA in International Relations
+2
+Regulations and procedures
+for the 2026/2027 academic year
+MA in International Relations
+Corvinus University of Budapest
+Contents
+1 General Information and Process Overview ............................................................... 3
+2 Purpose and Expectations of the Thesis ..................................................................... 6
+3 Thesis Writing Process ............................................................................................... 7
+4 Thesis Content Requirements ...................................................................................16
+5 Thesis Formatting Requirements ............................................................................. 22
+6 Thesis Review, Defence and Final Examination ...................................................... 25
+7 Further Information ................................................................................................. 28
+Annexes ......................................................................................................................... 29
+Thesis Guide prepared by:
+Adrienne Komanovics
+Associate Professor
+Department of International Relations
+Institute of Global Studies
+Corvinus University of Budapest
+2026
+
+Thesis guide 2026/2027 MA in International Relations
+3
+1 General Information and
+Process Overview
+This document provides essential information on the thesis writing process, including:
+ General guidelines for successfully navigating the thesis writing process
+ The objective and purpose of the thesis
+ A step-by-step outline of the thesis research process
+ Substantive requirements for the thesis
+ Formatting guidelines to ensure that the thesis meets academic standards
+ The thesis review and defence process
+ Contact information for key support personnel
+Checklist: Thesis timeline
+Autumn Semester
+Milestone / Task What you need to do
+Register for Thesis
+Seminar I
+Complete registration for Thesis Seminar I
+Consultation with
+supervisor
+Contact your supervisor by 21 September 2026 and
+agree on a thesis progress schedule; engage in
+substantive consultation (at least 4 times)
+Methodology class Attend the class and fulfil all requirements as specified
+Research Methods in IR Complete registration for Research Methods in IR
+seminar
+Progress report Prepare and submit the required progress report by
+8 December 2026 (Tuesday), 12.00 a.m.
+
+Thesis guide 2026/2027 MA in International Relations
+4
+Spring Semester
+Milestone / Task What you need to do
+Register for Thesis
+Seminar II
+Complete registration for Thesis Seminar II
+Presentation Seminar Complete registration for Presentation Seminar
+Consultation with
+supervisor
+Contact your supervisor by 15 February 2027 and
+agree on a progress schedule; engage in substantive
+consultation (at least 4 times)
+Thesis submission to
+supervisor
+Submit a near-final version to your supervisor at least
+10 working days before the official submission
+deadline (3 May 2027, Monday)
+Plagiarism check Complete the required plagiarism check via Moodle.
+Further information will be provided in the Spring
+Semester.
+Final revisions Incorporate any minor changes requested / identified
+following the supervisor’s review
+Final submission in
+Neptun
+Submit the final thesis through Neptun by the official
+deadline: 14 May 2027, 11:59 a.m. Further
+information will be provided in the Spring Semester
+After submitting the thesis
+Reviewer reports Thesis evaluation resulting in reviewer reports
+Thesis defence Defend your thesis as part of the final examination
+Important information and further updates
+The thesis submission process is governed by Section 79 of the University’s Study and
+Examination Regulations. This guideline summarizes the most important information
+and requirements, but is not exhaustive. In addition to the official regulations, students
+will receive important updates and reminders, such as deadlines for topic selection,
+
+Thesis guide 2026/2027 MA in International Relations
+5
+progress report submission, supervisor approval, and final submission, via Neptun and
+Microsoft Teams.
+Students are therefore expected to check Neptun and Microsoft Teams regularly
+to stay informed about relevant deadlines, requirements, and announcements.
+Please note that it is ultimately the student’s responsibility to comply with all relevant
+rules and deadlines as outlined in:
+ the Study and Examination Regulations,
+ the University schedule for the 2026/2027 academic year, and
+ this information note.
+Disclaimer
+This information is accurate as of 11 September 2026.1
+1 I would like to express my gratitude to the Department of International Relations for their collective
+effort in the preparation and evaluation of earlier versions of this guide. A special thank you to those
+colleagues who guided me through the complexities of Artificial Intelligence. I would also like to thank
+the Secretariat for providing the necessary background information, and the students for highlighting the
+missing points. Any remaining errors are, of course, my own.
+
+Thesis guide 2026/2027 MA in International Relations
+6
+2 Purpose and Expectations of
+the Thesis
+The primary aim of the thesis is to develop students’ critical thinking and research skills
+and to demonstrate their ability to conduct supervised but independent academic
+research within a chosen field or theme of International Relations.
+The thesis process is supported by dedicated coursework, including Research Design
+and Academic Writing, Research Methods in International Relations, and the
+Presentation Seminar, as well as by supervised individual work in Thesis Seminars I
+and II. Together, these components are intended to help students develop and conduct
+their own research and produce a well-structured, academically sound thesis grounded
+in relevant scholarly literature, sources, materials, and, where appropriate, empirical
+data.
+Students may choose from the themes offered by the programme and are expected to
+formulate their own research objectives and research questions based on preliminary
+research and discussion with their supervisor.
+The thesis is an academic research project and should meet the standards of master’s-
+level academic work. It should therefore present a clear research question, engage
+critically with relevant scholarship, use an appropriate research approach and
+methodology, and develop conclusions that are supported by the evidence and
+analysis. A thesis is not intended to be a work of fiction, a policy brief, a piece of
+investigative journalism, or an advocacy document, even where the topic itself has
+practical or policy relevance.
+Through the thesis, students are expected to demonstrate that they:
+ are familiar with the broader academic context and relevant previous research
+related to their topic;
+ can identify, select, and use relevant scholarly sources, materials, and, where
+appropriate, empirical data to address their research questions;
+ can analyse and interpret sources using an appropriate and methodologically
+sound approach;
+ can apply relevant theoretical concepts or frameworks to their research;
+ can develop well-supported conclusions that address their research questions;
+and
+ can present their research clearly and coherently in written form, following the
+conventions of academic writing and referencing.
+In conducting their research, students are expected to think critically and
+independently, engage with relevant and diverse perspectives and sources, and
+develop an analysis that demonstrates their own reasoning and makes an original
+contribution appropriate to the scope and level of a master’s thesis.
+
+Thesis guide 2026/2027 MA in International Relations
+7
+3 Thesis Writing Process
+Application for and allocation of topics
+In the Spring semester of the first academic year, students must apply electronically
+via Neptun for the thesis topics announced by the Department's lecturers.
+Detailed information on the application and allocation process will be provided
+separately at a later stage.
+This process applies to first-year students. Second-year students have already
+completed the topic selection and allocation process.
+Registration for Thesis Seminars I and II in Neptun
+In their second academic year, all MA students are required to complete two thesis-
+seminars under the guidance of their thesis supervisor. Students must register for
+Thesis Seminar I in Neptun in the Autumn semester and Thesis Seminar II in the
+Spring semester.
+Students must register in Neptun for the relevant Thesis Seminar in both semesters.
+ Thesis Seminar I is available for registration only in the Fall semester.
+ Completion of Thesis Seminar I is a prerequisite for enrolling in Thesis
+Seminar II.
+ It is not permitted to take both seminars in the same semester.
+Change of thesis topic
+If you wish to change your thesis topic after the allocation, the following steps are
+recommended:
+ First, consult your current supervisor, who may agree to modify or slightly
+adjust the existing topic.
+ If a topic change is still preferred, contact a prospective supervisor to confirm
+whether they are willing to supervise you and your proposed topic.
+ If the new supervisor agrees, submit a topic change request via Neptun by
+the fifth week of the fall semester.
+
+Thesis guide 2026/2027 MA in International Relations
+8
+Please note:
+ A processing fee applies to this request (see Student Requirement System
+Part 4. Regulation on Student Fees and Benefits, link).2
+ The request is reviewed by the Programme Director in consultation with the
+Head of Department.
+ A decision will be made within 15 days of submission, and students will be
+notified via Neptun.
+ Topic changes are only approved in exceptional, well-justified cases.
+Methodology lecture (joint session for all students)
+A mandatory methodology lecture will be held for all students enrolled in Thesis
+Seminar I. The date and venue will be announced later.
+Attendance is compulsory. Students who do not attend this lecture cannot register for
+Thesis Seminar II. Students with certified and approved absences (e.g. illness, or study
+abroad at a higher education institution) may attend online. Attendance (both in-person
+and online) will be recorded.
+Make-up class for certified absentees. A make-up session will be held later for students
+with certified and approved absences who missed the original lecture. The date will be
+announced via Neptun at least one week in advance.
+Submission of the certificate of absence. Students unable to attend the lecture must
+submit appropriate documentation to the Department’s Secretariat. In case of illness,
+an original doctor’s certificate is required.
+2 Request for change of thesis/dissertation topic and/or change of supervisor: 4 percent of the
+mandatory lowest remuneration for full-time work (minimum wage), rounded up to hundred
+forints/request.
+
+Thesis guide 2026/2027 MA in International Relations
+9
+Research and consultations (general considerations)
+Thesis supervision is a shared responsibility that relies on active
+cooperation and a constructive working relationship between the supervisor
+and the student.
+Supervisors are expected to be accessible, to provide timely and
+meaningful feedback, and to ensure the academic and research integrity
+of the thesis process.
+Students, in turn, are expected to proactively seek guidance, follow the
+supervisor’s advice and instructions, complete assigned tasks on time, and
+arrive well-prepared for each consultation.
+Consultation requirements
+Students must consult with their supervisors at least four times per semester,
+whether in person, online, or via email, as mutually agreed. This means a minimum of:
+ four constructive consultations during Thesis Seminar I, and
+ four during Thesis Seminar II.
+Additional meetings may be scheduled at the supervisor’s request or upon the
+student’s initiative, depending on the needs of the project.
+Roles and responsibilities
+Thesis supervision is a collaborative process. Supervisors provide guidance and
+feedback, while students take an active role in developing and completing their
+research.
+Supervisors will:
+ provide academic and methodological guidance;
+ help refine the research question, scope, and direction;
+ provide constructive feedback and monitor progress;
+ agree with the student on a meeting and work schedule; and
+ respond to email inquiries within five working days.
+Students will:
+ take ownership of their research and the development of their thesis;
+ prepare for meetings and make effective use of feedback;
+ follow the agreed research and meeting schedule, and communicate regularly
+with their supervisor;
+ handle sources carefully and responsibly, including accurate citation and
+referencing;
+
+Thesis guide 2026/2027 MA in International Relations
+10
+ be familiar with and follow the University’s rules on academic integrity,
+plagiarism, and the use of AI tools (see Annexes); and
+ raise questions or challenges as they arise.
+Thesis Seminar I (Autumn Semester):
+Progress reporting and thesis development
+Students are required to submit at least one progress report at the end of the semester.
+Additional reports may be requested by the supervisor, depending on the agreed
+research plan and timeline.
+Minimum requirement
+By the end of Thesis Seminar I, each student must submit a written report
+demonstrating the progress made toward the thesis.
+Submission deadline: 8 December 2026 (Tuesday), 12:00 a.m.
+Required content:
+ A detailed outline of the thesis structure
+ An introduction to the methodology applied in the research
+ A bibliography and reference list, categorized as follows:
+o Primary sources: Original material that provides direct evidence
+about the subject of research. Depending on the research question,
+this may include treaties, laws, official documents, diplomatic records,
+speeches, interviews, survey data, statistical datasets, archival
+material, or other original documents/data.
+o Secondary academic sources: Scholarly works that analyse or
+interpret primary material or existing research. They are peer-
+reviewed, authored by a subject-matter expert, identify the sources or
+evidence on which the analysis is based, and provide sufficient
+information to allow those sources to be checked. E.g. peer-reviewed
+journal articles, academic books, and book chapters.
+o Secondary professional sources: Analytical or professional
+publications that do not meet all of the criteria for secondary academic
+sources, e.g., because they are not peer-reviewed or the review
+process is not sufficiently independent. Examples include think-tank
+analyses, policy reports, and publications by IGOs, NGOs,
+government bodies, and other professional or specialist
+organisations. These sources can be useful, particularly for policy
+analysis and current developments, but should be used critically.
+o Secondary other sources: Secondary material that does not meet
+the criteria for either academic or professional sources. E.g.
+newspapers and magazines, general-interest websites, blogs,
+
+Thesis guide 2026/2027 MA in International Relations
+11
+opinion pieces, non-specialist commentary, and other publicly
+available material. Such sources may be useful for background,
+public discourse, or specific factual information, but should generally
+not serve as the main basis for the academic argument.
+ Additional elements as specified by the supervisor (e.g. a draft chapter of at
+least 10 pages containing the research question and methodology).
+Method of submission: submit via email, Teams, or another platform as specified by
+your supervisor.
+Additional reports
+At the start of the semester, supervisors will inform students about any additional
+reporting requirements, including deadlines and format. Students are expected to
+follow these instructions closely.
+Research Methods in IR (Autumn semester)
+In the third semester, Thesis Seminar I is complemented by the Research Methods in
+IR seminar. This course is designed to help students identify and apply the most
+appropriate research methods for their specific research questions.
+Thesis Seminar II (Spring Semester):
+Independent research
+In the spring semester, no formal progress reports are required. The primary focus is
+on completing and submitting the final thesis. Final submission deadline: upload to
+Neptun between 3 May 2027 at 10:01 and 14 May 2027 at 11.59 at the latest.
+While this provides more flexibility in scheduling your work, it also demands a high
+degree of independence and responsibility. Students are expected to manage their
+time effectively, maintain regular contact with their supervisors, and submit draft
+sections in line with the supervisor’s expectations. Plan your timeline with
+responsibility, allowing for unforeseen circumstances as well.
+Guidelines for successful completion:
+ Remain in close communication with your supervisor.
+ Follow instructions and submit drafts in a timely manner.
+ Allow ample time for supervisors to review and provide feedback, and for you to
+revise accordingly.
+
+Thesis guide 2026/2027 MA in International Relations
+12
+ Be prepared for each supervision session, and respect the limited time
+supervisors can allocate for consultations.
+Supervisor Approval Requirement
+In line with Section 79(1) of the Study and Examination Regulations, students must
+submit their thesis to the supervisor for approval no later than ten working days before
+the final deadline, i.e., by 3 May 2027 at the latest.
+The supervisor reserves the right to reject a thesis if:
+ It was developed without adequate consultation, and/or
+ It fails to meet the minimum academic standards of a BA thesis.
+In such cases, the student must revise and resubmit the thesis in the following
+semester, subject to the supervisor’s approval.
+Further details on the submission process can be found below, in the section titled
+“Thesis Submission”.
+Presentation Seminar (Spring semester)
+The Presentation Seminar in the fourth semester helps students effectively present
+their research findings and prepares them for the thesis defence.
+Assessment of Thesis Seminars I and II
+At the end of each semester, students receive a grade from their thesis supervisor
+based on their overall performance and fulfilment of course requirements. Please note:
+The grade received for Thesis Seminar II is not the same as the final thesis grade. The
+seminar grade reflects the student’s engagement and progress during the seminar
+course.
+Requirements for Thesis Seminar I (Autumn Semester)
+To successfully complete Thesis Seminar I, students must:
+ Submit the end-of-semester progress report,
+ Submit any additional reports required by the supervisor,
+ Attend the mandatory methodology lecture, and
+ Participate in at least four consultation sessions (in person or online).
+
+Thesis guide 2026/2027 MA in International Relations
+13
+Requirements for Thesis Seminar II (Spring Semester)
+To successfully complete Thesis Seminar II, students must:
+ Continue with independent research,
+ Submit draft versions of the thesis as required by the supervisor, and
+ Attend at least four consultations during the semester (in person or online).
+Failure to meet all of these conditions will result in not passing the seminar course.
+Thesis submission
+Supervisor approval. Students must submit a near-final version of their thesis to their
+supervisor for approval no later than ten working days before the official submission
+deadline. For the current academic year, this means that the draft must be sent to the
+supervisor by 3 May 2027 at the latest. Individual supervisors may set earlier
+deadlines.
+Supervisors may require that the final draft be submitted along with the Turnitin text
+similarity report.
+Text similarity check (plagiarism detection). All theses submitted to Corvinus University
+are checked using Turnitin, the University’s official text similarity detection software.
+ Students are responsible for ensuring that all sources are properly cited and
+referenced. Improper citation or missing references may constitute a plagiarism
+violation.
+ A Student Guide to Turnitin is available on the Neptun opening page.
+Incorporate minor revisions (if applicable). Following the Turnitin check and the
+supervisor’s review, students should incorporate any changes or corrections requested
+or identified during the review, if applicable, before submitting the final thesis in Neptun.
+Online submission via Neptun. The thesis upload interface in Neptun will be open for
+two weeks, from 3 May 2027 (Monday) at 10:01 until the official submission deadline
+of 14 May 2027 (Friday) at 11:59 (morning time). Students must upload their final
+thesis within this submission period and by the official deadline.
+Important: Neptun may experience high traffic close to the submission deadline. Do
+not wait until the last moment to upload your thesis, as technical difficulties may
+prevent successful submission and may result in a missed deadline.
+Students on mobility programmes. These requirements and deadlines also apply to
+students participating in Erasmus or other similar mobility programmes.
+
+Thesis guide 2026/2027 MA in International Relations
+14
+Using a TDK paper as a thesis
+A paper submitted to the Students’ Scientific Association (TDK) competition may also
+be used as a thesis and may qualify for an excellent (5) thesis grade if all of the
+following conditions are met:
+ The study programme leader approves the TDK paper topic as a thesis
+topic upon the student’s request.
+ The TDK paper has been nominated for presentation at the relevant section
+of the National Students’ Scientific Association Conference (OTDK).
+ The paper receives an excellent (5) evaluation from both TDK referees.
+Students who meet these conditions may request an exemption from the thesis
+defence. The exemption can be used only once, in the semester in which the TDK
+competition takes place or in one of the following two semesters, as part of the final
+examination.
+This automatic grading applies only to the thesis itself. Participation in TDK/OTDK
+does not exempt students from the comprehensive exam, which remains a
+required component of the final examination.
+How to request the TDK-based exemption
+The procedure is not automatic. Students must submit a request by the deadline
+specified in the thesis submission rules. Students are encouraged to submit the
+request before submitting their thesis.
+In some cases, however, the paper may be nominated for the national TDK competition
+only after the thesis has already been submitted. In such cases, the student may
+submit the request afterwards.
+The study programme leader decides on the request within five days and
+communicates the decision to the student via a Neptun message.
+If the request is approved after the thesis has already been submitted, the previously
+submitted thesis is considered withdrawn. A new thesis submission record will then
+be created in Neptun by the relevant Institute, and the TDK paper will be transferred
+to the appropriate thesis submission system.
+Important: If the thesis submission deadline falls before the TDK competition date,
+the applicable procedure may differ and will be governed by the instructions issued
+by the Vice-Rector for Academic Programmes.
+
+Thesis guide 2026/2027 MA in International Relations
+15
+Access and disclosure of the thesis
+According to Section 76, paragraph 2 of the Study and Examination Regulations,
+confidentiality of the thesis cannot be requested or granted. Upon submission, students
+must declare whether their thesis should be:
+ Partially disclosed (restricted access). The student may request limited access to
+the thesis. In this case, the thesis will be stored in the Library’s Theses/TDK Papers
+Database (a repository within the Neptun system) and will be accessible only
+through the library website.
+ Fully disclosed (open access). If no restriction is requested, the thesis will be
+published openly in the same database and will be accessible worldwide via the
+library website. This applies to all theses, including those submitted to TDK.
+The decision on disclosure must be made at the time of submission.
+
+Thesis guide 2026/2027 MA in International Relations
+16
+4 Thesis Content Requirements
+Purpose and expectations of the MA thesis
+The MA thesis should demonstrate students’ ability to identify, analyse, and investigate
+a significant issue in international relations. In particular, the thesis should identify a
+relevant research problem, puzzle, or gap in the existing academic literature that
+warrants further investigation. It should develop a systematic and theoretically
+informed analysis of the problem, drawing on appropriate evidence to examine relevant
+events, policies, processes, and the motivations and actions of key actors.
+The thesis is an academic research paper intended for an audience of IR scholars
+who may not have in-depth knowledge of the specific case or topic but who expect a
+methodologically sound, theoretically informed, well-reasoned, and clearly
+written analysis. Students should therefore provide sufficient context to make the
+research problem and argument understandable, while maintaining a clear focus on
+the research question and the analytical contribution of the thesis.
+In line with the core learning objectives of the programme, the thesis should
+demonstrate students’ ability to:
+ Use IR concepts, terminology, and theoretical frameworks critically,
+accurately, and appropriately;
+ Identify and substantiate a relevant research problem, including a clearly
+defined puzzle, unresolved issue, or gap in the existing literature;
+ Formulate clear research objectives and focused research questions and,
+where appropriate, develop testable hypotheses;
+ Develop a coherent and well-supported argument that connects the
+research question, theoretical framework, empirical analysis, and conclusions;
+ Select and apply appropriate research methods, qualitative, quantitative, or
+mixed methods, to generate credible and sufficiently robust answers to the
+research questions;
+ Use relevant academic literature and empirical evidence critically,
+demonstrating an awareness of the strengths and limitations of the available
+sources and evidence;
+ Draw clear and well-supported conclusions that directly address the
+research questions and, where relevant, demonstrate the thesis’s contribution
+to the existing academic debate.
+
+Thesis guide 2026/2027 MA in International Relations
+17
+Standard dissertation structure
+While the exact structure may vary depending on the topic and methodological
+approach, most theses follow the outline below.
+Element Purpose / Key focus
+Title page Thesis title, student’s name, institution, programme,
+supervisor, and submission date.
+Table of contents Main sections and subsections with page numbers.
+Use consistent hierarchical numbering and a
+maximum of three heading levels.
+List of tables and
+figures (optional)
+Include if applicable; list all tables and figures with
+titles and page numbers.
+List of abbreviations
+(optional)
+Include if applicable; define abbreviations used
+repeatedly.
+Introduction
+Approx. 5–10%
+Establish the research problem and its significance
+Define the explicit research question(s) (RQs),
+topic/scope, justify relevance. Briefly introduce the
+methods, data/sources, methodological justification
+and key limitations. Conclude with a brief overview of
+the thesis structure.
+Literature
+review/Theoretical and
+conceptual framework
+Approx. 15-25%
+Critical review and synthesis of key academic
+literature/theory. The paper must identify the research
+gap. Define the key concepts and present and
+critically discuss the relevant theoretical framework,
+including its assumptions and implications. Explain
+how the framework guides the analysis and addresses
+the research questions. Focus on theories that are
+analytically relevant, rather than providing a general
+overview.
+Main chapters:
+Empirical findings and
+analysis
+Approx. 50–75%
+Present and analyse the empirical material
+systematically, directly addressing the research
+questions and applying the theoretical/conceptual
+framework. Organise the chapters around the
+research design and overall argument. Integrate
+findings, analysis, and interpretation, with claims
+supported by appropriate evidence.
+Conclusion
+Approx. 10–15%
+Provide a clear answer to the research questions and
+summarise the key findings and overall argument.
+Discuss the academic/substantive significance and
+
+Thesis guide 2026/2027 MA in International Relations
+18
+Element Purpose / Key focus
+implications, acknowledge the main limitations, and
+suggest directions for future research. Do not
+introduce substantial new evidence or arguments.
+List of references Include all and only sources cited in the thesis. Ensure
+consistency, accuracy, and completeness according to
+the chosen referencing style.
+Appendices Optional. Include supplementary material that
+supports but is not essential to the main argument
+(e.g., additional tables, figures, or source material).
+Label and reference appendices clearly; essential
+material should remain in the main text.
+Finding reliable sources
+Credible sources are essential for academic research. Students are encouraged to
+use:
+ Academic databases (e.g. JSTOR, Scopus, Web of Science)
+ University or college library resources (books, encyclopaedias, journals)
+ Peer-reviewed journals, including open-access ones
+ Government and international organisation websites
+ Reputable news outlets
+ Professional associations and research institutes
+Further guidance will be provided in the Methodology Class.
+See also the University Library’s website on academic writing (link).
+Referencing guidelines will be discussed in the next chapter.
+Plagiarism and academic integrity
+Plagiarism is the use of someone else’s words, ideas, or data without proper citation.
+All theses at Corvinus University are checked for text similarity using Turnitin.
+More information on plagiarism is available through:
+ The methodology class
+ The Study and Examination Regulations, Sections 59 and 82 (see Annex 2)
+ The CUB Anti-plagiarism regulation
+ The CUB Code of Ethics (under review as of September 2026)
+
+Thesis guide 2026/2027 MA in International Relations
+19
+Turnitin text similarity checking
+Since 2019, all BA, MA, and PhD theses have been screened using Turnitin, integrated
+into Moodle.
+ After uploading, students receive an analysis overview within a short time.
+ A Student Guide on using Turnitin is available on the Neptun opening page.
+ Examples of plagiarism from student work can also be accessed here.
+Note: Turnitin may not detect all forms of plagiarism. For example, translating a text
+from another language without proper citation still constitutes plagiarism. If a thesis
+appears unoriginal, the Programme Director will investigate and take appropriate
+action.
+For further guidance, see the CUB Library References FAQ.
+Use of Generative AI in Thesis Preparation
+Generative artificial intelligence (AI) tools may be used in the preparation of a thesis,
+but their use must be responsible, transparent and consistent with academic
+integrity. The student remains fully responsible for the content, accuracy, originality
+and integrity of the thesis. AI tools cannot be considered authors or co-authors.
+Further details are available in the Provisions on the use of generative artificial
+intelligence systems in education. In addition, the European Commission’s [ ERA
+Living Guidelines on the responsible use of Generative AI in research ] also provide
+practical recommendations for the responsible use of generative AI in research.
+Students are encouraged to consult these guidelines when using AI in connection with
+their thesis. The key principles can be summarised as follows:
+1. Use AI as an editorial aid, not as a substitute for your own academic work
+Students should first read and critically engage with their sources and
+develop their arguments independently. Any use of AI should remain subject
+to the student’s critical judgment. AI-generated content, citations, references,
+and summaries may contain errors, reflect biases, or be entirely fabricated.
+Students must therefore carefully check and verify any AI-generated material
+against reliable sources before using it.
+AI tools may be used for limited editorial assistance, such as improving the
+linguistic quality and presentation of the student’s own work.
+AI may be used, for example, for:
+
+Thesis guide 2026/2027 MA in International Relations
+20
+ correcting grammar, spelling, and punctuation;
+ making minor syntax or wording adjustments to improve readability;
+ identifying unclear or awkward language in text written by the student;
+ checking formatting consistency, including citation and reference
+formatting, where appropriate.
+2. AI must not be used to replace the student’s own academic work
+Generative AI may assist with the presentation of a student’s own work, but it
+must not replace the student’s own academic work or independent thinking.
+AI must therefore not be used to:
+ summarise or interpret the literature in place of the student’s own reading
+and analysis;
+ develop arguments, hypotheses, research questions, or conclusions;
+ generate substantive or original content for the thesis;
+ substantially rewrite or reformulate academic ideas in a way that changes or
+develops their meaning;
+ alter the structure, reasoning, or logic of an argument;
+ generate or invent sources, references, quotations, data, or other research
+information.
+Where AI is used for research-related purposes beyond basic language or editorial
+assistance, students must independently assess the output, verify relevant
+information against reliable sources, and remain fully responsible for the accuracy
+and integrity of their work.
+3. Protect research data, personal information and intellectual property
+Students must exercise particular caution when entering material into external
+AI tools. Confidential, unpublished, personal, or otherwise protected
+information should not be uploaded unless the tool and its use provide
+appropriate safeguards and are permitted under applicable data-
+protection, confidentiality, and intellectual-property requirements.
+AI use must also comply with applicable legislation, copyright rules, research-
+integrity standards, and the University’s academic regulations.
+4. Disclosure of AI use
+Students must be transparent about their use of generative AI in preparing their
+thesis. Where AI has been used substantively, the student must include a
+disclosure of AI use in the thesis in the methodology section and in the
+declaration as specified in the Provisions on the use of generative artificial
+intelligence systems in education.
+The disclosure should:
+ identify the AI tool(s) used;
+ explain how and for what purpose the tool(s) were used; and
+
+Thesis guide 2026/2027 MA in International Relations
+21
+ indicate the relevant section(s) of the thesis in which AI assistance was
+used.
+Basic proofreading or minor language-editing assistance typically does not
+constitute substantial AI use, whereas using AI for activities such as conducting
+literature reviews, identifying research gaps, or developing hypotheses may be
+considered substantial. Nevertheless, students should follow any additional
+disclosure requirements specified by their programme or supervisor.
+The AI declaration is provided in Annex 3 (Templates).
+5. Academic responsibility and integrity
+Using AI does not reduce the student’s responsibility for the thesis. Students
+are expected to maintain control over the research and writing process and to
+verify any AI-assisted output before incorporating it into their work.
+Unauthorized or undisclosed use of AI-generated content may constitute
+a breach of academic integrity. If a supervisor or reviewer has concerns about
+unauthorized or undisclosed AI-generated content, the case may be referred for
+review under the University’s applicable disciplinary procedures. Possible
+consequences depend on the circumstances and the relevant University
+regulations.
+A comprehensive list of useful generative AI tools and additional resources can be
+found on the University’s website.
+If you are unsure whether a particular use of AI is appropriate, consult your
+supervisor before using the tool.
+Recommended reading on the thesis writing process
+ El-Chaarani, H., & El-Abiad, Z. (2021). How to write a master thesis. Journal of
+Contemporary Research in Business Administration and Economic Sciences (link)
+ Bailey, S. (2015). Academic writing: A handbook for international students (4th ed.).
+Routledge.
+ Evans, D., Gruba, P., & Zobel, J. (2011). How to write a better thesis. Melbourne
+Univ. Publishing.
+For those who speak Hungarian:
+ Körtvélyesi Zsolt, Bevezetés a tudományos szöveg írásába. Szakdolgozatírók
+kézikönyve. ELTE Eötvös Kiadó, 2018 (link)
+See also the University Library website dedicated to thesis writing (link)
+
+Thesis guide 2026/2027 MA in International Relations
+22
+5 Thesis Formatting
+Requirements
+Word limit
+The main body of an MA thesis must contain between 135,000 and 175,000
+characters, including spaces and footnotes (approximately 21,000 to 27,000 words).
+This limit applies only to the core text. Fringe sections, such as the abstract or
+preface, table of contents, indexes, summary, reference list, and appendices, are
+excluded from the word count.
+Important: Exceeding the maximum word limit may lead to a deduction of marks
+during the thesis assessment.
+Referencing: proper use of sources
+A thesis is a scholarly work and must adhere to academic standards of referencing.
+Referencing styles provide structured guidance on what information to include, the
+order of that information, and how to format it within the text.
+Your supervisor will advise you on the preferred referencing style. Regardless of the
+chosen system, you must maintain consistency and prioritize clarity for the reader,
+enabling them to easily locate your sources.
+Common referencing styles include:
+ APA (link). See also the examples in Annex 2.
+ Harvard (link)
+ OSCOLA (Oxford Standard for the Citation of Legal Authorities) (see here and
+here)
+Note: Whichever referencing system is used, you must always indicate page or
+paragraph numbers for all references, whether you are quoting directly or
+paraphrasing.
+
+Thesis guide 2026/2027 MA in International Relations
+23
+Additional regulations
+Annex 3 of the Study and Exam Regulation, which provides as follows.
+Format requirements with regard to the research-based thesis
+a) Name of the thesis file:3 NAME_NEPTUNCODE_thesis_study programme_year
+example: SAMPLEMARCELL_KLMN34_THESIS__IEB_2024
+b) Cover page:
+ba) First cover page: may not include anything besides the word “thesis”, the
+name of the author and the year.
+bb) Second cover page: includes the name of the University, the name of the
+author, his/her study programme and subspecialisation, the title of the thesis, as
+well as the name of the supervisor and the year.
+c) The table of contents shall come after the second cover page of the thesis.
+d) Format requirements with regard to the text:
+The thesis shall be submitted in 12-point font with a decorative stroke (“serif”),
+using 1.5 line spacing in justified paragraphs (with the exception of lists), the
+structural levels shall be marked consistently, page numbering shall be
+continuous, with the appropriate indication of the appendices.
+e) Figures and tables:
+ea) The figures and tables shall be numbered.
+eb) If necessary, a list of figures shall be added.
+f) References:
+Theses constitute scholarly works, therefore the rules on scholarly works shall
+apply to them. The most important thing in this respect is to use sources of
+appropriate quality and to apply appropriate citation rules (APA).4
+g) List of references:
+The list of references is the detailed specification of the bibliographical references
+and papers, to which reference is made in the thesis, including inline figures and
+tables, statistical data and estimations, as well as the contents of the annexes.
+Further regulations
+ The thesis must be submitted in PDF format, with adequate margins (2.5 cm on
+all sides).
+ Use Times New Roman, font size 12 pt, with 1.5 line spacing throughout the
+main text.
+ Chapter/subchapter numbers should be consistent (e.g., 1.1, 1.1.1, max 3
+levels).
+3 When uploading your thesis, the name of the PDF file you upload to Neptun.
+4 As stated above, the supervisor may require other referencing style.
+
+Thesis guide 2026/2027 MA in International Relations
+24
+ Main chapters shall start on a new page.
+ Each paragraph should contain at least two sentences and usually should not
+extend to more than 6 sentences or 10 rows.
+ No chapter/subchapter titles may follow each other directly.
+ Use spell check, grammar check, and UK spelling at all time.
+ Page numbering must be continuous, typically starting from the first page of the
+main text (Introduction) and located in the centre of the footnote area.
+ Numbering of tables and figures: Should be consistent and continuous. All
+illustrations shall have their own title, source reference and at least one
+reference to them by their number in the main text. No sub-chapter should end
+with an illustration. Figures and charts should be edited using the same font
+type as the main text. Font size must be at least 10 points.}
+ Footnotes should appear at the bottom of each page, not at the end of chapters
+or the thesis.
+ The list of references must include all bibliographical sources cited in the thesis,
+as well as references to inline figures and tables, statistical data, estimations,
+and any material contained in the annexes.
+
+Thesis guide 2026/2027 MA in International Relations
+25
+6 Thesis Review, Defence and
+Final Examination
+Thesis review
+The thesis is assessed by two referees: the student’s supervisor and a second reviewer
+who is an expert in the relevant academic field. The reviewer is appointed based on
+the supervisor’s recommendation and may be a member of the teaching staff at
+Corvinus University or an external expert in the relevant field. The reviewer evaluates
+the thesis independently and professionally, in accordance with the established
+assessment criteria.
+The assessment criteria include:
+ Relevance and clarity of the research question
+ Appropriateness of the methodology
+ Depth and quality of the analysis
+ Quality and relevance of the conclusions
+ Structure, presentation, and compliance with formal requirements
+The reviewers’ assessments reflect their independent academic and professional
+judgement. In accordance with the applicable University regulations, the assessments
+and grades are not subject to challenge or appeal by the student.
+The written reviews and grades must be made available to the student via Neptun at
+least five working days before the final examination.
+Final examination and thesis defence
+The final examination consists of two parts:
+1. Open-book exam. This part of the final examination is not covered in this
+guide.
+2. Thesis defence: the student gives an oral presentation of their thesis, and
+answers questions from the Final Examination Board.
+The final examination is conducted before a Final Examination Board, consisting of
+a chairperson and at least two additional members.
+
+Thesis guide 2026/2027 MA in International Relations
+26
+Brief presentation of the thesis
+The thesis defence normally begins with a brief presentation of the thesis. A clear and
+focused structure is recommended. The presentation should address the main
+elements of the research, such as:
+ What was your research question or research objective?
+ Why did you choose this topic? (optional)
+ What methodology did you use?
+ What were your main findings?
+ What conclusions and, where relevant, recommendations can be drawn from
+your work?
+Focus on the key points rather than trying to cover every detail of the thesis. The
+purpose of the presentation is to demonstrate that you understand your research, can
+explain your main decisions and findings clearly, and can reflect on the significance
+and limitations of your work.
+Responding to the reviewer’s comments
+As part of the defence, you will normally be asked to respond to the reviewer’s
+comments and criticisms. Take the reviewer’s observations seriously and respond
+to them professionally. You do not, however, have to agree with every comment. If you
+have a well-founded academic reason for your approach, you may explain and defend
+your position respectfully. The purpose is not to demonstrate that the thesis is perfect.
+Rather, the defence gives you an opportunity to show that you understand and can
+critically reflect on your research choices, findings and limitations.
+Answering questions
+During the defence, the student may also be asked questions by members of the
+Examination Board. Questions may concern, for example:
+ clarification of particular aspects of the thesis;
+ further elaboration of the research topic or findings;
+ the choice and application of the methodology;
+ the interpretation and significance of the results;
+ specific errors or inaccuracies, or inconsistencies identified in the thesis;
+ ambiguous, unclear or insufficiently explained points;
+ limitations of the research and possible alternative approaches;
+ the implications of the findings and directions for further research.
+Board members may ask questions during or immediately after the presentation. A
+question does not necessarily indicate that something is wrong with the thesis.
+In many cases, the examiner simply wishes to explore a particular aspect of the
+research in greater depth.
+Listen carefully to each question and take a moment to think before answering. Make
+sure you understand what is being asked. If a question is unclear or ambiguous, it is
+perfectly appropriate to ask the examiner to clarify or rephrase it rather than guessing
+at the intended meaning
+
+Thesis guide 2026/2027 MA in International Relations
+27
+If you do not know the exact answer, do not panic. Explain what you do know and,
+where possible, describe how you would approach the issue, what evidence or
+methodology you would use, or what additional information would be needed to provide
+a definitive answer. At the same time, do not invent facts, sources or results. If you
+genuinely do not know the answer, it is perfectly acceptable to acknowledge this. You
+can then demonstrate your ability to reason about the issue by explaining your current
+understanding, the assumptions involved, or how you would investigate the question
+further.
+Above all, remain calm, professional, and open to discussion. The question-and-
+answer part of the defence is not only an assessment of whether you know the content
+of your thesis, but also of your ability to think critically, justify your decisions, respond
+constructively to challenges, and reflect on the strengths and limitations of your
+research.
+Determining the result of the final exam
+The final grade is calculated based on the following grades.
+ The grade for the thesis, awarded by the reviewer(s) on a five-point scale. If
+there is more than one reviewer, the average of the reviewers’ grades is
+calculated and rounded to two decimal places;
+ The grade for the thesis defence, based on the student’s answers to
+questions related to the dissertation, awarded on a five-point scale; and
+ The grade for the complex examination, awarded on a five-point scale.
+Each of these elements contributes to the overall final grade, reflecting both the written
+thesis and the student’s performance during the examination.
+
+Thesis guide 2026/2027 MA in International Relations
+28
+7 Further Information
+For additional assistance, please refer to the appropriate contact based on the nature
+of your inquiry:
+Administrative questions
+(e.g., deadlines, submission procedures, or technical issues with Neptun or Moodle)
+Secretariat of the Department of International Relations
+ titkarsaggti@uni-corvinus.hu
+Academic or content-related questions
+(e.g., thesis topics, supervisor selection, or other substantive matters)
+Adrienne Komanovics, Thesis Seminar Coordinator
+ adrienne.komanovics@uni-corvinus.hu
+
+Thesis guide 2026/2027 MA in International Relations
+29
+Annexes
+Annex 1 Study and Examination Regulation rules on
+plagiarism
+59.§ - General rules on the assessment of student performance
+[…]
+(15) A student shall refrain from breaching the rules of scientific referencing in his/her
+works covered by copyright. In the case of breaching the rules on scientific referencing
+and/or plagiarism, an ethical procedure shall be initiated by the relevant lecturer
+against the student in accordance with the provisions of the Anti-plagiarism Regulation
+and the Code of Ethics. If the Ethics Committee establishes an ethical abuse, and finds
+the act, the conduct or the omission to be of such gravity, it may at its discretion institute
+a disciplinary procedure against the student on the basis of the Student Disciplinary
+and Compensation Regulations.
+82.§ - Plagiarism checks
+(1) The text of the thesis must be checked with the university software used for
+identifying text matches. The thesis may not be graded without first having undergone
+a text match examination. The rules on the self-review procedure with regard to the
+thesis are set out in the Anti-plagiarism Regulation.
+(2) If plagiarism is suspected, the supervisor, the referee or the study programme
+leader shall initiate an ethical procedure against the student. If plagiarism is of a very
+minor nature in the unanimous opinion of the supervisor or the referee and the study
+programme leader, and if it is acknowledged by the student, the student may request
+it to be graded as fail and to waive the appointment of a third referee.
+(3) If as an outcome of checking the thesis an ethical procedure is launched against
+the student due to suspected plagiarism, the thesis must be considered temporarily
+invalid until the ethical procedure is closed, and this must be recorded in Neptun.
+(4) The conduct of the ethical procedure shall be the competence of the Ethics
+Committee. The Ethics Committee shall consider the suspected plagiarism in
+accordance with the provisions of the Code of Ethics and the Anti-plagiarism
+Regulation.
+
+Thesis guide 2026/2027 MA in International Relations
+30
+(5) If the Ethics Committee establishes an ethical abuse, it shall declare the thesis
+as invalid and shall stipulate any other legal consequences (e.g. improving the thesis,
+rewriting the thesis, appointing a new supervisor).
+(6) If the Ethics Committee declares that an ethical abuse was committed and, in
+its scope of judgement, considers the act, behaviour, or omission severe enough for
+taking further action, it will initiate a disciplinary procedure against the student, based
+on the Student Disciplinary and Compensation Regulations.
+(7) The detailed rules on plagiarism are contained in the Anti-plagiarism Regulation.
+(8) If the Ethics Committee establishes that the student committed plagiarism while
+writing the thesis and declares in its resolution that an ethical abuse was committed,
+the student may not be admitted to the final examination with the thesis affected by the
+ethical abuse. The student may only be admitted to the final examination if he/she
+corrects or rewrites and finalises the thesis in accordance with the resolution of the
+Ethics Committee and the supervisor deems it to be submittable pursuant to the SER
+(the supervisor shall re-issue his/her declaration), and if the evaluation of the thesis is
+completed successfully. The correction or rewriting can be done at the earliest during
+the next thesis submission period, i.e. no specific submission deadlines need to be
+given to the student.
+
+Thesis guide 2026/2027 MA in International Relations
+31
+Annex 2 APA reference style
+Examples of in-text citations
+When the author’s name is part of the sentence:
+The author’s last name is followed by the publication year in parentheses.
+Example: Piaget (1970) compared reaction times ...
+When the author’s name is not part of the sentence:
+Place the author’s last name and the year of publication in parentheses.
+Example: In a recent study of reaction times (Piaget, 1978) ...
+For works with two authors:
+Always cite both authors every time the reference occurs. Use the word “and” to
+connect their names.
+Example: Piaget and Smith (1972) recognize ...
+Example: Finberg and Skipp (1973, pp. 37-52) discuss ...
+Direct quotation:
+When quoting directly, include the author’s last name, year of publication, and page
+number(s) in parentheses.
+Example:
+Many inexperienced writers are unsure about “the actual boundaries of the
+grammatical abstraction called a sentence” (Shaughnessy, 1977, p. 24) or
+about which form of punctuation they should use..
+Alternatively, if the author’s name is part of the sentence, only the year and page
+number need to be in parentheses:
+Example:
+This is further explained by Shaughnessy’s (1977) following statement:
+“In speech, pauses mark rates of respiration, set off certain words for
+rhetorical emphasis, facilitate phonological manoeuvres, regulate the
+rhythms of thought and articulation, and suggest grammatical structure.
+Modern punctuation, however, does not provide a score for such a complex
+orchestration.” (p. 24)
+
+Thesis guide 2026/2027 MA in International Relations
+32
+Reference list
+APA style recommends using a reference list rather than a bibliography for citing
+sources in a paper. A reference list should meet the following criteria:
+ A reference list includes only the sources that were actually cited in the
+text of your paper. The references in the list must match exactly with those cited
+in the paper, both in content and formatting.
+ A bibliography (not typically required in APA style) lists all sources consulted
+during the research process, even if they were not directly cited in the paper.
+This can include materials that were “immediately relevant” but not referenced
+directly in the text.
+Examples of references in a reference list:
+Books
+ One author:
+Castle, E. B. (1970). The teacher. Oxford University Press.
+ Two authors:
+McCandless, B. R., & Evans, E. D. (1973). Children and youth: Psychosocial
+development. Dryden Press.
+ Three or more authors:
+Smith, V., Barr, R., & Burke, D. (1976). Alternatives in education: Freedom to
+choose. Phi Delta Kappa Educational Foundation.
+Journal articles
+ One author:
+Herrington, A. J. (1985). Classrooms as forums for reasoning and writing.
+College Composition and Communication, 36(4), 404-413.
+ Two authors:
+Horowitz, L. M., & Post, D. L. (1981). The prototype as a construct in abnormal
+psychology. Journal of Abnormal Psychology, 90(6), 575-585.
+
+Thesis guide 2026/2027 MA in International Relations
+33
+References to Internet sources
+When citing internet sources in APA style, include at least the following four
+components:
+1. Title or description of the document or webpage.
+2. Date (publication date or retrieval date, depending on availability).
+3. URL or Digital Object Identifier (DOI).
+4. Author’s name (if available).
+ Internet article based on a print source (exact duplicate) with DOI
+assigned:
+Stultz, J. (2006). Integrating exposure therapy and analytic therapy in trauma
+treatment. American Journal of Orthopsychiatry, 76(4), 482-488.
+https://doi.org/10.1037/0002-9432.76.4.482
+ Article in an Internet-only journal with no DOI assigned:
+Sillick, T. J., & Schutte, N. S. (2006). Emotional intelligence and self-esteem
+mediate between perceived early parental love and adult happiness. E-Journal
+of Applied Psychology, 2(2), 38-48. Retrieved from
+http://ojs.lib.swin.edu.au/index.php/ejap/article/view/71/100
+ Daily newspaper article (electronic version):
+Botha, T. (1999, February 21). The Statue of Liberty, Central Park and me. The
+New York Times. Retrieved from http://www.nytimes.com
+ Webpage:
+Raymon H. Mulford Library, The University of Toledo Health Science Campus.
+(2008). Instructions to authors in the health sciences. Retrieved June 17, 2008,
+from http://mulford.mco.edu/instr/
+
+Thesis guide 2026/2027 MA in International Relations
+34
+Annex 3 Templates
+Cover page template
+The title page and inside cover should follow the format shown below:
+Title page Inside cover
+THESIS
+Author’s name
+Year
+Corvinus University of Budapest
+Title
+Subtitle
+Author’s Name
+International Relations MA
+Supervisor’s name
+Year
+
+Thesis guide 2026/2027 MA in International Relations
+35
+Table of contents (Template)
+1 Chapter 1: Introduction (style: heading 1)
+1.1 Summary of earlier research (style: heading 2)
+1.1.1 Subchapter title, if applicable (style: heading 3)
+1.1.2 Subchapter title, if applicable (style: heading 3)
+1.2 Research objectives and questions (style: heading 2)
+1.3 Research methods and structure of the thesis (style: heading 2)
+2 Theoretical or conceptual framework (style: heading 1)
+3 Main body chapter (style: heading 1)
+4 Main body chapter (style: heading 1)
+5 Main body chapter (style: heading 1)
+...
+N Conclusion (style: heading 1)
+List of References (style: heading 1)
+Further information (style: heading 1)
+For more information on editing headings and the table of contents, please refer to
+here and here.
+Thesis structure (Template)
+1 Introduction (Style: Heading 1)
+[Insert continuous text here.
+Problem and purpose statement: Present the problem and the purpose of your
+research in a single, cohesive paragraph.
+Relevance or significance of the research: Explain why the research is important or
+how it contributes to the field.]
+1.1 Summary of earlier research (Style: Heading 2)
+[Insert continuous text here. Provide a review of the most relevant literature and
+sources. You may include internal sub-level headings if necessary. Conclude with the
+identification of the research gap or unresolved issue that your study aims to address.]
+
+Thesis guide 2026/2027 MA in International Relations
+36
+1.1.1 Subchapter title, if applicable (Style: Heading 3)
+[Insert continuous text here.]
+1.1.2 Subchapter title, if applicable (Style: Heading 3)
+[Insert continuous text here.]
+1.1.2.1 Sub-subchapter, if applicable (Style: Heading 4)
+[Insert continuous text here.]
+1.2 Research objectives and questions (Style: Heading 2)
+[Insert continuous text here. Discuss the main objectives of the research and the key
+research questions that guide the study.]
+1.3 Research methods and structure of the thesis (Style: Heading 2)
+[Insert continuous text here. Provide an overview of the research methods employed,
+as well as the structure of the thesis.]
+2 Theoretical or conceptual framework (Style: Heading 1)
+[Insert continuous text here. Present the theoretical or conceptual framework that
+underpins your research.]
+3 Findings chapters, 3-N (Style: Heading 1)
+[Insert continuous text here. These chapters will detail the findings from your research,
+presented in a clear, structured manner.]
+4 Conclusion (Style: Heading 1)
+[Insert continuous text here. Summarize the key findings, discuss their implications,
+and suggest avenues for future research.]
+List of References (Style: Heading 1)
+
+Thesis guide 2026/2027 MA in International Relations
+37
+Declaration on the use of Artificial Intelligence (Templates)
+(a) Declaration of Non-Use of Generative AI (Templates)
+I, the undersigned student _________________________ (Neptun code:_______),
+declare that I have not used any generative artificial intelligence system or service to
+complete the assignment / exam / project related to the subject
+______________________________ (subject code: _________________).
+No generative artificial intelligence system or service has been used during the
+completion of this assignment / examination paper / project.
+(b) Declaration of Generative AI Assistance (Templates)
+I, the undersigned student _________________________ (Neptun code:_______),
+declare that I have used a generative artificial intelligence system or service to
+complete the assignment / exam / project related to the subject
+__________________________ as follows:
+– Name of system: __________________, purpose: ________________________;
+– Name of system: __________________, purpose: _________________________;
+– ...
+I declare that I have reviewed all contents generated with a critical eye, and have
+verified their appropriateness, factual accuracy and legality.
+I have used the following generative artificial intelligence systems or services to
+complete the assignment / exam / project:
+– Name of system: __________________, purpose: __________________________;
+– Name of system: __________________, purpose: __________________________;
+– ...
+I acknowledge that I am responsible for the quality and accuracy of the content
+generated.
+
+Thesis guide 2026/2027 MA in International Relations
+38
+I have used the following generative artificial intelligence systems or services to
+complete the assignment / exam / project:
+– Name of system: __________________, purpose: __________________________;
+– Name of system: __________________, purpose: __________________________;
+– ...
+I have indicated the details of the use of the GAI tool(s) as expected in the subject
+syllabus (or as informed in writing by the lecturer).
+I acknowledge that I am responsible for the quality and accuracy of the content
+generated.
+
+Thesis guide 2026/2027 MA in International Relations
+39
+Annex 4 Thesis evaluation grid
+Criteria of acceptance
+Criteria Passed/Failed
+The thesis does not contain part(s) based on other sources,
+which are not referenced properly.
+The thesis does not contain long blocks where the Author
+references one sole source through several pages.
+Referencing is professional.
+In case the Opponent deems that the Thesis does not meet any of the above criteria,
+the Thesis cannot be accepted
+Evaluation
+1. Topic selection and introduction (total 11 points)
+The topic outlined in the Introduction is in accordance with the topic outlined
+in the title. (0-2 points)
+In the Introduction, the Author clearly defines the aim and the main question
+of the thesis. (0-3 points)
+In the Introduction, the Author discusses the most important sources
+(primary or secondary sources, key thinkers, etc.).
+The Author outlines the structure and logic of the research. (0-2 points)
+The introduction contains the necessary delimitations and research
+methods.
+(0-2 points)
+
+Thesis guide 2026/2027 MA in International Relations
+40
+2. Methods (total 10 points)
+The chosen method(s) are relevant and appropriate for the research. (0-4
+points)
+The Author detailed the chosen method(s) appropriately. (0-3 points)
+The Author applied the chosen method(s) consistently throughout the
+thesis.
+(0-3 points)
+3. Academic quality (total 12 points)
+The argumentation is clear, the structure is logical, the Author attempted to
+add his/her own opinion. (0-4 points)
+The Author analyzed the chosen topic appropriately and reached the aim
+of the research. (0-3 points)
+The Thesis is professionally appropriate, does not contain factual errors.
+(0-5 points)
+4. Review and utilization of the relevant professional literature (total 10 points)
+The thesis reviews the most significant professional literature. (0-5 points)
+The Author analyzes and assesses well the most significant professional
+literature. (0-5 points)
+5. Overall quality (total 11 points)
+The structure, logic, discussion of the subtopics and the weight given to
+them in the text are appropriate. (0-5 points)
+The cohesion and overall quality meet the requirements. (0-3 points)
+The Thesis reaches its goals, draws appropriate conclusions and contains
+the Author’s own views. (0-3 points)
+6. Language and style of the Thesis, references (total 6 points)
+The language and style of the paper, including use of terminology and
+spelling, is of high quality, the Thesis is easily understandable. (0-3 points)
+Referencing is professional. (1-3 points)
+Total:
+Grade:
+
+Thesis guide 2026/2027 MA in International Relations
+41
+Grade points/grades:
+54 – 60 points: Very good (5)
+47 – 53 points: Good (4)
+38 – 56 points: Satisfactory (3)
+30 – 37 points: Pass (2)
+0 – 29 points: Fail (1)
+Final assessment
+[Written assessment of the thesis)
+
+Thesis guide 2026/2027 MA in International Relations
+42
+Annex 5 Communication and Netiquette Guidelines
+During the thesis process, students and instructors may need to communicate
+regularly about topics such as supervision, research questions, methodology,
+deadlines, administrative matters, and the submission or defence of the thesis.
+Instructors may receive a considerable number of thesis-related emails and other
+messages, often concerning very different issues and requiring different levels of
+attention.
+The following guidelines are intended to make communication as clear, efficient, and
+constructive as possible. They are not meant to discourage students from asking
+questions or seeking help. Rather, they provide some practical suggestions for
+choosing the appropriate channel, presenting questions clearly, and maintaining
+professional and respectful communication throughout the thesis process.
+Before contacting an instructor
+ Check the syllabus, course website, thesis documentation, or this Guide first to
+see whether your question has already been answered.
+ For straightforward practical matters, consider consulting your classmates first,
+as they may be able to provide quick support. However, for questions
+concerning official requirements, assessment, deadlines, procedures, or
+individual circumstances, consult the relevant instructor, programme
+documentation or Teams announcements.
+ For complex or detailed questions that require discussion, consider scheduling
+an appointment rather than sending a very long email.
+Writing an email or message
+ Use your official university email address when contacting instructors.
+ Clearly identify yourself, including your name, course or thesis title, and
+programme where relevant.
+ Use a concise, descriptive subject line that clearly indicates the purpose of your
+message.
+ State clearly what you are asking. Rather than writing, for example, “I have a
+problem with my methodology,” briefly explain the issue and formulate the
+specific question on which you would like advice.
+ If you are referring to a particular part of your thesis, indicate the relevant
+chapter, section, page, or other identifiable location.
+ Include relevant information and attachments. Use meaningful file names and
+the file format requested by the instructor or programme.
+ Maintain a professional and respectful tone. Address the instructor appropriately
+and pay attention to grammar, punctuation, and spelling.
+
+Thesis guide 2026/2027 MA in International Relations
+43
+ Remember that written communication should meet the same standards of
+professionalism and respect as communication in person.
+Timing and follow-up
+ Allow a reasonable amount of time for a response. Instructors may have
+substantial teaching, research, administrative, and supervision responsibilities,
+and an immediate response cannot always be expected.
+ Do not expect responses outside normal working hours, during weekends,
+holidays, or periods when the instructor is unavailable.
+ If you have not received a response after a reasonable period, you may send a
+polite reminder. Avoid sending multiple follow-up messages about the same
+matter, as this can make it harder to track the issue.
+ If a supervisor or instructor has specified preferred communication methods,
+meeting arrangements, or expected response times, follow those
+arrangements.
+Choosing the appropriate channel
+ Use the communication channel appropriate to the issue and follow the
+procedures specified by the programme or supervisor.
+ Routine questions can generally be handled by email or the designated online
+platform.
+ Matters requiring detailed discussion, explanation, or feedback may be better
+addressed during a supervision meeting or appointment.
+ Do not use informal channels for matters that require an official record unless
+this has been explicitly agreed with the instructor.
+Keep communication constructive
+ Academic discussion may involve disagreement, criticism, corrections, and
+requests for clarification. These are a normal part of the thesis process.
+ Express questions, concerns, and disagreements clearly and respectfully.
+ Be open to feedback and willing to clarify your position when necessary.
+ Never write anything in a message that you would not be prepared to
+communicate respectfully in person.
+ Remember that the purpose of communication during the thesis process is to
+support constructive academic discussion and help
+
+Thesis guide 2026/2027 MA in International Relations
+44
+Annex 6 General considerations for the Thesis Writing
+Process
+Writing a thesis is a substantial academic project that requires planning, sustained
+effort, and independent work. The process does not always proceed in a straight line:
+research questions may need to be refined, methods may need to be adjusted,
+unexpected findings may emerge, and drafts will usually require several rounds of
+revision. The following suggestions are intended to help you organise your work and
+maintain steady progress.
+Time management and submission
+ Start early and plan backward. Begin with the final submission deadline and
+work backward to set realistic milestones for each stage of the project.
+ Break the project into manageable tasks. Divide the thesis into smaller
+stages, such as literature review, research design, data collection, analysis,
+drafting, revision, and final formatting.
+ Set regular working times. Establish a routine that allows you to make regular
+progress with reading, research, and writing.
+ Be prepared to adjust your plan. Research does not always proceed as
+expected, so allow some flexibility in your timeline.
+ Back up your work regularly. Use reliable cloud or institutional storage, or
+another secure backup solution, to reduce the risk of losing your work or
+research data.
+ Leave sufficient time before the deadline. Allow time for unexpected
+problems, feedback, revisions, proofreading, referencing, and final formatting.
+Avoid planning to finish the thesis on the submission deadline itself.
+ Check the submission requirements in advance. Make sure you are familiar
+with requirements concerning formatting, length, file type, appendices,
+declarations, submission procedures, and deadlines.
+Working with your supervisor
+ Communicate regularly. Maintain appropriate contact with your supervisor
+throughout the process. Do not wait until you have a “perfect” draft before asking
+for guidance.
+ Prepare for supervision meetings. Think in advance about what you would
+like to discuss and, where appropriate, send relevant material or questions
+beforehand.
+
+Thesis guide 2026/2027 MA in International Relations
+45
+ Be open to feedback. Critical feedback is a normal and valuable part of
+academic work. Use comments and suggestions to improve your research and
+writing.
+ Take responsibility for your thesis. Your supervisor can provide guidance
+and feedback, but you remain responsible for your research and for the
+decisions you make in developing your thesis.
+ Discuss difficulties early. If you encounter problems that affect your progress,
+discuss them with your supervisor rather than allowing them to accumulate.
+ Respect your supervisor’s time. Follow agreed arrangements, submit
+material when requested, and allow a reasonable time for reading and
+feedback.
+Managing the writing and research process
+ Expect to revise. A thesis is rarely written perfectly from beginning to end.
+Developing ideas, writing drafts, and revising them are normal parts of the
+process.
+ Do not aim for perfection at every stage. At some points, it is more useful to
+produce a workable draft and improve it later than to spend too much time trying
+to get every sentence right immediately.
+ Keep your research question in view. Regularly check that your reading,
+analysis, and writing remain relevant to the thesis's research question and
+objectives.
+ Do not let one problem stop the entire project. If you cannot immediately
+resolve a particular issue, note it and, where possible, continue with another
+part of the thesis. You can return to the problem later.
+ Keep your sources and research materials organised. Use a consistent
+system for managing references, notes, data, and drafts from the beginning of
+the project.
+Managing pressure and maintaining well-being
+ Expect periods of difficulty. Feeling uncertain, frustrated, or stuck is not
+unusual when working on a substantial research project.
+ Aim for steady progress. A completed thesis that meets the academic
+requirements is more important than an indefinitely unfinished “perfect” draft.
+ Take breaks. Regular breaks and time away from thesis work can help you
+maintain concentration and perspective.
+ Do not compare your progress too closely with that of others. Thesis
+projects differ in scope, methodology, and complexity, and students do not
+necessarily progress at the same pace.
+
+Thesis guide 2026/2027 MA in International Relations
+46
+ Seek help when needed. If you are experiencing difficulties that significantly
+affect your ability to work, discuss them with your supervisor or make use of the
+academic and other support services available at the university.
+The thesis is an independent piece of academic work, but independence does not
+mean working in isolation. Good planning, regular communication, and a willingness
+to revise your work can make the process more manageable and contribute to a
+stronger final thesis.
+Declaration on the use of Artificial Intelligence
+Artificial intelligence (AI) tools were used in the preparation of this Guide for
+brainstorming and generating ideas, organising and structuring the material, and
+grammatical proofreading and language improvement. All AI-assisted suggestions and
+outputs were critically reviewed, and the Guide’s content was checked and verified by
+the author. The author takes full responsibility for the content and accuracy of this
+Guide. The use of AI does not transfer or diminish this responsibility.

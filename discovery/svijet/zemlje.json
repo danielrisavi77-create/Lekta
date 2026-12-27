@@ -144,5 +144,17 @@
    "latinica"
   ],
   "ustanove": null
+ },
+ {
+  "kod": "HU",
+  "naziv": "Mađarska",
+  "jezici": [
+   "hu",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": "discovery/svijet/ustanove/hu.json"
  }
 ]

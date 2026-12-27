@@ -233,4 +233,14 @@ describe('zemlje s drugim pismom i drugim znacenjem iste rijeci', () => {
     expect(pokriva('wissenschaftliche-arbeiten', 'at')).toEqual([true, true, true, false]);
     expect(pokriva('guide-memoire-de-master', 'ch')).toEqual([false, false, true, false]);
   });
+  it('szakdolgozat ne dokazuje pravilo za doktorat ni za seminar, a doktori ertekezes samo za doktorat', () => {
+    const vrste = ['seminarski', 'završni', 'diplomski', 'doktorski'];
+    const pokriva = (ime: string): boolean[] => vrste.map((v) => pokrivaVrstu(v, `https://x.test/${ime}.pdf`, [], 'hu'));
+    expect(pokriva('szakdolgozat-utmutato')).toEqual([false, true, true, false]);
+    expect(pokriva('diplomamunka-kovetelmenyek')).toEqual([false, false, true, false]);
+    expect(pokriva('doktori-ertekezes')).toEqual([false, false, false, true]);
+    // Isti propis za oba rada: zavrsni ne smije ispasti zato sto se diplomski u tekstu spominje cesce.
+    expect(vrste.map((v) => pokrivaVrstu(v, 'https://x.test/a.pdf', ['szakdolgozat; diplomamunka, mesterképzés'], 'hu'))).toEqual([false, false, true, false]);
+    expect(vrste.map((v) => pokrivaVrstu(v, 'https://x.test/a.pdf', ['a szakdolgozat/diplomamunka formai követelményei; a diplomamunka terjedelme'], 'hu'))).toEqual([false, true, true, false]);
+  });
 });

@@ -1,0 +1,152 @@
+1
+FORMAL REQUIREMENTS FOR THE SOCIOLOGY
+MASTER'S THESIS
+To obtain a degree, students must prepare and submit a master's thesis. Submission of the thesis is a
+prerequisite for admission to the final examination.
+• The thesis must comprise a clearly identifiable main text and supplementary material (appendices,
+illustrations, etc.). Appendices and the reference list must follow the main text. No length limits apply to
+these sections.
+• A table of contents with page numbers must appear on a separate page at the beginning of the thesis, under
+the heading Contents. The reference list must begin on a new page after the main text, under the heading
+References.
+• The master's thesis must be an independent piece of work written in the language of instruction, with a
+length of 100,000–130,000 characters, including spaces. The minimum and maximum lengths exclude
+the table of contents, references, and appendices. Tables, figures, and charts may appear in the main text
+but do not count towards its minimum length.
+The title page must state the student's degree programme and name, the title of the thesis, the supervisor's
+name, academic position and department, and the place and year of submission. A sample title page is
+available on the department's website.
+Formatting requirements
+• Margins: 2.5 cm on all four sides.
+• Typeface: Times New Roman.
+• Font style: Regular. In interview-based research, excerpts from interviews must be in italics and
+centre-aligned.
+• Font size: 12 pt.
+• Alignment: Justified.
+• Left and right indents: 0 cm.
+• Line spacing: 1.5 lines.
+• Footnotes: Follow the same format as the main text, except for a font size of 10 pt.
+• Page numbers: At the bottom right of the page. The first page has no visible page number; the following
+page is numbered 2.
+• Headings: Use distinct formatting (uppercase, regular or italic) to indicate hierarchical levels. Leave a
+blank line before and after headings rather than using paragraph spacing. Do not insert a page break
+between a heading and its paragraph.
+Examples of heading styles:
+1. FIRST-LEVEL HEADING (CHAPTER): Times New Roman, bold, uppercase, 16 pt.
+1.1. Second-level heading (section): Times New Roman, bold, 14 pt.
+1.1.1. Third-level heading (subsection): Times New Roman, italic, 12 pt.
+
+2
+• The first paragraph after a heading or subheading must not be indented. From the second paragraph
+onward, use a first-line indent of 1.25 cm (depending on the tab settings, one or two tabs).
+Structure of the thesis
+The sections and paragraphs should follow one another in a logical sequence.
+Introduction
+– State the purpose of the thesis and what the reader should learn from it. Identify the scientific problem
+being investigated.
+– Explain the logic of the discussion and the approach used to address the question.
+– A brief outline of the thesis may also be given.
+Development of the topic
+– Review the relevant literature: who has previously written about the subject, and what have they argued?
+To what extent do existing approaches agree or differ? Do they complement or contradict one another,
+and why are they relevant to your own research question?
+– Consider how the findings discussed in the literature correspond to relevant data on the topic.
+– For theses involving empirical research, describe and justify the methods used.
+– Explain what conclusions can be drawn from the data and analyses.
+Conclusion
+– Summarise the findings of the analysis and compare the conclusions with the literature.
+– Consider whether the analysis can be extended and identify possible directions for further research.
+– Identify any remaining open questions.
+Citations: APA 7th edition
+In-text citations
+In-text citations use the surname of the author or authors and the year of publication. Every work cited in
+the text must appear in the reference list, and every work in the reference list must be cited in the text. The
+following rules and examples apply to works written in Hungarian and other languages alike.
+1. The author's name may form part of the sentence or appear in parentheses. Examples: (a) As shown by the
+results reported by Csapó (2012); (b) Several studies have reached similar conclusions (Csapó, 2012).
+2. For two authors, the names may appear in the sentence or in parentheses; in parenthetical citations, use an
+ampersand (&). Examples: (a) As noted by Hunyadyné and M. Nádasi (1998); (b) (Hunyadyné & M.
+Nádasi, 1998).
+3. For three or more authors, cite only the first author's surname, including on first mention. In narrative
+citations, use “and colleagues” (e.g. Nagy and colleagues, 2020, argue that social context is decisive); in
+parentheses, use et al. (Nagy et al., 2020).
+4. When a publication is attributed to an organisation rather than a named author, use the organisation's
+name. Examples: (a) According to WHO (2018) guidelines; (b) According to the accepted guidelines
+(WHO, 2018).
+
+3
+5. Enclose verbatim quotations in quotation marks and include the page number in the citation, for example
+(Popper, 2010, p. 55). When quoting a complete sentence, the citation follows the closing quotation
+mark. Quotations shorter than 40 words do not require additional typographic separation. Quotations
+longer than 40 words should be set as block quotations, preferably with a blank line before and after.
+6. When citing several works by the same author published in the same year, distinguish them by lowercase
+letters after the year. Give the author's name only once if the works are in the same parenthetical citation.
+Examples: (Döbrössy, 2000a, 2000b, 2000c); (Döbrössy, 2000a).
+7. Separate references to different authors within the same parentheses with semicolons. Example: (Németh,
+1988; Pukánszky, 1989; Golnhofer & Szabolcs, 1990).
+8. Within parentheses, cited works should be ordered chronologically by year of publication. Example:
+(Zsolnai, 2010; Kasik, 2016; Funke, 2019).
+9. For secondary citations, give the original author and year, followed by “as cited in” and the author and
+year of the source consulted. Example: (Mérei, 1988, as cited in Ranschburg, 2010). Only the source
+actually consulted appears in the reference list.
+10. When quoting a complete sentence, close the quotation marks before the citation. Where the quotation
+ends with a full stop or other sentence-ending punctuation, a full stop is also required after the
+parenthetical citation.
+Example: “The effects of screen time depend on context (when, by whom, with whom and for what purpose a
+device is used). Furthermore, there is currently insufficient reliable evidence on how time spent in front of screens
+affects children's development.” (Canadian Paediatric Society Digital Health Task Force, 2017, p. 156).
+References
+The list of works cited at the end of the thesis must be headed References Cited. References must be
+arranged in strict alphabetical order by the first author's surname. Multiple works by the same author are
+listed chronologically, starting with the earliest. Edited works by an author follow that author's authored
+works; co-authored works follow single-authored works by the same author.
+The place of publication must not be included in reference entries.
+Books
+Give the surname of each author, followed by a comma, the initial(s) of the given name(s), the year in
+parentheses, the book title, and the publisher. Book titles are italicised. Use an ampersand (&) between
+two authors and before the final author in a list of three or more.
+• Colverd, S., & Hodgkin, B. (2011). Developing emotional intelligence in the primary school.
+https://doi.org/10.4324/9780203833162
+• Nagy, F. (1980). Pedagógiai értekezések. Akadémiai Kiadó.
+• Márkus, É., M. Pintér, T., & Trentinné Benkő, É. (Eds.). Jó gyakorlatok a korai idegen nyelvi fejlesztésben és
+pedagógusképzésben: Oktatás, kutatás, innováció. ELTE TÓK.
+Works published in languages other than Hungarian
+References to works published in languages other than Hungarian must be given in their original
+language.
+
+4
+• Brand, S., Felner, R., Shim, M., Seitsinger, A., & Dumas, T. (2003). Middle school improvement and reform:
+Development and validation of a school-level assessment of climate, cultural pluralism, and school safety.
+Journal of Educational Psychology, 95(3), 570–588. https://doi.org/10.1037/0022-0663.95.3.570
+Book chapters
+Give the author(s), year, title of the chapter, followed by “In” and the editor(s), the italicised book title,
+page range of the chapter, and publisher.
+• Bakonyi, A. (2016). A játék az élet sója A játék hatása a kisgyermek fejlődésére. In Kolosai, N., & M. Pintér,
+T. (Eds.), A gyermekkultúra jelen(tőség)e (pp. 106–118). ELTE Tanító- és Óvóképző Kar.
+• Csányi, V. (2018a). A modern társadalom egyszemélyes közösségek populációja. In A globális elme
+Elmélkedések a világról (pp. 140–146). Libri Kiadó.
+• Aitken, V. (2013). Dorothy Heathcote's Mantle-of-the-Expert Approach to Teaching and Learning: A Brief
+Introduction. In D. Fraser, V. Aitken, & B. Whyte (Eds.), Connecting curriculum, linking learning (pp. 34–56).
+NZCER Press.
+Journal articles
+Give the author(s), year of publication, title of the article, italicised journal title, volume number, issue
+number in parentheses, and the page range (first to last page, separated by an en dash).
+• Elkind, D. (2008). The Power of Play: Learning What Comes Naturally. American Journal of Play, 1(1), 1–6.
+• Hüther, G. (2009). Digitális média és gyermeki agy Virtuális világok bűvöletében. Élet és tudomány, 63(13),
+405–408.
+• Cavallo, A. M. L. (1996). Meaningful learning, reasoning ability and students' understanding and problem
+solving of genetics topics. Journal of Research in Science Teaching, 33(6), 625–656.
+https://doi.org/10.1002/(SICI)1098-2736(199608)33:6<625::AID-TEA3>3.0.CO;2-Q
+Conference presentations
+For oral presentations that have not been published in writing, provide the author(s), exact date, title of
+the presentation followed by [Conference presentation], conference title, location and conference URL.
+• Ollé, J. (2010, November 20). Digitális kompetencia és digitális oktatási kultúra a felsőoktatásban [Conference
+presentation]. Oktatásinformatika a felsőoktatásban Kooperáció és párbeszéd a jó gyakorlatok
+megteremtésében (online conference).
+https://btk.kre.hu/konf/index.php/oktinfkonf_felsooktatas/ev2020/program
+Tables, figures, charts and images
+Tables, figures, charts and images must be numbered with Arabic numerals and given a short, descriptive
+title. The title must appear above each item, with a line break between the item type and number on the
+one hand and the title on the other. The relevant table, figure, chart or image number must be referred to
+in the preceding text and, where necessary, also in the following text.
+We wish you every success.

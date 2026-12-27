@@ -1,0 +1,469 @@
+Eszterházy Károly Katolikus Egyetem 
+
+Természettudományi Kar
+
+Földrajz és Környezettudományi Intézet
+
+Földrajz tanárszak (MA)
+
+Természettudomány-környezettan tanárszak
+
+SZAKDOLGOZAT/DIPLOMAMUNKA ELKÉSZÍTÉSÉNEK ÚTMUTATÓJA
+
+Általános követelmények
+
+A szakdolgozat/diplomamunka a jelölt tudásáról és alkotóképességéről számot adó, önállóan, egy szerző által elkészített dolgozat, alkotás, program vagy egyéb szellemi termék, amelynek megvédése a TVSZ szerint történik. 
+
+A szakdolgozat vagy diplomamunka egy önálló szellemi alkotás, amely a hallgató tudását, elemző- és alkotóképességét tükrözi. A dolgozat elkészítése és sikeres megvédése a záróvizsgára bocsátás elengedhetetlen feltétele.
+
+Ha a dolgozat érzékeny adatokat tartalmaz, kérhető annak titkosítása. Ebben az esetben a hallgatónak elektronikus kérelmet kell benyújtania a Neptun rendszer Ügyintézés menüpontján keresztül. A szakdolgozat/diplomamunka elkészítése és legalább elégségesre minősítése a záróvizsgára bocsátás feltétele. A szakdolgozat/diplomamunka védése a záróvizsga részét képezi.
+
+A szakdolgozat/diplomamunka készítés folyamatának időbeli ütemezése 
+
+A szakdolgozati téma kiválasztása legalább egy évvel a záróvizsga előtt történik, a Neptun rendszerben, az Oktatási Igazgatóság által meghatározott időszakban. A végleges dolgozatot a hallgatónak kötelező feltölteni:
+
+Tavaszi félévben: április 15-ig,
+
+Őszi félévben: november 15-ig.
+
+A szakdolgozat/diplomamunka készítésének célja 
+
+A szakdolgozat/diplomamunka készítésének célja, hogy tanúsítsa a hallgató tudását és szakértelmét valamely általa választott témában, a választott témához kapcsolódó tudományos adatgyűjtésben, rendszerezésben, elemzésben és feldolgozásban, a témául választott jelenség vagy probléma tárgyalásában, a hipotézisalkotásban, a problémamegoldásban, alternatív hipotézisek elemzésében, az érvelésben és az ellenérvek cáfolatában, gondolatainak, nézeteinek, álláspontjának, mondanivalójának koherens, konzisztens, nyelvhasználati szempontból gondozott írásbeli kifejtésében. 
+
+A szakdolgozattal kapcsolatos formai követelmények
+
+A szakdolgozat terjedelme
+
+A szakdolgozat/diplomamunka szöveges részének formai követelményei, amennyiben a dékán másként nem rendelkezik:
+
+- A szakdolgozat/diplomamunka terjedelme írásos munka esetén minimum 25 gépelt oldal (legalább 50 ezer karakter, szóköz nélkül) maximális terjedelme 60 oldal, amelybe a mellékletek, a jegyzetapparátus és az irodalomjegyzék nem tartoznak bele.
+
+„Nyilatkozat”  
+
+A szerző nyilatkozata arról, hogy a beadott dolgozat saját eredeti munkája. A nyomtatvány letölthető az alábbi linkről: 
+
+https://uni-eszterhazy.hu/egyetem/m/hallgatok/tanulmanyi-ugyek/ugyintezes/formanyomtatvanyok 
+
+Csak irodalmi feldolgozáson alapuló; csak átvett anyagokat tartalmazó; illetve hivatkozások és illusztrációk nélküli munka nem fogadható el. Szó szerint másolt szöveget tartalmazó dolgozat vagy szakszövegek kompilációja (összeollózása) plágiumnak minősül (ha hivatkozott, akkor is. Statisztikai adatok, levéltári anyagok gyűjtése és önálló feldolgozása (nem csak mechanikus átvétele) elfogadható.
+
+Amennyiben a pályamunka megalkotása során a szerző bármely fázisban tudatosan használta a mesterséges intelligenciát azt a kutatási módszerekről szóló fejezetben fogalmazza meg külön alfejezetben vagy bekezdésben, és tüntesse fel a szoftver típusát is megjelölve. Az MI által generált szövegek azonban – akár szó szerint, akár átfogalmazva – nem emelhetők be a szakdolgozat végső verziójába. A dolgozatnak minden esetben a hallgató saját megfogalmazását kell tükröznie. Ha a mesterséges intelligencia által létrehozott szöveg megjelölés (hivatkozás) nélkül kerül felhasználásra az a plágiummal azonos elbírálás alá esik.
+
+Tanárszakos szakdolgozat javasolt, részletes tagolása 
+
+A szakdolgozat szerkezete tartalmazzon az alábbiaknak megfeleltethető fejezeteket illetve alfejezeteket. Az itt jelzett sorrendtől el lehet térni. 
+
+Cím
+
+Legyen rövid, érthető és a tartalmat jól kifejező.
+
+Tartalomjegyzék (A tartalomjegyzéket a belső címlap utáni oldalon arab számozással kell közölni, decimális beosztással)
+
+1. Bevezetés
+
+Foglalkozik a téma elméleti és gyakorlati jelentőségével (maximum 2-5 oldal).
+
+1.1. Téma jelentősége 
+
+1.2. Célkitűzés
+
+1.3. A célterület bemutatása (térképvázlat csatolásával)
+
+1.4. Hipotézis, kutatási kérdések
+
+Hipotézisalkotás nem kötelező. ebben az esetben jól megfogalmazott kutatási kérdéseket kell feltenni, amelyre a téma adatbázisa felépül, illetve az elemzések során a kérdések megválaszolásra kerülnek.
+
+2. A vizsgálatok háttere, anyaga és módszerei
+
+A vizsgálatokkal, kísérletekkel kapcsolatos anyagok és módszerek ismertetésénél a kísérletezés, vizsgálat körülményeit, módszereit, valamint a szakirodalmak feldolgozását kell leírni, a primer és a szekunder adatgyűjtés és forrásfeldolgozás módját részletezni.
+
+2.1. Szakirodalmi áttekintés
+
+A témával összefüggő irodalom feldolgozása szorosan kapcsolódjék a témához. Az irodalomban ismertetett eredményeket kritikailag elemezni, értékelni kell. Terjedelme a dolgozat 20-25%-a. Az alfejezetben törekedni kell áttekinthető és bibliográfiailag szabályos hivatkozási rendszer használatára. 
+
+2.2. Adatbázis építés
+
+Itt kell a primer és a szekunder adatgyűjtés és forrásfeldolgozás módját, valamint a végrehajtott vizsgálati módszereket részletezni.
+
+3. A vizsgálati eredmények és azok értékelése
+
+E fejezet a kísérletek, vizsgálatok eredményeit tartalmazza. Az eredményeket célszerű táblázatokban összefoglalni, ábrákkal szemléltetni, illetve amennyiben releváns érvényességüket matematikai-statisztikai módszerekkel igazolni.
+
+Fontos, hogy a jelölt az eredményeit pontosan és áttekinthetően rögzítse, magyarázza és lehetőség szerint más, szakirodalmi és vizsgálati eredményekkel is vesse össze. E fejezet az teljes terjedelem 40-50%-át képezze.
+
+4. Konklúziók
+
+E fejezetben kell ismertetni a vizsgálati eredményekből levont legfontosabb következtetéseket, és javaslatot tenni az alkalmazott módszerek gyakorlati alkalmazására, illetve továbbfejlesztésére.
+
+E fejezet terjedelme 2-3 oldal legyen.
+
+5. Az eredmények oktatási vonatkozásai
+
+Ebben a fejezetben kell bemutatni azt, hogy a jelölt az általa kidolgozott témakör eredményeit képes az oktatásban is hasznosítani. A feldolgozás módját a hallgató választja meg: írhat óratervezetet a témára alapozva, készíthet terepgyakorlati/osztálykirándulási tervet, szakmódszertani gyűjteményt stb. Amennyiben a szakdolgozati témakör eleve oktatásföldrajzi, szakmódszertani jellegű értelemszerűen nem kell külön ilyen fejezetet írni.
+
+E fejezet terjedelme 3-5 oldal legyen.
+
+A fenti tagozódás egyúttal a dolgozat főbb fejezeteit is tartalmazza, amelyek összeállításánál, gépelésénél a későbbi követelményeket kell betartani.
+
+A borítólapok kivitele és felirata
+
+A külső borítólap mérete: A4 oldal
+
+Feliratai: Eszterházy Károly Katolikus Egyetem
+
+Természettudományi Kar
+
+Földrajz és Környezettudományi Intézet 
+
+SZAKDOLGOZAT (felirat)
+
+Cím
+
+Alcím
+
+hallgató neve
+
+szak megnevezése
+
+Konzulens: 
+
+oktató neve
+
+oktató beosztása
+
+Eger
+
+év
+
+Belső címlap feliratai:
+
+Eszterházy Károly Katolikus Egyetem
+
+Természettudományi Kar
+
+Földrajz és Környezettudományi Intézet
+
+„SZAKDOLGOZAT” felirat
+
+a szakdolgozat címe
+
+a szerző neve, évfolyama, szakja
+
+Konzulens: 
+
+témavezető (konzulens) neve
+
+témavezető (konzulens) beosztása
+
+a benyújtás helye (Eger) és éve, hónapja
+
+Formátum
+
+A dolgozatot A/4-es méretben, másfeles sortávolsággal, sorkizárt behúzással és térközzel, bal oldalán 3 cm-es, jobb oldalon 2,5 cm-es margóval, alsó és felső 2,5 cm-es margóval kell elkészíteni. 
+
+A fejezetek címe középre, a többi cím a baloldalra kerüljön, decimális sorszámozással.
+
+A dolgozat kötelező elemei a jól áttekinthető táblázatok, ábrák, grafikonok, diagramok és fényképek.
+
+A fizikai mennyiségek mértékegységeinek jelölésénél az SI jelöléseit kell alkalmazni.
+
+Hivatkozások és irodalomjegyzék 
+
+Az irodalomjegyzékben szereplő hivatkozások adatai, célszerűen a hivatkozás során használt rendszernek megfelelően (APA, Harvard stb.) végezzük el: Szerző(k); Kiadási év; Cím, alcím; Kiadási hely; Kiadó v. folyóirat, periodika; oldalszám, terjedelem. Ha nincs szerző vagy szerkesztő, akkor a könyv, folyóiratcikk stb. címével helyettesíthetjük a szerző nevét, a névelőt figyelmen kívül hagyva. 
+
+Az internetes forrásoknál nem elég a fő honlap szerepeltetése, hanem a konkrét anyag mélységéig kell hivatkozást feltüntetni (URL cím), valamint a letöltési dátumot kiírni. 
+
+Hivatkozni lehet könyvre, tanulmánykötetre, folyóiratra vagy egyéb forrásra. 
+
+Az irodalmi hivatkozás egyszerű módja az APA hivatkozási rendszer használata. Elérhetősége: https://apastyle.apa.org/ 
+
+A konkrét szövegközi hivatkozási formák aloldala: https://apastyle.apa.org/style-grammar-guidelines/citations 
+
+Online példák: https://apastyle.apa.org/style-grammar-guidelines/references/examples
+
+PDF kivonat: https://apastyle.apa.org/instructional-aids/reference-examples.pdf
+
+(Javaslat: magyar szerzők esetén a vezetéknév és a keresztnév közé ne tegyünk vesszőt) 
+
+Ugyanakkor elfogadhatók az egyes szakterületeknek megfelelő hivatkozási rendszerek is. A melléletben csak egy lehetséges követhető változat került megadásra.
+
+Lábjegyzetek/végjegyzetek
+
+A szakdolgozatban nem tanácsoljuk lábjegyzetek és végjegyzetek alkalmazását, a természettudományi publikációkban nem szokták ezeket alkalmazni, mert szakmailag nem az a szerepe. Ugyanakkor lehetőség van, egyes – a témához áttételesen kapcsolódó – témák rövid kifejtésére lábjegyzetek formájában.
+
+Ábrák, táblázatok, képek (példákkal)
+
+Minden táblázatot, ábrát stb. címmel és sorszámmal kell ellátni úgy, hogy a táblázat címét és számát a táblázat fölött, az ábrák címét és számát az ábrák alatt kell közölni. A szövegben mindegyikre hivatkozni kell. (Részletesen a mellékletben). A táblázatok és az ábrák külön számozva szerepeljenek.
+
+Ábrák
+
+Az ábrákat a szövegben középre rendezve helyezzék el, javasolt a 300 dpi méret, az ábra alatt szerepeljen az ábra száma és az ábra címe is. 
+
+Az ábraaláírások formátuma: 1. ábra: A mintaterület topográfiai helyzete
+
+Az ábrákra a szövegben számozottan hivatkozni kell.Az 1. ábrán látható, hogy……..
+
+A vizsgálathoz 36 db terepi mintát gyűjtöttünk egyenletes eloszlásban (2. ábra).
+
+Minden kép, ábra és térkép ábraként szerepeljen a szakdolgozatban.
+
+Táblázatok
+
+A táblázatok a szakdolgozat megfelelő pontjára legyenek beillesztve.
+
+A táblázatok formázása Excel vagy Microsoft Word programmal készüljön. 
+
+A releváns adatok kiemelése félkövér betűtípussal történjen.
+
+A táblázatokra a szövegben számozottan hivatkozni szükséges.
+
+A 3. táblázat mutatja a...
+
+A legnagyobb értéket (3. táblázat) a C mintavételi pontban mértük.
+
+A táblázatok címe a táblázatok fölött helyezkedjen el.
+
+A szakirodalom jegyzéke (példákkal)
+
+Az "Irodalomjegyzék" összeállítása legyen gondos és pontos, feleljen meg a hazai és nemzetközileg elfogadott formáknak. Az irodalomjegyzékben az egyes szerzők neveinek megfelelően ABC sorrendet kell alkalmazni. Csak olyan irodalom vehető fel a jegyzékbe, amelyet a jelölt felhasznált, és amelyre dolgozatában hivatkozik, ugyanakkor valamennyi hivatkozott irodalom bibliográfiai adatait tartalmaznia kell.
+
+A szakdolgozat/diplomamunka értékelése és védése 
+
+Az elkészített szakdolgozatot a hallgatók az utolsó tanévben április 15-ig, illetve november 15-ig kötelesek feltölteni a Neptun-rendszerben. 
+
+Záróvizsgán a Szakdolgozat védés követelményrendszere:
+
+a hallgatók 10 perces vetítettképes (ppt-) előadás keretében védik meg szakdolgozatukat.
+
+a védés előadásába be kell építeni az opponens és a konzulens által írásban feltett kérdésekre adott szakmai válaszokat is. 
+
+az előadások javasolt tematikája az alábbi:
+
+Bevezetés
+
+Témafelvetés, célkitűzés
+
+Kutatási anyag és módszer
+
+Vizsgálati eredmények bemutatása és azok értékelése
+
+Következtetések, javaslatok
+
+Oktatási vonatkozások
+
+Összefoglalás
+
+A szakdolgozatot a Záróvizsga Bizottság véleményezi és osztályozza a hivatalos TVSZ szerint. 
+
+Eger, 2025. május 5. 
+
+Dr. Sütő László
+
+Katona Ildikó
+
+szakfelelős, egyetemi docens
+
+szakkordinátor, adjunktus
+
+Mellékletek:
+
+Példa a tartalomjegyzék formátumra
+
+1. A környezetminősítés jelentősége
+
+1.1. Bevezetés.
+
+1.1.1. Témaválasztás
+
+1.1.2. A vizsgálati terület lehatárolása
+
+Ábrák formátuma
+
+2. ábra: Remeteszőlős topográfiai helyzete (Földi & Földiné Váradi, 2017 alapján)
+
+Táblázatok formátuma
+
+1. táblázat: A Less Nándor Emléktúra résztvevőinek száma 2006-2008. között (fő)
+
+60 km
+
+48 km
+
+35 km
+
+26 km
+
+16 km
+
+Össz.
+
+2006.
+
+55
+
+37
+
+201
+
+286
+
+598
+
+1177
+
+2007.
+
+98
+
+70
+
+282
+
+336
+
+877
+
+1663
+
+2008.
+
+99
+
+69
+
+219
+
+398
+
+992
+
+1777
+
+Össz:
+
+955
+
+325
+
+2029
+
+1634
+
+4279
+
+9304
+
+(Forrás: Sütő L. 2010)
+
+Hivatkozások (példákkal) 
+
+A szerző nevére hivatkozással: A szerző neve dőlt betűvel, ezt követi a közlemény megjelenésének évszáma, majd a tartalmi rész (pl. Kiss (1984) megállapította / szerint / bebizonyította / tapasztalatai azt mutatják, hogy a fű zöld.).
+
+Több szerző esetén: az első szerző vezetékneve dőlt betűvel, "et al." (latin: et alii = és társai) vagy "és mtsai", majd a közlemény megjelenésének évszáma (pl. Nagy et al. (1975) vagy: Nagy és mtsai (1975), de az egész dolgozatban következetesen azonos módot alkalmazva. Ha két szerző van, akkor mind a kettő nevét ki kell írni, összekapcsolásuk "és" szócskával, idegen nyelvű cikk külföldi szerzőinek "&" jellel (pl. Kiss és Nagy 1984; Smith & White 1997).
+
+A megállapított tényre hivatkozással: a tény leírása, zárójelben a szerző vezetékneve nagybetűvel, vessző, a közlemény megjelenési évszáma (pl. A minták értékelésekor formális környezeti nevelés hatékonyságát elemeztük (Kiss, 1963).
+
+Több szerző esetén: a tény leírása, zárójelben az első szerző vezetékneve nagybetűvel, "et al." vagy "és mtsai", majd a közlemény megjelenésének évszáma (pl. A fű zöld (Kiss et al. 1975). vagy: (Kiss és mtsai 1975). Ha két szerző van, akkor mind a kettő nevét ki kell írni (pl. A fű zöld (Fehér és Fekete 1984).).
+
+Több azonos tényt megállapító közlemény esetén: a tény leírása, zárójelben az első szerző neve nagybetűvel, évszám, vessző, utána a további szerző/k/. A nevek felsorolása a megjelenés dátuma szerint növekvő sorrendbe állítva (pl. A biotechnológiai és a környezetvédelem összefüggéseit több szerző (Varga 1968, Soós 1984, Kovács 1996) is tárgyalja).
+
+Egy szerzőnek ugyanazon évben megjelent több munkájára hivatkozás: a szerző neve, az évszámok pedig a, b, c stb. megjelöléssel (pl. Kiss (1996a), majd a következő hivatkozásnál (Kiss (1996b)).
+
+A dolgozatok szövegében a szerzők nevét dőlt betűvel írjuk. Szó szerinti idézetek esetében a szöveget idézőjelbe kell tenni, illetve a hivatkozásnak oldalszám pontosságúnak kell lennie.
+
+Kereszthivatkozás: amennyiben az eredeti közlemény bibliográfiai adatai nem állnak rendelkezésre, de valamely pontos adatokkal rendelkező közlemény abból citál, akkor az eredeti szerző neve nagybetűvel utána zárójelben az évszám, vessző, majd "idézi x, évszám", vagy "cit. x, évszám", pl. Róbert (1951, idézi Falusi, 1969), vagy Róbert (1951, cit. Falusi, 1969).
+
+Amikor a szerző neve nincs megjelölve, megadva, de szerepel egy szervezet neve, akkor a szervezet nevét kell használni, például (MFT, 1999). Ha nem lehet beazonosítani a szerzőt, két megoldás lehetséges: vagy az Ismeretlen (rövidítve: Ism.) (Ism., 2003) formulát, vagy a könyv címét – ha nem túl hosszú – lehet használni (Vezetési stílusok, 2003). Ha nincs évszám, akkor az é.sz. (évszám nélkül) rövidítést használjuk (Gipsz, é.sz.).
+
+Elektronikus cikkek hivatkozása, amennyiben általános honlapról van szó, szerző nélkül, akkor az Internet szó és a hivatkozott holnap sorrend szerint adott sorszáma például, Internet 1. Internet 2. stb. Ha az elektronikus tanulmánynak van szerzője, akkor ugyanúgy járunk el, mint a fent leírt esetekben.
+
+Mesterséges intelligencia hivatkozása esetén a szoftver neve és a szövegben elfoglalt helye szerinti sorrendben adott sorszáma például, ChatGPT 1. ChatGPT 2. stb.
+
+A szakirodalom jegyzéke példákkal
+
+Az "Irodalomjegyzék" összeállítása legyen gondos és pontos, feleljen meg a hazai és nemzetközileg elfogadott formáknak. A közlemények címét azon a nyelven kell közölni, amelyiken megjelent.
+
+Folyóiratokban megjelent közlemények esetén: vezetéknév, keresztnév kezdőbetűje nagybetűvel (vagy betűi), pont, zárójelben a megjelenés éve, pont, a cikk címe, pont, folyóirat címe (vessző), kötetszám (kettős pont), pp. oldalszám (-tól - -ig), pont. Amíg a Szakirodalmi áttekintésben három vagy több szerző esetén az első szerző nevét követően "et al."-t vagy "és mtsai"-t használunk (pl. Papp et al. (1961)), addig az Irodalomjegyzékben minden szerzőt kötelezően meg kell nevezni (pl. Papp Zs., Kovács P., Horváth K. (1961). Búzafajták fejlődéselemzése. Növénytermelés 10: 213-244.) 
+
+Ha ugyanazon szerzőnek vagy szerzőknek azonos évben megjelent több cikkére hivatkozunk, a megjelenés évszáma után a megfelelő abc-betűket írjunk.
+
+Amennyiben külföldi szerzőről van szó, a családi név után vessző következik és utána a keresztnév nagy kezdőbetűje, vagy betűi, utána(uk) ponttal (pl. Smith, K.L. …).
+
+A szerző nevével kapcsolatos cím (pl. Dr., Prof.) elhagyandó, de a személyt pontosító rövidített jelző (ifj. vagy Jr./=junior/) vagy a névhez tartozó szócska ("de" /= -tól, -től/, von) nem (pl. Brown, W.A. Jr. vagy Gruyter, J. de vagy Arx, J.A. von), és helye a név mögött van. Vannak kötőjellel összekapcsolt családnevek, ezeknél mindkét rész kiírandó (pl. Szalay-Marzsó L.).
+
+Könyvek esetén a szerző(k) neve, keresztneve(i), pont, zárójelben az évszám, pont, a könyv címe, pont, a kiadó neve (rövidíthető), vessző, a megjelenés helye, a könyv terjedelme (amennyiben rendelkezésre áll), pont. 
+
+Pl. Nemessályi Zs. (1982). A melléktermékek felhasználása. Mezőgazdasági Kiadó, Budapest, 151 p., vagy Hawskwoorth, D.L., Kirk, P.M., Sutton, B.C., Pegler, D.N. (1995). Ainsworth & Bisby's Dictionary of the Fungi. CAB International, Wallingford, Oxon, UK. pp. 1-161.).
+
+Ha az adott könyv egyes fejezeteit különböző szerzők írták, akkor a fejezet szerzőjének nevét, zárójelben a megjelenési évét (pont), a fejezet címét kell írni. Ezután az "In" szócska (=ban, ben), kettőspont után a szerkesztő/k/ nevét nagybetűvel, zárójelben ("szerk." vagy angol kiadvány esetén "Ed." /=editor/, a könyv címét (pont), a kiadó nevét (vessző), székhelyét és a vonatkozó fejezet terjedelmét (-tól, -ig) kell megjelölni, utána pont következik. 
+
+Pl. Lakatos, G. (1998). Constructed wetlands for wastewater treatment in Hungary. In: Vymazal, J., Brix, H., Cooper, P.F., Green, M.B., Haberl, R. (eds.) Constructed wetlands for wastewater treatment in Europe. Backhuys Publishers, Leiden, The Netherlands. pp.191-206.
+
+Amikor a szerző neve nincs megjelölve, megadva, de szerepel egy szervezet neve, akkor a szervezet nevét kell használni, például MFT. (1999). Ha nem lehet beazonosítani a szerzőt, az Ismeretlen formulát használjuk (rövidítve: Ism.) Ism. (2003). Ha nincs évszám, akkor az é.sz. (évszám nélkül) rövidítést használjuk Gipsz J. (é.sz.)
+
+Egyéb időszaki kiadványokban megjelent tanulmány esetén
+
+Kongresszusok, konferenciák publikált előadásai esetében: 
+
+A szerző/k/ neve és vezetéknevének kezdőbetűje nagybetűvel, pont, zárójelben a kiadás éve, pont, a publikáció címe (pont), In: a kiadvány szerkesztőjének és vezetéknevének első betűje nagybetűvel, pont, kettőspont, Kiadvány címe (esetleg a Konferencia témája és időpontja), Kiadó, Város, pp. oldalszám (-tól  -  ig), pont. 
+
+Elektronikus cikkek irodalomjegyzéke:
+
+Általános honlap címek feltüntetése: http://www. (megadott honlap címe, az utolsó megnyitás vagy letöltés dátuma) Figyeljünk arra, hogy ne a keresőmotor URL címét tüntessük fel!
+
+Konkrét, elektronikus formátumban megjelent cikkek irodalomjegyzéke:
+
+pl: vezetéknév (nagybetűkkel), keresztnév kezdőbetűje nagybetűvel (vagy betűi), pont, zárójelben a megjelenés éve, pont, a cikk címe, pont, folyóirat címe (vessző), kötetszám (kettős pont), pp. oldalszám (-tól - -ig), pont. + honlap címe: http://www. (a cikket tartalmazó honlap címe)
+
+Az Irodalomjegyzékben minden szerzőt kötelezően meg kell nevezni (pl. Papp Zs., Kovács P., Horváth K. (1961). Búzafajták fejlődéselemzése. Növénytermelés, 10: 213-244.) + honlap címe: http://www. (a cikket tartalmazó honlap címe)
+
+Amennyiben külföldi szerzőről van szó, a nagybetűvel írott családi név után vessző következik és utána a keresztnév nagy kezdőbetűje, vagy betűi, utána(uk) ponttal (pl. Smith, K.L. …). zárójelben a megjelenés éve, pont, a cikk címe, pont, folyóirat címe (vessző), kötetszám (kettős pont), pp. oldalszám (-tól - -ig), pont. + honlap címe: http://www. (a cikket tartalmazó honlap címe)
+
+Eszterházy Károly Katolikus Egyetem
+
+Kar
+
+Intézet/Tanszék
+
+CÍM
+
+Alcím
+
+(hallgató neve)
+
+(szak megnevezése)
+
+Konzulens:
+
+(oktató neve)
+
+(oktató beosztása)
+
+Eger
+
+2025
+
+Eszterházy Károly Katolikus Egyetem
+
+Kar
+
+Intézet/Tanszék
+
+SZAKDOLGOZAT
+
+CÍM
+
+Alcím
+
+(hallgató neve)
+
+(szak megnevezése)
+
+Konzulens:
+
+(oktató neve)
+
+(oktató beosztása)
+
+Eger
+
+2025
