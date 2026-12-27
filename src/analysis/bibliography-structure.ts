@@ -1,5 +1,6 @@
 import { extractCitations, extractReferences } from '../citations/author-year.ts';
 import { parseReference } from '../citations/parse-reference.ts';
+import { godinaIzvanPristupa, nosiDatumPristupa } from '../citations/zapis-datumi.ts';
 import type { CitationInput } from '../tools/citation.ts';
 import { normalize } from '../utils/helpers.ts';
 import { broj, oblik } from '../scoring/broj.ts';
@@ -142,8 +143,10 @@ export function analyzeBibliographyStructure(
     const parsed = parseReference(rawText, 'auto');
     const fields = parsed.fields || {};
     const author = firstAuthor(fields, reference.author || '');
-    const year = String(fields.year || reference.year || '').toLowerCase();
-    const quality = confidence(fields, rawText, String((reference as { noDate?: unknown }).noDate || ''));
+    const year = String(fields.year || godinaIzvanPristupa(rawText, reference.year)).toLowerCase();
+    // Mrezni izvor s datumom pristupa, a bez datuma objave, potpun je oblik (isti kriterij kao `samoPristup`).
+    const bezGodine = String((reference as { noDate?: unknown }).noDate || '') || (!year && /https?:\/\/|www\./i.test(rawText) && nosiDatumPristupa(rawText) ? '(samo datum pristupa)' : '');
+    const quality = confidence(fields, rawText, bezGodine);
     const key = canonical(rawText);
     entries.push({
       id: `bibliography-${paragraphIndices[0]}`,
