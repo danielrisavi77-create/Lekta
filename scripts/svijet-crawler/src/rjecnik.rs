@@ -155,6 +155,7 @@ mod tests {
         assert!(!svi.za("en").o_radu("Promotion of health") && svi.za("de").o_radu("Promotion"));
         let h = svi.za("hr");
         assert_eq!(h.dokument("Pravilnik o završnom radu", "", false), 10);
+        assert_eq!(h.dokument("Predložak-ocjenski radovi", "", false), 10);
         assert_eq!(h.dokument("Upute za izradu i obranu diplomskog rada", "", false), 10);
         assert_eq!((h.dokument("Upute autorima", "/diplomski-rad", true), h.stranica("Obrana diplomskog rada", "")), (0, 0));
         assert_eq!((h.dokument("Obavijest o javnoj obrani teme doktorskog rada", "", true), h.stranica("Obavijest o javnoj obrani doktorske disertacije", "")), (0, 0));
