@@ -150,6 +150,102 @@
       "gates": []
     },
     {
+      "profileId": "ba-sum-aptf-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-ef-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-mf-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unmo-mf-diplomski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unmo-mf-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-doktorski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-zavrsni",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
+      "profileId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski",
+      "kind": "no-scored-rules",
+      "scoredCheckIds": [],
+      "gates": []
+    },
+    {
       "profileId": "ebus-diplomski",
       "kind": "no-scored-rules",
       "scoredCheckIds": [],
@@ -354,6 +450,2280 @@
       "gates": []
     },
     {
+      "profileId": "ba-banja-luka-college-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-ef-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-mf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-sve-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-tf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ipi-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ius-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ius-sve-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-alu-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-alu-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-aptf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-aptf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-farf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-farf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-ff-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-ff-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-ff-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-fzs-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-fzs-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-fzs-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-fzs-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-mef-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-sum-mef-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ubn-sve-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ubn-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-ekofis-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-ekofis-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-ekofis-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-ffvis-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-fpm-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-maf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-mef-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-mef-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-pfb-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ues-tfzv-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-aggf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-aggf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-agro-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-agro-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-au-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-au-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-ef-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-ef-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-etf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-etf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-fbn-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-fbn-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-fbn-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-ff-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-ff-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-ffvs-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-ffvs-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-flf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-flf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-flf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-fpn-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-fpn-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-med-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-med-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-mf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-mf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-pf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-pf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-pmf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-pmf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-rf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-rf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-sf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-sf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-sf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-tf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-tf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unibl-tf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-pim-pravnifakultet-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-pim-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unmo-ef-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unmo-gf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unmo-nf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-alu-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-fasto-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-fin-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-fu-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-fu-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-fzs-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-fzs-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-gf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-mf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unsa-ppf-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unvi-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unvi-sve-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unvi-sve-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unvi-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unze-ipf-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unze-ipf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-unze-prf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ekf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ekf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ftn-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-fzn-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-pef-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ppf-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-ppf-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-magistarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-upa-sve-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ups-sve-diplomski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ups-sve-doktorski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-ups-sve-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font-size",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-visoka-medicinska-skola-prijedor-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing",
+        "margins"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-visoka-skola-logos-centar-mostaru-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size",
+        "line-spacing"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-vstim-sve-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
+      "profileId": "ba-vstim-vstim-konjic-zavrsni",
+      "kind": "rule-shape-unusable",
+      "scoredCheckIds": [
+        "font",
+        "font-size"
+      ],
+      "gates": []
+    },
+    {
       "profileId": "dizajn-diplomski",
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
@@ -432,13 +2802,13 @@
     }
   ],
   "summary": {
-    "no-scored-rules": 32,
+    "no-scored-rules": 48,
     "assisted-profile-gated": 10,
     "not-repairable-by-nature": 6,
-    "rule-shape-unusable": 9,
-    "total": 57
+    "rule-shape-unusable": 235,
+    "total": 299
   },
-  "generatedAt": "2026-12-26T20:59:04.204Z",
-  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
+  "generatedAt": "2026-12-27T02:22:16.190Z",
+  "generatedFromCommit": "08192fa8618fc7e98bf7285bbb3ee97f3a8a054f",
   "generator": "npm run repair-gap"
 }

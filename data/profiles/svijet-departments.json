@@ -1,0 +1,180 @@
+[
+  {
+    "id": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
+    "unitId": "ba-unsa-ff",
+    "name": "Odsjek za komparativnu književnost i informacijske nauke",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Odsjek za komparativnu književnost i informacijske nauke"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 2.54
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,54, dolje 2,54, lijevo 2,54, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Filozofski fakultet, Univerzitet u Sarajevu: Upute zavrsni rad ii ciklus 2026",
+        "url": "https://ff.unsa.ba/wp-content/themes/ffunsa/assets/documents/kkin/upute-zavrsni-rad-ii-ciklus-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ba-unsa-pfsa-hpbih-hdbih",
+    "unitId": "ba-unsa-pfsa",
+    "name": "Predmeti HPBiH i HDBiH",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "HPBiH",
+      "HDBiH"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Pravni fakultet, Univerzitet u Sarajevu: Upute za izradu seminarskog rada HPBiH",
+        "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2023/02/Upute-za-izradu-seminarskog-rada-HPBiH.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ba-sum-ff-studij-psihologije",
+    "unitId": "ba-sum-ff",
+    "name": "Studij psihologije",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Studij psihologije"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 3.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 3,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Filozofski fakultet, Sveučilište u Mostaru: Upute za izradu seminarskog rada final",
+        "url": "https://arhiva.ff.sum.ba/sites/default/files/slike-staticke-stranice/Upute%20za%20izradu%20seminarskog%20rada_final.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ba-unze-ff-odsjek-za-njemacki-jezik-i-knjizevnost",
+    "unitId": "ba-unze-ff",
+    "name": "Odsjek za njemački jezik i književnost",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Odsjek za njemački jezik i književnost"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Filozofski fakultet, Univerzitet u Zenici: Upute za pisanje seminarskih i diplomskih radova",
+        "url": "https://ff.unze.ba/wp-content/uploads/2016/12/upute-za-pisanje-seminarskih-i-diplomskih-radova.pdf"
+      }
+    ]
+  }
+]

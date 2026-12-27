@@ -2,7 +2,7 @@
   {
     "name": "VERIFIED_PROFILE_REGISTRY",
     "file": "data/profiles/verified-profiles.json",
-    "entries": 512
+    "entries": 754
   },
   {
     "name": "LEGAL_DEPARTMENT_REGISTRY",
@@ -72,12 +72,12 @@
   {
     "name": "SOURCE_REGISTRY",
     "file": "data/sources/source-registry.json",
-    "entries": 446
+    "entries": 544
   },
   {
     "name": "VERIFICATION_LEDGER",
     "file": "data/verification/ledger.json",
-    "entries": 4008
+    "entries": 4817
   },
   {
     "name": "LAW_DRAFTS",

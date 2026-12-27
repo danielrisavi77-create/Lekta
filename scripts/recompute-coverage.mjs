@@ -16,7 +16,8 @@ const ROOT = new URL('..', import.meta.url);
 const p = (rel) => new URL(rel, ROOT);
 
 const verified = JSON.parse(readFileSync(p('data/profiles/verified-profiles.json'), 'utf8'));
-const legal = JSON.parse(readFileSync(p('data/profiles/legal-departments.json'), 'utf8'));
+const legal = ['legal-departments', 'svijet-departments']
+  .flatMap((f) => JSON.parse(readFileSync(p(`data/profiles/${f}.json`), 'utf8')));
 const sources = JSON.parse(readFileSync(p('data/sources/source-registry.json'), 'utf8'));
 
 // Spoji SVE staging draftove pod data/profiles/<faculty>/drafts/*.json istom

@@ -10034,5 +10034,2695 @@
       "doctoral"
     ],
     "status": "partial"
+  },
+  {
+    "id": "ba-unsa-alu-zavrsni",
+    "unitId": "ba-unsa-alu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-fin-seminarski",
+    "unitId": "ba-unsa-fin",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-fasto-diplomski",
+    "unitId": "ba-unsa-fasto",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-fu-zavrsni",
+    "unitId": "ba-unsa-fu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-fu-diplomski",
+    "unitId": "ba-unsa-fu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-fzs-diplomski",
+    "unitId": "ba-unsa-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-fzs-doktorski",
+    "unitId": "ba-unsa-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-gf-diplomski",
+    "unitId": "ba-unsa-gf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-mf-zavrsni",
+    "unitId": "ba-unsa-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unsa-ppf-zavrsni",
+    "unitId": "ba-unsa-ppf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-alu-zavrsni",
+    "unitId": "ba-sum-alu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-alu-diplomski",
+    "unitId": "ba-sum-alu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-aptf-zavrsni",
+    "unitId": "ba-sum-aptf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-aptf-diplomski",
+    "unitId": "ba-sum-aptf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-aptf-doktorski",
+    "unitId": "ba-sum-aptf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-ef-doktorski",
+    "unitId": "ba-sum-ef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-farf-zavrsni",
+    "unitId": "ba-sum-farf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-farf-diplomski",
+    "unitId": "ba-sum-farf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-ff-zavrsni",
+    "unitId": "ba-sum-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-ff-diplomski",
+    "unitId": "ba-sum-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-ff-doktorski",
+    "unitId": "ba-sum-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-fzs-seminarski",
+    "unitId": "ba-sum-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-fzs-zavrsni",
+    "unitId": "ba-sum-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-fzs-diplomski",
+    "unitId": "ba-sum-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-fzs-doktorski",
+    "unitId": "ba-sum-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-mef-diplomski",
+    "unitId": "ba-sum-mef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-sum-mef-doktorski",
+    "unitId": "ba-sum-mef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-aggf-diplomski",
+    "unitId": "ba-unibl-aggf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-aggf-doktorski",
+    "unitId": "ba-unibl-aggf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-agro-diplomski",
+    "unitId": "ba-unibl-agro",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-agro-doktorski",
+    "unitId": "ba-unibl-agro",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-au-diplomski",
+    "unitId": "ba-unibl-au",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-au-doktorski",
+    "unitId": "ba-unibl-au",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-ef-diplomski",
+    "unitId": "ba-unibl-ef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-ef-doktorski",
+    "unitId": "ba-unibl-ef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-etf-diplomski",
+    "unitId": "ba-unibl-etf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-etf-doktorski",
+    "unitId": "ba-unibl-etf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-fbn-zavrsni",
+    "unitId": "ba-unibl-fbn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-fbn-diplomski",
+    "unitId": "ba-unibl-fbn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-fbn-doktorski",
+    "unitId": "ba-unibl-fbn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-ff-diplomski",
+    "unitId": "ba-unibl-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-ff-doktorski",
+    "unitId": "ba-unibl-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-ffvs-diplomski",
+    "unitId": "ba-unibl-ffvs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-ffvs-doktorski",
+    "unitId": "ba-unibl-ffvs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-flf-zavrsni",
+    "unitId": "ba-unibl-flf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-flf-diplomski",
+    "unitId": "ba-unibl-flf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-flf-doktorski",
+    "unitId": "ba-unibl-flf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-fpn-diplomski",
+    "unitId": "ba-unibl-fpn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-fpn-doktorski",
+    "unitId": "ba-unibl-fpn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-med-seminarski",
+    "unitId": "ba-unibl-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-med-diplomski-diplomski",
+    "unitId": "ba-unibl-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-unibl-med-diplomski-magistarski",
+    "unitId": "ba-unibl-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-unibl-med-doktorski",
+    "unitId": "ba-unibl-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-mf-zavrsni",
+    "unitId": "ba-unibl-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-mf-diplomski",
+    "unitId": "ba-unibl-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-mf-doktorski",
+    "unitId": "ba-unibl-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-pf-diplomski",
+    "unitId": "ba-unibl-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-pf-doktorski",
+    "unitId": "ba-unibl-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-pmf-diplomski",
+    "unitId": "ba-unibl-pmf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-pmf-doktorski",
+    "unitId": "ba-unibl-pmf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-rf-diplomski",
+    "unitId": "ba-unibl-rf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-rf-doktorski",
+    "unitId": "ba-unibl-rf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-sf-zavrsni",
+    "unitId": "ba-unibl-sf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-sf-diplomski",
+    "unitId": "ba-unibl-sf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-sf-doktorski",
+    "unitId": "ba-unibl-sf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-tf-zavrsni",
+    "unitId": "ba-unibl-tf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-tf-diplomski",
+    "unitId": "ba-unibl-tf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unibl-tf-doktorski",
+    "unitId": "ba-unibl-tf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-u-banja-luci-sve-diplomski",
+    "unitId": "ba-univerzitet-u-banja-luci-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-u-banja-luci-sve-doktorski",
+    "unitId": "ba-univerzitet-u-banja-luci-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-ekofis-zavrsni",
+    "unitId": "ba-ues-ekofis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-ekofis-diplomski",
+    "unitId": "ba-ues-ekofis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-ekofis-doktorski",
+    "unitId": "ba-ues-ekofis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-ffvis-doktorski",
+    "unitId": "ba-ues-ffvis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-fpm-zavrsni",
+    "unitId": "ba-ues-fpm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-maf-zavrsni",
+    "unitId": "ba-ues-maf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-mef-diplomski",
+    "unitId": "ba-ues-mef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-mef-doktorski",
+    "unitId": "ba-ues-mef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-pfb-diplomski",
+    "unitId": "ba-ues-pfb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ues-tfzv-doktorski",
+    "unitId": "ba-ues-tfzv",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unze-prf-seminarski",
+    "unitId": "ba-unze-prf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unze-ipf-diplomski",
+    "unitId": "ba-unze-ipf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unze-ipf-doktorski",
+    "unitId": "ba-unze-ipf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unmo-ef-doktorski",
+    "unitId": "ba-unmo-ef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unmo-gf-diplomski",
+    "unitId": "ba-unmo-gf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unmo-mf-zavrsni",
+    "unitId": "ba-unmo-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unmo-mf-diplomski",
+    "unitId": "ba-unmo-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unmo-nf-diplomski",
+    "unitId": "ba-unmo-nf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unvi-sve-seminarski",
+    "unitId": "ba-unvi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unvi-sve-zavrsni",
+    "unitId": "ba-unvi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unvi-sve-diplomski",
+    "unitId": "ba-unvi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-unvi-sve-doktorski",
+    "unitId": "ba-unvi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ubn-sve-seminarski",
+    "unitId": "ba-ubn-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ubn-sve-zavrsni",
+    "unitId": "ba-ubn-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-ff-seminarski",
+    "unitId": "ba-univerzitet-bijeljina-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-ff-zavrsni",
+    "unitId": "ba-univerzitet-bijeljina-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-fzp-seminarski",
+    "unitId": "ba-univerzitet-bijeljina-fzp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-fzp-zavrsni",
+    "unitId": "ba-univerzitet-bijeljina-fzp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-fzs-seminarski",
+    "unitId": "ba-univerzitet-bijeljina-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-fzs-zavrsni",
+    "unitId": "ba-univerzitet-bijeljina-fzs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-pf-seminarski",
+    "unitId": "ba-univerzitet-bijeljina-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-bijeljina-pf-zavrsni",
+    "unitId": "ba-univerzitet-bijeljina-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ups-sve-seminarski",
+    "unitId": "ba-ups-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ups-sve-diplomski",
+    "unitId": "ba-ups-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ups-sve-doktorski",
+    "unitId": "ba-ups-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ius-sve-diplomski",
+    "unitId": "ba-ius-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ius-sve-doktorski",
+    "unitId": "ba-ius-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
+    "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-ipi-sve-zavrsni",
+    "unitId": "ba-ipi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-sve-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-sve-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-au-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-au",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-au-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-au",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fbz-seminarski",
+    "unitId": "ba-slobomir-p-univerzitet-fbz",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fbz-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-fbz",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fbz-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-fbz",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fem-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-fem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fem-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-fem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-ff-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-ff-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-ff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fit-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-fit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-fit-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-fit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-pa-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-pa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-pa-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-pa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-pf-zavrsni",
+    "unitId": "ba-slobomir-p-univerzitet-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-slobomir-p-univerzitet-pf-diplomski",
+    "unitId": "ba-slobomir-p-univerzitet-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-sve-diplomski-diplomski",
+    "unitId": "ba-upa-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-upa-sve-diplomski-magistarski",
+    "unitId": "ba-upa-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-upa-sve-doktorski",
+    "unitId": "ba-upa-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-ekf-seminarski",
+    "unitId": "ba-upa-ekf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-ekf-diplomski-diplomski",
+    "unitId": "ba-upa-ekf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-upa-ekf-diplomski-magistarski",
+    "unitId": "ba-upa-ekf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-upa-ekf-doktorski",
+    "unitId": "ba-upa-ekf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-ftn-diplomski-diplomski",
+    "unitId": "ba-upa-ftn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-upa-ftn-diplomski-magistarski",
+    "unitId": "ba-upa-ftn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-upa-ftn-doktorski",
+    "unitId": "ba-upa-ftn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-fzn-diplomski-diplomski",
+    "unitId": "ba-upa-fzn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-upa-fzn-diplomski-magistarski",
+    "unitId": "ba-upa-fzn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-upa-fzn-doktorski",
+    "unitId": "ba-upa-fzn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-pef-diplomski-diplomski",
+    "unitId": "ba-upa-pef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-upa-pef-diplomski-magistarski",
+    "unitId": "ba-upa-pef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-upa-pef-doktorski",
+    "unitId": "ba-upa-pef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-ppf-seminarski",
+    "unitId": "ba-upa-ppf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-upa-ppf-diplomski-diplomski",
+    "unitId": "ba-upa-ppf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "diplomski",
+    "variantLabel": "Diplomski rad"
+  },
+  {
+    "id": "ba-upa-ppf-diplomski-magistarski",
+    "unitId": "ba-upa-ppf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial",
+    "variant": "magistarski",
+    "variantLabel": "Magistarski rad"
+  },
+  {
+    "id": "ba-upa-ppf-doktorski",
+    "unitId": "ba-upa-ppf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-pim-sve-diplomski",
+    "unitId": "ba-univerzitet-pim-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
+    "unitId": "ba-univerzitet-pim-fakultet-racunarskih-nauka",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-pim-pravnifakultet-diplomski",
+    "unitId": "ba-univerzitet-pim-pravnifakultet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-vstim-sve-zavrsni",
+    "unitId": "ba-vstim-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-vstim-vstim-konjic-zavrsni",
+    "unitId": "ba-vstim-vstim-konjic",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-visoka-skola-logos-centar-mostaru-sve-zavrsni",
+    "unitId": "ba-visoka-skola-logos-centar-mostaru-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-banja-luka-college-sve-diplomski",
+    "unitId": "ba-banja-luka-college-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-sve-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-ef-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-ef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-fpn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-fzn",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-mf-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-mf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-pdf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-pf-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-pf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-evropski-univerzitet-kallos-tuzla-tf-seminarski",
+    "unitId": "ba-evropski-univerzitet-kallos-tuzla-tf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-sve-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-sve-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski",
+    "unitId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-sve-zavrsni",
+    "unitId": "ba-victoria-international-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-sve-doktorski",
+    "unitId": "ba-victoria-international-university-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
+    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
+    "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-visoka-medicinska-skola-prijedor-sve-zavrsni",
+    "unitId": "ba-visoka-medicinska-skola-prijedor-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+    "unitId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "status": "partial"
   }
 ]

@@ -1,0 +1,233 @@
+{
+  "zemlja": "BA",
+  "provjerio": "agent (nalog vlasnika 2026-12-27)",
+  "napomena": "Ispravci potvrde nakon čitanja citata u kontekstu snimke. Ispravak vrijedi samo dok citat u potvrdi ostane isti; zastario ispravak generator javlja.",
+  "ispravci": [
+    {
+      "id": "ba-unibl-mf",
+      "pravilo": "velicina",
+      "citat": "Одабрати величину слова 12 и проред 1.2 (максимално 1.25)",
+      "preporuka": true,
+      "razlog": "Rečenica u izvoru počinje s „preporučuje se sljedeće”, pa vrijednost nije obveza."
+    },
+    {
+      "id": "ba-unibl-mf",
+      "pravilo": "prored",
+      "citat": "Одабрати величину слова 12 и проред 1.2",
+      "preporuka": true,
+      "razlog": "Rečenica u izvoru počinje s „preporučuje se sljedeće”, pa vrijednost nije obveza."
+    },
+    {
+      "id": "ba-unmo-mf",
+      "pravilo": "velicina",
+      "citat": "Odabrati veličinu slova 12",
+      "preporuka": true,
+      "razlog": "Rečenica u izvoru počinje s „preporučuje se sljedeće”, pa vrijednost nije obveza."
+    },
+    {
+      "id": "ba-unmo-mf",
+      "pravilo": "prored",
+      "citat": "Odabrati veličinu slova 12 i prored 1.5",
+      "preporuka": true,
+      "razlog": "Rečenica u izvoru počinje s „preporučuje se sljedeće”, pa vrijednost nije obveza."
+    },
+    {
+      "id": "ba-unibl-flf",
+      "pravilo": "font",
+      "citat": "Препоручује се да обим рада износи најмање 30 страница текста формата А4, писаног фонтом Times New Roman",
+      "preporuka": true,
+      "razlog": "Font se spominje samo u rečenici „Preporučuje se da obim rada iznosi…”."
+    },
+    {
+      "id": "ba-ues-ekofis",
+      "pravilo": "font",
+      "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+      "preporuka": true,
+      "vrijednost": [
+        "Times New Roman",
+        "Garamond",
+        "Cambria",
+        "Minion",
+        "Book Antiqua",
+        "Free Serif",
+        "Linux Libertine"
+      ],
+      "razlog": "Izvor traži tip antikva i popis završava s „i slični”; popis je otvoren, pa se drugi font ne smije kazniti."
+    },
+    {
+      "id": "ba-ues-ekofis",
+      "pravilo": "velicina",
+      "citat": "Текст се исписује словима величине 12",
+      "noviCitat": "величина слова текста треба да буде 12 типографских тачака",
+      "razlog": "Navedeni citat govori o stranici s podacima o komisiji; ovo je rečenica o tekstu rada."
+    },
+    {
+      "id": "ba-ues-ffvis",
+      "pravilo": "font",
+      "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+      "preporuka": true,
+      "vrijednost": [
+        "Times New Roman",
+        "Garamond",
+        "Cambria",
+        "Minion",
+        "Book Antiqua",
+        "Free Serif",
+        "Linux Libertine"
+      ],
+      "razlog": "Izvor traži tip antikva i popis završava s „i slični”; popis je otvoren, pa se drugi font ne smije kazniti."
+    },
+    {
+      "id": "ba-ues-ffvis",
+      "pravilo": "velicina",
+      "citat": "Текст се исписује словима величине 12",
+      "noviCitat": "величина слова текста треба да буде 12 типографских тачака",
+      "razlog": "Navedeni citat govori o stranici s podacima o komisiji; ovo je rečenica o tekstu rada."
+    },
+    {
+      "id": "ba-ues-mef",
+      "pravilo": "font",
+      "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+      "preporuka": true,
+      "vrijednost": [
+        "Times New Roman",
+        "Garamond",
+        "Cambria",
+        "Minion",
+        "Book Antiqua",
+        "Free Serif",
+        "Linux Libertine"
+      ],
+      "razlog": "Izvor traži tip antikva i popis završava s „i slični”; popis je otvoren, pa se drugi font ne smije kazniti."
+    },
+    {
+      "id": "ba-ues-mef",
+      "pravilo": "velicina",
+      "citat": "Текст се исписује словима величине 12",
+      "noviCitat": "величина слова текста треба да буде 12 типографских тачака",
+      "razlog": "Navedeni citat govori o stranici s podacima o komisiji; ovo je rečenica o tekstu rada."
+    },
+    {
+      "id": "ba-ues-tfzv",
+      "pravilo": "font",
+      "citat": "(фонт) којим се пише основни текст докторске дисертације треба да буде типа антиква (Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+      "preporuka": true,
+      "vrijednost": [
+        "Times New Roman",
+        "Garamond",
+        "Cambria",
+        "Minion",
+        "Book Antiqua",
+        "Free Serif",
+        "Linux Libertine"
+      ],
+      "razlog": "Izvor traži tip antikva i popis završava s „i slični”; popis je otvoren, pa se drugi font ne smije kazniti."
+    },
+    {
+      "id": "ba-ues-tfzv",
+      "pravilo": "velicina",
+      "citat": "Текст се исписује словима величине 12",
+      "noviCitat": "величина слова текста треба да буде 12 типографских тачака",
+      "razlog": "Navedeni citat govori o stranici s podacima o komisiji; ovo je rečenica o tekstu rada."
+    },
+    {
+      "id": "ba-sum-mef",
+      "pravilo": "font",
+      "citat": "U programu Word pisati slovima Times New Roman",
+      "preporuka": true,
+      "razlog": "Izvor dopušta „ili drugim slovima jednake veličine”."
+    },
+    {
+      "id": "ba-sum-aptf",
+      "pravilo": "velicina",
+      "citat": "ne treba biti manji od 100 niti veći od 200 stranica uz normalan prored, A4 format, font veličine 12",
+      "preporuka": true,
+      "razlog": "Veličina je samo mjera za okvirni opseg („u pravilu ne treba biti manji od…”)."
+    },
+    {
+      "id": "ba-sum-ef",
+      "pravilo": "velicina",
+      "citat": "precizno, ali u pravilu ne treba biti manji od 200 niti veći od 400 stranica A4 formata, font veličine 12",
+      "preporuka": true,
+      "razlog": "Vrijednost je samo mjera za okvirni opseg („u pravilu ne treba biti manji od…”)."
+    },
+    {
+      "id": "ba-sum-ef",
+      "pravilo": "prored",
+      "citat": "ne treba biti manji od 200 niti veći od 400 stranica A4 formata, font veličine 12 i prored 1,5",
+      "preporuka": true,
+      "razlog": "Vrijednost je samo mjera za okvirni opseg („u pravilu ne treba biti manji od…”)."
+    },
+    {
+      "id": "ba-unvi-sve",
+      "pravilo": "font",
+      "citat": "terminologije, u obimu od 20 do 30 stranica, A4 formata, fontom veličine 12, pismom Times New Roman",
+      "citatPoVrsti": {
+        "završni": "A4 formata, fontom veličine 12, pismom Times New Roman",
+        "magistarski": "Cijeli tekst rada piše se fontom Times New Roman, crne boje",
+        "doktorski": "Cijeli tekst rada piše se fontom Times New Roman, crne boje"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    },
+    {
+      "id": "ba-unvi-sve",
+      "pravilo": "velicina",
+      "citat": "uz korištenje naučne i stručne terminologije, u obimu od 20 do 30 stranica, A4 formata, fontom veličine 12",
+      "citatPoVrsti": {
+        "završni": "A4 formata, fontom veličine 12, pismom Times New Roman",
+        "magistarski": "Osnovni tekst piše se veličinom 12 pt",
+        "doktorski": "Osnovni tekst koristi veličinu fonta 12 pt"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    },
+    {
+      "id": "ba-unvi-sve",
+      "pravilo": "prored",
+      "citat": "2.7.Prored i razmaci U glavnom tekstu koristi se prored 1,5",
+      "citatPoVrsti": {
+        "završni": "U glavnom tekstu koristi se prored 1,5",
+        "magistarski": "U glavnom tekstu koristi se prored 1,5",
+        "doktorski": "koristi font Times New Roman, veličine 12, s proredom 1,5"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    },
+    {
+      "id": "ba-unvi-sve",
+      "pravilo": "margine",
+      "citat": "2.5.Margine i format Rad se piše na papiru formata A4, s jasno definiranim marginama: lijeva margina iznosi 4 cm, a gornja, donja i desna 2,5 cm",
+      "citatPoVrsti": {
+        "završni": "s jasno definiranim marginama: lijeva margina iznosi 4 cm, a gornja, donja i desna 2,5 cm",
+        "magistarski": "s jasno definiranim marginama: lijeva margina iznosi 4 cm, a gornja, donja i desna 2,5 cm",
+        "doktorski": "lijeva margina iznosi 4 cm, dok su gornja, donja i desna postavljene na 2,5 cm"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    },
+    {
+      "id": "ba-univerzitet-u-banja-luci-sve",
+      "pravilo": "font",
+      "citat": "Докторска дисертација/докторски умјетнички рад се пише у фонту „Times New Roman",
+      "citatPoVrsti": {
+        "magistarski": "Мастер/магистарски рад се пише у фонту Times New Roman"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    },
+    {
+      "id": "ba-ues-pfb",
+      "pravilo": "font",
+      "citat": "ЗА ПИСАЊЕ ДИПЛОМСКОГ РАДА Дипломски рад се пише у програму Microsoft Office Word, фонт Times New Roman",
+      "citatPoVrsti": {
+        "magistarski": "Мастер рад се пише у програму Microsoft Office Word, фонт Times New Roman"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    },
+    {
+      "id": "ba-ues-pfb",
+      "pravilo": "velicina",
+      "citat": "ЗА ПИСАЊЕ ДИПЛОМСКОГ РАДА Дипломски рад се пише у програму Microsoft Office Word, фонт Times New Roman, величина слова 12",
+      "citatPoVrsti": {
+        "magistarski": "фонт Times New Roman, величина слова 12 pt, проред 1,0"
+      },
+      "razlog": "Citat u potvrdi je iz upute za drugu vrstu rada; svaka vrsta ima svoj citat iz svojeg dokumenta."
+    }
+  ]
+}

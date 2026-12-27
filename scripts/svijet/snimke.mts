@@ -1,0 +1,112 @@
+/**
+ * Nepromjenjive snimke sluzbenih dokumenata jedne zemlje u registru izvora.
+ *
+ *   npx vite-node scripts/svijet/snimke.mts ba
+ *
+ * Za svaki zapis potvrde redom preuzima dokumente dok svi citati nisu pronadjeni, i registrira samo
+ * dokumente koji neki citat doista nose. Vec registriran URL se ne preuzima ponovno, pa je drugi
+ * prolaz bez izmjene. Mreza se koristi SAMO ovdje; `profili.mts` radi iz registriranih snimki.
+ */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+import { cjeline, nadiCitat, pokrivaVrstu, sha256, snimka, ucitajPotvrdu, vrstaDokumenta, type Izvor, type Zapis } from './izvori.mts';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const zemlja = (process.argv[2] ?? '').toLowerCase();
+if (!/^[a-z]{2}$/.test(zemlja)) throw new Error('koristenje: vite-node scripts/svijet/snimke.mts <zemlja, npr. ba>');
+
+const { potvrda } = ucitajPotvrdu(ROOT, zemlja);
+const registarPut = join(ROOT, 'data/sources/source-registry.json');
+const registar = JSON.parse(readFileSync(registarPut, 'utf8')) as Izvor[];
+const danas = new Date().toISOString().slice(0, 10);
+
+const slug = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
+  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+
+const datoteka = (url: string): string => {
+  const zadnji = decodeURIComponent(new URL(url).pathname).split('/').filter((d) => /[a-z]{4}/i.test(d)).at(-1) ?? 'dokument';
+  return zadnji.replace(/\.(pdf|docx?|dotx?)$/i, '').replace(/[-_+\s]+/g, ' ').trim();
+};
+
+/** Citljiv naslov iz imena datoteke; ime bez rijeci (GUID, sam broj) ne imenuje dokument. */
+function naslov(z: Zapis, ime: string): string {
+  const rijeci = ime.replace(/\.docx?$/i, '').replace(/\./g, ' ').split(/\s+/).filter((r) => r && !/^\d{5,}$/.test(r));
+  const guid = rijeci.filter((r) => /^[0-9a-f]{4,}$/i.test(r) && /\d/.test(r)).length >= 2;
+  let tekst = guid || !rijeci.length ? 'službene upute' : rijeci.join(' ');
+  if (tekst === tekst.toUpperCase()) tekst = tekst.toLowerCase();
+  const tko = z.id.endsWith('-sve') ? z.ustanova : `${z.jedinica}, ${z.ustanova}`;
+  return `${tko}: ${tekst[0].toUpperCase()}${tekst.slice(1)}`;
+}
+
+/** curl jer postuje proxy i sustavne certifikate okoline; Nodeov fetch ne. */
+function preuzmi(url: string): Uint8Array | null {
+  try {
+    return new Uint8Array(execFileSync('curl', ['-sSfL', '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+  } catch {
+    return null;
+  }
+}
+
+const SKEN = 'Skenirani PDF bez tekstnog sloja: citat je procitan sa slike, pa ga strojna provjera ne moze potvrditi. Pravila ostaju nacrt dok covjek ne potvrdi prijepis (ocrTranscript).';
+
+function noviIzvor(z: Zapis, url: string, bytes: Uint8Array, vrsta: string, note?: string): Izvor {
+  const ime = datoteka(url);
+  const osnova = `${zemlja}-${slug(ime)}`;
+  const zauzet = registar.some((s) => s.id === osnova);
+  const id = zauzet ? `${osnova}-${sha256(url).slice(0, 6)}` : osnova;
+  const snapshotPath = `data/sources/svijet-${zemlja}/${id}.${vrsta}`;
+  return {
+    id,
+    kind: /pravilnik/i.test(ime) ? 'pravilnik' : 'guidelines',
+    title: naslov(z, ime),
+    url,
+    publisher: z.ustanova,
+    fetchedAt: danas,
+    snapshotPath,
+    snapshotHash: sha256(bytes),
+    validityClass: 'stable',
+    lastChecked: danas,
+    ...(note ? { note } : {}),
+  };
+}
+
+let dodano = 0;
+function registriraj(izvor: Izvor, bytes: Uint8Array): void {
+  mkdirSync(join(ROOT, `data/sources/svijet-${zemlja}`), { recursive: true });
+  writeFileSync(join(ROOT, izvor.snapshotPath), bytes);
+  registar.push(izvor);
+  dodano += 1;
+}
+const bezDokaza: string[] = [];
+for (const z of potvrda.zapisi) {
+  // Svaka vrsta rada trazi svoj dokaz, pa se dokument preuzima dok ijednom paru (pravilo, vrsta) fali.
+  const trazi = new Map(Object.entries(z.pravila).flatMap(([k, p]) => z.vrste.map((v) => [`${k} (${v})`, { v, citat: p.citatPoVrsti?.[v] ?? p.citat }] as const)));
+  const nadi = (url: string, dijelovi: string[]): boolean => {
+    let pogodak = false;
+    for (const [k, { v, citat }] of trazi) {
+      if (pokrivaVrstu(v, url, dijelovi) && nadiCitat(dijelovi, citat)) { trazi.delete(k); pogodak = true; }
+    }
+    return pogodak;
+  };
+  for (const url of z.dokumenti) {
+    const poznat = registar.find((s) => s.url === url);
+    if (poznat && existsSync(join(ROOT, poznat.snapshotPath))) nadi(url, (await snimka(ROOT, poznat)).dijelovi);
+  }
+  for (const url of z.dokumenti) {
+    if (!trazi.size) break;
+    if (registar.some((s) => s.url === url)) continue;
+    const bytes = preuzmi(url);
+    const vrsta = bytes && vrstaDokumenta(bytes);
+    if (!bytes || !vrsta) { bezDokaza.push(`${z.zapis ?? z.id}: nije preuzeto ${url}`); continue; }
+    let dijelovi: string[] = [];
+    try { dijelovi = await cjeline(bytes, vrsta); } catch (e) { bezDokaza.push(`${z.zapis ?? z.id}: ne moze se procitati ${url} (${(e as Error).message.slice(0, 80)})`); continue; }
+    if (nadi(url, dijelovi)) registriraj(noviIzvor(z, url, bytes, vrsta), bytes);
+    else if (!dijelovi.join('').trim()) registriraj(noviIzvor(z, url, bytes, vrsta, SKEN), bytes);
+  }
+  for (const k of trazi.keys()) bezDokaza.push(`${z.zapis ?? z.id}: citat za ${k} nije nadjen ni u jednom dokumentu`);
+}
+if (dodano) writeFileSync(registarPut, `${JSON.stringify(registar, null, 2)}\n`);
+console.log(`snimke ${zemlja}: dodano ${dodano}, bez dokaza ${bezDokaza.length}`);
+for (const r of bezDokaza) console.log(`  - ${r}`);

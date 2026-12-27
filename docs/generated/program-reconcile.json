@@ -591,6 +591,1482 @@
       "programIds": []
     },
     {
+      "profileId": "ba-banja-luka-college-sve-diplomski",
+      "unitId": "ba-banja-luka-college-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-ef-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-ef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-fpn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-fzn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-mf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-pdf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-sve-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-tf-seminarski",
+      "unitId": "ba-evropski-univerzitet-kallos-tuzla-tf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-aide",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-arch",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ceit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cse",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-cult",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-dmed",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-econ",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ee",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-elt",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fass",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fba",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fedu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fens",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-flw",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-fms",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-gbe",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-htm",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ibf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-ie",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-mac",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-man",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-me",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-med",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psir",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-psy",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-se",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-tlt",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
+      "unitId": "ba-internacionalni-univerzitet-u-sarajevu-vacd",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ipi-sve-zavrsni",
+      "unitId": "ba-ipi-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ius-sve-diplomski",
+      "unitId": "ba-ius-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ius-sve-doktorski",
+      "unitId": "ba-ius-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-au",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-au",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-fbz",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-seminarski",
+      "unitId": "ba-slobomir-p-univerzitet-fbz",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-fbz",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-fem",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-fem",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-fit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-fit",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-pa",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-pa",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-diplomski",
+      "unitId": "ba-slobomir-p-univerzitet-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-zavrsni",
+      "unitId": "ba-slobomir-p-univerzitet-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-alu-diplomski",
+      "unitId": "ba-sum-alu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-alu-zavrsni",
+      "unitId": "ba-sum-alu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-aptf-diplomski",
+      "unitId": "ba-sum-aptf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-aptf-doktorski",
+      "unitId": "ba-sum-aptf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-aptf-zavrsni",
+      "unitId": "ba-sum-aptf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-ef-doktorski",
+      "unitId": "ba-sum-ef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-farf-diplomski",
+      "unitId": "ba-sum-farf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-farf-zavrsni",
+      "unitId": "ba-sum-farf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-ff-diplomski",
+      "unitId": "ba-sum-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-ff-doktorski",
+      "unitId": "ba-sum-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-ff-studij-psihologije",
+      "unitId": "ba-sum-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-ff-zavrsni",
+      "unitId": "ba-sum-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-fzs-diplomski",
+      "unitId": "ba-sum-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-fzs-doktorski",
+      "unitId": "ba-sum-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-fzs-seminarski",
+      "unitId": "ba-sum-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-fzs-zavrsni",
+      "unitId": "ba-sum-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-mef-diplomski",
+      "unitId": "ba-sum-mef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-sum-mef-doktorski",
+      "unitId": "ba-sum-mef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ubn-sve-seminarski",
+      "unitId": "ba-ubn-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ubn-sve-zavrsni",
+      "unitId": "ba-ubn-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-ekofis-diplomski",
+      "unitId": "ba-ues-ekofis",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-ekofis-doktorski",
+      "unitId": "ba-ues-ekofis",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-ekofis-zavrsni",
+      "unitId": "ba-ues-ekofis",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-ffvis-doktorski",
+      "unitId": "ba-ues-ffvis",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-fpm-zavrsni",
+      "unitId": "ba-ues-fpm",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-maf-zavrsni",
+      "unitId": "ba-ues-maf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-mef-diplomski",
+      "unitId": "ba-ues-mef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-mef-doktorski",
+      "unitId": "ba-ues-mef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-pfb-diplomski",
+      "unitId": "ba-ues-pfb",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ues-tfzv-doktorski",
+      "unitId": "ba-ues-tfzv",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-aggf-diplomski",
+      "unitId": "ba-unibl-aggf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-aggf-doktorski",
+      "unitId": "ba-unibl-aggf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-agro-diplomski",
+      "unitId": "ba-unibl-agro",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-agro-doktorski",
+      "unitId": "ba-unibl-agro",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-au-diplomski",
+      "unitId": "ba-unibl-au",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-au-doktorski",
+      "unitId": "ba-unibl-au",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-ef-diplomski",
+      "unitId": "ba-unibl-ef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-ef-doktorski",
+      "unitId": "ba-unibl-ef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-etf-diplomski",
+      "unitId": "ba-unibl-etf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-etf-doktorski",
+      "unitId": "ba-unibl-etf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-fbn-diplomski",
+      "unitId": "ba-unibl-fbn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-fbn-doktorski",
+      "unitId": "ba-unibl-fbn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-fbn-zavrsni",
+      "unitId": "ba-unibl-fbn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-ff-diplomski",
+      "unitId": "ba-unibl-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-ff-doktorski",
+      "unitId": "ba-unibl-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-ffvs-diplomski",
+      "unitId": "ba-unibl-ffvs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-ffvs-doktorski",
+      "unitId": "ba-unibl-ffvs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-flf-diplomski",
+      "unitId": "ba-unibl-flf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-flf-doktorski",
+      "unitId": "ba-unibl-flf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-flf-zavrsni",
+      "unitId": "ba-unibl-flf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-fpn-diplomski",
+      "unitId": "ba-unibl-fpn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-fpn-doktorski",
+      "unitId": "ba-unibl-fpn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-diplomski",
+      "unitId": "ba-unibl-med",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-magistarski",
+      "unitId": "ba-unibl-med",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-med-doktorski",
+      "unitId": "ba-unibl-med",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-med-seminarski",
+      "unitId": "ba-unibl-med",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-mf-diplomski",
+      "unitId": "ba-unibl-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-mf-doktorski",
+      "unitId": "ba-unibl-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-mf-zavrsni",
+      "unitId": "ba-unibl-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-pf-diplomski",
+      "unitId": "ba-unibl-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-pf-doktorski",
+      "unitId": "ba-unibl-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-pmf-diplomski",
+      "unitId": "ba-unibl-pmf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-pmf-doktorski",
+      "unitId": "ba-unibl-pmf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-rf-diplomski",
+      "unitId": "ba-unibl-rf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-rf-doktorski",
+      "unitId": "ba-unibl-rf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-sf-diplomski",
+      "unitId": "ba-unibl-sf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-sf-doktorski",
+      "unitId": "ba-unibl-sf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-sf-zavrsni",
+      "unitId": "ba-unibl-sf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-tf-diplomski",
+      "unitId": "ba-unibl-tf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-tf-doktorski",
+      "unitId": "ba-unibl-tf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unibl-tf-zavrsni",
+      "unitId": "ba-unibl-tf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-fzp",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-fzp",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-seminarski",
+      "unitId": "ba-univerzitet-bijeljina-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-zavrsni",
+      "unitId": "ba-univerzitet-bijeljina-pf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
+      "unitId": "ba-univerzitet-pim-fakultet-racunarskih-nauka",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-pim-pravnifakultet-diplomski",
+      "unitId": "ba-univerzitet-pim-pravnifakultet",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-pim-sve-diplomski",
+      "unitId": "ba-univerzitet-pim-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-diplomski",
+      "unitId": "ba-univerzitet-u-banja-luci-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-doktorski",
+      "unitId": "ba-univerzitet-u-banja-luci-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unmo-ef-doktorski",
+      "unitId": "ba-unmo-ef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unmo-gf-diplomski",
+      "unitId": "ba-unmo-gf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unmo-mf-diplomski",
+      "unitId": "ba-unmo-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unmo-mf-zavrsni",
+      "unitId": "ba-unmo-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unmo-nf-diplomski",
+      "unitId": "ba-unmo-nf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-alu-zavrsni",
+      "unitId": "ba-unsa-alu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-fasto-diplomski",
+      "unitId": "ba-unsa-fasto",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
+      "unitId": "ba-unsa-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-fin-seminarski",
+      "unitId": "ba-unsa-fin",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-fu-diplomski",
+      "unitId": "ba-unsa-fu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-fu-zavrsni",
+      "unitId": "ba-unsa-fu",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-fzs-diplomski",
+      "unitId": "ba-unsa-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-fzs-doktorski",
+      "unitId": "ba-unsa-fzs",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-gf-diplomski",
+      "unitId": "ba-unsa-gf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-mf-zavrsni",
+      "unitId": "ba-unsa-mf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-pfsa-hpbih-hdbih",
+      "unitId": "ba-unsa-pfsa",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unsa-ppf-zavrsni",
+      "unitId": "ba-unsa-ppf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unvi-sve-diplomski",
+      "unitId": "ba-unvi-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unvi-sve-doktorski",
+      "unitId": "ba-unvi-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unvi-sve-seminarski",
+      "unitId": "ba-unvi-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unvi-sve-zavrsni",
+      "unitId": "ba-unvi-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unze-ff-odsjek-za-njemacki-jezik-i-knjizevnost",
+      "unitId": "ba-unze-ff",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unze-ipf-diplomski",
+      "unitId": "ba-unze-ipf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unze-ipf-doktorski",
+      "unitId": "ba-unze-ipf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-unze-prf-seminarski",
+      "unitId": "ba-unze-prf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-diplomski",
+      "unitId": "ba-upa-ekf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-magistarski",
+      "unitId": "ba-upa-ekf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ekf-doktorski",
+      "unitId": "ba-upa-ekf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ekf-seminarski",
+      "unitId": "ba-upa-ekf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-diplomski",
+      "unitId": "ba-upa-ftn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-magistarski",
+      "unitId": "ba-upa-ftn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ftn-doktorski",
+      "unitId": "ba-upa-ftn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-diplomski",
+      "unitId": "ba-upa-fzn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-magistarski",
+      "unitId": "ba-upa-fzn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-fzn-doktorski",
+      "unitId": "ba-upa-fzn",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-diplomski",
+      "unitId": "ba-upa-pef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-magistarski",
+      "unitId": "ba-upa-pef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-pef-doktorski",
+      "unitId": "ba-upa-pef",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-diplomski",
+      "unitId": "ba-upa-ppf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-magistarski",
+      "unitId": "ba-upa-ppf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ppf-doktorski",
+      "unitId": "ba-upa-ppf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-ppf-seminarski",
+      "unitId": "ba-upa-ppf",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-diplomski",
+      "unitId": "ba-upa-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-magistarski",
+      "unitId": "ba-upa-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-upa-sve-doktorski",
+      "unitId": "ba-upa-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ups-sve-diplomski",
+      "unitId": "ba-ups-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ups-sve-doktorski",
+      "unitId": "ba-ups-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-ups-sve-seminarski",
+      "unitId": "ba-ups-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-ekonomskih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-prometnih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
+      "unitId": "ba-victoria-international-university-fakultet-zdravstvenih-studija",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-doktorski",
+      "unitId": "ba-victoria-international-university-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-zavrsni",
+      "unitId": "ba-victoria-international-university-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-visoka-medicinska-skola-prijedor-sve-zavrsni",
+      "unitId": "ba-visoka-medicinska-skola-prijedor-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+      "unitId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-visoka-skola-logos-centar-mostaru-sve-zavrsni",
+      "unitId": "ba-visoka-skola-logos-centar-mostaru-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski",
+      "unitId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-vstim-sve-zavrsni",
+      "unitId": "ba-vstim-sve",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
+      "profileId": "ba-vstim-vstim-konjic-zavrsni",
+      "unitId": "ba-vstim-vstim-konjic",
+      "state": "unit-not-in-registry",
+      "programIds": []
+    },
+    {
       "profileId": "bak-diplomski",
       "unitId": "bak",
       "state": "unit-not-in-registry",
@@ -3647,7 +5123,7 @@
   ],
   "summary": {
     "programCount": 34,
-    "profileCount": 515,
+    "profileCount": 761,
     "unitCount": 140,
     "unitsWithoutPrograms": 138,
     "profilesUnclaimedInCoveredUnits": 6,
@@ -3659,12 +5135,12 @@
     },
     "byProfileState": {
       "linked": 20,
-      "unit-not-in-registry": 489,
+      "unit-not-in-registry": 735,
       "unclaimed-by-program": 6
     },
     "upisnikSynced": false
   },
-  "generatedAt": "2026-12-26T20:58:57.847Z",
-  "generatedFromCommit": "4931ad6a50b1fc46be7efa530d9906ee66122580",
+  "generatedAt": "2026-12-27T02:25:47.503Z",
+  "generatedFromCommit": "08192fa8618fc7e98bf7285bbb3ee97f3a8a054f",
   "generator": "npm run reconcile-programs"
 }

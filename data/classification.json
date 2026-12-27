@@ -43,6 +43,7 @@
 
     { "pattern": "data/profiles/verified-profiles-index.json", "class": "PUBLIC", "bundle": "allowed" },
     { "pattern": "data/profiles/legal-departments.json", "class": "PUBLIC", "bundle": "allowed" },
+    { "pattern": "data/profiles/svijet-departments.json", "class": "PUBLIC", "bundle": "allowed" },
     { "pattern": "data/profiles/profile-authority.json", "class": "PUBLIC", "bundle": "allowed" },
     { "pattern": "data/profiles/base-profiles.json", "class": "PUBLIC", "bundle": "allowed" },
     { "pattern": "data/profiles/fpzg-partial.json", "class": "PUBLIC", "bundle": "allowed" },

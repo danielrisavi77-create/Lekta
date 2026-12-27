@@ -2048,6 +2048,974 @@
     {
       "profileId": "efst-doktorski",
       "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-alu-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-fin-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-fasto-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-fu-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-fu-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-fzs-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-fzs-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-gf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-mf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unsa-ppf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-alu-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-alu-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-aptf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-aptf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-aptf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-ef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-farf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-farf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-ff-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-ff-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-ff-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-fzs-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-fzs-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-fzs-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-fzs-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-mef-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-mef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-aggf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-aggf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-agro-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-agro-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-au-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-au-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-ef-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-ef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-etf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-etf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-fbn-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-fbn-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-fbn-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-ff-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-ff-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-ffvs-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-ffvs-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-flf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-flf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-flf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-fpn-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-fpn-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-med-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-med-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-med-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-mf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-mf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-mf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-pf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-pf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-pmf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-pmf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-rf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-rf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-sf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-sf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-sf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-tf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-tf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unibl-tf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-u-banja-luci-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-ekofis-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-ekofis-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-ekofis-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-ffvis-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-fpm-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-maf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-mef-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-mef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-pfb-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ues-tfzv-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unze-prf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unze-ipf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unze-ipf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unmo-ef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unmo-gf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unmo-mf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unmo-mf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unmo-nf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-unvi-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ubn-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ubn-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-ff-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzp-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-fzs-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-bijeljina-pf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ups-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ups-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ups-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ius-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ius-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-aide-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-arch-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ceit-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cse-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-cult-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-dmed-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-econ-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ee-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elit-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-elt-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fass-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fba-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fedu-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fens-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-flw-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-fms-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-gbe-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-htm-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ibf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-ie-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-mac-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-man-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-me-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-med-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psir-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-psy-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-se-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-tlt-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-internacionalni-univerzitet-u-sarajevu-vacd-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-ipi-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-au-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fbz-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fem-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-ff-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-fit-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pa-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-slobomir-p-univerzitet-pf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-sve-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ekf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ekf-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ekf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ftn-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ftn-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-fzn-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-fzn-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-pef-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-pef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ppf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ppf-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-upa-ppf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-pim-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-pim-pravnifakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-vstim-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-vstim-vstim-konjic-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-visoka-skola-logos-centar-mostaru-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-banja-luka-college-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-ef-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fpn-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-fzn-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-mf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pdf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-pf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-evropski-univerzitet-kallos-tuzla-tf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-gastronomije-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-visoka-skola-za-turizam-i-hotelijerstvo-trebinje-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-ekonomskih-studija-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prava-i-sigurnosnih-studija-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-prometnih-studija-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-victoria-international-university-fakultet-zdravstvenih-studija-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-visoka-medicinska-skola-prijedor-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+      "offeredOptionCount": 0
     }
   ],
   "rows": [
@@ -19394,7 +20362,7 @@
     }
   ],
   "summary": {
-    "profileCount": 512,
+    "profileCount": 754,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

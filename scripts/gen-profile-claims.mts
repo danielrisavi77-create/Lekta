@@ -116,14 +116,15 @@ const registry = JSON.parse(readFileSync(join(root, 'data/profiles/verified-prof
 const registryIds = new Set(registry.map((p) => p.id));
 const formatByMentor = registry.filter((p) => p.rules?.formatByMentor === true).map((p) => p.id).sort();
 const departmentIds = new Set(
-  (JSON.parse(readFileSync(join(root, 'data/profiles/legal-departments.json'), 'utf8')) as Array<{ id: string }>).map((d) => d.id),
+  ['legal-departments.json', 'svijet-departments.json']
+    .flatMap((f) => (JSON.parse(readFileSync(join(root, 'data/profiles', f), 'utf8')) as Array<{ id: string }>).map((d) => d.id)),
 );
 const countsByRegistry: Record<string, number> = {};
 const countsByLegalDepartment: Record<string, number> = {};
 for (const [id, claim] of Object.entries(byProfile)) {
   if (registryIds.has(id)) countsByRegistry[claim] = (countsByRegistry[claim] ?? 0) + 1;
   else if (departmentIds.has(id)) countsByLegalDepartment[claim] = (countsByLegalDepartment[claim] ?? 0) + 1;
-  else throw new Error(`profil ${id} nije ni u registru ni medju pravnim katedrama`);
+  else throw new Error(`profil ${id} nije ni u registru ni medju katedrama, odsjecima i predmetima`);
 }
 
 // Profil s vise programa ima vise redaka. Danas nijedan nema proturjecne razine; ako se to
