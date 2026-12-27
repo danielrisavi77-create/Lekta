@@ -136,7 +136,9 @@ impl Citac<'_> {
     pub fn nalaz(&self, presuda: Presuda, dokument: bool, naziv: &str, url: &Url) -> Option<Presuda> {
         let (ime, mjesto) = naziv_i_mjesto(naziv, url);
         let z = self.oznake(&ime);
-        if z & POSTUPAK != 0 && z & IZRADA == 0 || (z | self.oznake(&mjesto)) & CASOPIS != 0 || dokument && Self::odbij(z) { return None }
+        // Casopis se prepoznaje i po poddomeni: `casopis.f.rs/.../Authors_Guidelines`.
+        let gdje = self.oznake(&mjesto) | self.oznake(url.host_str().unwrap_or(""));
+        if z & POSTUPAK != 0 && z & IZRADA == 0 || (z | gdje) & CASOPIS != 0 || dokument && Self::odbij(z) { return None }
         let (uputa, rad) = (z & (UPUTA | UZOR) != 0, z & RAD != 0);
         match presuda {
             // Naslov stranice nosi i ime weba, pa se ondje trazi izricita uputa o radu.
@@ -262,6 +264,14 @@ mod tests {
             for p in [Presuda::Upute, Presuda::Mozda, Presuda::Sken] { assert_eq!(r.za(j).nalaz(p, true, n, &u), None, "{n}") }
         }
         for (j, n) in [("sr", "Упутство за израду докторске дисертације"), ("sl", "Navodila za izdelavo doktorske disertacije"), ("hu", "Doktori értekezés formai követelmények")] { assert_eq!(r.za(j).nalaz(Presuda::Upute, true, n, &u), Some(Presuda::Upute), "{n}") }
+    }
+    #[test]
+    fn casopis_i_izdavastvo_nisu_uputa_za_rad() {
+        let r = Rjecnik::novi();
+        let n = |j: &str, naziv: &str, url: &str| r.za(j).nalaz(Presuda::Upute, true, naziv, &Url::parse(url).unwrap());
+        for (j, naziv) in [("hr", "Pravilnik o izdavačkoj djelatnosti"), ("bs", "Pravilnik o izdavačkoj djelatnosti"), ("sr", "Правилник о издавачкој делатности"), ("sr", "Упутство за ауторе"), ("sl", "Pravilnik o založniški dejavnosti"), ("sl", "Navodila za avtorje"), ("hu", "Kiadói szabályzat"), ("mk", "Правилник за издавачка дејност"), ("de", "Hinweise für Autoren"), ("es", "Normas para autores"), ("pl", "Wytyczne dla autorów")] { assert_eq!(n(j, naziv, "https://f.xx/a.pdf"), None, "{naziv}") }
+        assert_eq!(n("sr", "Authors Guidelines", "https://casopis.f.rs/index.php/a/Authors_Guidelines"), None);
+        for (j, naziv) in [("sl", "Navodila avtorjem pisnih nalog"), ("sr", "Упутство за израду мастер рада"), ("hu", "Szakdolgozat útmutató"), ("fr", "Guide du mémoire et de la revue de littérature")] { assert_eq!(n(j, naziv, "https://f.xx/a.pdf"), Some(Presuda::Upute), "{naziv}") }
     }
     #[test]
     fn srodni_jezici() {
