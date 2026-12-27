@@ -126,7 +126,7 @@
     "claim-modality:apply": "python scripts/apply_claim_modality.py --write",
     "claim-scope": "node scripts/apply-claim-scope.mjs",
     "audit:scored-quotes": "python scripts/audit_scored_quotes.py",
-    "audit:selftest": "python scripts/audit_scored_quotes.py --selftest",
+    "audit:selftest": "python scripts/audit_scored_quotes.py --selftest && python scripts/potvrdi_masovna_pravila.py --selftest",
     "verify:claims": "python scripts/verify_rule_claims.py",
     "verify:claims:selftest": "python scripts/verify_rule_claims.py --selftest",
     "verify:source-hashes": "node scripts/verify-source-hashes.mjs",

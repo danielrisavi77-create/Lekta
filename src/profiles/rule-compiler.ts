@@ -96,7 +96,7 @@ function clone<T>(value: T): T {
  * stranica, doslovan citat), ali NE ulazi u effectiveRules, pa ne mijenja ni analizu ni ocjenu.
  * 'advisory' i unosi bez statusa namjerno NISU ovdje: oni su postojece, vec uhodano ponasanje.
  */
-const PENDING_HUMAN_PASS: ReadonlySet<string> = new Set(['draft', 'ai-confirmed', 'needs-recheck', 'retired']);
+const PENDING_PASS: ReadonlySet<string> = new Set(['draft', 'ai-confirmed', 'needs-recheck', 'retired']);
 
 /**
  * `{min, max}` cjelobrojni raspon -> popis svih vrijednosti u njemu, ili `null` ako to nije takav
@@ -271,13 +271,13 @@ export function compileEffectiveRules(
 ): EffectiveRules {
   const eff: EffectiveRules = clone((profile.rules ?? {}) as EffectiveRules);
   for (const entry of profile.ruleEntries ?? []) {
-    // Pravilo koje jos CEKA ljudsku potvrdu ne smije mijenjati ponasanje analize. Zapisano je u
+    // Pravilo koje jos CEKA potvrdu ne smije mijenjati ponasanje analize. Zapisano je u
     // podacima s punom provenijencijom, ali do passa ostaje inertno: isti prag koji
     // gen-profile-runtime-maps.mts vec primjenjuje na repair-map (status === 'verified').
     // Bez ovoga bi 'ai-confirmed' unos utjecao na mjerenje prije nego ga je itko potvrdio.
     // Primjenjuje se na PRIVREMENI objekt kad se ceka pass: vrijednost se odbaci, ali se i dalje
     // vidi je li checkId uopce prepoznat, pa dijagnostika za nemapiran checkId ostaje ziva.
-    const pending = !!entry.status && PENDING_HUMAN_PASS.has(entry.status);
+    const pending = !!entry.status && PENDING_PASS.has(entry.status);
     const recognised = applyEntry(pending ? ({} as EffectiveRules) : eff, entry);
     if (!recognised && diagnostics) {
       diagnostics.push({

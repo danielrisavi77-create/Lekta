@@ -39,7 +39,7 @@ const dossierDir = join(root, 'data', 'verification', 'dossiers');
 mkdirSync(dossierDir, { recursive: true });
 
 // Zapisi svjeze, pa OBRISI dosjee koji vise ne pripadaju: profil koji je u medjuvremenu
-// proso ljudski audit inace ostavlja datoteku koja i dalje trazi audit.
+// prosao provjeru inace ostavlja datoteku koja i dalje trazi audit.
 const written = new Set<string>();
 for (const [rel, content] of Object.entries(report.files)) {
   writeFileSync(join(root, rel), content);
@@ -53,7 +53,7 @@ console.log(
   `profila sa scored: ${report.totals.profilesWithScored}, scored ukupno: ${report.totals.scoredTotal}`,
 );
 console.log(
-  `ljudski potvrdjeno: ${report.totals.human}, za audit (bulk): ${report.totals.bulk}, needs-recheck: ${report.totals.recheck}`,
+  `potvrdio covjek: ${report.totals.human}, agent: ${report.totals.agent}, za audit (bulk): ${report.totals.bulk}, needs-recheck: ${report.totals.recheck}`,
 );
 console.log(`dosjea zapisano: ${report.totals.dossiersWritten}${stale.length ? `, uklonjeno: ${stale.length}` : ''}`);
 if (orphans.length) console.log(`UPOZORENJE: draft bez profila u registru: ${orphans.join(', ')}`);
