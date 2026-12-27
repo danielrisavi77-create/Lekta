@@ -166,7 +166,7 @@
       },
       {
         "ruleId": "mef-diplomski--citation-style",
-        "modality": "directive",
+        "modality": "recommendation",
         "scope": "whole",
         "modalitySource": "agent-read",
         "checkId": "citation-style",
@@ -178,13 +178,14 @@
         "sourceId": "mef-pravilnik-diplomski-2023",
         "sourcePage": "Prilog: Upute za pisanje i tehnicko opremanje diplomskog rada, odjeljak Citiranje literature u tekstu i nacin pisanja u popisu literature",
         "quote": "Publikacije se u tekstu citiraju tako da se navede autor-godina (za rad jednog autora) ili autor-autor-godina (za rad dva autora) ili autor et al.-godina (za rad tri i vise autora).",
-        "status": "verified",
-        "scored": true,
+        "status": "advisory",
+        "scored": false,
         "verifiedHash": "2f1e177187c7871d78abba9d73b7827f92641587702269f83b44fea0d4792ec0",
-        "lastVerified": "2026-07-02",
-        "verifiedBy": "Daniel Risavi",
-        "reviewedBy": "Daniel Risavi",
-        "confirmedVia": "human-audit"
+        "lastVerified": "2026-12-27",
+        "verifiedBy": "agent (nalog vlasnika 2026-12-27)",
+        "reviewedBy": null,
+        "confirmedVia": "agent-owner-order",
+        "note": "Dva sluzbena izvora Fakulteta se razilaze: Pravilnik trazi autor-godina, a prirucnik Sredisnje medicinske knjiznice iz 2023. (https://mef.unizg.hr/app/uploads/2024/06/smk_mef_prirucnik_kako_citirati_2023.pdf, poglavlje Kako citirati prema vancouverskom stilu citiranja) kaze: \"potrebno je koristiti tzv. vancouverski stil citiranja\". Zato se stil ne boduje, bira ga student; vrijednost je samo prijedlog po Pravilniku."
       },
       {
         "ruleId": "mef-diplomski--required-sections",

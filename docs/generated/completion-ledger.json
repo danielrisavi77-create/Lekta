@@ -34917,8 +34917,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 13,
-        "scoredTotal": 14,
+        "scoredMachineCheckable": 11,
+        "scoredTotal": 11,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
@@ -34950,8 +34950,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 14,
-        "scoredTotal": 15,
+        "scoredMachineCheckable": 11,
+        "scoredTotal": 11,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
@@ -34983,8 +34983,8 @@
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 13,
-        "scoredTotal": 14,
+        "scoredMachineCheckable": 11,
+        "scoredTotal": 11,
         "bulkPending": 0,
         "offeredRepairOptions": 6,
         "facultySpecificRepairOptions": 6,
@@ -50998,13 +50998,13 @@
       "claim": "B",
       "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
-        "titlePage": "reused",
+        "titlePage": "exact-official",
         "citation": "generic",
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 13,
-        "scoredTotal": 13,
+        "scoredMachineCheckable": 15,
+        "scoredTotal": 15,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -51064,13 +51064,13 @@
       "claim": "B",
       "claimLabel": "provjerava i popravlja prema službenim uputama (dokazano na generiranom dokumentu)",
       "assetDetail": {
-        "titlePage": "exact-derived",
+        "titlePage": "exact-official",
         "citation": "generic",
         "declaration": "exact-official"
       },
       "evidence": {
-        "scoredMachineCheckable": 13,
-        "scoredTotal": 13,
+        "scoredMachineCheckable": 15,
+        "scoredTotal": 15,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 5,
@@ -81461,7 +81461,7 @@
       },
       "evidence": {
         "scoredMachineCheckable": 9,
-        "scoredTotal": 11,
+        "scoredTotal": 10,
         "bulkPending": 0,
         "offeredRepairOptions": 5,
         "facultySpecificRepairOptions": 3,
@@ -108499,9 +108499,9 @@
       "unknown": 2
     },
     "byTitlePage": {
-      "exact-official": 227,
-      "exact-derived": 131,
-      "reused": 103,
+      "exact-official": 229,
+      "exact-derived": 130,
+      "reused": 102,
       "generic": 2777,
       "unknown": 2
     },

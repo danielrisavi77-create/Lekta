@@ -21137,10 +21137,9 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-03",
+   "verifiedAt": "2026-12-27",
    "citation": "chicago-notes",
-   "pageMin": 50,
-   "pageMax": 80,
+   "pageMin": 45,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.15,
@@ -21175,8 +21174,12 @@
    },
    "sources": [
     {
-     "t": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-     "u": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+     "t": "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+     "u": "https://effectus.com.hr/wp-content/uploads/2026/04/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2026.pdf"
+    },
+    {
+     "t": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+     "u": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
     }
    ]
   },
@@ -21188,7 +21191,7 @@
    "workTypes": [
     "seminar"
    ],
-   "verifiedAt": "2026-08-01",
+   "verifiedAt": "2026-12-27",
    "citation": "chicago-notes",
    "pageMin": 10,
    "pageMax": 20,
@@ -21223,8 +21226,8 @@
    },
    "sources": [
     {
-     "t": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-     "u": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+     "t": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+     "u": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
     }
    ]
   },
@@ -21236,10 +21239,9 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-03",
+   "verifiedAt": "2026-12-27",
    "citation": "chicago-notes",
-   "pageMin": 35,
-   "pageMax": 50,
+   "pageMin": 30,
    "font": "Times New Roman",
    "size": 12,
    "spacing": 1.15,
@@ -21274,8 +21276,12 @@
    },
    "sources": [
     {
-     "t": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-     "u": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+     "t": "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+     "u": "https://effectus.com.hr/wp-content/uploads/2026/04/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2026.pdf"
+    },
+    {
+     "t": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+     "u": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
     }
    ]
   },
@@ -31907,7 +31913,7 @@
    "workTypes": [
     "graduate"
    ],
-   "verifiedAt": "2026-07-04",
+   "verifiedAt": "2026-12-27",
    "citation": "harvard",
    "pageMin": 40,
    "pageMax": 50,
@@ -31931,6 +31937,7 @@
     },
     "bilingualAbstract": true,
     "headingMaxLevel": 3,
+    "accessDate": true,
     "displaySources": true,
     "captions": {
      "table": "above",
@@ -31939,12 +31946,8 @@
    },
    "sources": [
     {
-     "t": "Pravilnik o završnom/diplomskom radu, pročišćen tekst (FTRR Požega, srpanj 2024)",
-     "u": "https://www.ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
-    },
-    {
-     "t": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-     "u": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+     "t": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+     "u": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
     }
    ]
   },
@@ -31988,7 +31991,7 @@
    "workTypes": [
     "final"
    ],
-   "verifiedAt": "2026-07-04",
+   "verifiedAt": "2026-12-27",
    "citation": "harvard",
    "pageMin": 20,
    "pageMax": 40,
@@ -32012,6 +32015,7 @@
     },
     "bilingualAbstract": true,
     "headingMaxLevel": 3,
+    "accessDate": true,
     "displaySources": true,
     "captions": {
      "table": "above",
@@ -32020,12 +32024,8 @@
    },
    "sources": [
     {
-     "t": "Pravilnik o završnom/diplomskom radu, pročišćen tekst (FTRR Požega, srpanj 2024)",
-     "u": "https://www.ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
-    },
-    {
-     "t": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-     "u": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+     "t": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+     "u": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
     }
    ]
   },
@@ -51775,7 +51775,7 @@
     "Veličina fonta je 11 ili 12 (imperativ, scored).",
     "Numeriranje stranica zapocinje s poglavljem Uvod (imperativ, scored).",
     "Sadržaj je obvezan dio rada i upisuje se na cetvrtoj stranici (imperativ, scored).",
-    "Publikacije se u tekstu citiraju autor-godina, što odgovara harvardskom sustavu (imperativ, scored).",
+    "Stil citiranja nije jednoznačan: Pravilnik traži autor-godina, a priručnik knjižnice Fakulteta iz 2023. vancouver; ne boduje se, bira student.",
     "Obvezni zajednički dijelovi strukture: sažetak i ključne riječi (HR), summary i key words (EN), sadržaj, literatura, životopis (imperativ, scored).",
     "Prored (1,5 ili 2), margine (najmanje 2,5 cm za uvezani rad oblikovan kao clanak) i opseg sažetka (200-400 riječi) formulirani su kao izbor ili u posebnom kontekstu pa su advisory."
    ],

@@ -7540,7 +7540,7 @@
       "Veličina fonta je 11 ili 12 (imperativ, scored).",
       "Numeriranje stranica zapocinje s poglavljem Uvod (imperativ, scored).",
       "Sadržaj je obvezan dio rada i upisuje se na cetvrtoj stranici (imperativ, scored).",
-      "Publikacije se u tekstu citiraju autor-godina, što odgovara harvardskom sustavu (imperativ, scored).",
+      "Stil citiranja nije jednoznačan: Pravilnik traži autor-godina, a priručnik knjižnice Fakulteta iz 2023. vancouver; ne boduje se, bira student.",
       "Obvezni zajednički dijelovi strukture: sažetak i ključne riječi (HR), summary i key words (EN), sadržaj, literatura, životopis (imperativ, scored).",
       "Prored (1,5 ili 2), margine (najmanje 2,5 cm za uvezani rad oblikovan kao clanak) i opseg sažetka (200-400 riječi) formulirani su kao izbor ili u posebnom kontekstu pa su advisory."
     ],
@@ -7561,13 +7561,13 @@
       "format papira (A4)",
       "numeracija stranica",
       "sadržaj (obvezan)",
-      "stil citiranja (autor-godina, harvard)",
       "obvezni dijelovi strukture"
     ],
     "advisoryScope": [
       "prored",
       "margine",
-      "opseg sažetka (riječi)"
+      "opseg sažetka (riječi)",
+      "stil citiranja (autor-godina ili vancouver)"
     ]
   },
   {
@@ -17411,7 +17411,7 @@
     ],
     "status": "partial",
     "profileLabel": "Effectus, završni rad",
-    "verifiedAt": "2026-07-03",
+    "verifiedAt": "2026-12-27",
     "documentDate": null,
     "rules": {
       "recommendedCitation": "chicago-notes",
@@ -17433,8 +17433,6 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 35,
-      "pageMax": 50,
       "requiredSections": [
         {
           "key": "sazetak",
@@ -17489,20 +17487,25 @@
           "figure": "above"
         }
       },
-      "requireElementSources": true,
       "quoteLocatorRequired": true,
-      "accessDate": true
+      "accessDate": false,
+      "pageMin": 30
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (EFFECTUS veleučilište), čitano izravno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-        "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+        "url": "https://effectus.com.hr/wp-content/uploads/2026/04/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2026.pdf"
+      },
+      {
+        "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+        "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)"
+      "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+      "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -17511,11 +17514,12 @@
       "Vrsta slova",
       "Veličina slova",
       "Obostrano poravnanje",
-      "Prored",
-      "Nacin citiranja (brojcane fusnote)",
-      "Opseg (35-50 str.)"
+      "Prored"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Način citiranja (Harvard ili fusnote)",
+      "Opseg (najmanje 30 str.)"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-03",
@@ -17585,7 +17589,7 @@
     ],
     "status": "partial",
     "profileLabel": "Effectus, diplomski rad",
-    "verifiedAt": "2026-07-03",
+    "verifiedAt": "2026-12-27",
     "documentDate": null,
     "rules": {
       "recommendedCitation": "chicago-notes",
@@ -17607,8 +17611,6 @@
       "paperSizes": [
         "A4"
       ],
-      "pageMin": 50,
-      "pageMax": 80,
       "requiredSections": [
         {
           "key": "sazetak",
@@ -17663,20 +17665,25 @@
           "figure": "above"
         }
       },
-      "requireElementSources": true,
       "quoteLocatorRequired": true,
-      "accessDate": true
+      "accessDate": false,
+      "pageMin": 45
     },
     "facts": [],
     "note": "Tehničko uređenje rada iz službenog izvora (EFFECTUS veleučilište), čitano izravno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-        "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+        "url": "https://effectus.com.hr/wp-content/uploads/2026/04/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2026.pdf"
+      },
+      {
+        "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+        "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)"
+      "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+      "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -17685,11 +17692,12 @@
       "Vrsta slova",
       "Veličina slova",
       "Obostrano poravnanje",
-      "Prored",
-      "Nacin citiranja (brojcane fusnote)",
-      "Opseg (50-80 str.)"
+      "Prored"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Način citiranja (Harvard ili fusnote)",
+      "Opseg (najmanje 45 str.)"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-03",
@@ -43377,7 +43385,7 @@
     ],
     "status": "partial",
     "profileLabel": "FTRR Pozega, završni rad",
-    "verifiedAt": "2026-07-04",
+    "verifiedAt": "2026-12-27",
     "documentDate": null,
     "rules": {
       "recommendedCitation": "harvard",
@@ -43407,22 +43415,20 @@
       "requireElementSources": true,
       "headingRules": {
         "maxLevel": 3
-      }
+      },
+      "requireToc": true,
+      "accessDate": true
     },
     "facts": [],
-    "note": "Citat HARVARD MANDIRAN: Pravilnik doslovno 'obvezno navodi izvor koristene literature harvardskim nacinom citiranja' + abecedni popis po harvardskom nacinu (byte-level verificirano). Format: TNR 12, prored 1,5, margine 25 mm, A4. FTRR je od 2022. sastavnica Sveucilista J.J. Strossmayera (bivse Veleučilište u Pozegi).",
+    "note": "Upute (Prilog 1) sastavni su dio Pravilnika na snazi od 24. 11. 2026., koji je ukinuo pravilnik iz 2023. Harvard je obvezan: \"obvezno navodi izvor korištene literature harvardskim načinom citiranja\". Format: TNR 12, prored 1,5, margine 25 mm, A4. FTRR je od 2022. sastavnica Sveučilišta J. J. Strossmayera (prije Veleučilište u Požegi).",
     "sources": [
       {
-        "title": "Pravilnik o završnom/diplomskom radu, pročišćen tekst (FTRR Požega, srpanj 2024)",
-        "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
-      },
-      {
-        "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-        "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+        "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+        "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o završnom/diplomskom radu, pročišćen tekst (FTRR Požega, srpanj 2024)"
+      "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -43431,9 +43437,14 @@
       "Veličina slova",
       "Prored",
       "Margine",
-      "Stil citiranja (Harvard)"
+      "Stil citiranja (Harvard)",
+      "Sadržaj",
+      "Datum pristupa internetskom izvoru"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Opseg",
+      "Duljina sažetka"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -43491,7 +43502,7 @@
     ],
     "status": "partial",
     "profileLabel": "FTRR Pozega, diplomski rad",
-    "verifiedAt": "2026-07-04",
+    "verifiedAt": "2026-12-27",
     "documentDate": null,
     "rules": {
       "recommendedCitation": "harvard",
@@ -43521,22 +43532,20 @@
       "requireElementSources": true,
       "headingRules": {
         "maxLevel": 3
-      }
+      },
+      "requireToc": true,
+      "accessDate": true
     },
     "facts": [],
-    "note": "Citat HARVARD MANDIRAN: Pravilnik doslovno 'obvezno navodi izvor koristene literature harvardskim nacinom citiranja' + abecedni popis po harvardskom nacinu (byte-level verificirano). Format: TNR 12, prored 1,5, margine 25 mm, A4. FTRR je od 2022. sastavnica Sveucilista J.J. Strossmayera (bivse Veleučilište u Pozegi).",
+    "note": "Upute (Prilog 1) sastavni su dio Pravilnika na snazi od 24. 11. 2026., koji je ukinuo pravilnik iz 2023. Harvard je obvezan: \"obvezno navodi izvor korištene literature harvardskim načinom citiranja\". Format: TNR 12, prored 1,5, margine 25 mm, A4. FTRR je od 2022. sastavnica Sveučilišta J. J. Strossmayera (prije Veleučilište u Požegi).",
     "sources": [
       {
-        "title": "Pravilnik o završnom/diplomskom radu, pročišćen tekst (FTRR Požega, srpanj 2024)",
-        "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
-      },
-      {
-        "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-        "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+        "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+        "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o završnom/diplomskom radu, pročišćen tekst (FTRR Požega, srpanj 2024)"
+      "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -43545,9 +43554,14 @@
       "Veličina slova",
       "Prored",
       "Margine",
-      "Stil citiranja (Harvard)"
+      "Stil citiranja (Harvard)",
+      "Sadržaj",
+      "Datum pristupa internetskom izvoru"
     ],
-    "advisoryScope": [],
+    "advisoryScope": [
+      "Opseg",
+      "Duljina sažetka"
+    ],
     "fieldValidation": {
       "status": "field-sampled",
       "validatedAt": "2026-07-04",
@@ -52018,7 +52032,7 @@
     ],
     "status": "partial",
     "profileLabel": "Effectus, seminarski rad",
-    "verifiedAt": "2026-08-01",
+    "verifiedAt": "2026-12-27",
     "documentDate": null,
     "rules": {
       "recommendedCitation": "chicago-notes",
@@ -52075,27 +52089,25 @@
           ]
         }
       ],
-      "abstractMaxWordsHr": 400,
       "elementCaptionRules": {
         "captionPosition": {
           "table": "above",
           "figure": "above"
         }
       },
-      "requireElementSources": true,
       "quoteLocatorRequired": true,
-      "accessDate": true
+      "accessDate": false
     },
     "facts": [],
-    "note": "Deepen pass (2026-08-01): isti institucija-wide Pravilnik kao effectus-zavrsni/effectus-diplomski (vec snapshotiran), sad prosiren na razinu koja dosad nije imala profil pravila iako naslovnica (data/title-pages/templates.json, effectus-seminar) vec postoji verificirana. Sazetak/Abstract su Neobavezno za seminarski (Tablica 1) pa NISU u requiredSections, za razliku od zavrsnog/diplomskog. \"Najmanje dvije knjige\" unutar min. 5 izvora nije zaseban checkId u shemi, ostaje u citatu ali se ne boduje posebno.",
+    "note": "Deepen pass (2026-08-01): iste institucija-wide Upute kao effectus-zavrsni/effectus-diplomski, sad prosiren na razinu koja dosad nije imala profil pravila iako naslovnica (data/title-pages/templates.json, effectus-seminar) vec postoji verificirana. Sazetak/Abstract su Neobavezno za seminarski (Tablica 1) pa NISU u requiredSections, za razliku od zavrsnog/diplomskog. \"Najmanje dvije knjige\" unutar min. 5 izvora nije zaseban checkId u shemi, ostaje u citatu ali se ne boduje posebno.",
     "sources": [
       {
-        "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-        "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+        "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+        "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
       }
     ],
     "sourceHierarchy": [
-      "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)"
+      "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)"
     ],
     "ruleAuthority": "official-program-guidelines",
     "normativeScope": [
@@ -52105,12 +52117,13 @@
       "Velicina slova",
       "Obostrano poravnanje",
       "Prored",
-      "Nacin citiranja (brojcane fusnote)",
       "Opseg (10-20 str.)",
       "Minimalan broj izvora (5, od toga najmanje 2 knjige)",
       "Obvezni dijelovi rada (Sadrzaj, Uvodni dio, Zakljucak, Popis literature)"
     ],
-    "advisoryScope": []
+    "advisoryScope": [
+      "Način citiranja (Harvard ili fusnote)"
+    ]
   },
   {
     "id": "agromed-zavrsni",

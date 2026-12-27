@@ -48,9 +48,9 @@
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/effectus/effectus-pravilnik-2023.txt",
+    "file": "data/sources/effectus/effectus-upute-2024.txt",
     "unitId": "effectus",
-    "page": 37,
+    "page": 27,
     "wording": "IZJAVA\nO AKADEMSKOJ ČESTITOSTI,\nSUGLASNOSTI ZA OBJAVU RADA U REPOZITORIJIMA\nI ISTOVJETNOSTI DIGITALNE I TISKANE VERZIJE RADA\n1. Kojom izjavljujem i svojim potpisom potvrđujem da je ________________________\n(navesti vrstu rada: završni / diplomski) rad isključivo rezultat osobnoga rada koji se\ntemelji na mojim istraživanjima i oslanja se na objavljenu literaturu. Potvrđujem\npoštivanje nepovredivosti autorstva te točno citiranje radova drugih autora i referiranje na\nnjih.\n2. Kojom izjavljujem da sam suglasan/suglasna da se trajno pohrani i objavi moj rad u javno\ndostupnom repozitoriju (u skladu s odredbama Zakona visokom obrazovanju i\nznanstvenoj djelatnosti, NN br. 119/2022).\n3. izjavljujem da sam autor/autorica predanog rada i da je sadržaj predane elektroničke\ndatoteke u potpunosti istovjetan sa dovršenom tiskanom verzijom rada predanom u svrhu\nobrane istog.\nIme i prezime studenta/studentice:\nOIB:\ne-mail za kontakt:\nNaziv studija:\nNaslov rada:\nU Zagrebu, ______________________________ godine\nPotpis ____________________________",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
@@ -240,10 +240,10 @@
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },
   {
-    "file": "data/sources/ftrr/ftrr-pravilnik-zavrsni-diplomski.txt",
+    "file": "data/sources/ftrr/ftrr-upute-2026.txt",
     "unitId": "ftrr",
-    "page": 5,
-    "wording": "Izjavu o autorstvu rada (Prilog 5)\n− postupati sukladno napucima mentora, komentora i članova povjerenstva\n− pristupiti izradi rada na način da pokaže sposobnost povezivanja stečenog znanja s\nkonkretnim zadatkom, kao i samostalnost u rješavanju problema struke na razini\nzvanja stečenog završetkom studija.\nII. Prijava teme završnog/diplomskog rada\nČlanak 8.\n(1) Student ispunjava obrazac Prijava teme završnog/diplomskog rada (Prilog 2) te ga u\npisanom ili elektroničkom obliku predaje u Ured za studente i studije.\n(2) Naslov teme rada mora biti specifičan i informativan te što je više moguće određivati\nsadržaj rada. U naslovu rada treba izbjegavati kratice.",
+    "page": 12,
+    "wording": "IZJAVA O AUTORSTVU RADA\nJa, IME I PREZIME STUDENTA, JMBAG, OIB, pod punom moralnom, materijalnom i\nkaznenom odgovornošću, izjavljujem da sam isključivi/a autor/ica završnog/diplomskog\nrada pod nazivom NAZIV TEME te da u navedenom radu nisu na nedozvoljen način\nkorišteni dijelovi tuđih radova.\nPrilikom izrade rada (zaokružiti):\n1. Sam koristio/la sljedeće alate umjetne inteligencije\n• Naziv alata i verzija: (npr. ChatGPT, Claude, Gemini, Copilot)\n• Svrha korištenja: (npr. izrada strukture rada, gramatička provjera, analiza\nskupa podataka)\n• Opis interakcije: (kratak opis korištenih upita ili postupaka)\n2. Nisam koristio/la alate umjetne inteligencije\nPotvrđujem da sam sve generirane sadržaje kritički provjerio/la, nadopunio/la vlastitim\nzaključcima te da UI alat nije autor rada, već isključivo pomoćno sredstvo.\nU Požegi, dan, mjesec i godina završetka pisanja rada",
     "accepted": true,
     "qualityNote": "dijakritika prisutna, bez tragova pokvarenog sloja"
   },

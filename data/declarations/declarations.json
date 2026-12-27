@@ -40,10 +40,10 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "effectus-pravilnik-2023"
+        "effectus-upute-2024"
       ],
-      "sourcePage": 37,
-      "sourceNote": "doslovno iz snapshota, str. 37",
+      "sourcePage": 27,
+      "sourceNote": "doslovno iz snapshota, str. 27",
       "verifiedAt": null
     },
     "status": "draft",
@@ -162,14 +162,14 @@
     "provenance": {
       "status": "official",
       "sourceIds": [
-        "ftrr-pravilnik-zavrsni-diplomski"
+        "ftrr-upute-2026"
       ],
-      "sourcePage": 5,
-      "sourceNote": "doslovno iz snapshota, str. 5",
+      "sourcePage": 12,
+      "sourceNote": "doslovno iz snapshota, str. 12",
       "verifiedAt": null
     },
     "status": "draft",
-    "wording": "Izjavu o autorstvu rada (Prilog 5) − postupati sukladno napucima mentora, komentora i članova povjerenstva − pristupiti izradi rada na način da pokaže sposobnost povezivanja stečenog znanja s konkretnim zadatkom, kao i samostalnost u rješavanju problema struke na razini zvanja stečenog završetkom studija. II. Prijava teme završnog/diplomskog rada Članak 8. (1) Student ispunjava obrazac Prijava teme završnog/diplomskog rada (Prilog 2) te ga u pisanom ili elektroničkom obliku predaje u Ured za studente i studije. (2) Naslov teme rada mora biti specifičan i informativan te što je više moguće određivati sadržaj rada. U naslovu rada treba izbjegavati kratice.",
+    "wording": "IZJAVA O AUTORSTVU RADA Ja, IME I PREZIME STUDENTA, JMBAG, OIB, pod punom moralnom, materijalnom i kaznenom odgovornošću, izjavljujem da sam isključivi/a autor/ica završnog/diplomskog rada pod nazivom NAZIV TEME te da u navedenom radu nisu na nedozvoljen način korišteni dijelovi tuđih radova. Prilikom izrade rada (zaokružiti): 1. Sam koristio/la sljedeće alate umjetne inteligencije • Naziv alata i verzija: (npr. ChatGPT, Claude, Gemini, Copilot) • Svrha korištenja: (npr. izrada strukture rada, gramatička provjera, analiza skupa podataka) • Opis interakcije: (kratak opis korištenih upita ili postupaka) 2. Nisam koristio/la alate umjetne inteligencije Potvrđujem da sam sve generirane sadržaje kritički provjerio/la, nadopunio/la vlastitim zaključcima te da UI alat nije autor rada, već isključivo pomoćno sredstvo. U Požegi, dan, mjesec i godina završetka pisanja rada",
     "notes": "Tekst je doslovno izvucen iz sluzbenog snapshota (tekstualni sloj PDF-a, bez OCR-a). Redoslijed redaka u viseslupcanom PDF-u zna biti izmijesan, pa prijepis treba potvrditi prije nego se zapis proglasi verificiranim."
   },
   {

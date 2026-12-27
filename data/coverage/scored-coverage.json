@@ -7942,31 +7942,31 @@
     },
     {
       "profileId": "effectus-diplomski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 14,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 11,
       "machineCheckable": 13,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 3,
+      "ratio": 0.8461538461538461,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
     {
       "profileId": "effectus-seminarski",
-      "scoredMachineCheckable": 14,
-      "scoredTotal": 15,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 11,
       "machineCheckable": 14,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 4,
+      "ratio": 0.7857142857142857,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
     {
       "profileId": "effectus-zavrsni",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 14,
+      "scoredMachineCheckable": 11,
+      "scoredTotal": 11,
       "machineCheckable": 13,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 3,
+      "ratio": 0.8461538461538461,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -12662,13 +12662,13 @@
     },
     {
       "profileId": "ftrr-diplomski",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 15,
+      "scoredTotal": 15,
+      "machineCheckable": 15,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "ftrr-seminarski",
@@ -12682,13 +12682,13 @@
     },
     {
       "profileId": "ftrr-zavrsni",
-      "scoredMachineCheckable": 13,
-      "scoredTotal": 13,
-      "machineCheckable": 13,
+      "scoredMachineCheckable": 15,
+      "scoredTotal": 15,
+      "machineCheckable": 15,
       "advisory": 0,
       "ratio": 1,
       "state": "scored",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-27"
     },
     {
       "profileId": "fzsri-diplomski",
@@ -21533,9 +21533,9 @@
     {
       "profileId": "mef-diplomski",
       "scoredMachineCheckable": 9,
-      "scoredTotal": 11,
+      "scoredTotal": 10,
       "machineCheckable": 11,
-      "advisory": 3,
+      "advisory": 4,
       "ratio": 0.8181818181818182,
       "state": "scored",
       "lastVerified": "2026-12-20"
@@ -29541,11 +29541,11 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 10266,
-  "scoredTotal": 10376,
-  "scoredNonMachineCheckable": 110,
+  "scoredMachineCheckable": 10263,
+  "scoredTotal": 10369,
+  "scoredNonMachineCheckable": 106,
   "nonMachineCheckableByCheckId": {
-    "citation-style": 71,
+    "citation-style": 67,
     "reference-count": 1,
     "required-sections": 38
   }

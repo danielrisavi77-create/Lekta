@@ -835,7 +835,17 @@
     "level": "final",
     "name": "Fakultet turizma i ruralnog razvoja u Požegi: završni rad",
     "provenance": {
-      "status": "derived"
+      "status": "official"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "ftrr-graduate",
+    "unitId": "ftrr",
+    "level": "graduate",
+    "name": "Fakultet turizma i ruralnog razvoja u Požegi: diplomski rad",
+    "provenance": {
+      "status": "official"
     },
     "status": "verified"
   },

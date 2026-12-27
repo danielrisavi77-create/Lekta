@@ -16900,13 +16900,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-diplomski--margins",
@@ -16921,13 +16921,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-diplomski--font",
@@ -16939,13 +16939,13 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-diplomski--font-size",
@@ -16957,13 +16957,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-diplomski--justify",
@@ -16975,13 +16975,13 @@
           "val": "both"
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-diplomski--line-spacing",
@@ -16993,13 +16993,13 @@
           "multiplier": 1.15
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -17044,11 +17044,11 @@
           "h": 29.7
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
         "lastVerified": "2026-12-27"
       },
@@ -17065,11 +17065,11 @@
           "left": 2.5
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
         "lastVerified": "2026-12-27"
       },
@@ -17083,11 +17083,11 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
         "lastVerified": "2026-12-27"
       },
@@ -17101,11 +17101,11 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
         "lastVerified": "2026-12-27"
       },
@@ -17119,11 +17119,11 @@
           "val": "both"
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
         "lastVerified": "2026-12-27"
       },
@@ -17137,11 +17137,11 @@
           "multiplier": 1.15
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
         "lastVerified": "2026-12-27"
       },
@@ -17188,13 +17188,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-zavrsni--margins",
@@ -17209,13 +17209,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-zavrsni--font",
@@ -17227,13 +17227,13 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-zavrsni--font-size",
@@ -17245,13 +17245,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-zavrsni--justify",
@@ -17263,13 +17263,13 @@
           "val": "both"
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "effectus-zavrsni--line-spacing",
@@ -17281,13 +17281,13 @@
           "multiplier": 1.15
         },
         "source": {
-          "id": "effectus-pravilnik-2023",
-          "title": "Pravilnik o izradi i obrani završnog i diplomskog rada s Uputama (Effectus, 2023)",
-          "url": "https://effectus.com.hr/wp-content/uploads/2023/03/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2023.pdf"
+          "id": "effectus-upute-2024",
+          "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+          "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf"
         },
-        "sourcePage": "Upute (Prilog 1), tč. 3 Tehnicki detalji (str. 4)",
+        "sourcePage": "tč. 4 Tehnički detalji (str. 4)",
         "authority": "program-page",
-        "lastVerified": "2026-07-02"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -40020,13 +40020,13 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-diplomski--font-size",
@@ -40038,13 +40038,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-diplomski--line-spacing",
@@ -40056,13 +40056,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-diplomski--margins",
@@ -40077,13 +40077,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-diplomski--paper-size",
@@ -40096,13 +40096,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 12., stavak 1",
+        "sourcePage": "tč. 3 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -40115,6 +40115,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",
@@ -40281,13 +40290,13 @@
           "fontName": "Times New Roman"
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-zavrsni--font-size",
@@ -40299,13 +40308,13 @@
           "fontSizePt": 12
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-zavrsni--line-spacing",
@@ -40317,13 +40326,13 @@
           "multiplier": 1.5
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-zavrsni--margins",
@@ -40338,13 +40347,13 @@
           "left": 2.5
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 29., stavak 2",
+        "sourcePage": "tč. 2 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "ftrr-zavrsni--paper-size",
@@ -40357,13 +40366,13 @@
           "h": 29.7
         },
         "source": {
-          "id": "ftrr-pravilnik-zavrsni-diplomski",
-          "title": "Pravilnik o završnom i diplomskom radu, pročišćen tekst 2024 (FTRR Požega)",
-          "url": "https://ftrr.hr/images/Dokumenti/propisi/2024/08-01/pravilnik-o-zavrnom-diplomskom-radu.pdf"
+          "id": "ftrr-upute-2026",
+          "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+          "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf"
         },
-        "sourcePage": "Clanak 12., stavak 1",
+        "sourcePage": "tč. 3 (str. 1)",
         "authority": "binding",
-        "lastVerified": "2026-07-27"
+        "lastVerified": "2026-12-27"
       },
       {
         "ruleId": "cross-file-submission-consistency-assisted",
@@ -40376,6 +40385,15 @@
           "fields": []
         },
         "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "toc-field-universal",
+        "fixerId": "toc-field-fixer",
+        "label": "Sadrzaj kao zivo TOC polje",
+        "scope": "profil",
+        "target": "Word sam azurira sadrzaj",
+        "params": {},
+        "condition": "Dokument ima naslov Sadrzaj, a jos nema zivo TOC polje. Nedestruktivno: rucne stavke se ne brisu."
       },
       {
         "ruleId": "empty-paragraphs-universal",

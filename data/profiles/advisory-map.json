@@ -9215,7 +9215,6 @@
   ],
   "ftrr-diplomski": [
     "justify",
-    "toc",
     "page-numbers"
   ],
   "ftrr-seminarski": [
@@ -9224,7 +9223,6 @@
   ],
   "ftrr-zavrsni": [
     "justify",
-    "toc",
     "page-numbers"
   ],
   "fzsri-diplomski": [

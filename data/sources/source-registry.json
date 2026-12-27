@@ -1795,10 +1795,44 @@
     "snapshotHash": "2b5be3d2fc6a132ace96998466a3fae2c5f6cd2d9f949c6e7ea1ae36fe25a9a0",
     "validityClass": "stable",
     "lastChecked": "2026-07-02",
-    "note": "Institucija-wide Pravilnik; Upute (Prilog 1) su izrijekom sastavni dio i obavezne. Tekstualni sloj, citano izravno.",
+    "note": "Institucija-wide Pravilnik; Upute (Prilog 1) su izrijekom sastavni dio i obavezne. Tekstualni sloj, citano izravno. Ukinut Pravilnikom iz 2026. (superseded: effectus-pravilnik-2026 i effectus-upute-2024).",
     "original": {
       "type": "pdf",
       "hash": "52db197d9244f792219b5e46dc1eb9a35e98d92302a72b74c7d8020dcc3dfd6b"
+    }
+  },
+  {
+    "id": "effectus-pravilnik-2026",
+    "kind": "regulation",
+    "title": "Pravilnik o izradi i obrani završnog i diplomskog rada (Effectus, travanj 2026)",
+    "url": "https://effectus.com.hr/wp-content/uploads/2026/04/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2026.pdf",
+    "publisher": "EFFECTUS veleuciliste",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/effectus/effectus-pravilnik-2026.txt",
+    "snapshotHash": "faf93fc40f4530c5e1664e2ece1d014865794e3fc5549f53f5690d1e10a37954",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Zamjenjuje effectus-pravilnik-2023 (superseded): zavrsna odredba kaze da stupanjem na snagu prestaje vaziti Pravilnik od 15.03.2023. Cl. 5: opseg \"preporucenog je opsega od najmanje\" 20 / 30 / 45 stranica (kratki / prijediplomski / diplomski) -> preporuka, bez bodova. Cl. 4. st. 5: Upute (Prilog 1) njegov su sastavni dio.",
+    "original": {
+      "type": "pdf",
+      "hash": "62aad5df28d78560d139a268a287e6e5de5a9c04781a362c8b979a479100b7d3"
+    }
+  },
+  {
+    "id": "effectus-upute-2024",
+    "kind": "guidelines",
+    "title": "Upute za pisanje stručnih seminarskih, završnih i diplomskih radova (Effectus, studeni 2024)",
+    "url": "https://effectus.com.hr/wp-content/uploads/2025/03/Upute-za-pisanje-strucnih-seminarskih-zavrsnih-i-diplomskih-radova.pdf",
+    "publisher": "EFFECTUS veleuciliste",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/effectus/effectus-upute-2024.txt",
+    "snapshotHash": "3934f608829e4bf7aa3087eb2169f7b0226d82b41a80e630e1effb7b29c10a2f",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Prilog 1 Pravilnika iz 2026. i njegov sastavni dio; zamjenjuju Upute iz effectus-pravilnik-2023. Citiranje: student bira JEDAN od dvaju sustava (Harvard u tekstu ili fusnote) -> stil se ne boduje. Opseg zavrsnog i diplomskog (35-50 / 50-80) stariji je od Pravilnika iz 2026., pa vrijedi Pravilnik.",
+    "original": {
+      "type": "pdf",
+      "hash": "f46a033aac965a0fb7692d3228217231eb896af1e996a7e52144c6c6d72d1436"
     }
   },
   {
@@ -3904,10 +3938,27 @@
     "snapshotHash": "5fbc9fe754f260af4637d3e4547343c7229f3705406857a6c499447ee59c467c",
     "validityClass": "stable",
     "lastChecked": "2026-07-27",
-    "note": "Clanak 29: velicina TNR 12pt prored 1.5, standardne margine 25mm sve strane, A4 (Clanak 12).",
+    "note": "Clanak 29: velicina TNR 12pt prored 1.5, standardne margine 25mm sve strane, A4 (Clanak 12). Ukinut Pravilnikom iz studenoga 2026. (superseded: ftrr-upute-2026).",
     "original": {
       "type": "pdf",
       "hash": "022952e068eb6cfc45cfad4300a99c64f2f11200a8623e6656894d5300d46bdf"
+    }
+  },
+  {
+    "id": "ftrr-upute-2026",
+    "kind": "guidelines",
+    "title": "Upute za izradu završnog/diplomskog rada (Prilog 1 Pravilnika, FTRR Požega, studeni 2026)",
+    "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/prilog-1--upute-za-izradu-zavrsnogdiplomskog-rada.pdf",
+    "publisher": "Fakultet turizma i ruralnog razvoja u Pozegi",
+    "fetchedAt": "2026-12-27",
+    "snapshotPath": "data/sources/ftrr/ftrr-upute-2026.txt",
+    "snapshotHash": "c861b641e83b735c4a9f342cbd2aad021e37b66078c665854b49d646b98749d9",
+    "validityClass": "stable",
+    "lastChecked": "2026-12-27",
+    "note": "Sastavni dio Pravilnika o zavrsnom/diplomskom radu na snazi od 24.11.2026. (cl. 16. st. 4), https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/pravilnik-o-zavrsnom-diplomskom-radu---24-11-2026.pdf; cl. 16. st. 3 ukida Pravilnik iz 2023. s izmjenama iz 2024. i 2026. (superseded: ftrr-pravilnik-zavrsni-diplomski). Postupci zapoceti prije 24.11.2026. dovrsavaju se po starom pravilniku, s istim vrijednostima oblikovanja. Opseg \"bi trebao sadrzavati\" -> preporuka, bez bodova.",
+    "original": {
+      "type": "pdf",
+      "hash": "6958d6985d92bf7d1bd53226fa9aac39f00924be04e5799af1411b14bd2e5452"
     }
   },
   {
