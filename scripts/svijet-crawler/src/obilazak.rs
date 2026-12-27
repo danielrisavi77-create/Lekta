@@ -22,7 +22,7 @@ pub struct Postavke { pub ukupno: usize, pub zahtjeva: usize, pub po_hostu: usiz
 
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Debug, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
-pub enum Vrsta { Stranica, Dokument, Mapa, Wordpress, Pocetna }
+pub enum Vrsta { Vanjsko, Stranica, Dokument, Mapa, Wordpress, Pocetna }
 
 #[derive(Serialize, Deserialize, Clone, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub struct Veza { pub ocjena: u32, pub vrsta: Vrsta, pub url: String, pub naziv: String }
@@ -38,7 +38,7 @@ impl Zapis {
 }
 
 #[derive(Serialize, Default, Debug)]
-pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub sekundi: f64, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
+pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub vanjskih: usize, pub sekundi: f64, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
 
 #[derive(PartialEq, Eq, PartialOrd, Ord, Clone)]
 struct Zadatak { ocjena: u32, plitko: u32, veza: Veza, skokova: u8, ponovno: bool }
@@ -83,6 +83,11 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
         while !kraj && u_letu.len() < p.hostova && ishod.zahtjeva < p.ukupno {
             let Some(z) = red.pop() else { break };
             let Ok(url) = Url::parse(&z.veza.url) else { continue };
+            if z.veza.vrsta == Vrsta::Vanjsko {
+                staro.remove(&kljuc(&url));
+                ishod.zapisi.push(Zapis { ustanova: u.id.clone(), url: z.veza.url.clone(), vrsta: Vrsta::Vanjsko, sha: citaj::sazmi(z.veza.url.as_bytes()), etag: None, izmjena: None, krug: p.krug, mirno: 0, presuda: Some(Presuda::Vanjsko), naziv: z.veza.naziv, veze: vec![] });
+                continue;
+            }
             let ime = url.host_str().unwrap_or("").to_string();
             let h = hostovi.entry(ime.clone()).or_insert_with(|| Host { slobodan: sada, zauzet: false, robots: None, kvarova: 0, broj: 0 });
             if h.kvarova >= 3 || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 9) { continue }
@@ -200,9 +205,10 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 let url = Url::parse(&s.url).expect("url");
                 if let Some(prije) = staro.remove(&kljuc(&Url::parse(&z.veza.url).expect("url"))) { if prije.sha == s.sha { s.mirno = prije.mirno + 1 } }
                 if s.vrsta == Vrsta::Pocetna { ishod.stanje = if s.veze.is_empty() { "trazi preglednik" } else { "u redu" }.into() }
-                s.veze.retain(|v| Url::parse(&v.url).is_ok_and(|x| pripada(&x, &domene, p.proba)));
+                let svoja = pripada(&url, &domene, p.proba);
+                s.veze.retain_mut(|v| Url::parse(&v.url).is_ok_and(|x| pripada(&x, &domene, p.proba) || uputa_izvana(v, &x, svoja, &domene)));
                 if s.vrsta == Vrsta::Mapa { s.veze.retain(|v| v.vrsta != Vrsta::Mapa || { mapa += 1; mapa <= 8 }) }
-                if wordpress && trazeno.insert(ime.clone()) && trazeno.len() <= 6 {
+                if wordpress && svoja && trazeno.insert(ime.clone()) && trazeno.len() <= 6 {
                     for rijec in o.rjecnik.trazi(&u.jezik).into_iter().flat_map(|r| r.split('|')) { for (sto, polja) in [("media", "source_url,title"), ("pages", "link,title")] {
                         let mut w = url.clone();
                         w.set_path(&format!("/wp-json/wp/v2/{sto}"));
@@ -222,12 +228,20 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     ishod.hostova = hostovi.len();
     ishod.sekundi = pocetak.elapsed().as_secs_f64();
     let broj = |p| ishod.zapisi.iter().filter(|z| z.presuda == Some(p)).map(|z| &z.sha).collect::<HashSet<_>>().len();
-    (ishod.upute, ishod.mozda, ishod.skenova) = (broj(Presuda::Upute), broj(Presuda::Mozda), broj(Presuda::Sken));
+    (ishod.upute, ishod.mozda, ishod.skenova, ishod.vanjskih) = (broj(Presuda::Upute), broj(Presuda::Mozda), broj(Presuda::Sken), broj(Presuda::Vanjsko));
     ishod
 }
 
 fn pripada(u: &Url, domene: &HashSet<String>, proba: bool) -> bool {
     javna(u, proba) && u.host_str().is_some_and(|h| domene.iter().any(|d| na_webu(h, d)) && !preskoci_host(h))
+}
+
+/// Uputa koju ustanova poveznicom salje van svojeg weba. Na istoj domeni (stranica sveucilista) cita se samo ta adresa i
+/// dokumenti s nje; adresa u oblaku samo se zapisuje, jer `robots.txt` ondje uglavnom ne dopusta citanje.
+fn uputa_izvana(v: &mut Veza, x: &Url, svoja: bool, domene: &HashSet<String>) -> bool {
+    let Some(h) = x.host_str().filter(|_| v.ocjena == 10 && javna(x, false)) else { return false };
+    if oblak(h) { v.vrsta = Vrsta::Vanjsko; return true }
+    (svoja || v.vrsta == Vrsta::Dokument) && !preskoci_host(h) && domene.iter().any(|d| domena(d).is_some() && domena(d) == domena(h))
 }
 
 /// Karta unutar karte ne trosi dubinu: inace bi stranice iz nje ostale neprocitane.
@@ -323,4 +337,20 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
         s.veze.truncate(150);
         Obrada::Gotovo(Box::new(s), wordpress)
     }).await.unwrap_or_else(|_| Obrada::Kvar(200, None, "stranica se ne moze procitati".into()))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn uputa_izvan_weba_ustanove() {
+        let domene = HashSet::from(["sfsb.unisb.hr".to_string()]);
+        let proba = |url: &str, ocjena, vrsta, svoja| { let mut v = Veza { ocjena, vrsta, url: url.into(), naziv: String::new() }; (uputa_izvana(&mut v, &Url::parse(url).unwrap(), svoja, &domene), v.vrsta) };
+        let (stranica, dokument) = ("https://www.unisb.hr/studenti", "https://www.unisb.hr/upute.pdf");
+        assert_eq!(proba(stranica, 10, Vrsta::Stranica, true), (true, Vrsta::Stranica));
+        assert!(!proba(stranica, 9, Vrsta::Stranica, true).0 && !proba("https://www.ffzg.hr/upute", 10, Vrsta::Stranica, true).0);
+        // S tudje stranice iste domene dalje vode samo dokumenti: ondje mogu biti i upute drugih fakulteta.
+        assert!(!proba(stranica, 10, Vrsta::Stranica, false).0 && proba(dokument, 10, Vrsta::Dokument, false).0);
+        assert_eq!(proba("https://unisbhr.sharepoint.com/:b:/s/W/E1?e=a", 10, Vrsta::Stranica, false), (true, Vrsta::Vanjsko));
+    }
 }

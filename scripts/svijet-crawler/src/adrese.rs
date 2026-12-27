@@ -36,6 +36,9 @@ pub fn privatna(ip: IpAddr) -> bool {
     }
 }
 
+/// Pohrane u oblaku: poveznicu na uputu otvara covjek.
+pub fn oblak(host: &str) -> bool { ["sharepoint.com", "drive.google.com", "docs.google.com", "1drv.ms", "onedrive.live.com", "dropbox.com"].iter().any(|d| na_webu(host, d)) }
+
 /// Repozitoriji i katalozi cuvaju tudje radove, ne upute; prijava i posta nemaju javnog sadrzaja.
 pub fn preskoci_host(host: &str) -> bool {
     host.split('.').any(|d| matches!(d, "repository" | "repositorio" | "repozitorij" | "repository2" | "eprints" | "dspace" | "etd" | "etheses" | "theses" | "opac" | "catalog" | "catalogue" | "katalog" | "mail" | "webmail" | "moodle" | "login" | "sso" | "auth" | "idp" | "journals" | "journal" | "ojs" | "digilib" | "archive" | "jobs" | "news" | "events" | "shop"))

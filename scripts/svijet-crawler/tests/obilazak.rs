@@ -31,7 +31,7 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                     if put.starts_with("/wp-json") && !pretraga_radi { return }
                     let (kod, t) = match put.as_str() {
                         "/robots.txt" => ("200 OK", format!("User-agent: *\nDisallow: /tajno\nSitemap: http://{adresa}/mapa.xml")),
-                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='/info'>Thesis</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
+                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='https://x.sharepoint.com/:b:/s/w/E1?e=a'>Thesis guidelines</a><a href='/info'>Thesis</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
                         "/mapa.xml" => ("200 OK", format!("<sitemapindex><sitemap><loc>http://{adresa}/mapa-pages.xml</loc></sitemap></sitemapindex>")),
                         "/mapa-pages.xml" => ("200 OK", format!("<urlset><url><loc>http://{adresa}/guidelines-for-thesis</loc></url></urlset>")),
                         "/guidelines-for-thesis" => ("200 OK", "<title>Thesis</title><embed src='/mapped.pdf'>".to_string()),
@@ -67,6 +67,7 @@ async fn pristojan_obilazak_i_drugi_krug() {
     let d = dnevnik.lock().unwrap().clone();
     let putovi: Vec<&str> = d.iter().map(|x| x.1.as_str()).collect();
     assert_eq!(putovi[0], "/robots.txt");
+    assert_eq!((prvi.vanjskih, prvi.zapisi.iter().filter(|z| z.presuda == Some(Presuda::Vanjsko)).count()), (1, 1), "uputa u oblaku samo se zapisuje");
     assert!(putovi.contains(&"/thesis") && !putovi.iter().any(|p| p.contains("tajno") || p.contains("news")), "{putovi:?}");
     assert!(["/shown.pdf", "/document/download/7"].iter().all(|p| putovi.contains(p)), "umetnuti dokument i gumb za preuzimanje: {putovi:?}");
     assert!(putovi.contains(&"/mapped.pdf"), "stranica iz karte unutar karte i dokument na njoj: {putovi:?}");
