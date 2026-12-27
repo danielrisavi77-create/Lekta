@@ -1,0 +1,349 @@
+{
+ "izvor": "discovery/svijet/nalazi/in.json",
+ "commit": "46c5da8f87b1b65bb382d3876ddc77e77cb2651b",
+ "sjeme": "svijet-provjera-1",
+ "provjereno": "2026-12-27",
+ "nacin": "Izvedeni nalazi iz repozitorija, bez izvornih presuda crawlera. Iz svakog nalazi[].dokumenti uzeta je adresa uz oznaku ustanove, zatim uzorak(..., x => x.url, 40). SHA-256 je otisak izvornih bajtova. Model je pregledao sadržaj i odabrane ulomke nakon podudaranja cijelog otiska, za skenove i OCR ili prikaz stranice. Točno znači upute za izradu završnog, diplomskog ili doktorskog rada s barem dvije stavke oblikovanja. Nepotvrđeni sadržaj ostaje bez ocjene. Zbroj se odnosi samo na ocijenjene nalaze.",
+ "zbroj": {
+  "uzorak": 40,
+  "tocno": 18,
+  "netocno": 20,
+  "nijeProvjereno": 2,
+  "sve": "18/38"
+ },
+ "nalazi": [
+  {
+   "n": 1,
+   "ustanova": "in-south-gujarat-university-sve",
+   "sha256": "4275b931366f0bbb57d0ae07fd16c1b83e8102c91a88abd1d4fc29f1fdad1367",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/1d9caf19-2ce8-43b0-8973-d2229f673b72.pdf",
+   "tocno": null,
+   "razlog": "Nije potvrđen sadržaj skeniranog dokumenta."
+  },
+  {
+   "n": 2,
+   "ustanova": "in-doon-university-sve",
+   "sha256": "5cf35e04093ccfac5e9872877434c218e69f4d0fffac41349616b4b3660e5e5d",
+   "url": "https://www.doonuniversity.ac.in/library/wp-content/uploads/2021/03/Guidelines_for_writing_master_degree_dissertation.pdf",
+   "tocno": true
+  },
+  {
+   "n": 3,
+   "ustanova": "in-u-p-rural-institute-of-medical-sciences-and-research-sve",
+   "sha256": "b42b10dbc351433bc03b160c982653ac6cb5dd921c1bc85c6307e43d52624588",
+   "url": "https://www.upums.ac.in/assets/pdf/Examination/5238%20dt%2029.03.25%20reg%20Thesis%20submission%20for%20PG%202022%20dt%20extension.pdf",
+   "tocno": false,
+   "razlog": "Produljenje roka predaje rada.",
+   "sken": true
+  },
+  {
+   "n": 4,
+   "ustanova": "in-visvesvaraya-technological-university-sve",
+   "sha256": "25b0d1a23ffa7da7c8ea3608e7e9ffd689e17f1e0a360babca93d9b26d2e1f25",
+   "url": "https://vtu.ac.in/examination-guidelines/",
+   "tocno": true,
+   "razlog": "Zaseban odjeljak o završnim projektnim radovima B.E. i B.Tech. s marginama i proredom."
+  },
+  {
+   "n": 5,
+   "ustanova": "in-allahabad-university-sve",
+   "sha256": "6973a68315833ed66c458bb5188b73f3e24c7aeb76fbffe7a01f3e5422e16aa4",
+   "url": null,
+   "tocno": false,
+   "razlog": "Najava predstavljanja pojedinačnog rada prije predaje.",
+   "urlIzostavljen": "Osobno ime u adresi.",
+   "sken": true
+  },
+  {
+   "n": 6,
+   "ustanova": "in-central-university-of-odisha-sve",
+   "sha256": "b9f396d2fc2be511462144005a8fd35686a34e7df1b67e104b79c64dfc9d1e57",
+   "url": "https://cuo.ac.in/doc/Phd-Thesis-submission.pdf",
+   "tocno": false,
+   "razlog": "Popis priloga i primjeraka kod predaje doktorata.",
+   "sken": true
+  },
+  {
+   "n": 7,
+   "ustanova": "in-deccan-college-sve",
+   "sha256": "a886931c8f20f187a412f9489bd48ea2daa88b80c49810683e3d5d3a0d0e77bd",
+   "url": "https://www.dcpune.ac.in/pdf/MA%20Dissertation%20rules.pdf",
+   "tocno": true
+  },
+  {
+   "n": 8,
+   "ustanova": "in-chettinad-academy-of-research-and-education-sve",
+   "sha256": "b94935ebd01344a58d9d84baafa261355872c98eeaf5b24d022fb5607740e244",
+   "url": "https://care.edu.in/wp-content/uploads/2022/09/MD_MS_Dissertation_website_rules.docx",
+   "tocno": true
+  },
+  {
+   "n": 9,
+   "ustanova": "in-sardar-patel-university-sve",
+   "sha256": "8f9759385ccbacb213260edd68465f8902d87bd3c9787c642d0087d04f593bd0",
+   "url": "http://spuvvn.edu/academic_programs/phd/Extension%20of%20Date%20for%20submission%20of%20Dissertation%20Thesis%20for%20MPHIL_PHD.pdf",
+   "tocno": false,
+   "razlog": "Produljenje roka predaje disertacije.",
+   "sken": true
+  },
+  {
+   "n": 10,
+   "ustanova": "in-kerala-veterinary-and-animal-sciences-university-sve",
+   "sha256": "5f61b58bc5ed1b75018f9d93033265a19b8ec871d0e267e21c6a6740d6ad2af6",
+   "url": "https://www.kvasu.ac.in/files/1796898536_Guidelines+for+thesis+preparation+2nd+edition+Printed+file.pdf",
+   "tocno": true
+  },
+  {
+   "n": 11,
+   "ustanova": "in-sardar-patel-university-sve",
+   "sha256": "e1899b72407f55bea7eab07f28dcd06d60b5d49be569949c80b7df6c0f697b08",
+   "url": "https://www.spuvvn.edu/orbit-cdn/uploads/exam_schedule/April-MAY-2026/Circular_LL_M_Dissertation_Hard_Copy_&_Soft_Copy_Submission.pdf",
+   "tocno": false,
+   "razlog": "Predaja tiskanog primjerka i datoteke na DVD-u.",
+   "sken": true
+  },
+  {
+   "n": 12,
+   "ustanova": "in-iim-bg-sve",
+   "sha256": "e442f45365f291ca955b3b7bcc3e67f864968914fb09e6044fee18757bafd783",
+   "url": "https://iimbg.ac.in/conferences/pratibodh-2027/",
+   "tocno": null,
+   "razlog": "Ponovni dohvat daje drugi otisak sadržaja."
+  },
+  {
+   "n": 13,
+   "ustanova": "in-indian-institute-of-technology-patna-sve",
+   "sha256": "4c4f8c8d117d320bfe882940d43bf383b1861a9de80cb295e30ae12b0df38243",
+   "url": "https://academics.iitp.ac.in/files/phd_forms/PHD_thesis_manual.docx",
+   "tocno": true
+  },
+  {
+   "n": 14,
+   "ustanova": "in-allahabad-university-sve",
+   "sha256": "898af08eb51b3ffaaefdcd614bff36bcf082d97b654b844d04999bf75d4b8350",
+   "url": null,
+   "tocno": false,
+   "razlog": "Najava predstavljanja pojedinačnog rada prije predaje.",
+   "urlIzostavljen": "Osobno ime u adresi.",
+   "sken": true
+  },
+  {
+   "n": 15,
+   "ustanova": "in-babasaheb-bhimrao-ambedkar-university-sve",
+   "sha256": "f3f5a1e268c0caf160765dcd26e934736dfe12929af45edd49795b71e563164c",
+   "url": null,
+   "tocno": false,
+   "razlog": "Najava doktorskog seminara.",
+   "urlIzostavljen": "Osobno ime u adresi.",
+   "sken": true
+  },
+  {
+   "n": 16,
+   "ustanova": "in-alagappa-university-sve",
+   "sha256": "62fa1c2a4309d05698422f249f44e98dbcaa8bd93f4e98601cd2e74ea710e448",
+   "url": "https://da.alagappauniversity.ac.in/Media/Circular/Thesis%20Submission;Constitution%20of%20Doctoral%20Committee.pdf",
+   "tocno": false,
+   "razlog": "Izmjena postupka predaje propisuje obostrani ispis. Druga stavka oblikovanja nije potvrđena.",
+   "sken": true
+  },
+  {
+   "n": 17,
+   "ustanova": "in-tamil-nadu-teachers-education-university-sve",
+   "sha256": "496f3038b4d9d5535877657c2d128bfee9feed10a29d87abfc0b47dc6e3a0614",
+   "url": "https://www.tnteu.ac.in/admin/file_storage/cms/M.Ed.%202nd%20Year%20Dissertation%20submission%20-%20Circular%20-%202022.pdf.pdf",
+   "tocno": false,
+   "razlog": "Rok za dostavu diplomskih radova i naknada za kašnjenje.",
+   "sken": true
+  },
+  {
+   "n": 18,
+   "ustanova": "in-noida-international-university-sve",
+   "sha256": "206d06ea1cb1b1c40db1187bbd7d5dbc371c9900eaf9e4762cd8f172d9ebc055",
+   "url": "https://niu.edu.in/wp-content/uploads/2022/09/GUIDELINES-FOR-PREPARATION-AND-SUBMISSION-OF-Ph.D.-THESIS-1-5.pdf",
+   "tocno": true
+  },
+  {
+   "n": 19,
+   "ustanova": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-engineering-sve",
+   "sha256": "f0576bcd6c9b00ec3e09533e770ee68fa623c269dd11075670f4d6648e12b3ec",
+   "url": "https://www.spce.ac.in/Documents/Scheme&Syllabus/Guidelines%20thesis%20dissertaion%20report-%20Ph.D,%20B.%20Tech.%20,%20M.%20Tech.pdf",
+   "tocno": true
+  },
+  {
+   "n": 20,
+   "ustanova": "in-national-institute-of-technical-teachers-training-and-resear-2-sve",
+   "sha256": "48b6d7fd692dda7e298e60c2ba14bed5ed450b7df55b2a932a63a1491effe89b",
+   "url": "http://www.nitttrchd.ac.in/ece/pdf/student/Template_Certificate_for_Thesis_EcE.pdf",
+   "tocno": false,
+   "razlog": "Predložak potvrde, bez uputa za pisanje rada.",
+   "sken": true
+  },
+  {
+   "n": 21,
+   "ustanova": "in-rajiv-gandhi-institute-of-petroleum-technology-sve",
+   "sha256": "b188800574620f2fd3d4ff07c9c1eaf6cee06ce3e89c5d853d8eec2440ba8bc2",
+   "url": "https://www.rgipt.ac.in/pdf/academic-notice/Notification/Notification-Requirement_submission-PhD-Thesis-PhD-Students_15-06-2020.pdf",
+   "tocno": false,
+   "razlog": "Uvjeti objave članaka prije predaje disertacije.",
+   "sken": true
+  },
+  {
+   "n": 22,
+   "ustanova": "in-indian-institute-of-public-health-gandhinagar-sve",
+   "sha256": "572bf602c2a5d1fc0fe6f16a3501a1dceba72a15ab4e320c5df44a93ada6e174",
+   "url": "https://iiphg.edu.in/images/pdfs/PHD/PhD_Annexure_10_Form_PhD_Thesis_Submission.pdf",
+   "tocno": true,
+   "razlog": "Predložak doktorata s uputama za pismo i prored."
+  },
+  {
+   "n": 23,
+   "ustanova": "in-central-university-of-jharkhand-sve",
+   "sha256": "242278d9f0a0d497518b0b1c21b380baa3956195639a6c7442aabd046ab2b168",
+   "url": null,
+   "tocno": false,
+   "razlog": "Najava doktorskog seminara.",
+   "urlIzostavljen": "Osobno ime u adresi.",
+   "sken": true
+  },
+  {
+   "n": 24,
+   "ustanova": "in-sri-balaji-vidyapeeth-university-sve",
+   "sha256": "473238c718530ac43e29ad643271fc50b504b5a46fb99c03121ca424a7f9dc69",
+   "url": "https://sbvu.ac.in/wp-content/uploads/2021/07/SBV-Dissertation-Template.pdf",
+   "tocno": true
+  },
+  {
+   "n": 25,
+   "ustanova": "in-centurion-university-of-technology-and-management-sve",
+   "sha256": "2642356433612ceae0f5742dde28b282bd0c2b17aeb5a2dcc2b95592a5467e0a",
+   "url": "https://cutm.ac.in/wp-content/uploads/PhD/2024/17.%20Manual%20for%20preparation%20of%20PhD%20thesis.pdf",
+   "tocno": true
+  },
+  {
+   "n": 26,
+   "ustanova": "in-sunrise-university-sve",
+   "sha256": "83da4387a72513c66c454c906588e1c7ff7c4ba530da8b9faf5f01dba5c064ab",
+   "url": "https://www.sunriseuniversity.in/assets/images/Guideline-for-Thesis.pdf",
+   "tocno": true
+  },
+  {
+   "n": 27,
+   "ustanova": "in-jagannath-university-jaipur-sve",
+   "sha256": "b6f9ee49377d1b2830a1dcee2cd81a841cd38c11fc3ef5a3455532850b1cf8e5",
+   "url": "https://cdn.jagannathuniversity.org/docs/forms/thesis-outlines-ugc-rules-2009.pdf",
+   "tocno": true,
+   "razlog": "Predložak za predaju doktorata uključuje oblikovanje teksta, margine i prored."
+  },
+  {
+   "n": 28,
+   "ustanova": "in-techno-india-university-sve",
+   "sha256": "65a99d6f09bb4eb5c9d026f0d57b9aa4f903d9e6188bd0c33f7eba84da992cb9",
+   "url": "https://www.technoindiauniversity.ac.in/doc/PhD%20Regulation/Guidelines%20for%20Thesis%20Preparation.pdf",
+   "tocno": true
+  },
+  {
+   "n": 29,
+   "ustanova": "in-aiims-mg-sve",
+   "sha256": "e7a9ffcec5b9bd2d37cb289b181d1cfd104533afeeb1bed742e190c37808ecaa",
+   "url": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/09/Circular-Thesis-Submission-for-July-2026.pdf",
+   "tocno": false,
+   "razlog": "Rokovi za dostavu dokumentacije istraživačkom i etičkom povjerenstvu.",
+   "sken": true
+  },
+  {
+   "n": 30,
+   "ustanova": "in-u-p-rural-institute-of-medical-sciences-and-research-sve",
+   "sha256": "d0002de7b644424aaa56cb995fb959302e16ceb35c834baa596b7761bcf05bfa",
+   "url": "https://www.upums.ac.in/assets/pdf/Examination/4766%20dt%2025.01.25%20reg%20Thesis%20submission%20for%20PG%202020.pdf",
+   "tocno": false,
+   "razlog": "Rokovi za predaju i način dostave primjeraka rada.",
+   "sken": true
+  },
+  {
+   "n": 31,
+   "ustanova": "in-jorhat-engineering-college-sve",
+   "sha256": "e9daed515df2857eb1d17fb6e2a355de2e333b7ec9c0934f4da551f4db18ebc8",
+   "url": "https://jecassam.ac.in/wp-content/uploads/2023/11/FORMAT-FOR-PREPARATION-OF-PROJECT-REPORT.pdf",
+   "tocno": true
+  },
+  {
+   "n": 32,
+   "ustanova": "in-calicut-regional-engineering-college-sve",
+   "sha256": "d9058b86f8d5afd87754730607312adf770efd6ccdb27b37926adc942de51111",
+   "url": "https://nitc.ac.in/imgserver/uploads/attachments/phd-thesis-format-guidelines_318_0.docx",
+   "tocno": true
+  },
+  {
+   "n": 33,
+   "ustanova": "in-malla-reddy-vishwavidyapeeth-sve",
+   "sha256": "9d2d88afdd941aa9cea1e511b7d68971a0254db0d3a7723c60c3aa67a92f8f24",
+   "url": "https://mrvv.edu.in/wp-content/uploads/2026/07/MRV-Thesis-Ph.D.-2026-January-Batch-Submission-of-Preliminary-Synopsis-of-Admitted-Students-for-approval-and-allocation-of-Registration-Numbers.pdf",
+   "tocno": false,
+   "razlog": "Administrativni popis radi odobrenja i dodjele registracijskih brojeva.",
+   "sken": true
+  },
+  {
+   "n": 34,
+   "ustanova": "in-allahabad-university-sve",
+   "sha256": "9168a2fd38efb4b27199c0ab8919998e0496c288941b5fbe590f641ba0043425",
+   "url": null,
+   "tocno": false,
+   "razlog": "Najava predstavljanja pojedinačnog rada prije predaje.",
+   "urlIzostavljen": "Osobno ime u adresi.",
+   "sken": true
+  },
+  {
+   "n": 35,
+   "ustanova": "in-iit-bombay-sve",
+   "sha256": "0ce9b263a9152f4e95b0f5a6a3ca86d33370d8cf6e3a5e916e4173edb01177ee",
+   "url": "https://acad.iitb.ac.in/sites/default/files/Guidelines%20for%20preparation%20for%20synopsis-thesis-dissertations-reports.pdf",
+   "tocno": true
+  },
+  {
+   "n": 36,
+   "ustanova": "in-guru-gobind-singh-indraprastha-university-sve",
+   "sha256": "bddd0045c734ab43bf9ebdb7fa0f672d85d6a0b62dd56e75efb736773524f2f4",
+   "url": "https://www.ipu.ac.in/Pubinfo2024/nt231123500%20(9).pdf",
+   "tocno": false,
+   "razlog": "Obrazac za predaju rada nakon usmene obrane.",
+   "sken": true
+  },
+  {
+   "n": 37,
+   "ustanova": "in-south-gujarat-university-sve",
+   "sha256": "2e3ba5ba0e50c4542a9852f2887d12b01863df686dd1695da6f4b20090205076",
+   "url": "https://vnsgu.ac.in/uploads/assetlinks/305fbd3a-083b-49c0-8b3a-01727d9c2053.pdf",
+   "tocno": false,
+   "razlog": "Obrazac za predaju disertacije.",
+   "sken": true
+  },
+  {
+   "n": 38,
+   "ustanova": "in-national-institute-of-technology-silchar-sve",
+   "sha256": "5bd1d1832da4708683cae8922d8114729bf3c64df375e00e1ecc963063833c22",
+   "url": "https://www.nits.ac.in/acrules/Academic_Rules_&_Regulations/Thesis_Preparation_Submission_Guidelines_PhD_PG_10.pdf",
+   "tocno": true,
+   "razlog": "Upute za strukturu rada i uvez pri predaji.",
+   "sken": true
+  },
+  {
+   "n": 39,
+   "ustanova": "in-visva-bharati-university-sve",
+   "sha256": "c8bb2c1603c0084fa4e39bce615b821e3c93d759898a946c0c2aad1db3913f21",
+   "url": "https://www.visvabharati.ac.in/files/332240321_Extension_of_thesis_submission.pdf",
+   "tocno": false,
+   "razlog": "Produljenje roka predaje disertacije.",
+   "sken": true
+  },
+  {
+   "n": 40,
+   "ustanova": "in-central-university-of-tamil-nadu-sve",
+   "sha256": "69a16b6a3dfb2c168e069a9a803b061299488198dfc4190e113ff74e1ab00156",
+   "url": null,
+   "tocno": false,
+   "razlog": "Najava doktorskog seminara.",
+   "urlIzostavljen": "Osobno ime u adresi.",
+   "sken": true
+  }
+ ]
+}
