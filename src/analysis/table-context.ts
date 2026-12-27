@@ -16,7 +16,7 @@ function neighbour(t:Element, direction:'previousSibling'|'nextSibling') {
 
 // Broj u jednostavnom SEQ polju može biti bez spremljenog rezultata.
 // Naslov postoji, ali Word mora izračunati i prikazati broj.
-export function unrenderedCaption(p:Element) {
+function unrenderedCaption(p:Element) {
   const style=attr(direct(direct(p,'w:pPr'),'w:pStyle'),'w:val');
   if(!/^(?:Caption|Natpis|Opis)$/iu.test(style??'')) return false;
   const fields=els(p,'w:fldSimple');

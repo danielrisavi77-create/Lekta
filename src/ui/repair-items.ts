@@ -1870,5 +1870,5 @@ export function tableLayoutRepairableItem(result:any):RepairableItem[] {
   if(!Array.isArray(targets) || !targets.length) return [];
   return [{ruleId:'table-caption-layout',fixerId:'paragraph-spacing-fixer',
     label:'Zadrži postojeće naslove uz tablice pri prijelomu stranice',
-    params:{tableLayoutTargets:targets},violated:true,matchKeys:['Naslovi tablica']}];
+    params:{tableLayoutTargets:targets},violated:false,recommended:true}];
 }
