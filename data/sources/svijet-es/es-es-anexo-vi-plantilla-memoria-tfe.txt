@@ -1,0 +1,237 @@
+TRABAJO FIN DE ESTUDIOSTRABAJO FIN DE ESTUDIOS
+
+TRABAJO FIN DE ESTUDIOS
+
+TRABAJO FIN DE ESTUDIOS
+
+Título del TFETítulo del TFE
+
+Título del TFE
+
+Título del TFE
+
+Documento:
+
+Memoria
+
+Autor/Autora:Xxxxxx xxxxxAutor/Autora:Xxxxxx xxxxx
+
+Autor/Autora:
+
+Xxxxxx xxxxx
+
+Autor/Autora:
+
+Xxxxxx xxxxx
+
+Director/Directora - Codirector/Codirectora:Xxxxxxx / XxxxxxDirector/Directora - Codirector/Codirectora:Xxxxxxx / Xxxxxx
+
+Director/Directora - Codirector/Codirectora:
+
+Xxxxxxx / Xxxxxx
+
+Director/Directora - Codirector/Codirectora:
+
+Xxxxxxx / Xxxxxx
+
+Titulación:Máster/Grado en xxxxTitulación:Máster/Grado en xxxx
+
+Titulación:
+
+Máster/Grado en xxxx
+
+Titulación:
+
+Máster/Grado en xxxx
+
+Convocatoria:Otoño/Primavera/Prórroga, año.Convocatoria:Otoño/Primavera/Prórroga, año.
+
+Convocatoria:
+
+Otoño/Primavera/Prórroga, año.
+
+Convocatoria:
+
+Otoño/Primavera/Prórroga, año.
+
+Resumen
+
+Texto breve (entre 250 y 500 palabras) donde se informa del contenido y la naturaleza del trabajo, y se hacen constar especialmente los objetivos, métodos, resultados y conclusiones del trabajo. El resumen debe estar en catalán o castellano y en inglés.
+
+Abstract
+
+Texto breve (entre 250 y 500 palabras) donde se informa del contenido y la naturaleza del trabajo, y se hacen constar especialmente los objetivos, métodos, resultados y conclusiones del trabajo. El resumen debe estar en catalán o castellano y en inglés.
+
+Declaración de uso de herramientas de inteligencia artificial generativa
+
+Debe incluir:
+
+ Herramienta/s utilizada/s, indicando las versiones de los programas
+
+ Finalidad de su uso
+
+ Partes o secciones específicas en las que se han utilizado, si procede
+
+ Revisión y edición por parte del autor/a del resultado generado por la herramienta, si procede Declaración de responsabilidad como autores sobre los contenidos del trabajo
+
+Ejemplo de texto:
+
+En este trabajo se ha utilizado la herramienta de inteligencia artificial generativa [nombre de la herramienta y versión] para [finalidad del uso: apoyo a la redacción, generación de borradores, creación de imágenes, código, análisis, etc.].
+
+El uso de esta herramienta se ha aplicado en las siguientes partes del trabajo: [capítulos, apartados, tablas, figuras, código, etc.].
+
+En concreto, se ha utilizado para [edición lingüística / generación de texto / generación de tablas / generación de imágenes / generación de código / otros].
+
+En el caso de generación de contenido, este corresponde a [descripción concreta del contenido generado].
+
+Todo el contenido generado con el apoyo de herramientas de IA ha sido revisado, contrastado y editado por el autor/a antes de su inclusión en la versión final del documento.
+
+El contenido final es una representación fiel del trabajo realizado por el autor/a y de sus contribuciones intelectuales.
+
+El autor declara bajo su responsabilidad que:
+
+ el contenido del trabajo es veraz, íntegro y correcto,
+
+ ha hecho un uso transparente de las herramientas de IA generativa,
+
+ y asume la responsabilidad final sobre la autoría y el contenido de este trabajo.
+
+Sumario
+
+ResumenI
+
+AbstractI
+
+SumarioIi
+
+Índice de tablasIii
+
+Índice de figurasIv
+
+Llista d’abreviatures/GlossariV
+
+1. Introducción1
+
+1.1Objeto1
+
+1.2Alcance2
+
+1.3Requisitos2
+
+1.4Justificación2
+
+2Antecedentes y/o revisión del estado de la cuestión3
+
+3Metodología4
+
+4Planteamiento y decisión sobre soluciones alternativas5
+
+5Desarrollo de la/las soluciones escogidas6
+
+6Resumen del presupuesto y/o Estudio de viabilidad económica7
+
+7Análisis y valoración de las implicaciones ambientales y sociales8
+
+8Conclusiones9
+
+9Referencias10
+
+Índice de tablas
+
+Título y número de todas las tablas por orden de aparición en el texto.
+
+Tabla 1. Nombre de la tabla1
+
+Tabla 29
+
+Índice de figuras
+
+Título y número de todos los gráficos por orden de aparición en el texto.
+
+Figura 1. Nombre de la figura (Font: xxxx)1
+
+Lista de abreviaturas/Glosario 
+
+Si procede.
+
+1. Introducción
+
+Objeto
+
+Resultado final que se pretende conseguir. En este caso, el objeto de esta plantilla es dar las pautas de estructura y contenido de la memoria del TFE. 
+
+Este documento, Memoria, y el resto de documentos que integran el TFE (presupuesto, anexos y pliego de condiciones) se deben escribir con letra Times New Roman o Arial de 11 puntos de medida; margen lateral izquierdo de 3 cm y derecho de 2,5, superior e inferior de 2,5, y espaciado sencillo.
+
+El estudiante deberá revisar la ortografía y la gramática de todos los documentos del TFE; deberá utilizar las unidades del sistema internacional; deberá utilizar un número coherente de decimales e identificar los ejes de los gráficos incluidos a lo largo del texto.
+
+Se recomienda que la memoria no supere una extensión máxima de 60-70 páginas. 
+
+Tanto las tablas como las figuras deberán estar enumeradas i tener un título. Si se han obtenido de algún otro documento consultado, hay que mencionar su fuente.
+
+Figura 1. Nombre de la figura (Fuente: xxxx)
+
+Tabla 1. Nombre de la tabla
+
+Xxxx
+
+Xxxx
+
+Xxxx
+
+Alcance
+
+Paquetes de trabajo y entregables necesarios para llegar a la solución.
+
+Requisitos
+
+O especificaciones básicas. Restricciones sobre la solución final.
+
+Justificación
+
+Planteamiento de la necesidad del trabajo desde una visión global y aproximándolo a una visión más específica. Sirve para centrar y contextualizar el trabajo.
+
+Antecedentes y/o revisión del estado de la cuestión
+
+Si procede. Situación actual sobre el tema que se pretende estudiar. En este apartado se pueden incluir tantos subapartados como sea necesario.
+
+Metodología
+
+Pasos que hay que seguir para conseguir los objetivos del trabajo, incorporando las técnicas y herramientas necesarias para resolver el problema.
+
+Planteamiento y decisión sobre soluciones alternativas
+
+El nombre de este apartado se debe elegir en función del trabajo que se lleve a cabo. Este apartado puede constar de diversos apartados y subapartados, según el criterio del autor o autora y de las consideraciones del trabajo que se desarrolla.
+
+Desarrollo de la solución o soluciones escogidas
+
+El nombre de este apartado se debe elegir en función del trabajo que se lleve a cabo. Este apartado puede constar de diversos apartados y subapartados, según el criterio del autor o autora y de las consideraciones del trabajo se desarrolla.
+
+Resumen del presupuesto y/o estudio de viabilidad económica
+
+En función del tipo de trabajo, el presupuesto puede ser el coste técnico de redacción del proyecto (honorarios profesionales) o bien el coste de ejecución del proyecto (precios unitarios, estado de mediciones y presupuesto).
+
+En este apartado solamente hay que incluir el resumen del presupuesto, es decir, el coste final. El desglose detallado del presupuesto se debe incluir en el documento “Presupuesto”.
+
+En función del tipo de trabajo, también se debe incluir un estudio de viabilidad económica.
+
+Análisis y valoración de las implicaciones ambientales y sociales
+
+Análisis y valoración resumidas de como el proyecte y/o estudio llevado a cabo en el trabajo tiene en cuenta y/o mejora diferentes aspectos ambientales y de temática social.
+
+Podéis encontrar una guía de cómo redactar este apartado en el siguiente enlace:
+
+https://eseiaat.upc.edu/ca/curs-actual/treballs-fi-estudis/docs/guia-avaluacio-impacte-ambiental-i-social-eseiaat.pdf
+
+Conclusiones
+
+Cumple la función de síntesis final y se elabora a partir de la interpretación de los resultados conseguidos. La conclusión suele ser breve y se debe relacionar directamente con los objetivos del trabajo. 
+
+También se deberán incluir aquí las recomendaciones de continuación del trabajo y la planificación y programación del trabajo futuro propuesto.
+
+Referencias
+
+Conjunto de documentos consultados y citados a lo largo del trabajo. 
+
+Podéis encontrar buenas prácticas para citar y generar las referencias bibliográficas en el siguiente enlace:
+
+https://guies.bibliotecnica.upc.edu/com-citar/

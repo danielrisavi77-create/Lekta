@@ -1,0 +1,892 @@
+1
+GUIDE DES THÈSES
+D’EXERCICE DE MÉDECINE***
+PROCÉDURES ADMINISTRATIVES ET CONSIGNES
+POUR LA RÉALISATION ET LA SOUTENANCE DE THÈSE
+Contact Administratif :
+Médecine générale : Bureau 3 ème cycle Médecine Générale
+3ecyclemedg.sssv@uvsq.fr
+Téléphone : 01 70 42 92 91
+Autres Spécialités : Bureau 3 ème cycle spécialités
+3ecyclemedspe.sssv@uvsq.fr
+Téléphone : 01 70 42 94 80
+*** Textes de référence : article R632 - 22 du code de l’éducation relatif à la soutenance de thèse
+et composition du jury.
+Décret 2013 - 756 du 19 août 2013 relatif aux dispositions réglementaires des livres 6 et 7 du code
+de l’éducation.
+Article 5 du décret 87 - 31 du 20 janvier 1987 relatif au conseil national des Universités pour les
+disciplines médicales, odontologiques et pharmaceutiques.
+Arrêté du 12 avril 2017 portant sur l’organisation du 3 e cycle des études de médecine
+Arrêté du 2 septembre 2020 modifiants plusieurs arrêtés relatifs à l’organisation du 3 e cycle des
+études de médecine, de pharmacie et d’odontologie
+Version du 06 Janvier 2026
+
+2
+TABLE DES MATIERES
+PREAMBULE ............................................................................................................................................................. 3
+I. REGLEMENT DE SOUTENANCE DE THESE ............................................................................................................... 3
+A/ PREALABLES A LA SOUTENANCE DE THESE .......................................................................................................................... 3
+B/ CHOIX DU DIRECTEUR DE THESE ....................................................................................................................................... 6
+C/ COMPOSITION DU JURY ................................................................................................................................................. 6
+D/ SOUTENANCE DE LA THESE ............................................................................................................................................. 7
+1/ Lieu de soutenance ...................................................................................................................................... 7
+2/ Déroulé de la soutenance .......................................................................................................................... 7
+E/ DELIBERATION DU JURY.................................................................................................................................................. 7
+F/ RETRAIT DE L’ATTESTATION DE REUSSITE............................................................................................................................ 8
+G/ DIFFUSION DE LA THESE ................................................................................................................................................. 8
+H/ RETRAIT DU DIPLOME DEFINITIF ...................................................................................................................................... 8
+I/ PLAGIAT ...................................................................................................................................................................... 8
+J/ INTELLIGENCE ARTIFICIELLE GENERATIVE ................................................................................................................ 9
+K/ SIGNALEMENT, CONSERVATION ET DIFFUSION ..................................................................................................................... 9
+L/ SPECIFICITE DES THESES EN COLLABORATION ..................................................................................................................... 10
+M/ SPECIFICITE DE LA MEDECINE GENERALE .......................................................................................................................... 10
+II. PRESENTATION DE LA THESE .............................................................................................................................. 11
+A/ REGLES DE PRESENTATION GENERALE ............................................................................................................................. 11
+1/ Le papier ........................................................................................................................................................ 11
+2/ La lisibilité ..................................................................................................................................................... 11
+3/ Les illustrations ........................................................................................................................................... 11
+4/ La pagination .............................................................................................................................................. 11
+5/ La reliure ....................................................................................................................................................... 12
+B/ PAGE DE COUVERTURE ET PAGE DE TITRE ......................................................................................................................... 12
+1/ La présentation ............................................................................................................................................ 12
+2/Conseils de rédaction ................................................................................................................................ 13
+C/ LES DEDICACES ET REMERCIEMENTS ................................................................................................................................ 13
+D/ LA TABLE DES MATIERES............................................................................................................................................... 13
+III. CORPS DE LA THESE ........................................................................................................................................... 14
+A/ ETAT DE L’ART ........................................................................................................................................................... 14
+B/ ARTICLE .................................................................................................................................................................... 14
+C/ CONCLUSION GENERALE............................................................................................................................................... 15
+D/ANNEXES .................................................................................................................................................................. 15
+E/ REFERENCES .............................................................................................................................................................. 15
+III. DOCUMENTS ET ANNEXES ................................................................................................................................. 16
+A/ DOCUMENTS D’AIDE A LA REFLEXION .............................................................................................................................. 16
+
+3
+PREAMBULE
+« La thèse est un travail de recherche ou un ensemble de travaux approfondis qui relèvent de la
+spécialité préparée. Elle est rédigée par l’étudiant et peut porter sur un thème spécifique de
+recherche clinique ou fondamentale. »
+Le sujet doit traiter de la spécialité du DES de l’étudiant. Il doit être approuvé par le coordinateur
+local de la spécialité. Ce sujet doit être déterminé AU PLUS TARD avant la fin du deuxième
+semestre validé de la phase d’approfondissement.
+Pour les étudiants de médecine générale dont la durée de formation est de 3 ans (promotions
+2022 et antérieures), l’étudiant choisit son sujet AU PLUS TARD avant la fin de la dernière phase
+de formation (phase d’approfondissement).
+I. REGLEMENT DE SOUTENANCE DE THESE
+La thèse doit être soutenue AVANT la fin de la phase d’approfondissement 1.
+Pour les étudiants de médecine générale dont la durée de formation est de 3 ans (promotions
+2022 et antérieures), la thèse est soutenue AU PLUS TARD 3 ans après la validation de la dernière
+phase (phase d’approfondissement).
+A/ PREALABLES A LA SOUTENANCE DE THESE
+Pour pouvoir soutenir sa thèse, l’étudiant doit obligatoirement réaliser :
+a) Son inscription universitaire
+S’inscrire administrativement pour l’année universitaire en cours avant le 31 octobre, date limite
+des soutenances de thèse.
+b) Les démarches administratives préalables à la soutenance
+L’étudiant accomplit toutes les formalités administratives dans son université d’inscription.
+Tous les documents à fournir sont directement accessibles ou téléchargeables sur le site de l’UFR
+Simone Veil - Santé. Ils sont à adresser au bureau des thèses en format PDF, une annexe par
+document PDF, à l’exception de l’annexe 4 destinée à la bibliothèq ue qui doit être fournie au
+format word. Si le Président de thèse appartient à une autre université, le dossier de l’étudiant
+sera transmis par le bureau des thèses à l’Université du Président.
+1 Extrait de l’article 59 de l’arrêté du 12 avril 2017 :
+
+4
+Résumé des démarches administratives
+* Fin de 1ere année de phase d’approfondissement (PhA1), pour les promotions 2023 et
+ultérieures.
+Pour les promotions 2022 et antérieures, la demande d’engagement de préparation et de
+soutenance de thèse est à rendre avec la demande d’autorisation de soutenance de thèse, 2
+mois avant la soutenance.
+POUR LES JURYS COMPOSÉS PAR L'UNIVERSITÉ
+Choix de la date de soutenance
+L’étudiant doit contacter la secrétaire de sa spécialité ( cf . page de garde) afin de déterminer une
+date disponible pour la soutenance de thèse .
+L’inscription à une date de soutenance de thèse sera concomitante à la demande du permis
+d’imprimer. Une fois tous les éléments de cette demande complétés (à l’exception de la date de
+soutenance), la date de soutenance pourra être retenue et le permis d’im primer complété avec
+cette date.
+
+5
+ATTENTION : L’étudiant s’engage à respecter sa date de soutenance sauf cas exceptionnel, laissé
+à l’appréciation de la commission des thèses. En cas de non - respect de la date prévue, le candidat
+se verra contraint de s’inscrire à une nouvelle date disponible.
+Demande de permis d’imprimer
+La demande de permis d’imprimer doit être complétée et envoyée avec votre manuscrit en
+format PDF au secrétariat de votre spécialité. La gestionnaire l’enverra à votre président de jury
+pour lecture et signature.
+Impression et dépôt de la thèse
+L’impression de la thèse est à la charge de l’étudiant. Elle ne doit être faite qu’après la délivrance
+du permis d’imprimer.
+L’imprimeur est laissé au choix du candidat.
+L’étudiant dépose au secrétariat de sa spécialité :
+o 3 exemplaires de sa thèse imprimée (format 21 x 29.7) pour la bibliothèque
+o 1 exemplaire du formulaire d’enregistrement de thèse soutenue ( cf . annexe 4 ) signé au
+format Word
+Les thèses sont envoyées au format PDF à tous les membres du jury par l’administration,
+copie à l’étudian t. Si les membres du jury souhaitent un exemplaire papier de la thèse, il est à
+la charge de l’étudiant de lui faire parvenir.
+Ces formalités concernent tous les étudiants inscrits à l’UFR S. VEIL - Santé y compris ceux
+qui soutiennent leur thèse dans une autre faculté.
+POUR LES JURYS COMPOSES PAR L’ETUDIANT :
+L’étudiant compose son jury en accord avec son directeur de thèse.
+Il communique au bureau des thèses de l’UFR Simone Veil - Santé :
+- La composition de son jury (statut, Nom et Prénom de chaque membre)
+- L’Université d’origine de son Président de jury
+- L’adresse mail de son Président de jury
+- L’annexe 2 remplie et signée
+Il réserve la salle auprès de la gestionnaire de scolarité de l’Université de son président et
+communique ses coordonnées au bureau des thèses de l’UFR Simone Veil - Santé .
+La demande de permis d’imprimer doit être complétée et envoyée avec votre manuscrit en
+format PDF au secrétariat de votre spécialité. La gestionnaire l’enverra à votre président de jury
+avec le document de plagiat pour lecture et signature.
+
+6
+Une fois le permis signé par le Président de jury puis l a Doyen ne de l’UFR Simone Veil - Santé,
+l’étudiant :
+- Envoie sa thèse en format PDF à l’ensemble de son jury. Il demande par la même
+occasion quels membres souhaitent un exemplaire papier en plus du format
+PDF
+- Envoie l’annexe 4 (formulaire à destination de la BU) signée en format Word au
+bureau des thèses
+- Imprime sa thèse en 3 exemplaires qu’il fait parvenir au bureau des thèses
+- Imprime le nombre d’exemplaires demandés par les membres du jury et leur
+envoie
+Le bureau des thèses de l’UFR Simone Veil - Santé échange directement avec le bureau des thèses
+de l’Université où l’étudiant soutient pour transmettre les documents de soutenance.
+B/ CHOIX DU DIRECTEUR DE THESE
+L’étudiant envisageant de préparer sa thèse doit trouver un directeur de thèse. Le directeur de
+thèse doit être titulaire d’un doctorat de l’université française, il n’est pas obligatoirement un
+enseignant.
+Dans le cas où le directeur de thèse n’est pas de la spécialité de DES de l’étudiant, il est vivement
+conseillé de s’adjoindre d’un co - directeur qui le soit.
+Le directeur de thèse aide l’étudiant à définir le sujet de thèse, l’accompagne dans la réalisation
+des démarches éthiques et réglementaires inhérentes à la recherche, participe aux corrections et
+à l’analyse des résultats. Enfin il prépare la soutenance a vec l’étudiant et participe au jury.
+Le directeur de thèse peut appartenir à une université autre que celle où l’étudiant est inscrit. Il
+doit également, dans ce cas, faire partie du jury.
+C/ COMPOSITION DU JURY
+Il est composé d'au moins 3 membres dont le président du jury sauf en cas de co - direction de
+thèse où il devra être composé de 4 membres (Président de jury, directeur de thèse, co - directeur
+et 1 autre membre). Le président de jury doit être un professeur des universités titulaire des
+disciplines médicales (PU - PH, PU - MG).
+D’autres membres peuvent être invités au jury si nécessaire. Ex : lorsque le travail de thèse a été
+également dirigé par un docteur d’une autre discipline (ex : psychologie, histoire, philosophie, ...),
+ce co - directeur est également invité à participer au jury.
+Au moins un des membres du jury doit être de la spécialité du candidat.
+
+7
+Le candidat et les membres du jury reçoivent une convocation par mail.
+Un arrêté de composition de jury est établi.
+ATTENTION : La séance sera annulée si le quorum n’est pas atteint.
+D/ SOUTENANCE DE LA THESE
+1/ LIEU DE SOUTENANCE
+La thèse doit être soutenue dans un lieu Universitaire : l’UFR Simone Veil - Santé, un amphithéâtre
+d’hôpital universitaire ou une salle dédiée d’une maison de santé pluriprofessionnelle universitaire.
+Les thèses en distanciel nécessitent un accord préalable de la commission des thèses et la
+nécessité du distanciel dûment justifiée.
+2/ DEROULE DE LA SOUTENANCE
+20 minutes : Exposé oral et public sur le sujet de la thèse
+La présentation peut se faire assis ou debout, elle se fait obligatoirement sur support
+informatique. Le matériel (ordinateur PC et vidéoprojecteur) est fourni par la faculté. Il est
+nécessaire de venir 15 à 20 minutes avant l’heure du début de la séance a fin de tester le matériel.
+Aucune présentation ne sera faite sans le support informatique (PowerPoint ou équivalent) qui
+aide à la lisibilité et à la compréhension des différents sujets abordés.
+La présentation du travail ne consiste PAS à lire les diapositives, mais à les commenter.
+20 minutes : Questions des membres du jury.
+Une tenue correcte est exigée lors de la soutenance de thèse.
+Il est conseillé d’organiser une ou plusieurs répétitions de soutenance avec le directeur de thèse
+et de faire des essais pour s’assurer du bon fonctionnement du matériel informatique.
+E/ DELIBERATION DU JURY
+Lorsque plusieurs étudiants soutiennent auprès du même jury, la délibération de ce jury n’a lieu
+qu’après la dernière soutenance. Les serments sont prêtés après la délibération.
+Le jury peut admettre la thèse, avec la mention " honorable ", "très honorable " ou " très honorable
+avec félicitations du jury " et décider de l'attribution d'une médaille de " bronze " ou " argent " si le
+travail de thèse est jugé publiable par le jury ou a fait l’objet d’un article publié dans une revue
+médicale avec comité de lecture.
+
+8
+Le jour de la soutenance, le Président du jury autorise la reproduction de la thèse.
+Dans le cas où le jury souhaite faire l’introduction de corrections dans la thèse, l’étudiant dispose,
+à cette fin, d’un délai de trois mois. Au plus tard à l’expiration de ce délai, il dépose au bureau des
+thèses, la thèse corrigée. Sur avis du Président du jury, le Directeur de l’UFR autorise alors la
+reproduction de la thèse.
+Il est très important de bien retenir que lorsque des modifications – même mineures – sont
+demandées, la diffusion de la thèse ne sera effectuée qu’une fois ces modifications apportées.
+F/ RETRAIT DE L’ATTESTATION DE REUSSITE
+L’attestation de soutenance de thèse pourra être délivrée par la scolarité une fois la
+reproduction de la thèse autorisée.
+Ces attestations seront exigées lors de l’inscription au Conseil de l’Ordre des Médecins.
+G/ DIFFUSION DE LA THESE
+Le dépôt de la thèse est une obligation réglementaire tandis que la diffusion du texte intégral est
+soumise à la réglementation de chaque UFR. Le choix de l’UFR Simone Veil - Santé est de rendre
+les travaux de thèse accessibles à tous.
+En cas de refus de diffusion d’un travail de thèse, l’étudiant devra faire une demande argumentée.
+Cette demande sera étudiée par la commission des thèses et sa décision validée en conseil d’UFR.
+Un retour de cette décision sera fait à l’étudiant.
+H/ RETRAIT DU DIPLOME DEFINITIF
+Dans le mois qui suit l’autorisation de reproduction de la thèse, les diplômes seront édités et
+seront remis une fois le DES validé.
+A la demande de l’étudiant, les diplômes sont remis en main propre ou courrier postal. En cas
+de courrier postal, le recommandé avec accusé de réception est obligatoire. Les frais de cet
+envoi sont à la charge de l’étudiant.
+I/ PLAGIAT
+Le plagiat est une violation de la propriété intellectuelle d’un auteur. Il est défini comme tel dans
+l’article L122 - 4 du Code de la propriété intellectuelle : « Toute représentation ou reproduction
+intégrale ou partielle faite sans le consentement de l’auteur […] est illicite. Il en est de même pour
+
+9
+la traduction, l’adaptation ou la transformation, l’arrangement ou la reproduction par un art ou un
+procédé quelconque. »
+Selon l’article L335 - 2 de ce même code : « Toute édition d'écrits (…) au mépris des lois et
+règlements relatifs à la propriété des auteurs, est une contrefaçon et toute contrefaçon est un
+délit. La contrefaçon en France d'ouvrages publiés en France ou à l'étranger est punie de trois
+ans d'emprisonnement et de 30 0 000 euros d'amende. »
+Ainsi, tout texte qui reprend un article scientifique ou un manuscrit, qu’il s’agisse d’un copier -
+coller, d’une traduction ou d’une paraphrase, doit être référencé.
+Les thèses seront examinées par un logiciel anti - plagiat afin de s’assurer de l’absence de plagiat
+dans le document. Ces données sont remises au président du jury.
+J/ INTELLIGENCE ARTIFICIELLE GENERATIVE
+L’IA générative peut être utilisée comme un outil d’aide à la rédaction, à la reformulation, à la
+structuration ou à la synthèse d’informations. Cependant, elle ne doit en aucun cas se substituer
+à l’analyse critique et à la réflexion personnelle de l’étud iant.
+L’IA générative peut être utilisée dans les cas suivants : aide à la structuration, aide à la rédaction
+(reformulation de phrases, amélioration du style rédactionnel sans altérer le fond du propos),
+synthèse d’informations (résumé d’articles scientifiques, extraction d’idées principales), aide à la
+relecture et correction, aide à la traduction, assistance à la génération et à la relecture de code
+informatique, aide au choix et accompagnement dans l’utilisation de tests statistiques.
+L’IA générative ne doit pas être utilisée dans les cas suivants : fabrication ou altération de
+données, plagiat et non - attribution des sources, remplacement de la réflexion critique.
+Toute utilisation de l’IA générative doit être signalée : l’annexe 7 du présent guide doit être
+complétée et apparaître dans le manuscrit de la thèse (y compris en l’absence d’utilisation de
+l’IA générative).
+K / SIGNALEMENT, CONSERVATION ET DIFFUSION
+Les thèses soutenues sont signalées :
+o Dans le catalogue de la bibliothèque de l’université de soutenance
+o Dans le catalogue des thèses de la b ibliothèque inter universitaire de s anté
+o Dans le Sudoc, catalogue collectif français des bibliothèques de l'enseignement supérieur
+o Éventuellement dans certaines bases de données spécialisées ou sur des sites Internet
+universitaires ou professionnels
+
+10
+L / SPECIFICITE DES THESES EN COLLABORATION
+Lorsque la méthode rend nécessaire la présence de deux ou plusieurs chercheurs pour réaliser un
+travail de qualité (étude qualitative, méta - analyse…), il est possible de réaliser le travail de thèse
+à plusieurs. Un accord de la commission des thèses est ob ligatoire avant de débuter le travail.
+Pour cela, une demande argumentée (type d’étude, description de la méthode, répartition des
+rôles de la conception de l’étude à l’analyse des données) doit être adressée au contact
+administratif concerné qui transmett ra cette demande à la commission des thèses. Cette
+demande devra préciser les noms des étudiants et du ou des directeurs de thèses et devra être
+signée par le directeur de thèse principal (Annexe 6). La commission donnera son avis sous deux
+mois. Si la dem ande n’est pas suffisamment argumentée, l’étudiant devra reformuler sa demande,
+avec un nouveau délai d’attente de deux mois supplémentaires pour obtenir l’avis final de la
+commission.
+Dans le cadre de ces thèses en collaboration, chacun doit rédiger sa propre thèse et réaliser ses
+démarches administratives . L’état de l’art et la conclusion générale doivent être personnels,
+l’article peut être commun (les articles de chacune des deux thèses peuvent être identiques), avec
+les noms des auteurs précisés dans chacun des ouvrages.
+La soutenance de thèse peut être commune. Les séances de questions seront individuelles et
+chacun devra justifier lors de la soutenance de son implication dans le projet.
+M/ SPECIFICITE DE LA MEDECINE GENERALE
+Pour les étudiants dont le DES de médecine générale est de 3 ans (promotions 2022 et
+antérieures), deux fiches thèses sont demandées :
+o Une première en fin de phase socle pour déterminer le thème de la recherche avec une
+ébauche de la méthode
+o Une seconde en fin de phase d’approfondissement détaillant l’objectif et la méthode
+utilisée détaillée
+Pour les étudiants dont la durée du DES est supérieure à 3 ans, une fiche thèse de fin de phase
+socle est demandée . Ces fiches thèses sont directement transmises par le département de
+médecine générale aux étudiants de médecine générale.
+
+11
+II. PRESENTATION DE LA THESE
+A/ REGLES DE PRESENTATION GENERALE
+1/ LE PAPIER
+Utiliser un papier au grammage d’usage courant (80 g au minimum), blanc.
+Utiliser un format A4 (210 x 297 mm), obligatoire pour le texte et recommandé pour les
+illustrations.
+NB : Il est possible d’imprimer en recto - verso. Il n’y a pas de limite de nombre de pages.
+2/ LA LISIBILITE
+Pour permettre une bonne lecture, il est indispensable de :
+o Taper le texte en interligne 1,5 (les notes de bas de page peuvent être tapées en simple
+interligne). Dans le cas d’un travail utilisant une méthode qualitative, les verbatims joints
+en annexe peuvent être imprimés en simple interligne et avec une police plus petite que
+le corps du text e ;
+o Justifier le texte ;
+o Laisser une marge suffisante : 2,5 cm à gauche et à droite ; 1,5 cm minimum en haut et 2
+cm minimum en bas ;
+o Taper en police de taille 12 ;
+o Utiliser une police lisible sans empâtement (Arial ou Calibri).
+3/ LES ILLUSTRATIONS
+Il est possible d’insérer, dans le corps de la thèse ou en annexe, des graphiques, tableaux, cartes
+et photographies référencés si issus de publications ou ouvrages antérieurs. Ces illustrations
+doivent être numérotées dans l’ordre d’apparition et les numé ros doivent être rappelés dans le
+texte.
+Tous les exemplaires édités devront obligatoirement comporter les mêmes illustrations.
+Il est préférable d’éviter les couleurs claires ou les photographies peu contrastées qui nuisent à la
+reprographie.
+4/ LA PAGINATION
+La pagination doit commencer dès la page de titre même si elle peut n’apparaître qu’à partir de
+la table des matières. Elle est continue et s’achève en dernière page, englobant annexes,
+
+12
+illustrations et bibliographie. Les numéros sont dactylographiés de préférence en bas à droite de
+chaque page.
+5/ LA RELIURE
+Elle doit être solide et thermocollée. Ne seront pas acceptées par la bibliothèque les thèses reliées
+par des spirales, des agrafes ou des réglettes.
+B/ PAGE DE COUVERTURE ET PAGE DE TITRE
+La 1ère de couverture d’une thèse est la copie cartonnée de la page de titre (cf. annexe 5 ).
+La 4 ème de couverture est la dernière page, toujours cartonnée. Elle contient les résumés en
+français et en anglais (abstract) ainsi que les mots clés MeSH.
+Ces pages ne sont pas paginées.
+1/ LA PRESENTATION
+La couverture, doit être de couleur claire (blanc, crème ou pastel) pour permettre sa
+reprographie.
+La 1 ère de couverture et la page de titre se suivent directement. Elles contiennent des informations
+indispensables au signalement de la thèse et il convient de suivre le modèle contenu dans le
+règlement (Annexe 5).
+L'université qui doit être indiquée est celle où est inscrit le candidat, soit Université Versailles –
+St Quentin - en - Yvelines , même si la thèse est soutenue dans une autre université.
+Il convient de prévoir un emplacement pour l’ année (à gauche) et pour le numéro qui sera
+attribué à la thèse par la bibliothèque (N° à droite) au - dessus de la mention Thèse pour le diplôme
+d'Etat de docteur en médecine ».
+o Les noms propres : le nom de famille est saisi en MAJUSCULES et le prénom est saisi en
+minuscules.
+Pour le nom de l’auteur : c’est le nom sous lequel sera signalée la thèse. Il est préférable
+de ne saisir qu’un seul prénom à la suite du nom.
+Pour les femmes mariées , la règle administrative ( Circulaire du 28 juin 1986 : Dénomination des
+personnes dans les documents administratifs ) veut que soit utilisé d’abord le nom de naissance ,
+suivi éventuellement du nom de femme mariée entre parenthèses. Les mentions « épouse » ou
+« née » ne sont pas recommandées.
+L’étudiant(e) marié(e) qui désire accoler le nom de son époux(se), indique uniquement le nouveau
+nom composé (ex : DURAN - LEFOUR OU JOLIOT - CURIE)
+
+13
+Les deux noms seront indexés et interrogeables dans les catalogues.
+o Pour les noms du président du jury et du/des directeur(s) de thèse : ils doivent figurer en
+entier (NOM et prénom) et sont précédés du titre éventuel (professeur, docteur, etc.). S’il
+y a deux directeurs, il convient de retenir le directeur principal.
+Il n’est pas obligatoire de citer les autres membres du jury sur la page de couverture et la page
+de titre.
+Enfin le diplôme préparé doit être mentionné : DES suivi de la spécialité
+2/CONSEILS DE REDACTION
+Il est important que le titre de la thèse apporte une information précise et pertinente. Chaque
+mot significatif du titre est indexé et interrogeable dans la base de données.
+Pour information, il est généralement considéré qu’un titre ne doit pas comporter plus de 17 mots.
+Le résumé doit comporter au maximum 300 mots. Il doit être précis et significatif. Il doit respecter
+le format « IMRAD » (Français /Anglais)
+Les mots clés suivent le résumé. Ils sont au nombre de 4 (minimum) à 8 (maximum). Ils
+appartiennent au MeSH. Ils sont choisis en accord avec le directeur de thèse en fonction de leur
+pertinence. Ils aideront la bibliothèque à indexer la thèse d’après les répertoires de mots clés en
+usage dans le Sudoc (catalogue collectif des bibliothèques universitaires de France), d’où l’intérêt
+de demander également conseil à un bibliothécaire.
+C/ LES DEDICACES ET REMERCIEMENTS
+Il est bien sûr recommandé de remercier les personnes qui ont participé à l’élaboration de la
+thèse :
+o Le président du jury ;
+o Les membres du jury ;
+o Le ou les directeurs de thèse ;
+o Le personnel accompagnant le stage ; etc.
+D/ LA TABLE DES MATIERES
+Lisible et aérée, elle doit comporter :
+o La liste des titres des chapitres (divisions et subdivisions avec leur numéro), accompagnés
+de leur pagination ;
+o La liste des documents annexés à la thèse, inclus dans la pagination ;
+o La bibliographie.
+Les figures et illustrations insérées dans le texte feront l’objet de tables séparées avec leurs titres
+et leur pagination.
+
+14
+III. CORPS DE LA THESE
+La thèse doit être rédigée en français.
+Le corps de la thèse est divisé en ensembles hiérarchisés : parties subdivisées en chapitres,
+chapitres composés de sous - chapitres, eux - mêmes composés de paragraphes. Il se compose des
+parties suivantes :
+o Etat de l’art
+o Article
+o Conclusion générale
+A/ ETAT DE L’ART
+L’état de l’art est l’introduction générale du sujet de la thèse. Il doit comprendre :
+o Une mise au point sur le sujet de recherche, la justification de ce travail (intérêt attendu
+pour la discipline)
+o La question de recherche
+o La méthode utilisée pour répondre à cette question
+o La présentation de la base de données (dans le cas d’une étude sur une base de données
+préexistante)
+B/ ARTICLE
+L’article sera présenté sous forme d’un article scientifique au format IMRAD :
+● Introduction (état des connaissances et pourquoi l’équipe s’est intéressée au sujet)
+Elle doit décrire le contexte, comporter des références précédentes en rapport avec le sujet,
+exposer la problématique ou les lacunes en lien avec le sujet. L’objectif principal, les objectifs
+secondaires et les hypothèses de recherche doivent figurer en f in d’introduction.
+● Méthodes (comment l’équipe a fait pour répondre à la question de recherche)
+Elle doit comporter une partie sur la population étudiée, le recueil de données, l’analyse des
+données, les critères de jugement, les tests statistiques, les logiciels utilisés, les comités d’éthique
+ou de protection des personnes sollicitées.
+A chaque partie de la méthode décrite doit correspondre un résultat dans le paragraphe résultat.
+● Résultats
+
+15
+Le plus détaillé possible, les résultats d’analyse statistique doivent être reportés dans le texte ou
+sous formes de tableaux, avec les valeurs des p ou les intervalles de confiance. Pour les articles
+de recherche qualitative, les verbatims exemplaires doi vent être présents dans le corps du texte,
+entre guillemets et en italique.
+Il ne doit pas y avoir de résultats dont la méthode n’a pas été explicitée.
+● Discussion
+Elle commence par l’analyse des résultats principaux, suivie par la comparaison avec la littérature
+existante. Les forces et les faiblesses de l’étude doivent figurer dans une partie distincte, et les
+implications futures de ce travail ferment la discussio n.
+● Conclusion
+Il ne s’agit pas d’un résumé des résultats et de la discussion. La conclusion doit mettre en avant
+les implications des résultats pour la pratique ou la recherche future.
+En cas de choix d’une revue pour publication, l’article pourra être rédigé selon les
+recommandations aux auteurs de cette revue. En l’absence de choix de revue, l’article doit
+répondre aux règles suivantes : 30 000 caractères maximum (espaces, références, tables et
+figures inclus) ; la discussion doit représenter entre un tiers et la moitié de l’article.
+C/ CONCLUSION GENERALE
+La conclusion générale reprend l’intérêt de l’étude, son résultat principal et l’implication de ce
+résultat (une page et demie maximum).
+D/ANNEXES
+Peuvent être proposés en annexe :
+o Des documents utilisés pour la rédaction
+o Des résultats intéressants du travail réalisé
+o Les avis des comités d’éthique et/ou de protection des personnes
+Ils seront paginés et listés à la fin de la table des matières.
+E/ REFERENCES
+Les références bibliographiques répondent au standard de la revue visée pour publication. En
+l’absence de publication prévue, elles doivent être libellées au format Vancouver.
+
+16
+III. DOCUMENTS ET ANNEXES
+A/ DOCUMENTS D’AIDE A LA REFLEXION
+Cela permet de réfléchir aux différentes tâches à accomplir :
+CHOIX DU THÈME ET DU SUJET :
+→ Quels sont les domaines qui vous intéressent et dans le domaine choisi,
+quels sont les thèmes qui vous motivent particulièrement ?
+→ Le sujet doit être pertinent, et ne pas avoir déjà été traité, toutefois
+vous pouvez reprendre un sujet de thèse existant et le traiter soit avec
+un autre éclairage, soit vérifier que les précédentes hypothèses restent
+valides ou sont désuètes.
+→ Une première étude bibliographique permet de dégager l’intérêt de la
+problématique et son caractère novateur et permet de voir si ce sujet
+n’a pas été traité.
+→ Il est une condition qui est primordiale, c’est la faisabilité du sujet avec
+les moyens et le temps imparti.
+JUSTIFICATIONS :
+→ Il faut une justification du choix du thème choisi. Vous devez pouvoir
+expliquer ce qui vous motive dans le projet que vous envisagez.
+→ Vous devez savoir ce qui est connu (prévalence, incidence, morbidité,
+mortalité, facteurs prédictifs, etc.), et ce qui est à découvrir.
+QUESTIONS :
+→ Une recherche documentaire et une lecture de la littérature sont
+indispensables pour vous permettre de mettre en lumière les bonnes
+questions (le meilleur moyen de bien percevoir, dès le début, le
+cheminement intellectuel et méthodologique de la thèse est de
+formuler sous la forme interrogative le thème que l’on a choisi).
+→ Recherchez les mots qui décrivent le mieux le thème de votre thèse et
+à partir de là, vous allez balayer les banques de données à la
+bibliothèque et sur Internet.
+→ Ensuite, compilez les articles dont le contenu est pertinent pour le sujet
+de votre thèse.
+→ Puis sélectionnez les articles utiles pour la thèse et ceux dont la
+crédibilité ne peut être mise en doute.
+OBJECTIFS :
+→ À l’issue de votre recherche documentaire, définissez votre objectif
+principal et éventuellement un ou des objectifs secondaires.
+→ Parmi les questions que vous avez formulées, vous vous proposez de
+répondre à certaines d’entre elles.
+MÉTHODE :
+→ Choisissez un moyen adapté pour le recueil des données.
+→ Ce recueil doit être faisable.
+→ Tout d’abord, vous décrivez votre matériel d’étude : les critères
+d'inclusion, de non - inclusion, la taille de l'échantillon, etc.
+→ Puis votre intervention ou votre observation : vous décrivez les
+techniques employées, quand, pendant combien de temps, où, quels
+appareils, quels produits, pour une revue de littérature, précisez les
+grilles de lecture utilisées et les items que vous avez analysés.
+→ Si vous utilisez un questionnaire, il doit être précis. Il est bon de faire
+une épreuve de faisabilité et de le faire valider par un méthodologiste
+et vous devrez le mettre en annexe.
+
+17
+ANNEXE 1
+DEMANDE D’ENGAGEMENT DE PRÉPARATION DE THÈSE
+LE CANDIDAT
+Je soussigné(e),
+Nom et prénom :...................................................................................................
+N° étudiant : ..............................
+m’engage dans la préparation de la thèse d’exercice en Médecine à l’U.F.R. S imone V eil – S anté
+dont le sujet est le suivant :
+..............................................................................................................................................................................................................
+..............................................................................................................................................................................................................
+...........................................................................
+LE DIRECTEUR DE THESE
+Encadrant 1 :
+Après avoir pris connaissance des règlements en vigueur,
+Je soussigné(e), ………………………………..………………………………………………….................
+en qualité de (spécialité, titre universitaire si applicable) : ............................................................. ......
+en fonction à l’U.F.R. de (si applicable) : ..............................................................................................
+Encadrant 2 (optionnel) :
+Après avoir pris connaissance des règlements en vigueur,
+Je soussigné(e), ………………………………..………………………………………………….................
+en qualité de (spécialité, titre universitaire si applicable) : ............................................................. ......
+en fonction à l’U.F.R. de (si applicable) : …..........................................................................................
+S’ENGAGE(NT) À DIRIGER LA THÈSE QUE :
+M ou Mme ........................................................................................................................... s’engage à soutenir dans le
+but d’obtenir le DIPL Ô ME DE DOCTEUR EN MÉDECINE
+Discipline : .............................................................................................................................................
+L’étudiant
+Date :
+Signature :
+Le Directeur de la thèse
+Date :
+Signature :
+Annexe 1 à ajouter en pièce justificative lors de l’inscription administrative en 2 ème année de phase d’approfondissement.
+Si elle n’est pas complète, elle doit être ajoutée incomplète à l’inscription et renvoyée ultérieurement à la scolarité dès
+signature du directeur de thèse.
+
+18
+ANNEXE 2
+SOUTENANCE DE THÈSE
+DEMANDE D'AUTORISATION DE SOUTENANCE
+Je soussigné(e), sollicite l’autorisation de soutenir ma thèse d’exercice en Médecine à
+l’U.F.R. de ……………………………………………………..
+Nom et prénom :...................................................................................................
+N° étudiant : ..............................
+Adresse :................................................................................................................ ............ ............
+........................................................................................................................................ ............
+Titre de la Thèse :
+..............................................................................................................................................................................................................
+........................................................................................................................
+Directeur de thèse :
+Je soussigné(e)…………………………………... ..........................atteste avoir lu, encadré et validé le contenu de
+cette thèse pour soutenance à la date du : ………………..
+L’étudiant Le Directeur de la thèse
+Date : Date :
+Signature : Signature :
+ACCORD D'AUTORISATION DE SOUTENANCE (à préremplir par le candidat)
+L a Doyen ne de l’UFR S imone Veil - S anté accorde au Pr .......................................…………................................
+en qualité de Professeur des Universités (P.U - M.G / P.U - P.H.) en fonction à l'U.F.R.
+………………………………………….. la présidence du jury de : M ou
+Mme ………………………………………….………………………………………….
+dans le but d'obtenir le DIPLÔME D'ETAT DE DOCTEUR EN MÉDECINE
+L a doyen ne
+Date :
+Signature :
+
+19
+ANNEXE 3
+DEMANDE DE PERMIS D’IMPRIMER
+ACADÉMIE DE VERSAILLES
+UNIVERSITÉ DE VERSAILLES SAINT - QUENTIN - EN - YVELINES
+U F R Simone Veil - Santé
+ANNÉE …….. N°
+THESE
+POUR LE DIPLÔME
+D’ETAT DE DOCTEUR EN MÉDECINE
+D.E.S. …………………………….
+PAR
+Nom Prénom
+Né le
+TITRE :
+Présentée et soutenue publiquement le
+Vu et Permis d’imprimer
+L a Doyen ne Le Président du jury Le Président de l’Université
+Pr Marie ESSIG Pr Pr Loïc JOSSERAN
+
+20
+ANNEXE 4
+FORMULAIRE D’ENREGISTREMENT POUR LA BIBLIOTHÈQUE
+A fournir dans son intégralité en un exemplaire au format Word à adresser au contact
+administratif de la spécialité concernée
+ÉTABLISSEMENT Université de Versailles Saint - Quentin en Yvelines
+___________________________________________
+À REMPLIR PAR L’ÉTUDIANT (correctement accentué)
+1. AUTEUR *
+NOM DE NAISSANCE :
+PRÉNOM(S) :
+NOM D’USAGE :
+NOM FIGURANT SUR LA PUBLICATION :
+DATE DE NAISSANCE (Format JJMMAAAA) :
+________________________________________________________
+2. ADRESSE
+N° et RUE :
+CODE POSTAL : PAYS :
+VILLE :
+ADRESSE ÉLECTRONIQUE (facultatif) :
+________________________________________________________
+3. DATE DE SOUTENANCE (Format JJMMAAAA) :
+________________________________________________________
+4. DIRECTEUR DE THÈSE
+SPÉCIALITÉ :
+NOM et Prénom :
+________________________________________________________
+
+21
+TITRE DE LA THÈSE EN FRANÇAIS : Transcrire en toutes lettres les symboles spéciaux.
+(*) Les informations demandées sur ce formulaire sont destinées, à l’exception de l’adresse, à la
+constitution du catalogue collectif du Sudoc. Le Sudoc a fait l’objet d’une déclaration à la CNIL
+(arrêté du 10 septembre 1991 : publié au Journal Officiel du 1er octobre 1991).
+Le droit d’accès et de rectification prévu par la loi n° 78 – 17 du 6 janvier 1978 relative à
+l’informatique, aux fichiers et aux libertés ne concerne que les informations de la première page de
+ce formulaire. Il peut s’exercer auprès de : Agence bibliogra phique de l’enseignement supérieur –
+BP 84308 / 34193 MONTPELLIER CEDEX 5 www.abes.fr . 01- 09 - 2006
+RÉSUMÉ DE LA THÈSE EN FRANÇAIS
+Chaque cadre doit contenir un résumé de 300 mots maximum. En cas de dépassement, la
+coupure sera automatique.
+Le doctorant adresse son texte sous forme électronique selon les recommandations de la
+bibliothèque
+
+22
+TITRE DE LA THÈSE EN ANGLAIS : Transcrire en toutes lettres les symboles spéciaux
+RÉSUMÉ DE LA THÈSE EN ANGLAIS
+PROPOSITION DE MOTS - CLÉS (en Français et en MeSH) :
+1 5
+2 6
+3 7
+4 8
+AUTORISATIONS :
+J’autorise la diffusion de ma thèse au format papier via le prêt entre bibliothèques :
+☐ OUI
+☐ NON
+En cas de refus de diffusion, merci de le justifier ici. Le refus de diffusion doit être argumenté.
+
+23
+DATE ET SIGNATURE (MANUSCRITE) DE L’AUTEUR
+________________________________________________________
+À REMPLIR PAR L’ADMINISTRATION
+CORRECTIONS : une possibilité uniquement
+☐ Pas de correction demandée
+☐ Thèse corrigée dans le délai de 3 mois après la soutenance
+☐ Thèse non corrigée dans le délai de 3 mois après la soutenance
+APRÈS VÉRIFICATION, DATE et CACHET DE L’ADMINISTRATION
+
+24
+ANNEXE 5
+MODELE DE PRESENTATION DE LA PAGE DE COUVERTURE POUR LA THESE
+ANNEE …… N°
+THESE
+pour le DIPLOME D’ETAT de
+DOCTEUR EN MEDECINE
+D.E.S. de : ………………………………
+Par :
+Née / Né le…………… à ………………
+Présentée & soutenue publiquement le…………………………
+À l’Université de Versailles Quentin-en-Yvelines
+JURY :
+Président : Pr/Pre …………………………………………………… ………………….
+Directeur : Pr/Pre Dr/Dre ………………………………………………………….
+Membres : Pr/Pre Dr/Dre …………………………………………………………
+Pr/Pre Dr/Dre …………………………………………………………
+Pr/Pre Dr/Dre …………………………………………………………
+NOM …………………………. Prénom …………………..
+TITRE :
+
+25
+ANNEXE 6
+DEMANDE D’AUTORISATION DE TRAVAIL DE THÈSE EN COLLABORATION
+LES CANDIDATS
+Etudiant 1 :
+Nom et prénom :...................................................................................................
+Etudiant 2 :
+Nom et prénom : ...................................................................................................
+LE(S) DIRECTEUR(S) DE THESE
+Nom et prénom du directeur de thèse principal : …………………………………………………
+Fonction : ………………………………………………………………………………………………
+Nom et prénom du deuxième directeur de thèse : ………………………………………………..
+Fonction : ………………………………………………………………………………………………
+PROJET DE RECHERCHE
+O BJECTIF ( S ) :
+METHODE :
+(merci de décrire de manière précise la méthode, la répartition des rôles de chaque étudiant de la conception
+de l’étude à l’analyse des données afin de justifier le travail en collaboration)
+S IGNATURES DES ETUDIANTS S IGNATURE DU DIRECTEUR
+DE THESE PRINCIPAL
+AVIS DE LA COMMISSION DES THESES
+Attention : La commission des thèses ne se prononce pas sur la validité du sujet par rapport à la spécialité
+de l’étudiant, mais autorise la réalisation de ce travail de recherche par plusieurs étudiants, en collaboration.
+La commission des thèses autorise un travail de thèse en collaboration :
+☐ Oui
+☐ Non
+S IGNATURES DU RESPONSABLE DE LA COMMISSION DES THESES
+
+26
+ANNEXE 7
+D ECLARATION D’UTILISATION D’UNE INTELLIGENCE ARTIFICIELLE GENERATIVE
+(A AJOUTER DANS VOTRE THESE)
+Lors de la rédaction de ce manuscrit, j’ai eu recours à une intelligence artificielle générative :
+☐ Oui ☐ Non
+Si oui, celle - ci a été utilisée uniquement pour les usages suivants :
+1. Aide à la structuration du manuscrit : élaboration de plans détaillés et suggestions
+d’organisation des idées.
+☐ Oui ☐ Non
+2. Aide à la rédaction : reformulation de phrases et amélioration du style rédactionnel, sans
+modification du contenu scientifique.
+☐ Oui ☐ Non
+3. Synthèse d’informations : résumé d’articles scientifiques et extraction des idées
+principales, avec vérification systématique des sources.
+☐ Oui ☐ Non
+4. Aide à la relecture et à la correction : vérification de la grammaire, de l’orthographe et de
+la syntaxe.
+☐ Oui ☐ Non
+5. Aide à la traduction : du français vers une autre langue ou d’une autre langue vers le
+français.
+☐ Oui ☐ Non
+6. Assistance à la génération et à la relecture de code informatique.
+☐ Oui ☐ Non
+7. Aide au choix des tests statistiques et accompagnement méthodologique, sans réalisation
+directe des analyses statistiques.
+☐ Oui ☐ Non
+8. Je certifie que l’intelligence artificielle générative n’a pas été utilisée pour fabriquer des
+données de recherche ni pour conduire des enquêtes.
+Aucune analyse statistique n’a été réalisée par une IA générative.
+Aucune donnée personnelle, sensible ou confidentielle ne lui a été transmise.
+☐ Oui ☐ Non
+9. Logiciel ou plateforme utilisé(e) et version :
+..............................................................................................................
+
+27
+ANNEXE 7
+CHARTE D’UTILISATION DE L’IA GENERATIVE
+(NE PAS L A METTRE DANS VOTRE THESE)
+Charte d'utilisation de l'intelligence artificielle générative pour la rédaction des travaux
+académiques dans les études en santé
+Préambule
+Rédiger soi-même des articles, rapports, mémoires et thèses développe les capacités de raisonnement
+critique, intellectuel et scientifique, de démonstration et d’argumentation, essentielles aux métiers de
+santé. Cette compétence indispensable doit être évaluée chez les futurs professionnels de santé en
+formation et maintenue tout long de la vie.
+L’essor de l’intelligence artificielle (IA) générative offre des opportunités nouvelles en matière de
+rédaction, de synthèse et d’analyse des données scientifiques, mais aussi en ouvrant des perspectives
+inédites en santé. Toutefois, son usage doit être encadré afin de garantir l’intégrité scientifique, la
+traçabilité et l’identification des sources, et le développement des compétences critiques des étudiants.
+Cette charte de la Conférence des Doyennes et des Doyens de Médecine définit les principes d’un usage
+responsable de l’IA générative dans le cadre des travaux en cours et en fin d’études.
+Elle s’inscrit dans une réflexion plus large sur l’évolution des pratiques académiques à l’ère numérique.
+L’usage de l’IA générative soulève en effet des enjeux multiples : éthiques, avec la nécessité de préserver
+le secret professionnel face à des interfaces apparemment neutres ; écologiques, en raison du coût
+énergétique et de la consommation d’eau importants de chaque requête ; et scientifiques, compte tenu
+des limites inhérentes à ces outils, souvent entraînés sur des données biaisées ou peu contextualisées.
+Elle expose également à d’autres risques : perte de maîtrise sur la propriété intellectuelle, opacité des
+processus, fiabilité incertaine des contenus générés et reproduction de stéréotypes culturels ou cognitifs.
+Ces dérives potentielles imposent une vigilance particulière à toutes les étapes de l’utilisation, tant pour
+les étudiants que pour leurs encadrants.
+1. Principes généraux
+Tout manquement à ces principes engage la responsabilité individuelle de l’étudiant.
+1.1. Usage complémentaire et non substitutif
+Le principe d’usage complémentaire et non substitutif précise que l’IA générative doit être employée
+uniquement comme un outil d’assistance pour structurer, reformuler, synthétiser ou enrichir la rédaction,
+sans jamais remplacer la réflexion critique, l’effort intellectuel original de l’étudiant et la créativité.
+1.2. Respect des exigences académiques et scientifiques
+Le principe de respect des exigences académiques et scientifiques stipule que l’utilisation de l’IA
+générative doit garantir le maintien de la rigueur méthodologique, de l’intégrité éthique et de l’originalité
+intellectuelle propres aux travaux universitaires, sans altérer la validité des analyses ni la fiabilité des
+sources utilisées.
+1.3. Transparence et traçabilité
+Le principe de transparence et de traçabilité impose que toute utilisation de l’IA générative soit clairement
+documentée dans le travail final, que ce soit au sein d’une section spécifique, en annexe ou dans
+l’introduction, en détaillant précisément les outils mobilisés et les modalités d’usage : version exacte du
+modèle exploité (numéro de version ou date de déploiement), fournisseur du service et paramètres de
+génération activés lors de la session.
+
+28
+1.4. Respect des règles des structures d’accueil
+Le principe de conformité aux politiques institutionnelles impose que l’étudiant adhère strictement aux
+chartes, directives et règlements propres aux structures d’accueil (universités, laboratoires ou
+entreprises) en particulier lorsqu’elles encadrent ou proscrivent l’usage de l’IA dans des contextes
+sensibles ou confidentiels.
+2. Usages autorisés et encadrés
+L’IA générative peut être mobilisée pour accompagner les étudiants dans plusieurs étapes clés de leur
+travail académique :
+• Aide à la structuration des documents en proposant des plans détaillés et en suggérant une
+organisation cohérente des idées ;
+• Aide à la rédaction en reformulant des phrases et en améliorant le style rédactionnel sans en
+altérer le contenu ;
+• Aide à synthétiser des informations issues d’articles scientifiques en extrayant les idées
+principales, à condition que l’étudiant vérifie systématiquement l’exactitude des sources ;
+• Aide à la relecture et à la correction en identifiant les erreurs grammaticales et orthographiques
+;
+• Aide à la traduction du Français vers une autre langue ou d’une autre langue vers le Français ;
+• Aide à la génération et la relecture de code informatique ;
+• Aide au choix de tests statistiques en fournissant des explications sur leurs conditions d’utilisation,
+leur pertinence et leur mise en œuvre.
+3. Usages interdits et précautions
+L’emploi de l’IA générative est formellement proscrit dès lors qu’il conduit à la fabrication ou à l’altération
+de données cliniques, statistiques ou scientifiques sans fondement factuel, tout comme il est interdit de
+publier des résultats inventés ou manipulés.
+Il est également défendu d’exploiter ces outils pour commettre un plagiat ou pour omettre l’attribution
+des sources : l’étudiant demeure tenu de vérifier rigoureusement l’authenticité et la traçabilité des
+informations produites par l’IA, au lieu de se limiter à reproduire mécaniquement un contenu généré.
+L’IA ne peut en aucun cas se substituer à la réflexion critique ; elle ne saurait être mobilisée pour élaborer
+la problématique, conduire les analyses, formuler les interprétations ou rédiger les conclusions sans une
+validation et un approfondissement personnels.
+Toute contribution de l’IA doit être clairement signalée et justifiée dans le document final.
+Il est interdit de saisir des données à caractère personnel, sensible ou confidentiel (qu’il s’agisse
+d’informations sur des patients, des étudiants ou des membres du personnel) dans des plateformes non
+sécurisées et non souveraines. Par « non sécurisées », on entend les outils ne garantissant pas la
+confidentialité, la non-indexation des données, ni la non-réutilisation commerciale ou algorithmique des
+contenus saisis. Les utilisateurs doivent se référer aux conditions d’utilisation et aux politiques de
+confidentialité avant tout usage.
+Les étudiants sont tenus de se conformer aux dispositions du Règlement Général sur la Protection des
+Données (RGPD) et à la loi Informatique et Libertés, de respecter les recommandations et les mises en
+garde de la Commission Nationale de l’Informatique et des Libertés (CNIL), ainsi que d’observer toute
+autre réglementation nationale ou européenne applicable à la protection des données personnelles et à
+la sécurité des systèmes d’information. Ces dispositions légales et réglementaires constituent un socle
+minimal de protection et de responsabilité pour toute utilisation de l’IA générative dans un contexte
+académique ou clinique.
+4. Responsabilités engagées
+4.1. Responsabilités de l’étudiant
+L’étudiant assume la responsabilité première de valider l’exactitude des informations générées par
+l’intelligence artificielle : il doit faire preuve d’une vigilance constante face aux hallucinations, biais
+
+29
+cognitifs et algorithmiques susceptibles d’affecter les résultats produits, en conservant une maîtrise
+suffisante du sujet pour détecter et corriger toute erreur de raisonnement, approximation ou
+interprétation erronée émanant de l’outil.
+Il lui incombe de citer rigoureusement les sources ayant contribué aux contenus obtenus via l’IA
+générative et de signaler clairement, dans une section dédiée de son document, l’usage de ces
+technologies.
+Avant toute utilisation, l’étudiant doit consulter son directeur de mémoire ou de thèse afin de convenir
+des modalités d’emploi de l’IA adaptées aux exigences méthodologiques et scientifiques de son projet,
+l’accord explicite de l’encadrant servant de guide pour intégrer l’outil de manière appropriée dans son
+processus de travail
+4.2. Responsabilités du directeur de rapport, mémoire ou thèse
+Le directeur de mémoire ou de thèse porte la responsabilité de définir, en concertation avec l’étudiant,
+les modalités d’intégration de l’IA générative dans le projet de recherche, en veillant à ce qu’elles
+respectent les exigences méthodologiques, déontologiques et réglementaires en vigueur, notamment le
+RGPD et les recommandations de la CNLIL.
+Il doit accompagner l’étudiant dans l’acquisition des compétences nécessaires à l’évaluation critique des
+productions générées par ces outils, en proposant, par exemple, une formation à la détection des biais
+algorithmiques et à la validation des sources.
+Le directeur s’assure que l’usage de l’IA fait l’objet d’une traçabilité rigoureuse.
+Enfin, il demeure garant de l’intégrité scientifique du travail final soumis.
+4.3. Responsabilités de l’institution
+La mise en œuvre de la présente charte doit s’accompagner d’un programme structuré de sensibilisation
+et de formation destiné tant aux étudiants qu’aux encadrants afin d’appréhender les potentialités et les
+limites de l’IA générative, ainsi que les enjeux éthiques qu’elle soulève.
+Ces actions pédagogiques ont pour objectif d’instaurer une culture partagée de l’IA, de renforcer la
+capacité d’analyse critique face aux propositions automatisées et de prévenir les risques de dérives, tels
+que le plagiat, les biais algorithmiques, l’opacité des sources ou la désinformation.
+Un guide de référence élaboré à l’échelle nationale viendra compléter la charte en fournissant une
+présentation synthétique de l’IA générative, de ses mécanismes de fonctionnement, des risques associés
+et des bonnes pratiques recommandées. Ce document, conçu comme une ressource commune, devra
+être accessible à l’ensemble des étudiants et des encadrants pour garantir un accompagnement éclairé
+et un usage raisonné de l’outil dans tous les travaux universitaires
+5. Modalités de contrôle et sanctions
+▪ Détection et évaluation : En fonction des organisations locales, les travaux pourront être soumis à
+des outils de détection du plagiat et à une analyse approfondie en cas de doute sur leur originalité.
+▪ Sanctions en cas de non-respect : Toute utilisation frauduleuse de l’IA (plagiat, falsification de
+données, absence de mention de l’usage de l’IA) pourra entraîner :
+o Un refus du rapport, du mémoire ou de la thèse.
+o Une convocation devant une commission disciplinaire.
+o Des sanctions pouvant aller jusqu’à l’exclusion en cas de fraude avérée.
+6. Conclusion
+La présente charte se veut avant tout un cadre vivant et évolutif, conçu pour encadrer de manière
+rigoureuse l’intégration de l’IA générative au sein des travaux académiques en santé. Elle réaffirme le
+rôle central de la réflexion critique et de la démarche scientifique, souligne la vigilance nécessaire et le
+besoin de formation inhérents à l’usage de l’IA générative, tout en reconnaissant l’apport indéniable de
+ces outils pour optimiser la structuration, la rédaction, la synthèse ou l’analyse de données. À terme,
+cette démarche vise non seulement à prévenir les dérives, mais aussi à habiliter les futurs professionnels
+de santé à exploiter judicieusement ces innovations, au service de la qualité des formations, de la rigueur
+des publications scientifiques et de l’amélioration continue des soins aux patients.

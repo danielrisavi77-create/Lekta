@@ -3617,8 +3617,7 @@
    "ustanova": "Conservatorio di Musica “B. Maderna – G. Lettimi”",
    "jedinica": "Cijela ustanova",
    "vrste": [
-    "završni",
-    "magistarski"
+    "završni"
    ],
    "pravila": {
     "font": {
@@ -3731,8 +3730,7 @@
    "ustanova": "Conservatorio di Musica G.F. Ghedini",
    "jedinica": "Cijela ustanova",
    "vrste": [
-    "završni",
-    "magistarski"
+    "završni"
    ],
    "pravila": {
     "font": {
@@ -4009,8 +4007,7 @@
    "ustanova": "Pontificia Facoltà Teologica di Sicilia",
    "jedinica": "Cijela ustanova",
    "vrste": [
-    "magistarski",
-    "doktorski"
+    "magistarski"
    ],
    "pravila": {
     "font": {
@@ -4130,9 +4127,7 @@
    "ustanova": "Seminario Arcivescovile di Milano",
    "jedinica": "Facoltà Teologica",
    "vrste": [
-    "završni",
-    "magistarski",
-    "seminarski"
+    "magistarski"
    ],
    "pravila": {
     "font": {

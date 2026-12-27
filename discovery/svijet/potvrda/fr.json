@@ -790,8 +790,7 @@
    "ustanova": "Université de Toulon",
    "jedinica": "Cijela ustanova",
    "vrste": [
-    "magistarski",
-    "seminarski"
+    "magistarski"
    ],
    "pravila": {
     "velicina": {

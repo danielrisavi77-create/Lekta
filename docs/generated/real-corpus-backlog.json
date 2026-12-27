@@ -1,7 +1,7 @@
 {
   "generatedFrom": "docs/generated/faculty-matrix.json",
-  "totalProfiles": 1728,
-  "profilesWithoutSample": 1723,
+  "totalProfiles": 2127,
+  "profilesWithoutSample": 2122,
   "entries": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -5140,6 +5140,552 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "es-bsm-universitat-pompeu-fabra-alumni-diplomski",
+      "unitId": "es-bsm-universitat-pompeu-fabra-alumni",
+      "facultyLabel": "es-bsm-universitat-pompeu-fabra-alumni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-bsm-universitat-pompeu-fabra-esecretaria-diplomski",
+      "unitId": "es-bsm-universitat-pompeu-fabra-esecretaria",
+      "facultyLabel": "es-bsm-universitat-pompeu-fabra-esecretaria",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-bsm-universitat-pompeu-fabra-sve-diplomski",
+      "unitId": "es-bsm-universitat-pompeu-fabra-sve",
+      "facultyLabel": "es-bsm-universitat-pompeu-fabra-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-conservatori-superior-de-musica-de-castello-sve-zavrsni",
+      "unitId": "es-conservatori-superior-de-musica-de-castello-sve",
+      "facultyLabel": "es-conservatori-superior-de-musica-de-castello-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni",
+      "unitId": "es-conservatorio-superior-de-musica-de-cordoba-sve",
+      "facultyLabel": "es-conservatorio-superior-de-musica-de-cordoba-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-diplomski",
+      "unitId": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+      "facultyLabel": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-zavrsni",
+      "unitId": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+      "facultyLabel": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-cita-doktorski",
+      "unitId": "es-universidad-autonoma-de-barcelona-cita",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-cita",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-contrasenya-doktorski",
+      "unitId": "es-universidad-autonoma-de-barcelona-contrasenya",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-contrasenya",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-faculty-of-economics-doktorski",
+      "unitId": "es-universidad-autonoma-de-barcelona-faculty-of-economics",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-faculty-of-economics",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-faculty-of-economics-zavrsni",
+      "unitId": "es-universidad-autonoma-de-barcelona-faculty-of-economics",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-faculty-of-economics",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-serveis-doktorski",
+      "unitId": "es-universidad-autonoma-de-barcelona-serveis",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-serveis",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-sve-doktorski",
+      "unitId": "es-universidad-autonoma-de-barcelona-sve",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-autonoma-de-barcelona-webs-doktorski",
+      "unitId": "es-universidad-autonoma-de-barcelona-webs",
+      "facultyLabel": "es-universidad-autonoma-de-barcelona-webs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-murcia-escuelaidiomas-diplomski",
+      "unitId": "es-universidad-catolica-de-murcia-escuelaidiomas",
+      "facultyLabel": "es-universidad-catolica-de-murcia-escuelaidiomas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-murcia-escuelaidiomas-zavrsni",
+      "unitId": "es-universidad-catolica-de-murcia-escuelaidiomas",
+      "facultyLabel": "es-universidad-catolica-de-murcia-escuelaidiomas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-murcia-iradio-diplomski",
+      "unitId": "es-universidad-catolica-de-murcia-iradio",
+      "facultyLabel": "es-universidad-catolica-de-murcia-iradio",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-murcia-iradio-zavrsni",
+      "unitId": "es-universidad-catolica-de-murcia-iradio",
+      "facultyLabel": "es-universidad-catolica-de-murcia-iradio",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-murcia-sve-diplomski",
+      "unitId": "es-universidad-catolica-de-murcia-sve",
+      "facultyLabel": "es-universidad-catolica-de-murcia-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-murcia-sve-zavrsni",
+      "unitId": "es-universidad-catolica-de-murcia-sve",
+      "facultyLabel": "es-universidad-catolica-de-murcia-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-doktorski",
+      "unitId": "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3",
+      "facultyLabel": "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-alcala-ciencias-zavrsni",
+      "unitId": "es-universidad-de-alcala-ciencias",
+      "facultyLabel": "es-universidad-de-alcala-ciencias",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-alcala-derecho-zavrsni",
+      "unitId": "es-universidad-de-alcala-derecho",
+      "facultyLabel": "es-universidad-de-alcala-derecho",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-alcala-educacion-zavrsni",
+      "unitId": "es-universidad-de-alcala-educacion",
+      "facultyLabel": "es-universidad-de-alcala-educacion",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-alcala-farmacia-zavrsni",
+      "unitId": "es-universidad-de-alcala-farmacia",
+      "facultyLabel": "es-universidad-de-alcala-farmacia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-alicante-facultad-de-derecho-zavrsni",
+      "unitId": "es-universidad-de-alicante-facultad-de-derecho",
+      "facultyLabel": "es-universidad-de-alicante-facultad-de-derecho",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-ccmaryambientales-zavrsni",
+      "unitId": "es-universidad-de-cadiz-ccmaryambientales",
+      "facultyLabel": "es-universidad-de-cadiz-ccmaryambientales",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-ccsociales-diplomski",
+      "unitId": "es-universidad-de-cadiz-ccsociales",
+      "facultyLabel": "es-universidad-de-cadiz-ccsociales",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-ccsociales-zavrsni",
+      "unitId": "es-universidad-de-cadiz-ccsociales",
+      "facultyLabel": "es-universidad-de-cadiz-ccsociales",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-derecho-zavrsni",
+      "unitId": "es-universidad-de-cadiz-derecho",
+      "facultyLabel": "es-universidad-de-cadiz-derecho",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-economicas-zavrsni",
+      "unitId": "es-universidad-de-cadiz-economicas",
+      "facultyLabel": "es-universidad-de-cadiz-economicas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-filosofia-diplomski",
+      "unitId": "es-universidad-de-cadiz-filosofia",
+      "facultyLabel": "es-universidad-de-cadiz-filosofia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-nauticas-diplomski",
+      "unitId": "es-universidad-de-cadiz-nauticas",
+      "facultyLabel": "es-universidad-de-cadiz-nauticas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-cadiz-nauticas-zavrsni",
+      "unitId": "es-universidad-de-cadiz-nauticas",
+      "facultyLabel": "es-universidad-de-cadiz-nauticas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-granada-educacion-zavrsni",
+      "unitId": "es-universidad-de-granada-educacion",
+      "facultyLabel": "es-universidad-de-granada-educacion",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-granada-faciso-zavrsni",
+      "unitId": "es-universidad-de-granada-faciso",
+      "facultyLabel": "es-universidad-de-granada-faciso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-granada-facultad-de-psicologia-zavrsni",
+      "unitId": "es-universidad-de-granada-facultad-de-psicologia",
+      "facultyLabel": "es-universidad-de-granada-facultad-de-psicologia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-granada-faedumel-zavrsni",
+      "unitId": "es-universidad-de-granada-faedumel",
+      "facultyLabel": "es-universidad-de-granada-faedumel",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-granada-laborales-zavrsni",
+      "unitId": "es-universidad-de-granada-laborales",
+      "facultyLabel": "es-universidad-de-granada-laborales",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-granada-trabajosocial-zavrsni",
+      "unitId": "es-universidad-de-granada-trabajosocial",
+      "facultyLabel": "es-universidad-de-granada-trabajosocial",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-jaen-facultad-de-ciencias-experimentales-zavrsni",
+      "unitId": "es-universidad-de-jaen-facultad-de-ciencias-experimentales",
+      "facultyLabel": "es-universidad-de-jaen-facultad-de-ciencias-experimentales",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni",
+      "unitId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y",
+      "facultyLabel": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias-zavrsni",
+      "unitId": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias",
+      "facultyLabel": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni",
+      "unitId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo",
+      "facultyLabel": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-leon-facultad-de-ciencias-economicas-y-zavrsni",
+      "unitId": "es-universidad-de-leon-facultad-de-ciencias-economicas-y",
+      "facultyLabel": "es-universidad-de-leon-facultad-de-ciencias-economicas-y",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-leon-facultad-de-educacion-zavrsni",
+      "unitId": "es-universidad-de-leon-facultad-de-educacion",
+      "facultyLabel": "es-universidad-de-leon-facultad-de-educacion",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-malaga-facultad-de-ciencias-zavrsni",
+      "unitId": "es-universidad-de-malaga-facultad-de-ciencias",
+      "facultyLabel": "es-universidad-de-malaga-facultad-de-ciencias",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-malaga-facultad-de-estudios-sociales-y-diplomski",
+      "unitId": "es-universidad-de-malaga-facultad-de-estudios-sociales-y",
+      "facultyLabel": "es-universidad-de-malaga-facultad-de-estudios-sociales-y",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-malaga-facultad-de-estudios-sociales-y-zavrsni",
+      "unitId": "es-universidad-de-malaga-facultad-de-estudios-sociales-y",
+      "facultyLabel": "es-universidad-de-malaga-facultad-de-estudios-sociales-y",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-salamanca-adventia-zavrsni",
+      "unitId": "es-universidad-de-salamanca-adventia",
+      "facultyLabel": "es-universidad-de-salamanca-adventia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-salamanca-facultad-de-biologia-zavrsni",
+      "unitId": "es-universidad-de-salamanca-facultad-de-biologia",
+      "facultyLabel": "es-universidad-de-salamanca-facultad-de-biologia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-salamanca-facultad-de-educacion-zavrsni",
+      "unitId": "es-universidad-de-salamanca-facultad-de-educacion",
+      "facultyLabel": "es-universidad-de-salamanca-facultad-de-educacion",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-valladolid-facultad-de-comercio-y-zavrsni",
+      "unitId": "es-universidad-de-valladolid-facultad-de-comercio-y",
+      "facultyLabel": "es-universidad-de-valladolid-facultad-de-comercio-y",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-aero-diplomski",
+      "unitId": "es-universidad-de-vigo-aero",
+      "facultyLabel": "es-universidad-de-vigo-aero",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-aero-zavrsni",
+      "unitId": "es-universidad-de-vigo-aero",
+      "facultyLabel": "es-universidad-de-vigo-aero",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-bioloxia-zavrsni",
+      "unitId": "es-universidad-de-vigo-bioloxia",
+      "facultyLabel": "es-universidad-de-vigo-bioloxia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-fcced-zavrsni",
+      "unitId": "es-universidad-de-vigo-fcced",
+      "facultyLabel": "es-universidad-de-vigo-fcced",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-fccee-zavrsni",
+      "unitId": "es-universidad-de-vigo-fccee",
+      "facultyLabel": "es-universidad-de-vigo-fccee",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-fccxxt-zavrsni",
+      "unitId": "es-universidad-de-vigo-fccxxt",
+      "facultyLabel": "es-universidad-de-vigo-fccxxt",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-fcou-zavrsni",
+      "unitId": "es-universidad-de-vigo-fcou",
+      "facultyLabel": "es-universidad-de-vigo-fcou",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-fets-zavrsni",
+      "unitId": "es-universidad-de-vigo-fets",
+      "facultyLabel": "es-universidad-de-vigo-fets",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-mar-zavrsni",
+      "unitId": "es-universidad-de-vigo-mar",
+      "facultyLabel": "es-universidad-de-vigo-mar",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-vigo-teleco-zavrsni",
+      "unitId": "es-universidad-de-vigo-teleco",
+      "facultyLabel": "es-universidad-de-vigo-teleco",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-zaragoza-fecem-zavrsni",
+      "unitId": "es-universidad-de-zaragoza-fecem",
+      "facultyLabel": "es-universidad-de-zaragoza-fecem",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-zaragoza-magister-zavrsni",
+      "unitId": "es-universidad-de-zaragoza-magister",
+      "facultyLabel": "es-universidad-de-zaragoza-magister",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-de-zaragoza-medicina-zavrsni",
+      "unitId": "es-universidad-de-zaragoza-medicina",
+      "facultyLabel": "es-universidad-de-zaragoza-medicina",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-europea-miguel-de-cervantes-facultad-c04152-diplomski",
+      "unitId": "es-universidad-europea-miguel-de-cervantes-facultad-c04152",
+      "facultyLabel": "es-universidad-europea-miguel-de-cervantes-facultad-c04152",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-europea-miguel-de-cervantes-facultad-c04152-zavrsni",
+      "unitId": "es-universidad-europea-miguel-de-cervantes-facultad-c04152",
+      "facultyLabel": "es-universidad-europea-miguel-de-cervantes-facultad-c04152",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf-zavrsni",
+      "unitId": "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf",
+      "facultyLabel": "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-internacional-menendez-pelayo-sve-doktorski",
+      "unitId": "es-universidad-internacional-menendez-pelayo-sve",
+      "facultyLabel": "es-universidad-internacional-menendez-pelayo-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni",
+      "unitId": "es-universidad-nacional-de-educacion-a-distancia-escuela",
+      "facultyLabel": "es-universidad-nacional-de-educacion-a-distancia-escuela",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni",
+      "unitId": "es-universidad-pablo-de-olavide-facultad-de-ciencias",
+      "facultyLabel": "es-universidad-pablo-de-olavide-facultad-de-ciencias",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-epseb-diplomski",
+      "unitId": "es-universidad-politecnica-de-cataluna-epseb",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-epseb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-epseb-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-epseb",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-epseb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-epseb-zavrsni",
+      "unitId": "es-universidad-politecnica-de-cataluna-epseb",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-epseb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-epsem-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-epsem",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-epsem",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-epsevg-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-epsevg",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-epsevg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-eseiaat-diplomski",
+      "unitId": "es-universidad-politecnica-de-cataluna-eseiaat",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-eseiaat",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-eseiaat-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-eseiaat",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-eseiaat",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-eseiaat-zavrsni",
+      "unitId": "es-universidad-politecnica-de-cataluna-eseiaat",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-eseiaat",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-fib-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-fib",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-fib",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-fme-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-fme",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-fme",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-fnb-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-fnb",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-fnb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-foot-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-foot",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-foot",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-marq-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-marq",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-marq",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-sve-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-sve",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-cataluna-talent-doktorski",
+      "unitId": "es-universidad-politecnica-de-cataluna-talent",
+      "facultyLabel": "es-universidad-politecnica-de-cataluna-talent",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-valencia-ideas-diplomski",
+      "unitId": "es-universidad-politecnica-de-valencia-ideas",
+      "facultyLabel": "es-universidad-politecnica-de-valencia-ideas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-politecnica-de-valencia-ideas-zavrsni",
+      "unitId": "es-universidad-politecnica-de-valencia-ideas",
+      "facultyLabel": "es-universidad-politecnica-de-valencia-ideas",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-pompeu-fabra-giving-doktorski",
+      "unitId": "es-universidad-pompeu-fabra-giving",
+      "facultyLabel": "es-universidad-pompeu-fabra-giving",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "es-universidad-pompeu-fabra-sve-doktorski",
+      "unitId": "es-universidad-pompeu-fabra-sve",
+      "facultyLabel": "es-universidad-pompeu-fabra-sve",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "fer-seminarski",
       "unitId": "fer",
       "facultyLabel": "Fakultet elektrotehnike i računarstva",
@@ -5155,6 +5701,216 @@
       "profileId": "fpzg-novinarstvo-zavrsni-av",
       "unitId": "fpzg",
       "facultyLabel": "Fakultet političkih znanosti",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-american-university-of-paris-sve-diplomski",
+      "unitId": "fr-american-university-of-paris-sve",
+      "facultyLabel": "fr-american-university-of-paris-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-institut-national-des-sciences-appliquees-de-toulouse-doktorski",
+      "unitId": "fr-institut-national-des-sciences-appliquees-de-toulouse",
+      "facultyLabel": "fr-institut-national-des-sciences-appliquees-de-toulouse",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-diplomski",
+      "unitId": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+      "facultyLabel": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-zavrsni",
+      "unitId": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+      "facultyLabel": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-catholique-de-l-ouest-sve-diplomski",
+      "unitId": "fr-universite-catholique-de-l-ouest-sve",
+      "facultyLabel": "fr-universite-catholique-de-l-ouest-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-catholique-de-lyon-faculte-de-philosophie-doktorski",
+      "unitId": "fr-universite-catholique-de-lyon-faculte-de-philosophie",
+      "facultyLabel": "fr-universite-catholique-de-lyon-faculte-de-philosophie",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-catholique-de-lyon-faculte-de-theologie-doktorski",
+      "unitId": "fr-universite-catholique-de-lyon-faculte-de-theologie",
+      "facultyLabel": "fr-universite-catholique-de-lyon-faculte-de-theologie",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-cote-d-azur-ifmk-diplomski",
+      "unitId": "fr-universite-cote-d-azur-ifmk",
+      "facultyLabel": "fr-universite-cote-d-azur-ifmk",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-droit-doktorski",
+      "unitId": "fr-universite-d-artois-droit",
+      "facultyLabel": "fr-universite-d-artois-droit",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-egass-doktorski",
+      "unitId": "fr-universite-d-artois-egass",
+      "facultyLabel": "fr-universite-d-artois-egass",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-eia-doktorski",
+      "unitId": "fr-universite-d-artois-eia",
+      "facultyLabel": "fr-universite-d-artois-eia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-fsa-doktorski",
+      "unitId": "fr-universite-d-artois-fsa",
+      "facultyLabel": "fr-universite-d-artois-fsa",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-hgp-doktorski",
+      "unitId": "fr-universite-d-artois-hgp",
+      "facultyLabel": "fr-universite-d-artois-hgp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-langues-doktorski",
+      "unitId": "fr-universite-d-artois-langues",
+      "facultyLabel": "fr-universite-d-artois-langues",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-lettres-doktorski",
+      "unitId": "fr-universite-d-artois-lettres",
+      "facultyLabel": "fr-universite-d-artois-lettres",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-sciences-doktorski",
+      "unitId": "fr-universite-d-artois-sciences",
+      "facultyLabel": "fr-universite-d-artois-sciences",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-staps-doktorski",
+      "unitId": "fr-universite-d-artois-staps",
+      "facultyLabel": "fr-universite-d-artois-staps",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-d-artois-sve-doktorski",
+      "unitId": "fr-universite-d-artois-sve",
+      "facultyLabel": "fr-universite-d-artois-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-doktorski",
+      "unitId": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme",
+      "facultyLabel": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-candidatures-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-candidatures",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-candidatures",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-ent-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-ent",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-ent",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-mediacenter-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-mediacenter",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-mediacenter",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-sve-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-sve",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski",
+      "unitId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie",
+      "facultyLabel": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-toulon-seatech-diplomski",
+      "unitId": "fr-universite-de-toulon-seatech",
+      "facultyLabel": "fr-universite-de-toulon-seatech",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-toulon-sve-diplomski",
+      "unitId": "fr-universite-de-toulon-sve",
+      "facultyLabel": "fr-universite-de-toulon-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-de-tours-med-doktorski",
+      "unitId": "fr-universite-de-tours-med",
+      "facultyLabel": "fr-universite-de-tours-med",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-gustave-eiffel-sve-doktorski",
+      "unitId": "fr-universite-gustave-eiffel-sve",
+      "facultyLabel": "fr-universite-gustave-eiffel-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-doktorski",
+      "unitId": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de",
+      "facultyLabel": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-paris-nanterre-sve-doktorski",
+      "unitId": "fr-universite-paris-nanterre-sve",
+      "facultyLabel": "fr-universite-paris-nanterre-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-sorbonne-nouvelle-nation-doktorski",
+      "unitId": "fr-universite-sorbonne-nouvelle-nation",
+      "facultyLabel": "fr-universite-sorbonne-nouvelle-nation",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-sorbonne-nouvelle-planning-doktorski",
+      "unitId": "fr-universite-sorbonne-nouvelle-planning",
+      "facultyLabel": "fr-universite-sorbonne-nouvelle-planning",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "fr-universite-sorbonne-nouvelle-sve-doktorski",
+      "unitId": "fr-universite-sorbonne-nouvelle-sve",
+      "facultyLabel": "fr-universite-sorbonne-nouvelle-sve",
       "offeredOptionCount": 0
     },
     {
@@ -6475,6 +7231,1644 @@
       "profileId": "in-visvesvaraya-technological-university-vcetputtur-zavrsni",
       "unitId": "in-visvesvaraya-technological-university-vcetputtur",
       "facultyLabel": "in-visvesvaraya-technological-university-vcetputtur",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-accademia-di-belle-arti-di-sassari-sve-diplomski",
+      "unitId": "it-accademia-di-belle-arti-di-sassari-sve",
+      "facultyLabel": "it-accademia-di-belle-arti-di-sassari-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-accademia-di-belle-arti-di-sassari-sve-zavrsni",
+      "unitId": "it-accademia-di-belle-arti-di-sassari-sve",
+      "facultyLabel": "it-accademia-di-belle-arti-di-sassari-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-a-vivaldi-didattica-diplomski",
+      "unitId": "it-conservatorio-di-musica-a-vivaldi-didattica",
+      "facultyLabel": "it-conservatorio-di-musica-a-vivaldi-didattica",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-a-vivaldi-didattica-zavrsni",
+      "unitId": "it-conservatorio-di-musica-a-vivaldi-didattica",
+      "facultyLabel": "it-conservatorio-di-musica-a-vivaldi-didattica",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-a-vivaldi-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-a-vivaldi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-a-vivaldi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-a-vivaldi-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-a-vivaldi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-a-vivaldi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-diplomski",
+      "unitId": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa",
+      "facultyLabel": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-zavrsni",
+      "unitId": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa",
+      "facultyLabel": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-di-perugia-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-di-perugia-sve",
+      "facultyLabel": "it-conservatorio-di-musica-di-perugia-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-di-perugia-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-di-perugia-sve",
+      "facultyLabel": "it-conservatorio-di-musica-di-perugia-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-g-b-martini-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-g-b-martini-sve",
+      "facultyLabel": "it-conservatorio-di-musica-g-b-martini-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-g-b-martini-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-g-b-martini-sve",
+      "facultyLabel": "it-conservatorio-di-musica-g-b-martini-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-g-f-ghedini-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-g-f-ghedini-sve",
+      "facultyLabel": "it-conservatorio-di-musica-g-f-ghedini-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-girolamo-frescobaldi-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-girolamo-frescobaldi-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-giuseppe-verdi-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-giuseppe-verdi-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+      "facultyLabel": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-lucio-campiani-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-lucio-campiani-sve",
+      "facultyLabel": "it-conservatorio-di-musica-lucio-campiani-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-lucio-campiani-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-lucio-campiani-sve",
+      "facultyLabel": "it-conservatorio-di-musica-lucio-campiani-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-nino-rota-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-nino-rota-sve",
+      "facultyLabel": "it-conservatorio-di-musica-nino-rota-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-nino-rota-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-nino-rota-sve",
+      "facultyLabel": "it-conservatorio-di-musica-nino-rota-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski",
+      "unitId": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+      "facultyLabel": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni",
+      "unitId": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+      "facultyLabel": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-libera-universita-carlo-cattaneo-sve-diplomski",
+      "unitId": "it-libera-universita-carlo-cattaneo-sve",
+      "facultyLabel": "it-libera-universita-carlo-cattaneo-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-libera-universita-carlo-cattaneo-sve-zavrsni",
+      "unitId": "it-libera-universita-carlo-cattaneo-sve",
+      "facultyLabel": "it-libera-universita-carlo-cattaneo-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-libera-universita-internazionale-degli-studi-sociali-diplomski",
+      "unitId": "it-libera-universita-internazionale-degli-studi-sociali",
+      "facultyLabel": "it-libera-universita-internazionale-degli-studi-sociali",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-libera-universita-internazionale-degli-studi-sociali-zavrsni",
+      "unitId": "it-libera-universita-internazionale-degli-studi-sociali",
+      "facultyLabel": "it-libera-universita-internazionale-degli-studi-sociali",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski",
+      "unitId": "it-pontificia-facolta-teologica-di-sicilia-sve",
+      "facultyLabel": "it-pontificia-facolta-teologica-di-sicilia-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-pontificia-universita-della-santa-croce-facolta-388ccb-diplomski",
+      "unitId": "it-pontificia-universita-della-santa-croce-facolta-388ccb",
+      "facultyLabel": "it-pontificia-universita-della-santa-croce-facolta-388ccb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-pontificia-universita-della-santa-croce-facolta-388ccb-doktorski",
+      "unitId": "it-pontificia-universita-della-santa-croce-facolta-388ccb",
+      "facultyLabel": "it-pontificia-universita-della-santa-croce-facolta-388ccb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-pontificia-universita-della-santa-croce-facolta-80e336-diplomski",
+      "unitId": "it-pontificia-universita-della-santa-croce-facolta-80e336",
+      "facultyLabel": "it-pontificia-universita-della-santa-croce-facolta-80e336",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diplomski",
+      "unitId": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di",
+      "facultyLabel": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-doktorski",
+      "unitId": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di",
+      "facultyLabel": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-bessa-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-bessa",
+      "facultyLabel": "it-sapienza-universita-di-roma-bessa",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-bessa-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-bessa",
+      "facultyLabel": "it-sapienza-universita-di-roma-bessa",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-bessa-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-bessa",
+      "facultyLabel": "it-sapienza-universita-di-roma-bessa",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-chimica-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-chimica",
+      "facultyLabel": "it-sapienza-universita-di-roma-chimica",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-chimica-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-chimica",
+      "facultyLabel": "it-sapienza-universita-di-roma-chimica",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-chimica-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-chimica",
+      "facultyLabel": "it-sapienza-universita-di-roma-chimica",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-chirurgia-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-chirurgia",
+      "facultyLabel": "it-sapienza-universita-di-roma-chirurgia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-chirurgia-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-chirurgia",
+      "facultyLabel": "it-sapienza-universita-di-roma-chirurgia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-chirurgia-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-chirurgia",
+      "facultyLabel": "it-sapienza-universita-di-roma-chirurgia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-coris-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-coris",
+      "facultyLabel": "it-sapienza-universita-di-roma-coris",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-coris-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-coris",
+      "facultyLabel": "it-sapienza-universita-di-roma-coris",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-coris-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-coris",
+      "facultyLabel": "it-sapienza-universita-di-roma-coris",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dba-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dba",
+      "facultyLabel": "it-sapienza-universita-di-roma-dba",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dba-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dba",
+      "facultyLabel": "it-sapienza-universita-di-roma-dba",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dba-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dba",
+      "facultyLabel": "it-sapienza-universita-di-roma-dba",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dcgs-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dcgs",
+      "facultyLabel": "it-sapienza-universita-di-roma-dcgs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dcgs-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dcgs",
+      "facultyLabel": "it-sapienza-universita-di-roma-dcgs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dcgs-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dcgs",
+      "facultyLabel": "it-sapienza-universita-di-roma-dcgs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dctf-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dctf",
+      "facultyLabel": "it-sapienza-universita-di-roma-dctf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dctf-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dctf",
+      "facultyLabel": "it-sapienza-universita-di-roma-dctf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dctf-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dctf",
+      "facultyLabel": "it-sapienza-universita-di-roma-dctf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dei-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dei",
+      "facultyLabel": "it-sapienza-universita-di-roma-dei",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dei-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dei",
+      "facultyLabel": "it-sapienza-universita-di-roma-dei",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dei-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dei",
+      "facultyLabel": "it-sapienza-universita-di-roma-dei",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dff-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dff",
+      "facultyLabel": "it-sapienza-universita-di-roma-dff",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dff-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dff",
+      "facultyLabel": "it-sapienza-universita-di-roma-dff",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dff-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dff",
+      "facultyLabel": "it-sapienza-universita-di-roma-dff",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diaee-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-diaee",
+      "facultyLabel": "it-sapienza-universita-di-roma-diaee",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diaee-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-diaee",
+      "facultyLabel": "it-sapienza-universita-di-roma-diaee",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diaee-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-diaee",
+      "facultyLabel": "it-sapienza-universita-di-roma-diaee",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diap-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-diap",
+      "facultyLabel": "it-sapienza-universita-di-roma-diap",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diap-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-diap",
+      "facultyLabel": "it-sapienza-universita-di-roma-diap",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diap-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-diap",
+      "facultyLabel": "it-sapienza-universita-di-roma-diap",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dicea-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dicea",
+      "facultyLabel": "it-sapienza-universita-di-roma-dicea",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dicea-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dicea",
+      "facultyLabel": "it-sapienza-universita-di-roma-dicea",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dicea-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dicea",
+      "facultyLabel": "it-sapienza-universita-di-roma-dicea",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dicma-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dicma",
+      "facultyLabel": "it-sapienza-universita-di-roma-dicma",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dicma-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dicma",
+      "facultyLabel": "it-sapienza-universita-di-roma-dicma",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dicma-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dicma",
+      "facultyLabel": "it-sapienza-universita-di-roma-dicma",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diet-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-diet",
+      "facultyLabel": "it-sapienza-universita-di-roma-diet",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diet-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-diet",
+      "facultyLabel": "it-sapienza-universita-di-roma-diet",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-diet-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-diet",
+      "facultyLabel": "it-sapienza-universita-di-roma-diet",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dipantichita-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dipantichita",
+      "facultyLabel": "it-sapienza-universita-di-roma-dipantichita",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dipantichita-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dipantichita",
+      "facultyLabel": "it-sapienza-universita-di-roma-dipantichita",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dipantichita-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dipantichita",
+      "facultyLabel": "it-sapienza-universita-di-roma-dipantichita",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dipfilosofia-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dipfilosofia",
+      "facultyLabel": "it-sapienza-universita-di-roma-dipfilosofia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dipfilosofia-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dipfilosofia",
+      "facultyLabel": "it-sapienza-universita-di-roma-dipfilosofia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dipfilosofia-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dipfilosofia",
+      "facultyLabel": "it-sapienza-universita-di-roma-dipfilosofia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dippsi-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dippsi",
+      "facultyLabel": "it-sapienza-universita-di-roma-dippsi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dippsi-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dippsi",
+      "facultyLabel": "it-sapienza-universita-di-roma-dippsi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dippsi-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dippsi",
+      "facultyLabel": "it-sapienza-universita-di-roma-dippsi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disg-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-disg",
+      "facultyLabel": "it-sapienza-universita-di-roma-disg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disg-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-disg",
+      "facultyLabel": "it-sapienza-universita-di-roma-disg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disg-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-disg",
+      "facultyLabel": "it-sapienza-universita-di-roma-disg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disp-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-disp",
+      "facultyLabel": "it-sapienza-universita-di-roma-disp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disp-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-disp",
+      "facultyLabel": "it-sapienza-universita-di-roma-disp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disp-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-disp",
+      "facultyLabel": "it-sapienza-universita-di-roma-disp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disse-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-disse",
+      "facultyLabel": "it-sapienza-universita-di-roma-disse",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disse-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-disse",
+      "facultyLabel": "it-sapienza-universita-di-roma-disse",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-disse-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-disse",
+      "facultyLabel": "it-sapienza-universita-di-roma-disse",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmcm-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dmcm",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmcm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmcm-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dmcm",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmcm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmcm-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dmcm",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmcm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmm-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dmm",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmm-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dmm",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmm-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dmm",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmsp-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dmsp",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmsp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmsp-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dmsp",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmsp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmsp-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dmsp",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmsp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmtp-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dmtp",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmtp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmtp-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dmtp",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmtp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dmtp-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dmtp",
+      "facultyLabel": "it-sapienza-universita-di-roma-dmtp",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dpdcs-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dpdcs",
+      "facultyLabel": "it-sapienza-universita-di-roma-dpdcs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dpdcs-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dpdcs",
+      "facultyLabel": "it-sapienza-universita-di-roma-dpdcs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dpdcs-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dpdcs",
+      "facultyLabel": "it-sapienza-universita-di-roma-dpdcs",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dppss-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dppss",
+      "facultyLabel": "it-sapienza-universita-di-roma-dppss",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dppss-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dppss",
+      "facultyLabel": "it-sapienza-universita-di-roma-dppss",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dppss-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dppss",
+      "facultyLabel": "it-sapienza-universita-di-roma-dppss",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-droap-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-droap",
+      "facultyLabel": "it-sapienza-universita-di-roma-droap",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-droap-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-droap",
+      "facultyLabel": "it-sapienza-universita-di-roma-droap",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-droap-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-droap",
+      "facultyLabel": "it-sapienza-universita-di-roma-droap",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsb-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dsb",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsb-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dsb",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsb-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dsb",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsb",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsbmc-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dsbmc",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsbmc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsbmc-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dsbmc",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsbmc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsbmc-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dsbmc",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsbmc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsdra-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dsdra",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsdra",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsdra-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dsdra",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsdra",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsdra-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dsdra",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsdra",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsg-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dsg",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsg-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dsg",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsg-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dsg",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsge-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dsge",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsge",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsge-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dsge",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsge",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dsge-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dsge",
+      "facultyLabel": "it-sapienza-universita-di-roma-dsge",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dspmi-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dspmi",
+      "facultyLabel": "it-sapienza-universita-di-roma-dspmi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dspmi-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dspmi",
+      "facultyLabel": "it-sapienza-universita-di-roma-dspmi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dspmi-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dspmi",
+      "facultyLabel": "it-sapienza-universita-di-roma-dspmi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dss-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dss",
+      "facultyLabel": "it-sapienza-universita-di-roma-dss",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dss-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dss",
+      "facultyLabel": "it-sapienza-universita-di-roma-dss",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dss-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dss",
+      "facultyLabel": "it-sapienza-universita-di-roma-dss",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dst-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-dst",
+      "facultyLabel": "it-sapienza-universita-di-roma-dst",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dst-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-dst",
+      "facultyLabel": "it-sapienza-universita-di-roma-dst",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-dst-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-dst",
+      "facultyLabel": "it-sapienza-universita-di-roma-dst",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-ecodir-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-ecodir",
+      "facultyLabel": "it-sapienza-universita-di-roma-ecodir",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-ecodir-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-ecodir",
+      "facultyLabel": "it-sapienza-universita-di-roma-ecodir",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-ecodir-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-ecodir",
+      "facultyLabel": "it-sapienza-universita-di-roma-ecodir",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-iso-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-iso",
+      "facultyLabel": "it-sapienza-universita-di-roma-iso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-iso-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-iso",
+      "facultyLabel": "it-sapienza-universita-di-roma-iso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-iso-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-iso",
+      "facultyLabel": "it-sapienza-universita-di-roma-iso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-lcm-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-lcm",
+      "facultyLabel": "it-sapienza-universita-di-roma-lcm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-lcm-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-lcm",
+      "facultyLabel": "it-sapienza-universita-di-roma-lcm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-lcm-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-lcm",
+      "facultyLabel": "it-sapienza-universita-di-roma-lcm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-management-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-management",
+      "facultyLabel": "it-sapienza-universita-di-roma-management",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-management-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-management",
+      "facultyLabel": "it-sapienza-universita-di-roma-management",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-management-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-management",
+      "facultyLabel": "it-sapienza-universita-di-roma-management",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-mat-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-mat",
+      "facultyLabel": "it-sapienza-universita-di-roma-mat",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-mat-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-mat",
+      "facultyLabel": "it-sapienza-universita-di-roma-mat",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-mat-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-mat",
+      "facultyLabel": "it-sapienza-universita-di-roma-mat",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-memotef-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-memotef",
+      "facultyLabel": "it-sapienza-universita-di-roma-memotef",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-memotef-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-memotef",
+      "facultyLabel": "it-sapienza-universita-di-roma-memotef",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-memotef-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-memotef",
+      "facultyLabel": "it-sapienza-universita-di-roma-memotef",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-misu-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-misu",
+      "facultyLabel": "it-sapienza-universita-di-roma-misu",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-misu-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-misu",
+      "facultyLabel": "it-sapienza-universita-di-roma-misu",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-misu-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-misu",
+      "facultyLabel": "it-sapienza-universita-di-roma-misu",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-nesmos-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-nesmos",
+      "facultyLabel": "it-sapienza-universita-di-roma-nesmos",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-nesmos-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-nesmos",
+      "facultyLabel": "it-sapienza-universita-di-roma-nesmos",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-nesmos-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-nesmos",
+      "facultyLabel": "it-sapienza-universita-di-roma-nesmos",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-neuma-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-neuma",
+      "facultyLabel": "it-sapienza-universita-di-roma-neuma",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-neuma-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-neuma",
+      "facultyLabel": "it-sapienza-universita-di-roma-neuma",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-neuma-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-neuma",
+      "facultyLabel": "it-sapienza-universita-di-roma-neuma",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-organidisenso-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-organidisenso",
+      "facultyLabel": "it-sapienza-universita-di-roma-organidisenso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-organidisenso-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-organidisenso",
+      "facultyLabel": "it-sapienza-universita-di-roma-organidisenso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-organidisenso-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-organidisenso",
+      "facultyLabel": "it-sapienza-universita-di-roma-organidisenso",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-pdta-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-pdta",
+      "facultyLabel": "it-sapienza-universita-di-roma-pdta",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-pdta-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-pdta",
+      "facultyLabel": "it-sapienza-universita-di-roma-pdta",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-pdta-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-pdta",
+      "facultyLabel": "it-sapienza-universita-di-roma-pdta",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-saimlal-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-saimlal",
+      "facultyLabel": "it-sapienza-universita-di-roma-saimlal",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-saimlal-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-saimlal",
+      "facultyLabel": "it-sapienza-universita-di-roma-saimlal",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-saimlal-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-saimlal",
+      "facultyLabel": "it-sapienza-universita-di-roma-saimlal",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-saras-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-saras",
+      "facultyLabel": "it-sapienza-universita-di-roma-saras",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-saras-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-saras",
+      "facultyLabel": "it-sapienza-universita-di-roma-saras",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-saras-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-saras",
+      "facultyLabel": "it-sapienza-universita-di-roma-saras",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sbai-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-sbai",
+      "facultyLabel": "it-sapienza-universita-di-roma-sbai",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sbai-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-sbai",
+      "facultyLabel": "it-sapienza-universita-di-roma-sbai",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sbai-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-sbai",
+      "facultyLabel": "it-sapienza-universita-di-roma-sbai",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sciac-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-sciac",
+      "facultyLabel": "it-sapienza-universita-di-roma-sciac",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sciac-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-sciac",
+      "facultyLabel": "it-sapienza-universita-di-roma-sciac",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sciac-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-sciac",
+      "facultyLabel": "it-sapienza-universita-di-roma-sciac",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-seai-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-seai",
+      "facultyLabel": "it-sapienza-universita-di-roma-seai",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-seai-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-seai",
+      "facultyLabel": "it-sapienza-universita-di-roma-seai",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-seai-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-seai",
+      "facultyLabel": "it-sapienza-universita-di-roma-seai",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sia-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-sia",
+      "facultyLabel": "it-sapienza-universita-di-roma-sia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sia-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-sia",
+      "facultyLabel": "it-sapienza-universita-di-roma-sia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sia-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-sia",
+      "facultyLabel": "it-sapienza-universita-di-roma-sia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-smcmt-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-smcmt",
+      "facultyLabel": "it-sapienza-universita-di-roma-smcmt",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-smcmt-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-smcmt",
+      "facultyLabel": "it-sapienza-universita-di-roma-smcmt",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-smcmt-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-smcmt",
+      "facultyLabel": "it-sapienza-universita-di-roma-smcmt",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-somaf-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-somaf",
+      "facultyLabel": "it-sapienza-universita-di-roma-somaf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-somaf-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-somaf",
+      "facultyLabel": "it-sapienza-universita-di-roma-somaf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-somaf-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-somaf",
+      "facultyLabel": "it-sapienza-universita-di-roma-somaf",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sve-diplomski",
+      "unitId": "it-sapienza-universita-di-roma-sve",
+      "facultyLabel": "it-sapienza-universita-di-roma-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sve-doktorski",
+      "unitId": "it-sapienza-universita-di-roma-sve",
+      "facultyLabel": "it-sapienza-universita-di-roma-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-sapienza-universita-di-roma-sve-zavrsni",
+      "unitId": "it-sapienza-universita-di-roma-sve",
+      "facultyLabel": "it-sapienza-universita-di-roma-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-seminario-arcivescovile-di-milano-teologiamilano-diplomski",
+      "unitId": "it-seminario-arcivescovile-di-milano-teologiamilano",
+      "facultyLabel": "it-seminario-arcivescovile-di-milano-teologiamilano",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-basilicata-diing-diplomski",
+      "unitId": "it-universita-degli-studi-della-basilicata-diing",
+      "facultyLabel": "it-universita-degli-studi-della-basilicata-diing",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-basilicata-diing-zavrsni",
+      "unitId": "it-universita-degli-studi-della-basilicata-diing",
+      "facultyLabel": "it-universita-degli-studi-della-basilicata-diing",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-campania-luigi-vanv-d41562-diplomski",
+      "unitId": "it-universita-degli-studi-della-campania-luigi-vanv-d41562",
+      "facultyLabel": "it-universita-degli-studi-della-campania-luigi-vanv-d41562",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-tuscia-dipartimento-27d392-doktorski",
+      "unitId": "it-universita-degli-studi-della-tuscia-dipartimento-27d392",
+      "facultyLabel": "it-universita-degli-studi-della-tuscia-dipartimento-27d392",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-doktorski",
+      "unitId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0",
+      "facultyLabel": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-della-tuscia-sve-doktorski",
+      "unitId": "it-universita-degli-studi-della-tuscia-sve",
+      "facultyLabel": "it-universita-degli-studi-della-tuscia-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-sdm-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-sdm",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-sdm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-sdm-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-sdm",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-sdm",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-sve-diplomski",
+      "unitId": "it-universita-degli-studi-di-bergamo-sve",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-bergamo-sve-zavrsni",
+      "unitId": "it-universita-degli-studi-di-bergamo-sve",
+      "facultyLabel": "it-universita-degli-studi-di-bergamo-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-catania-dei-zavrsni",
+      "unitId": "it-universita-degli-studi-di-catania-dei",
+      "facultyLabel": "it-universita-degli-studi-di-catania-dei",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-diplomski",
+      "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
+      "facultyLabel": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni",
+      "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
+      "facultyLabel": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-foggia-dipartimento-di-zavrsni",
+      "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di",
+      "facultyLabel": "it-universita-degli-studi-di-foggia-dipartimento-di",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-lecce-matfis-zavrsni",
+      "unitId": "it-universita-degli-studi-di-lecce-matfis",
+      "facultyLabel": "it-universita-degli-studi-di-lecce-matfis",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-lecce-scienzegiuridiche-diplomski",
+      "unitId": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+      "facultyLabel": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-lecce-scienzegiuridiche-zavrsni",
+      "unitId": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+      "facultyLabel": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-lecce-scienzeumanesociali-diplomski",
+      "unitId": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+      "facultyLabel": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-lecce-scienzeumanesociali-zavrsni",
+      "unitId": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+      "facultyLabel": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-macerata-spocri-diplomski",
+      "unitId": "it-universita-degli-studi-di-macerata-spocri",
+      "facultyLabel": "it-universita-degli-studi-di-macerata-spocri",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-macerata-spocri-zavrsni",
+      "unitId": "it-universita-degli-studi-di-macerata-spocri",
+      "facultyLabel": "it-universita-degli-studi-di-macerata-spocri",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-messina-scipog-diplomski",
+      "unitId": "it-universita-degli-studi-di-messina-scipog",
+      "facultyLabel": "it-universita-degli-studi-di-messina-scipog",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-messina-scipog-zavrsni",
+      "unitId": "it-universita-degli-studi-di-messina-scipog",
+      "facultyLabel": "it-universita-degli-studi-di-messina-scipog",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-milano-lin-diplomski",
+      "unitId": "it-universita-degli-studi-di-milano-lin",
+      "facultyLabel": "it-universita-degli-studi-di-milano-lin",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-milano-lin-zavrsni",
+      "unitId": "it-universita-degli-studi-di-milano-lin",
+      "facultyLabel": "it-universita-degli-studi-di-milano-lin",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-diplomski",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-zavrsni",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-diplomski",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-zavrsni",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-diplomski",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-zavrsni",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-diplomski",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-zavrsni",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-diplomski",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-zavrsni",
+      "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+      "facultyLabel": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-padova-biomed-zavrsni",
+      "unitId": "it-universita-degli-studi-di-padova-biomed",
+      "facultyLabel": "it-universita-degli-studi-di-padova-biomed",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-padova-geoscienze-diplomski",
+      "unitId": "it-universita-degli-studi-di-padova-geoscienze",
+      "facultyLabel": "it-universita-degli-studi-di-padova-geoscienze",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-parma-gspi-diplomski",
+      "unitId": "it-universita-degli-studi-di-parma-gspi",
+      "facultyLabel": "it-universita-degli-studi-di-parma-gspi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-parma-gspi-zavrsni",
+      "unitId": "it-universita-degli-studi-di-parma-gspi",
+      "facultyLabel": "it-universita-degli-studi-di-parma-gspi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-perugia-lettere-diplomski",
+      "unitId": "it-universita-degli-studi-di-perugia-lettere",
+      "facultyLabel": "it-universita-degli-studi-di-perugia-lettere",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-perugia-lettere-zavrsni",
+      "unitId": "it-universita-degli-studi-di-perugia-lettere",
+      "facultyLabel": "it-universita-degli-studi-di-perugia-lettere",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-roma-foro-italico-sve-diplomski",
+      "unitId": "it-universita-degli-studi-di-roma-foro-italico-sve",
+      "facultyLabel": "it-universita-degli-studi-di-roma-foro-italico-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-sassari-ingegneria-diplomski",
+      "unitId": "it-universita-degli-studi-di-sassari-ingegneria",
+      "facultyLabel": "it-universita-degli-studi-di-sassari-ingegneria",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-sassari-ingegneria-zavrsni",
+      "unitId": "it-universita-degli-studi-di-sassari-ingegneria",
+      "facultyLabel": "it-universita-degli-studi-di-sassari-ingegneria",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-siena-dispoc-diplomski",
+      "unitId": "it-universita-degli-studi-di-siena-dispoc",
+      "facultyLabel": "it-universita-degli-studi-di-siena-dispoc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-siena-dispoc-zavrsni",
+      "unitId": "it-universita-degli-studi-di-siena-dispoc",
+      "facultyLabel": "it-universita-degli-studi-di-siena-dispoc",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-trento-sociologia-diplomski",
+      "unitId": "it-universita-degli-studi-di-trento-sociologia",
+      "facultyLabel": "it-universita-degli-studi-di-trento-sociologia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-di-trento-sociologia-zavrsni",
+      "unitId": "it-universita-degli-studi-di-trento-sociologia",
+      "facultyLabel": "it-universita-degli-studi-di-trento-sociologia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-guglielmo-marconi-sspl-diplomski",
+      "unitId": "it-universita-degli-studi-guglielmo-marconi-sspl",
+      "facultyLabel": "it-universita-degli-studi-guglielmo-marconi-sspl",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-guglielmo-marconi-sspl-zavrsni",
+      "unitId": "it-universita-degli-studi-guglielmo-marconi-sspl",
+      "facultyLabel": "it-universita-degli-studi-guglielmo-marconi-sspl",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-guglielmo-marconi-sve-diplomski",
+      "unitId": "it-universita-degli-studi-guglielmo-marconi-sve",
+      "facultyLabel": "it-universita-degli-studi-guglielmo-marconi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-guglielmo-marconi-sve-zavrsni",
+      "unitId": "it-universita-degli-studi-guglielmo-marconi-sve",
+      "facultyLabel": "it-universita-degli-studi-guglielmo-marconi-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-degli-studi-roma-tre-economia-doktorski",
+      "unitId": "it-universita-degli-studi-roma-tre-economia",
+      "facultyLabel": "it-universita-degli-studi-roma-tre-economia",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-diplomski",
+      "unitId": "it-universita-della-valle-d-aosta-dipartimento-di-scienze",
+      "facultyLabel": "it-universita-della-valle-d-aosta-dipartimento-di-scienze",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-zavrsni",
+      "unitId": "it-universita-della-valle-d-aosta-dipartimento-di-scienze",
+      "facultyLabel": "it-universita-della-valle-d-aosta-dipartimento-di-scienze",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-di-pisa-di-diplomski",
+      "unitId": "it-universita-di-pisa-di",
+      "facultyLabel": "it-universita-di-pisa-di",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-di-pisa-jus-diplomski",
+      "unitId": "it-universita-di-pisa-jus",
+      "facultyLabel": "it-universita-di-pisa-jus",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-lum-giuseppe-degennaro-dipartimento-di-diplomski",
+      "unitId": "it-universita-lum-giuseppe-degennaro-dipartimento-di",
+      "facultyLabel": "it-universita-lum-giuseppe-degennaro-dipartimento-di",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-lum-giuseppe-degennaro-dipartimento-di-zavrsni",
+      "unitId": "it-universita-lum-giuseppe-degennaro-dipartimento-di",
+      "facultyLabel": "it-universita-lum-giuseppe-degennaro-dipartimento-di",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-diplomski",
+      "unitId": "it-universita-per-stranieri-di-siena-dipartimento-di-studi",
+      "facultyLabel": "it-universita-per-stranieri-di-siena-dipartimento-di-studi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-zavrsni",
+      "unitId": "it-universita-per-stranieri-di-siena-dipartimento-di-studi",
+      "facultyLabel": "it-universita-per-stranieri-di-siena-dipartimento-di-studi",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-telematica-unitelma-sapienza-sve-diplomski",
+      "unitId": "it-universita-telematica-unitelma-sapienza-sve",
+      "facultyLabel": "it-universita-telematica-unitelma-sapienza-sve",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "it-universita-telematica-unitelma-sapienza-sve-zavrsni",
+      "unitId": "it-universita-telematica-unitelma-sapienza-sve",
+      "facultyLabel": "it-universita-telematica-unitelma-sapienza-sve",
       "offeredOptionCount": 0
     },
     {
