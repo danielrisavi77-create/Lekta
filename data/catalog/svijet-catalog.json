@@ -103571,5 +103571,2158 @@
         "status": "research"
       }
     ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-elte",
+    "name": "Eötvös Loránd Tudományegyetem",
+    "units": [
+      {
+        "id": "hu-elte-sve",
+        "name": "Eötvös Loránd Tudományegyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-ajk",
+        "name": "Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-bggyk",
+        "name": "Bárczi Gusztáv Gyógypedagógiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-btk",
+        "name": "Bölcsészettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-ik",
+        "name": "Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-ppk",
+        "name": "Pedagógiai és Pszichológiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-tok",
+        "name": "Tanító- és Óvóképző Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-tatk",
+        "name": "Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-elte-ttk",
+        "name": "Természettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-lfze",
+    "name": "Liszt Ferenc Zeneművészeti Egyetem",
+    "units": [
+      {
+        "id": "hu-lfze-sve",
+        "name": "Liszt Ferenc Zeneművészeti Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-mke",
+    "name": "Magyar Képzőművészeti Egyetem",
+    "units": [
+      {
+        "id": "hu-mke-sve",
+        "name": "Magyar Képzőművészeti Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-nke",
+    "name": "Nemzeti Közszolgálati Egyetem",
+    "units": [
+      {
+        "id": "hu-nke-sve",
+        "name": "Nemzeti Közszolgálati Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-nke-antk",
+        "name": "Államtudományi és Nemzetközi Tanulmányok Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-nke-hhk",
+        "name": "Hadtudományi és Honvédtisztképző Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-nke-rtk",
+        "name": "Rendészettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-nke-vtk",
+        "name": "Víztudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-nke-nitk",
+        "name": "Nemeskürty István Tanárképző Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-aub",
+    "name": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+    "units": [
+      {
+        "id": "hu-aub-sve",
+        "name": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-univet",
+    "name": "Állatorvostudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-univet-sve",
+        "name": "Állatorvostudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-corvinus",
+    "name": "Budapesti Corvinus Egyetem",
+    "units": [
+      {
+        "id": "hu-corvinus-sve",
+        "name": "Budapesti Corvinus Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-bge",
+    "name": "Budapesti Gazdaságtudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-bge-sve",
+        "name": "Budapesti Gazdaságtudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bge-mukk",
+        "name": "Marketing és Üzleti Kommunikáció Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bge-mk",
+        "name": "Menedzsment Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bge-ngk",
+        "name": "Nemzetközi Gazdálkodás Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bge-pszk",
+        "name": "Pénzügy és Számvitel Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-bme",
+    "name": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-bme-sve",
+        "name": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-emk",
+        "name": "Építőmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-gpk",
+        "name": "Gépészmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-epk",
+        "name": "Építészmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-vbk",
+        "name": "Vegyészmérnöki és Biomérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-vik",
+        "name": "Villamosmérnöki és Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-kjk",
+        "name": "Közlekedésmérnöki és Járműmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-ttk",
+        "name": "Természettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-bme-gtk",
+        "name": "Gazdaság- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-de",
+    "name": "Debreceni Egyetem",
+    "units": [
+      {
+        "id": "hu-de-sve",
+        "name": "Debreceni Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-ajk",
+        "name": "Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-de-aok",
+        "name": "Általános Orvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-btk",
+        "name": "Bölcsészettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-etk",
+        "name": "Egészségtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-fok",
+        "name": "Fogorvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-de-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-gygyk",
+        "name": "Gyermeknevelési és Gyógypedagógiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-gytk",
+        "name": "Gyógyszerésztudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-ik",
+        "name": "Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-mek",
+        "name": "Mezőgazdaság-, Élelmiszertudományi és Környezetgazdálkodási Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-mk",
+        "name": "Műszaki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-de-ttk",
+        "name": "Természettudományi és Technológiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-de-zk",
+        "name": "Zeneművészeti Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-drhe",
+    "name": "Debreceni Református Hittudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-drhe-sve",
+        "name": "Debreceni Református Hittudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ekke",
+    "name": "Eszterházy Károly Katolikus Egyetem",
+    "units": [
+      {
+        "id": "hu-ekke-sve",
+        "name": "Eszterházy Károly Katolikus Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ekke-bmk",
+        "name": "Bölcsészettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ekke-gtk",
+        "name": "Gazdaság- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ekke-mk",
+        "name": "Művészeti Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ekke-ik",
+        "name": "Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ekke-pk",
+        "name": "Pedagógiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ekke-ttk",
+        "name": "Természettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ehe",
+    "name": "Evangélikus Hittudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-ehe-sve",
+        "name": "Evangélikus Hittudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-kre",
+    "name": "Károli Gáspár Református Egyetem",
+    "units": [
+      {
+        "id": "hu-kre-sve",
+        "name": "Károli Gáspár Református Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kre-ajk",
+        "name": "Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-kre-btk",
+        "name": "Bölcsészet- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kre-htk",
+        "name": "Hittudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kre-pk",
+        "name": "Pedagógiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kre-geszk",
+        "name": "Gazdaságtudományi, Egészségtudományi és Szociális Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ceu",
+    "name": "Közép-európai Egyetem",
+    "units": [
+      {
+        "id": "hu-ceu-sve",
+        "name": "Közép-európai Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-mate",
+    "name": "Magyar Agrár- és Élettudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-mate-sve",
+        "name": "Magyar Agrár- és Élettudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-mte",
+    "name": "Magyar Táncművészeti Egyetem",
+    "units": [
+      {
+        "id": "hu-mte-sve",
+        "name": "Magyar Táncművészeti Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-tf",
+    "name": "Magyar Testnevelési és Sporttudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-tf-sve",
+        "name": "Magyar Testnevelési és Sporttudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-me",
+    "name": "Miskolci Egyetem",
+    "units": [
+      {
+        "id": "hu-me-sve",
+        "name": "Miskolci Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-mfk",
+        "name": "Műszaki Föld- és Környezettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-avk",
+        "name": "Anyag- és Vegyészmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-geik",
+        "name": "Gépészmérnöki és Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-ajk",
+        "name": "Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-me-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-btk",
+        "name": "Bölcsészet- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-etk",
+        "name": "Egészségtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-me-bbzk",
+        "name": "Bartók Béla Zeneművészeti Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-mome",
+    "name": "Moholy-Nagy Művészeti Egyetem",
+    "units": [
+      {
+        "id": "hu-mome-sve",
+        "name": "Moholy-Nagy Művészeti Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-oe",
+    "name": "Óbudai Egyetem",
+    "units": [
+      {
+        "id": "hu-oe-sve",
+        "name": "Óbudai Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-oe-amk",
+        "name": "Alba Regia Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-oe-bgk",
+        "name": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-oe-kvk",
+        "name": "Kandó Kálmán Villamosmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-oe-kgk",
+        "name": "Keleti Károly Gazdasági Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-oe-nik",
+        "name": "Neumann János Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-oe-rkk",
+        "name": "Rejtő Sándor Könnyűipari és Környezetmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-oe-ybl",
+        "name": "Ybl Miklós Építéstudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-orzse",
+    "name": "Országos Rabbiképző - Zsidó Egyetem",
+    "units": [
+      {
+        "id": "hu-orzse-sve",
+        "name": "Országos Rabbiképző - Zsidó Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-pe",
+    "name": "Pannon Egyetem",
+    "units": [
+      {
+        "id": "hu-pe-sve",
+        "name": "Pannon Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pe-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pe-htk",
+        "name": "Humántudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pe-mk",
+        "name": "Mérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pe-mik",
+        "name": "Műszaki Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ppke",
+    "name": "Pázmány Péter Katolikus Egyetem",
+    "units": [
+      {
+        "id": "hu-ppke-sve",
+        "name": "Pázmány Péter Katolikus Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-ppke-btk",
+        "name": "Bölcsészet- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-ppke-htk",
+        "name": "Hittudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-ppke-itk",
+        "name": "Információs Technológiai és Bionikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-ppke-jak",
+        "name": "Jog- és Államtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-pte",
+    "name": "Pécsi Tudományegyetem",
+    "units": [
+      {
+        "id": "hu-pte-sve",
+        "name": "Pécsi Tudományegyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-ajk",
+        "name": "Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-aok",
+        "name": "Általános Orvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-btk",
+        "name": "Bölcsészet- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-etk",
+        "name": "Egészségtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-gytk",
+        "name": "Gyógyszerésztudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-ktk",
+        "name": "Közgazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-kpvk",
+        "name": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-pte-mik",
+        "name": "Műszaki és Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-mk",
+        "name": "Művészeti Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-pte-ttk",
+        "name": "Természettudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-se",
+    "name": "Semmelweis Egyetem",
+    "units": [
+      {
+        "id": "hu-se-sve",
+        "name": "Semmelweis Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-se-aok",
+        "name": "Általános Orvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-se-gytk",
+        "name": "Gyógyszerésztudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-se-fok",
+        "name": "Fogorvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-se-etk",
+        "name": "Egészségtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-se-ekk",
+        "name": "Egészségügyi Közszolgálati Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-se-pak",
+        "name": "Pető András Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-soe",
+    "name": "Soproni Egyetem",
+    "units": [
+      {
+        "id": "hu-soe-sve",
+        "name": "Soproni Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-soe-emk",
+        "name": "Erdőmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-soe-fmk",
+        "name": "Faipari Mérnöki és Kreatívipari Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-soe-lkk",
+        "name": "Közgazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-soe-bpk",
+        "name": "Pedagógiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-sze",
+    "name": "Széchenyi István Egyetem",
+    "units": [
+      {
+        "id": "hu-sze-sve",
+        "name": "Széchenyi István Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-ovari",
+        "name": "Albert Kázmér Mosonmagyaróvári Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-ak",
+        "name": "Apáczai Csere János Pedagógiai, Humán- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-ahjk",
+        "name": "Audi Hungaria Járműmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-sze-dfk",
+        "name": "Deák Ferenc Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-esk",
+        "name": "Egészség- és Sporttudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-eekk",
+        "name": "Építész-, Építő- és Közlekedésmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-ivk",
+        "name": "Informatikai és Villamosmérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-kgk",
+        "name": "Kautz Gyula Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-sze-muk",
+        "name": "Művészeti Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-szte",
+    "name": "Szegedi Tudományegyetem",
+    "units": [
+      {
+        "id": "hu-szte-sve",
+        "name": "Szegedi Tudományegyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-ajk",
+        "name": "Állam- és Jogtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-bbmk",
+        "name": "Bartók Béla Művészeti Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-btk",
+        "name": "Bölcsészet- és Társadalomtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-etszk",
+        "name": "Egészségtudományi és Szociális Képzési Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-szte-fok",
+        "name": "Fogorvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-szte-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-gytk",
+        "name": "Gyógyszerésztudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-jgypk",
+        "name": "Juhász Gyula Pedagógusképző Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-mgk",
+        "name": "Mezőgazdasági Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      },
+      {
+        "id": "hu-szte-mk",
+        "name": "Mérnöki Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-szaok",
+        "name": "Szent-Györgyi Albert Orvostudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-szte-ttik",
+        "name": "Természettudományi és Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-szfe",
+    "name": "Színház- és Filmművészeti Egyetem",
+    "units": [
+      {
+        "id": "hu-szfe-sve",
+        "name": "Színház- és Filmművészeti Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-metu",
+    "name": "Budapesti Metropolitan Egyetem",
+    "units": [
+      {
+        "id": "hu-metu-sve",
+        "name": "Budapesti Metropolitan Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-due",
+    "name": "Dunaújvárosi Egyetem",
+    "units": [
+      {
+        "id": "hu-due-sve",
+        "name": "Dunaújvárosi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-edutus",
+    "name": "Edutus Egyetem",
+    "units": [
+      {
+        "id": "hu-edutus-sve",
+        "name": "Edutus Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "generic"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-gde",
+    "name": "Gábor Dénes Egyetem",
+    "units": [
+      {
+        "id": "hu-gde-sve",
+        "name": "Gábor Dénes Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-gfe",
+    "name": "Gál Ferenc Egyetem",
+    "units": [
+      {
+        "id": "hu-gfe-sve",
+        "name": "Gál Ferenc Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-gfe-eszk",
+        "name": "Egészség- és Szociális Tudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-gfe-gk",
+        "name": "Gazdasági Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-gfe-pk",
+        "name": "Pedagógiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-gfe-tk",
+        "name": "Teológiai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-kje",
+    "name": "Kodolányi János Egyetem",
+    "units": [
+      {
+        "id": "hu-kje-sve",
+        "name": "Kodolányi János Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kje-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kje-htk",
+        "name": "Humántudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-kje-ukk",
+        "name": "Újmédia és Kreatívipari Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-mfe",
+    "name": "Milton Friedman Egyetem",
+    "units": [
+      {
+        "id": "hu-mfe-sve",
+        "name": "Milton Friedman Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-nje",
+    "name": "Neumann János Egyetem",
+    "units": [
+      {
+        "id": "hu-nje-sve",
+        "name": "Neumann János Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-nje-gamf",
+        "name": "GAMF Műszaki és Informatikai Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-nje-gtk",
+        "name": "Gazdaságtudományi Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      },
+      {
+        "id": "hu-nje-kvk",
+        "name": "Kertészeti és Vidékfejlesztési Kar",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-nye",
+    "name": "Nyíregyházi Egyetem",
+    "units": [
+      {
+        "id": "hu-nye-sve",
+        "name": "Nyíregyházi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-srhe",
+    "name": "Sárospataki Református Hittudományi Egyetem",
+    "units": [
+      {
+        "id": "hu-srhe-sve",
+        "name": "Sárospataki Református Hittudományi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-the",
+    "name": "Tokaj-Hegyalja Egyetem",
+    "units": [
+      {
+        "id": "hu-the-sve",
+        "name": "Tokaj-Hegyalja Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-wsne",
+    "name": "Wekerle Sándor Nemzetközi Egyetem",
+    "units": [
+      {
+        "id": "hu-wsne-sve",
+        "name": "Wekerle Sándor Nemzetközi Egyetem",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ejf",
+    "name": "Eötvös József Főiskola",
+    "units": [
+      {
+        "id": "hu-ejf-sve",
+        "name": "Eötvös József Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-tkbf",
+    "name": "A Tan Kapuja Buddhista Főiskola",
+    "units": [
+      {
+        "id": "hu-tkbf-sve",
+        "name": "A Tan Kapuja Buddhista Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-atf",
+    "name": "Adventista Teológiai Főiskola",
+    "units": [
+      {
+        "id": "hu-atf-sve",
+        "name": "Adventista Teológiai Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-avkf",
+    "name": "Apor Vilmos Katolikus Főiskola",
+    "units": [
+      {
+        "id": "hu-avkf-sve",
+        "name": "Apor Vilmos Katolikus Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-bta",
+    "name": "Baptista Teológiai Akadémia",
+    "units": [
+      {
+        "id": "hu-bta-sve",
+        "name": "Baptista Teológiai Akadémia",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-bhf",
+    "name": "Bhaktivedanta Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-bhf-sve",
+        "name": "Bhaktivedanta Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-bjhf",
+    "name": "Brenner János Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-bjhf-sve",
+        "name": "Brenner János Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-eghf",
+    "name": "Egri Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-eghf-sve",
+        "name": "Egri Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-eszhf",
+    "name": "Esztergomi Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-eszhf-sve",
+        "name": "Esztergomi Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ibs",
+    "name": "IBS Nemzetközi Üzleti Főiskola",
+    "units": [
+      {
+        "id": "hu-ibs-sve",
+        "name": "IBS Nemzetközi Üzleti Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-prta",
+    "name": "Pápai Református Teológiai Akadémia",
+    "units": [
+      {
+        "id": "hu-prta-sve",
+        "name": "Pápai Református Teológiai Akadémia",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-pphf",
+    "name": "Pécsi Püspöki Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-pphf-sve",
+        "name": "Pécsi Püspöki Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-ptf",
+    "name": "Pünkösdi Teológiai Főiskola",
+    "units": [
+      {
+        "id": "hu-ptf-sve",
+        "name": "Pünkösdi Teológiai Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-szhf",
+    "name": "Sapientia Szerzetesi Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-szhf-sve",
+        "name": "Sapientia Szerzetesi Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-sola",
+    "name": "Sola Scriptura Teológiai Főiskola",
+    "units": [
+      {
+        "id": "hu-sola-sve",
+        "name": "Sola Scriptura Teológiai Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-atanaz",
+    "name": "Szent Atanáz Görögkatolikus Hittudományi Főiskola",
+    "units": [
+      {
+        "id": "hu-atanaz-sve",
+        "name": "Szent Atanáz Görögkatolikus Hittudományi Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-szpa",
+    "name": "Szent Pál Akadémia",
+    "units": [
+      {
+        "id": "hu-szpa-sve",
+        "name": "Szent Pál Akadémia",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-vef",
+    "name": "Veszprémi Érseki Főiskola",
+    "units": [
+      {
+        "id": "hu-vef-sve",
+        "name": "Veszprémi Érseki Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
+  },
+  {
+    "country": "HU",
+    "countryName": "Mađarska",
+    "id": "hu-wjlf",
+    "name": "Wesley János Lelkészképző Főiskola",
+    "units": [
+      {
+        "id": "hu-wjlf-sve",
+        "name": "Wesley János Lelkészképző Főiskola",
+        "family": "mixed",
+        "programs": [
+          "Opći profil fakulteta"
+        ],
+        "status": "research"
+      }
+    ]
   }
 ]

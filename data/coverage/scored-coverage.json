@@ -9491,6 +9491,1176 @@
       "lastVerified": "2026-12-20"
     },
     {
+      "profileId": "hu-bme-gtk-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-bme-gtk-zavrsni",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-bme-kjk-kozlekedestechnologiai-es-kozlekedesgazdasagi-tanszek",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-bme-ttk-fizikus-mernok-alapkepzes",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-ba-in-international-relations",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-gazdalkodasi-es-menedzsment-alapszak",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-ma-in-international-relations",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-politikai-marketing-es-kommunikacios-tanacsado-kepzes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-politikatudomany-ma",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-politikatudomanyok-ba",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-regionalis-es-kornyezeti-gazdasagtan-mesterszak",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-corvinus-sve-szociologia-alapszak",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-ajk-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-ajk-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-btk-neveles-es-muvelodestudomanyi-intezet",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-fok-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-mk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-mk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-sve-institute-of-english-and-american-studies",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-sve-institute-of-english-and-american-studies-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-sve-szabad-bolcseszet-filozofia-es-esztetika-zarodolgozat",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-sve-szociologia-ba-szak",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-sve-tortenelmi-es-neprajzi-doktori-iskola",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-de-sve-tortenelmi-intezet",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-edutus-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-edutus-sve-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ehe-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-bmk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-bmk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-gtk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-gtk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-ik-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-ik-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-mk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-mk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-pk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-pk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-ttk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-ttk-foldrajz-es-kornyezettudomanyi-intezet",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-ttk-kornyezettan-bsc",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ekke-ttk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-elte-ppk-szakiranyu-pedagogus-tovabbkepzesek",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-elte-sve-orosz-nyelv-es-kultura-tanara-osztatlan-tanarkepzes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-kre-ajk-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-kre-btk-pszichologiai-doktori-iskola",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-me-ajk-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-me-btk-tortenettudomanyi-intezet",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-mte-sve-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-mte-sve-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nke-antk-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nke-hhk-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nke-nitk-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nke-rtk-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nke-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nke-vtk-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nye-sve-csecsemo-es-kisgyermeknevelo-alapszak",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nye-sve-tanari-szakdolgozat-foldrajz",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-nye-sve-vizualis-kultura-intezet",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-oe-amk-diplomski",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-oe-amk-zavrsni",
+      "scoredMachineCheckable": 1,
+      "scoredTotal": 1,
+      "machineCheckable": 1,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-oe-bgk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-oe-bgk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-oe-kvk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-oe-kvk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-orzse-sve-doktorski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pe-htk-angol-amerikai-intezet",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pe-htk-angol-amerikai-intezet-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pe-htk-angol-nyelvoktato-mesterszak",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pe-htk-magyar-es-alkalmazott-nyelvtudomanyi-intezet",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pe-htk-nevelestudomanyi-intezet",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-ppke-btk-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-btk-anglisztika-ba",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-btk-irodalom-es-kulturatudomanyi-doktori-iskola",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-btk-kommunikacio-es-mediatudomanyi-tanszek-ma",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-btk-master-in-sociology",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-btk-sociology-ma",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-kpvk-illyes-gyula-pedagoguskepzo-intezet-tanito-ba-szak",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-kpvk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-pte-ktk-gazdalkodastani-doktori-iskola",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-aok-diplomski",
+      "scoredMachineCheckable": 2,
+      "scoredTotal": 2,
+      "machineCheckable": 2,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-aok-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-ekk-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-etk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-etk-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-etk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-fok-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-gytk-department-of-pharmacognosy",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-gytk-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-gytk-farmakognoziai-intezet",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-pak-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-sve-doktorski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-sve-magatartastudomanyi-intezet",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-se-sve-oralbiologiai-tanszek",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-sze-ahjk-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-sze-ahjk-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-sze-dfk-igazsagugyi-igazgatasi-alapkepzesi-szak",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szfe-sve-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szfe-sve-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-ajk-nemzetkozi-tanulmanyok-angol-nyelven",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-bbmk-osztatlan-tanarkepzes-kozismereti-ketszakos",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-bbmk-osztott-reszidos-tanari-mesterkepzes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-btk-filozofia-tanszek-muveszettortenet-specializacio",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-btk-olasz-tanszek-osztatlan-tanarkepzes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-btk-osztatlan-tanarkepzes",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-btk-vallastudomanyi-tanszek",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-etszk-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-etszk-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-fok-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-gtk-kozgazdasagtani-doktori-iskola",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-mgk-diplomski",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-mgk-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-ttik-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-szte-ttik-zavrsni",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-vef-sve-iskolai-szocialis-munka-es-alkalmazott-szocialis-gerontologia-szakiranyu-tovabbkepzes",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "hu-vef-sve-szocialis-munka-alapkepzes-ba",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "in-alliance-university-sve-doktorski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -21221,8 +22391,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 8582,
-  "scoredTotal": 8692,
+  "scoredMachineCheckable": 8979,
+  "scoredTotal": 9089,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,

@@ -41196,6 +41196,4498 @@
       ]
     },
     {
+      "unitId": "hu-bme-gtk",
+      "facultyLabel": "hu-bme-gtk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-bme-gtk-zavrsni",
+        "hu-bme-gtk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-bme-gtk-zavrsni",
+        "hu-bme-gtk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-bme-gtk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-bme-gtk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-de-ajk",
+      "facultyLabel": "hu-de-ajk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-de-ajk-zavrsni",
+        "hu-de-ajk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-de-ajk-zavrsni",
+        "hu-de-ajk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-de-ajk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-de-ajk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-de-fok",
+      "facultyLabel": "hu-de-fok",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-de-fok-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-de-fok-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-de-fok-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-de-mk",
+      "facultyLabel": "hu-de-mk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-de-mk-zavrsni",
+        "hu-de-mk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-de-mk-zavrsni",
+        "hu-de-mk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-de-mk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-de-mk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-edutus-sve",
+      "facultyLabel": "hu-edutus-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-edutus-sve-zavrsni",
+        "hu-edutus-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-edutus-sve-zavrsni",
+        "hu-edutus-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-edutus-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-edutus-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ehe-sve",
+      "facultyLabel": "hu-ehe-sve",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-ehe-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ehe-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ehe-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-bmk",
+      "facultyLabel": "hu-ekke-bmk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-bmk-zavrsni",
+        "hu-ekke-bmk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-bmk-zavrsni",
+        "hu-ekke-bmk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-bmk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-bmk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-gtk",
+      "facultyLabel": "hu-ekke-gtk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-gtk-zavrsni",
+        "hu-ekke-gtk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-gtk-zavrsni",
+        "hu-ekke-gtk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-gtk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-gtk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-ik",
+      "facultyLabel": "hu-ekke-ik",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-ik-zavrsni",
+        "hu-ekke-ik-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-ik-zavrsni",
+        "hu-ekke-ik-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-ik-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-ik-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-mk",
+      "facultyLabel": "hu-ekke-mk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-mk-zavrsni",
+        "hu-ekke-mk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-mk-zavrsni",
+        "hu-ekke-mk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-mk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-mk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-pk",
+      "facultyLabel": "hu-ekke-pk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-pk-zavrsni",
+        "hu-ekke-pk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-pk-zavrsni",
+        "hu-ekke-pk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-pk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-pk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-sve",
+      "facultyLabel": "hu-ekke-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-sve-zavrsni",
+        "hu-ekke-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-sve-zavrsni",
+        "hu-ekke-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ekke-ttk",
+      "facultyLabel": "hu-ekke-ttk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-ekke-ttk-zavrsni",
+        "hu-ekke-ttk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ekke-ttk-zavrsni",
+        "hu-ekke-ttk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ekke-ttk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-ekke-ttk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-kre-ajk",
+      "facultyLabel": "hu-kre-ajk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-kre-ajk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-kre-ajk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-kre-ajk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-me-ajk",
+      "facultyLabel": "hu-me-ajk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-me-ajk-zavrsni"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-me-ajk-zavrsni"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-me-ajk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-mte-sve",
+      "facultyLabel": "hu-mte-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-mte-sve-zavrsni",
+        "hu-mte-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-mte-sve-zavrsni",
+        "hu-mte-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-mte-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-mte-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-nke-antk",
+      "facultyLabel": "hu-nke-antk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-nke-antk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-nke-antk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-nke-antk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-nke-hhk",
+      "facultyLabel": "hu-nke-hhk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-nke-hhk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-nke-hhk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-nke-hhk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-nke-nitk",
+      "facultyLabel": "hu-nke-nitk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-nke-nitk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-nke-nitk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-nke-nitk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-nke-rtk",
+      "facultyLabel": "hu-nke-rtk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-nke-rtk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-nke-rtk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-nke-rtk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-nke-sve",
+      "facultyLabel": "hu-nke-sve",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-nke-sve-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-nke-sve-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-nke-sve-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-nke-vtk",
+      "facultyLabel": "hu-nke-vtk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-nke-vtk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-nke-vtk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-nke-vtk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-oe-amk",
+      "facultyLabel": "hu-oe-amk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-oe-amk-zavrsni",
+        "hu-oe-amk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-oe-amk-zavrsni",
+        "hu-oe-amk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-oe-amk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-oe-amk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-oe-bgk",
+      "facultyLabel": "hu-oe-bgk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-oe-bgk-zavrsni",
+        "hu-oe-bgk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-oe-bgk-zavrsni",
+        "hu-oe-bgk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-oe-bgk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-oe-bgk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-oe-kvk",
+      "facultyLabel": "hu-oe-kvk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-oe-kvk-zavrsni",
+        "hu-oe-kvk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-oe-kvk-zavrsni",
+        "hu-oe-kvk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-oe-kvk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-oe-kvk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-orzse-sve",
+      "facultyLabel": "hu-orzse-sve",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-orzse-sve-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-orzse-sve-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-orzse-sve-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-ppke-btk",
+      "facultyLabel": "hu-ppke-btk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-ppke-btk-zavrsni"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-ppke-btk-zavrsni"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-ppke-btk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-pte-kpvk",
+      "facultyLabel": "hu-pte-kpvk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-pte-kpvk-zavrsni"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-pte-kpvk-zavrsni"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-pte-kpvk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-aok",
+      "facultyLabel": "hu-se-aok",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-se-aok-diplomski",
+        "hu-se-aok-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-aok-diplomski",
+        "hu-se-aok-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-aok-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-se-aok-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-ekk",
+      "facultyLabel": "hu-se-ekk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-se-ekk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-ekk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-ekk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-etk",
+      "facultyLabel": "hu-se-etk",
+      "catalogStatus": null,
+      "profileCount": 3,
+      "profileIds": [
+        "hu-se-etk-zavrsni",
+        "hu-se-etk-diplomski",
+        "hu-se-etk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-etk-zavrsni",
+        "hu-se-etk-diplomski",
+        "hu-se-etk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 3,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 3
+      },
+      "cellSummary": {
+        "cellCount": 93,
+        "coveredCount": 0,
+        "uncoveredCount": 93,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 54,
+          "univerzalna-higijena-bez-dokaza": 27,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 6,
+          "trazi-ulaz-izvan-dokumenta": 6
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-etk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-se-etk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-se-etk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-fok",
+      "facultyLabel": "hu-se-fok",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-se-fok-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-fok-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-fok-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-gytk",
+      "facultyLabel": "hu-se-gytk",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-se-gytk-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-gytk-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-gytk-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-pak",
+      "facultyLabel": "hu-se-pak",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-se-pak-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-pak-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-pak-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-se-sve",
+      "facultyLabel": "hu-se-sve",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-se-sve-doktorski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-se-sve-doktorski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-se-sve-doktorski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "doctoral"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-sze-ahjk",
+      "facultyLabel": "hu-sze-ahjk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-sze-ahjk-zavrsni",
+        "hu-sze-ahjk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-sze-ahjk-zavrsni",
+        "hu-sze-ahjk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-sze-ahjk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-sze-ahjk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-szfe-sve",
+      "facultyLabel": "hu-szfe-sve",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-szfe-sve-zavrsni",
+        "hu-szfe-sve-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-szfe-sve-zavrsni",
+        "hu-szfe-sve-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-szfe-sve-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-szfe-sve-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-szte-etszk",
+      "facultyLabel": "hu-szte-etszk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-szte-etszk-zavrsni",
+        "hu-szte-etszk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-szte-etszk-zavrsni",
+        "hu-szte-etszk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-szte-etszk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-szte-etszk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-szte-fok",
+      "facultyLabel": "hu-szte-fok",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "hu-szte-fok-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-szte-fok-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-szte-fok-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-szte-mgk",
+      "facultyLabel": "hu-szte-mgk",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-szte-mgk-zavrsni",
+        "hu-szte-mgk-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-szte-mgk-zavrsni",
+        "hu-szte-mgk-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-szte-mgk-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-szte-mgk-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
+      "unitId": "hu-szte-ttik",
+      "facultyLabel": "hu-szte-ttik",
+      "catalogStatus": null,
+      "profileCount": 2,
+      "profileIds": [
+        "hu-szte-ttik-zavrsni",
+        "hu-szte-ttik-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "hu-szte-ttik-zavrsni",
+        "hu-szte-ttik-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 2,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 2
+      },
+      "cellSummary": {
+        "cellCount": 62,
+        "coveredCount": 0,
+        "uncoveredCount": 62,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 36,
+          "univerzalna-higijena-bez-dokaza": 18,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 4,
+          "trazi-ulaz-izvan-dokumenta": 4
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "hu-szte-ttik-zavrsni",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "final"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        },
+        {
+          "profileId": "hu-szte-ttik-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "in-alliance-university-sve",
       "facultyLabel": "in-alliance-university-sve",
       "catalogStatus": null,
@@ -116221,38 +120713,38 @@
     }
   ],
   "summary": {
-    "facultyCount": 786,
-    "profileCount": 1728,
+    "facultyCount": 827,
+    "profileCount": 1792,
     "offeredOptionCount": 2121,
     "mappedOptionCount": 2121,
     "realDocxSampleCount": 7,
     "facultiesWithRealDocx": 5,
-    "facultiesWithoutRealDocx": 781,
-    "profilesWithoutRealDocx": 1723,
+    "facultiesWithoutRealDocx": 822,
+    "profilesWithoutRealDocx": 1787,
     "profileCoverageFailCount": 0,
     "realCorpusPassCount": 5,
     "realCorpusReviewCount": 0,
     "realCorpusNoOpCount": 2,
     "realCorpusFailCount": 0,
     "syntheticClosedLoopPassCount": 467,
-    "syntheticClosedLoopNotRunCount": 1216,
-    "cellCount": 53568,
+    "syntheticClosedLoopNotRunCount": 1280,
+    "cellCount": 55552,
     "coveredCellCount": 3888,
-    "uncoveredCellCount": 49680,
+    "uncoveredCellCount": 51664,
     "resolvedCellCount": 2344
   },
   "cellSummary": {
-    "cellCount": 53568,
+    "cellCount": 55552,
     "coveredCount": 3888,
-    "uncoveredCount": 49680,
+    "uncoveredCount": 51664,
     "resolvedCount": 2344,
     "byReason": {
-      "profil-ne-propisuje-os": 29476,
-      "univerzalna-higijena-bez-dokaza": 12994,
+      "profil-ne-propisuje-os": 30628,
+      "univerzalna-higijena-bez-dokaza": 13570,
       "closed-loop-nije-rijesio": 0,
       "nema-dokaza": 298,
-      "ceka-ljudski-odabir": 3456,
-      "trazi-ulaz-izvan-dokumenta": 3456
+      "ceka-ljudski-odabir": 3584,
+      "trazi-ulaz-izvan-dokumenta": 3584
     }
   }
 }

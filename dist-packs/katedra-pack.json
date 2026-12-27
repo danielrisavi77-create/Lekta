@@ -3,8 +3,8 @@
   "schemaVersion": 1,
   "source": "lekta data/profiles/verified-profiles.json",
   "counts": {
-   "units": 785,
-   "profiles": 1726
+   "units": 826,
+   "profiles": 1790
   },
   "statusLabels": {
    "verified": "Pravila potvrđena",
@@ -2206,6 +2206,316 @@
    "profiles": [
     "hks-diplomski",
     "hks-medicinski-specijalisticki"
+   ]
+  },
+  {
+   "id": "hu-bme-gtk",
+   "name": "HU-BME-GTK",
+   "profiles": [
+    "hu-bme-gtk-diplomski",
+    "hu-bme-gtk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-de-ajk",
+   "name": "HU-DE-AJK",
+   "profiles": [
+    "hu-de-ajk-diplomski",
+    "hu-de-ajk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-de-fok",
+   "name": "HU-DE-FOK",
+   "profiles": [
+    "hu-de-fok-diplomski"
+   ]
+  },
+  {
+   "id": "hu-de-mk",
+   "name": "HU-DE-MK",
+   "profiles": [
+    "hu-de-mk-diplomski",
+    "hu-de-mk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-edutus-sve",
+   "name": "HU-EDUTUS-SVE",
+   "profiles": [
+    "hu-edutus-sve-diplomski",
+    "hu-edutus-sve-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ehe-sve",
+   "name": "HU-EHE-SVE",
+   "profiles": [
+    "hu-ehe-sve-diplomski"
+   ]
+  },
+  {
+   "id": "hu-ekke-bmk",
+   "name": "HU-EKKE-BMK",
+   "profiles": [
+    "hu-ekke-bmk-diplomski",
+    "hu-ekke-bmk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ekke-gtk",
+   "name": "HU-EKKE-GTK",
+   "profiles": [
+    "hu-ekke-gtk-diplomski",
+    "hu-ekke-gtk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ekke-ik",
+   "name": "HU-EKKE-IK",
+   "profiles": [
+    "hu-ekke-ik-diplomski",
+    "hu-ekke-ik-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ekke-mk",
+   "name": "HU-EKKE-MK",
+   "profiles": [
+    "hu-ekke-mk-diplomski",
+    "hu-ekke-mk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ekke-pk",
+   "name": "HU-EKKE-PK",
+   "profiles": [
+    "hu-ekke-pk-diplomski",
+    "hu-ekke-pk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ekke-sve",
+   "name": "HU-EKKE-SVE",
+   "profiles": [
+    "hu-ekke-sve-diplomski",
+    "hu-ekke-sve-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-ekke-ttk",
+   "name": "HU-EKKE-TTK",
+   "profiles": [
+    "hu-ekke-ttk-diplomski",
+    "hu-ekke-ttk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-kre-ajk",
+   "name": "HU-KRE-AJK",
+   "profiles": [
+    "hu-kre-ajk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-me-ajk",
+   "name": "HU-ME-AJK",
+   "profiles": [
+    "hu-me-ajk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-mte-sve",
+   "name": "HU-MTE-SVE",
+   "profiles": [
+    "hu-mte-sve-diplomski",
+    "hu-mte-sve-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-nke-antk",
+   "name": "HU-NKE-ANTK",
+   "profiles": [
+    "hu-nke-antk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-nke-hhk",
+   "name": "HU-NKE-HHK",
+   "profiles": [
+    "hu-nke-hhk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-nke-nitk",
+   "name": "HU-NKE-NITK",
+   "profiles": [
+    "hu-nke-nitk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-nke-rtk",
+   "name": "HU-NKE-RTK",
+   "profiles": [
+    "hu-nke-rtk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-nke-sve",
+   "name": "HU-NKE-SVE",
+   "profiles": [
+    "hu-nke-sve-doktorski"
+   ]
+  },
+  {
+   "id": "hu-nke-vtk",
+   "name": "HU-NKE-VTK",
+   "profiles": [
+    "hu-nke-vtk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-oe-amk",
+   "name": "HU-OE-AMK",
+   "profiles": [
+    "hu-oe-amk-diplomski",
+    "hu-oe-amk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-oe-bgk",
+   "name": "HU-OE-BGK",
+   "profiles": [
+    "hu-oe-bgk-diplomski",
+    "hu-oe-bgk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-oe-kvk",
+   "name": "HU-OE-KVK",
+   "profiles": [
+    "hu-oe-kvk-diplomski",
+    "hu-oe-kvk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-orzse-sve",
+   "name": "HU-ORZSE-SVE",
+   "profiles": [
+    "hu-orzse-sve-doktorski"
+   ]
+  },
+  {
+   "id": "hu-ppke-btk",
+   "name": "HU-PPKE-BTK",
+   "profiles": [
+    "hu-ppke-btk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-pte-kpvk",
+   "name": "HU-PTE-KPVK",
+   "profiles": [
+    "hu-pte-kpvk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-se-aok",
+   "name": "HU-SE-AOK",
+   "profiles": [
+    "hu-se-aok-diplomski",
+    "hu-se-aok-doktorski"
+   ]
+  },
+  {
+   "id": "hu-se-ekk",
+   "name": "HU-SE-EKK",
+   "profiles": [
+    "hu-se-ekk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-se-etk",
+   "name": "HU-SE-ETK",
+   "profiles": [
+    "hu-se-etk-diplomski",
+    "hu-se-etk-doktorski",
+    "hu-se-etk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-se-fok",
+   "name": "HU-SE-FOK",
+   "profiles": [
+    "hu-se-fok-doktorski"
+   ]
+  },
+  {
+   "id": "hu-se-gytk",
+   "name": "HU-SE-GYTK",
+   "profiles": [
+    "hu-se-gytk-doktorski"
+   ]
+  },
+  {
+   "id": "hu-se-pak",
+   "name": "HU-SE-PAK",
+   "profiles": [
+    "hu-se-pak-doktorski"
+   ]
+  },
+  {
+   "id": "hu-se-sve",
+   "name": "HU-SE-SVE",
+   "profiles": [
+    "hu-se-sve-doktorski"
+   ]
+  },
+  {
+   "id": "hu-sze-ahjk",
+   "name": "HU-SZE-AHJK",
+   "profiles": [
+    "hu-sze-ahjk-diplomski",
+    "hu-sze-ahjk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-szfe-sve",
+   "name": "HU-SZFE-SVE",
+   "profiles": [
+    "hu-szfe-sve-diplomski",
+    "hu-szfe-sve-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-szte-etszk",
+   "name": "HU-SZTE-ETSZK",
+   "profiles": [
+    "hu-szte-etszk-diplomski",
+    "hu-szte-etszk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-szte-fok",
+   "name": "HU-SZTE-FOK",
+   "profiles": [
+    "hu-szte-fok-diplomski"
+   ]
+  },
+  {
+   "id": "hu-szte-mgk",
+   "name": "HU-SZTE-MGK",
+   "profiles": [
+    "hu-szte-mgk-diplomski",
+    "hu-szte-mgk-zavrsni"
+   ]
+  },
+  {
+   "id": "hu-szte-ttik",
+   "name": "HU-SZTE-TTIK",
+   "profiles": [
+    "hu-szte-ttik-diplomski",
+    "hu-szte-ttik-zavrsni"
    ]
   },
   {
@@ -27325,6 +27635,1864 @@
    "draft": {
     "citation": "vancouver"
    }
+  },
+  {
+   "id": "hu-bme-gtk-diplomski",
+   "unitId": "hu-bme-gtk",
+   "label": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem: Regulations of the BME GTK on the preparation of bachelor and master theses",
+     "u": "https://www.gtk.bme.hu/en/wp-content/uploads/sites/2/2021/05/Regulations-of-the-BME-GTK-on-the-preparation-of-bachelor-and-master-theses.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-bme-gtk-zavrsni",
+   "unitId": "hu-bme-gtk",
+   "label": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Gazdaság- és Társadalomtudományi Kar, Budapesti Műszaki és Gazdaságtudományi Egyetem: Regulations of the BME GTK on the preparation of bachelor and master theses",
+     "u": "https://www.gtk.bme.hu/en/wp-content/uploads/sites/2/2021/05/Regulations-of-the-BME-GTK-on-the-preparation-of-bachelor-and-master-theses.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-de-ajk-diplomski",
+   "unitId": "hu-de-ajk",
+   "label": "Állam- és Jogtudományi Kar, Debreceni Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Állam- és Jogtudományi Kar, Debreceni Egyetem: Thesis",
+     "u": "https://jog.unideb.hu/en/thesis"
+    }
+   ]
+  },
+  {
+   "id": "hu-de-ajk-zavrsni",
+   "unitId": "hu-de-ajk",
+   "label": "Állam- és Jogtudományi Kar, Debreceni Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Állam- és Jogtudományi Kar, Debreceni Egyetem: Thesis",
+     "u": "https://jog.unideb.hu/en/thesis"
+    }
+   ]
+  },
+  {
+   "id": "hu-de-fok-diplomski",
+   "unitId": "hu-de-fok",
+   "label": "Fogorvostudományi Kar, Debreceni Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 3,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Fogorvostudományi Kar, Debreceni Egyetem: 2015 16 tok dipl c",
+     "u": "https://dental.unideb.hu/sites/default/files/upload_documents/2015-16_tok_dipl_c.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-de-mk-diplomski",
+   "unitId": "hu-de-mk",
+   "label": "Műszaki Kar, Debreceni Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Műszaki Kar, Debreceni Egyetem: De mk thesis formatting requirements 0",
+     "u": "https://eng.unideb.hu/sites/default/files/de-mk_thesis_formatting_requirements_0.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-de-mk-zavrsni",
+   "unitId": "hu-de-mk",
+   "label": "Műszaki Kar, Debreceni Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Műszaki Kar, Debreceni Egyetem: De mk thesis formatting requirements 0",
+     "u": "https://eng.unideb.hu/sites/default/files/de-mk_thesis_formatting_requirements_0.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-edutus-sve-diplomski",
+   "unitId": "hu-edutus-sve",
+   "label": "Edutus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Edutus Egyetem: Ttmutat E szakdolgozat kasz°tashez2022csz",
+     "u": "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2022csz.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-edutus-sve-zavrsni",
+   "unitId": "hu-edutus-sve",
+   "label": "Edutus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Edutus Egyetem: Ttmutat E szakdolgozat kasz°tashez2022csz",
+     "u": "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2022csz.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-ehe-sve-diplomski",
+   "unitId": "hu-ehe-sve",
+   "label": "Evangélikus Hittudományi Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Evangélikus Hittudományi Egyetem: Diplomamunka hataridok temabejelentes 2026 27",
+     "u": "https://uni.lutheran.hu/wp-content/uploads/2026/09/Diplomamunka-hataridok-temabejelentes-2026-27.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-bmk-diplomski",
+   "unitId": "hu-ekke-bmk",
+   "label": "Bölcsészettudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-bmk-zavrsni",
+   "unitId": "hu-ekke-bmk",
+   "label": "Bölcsészettudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-gtk-diplomski",
+   "unitId": "hu-ekke-gtk",
+   "label": "Gazdaság- és Társadalomtudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-gtk-zavrsni",
+   "unitId": "hu-ekke-gtk",
+   "label": "Gazdaság- és Társadalomtudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-ik-diplomski",
+   "unitId": "hu-ekke-ik",
+   "label": "Informatikai Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-ik-zavrsni",
+   "unitId": "hu-ekke-ik",
+   "label": "Informatikai Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-mk-diplomski",
+   "unitId": "hu-ekke-mk",
+   "label": "Művészeti Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-mk-zavrsni",
+   "unitId": "hu-ekke-mk",
+   "label": "Művészeti Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-pk-diplomski",
+   "unitId": "hu-ekke-pk",
+   "label": "Pedagógiai Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-pk-zavrsni",
+   "unitId": "hu-ekke-pk",
+   "label": "Pedagógiai Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-sve-diplomski",
+   "unitId": "hu-ekke-sve",
+   "label": "Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-sve-zavrsni",
+   "unitId": "hu-ekke-sve",
+   "label": "Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-ttk-diplomski",
+   "unitId": "hu-ekke-ttk",
+   "label": "Természettudományi Kar, Eszterházy Károly Katolikus Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke-ttk-zavrsni",
+   "unitId": "hu-ekke-ttk",
+   "label": "Természettudományi Kar, Eszterházy Károly Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Eszterházy Károly Katolikus Egyetem: Eb82f738a9b367202f80eedd39c5ed0442f0f786",
+     "u": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786"
+    }
+   ]
+  },
+  {
+   "id": "hu-kre-ajk-doktorski",
+   "unitId": "hu-kre-ajk",
+   "label": "Állam- és Jogtudományi Kar, Károli Gáspár Református Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Állam- és Jogtudományi Kar, Károli Gáspár Református Egyetem: Službene upute",
+     "u": "https://ajk.kre.hu/images/doc2021/doktori/AJDI_Mukodesi_Szabalyzata_2021_06_28_2019_09_01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-me-ajk-zavrsni",
+   "unitId": "hu-me-ajk",
+   "label": "Állam- és Jogtudományi Kar, Miskolci Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Állam- és Jogtudományi Kar, Miskolci Egyetem: Regulations for preparing the thesis",
+     "u": "https://jogikar.uni-miskolc.hu/files/4621/REGULATIONS%20FOR%20PREPARING%20THE%20THESIS.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-mte-sve-diplomski",
+   "unitId": "hu-mte-sve",
+   "label": "Magyar Táncművészeti Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Magyar Táncművészeti Egyetem: Study matters",
+     "u": "https://mte.eu/en/study-matters/"
+    }
+   ]
+  },
+  {
+   "id": "hu-mte-sve-zavrsni",
+   "unitId": "hu-mte-sve",
+   "label": "Magyar Táncművészeti Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Magyar Táncművészeti Egyetem: Study matters",
+     "u": "https://mte.eu/en/study-matters/"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke-antk-doktorski",
+   "unitId": "hu-nke-antk",
+   "label": "Államtudományi és Nemzetközi Tanulmányok Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+     "u": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke-hhk-doktorski",
+   "unitId": "hu-nke-hhk",
+   "label": "Hadtudományi és Honvédtisztképző Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+     "u": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke-nitk-doktorski",
+   "unitId": "hu-nke-nitk",
+   "label": "Nemeskürty István Tanárképző Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+     "u": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke-rtk-doktorski",
+   "unitId": "hu-nke-rtk",
+   "label": "Rendészettudományi Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+     "u": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke-sve-doktorski",
+   "unitId": "hu-nke-sve",
+   "label": "Nemzeti Közszolgálati Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+     "u": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke-vtk-doktorski",
+   "unitId": "hu-nke-vtk",
+   "label": "Víztudományi Kar, Nemzeti Közszolgálati Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Nemzeti Közszolgálati Egyetem: Doktori Szabalyzat hataly 2019 II 01",
+     "u": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-amk-diplomski",
+   "unitId": "hu-oe-amk",
+   "label": "Alba Regia Kar, Óbudai Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "margins": {
+    "top": 4,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Alba Regia Kar, Óbudai Egyetem: Ellenorzo lista szakdolgozat leadasa elott 2025",
+     "u": "https://amk.uni-obuda.hu/wp-content/uploads/2025/03/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-amk-zavrsni",
+   "unitId": "hu-oe-amk",
+   "label": "Alba Regia Kar, Óbudai Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "margins": {
+    "top": 4,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Alba Regia Kar, Óbudai Egyetem: Ellenorzo lista szakdolgozat leadasa elott 2025",
+     "u": "https://amk.uni-obuda.hu/wp-content/uploads/2025/03/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-bgk-diplomski",
+   "unitId": "hu-oe-bgk",
+   "label": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 4,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem: V6 Szakdolgozat Diplomamunka formai kovetelmeny",
+     "u": "https://bgk.uni-obuda.hu/wp-content/uploads/2026/06/V6_Szakdolgozat-Diplomamunka-formai-kovetelmeny.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-bgk-zavrsni",
+   "unitId": "hu-oe-bgk",
+   "label": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 4,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar, Óbudai Egyetem: V6 Szakdolgozat Diplomamunka formai kovetelmeny",
+     "u": "https://bgk.uni-obuda.hu/wp-content/uploads/2026/06/V6_Szakdolgozat-Diplomamunka-formai-kovetelmeny.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-kvk-diplomski",
+   "unitId": "hu-oe-kvk",
+   "label": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 4,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem: Szakdolgozat diplomamunka",
+     "u": "https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe-kvk-zavrsni",
+   "unitId": "hu-oe-kvk",
+   "label": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 4,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 4, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Kandó Kálmán Villamosmérnöki Kar, Óbudai Egyetem: Szakdolgozat diplomamunka",
+     "u": "https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/"
+    }
+   ]
+  },
+  {
+   "id": "hu-orzse-sve-doktorski",
+   "unitId": "hu-orzse-sve",
+   "label": "Országos Rabbiképző - Zsidó Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Országos Rabbiképző - Zsidó Egyetem: Doktori es Habilitacios Szabalyzat 2014",
+     "u": "https://or-zse.hu/wp-content/uploads/2024/05/Doktori-es-Habilitacios-Szabalyzat-2014.pdf"
+    },
+    {
+     "t": "Országos Rabbiképző - Zsidó Egyetem: Službene upute",
+     "u": "https://or-zse.hu/wp-content/uploads/2026/11/DSZ_2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-ppke-btk-zavrsni",
+   "unitId": "hu-ppke-btk",
+   "label": "Bölcsészet- és Társadalomtudományi Kar, Pázmány Péter Katolikus Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Bölcsészet- és Társadalomtudományi Kar, Pázmány Péter Katolikus Egyetem: Amit a BA s szakdolgozatirashoz idejekoran tudni kell",
+     "u": "https://btk.ppke.hu/storage/tinymce/uploads/Amit-a--BA--s-szakdolgozatirashoz-idejekoran-tudni-kell.pdf?u=1d99iZ"
+    }
+   ]
+  },
+  {
+   "id": "hu-pte-kpvk-zavrsni",
+   "unitId": "hu-pte-kpvk",
+   "label": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar, Pécsi Tudományegyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar, Pécsi Tudományegyetem: Szakdolgozat keszitesi utmutato kt hatarozattal",
+     "u": "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozat_keszitesi_utmutato_kt_hatarozattal.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-aok-diplomski",
+   "unitId": "hu-se-aok",
+   "label": "Általános Orvostudományi Kar, Semmelweis Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt"
+   ],
+   "sources": [
+    {
+     "t": "Általános Orvostudományi Kar, Semmelweis Egyetem: Thesis requirements MED",
+     "u": "https://semmelweis.hu/registrar/files/2025/10/thesis_requirements_MED.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-aok-doktorski",
+   "unitId": "hu-se-aok",
+   "label": "Általános Orvostudományi Kar, Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-ekk-doktorski",
+   "unitId": "hu-se-ekk",
+   "label": "Egészségügyi Közszolgálati Kar, Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-etk-diplomski",
+   "unitId": "hu-se-etk",
+   "label": "Egészségtudományi Kar, Semmelweis Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Egészségtudományi Kar, Semmelweis Egyetem: Guidelines thesis 2023",
+     "u": "https://semmelweis.hu/etk/files/2026/07/Guidelines_thesis_2023.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-etk-doktorski",
+   "unitId": "hu-se-etk",
+   "label": "Egészségtudományi Kar, Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-etk-zavrsni",
+   "unitId": "hu-se-etk",
+   "label": "Egészségtudományi Kar, Semmelweis Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Egészségtudományi Kar, Semmelweis Egyetem: Guidelines thesis 2023",
+     "u": "https://semmelweis.hu/etk/files/2026/07/Guidelines_thesis_2023.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-fok-doktorski",
+   "unitId": "hu-se-fok",
+   "label": "Fogorvostudományi Kar, Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-gytk-doktorski",
+   "unitId": "hu-se-gytk",
+   "label": "Gyógyszerésztudományi Kar, Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-pak-doktorski",
+   "unitId": "hu-se-pak",
+   "label": "Pető András Kar, Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-se-sve-doktorski",
+   "unitId": "hu-se-sve",
+   "label": "Semmelweis Egyetem · doktorski rad",
+   "status": "partial",
+   "workTypes": [
+    "doctoral"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 3,
+    "right": 3,
+    "bottom": 3,
+    "left": 3
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 3, dolje 3, lijevo 3, desno 3 cm"
+   ],
+   "sources": [
+    {
+     "t": "Semmelweis Egyetem: ANG KH Uj Doktori Szabalyzat Mellekletei 2021aprilisszenatusrahonlapra 1",
+     "u": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx"
+    },
+    {
+     "t": "Semmelweis Egyetem: ORGANIZATIONAL AND OPERATIONAL RULES after 1 september 2020",
+     "u": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx"
+    }
+   ]
+  },
+  {
+   "id": "hu-sze-ahjk-diplomski",
+   "unitId": "hu-sze-ahjk",
+   "label": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Tahoma",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Tahoma",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem: AHJK Szakdolgozat es Diplomamunka ellenorzo lista",
+     "u": "https://ahjk.sze.hu/wp-content/uploads/2026/11/AHJK-Szakdolgozat-es-Diplomamunka-ellenorzo-lista.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-sze-ahjk-zavrsni",
+   "unitId": "hu-sze-ahjk",
+   "label": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Tahoma",
+   "size": 12,
+   "spacing": 1.5,
+   "facts": [
+    "Font: Tahoma",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5"
+   ],
+   "sources": [
+    {
+     "t": "Audi Hungaria Járműmérnöki Kar, Széchenyi István Egyetem: AHJK Szakdolgozat es Diplomamunka ellenorzo lista",
+     "u": "https://ahjk.sze.hu/wp-content/uploads/2026/11/AHJK-Szakdolgozat-es-Diplomamunka-ellenorzo-lista.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-szfe-sve-diplomski",
+   "unitId": "hu-szfe-sve",
+   "label": "Színház- és Filmművészeti Egyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Színház- és Filmművészeti Egyetem: Sz FE Szakdolgozat fomai kov rendszere 2023 04 05",
+     "u": "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-szfe-sve-zavrsni",
+   "unitId": "hu-szfe-sve",
+   "label": "Színház- és Filmművészeti Egyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Színház- és Filmművészeti Egyetem: Sz FE Szakdolgozat fomai kov rendszere 2023 04 05",
+     "u": "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-etszk-diplomski",
+   "unitId": "hu-szte-etszk",
+   "label": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://etszk.u-szeged.hu/download.php?docID=151914"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-etszk-zavrsni",
+   "unitId": "hu-szte-etszk",
+   "label": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Egészségtudományi és Szociális Képzési Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://etszk.u-szeged.hu/download.php?docID=151914"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-fok-diplomski",
+   "unitId": "hu-szte-fok",
+   "label": "Fogorvostudományi Kar, Szegedi Tudományegyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Fogorvostudományi Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://www.stoma.u-szeged.hu/download.php?docID=158714"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-mgk-diplomski",
+   "unitId": "hu-szte-mgk",
+   "label": "Mezőgazdasági Kar, Szegedi Tudományegyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Mezőgazdasági Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://mgk.u-szeged.hu/download.php?docID=191553"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-mgk-zavrsni",
+   "unitId": "hu-szte-mgk",
+   "label": "Mezőgazdasági Kar, Szegedi Tudományegyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "font": "Times New Roman",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 2.5
+   },
+   "facts": [
+    "Font: Times New Roman",
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Mezőgazdasági Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://mgk.u-szeged.hu/download.php?docID=191553"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-ttik-diplomski",
+   "unitId": "hu-szte-ttik",
+   "label": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem · diplomski rad",
+   "status": "partial",
+   "workTypes": [
+    "graduate"
+   ],
+   "verifiedAt": "2026-12-27",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://sci.u-szeged.hu/download.php?docID=50365"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte-ttik-zavrsni",
+   "unitId": "hu-szte-ttik",
+   "label": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem · završni rad",
+   "status": "partial",
+   "workTypes": [
+    "final"
+   ],
+   "verifiedAt": "2026-12-27",
+   "size": 12,
+   "spacing": 1.5,
+   "margins": {
+    "top": 2.5,
+    "right": 2.5,
+    "bottom": 2.5,
+    "left": 3
+   },
+   "facts": [
+    "Veličina slova: 12 pt",
+    "Prored: 1,5",
+    "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+   ],
+   "sources": [
+    {
+     "t": "Természettudományi és Informatikai Kar, Szegedi Tudományegyetem: Download php",
+     "u": "https://sci.u-szeged.hu/download.php?docID=50365"
+    }
+   ]
   },
   {
    "id": "in-alliance-university-sve-doktorski",
