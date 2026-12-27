@@ -1,0 +1,353 @@
+{
+ "schemaVersion": 1,
+ "drzava": "HR",
+ "potvrdeno": "2026-12-27",
+ "potvrdio": "agent i skripta",
+ "upute": [
+  {
+   "url": "http://www.muza.unizg.hr/wp-content/uploads/2020/07/Pravilnik-o-zavrsetku-studija-MUZA_2025-S-prilozima.pdf",
+   "navod": "Diplomski rad izrađuje se na računalu u skladu s predloškom za pisanje diplomskog rada",
+   "sha256": "bb9b2dbbf90e2c4d8d1127c3b05e1d5ab1288a180d2d505193cf8d9b1a04d433"
+  },
+  {
+   "url": "https://arhiva.math.uniri.hr/files/propisi_dokumenti/pravilnici/Pravilnik_o_zavrnom_radu_i_zavrnom_ispitu_2014.pdf",
+   "navod": "Završni rad mora biti otisnut računalnim pisačem na papiru formata A4 (21 x 29,7 cm) i mora imati",
+   "sha256": "24f61d6ab31840d109127ad65da76b31ca1493c9ad42323f3e911b7fb27d7b9e"
+  },
+  {
+   "url": "https://arhiva.math.uniri.hr/files/propisi_dokumenti/pravilnik_diplomski_rad.pdf",
+   "navod": "mora imati najmanje 30, a najviše 90 stranica teksta. Jedna stranica sadrži 30 redova po 60 otisnutih znakova",
+   "sha256": "767717b1c29f0106eb843997c25d6890b081c13f73d8df64e8f9c615b25f94ca"
+  },
+  {
+   "url": "https://arhiva.math.uniri.hr/files/propisi_dokumenti/pravilnik_zavrsni_rad.pdf",
+   "navod": "Završni rad otisnut je računalnim pisačem na papiru formata A4 (21 x 29,7 cm) i mora imati najmanje 15, a najviše 30 stranica teksta.",
+   "sha256": "65ee7caec533b633d14c00c2a570fe92ecb45e6b342710eedf15b97355beb039"
+  },
+  {
+   "url": "https://arhiva.pravri.uniri.hr/files/studiji/FPTD/uputefptd.pdf",
+   "navod": "Preporučena duljina rada je do 50 stranica, odnosno autorskih kartica (1 kartica = 1800 znakova po stranici, font TNR, veličina 12",
+   "sha256": "c07b817713d0771181d6a4add273c4e00bc243816be4e1fcc56aafd1103beece"
+  },
+  {
+   "url": "https://arhiva.ufri.uniri.hr/files/fakultet/statut_i_opci_akti/seminarski_radovi.pdf",
+   "navod": "Slova u tekstu: Times new roman 12, justify (obostrano poravnato)",
+   "sha256": "39fd795d9feab1aa89feb8458da90489a4685d7dc45ccb98487c391c53842a34"
+  },
+  {
+   "url": "https://dokumenti.foi.hr/document/Naslov_zavrsnog_diplomskog_rada_LaTeX_predlozak?lang=hr&f=",
+   "navod": "navođenje literature prema propisanim stilovima (APA ili IEEE)",
+   "sha256": "d31a7eb81c8ecf4d95d58a9174a5ca0c4abd2e93db4bbad145871018c3148aff"
+  },
+  {
+   "url": "https://dokumenti.foi.hr/document/download/344",
+   "navod": "The bachelor/master thesis shall consist of the front page, statement of originality of the thesis, abstract, keywords, table of contents",
+   "sha256": "5982bd793fe6c76f71d8499b0ffb3fb2e09ec9ac1e3877a8397f202e8a7b8411"
+  },
+  {
+   "url": "https://effectus.com.hr/wp-content/uploads/2022/01/Pravilnik-o-izradi-i-obrani-specijalistickog-diplomskog-rada.pdf",
+   "navod": "Pisani specijalistički diplomski rad preporučenog je opsega od 50 do 80 stranica pisanih proredom 1,15, veličine slova font 12.",
+   "sha256": "1c912bb280054a63b2592ec8a099db96871c6bb77bf18f1fa6ec04cd8a614b3a"
+  },
+  {
+   "url": "https://effectus.com.hr/wp-content/uploads/2022/01/Pravilnik-o-izradi-i-obrani-zavrsnog-rada.pdf",
+   "navod": "Pisani završni rad preporučenog je opsega od 35 do 50 stranica pisanih proredom 1,15, veličine slova font 12.",
+   "sha256": "2a238ee5df2c84519da1faf1c66c5fae8db5cf8872b4a9cd7e6e4f33a6ce9c3e"
+  },
+  {
+   "url": "https://effectus.com.hr/wp-content/uploads/2026/04/Pravilnik-o-izradi-i-obrani-zavrsnog-i-diplomskog-rada_2026.pdf",
+   "navod": "Za pisanje teksta u radu obvezno je koristiti jednu službenu vrstu slova (font), Times New Roman.",
+   "sha256": "62aad5df28d78560d139a268a287e6e5de5a9c04781a362c8b979a479100b7d3"
+  },
+  {
+   "url": "https://fipu.unipu.hr/_download/repository/2021-07-23-Pravilnik_o_izmjenama_i_dopunama__Pravilnika_o_zavrsnom_radu_i_zavrsnom_koncertu_na_preddiplomskim_sveucilisnim_i_strucnim_studijima.pdf",
+   "navod": "Arial; velidina slova teksta 12; podrubne bilje5ke 10; prored 1,5; prored u bilje5ci 1,0; margine 2,5 cm",
+   "sha256": "196ba803ff4e8cd9c0f95e7265c2a056b0ac1f52a51c7044df0ca49a48468da3"
+  },
+  {
+   "url": "https://forenzika.unist.hr/wp-content/uploads/2026/03/Pravilnik-o-diplomskom-ispitu.pdf",
+   "navod": "FAKULTET ZA FORENZIČKE ZNANOSTI NAVESTI MODUL DIPLOMSKI RAD NASLOV RADA IME I PREZIME Split, mjesec i godina",
+   "sha256": "6eed97bb4df913d63e75e9875b112e634c8964554f6805012cde652ae1972841"
+  },
+  {
+   "url": "https://fthm.uniri.hr/images/doktorski/obrasci/Upute_za_izradu_doktorske_disertacije_skandinavski_model_14_07.21.pdf",
+   "navod": "Lijeva, desna, gornja i donja margina stranice: 2,5 cm",
+   "sha256": "0bbd7919a05d15f32580b98eeb576cf6f8cb2f57277e55131c7fe0d923b0a26b"
+  },
+  {
+   "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Predlozak%20zavrsnog%20rada%20NOVO%202026.docx?ver=iQVXjHcUFLehoVHXqrr_Rw%3d%3d",
+   "navod": "Običan tekst pisati s obostranim ravnanjem, font Times New Roman, veličina slova 12, prored 1.5 redaka",
+   "sha256": "ab55c9116d742eaf882edaff3cd79c7182e67fc0365da425d17417d79c94d669"
+  },
+  {
+   "url": "https://gradst.unist.hr/Portals/9/docs/Referada/Obavijesti/Protokol%20o%20diplomskom%20radu%20AiU%20%20FV%2011_%20-stupio%20na%20snagu.pdf?ver=lffOepBzmrqMR10kEzlQpg%3d%3d",
+   "navod": "Izjava o akademskoj čestitosti sastavni je dio diplomskog rada, nalazi se na nenumeriranoj stranici nakon unutarnje naslovnice",
+   "sha256": "7691a0e7fee13d9ec42f0961dfcb0076ba2d43fa165f698d09b897807d09438d"
+  },
+  {
+   "url": "https://medri.uniri.hr/wp-content/uploads/2026/04/20.4.2026.-Uputa_MedRi_za_oblikovanje_ocjenu_i_javnu_obranu_doktorskog_rada-1.pdf",
+   "navod": "sa slobodnim rubnicima (gornja i donja te lijeva i desna margina) od 2,5 cm i s proredom od 1,5 redaka",
+   "sha256": "37246a840c52538f7a39e0da500ea0160f8d72023a4928e4b4d4d57542874cd7"
+  },
+  {
+   "url": "https://mef.unizg.hr/app/uploads/2021/02/Instructions-for-literature-references-and-citations-used-in-writing-dissertations-final-specialization-and-Doctoral-theses.pdf",
+   "navod": "citations are listed in the order they appear in the text",
+   "sha256": "6af82a1a83fda777588d2a3f3c94188551ec0e8f6f4b456f83fb1645b14a6a16"
+  },
+  {
+   "url": "https://mef.unizg.hr/app/uploads/2021/04/Citiranje_-diplomski_specijalisticki_doktorski_radovi.ENG-docx.docx",
+   "navod": "citations are listed in the order they appear in the text",
+   "sha256": "27144206a48015cc149ea7fb8e05b5b778d546119e1868c31ad22983a7d117fa"
+  },
+  {
+   "url": "https://mef.unizg.hr/app/uploads/2022/03/Naputci-za-tehnicku-obradu-rada.pdf",
+   "navod": "a) sadržaj prema poglavljima b) popis oznaka i kratica c) uvod, cilj i svrhu rada d) metode i materijal",
+   "sha256": "821077f26410f50677f3767aa2a3294ed578ee43735fad95034a988519544f5d"
+  },
+  {
+   "url": "https://mef.unizg.hr/app/uploads/2022/06/NAPUTCI-ZA-TEHNICKU-OBRADU-DOKTORSKOG-RADA-3-6-2022-korekcije.docx",
+   "navod": "(naslov slike piše se ispod slike, a naslov tablice piše se iznad tablice)",
+   "sha256": "8cad70ffeb947004dab365200762be290a065d2d4b3337226f745b6bbd056303"
+  },
+  {
+   "url": "https://mef.unizg.hr/app/uploads/2024/06/smk_mef_prirucnik_kako_citirati_2023.pdf",
+   "navod": "literaturi, a prihvaćen je i na Medicinskom fakultetu Sveučilišta u Zagrebu.",
+   "sha256": "c536f676322b13dbebfee31ca7b254d82fb467b20f96bf694a268d41743b073f"
+  },
+  {
+   "url": "https://mvi.unizg.hr/studiji/diplomski-sveucilisni-studij-protestantska-teologija/",
+   "navod": "Opseg završnog rada treba biti 60-70 kartica, uključujući bibliografiju",
+   "sha256": "23cac5cf15d67a9da4aeb69f2b4b8be16784d825bd7956b2f0bd61c0f76375cc"
+  },
+  {
+   "url": "https://phy.uniri.hr/wp-content/uploads/2026/10/Pravilnik_o_diplomskom_i_zavrsnom_radu_FIZRI_procisceni_tekst_2023.pdf",
+   "navod": "Glavni tekst mora imati veličinu slova 12 i širinu proreda 1,5 normalnih proreda.",
+   "sha256": "ef5ebc353a6db86a8770f32975e599cda1bb219aaf9103c183e68fcbc66c94bb"
+  },
+  {
+   "url": "https://velegs-nikolatesla.hr/pravilnici/Uputa%20za%20izradu%20zavr%C5%A1nog%20rada.docx",
+   "navod": "Digitalni oblik završnog rada/diplomskog rada mora biti oblikovan kao PDF dokument te mora biti imenovan kako slijedi",
+   "sha256": "ce5c635bec9a8fdd0f61168abea6d57b2fd5e27d015fe7d5c6a9017fc300857b"
+  },
+  {
+   "url": "https://vub.hr/wp-content/uploads/2024/12/Predlozak-zavrsnog-rada-Racunarstvo-2.docx",
+   "navod": "Sažetak nije zaključak i ne smije biti predug (od 100 do najviše 300 riječi).",
+   "sha256": "45c8419961afc5b102207fcd6560f3ee28877fd237da65e24c226a50c0b1b42e"
+  },
+  {
+   "url": "https://vub.hr/wp-content/uploads/2026/04/Predlozak-diplomskog-rada-Sestrinstvo-diplomski-istrazivacki.doc",
+   "navod": "Kada je rad gotov, tablicu sadržaja treba ažurirati i provjeriti nalaze li se u njoj svi naslovi koji se nalaze u radu.",
+   "sha256": "87bbd53245729b783f0b79b3ae1ac6ed154ab5114274237e4285d11c82c8a5e7"
+  },
+  {
+   "url": "https://web.kifst.unist.hr/wp-content/uploads/2022/02/1.pdf",
+   "navod": "Diplomski rad otisnut je računalnim pisačem na papiru formata A4 (21 x 29,7 cm), a sastoji se od:",
+   "sha256": "7449e2d47105b974867556b309270485f27e864ee9eee21d4faa847a133fec5b"
+  },
+  {
+   "url": "https://www.algebra.hr/sveuciliste/wp-content/uploads/2023/12/Pravilnik-o-zavrsnom-radu-1.pdf",
+   "navod": "ispisuje se jednostrano računalnim pisačem na papiru formata A4",
+   "sha256": "85ee567ee279dbcf9d2fbd43c3d2ba4bc705bf13019544782111219b819b3839"
+  },
+  {
+   "url": "https://www.algebra.hr/sveuciliste/wp-content/uploads/2024/04/Book-of-Regulations-on-the-Final-and-Graduation-Thesis-and-the-Final-Exam_06.07.2026_.pdf",
+   "navod": "The final thesis must include 12,000-15,000 words",
+   "sha256": "9542f0411165a6fabb9f6173a287a312ff9c1eba6c2c8a54394d93afb42cf249"
+  },
+  {
+   "url": "https://www.algebra.hr/sveuciliste/wp-content/uploads/2024/04/Pravilnik-o-zavrsnom-i-diplomskom-radu-i-zavrsnom-ispitu_06.07.2026.pdf",
+   "navod": "Završni rad od uvoda do zaključka mora obuhvatiti 12.000-15.000 riječi",
+   "sha256": "07e5f4fd522453406b3d2a180f570d4b97d14575a2bc63fba7e4b46631ac60a2"
+  },
+  {
+   "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_PDS_specijalisticki_rana_intervencija_uputa_za_izradu_spec_rada.pdf",
+   "navod": "sadržaj i uređenje teksta treba biti u skladu s APA standardima za pisanje znanstvenih radova",
+   "sha256": "95d88ac46838befbd9c80179cf8acf0c2d7704817e52b8937256d19c4f3fc2ea"
+  },
+  {
+   "url": "https://www.erf.unizg.hr/_download/repository/erfunizg_pravilnik_o_doktorskim_studijima_2024.pdf",
+   "navod": "Naslov, sažetak i ključne riječi doktorskoga rada moraju, uz izvorni jezik, biti napisani i na hrvatskom",
+   "sha256": "8a07c6a3e6bd4030386cb4541af8c0dea64f6813a150daf5f2a53bdc710d9203"
+  },
+  {
+   "url": "https://www.erf.unizg.hr/predmet/pusk",
+   "navod": "format: A4 (210x297 mm), prored 1.5, font 12, Times New Roman.",
+   "sha256": "d8aa87a6a1ab051436d9c9ff32e786183cab3db2283ac6ac18543824b925d798"
+  },
+  {
+   "url": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/doktorski/Pravila_doktorskog_studija_i_obrasci.pdf",
+   "navod": "uz prored 1,5 redak, A4 format, font veličine 12",
+   "sha256": "e6042e701071db2562c418e6fb3c0a86c81800bc47e55d61e712e0b092e1aa3a"
+  },
+  {
+   "url": "https://www.fazos.unios.hr/media/Dokumenti/opci%20akti/znanost/Pravila%20doktorskog%20studija%20Poljoprivredne%20znanosti%202024.pdf",
+   "navod": "uz prored 1,5 redak, A4 format, font veličine 12",
+   "sha256": "b893768e66ee1fd814a988fad0a6fe510e1d0e0db168d0e71a3b7a31443afc12"
+  },
+  {
+   "url": "https://www.ffos.unios.hr/wp-content/uploads/2025/11/APA-upute.pdf",
+   "navod": "Sve reference se navode u tekstu, a ne u fusnotama.",
+   "sha256": "ad2fd26aa82c3851af200e8ae61bb468d03d4d7ba6568ea5f933e3a15fb052a0"
+  },
+  {
+   "url": "https://www.ffst.unist.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu.pdf",
+   "navod": "Citiranje, referiranje i popis literature potrebno je izraditi u skladu s jednim od standardnih stilova (APA, MLA, Chicago, Harvard i dr.)",
+   "sha256": "3667bb569d505cacc8bddfa99a4af3f3ea9a5d8c7d698431b2e950cb9611c510"
+  },
+  {
+   "url": "https://www.ffst.unist.hr/_download/repository/Prijedlog_Pravilnika_o_zavrsnim_i_diplomskim_radovima%5B2%5D.pdf",
+   "navod": "Citiranje, referiranje i popis literature potrebno je izraditi u skladu s jednim od standardnih",
+   "sha256": "e96da033cde640dc5f92ddcdb56e5bd4ecdb256b9e6b69f2f311db47f29558e0"
+  },
+  {
+   "url": "https://www.fhs.unizg.hr/images/50043974/Upute%20za%20prijavu%20i%20predaju%20zavrsnoga%20rada%202026-2027%202%20(4).pdf",
+   "navod": "Završni rad može imati od 28.000 do 45.000 znakova s bjelinama",
+   "sha256": "c929664ebb367ee8f3d321c3c9efb0eac9ebfdf6d4af11e2f12cbcd9916c1954"
+  },
+  {
+   "url": "https://www.fkit.unizg.hr/_download/repository/Izmjene%20i%20dopune%20Pravilnika%20o%20izradi%20zavr%C5%A1nog%20diplomskog%20rada.pdf",
+   "navod": "mora biti napisan na raeunalu, na listu formata A4 (velieina slova 12 pt), prored 1,5.",
+   "sha256": "07bd744a3101ea851da5bfa3d49d38bb53ac6fa2b77a52dacb6dad0ff5c8d193"
+  },
+  {
+   "url": "https://www.foozos.hr/wp-content/uploads/2026/03/Izvod-iz-Pravila-o-Poslijediplomskom-sveucilisnom-doktorskom-studiju-Obrazovne-znanosti-i-pesrspektive-obrazovanja-2020.pdf",
+   "navod": "Opseg doktorskog rada kao monografije ne treba biti kraći od 100 stranica",
+   "sha256": "5a35e5263521f33478072d5977f712f18a228259a45e0466213238b74d99f442"
+  },
+  {
+   "url": "https://www.fpz.unizg.hr/file/8dc3964fedba90ce334ee0c68fd34d56.pdf",
+   "navod": "Jezik pisanja rada treba biti jedinstven u čitavom radu",
+   "sha256": "e2adb3671429a21d7e68e2fdc2376347c1b766d803a36e788db1b7604cd554a3"
+  },
+  {
+   "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_diplomskog_rada.pdf",
+   "navod": "Diplomski rad mora sadržavati najmanje 50 stranica. Diplomski rad se predaje tvrdo uvezan u dva primjerka.",
+   "sha256": "a380abb3ecfb332ef0ed1b964a5eabdfd1c2a3056a2b9a9dfbf51c7698b2412b"
+  },
+  {
+   "url": "https://www.fsb.unizg.hr/atlantis/web/sites/fsbonline/content/362/597/Upute_za_izradu_zavrsnog_rada.pdf",
+   "navod": "svako poglavlje počinje novom stranicom; u radu moraju biti primijenjene SI jedinice",
+   "sha256": "9365480ef655570a5f884051c3c5579adf7275d8b8e015de938b1472cfad40f6"
+  },
+  {
+   "url": "https://www.fsb.unizg.hr/index.php?fsbonline&studiranje_i_nastava&poslijediplomski_studiji&poslijediplomski_specijalisticki_studij&obveze_studenata&lang=hr",
+   "navod": "Rad mora biti u jednostranom A4 formatu s normalnim fontom 12 pt, s 1,5 rednim proredom.",
+   "sha256": "4bd0df7b3e075a39e33976e3bfc2e6bfed1525bd13e0bb7bbca478c874cfa0b7"
+  },
+  {
+   "url": "https://www.ftrr.hr/images/Dokumenti/propisi/2026/20-11/pravilnik-o-zavrsnom-diplomskom-radu---24-11-2026.pdf",
+   "navod": "potpisati Izjavu o autorstvu rada te ju vlastorudno potpisanu umetnuti na kraj rada u tiskanom i digitalnom obliku",
+   "sha256": "3542735f167526bb61e068c41bb7ca0dbec5e906fb28285ef843f8ac816cc9eb"
+  },
+  {
+   "url": "https://www.geof.unizg.hr/wp-content/uploads/2026/07/Naputak_za_pisanje_ocjenskih_radova-2.pdf",
+   "navod": "Literatura se u tekstu citira navođenjem u zagradi prezimena autora i godine izdanja",
+   "sha256": "9dc111f480a11830d9f72e3abc9c39ff7ea9d1a41412feaa6615f9777f997441"
+  },
+  {
+   "url": "https://www.gfos.unios.hr/download/pravilnik-o-zavrsnim-i-diplomskim-ispitima.pdf",
+   "navod": "Naslov, sažetak i ključne riječi diplomskog rada moraju biti napisani na hrvatskom i engleskom jeziku",
+   "sha256": "d2901551a1620c7941c9f38a8006ba7a285aa52a1168ec15e59b33cc50e8837f"
+  },
+  {
+   "url": "https://www.grf.unizg.hr/images/stories/SBG/Propisi/DIPLRAD-prilog3.doc",
+   "navod": "Veličina pisma: 12 tipografskih točaka Prored: 1,5 redak Lijeva bjelina (margina) 3,5 cm",
+   "sha256": "275351f46e96ad1ae5190a43cf12c6a06f6dc4f5f106ab3cea847a5bad456caa"
+  },
+  {
+   "url": "https://www.kif.unizg.hr/_download/repository/DR.SC.-08_Dissertation_layout_guidelines%5B1%5D%5B3%5D.doc",
+   "navod": "Line spacing: 1.5 Left and right margin: 2.5 cm Top and bottom margin: 2.5 cm",
+   "sha256": "2f29ab209e0e67ff2a0bc76825dc058cda35d5d3775a52d1c449632b47492a39"
+  },
+  {
+   "url": "https://www.kif.unizg.hr/_download/repository/Upute_-_Struktura_doktorskog_rada_drugi_dio.pdf",
+   "navod": "U samom tekstu doktorskog potrebno je na mjestu gdje se pišu navedene spoznaje citirati tog autora",
+   "sha256": "5059a00badb3840a27ee135eb16fd50536762240baa40497e783f1e650c94d2a"
+  },
+  {
+   "url": "https://www.kif.unizg.hr/kif_knjiznica/za_studente/smjernice_za_izradu_diplomskih_radova",
+   "navod": "APA smjernice za citiranje",
+   "sha256": "3375f0b8b9eee7c9425fc31cc41c1ee6a648fe26930016e6d08be415723c6f81"
+  },
+  {
+   "url": "https://www.pbf.unizg.hr/_download/repository/Predlozak%20za%20pisanje%20diplomskog%20rada%20(eng).docx",
+   "navod": "TITLE OF MASTER THESIS (Arial, Bold 22, Justify)",
+   "sha256": "84cf26e041ec1e54a256778e72b9bde3804b031d0fd726ac65299325c10df37b"
+  },
+  {
+   "url": "https://www.pbf.unizg.hr/_download/repository/Prilog%202_Upute%20za%20izradu%20i%20obranu%20diplomskog%20rada.docx",
+   "navod": "U predlošku su definirani font, prored, poravnanje teksta i margine koji se moraju koristiti",
+   "sha256": "3ce7686f5c2a4bbffc2897f980993f05753e08af881de555c455b6846f05780c"
+  },
+  {
+   "url": "https://www.pbf.unizg.hr/_download/repository/Upute_navo%C4%91enje%20literaturnih%20izvora_pisanje%20disertacije.pdf",
+   "navod": "u poglavlju Literatura navode abecednim redoslijedom prema prezimenu",
+   "sha256": "0e82e98e2f48aafa9f96c74a9f0320e124db6a666a59408777210505b722bd04"
+  },
+  {
+   "url": "https://www.pmf.unizg.hr/_download/repository/Pravila_za_pisanje_diplomskih_radova%5B1%5D.pdf",
+   "navod": "Upute za citiranje diplomskih radova (Harvardski stil citiranja)",
+   "sha256": "80518214888e2e113437f7fd8157d11c70558ab26a125e38f3db47a9236f8e7e"
+  },
+  {
+   "url": "https://www.pmf.unizg.hr/_download/repository/Pravilnik_o_zavrsnom_i_diplomskom_radu_GO%5B2%5D.pdf",
+   "navod": "Izjavu o izvornosti te ju uvezuje nakon naslovne stranice",
+   "sha256": "3858b18401659d68c3c22e3f75bf346882fa7a745f9986b9eb6eebb92b6a660e"
+  },
+  {
+   "url": "https://www.pravo.unizg.hr/novosti/upute-za-izradu-zavrsnog-diplomskog-rada/",
+   "navod": "Preporučamo da diplomski rad sadrži između 20 i 40 kartica teksta (1 autorska kartica = 1800 znakova uključujući prazna mjesta).",
+   "sha256": "045edadf4d3b6f68cf3ac034327d913a904753d9a74c3aecbcf5fbc87d38c340"
+  },
+  {
+   "url": "https://www.pravo.unizg.hr/wp-content/uploads/2023/02/Upute-za-izradu-zavrsnog-i-diplomskog-rada-F.docx",
+   "navod": "Preporučamo da diplomski rad sadrži između 20 i 40 kartica teksta (1 autorska kartica = 1800 znakova uključujući prazna mjesta).",
+   "sha256": "bf2fcca177d228571fdc88c54a1eb0305ca54faba6bbfa206293b8a6cb5cc186"
+  },
+  {
+   "url": "https://www.tvz.hr/wp-content/uploads/tvz-dokumenti/sharepoint/016UAKPRLK7HRASQTMAJEIQCPAIE3TOPLT/PRV-05-01-Pravilnik-o-studiranju-na-TVZ-u.pdf",
+   "navod": "Završni rad mora imati najmanje 25 stranica teksta",
+   "sha256": "867d3220dd90455472b16d71e248dd5d36e1ee8631a9d0837afdb34ff9db6cc1"
+  },
+  {
+   "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=26113",
+   "navod": "popis korištene literature po abecednom redu autora",
+   "sha256": "7ff8bf3e648fc60c78d44860b6d5da0faf2c4e7d1771453f21377925cd2a067f"
+  },
+  {
+   "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=55543",
+   "navod": "Opseg završnog rada iznosi od 25 do 35 kartica teksta, ne računajući sadržaj, popise i priloge praktičnog dijela rada.",
+   "sha256": "708999eb29d2299bef26015913a7755977f8353db171761cf1b619538dec0d7c"
+  },
+  {
+   "url": "https://www.unidu.hr/wp-content/plugins/quarascope/download.php?file=62855",
+   "navod": "a properly compiled list of used literature in alphabetical order of the author",
+   "sha256": "0bf1cc4561758737da6ee92c77d81c4457cc604186cfbbdd2063b7d1e724270d"
+  },
+  {
+   "url": "https://www.unin.hr/wp-content/uploads/Obrazac-12-Upute-za-oblikovanje-doktorske-disertacije-3-1.docx",
+   "navod": "Doktorski rad tiska se računalnim pisačem na papiru formata A4 (21x29,7 cm) i uvezuje.",
+   "sha256": "e0e48490642c613ac0f498cf691219db052123d08c9b1d3ac05f20fc0ad78079"
+  },
+  {
+   "url": "https://www.vef.unizg.hr/wp-content/uploads/2018/08/N-A-P-U-T-A-K-O-DIPLOMSKOM-RADU_ENG.pdf",
+   "navod": "SUMMARY/ABSTRACT: containing 150 – 300 words",
+   "sha256": "a24666ed7f6ba21573cf61cfd58fa758a00c56d311cbc9d7d64291b5035d2132"
+  },
+  {
+   "url": "https://www.vsite.hr/sites/default/files/2023-10/PR-09%20Pravilnik%20o%20izradi%20i%20obrani%20zavrsnog%20i%20diplomskog%20rada%2020231016.pdf",
+   "navod": "Završni rad studenta u pravilu ima 30-40 stranica, a diplomski rad 50-60 stranica.",
+   "sha256": "4523f350c793035ba86a01c216e0c7321377b4e8b57e6bc83af6b59f84ff75ff"
+  },
+  {
+   "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%20-%20ENG.pdf",
+   "navod": "minimum 30 page A4 format from the introduction to the literature list",
+   "sha256": "0d815dc0ddfcbebb7e0848bede97916c4577e6c511acc421a9c25099461455b6"
+  },
+  {
+   "url": "https://www.vus.hr/_download/repository/Pravilnik%20o%20zavr%C5%A1nom%20i%20diplomskom%20radu%5B3%5D.pdf",
+   "navod": "minimalno 30 stranica A4 formata od uvoda do popisa literature za završni rad na stručnom prijediplomskom studiju",
+   "sha256": "130efa908e281d70ed7c3d76c06496619d918bc66215cb779234839e9708bb6f"
+  }
+ ]
+}

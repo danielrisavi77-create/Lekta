@@ -80,7 +80,7 @@ describe('cijeli posao', () => {
     const prvi = svijet(dokumenti);
     const a = await obradi({ upute, sjeme, fetcher: prvi.fetcher, exec: prvi.exec, instalirani, procesa: 2 });
     const po = Object.fromEntries(a.zapisi.map((z: { url: string }) => [z.url, z]));
-    expect(po['https://a.example/1.pdf']).toMatchObject({ ustanova: 'xa', presuda: 'upute', razlog: 'pročitano OCR-om, traži ljudsku potvrdu' });
+    expect(po['https://a.example/1.pdf']).toMatchObject({ ustanova: 'xa', presuda: 'upute', razlog: 'pročitano OCR-om, traži drugo čitanje' });
     expect(po['https://a.example/zabrana.pdf']).toMatchObject({ presuda: 'nedostupno', razlog: 'robots.txt ne dopušta', sha256: null });
     expect(po['https://c.example/1.pdf']).toMatchObject({ presuda: 'nedostupno', razlog: 'tesseract nema jezik slv' });
     expect(po['https://a.example/x.zip'].presuda).toBe('nije-pdf');

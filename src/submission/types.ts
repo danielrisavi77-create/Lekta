@@ -23,6 +23,6 @@ export interface AcademicDeadlineEntry {
   deadlineDate: string; // ISO YYYY-MM-DD
   source: string;
   fetchedAt: string; // ISO YYYY-MM-DD
-  confirmed: boolean; // ljudska potvrda protiv sluzbenog izvora (zlatni standard)
+  confirmed: boolean; // potvrda protiv sluzbenog izvora (agent ili osoba)
   verification?: DeadlineVerification | null; // auto-provjera; ide live ali oznaceno
 }

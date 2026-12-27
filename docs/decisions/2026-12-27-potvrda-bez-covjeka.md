@@ -21,6 +21,13 @@ Odluka vlasnika 27. 12. 2026.: datoteke stranih ustanova ne idu u repozitorij, n
 Citat se provjerava u tekstu, a tjedna provjera usporeduje otisak originala s webom. Cijena: ako ustanova makne
 dokument, kod nas ostaje tekst, a ne izgled stranice. Hrvatski izvori zasad ostaju kako jesu.
 
+## Vrijedi za sve potvrde
+
+Vlasnik je isti dan prosirio odluku: ni on ni drugi covjek ne moraju potvrditi nijednu uputu ni pravilo.
+Upute koje nade crawler, pravila, prijepise, modalitet i rokove potvrduju skripta i agent, uz isti dokaz
+kao gore. Sto se ne moze dokazati ostaje nacrt i ne ceka vlasnika. Granica o tome tko smije objaviti,
+naplatiti, dirati tajne ili produkcijsku bazu ovime se ne mijenja.
+
 ## Granica
 
 Dva se citanja mogu sloziti i na istoj gresci, pa ovo nije jamstvo bez greske. Zato brojke moraju biti

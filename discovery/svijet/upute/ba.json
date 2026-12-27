@@ -1,0 +1,148 @@
+{
+ "schemaVersion": 1,
+ "drzava": "BA",
+ "potvrdeno": "2026-12-27",
+ "potvrdio": "agent i skripta",
+ "upute": [
+  {
+   "url": "https://alu.unsa.ba/wp-content/uploads/2023/09/Pravilnik-o-zavrsnom-radu-I-ciklus.pdf",
+   "navod": "najmanje 10 a najviše 20 stranica pisanog teksta sa obrazloženjem rada pisanih veliĉinom slova od 12 i klasiĉnim proredom",
+   "sha256": "29ade8060edead38fb1c19faf552d4a1b18c4ba4a06bb19e0d0adf4f22f263df"
+  },
+  {
+   "url": "https://alu.unsa.ba/wp-content/uploads/2023/09/Pravilnik-o-zavrsnom-radu-II-ciklus.pdf",
+   "navod": "najmanje 30 a najviše 50 stranica pisanog teksta sa obrazloženjem rada pisanih veličinom slova od 12",
+   "sha256": "f941ba7d74ed2d632d2f333fc3e524eea819408e652bd41c81890a1a1f7d2d11"
+  },
+  {
+   "url": "https://au.spu.ba/wp-content/uploads/sites/6/2018/04/Pravilnik-o-izradi-diplomskog-rada.doc",
+   "navod": "Завршни рад треба да садржи теоријско (писано) објашњење од најмање 5000 карактера (типографских знакова).",
+   "sha256": "ca794527ae220bd3366a210eb8231f40a80d65a6e3bc8da145fab5a4e3d73eab"
+  },
+  {
+   "url": "https://ekf.privrednaakademija.edu.ba/wp-content/uploads/2024/05/pravilnik_o_formi_i_nacinu_arhiviranja_diplomskih_radova_i_doktorske_disertacije-1.pdf",
+   "navod": "Naslov doktorske disertacije (veličina pisma: 22 tipografskih tačaka)",
+   "sha256": "549c3b0418202548e554a585e0c14f0ca785297792ea0b54fa744359712ecf28"
+  },
+  {
+   "url": "https://empiricom.ba/wp-content/uploads/2024/07/Pravilnik-zavrsni-rad.pdf",
+   "navod": "najmanje 35 stranica",
+   "sha256": "f63ac7b8c9d84d459de1b17df63e01b97008ae80a2a1dfbe353ca37d1715484a"
+  },
+  {
+   "url": "https://etf.unibl.org/images/akta/ostali/Preporuke-za-pisanje-diplomskih-radova.pdf",
+   "navod": "Куцање треба да буде са стандардним проредом (single line spacing) и увученом првом линијом пасуса (first line).",
+   "sha256": "f8562876ca146c79ccdb51cc387f6b2161103fa2de6febee7aceca76fffeebbe"
+  },
+  {
+   "url": "https://etf.unibl.org/images/akta/ostali/Preporuke-za-pisanje-magistarskih-radova-final.pdf",
+   "navod": "Куцање треба да буде са стандардним проредом (single line spacing) и увученом првом линијом пасуса (first line).",
+   "sha256": "d8b8df404ec2f019635dd913e28e5d3d83e2ba1018c235d2b4af305cf7a6764b"
+  },
+  {
+   "url": "https://ff.ues.rs.ba/wp-content/uploads/2017/09/pravilnikostudiranjutreciciklus.pdf",
+   "navod": "Маргине: лијево – 3 цм; десно – 2 цм",
+   "sha256": "e9218040f1b0c338068ab4d665964658e360ca94452d1b43c3edc9fd5e39d98d"
+  },
+  {
+   "url": "https://ff.ues.rs.ba/wp-content/uploads/2017/09/uis-pravilnik-o-studiranju-na-doktorskim-studijama-1-1.pdf",
+   "navod": "Маргине: лијево – 3 цм; десно – 2 цм",
+   "sha256": "b557256972c63922575fea5fd1b52cb0f7bb0588c257bef6455f860761723304"
+  },
+  {
+   "url": "https://ff.untz.ba/wp-content/uploads/2025/11/PRAVILNIK-NOVI_o_zavrsnom_magistarskom_radu_na_II_ciklusu_studija_na_UnTz_18_06_2025.pdf",
+   "navod": "Na koricama zavrsnog magiitarskog rada ispisuje.se:naziiv univerziteta, fakulteta, ime i prezime kandidata, ciklus studijq.",
+   "sha256": "d22a82aa0a0e0111a672b222a23e145215f415b63e9240c5b03f6b2f6315f1c2"
+  },
+  {
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2024/07/pravilnik_o_formi_i_nacinu_arhiviranja_doktorske_disertacije.pdf",
+   "navod": "Naslov doktorske disertacije (veličina pisma: 22 tipografskih tačaka)",
+   "sha256": "4c6483b159ee6ea2d2e581bb8186089c585bc807479118550758e6a1b877490a"
+  },
+  {
+   "url": "https://fzn.privrednaakademija.edu.ba/wp-content/uploads/2025/02/Pravilnik-o-formi-i-nacinu-arhiviranja-diplomskih-radova.pdf",
+   "navod": "veličina pisma: 12 Times New Roman i prored 1,5",
+   "sha256": "a89cb2aa4360a21903984b48ee9799e5ba842580de16e4d34febda9dd7a11153"
+  },
+  {
+   "url": "https://fzs.sum.ba/wp-content/uploads/2017/02/PRAVILNIK-O-IZRADI-I-OBRANI-ZAVRSNOG-RADA-FZS.pdf",
+   "navod": "Završni rad, bez priloga, treba sadržavati najmanje 20 kartica teksta ispisanih fontom",
+   "sha256": "e8f82e98cd0d4ea1c50caa87805530bbe16afbbc7b85cd1a849322cd520f9bf3"
+  },
+  {
+   "url": "https://mef.sum.ba/wp-content/uploads/2026/10/Pravilnik-doktorski-studij-10-2022-1.pdf",
+   "navod": "stranice gotove disertacije se numeriraju počevši od Uvoda",
+   "sha256": "7974d8b9f7b2c7977ed0a3923e433f1715ec83da6e2a4582f6260646be20668f"
+  },
+  {
+   "url": "https://mf.unsa.ba/wp-content/uploads/2025/03/Final-thesis-writing-instructions-MSE.pdf",
+   "navod": "The introduction can have a maximum of 20% of the total number of pages.",
+   "sha256": "e73556f8a841492d15c0e8f6878751a33652eac21fa451ad7fd179a06f98b818"
+  },
+  {
+   "url": "https://ptf.unze.ba/mjerna-tehnika/",
+   "navod": "Rad se radi na formatu A4, margine po 2.5 cm",
+   "sha256": "646228d1702e4dfffcc0e341f700279b5a7900c3a1328e2c5cc0e0fd86ceec7a"
+  },
+  {
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2021/11/Metodoloska-uputstva.pdf",
+   "navod": "proreda 1, veličina slova 12, font Times New Roman. Poravnanje rada je sa obje strane.",
+   "sha256": "2b0e19e5599a3695a0ff730536c46d904dc928f9a5bea1310a48b35ed09631c2"
+  },
+  {
+   "url": "https://sinergija.edu.ba/wp-content/uploads/2026/10/PROCEDURA-DIPLOMSKOG-RADA.pdf",
+   "navod": "Diplomski rad treba da bude obima od 40 do 50 stranica",
+   "sha256": "23b6a50fab9e4dfbb69b51e998a6947fb29b846a4a5a74c237cb9ee7bfb2c176"
+  },
+  {
+   "url": "https://univerzitetpim.edu.ba/wp-content/uploads/2025/06/Pravilnik-o-organzaciji-realizaciji-i-pracenju-semestralne-nastave.pdf",
+   "navod": "Seminarski rad mora sadržavati najmanje 15 stranica rada",
+   "sha256": "7eed021a4b150538de805685a8e63a17effc1da2aa16faa434588ed7be2d72d9"
+  },
+  {
+   "url": "https://univerzitetps.com/wp-content/uploads/2024/04/Pravilnik-o-akademskim-studijama-III-ciklusa-studija-2024.godina.pdf",
+   "navod": "Rad treba da sadrži do maksimalno 10.000 riječi",
+   "sha256": "38dacf9b85cab688c2bdc1ccacaf77a5b66dd36df3079c8fcd1247df3c94ae2c"
+  },
+  {
+   "url": "https://univerzitetps.com/wp-content/uploads/2024/10/Pravilnik-o-akademskim-studijama-III-ciklusa.pdf",
+   "navod": "Rad treba da sadrži do maksimalno 10.000 riječi",
+   "sha256": "c6c8056af3c3cd022f68db8aa4706ecc0f75d8350af622d57b0030e7ba85bee8"
+  },
+  {
+   "url": "https://untz.ba/wp-content/uploads/2021/01/Pravilnik_o_zavrsnom_magistarskom_radu_IIciklus-06_07_2012.pdf",
+   "navod": "diskusiju i interpretaciju rezultata istraživanja - zaključke i preporuke",
+   "sha256": "af1be006faf2dc23e8a7f2ae9fd5c95dcacf98fba7aa6ffd2825a6f26be78c9d"
+  },
+  {
+   "url": "https://www.efsa.unsa.ba/ef/sites/default/files/uputstvo_za_pripremu_prijave_i_pisanje_zavrsnog_rada.pdf",
+   "navod": "Reference se pišu prema Harvardskom stilu citiranja",
+   "sha256": "0b21773f022bbc8f5ce56b9358a0c2277e649a590d8404f4eec783767d750369"
+  },
+  {
+   "url": "https://www.fipn.unze.ba/wp-content/uploads/2024/11/Obrazac-br.-5-Projekat-doktorskog-rada-Radna-verzija-DR-SI.docx",
+   "navod": "Projekat ne bi trebao da sadrži više od 30 stranica",
+   "sha256": "157857148cf131492286152a44ffe5fe071e551c8347bd75e33393fcda45192c"
+  },
+  {
+   "url": "https://www.pfb.ues.rs.ba/PropisiFajlovi/9-pravilnik-o-pri%D1%98avi-izradi-i-odbrani-zavrsnog-rada.pdf",
+   "navod": "треба да буде 20 до 40 куцаних страница једноструког прореда.",
+   "sha256": "b13d625406154f16436a49d669bc0d7b1708a44cd54b526406a0455c180bc333"
+  },
+  {
+   "url": "https://www.pof.ues.rs.ba/Dokumenti/prijava_zavrsnog_rada_p_2019.pdf",
+   "navod": "завршни рад по правилу састоји се из: - Увода, - циља истраживања, - прегледа литературе",
+   "sha256": "59276e048343fed029333caf1b67690cc2f8d5b70a30d02ab03f716bad471fc8"
+  },
+  {
+   "url": "https://www.pof.ues.rs.ba/Dokumenti/prijava_zavrsnog_rada_s_2019.pdf",
+   "navod": "завршни рад по правилу састоји се из: - Увода, - циља истраживања, - прегледа литературе",
+   "sha256": "8e6fde5f3d15d6a01d1c2829ba0622b10af8fdacbfaf8d8e1c91403bee203526"
+  },
+  {
+   "url": "https://www.tfzv.ues.rs.ba/wp-content/uploads/2022/09/1-Prijava-teme-master-rada-22.doc",
+   "navod": "Главни део мастер рад мора садржати следеће нумерисане делове: 1. Увод; 2.",
+   "sha256": "7681ca5cb48ff615e0f954ef102c270e65ca30da8f00c541c34ff0cc6d184ea2"
+  }
+ ]
+}

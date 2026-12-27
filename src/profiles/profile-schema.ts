@@ -91,8 +91,8 @@ export interface RuleEntry {
   scope?: 'whole' | 'body' | 'heading' | 'caption' | 'table' | 'footnote' | 'bibliography' | 'code' | 'title-page';
   /**
    * Tko je upisao `modality`/`scope`. `mechanical` znaci deterministicki izvod iz citata
-   * (`scripts/propose_claim_modality.py`), koji NIKAD ne upisuje ublazen modalitet: svaka pojava
-   * ublazavanja ide covjeku, jer je pripisivanje ublazavanja pravoj osi citanje, ne uzorak.
+   * (`scripts/propose_claim_modality.py`), koji NIKAD ne upisuje ublazen modalitet: ublazavanje
+   * upisuje onaj tko je citat procitao (`agent-read` ili `human`), jer je pripisivanje ublazavanja pravoj osi citanje, ne uzorak.
    */
   modalitySource?: 'mechanical' | 'human' | 'agent-read';
   /**

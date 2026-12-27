@@ -1,10 +1,10 @@
-# Modalitet i opseg: sto ceka covjeka
+# Modalitet i opseg: sto treba procitati
 
 GENERIRANO (`npm run claim-modality`). Ne uredjuj rucno.
 
 Upisuje se u `ruleEntry`. Tri razine izvora: `mechanical` (strojni uzorak), `agent-read`
-(procitan citat, `npm run claim-scope`) i `human` (ljudski potpis). UBLAZEN modalitet
-(recommendation/permission/condition) smije upisati SAMO `human`, pa je sve ublazeno ovdje.
+(procitan citat, `npm run claim-scope`) i `human` (osoba). UBLAZEN modalitet
+(recommendation/permission/condition) upisuje onaj tko je citat procitao, ne uzorak, pa je ovdje.
 
 Jedinica: 0. Grupirano po razlogu, jer razlog odredjuje kako se slucaj cita.
 Jos 1250 jedinica imalo je razlog za covjeka, ali su im sva pravila u medjuvremenu
