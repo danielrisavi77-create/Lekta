@@ -1,10 +1,14 @@
+// @vitest-environment node
 // npx vitest run discovery/svijet-provjera
+import { readFileSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { test } from 'vitest';
 import { signali } from './dohvat.mjs';
 import { zapis } from './pregledano.mjs';
 import { uzorak } from './uzorak.mjs';
-import { domena, usporedi } from './usporedi.mjs';
+import { mjerila, izdanja, domena, usporedi } from './usporedi.mjs';
 
 const u = (ime) => ({ url: `https://${ime}`, oblikovanje: true });
 const mjerilo = [{
@@ -82,4 +86,40 @@ test('pocetna pozitivna presuda koju zavrsni filtar izostavi nije pogodak', () =
   assert.equal(bezNalaza.po.nadjeno, 0);
   assert.equal(bezNalaza.po['izostavljeno iz nalaza'], 3);
   assert.equal(bezNalaza.fakultetaPogodjeno, 0);
+});
+
+test('razlicita sveucilista ne dijele akademsku domenu', () => {
+  for (const kraj of ['ac.at', 'ac.jp', 'ac.in', 'edu.in', 'edu.pt', 'de', 'ch']) {
+    assert.equal(domena('https://f.uni.' + kraj), 'uni.' + kraj);
+  }
+});
+
+test('stariji krug dobiva filtar izdanja, a prazan zavrsni popis ostaje prazan', () => {
+  const mapa = mkdtempSync(join(tmpdir(), 'izdanja-'));
+  try {
+    const red = (godina) => ({ ustanova: 'a', drzava: 'DE', vrsta: 'dokument', presuda: 'upute',
+      naziv: 'Leitfaden Masterarbeit, Stand 12.03.' + godina, sha: String(godina),
+      url: 'https://uni.de/leitfaden-masterarbeit-12.03.' + godina + '.pdf' });
+    const svi = [red(2020), red(2024)];
+    writeFileSync(join(mapa, 'upute.jsonl'), svi.map((x) => JSON.stringify(x)).join('\n'));
+    assert.deepEqual(izdanja(mapa), [svi[1]]);
+    writeFileSync(join(mapa, 'inacice.jsonl'), '');
+    assert.deepEqual(izdanja(mapa), [svi[1]]);
+    writeFileSync(join(mapa, 'vazece.jsonl'), '');
+    assert.deepEqual(izdanja(mapa), []);
+  } finally {
+    rmSync(mapa, { recursive: true, force: true });
+  }
+});
+
+test('svaka zemlja mjeri istih 15 ustanova koje bira sjeme iz neovisnog okvira', () => {
+  for (const { zemlja, fakulteti } of mjerila()) {
+    const put = new URL('./okvir/' + zemlja.toLowerCase() + '.json', import.meta.url);
+    const okvir = JSON.parse(readFileSync(put, 'utf8')).fakulteti;
+    const odabrani = uzorak(okvir, (x) => x.id, 15);
+    const id = (redci) => new Set(redci.map((x) => x.id));
+    assert.equal(fakulteti.length, 15, zemlja);
+    assert.equal(id(fakulteti).size, 15, zemlja);
+    assert.deepEqual(id(fakulteti), id(odabrani), zemlja);
+  }
 });

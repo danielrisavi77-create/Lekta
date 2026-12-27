@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'vitest';
-import { izmjeri, lazni, nalazi, promjene } from './krugovi.mjs';
+import { odaberiMjerila, izmjeri, lazni, nalazi, promjene } from './krugovi.mjs';
 
 const sjeme = [{ drzava: 'HR', id: 'a', url: 'https://a.hr' }];
 const podaci = { sjeme, webovi: [{ ...sjeme[0], stanje: 'u redu' }], stranice: [], upute: [] };
@@ -34,4 +34,10 @@ test('samo pozitivna ocjena istog sadrzaja pretvara sken u pogodak', () => {
   const sve = [sken, { presuda: 'vanjsko' }, { presuda: 'mozda' }, { presuda: 'upute' }];
   assert.deepEqual(nalazi(sve, [{ sha256: 'abc1', presuda: 'ne' }, { sha256: 'abd1', presuda: 'upute' }]), sve.slice(2));
   assert.deepEqual(nalazi([sken], [{ sha256: 'abc1', presuda: 'mozda' }]), [sken]);
+});
+
+test('izbor zemalja ne preskace zemlju kojoj nedostaje mjerilo', () => {
+  assert.deepEqual(odaberiMjerila([mjerilo], 'hr'), [mjerilo]);
+  assert.throws(() => odaberiMjerila([mjerilo], 'HR,AT'), /mjerilo/);
+  assert.throws(() => odaberiMjerila([mjerilo]), /mjerilo/);
 });
