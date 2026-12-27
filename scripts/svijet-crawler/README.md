@@ -96,3 +96,6 @@ ROR ima oko 31.600 aktivnih obrazovnih ustanova. Uz 33 zahtjeva po ustanovi to j
 dakle oko sat vremena pri izmjerenoj brzini. Standardni GitHub runner za javni repozitorij (4 jezgre, 16 GB, do 6 h po poslu)
 je besplatan i po tim brojkama dovoljan, pa zaseban posluzitelj zasad ne treba. To nije isprobano, a `sjeme.mjs` ima jezike
 za 24 drzave; za ostale treba dopuniti `JEZIK` i rjecnik. Redoviti raspored nije ukljucen.
+
+Od jednog odjeljka weba odmah se cita ogranicen broj stranica, a visak ide na kraj reda. Web koji je vec odgovarao pa zapne
+dobiva sest pokusaja s rastucom stankom; ako ni tada ne odgovori, u `propusteno` pise `obilazak prekinut`.
