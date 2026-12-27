@@ -754,10 +754,9 @@
           "reason": "no-target"
         }
       ],
-      "rijeseno": [
-        "reference.alphabetical"
-      ],
+      "rijeseno": [],
       "nerijeseno": [
+        "reference.alphabetical",
         "reference.uncited",
         "structure.heading.hierarchy"
       ],
@@ -883,10 +882,9 @@
           "reason": "no-target"
         }
       ],
-      "rijeseno": [
-        "reference.alphabetical"
-      ],
+      "rijeseno": [],
       "nerijeseno": [
+        "reference.alphabetical",
         "reference.uncited"
       ],
       "regresije": [],
@@ -1106,7 +1104,7 @@
       "integrityFailure": null
     }
   ],
-  "generatedAt": "2026-12-27T18:29:35.097Z",
-  "generatedFromCommit": "ad77aab03de7f6ce12ab91d9fe0b7ce3d73a777c",
+  "generatedAt": "2026-12-27T19:59:49.456Z",
+  "generatedFromCommit": "961b52eb650ecf5a251dd26fb3f7acaf3353c90e",
   "generator": "npm run repair-net -- --write"
 }

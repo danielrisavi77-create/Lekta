@@ -207,7 +207,7 @@ describe('repair-items: matchKeys moraju biti naslovi koje analiza stvarno emiti
     });
     // SENTINEL: prazna populacija bi dala nula bez kljuceva i savrseno zeleno.
     expect(stavke.length, 'citac nije nasao stavke popravka').toBeGreaterThan(20);
-    expect(bez.length, `stavke bez ijednog matchKeya: ${bez.join(', ')}`).toEqual(expected);
+    expect(bez, `stavke bez ijednog matchKeya: ${bez.join(', ')}`).toEqual(expected);
   });
 
   /** Poimenicni popis neregistriranih kljuceva; svaki novi mora biti svjesna odluka. */
