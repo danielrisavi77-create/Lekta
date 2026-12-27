@@ -174,7 +174,22 @@ const KORIJENI: Record<string, RegExp> = {
  * Rijeci koje u jednoj zemlji znace drugo: "dissertation" je u Indiji i Portugalu rad na magisteriju, a drugdje doktorat.
  * Zemlja koje ovdje nema cita se po zajednickim korijenima.
  */
+const NJEMACKI: Record<string, RegExp> = {
+  'seminarski': /seminararbeit|hausarbeit|studienarbeit|projektarbeit|proseminar|term paper|seminar paper/g,
+  // "Abschlussarbeit" i "wissenschaftliche Arbeit" obuhvacaju prvostupnicki i magistarski rad.
+  'završni': /bachelor|(?:abschluss|qualifikations|diplom|zulassungs)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit/g,
+  'magistarski': /master|magister|staatsexamen|(?:abschluss|qualifikations|diplom|zulassungs)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit/g,
+  'doktorski': /dissertation|doktor|promotion|\bph\.? ?d\b|doctoral/g,
+};
 const PO_ZEMLJI: Record<string, Record<string, RegExp>> = {
+  de: NJEMACKI,
+  at: NJEMACKI,
+  ch: {
+    'seminarski': /seminararbeit|hausarbeit|proseminar|travaux? (?:de séminaire|écrit)|lavoro di seminario|term paper|seminar paper/g,
+    'završni': /bachelor|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit|travaux? de (?:bachelor|dipl[oô]me)|mémoire|lavoro di (?:bachelor|diploma)/g,
+    'magistarski': /master|maîtrise|(?:abschluss|qualifikations|diplom)-?arbeit|(?:wissenschaftliche[nr]?|schriftliche[nr]?) arbeit|mémoire|lavoro di master/g,
+    'doktorski': /dissertation|doktor|promotion|doctorat|\bthèses?\b|dottorat|\bph\.? ?d\b|doctoral/g,
+  },
   in: {
     'seminarski': /seminar|term paper/g,
     'završni': /bachelor|undergraduate|\bug\b|\bb\.? ?(?:tech|sc|a|com|e|arch|b\.?a)\b|\bballb\b|\bbsw|dissert|project (?:report|work)/g,

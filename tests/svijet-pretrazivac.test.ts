@@ -147,6 +147,11 @@ describe('nazivi i vlasnici iz svjetskog registra', () => {
     expect(['Laboratório de Genética', 'Conservatório de Música do Porto', '三重県総合教育センター'].map(smije)).toEqual([false, false, false]);
     expect(['Universidade de Lisboa', 'Centro Universitário Lusíada', '静岡社会健康医学大学院大学'].map(smije)).toEqual([true, true, true]);
   });
+  it('njemacka gimnazija i istrazivacki institut ispadaju, a visoka skola s rijecju institut ostaje', () => {
+    const smije = (value: string) => mozeBitiVisoko({ names: [n(value, 'de', 'ror_display', 'label')] });
+    expect(['Kantonsschule Zug', 'Max-Planck-Institut für Physik', 'Naturkundemuseum Bamberg'].map(smije)).toEqual([false, false, false]);
+    expect(['Karlsruher Institut für Technologie', 'Hochschulinstitut Schaffhausen', 'Zentrum für Hochschulbildung'].map(smije)).toEqual([true, true, true]);
+  });
   it('dvanaest istoimenih koledza dobiva razlicite oznake', () => {
     const u = (web: string) => ({ id: 'in-gmc', naziv: 'Government Medical College', sastavnice: [{ id: 'in-gmc-sve', naziv: 'Government Medical College', web }] });
     expect((urediJedinice([u('https://a.in/'), u('https://b.in/')]) as { id: string; sastavnice: { id: string }[] }[]).map((x) => [x.id, x.sastavnice[0].id]))
@@ -161,5 +166,10 @@ describe('nazivi i vlasnici iz svjetskog registra', () => {
     ['Faculty of Computer Science', 'Faculty of Computer Science'],
     ['Online Payment | Sri Sairam College of Engineering', ''],
     ['Centro de Estudos Geográficos | CEG', ''],
+    ['Website der Rechtswissenschaftlichen Fakultät', 'Rechtswissenschaftliche Fakultät'],
+    ['Zur Fakultät für Gestaltung', 'Fakultät für Gestaltung'],
+    ['Faculté de droit', 'Faculté de droit'],
+    ['Prüfungsamt der Technischen Fakultät', ''],
+    ['food fakultät', ''],
   ])('naslov stranice "%s" daje naziv "%s"', (naslov, naziv) => expect(nazivIzNaslova(naslov)).toBe(naziv));
 });

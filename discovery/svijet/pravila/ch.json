@@ -1,0 +1,154 @@
+{
+ "zemlja": "CH",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "ch-eth-lausanne-sti",
+   "naziv": "School of Engineering STI",
+   "url": "https://sti.epfl.ch/wp-content/uploads/2023/02/Project_Report_Template-SMT.docx",
+   "naslov": "Extensive Semester/Master thesis report template",
+   "sha256": "9290fb574402eebfcf9765a64b032d2f347d24dcef55b528d61443db27c469e2",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.2,
+      "desno": 2
+     },
+     "citat": "The margins in this template are for a printout as single-sided documents: Left 3.2 cm, Right 2 cm, Top and Bottom 2.5 cm",
+     "mjesto": "odlomak 128"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 11
+   }
+  },
+  {
+   "id": "ch-fachhochschule-nordwestschweiz-fhnw-sve",
+   "naziv": "Fachhochschule Nordwestschweiz FHNW",
+   "url": "https://www.fhnw.ch/++api++/de/die-fhnw/bibliothek-fhnw/lernen-und-arbeiten/wissenschaftliches-arbeiten/media/leitfaden-wiss-arbeiten_hsa_fhnw.pdf/@@inline-file/file",
+   "naslov": "Leitfaden zur Gestaltung wissenschaftlicher Arbeiten an der Hochschule für Soziale Arbeit FHNW (PDF, 887 KB)",
+   "sha256": "8662477a9a2b7e94726b47c4d98af84a82758668ca8178d2eedc85f273b21d94",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 15",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "40 Wörter, so wird dieses in einem eigenen einzeiligen Abschnitt, in kleinerer Schrift (Arial",
+      "mjesto": "stranica 15",
+      "nejasno": true
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "oder Leitfaden zur jeweiligen Arbeit Zeilenabstand: Schaltung 1.5 Zeilen Schriftgrösse: 12 Punkt",
+      "mjesto": "stranica 8",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 11,
+      "citat": "Times New Roman: 11",
+      "mjesto": "stranica 15",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "ch-universitat-st-gallen-sve",
+   "naziv": "Universität St.Gallen",
+   "url": "https://pscm.unisg.ch/fileadmin/user_upload/form_csv/PSCM/Supply_Chain_Management/Fuer_Studenten/PSCM-HSG_Leitfaden_fuer_studentische_Abschlussarbeiten_im_Bereich_SCM_Stand_August_2026_2.pdf",
+   "naslov": "PSCM-HSG Leitfaden für studentische Abschlussarbeiten im Bereich SCM ― PDF, 199 KB save_alt",
+   "sha256": "99cf76f42021b2760547abffa6f1d96b662985bc34bcd0b76db34540b2928fb1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "keine Widersprüche mit den Vorgaben bestehen, gelten folgende Empfehlungen: ▪ Schriftart: Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ch-universitat-st-gallen-aca",
+   "naziv": "School of Finance",
+   "url": "https://aca.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_ACA/Moeller/2026_CPM_Guideline_for_writing_a_thesis_EN.pdf",
+   "naslov": "Thesis guide east read more",
+   "sha256": "097caeac8f7bcea782a5c7cbe717269ca1a69de69e455c6f92f082159f7b0d0b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size in body: 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "All pages before and after the body: Roman numerals Margins • Top: 2.5 cm • Bottom: 2.0 cm • Left: 3.5 cm • Right: 2.5 cm",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "ch-universitat-st-gallen-aca",
+   "naziv": "School of Finance",
+   "url": "https://aca.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_ACA/Moeller/2026_CPM_Leitfaden_fuer_Abschlussarbeiten_DE.pdf",
+   "naslov": "Leitfaden Abschlussarbeiten east mehr lesen",
+   "sha256": "fa99d9c63656e5d36cabfd4490d9acb1831341aa0e234074731dee122e9df460",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Schriftart: Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "Text in Fussnote: 10 pt",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  }
+ ]
+}

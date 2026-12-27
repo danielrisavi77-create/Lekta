@@ -1,0 +1,2165 @@
+{
+ "zemlja": "CH",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "ch-la-manufacture-haute-ecole-des-arts-de-la-scene",
+   "naziv": "La Manufacture - Haute école des arts de la scène",
+   "ror": "https://ror.org/0067qp350",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-la-manufacture-haute-ecole-des-arts-de-la-scene-sve",
+     "naziv": "La Manufacture - Haute école des arts de la scène",
+     "web": "https://www.manufacture.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-www-g2w-eu",
+   "naziv": "G2W",
+   "ror": "https://ror.org/006edv995",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-www-g2w-eu-sve",
+     "naziv": "G2W",
+     "web": "https://www.g2w.eu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-genf",
+   "naziv": "Fachhochschule Westschweiz - Genf",
+   "ror": "https://ror.org/007gfwn20",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fachhochschule-westschweiz-genf-sve",
+     "naziv": "Fachhochschule Westschweiz - Genf",
+     "web": "https://www.hesge.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-genf-heds",
+     "naziv": "Haute école de santé de Genève",
+     "web": "https://heds.hesge.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-genf-hem",
+     "naziv": "Haute école de musique de Genève - Neuchâtel",
+     "web": "https://hem.hesge.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-genf-hepia",
+     "naziv": "Haute école du paysage, d'ingénierie et d'architecture de Genève",
+     "web": "https://hepia.hesge.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-genf-hets",
+     "naziv": "Haute école de travail social de Genève",
+     "web": "https://hets.hesge.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschulinstitut-fur-internationale-studien-und-entwicklung",
+   "naziv": "Hochschulinstitut für internationale Studien und Entwicklung",
+   "ror": "https://ror.org/007ygn379",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hochschulinstitut-fur-internationale-studien-und-entwicklung-sve",
+     "naziv": "Hochschulinstitut für internationale Studien und Entwicklung",
+     "web": "https://www.graduateinstitute.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-les-roches-international-school-of-hotel-management",
+   "naziv": "Les Roches International School of Hotel Management",
+   "ror": "https://ror.org/008tr1381",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-les-roches-international-school-of-hotel-management-sve",
+     "naziv": "Les Roches International School of Hotel Management",
+     "web": "https://lesroches.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-luzern",
+   "naziv": "Universität Luzern",
+   "ror": "https://ror.org/00kgrkn83",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-luzern-sve",
+     "naziv": "Universität Luzern",
+     "web": "https://www.unilu.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-haute-ecole-d-ingenierie-et-d-architecture-de-fribourg",
+   "naziv": "Haute École d'ingénierie et d'architecture de Fribourg",
+   "ror": "https://ror.org/00px2aj27",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-haute-ecole-d-ingenierie-et-d-architecture-de-fribourg-sve",
+     "naziv": "Haute École d'ingénierie et d'architecture de Fribourg",
+     "web": "https://www.heia-fr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-schwyz",
+   "naziv": "Pädagogische Hochschule Schwyz",
+   "ror": "https://ror.org/00rqdn375",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-schwyz-sve",
+     "naziv": "Pädagogische Hochschule Schwyz",
+     "web": "https://www.phsz.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-robert-kennedy-college",
+   "naziv": "Robert Kennedy College",
+   "ror": "https://ror.org/00rx3ej27",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-robert-kennedy-college-sve",
+     "naziv": "Robert Kennedy College",
+     "web": "https://college.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-neuenburg",
+   "naziv": "Universität Neuenburg",
+   "ror": "https://ror.org/00vasag41",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-neuenburg-sve",
+     "naziv": "Universität Neuenburg",
+     "web": "https://unine.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-interkantonale-hochschule-fur-heilpadagogik",
+   "naziv": "Interkantonale Hochschule für Heilpädagogik",
+   "ror": "https://ror.org/00w9q2c06",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-interkantonale-hochschule-fur-heilpadagogik-sve",
+     "naziv": "Interkantonale Hochschule für Heilpädagogik",
+     "web": "https://www.hfh.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-eidgenossische-hochschule-fur-berufsbildung-ehb",
+   "naziv": "Eidgenössische Hochschule für Berufsbildung EHB",
+   "ror": "https://ror.org/00zg4za48",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-eidgenossische-hochschule-fur-berufsbildung-ehb-sve",
+     "naziv": "Eidgenössische Hochschule für Berufsbildung EHB",
+     "web": "https://www.sfuvet.swiss/"
+    }
+   ]
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-bejune",
+   "naziv": "Haute École Pédagogique BEJUNE",
+   "ror": "https://ror.org/015pmkr43",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-haute-ecole-pedagogique-bejune-sve",
+     "naziv": "Haute École Pédagogique BEJUNE",
+     "web": "https://www.hep-bejune.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-formation-continue-unil-epfl",
+   "naziv": "Formation Continue UNIL-EPFL",
+   "ror": "https://ror.org/016fqsx25",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-formation-continue-unil-epfl-sve",
+     "naziv": "Formation Continue UNIL-EPFL",
+     "web": "https://www.formation-continue-unil-epfl.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-lausanne",
+   "naziv": "Universität Lausanne",
+   "ror": "https://ror.org/019whta54",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-lausanne-sve",
+     "naziv": "Universität Lausanne",
+     "web": "https://www.unil.ch/"
+    },
+    {
+     "id": "ch-universitat-lausanne-applicationspub",
+     "naziv": "Faculté de théologie et de sciences des religions",
+     "web": "https://applicationspub.unil.ch/"
+    },
+    {
+     "id": "ch-universitat-lausanne-chuv",
+     "naziv": "École de formation postgraduée médicale",
+     "web": "https://www.chuv.ch/"
+    },
+    {
+     "id": "ch-universitat-lausanne-esc-app",
+     "naziv": "Ecole des sciences criminelles",
+     "web": "https://esc-app.unil.ch/"
+    },
+    {
+     "id": "ch-universitat-lausanne-execed",
+     "naziv": "Faculté des hautes études commerciales",
+     "web": "https://execed.unil.ch/"
+    },
+    {
+     "id": "ch-universitat-lausanne-wwwfbm",
+     "naziv": "Faculté de biologie et de médecine",
+     "web": "https://wwwfbm.unil.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-zurich",
+   "naziv": "Pädagogische Hochschule Zürich",
+   "ror": "https://ror.org/01awgk221",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-zurich-sve",
+     "naziv": "Pädagogische Hochschule Zürich",
+     "web": "https://phzh.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud",
+   "naziv": "Haute École Pédagogique du Canton de Vaud",
+   "ror": "https://ror.org/01bvm0h13",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+     "naziv": "Haute École Pédagogique du Canton de Vaud",
+     "web": "https://www.hepl.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-scuola-cantonale-di-commercio-bellinzona",
+   "naziv": "Scuola Cantonale di Commercio Bellinzona",
+   "ror": "https://ror.org/01cdf1198",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-scuola-cantonale-di-commercio-bellinzona-sve",
+     "naziv": "Scuola Cantonale di Commercio Bellinzona",
+     "web": "https://www.sccbellinzona.ch/"
+    },
+    {
+     "id": "ch-scuola-cantonale-di-commercio-bellinzona-ti",
+     "naziv": "Dipartimento dell'educazione, della cultura e dello sport",
+     "web": "https://www.ti.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-monarch-business-school",
+   "naziv": "Monarch Business School",
+   "ror": "https://ror.org/01ch2j791",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-monarch-business-school-sve",
+     "naziv": "Monarch Business School",
+     "web": "https://umonarch.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-school-of-public-health",
+   "naziv": "Swiss School of Public Health",
+   "ror": "https://ror.org/01czqbr06",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-school-of-public-health-sve",
+     "naziv": "Swiss School of Public Health",
+     "web": "https://ssphplus.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschulinstitut-schaffhausen",
+   "naziv": "Hochschulinstitut Schaffhausen",
+   "ror": "https://ror.org/01h4pzb37",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hochschulinstitut-schaffhausen-sve",
+     "naziv": "Hochschulinstitut Schaffhausen",
+     "web": "https://www.hochschule-schaffhausen.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-preparation-aux-examens-prealables",
+   "naziv": "Préparation aux Examens Préalables",
+   "ror": "https://ror.org/01h5sw314",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-preparation-aux-examens-prealables-sve",
+     "naziv": "Préparation aux Examens Préalables",
+     "web": "https://www.prep.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-staatsunabhangige-theologische-hochschule-basel",
+   "naziv": "Staatsunabhängige Theologische Hochschule Basel",
+   "ror": "https://ror.org/01pycny91",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-staatsunabhangige-theologische-hochschule-basel-sve",
+     "naziv": "Staatsunabhängige Theologische Hochschule Basel",
+     "web": "https://www.sthbasel.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-james-lind-institute",
+   "naziv": "James Lind Institute",
+   "ror": "https://ror.org/01rsndm95",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-james-lind-institute-sve",
+     "naziv": "James Lind Institute",
+     "web": "https://jliedu.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschule-fur-wirtschaft-freibourg",
+   "naziv": "Hochschule Für Wirtschaft Freibourg",
+   "ror": "https://ror.org/01sejnw50",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hochschule-fur-wirtschaft-freibourg-sve",
+     "naziv": "Hochschule Für Wirtschaft Freibourg",
+     "web": "https://www.heg-fr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universite-de-geneve",
+   "naziv": "Université de Genève",
+   "ror": "https://ror.org/01swzsf04",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universite-de-geneve-sve",
+     "naziv": "Université de Genève",
+     "web": "https://www.unige.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fernfachhochschule-schweiz",
+   "naziv": "Fernfachhochschule Schweiz",
+   "ror": "https://ror.org/01t75ff47",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-fernfachhochschule-schweiz-sve",
+     "naziv": "Fernfachhochschule Schweiz",
+     "web": "https://www.ffhs.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz",
+   "naziv": "Fachhochschule Westschweiz",
+   "ror": "https://ror.org/01xkakk17",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fachhochschule-westschweiz-sve",
+     "naziv": "Fachhochschule Westschweiz",
+     "web": "https://www.hes-so.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-master",
+     "naziv": "Haute école d’art et de design - Genève (HEAD – Genève)",
+     "web": "https://master.hes-so.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-franklin-university-switzerland",
+   "naziv": "Franklin University Switzerland",
+   "ror": "https://ror.org/0217vcy92",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-franklin-university-switzerland-sve",
+     "naziv": "Franklin University Switzerland",
+     "web": "https://www.fus.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-freiburg",
+   "naziv": "Universität Freiburg",
+   "ror": "https://ror.org/022fs9h90",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-freiburg-sve",
+     "naziv": "Universität Freiburg",
+     "web": "https://www.unifr.ch/"
+    },
+    {
+     "id": "ch-universitat-freiburg-moodle",
+     "naziv": "Faculté de droit",
+     "web": "https://moodle.unifr.ch/"
+    },
+    {
+     "id": "ch-universitat-freiburg-sso",
+     "naziv": "Faculté des sciences économiques et sociales et du management",
+     "web": "https://sso.unifr.ch/"
+    },
+    {
+     "id": "ch-universitat-freiburg-www3",
+     "naziv": "Fribourg Graduate School of Life Sciences and Medicine",
+     "web": "https://www3.unifr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-luzern",
+   "naziv": "Pädagogische Hochschule Luzern",
+   "ror": "https://ror.org/0235ynq74",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-luzern-sve",
+     "naziv": "Pädagogische Hochschule Luzern",
+     "web": "https://www.phlu.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hes-so-hochschule-fur-soziale-arbeit-lausanne",
+   "naziv": "HES-SO Hochschule für Soziale Arbeit Lausanne",
+   "ror": "https://ror.org/0278ff426",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hes-so-hochschule-fur-soziale-arbeit-lausanne-sve",
+     "naziv": "HES-SO Hochschule für Soziale Arbeit Lausanne",
+     "web": "https://www.hetsl.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-institut-universitaire-kurt-bosch",
+   "naziv": "Institut Universitaire Kurt Bösch",
+   "ror": "https://ror.org/027mjht27",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-institut-universitaire-kurt-bosch-sve",
+     "naziv": "Institut Universitaire Kurt Bösch",
+     "web": "https://www.iukb.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hes-so-hemu-hochschule-fur-musik",
+   "naziv": "HES-SO HEMU - Hochschule für Musik",
+   "ror": "https://ror.org/028xjkf45",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+     "naziv": "HES-SO HEMU - Hochschule für Musik",
+     "web": "https://www.hemu.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-berner-fachhochschule",
+   "naziv": "Berner Fachhochschule",
+   "ror": "https://ror.org/02bnkt322",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-berner-fachhochschule-sve",
+     "naziv": "Berner Fachhochschule",
+     "web": "https://www.bfh.ch/"
+    },
+    {
+     "id": "ch-berner-fachhochschule-arbor",
+     "naziv": "Publications from the School of Engineering and Computer Science",
+     "web": "https://arbor.bfh.ch/"
+    },
+    {
+     "id": "ch-berner-fachhochschule-hkb",
+     "naziv": "Hochschule der Künste Bern",
+     "web": "https://www.hkb.bfh.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-finance-institute",
+   "naziv": "Swiss Finance Institute",
+   "ror": "https://ror.org/02cgn2a44",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-finance-institute-sve",
+     "naziv": "Swiss Finance Institute",
+     "web": "https://www.sfi.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-zurich",
+   "naziv": "Universität Zürich",
+   "ror": "https://ror.org/02crff812",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-universitat-zurich-sve",
+     "naziv": "Universität Zürich",
+     "web": "https://uzh.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschule-fur-wirtschaft-zurich",
+   "naziv": "Hochschule für Wirtschaft Zürich",
+   "ror": "https://ror.org/02ejkey04",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hochschule-fur-wirtschaft-zurich-sve",
+     "naziv": "Hochschule für Wirtschaft Zürich",
+     "web": "https://fh-hwz.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-constructor-institute",
+   "naziv": "Constructor Institute",
+   "ror": "https://ror.org/02f3v7194",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-constructor-institute-sve",
+     "naziv": "Constructor Institute",
+     "web": "https://institute.constructor.org/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-graubunden",
+   "naziv": "Pädagogische Hochschule Graubünden",
+   "ror": "https://ror.org/02fjgft97",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-graubunden-sve",
+     "naziv": "Pädagogische Hochschule Graubünden",
+     "web": "https://www.phgr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschule-fur-ingenieurwesen-hes-so",
+   "naziv": "Hochschule für Ingenieurwesen, HES-SO",
+   "ror": "https://ror.org/02fr4b984",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-hochschule-fur-ingenieurwesen-hes-so-sve",
+     "naziv": "Hochschule für Ingenieurwesen, HES-SO",
+     "web": "https://www.he-arc.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-data-science-center",
+   "naziv": "Swiss Data Science Center",
+   "ror": "https://ror.org/02hdt9m26",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-data-science-center-sve",
+     "naziv": "Swiss Data Science Center",
+     "web": "https://datascience.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-life-science-zurich",
+   "naziv": "Life Science Zurich",
+   "ror": "https://ror.org/02jxpdd90",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-life-science-zurich-sve",
+     "naziv": "Life Science Zurich",
+     "web": "https://www.lifesciencezurich.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-facolta-di-teologia-di-lugano",
+   "naziv": "Facoltà di Teologia di Lugano",
+   "ror": "https://ror.org/02k3baz05",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-facolta-di-teologia-di-lugano-sve",
+     "naziv": "Facoltà di Teologia di Lugano",
+     "web": "https://www.teologialugano.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-bern",
+   "naziv": "Universität Bern",
+   "ror": "https://ror.org/02k7v4d05",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-bern-sve",
+     "naziv": "Universität Bern",
+     "web": "https://www.unibe.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-freiburg",
+   "naziv": "Fachhochschule Westschweiz Freiburg",
+   "ror": "https://ror.org/02kkwkt79",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fachhochschule-westschweiz-freiburg-sve",
+     "naziv": "Fachhochschule Westschweiz Freiburg",
+     "web": "https://www.hefr.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-freiburg-heds-fr",
+     "naziv": "Haute école de santé",
+     "web": "https://www.heds-fr.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-westschweiz-freiburg-hets-fr",
+     "naziv": "Haute école de travail social",
+     "web": "https://www.hets-fr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-ehl-hospitality-business-school",
+   "naziv": "EHL Hospitality Business School",
+   "ror": "https://ror.org/02kqs4h17",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-ehl-hospitality-business-school-sve",
+     "naziv": "EHL Hospitality Business School",
+     "web": "https://www.ehl.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-liceo-cantonale",
+   "naziv": "Liceo Cantonale",
+   "ror": "https://ror.org/02r72vt69",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-liceo-cantonale-sve",
+     "naziv": "Liceo Cantonale",
+     "web": "https://www.liceolocarno.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschule-fur-ingenieurwesen-und-management-waadt-heig-vd-h",
+   "naziv": "Hochschule für Ingenieurwesen und Management Waadt - HEIG-VD, HES-SO",
+   "ror": "https://ror.org/02rzr3z90",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hochschule-fur-ingenieurwesen-und-management-waadt-heig-vd-h-sve",
+     "naziv": "Hochschule für Ingenieurwesen und Management Waadt - HEIG-VD, HES-SO",
+     "web": "https://heig-vd.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-eth-lausanne",
+   "naziv": "ETH Lausanne",
+   "ror": "https://ror.org/02s376052",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-eth-lausanne-sve",
+     "naziv": "ETH Lausanne",
+     "web": "https://www.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-cib",
+     "naziv": "Faculté des sciences de base",
+     "web": "https://cib.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-emba",
+     "naziv": "College of Management of Technology CDM",
+     "web": "https://emba.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-inside",
+     "naziv": "School of Architecture, Civil & Environmental Engineering ENAC",
+     "web": "https://inside.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-news",
+     "naziv": "School of Computer & Communication Sciences IC",
+     "web": "https://news.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-schools-virtualtour",
+     "naziv": "School of Life Sciences SV",
+     "web": "https://schools-virtualtour.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-sph",
+     "naziv": "School of Basic Sciences SB",
+     "web": "https://sph.epfl.ch/"
+    },
+    {
+     "id": "ch-eth-lausanne-sti",
+     "naziv": "School of Engineering STI",
+     "web": "https://sti.epfl.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-basel",
+   "naziv": "Universität Basel",
+   "ror": "https://ror.org/02s6k3f65",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-basel-sve",
+     "naziv": "Universität Basel",
+     "web": "https://www.unibas.ch/"
+    },
+    {
+     "id": "ch-universitat-basel-isbasel",
+     "naziv": "International School of Basel (BL)",
+     "web": "http://www.isbasel.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-institut-otalpin-ftan",
+   "naziv": "Institut Otalpin Ftan",
+   "ror": "https://ror.org/02x715f55",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-institut-otalpin-ftan-sve",
+     "naziv": "Institut Otalpin Ftan",
+     "web": "https://www.hif.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hes-so-institut-et-haute-ecole-de-la-sante-la-source",
+   "naziv": "HES-SO Institut et Haute Ecole de la Santé La Source",
+   "ror": "https://ror.org/02yr4wk92",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hes-so-institut-et-haute-ecole-de-la-sante-la-source-sve",
+     "naziv": "HES-SO Institut et Haute Ecole de la Santé La Source",
+     "web": "https://www.ecolelasource.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-theologische-hochschule-chur",
+   "naziv": "Theologische Hochschule Chur",
+   "ror": "https://ror.org/0326ky169",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-theologische-hochschule-chur-sve",
+     "naziv": "Theologische Hochschule Chur",
+     "web": "https://www.thchur.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-umef",
+   "naziv": "Swiss UMEF",
+   "ror": "https://ror.org/032aw4s87",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-umef-sve",
+     "naziv": "Swiss UMEF",
+     "web": "https://www.swiss-umef.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-graubunden",
+   "naziv": "Fachhochschule Graubünden",
+   "ror": "https://ror.org/032ymzc07",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fachhochschule-graubunden-sve",
+     "naziv": "Fachhochschule Graubünden",
+     "web": "https://www.fhgr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-bff-bern-berufs-fach-und-fortbildungsschule-bern",
+   "naziv": "BFF BERN, Berufs-, Fach- und Fortbildungsschule Bern",
+   "ror": "https://ror.org/038923331",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-bff-bern-berufs-fach-und-fortbildungsschule-bern-sve",
+     "naziv": "BFF BERN, Berufs-, Fach- und Fortbildungsschule Bern",
+     "web": "https://www.bffbern.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-ost-ostschweizer-fachhochschule",
+   "naziv": "OST - Ostschweizer Fachhochschule",
+   "ror": "https://ror.org/038mj2660",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-ost-ostschweizer-fachhochschule-sve",
+     "naziv": "OST - Ostschweizer Fachhochschule",
+     "web": "https://www.ost.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-academia-engiadina",
+   "naziv": "Academia Engiadina",
+   "ror": "https://ror.org/03a1ck781",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-academia-engiadina-sve",
+     "naziv": "Academia Engiadina",
+     "web": "https://www.academia-engiadina.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-musik-akademie-basel",
+   "naziv": "Musik Akademie Basel",
+   "ror": "https://ror.org/03bdt1p29",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-musik-akademie-basel-sve",
+     "naziv": "Musik Akademie Basel",
+     "web": "https://www.musik-akademie.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universite-de-la-suisse-italienne",
+   "naziv": "Université de la Suisse italienne",
+   "ror": "https://ror.org/03c4atk17",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-universite-de-la-suisse-italienne-sve",
+     "naziv": "Université de la Suisse italienne",
+     "web": "https://www.usi.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-wyss-academy-for-nature",
+   "naziv": "Wyss Academy for Nature",
+   "ror": "https://ror.org/03dz0k314",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-wyss-academy-for-nature-sve",
+     "naziv": "Wyss Academy for Nature",
+     "web": "https://www.wyssacademy.org/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fernuni-schweiz",
+   "naziv": "FernUni Schweiz",
+   "ror": "https://ror.org/03exthx58",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fernuni-schweiz-sve",
+     "naziv": "FernUni Schweiz",
+     "web": "https://unidistance.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-geneva-college-of-longevity-science",
+   "naziv": "Geneva College of Longevity Science",
+   "ror": "https://ror.org/03fr25x57",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-geneva-college-of-longevity-science-sve",
+     "naziv": "Geneva College of Longevity Science",
+     "web": "https://www.gcls.study/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-schaffhausen",
+   "naziv": "Pädagogische Hochschule Schaffhausen",
+   "ror": "https://ror.org/03fs41j10",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-schaffhausen-sve",
+     "naziv": "Pädagogische Hochschule Schaffhausen",
+     "web": "https://www.phsh.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-university-centre-of-legal-medicine",
+   "naziv": "University Centre of Legal Medicine",
+   "ror": "https://ror.org/03grgv984",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-university-centre-of-legal-medicine-sve",
+     "naziv": "University Centre of Legal Medicine",
+     "web": "https://www.curml.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-ecal-ecole-cantonale-d-art-de-lausanne",
+   "naziv": "ECAL/Ecole cantonale d'art de Lausanne",
+   "ror": "https://ror.org/03jwjxy73",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-ecal-ecole-cantonale-d-art-de-lausanne-sve",
+     "naziv": "ECAL/Ecole cantonale d'art de Lausanne",
+     "web": "https://ecal.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-changins-haute-ecole-de-viticulture-et-nologie",
+   "naziv": "CHANGINS - Haute école de viticulture et œnologie",
+   "ror": "https://ror.org/03nf8d138",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-changins-haute-ecole-de-viticulture-et-nologie-sve",
+     "naziv": "CHANGINS - Haute école de viticulture et œnologie",
+     "web": "https://www.changins.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-institut-fur-rechtsmedizin-der-universitat-basel",
+   "naziv": "Institut für Rechtsmedizin der Universität Basel",
+   "ror": "https://ror.org/03pec1b52",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-institut-fur-rechtsmedizin-der-universitat-basel-sve",
+     "naziv": "Institut für Rechtsmedizin der Universität Basel",
+     "web": "https://www.bs.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-cesar-ritz-colleges",
+   "naziv": "César Ritz Colleges",
+   "ror": "https://ror.org/03pzk6650",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-cesar-ritz-colleges-sve",
+     "naziv": "César Ritz Colleges",
+     "web": "https://www.cesarritzcolleges.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-wallis",
+   "naziv": "Fachhochschule Westschweiz - Wallis",
+   "ror": "https://ror.org/03r5zec51",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fachhochschule-westschweiz-wallis-sve",
+     "naziv": "Fachhochschule Westschweiz - Wallis",
+     "web": "https://www.hevs.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-business-school-lausanne",
+   "naziv": "Business School Lausanne",
+   "ror": "https://ror.org/03x0g5n48",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-business-school-lausanne-sve",
+     "naziv": "Business School Lausanne",
+     "web": "https://www.bsl-lausanne.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-business-and-hotel-management-school",
+   "naziv": "Business and Hotel Management School",
+   "ror": "https://ror.org/03xzhx774",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-business-and-hotel-management-school-sve",
+     "naziv": "Business and Hotel Management School",
+     "web": "https://www.bhms.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-victoria-school-of-management",
+   "naziv": "Victoria School of Management",
+   "ror": "https://ror.org/03yvdgx21",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-victoria-school-of-management-sve",
+     "naziv": "Victoria School of Management",
+     "web": "https://www.vubs.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-wallis",
+   "naziv": "Pädagogische Hochschule Wallis",
+   "ror": "https://ror.org/040gs8e06",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-wallis-sve",
+     "naziv": "Pädagogische Hochschule Wallis",
+     "web": "https://www.hepvs.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-libera-universita-degli-studi-di-scienze-umane-e-tecnologich",
+   "naziv": "Libera Universita degli Studi di Scienze Umane e Tecnologiche di Lugano",
+   "ror": "https://ror.org/04880yb19",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-libera-universita-degli-studi-di-scienze-umane-e-tecnologich-sve",
+     "naziv": "Libera Universita degli Studi di Scienze Umane e Tecnologiche di Lugano",
+     "web": "https://www.uniludes.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-fribourg",
+   "naziv": "Haute École Pédagogique Fribourg",
+   "ror": "https://ror.org/048gre751",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-haute-ecole-pedagogique-fribourg-sve",
+     "naziv": "Haute École Pédagogique Fribourg",
+     "web": "https://www.hepfr.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-kalaidos-fachhochschule",
+   "naziv": "Kalaidos Fachhochschule",
+   "ror": "https://ror.org/049c2kr37",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-kalaidos-fachhochschule-sve",
+     "naziv": "Kalaidos Fachhochschule",
+     "web": "https://www.kalaidos-fh.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-thurgau",
+   "naziv": "Pädagogische Hochschule Thurgau",
+   "ror": "https://ror.org/04bf6dq94",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-thurgau-sve",
+     "naziv": "Pädagogische Hochschule Thurgau",
+     "web": "https://www.phtg.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-foundation-milena-carvajal-pro-kartagener",
+   "naziv": "Foundation Milena Carvajal - Pro-Kartagener",
+   "ror": "https://ror.org/04c8t3f61",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-foundation-milena-carvajal-pro-kartagener-sve",
+     "naziv": "Foundation Milena Carvajal - Pro-Kartagener",
+     "web": "https://www.pro-kartagener.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-eu-business-school-geneva",
+   "naziv": "EU Business School, Geneva",
+   "ror": "https://ror.org/04facnr46",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-eu-business-school-geneva-sve",
+     "naziv": "EU Business School, Geneva",
+     "web": "https://www.euruni.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-fachhochschule-nordwestschweiz-fhnw",
+   "naziv": "Fachhochschule Nordwestschweiz FHNW",
+   "ror": "https://ror.org/04mq2g308",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-fachhochschule-nordwestschweiz-fhnw-sve",
+     "naziv": "Fachhochschule Nordwestschweiz FHNW",
+     "web": "https://www.fhnw.ch/"
+    },
+    {
+     "id": "ch-fachhochschule-nordwestschweiz-fhnw-nextgeneration",
+     "naziv": "Hochschule für Gestaltung und Kunst Basel",
+     "web": "https://nextgeneration.hgk.fhnw.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-european-graduate-school",
+   "naziv": "European Graduate School",
+   "ror": "https://ror.org/04g3mbv81",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-european-graduate-school-sve",
+     "naziv": "European Graduate School",
+     "web": "https://www.egs.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-haute-ecole-de-sante-vaud",
+   "naziv": "Haute École de Santé Vaud",
+   "ror": "https://ror.org/04j47fz63",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-haute-ecole-de-sante-vaud-sve",
+     "naziv": "Haute École de Santé Vaud",
+     "web": "https://hesav.ch/"
+    },
+    {
+     "id": "ch-haute-ecole-de-sante-vaud-international",
+     "naziv": "HESAV / School of Health Sciences - Vaud",
+     "web": "https://international.hesav.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-international-institute-for-management-development",
+   "naziv": "International Institute for Management Development",
+   "ror": "https://ror.org/04mv5gg87",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-international-institute-for-management-development-sve",
+     "naziv": "International Institute for Management Development",
+     "web": "https://www.imd.org/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschule-luzern",
+   "naziv": "Hochschule Luzern",
+   "ror": "https://ror.org/04nd0xd48",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-hochschule-luzern-sve",
+     "naziv": "Hochschule Luzern",
+     "web": "https://www.hslu.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-school-of-business-research",
+   "naziv": "Swiss School of Business Research",
+   "ror": "https://ror.org/04pd0zv87",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-school-of-business-research-sve",
+     "naziv": "Swiss School of Business Research",
+     "web": "https://www.ssbr-edu.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-international-baccalaureate",
+   "naziv": "International Baccalaureate",
+   "ror": "https://ror.org/04qv8g759",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-international-baccalaureate-sve",
+     "naziv": "International Baccalaureate",
+     "web": "https://www.ibo.org/"
+    }
+   ]
+  },
+  {
+   "id": "ch-neue-madchenschule",
+   "naziv": "Neue Mädchenschule",
+   "ror": "https://ror.org/04sbg3r30",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-neue-madchenschule-sve",
+     "naziv": "Neue Mädchenschule",
+     "web": "https://www.nmsbern.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-ph-nms-bern",
+   "naziv": "PH NMS Bern",
+   "ror": "https://ror.org/04shhzf53",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-ph-nms-bern-sve",
+     "naziv": "PH NMS Bern",
+     "web": "https://www.phnmsbern.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-international-university",
+   "naziv": "Swiss International University",
+   "ror": "https://ror.org/04sssf964",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-international-university-sve",
+     "naziv": "Swiss International University",
+     "web": "https://www.swissuniversity.com/"
+    }
+   ]
+  },
+  {
+   "id": "ch-thim-van-der-laan-university-college-physiotherapy",
+   "naziv": "THIM van der Laan University College Physiotherapy",
+   "ror": "https://ror.org/04th56x69",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-thim-van-der-laan-university-college-physiotherapy-sve",
+     "naziv": "THIM van der Laan University College Physiotherapy",
+     "web": "https://www.physioschule.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-sbs-swiss-business-school",
+   "naziv": "SBS Swiss Business School",
+   "ror": "https://ror.org/051qmsg29",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-sbs-swiss-business-school-sve",
+     "naziv": "SBS Swiss Business School",
+     "web": "https://www.sbs.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-hochschule-fur-logopadie-ostschweiz",
+   "naziv": "Hochschule für Logopädie Ostschweiz",
+   "ror": "https://ror.org/051rtfe77",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-hochschule-fur-logopadie-ostschweiz-sve",
+     "naziv": "Hochschule für Logopädie Ostschweiz",
+     "web": "https://www.hlo.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-webster-university-geneva",
+   "naziv": "Webster University Geneva",
+   "ror": "https://ror.org/0533m8c72",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-webster-university-geneva-sve",
+     "naziv": "Webster University Geneva",
+     "web": "https://www.webster.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-universitat-st-gallen",
+   "naziv": "Universität St.Gallen",
+   "ror": "https://ror.org/0561a3s31",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-universitat-st-gallen-sve",
+     "naziv": "Universität St.Gallen",
+     "web": "https://www.unisg.ch/"
+    },
+    {
+     "id": "ch-universitat-st-gallen-aca",
+     "naziv": "School of Finance",
+     "web": "https://aca.unisg.ch/"
+    },
+    {
+     "id": "ch-universitat-st-gallen-ics",
+     "naziv": "School of Computer Science",
+     "web": "https://ics.unisg.ch/"
+    },
+    {
+     "id": "ch-universitat-st-gallen-med",
+     "naziv": "School of Medicine",
+     "web": "https://med.unisg.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-institut-de-hautes-etudes-de-glion",
+   "naziv": "Institut de hautes études de glion",
+   "ror": "https://ror.org/057gs9r51",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-institut-de-hautes-etudes-de-glion-sve",
+     "naziv": "Institut de hautes études de glion",
+     "web": "https://www.glion.edu/"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss-hotel-management-school",
+   "naziv": "Swiss Hotel Management School",
+   "ror": "https://ror.org/057k85v44",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-swiss-hotel-management-school-sve",
+     "naziv": "Swiss Hotel Management School",
+     "web": "https://www.shms.com/"
+    }
+   ]
+  },
+  {
+   "id": "ch-ecole-superieure-d-ambulancier-et-soins-d-urgence-romande",
+   "naziv": "Ecole Supérieure d'Ambulancier et Soins d'Urgence Romande",
+   "ror": "https://ror.org/0583afz97",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-ecole-superieure-d-ambulancier-et-soins-d-urgence-romande-sve",
+     "naziv": "Ecole Supérieure d'Ambulancier et Soins d'Urgence Romande",
+     "web": "https://es-asur.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-eth-zurich",
+   "naziv": "ETH Zürich",
+   "ror": "https://ror.org/05a28rw58",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-eth-zurich-sve",
+     "naziv": "ETH Zürich",
+     "web": "https://ethz.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-leman-university",
+   "naziv": "Leman University",
+   "ror": "https://ror.org/05b2prn24",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-leman-university-sve",
+     "naziv": "Leman University",
+     "web": "https://www.lugeneva.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-center-for-business-studies",
+   "naziv": "Center for Business Studies",
+   "ror": "https://ror.org/05bgj7h65",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-center-for-business-studies-sve",
+     "naziv": "Center for Business Studies",
+     "web": "https://www.cf-studies.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-international-university-in-geneva",
+   "naziv": "International University in Geneva",
+   "ror": "https://ror.org/05dg8sq97",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-international-university-in-geneva-sve",
+     "naziv": "International University in Geneva",
+     "web": "https://www.iun.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-schweizerisches-universitares-institut-fur-traditionelle-chi",
+   "naziv": "Schweizerisches Universitäres Institut für Traditionelle Chinesische Medizin",
+   "ror": "https://ror.org/05e5yjs79",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-schweizerisches-universitares-institut-fur-traditionelle-chi-sve",
+     "naziv": "Schweizerisches Universitäres Institut für Traditionelle Chinesische Medizin",
+     "web": "https://www.tcmuni.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-university-of-business-and-international-studies",
+   "naziv": "University of Business and International Studies",
+   "ror": "https://ror.org/05ebja377",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-university-of-business-and-international-studies-sve",
+     "naziv": "University of Business and International Studies",
+     "web": "https://www.ubis-geneva.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-scuola-universitaria-professionale-della-svizzera-italiana",
+   "naziv": "Scuola Universitaria Professionale della Svizzera Italiana",
+   "ror": "https://ror.org/05ep8g269",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-scuola-universitaria-professionale-della-svizzera-italiana-sve",
+     "naziv": "Scuola Universitaria Professionale della Svizzera Italiana",
+     "web": "https://www.supsi.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-padagogische-hochschule-bern",
+   "naziv": "Pädagogische Hochschule Bern",
+   "ror": "https://ror.org/05jf1ma54",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-padagogische-hochschule-bern-sve",
+     "naziv": "Pädagogische Hochschule Bern",
+     "web": "https://www.phbern.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-academie-de-droit-international-humanitaire-et-de-droits-hum",
+   "naziv": "Académie de droit international humanitaire et de droits humains",
+   "ror": "https://ror.org/05nh8rw88",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-academie-de-droit-international-humanitaire-et-de-droits-hum-sve",
+     "naziv": "Académie de droit international humanitaire et de droits humains",
+     "web": "https://geneva-academy.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-zhaw-zurcher-hochschule-fur-angewandte-wissenschaften",
+   "naziv": "ZHAW Zürcher Hochschule für Angewandte Wissenschaften",
+   "ror": "https://ror.org/05pmsvm27",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "ch-zhaw-zurcher-hochschule-fur-angewandte-wissenschaften-sve",
+     "naziv": "ZHAW Zürcher Hochschule für Angewandte Wissenschaften",
+     "web": "https://www.zhaw.ch/"
+    },
+    {
+     "id": "ch-zhaw-zurcher-hochschule-fur-angewandte-wissenschaften-intra",
+     "naziv": "Department School of Management and Law",
+     "web": "https://intra.zhaw.ch/"
+    }
+   ]
+  },
+  {
+   "id": "ch-zurcher-hochschule-der-kunste",
+   "naziv": "Zürcher Hochschule der Künste",
+   "ror": "https://ror.org/05r0ap620",
+   "jezici": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "ch-zurcher-hochschule-der-kunste-sve",
+     "naziv": "Zürcher Hochschule der Künste",
+     "web": "https://www.zhdk.ch/"
+    }
+   ]
+  }
+ ]
+}
