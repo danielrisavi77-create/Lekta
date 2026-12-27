@@ -35,6 +35,7 @@ export interface IntroNumberingOptions {
   frontFmt?: 'lowerRoman' | 'upperRoman';
   /** Samo dodaj broj stranice koji nedostaje; bez rimskog dijela i pocetka od Uvoda. */
   continuous?: boolean;
+  showFirst?: boolean;
 }
 
 export type IntroNumberingResult =
@@ -47,6 +48,7 @@ export type IntroNumberingResult =
     addedParts: Array<{ name: string; content: string }>;
     insertedBreak: boolean;
     addedNumber: boolean;
+    mode?: 'placeholder' | 'existing-intro';
   };
 
 /** Naslovi Uvoda (ISTI kriterij kao analyzeDocx introParagraphIndex: sectionName(text) in ovom skupu). */
@@ -72,7 +74,7 @@ function inspect(xml: string): { text: string; hasPage: boolean; empty: boolean;
   const instructions = [...xml.matchAll(/<w:instrText\b[^>]*>([^<]*)<|\bw:instr="([^"]*)"/g)].map((m) => m[1] ?? m[2]).join(' ');
   const text = [...xml.matchAll(/<w:t\b[^>]*>([^<]*)<\/w:t>/g)].map((m) => m[1]).join('').trim();
   const graphic = /<w:(?:drawing|pict|object)\b/.test(xml);
-  return { text, hasPage: /\bPAGE\b/.test(instructions), empty: !text && !graphic && !instructions.trim(), linked: graphic || /\br:(?:id|embed|link|pict)=/.test(xml) };
+  return { text, hasPage: /\bPAGE\b/i.test(instructions), empty: !text && !graphic && !instructions.trim() && !/<w:(?:sdt|fldChar|ins|del|tbl|pBdr|bookmarkStart)\b/.test(xml), linked: graphic || /\br:(?:id|embed|link|pict)=/.test(xml) };
 }
 
 /** Odlomak s brojem stranice na kraju postojeceg podnozja; ostatak dijela ostaje bajt po bajt isti. */
@@ -135,6 +137,9 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   const refs = sects.map(refsOf);
   if (refs.flat().some((ref) => !partOf(ref))) return BLOCKED;
   // Sekcija bez vlastite reference nasljeduje prethodnu.
+  // Neodlučiva veza ili dva izvora za istu stranicu nisu sigurni za prepisivanje.
+  if (refs.some((list) => list.some((r) => !['default', 'first', 'even'].includes(r.type))
+    || new Set(list.map((r) => r.kind + '/' + r.type)).size !== list.length)) return BLOCKED;
   const effective = (kind: Kind): Array<Ref | undefined> => {
     let current: Ref | undefined;
     return refs.map((list) => (current = list.find((r) => r.kind === kind && r.type === 'default') ?? current));
@@ -151,14 +156,56 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
   if (breakBefore && onNewPage && present && pgNum(sects[home], 'start') === '1' && (!numbered[0] || TITLE_PG.test(sects[0]))
     && sects.every((s, i) => (i < home ? !numbered[i] || /Roman$/.test(pgNum(s, 'fmt') ?? '')
       : (pgNum(s, 'fmt') ?? 'decimal') === 'decimal' && !TITLE_PG.test(s) && (i === home || !pgNum(s, 'start'))))) return { status: 'done' };
+  // Novi dio umjesto izmjene dijeljenog izvornika. Zadržava se raspored sekcija.
+  function attach(index: number, content: string, mode: 'placeholder' | 'existing-intro'): IntroNumberingResult {
+    const id = nextRelationshipId(input.relsXml);
+    const name = nextFooterPartName(input.contentTypesXml, [...input.existingNames]);
+    const types = addContentTypeOverride(input.contentTypesXml, '/' + name, FOOTER_CONTENT_TYPE);
+    const rels = addRelationship(input.relsXml, id, FOOTER_REL_TYPE, name.slice(5));
+    if (!types.applied || !rels.applied) return BLOCKED;
+    const section = sects[index].replace(REF, (tag, kind) => kind === 'footer' ? tag.replace(/\br:id="[^"]+"/, 'r:id="' + id + '"') : tag);
+    const patched = refs[index].some(r=>r.kind==='footer' && r.type==='default') ? section :
+      section.replace(/^<w:sectPr\b[^>]*>/, tag=>tag+'<w:footerReference w:type="default" r:id="'+id+'"/>');
+    const start = matches[index].index!;
+    return { status:'ready', documentXml:documentXml.slice(0,start)+patched+documentXml.slice(start+sects[index].length),
+      relsXml:rels.xml, contentTypesXml:types.xml, addedParts:[{name,content}], insertedBreak:false, addedNumber:true, mode };
+  }
+  if (continuous && sects.length === 1 && !present && footers[0] && refs[0].every(r=>r.type==='default')
+      && !TITLE_PG.test(sects[0]) && !partOf(footers[0])?.linked && !/\d+$/.test(partOf(headers[0])?.text ?? '')) {
+    const source = input.headerFooterParts[partName(footers[0].id)!];
+    const label = /(?:str\.|stranica|page)\s*0$/iu;
+    const zero = /^<w:r>(?:<w:rPr>[\s\S]*?<\/w:rPr>)?<w:t(?:\s[^>]+)?>0<\/w:t><\/w:r>\s*<\/w:p>\s*<\/w:ftr>\s*$/;
+    if (label.test(partOf(footers[0])!.text) && !/<w:(?:fldSimple|fldChar|instrText|sdt|ins|del|hyperlink|tbl|bookmarkStart)\b/.test(source)) {
+      const tail = source.slice(source.lastIndexOf('<w:r>'));
+      if (zero.test(tail)) {
+        const run = tail.slice(0,tail.indexOf('</w:r>')+6);
+        const field = '<w:fldSimple w:instr="PAGE" w:dirty="true">'+run.replace('>0<','>1<')+'</w:fldSimple>';
+        return attach(0, source.slice(0,-tail.length)+field+tail.slice(run.length),'placeholder');
+      }
+    }
+  }
+  // Uvod ima vlastiti početak od 1 i dokaz prijeloma. Prazne prednje sekcije
+  // ne dobivaju broj. Posebna prva stranica Uvoda mora dobiti isti PAGE.
+  if (!continuous && breakBefore && onNewPage && home === sects.length-1 && !numbered.some(Boolean)
+      && pgNum(sects[home],'start')==='1' && (pgNum(sects[home],'fmt') ?? 'decimal')==='decimal'
+      && TITLE_PG.test(sects[home]) && refs[home].some(r=>r.type==='first')
+      && refs.flat().every(r=>r.kind==='footer' && r.type!=='even' && partOf(r)?.empty && !partOf(r)?.linked)) {
+    return attach(home,buildFooterPageXml(align),'existing-intro');
+  }
   if (samePage) return BLOCKED;
   // Vlastiti pocetak brojanja usred skupine i "drukcija prva stranica" usred rada su autorova odluka.
   if (sects.some((s, i) => i !== 0 && ((i !== home && /<w:pgNumType\b[^>]*w:start=/.test(s)) || TITLE_PG.test(s)))) return BLOCKED;
   if (!present && numbered.some(Boolean)) return BLOCKED;
+  // Ručno upisan broj (npr. „str. 0”) ostao bi uz novo polje PAGE.
+  if (!present && [...headers, ...footers].some((ref) =>
+    /(?:^|\b(?:str\.?|stranica|page)\s*)\d{1,4}(?:\s*(?:\/|od|of)\s*\d+)?\s*$/i.test(partOf(ref)?.text ?? ''))) return BLOCKED;
 
   if (continuous && present) return { status: 'done' };
   // Rad koji pocinje Uvodom nema naslovnice koju bi trebalo ostaviti bez broja.
-  const hasCover = !continuous || heading?.hasFrontMatter !== false;
+  const confirmedFirst = options.showFirst === true && !heading && sects.length === 1 && !refs[0].length &&
+    !TITLE_PG.test(sects[0]) && !/<w:(?:br|lastRenderedPageBreak|pageBreakBefore)\b/.test(documentXml);
+  if (options.showFirst && !confirmedFirst) return BLOCKED;
+  const hasCover = !continuous || (!confirmedFirst && heading?.hasFrontMatter !== false);
 
   let relsXml = input.relsXml;
   let contentTypesXml = input.contentTypesXml;
@@ -207,7 +254,7 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
       ownFooter = true;
     } else {
       // Prazna podnozja (Word ih stvori cim se otvori zaglavlje) nemaju sto izgubiti.
-      refs.forEach((list, i) => list.filter((r) => r.kind === 'footer').forEach((r) => { next[i] = next[i].replace(r.xml, ''); }));
+      refs.forEach((list, i) => list.filter((r) => r.kind === 'footer' && r.type === 'default').forEach((r) => { next[i] = next[i].replace(r.xml, ''); }));
     }
   }
 
@@ -260,6 +307,7 @@ export function planIntroNumbering(input: IntroNumberingInput, options: IntroNum
       addedNumber = true;
     }
   }
+  if (!present && !addedNumber) return BLOCKED;
   if (xml === documentXml && !addedParts.length) return { status: 'done' };
   return { status: 'ready', documentXml: xml, relsXml, contentTypesXml, addedParts, insertedBreak: !!marker, addedNumber };
 }

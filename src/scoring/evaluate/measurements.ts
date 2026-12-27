@@ -120,6 +120,7 @@ export interface FormattingMeasurements {
  * to cuva (iznimka je ogranicena na headings[].excerpt i max duljinu).
  */
 export interface HeadingMeasurement {
+  auxiliary?: boolean;
   index: number;
   level: number;
   /** Isjecak naslova, max HEADING_EXCERPT_MAX znakova (iznimka, vidi iznad). */

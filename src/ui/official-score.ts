@@ -51,7 +51,7 @@ export function profilIzOdabira(
 
 interface OcijenjenRezultat {
   score?: unknown;
-  details?: { profileDefinitionId?: string | null } | null;
+  details?: { profileDefinitionId?: string | null; academicContext?: { predates?: boolean } } | null;
   settings?: { rulesUnavailable?: boolean } | null;
 }
 
@@ -62,11 +62,13 @@ export function bezSluzbenihPravila(r: OcijenjenRezultat | null | undefined): bo
 
 /** Ocjena rezultata za prikaz na stranici rezultata; `r.score` se ispisuje samo kroz ovo. */
 export function ocjenaRezultata(r: OcijenjenRezultat | null | undefined): number | null {
+  if (r?.details?.academicContext?.predates) return null;
   return ocjenaZaPrikaz(r?.score, r?.details?.profileDefinitionId);
 }
 
 /** Zasto broj ne smije napustiti stranicu rezultata (povijest, izvoz, dijeljenje); `null` kad smije. */
 export function razlogBezOcjene(r: OcijenjenRezultat | null | undefined): string | null {
+  if (r?.details?.academicContext?.predates) return 'Provjeri izdanje uputa za godinu rada';
   return r?.settings?.rulesUnavailable ? OPCA_PROVJERA : bezSluzbenihPravila(r) ? natpisBezOcjene(r?.details?.profileDefinitionId) : null;
 }
 
@@ -94,6 +96,10 @@ export function ocjenaZaIzvoz<T extends object>(kopija: T, r: OcijenjenRezultat)
 
 /** Oznaka prstena kad ocjene nema: profil je ne moze potkrijepiti ili ne boduje. */
 export function metaBezOcjene(r: OcijenjenRezultat | null | undefined): { label: string; color: string; text: string } {
+  if (r?.details?.academicContext?.predates) return {
+    label: 'Orijentacijska provjera', color: 'var(--muted)',
+    text: 'Datum na naslovnici prethodi odabranim uputama. Provjeri koje su upute vrijedile pri predaji.',
+  };
   const id = r?.details?.profileDefinitionId;
   return bezSluzbenihPravila(r)
     ? { label: natpisBezOcjene(id), color: 'var(--muted)', text: objasnjenjeBezOcjene(id) }

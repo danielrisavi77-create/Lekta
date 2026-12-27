@@ -10,12 +10,12 @@ on:
         options: [inventory, build]
         default: inventory
       profile_id:
-        description: Lekta profile ID used in build mode
+        description: Auto for academic DOCX or a specific profile ID
         required: true
         type: string
-        default: fpzg-politologija-diplomski
+        default: auto
       convert_pdf:
-        description: Create temporary DOCX working copies from text PDFs
+        description: Convert text PDFs with an explicit profile ID
         required: true
         type: boolean
         default: false

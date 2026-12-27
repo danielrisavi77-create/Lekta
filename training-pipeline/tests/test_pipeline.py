@@ -182,5 +182,43 @@ class PipelineTests(unittest.TestCase):
                 clone_sources.repository_size("owner/private", {})
 
 
+class AcademicInventoryTests(unittest.TestCase):
+    def test_newer_rules_and_layout_comparisons_are_not_training_labels(self):
+        from build_error_dataset import examples
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "results.jsonl"
+            sample = {"issues": [{"title": "test"}]}
+            lib.write_jsonl(path, [
+                {"id": "ok", "analysis": sample},
+                {"id": "old", "analysis": {**sample, "details": {"academicContext": {"predates": True}}}},
+                {"id": "layout", "analysis": sample, "layoutSourceId": "edition"},
+            ])
+            self.assertEqual([x["sourceDocumentId"] for x in examples(path)], ["ok"])
+
+    def test_only_original_docx_counts_towards_cap(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("a.pdf", "b.DOCX", "c.docx"):
+                (root / name).write_bytes(b"fixture")
+            rows = list(discover_documents.discover([root], 100, 1, docx_only=True))
+            self.assertEqual([r["relativePath"] for r in rows], ["b.DOCX"])
+
+    def test_thesis_inventory_excludes_attachments_and_does_not_grant_rights(self):
+        from figshare_inventory import inventory
+
+        def get(path):
+            if path.startswith("?"):
+                return [{"defined_type": 8, "id": 7}] * 2 + [{"defined_type": 3, "id": 8}]
+            self.assertEqual(path, "/7")
+            return {"id": 7, "defined_type": 8, "title": "Thesis", "is_public": True,
+                    "files": [{"id": 1, "name": "thesis.DOCX"}, {"id": 2, "name": "Appendix.docx"},
+                              {"id": 3, "name": "other.pdf"}]}
+
+        result = inventory(1, get)
+        self.assertEqual(result["records"], 1)
+        self.assertEqual(result["pdfFiles"], 1)
+        self.assertEqual([(r["fileId"], r["rights"]) for r in result["candidates"]], [(1, "review-required")])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,3 +1,4 @@
+import { nonChapterRows } from './chapter-sequence';
 import { extractReferences } from '../citations/author-year';
 import { brokenTocRows, isMeasurementLine, isTypedFootnote } from '../repair/non-heading-lines';
 
@@ -34,7 +35,8 @@ function looksLikeBibEntry(text: string): boolean {
   return YEAR_OR_NO_DATE.test(text) && (ENDS_LIKE_ENTRY.test(text) || HAS_LINK.test(text));
 }
 
-export function manualHeadingCandidates<P extends HeadingCandidateParagraph>(paragraphs: P[], language: string) {
+export function manualHeadingCandidates<P extends HeadingCandidateParagraph>(paragraphs: P[], language: string, kind?:string) {
+  const excluded = nonChapterRows(paragraphs,kind);
   const refData = extractReferences(paragraphs, language);
   const bibEntryParagraphs = new Set<number>(
     refData.entries
@@ -42,8 +44,38 @@ export function manualHeadingCandidates<P extends HeadingCandidateParagraph>(par
       .filter((i: number) => looksLikeBibEntry(String(paragraphs[i]?.text || ''))),
   );
   const tocRows = brokenTocRows(paragraphs);
-  const candidates = paragraphs.filter((p, i) => !bibEntryParagraphs.has(i) && !p.headingLevel
-    && !p.cell && !tocRows.has(i) && !isMeasurementLine(p.text) && !isTypedFootnote(p.text)
+  // A hand-typed contents list without page numbers is only evidence when
+  // several distinct entries recur verbatim later in the body.
+  const contents = paragraphs.findIndex(p => /^(sadržaj|contents)$/i.test(p.text.trim()));
+  if (contents >= 0) {
+    const list: number[] = [];
+    for (let i=contents+1; i<paragraphs.length && i<=contents+200; i++) {
+      const t=paragraphs[i].text.trim();
+      if (!t) continue;
+      if (!NUMBERED_SHORT.test(t) || paragraphs[i].headingLevel) break;
+      list.push(i);
+    }
+    const last = list.at(-1) ?? contents;
+    const later = new Set(paragraphs.slice(last+1).map(p=>p.text.trim()));
+    const repeated = list.filter(i=>later.has(paragraphs[i].text.trim()));
+    if (new Set(repeated.map(i=>paragraphs[i].text.trim())).size >= 3)
+      for (const i of repeated) tocRows.add(i);
+  }
+  // Broj pitanja u upitniku nije broj poglavlja. Zadrži hijerarhijske naslove.
+  let questionnaire = false;
+  const questions = new Set<number>();
+  paragraphs.forEach((p,i) => {
+    const t = p.text.trim();
+    if (TOC_LINE.test(t) || tocRows.has(i)) return;
+    if (/^(?:prilog|privitak|appendix)\s+[\dA-Z]+[.:-]?\s+/i.test(t) || p.headingLevel === 1)
+      questionnaire = /\b(?:upitnik|anketa|questionnaire|survey)\b/i.test(t);
+    const numberedQuestion = /^\d+[.)]\s+.+\?$/;
+    const adjacent = [paragraphs[i-1], paragraphs[i+1]].some(q => q && numberedQuestion.test(q.text.trim()));
+    if (/^\d+[.)]\s+/.test(t) && (questionnaire || (numberedQuestion.test(t) && adjacent))) questions.add(i);
+  });
+  const candidates = paragraphs.filter((p, i) => !excluded.has(p.index ?? i+1) && !bibEntryParagraphs.has(i) && !p.headingLevel
+    && !/^\d+\.\s+.+,\s*(?:Narodne novine|NN)(?:\s*[-–]\s*Međunarodni ugovori)?[ ,]+(?:br\.\s*)?\d+\/\d{2,4}\b/i.test(p.text)
+    && !p.cell && !questions.has(i) && !tocRows.has(i) && !isMeasurementLine(p.text) && !isTypedFootnote(p.text)
     && !/^toc/i.test(p.styleName || '') && !/sadrzaj|contents/i.test(p.styleName || '')
     && !TOC_LINE.test(p.text) && NUMBERED_SHORT.test(p.text) && p.text.length < 140);
   return { candidates, refData };

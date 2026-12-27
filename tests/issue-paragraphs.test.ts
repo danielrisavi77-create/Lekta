@@ -303,3 +303,10 @@ describe('oblik polja i granice izvoza', () => {
     expect(sanitizeAnalyticsEventData(check!.issue)).not.toHaveProperty('paragraphs');
   });
 });
+
+it('does not count explicit layout breaks as empty lines', async () => {
+  const file = buildDocxFile({paragraphs:[p(TEXT),raw('<w:p><w:pPr><w:pageBreakBefore/></w:pPr></w:p>'),
+    raw('<w:p><w:r><w:lastRenderedPageBreak/></w:r></w:p>'),raw('<w:p/>'),p(TEXT)]}, 'breaks.docx');
+  const r = await analyzeFixture(file, {profileId:'fer-zavrsni', profile:resolveProfile('fer-zavrsni')});
+  expect(r.details.measurements.structure.emptyParagraphs).toBe(1);
+});

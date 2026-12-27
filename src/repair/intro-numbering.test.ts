@@ -178,3 +178,52 @@ describe('naslov na razini tijela u velikom radu', () => {
     expect(trajanje(rad(8000)) / mali).toBeLessThan(30);
   });
 });
+
+describe('Zaštita postojećih rubova stranice', () => {
+  const dodaj = (input: Ulaz) => planIntroNumbering(input, { continuous: true }).status;
+  it.each(['str. 0', 'Stranica 3 od 8', '12'])('ne dodaje drugi broj uz %s', (text) => {
+    expect(dodaj(rad(ref('footer', 1), { 'footer1.xml': par(text) }))).toBe('blocked');
+  });
+  it('ne briše posebno podnožje naslovnice radi novog broja', () => {
+    const input = rad(ref('footer', 1, 'first'), { 'footer1.xml': par('Potpis') }, { sect: '<w:titlePg/>' });
+    expect(dodaj(input)).toBe('blocked');
+  });
+  it('ne bira između dva zadana podnožja', () => {
+    expect(dodaj(rad(ref('footer', 1).repeat(2), { 'footer1.xml': par('') }))).toBe('blocked');
+  });
+  it('prepoznaje malo slovo u postojećem polju i ne dodaje novo', () => {
+    expect(dodaj(rad(ref('header', 1), { 'header1.xml': '<w:p><w:fldSimple w:instr="page"/></w:p>' }))).toBe('done');
+  });
+});
+
+it('bez veza paketa ne umeće prijelom i ne obećava broj koji ne može povezati', () => {
+  const input = { ...rad(''), relsXml: '' };
+  expect(planIntroNumbering(input).status).toBe('blocked');
+  expect(planIntroNumbering(input, { continuous: true }).status).toBe('blocked');
+});
+
+it('zamjenjuje samo zasebnu završnu nulu iza oznake stranice', () => {
+  const plan = (n:string) => planIntroNumbering(rad(ref('footer',1), {
+    'footer1.xml': par('str. ').replace('</w:p>', '<w:r><w:t>'+n+'</w:t></w:r></w:p>'),
+  }), {continuous:true});
+  expect(plan('0')).toMatchObject({status:'ready',mode:'placeholder',insertedBreak:false});
+  expect(plan('8').status).toBe('blocked');
+});
+
+it('prikaz broja već na prvoj stranici traži rad bez prijeloma i Uvoda', () => {
+  const input = rad('');
+  expect(planIntroNumbering(input,{continuous:true,showFirst:true}).status).toBe('blocked');
+  input.documentXml = input.documentXml.replace('Uvod','Tema');
+  expect(planIntroNumbering(input,{continuous:true,showFirst:true})).toMatchObject({status:'ready',insertedBreak:false});
+});
+
+it('Uvod s vlastitim početkom i praznim prvim podnožjem zadržava prijelom i brojanje', () => {
+  const prije = '<w:p><w:pPr><w:sectPr><w:pgSz w:w="11906"/></w:sectPr></w:pPr></w:p>';
+  const radSPrvom = (tekst: string) => rad(ref('footer', 1, 'first'), {'footer1.xml':tekst},
+    {prije, sect:'<w:pgNumType w:start="1"/><w:titlePg/>'});
+  const {plan,sekcije} = izvedi(radSPrvom('<w:p/>'));
+  expect(plan).toMatchObject({mode:'existing-intro', insertedBreak:false});
+  expect(sekcije[0]).not.toContain('footerReference');
+  expect(sekcije[1].match(/footerReference/g)).toHaveLength(2);
+  expect(planIntroNumbering(radSPrvom(par('Potpis'))).status).toBe('blocked');
+});

@@ -41,6 +41,10 @@ def render(data: dict[str, object]) -> str:
             f"{item.get('analysisReady', 0)} | {item.get('ocrRequired', 0)} | "
             f"{conversion_failures} | {item.get('errors', 0)} | {megabytes:.2f} MB |"
         )
+    if data.get("profileOutcomes"):
+        lines.extend(["", "| Profil ili razlog preskakanja | Broj |", "|---|---:|"])
+        for key, count in sorted(data["profileOutcomes"].items()):
+            lines.append(f"| {key} | {count} |")
     return "\n".join(lines) + "\n"
 
 

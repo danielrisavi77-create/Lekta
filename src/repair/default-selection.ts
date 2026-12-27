@@ -131,6 +131,14 @@ export function hasActionableParams(params: Record<string, unknown> | null | und
   return arrays.some((value) => value.length > 0);
 }
 
+/** Dubinski popravak utvrđenog odstupanja ograničavamo na osnovni tekst. */
+export function scopedRepairParams(item: Pick<DefaultSelectableItem, 'fixerId' | 'params' | 'violated'>, deep: boolean) {
+  if (!deep || !DEEP_CAPABLE.has(item.fixerId as FixerId)) return item.params;
+  const prose = item.violated === true && (item.fixerId === 'font-fixer' || item.fixerId === 'line-spacing-fixer' ||
+    (item.fixerId === 'alignment-fixer' && item.params.val === 'both'));
+  return { ...item.params, deep: true, ...(prose ? { bodyOnly: true } : {}) };
+}
+
 /**
  * `defaultSelectedItems` preslikan u zahtjeve prema `applyFixers`.
  *
@@ -146,6 +154,6 @@ export function buildDefaultRepairRequests(
   return defaultSelectedItems(items).map((item) => ({
     fixerId: item.fixerId,
     ruleId: item.ruleId,
-    params: deep && DEEP_CAPABLE.has(item.fixerId as FixerId) ? { ...item.params, deep: true } : item.params,
+    params: scopedRepairParams(item, deep),
   })) as FixerRequest[];
 }

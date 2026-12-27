@@ -22,18 +22,18 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1,50",
-        "earned": 1,
-        "max": 6,
-        "status": "fail",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Dominantni prored je 1,50. ZEMRIS preporučuje raspon 1–1,4.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Prored osnovnog teksta",
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: lijevo 2,50 cm",
-        "earned": 4.5,
-        "max": 6,
-        "status": "warn",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. ZEMRIS preporučuje 2,5–3 cm i dodatni prostor lijevo za uvez (primjerice 3 cm ili više).",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Margine dokumenta",
       },
       {
@@ -94,7 +94,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -167,23 +167,9 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Profil očekuje: gore 2,5 cm, desno 2,5 cm, dolje 2,5 cm, lijevo 3 cm. Promijeni ih u postavkama stranice.",
-        "severity": "warning",
-        "title": "Margine nisu jednake očekivanim postavkama",
-        "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
+        "detail": "Dominantni prored je 1,50. ZEMRIS preporučuje raspon 1–1,4.",
         "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
-      },
-      {
-        "category": "formatting",
-        "detail": "Dominantni prored je 1,50, a očekuje se 1,2.",
-        "severity": "error",
-        "title": "Prored nije usklađen s profilom",
+        "title": "Informativno: Prored odstupa od preporuke ZEMRIS-a",
         "where": "",
       },
       {
@@ -197,7 +183,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 84,
+    "score": 93,
     "stats": {
       "characters": 60011,
       "citations": 0,
@@ -244,18 +230,18 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1,08",
-        "earned": 1,
-        "max": 6,
-        "status": "fail",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Dominantni prored je 1,08. ZEMRIS preporučuje raspon 1–1,4.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Prored osnovnog teksta",
       },
       {
         "category": "formatting",
-        "detail": "Sve izmjerene sekcije (3) približno odgovaraju profilu",
-        "earned": 6,
-        "max": 6,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. ZEMRIS preporučuje 2,5–3 cm i dodatni prostor lijevo za uvez (primjerice 3 cm ili više).",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Margine dokumenta",
       },
       {
@@ -316,7 +302,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -364,7 +350,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 6 praznih odlomaka (10%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (2%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -388,13 +374,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "where": "Odabrani profil",
       },
       {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
-      },
-      {
         "category": "formatting",
         "detail": "Pronađen je Calibri, a profil očekuje Times New Roman.",
         "severity": "error",
@@ -408,18 +387,11 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "title": "Veličina osnovnog teksta odstupa",
         "where": "",
       },
-      {
-        "category": "formatting",
-        "detail": "Dominantni prored je 1,08, a očekuje se 1,2.",
-        "severity": "error",
-        "title": "Prored nije usklađen s profilom",
-        "where": "",
-      },
     ],
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 75,
+    "score": 78,
     "stats": {
       "characters": 927,
       "citations": 0,
@@ -466,18 +438,18 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "1,50",
-        "earned": 1,
-        "max": 6,
-        "status": "fail",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. Dominantni prored je 1,50. ZEMRIS preporučuje raspon 1–1,4.",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Prored osnovnog teksta",
       },
       {
         "category": "formatting",
-        "detail": "1. sekcija: lijevo 2,50 cm",
-        "earned": 4.5,
-        "max": 6,
-        "status": "warn",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. ZEMRIS preporučuje 2,5–3 cm i dodatni prostor lijevo za uvez (primjerice 3 cm ili više).",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Margine dokumenta",
       },
       {
@@ -538,7 +510,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -611,23 +583,9 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Profil očekuje: gore 2,5 cm, desno 2,5 cm, dolje 2,5 cm, lijevo 3 cm. Promijeni ih u postavkama stranice.",
-        "severity": "warning",
-        "title": "Margine nisu jednake očekivanim postavkama",
-        "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
+        "detail": "Dominantni prored je 1,50. ZEMRIS preporučuje raspon 1–1,4.",
         "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
-      },
-      {
-        "category": "formatting",
-        "detail": "Dominantni prored je 1,50, a očekuje se 1,2.",
-        "severity": "error",
-        "title": "Prored nije usklađen s profilom",
+        "title": "Informativno: Prored odstupa od preporuke ZEMRIS-a",
         "where": "",
       },
       {
@@ -641,7 +599,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 84,
+    "score": 93,
     "stats": {
       "characters": 59999,
       "citations": 0,
@@ -760,7 +718,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -830,13 +788,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -1055,14 +1006,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -1151,7 +1094,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (4%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 0 praznih odlomaka (0%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -1173,13 +1116,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -1402,7 +1338,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -1479,13 +1415,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -1732,14 +1661,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -1842,13 +1763,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -2130,14 +2044,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -2218,7 +2124,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 6 praznih odlomaka (4%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 5 praznih odlomaka (4%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -2240,13 +2146,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -2378,7 +2277,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -2448,13 +2347,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -2593,7 +2485,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -2663,13 +2555,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -2801,7 +2686,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -2849,7 +2734,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 2 prazna odlomka (2%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (1%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -2871,13 +2756,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -3241,7 +3119,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 0 praznih odlomaka (0%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -3607,14 +3485,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -3679,7 +3549,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 0 praznih odlomaka (0%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -3708,13 +3578,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -3788,7 +3651,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom. Za zaseban dokument nakon obrane može vrijediti drugi raspon.",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano 3 do 5. U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom. Za zaseban dokument nakon obrane može vrijediti drugi raspon.",
         "severity": "warning",
         "title": "Provjeri ključne riječi u samom radu",
         "where": "Prednji listovi",
@@ -3945,7 +3808,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -3993,7 +3856,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 2 prazna odlomka (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (3%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4015,13 +3878,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -4211,7 +4067,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -4259,7 +4115,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 2 prazna odlomka (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (3%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4288,13 +4144,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -4523,14 +4372,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nije moguće utvrditi: Popis literature nije pronađen ili nema nijednog zapisa, pa potpunost zapisa nije izmjerena.",
         "earned": 0,
         "max": 0,
@@ -4579,7 +4420,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 2 prazna odlomka (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (3%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4608,13 +4449,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -4674,7 +4508,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom.",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato (profil ih ne traži) · očekivano najmanje 5. U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom.",
         "severity": "warning",
         "title": "Provjeri ključne riječi u samom radu",
         "where": "Prednji listovi",
@@ -4809,7 +4643,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -4857,7 +4691,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 2 prazna odlomka (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (3%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -4886,13 +4720,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -5097,7 +4924,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -5145,7 +4972,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 2 prazna odlomka (6%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 1 prazan odlomak (3%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -5174,13 +5001,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "warning",
         "title": "Margine nisu jednake očekivanim postavkama",
         "where": "Postavke stranice",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -5233,7 +5053,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "structure",
-        "detail": "U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom.",
+        "detail": "HR: nije prepoznato · EN: nije prepoznato · očekivano do 5. U samom radu ključne riječi trebaju biti jasno označene i odvojene zarezima ili točkom sa zarezom.",
         "severity": "warning",
         "title": "Provjeri ključne riječi u samom radu",
         "where": "Prednji listovi",
@@ -5289,7 +5109,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Nije moguće utvrditi: Word ne zapisuje prored kad je ostavljen na zadanoj vrijednosti, pa ga nije moguće izmjeriti.",
+        "detail": "Nije moguće utvrditi: Vrijednost (prored) zapisana je za samo 0% teksta koji se mjeri (potrebno najmanje 50%), pa izmjereni dio ne predstavlja rad.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -5297,10 +5117,10 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "formatting",
-        "detail": "Sve izmjerene sekcije (1) približno odgovaraju profilu",
-        "earned": 6,
-        "max": 6,
-        "status": "pass",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. ZEMRIS preporučuje 2,5–3 cm i dodatni prostor lijevo za uvez (primjerice 3 cm ili više).",
+        "earned": 0,
+        "max": 0,
+        "status": "informational",
         "title": "Margine dokumenta",
       },
       {
@@ -5361,7 +5181,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -5433,13 +5253,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "where": "Odabrani profil",
       },
       {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
-      },
-      {
         "category": "structure",
         "detail": "Provjeri zaglavlja i podnožja te umetni Word PAGE polje.",
         "severity": "error",
@@ -5464,7 +5277,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
     "profile": "Fakultet elektrotehnike i racunarstva, diplomski rad",
     "profileFingerprint": null,
     "profileStatus": "partial",
-    "score": 84,
+    "score": 82,
     "stats": {
       "characters": 169,
       "citations": 0,
@@ -5663,14 +5476,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -5773,13 +5578,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -6466,14 +6264,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nije moguće utvrditi: Popis literature nije pronađen ili nema nijednog zapisa, pa potpunost zapisa nije izmjerena.",
         "earned": 0,
         "max": 0,
@@ -6568,13 +6358,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -6870,14 +6653,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -6980,13 +6755,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -7188,7 +6956,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
+        "detail": "Nije moguće utvrditi: Citatnice i literaturu za odabrani stil treba dodatno ručno pregledati.",
         "earned": 0,
         "max": 0,
         "status": "unmeasurable",
@@ -7258,13 +7026,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Službene tehničke provjere",
         "where": "Odabrani profil",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "structure",
@@ -7475,14 +7236,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nisu pronađeni očito nepotpuni zapisi",
         "earned": 5,
         "max": 5,
@@ -7585,13 +7338,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -7908,14 +7654,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "citations",
-        "detail": "Nije moguće utvrditi: FPZG autor-godina: ručna završna provjera potrebna",
-        "earned": 0,
-        "max": 0,
-        "status": "unmeasurable",
-        "title": "Automatizacija citatnog stila",
-      },
-      {
-        "category": "citations",
         "detail": "Nije moguće utvrditi: Popis literature nije pronađen ili nema nijednog zapisa, pa potpunost zapisa nije izmjerena.",
         "earned": 0,
         "max": 0,
@@ -8004,7 +7742,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Informativno: ne ulazi u službenu ocjenu. 66 praznih odlomaka (15%)",
+        "detail": "Informativno: ne ulazi u službenu ocjenu. 51 prazan odlomak (11%)",
         "earned": 0,
         "max": 0,
         "status": "informational",
@@ -8026,13 +7764,6 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
         "severity": "info",
         "title": "Ručna završna provjera verificiranog profila",
         "where": "Službene upute",
-      },
-      {
-        "category": "citations",
-        "detail": "Za stil FPZG autor-godina citatnice i literaturu treba dodatno ručno pregledati.",
-        "severity": "info",
-        "title": "Odabrani citatni stil nije u potpunosti automatiziran",
-        "where": "Citatni profil",
       },
       {
         "category": "formatting",
@@ -8134,7 +7865,7 @@ exports[`DOCX golden snapshots > stabilni rezultati svih fixtura 1`] = `
       },
       {
         "category": "elements",
-        "detail": "Verificirani profil traži izvor uz svaki element; provjeri položaj i povezanost oznaka.",
+        "detail": "Izvor nije povezan sa svakim elementom. Provjeri oznaku uz sliku ili tablicu i njezin natpis.",
         "severity": "warning",
         "title": "Mogu nedostajati izvori uz grafičke elemente",
         "where": "",
