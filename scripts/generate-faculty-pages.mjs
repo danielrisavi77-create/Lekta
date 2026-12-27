@@ -24,6 +24,7 @@
 // Stranica bez dovoljno stvarnog sadrzaja (nema izvora/cinjenica/uputa) se NE generira -
 // isti nacin razmisljanja kao noindex gate u generate-citation-tools.mjs za genericke stranice.
 
+import { homeProfiles } from './world-units.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -1164,7 +1165,7 @@ function main() {
     for (const u of inst.units || []) unitMeta[u.id] = { name: u.name, instId: inst.id, instName: inst.name };
   }
 
-  const profiles = Object.values(heavy);
+  const profiles = homeProfiles(Object.values(heavy));
   const groups = new Map();
   for (const p of profiles) {
     for (const wt of p.workTypes || []) {
