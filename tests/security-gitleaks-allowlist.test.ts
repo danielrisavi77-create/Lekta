@@ -59,6 +59,7 @@ describe('gitleaks allowlist za repair release fixturu', () => {
 
     expect(pattern.test('apis": "ba-univerzitet-pim-pravnifakultet-45"')).toBe(true);
     expect(pattern.test(`apis": "ba-${'a1b2'.repeat(10)}"`)).toBe(false);
-    expect(pattern.test('apis": "sk_live_a1b2c3"')).toBe(false);
+    // Sastavljeno, da skener ne prijavi sam test.
+    expect(pattern.test(['apis": "sk', 'live', 'a1b2c3"'].join('_'))).toBe(false);
   });
 });
