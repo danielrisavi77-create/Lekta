@@ -1,0 +1,131 @@
+Sveučilište u Zagrebu
+Filozofski fakultet
+Odsjek za filozofiju
+Upute za oblikovanje diplomskoga rada na studiju filozofije
+Diplomski rad koji se prijavljuje i brani na Odsjeku za filozofiju mora sadržavati:
+- naslovnu stranicu,
+- sadržaj,
+- sažetke i ključne riječi na hrvatskom te na engleskom, njemačkom ili francuskom
+jeziku,
+- uvod, razradu teme, zaključak,
+- popis literature.
+Tekst treba oblikovati na sljedeći način:
+- pismo (font): Times New Roman, veličina 12;
+- margine: lijevo i desno 2,5 cm, gore i dolje 2,5 cm;
+- prored: 1,5;
+- stranice numerirati arapskim brojkama u donjem desnom kutu;
+- naslovnu stranicu i stranice sa sadržajem i sažecima ne numerirati;
+- tekst pisati s obostranim poravnanjem;
+- početak svakoga novog odlomka uvući;
+- naslove poglavlja i potpoglavlja pisati podebljanim slovima (bold), veličina 12, te
+numerirati (1. Naslov poglavlja; 1.1. Naslov potpoglavlja);
+- poglavlje treba započeti na zasebnoj stranici, a potpoglavlja se nižu kontinuirano s
+jednim praznim redom iznad naslova potpoglavlja;
+- za sve dijelove teksta koji se žele istaknuti koristiti kurziv (italic), a ne podebljano
+niti podcrtano pismo;
+- fusnote pisati na dnu stranice, a ne na kraju teksta; pismo (font) veličine 10, prored
+jednostruk.
+Prve tri stranice rada treba oblikovati na sljedeći način:SVEUČILIŠTE U ZAGREBU
+FILOZOFSKI FAKULTET
+ODSJEK ZA FILOZOFIJU
+(centrirano, veličina 14)
+Ime i prezime studenta
+(centrirano, veličina 14)
+NASLOV RADA
+(centrirano, velikim tiskanim slovima, podebljano, veličina 16)
+Diplomski rad
+(centrirano, veličina 14)
+Mentor: titula Ime i Prezime
+(lijevo poravnanje, veličina 14)
+(primjeri znanstvenih i nastavnih titula: dr. sc.; doc. dr. sc.; izv. prof. dr. sc., prof. dr. sc.; akademik)
+(U slučaju postojanja komentora, valja ga navesti na jednak način neposredno ispod mentora.)
+Zagreb, mjesec i godina obrane diplomskoga rada
+(centrirano, veličina 14)
+(Ne numerirati stranicu.)
+1. NASLOVNA STRANICASadržaj
+(centrirano, veličina 12, podebljano)
+Navesti naslove i podnaslove poglavlja (lijevo poravnanje, veličina 12) s brojevima stranica
+na kojima započinju poglavlja (desno).
+Uvod .......................................................................................................................................... 1
+1. Naslov poglavlja ................................................................................................................... x
+2. Naslov poglavlja ................................................................................................................. xx
+2.1. Naslov potpoglavlja ......................................................................................................... xx
+.
+.
+.
+Zaključak ................................................................................................................................ xx
+Popis literature ........................................................................................................................ xx
+(Ne numerirati stranicu.)
+Naslov rada na hrvatskom jeziku
+(centrirano, podebljano)
+Sažetak
+(na hrvatskom, do 250 riječi, obostrano poravnanje, jednostruki prored)
+Ključne riječi: (na hrvatskom, 5–10 riječi, obostrano poravnanje)
+Naslov rada na engleskom, njemačkom ili francuskom jeziku
+(centrirano, podebljano)
+Abstract / Zusammenfassung / Résumé
+(na engleskom, njemačkom ili francuskom, istovjetan sažetku na hrvatskom, obostrano poravnanje, jednostruki
+prored)
+Key words / Schlüsselwörter / Mots-clés: (na engleskom, njemačkom ili francuskom, istovjetno
+ključnim riječima na hrvatskom, obostrano poravnanje)
+(Sve unutar jedne stranice. Ne numerirati stranicu.)
+2. STRANICA
+3. STRANICAUpute o navođenju literature i citiranju
+Izvori za citirane, sažete ili parafrazirane misli nekog drugog autora navode se u fusnotama na
+dnu pojedine stranice, Ti navodi sadržavaju propisno oblikovan bibliografski opis citirane
+bibliografske jedinice. Ako oznaka reference u tekstu dolazi pokraj interpunkcijskoga znaka,
+označava se iza znaka.
+Prilikom citiranja, izvorni se tekst stavlja u navodnike, a iza navodnika se stavlja oznaka
+fusnote („ “xx). Ako se navodi posredno prema nekoj drugoj publikaciji, potrebno je u fusnoti
+navesti bibliografske podatke obje publikacije uz uputu: prema, a u popisu literature navesti
+također publikaciju iz koje se preuzima.
+Osim za pozivanje na izvore, fusnote mogu služiti također za dodatna objašnjenja i
+komentare.
+Bibliografski podaci u fusnotama za prvo pojavljivanje jedinice navode se na sljedeći način:
+Knjige:
+xx Ime Prezime [autora], Naslov knjige, Izdavač, Mjesto izdavanja, godina izdavanja, str. xxx [broj
+stranice]
+Radovi/poglavlja iz zbornika/knjige:
+xx Ime Prezime [autora], „Naslov rada/poglavlja iz zbornika/knjige“, u: Ime Prezime [urednika/autora]
+(ur.), Naslov zbornika/knjige, Izdavač, Mjesto izdavanja, godina izdavanja, str. xxx–xxx [raspon
+stranica rada/poglavlja], ovdje str. xxx [broj stranice].
+Radovi iz časopisa:
+xx Ime Prezime [autora], „Naslov rada“, Naslov časopisa, godište časopisa (broj časopisa), godina
+izdavanja, str. xxx–xxx [raspon stranica rada/poglavlja], ovdje str. xxx [broj stranice].
+Radovi koji se citiraju s internetskih stranica (a koji nisu objavljeni u znanstvenim časopisima
+te nemaju tiskano izdanje):
+xx Ime Prezime [autora], „Naslov teksta“, internetska adresa (pristup: [datum pristupa]).
+Za ponovljene jedinice bibliografski se podaci trebaju sažeti na sljedeći način:
+Knjige:
+xx I. Prezime [autora], Naslov knjige, str. xxx [broj stranice]
+Radovi/poglavlja iz zbornika/knjige:
+xx I. Prezime [autora], „Naslov rada/poglavlja iz zbornika/knjige“, str. xxx [broj stranice].
+Radovi iz časopisa:
+xx I. Prezime [autora], „Naslov rada“, str. xxx [broj stranice].
+Radovi koji se citiraju s internetskih stranica (a koji nisu objavljeni u znanstvenim časopisima
+te nemaju tiskano izdanje):
+xx I. Prezime [autora], „Naslov teksta“.
+Ukoliko se jedinice uzastopno ponavljaju, navodi se na sljedeći način:
+xx Isto, str. xxx [broj stranice].Popis literature
+Popis literature nalazi se na kraju diplomskoga rada. Sva djela na koja se referiralo u tekstu
+trebaju biti navedena u popisu literature. U popisu može biti navedena i korištena literatura
+koja se ne spominje u tekstu.
+Popis literature piše se abecednim redom prema prezimenu (prvog) autora bez rednih brojeva.
+Ako se navodi više radova istog autora, najprije se navode oni starijega datuma. Za zajednički
+rad više autora ne koristi se oblik "i dr." (et al.), nego se navode svi autori punim imenima
+(Prezime1, Ime1; Prezime2, Ime2,).
+Prored za jedan navod u popisu je jednostruk, a između dvaju navedenih radova u popisu
+literature treba ostaviti razmak (prazan red). Veličina pisma bibliografskih jedinica je 11.
+Bibliografski podaci u popisu literature navode se na sljedeći način:
+Knjige:
+Prezime, Ime [autora], Naslov knjige, Izdavač, Mjesto izdavanja, godina izdavanja.
+Radovi/poglavlja iz knjige/zbornika:
+Prezime, Ime [autora], „Naslov rada/poglavlja iz zbornika/knjige“, u: Prezime, Ime
+[urednika/autora] (ur.), Naslov zbornika/knjige, Izdavač, Mjesto izdavanja, godina izdavanja,
+str. xxx–xxx [raspon stranica rada].
+Radovi iz časopisa:
+Prezime, Ime [autora], „Naslov rada“, Naslov časopisa, XX (X) [godište časopisa (svezak/broj
+časopisa)], godina izdavanja, str. xxx–xxx [raspon stranica rada].
+Radovi koji se citiraju s internetskih stranica (a koji nisu objavljeni u znanstvenim časopisima
+ili imaju tiskano izdanje:
+Prezime, Ime [autora], „Naslov teksta“, internetska adresa (pristup: [datum pristupa]).

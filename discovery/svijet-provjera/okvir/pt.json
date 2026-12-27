@@ -1,0 +1,109 @@
+{
+ "izvori": [
+  "https://www.crup.pt/"
+ ],
+ "fakulteti": [
+  {
+   "id": "pt-uc",
+   "naziv": "Universidade de Coimbra",
+   "sveuciliste": "Universidade de Coimbra",
+   "web": "https://www.uc.pt/"
+  },
+  {
+   "id": "pt-ulisboa",
+   "naziv": "Universidade de Lisboa",
+   "sveuciliste": "Universidade de Lisboa",
+   "web": "https://www.ulisboa.pt/"
+  },
+  {
+   "id": "pt-up",
+   "naziv": "Universidade do Porto",
+   "sveuciliste": "Universidade do Porto",
+   "web": "https://www.up.pt/"
+  },
+  {
+   "id": "pt-unl",
+   "naziv": "Universidade Nova de Lisboa",
+   "sveuciliste": "Universidade Nova de Lisboa",
+   "web": "https://www.unl.pt/"
+  },
+  {
+   "id": "pt-ua",
+   "naziv": "Universidade de Aveiro",
+   "sveuciliste": "Universidade de Aveiro",
+   "web": "https://www.ua.pt/"
+  },
+  {
+   "id": "pt-uminho",
+   "naziv": "Universidade do Minho",
+   "sveuciliste": "Universidade do Minho",
+   "web": "https://www.uminho.pt/"
+  },
+  {
+   "id": "pt-uevora",
+   "naziv": "Universidade de Évora",
+   "sveuciliste": "Universidade de Évora",
+   "web": "https://www.uevora.pt/"
+  },
+  {
+   "id": "pt-uac",
+   "naziv": "Universidade dos Açores",
+   "sveuciliste": "Universidade dos Açores",
+   "web": "https://www.uac.pt/"
+  },
+  {
+   "id": "pt-ualg",
+   "naziv": "Universidade do Algarve",
+   "sveuciliste": "Universidade do Algarve",
+   "web": "https://www.ualg.pt/"
+  },
+  {
+   "id": "pt-utad",
+   "naziv": "Universidade de Trás-os-Montes e Alto Douro",
+   "sveuciliste": "Universidade de Trás-os-Montes e Alto Douro",
+   "web": "https://www.utad.pt/"
+  },
+  {
+   "id": "pt-ubi",
+   "naziv": "Universidade da Beira Interior",
+   "sveuciliste": "Universidade da Beira Interior",
+   "web": "https://www.ubi.pt/"
+  },
+  {
+   "id": "pt-uma",
+   "naziv": "Universidade da Madeira",
+   "sveuciliste": "Universidade da Madeira",
+   "web": "https://www.uma.pt/"
+  },
+  {
+   "id": "pt-uab",
+   "naziv": "Universidade Aberta",
+   "sveuciliste": "Universidade Aberta",
+   "web": "https://portal.uab.pt/"
+  },
+  {
+   "id": "pt-ucp",
+   "naziv": "Universidade Católica Portuguesa",
+   "sveuciliste": "Universidade Católica Portuguesa",
+   "web": "https://www.ucp.pt/"
+  },
+  {
+   "id": "pt-iscte-iul",
+   "naziv": "ISCTE – Instituto Universitário de Lisboa",
+   "sveuciliste": "ISCTE – Instituto Universitário de Lisboa",
+   "web": "https://www.iscte-iul.pt/"
+  },
+  {
+   "id": "pt-ium",
+   "naziv": "Instituto Universitário Militar",
+   "sveuciliste": "Instituto Universitário Militar",
+   "web": "https://www.ium.pt/"
+  },
+  {
+   "id": "pt-ipleiria",
+   "naziv": "Universidade de Leiria e Oeste",
+   "sveuciliste": "Universidade de Leiria e Oeste",
+   "web": "https://www.ipleiria.pt/"
+  }
+ ]
+}

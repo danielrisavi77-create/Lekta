@@ -5,7 +5,7 @@ Pisan je u Rustu na biblioteci [Spider](https://crates.io/crates/spider) (mreza,
 izbor stranica, robots.txt i presuda o sadrzaju su nasi. Ne koristi nijedan model i ne trosi tokene.
 
 Rezultat je **popis kandidata**, ne pravila: `upute.jsonl` nikad ne ide izravno u profile. Pravilo i dalje nastaje samo
-iz sluzbenog izvora s citatom i ljudskom potvrdom. Hrvatske izvore prati `source-watch`, ovaj alat ga ne zamjenjuje.
+iz sluzbenog izvora s citatom koji je skripta nasla u snimci. Hrvatske izvore prati `source-watch`, ovaj alat ga ne zamjenjuje.
 
 ## Pokretanje
 
@@ -85,7 +85,7 @@ ostaju. Web koji se ne javi zbog kvara mreze obilazi se jos jednom nakon pet min
 Poslije kruga:
 
 - `ocr.mjs <izlaz> <sjeme> [--zapamceno <ocr.jsonl>]`: skenove bez teksta cita `tesseract`. U `ocr.jsonl` ide samo adresa,
-  otisak i presuda, nikad tekst; isti sadrzaj cita se jednom. Presuda `upute` trazi ljudsku potvrdu.
+  otisak i presuda, nikad tekst; isti sadrzaj cita se jednom. Presudu `upute` potvrduje drugo citanje, agent sa slike stranice.
 - `inacice.mjs <izlaz>`: `inacice.jsonl` povezuje godisnje inacice istog dokumenta i kaze koja je najnovija. Nista ne
   brise, a kad nije sigurno pise `nejasno`.
   `vazece.jsonl` je `upute.jsonl` bez izdanja za koja je sigurno da su starija; nejasna ostaju.
@@ -94,9 +94,12 @@ Poslije kruga:
   Crawla. Uzima samo adrese; crawler ih iduci krug (iz `--stanje`) cita s pravog weba po istim pravilima. Adrese weba
   koji se brani od robota (`rucno`) ne dohvaca nitko osim covjeka.
 - `nejasno.mjs izdvoji <izlaz> <pregled.jsonl>`: za presudu `mozda` izdvaja pocetak i do 8000 znakova odlomaka o izgledu
-  rada sa susjedima, bez odlomaka s imenom i prezimenom osobe ili kontaktom, pa ih mali model ili covjek razvrsta u `da`, `ne` ili `nejasno`; `nejasno.mjs upisi`
+  rada sa susjedima, bez odlomaka s imenom i prezimenom osobe ili kontaktom, pa ih model razvrsta u `da`, `ne` ili `nejasno`; `nejasno.mjs upisi`
   sprema odgovore kao prijedloge bez teksta (`potvrdjeno: false`). Pokrece se rucno, ne u krugu; `pregled.jsonl` ne ide
-  u repo. Skenove ne izdvaja, njih gleda covjek.
+  u repo. Skenove ne izdvaja, njih cita agent sa slike i OCR (`scripts/svijet/prijepis.mts`).
+- `potvrdi.mjs <nalazi.json> <potvrda.json>`: potvrda bez covjeka. Agent uz svaku uputu da doslovan navod pravila, a skripta
+  dokument ponovno dohvati i trazi navod u njemu. Prazan, skracen ili nenaden navod nije potvrda. Potvrdeni popisi su u
+  `discovery/svijet/upute/`; pravilo se iz njih boduje tek kad ima snimku i citat.
 
 Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
 Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.

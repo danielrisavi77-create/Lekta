@@ -10,41 +10,41 @@ Scored ukupno: 6. Vec ljudski potvrdjeno: 0. Za audit (bulk): 6. Needs-recheck: 
 - Vrijednost: `"A4"`
 - Autoritet: program-page
 - Izvor: foozos-smjernice-s-empirijskim - PDF str. 9
-- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.pdf`
+- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.txt`
 - Citat: "Veličina je stranice A4."
 
 ### page-numbers - Numeriranje stranica
 - Vrijednost: `true`
 - Autoritet: program-page
 - Izvor: foozos-smjernice-s-empirijskim - PDF str. 9
-- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.pdf`
+- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.txt`
 - Citat: "Svaku stranicu treba numerirati na način da se stranice do Uvoda numeriraju rimskim brojevima, a stranice od Uvoda pa nadalje arapskim brojevima."
 
 ### citation-style - Stil citiranja (APA)
 - Vrijednost: `"apa7"`
 - Autoritet: program-page
 - Izvor: foozos-smjernice-s-empirijskim - Popis literature
-- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.pdf`
+- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.txt`
 - Citat: "Literatura se navodi koristeći se APA stilom navođenja koji je dostupan i na sljedećoj poveznici"
 
 ### access-date - Datum pristupa mrežnom izvoru
 - Vrijednost: `true`
 - Autoritet: program-page
 - Izvor: foozos-smjernice-s-empirijskim - Popis literature
-- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.pdf`
+- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.txt`
 - Citat: "Ukoliko se neki od korištenih izvora preuzimaju s interneta, onda je potrebno navesti mrežnu stranicu i datum pristupanja istoj"
 
 ### element-caption-rules - Položaj naslova tablice
 - Vrijednost: `{"captionPosition":{"table":"above"}}`
 - Autoritet: program-page
 - Izvor: foozos-smjernice-s-empirijskim - Rezultati istraživanja i interpretacija
-- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.pdf`
+- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.txt`
 - Citat: "Naslovi tablica nalaze se iznad tablica i počinju oznakom i numeracijom: Tablica 1., Tablica 2., Tablica X."
 
 ### element-caption-rules - Položaj naslova slike
 - Vrijednost: `{"captionPosition":{"figure":"below"}}`
 - Autoritet: program-page
 - Izvor: foozos-smjernice-s-empirijskim - Rezultati istraživanja i interpretacija
-- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.pdf`
+- Snapshot: `data/sources/foozos/foozos-smjernice-s-empirijskim.txt`
 - Citat: "Naslovi slika (grafova, dijagrama, crteža, fotografija) nalaze se ispod slike i počinju oznakom i numeracijom: Slika 1., Slika 2., Slika X."
 

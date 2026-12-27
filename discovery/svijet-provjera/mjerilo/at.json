@@ -1,0 +1,293 @@
+{
+ "zemlja": "AT",
+ "fakulteti": [
+  {
+   "id": "at-vie-philkul",
+   "naziv": "Philologisch-Kulturwissenschaftliche Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://philkult.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-chem",
+   "naziv": "Fakultät für Chemie",
+   "sveuciliste": "Universität Wien",
+   "web": "https://chemie.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-uibk-mip",
+   "naziv": "Fakultät für Mathematik, Informatik und Physik",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/mip/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Doktorat iz matematike. Navedena je naslovnica s logotipom. Sadržaj arhive nije potvrđen.",
+   "upute": [
+    {
+     "url": "https://www.uibk.ac.at/de/studien/phd-mathematik/2009w/",
+     "sha": "2a3842e13973e005c40f47fc",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uibk.ac.at/de/mip/studienangebot/"
+    }
+   ]
+  },
+  {
+   "id": "at-uibk-bio",
+   "naziv": "Fakultät für Biologie",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/biologie/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Predaja disertacije iz biologije. Potvrđen je predložak naslovnice.",
+   "upute": [
+    {
+     "url": "https://www.uibk.ac.at/de/studien/phd-biologie/2009w/",
+     "sha": "5424f0c0ce168c19d4c85ca4",
+     "vrsta": "doktorski",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uibk.ac.at/de/biologie/studium/"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-fgga",
+   "naziv": "Fakultät für Geowissenschaften, Geographie und Astronomie",
+   "sveuciliste": "Universität Wien",
+   "web": "https://fgga.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-sowi",
+   "naziv": "Fakultät für Sozialwissenschaften",
+   "sveuciliste": "Universität Wien",
+   "web": "https://sowi.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Uz zajedničku bečku uredbu, stranica za predaju traži automatsku naslovnicu, najmanje 500 znakova sažetka na njemačkom i obostrani ispis na A4.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    },
+    {
+     "url": "https://ssc-sozialwissenschaften.univie.ac.at/master/masterarbeit-und-studienabschluss",
+     "sha": "8377e1975ea665933bfff4cb",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-sozialwissenschaften.univie.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-ktf",
+   "naziv": "Katholisch-Theologische Fakultät",
+   "sveuciliste": "Universität Wien",
+   "web": "https://ktf.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-math",
+   "naziv": "Fakultät für Mathematik",
+   "sveuciliste": "Universität Wien",
+   "web": "https://mathematik.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-graz-gewi",
+   "naziv": "Geisteswissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://gewi.uni-graz.at/de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Sken uputa za predaju. Preporuke za A4, margine za uvez i sadržaj naslovnice.",
+   "upute": [
+    {
+     "url": "https://static.uni-graz.at/fileadmin/_files/_gewi/Studienmanagement/Abschlussarbeiten/uni-graz-gewi-oenorm.pdf",
+     "sha": "2ab516f31c9fee75c03547f6",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://gewi.uni-graz.at/de/studienservice/abschlussarbeiten/masterarbeit/"
+    }
+   ]
+  },
+  {
+   "id": "at-graz-rewi",
+   "naziv": "Rechtswissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://rewi.uni-graz.at/de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Diplomski rad iz prava. Elementi naslovnice i sažeci na njemačkom i engleskom do 4000 znakova po jeziku.",
+   "upute": [
+    {
+     "url": "https://rewi.uni-graz.at/de/studienservice/diplomstudium/diplomarbeit-und-studienabschluss/",
+     "sha": "8889c90d3fd1edc8b4b2ef59",
+     "vrsta": "diplomski",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://rewi.uni-graz.at/de/studienservice/diplomstudium/"
+    }
+   ]
+  },
+  {
+   "id": "at-uibk-rewi",
+   "naziv": "Rechtswissenschaftliche Fakultät",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/rewi/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Sken preporuka o opsegu od preddiplomskog rada do disertacije. Veličina ogledne stranice služi izračunu opsega.",
+   "upute": [
+    {
+     "url": "https://www.uibk.ac.at/media/filer_public/1d/c6/1dc6ce49-6531-43c1-ba29-21fcd7f60c8c/leitllinien_-_umfang_schriftlicher_wissenschaftlicher_arbeiten.pdf",
+     "sha": "3465c411bddfe588d411a7cc",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://www.uibk.ac.at/de/rewi/studium/wissenschaftliches-arbeiten/"
+    }
+   ]
+  },
+  {
+   "id": "at-graz-nawi",
+   "naziv": "Naturwissenschaften",
+   "sveuciliste": "Universität Graz",
+   "web": "https://nawi.uni-graz.at/de/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Postupak predaje, PDF/A i dva sažetka. Nisu potvrđene dvije stavke prijeloma.",
+   "upute": [
+    {
+     "url": "https://nawi.uni-graz.at/de/studienservice/alles-zu-abschlussarbeiten/",
+     "sha": "3435eb5c3fe885dbee7ccc1f",
+     "vrsta": "vise",
+     "oblikovanje": false,
+     "nacin": "web",
+     "nadjenoNa": "https://nawi.uni-graz.at/de/studienservice/"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-philbild",
+   "naziv": "Fakultät für Philosophie und Bildungswissenschaft",
+   "sveuciliste": "Universität Wien",
+   "web": "https://philbild.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-vie-wiwi",
+   "naziv": "Fakultät für Wirtschaftswissenschaften",
+   "sveuciliste": "Universität Wien",
+   "web": "https://wirtschaftswissenschaften.univie.ac.at/",
+   "ishod": "nadjeno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Zajednička uredba Sveučilišta u Beču, § 2 i § 4. Dvojezična naslovnica, sažetak na njemačkom i tvrdi uvez. Isti dokument vrijedi za više fakulteta.",
+   "upute": [
+    {
+     "url": "https://mtbl.univie.ac.at/storage/media/mtbl02/2023_2024/2023_2024_62.pdf",
+     "sha": "abc3d69085ca7f99cbb9e30a",
+     "vrsta": "vise",
+     "oblikovanje": true,
+     "nacin": "web",
+     "nadjenoNa": "https://ssc-wiwi.univie.ac.at/master/masterarbeit-masterpruefung-und-studienabschluss"
+    }
+   ]
+  },
+  {
+   "id": "at-uibk-bild",
+   "naziv": "Fakultät für Bildungswissenschaften",
+   "sveuciliste": "Universität Innsbruck",
+   "web": "https://www.uibk.ac.at/de/bildungswissenschaften/",
+   "ishod": "nedostupno",
+   "provjereno": "2026-12-27",
+   "biljeska": "Studijska stranica vodi na Merkblatt. Pravila pristupa spriječila su provjeru sadržaja.",
+   "upute": [],
+   "pregledano": [
+    "https://www.uibk.ac.at/de/bildungswissenschaften/studium/",
+    "https://www.uibk.ac.at/de/bildungswissenschaften/studium/masterstudium/"
+   ]
+  }
+ ]
+}

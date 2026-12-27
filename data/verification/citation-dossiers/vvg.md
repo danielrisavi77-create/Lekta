@@ -2,10 +2,10 @@
 
 Stil: **Numeričko citiranje u uglatim zagradama (službene upute VVG)** (token `vvg`)
 Izvor: Upute za izradu diplomskog (završnog) rada (Veleučilište Velika Gorica) (`vvg-upute-radovi-2013`)
-Snapshot: `data/sources/vvg/vvg.pdf` (hash `5d7e28333d8c...`)
+Snapshot: `data/sources/vvg/vvg.txt` (hash `ba0073ba9038...`)
 
 ## knjiga  [str. 10] (worked-example)
-Otvori PDF: `data/sources/vvg/vvg.pdf#page=10`
+Otvori PDF: `data/sources/vvg/vvg.txt#page=10`
 ```
 TEMPLATE: {authors}: {title}, {publisher}, {year}.
 QUOTE   : [1] Marković, Marko; Ivić, Ivan: Programiranje u C jeziku, Profil d.o.o, 2008.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Opci format str. 10: '[<redni broj>] <autor(i)>: <Naslov rada>, <izdav
 ```
 
 ## clanak  [str. 10] (worked-example)
-Otvori PDF: `data/sources/vvg/vvg.pdf#page=10`
+Otvori PDF: `data/sources/vvg/vvg.txt#page=10`
 ```
 TEMPLATE: {authors}: {title}. {container} {year};{volume}[[({issue})]]:{pages}.
 QUOTE   : [3] Rothbaum, BO; Hodges, L: Virtual reality exposure therapy for PTSD Vietnam   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Izvor formalno navodi jedan opci format za knjige i clanke, ali primje
 ```
 
 ## mrezni  [str. 10] (rule-text)
-Otvori PDF: `data/sources/vvg/vvg.pdf#page=10`
+Otvori PDF: `data/sources/vvg/vvg.txt#page=10`
 ```
 TEMPLATE: URL: {url}, {accessed}
 QUOTE   : [<redni broj>] URL: <potpuna putanja do stranice koja je korištena u radu>, <datum   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Format za internetske sadrzaje za koje se ne zna autor(i) (str. 10-11)
 ```
 
 ## poglavlje  [str. 10] (derived)
-Otvori PDF: `data/sources/vvg/vvg.pdf#page=10`
+Otvori PDF: `data/sources/vvg/vvg.txt#page=10`
 ```
 TEMPLATE: {authors}: {title}, U: {editor} (ur.), {container}, {publisher}, {year}.
 QUOTE   : [<redni broj>] <autor(i)>: <Naslov rada>, <izdavač>, <godina izdanja>   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Izvor ne daje zaseban oblik za poglavlje u uredjenoj knjizi/zborniku. 
 ```
 
 ## zavrsni  [str. 10] (derived)
-Otvori PDF: `data/sources/vvg/vvg.pdf#page=10`
+Otvori PDF: `data/sources/vvg/vvg.txt#page=10`
 ```
 TEMPLATE: {authors}: {title}, {institution}, {year}.
 QUOTE   : [<redni broj>] <autor(i)>: <Naslov rada>, <izdavač>, <godina izdanja>   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Izvor ne obradjuje citiranje zavrsnih/diplomskih radova. Predlozak je 
 ```
 
 ## propis  [str. 9] (derived)
-Otvori PDF: `data/sources/vvg/vvg.pdf#page=9`
+Otvori PDF: `data/sources/vvg/vvg.txt#page=9`
 ```
 TEMPLATE: {title}, {container}[[, br. {issue}]], {year}.
 QUOTE   : ona koja je posredno utjecala na rad (npr. priručnici, standardi).   [grep: OK]

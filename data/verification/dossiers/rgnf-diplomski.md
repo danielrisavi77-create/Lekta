@@ -10,6 +10,6 @@ Scored ukupno: 12. Vec ljudski potvrdjeno: 11. Za audit (bulk): 1. Needs-recheck
 - Vrijednost: `{"enMaxChars":2500,"spaces":"included"}`
 - Autoritet: program-page
 - Izvor: rgnf-predlozak-2022 - Predložak, kartica sažetka na engleskom jeziku (3. stranica)
-- Snapshot: `data/sources/rgnf/rgnf-predlozak-2022.docx`
+- Snapshot: `data/sources/rgnf/rgnf-predlozak-2022.txt`
 - Citat: "Maximum 2500 characters with spaces."
 

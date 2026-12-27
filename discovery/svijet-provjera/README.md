@@ -1,14 +1,18 @@
 # Neovisna provjera svjetskog crawlera uputa
 
-Mjeri `scripts/svijet-crawler/` za HR, SI, BA, RS, ME i HU: koliko poznatih uputa nalazi i koliko su mu nalazi točni.
+Za zemlje u mapi `mjerilo/` mjeri koliko poznatih uputa pronalazi `scripts/svijet-crawler/` i koliko su mu nalazi točni.
 Ništa odavde ne ulazi u profile ni u bodovana pravila.
 
 ## Mjerilo
 
-- `okvir/<cc>.json`: popis fakulteta zemlje, složen neovisno o crawleru i o `discovery/svijet/` (HR iz kataloga Lekte).
-- `mjerilo/<cc>.json`: 15 fakulteta po zemlji (`uzorak.mjs`, sjeme `svijet-provjera-1`), svaki istražen pretragom i
+- `okvir/<cc>.json`: popis ustanova ili njihovih sastavnica, složen neovisno o crawleru i o `discovery/svijet/` (HR iz kataloga Lekte).
+- `mjerilo/<cc>.json`: 15 ustanova ili sastavnica po zemlji (`uzorak.mjs`, sjeme `svijet-provjera-1`), svaka istražena pretragom i
   službenim webom. `ishod` `nema` znači da upute nisu nađene, ne da ne postoje.
 - U mjeru ulaze samo dokumenti s `oblikovanje: true` (propisuju barem dvije stavke oblikovanja). Postupovnici bez toga ne.
+
+Rezultati opisuju odabrani okvir. DE, AT i CH uzorkuju sastavnice triju sveučilišta po zemlji.
+IN, JP i PT uzorkuju ustanove s popisa IIT, JANU i CRUP. Ista sveučilišna uputa može vrijediti
+za više sastavnica. Takvi se pogoci broje po sastavnici. Uzorci ne predstavljaju cijelu zemlju.
 
 ## Mjerilo, stanje 26. 12. 2026.
 
@@ -106,7 +110,7 @@ npx vitest run discovery/svijet-provjera
 
 ## Ograničenja
 
-- Uzorak je malen (15 fakulteta po zemlji), pa postoci po zemlji imaju veliku nesigurnost.
+- Uzorak je malen (15 ustanova ili sastavnica po zemlji), pa postoci po zemlji imaju veliku nesigurnost.
 - Mjerilo nije potpun popis uputa fakulteta (do 4 dokumenta) i nije ga pregledao čovjek.
 - Bez `stranice.jsonl` (prvi krug u CI-ju) dio razloga ostaje „nije poznato”.
 - Razlog propusta čita se iz izlaza kruga; poveznice uklonjene zbog niske ocjene ne vide se i broje se kao neviđene.
@@ -116,6 +120,9 @@ npx vitest run discovery/svijet-provjera
 Iz oba kruga preuzmi po jedan artefakt za svaku od šest zemalja. U svakoj mapi očekuje se
 `svijet-krug-HR/sjeme.jsonl`, `svijet-krug-HR/izlaz/{webovi,upute,pregledano,ocr}.jsonl` i tako za ostale zemlje.
 Nedostaje li datoteka, ishod ustanove iz sjemena ili se zemlje pomiješaju, usporedba staje prije ispisa tablice.
+Bez odabira uspoređuje se prvih šest zemalja. Za druge skupove dodaj `--zemlje=DE,AT,CH` ili `--zemlje=IN,JP,PT`. Svaka odabrana zemlja mora imati mjerilo i oba kruga.
+
+Obje usporedbe koriste `vazece.jsonl` i kada je prazan. Za krugove bez te datoteke isti se filtar primjenjuje na `upute.jsonl`. Nejasna izdanja ostaju. U oba kruga filtar uklanja po jedan otprije poznati lažni nalaz u Srbiji. Broj pronađenih uputa ostaje isti.
 
 ```bash
 gh run download 52098267118 -D prije
@@ -134,9 +141,9 @@ i [52107988842](https://github.com/danielrisavi77-create/Lekta/actions/runs/5210
 | HR | 22 → 23/25 | 14 → 14/15 | 2 → 2 |
 | HU | 7 → 7/18 | 5 → 5/10 | 2 → 2 |
 | ME | 1 → 7/9 | 1 → 6/7 | 0 → 0 |
-| RS | 6 → 7/9 | 5 → 5/7 | 5 → 5 |
+| RS | 6 → 7/9 | 5 → 5/7 | 4 → 4 |
 | SI | 7 → 7/10 | 7 → 7/9 | 6 → 7 |
-| Ukupno | 57 → 65/89 | 42 → 47/59 | 16 → 17 |
+| Ukupno | 57 → 65/89 | 42 → 47/59 | 15 → 16 |
 
 - Svaka stavka u mjerilu vrijedi za jedan fakultet. Ista uputa može vrijediti za više fakulteta.
   Osam novih pogodaka, nijedan izgubljen. Usporedba uključuje i oznaku `mozda` te skenove samo uz potvrdu OCR-om za isti sadržaj. Vanjske poveznice bez presude izostaju.

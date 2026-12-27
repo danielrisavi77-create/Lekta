@@ -2,10 +2,10 @@
 
 Stil: **Harvard autor-godina (službeni Pravilnik ZSEM)** (token `zsem`)
 Izvor: Pravilnik o diplomskom radu ZSEM (2023), cl. 31-32 (način citiranja i popis literature) (`zsem-pravilnik-diplomski-2023`)
-Snapshot: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf` (hash `14cbc4cdbbff...`)
+Snapshot: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt` (hash `ba10a52ed04f...`)
 
 ## knjiga  [str. 15] (worked-example)
-Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
+Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt#page=15`
 ```
 TEMPLATE: {authors}, ({year}), {title}, {place}: {publisher}.
 QUOTE   : Knjige: prezime, ime, (godina), naslov, mjesto izdavanja: ime izdavača. Ukoliko su dva   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Izvor daje eksplicitni obrazac 'prezime, ime, (godina), naslov, mjesto
 ```
 
 ## clanak  [str. 15] (worked-example)
-Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
+Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt#page=15`
 ```
 TEMPLATE: {authors}, ({year}), "{title}", {container}; {issue}, {volume}, {pages}.
 QUOTE   : Časopisi: prezime, ime, (godina), “naslov članka”, naziv časopisa u kojem je objavljen;   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Obrazac za casopis: 'prezime, ime, (godina), "naslov clanka", naziv ca
 ```
 
 ## mrezni  [str. 15] (worked-example)
-Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
+Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt#page=15`
 ```
 TEMPLATE: {authors}, ({year}), "{title}", {container}, {volume}, {pages}, {url}, {accessed}.
 QUOTE   : Izvori preuzeti s Internetskih stranica: prezime autora/urednika, ime, (godina), “naslov   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Obrazac za internetski izvor: 'prezime autora/urednika, ime, (godina),
 ```
 
 ## poglavlje  [str. 15] (derived)
-Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
+Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt#page=15`
 ```
 TEMPLATE: {authors}, ({year}), {title}. U: {editor} (ur.), {container}, {place}: {publisher}.
 QUOTE   : Knjige: prezime, ime, (godina), naslov, mjesto izdavanja: ime izdavača. Ukoliko su dva   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Izvor ne obraduje poglavlje u zborniku; predlozak je izveden iz oblika
 ```
 
 ## zavrsni  [str. 15] (derived)
-Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
+Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt#page=15`
 ```
 TEMPLATE: {authors}, ({year}), {title} (neobjavljen završni rad), {place}: {institution}.
 QUOTE   : Knjige: prezime, ime, (godina), naslov, mjesto izdavanja: ime izdavača. Ukoliko su dva   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Ni diplomski ni zavrsni pravilnik ZSEM ne obraduje citiranje zavrsnih/
 ```
 
 ## propis  [str. 15] (derived)
-Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.pdf#page=15`
+Otvori PDF: `data/sources/zsem/zsem-pravilnik-diplomski-2023.txt#page=15`
 ```
 TEMPLATE: {title} ({year}), {container}, br. {issue}.
 QUOTE   : Svaka referenca mora se u potpunosti navesti u popisu literature.   [grep: OK]

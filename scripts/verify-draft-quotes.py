@@ -100,10 +100,10 @@ _cache: dict[Path, str] = {}
 def source_text(path: Path) -> str | None:
     if path in _cache:
         return _cache[path]
-    if not path.exists() or path.suffix.lower() != ".pdf":
+    if not path.exists() or path.suffix.lower() not in (".pdf", ".txt"):
         return None
     try:
-        with open_pdf(path) as document:
+        with open_pdf(str(path)) as document:
             text = normalize("\n".join(page.get_text() for page in document))
     except Exception:
         return None

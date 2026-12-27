@@ -66,7 +66,7 @@ Scored ukupno: 14. Vec ljudski potvrdjeno: 0. Za audit (bulk): 14. Needs-recheck
 - Vrijednost: `["uvod","teorijski dio","eksperimentalni dio","rezultati i rasprava","zakljucci","literatura"]`
 - Autoritet: program-page
 - Izvor: pbf-upute-diplomski-2025 - odjeljak Pisanje diplomskog rada
-- Snapshot: `data/sources/pbf/pbf-upute-diplomski-2025.docx`
+- Snapshot: `data/sources/pbf/pbf-upute-diplomski-2025.txt`
 - Citat: "Diplomski rad se sastoji od sljedećih poglavlja"
 
 ### page-count - Najmanje 40 stranica (bez priloga)

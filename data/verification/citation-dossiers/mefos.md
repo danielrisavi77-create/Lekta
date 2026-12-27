@@ -2,10 +2,10 @@
 
 Stil: **Vancouver numeričko (službene upute MEFOS)** (token `mefos`)
 Izvor: Upute za izradu i oblikovanje završnog i diplomskog rada (MEFOS, 2025) (`mefos-upute-radovi-2025`)
-Snapshot: `data/sources/mefos/mefos-upute-radovi-2025.pdf` (hash `4bfabfddce83...`)
+Snapshot: `data/sources/mefos/mefos-upute-radovi-2025.txt` (hash `04dda19368f2...`)
 
 ## knjiga  [str. 11] (worked-example)
-Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.pdf#page=11`
+Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.txt#page=11`
 ```
 TEMPLATE: {authors}. {title}.[[ {volume}. izd.]] {place}: {publisher}; {year}.
 QUOTE   : Murray PR, Rosenthal KS, Kobayashi GS, Pfaller MA. Medical microbiology. 4. izd. St. Louis:   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Sekcija 'Knjiga' u primjerima navodenja (str. 11); Slika 2 (str. 11) a
 ```
 
 ## poglavlje  [str. 11] (derived)
-Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.pdf#page=11`
+Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.txt#page=11`
 ```
 TEMPLATE: {authors}. {title}. U: {editor}, ur. {container}.[[ {volume}. izd.]] {place}: {publisher}; {year}.[[ str. {pages}.]]
 QUOTE   : Bemmel JH van, Musen MA, ur. Handbook of medical informatics. Houten/Diegem: Springer;   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Upute NE egzemplificiraju poglavlje u knjizi/zborniku; predlozak je iz
 ```
 
 ## clanak  [str. 10] (worked-example)
-Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.pdf#page=10`
+Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.txt#page=10`
 ```
 TEMPLATE: {authors}. {title}. {container}. {year};{volume}[[({issue})]]:{pages}.[[ doi: {doi}.]]
 QUOTE   : Cancer. 2012;22(5):842-9. doi: 10.1097/IGC.0b013e31824ff142.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Sekcija 'Clanak u casopisu (do 6 autora)' (Ferraioli, str. 10); Slika 
 ```
 
 ## mrezni  [str. 12] (worked-example)
-Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.pdf#page=12`
+Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.txt#page=12`
 ```
 TEMPLATE: [[{authors}. ]]{title}. Dostupno na adresi: {url}. Datum pristupa: {accessed}.
 QUOTE   : as of January 1997. Dostupno na adresi:http://www.icmje.org/jrnlist.html.   [grep: OK]
@@ -48,7 +48,7 @@ NAPOMENA: Slika 3 (str. 12), jedini primjer mrezne stranice (ICMJE); anotira 'UR
 ```
 
 ## zavrsni  [str. 10] (derived)
-Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.pdf#page=10`
+Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.txt#page=10`
 ```
 TEMPLATE: {authors}. {title} [diplomski rad].[[ {place}:]] {institution}; {year}.
 QUOTE   : adresi: http://www.nlm.nih.gov/bsd/uniform_requirements.html. Odlične upute o pisanju   [grep: OK]
@@ -57,7 +57,7 @@ NAPOMENA: Upute NE egzemplificiraju citiranje zavrsnih/diplomskih radova; oblik 
 ```
 
 ## propis  [str. 10] (derived)
-Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.pdf#page=10`
+Otvori PDF: `data/sources/mefos/mefos-upute-radovi-2025.txt#page=10`
 ```
 TEMPLATE: {title}. {container}[[ {issue}]].
 QUOTE   : Referencije čini popis literature u kojem se navode samo oni radovi koji su citirani u tekstu. Navodi   [grep: OK]

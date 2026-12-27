@@ -1,0 +1,218 @@
+{
+ "schemaVersion": 1,
+ "drzava": "RS",
+ "potvrdeno": "2026-12-27",
+ "potvrdio": "agent i skripta",
+ "upute": [
+  {
+   "url": "http://www.eknfak.ni.ac.rs/dl/doktorske/2_pravilnik_o_postupku_pripreme_i_uslovima_za_odbranu_doktorske_disertacije.pdf",
+   "navod": "Докторска дисертација се ради и брани на српском језику.",
+   "sha256": "4eef369ed748a39d1ec14ce27ecf6f5c43b129128242ac8292dc361cdcf16c0b"
+  },
+  {
+   "url": "http://www.viskom.edu.rs/wp-content/uploads/2020/10/Kako-napisati-studentski-rad-VisKom.pdf",
+   "navod": "Roman, veličine 12pt, proreda 1,15 sa obostranim poravnanjem. Margine treba da budu najmanje: levo 3,5 cm",
+   "sha256": "440d629341b2f99154dc09accec423e2bd3cea3908b9ee00bdf10f539cf31ed9"
+  },
+  {
+   "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/01/Pravila-studiranja-na-doktorskim-studijama-umetnosti-PRECISCEN-TEKST-januar-2019-NA-SNAZI-15012019.pdf",
+   "navod": "треба да садржи најмање 30 страница",
+   "sha256": "23a9c6f5004909e2c0a2e78ba03ec784c4c5c608168e0e5ef3b6be2eef13f771"
+  },
+  {
+   "url": "https://akademija.uns.ac.rs/wp-content/uploads/2019/04/Pravilnik-o-na%C4%8Dinu-pripr.i-post.-izrade-i-odb.specijalisti%C4%8Dkog-rada-2.pdf",
+   "navod": "Текст фонт Times New Roman, величина слова 12 пт, проред 1,5 пт, наслови болд",
+   "sha256": "ee329e304fc015f32052952b0715a43d2ad473e98fd819788a95d85f639311d5"
+  },
+  {
+   "url": "https://bg.ac.rs/files/sr/studije/studije-uni/Uputstvo-izrada-master-rad.pdf",
+   "navod": "Citati moraju biti apsolutno tačni (koristiti iste reči i interpunkciju kao u originalnom radu)",
+   "sha256": "9a27f1cc089cc1d7886b800e6c46118520688c9263edbf2842079c6f04aecbf2"
+  },
+  {
+   "url": "https://educons.edu.rs/wp-content/uploads/2021/02/Uputstvo-obrazac-4-Naslovna-strana-doktorske-disertacije_0.pdf",
+   "navod": "(NASLOV DOKTORSKE DISERTACIJE) (veličina fonta: 22) Doktorska disertacija (veličina fonta: 14)",
+   "sha256": "65d50d5032c9ec7c4e362782df88c52f3825b0bcdf1824a1bff992ee2c364a66"
+  },
+  {
+   "url": "https://famns.edu.rs/wp-content/uploads/2026/02/pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada-2026.pdf",
+   "navod": "Препоручени обим рада је 30–50 страница текста, у складу са природом теме.",
+   "sha256": "45c6e17f784d9dbb5514a8da0539f62ac7a7e2da8af265d7b48084787c16d533"
+  },
+  {
+   "url": "https://fimek.edu.rs/downloads/studenti/obrasci/master/Pravilnik-o-zavrsnom-ispitu.doc",
+   "navod": "Обим завршног рада може бити најмање 50, а највише 70 куцаних страна (формат А4, фонт Times New Roman 12, проред 1,5",
+   "sha256": "01804d2907c421b5d1ac97828be5b2ac74409e42791b8cd74f52b87723f30bc4"
+  },
+  {
+   "url": "https://ftn.pr.ac.rs/docs/pravilnici/pravilnik_o_prijavi_izradi_i_odbrani_doktorske_disertacije-2016.pdf",
+   "navod": "НАСЛОВНА СТРАНИЦА ДОКТОРСКЕ ДИСЕРТАЦИЈЕ Формат - А4 Боја - тегет плава",
+   "sha256": "82bea4103f6f3cf7fd03d2e73faf4e1a8eaf287f5069167ff2c039580eb64669"
+  },
+  {
+   "url": "https://futura.edu.rs/wp-content/uploads/2022/10/Postupak-vodjenja-zavrsnog-rada-na-studijama-drugog-stepena.pdf",
+   "navod": "Основни текст треба да буде писан графички једноставним и лако уочљивим словима",
+   "sha256": "863007ff32bb1b165c3d28676d71d29acfdecdc9bb1331d1fe3d3518d5334296"
+  },
+  {
+   "url": "https://fzs.edu.rs/wp-content/uploads/2014/09/Procedure-prijava-teme-i-diplomskog-rada.pdf",
+   "navod": "Користити маргине: 3,5 цм лева, а по 2,5 горња, доња и десна",
+   "sha256": "ec76ae289b240e1f6c60b6e6483fbe46eebf5a17db9551c3166f695415f26649"
+  },
+  {
+   "url": "https://ius.bg.ac.rs/wp-content/uploads/2021/09/Standardi-za-izradu-zavrsnog-master-rada.pdf",
+   "navod": "маргине све по 2.5 цм, проред 1,5, фонт Times New Roman 12",
+   "sha256": "19232460db4daeebe531d7344c15e1b0ca0be8c548827194fe98152729fb2237"
+  },
+  {
+   "url": "https://mbs.edu.rs/diplomski-radovi/",
+   "navod": "Diplomski rad minimalno sadrži 50 stranica, a maksimalno 70 stranica, fonta Times new Roman, veličine 12px, prored 1,5.",
+   "sha256": "b3fd1c00e6589cf9c94817d4241a19818b690db9f0cf397add215d726278ffeb"
+  },
+  {
+   "url": "https://mbs.edu.rs/studentski-servis/master-radovi/",
+   "navod": "Master rad minimalno sadrži 70 stranica, a maksimalno 120 stranica, fonta Times new Roman, veličine 12px, prored 1,5",
+   "sha256": "975744cb4e7284cc5202131810d49ead9027b45f0873fc19d32bdbfd125a13bf"
+  },
+  {
+   "url": "https://mbs.edu.rs/studentski-servis/zavrsni-radovi/",
+   "navod": "Završni rad minimalno sadrži 35 stranica, a maksimalno 50 stranica, fonta Times new Roman, veličine 12px, prored 1,5.",
+   "sha256": "f12a83b9ded08d53261b1115bd161d93c8d162e0832ce93f6657d77a49b1bc45"
+  },
+  {
+   "url": "https://old.fil.bg.ac.rs/wp-content/uploads/studProg/iberijske/uputstvo%20za%20citiranje%20i%20parafraziranje%20u%20seminarskim%20i%20master%20radovima.pdf",
+   "navod": "Svaki citat duži od 40 reči (odnosno 4 reda) trebalo bi vizuelno odvojiti u tekstu",
+   "sha256": "045339f3dc09b55ccabd351ececd9c70d76dcb7c46b1b0cb2177ff9f776bcf01"
+  },
+  {
+   "url": "https://pravnifakultet.edu.rs/studiranje/studiranje-das/",
+   "navod": "Obim rada: po pravilu, 250 do 500 strana (od 70,000 do 100,000 reči).",
+   "sha256": "eaa3330b17e89058753391855ce6c9b56deeb94f6cdc093b16406b1c50def4da"
+  },
+  {
+   "url": "https://pravnifakultet.edu.rs/studiranje/studiranje-mas/",
+   "navod": "Obim rada: minimum 30 a maksimum 60 strana.",
+   "sha256": "44394741e4af246035f8939a6e06d4260da754bd4a629769072874e78f4aefdb"
+  },
+  {
+   "url": "https://stari.fpn.bg.ac.rs/wp-content/uploads/2016/11/pravilnik_o_master_akademskim_studijama_ub_fpn_0.pdf",
+   "navod": "Завршни рад обухвата: насловну страну, апстракт, садржај, увод, текст, закључак",
+   "sha256": "badcd092aec77f54d98e5bccc22bea5323eb9829744588b9aebe9c6ec1a71963"
+  },
+  {
+   "url": "https://uskolavrsac.edu.rs/info/author/informator/page/9/",
+   "navod": "margine: desno: 3,5 cm",
+   "sha256": "6be7ed9c29a421f38e6d032f3e22ea13d742e729e8dd8532f05ecadef061432d"
+  },
+  {
+   "url": "https://vsstle.edu.rs/wp-content/uploads/2021/09/Zavrsni-master-rad.pdf",
+   "navod": "мора да се састоји од најмање 50 страна",
+   "sha256": "4276280f92682a7cfa4bd83f990d125392be70d16744ca2781d4afb4d561b315"
+  },
+  {
+   "url": "https://vts-zvecan.edu.rs/public/files/files/dokumenta/pravilnici/Pravilnik%20o%20pripremi%20i%20odbrani%20zavrsnog%20rada%20na%20SSS.pdf",
+   "navod": "куца на формату А4 у фонту Times New Roman, величине 12",
+   "sha256": "72e59b0c6680b278f74172da18bb5a8ece1cd99d9a9b014664eaf14265ba95e0"
+  },
+  {
+   "url": "https://vtsns.edu.rs/wp-content/uploads/2026/05/Template-za-Master-Rad.docx",
+   "navod": "HEADING 1, 14 PT BOLD, ПОРАВНАЊЕ: ALIGN LEFT, ВЕЛИКА СЛОВА",
+   "sha256": "e9335c07359ba6ebf0199f0cd17877c14fc94766d99704c0ced1dc61583ce807"
+  },
+  {
+   "url": "https://vtsns.edu.rs/wp-content/uploads/2026/05/Uputstvo-za-izradu-Zavrsnog-Specijalistickog-i-Master-rada-1.pdf",
+   "navod": "У раду се користе следеће маргине: 2,5 cm лева, а по 2 cm горња, доња и десна.",
+   "sha256": "6526e28c1341217c770c9a1dec98aa958a9fa094d71b9cccfb363771ce79f525"
+  },
+  {
+   "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2026-10-07-Pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada.pdf",
+   "navod": "Корице завршног рада треба да садрже текст који је дат у Прилогу 1а (ћирилично писмо)",
+   "sha256": "7822d3be10009e1a54c544ae26556fc25df7556c82406780e57b8842eae3d086"
+  },
+  {
+   "url": "https://www.ef.uns.ac.rs/ofakultetu/arhiva/pravilnici/2026-12-24-Pravilnik-o-prijavi-izradi-i-odbrani-zavrsnog-rada-master.pdf",
+   "navod": "садржи насловну страну, сажетак и кључне речи, садржај, увод са проблемом, циљем и питањима, преглед литературе, методологију",
+   "sha256": "aca6ba5f7e07208981b3e467f23009586c790b06b19c44ed800abe556580590d"
+  },
+  {
+   "url": "https://www.elfak.ni.ac.rs/downloads/akta/pravilnik/pravilnik-o-polaganju-zavrsnog-rada-na-oas-2020.pdf",
+   "navod": "Рад у писаној форми мора имати по обиму најмање 40 страница",
+   "sha256": "0d4a752f448e1c78dadd9e7b36e0003edd37d3cf666144ee269d4f0dcdedb203"
+  },
+  {
+   "url": "https://www.f.bg.ac.rs/files/korisno/dr_disertacija_uputstva/Oblik_i_sadrzaj_disertacije_2019-11-19.pdf",
+   "navod": "Проред основног текста рада треба да буде подешен на 1 ред.",
+   "sha256": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
+  },
+  {
+   "url": "https://www.fil.bg.ac.rs/uploads/files/Strane/Studije/%D0%9C%D0%90%D0%A1/Uputstvo%20-%20master%20rad.pdf",
+   "navod": "Укупан обим мастер рада приближно износи 40 до 60 ауторских страна",
+   "sha256": "f2a285a7f2730028b529b4349832086f361b421a90aec147a995748ec487bef5"
+  },
+  {
+   "url": "https://www.flu.bg.ac.rs/wp-content/uploads/2025/01/polaganje-i-prijava-zavrsnog-master-rada2.pdf",
+   "navod": "фонт Times New Roman или Calibri (12-pt за текст",
+   "sha256": "2f6ba8e1f05653ad2983292165c3dd7eeda0a28c8a9268aac489d56f923d2894"
+  },
+  {
+   "url": "https://www.kg.ac.rs/Docs/Pravilnik_o_prijavi_izradi_i_odbrani_doktorske_disertacije_preciscen_18052026.pdf",
+   "navod": "придржава облика и садржине (Прилог 1), односно формата докторске дисертације, фонта, изгледа текста",
+   "sha256": "b38ddb2ecceaa11b3eb707ce5b7c48c660c2299583732c0c13c942ba25f06da9"
+  },
+  {
+   "url": "https://www.mas.bg.ac.rs/_media/fakultet/dokumenti/dokumenti-fakulteta/pravilnik_o_formi_sadrzaju_i_nacinu_arhiviranja_master_radova.doc",
+   "navod": "Овим правилником се прописује форма, садржај и начин архивирања мастер радова на Машинском факултету.",
+   "sha256": "46be7c7235ad8f4f2cdfb6d46489d060fde4b50f52f9345133b8203956b3a3dc"
+  },
+  {
+   "url": "https://www.masfak.ni.ac.rs/images/upload/DAS/uputstvaDisertacije/pravilnik_o_postupku_pripreme_i_uslovima_za_odbranu_doktorske_disertacija_jul_2018.pdf",
+   "navod": "Докторска дисертација се ради и брани на српском језику.",
+   "sha256": "e222f55bd7c905c977c33cb7f32e75362cf783daf14029ccefd7f1d446f57aad"
+  },
+  {
+   "url": "https://www.masfak.ni.ac.rs/images/upload/Knjiga_predmeta_OAS/uputstva/uputstvo-diplomski__rad.pdf",
+   "navod": "Штампана верзија дипломског рада је формата А4 са чврстим корицама.",
+   "sha256": "2ba0d7dd3a53cdd94ae9f59a14cd8eed0abf1993e2a87dd728645e7ec8648fa4"
+  },
+  {
+   "url": "https://www.matf.bg.ac.rs/o-fakultetu/akreditacija/samovrednovanje/prilozi/prilog_15.6.pdf",
+   "navod": "Дисертација треба да буде штампана на папиру формата А4 (210×297mm) са маргинама од 20mm.",
+   "sha256": "bcaf83bfba96b2833c46fecebb3771a597e44ac8b6fa2333a29e4b509a2135e1"
+  },
+  {
+   "url": "https://www.ni.ac.rs/dokumenti/download-file?path=aktuelni_pravni_propisi_univerziteta_u_nisu%252Fpravilnik_o_postupku_pripreme_i_uslovima_za_odbranu_doktorske_disertacije.pdf",
+   "navod": "Докторска дисертација се ради и брани на српском језику.",
+   "sha256": "c965eef9d82cd85ca04b623805c2e713273a198ffd15b7a77d63ee006dd47687"
+  },
+  {
+   "url": "https://www.ni.ac.rs/dokumenti/download-file?path=glasnik_univerziteta%252F2015_godina%252Fbroj2%252F1._uputstvo_za_oblikovanje_objavljivanje_i_dostavljanje_doktorskih_disertacija_za_digitalni_repozitorijum_univerziteta_u_nisu.pdf",
+   "navod": "Величина слова писма у тексту докторское дисертације треба да буде 12 (12 типографских тачака)",
+   "sha256": "c381b8c700f699abc661190c0d59a48bb6724fd9e4fd407552031484f4ce8f83"
+  },
+  {
+   "url": "https://www.prafak.ni.ac.rs/files/normativa/PRAVILNIK%20o%20standardima%20izrade%20seminarskih%20i%20zavrsnih%20radova.pdf",
+   "navod": "Семинарски рад мора бити рад на најмање 10 куцаних страна стандардног формата",
+   "sha256": "af4ce2e2f55234bf9724034a12a0adba362a981f9ba36015ac6926d4ffee2241"
+  },
+  {
+   "url": "https://www.tmf.bg.ac.rs/uploads/files/strane/dokumenti/normativna_akta/studenti/Pravilnik%20o%20prijavi,%20izradi%20i%20odbrani%20zavr%c5%a1nog%20rada%20na%20OAS.pdf",
+   "navod": "Завршни рад би требало да буде написан у обиму од 20 (двадесет) до 50 (педесет) страница формата А4",
+   "sha256": "c9d2278eb6809614d9934a839271aa81d7d92f0e98f26d9688b7fb2eb9f38214"
+  },
+  {
+   "url": "https://www.tmf.bg.ac.rs/uploads/files/strane/dokumenti/normativna_akta/studenti/Pravilnik_o_osnovnim_i_master_akademskim_studijama_prec%cc%8cis%cc%8cc%cc%81en_tekst_27-03-2008.pdf",
+   "navod": "Završni master rad bi trebalo da bude napisan u opsegu od 50 (pedeset) do 70 (sedamdeset) strana",
+   "sha256": "2ef59a93265c183bebe60aa098e27c6ad409815b092b7eda51a0033fd4cdd718"
+  },
+  {
+   "url": "https://www.tmf.bg.ac.rs/uploads/files/strane/dokumenti/normativna_akta/studenti/Usvojen%20Predlog%20Pravilnika%20o%20zavrsnom%20radu%20na%20MAS.pdf",
+   "navod": "Завршни мастер рад би требало да буде написан у опсегу од 50 (педесет) до 70 (седамдесет) страна",
+   "sha256": "3727ab5cff0fbcd56632a3998f08e472fe9ebae07fa4d6d1f28e721be0144033"
+  },
+  {
+   "url": "https://www.uo.mod.gov.rs/multimedia/file/2026/Propisi%20Dokumenti%20Akreditacija/Pravilnik%20o%20izradi%20i%20odbrani%20doktorske%20disertacije.pdf",
+   "navod": "Корице и насловна страна докторске дисертације дати су у Прилогу овог правилника",
+   "sha256": "926b8c09f44dd9c6b2d2671ac5f2b1a4c4a974f4c8cda29dd87222619175deb6"
+  }
+ ]
+}

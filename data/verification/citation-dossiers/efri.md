@@ -2,10 +2,10 @@
 
 Stil: **Harvard (službeni pravilnici EFRI)** (token `harvard`)
 Izvor: Pravilnik o završnom radu Ekonomskog fakulteta Sveučilišta u Rijeci (2014) (`efri-pravilnik-zavrsni-2014`)
-Snapshot: `data/sources/efri/efri-pravilnik-zavrsni-2014.pdf` (hash `76d4b8d90d66...`)
+Snapshot: `data/sources/efri/efri-pravilnik-zavrsni-2014.txt` (hash `9456af6d2d38...`)
 
 ## STYLE-PIN dokaz  [str. 2] (rule-text)
-Otvori PDF: `data/sources/efri/efri-pravilnik-zavrsni-2014.pdf#page=2`
+Otvori PDF: `data/sources/efri/efri-pravilnik-zavrsni-2014.txt#page=2`
 ```
 PIN     : izvor propisuje stil "harvard" -> format ostaje obiteljski motor
 QUOTE   : za radove istog autora. Za popis kori5tene literature treba koristiti Harvard style.   [grep: OK]

@@ -1,0 +1,393 @@
+1.1. UPUTE ZA IZRADU DIPLOMSKOG RADA
+Diplomski rad se izrađuje na kraju diplomskog studija. U njemu student, pod vodstvom
+mentora, samostalno obrađuje temu koju odobrava Stručno vijeće Odjela. Studenti izrađuju
+rad temeljen na teorijskom i praktičnom znanju, služeći se domaćom i stranom pisanom
+literaturom, pretraživanjem različitih baza podataka i internetskih izvora te samostalnim
+znanstvenim istraživanjem.
+1.2. IZGLED DIPLOMSKOG RADA
+§ Diplomski rad treba biti napisan jednim od programa za obradu teksta na računalu
+(preporuča se MS Word).
+§ Format rada je AC (210 x 297 mm).
+§ Rad treba pisati fontom Times New Roman, veličine 12 pt, uz prored 1,5.
+§ Rad treba pisati s obostranim poravnanjem („justify“).
+§ Naslovi veličine 14 pt i podnaslovi veličine 13 pt rada pišu se velikim slovima,
+podebljano („bold“), poravnati uz lijevi rub teksta.
+§ Stranice rada potrebno je numerirati arapskim brojkama u donjem desnom uglu
+stranice. Naslovnica se ne numerira.
+§ Margine rada uglavnom su već zadane u standardnim postavkama računalnog
+programa u kojem se piše, a trebaju biti 2,5 cm sa svake strane.
+§ Svaka tablica, grafikon, slika ili crtež mora biti numeriran i mora imati naslov i tumač
+kratica i znakova, ako je potrebno. Ukoliko je tablica, grafikon, slika ili crtež preuzet
+iz drugih izvora, potrebno je navesti izvor ispod istih. Veličina fonta za pisanje izvora
+tablica, grafikona, slika i crteža ispod istih je 10 pt.
+§ Optimalan opseg rada je između 30 i 50 stranica teksta.
+§ Diplomski rad mora biti lektoriran.
+§ U rad mora biti umetnuta Izjava o autentičnosti rada i akademskoj čestitosti.
+1.2.1. Izgled vanjske (omotne) stranice diplomskog rada
+Diplomski rad se sastoji od vanjske ili omotne stranice i naslovne stranice.
+Na vanjskoj (omotnoj ) stranici rada nalaze se sljedeći podaci:
+§ Naziv Sveučilišta
+§ Naziv Odjela
+§ Naziv diplomskog studija
+§ Ime i prezime studenta
+§ Naslov rada
+§ Naznaka „Diplomski rad“2
+SVEUČILIŠTE U ZADRU
+TEOLOŠKO-KATEHETSKI ODJEL
+Diplomski sveučilišni studij
+(Times New Roman, 14 pt, centrirano)
+Ime i prezime
+(Times New Roman, 16 pt, bold, centrirano)
+NASLOV RADA
+(Times New Roman, 16 pt, bold, centrirano)
+Diplomski rad
+(Times New Roman, 16 pt, bold, centrirano)
+Zadar, godina.
+(Times New Roman, 14 pt, centrirano)
+§ Mjesto, godina.
+Izgled i razmještaj podataka na vanjskoj (omotnoj) stranici rada vidjeti u Primjeru 1.
+Primjer 1. Vanjska (omotna) stranica diplomskog rada
+1.2.2. Izgled naslovne stranice diplomskog rada
+Naslovna stranica diplomskog rada mora sadržavati sljedeće podatke:
+§ Naziv Sveučilišta
+§ Naziv Odjela3
+SVEUČILIŠTE U ZADRU
+TEOLOŠKO-KATEHETSKI ODJEL
+Diplomski studij
+(Times New Roman, 14 pt, centrirano)
+Ime i prezime
+(Times New Roman, 16 pt, bold, centrirano)
+NASLOV RADA
+(Times New Roman, 16 pt, bold, centrirano)
+Diplomski rad
+(Times New Roman, 16 pt, bold, centrirano)
+Titula, ime i prezime mentora
+(Times New Roman, 16 pt, bold, centrirano)
+Zadar, godina.
+(Times New Roman, 14 pt, centrirano)
+§ Naziv studija (diplomski sveučilišni studij)
+§ Ime i prezime studenta
+§ Naslov rada
+§ Naznaku „Diplomski rad“
+§ Titulu, ime i prezime mentora
+§ Mjesto, godinu.
+Način pisanja naslovne stranice diplomskog rada prikazan je u Primjeru 2.
+Primjer 2. Naslovna stranica diplosmkog rada4
+SADRŽAJ
+1. UVOD
+2. Glavni naslov ................................................................... 2
+2.1. Naslov ....................................................................... 3
+2.2. Naslov ....................................................................... 4
+2.2.1. Podnaslov ........................................................ 5
+2.2.1. Podnaslov ...................................................... 10
+3. Glavni naslov ................................................................. 15
+3.1. Naslov ..................................................................... 16
+3.1.1. Podnaslov ..................................................... 18
+3.1.2. Podnaslov ..................................................... 21
+3.1.3. Podnaslov ..................................................... 24
+1.3. OSNOVNE CJELINE DIPLOMSKOG RADA
+Završni rad treba sadržavati sljedeće cjeline:
+§ Sadržaj
+§ Uvod
+§ Razradu teme
+§ Zaključak
+§ Sažetak
+§ Sažetak na stranom jeziku (engleski, njemački, talijanski ili francuski)
+§ Literaturu
+§ Životopis
+§ Popis tablica (ako ih ima)
+§ Popis ilustracija (ako ih ima)
+1.3.1. Sadržaj
+Sadržaj diplomskog rada predstavlja tematski sažetak rada temeljem kojega se daje
+uvid u stranice diplomskog rada na kojima se nalaze naslovi poglavlja i potpoglavlja. Početne
+stranice poglavlja trebaju biti upisane uz desni rub stranice. Naslov „SADRŽAJ“ piše se
+velikim slovima, veličine 14 pt, podebljano („bold“) i poravnato uz lijevi rub teksta. Primjer
+izgleda stranice sadržaja i označavanja poglavlja prikazano je u Primjeru 3.
+Primjer 3. Izgled stranice sadržaja i označavanje poglavlja5
+1.3.2. Uvod
+Tekst rada započinje uvodom. U uvodu je potrebno opisati predmet i cilj rada,
+znanstvenu metodologiju kojom će se služiti, naznačiti strukturu rada i dati kratki opis
+pojedinih poglavlja. Naslov „UVOD“ piše se velikim slovima, podebljano („bold“),
+veličine 14 pt i poravnato uz lijevi rub teksta.
+1.3.3. Razrada teme
+U razradi teme (glavnom dijelu rada) potrebno je prikazati:
+§ dosadašnji razvoj znanstvene misli o istraživanom problemu
+§ sadašnje stanje i postojeće probleme vezane uz istraživani problem
+§ procjene za budućnost
+Kao što je prikazano u strukturi sadržaja rada, glavni dio rada treba podijeliti u poglavlja i
+potpoglavlja koja čine određenu logičku cjelinu. Naslovi poglavlja i potpoglavlja trebaju
+biti poravnati uz lijevi rub teksta i podebljani („bold“). Naslovi poglavlja trebaju biti
+veličine 14 pt, a potpoglavlja 13 pt.
+1.3.4. Zaključak
+U zaključku rada daje se osvrt na postavljene ciljeve, rezultate i spoznaje do
+kojih se u radu došlo. Zaključak se piše na zasebnoj stranici. Naslov „ZAKLJUČAK“
+piše se velikim slovima, podebljano („bold“), veličine 14 pt i poravnato uz lijevi rub
+teksta.
+1.3.5. Sažetak
+Sažetak je rada potrebno napisati na hrvatskom i jednom od stranih jezika, a
+sadržava ključne riječi rada. Naslov „SAŽETAK“, na hrvatskom jeziku, i na
+stranom jeziku (npr.
+„SUMMARY“), pišu se velikim slovima, podebljano („bold“), veličine 14 pt i poravnato
+uz lijevi rub teksta.
+1.3.6. Literatura
+Na kraju rada potrebno je navesti popis korištene literature koji mora biti
+naveden abecednim slijedom (prema prezimenu autora, a ako ne postoji autor ili urednik,
+prema prvoj riječi naslova, označena arapskim brojkama).
+Ukoliko se u radu uključuje obavljeni razgovor s nekim stručnjakom, potrebno je
+navesti ime i prezime stručnjaka, kvalifikaciju što ga čini stručnjakom za navedeno
+područje, te datum i mjesto obavljanja razgovora.
+Upute o načinu pisanja referenci (najčešći primjeri) – prema časopisu
+Bogoslovska smotra6
+Pri pisanju referenci koristi se prilagođeni (autor godina, broj stranice) Chicago stil (The
+Chicago Manual of Style).
+Reference se pišu u tekstu unutar zagrada na način: autor (prezime) godina, broj stranice.
+Broj stranice piše se bez obzira radi li se o parafrazi ili citatu. Ako je citat duži od pet
+redaka, citirani tekst treba odvojiti kao zasebni odlomak na način da se s lijeve strane
+uvuče za 1 cm s navodnim znacima na početku i na kraju citata.
+U slučaju da se navodi više izdanja iste godine i istog autora, u tekstu se uz godinu dodaje
+„a“, „b“ (npr. Horvat 2019a, 46), a u popisu literature slova uz godinu dodaju se
+abecednim redom sukladno abecednom redu naslova djela.
+Kad neko djelo ima više izdanja, u popisu korištene literature navodi se broj
+izdanja povišeno ispred godine izdanja.
+Ako uz izdavača stoji više mjesta, u popisu literature navodi se samo prvo.
+Ako djelo ima više izdavača iz različitih mjesta navode se svi izdavači i sva
+mjesta.
+Kod „klasičnih“ autora navodi se broj knjige unutar djela, cjelina / broj unutar
+knjige i reci unutar te cjeline.
+Cjeloviti popis korištene literature (Popis literature) navodi se na kraju članka prema
+abecednom redu prezimena autora. Veličina slova u Popisu literature je 10, a prored 1.
+A. KNJIGA
+Jedan autor
+U tekstu: (Morandini 2012, 83)
+U popisu literature: Morandini, Simone. 2012. Teologija i fizika. Zagreb:
+Kršćanska sadašnjost.
+U tekstu: (Platon 2001, 381b)
+U popisu literature: Platon. 42001. Država. Prijevod: Martin Kuzmić. Uvod i
+redakcija: Jure Zovko. Zagreb: Naklada Jurčić.
+U tekstu: (Aristotel 1988, 1007a)
+U popisu literature: Aristotel. 1988. Metafizika. Prijevod: Tomislav Ladan.
+Predgovor: Ante Pažanin. Zagreb: Globus.
+U tekstu: (Hilaire de Poitiers 2001, 9, 14, 1-3)
+U popisu literature: Hilaire de Poitiers. 2001. La Trinité, III. Texte latin de P.
+Smulders (CCL). Traduction, notes et index par Georges-Matthieu de durand, Gilles
+Pelland, Charles Morel. Paris: Les éditions du Cerf. Sources Chrétiennes 462.7
+U tekstu: (Aurelije Augustin 1995, 3, 14, 3)
+U popisu literature: Aurelije Augustin. 1995. O državi Božjoj / De civitate Dei, I.
+Prijevod:
+Tomislav Ladan. Zagreb: Kršćanska sadašnjost.
+U tekstu: (Augustinus 1987, 104)
+U popisu literature: Augustinus. 1987. Die Unruhe zu Gott. Gesammelte Texte,
+ausgewählt, übersetzt und eingeleitet von Otto Karrer. Freiburg: Paulusverlag i
+Würzburg: Echter Verlag.
+U tekstu: (Toma Akvinski 2005, I, q 114, a 1)
+U popisu literature: Toma Akvinski. 22005. Suma teologije. U: Toma Akvinski,
+Izabrano djelo. Izabrao i preveo: Tomo Vereš. Drugo izdanje priredio: Anto Gavrić.
+Zagreb: Nakladni zavod Globus.
+U tekstu: (Toma Akvinski 1990, I-II, q 90, a 2)
+U popisu literature: Toma Akvinski. 1990. Država. Preveo: Tomo Vereš. Zagreb:
+Globus.
+U tekstu: (Kant 1990, 50)
+U popisu literature: Kant, Immanuel. 101990. Kritik der praktischen Vernunft.
+Hamburg: Felix Meiner Verlag.
+U tekstu: (Scruton 2016, 96)
+U popisu literature: Scruton, Roger. 52016. The Soul of the World. Princeton:
+Princeton University Press.
+Dva autora
+U tekstu: (Crnčević i Šaško 2020, 214)
+U popisu literature: Crnčević, Ante i Ivan Šaško. 2020. Liturgija i tijelo. Prilozi za
+liturgijsku antropologiju. Zagreb: Hrvatski institut za liturgijski pastoral.
+Tri i više autora
+U tekstu: (Scola i dr. 2003, 28)
+U popisu literature: Scola, Angelo, Gilfredo Marengo i Javier P. López. 2003.
+Čovjek kao osoba. Teološka antropologija. Zagreb: Kršćanska sadašnjost.
+Urednik kao autor
+U tekstu: (Ančić 2005, 38)
+U popisu literature: Ančić, Nediljko A. (ur.). 2005. Na granicama Riječi. Zbornik
+u čast dr. Drage Šimundže. Split: Katolički bogoslovni fakultet Sveučilišta u Splitu.8
+Urednici kao autori
+U tekstu: (Matulić i dr. 2024)
+U popisu literature: Matulić, Tonči, Ana Biočić i Branko Murić (ur.). 2024. Život i
+djelo kardinala Franje Kuharića. Zbornik radova sa znanstvenoga teološkog simpozija.
+Zagreb: Katolički bogoslovni fakultet Sveučilišta u Zagrebu i Kršćanska sadašnjost.
+Autor djela koje je uredila druga osoba
+U tekstu: (Bajsić 1998, 63)
+U popisu literature: Bajsić, Vjekoslav. 1998. Granična pitanja religije i znanosti.
+Studije i
+članci. Stjepan Kušar (prir.). Zagreb: Kršćanska sadašnjost.
+Ustanova kao autor
+Pri navođenju dokumenata crkvenoga učiteljstva umjesto broja stranica navodi se
+broj poglavlja određenog dokumenta.
+U tekstu: (Hrvatska biskupska konferencija 2008, 4)
+U popisu literature: Hrvatska biskupska konferencija. 2008. Direktorij za pastoral
+sakramenata u župnoj zajednici. Zagreb: Glas Koncila.
+Ustanova kao autor djela koje je uredila druga osoba
+U tekstu: (Vijeće za laike Hrvatske biskupske konferencije 2002)
+U popisu literature: Vijeće za laike Hrvatske biskupske konferencije. 2002.
+Mogućnosti organiziranog djelovanja vjernika laika u Hrvatskoj. Zbornik radova. Đuro
+Hranić (ur.). Zagreb: Kršćanska sadašnjost.
+B. ČLANAK U ČASOPISU / ZBORNIKU RADOVA, POGLAVLJE U KNJIZI
+Gdje postoji, uz godište časopisa u popisu literature navodi se i svezak pripadajuće
+godine odijeljen od godišta kosom crtom.
+U popisu literature, iza brojeva stranica koji obuhvaćaju cijeli članak u časopisu, može se
+navesti i doi u obliku: doi.org/10.31192/np.22.2.6
+Jedan autor
+U tekstu: (Rahner 1965, 14)
+U popisu literature: Rahner, Karl. 1965. Vjera današnjeg svećenika. Bogoslovska
+smotra
+35/1: 6-29.
+Dva autora
+U tekstu: (Črpić i Valković 2000, 4)
+U popisu literature: Črpić, Gordan i Marijan Valković. 2000. Moral u Hrvatskoj u
+sociologijskoj perspektivi. Bogoslovska smotra 70/1: 1-63.9
+Tri i više autora
+U tekstu: (Stanić i dr. 2024, 341)
+U popisu literature: Stanić, Sanja, Mladen Parlov i Doris Žuro. 2024. Božić od
+vjerskog blagdana do festivala potrošnje. Nova prisutnost 22/2: 333-344.
+doi.org/10.31192/np.22.2.6 (opcionalno)
+Poglavlje u knjizi / članak u zborniku radova
+U tekstu: (Miladinov 1997, 25)
+U popisu literature: Miladinov, Marina. 1997. Uvod. U: Anselmo Canterburyjski,
+Quod vere sit Deus, I. Zagreb: Demetra.
+U tekstu: (Neuner 2014, 236-240)
+U popisu literature: Neuner, Peter. 2014. Aspekte zu einer Theologie des Todes.
+U: Ulrich
+Lüke (ur.), Tod – Ende des Lebens?, 227-254. Freiburg in Breisgau: Verlag Karl
+Alber.
+U tekstu: (Brebrić 2024, 365-366)
+U popisu literature: Brebrić, Stjepan. 2024. Nadbiskup Franjo Kuharić i razvoj
+Kršćanske sadašnjosti. U: Tonči Matulić, Ana Biočić i Branko Murić (ur.), Život i djelo
+kardinala Franje Kuharića. Zbornik radova sa znanstvenoga teološkog simpozija, 353-
+378. Zagreb: Katolički bogoslovni fakultet Sveučilišta u Zagrebu i Kršćanska sadašnjost.
+C. DOKUMENTI CRKVENOGA UČITELJSTVA
+Pri navođenju dokumenata crkvenoga učiteljstva umjesto broja stranica navodi se
+broj
+poglavlja određenog dokumenta.
+U tekstu: (Drugi vatikanski koncil LG, 2008, 8)
+U popisu literature: Drugi vatikanski koncil LG. 72008. Lumen gentium.
+Dogmatska konstitucija o Crkvi (21. XI. 1964.). U: Drugi vatikanski koncil, Dokumenti.
+Zagreb: Kršćanska sadašnjost.
+U tekstu: (Ivan Pavao II. CL 1990, 29)
+U popisu literature: Ivan Pavao II. CL. 1990. Christifideles laici – Vjernici laici.
+Apostolska pobudnica o pozivu i poslanju laika u Crkvi i u svijetu (30. XII. 1988.).
+Zagreb: Kršćanska sadašnjost.
+U tekstu: (Prvi vatikanski koncil DF, 2002)
+U popisu literature: Prvi vatikanski koncil DF. 2002. Dei Filius. Dogmatska
+konstitucija o katoličkoj vjeri (24. IV. 1870.). U: Heinrich Denzinger i Peter Hünermann
+(ur.), Zbirka sažetaka vjerovanja, definicija i izjava o vjeri i ćudoređu. Đakovo:
+Karitativni fond UPT
+„Ne živi čovjek samo o kruhu“ Đakovo.10
+U tekstu: (Katekizam Katoličke Crkve 1994, 1323)
+U popisu literature: Katekizam Katoličke Crkve. 1994. Zagreb: Glas Koncila.
+D. BIBLIJA
+U tekstu:
+(1 Sam 2,3) Broj 1 i kratica Sam obvezno se razdvajaju razmakom. Broj poglavlja
+odvaja se od broja retka zarezom bez razmaka.
+(1 Sam 2,3-4) Kada se navode susljedni redci unutar istoga poglavlja, između
+brojeva
+redaka stavlja se kratka povlaka bez razmaka.
+(1 Sam 2,3 – 3,4; 1 Sam 3 – 8) Kada se upućuje na tekst koji obuhvaća susljedne
+retke iz više susljednih poglavlja ili se navode samo poglavlja bez redaka, koristi se duga
+povlaka s razmacima.
+(1 Sam 2,3.17-18.33) Ako se navodi više redaka ili grupa redaka unutar istog
+poglavlja, za razdvajanje susljednih redaka koristi se povlaka, a nesusljednih točka, i
+jedno i drugo bez razmaka.
+(1 Kr 2,4; 5,7-9.11; 2 Kr 3,8-10; 6,12.18-19) Ako se oznake u nizu odnose na
+retke iz različitih poglavlja iste knjige ili iz različitih biblijskih knjiga, za njihovo se
+razdvajanje koristi točka zarez s razmakom.
+(3 Iv 5; Flm 2-4) Kad se citiraju biblijske knjige koje imaju samo jedno poglavlje,
+navode se samo brojevi redaka; ako se upućuje na više susljednih redaka, koristi se kratka
+povlaka bez razmaka.
+U popisu literature:
+Biblija. 1968. Prijevod: Stari zavjet (osim Petoknjižja i Psalama): na temelju
+rukopisa Antuna Sovića; Petoknjižje: Silvije Grubišić; Psalmi: Filibert Gas; Novi zavjet:
+Ljudevit Rupčić. Glavni urednici: Jure Kaštelan i Bonaventura Duda. Urednici: Josip
+Tabak i Jerko Fućak. Zagreb: Stvarnost.
+Biblija. 52019. Prijevod: Stari zavjet (osim Petoknjižja i Psalama): na temelju
+rukopisa Antuna Sovića; Petoknjižje: Silvije Grubišić; Psalmi: Filibert Gas; Novi zavjet:
+Bonaventura Duda i Jerko Fućak. Glavni urednici: Jure Kaštelan i Bonaventura Duda.
+Urednici: Josip Tabak i Jerko Fućak. Zagreb: Kršćanska sadašnjost.
+Jeruzalemska Biblija. Stari i Novi zavjet s uvodima i bilješkama iz „La Bible de
+Jérusalem“. 2004. Prijevod: Stari zavjet (osim Petoknjižja i Psalama): na temelju rukopisa
+Antuna Sovića; Petoknjižje: Silvije Grubišić; Psalmi: Filibert Gas; Novi zavjet:
+Bonaventura Duda i Jerko Fućak. Uredili: Adalbert Rebić, Jerko Fućak i Bonaventura
+Duda. Zagreb: Kršćanska sadašnjost.11
+E. LEKSIKONI I RJEČNICI
+U tekstu: (Zovko 2012, 472)
+U popisu literature: Zovko, Jure. 2012. Hermeneutika. U: Stipe Kutleša (ur.),
+Filozofski leksikon, 470-473. Zagreb: Leksikografski zavod Miroslav Krleža.
+U tekstu: (Teuwsen 2017, 13-14)
+U popisu literature: Teuwsen, Rudolf. 32017. Abbildtheorie. U: Walter Kasper i
+dr. (ur.),
+Lexikon für Theologie und Kirche. Sonderausgabe, I, 13-14. Freiburg in Breisgau:
+Herder.
+F. ČLANCI U NOVINAMA
+U tekstu: (Benedikt XVI. 2005)
+U popisu literature: Benedikt XVI. 2005. Discorso ai presuli della Conferenza
+episcopale tedesca. U: L'Osservatore Romano, 24. VIII. 2005., 5.
+U tekstu: (Schönborn 2005)
+U popisu literature: Schönborn, Christoph. 2005. Finding design in nature. U: The
+New York Times, 7. VII. 2005., 23.
+G. DOKUMENTI I MATERIJALI U ELEKTRONIČKOM OBLIKU
+U zagradama treba navesti datum nastanka (iza naslova) i datum pristupa mrežnoj
+stranici (na kraju).
+U tekstu: (Dikasterij za nauk vjere 2024, 28)
+U popisu literature: Dikasterij za nauk vjere. 2024. „Kraljica Mira”. Nota o
+duhovnom iskustvu vezanom za Međugorje (19. IX. 2024.). U:
+https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20
+240919_nota-esperienza-medjugorje_hr.html (pristupljeno 20. IX. 2024.)
+Tekst bez imena i prezimena autora
+U tekstu: (Glas Koncila 2024)
+U popisu literature: Glas Koncila. 2024. Promotor apologetike u Hrvata. 26.
+kolovoza 1872. – rođen Fran Barac (25. VIII. 2024.). U: https://www.glas-
+koncila.hr/promotor- apologetike-u-hrvata-26-kolovoza-1872-roden-fran-barac/
+(pristupljeno 15. IX. 2024.)12
+E-knjiga
+Ako e-knjiga nema brojeve stranica, navodi se redni broj ili naslov poglavlja ili drugi
+elementi potrebni za pronalazak navedenog teksta.
+U tekstu: (Watts 2011, I) ili (Watts 2011, The Age of Anxiety)
+U popisu literature: Watts, W. Alan. 22011. The Wisdom of Insecurity. A Message for
+an Age of Anxiety. New York: Vintage Books. (ePub)
+1.3.7. Životopis
+Postoji nekoliko načina pisanja životopisa, no svaki od njih mora sadržavati nekoliko
+osnovni podataka. To su:
+§ osobni podaci (ime i prezime, datum i mjesto rođenja)
+§ obrazovanje (kronološki pregled)
+§ radno iskustvo (ukoliko ga ima)
+§ osobne vještine i kompetencije (znanje stranih jezika, rad na računalu, slobodne
+aktivnosti itd.).
+Naslov „ŽIVOTOPIS“ piše se velikim slovima, podebljano („bold“), veličine 14 pt i
+poravnato uz lijevi rub teksta.
+1.3.8. Popis tablica
+Popis tablica slijedi nakon stranice s literaturom. Sadrži redni broj i naziv svih tablica
+navedenih prema redoslijedu (broj stranice) pojavljivanja u radu. Naslov „POPIS TABLICA“
+piše se velikim slovima, podebljano („bold“), veličine 14 pt i poravnato uz lijevi rub teksta.
+Svaka tablica koja se nalazi unutar teksta rada mora biti numerirana i imati naslov,
+tumač kratica i znakova ako je potrebno. Naslov tablice se piše iznad tablice. Ako je tablica
+preuzeta iz drugih izvora, potrebno je navesti izvor ispod tablice. Veličina fonta za pisanje
+izvora ispod tablice je 10 pt. Izgled stranice s popisom tablica prikazan je u Primjeru 4.13
+POPIS ILUSTRACIJA
+Popis grafikona
+Grafikon Stranica
+I. Naslov grafikona 15
+Popis slika
+Slika Stranica
+I. Naslov slike 36
+Primjer 4. Izgled stranice s popisom tablica
+POPIS TABLICA
+Tablica Stranica
+I. Naslov tablice 5
+II. Naslov tablice 8
+III. Naslov tablice 12
+IV. Naslov tablice 26
+V. Naslov tablice 38
+1.3.9. Popis ilustracija
+Popis ilustracija dolazi iza stranice s popisom tablica. Ilustracije obuhvaćaju
+grafikone, crteže i slike. Ukoliko se u radu pojavi više od jedne vrste ilustracije, potrebno je
+popis grafikona, crteža i slika napraviti odvojeno. Naslov „POPIS ILUSTRACIJA“ piše se
+velikim slovima, podebljano („bold“), veličine 14 pt i poravnato uz lijevi rub teksta.
+Svaki grafikon, crtež ili slika koja se nalazi unutar teksta rada mora biti numerirana i
+mora imati naslov i tumač kratica i znakova ako je potrebno. Naslov ilustracije piše se ispod
+ilustracije. Ako je neka od navedenih ilustracija preuzeta iz drugih izvora, potrebno je navesti
+izvor ispod istih. Veličina fonta za pisanje izvora ispod ilustracija je 10 pt. Izgled stranice s
+popisom ilustracija prikazan je u Primjeru 5.
+Primjer 5. Izgled stranice s popisom ilustracija

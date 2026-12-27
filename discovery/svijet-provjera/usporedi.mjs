@@ -7,14 +7,25 @@ import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { inacice, vazece } from '../../scripts/svijet-crawler/inacice.mjs';
 import { jsonl } from './uzorak.mjs';
 
-/** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru (dovoljno za sest zemalja). */
+// Stari artefakti nemaju vazece.jsonl. Na njih primijeni isti filtar iz crawlera.
+export function izdanja(mapa) {
+  const put = join(mapa, 'vazece.jsonl');
+  const sve = jsonl(join(mapa, 'upute.jsonl'));
+  if (existsSync(put)) return jsonl(put);
+  return vazece(sve, inacice(sve).redci);
+}
+
+/** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru. */
 export function domena(url) {
   let host;
   try { host = new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; }
   const d = host.split('.');
-  const n = /^(ac|edu|co|org|gov|in)\.(rs|me|ba|hu|si|hr)$/.test(d.slice(-2).join('.')) ? 3 : 2;
+  const nastavak = d.slice(-2).join('.');
+  const n = /^(ac|edu|co|org|gov|in)\.(rs|me|ba|hu|si|hr)$/.test(nastavak) ||
+    /^(ac\.(in|jp|at)|edu\.(in|pt)|res\.in)$/.test(nastavak) ? 3 : 2;
   return d.slice(-n).join('.');
 }
 
@@ -54,7 +65,7 @@ function presudi(uputa, fakultet, i) {
   const k = kljuc(uputa.url);
   const s = uputa.sha ? `sha:${uputa.sha}` : null;
   if (i.nalazi.has(k) || i.nalazi.has(imenjak(uputa.url)) || (s && i.nalazi.has(s))) return 'nadjeno';
-  // stranice i pregledano nastaju prije zavrsnog filtra sredi(). Samo upute.jsonl dokazuje pogodak.
+  // stranice i pregledano nastaju prije zavrsnog filtra sredi(). Samo zadrzano izdanje dokazuje pogodak.
   const stranica = i.procitano.get(k) ?? (s ? i.procitano.get(s) : undefined);
   const z = i.pregled.get(otisak(uputa.url)) ?? stranica;
   if (z?.presuda === 'upute' || z?.presuda === 'mozda') return 'izostavljeno iz nalaza';
@@ -116,6 +127,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     if (!existsSync(put)) throw new Error(`nema ${put}`);
     return jsonl(put);
   };
-  const podaci = { upute: ulaz('upute.jsonl'), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme), pregledano: existsSync(join(krug, 'pregledano.jsonl')) ? ulaz('pregledano.jsonl') : [] };
+  const podaci = { upute: izdanja(krug), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme), pregledano: existsSync(join(krug, 'pregledano.jsonl')) ? ulaz('pregledano.jsonl') : [] };
   console.log(ispisi(usporedi([...mjerila(), ...dodatnoBa()], podaci), opcija === '--propusti'));
 }

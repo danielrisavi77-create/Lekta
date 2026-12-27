@@ -384,13 +384,13 @@ def main() -> None:
         key = proposal["reasons"][0].split(":")[0].split("(")[0].strip()
         by_reason.setdefault(key, []).append(proposal)
     lines = [
-        "# Modalitet i opseg: sto ceka covjeka",
+        "# Modalitet i opseg: sto treba procitati",
         "",
         "GENERIRANO (`npm run claim-modality`). Ne uredjuj rucno.",
         "",
         "Upisuje se u `ruleEntry`. Tri razine izvora: `mechanical` (strojni uzorak), `agent-read`",
-        "(procitan citat, `npm run claim-scope`) i `human` (ljudski potpis). UBLAZEN modalitet",
-        "(recommendation/permission/condition) smije upisati SAMO `human`, pa je sve ublazeno ovdje.",
+        "(procitan citat, `npm run claim-scope`) i `human` (osoba). UBLAZEN modalitet",
+        "(recommendation/permission/condition) upisuje onaj tko je citat procitao, ne uzorak, pa je ovdje.",
         "",
         f"Jedinica: {sum(len(v) for v in by_reason.values())}. Grupirano po razlogu, jer razlog odredjuje kako se slucaj cita.",
         f"Jos {resolved} jedinica imalo je razlog za covjeka, ali su im sva pravila u medjuvremenu",

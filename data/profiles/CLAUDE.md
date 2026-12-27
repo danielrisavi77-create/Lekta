@@ -17,14 +17,16 @@ pokvari. Profili i pravila su najcesca vrsta zadatka u `docs/agents/tasks.json`.
 
 - Bodovano pravilo ima izvor iz registra, snimku sa sha256, lokator i doslovan citat koji je podniz
   jednog odlomka snimke. Bez toga vrijednost ne boduje.
-- Strane ustanove (`data/sources/svijet-*`): u repou je samo tekst dokumenta; poveznica i sha256 originala
-  su u registru (`original`). Red: `svijet:izvori`, `svijet:prijepis`, `svijet:tekst`, `svijet:profili`.
+- U repou je samo tekst sluzbenog dokumenta; poveznica i sha256 originala su u registru (`original`), a pravilo
+  potvrdeno na originalu ostaje potvrdeno. Domace pretvara `python scripts/izvori_u_tekst.py`, strane
+  (`data/sources/svijet-*`) `svijet:izvori`, `svijet:prijepis`, `svijet:tekst`, `svijet:profili`. Cijeli ostaju
+  predlosci, datoteke koje cita kod i skenovi bez prijepisa.
 - `sourcePage` bez rucne potvrde ostaje `null`. Ne pogadjaj stranicu ni odjeljak.
 - Studentski radovi nikad nisu izvor pravila, ni kao "primjer kako fakultet radi".
 - Opseg: izvor za diplomske i zavrsne radove ne pokriva automatski specijalisticki ili doktorski rad
   (T76). Ako izvor ne imenuje vrstu rada, pravilo se degradira ili ostaje `identity-evidence-needed`.
 - Modalitet (`obligation`, `recommendation` i ostali) stroj smije predloziti, ali ublazeni modalitet
-  upisuje samo covjek (`src/citations/CLAUDE.md`).
+  upisuje onaj tko je citat procitao, agent ili osoba (`src/citations/CLAUDE.md`).
 - Potvrda covjeka nije uvjet (odluka vlasnika 2026-12-27): `status: "verified"`, `scored: true` i
   `ocrTranscript` smiju upisati skripta i agent kad je dokaz strojno provjerljiv, tj. citat doslovno
   stoji u registriranoj snimci. `verifiedBy` istinito kaze tko je potvrdio; ime covjeka se ne upisuje

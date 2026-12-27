@@ -2,10 +2,10 @@
 
 Stil: **PMFST autor-godina (upute Odjela za biologiju i kemiju)** (token `pmfst`)
 Izvor: Upute za pisanje završnog rada (PMFST, odjel bio/kem) (`pmfst-upute-zavrsni`)
-Snapshot: `data/sources/pmfst/pmfst-upute-zavrsni.pdf` (hash `cb10791e4870...`)
+Snapshot: `data/sources/pmfst/pmfst-upute-zavrsni.txt` (hash `a427a78a9726...`)
 
 ## knjiga  [str. 4] (worked-example)
-Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=4`
+Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.txt#page=4`
 ```
 TEMPLATE: {authors} ({year}). {title}. {publisher}[[, {place}]].
 QUOTE   : Stearns, S. C. (1992). The evolution of life histories. Oxford University Press, Oxford.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Redoslijed izdavac pa mjesto (obratno od poglavlja, gdje je mjesto pa 
 ```
 
 ## poglavlje  [str. 5] (worked-example)
-Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=5`
+Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. U: {editor} (ur.) {container}. {place}, {publisher}[[, str. {pages}]].
 QUOTE   : Gaines, G., Elbrächter, M. (1987). Heterotrophic nutrition. U: Taylor, F. J. R. (ur.) The biology of   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Urednik u obliku 'Prezime, I.' pa '(ur.)' S tockom, bez zareza iza '(u
 ```
 
 ## clanak  [str. 4] (worked-example)
-Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=4`
+Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.txt#page=4`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}[[ {volume}]][[: {pages}]].
 QUOTE   : McGinnis, W., Krumlauf, R. (1992). Homeobox genes and axial pattering. Cell 68: 283-302.   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Casopis (moze i kraticom, npr. 'Dev. Biol.') pa volumen golim brojem, 
 ```
 
 ## mrezni  [str. 5] (worked-example)
-Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=5`
+Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.txt#page=5`
 ```
 TEMPLATE: {authors}[[ ({year})]] {title}.[[ {container}.]] {url} Pristupljeno {accessed}.
 QUOTE   : NIKOLIĆ, T. (ed.) (2012) Flora Croatica baza podataka / Flora Croatica Database. On-Line   [grep: OK]
@@ -50,7 +50,7 @@ NAPOMENA: Rule-text oblik (isti odlomak, str. 5): 'Prezime i inicijali imena aut
 ```
 
 ## zavrsni  [str. 4] (derived)
-Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=4`
+Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.txt#page=4`
 ```
 TEMPLATE: {authors} ({year}). {title}. {institution}[[, {place}]].
 QUOTE   : Poglavlje LITERATURA sadrži popis svih izvornika tj. znanstvenih radova, monografija,   [grep: OK]
@@ -59,7 +59,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova kao izvora. Pre
 ```
 
 ## propis  [str. 1] (derived)
-Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.pdf#page=1`
+Otvori PDF: `data/sources/pmfst/pmfst-upute-zavrsni.txt#page=1`
 ```
 TEMPLATE: {title}[[ ({year})]]. {container}[[ {issue}]].
 QUOTE   : naziva i kratica nalazi se u Narodnim novinama 107/2007.   [grep: OK]

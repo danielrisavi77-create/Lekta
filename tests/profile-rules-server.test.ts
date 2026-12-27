@@ -45,13 +45,13 @@ const repairMap = JSON.parse(
 // Bez njega ponovni izracun ne bi imao `source` na unosima, pa bi drift test lazno pao.
 const registry = JSON.parse(
   readFileSync(resolve(ROOT, 'data', 'sources', 'source-registry.json'), 'utf8'),
-) as Array<{ id?: unknown; title?: unknown; url?: unknown; snapshotHash?: unknown; snapshotPath?: unknown }>;
+) as Array<{ id?: unknown; title?: unknown; url?: unknown; snapshotHash?: unknown; snapshotPath?: unknown; original?: { hash: string } }>;
 const sourceIndex: SourceIndex = {};
-const snapshotHashes = new Map<string, string>();
+const snapshotHashes = new Map<string, string[]>();
 for (const row of registry) {
   if (typeof row?.id !== 'string' || typeof row.title !== 'string' || typeof row.url !== 'string') continue;
   sourceIndex[row.id] = { title: row.title, url: row.url };
-  if (row.snapshotPath && typeof row.snapshotHash === 'string') snapshotHashes.set(row.id, row.snapshotHash);
+  if (row.snapshotPath && typeof row.snapshotHash === 'string') snapshotHashes.set(row.id, [row.snapshotHash, ...(row.original ? [row.original.hash] : [])]);
 }
 // Dokazi se citaju iz ISTIH draftova kao u generatoru. Kad bi test gradio bez njih, drift bi
 // prijavio razliku koje nema i tjerao na regeneraciju koja bi dokaze IZBRISALA iz artefakta.

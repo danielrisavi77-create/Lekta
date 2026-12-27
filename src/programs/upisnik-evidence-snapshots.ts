@@ -13,7 +13,7 @@ interface EvidenceRow { programCode: string; evidence: { sourceUrl: string; sour
 export interface UpisnikEvidenceFile { decisions: EvidenceRow[]; exclusions: EvidenceRow[]; integratedGraduateCoverage?: EvidenceRow[] }
 /** Rucno potvrdjen prijepis skenirane snimke: sha256 tijela OCR pratitelja koje je covjek usporedio sa snimkom. */
 export interface OcrTranscript { textHash: string; verifiedBy: string; verifiedAt: string }
-export interface SnapshotSource { url: string; snapshotPath?: string; snapshotHash?: string; ocrTranscript?: OcrTranscript }
+export interface SnapshotSource { url: string; snapshotPath?: string; snapshotHash?: string; original?: { type: string; hash: string; ocr?: boolean }; ocrTranscript?: OcrTranscript }
 export interface SnapshotRatchet { schemaVersion: number; entries: Array<{ programCode: string; kind: 'decision' | 'exclusion'; sourceUrl: string }> }
 const ratchetKey = (e: { programCode: string; kind: string; sourceUrl: string }) => JSON.stringify([e.programCode, e.kind, e.sourceUrl]);
 function normalizeSnapshotQuote(s: string): string {
@@ -190,12 +190,13 @@ async function snapshotText(source: SnapshotSource, bytes: Uint8Array, readBytes
   const path = source.snapshotPath!;
   switch (extname(path).toLowerCase()) {
     case '.html': case '.htm': return htmlText(decode(bytes));
-    case '.pdf': {
-      const text = await pdfSnapshotText(bytes);
-      if (text.replace(/\s/gu, '').length > 200) return text;
-      const companion = readBytes(path.replace(/\.pdf$/iu, '.snapshot-ocr.txt'));
+    // `.txt` je tekst dokumenta umjesto datoteke; pratitelj skena i dalje nosi hash originala.
+    case '.txt': case '.pdf': {
+      const text = source.original ? decode(bytes).replace(/\f/gu, ' ') : await pdfSnapshotText(bytes);
+      if (!source.original?.ocr && text.replace(/\s/gu, '').length > 200) return text;
+      const companion = readBytes(path.replace(/\.(?:pdf|txt)$/iu, '.snapshot-ocr.txt'));
       const lines = (companion ? decode(companion).replace(/^\uFEFF/u, '') : '').replace(/\r\n/gu, '\n').split('\n');
-      if (lines[0] !== `# snapshotHash: ${source.snapshotHash}`) throw new Error('skenirana snimka bez OCR pratitelja');
+      if (lines[0] !== `# snapshotHash: ${source.original?.hash ?? source.snapshotHash}`) throw new Error('skenirana snimka bez OCR pratitelja');
       const body = lines.slice(2).join('\n');
       const bodyHash = createHash('sha256').update(body, 'utf8').digest('hex');
       if (lines[1] !== `# ocrTextHash: ${bodyHash}`) throw new Error('OCR pratitelj ne odgovara hashu vlastitog tijela');

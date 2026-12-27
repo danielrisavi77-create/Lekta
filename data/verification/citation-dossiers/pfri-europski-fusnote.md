@@ -2,10 +2,10 @@
 
 Stil: **Europski fusnotni sustav (službene upute PFRI)** (token `europski-fusnote`)
 Izvor: Upute za izradu završnog rada (Sveučilište u Rijeci, Pomorski fakultet, ožujak 2025) (`pfri-upute-zavrsni-2025`)
-Snapshot: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf` (hash `2b6ab8d65a52...`)
+Snapshot: `data/sources/pfri/pfri-upute-zavrsni-2025.txt` (hash `8e4deff6f6dd...`)
 
 ## knjiga  [str. 19] (worked-example)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=19`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=19`
 ```
 TEMPLATE: {authors}: {title}[[, {volume}]], {publisher}, {place}, {year}.
 QUOTE   : U literaturi, pisalo bi Žugaj, M.: Osnove znanstvenog i stručnog rada, Zagreb,   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Primjer je u ekstrakciji prelomljen ('Samobor, 1989.' u sljedecem retk
 ```
 
 ## poglavlje  [str. 20] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=20`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=20`
 ```
 TEMPLATE: {authors}: {title}, u: {container}, {publisher}, {place}, {year}.
 QUOTE   : spominju u referencama. Popis literature mora biti potpun, točan, svaka bibliografska jedinica   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor nema primjer poglavlja ili zbornika u Europskom sustavu (primjer
 ```
 
 ## clanak  [str. 23] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=23`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=23`
 ```
 TEMPLATE: {authors}: {title}, {container}[[, {volume}]][[, {issue}]], {year}[[, p. {pages}]].
 QUOTE   : 4.5.2. Europski sustav pisanja literature   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Primjeri clanka u Europskom sustavu nisu zahvaceni ekstrakcijom (isjec
 ```
 
 ## mrezni  [str. 19] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=19`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=19`
 ```
 TEMPLATE: [[{authors}: ]]{title}[[, {year}]], online: {url} ({accessed})
 QUOTE   : Korišteni izvori sadrže sve podatke o referenciranom djelu kao što je navedeno u   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Europski dio izvora ne pokazuje mrezne izvore; oznaka 'online: URL (da
 ```
 
 ## zavrsni  [str. 17] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=17`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=17`
 ```
 TEMPLATE: {authors}: {title}, {institution}, {place}, {year}.
 QUOTE   : bibliografskih jedinica (knjiga, članaka, zbornika radova, pravilnika, rječnika...)   [grep: OK]
@@ -52,7 +52,7 @@ NAPOMENA: Zavrsni i diplomski radovi nisu medju vrstama koje izvor obraduje; pre
 ```
 
 ## propis  [str. 20] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=20`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=20`
 ```
 TEMPLATE: {title}, {container}[[, {issue}]], {year}.
 QUOTE   : bibliografskih jedinica (knjiga, članaka, pravilnika, rječnika...).   [grep: OK]

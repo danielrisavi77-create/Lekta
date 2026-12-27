@@ -21,7 +21,6 @@ Izlaz je KANDIDAT, ne odluka: `data/declarations/extracted-candidates.json`. Tek
 
 from __future__ import annotations
 
-import glob
 import json
 import os
 import re
@@ -30,7 +29,7 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
-from pdf_text import open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
+from pdf_text import domestic_documents, open_pdf  # noqa: E402  (pdfplumber, MIT; vidi scripts/lib/pdf_text.py)
 SOURCES = os.path.join(ROOT, "data", "sources")
 OUT = os.path.join(ROOT, "data", "declarations", "extracted-candidates.json")
 
@@ -89,7 +88,7 @@ def extract(path: str) -> dict | None:
 
 
 def main() -> None:
-    pdfs = sorted(glob.glob(os.path.join(SOURCES, "**", "*.pdf"), recursive=True))
+    pdfs = domestic_documents(SOURCES)
     candidates = [c for c in (extract(p) for p in pdfs) if c]
     candidates.sort(key=lambda c: (c["unitId"], c["file"]))
 

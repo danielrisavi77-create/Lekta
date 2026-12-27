@@ -2,10 +2,10 @@
 
 Stil: **Autor-godina po pravilima časopisa Obnovljeni život (službene upute FFRZ)** (token `ffrz`)
 Izvor: Upute za oblikovanje diplomskog rada (FFRZ, 2021), pravila navođenja prema časopisu Obnovljeni život (`ffrz-oblikovanje-diplomski-2021`)
-Snapshot: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf` (hash `224b21163df9...`)
+Snapshot: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt` (hash `3e67653fefcc...`)
 
 ## knjiga  [str. 6] (worked-example)
-Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf#page=6`
+Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt#page=6`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Jambrešić, Andrija (1742). Lexicon latinum interpretatione Illyrica, Germanica, et   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Primjer je iz sekcije 4 (rjecnik citiran kao cjelina), ali slijedi opc
 ```
 
 ## poglavlje  [str. 5] (derived)
-Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf#page=5`
+Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. U: {editor} (ur.), {container}. {place}: {publisher}[[, {pages}]].
 QUOTE   : objavljen ili gdje se nalazi: naslov publikacije, urednici, mjesto izdanja, izdavač, broj sveska,   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Ekstrakcija nema primjer poglavlja u zborniku (sekcije 1-3 izvora nisu
 ```
 
 ## clanak  [str. 7] (derived)
-Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf#page=7`
+Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[({issue})]], {pages}.[[ DOI:{doi}]]
 QUOTE   : comparison. Philosophy & Social Criticism, 41(1), 21-28. DOI:10.1177/0191453714553496   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Rep primjera clanka je izravno vidljiv u fragmentu: casopis, svezak(br
 ```
 
 ## mrezni  [str. 7] (worked-example)
-Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf#page=7`
+Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt#page=7`
 ```
 TEMPLATE: {authors}[[ ({year})]]. {title}.[[ U: {container}.]][[ {publisher}.]] URL: {url} ({accessed})
 QUOTE   : Anon. Stepinac, Alojzije, bl. U: Hrvatska enciklopedija. Leksikografski zavod Miroslav   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Oba primjera u izvoru (Anon i Granderoute) nemaju godinu (pravilo: ned
 ```
 
 ## zavrsni  [str. 5] (derived)
-Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf#page=5`
+Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {institution}.
 QUOTE   : 1. Autorska knjiga, doktorski ili magistarski rad   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Izvor svrstava doktorske i magistarske radove u istu kategoriju s auto
 ```
 
 ## propis  [str. 5] (derived)
-Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.pdf#page=5`
+Otvori PDF: `data/sources/ffrz/ffrz-oblikovanje-diplomski-2021.txt#page=5`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}[[, {issue}]].
 QUOTE   : (imena) autora, godina izdanja i naslov rada. Ostali podatci odnose se na mjesto gdje je rad   [grep: OK]
