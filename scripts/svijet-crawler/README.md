@@ -55,6 +55,15 @@ izdvaja se za rucno citanje i ne broji se kao uputa. Upute autorima casopisa, za
 odbijaju. Poveznice bez poznate rijeci dolaze na red zadnje, unutar istog ogranicenja broja zahtjeva. Stranice s dokumentima i aktima citaju se prije opcih, a prijevodi zadnji.
 U iducem krugu pita se uvjetno (ETag), a stranice koje miruju posjecuju se rjede.
 
+Crawler pamti gdje su upute bile (`src/iskustvo.rs`): dijelovi weba koji su ih vec dali citaju se prvi i dublje, a oni u
+kojima ni nakon 12 stranica (24 za cijelu granu, npr. arhivu vijesti) nije bilo nicega samo uzorkom. Poveznica koja se
+sama zove uputom ili pravilnikom cita se uvijek. Na prijasnjim krugovima u takvim je dijelovima bilo 25 % (HR) i 16 %
+(HU) novih citanja i nijedna od 75 novih uputa.
+
+Raspored (`src/raspored.rs`, `odmor.jsonl`): web procitan do kraja opet je na redu za 6 dana, a onaj koji robota odbije
+(403, 429, provjera posjetitelja) nakon 3, pa 6, 12 i 24 dana. Dok odmara ne dobiva nijedan zahtjev, a prijasnji nalazi
+ostaju. `--odmah` (u workflowu `odmah`) preskace odmor procitanih webova, nikad onih koji su odbili.
+
 Ustanova na poddomeni (`grf.unizg.hr`) dobiva samo nalaze sa svog weba, a sveuciliste (`unizg.hr`) sa svih svojih poddomena.
 Isti dokument zato moze stajati i uz fakultet i uz njegovo sveuciliste. Odsjeci koji dijele isti host ne razlikuju se.
 

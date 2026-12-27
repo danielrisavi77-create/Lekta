@@ -16,6 +16,10 @@ on:
         description: 'Oznake drzava odvojene zarezom'
         type: string
         default: 'HR,SI,BA,RS,ME,HU'
+      odmah:
+        description: 'Procitaj i webove koji odmaraju jer su nedavno procitani do kraja (nakon popravka crawlera)'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -85,13 +89,15 @@ jobs:
       - name: Krug
         env:
           DRZAVA: ${{ matrix.drzava }}
+          ODMAH: ${{ inputs.odmah }}
           RAD: ${{ runner.temp }}
           PREGLEDNIK_PUT: /usr/bin/google-chrome
         run: |
           node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVA"
           stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
+          if [ "$ODMAH" = true ]; then stanje+=(--odmah); fi
           scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --preglednik scripts/svijet-crawler/preglednik.mjs --zahtjeva 200 --po-hostu 100 --rok 360
-          mkdir -p "$RAD/stanje" && cp "$RAD/izlaz/stranice.jsonl" "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
+          mkdir -p "$RAD/stanje" && cp "$RAD"/izlaz/{stranice,odmor}.jsonl "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
           { echo '```json'; jq 'del(.krivulja)' "$RAD/izlaz/sazetak.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

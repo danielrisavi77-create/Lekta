@@ -1,0 +1,1630 @@
+{
+ "zemlja": "HU",
+ "provjereno": "2026-12-27",
+ "izvor": "Nftv. 2011. évi CCIV. törvény, 1. melléklet (net.jogtar.hu), ROR (CC0) i stranice ustanova",
+ "napomena": "Bez potvrđenog weba izostavljeni su Szent Bernát Hittudományi Főiskola, Budapest Cirkuszművészeti és Kortárstánc Főiskola i Tomori Pál Főiskola. Adrese koje nisu potvrđene dohvatom (naveo ih je ROR ili stranica sveučilišta): hu-bme-gpk (TLS lanac), hu-bme-epk (provjera posjetitelja), hu-pte-etk i hu-pte-ttk (robots.txt), te ustanove s poljem zapreka.",
+ "ustanove": [
+  {
+   "id": "hu-elte",
+   "naziv": "Eötvös Loránd Tudományegyetem",
+   "ror": "https://ror.org/01jsq2704",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-elte-sve",
+     "naziv": "Eötvös Loránd Tudományegyetem",
+     "web": "https://www.elte.hu/"
+    },
+    {
+     "id": "hu-elte-ajk",
+     "naziv": "Állam- és Jogtudományi Kar",
+     "web": "https://ajk.elte.hu/"
+    },
+    {
+     "id": "hu-elte-bggyk",
+     "naziv": "Bárczi Gusztáv Gyógypedagógiai Kar",
+     "web": "https://barczi.elte.hu/"
+    },
+    {
+     "id": "hu-elte-btk",
+     "naziv": "Bölcsészettudományi Kar",
+     "web": "https://btk.elte.hu/"
+    },
+    {
+     "id": "hu-elte-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://gtk.elte.hu/"
+    },
+    {
+     "id": "hu-elte-ik",
+     "naziv": "Informatikai Kar",
+     "web": "https://inf.elte.hu/"
+    },
+    {
+     "id": "hu-elte-ppk",
+     "naziv": "Pedagógiai és Pszichológiai Kar",
+     "web": "https://ppk.elte.hu/"
+    },
+    {
+     "id": "hu-elte-tok",
+     "naziv": "Tanító- és Óvóképző Kar",
+     "web": "https://tok.elte.hu/"
+    },
+    {
+     "id": "hu-elte-tatk",
+     "naziv": "Társadalomtudományi Kar",
+     "web": "https://tatk.elte.hu/"
+    },
+    {
+     "id": "hu-elte-ttk",
+     "naziv": "Természettudományi Kar",
+     "web": "https://ttk.elte.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-lfze",
+   "naziv": "Liszt Ferenc Zeneművészeti Egyetem",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-lfze-sve",
+     "naziv": "Liszt Ferenc Zeneművészeti Egyetem",
+     "web": "https://lfze.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-mke",
+   "naziv": "Magyar Képzőművészeti Egyetem",
+   "ror": "https://ror.org/03hhhyk81",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-mke-sve",
+     "naziv": "Magyar Képzőművészeti Egyetem",
+     "web": "https://mke.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-nke",
+   "naziv": "Nemzeti Közszolgálati Egyetem",
+   "ror": "https://ror.org/040yeqy86",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-nke-sve",
+     "naziv": "Nemzeti Közszolgálati Egyetem",
+     "web": "https://www.uni-nke.hu/"
+    },
+    {
+     "id": "hu-nke-antk",
+     "naziv": "Államtudományi és Nemzetközi Tanulmányok Kar",
+     "web": "https://antk.uni-nke.hu/"
+    },
+    {
+     "id": "hu-nke-hhk",
+     "naziv": "Hadtudományi és Honvédtisztképző Kar",
+     "web": "https://hhk.uni-nke.hu/"
+    },
+    {
+     "id": "hu-nke-rtk",
+     "naziv": "Rendészettudományi Kar",
+     "web": "https://rtk.uni-nke.hu/"
+    },
+    {
+     "id": "hu-nke-vtk",
+     "naziv": "Víztudományi Kar",
+     "web": "https://vtk.uni-nke.hu/"
+    },
+    {
+     "id": "hu-nke-nitk",
+     "naziv": "Nemeskürty István Tanárképző Kar",
+     "web": "https://nitk.uni-nke.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-aub",
+   "naziv": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+   "ror": "https://ror.org/05xezqk59",
+   "jezici": [
+    "de",
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-aub-sve",
+     "naziv": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
+     "web": "https://aub.eu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-univet",
+   "naziv": "Állatorvostudományi Egyetem",
+   "ror": "https://ror.org/03vayv672",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-univet-sve",
+     "naziv": "Állatorvostudományi Egyetem",
+     "web": "https://univet.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-corvinus",
+   "naziv": "Budapesti Corvinus Egyetem",
+   "ror": "https://ror.org/01vxfm326",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-corvinus-sve",
+     "naziv": "Budapesti Corvinus Egyetem",
+     "web": "https://www.uni-corvinus.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-bge",
+   "naziv": "Budapesti Gazdaságtudományi Egyetem",
+   "ror": "https://ror.org/00r3jwh90",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-bge-sve",
+     "naziv": "Budapesti Gazdaságtudományi Egyetem",
+     "web": "https://uni-bge.hu/"
+    },
+    {
+     "id": "hu-bge-mukk",
+     "naziv": "Marketing és Üzleti Kommunikáció Kar",
+     "web": "https://uni-bge.hu/hu/marketing-es-uzleti-kommunikacio-kar",
+     "podstranica": true
+    },
+    {
+     "id": "hu-bge-mk",
+     "naziv": "Menedzsment Kar",
+     "web": "https://uni-bge.hu/hu/menedzsment-kar",
+     "podstranica": true
+    },
+    {
+     "id": "hu-bge-ngk",
+     "naziv": "Nemzetközi Gazdálkodás Kar",
+     "web": "https://uni-bge.hu/hu/nemzetkozi-gazdalkodas-kar",
+     "podstranica": true
+    },
+    {
+     "id": "hu-bge-pszk",
+     "naziv": "Pénzügy és Számvitel Kar",
+     "web": "https://uni-bge.hu/hu/penzugy-es-szamvitel-kar",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "hu-bme",
+   "naziv": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+   "ror": "https://ror.org/02w42ss30",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-bme-sve",
+     "naziv": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+     "web": "https://www.bme.hu/"
+    },
+    {
+     "id": "hu-bme-emk",
+     "naziv": "Építőmérnöki Kar",
+     "web": "https://epito.bme.hu/"
+    },
+    {
+     "id": "hu-bme-gpk",
+     "naziv": "Gépészmérnöki Kar",
+     "web": "https://gpk.bme.hu/"
+    },
+    {
+     "id": "hu-bme-epk",
+     "naziv": "Építészmérnöki Kar",
+     "web": "https://epitesz.bme.hu/"
+    },
+    {
+     "id": "hu-bme-vbk",
+     "naziv": "Vegyészmérnöki és Biomérnöki Kar",
+     "web": "https://vbk.bme.hu/"
+    },
+    {
+     "id": "hu-bme-vik",
+     "naziv": "Villamosmérnöki és Informatikai Kar",
+     "web": "https://vik.bme.hu/"
+    },
+    {
+     "id": "hu-bme-kjk",
+     "naziv": "Közlekedésmérnöki és Járműmérnöki Kar",
+     "web": "https://kozlekedes.bme.hu/"
+    },
+    {
+     "id": "hu-bme-ttk",
+     "naziv": "Természettudományi Kar",
+     "web": "https://ttk.bme.hu/"
+    },
+    {
+     "id": "hu-bme-gtk",
+     "naziv": "Gazdaság- és Társadalomtudományi Kar",
+     "web": "https://www.gtk.bme.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-de",
+   "naziv": "Debreceni Egyetem",
+   "ror": "https://ror.org/02xf66n48",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-de-sve",
+     "naziv": "Debreceni Egyetem",
+     "web": "https://unideb.hu/"
+    },
+    {
+     "id": "hu-de-ajk",
+     "naziv": "Állam- és Jogtudományi Kar",
+     "web": "https://jog.unideb.hu/"
+    },
+    {
+     "id": "hu-de-aok",
+     "naziv": "Általános Orvostudományi Kar",
+     "web": "https://aok.unideb.hu/"
+    },
+    {
+     "id": "hu-de-btk",
+     "naziv": "Bölcsészettudományi Kar",
+     "web": "https://btk.unideb.hu/"
+    },
+    {
+     "id": "hu-de-etk",
+     "naziv": "Egészségtudományi Kar",
+     "web": "https://etk.unideb.hu/"
+    },
+    {
+     "id": "hu-de-fok",
+     "naziv": "Fogorvostudományi Kar",
+     "web": "https://dental.unideb.hu/"
+    },
+    {
+     "id": "hu-de-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://econ.unideb.hu/"
+    },
+    {
+     "id": "hu-de-gygyk",
+     "naziv": "Gyermeknevelési és Gyógypedagógiai Kar",
+     "web": "https://gygyk.unideb.hu/"
+    },
+    {
+     "id": "hu-de-gytk",
+     "naziv": "Gyógyszerésztudományi Kar",
+     "web": "https://pharm.unideb.hu/"
+    },
+    {
+     "id": "hu-de-ik",
+     "naziv": "Informatikai Kar",
+     "web": "https://inf.unideb.hu/"
+    },
+    {
+     "id": "hu-de-mek",
+     "naziv": "Mezőgazdaság-, Élelmiszertudományi és Környezetgazdálkodási Kar",
+     "web": "https://mek.unideb.hu/"
+    },
+    {
+     "id": "hu-de-mk",
+     "naziv": "Műszaki Kar",
+     "web": "https://eng.unideb.hu/"
+    },
+    {
+     "id": "hu-de-ttk",
+     "naziv": "Természettudományi és Technológiai Kar",
+     "web": "https://ttk.unideb.hu/"
+    },
+    {
+     "id": "hu-de-zk",
+     "naziv": "Zeneművészeti Kar",
+     "web": "https://music.unideb.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-drhe",
+   "naziv": "Debreceni Református Hittudományi Egyetem",
+   "ror": "https://ror.org/01jrrs026",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-drhe-sve",
+     "naziv": "Debreceni Református Hittudományi Egyetem",
+     "web": "https://www.drhe.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-ekke",
+   "naziv": "Eszterházy Károly Katolikus Egyetem",
+   "ror": "https://ror.org/004gfgx38",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ekke-sve",
+     "naziv": "Eszterházy Károly Katolikus Egyetem",
+     "web": "https://uni-eszterhazy.hu/"
+    },
+    {
+     "id": "hu-ekke-bmk",
+     "naziv": "Bölcsészettudományi Kar",
+     "web": "https://uni-eszterhazy.hu/egyetem/m/egyetem/szervezet/oktatasi-szervezeti-egysegek/bmk",
+     "podstranica": true
+    },
+    {
+     "id": "hu-ekke-gtk",
+     "naziv": "Gazdaság- és Társadalomtudományi Kar",
+     "web": "https://uni-eszterhazy.hu/egyetem/m/egyetem/szervezet/oktatasi-szervezeti-egysegek/gtk",
+     "podstranica": true
+    },
+    {
+     "id": "hu-ekke-mk",
+     "naziv": "Művészeti Kar",
+     "web": "https://uni-eszterhazy.hu/egyetem/m/egyetem/szervezet/oktatasi-szervezeti-egysegek/muveszeti-kar",
+     "podstranica": true
+    },
+    {
+     "id": "hu-ekke-ik",
+     "naziv": "Informatikai Kar",
+     "web": "https://uni-eszterhazy.hu/egyetem/m/egyetem/szervezet/oktatasi-szervezeti-egysegek/ik",
+     "podstranica": true
+    },
+    {
+     "id": "hu-ekke-pk",
+     "naziv": "Pedagógiai Kar",
+     "web": "https://uni-eszterhazy.hu/egyetem/m/egyetem/szervezet/oktatasi-szervezeti-egysegek/pk",
+     "podstranica": true
+    },
+    {
+     "id": "hu-ekke-ttk",
+     "naziv": "Természettudományi Kar",
+     "web": "https://uni-eszterhazy.hu/egyetem/m/egyetem/szervezet/oktatasi-szervezeti-egysegek/ttk",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "hu-ehe",
+   "naziv": "Evangélikus Hittudományi Egyetem",
+   "ror": "https://ror.org/01djvck12",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ehe-sve",
+     "naziv": "Evangélikus Hittudományi Egyetem",
+     "web": "https://uni.lutheran.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-kre",
+   "naziv": "Károli Gáspár Református Egyetem",
+   "ror": "https://ror.org/03efbq855",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "zapreka": "mreža: ECONNRESET",
+   "sastavnice": [
+    {
+     "id": "hu-kre-sve",
+     "naziv": "Károli Gáspár Református Egyetem",
+     "web": "https://www.kre.hu/"
+    },
+    {
+     "id": "hu-kre-ajk",
+     "naziv": "Állam- és Jogtudományi Kar",
+     "web": "https://ajk.kre.hu/"
+    },
+    {
+     "id": "hu-kre-btk",
+     "naziv": "Bölcsészet- és Társadalomtudományi Kar",
+     "web": "https://btk.kre.hu/"
+    },
+    {
+     "id": "hu-kre-htk",
+     "naziv": "Hittudományi Kar",
+     "web": "https://htk.kre.hu/"
+    },
+    {
+     "id": "hu-kre-pk",
+     "naziv": "Pedagógiai Kar",
+     "web": "https://pk.kre.hu/"
+    },
+    {
+     "id": "hu-kre-geszk",
+     "naziv": "Gazdaságtudományi, Egészségtudományi és Szociális Kar",
+     "web": "https://geszk.kre.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-ceu",
+   "naziv": "Közép-európai Egyetem",
+   "ror": "https://ror.org/02s3xwp33",
+   "jezici": [
+    "en",
+    "hu"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ceu-sve",
+     "naziv": "Közép-európai Egyetem",
+     "web": "https://www.ceu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-mate",
+   "naziv": "Magyar Agrár- és Élettudományi Egyetem",
+   "ror": "https://ror.org/01394d192",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-mate-sve",
+     "naziv": "Magyar Agrár- és Élettudományi Egyetem",
+     "web": "https://uni-mate.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-mte",
+   "naziv": "Magyar Táncművészeti Egyetem",
+   "ror": "https://ror.org/05sex0295",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-mte-sve",
+     "naziv": "Magyar Táncművészeti Egyetem",
+     "web": "https://mte.eu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-tf",
+   "naziv": "Magyar Testnevelési és Sporttudományi Egyetem",
+   "ror": "https://ror.org/01zh80k81",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-tf-sve",
+     "naziv": "Magyar Testnevelési és Sporttudományi Egyetem",
+     "web": "https://tf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-me",
+   "naziv": "Miskolci Egyetem",
+   "ror": "https://ror.org/038g7dk46",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-me-sve",
+     "naziv": "Miskolci Egyetem",
+     "web": "https://www.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-mfk",
+     "naziv": "Műszaki Föld- és Környezettudományi Kar",
+     "web": "https://mfk.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-avk",
+     "naziv": "Anyag- és Vegyészmérnöki Kar",
+     "web": "https://avk.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-geik",
+     "naziv": "Gépészmérnöki és Informatikai Kar",
+     "web": "https://geik.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-ajk",
+     "naziv": "Állam- és Jogtudományi Kar",
+     "web": "https://jogikar.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://gtk.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-btk",
+     "naziv": "Bölcsészet- és Társadalomtudományi Kar",
+     "web": "https://bolcsesz.uni-miskolc.hu/"
+    },
+    {
+     "id": "hu-me-etk",
+     "naziv": "Egészségtudományi Kar",
+     "web": "https://www.uni-miskolc.hu/egyetemunk/szervezeti-egysegek/karok/egeszsegtudomanyi-kar/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-me-bbzk",
+     "naziv": "Bartók Béla Zeneművészeti Kar",
+     "web": "https://www.uni-miskolc.hu/egyetemunk/szervezeti-egysegek/karok/bartok-bela-zenemuveszeti-kar/",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "hu-mome",
+   "naziv": "Moholy-Nagy Művészeti Egyetem",
+   "ror": "https://ror.org/00cta1n89",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-mome-sve",
+     "naziv": "Moholy-Nagy Művészeti Egyetem",
+     "web": "https://mome.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-oe",
+   "naziv": "Óbudai Egyetem",
+   "ror": "https://ror.org/00ax71d21",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-oe-sve",
+     "naziv": "Óbudai Egyetem",
+     "web": "https://uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-amk",
+     "naziv": "Alba Regia Kar",
+     "web": "https://amk.uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-bgk",
+     "naziv": "Bánki Donát Gépész és Biztonságtechnikai Mérnöki Kar",
+     "web": "https://bgk.uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-kvk",
+     "naziv": "Kandó Kálmán Villamosmérnöki Kar",
+     "web": "https://kvk.uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-kgk",
+     "naziv": "Keleti Károly Gazdasági Kar",
+     "web": "https://kgk.uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-nik",
+     "naziv": "Neumann János Informatikai Kar",
+     "web": "https://nik.uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-rkk",
+     "naziv": "Rejtő Sándor Könnyűipari és Környezetmérnöki Kar",
+     "web": "https://rkk.uni-obuda.hu/"
+    },
+    {
+     "id": "hu-oe-ybl",
+     "naziv": "Ybl Miklós Építéstudományi Kar",
+     "web": "https://ybl.uni-obuda.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-orzse",
+   "naziv": "Országos Rabbiképző - Zsidó Egyetem",
+   "ror": "https://ror.org/03wxwxe24",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-orzse-sve",
+     "naziv": "Országos Rabbiképző - Zsidó Egyetem",
+     "web": "https://or-zse.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-pe",
+   "naziv": "Pannon Egyetem",
+   "ror": "https://ror.org/03y5egs41",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-pe-sve",
+     "naziv": "Pannon Egyetem",
+     "web": "https://uni-pannon.hu/"
+    },
+    {
+     "id": "hu-pe-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://gtk.uni-pannon.hu/"
+    },
+    {
+     "id": "hu-pe-htk",
+     "naziv": "Humántudományi Kar",
+     "web": "https://htk.uni-pannon.hu/"
+    },
+    {
+     "id": "hu-pe-mk",
+     "naziv": "Mérnöki Kar",
+     "web": "https://mk.uni-pannon.hu/"
+    },
+    {
+     "id": "hu-pe-mik",
+     "naziv": "Műszaki Informatikai Kar",
+     "web": "https://mik.uni-pannon.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-ppke",
+   "naziv": "Pázmány Péter Katolikus Egyetem",
+   "ror": "https://ror.org/05v9kya57",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ppke-sve",
+     "naziv": "Pázmány Péter Katolikus Egyetem",
+     "web": "https://ppke.hu/"
+    },
+    {
+     "id": "hu-ppke-btk",
+     "naziv": "Bölcsészet- és Társadalomtudományi Kar",
+     "web": "https://btk.ppke.hu/"
+    },
+    {
+     "id": "hu-ppke-htk",
+     "naziv": "Hittudományi Kar",
+     "web": "https://htk.ppke.hu/"
+    },
+    {
+     "id": "hu-ppke-itk",
+     "naziv": "Információs Technológiai és Bionikai Kar",
+     "web": "https://itk.ppke.hu/"
+    },
+    {
+     "id": "hu-ppke-jak",
+     "naziv": "Jog- és Államtudományi Kar",
+     "web": "https://jak.ppke.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-pte",
+   "naziv": "Pécsi Tudományegyetem",
+   "ror": "https://ror.org/037b5pv06",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-pte-sve",
+     "naziv": "Pécsi Tudományegyetem",
+     "web": "https://pte.hu/"
+    },
+    {
+     "id": "hu-pte-ajk",
+     "naziv": "Állam- és Jogtudományi Kar",
+     "web": "https://ajk.pte.hu/"
+    },
+    {
+     "id": "hu-pte-aok",
+     "naziv": "Általános Orvostudományi Kar",
+     "web": "https://aok.pte.hu/"
+    },
+    {
+     "id": "hu-pte-btk",
+     "naziv": "Bölcsészet- és Társadalomtudományi Kar",
+     "web": "https://btk.pte.hu/"
+    },
+    {
+     "id": "hu-pte-etk",
+     "naziv": "Egészségtudományi Kar",
+     "web": "https://etk.pte.hu/"
+    },
+    {
+     "id": "hu-pte-gytk",
+     "naziv": "Gyógyszerésztudományi Kar",
+     "web": "https://gytk.pte.hu/"
+    },
+    {
+     "id": "hu-pte-ktk",
+     "naziv": "Közgazdaságtudományi Kar",
+     "web": "https://ktk.pte.hu/"
+    },
+    {
+     "id": "hu-pte-kpvk",
+     "naziv": "Kultúratudományi, Pedagógusképző és Vidékfejlesztési Kar",
+     "web": "https://kpvk.pte.hu/"
+    },
+    {
+     "id": "hu-pte-mik",
+     "naziv": "Műszaki és Informatikai Kar",
+     "web": "https://mik.pte.hu/"
+    },
+    {
+     "id": "hu-pte-mk",
+     "naziv": "Művészeti Kar",
+     "web": "https://art.pte.hu/"
+    },
+    {
+     "id": "hu-pte-ttk",
+     "naziv": "Természettudományi Kar",
+     "web": "https://ttk.pte.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-se",
+   "naziv": "Semmelweis Egyetem",
+   "ror": "https://ror.org/01g9ty582",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-se-sve",
+     "naziv": "Semmelweis Egyetem",
+     "web": "https://semmelweis.hu/"
+    },
+    {
+     "id": "hu-se-aok",
+     "naziv": "Általános Orvostudományi Kar",
+     "web": "https://semmelweis.hu/aok/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-se-gytk",
+     "naziv": "Gyógyszerésztudományi Kar",
+     "web": "https://semmelweis.hu/gytk/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-se-fok",
+     "naziv": "Fogorvostudományi Kar",
+     "web": "https://semmelweis.hu/fok/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-se-etk",
+     "naziv": "Egészségtudományi Kar",
+     "web": "https://semmelweis.hu/etk/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-se-ekk",
+     "naziv": "Egészségügyi Közszolgálati Kar",
+     "web": "https://semmelweis.hu/ekk/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-se-pak",
+     "naziv": "Pető András Kar",
+     "web": "https://semmelweis.hu/pak/",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "hu-soe",
+   "naziv": "Soproni Egyetem",
+   "ror": "https://ror.org/05nj7my03",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-soe-sve",
+     "naziv": "Soproni Egyetem",
+     "web": "https://uni-sopron.hu/"
+    },
+    {
+     "id": "hu-soe-emk",
+     "naziv": "Erdőmérnöki Kar",
+     "web": "https://emk.uni-sopron.hu/"
+    },
+    {
+     "id": "hu-soe-fmk",
+     "naziv": "Faipari Mérnöki és Kreatívipari Kar",
+     "web": "https://fmk.uni-sopron.hu/"
+    },
+    {
+     "id": "hu-soe-lkk",
+     "naziv": "Közgazdaságtudományi Kar",
+     "web": "https://lkk.uni-sopron.hu/"
+    },
+    {
+     "id": "hu-soe-bpk",
+     "naziv": "Pedagógiai Kar",
+     "web": "https://bpk.uni-sopron.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-sze",
+   "naziv": "Széchenyi István Egyetem",
+   "ror": "https://ror.org/04091f946",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-sze-sve",
+     "naziv": "Széchenyi István Egyetem",
+     "web": "https://uni.sze.hu/"
+    },
+    {
+     "id": "hu-sze-ovari",
+     "naziv": "Albert Kázmér Mosonmagyaróvári Kar",
+     "web": "https://ovarikar.sze.hu/"
+    },
+    {
+     "id": "hu-sze-ak",
+     "naziv": "Apáczai Csere János Pedagógiai, Humán- és Társadalomtudományi Kar",
+     "web": "https://ak.sze.hu/"
+    },
+    {
+     "id": "hu-sze-ahjk",
+     "naziv": "Audi Hungaria Járműmérnöki Kar",
+     "web": "https://ahjk.sze.hu/"
+    },
+    {
+     "id": "hu-sze-dfk",
+     "naziv": "Deák Ferenc Állam- és Jogtudományi Kar",
+     "web": "https://dfk.sze.hu/"
+    },
+    {
+     "id": "hu-sze-esk",
+     "naziv": "Egészség- és Sporttudományi Kar",
+     "web": "https://esk.sze.hu/"
+    },
+    {
+     "id": "hu-sze-eekk",
+     "naziv": "Építész-, Építő- és Közlekedésmérnöki Kar",
+     "web": "https://eekk.sze.hu/"
+    },
+    {
+     "id": "hu-sze-ivk",
+     "naziv": "Informatikai és Villamosmérnöki Kar",
+     "web": "https://ivk.sze.hu/"
+    },
+    {
+     "id": "hu-sze-kgk",
+     "naziv": "Kautz Gyula Gazdaságtudományi Kar",
+     "web": "https://kgk.sze.hu/"
+    },
+    {
+     "id": "hu-sze-muk",
+     "naziv": "Művészeti Kar",
+     "web": "https://muk.sze.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-szte",
+   "naziv": "Szegedi Tudományegyetem",
+   "ror": "https://ror.org/01pnej532",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-szte-sve",
+     "naziv": "Szegedi Tudományegyetem",
+     "web": "https://u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-ajk",
+     "naziv": "Állam- és Jogtudományi Kar",
+     "web": "https://www.juris.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-bbmk",
+     "naziv": "Bartók Béla Művészeti Kar",
+     "web": "https://www.music.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-btk",
+     "naziv": "Bölcsészet- és Társadalomtudományi Kar",
+     "web": "https://arts.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-etszk",
+     "naziv": "Egészségtudományi és Szociális Képzési Kar",
+     "web": "https://etszk.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-fok",
+     "naziv": "Fogorvostudományi Kar",
+     "web": "https://www.stoma.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://eco.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-gytk",
+     "naziv": "Gyógyszerésztudományi Kar",
+     "web": "https://www.pharm.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-jgypk",
+     "naziv": "Juhász Gyula Pedagógusképző Kar",
+     "web": "https://www.jgypk.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-mgk",
+     "naziv": "Mezőgazdasági Kar",
+     "web": "https://mgk.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-mk",
+     "naziv": "Mérnöki Kar",
+     "web": "https://mk.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-szaok",
+     "naziv": "Szent-Györgyi Albert Orvostudományi Kar",
+     "web": "https://www.med.u-szeged.hu/"
+    },
+    {
+     "id": "hu-szte-ttik",
+     "naziv": "Természettudományi és Informatikai Kar",
+     "web": "https://sci.u-szeged.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-szfe",
+   "naziv": "Színház- és Filmművészeti Egyetem",
+   "ror": "https://ror.org/002ez5845",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-szfe-sve",
+     "naziv": "Színház- és Filmművészeti Egyetem",
+     "web": "https://szfe.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-metu",
+   "naziv": "Budapesti Metropolitan Egyetem",
+   "ror": "https://ror.org/00fcxqx79",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-metu-sve",
+     "naziv": "Budapesti Metropolitan Egyetem",
+     "web": "https://www.metropolitan.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-due",
+   "naziv": "Dunaújvárosi Egyetem",
+   "ror": "https://ror.org/05x0g9h76",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-due-sve",
+     "naziv": "Dunaújvárosi Egyetem",
+     "web": "https://www.uniduna.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-edutus",
+   "naziv": "Edutus Egyetem",
+   "ror": "https://ror.org/02jkgvx03",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-edutus-sve",
+     "naziv": "Edutus Egyetem",
+     "web": "https://www.edutus.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-gde",
+   "naziv": "Gábor Dénes Egyetem",
+   "ror": "https://ror.org/03tgn8d86",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-gde-sve",
+     "naziv": "Gábor Dénes Egyetem",
+     "web": "https://gde.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-gfe",
+   "naziv": "Gál Ferenc Egyetem",
+   "ror": "https://ror.org/00takby20",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-gfe-sve",
+     "naziv": "Gál Ferenc Egyetem",
+     "web": "https://gfe.hu/"
+    },
+    {
+     "id": "hu-gfe-eszk",
+     "naziv": "Egészség- és Szociális Tudományi Kar",
+     "web": "https://gfe.hu/karok/egeszseg-es-szocialis-tudomanyi-kar/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-gfe-gk",
+     "naziv": "Gazdasági Kar",
+     "web": "https://gfe.hu/karok/gazdasagi-kar/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-gfe-pk",
+     "naziv": "Pedagógiai Kar",
+     "web": "https://gfe.hu/karok/pedagogiai-kar/",
+     "podstranica": true
+    },
+    {
+     "id": "hu-gfe-tk",
+     "naziv": "Teológiai Kar",
+     "web": "https://gfe.hu/karok/teologiai-kar/",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "hu-kje",
+   "naziv": "Kodolányi János Egyetem",
+   "ror": "https://ror.org/03sfvke56",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-kje-sve",
+     "naziv": "Kodolányi János Egyetem",
+     "web": "https://www.kodolanyi.hu/"
+    },
+    {
+     "id": "hu-kje-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://www.kodolanyi.hu/gazdasagtudomanyi-kar",
+     "podstranica": true
+    },
+    {
+     "id": "hu-kje-htk",
+     "naziv": "Humántudományi Kar",
+     "web": "https://www.kodolanyi.hu/humantudomanyi-kar",
+     "podstranica": true
+    },
+    {
+     "id": "hu-kje-ukk",
+     "naziv": "Újmédia és Kreatívipari Kar",
+     "web": "https://www.kodolanyi.hu/ujmedia-es-kreativipari-kar",
+     "podstranica": true
+    }
+   ]
+  },
+  {
+   "id": "hu-mfe",
+   "naziv": "Milton Friedman Egyetem",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-mfe-sve",
+     "naziv": "Milton Friedman Egyetem",
+     "web": "https://uni-milton.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-nje",
+   "naziv": "Neumann János Egyetem",
+   "ror": "https://ror.org/03n9qzd79",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-nje-sve",
+     "naziv": "Neumann János Egyetem",
+     "web": "https://nje.hu/"
+    },
+    {
+     "id": "hu-nje-gamf",
+     "naziv": "GAMF Műszaki és Informatikai Kar",
+     "web": "https://gamf.uni-neumann.hu/"
+    },
+    {
+     "id": "hu-nje-gtk",
+     "naziv": "Gazdaságtudományi Kar",
+     "web": "https://gtk.nje.hu/"
+    },
+    {
+     "id": "hu-nje-kvk",
+     "naziv": "Kertészeti és Vidékfejlesztési Kar",
+     "web": "https://kvk.nje.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-nye",
+   "naziv": "Nyíregyházi Egyetem",
+   "ror": "https://ror.org/03zax1057",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-nye-sve",
+     "naziv": "Nyíregyházi Egyetem",
+     "web": "https://www.nye.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-srhe",
+   "naziv": "Sárospataki Református Hittudományi Egyetem",
+   "ror": "https://ror.org/03nwvqf55",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "zapreka": "HTTP 403",
+   "sastavnice": [
+    {
+     "id": "hu-srhe-sve",
+     "naziv": "Sárospataki Református Hittudományi Egyetem",
+     "web": "https://srhe.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-the",
+   "naziv": "Tokaj-Hegyalja Egyetem",
+   "ror": "https://ror.org/0143tvy90",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-the-sve",
+     "naziv": "Tokaj-Hegyalja Egyetem",
+     "web": "https://unithe.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-wsne",
+   "naziv": "Wekerle Sándor Nemzetközi Egyetem",
+   "ror": "https://ror.org/054877331",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-wsne-sve",
+     "naziv": "Wekerle Sándor Nemzetközi Egyetem",
+     "web": "https://wsne.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-ejf",
+   "naziv": "Eötvös József Főiskola",
+   "ror": "https://ror.org/01v8tze95",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ejf-sve",
+     "naziv": "Eötvös József Főiskola",
+     "web": "https://ejf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-tkbf",
+   "naziv": "A Tan Kapuja Buddhista Főiskola",
+   "ror": "https://ror.org/0111cdx62",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-tkbf-sve",
+     "naziv": "A Tan Kapuja Buddhista Főiskola",
+     "web": "https://www.tkbf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-atf",
+   "naziv": "Adventista Teológiai Főiskola",
+   "ror": "https://ror.org/024nn8203",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-atf-sve",
+     "naziv": "Adventista Teológiai Főiskola",
+     "web": "https://atf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-avkf",
+   "naziv": "Apor Vilmos Katolikus Főiskola",
+   "ror": "https://ror.org/05wyqp450",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-avkf-sve",
+     "naziv": "Apor Vilmos Katolikus Főiskola",
+     "web": "https://avkf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-bta",
+   "naziv": "Baptista Teológiai Akadémia",
+   "ror": "https://ror.org/04f0j5918",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "zapreka": "mreža: EAI_AGAIN",
+   "sastavnice": [
+    {
+     "id": "hu-bta-sve",
+     "naziv": "Baptista Teológiai Akadémia",
+     "web": "http://www.bta.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-bhf",
+   "naziv": "Bhaktivedanta Hittudományi Főiskola",
+   "ror": "https://ror.org/005qr1k22",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-bhf-sve",
+     "naziv": "Bhaktivedanta Hittudományi Főiskola",
+     "web": "https://www.bhf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-bjhf",
+   "naziv": "Brenner János Hittudományi Főiskola",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-bjhf-sve",
+     "naziv": "Brenner János Hittudományi Főiskola",
+     "web": "https://bjhf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-eghf",
+   "naziv": "Egri Hittudományi Főiskola",
+   "ror": "https://ror.org/02zgetr42",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-eghf-sve",
+     "naziv": "Egri Hittudományi Főiskola",
+     "web": "http://www.eghf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-eszhf",
+   "naziv": "Esztergomi Hittudományi Főiskola",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-eszhf-sve",
+     "naziv": "Esztergomi Hittudományi Főiskola",
+     "web": "https://eszhf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-ibs",
+   "naziv": "IBS Nemzetközi Üzleti Főiskola",
+   "ror": "https://ror.org/03yme6x53",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ibs-sve",
+     "naziv": "IBS Nemzetközi Üzleti Főiskola",
+     "web": "https://www.ibs-b.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-prta",
+   "naziv": "Pápai Református Teológiai Akadémia",
+   "ror": "https://ror.org/05ama8095",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-prta-sve",
+     "naziv": "Pápai Református Teológiai Akadémia",
+     "web": "https://www.prta.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-pphf",
+   "naziv": "Pécsi Püspöki Hittudományi Főiskola",
+   "ror": "https://ror.org/03m5hk977",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-pphf-sve",
+     "naziv": "Pécsi Püspöki Hittudományi Főiskola",
+     "web": "https://pphf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-ptf",
+   "naziv": "Pünkösdi Teológiai Főiskola",
+   "ror": "https://ror.org/01jgxeb98",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-ptf-sve",
+     "naziv": "Pünkösdi Teológiai Főiskola",
+     "web": "https://ptf.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-szhf",
+   "naziv": "Sapientia Szerzetesi Hittudományi Főiskola",
+   "ror": "https://ror.org/01ztv7560",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-szhf-sve",
+     "naziv": "Sapientia Szerzetesi Hittudományi Főiskola",
+     "web": "https://sapientia.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-sola",
+   "naziv": "Sola Scriptura Teológiai Főiskola",
+   "ror": "https://ror.org/05gp0dh20",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-sola-sve",
+     "naziv": "Sola Scriptura Teológiai Főiskola",
+     "web": "https://sola.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-atanaz",
+   "naziv": "Szent Atanáz Görögkatolikus Hittudományi Főiskola",
+   "ror": "https://ror.org/0593bd590",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "sastavnice": [
+    {
+     "id": "hu-atanaz-sve",
+     "naziv": "Szent Atanáz Görögkatolikus Hittudományi Főiskola",
+     "web": "https://www.atanaz.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-szpa",
+   "naziv": "Szent Pál Akadémia",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-szpa-sve",
+     "naziv": "Szent Pál Akadémia",
+     "web": "https://www.szpa.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-vef",
+   "naziv": "Veszprémi Érseki Főiskola",
+   "ror": "https://ror.org/03js41c71",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "hu-vef-sve",
+     "naziv": "Veszprémi Érseki Főiskola",
+     "web": "https://ersekifoiskola.hu/"
+    }
+   ]
+  },
+  {
+   "id": "hu-wjlf",
+   "naziv": "Wesley János Lelkészképző Főiskola",
+   "ror": "https://ror.org/00hn38v76",
+   "jezici": [
+    "hu",
+    "en"
+   ],
+   "zapreka": "HTTP 403",
+   "sastavnice": [
+    {
+     "id": "hu-wjlf-sve",
+     "naziv": "Wesley János Lelkészképző Főiskola",
+     "web": "https://www.wesley.hu/"
+    }
+   ]
+  }
+ ]
+}
