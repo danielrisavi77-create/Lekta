@@ -74,7 +74,7 @@ impl Mreza {
         if matches!(kod, 301 | 302 | 303 | 307 | 308) { return z("location").map_or(Odgovor::Kvar(kod, None, "bez odredista".into()), Odgovor::Preusmjeren) }
         if !(200..300).contains(&kod) {
             let zid = z("cf-mitigated").is_some();
-            return Odgovor::Kvar(kod, z("retry-after").and_then(|s| s.trim().parse().ok()).map(Duration::from_secs), if zid { "zastita od robota".into() } else { format!("HTTP {kod}") });
+            return Odgovor::Kvar(kod, z("retry-after").and_then(|s| s.trim().parse().ok()).map(Duration::from_secs), if zid { crate::raspored::ZASTITA.into() } else { format!("HTTP {kod}") });
         }
         let (vrsta, etag, izmjena) = (z("content-type").unwrap_or_default().to_ascii_lowercase(), z("etag"), z("last-modified"));
         if ["image/", "video/", "audio/", "font/"].iter().any(|v| vrsta.starts_with(v)) || r.content_length().is_some_and(|n| n > granica as u64) { return Odgovor::Kvar(kod, None, "prevelik ili krive vrste".into()) }

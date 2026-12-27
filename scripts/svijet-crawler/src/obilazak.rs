@@ -2,7 +2,9 @@
 use crate::adrese::*;
 use crate::citaj;
 use crate::dohvat::{Mreza, Odgovor};
+use crate::iskustvo::Iskustvo;
 use crate::preglednik::Preglednik;
+use crate::raspored::ZASTITA;
 use crate::rjecnik::{Presuda, Rjecnik};
 use crate::robots::Robots;
 use futures::stream::{FuturesUnordered, StreamExt};
@@ -15,7 +17,11 @@ use std::time::{Duration, Instant};
 use tokio::sync::Semaphore;
 
 #[derive(Deserialize, Clone, Debug)]
-pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String> }
+pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String>, #[serde(skip)] pub kandidati: Vec<String> }
+
+/// Adresa iz javnog popisa (`rezerva.mjs`). `rucno`: web se brani od robota, pa je samo za covjeka.
+#[derive(Deserialize)]
+pub struct Kandidat { pub ustanova: String, pub url: String, pub ocjena: i32, #[serde(default)] pub rucno: bool }
 
 /// `ukupno` vrijedi za ustanovu, a `zahtjeva` i `po_hostu` (bez uputa) za svaki njezin host: fakultet na poddomeni ima svoj broj.
 #[derive(Clone)]
@@ -38,8 +44,16 @@ impl Zapis {
     pub fn na_redu(&self, krug: u32) -> bool { matches!(self.vrsta, Vrsta::Pocetna | Vrsta::Mapa) || krug.saturating_sub(self.krug) >= 1 << self.mirno.min(3) }
 }
 
+pub const PREKINUT: &str = "obilazak prekinut";
+
 #[derive(Serialize, Default, Debug, Clone)]
-pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub vanjskih: usize, pub sekundi: f64, /** Pocetna adresa nakon preusmjeravanja. */ pub web: String, #[serde(skip_serializing_if = "Option::is_none")] pub isto: Option<String>, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, #[serde(skip)] pub zapisi: Vec<Zapis> }
+pub struct Ishod { pub id: String, pub drzava: String, pub stanje: String, pub zahtjeva: usize, pub hostova: usize, pub upute: usize, pub mozda: usize, pub skenova: usize, pub vanjskih: usize, pub sekundi: f64, /** Pocetna adresa nakon preusmjeravanja. */ pub web: String, #[serde(skip_serializing_if = "Option::is_none")] pub isto: Option<String>, #[serde(skip_serializing_if = "Vec::is_empty")] pub propusteno: Vec<(String, String)>, /** Procitano je sve sto je trebalo; inace iduci krug nastavlja. */ pub dovrseno: bool, #[serde(skip_serializing_if = "std::ops::Not::not")] pub odmara: bool, #[serde(skip)] pub zapisi: Vec<Zapis> }
+impl Ishod {
+    pub fn prebroji(&mut self) {
+        let broj = |p| self.zapisi.iter().filter(|z| z.presuda == Some(p)).map(|z| &z.sha).collect::<HashSet<_>>().len();
+        (self.upute, self.mozda, self.skenova, self.vanjskih) = (broj(Presuda::Upute), broj(Presuda::Mozda), broj(Presuda::Sken), broj(Presuda::Vanjsko));
+    }
+}
 
 #[derive(PartialEq, Eq, PartialOrd, Ord, Clone)]
 struct Zadatak { ocjena: u32, plitko: u32, veza: Veza, skokova: u8, ponovno: bool, zadnje: bool }
@@ -69,16 +83,19 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
 
     let znano = Arc::new(ETagCache::new());
     let mut staro: HashMap<String, Zapis> = staro.into_iter().filter_map(|z| Some((kljuc(&Url::parse(&z.url).ok()?), z))).collect();
+    let iskustvo = Iskustvo::iz(staro.values());
     for z in staro.values() { znano.store(&z.url, z.etag.as_deref(), z.izmjena.as_deref()) }
 
     let mut domene: HashSet<String> = polazna.host_str().map(|h| svoj(h).to_string()).into_iter().collect();
-    let (mut hostovi, mut vidjeno, mut red) = (HashMap::<String, Host>::new(), HashSet::<String>::new(), BinaryHeap::new());
+    let (mut hostovi, mut vidjeno, mut red, mut skraceno) = (HashMap::<String, Host>::new(), HashSet::<String>::new(), BinaryHeap::new(), false);
     let mut prvi_kvar = None;
     let mut odjeljci = HashMap::<String, u32>::new();
     let (mut bez_pretrage, mut spora_pretraga) = (HashSet::<String>::new(), HashSet::<String>::new());
     let (mut mapa, mut trazeno, mut http, mut u_letu) = (0, HashSet::<String>::new(), false, FuturesUnordered::new());
     vidjeno.insert(kljuc(&polazna));
     red.push(Zadatak { ocjena: 100, plitko: 9, veza: Veza { ocjena: 100, vrsta: Vrsta::Pocetna, url: polazna.to_string(), naziv: String::new() }, skokova: 0, ponovno: false, zadnje: false });
+    // Dokument na koji web vise nigdje ne vodi: adresa je iz javnog popisa, a cita se kao i svaka druga.
+    dodaj_veze(&u.kandidati.iter().filter_map(|k| Url::parse(k).ok()).filter(|k| pripada(k, &domene, p.proba)).map(|k| Veza { ocjena: 9, vrsta: if dokument(&k) { Vrsta::Dokument } else { Vrsta::Stranica }, url: k.into(), naziv: String::new() }).collect::<Vec<_>>(), 6, &iskustvo, &mut red, &mut vidjeno);
 
     loop {
         let sada = Instant::now();
@@ -95,7 +112,8 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             }
             let ime = url.host_str().unwrap_or("").to_string();
             let h = hostovi.entry(ime.clone()).or_insert_with(|| Host { slobodan: sada, zauzet: false, robots: None, kvarova: 0, radio: false, broj: 0 });
-            if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 7) { continue }
+            if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 7) { skraceno |= h.radio; continue }
+            let (plodan, jalov) = (iskustvo.plodan(&url), iskustvo.jalov(&url));
             match &h.robots {
                 Some(Err(e)) => {
                     if z.veza.vrsta == Vrsta::Pocetna {
@@ -106,10 +124,10 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                     continue
                 }
                 Some(Ok(r)) if !r.dopusta(&match url.query() { Some(q) => format!("{}?{q}", url.path()), None => url.path().to_string() }) => { if z.veza.vrsta == Vrsta::Pocetna { ishod.stanje = "robots.txt ne dopusta".into() } continue }
-                Some(Ok(_)) => if staro.get(&kljuc(&url)).is_some_and(|s| !s.na_redu(p.krug)) {
+                Some(Ok(_)) => if staro.get(&kljuc(&url)).is_some_and(|s| !s.na_redu(p.krug) || jalov && s.presuda == Some(Presuda::Ne) && p.krug.saturating_sub(s.krug) < 8) {
                     let s = staro.remove(&kljuc(&url)).expect("stanje");
                     // Mirna adresa ovaj krug nije na redu: njezine poveznice i presuda vrijede dalje bez zahtjeva.
-                    dodaj_veze(&s.veze, z.plitko, &mut red, &mut vidjeno);
+                    dodaj_veze(&s.veze, z.plitko, &iskustvo, &mut red, &mut vidjeno);
                     ishod.zapisi.push(s);
                     continue
                 },
@@ -122,7 +140,10 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 let n = odjeljci.entry(odjeljak(&url)).or_default();
                 // Visak iz istog odjeljka ide na kraj reda: mali web zna sve drzati u jednoj mapi, a popis radova ne smije biti prvi.
                 // WordPress drzi sve stranice u korijenu, pa korijen smije dati vise od pojedinog odjeljka.
-                if *n >= match (odjeljak(&url).contains(['/', '?']), z.veza.ocjena) { (false, _) => 60, (_, 5..) => 12, _ => 6 } { (z.ocjena, z.zadnje) = (0, true); red.push(z); continue }
+                let najvise = match (odjeljak(&url).contains(['/', '?']), z.veza.ocjena) { (false, _) => 60, _ if plodan => 40, (_, 5..) => 12, _ if jalov => 3, _ => 6 };
+                // Odjeljak koji ni u prijasnjim krugovima nije dao nista cita se tek uzorkom.
+                if *n >= najvise && jalov && z.veza.ocjena < 5 { continue }
+                if *n >= najvise { (z.ocjena, z.zadnje) = (0, true); red.push(z); continue }
                 *n += 1;
             }
             h.zauzet = true;
@@ -179,12 +200,13 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                     if !spora_pretraga.insert(ime.clone()) { bez_pretrage.insert(ime.clone()); }
                     continue;
                 }
-                if matches!(kod, 0 | 429 | 503) {
-                    h.kvarova += 1;
+                if matches!(kod, 0 | 429 | 503) || razlog == ZASTITA && z.veza.vrsta != Vrsta::Wordpress {
+                    // Druga provjera posjetitelja zaredom kaze da web dalje ne zeli robota.
+                    h.kvarova += if razlog == ZASTITA { 3 } else { 1 };
                     h.slobodan = Instant::now() + pauza.unwrap_or(p.razmak * 5 * h.kvarova.min(4));
                     if pauza.is_some_and(|x| x > Duration::from_secs(60)) { h.kvarova = 6 }
                     // Prekinut obilazak se zapisuje, da web s pola procitanih stranica ne izgleda kao procitan.
-                    if h.radio && h.odustao() && ishod.propusteno.len() < 20 { ishod.propusteno.push((format!("https://{ime}/"), format!("obilazak prekinut: {razlog}"))) }
+                    if h.radio && h.odustao() { ishod.propusteno.push((format!("https://{ime}/"), format!("{PREKINUT}: {razlog}"))) }
                 }
                 // Prolazni kvar ne smije odnijeti uputu: vrijedna adresa dobiva jos jedan pokusaj, a ostatak se zapisuje.
                 if matches!(kod, 404 | 410) { if let Ok(x) = Url::parse(&z.veza.url) { staro.remove(&kljuc(&x)); } }
@@ -204,7 +226,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                 let Some(mut s) = Url::parse(&z.veza.url).ok().and_then(|x| staro.remove(&kljuc(&x))) else { continue };
                 (s.mirno, s.krug) = (s.mirno + 1, p.krug);
                 if s.vrsta == Vrsta::Pocetna { (ishod.stanje, ishod.web) = ("u redu".into(), s.url.clone()) }
-                dodaj_veze(&s.veze, z.plitko, &mut red, &mut vidjeno);
+                dodaj_veze(&s.veze, z.plitko, &iskustvo, &mut red, &mut vidjeno);
                 ishod.zapisi.push(s);
             }
             (Obrada::Gotovo(mut s, wordpress), Some(z)) => {
@@ -224,7 +246,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                         s.veze.push(Veza { ocjena: 9, vrsta: Vrsta::Wordpress, url: w.into(), naziv: String::new() });
                     } }
                 }
-                dodaj_veze(&s.veze, z.plitko, &mut red, &mut vidjeno);
+                dodaj_veze(&s.veze, z.plitko, &iskustvo, &mut red, &mut vidjeno);
                 ishod.zapisi.push(*s);
             }
             _ => {}
@@ -232,11 +254,11 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     }
     // Sto ovaj krug nije procitano (kvar mreze, potrosen broj zahtjeva) ostaje iz prijasnjeg: `krug` kaze kad je zadnji put vidjeno.
     ishod.zapisi.extend(staro.into_values().filter(|s| p.krug.saturating_sub(s.krug) <= 12));
+    ishod.dovrseno = ishod.stanje == "u redu" && !skraceno && red.is_empty() && !ishod.propusteno.iter().any(|x| x.1.starts_with(PREKINUT));
     if let (Some(k), false) = (prvi_kvar, ishod.stanje == "u redu") { ishod.stanje = k }
     ishod.hostova = hostovi.len();
     ishod.sekundi = pocetak.elapsed().as_secs_f64();
-    let broj = |p| ishod.zapisi.iter().filter(|z| z.presuda == Some(p)).map(|z| &z.sha).collect::<HashSet<_>>().len();
-    (ishod.upute, ishod.mozda, ishod.skenova, ishod.vanjskih) = (broj(Presuda::Upute), broj(Presuda::Mozda), broj(Presuda::Sken), broj(Presuda::Vanjsko));
+    ishod.prebroji();
     ishod
 }
 
@@ -253,9 +275,9 @@ fn uputa_izvana(v: &mut Veza, x: &Url, svoja: bool, domene: &HashSet<String>) ->
 }
 
 /// Karta unutar karte ne trosi dubinu: inace bi stranice iz nje ostale neprocitane.
-fn dodaj_veze(veze: &[Veza], plitko: u32, red: &mut BinaryHeap<Zadatak>, vidjeno: &mut HashSet<String>) {
+fn dodaj_veze(veze: &[Veza], plitko: u32, iskustvo: &Iskustvo, red: &mut BinaryHeap<Zadatak>, vidjeno: &mut HashSet<String>) {
     if plitko <= 4 { return }
-    for v in veze { if Url::parse(&v.url).is_ok_and(|x| vidjeno.insert(kljuc(&x))) { let nov = v.ocjena == 8 && Url::parse(&v.url).is_ok_and(|x| naslovnica(&x)); red.push(Zadatak { ocjena: v.ocjena, plitko: if nov { 8 } else if v.vrsta == Vrsta::Mapa { plitko } else { plitko - 1 }, veza: v.clone(), skokova: 0, ponovno: false, zadnje: false }) } }
+    for v in veze { if let Some(x) = Url::parse(&v.url).ok().filter(|x| vidjeno.insert(kljuc(x))) { let nov = v.ocjena == 8 && naslovnica(&x); red.push(Zadatak { ocjena: if iskustvo.plodan(&x) { v.ocjena.max(7) } else { v.ocjena }, plitko: if nov { 8 } else if v.vrsta == Vrsta::Mapa { plitko } else { plitko - 1 }, veza: v.clone(), skokova: 0, ponovno: false, zadnje: false }) } }
 }
 
 async fn robots(o: &Okolina, url: &str, host: &str, znano: &ETagCache) -> Obrada {
@@ -310,7 +332,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
             let zid = prazna && citaj::provjera_posjetitelja(&d.naslov, &html);
             (d, prazna && html.contains("<script"), zid)
         }).await else { return Obrada::Kvar(200, None, "stranica se ne moze procitati".into()) };
-        if zid { return Obrada::Kvar(403, None, "zastita od robota".into()) }
+        if zid { return Obrada::Kvar(403, None, ZASTITA.into()) }
         if let Some(c) = d.dalje.take().filter(|c| d.veze.len() < 3 && kljuc(c) != kljuc(url)) { return Obrada::Skok(c.into()) }
         if let (true, Some(p)) = (skripta, &o.preglednik) {
             drop(mjesto);

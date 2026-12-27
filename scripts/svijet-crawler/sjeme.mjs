@@ -21,14 +21,22 @@ function fakulteti(drzava) {
   return JSON.parse(readFileSync(put, 'utf8')).ustanove.flatMap((u) => u.sastavnice.filter((s) => s.web).map((s) => ({ id: s.id, jezik: u.jezici.join(','), url: s.web })));
 }
 
+/** ROR oznake ustanova ciji je glavni web vec na popisu: registar im zna drzati staru ili stranu domenu. */
+function rorSPopisa(drzava) {
+  const put = izMape(`discovery/svijet/ustanove/${drzava.toLowerCase()}.json`);
+  if (!existsSync(put)) return new Set();
+  return new Set(JSON.parse(readFileSync(put, 'utf8')).ustanove.filter((u) => u.ror && u.sastavnice.some((s) => s.web && s.id.endsWith('-sve'))).map((u) => u.ror.split('/').pop()));
+}
+
 const redci = [];
 for (const drzava of popis ? popis.split(',') : Object.keys(JEZIK)) {
   const sve = await ustanove(drzava);
   const popisani = koliko === 'sve' ? spojiIsteWebove(fakulteti(drzava)) : [];
+  const poznate = koliko === 'sve' ? rorSPopisa(drzava) : new Set();
   const vidjeno = new Set(popisani.map((x) => host(x.url)));
   const dobre = sve
     .map((x) => ({ id: x.id.split('/').pop(), url: x.links.find((l) => l.type === 'website')?.value, ime: x.names.map((n) => n.value).join(' | ') }))
-    .filter((x) => x.url && VISOKO.test(x.ime))
+    .filter((x) => x.url && !poznate.has(x.id) && VISOKO.test(x.ime))
     .map((x) => ({ ...x, red: createHash('sha256').update(x.id).digest('hex') }))
     .sort((a, b) => (a.red < b.red ? -1 : 1))
     .filter((x) => { const h = host(x.url); return !vidjeno.has(h) && vidjeno.add(h); });
