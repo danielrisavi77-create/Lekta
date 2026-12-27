@@ -75,3 +75,13 @@ export function combinedIllustrationList(paragraphs:readonly {text:string}[]) {
   }
   return false;
 }
+
+/** Pojedinačni sken priloga s upravnim oznakama već ima naslov dokumenta. */
+export function scannedDecision(node:Element, at:number|undefined, paragraphs:readonly {text:string}[]) {
+  if(!at || paragraphs[at-1]?.text.trim() || els(node,'a:blip').length!==1) return false;
+  const extent=els(node,'wp:extent')[0];
+  const w=Number(extent?.getAttribute('cx')), h=Number(extent?.getAttribute('cy'));
+  return w>=14*360000 && h>=19*360000 && h>w &&
+    /^Prilog\s+\d+[.:]\s+Odluka\s+Etič(?:kog|koga)\s+povjerenstva\s+\p{L}/iu.test(paragraphs[at-2]?.text.trim()??'') &&
+    /^KLASA:\s*\d+[\d/-]+,\s*URBROJ:\s*\d+[\d/-]+\b/iu.test(paragraphs[at]?.text.trim()??'');
+}

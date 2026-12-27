@@ -4,6 +4,7 @@
 // patch) u jedan tijek: ucitaj docx, primijeni odabrane popravke na ciljane XML partove,
 // vrati novi docx gdje su svi ostali zip entryji (slike, headeri, footeri, theme) neizmijenjeni.
 
+import { tableLayoutFixer } from './table-layout.ts';
 import { readZip, writeZip, type ZipEntry } from './zip-codec.ts';
 import { anchorTextOfXml, normalizeAnchorText } from './anchor-text.ts';
 import { enumerateAnalysisParagraphs } from './paragraph-enumeration.ts';
@@ -444,6 +445,7 @@ function runFixer(fixerId: FixerId, parts: DocxXmlParts, rawParams: Record<strin
         : { parts, applied: false, beforeLabel: '', afterLabel: '', reason: 'invalid-params' as const };
     }
     case 'paragraph-spacing-fixer': {
+      if ('tableLayoutTargets' in params) return tableLayoutFixer(parts, params.tableLayoutTargets);
       const p = params as { deep?: unknown; styleRules?: unknown; targets?: unknown };
       const safeTwips = (value: unknown): number | undefined =>
         isFiniteNumber(value) && Number.isInteger(value) && value >= -14400 && value <= 14400 ? value : undefined;

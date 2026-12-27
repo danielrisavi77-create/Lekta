@@ -42,3 +42,14 @@ test('zajednički popis mora imati obje vrste natpisa i brojeve stranica',()=>{
   expect(context.combinedIllustrationList([...rows.slice(0,2),{text:'Slika 2. Prikaz 13'}])).toBe(false);
   expect(context.combinedIllustrationList([...rows.slice(0,2),{text:'Grafikon 2. Prikaz'}])).toBe(false);
 });
+
+test('sken odluke mora imati naslov priloga, upravne oznake i format stranice',()=>{
+  const xml='<w:drawing xmlns:a="urn:a" xmlns:wp="urn:wp"><wp:extent cx="5219700" cy="7954010"/><a:blip/></w:drawing>';
+  const title='Prilog 1. Odluka Etičkog povjerenstva Sveučilišta';
+  const ref='KLASA: 123-04/22-01, URBROJ: 123-456-01-02';
+  const run=(a:string,b:string,body=xml)=>context.scannedDecision(doc(body).getElementsByTagName('w:drawing')[0],2,[a,'',b].map(text=>({text})));
+  expect(run(title,ref)).toBe(true);
+  expect(run('Slika 1. Odluka',ref)).toBe(false);
+  expect(run(title,'Izvor: autor')).toBe(false);
+  expect(run(title,ref,xml.replace('5219700','50000'))).toBe(false);
+});

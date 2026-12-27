@@ -138,6 +138,9 @@ function referenceMeta(t: string){
 /** Autor ili naslov s pocetka zapisa bez godine; prazno za goli URL. */
 function nositeljBezGodine(cisto: string){
  const bez=cisto.replace(/^\s*(?:\[\d+\.?\]\.?|\d+[.)])\s*/,'').replace(/^[\s"„“«*]+/,'');
+ // Tehnološki naziv s vodećom točkom, uz isti uvjet datuma pristupa kao za druge naslove.
+ const platform=/^\.\p{Lu}{2,8}\s+\p{L}[\p{L} -]{3,100}/u.exec(bez);
+ if(platform) return platform[0].trim();
  // Numbered web references can use inverted initials before a quoted title.
  const inverted = /^((?:\p{Lu}\.\s*){1,4},\s*\p{Lu}[\p{L}'’-]{2,}),\s*[„“"]/u.exec(bez);
  if (inverted) return inverted[1];
@@ -193,6 +196,12 @@ function extractReferences(paragraphs: any,lang: any){
  const heads=lang==='en'?['references','bibliography']:['literatura','bibliografija','izvoriiliteratura','popisliterature','popiscitiraneliterature','popiskoristeneliterature','popisizvorailiterature','spisakliterature'];let start=-1;
  for(let i=0;i<paragraphs.length;i++) {
    if(!heads.includes(sectionName(paragraphs[i].text)) && !(lang !== 'en' && sourceList(paragraphs,i))) continue;
+   // Redak kontrolnog popisa s kvačicom u zadnjem stupcu nije naslov bibliografije.
+   const cell=paragraphs[i].cell;
+   if(cell?.col===0 && cell.tableId!=null && [1,2].every(j=>{
+     const c=paragraphs[i+j]?.cell;
+     return c?.tableId===cell.tableId && c.row===cell.row && c.col===j;
+   }) && /^[✓✔]$/u.test(paragraphs[i+2].text.trim())) continue;
    // A bare bibliography label can be the last row of a typed contents list.
    // Require the next body heading to repeat a contents row AND a later bibliography.
    const next = paragraphs[i+1];
@@ -210,6 +219,15 @@ function extractReferences(paragraphs: any,lang: any){
  const stopTerms=lang==='en'?['appendix','appendices','abstract','summary','listoftables','listoffigures','declaration','curriculumvitae']:['prilozi','prilog','sazetak','summary','abstract','kljucnerijeci','keywords','popistablica','popisslika','popisgrafikona','popisilustracija','popiskratica','popisoznaka','izjava','zivotopis','biografija'];
  const entries: any[]=[];let current: any=null;const autorskiRedovi=new WeakSet<object>();
  for(let i=start;i<paragraphs.length;i++){const t=paragraphs[i].text.trim();if(!t)continue;const n=sectionName(t);if(stopTerms.some((x: any)=>n===x||n.startsWith(x)))break;
+  // Brojevi na zasebnim završnim recima nakon potpunog broja glasila
+  // ne pripadaju popisu brojeva izdanja (ne diraj prijelom usred popisa).
+  if(current && /Narodne novine,?(?: br\.)? \d+\/\d{2}/iu.test(current.text) &&
+     /\d+\/\d{2,4}\.$/u.test(current.text) && /^\d{1,3}$/u.test(t) &&
+     paragraphs.length-i<=3 && paragraphs.slice(i).every((p:any)=>/^\d{1,3}$/u.test(p.text.trim()))) break;
+  // Urednička napomena mora prethoditi stvarnoj bibliografskoj jedinici.
+  if(!entries.length && (/^\[(?:Bibliografski podaci provjereni\.|Provjerena jezgra,|FORMAT:\s+uskladi\b)[^\]]+\]$/iu.test(t)
+     || /^Obrađeni izvori \([\p{L} ]+\)\. Sekundarne reference navedene u tekstu\b/iu.test(t)) &&
+     paragraphs.slice(i+1,i+5).some((p:any)=>/^\p{Lu}[\p{L}’'-]+, [^()]{1,140}\((?:19|20)\d\d[a-z]?\)/u.test(p.text))) continue;
   // Editorial note before the first item, not a bracketed numeric reference.
   if (!entries.length && /^\[(?:pročišćen|provjeren|uređen|ažuriran)\b[^\]]*\bpopis\b[^\]]*\]$/iu.test(t)) continue;
   if(bibliographySubheading(n) && !DATE_POSITION_YEAR.test(t)){current=null;continue}
