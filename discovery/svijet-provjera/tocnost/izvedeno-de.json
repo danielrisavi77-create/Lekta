@@ -126,9 +126,10 @@
    "n": 16,
    "ustanova": "de-technische-universitat-braunschweig-sve",
    "sha256": "b23bc54eb6943fe8c82b01cf1bbb94976d6a37cd2645d6ad566e0563c877e936",
-   "url": "https://www.tu-braunschweig.de/index.php?eID=dumpFile&t=f&f=204416&token=fa9bf89e41b73e2198678b9e6eb03f8b1add7d5b",
+   "url": null,
    "tocno": true,
    "razlog": "Uvez i položaj sažetka u kumulativnoj disertaciji.",
+   "urlIzostavljen": "Poveznica s javnim kontrolnim kodom za preuzimanje.",
    "sken": true
   },
   {
