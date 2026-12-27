@@ -111,13 +111,13 @@ for (const z of potvrda.zapisi) {
     if (registar.some((s) => s.url === url)) continue;
     const bytes = preuzmi(url);
     const vrsta = bytes && vrstaDokumenta(bytes);
-    if (!bytes || !vrsta) { bezDokaza.push(`${z.zapis ?? z.id}: nije preuzeto ${url}`); continue; }
+    if (!bytes || !vrsta) { bezDokaza.push(`${z.unos ?? z.id}: nije preuzeto ${url}`); continue; }
     let dijelovi: string[] = [];
-    try { dijelovi = await cjeline(bytes, vrsta); } catch (e) { bezDokaza.push(`${z.zapis ?? z.id}: ne moze se procitati ${url} (${(e as Error).message.slice(0, 80)})`); continue; }
+    try { dijelovi = await cjeline(bytes, vrsta); } catch (e) { bezDokaza.push(`${z.unos ?? z.id}: ne moze se procitati ${url} (${(e as Error).message.slice(0, 80)})`); continue; }
     if (nadi(url, dijelovi)) registriraj(noviIzvor(z, url, bytes, vrsta), bytes);
     else if (!dijelovi.join('').trim()) registriraj(noviIzvor(z, url, bytes, vrsta, SKEN), bytes);
   }
-  for (const k of trazi.keys()) bezDokaza.push(`${z.zapis ?? z.id}: citat za ${k} nije nadjen ni u jednom dokumentu`);
+  for (const k of trazi.keys()) bezDokaza.push(`${z.unos ?? z.id}: citat za ${k} nije nadjen ni u jednom dokumentu`);
 }
 let preimenovano = 0;
 for (const s of registar.filter((x) => x.id.startsWith(`${zemlja}-`))) {

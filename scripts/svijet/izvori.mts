@@ -15,7 +15,7 @@ import { readZip } from '../../src/repair/zip-codec';
 
 export interface Pravilo { vrijednost: unknown; citat: string; mjesto?: string; preporuka?: boolean; citatPoVrsti?: Record<string, string> }
 export interface Zapis {
-  id: string; zapis?: string; ustanova: string; jedinica: string; vrste: string[];
+  id: string; unos?: string; ustanova: string; jedinica: string; vrste: string[];
   opseg?: Record<string, unknown> | null;
   pravila: Record<string, Pravilo>;
   napomena?: string; dokumenti: string[];

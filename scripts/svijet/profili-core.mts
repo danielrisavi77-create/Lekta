@@ -64,7 +64,7 @@ const VRSTE: ReadonlySet<string> = new Set(RAZINE.flatMap((r) => [...r.vrste]));
 const slug = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
   .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const zaCijelu = (id: string): boolean => id.endsWith('-sve');
-const kljuc = (z: Zapis): string => z.zapis ?? z.id;
+const kljuc = (z: Zapis): string => z.unos ?? z.id;
 
 /** Preglednik ustanove je s nekih stranica pokupio i tekst poveznice; ime fakulteta je ispred njega. */
 const imeJedinice = (naziv: string): string => naziv.replace(/\s*(saznaj više|opširnije|→).*$/i, '').replace(/\s+/g, ' ').trim();

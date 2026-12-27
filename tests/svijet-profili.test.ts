@@ -10,7 +10,7 @@ import advisoryMap from '../data/profiles/advisory-map.json';
 const izvor = { id: 'xx-uputa', title: 'Uputa', url: 'https://primjer.test/u.pdf', snapshotHash: 'a'.repeat(64) } as unknown as Izvor;
 const pravilo = (vrijednost: unknown, extra: object = {}) => ({ vrijednost, citat: `citat za ${JSON.stringify(vrijednost)}`, ...extra });
 const zapis = (id: string, pravila: Zapis['pravila'], extra: Partial<Zapis> = {}): Zapis =>
-  ({ id, zapis: `${id}-1`, ustanova: 'Univerzitet Primjer', jedinica: id.endsWith('-sve') ? 'Cijela ustanova' : 'Pravni fakultet', vrste: ['završni'], pravila, dokumenti: [izvor.url], ...extra });
+  ({ id, unos: `${id}-1`, ustanova: 'Univerzitet Primjer', jedinica: id.endsWith('-sve') ? 'Cijela ustanova' : 'Pravni fakultet', vrste: ['završni'], pravila, dokumenti: [izvor.url], ...extra });
 const ustanove = [{
   id: 'xx-uni', naziv: 'Univerzitet Primjer',
   sastavnice: [
@@ -57,7 +57,7 @@ describe('generator profila po zemljama', () => {
   });
 
   it('dva dokumenta s razlicitom vrijednoscu ne daju pravilo', () => {
-    const out = pokreni([zapis('xx-uni-pf', { prored: pravilo(1) }), zapis('xx-uni-pf', { prored: pravilo(1.5) }, { zapis: 'xx-uni-pf-2' })]);
+    const out = pokreni([zapis('xx-uni-pf', { prored: pravilo(1) }), zapis('xx-uni-pf', { prored: pravilo(1.5) }, { unos: 'xx-uni-pf-2' })]);
     expect(out.profili).toEqual([]);
     expect(out.napomene.join()).toContain('propisuju razlicito');
   });
