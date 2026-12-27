@@ -197,7 +197,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
                     if mape.is_empty() && hostovi.len() == 1 { mape.push(format!("{}/sitemap.xml", polazna.origin().ascii_serialization())) }
                     for m in mape { if mapa < 6 && Url::parse(&m).is_ok_and(|x| pripada(&x, &domene, p.proba)) && vidjeno.insert(m.clone()) { mapa += 1; red.push(mapa_od(&m, 9)) } }
                 }
-                if let Ok(r) = r.as_ref().map(|r| r.razmak) { if !r.is_zero() { o.mreza.uspori(&ime, r).await } }
+                if let Ok(r) = r.as_ref().map(|r| r.razmak) { if !r.is_zero() { o.mreza.uspori(&ime, r) } }
                 hostovi.get_mut(&ime).expect("host").robots = Some(r);
             }
             (Obrada::Skok(cilj), Some(mut z)) => {
