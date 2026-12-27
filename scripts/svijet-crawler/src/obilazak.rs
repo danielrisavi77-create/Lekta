@@ -26,7 +26,7 @@ pub struct Kandidat { pub ustanova: String, pub url: String, pub ocjena: i32, #[
 
 /// `ukupno` vrijedi za ustanovu, a `zahtjeva` i `po_hostu` (bez uputa) za svaki njezin host: fakultet na poddomeni ima svoj broj.
 #[derive(Clone)]
-pub struct Postavke { pub ukupno: usize, pub zahtjeva: usize, pub po_hostu: usize, pub hostova: usize, pub rok: Duration, pub razmak: Duration, pub proba: bool, pub krug: u32 }
+pub struct Postavke { pub ukupno: usize, pub zahtjeva: usize, pub po_hostu: usize, pub hostova: usize, pub rok: Duration, pub strpljenje: Duration, pub razmak: Duration, pub proba: bool, pub krug: u32 }
 
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Debug, Serialize, Deserialize)]
 #[serde(rename_all = "lowercase")]
@@ -116,9 +116,10 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     // Dokument na koji web vise nigdje ne vodi: adresa je iz javnog popisa, a cita se kao i svaka druga.
     dodaj_veze(&u.kandidati.iter().filter_map(|k| Url::parse(k).ok()).filter(|k| pripada(k, &domene, p.proba)).map(|k| Veza { ocjena: 9, vrsta: if dokument(&k) { Vrsta::Dokument } else { Vrsta::Stranica }, url: k.into(), naziv: String::new() }).collect::<Vec<_>>(), 6, &iskustvo, &mut red, &mut vidjeno);
 
+    let istek = pocetak + p.rok;
     loop {
         let sada = Instant::now();
-        let kraj = sada.duration_since(pocetak) >= p.rok || ishod.zahtjeva >= p.ukupno;
+        let kraj = sada >= istek || ishod.zahtjeva >= p.ukupno;
         if kraj && u_letu.is_empty() { break }
         let (mut odgodjeni, mut ceka) = (vec![], None::<Instant>);
         while !kraj && u_letu.len() < p.hostova && ishod.zahtjeva < p.ukupno {
@@ -190,9 +191,20 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
         }
         red.extend(odgodjeni);
         if u_letu.is_empty() {
-            match ceka { Some(t) if !kraj => { tokio::time::sleep_until(t.into()).await; continue } _ if red.is_empty() || kraj => break, _ => continue }
+            match ceka {
+                // `Crawl-delay` smije biti i dvanaest sati: zahtjev koji do roka ne moze krenuti ne ceka se.
+                Some(t) if !kraj && t < istek => { tokio::time::sleep_until(t.into()).await; continue }
+                Some(_) if !kraj => { ishod.propusteno.push((u.url.clone(), "stanka koju web trazi dulja je od roka".into())); break }
+                _ if red.is_empty() || kraj => break,
+                _ => continue,
+            }
         }
-        let gotov = tokio::select! { g = u_letu.next() => g, _ = tokio::time::sleep_until(ceka.unwrap_or(sada + Duration::from_secs(60)).into()), if !kraj && ceka.is_some() && u_letu.len() < p.hostova => None };
+        let gotov = tokio::select! {
+            g = u_letu.next() => g,
+            // Sto ni dugo nakon roka ne odgovori ostavlja se: jedan zaglavljen web ne smije zadrzati cijeli krug.
+            _ = tokio::time::sleep_until((istek + p.strpljenje).into()) => { skraceno = true; break }
+            _ = tokio::time::sleep_until(ceka.unwrap_or(sada + Duration::from_secs(60)).into()), if !kraj && ceka.is_some() && u_letu.len() < p.hostova => None,
+        };
         let Some((ime, zadatak, obrada)) = gotov else { continue };
         let h = hostovi.get_mut(&ime).expect("host");
         h.zauzet = false;

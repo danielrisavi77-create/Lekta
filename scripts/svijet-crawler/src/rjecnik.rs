@@ -121,7 +121,7 @@ impl Citac<'_> {
         let z = self.oznake(naziv);
         if Self::odbij(z) { return 0 }
         let blizu = na_stranici_o_radu || self.o_radu(mjesto);
-        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, (true, ..) if z & STUDIJ != 0 => 4, _ => 0 }
+        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, (true, ..) if z & STUDIJ != 0 => 6, _ => 0 }
     }
 
     pub fn stranica(&self, naziv: &str, mjesto: &str) -> u32 {
@@ -136,7 +136,9 @@ impl Citac<'_> {
     pub fn nalaz(&self, presuda: Presuda, dokument: bool, naziv: &str, url: &Url) -> Option<Presuda> {
         let (ime, mjesto) = naziv_i_mjesto(naziv, url);
         let z = self.oznake(&ime);
-        if z & POSTUPAK != 0 && z & IZRADA == 0 || (z | self.oznake(&mjesto)) & CASOPIS != 0 || dokument && Self::odbij(z) { return None }
+        // Casopis se prepoznaje i po poddomeni: `casopis.f.rs/.../Authors_Guidelines`.
+        let gdje = self.oznake(&mjesto) | self.oznake(url.host_str().unwrap_or(""));
+        if z & POSTUPAK != 0 && z & IZRADA == 0 || (z | gdje) & CASOPIS != 0 || dokument && Self::odbij(z) { return None }
         let (uputa, rad) = (z & (UPUTA | UZOR) != 0, z & RAD != 0);
         match presuda {
             // Naslov stranice nosi i ime weba, pa se ondje trazi izricita uputa o radu.
@@ -233,9 +235,9 @@ mod tests {
             assert!(r.za(j).predlozak(n), "{n}");
             assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
         }
-        // Pravila studija ne spominju rad u nazivu, a znaju propisati njegov oblik; opci akti i dalje ne vrijede zahtjeva.
+        // Pravila studija ne spominju rad u nazivu, a znaju propisati njegov oblik, pa ne cekaju iza stranica za studente (5); opci akti i dalje ne vrijede zahtjeva.
         for (j, n) in [("cnr", "Pravila doktorskih studija"), ("hr", "Pravilnik o doktorskom studiju"), ("sr", "Правилник о докторским студијама"), ("sl", "Pravilnik o podiplomskem študiju"), ("hu", "Doktori szabályzat"), ("mk", "Правилник за втор циклус студии"), ("en", "Doctoral studies regulations"), ("pl", "Regulamin studiów")] {
-            assert_eq!(r.za(j).dokument(n, "", false), 4, "{n}");
+            assert_eq!(r.za(j).dokument(n, "", false), 6, "{n}");
         }
         assert_eq!((r.za("cnr").dokument("Pravila kućnog reda", "", false), r.za("hr").dokument("Raspored doktorskog studija", "", false)), (0, 0));
         assert!(!r.za("hr").predlozak("Upute za završni rad") && !r.za("hr").predlozak("Predstavljanje studija"));
@@ -262,6 +264,14 @@ mod tests {
             for p in [Presuda::Upute, Presuda::Mozda, Presuda::Sken] { assert_eq!(r.za(j).nalaz(p, true, n, &u), None, "{n}") }
         }
         for (j, n) in [("sr", "Упутство за израду докторске дисертације"), ("sl", "Navodila za izdelavo doktorske disertacije"), ("hu", "Doktori értekezés formai követelmények")] { assert_eq!(r.za(j).nalaz(Presuda::Upute, true, n, &u), Some(Presuda::Upute), "{n}") }
+    }
+    #[test]
+    fn casopis_i_izdavastvo_nisu_uputa_za_rad() {
+        let r = Rjecnik::novi();
+        let n = |j: &str, naziv: &str, url: &str| r.za(j).nalaz(Presuda::Upute, true, naziv, &Url::parse(url).unwrap());
+        for (j, naziv) in [("hr", "Pravilnik o izdavačkoj djelatnosti"), ("bs", "Pravilnik o izdavačkoj djelatnosti"), ("sr", "Правилник о издавачкој делатности"), ("sr", "Упутство за ауторе"), ("sl", "Pravilnik o založniški dejavnosti"), ("sl", "Navodila za avtorje"), ("hu", "Kiadói szabályzat"), ("mk", "Правилник за издавачка дејност"), ("de", "Hinweise für Autoren"), ("es", "Normas para autores"), ("pl", "Wytyczne dla autorów")] { assert_eq!(n(j, naziv, "https://f.xx/a.pdf"), None, "{naziv}") }
+        assert_eq!(n("sr", "Authors Guidelines", "https://casopis.f.rs/index.php/a/Authors_Guidelines"), None);
+        for (j, naziv) in [("sl", "Navodila avtorjem pisnih nalog"), ("sr", "Упутство за израду мастер рада"), ("hu", "Szakdolgozat útmutató"), ("fr", "Guide du mémoire et de la revue de littérature")] { assert_eq!(n(j, naziv, "https://f.xx/a.pdf"), Some(Presuda::Upute), "{naziv}") }
     }
     #[test]
     fn srodni_jezici() {

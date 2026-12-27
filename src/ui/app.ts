@@ -17,7 +17,7 @@ import { tierFor } from '../report/pricing';
 import { estimateWorkType, workTypeMismatchLevel, TIER_RANK } from '../report/work-type-estimate';
 import { fetchRetailCatalog, liveRetailSlot, liveSlotWindowDays } from '../catalog/products-catalog';
 import { slotProductForWorkType } from '../report/rulebook';
-import { VERIFIED_PROFILE_REGISTRY, PROFILE_STATUS, PROFILE_AUTHORITY, ensureProfileRules, setProfileRulesProvider, profileRulesLoaded, profileRulesFailed } from '../profiles/profile-registry';
+import { VERIFIED_PROFILE_REGISTRY, PROFILE_STATUS, PROFILE_AUTHORITY, ensureProfileRules, setProfileRulesProvider, profileRulesLoaded, profileRulesFailed, rulesPending } from '../profiles/profile-registry';
 import { ensureRulesForCurrentSelection } from '../profiles/ensure-current-rules';
 import { fetchProfileRulesWithRetry } from '../report/profile-rules-client';
 // Advisory demotion i repair stavke citaju se iz PECENIH mapa (performance-01/02): drafts (~1,3 MB)
@@ -767,7 +767,7 @@ function wireProfileRulesProvider(){
  });
 }
 function currentProfile(){
- const g=selectedInstitution(),u=selectedUnit(),_rawDefinition=findVerifiedDefinition(),department=findDepartmentDefinition(),cit=citationMeta($('#citationStyle').value),workType=$('#workType').value,methodologyId=selectedMethodology(),methodology=SOCIAL_METHOD_REGISTRY[methodologyId]||null;
+ const u=selectedUnit(),_rawDefinition=findVerifiedDefinition(),department=findDepartmentDefinition(),workType=$('#workType').value,methodologyId=selectedMethodology(),methodology=SOCIAL_METHOD_REGISTRY[methodologyId]||null;
  // BRANA LIGHT STUBA (faza B): light indeks nosi djelomican rules objekt, pa bi compose s
  // neucitanim heavyjem TIHO bodovao po 2-4 kljuca. Neucitano stanje je programerska greska
  // (fali await ensureProfileRules) i BACA; 'failed' je posten mrezni kvar i degradira na
@@ -791,7 +791,7 @@ function currentProfile(){
  // Postena degradacija (odluka vlasnika 2026-08-23): kvar dohvata pravila NIKAD ne boduje
  // tiho po light stubu nego izricito prelazi na opcu provjeru, s vidljivom oznakom.
  if(_rulesFailed){base.rulesUnavailable=true;base.rulesOutdated=_rulesOutdated.has(_rawDefinition!.id);base.name+=' · opća provjera (pravila fakulteta nisu učitana)';base.note=(base.rulesOutdated?PRAVILA_SE_AZURIRAJU+' Do tada je':'Pravila fakultetskog profila trenutačno nisu dostupna (poslužitelj nije odgovorio), pa je')+' primijenjena opća provjera. Rezultat NIJE prema pravilima fakulteta; pokušaj ponovno kako bi se analiza izvela po profilu fakulteta. '+base.note;}
- base.selection={...selectedPlace(runtimeDocument()),institution:g.name,unit:u.name,program:$('#programSelect').value,department:department?.name||null,workType,workVariant:definition?.variantLabel||null,methodology:methodologyId==='none'?null:methodologyLabel(methodologyId),citationStyle:cit.label,mentorOverride:override,mentorNotes:$('#mentorNotes').value.trim()};base.readiness=profileReadiness(base);base.fingerprint=profileFingerprint(base);
+ base.selection={...currentSelection(),department:department?.name||null,workVariant:definition?.variantLabel||null,methodology:methodologyId==='none'?null:methodologyLabel(methodologyId),mentorOverride:override,mentorNotes:$('#mentorNotes').value.trim()};base.readiness=profileReadiness(base);base.fingerprint=profileFingerprint(base);
  // SCOPE-01: razina dokaza (A-E) je DRUGA os od statusa pravila. Ide na kraj, nakon svih izmjena
  // biljeske (lightBaseline, _rulesFailed), da je nijedna grana ne pregazi. Kad pravila nisu
  // ucitana definition je null, pa se razina namjerno NE prikazuje umjesto da laze.
@@ -806,6 +806,9 @@ function workTypeLabel(v: any){return (WORK_TYPE_LABELS as any)[v]||v}
 function updateProfile(){return trackProfileUpdate(_updateProfile())}
 async function _updateProfile(){
  const b=$('#analyzeBtn');if(b)b.textContent=profileAction(readingProfile,needsStudy(),!!profileConflict,confirmed(),b.hasAttribute('data-repeat'),noFaculty());
+ if(showUnknownFaculty(readingProfile,runtimeDocument()))return;
+ // Konacna visina kartice prije pravila: inace gurne vec aktivan gumb ispod pokazivaca.
+ const d=findVerifiedDefinition();if(rulesPending(d))renderAnalyzeSummary({selection:currentSelection(),statusKey:d.status,definitionId:d.id},true);
  await ensureRulesForCurrentSelection(currentDefinitionId,ensureProfileRules);
  if(showUnknownFaculty(readingProfile,runtimeDocument()))return;
  const {p}=currentProfile();
@@ -813,13 +816,14 @@ async function _updateProfile(){
 }
 // Kartica pokazuje nesiguran zadani profil; jedini analyzeBtn ga potvrduje izricitim klikom.
 // Promjena profila je sekundarna; render nikad sam ne potvrduje zadani studij.
-function renderAnalyzeSummary(p: any){syncLevelHint();
+function currentSelection(){return{...selectedPlace(runtimeDocument()),institution:selectedInstitution().name,unit:selectedUnit().name,program:$('#programSelect').value,workType:$('#workType').value,citationStyle:citationMeta($('#citationStyle').value).label}}
+function renderAnalyzeSummary(p: any,pravilaStizu=false){syncLevelHint();
  const el=$('#analyzeProfile');if(!el)return;
  const sel=p.selection,sm=(PROFILE_STATUS as any)[p.statusKey]||PROFILE_STATUS.generic;
  el.innerHTML=renderProfileCard({
   naslov:displayName(sel.unit||sel.institution||''),studij:displayName(sel.program||''),vrsta:workTypeLabel(sel.workType),
   citiranje:citations.summary(sel.citationStyle),akademskaGodina:p.verifiedAt?academicYearFromDate(p.verifiedAt):null,
-  statusKey:p.statusKey,statusLabel:natpisStatusa(sm.label,p.statusKey,p.definitionId),conflict:profileConflict,needsStudy:needsStudy(),nesiguran:!!selectedDocx&&!confirmed(),pretpostavke:assumed(),napomena:p.programNote||lektaPravilnikNote(p),pravilaNedostupna:!!p.rulesUnavailable,pravilaSeAzuriraju:!!p.rulesOutdated,
+  statusKey:p.statusKey,statusLabel:natpisStatusa(sm.label,p.statusKey,p.definitionId),conflict:profileConflict,needsStudy:needsStudy(),nesiguran:!!selectedDocx&&!confirmed(),pretpostavke:assumed(),napomena:p.programNote||lektaPravilnikNote(p),pravilaStizu,pravilaNedostupna:!!p.rulesUnavailable,pravilaSeAzuriraju:!!p.rulesOutdated,
  },escapeHtml);
 }
 // Intake gate sloj 2: pred-run potvrda za sumnjiv dokument (malo rijeci po docProps/app.xml).
