@@ -204,6 +204,11 @@ export function legalFootnoteRepairFixer(parts: DocxXmlParts, params: LegalFootn
     const found = footnoteBlock(parts.footnotesXml, link.footnoteId);
     if (!found || unsupported(found.block)) return noOp(parts, found ? 'unsupported-structure' : 'no-target');
   }
+  // I sama pretvorba ručne oznake zahtijeva postojeću fusnotu,
+  // čak i kad korisnik nije tražio izmjenu njezina teksta.
+  for (const marker of params.markers) {
+    if (!footnoteBlock(parts.footnotesXml, marker.footnoteId)) return noOp(parts, 'no-target');
+  }
   const markerBlocks = params.markers.map((marker) => ({ marker, range: bodyRanges[marker.paragraphIndex - 1], block: bodyBlocks.get(marker.paragraphIndex) }));
   const operations: Operation[] = [];
   const bodyChanges = new Map<number, { range: Range; block: string }>();
