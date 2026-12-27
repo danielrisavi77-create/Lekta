@@ -17,6 +17,8 @@ pokvari. Profili i pravila su najcesca vrsta zadatka u `docs/agents/tasks.json`.
 
 - Bodovano pravilo ima izvor iz registra, snimku sa sha256, lokator i doslovan citat koji je podniz
   jednog odlomka snimke. Bez toga vrijednost ne boduje.
+- Strane ustanove (`data/sources/svijet-*`): u repou je samo tekst dokumenta; poveznica i sha256 originala
+  su u registru (`original`). Red: `svijet:izvori`, `svijet:prijepis`, `svijet:tekst`, `svijet:profili`.
 - `sourcePage` bez rucne potvrde ostaje `null`. Ne pogadjaj stranicu ni odjeljak.
 - Studentski radovi nikad nisu izvor pravila, ni kao "primjer kako fakultet radi".
 - Opseg: izvor za diplomske i zavrsne radove ne pokriva automatski specijalisticki ili doktorski rad

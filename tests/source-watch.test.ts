@@ -683,6 +683,9 @@ describe('upute i predlosci kojih nema u registru', () => {
     // Isti dokument u registru pod drugom adresom.
     const same = { ...source, url: at('stara.pdf'), snapshotHash: sha256(pdf([RULES])) };
     expect((await watch(fakeWeb({ ...routes, [same.url]: file(RULES) }), { sources: [same] })).guides).toEqual([]);
+    // Isti dokument od kojeg registar cuva samo tekst: usporedjuje se otisak originala, ne teksta.
+    const text = { ...same, snapshotPath: 'data/sources/ftest/nema.txt', snapshotHash: sha256('tekst'), original: { type: 'pdf', hash: same.snapshotHash } };
+    expect((await watch(fakeWeb({ ...routes, [text.url]: file(RULES) }), { sources: [text] })).guides).toEqual([]);
     expect((await watch(fakeWeb({ ...LINKS, [GUIDE]: file('Prijava teme diplomskog rada.') }))).guides).toEqual([]);
 
     // Nespojen nalaz ostaje u izvjestaju bez novog citanja; spojen se vise ne javlja.

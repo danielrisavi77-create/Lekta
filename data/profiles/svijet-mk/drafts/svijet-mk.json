@@ -30,7 +30,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sve-seminarski--font-size",
@@ -56,7 +56,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sve-seminarski--line-spacing",
@@ -80,7 +80,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-sve-doktorski": [
@@ -108,7 +108,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sve-doktorski--font-size",
@@ -134,7 +134,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sve-doktorski--line-spacing",
@@ -158,7 +158,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-arh-seminarski": [
@@ -188,7 +188,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-arh-seminarski--font-size",
@@ -214,7 +214,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-arh-seminarski--line-spacing",
@@ -238,7 +238,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-arh-doktorski": [
@@ -266,7 +266,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-arh-doktorski--font-size",
@@ -292,7 +292,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-arh-doktorski--line-spacing",
@@ -316,7 +316,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-gf-seminarski": [
@@ -346,7 +346,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-seminarski--font-size",
@@ -372,7 +372,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-seminarski--line-spacing",
@@ -396,7 +396,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-gf-diplomski": [
@@ -424,7 +424,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7fbca3b06f3358f9a08e2bffb2c664aa22bc90c4f64d498c72ff4d3b9086acea"
+        "verifiedHash": "7eee99ac31e37a687396518751a9a79e68c6212bc8534ef620329467b2c8f0d6"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-diplomski--font-size",
@@ -450,7 +450,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7fbca3b06f3358f9a08e2bffb2c664aa22bc90c4f64d498c72ff4d3b9086acea"
+        "verifiedHash": "7eee99ac31e37a687396518751a9a79e68c6212bc8534ef620329467b2c8f0d6"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-diplomski--line-spacing",
@@ -474,7 +474,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7fbca3b06f3358f9a08e2bffb2c664aa22bc90c4f64d498c72ff4d3b9086acea"
+        "verifiedHash": "7eee99ac31e37a687396518751a9a79e68c6212bc8534ef620329467b2c8f0d6"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-gf-doktorski": [
@@ -502,7 +502,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-doktorski--font-size",
@@ -528,7 +528,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-doktorski--line-spacing",
@@ -552,7 +552,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-eccf-seminarski": [
@@ -582,7 +582,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-seminarski--font-size",
@@ -608,7 +608,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-seminarski--line-spacing",
@@ -632,7 +632,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski": [
@@ -660,7 +660,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3cd8539ba891c6f9ca6a0cb9347c956f8f1007c337c1c90f6c8e56d65233fa8b"
+        "verifiedHash": "b70209d69bb3aa5bd9f2da1996fa3022dfe721bdcf9f4558a536e262e6fff011"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski--font-size",
@@ -686,7 +686,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3cd8539ba891c6f9ca6a0cb9347c956f8f1007c337c1c90f6c8e56d65233fa8b"
+        "verifiedHash": "b70209d69bb3aa5bd9f2da1996fa3022dfe721bdcf9f4558a536e262e6fff011"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski--line-spacing",
@@ -710,7 +710,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3cd8539ba891c6f9ca6a0cb9347c956f8f1007c337c1c90f6c8e56d65233fa8b"
+        "verifiedHash": "b70209d69bb3aa5bd9f2da1996fa3022dfe721bdcf9f4558a536e262e6fff011"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski--margins",
@@ -739,7 +739,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3cd8539ba891c6f9ca6a0cb9347c956f8f1007c337c1c90f6c8e56d65233fa8b"
+        "verifiedHash": "b70209d69bb3aa5bd9f2da1996fa3022dfe721bdcf9f4558a536e262e6fff011"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-eccf-doktorski": [
@@ -767,7 +767,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-doktorski--font-size",
@@ -793,7 +793,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-doktorski--line-spacing",
@@ -817,7 +817,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-mf-seminarski": [
@@ -847,7 +847,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-seminarski--font-size",
@@ -873,7 +873,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-seminarski--line-spacing",
@@ -897,7 +897,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-diplomski": [
@@ -925,7 +925,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b"
+        "verifiedHash": "a960b35d15f1caed7891578b4510947eebae7c6238d527d28169c8d0f00359fa"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-diplomski--font-size",
@@ -951,7 +951,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b"
+        "verifiedHash": "a960b35d15f1caed7891578b4510947eebae7c6238d527d28169c8d0f00359fa"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-diplomski--line-spacing",
@@ -975,7 +975,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b"
+        "verifiedHash": "a960b35d15f1caed7891578b4510947eebae7c6238d527d28169c8d0f00359fa"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski": [
@@ -1003,7 +1003,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7"
+        "verifiedHash": "365a01faf2dc52d80b0a99dc4faf205494a18b52bfa135df058ba1130c4ae39d"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski--font-size",
@@ -1029,7 +1029,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7"
+        "verifiedHash": "365a01faf2dc52d80b0a99dc4faf205494a18b52bfa135df058ba1130c4ae39d"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski--line-spacing",
@@ -1053,7 +1053,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7"
+        "verifiedHash": "365a01faf2dc52d80b0a99dc4faf205494a18b52bfa135df058ba1130c4ae39d"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski--margins",
@@ -1082,7 +1082,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7"
+        "verifiedHash": "365a01faf2dc52d80b0a99dc4faf205494a18b52bfa135df058ba1130c4ae39d"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-mf-doktorski": [
@@ -1110,7 +1110,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-doktorski--font-size",
@@ -1136,7 +1136,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-doktorski--line-spacing",
@@ -1160,7 +1160,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-feit-seminarski": [
@@ -1190,7 +1190,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-feit-seminarski--font-size",
@@ -1216,7 +1216,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-feit-seminarski--line-spacing",
@@ -1240,7 +1240,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-feit-doktorski": [
@@ -1268,7 +1268,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-feit-doktorski--font-size",
@@ -1294,7 +1294,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-feit-doktorski--line-spacing",
@@ -1318,7 +1318,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-tmf-seminarski": [
@@ -1348,7 +1348,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-tmf-seminarski--font-size",
@@ -1374,7 +1374,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-tmf-seminarski--line-spacing",
@@ -1398,7 +1398,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-tmf-doktorski": [
@@ -1426,7 +1426,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-tmf-doktorski--font-size",
@@ -1452,7 +1452,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-tmf-doktorski--line-spacing",
@@ -1476,7 +1476,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-pf-seminarski": [
@@ -1506,7 +1506,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pf-seminarski--font-size",
@@ -1532,7 +1532,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pf-seminarski--line-spacing",
@@ -1556,7 +1556,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-pf-doktorski": [
@@ -1584,7 +1584,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pf-doktorski--font-size",
@@ -1610,7 +1610,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pf-doktorski--line-spacing",
@@ -1634,7 +1634,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-pfsko-seminarski": [
@@ -1664,7 +1664,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-seminarski--font-size",
@@ -1690,7 +1690,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-seminarski--line-spacing",
@@ -1714,7 +1714,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-pfsko-doktorski": [
@@ -1742,7 +1742,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-doktorski--font-size",
@@ -1768,7 +1768,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-doktorski--line-spacing",
@@ -1792,7 +1792,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-stomfak-seminarski": [
@@ -1822,7 +1822,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-seminarski--font-size",
@@ -1848,7 +1848,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-seminarski--line-spacing",
@@ -1872,7 +1872,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-stomfak-doktorski": [
@@ -1900,7 +1900,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-doktorski--font-size",
@@ -1926,7 +1926,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-doktorski--line-spacing",
@@ -1950,7 +1950,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fvm-seminarski": [
@@ -1980,7 +1980,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fvm-seminarski--font-size",
@@ -2006,7 +2006,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fvm-seminarski--line-spacing",
@@ -2030,7 +2030,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fvm-doktorski": [
@@ -2058,7 +2058,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fvm-doktorski--font-size",
@@ -2084,7 +2084,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fvm-doktorski--line-spacing",
@@ -2108,7 +2108,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fdtme-seminarski": [
@@ -2138,7 +2138,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-seminarski--font-size",
@@ -2164,7 +2164,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-seminarski--line-spacing",
@@ -2188,7 +2188,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fdtme-doktorski": [
@@ -2216,7 +2216,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-doktorski--font-size",
@@ -2242,7 +2242,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-doktorski--line-spacing",
@@ -2266,7 +2266,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-ff-seminarski": [
@@ -2294,7 +2294,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "25d32fa8b8ad2094b812f5c1623bbd0437c25911e1884989c6a03dd4c6904210"
+        "verifiedHash": "9d9caf6297dfcd99d4b8f3638a71327c8e3225a78395fdfdeefaa7cf861199c9"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-seminarski--font-size",
@@ -2320,7 +2320,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "25d32fa8b8ad2094b812f5c1623bbd0437c25911e1884989c6a03dd4c6904210"
+        "verifiedHash": "9d9caf6297dfcd99d4b8f3638a71327c8e3225a78395fdfdeefaa7cf861199c9"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-seminarski--line-spacing",
@@ -2344,7 +2344,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "25d32fa8b8ad2094b812f5c1623bbd0437c25911e1884989c6a03dd4c6904210"
+        "verifiedHash": "9d9caf6297dfcd99d4b8f3638a71327c8e3225a78395fdfdeefaa7cf861199c9"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-seminarski--margins",
@@ -2373,7 +2373,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "25d32fa8b8ad2094b812f5c1623bbd0437c25911e1884989c6a03dd4c6904210"
+        "verifiedHash": "9d9caf6297dfcd99d4b8f3638a71327c8e3225a78395fdfdeefaa7cf861199c9"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-ff-diplomski": [
@@ -2401,7 +2401,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "f34cffab9d8369736c2ccf58d28023abdc580cee868b9eb12fa924a6f99f11d5"
+        "verifiedHash": "5528d798dd2e4ea1e767d0064504317df002b1c64cdcb498c4b2c2addb1617ff"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-diplomski--font-size",
@@ -2427,7 +2427,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "f34cffab9d8369736c2ccf58d28023abdc580cee868b9eb12fa924a6f99f11d5"
+        "verifiedHash": "5528d798dd2e4ea1e767d0064504317df002b1c64cdcb498c4b2c2addb1617ff"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-diplomski--line-spacing",
@@ -2451,7 +2451,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "f34cffab9d8369736c2ccf58d28023abdc580cee868b9eb12fa924a6f99f11d5"
+        "verifiedHash": "5528d798dd2e4ea1e767d0064504317df002b1c64cdcb498c4b2c2addb1617ff"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-diplomski--margins",
@@ -2480,7 +2480,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "f34cffab9d8369736c2ccf58d28023abdc580cee868b9eb12fa924a6f99f11d5"
+        "verifiedHash": "5528d798dd2e4ea1e767d0064504317df002b1c64cdcb498c4b2c2addb1617ff"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-ff-specijalisticki": [
@@ -2508,7 +2508,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "1955db2a67ad360f26663c0f97962f765c35d802ffd77a62627f97e67c20c141"
+        "verifiedHash": "aaf6f7f9c69852b8d26fbba464ded70220a9c92a239d1ec4483064211a33a755"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-specijalisticki--font-size",
@@ -2534,7 +2534,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "1955db2a67ad360f26663c0f97962f765c35d802ffd77a62627f97e67c20c141"
+        "verifiedHash": "aaf6f7f9c69852b8d26fbba464ded70220a9c92a239d1ec4483064211a33a755"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-specijalisticki--line-spacing",
@@ -2558,7 +2558,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "1955db2a67ad360f26663c0f97962f765c35d802ffd77a62627f97e67c20c141"
+        "verifiedHash": "aaf6f7f9c69852b8d26fbba464ded70220a9c92a239d1ec4483064211a33a755"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-specijalisticki--margins",
@@ -2587,7 +2587,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "1955db2a67ad360f26663c0f97962f765c35d802ffd77a62627f97e67c20c141"
+        "verifiedHash": "aaf6f7f9c69852b8d26fbba464ded70220a9c92a239d1ec4483064211a33a755"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-ff-doktorski": [
@@ -2615,7 +2615,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-doktorski--font-size",
@@ -2641,7 +2641,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ff-doktorski--line-spacing",
@@ -2665,7 +2665,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fzf-seminarski": [
@@ -2695,7 +2695,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fzf-seminarski--font-size",
@@ -2721,7 +2721,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fzf-seminarski--line-spacing",
@@ -2745,7 +2745,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fzf-doktorski": [
@@ -2773,7 +2773,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fzf-doktorski--font-size",
@@ -2799,7 +2799,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fzf-doktorski--line-spacing",
@@ -2823,7 +2823,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fznh-seminarski": [
@@ -2853,7 +2853,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-seminarski--font-size",
@@ -2879,7 +2879,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-seminarski--line-spacing",
@@ -2903,7 +2903,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fznh-diplomski": [
@@ -2932,7 +2932,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "98202dd642ca240eb9270e6ec2718d0cf2d86f7f3cf3d8caa659bfd0b3b47aa1"
+        "verifiedHash": "71eb911d30b8e2fcdb6c196048fc5abc4881ff5fc0ebf6f9abc0b73eec9db7f3"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-diplomski--font-size",
@@ -2958,7 +2958,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "98202dd642ca240eb9270e6ec2718d0cf2d86f7f3cf3d8caa659bfd0b3b47aa1"
+        "verifiedHash": "71eb911d30b8e2fcdb6c196048fc5abc4881ff5fc0ebf6f9abc0b73eec9db7f3"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-diplomski--line-spacing",
@@ -2982,7 +2982,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "98202dd642ca240eb9270e6ec2718d0cf2d86f7f3cf3d8caa659bfd0b3b47aa1"
+        "verifiedHash": "71eb911d30b8e2fcdb6c196048fc5abc4881ff5fc0ebf6f9abc0b73eec9db7f3"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-diplomski--margins",
@@ -3011,7 +3011,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "98202dd642ca240eb9270e6ec2718d0cf2d86f7f3cf3d8caa659bfd0b3b47aa1"
+        "verifiedHash": "71eb911d30b8e2fcdb6c196048fc5abc4881ff5fc0ebf6f9abc0b73eec9db7f3"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fznh-doktorski": [
@@ -3039,7 +3039,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-doktorski--font-size",
@@ -3065,7 +3065,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-doktorski--line-spacing",
@@ -3089,7 +3089,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-flu-seminarski": [
@@ -3119,7 +3119,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-seminarski--font-size",
@@ -3145,7 +3145,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-seminarski--line-spacing",
@@ -3169,7 +3169,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-flu-diplomski": [
@@ -3197,7 +3197,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7"
+        "verifiedHash": "c7616587999c479527e60da17d357c7652f524fb2400bb30573d7b6d8218f503"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-diplomski--font-size",
@@ -3223,7 +3223,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7"
+        "verifiedHash": "c7616587999c479527e60da17d357c7652f524fb2400bb30573d7b6d8218f503"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-diplomski--line-spacing",
@@ -3247,7 +3247,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7"
+        "verifiedHash": "c7616587999c479527e60da17d357c7652f524fb2400bb30573d7b6d8218f503"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-diplomski--margins",
@@ -3276,7 +3276,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7"
+        "verifiedHash": "c7616587999c479527e60da17d357c7652f524fb2400bb30573d7b6d8218f503"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-flu-doktorski": [
@@ -3304,7 +3304,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-doktorski--font-size",
@@ -3330,7 +3330,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-doktorski--line-spacing",
@@ -3354,7 +3354,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fmu-seminarski": [
@@ -3384,7 +3384,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fmu-seminarski--font-size",
@@ -3410,7 +3410,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fmu-seminarski--line-spacing",
@@ -3434,7 +3434,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fmu-doktorski": [
@@ -3462,7 +3462,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fmu-doktorski--font-size",
@@ -3488,7 +3488,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fmu-doktorski--line-spacing",
@@ -3512,7 +3512,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fdu-seminarski": [
@@ -3542,7 +3542,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdu-seminarski--font-size",
@@ -3568,7 +3568,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdu-seminarski--line-spacing",
@@ -3592,7 +3592,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-fdu-doktorski": [
@@ -3620,7 +3620,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdu-doktorski--font-size",
@@ -3646,7 +3646,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdu-doktorski--line-spacing",
@@ -3670,7 +3670,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-pmf-seminarski": [
@@ -3700,7 +3700,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pmf-seminarski--font-size",
@@ -3726,7 +3726,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pmf-seminarski--line-spacing",
@@ -3750,7 +3750,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-pmf-doktorski": [
@@ -3778,7 +3778,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pmf-doktorski--font-size",
@@ -3804,7 +3804,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pmf-doktorski--line-spacing",
@@ -3828,7 +3828,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-medf-seminarski": [
@@ -3858,7 +3858,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-medf-seminarski--font-size",
@@ -3884,7 +3884,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-medf-seminarski--line-spacing",
@@ -3908,7 +3908,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-medf-doktorski": [
@@ -3942,7 +3942,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b7d11f98a63034ea9f34f7ddf413ff9dfb911f4867fba345c3e8f8ed5249075b"
+        "verifiedHash": "3385f7f8ff85480fe81f76f9a1675c89f69cae5489ada0f59abc943b8faf409c"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-medf-doktorski--font-size",
@@ -3968,7 +3968,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b7d11f98a63034ea9f34f7ddf413ff9dfb911f4867fba345c3e8f8ed5249075b"
+        "verifiedHash": "3385f7f8ff85480fe81f76f9a1675c89f69cae5489ada0f59abc943b8faf409c"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-medf-doktorski--line-spacing",
@@ -3992,7 +3992,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b7d11f98a63034ea9f34f7ddf413ff9dfb911f4867fba345c3e8f8ed5249075b"
+        "verifiedHash": "3385f7f8ff85480fe81f76f9a1675c89f69cae5489ada0f59abc943b8faf409c"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-medf-doktorski--margins",
@@ -4021,7 +4021,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "b7d11f98a63034ea9f34f7ddf413ff9dfb911f4867fba345c3e8f8ed5249075b"
+        "verifiedHash": "3385f7f8ff85480fe81f76f9a1675c89f69cae5489ada0f59abc943b8faf409c"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-sf-seminarski": [
@@ -4051,7 +4051,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sf-seminarski--font-size",
@@ -4077,7 +4077,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sf-seminarski--line-spacing",
@@ -4101,7 +4101,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-sf-doktorski": [
@@ -4129,7 +4129,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sf-doktorski--font-size",
@@ -4155,7 +4155,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sf-doktorski--line-spacing",
@@ -4179,7 +4179,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-ffosz-seminarski": [
@@ -4209,7 +4209,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-seminarski--font-size",
@@ -4235,7 +4235,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-seminarski--line-spacing",
@@ -4259,7 +4259,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-ffosz-doktorski": [
@@ -4287,7 +4287,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-doktorski--font-size",
@@ -4313,7 +4313,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-doktorski--line-spacing",
@@ -4337,7 +4337,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-finki-seminarski": [
@@ -4367,7 +4367,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-finki-seminarski--font-size",
@@ -4393,7 +4393,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-finki-seminarski--line-spacing",
@@ -4417,7 +4417,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-finki-doktorski": [
@@ -4445,7 +4445,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-finki-doktorski--font-size",
@@ -4471,7 +4471,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-finki-doktorski--line-spacing",
@@ -4495,7 +4495,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-flf-seminarski": [
@@ -4525,7 +4525,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-seminarski--font-size",
@@ -4551,7 +4551,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-seminarski--line-spacing",
@@ -4575,7 +4575,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "741beb4a53b812883a2d090d7c412eaa729cd6a1e6b924015e957498b469723c"
+        "verifiedHash": "8d4cefd60af345678dcaa97d7fa6703764b7b40a51eb2821b9159412872730fe"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-flf-diplomski": [
@@ -4603,7 +4603,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6"
+        "verifiedHash": "55a7c688bcffd8576d80e1feecfc04ef0fa2e25eb3dd774148f60681507b3e9c"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-diplomski--font-size",
@@ -4629,7 +4629,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6"
+        "verifiedHash": "55a7c688bcffd8576d80e1feecfc04ef0fa2e25eb3dd774148f60681507b3e9c"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-diplomski--line-spacing",
@@ -4653,7 +4653,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6"
+        "verifiedHash": "55a7c688bcffd8576d80e1feecfc04ef0fa2e25eb3dd774148f60681507b3e9c"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-diplomski--margins",
@@ -4682,7 +4682,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6"
+        "verifiedHash": "55a7c688bcffd8576d80e1feecfc04ef0fa2e25eb3dd774148f60681507b3e9c"
       }
     ],
     "mk-univerzitet-sv-kiril-i-metodij-flf-doktorski": [
@@ -4710,7 +4710,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-doktorski--font-size",
@@ -4736,7 +4736,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       },
       {
         "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-doktorski--line-spacing",
@@ -4760,7 +4760,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "247b9b60fc11069fe5596dc88f942159039564faf751a6dce775325625545c2a"
+        "verifiedHash": "213bf2c98ee8c02251b26917c785db3fdeba2e3f7b341a17beac38991d1a9732"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-sve-diplomski": [
@@ -4788,7 +4788,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-diplomski--font-size",
@@ -4814,7 +4814,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-diplomski--line-spacing",
@@ -4838,7 +4838,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-diplomski--margins",
@@ -4867,7 +4867,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-sve-specijalisticki": [
@@ -4895,7 +4895,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-specijalisticki--font-size",
@@ -4921,7 +4921,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-specijalisticki--line-spacing",
@@ -4945,7 +4945,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-specijalisticki--margins",
@@ -4974,7 +4974,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-sve-doktorski": [
@@ -5002,7 +5002,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-doktorski--font-size",
@@ -5028,7 +5028,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-doktorski--line-spacing",
@@ -5052,7 +5052,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-sve-doktorski--margins",
@@ -5081,7 +5081,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ef-diplomski": [
@@ -5109,7 +5109,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-diplomski--font-size",
@@ -5135,7 +5135,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-diplomski--line-spacing",
@@ -5159,7 +5159,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-diplomski--margins",
@@ -5188,7 +5188,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ef-specijalisticki": [
@@ -5216,7 +5216,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-specijalisticki--font-size",
@@ -5242,7 +5242,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-specijalisticki--line-spacing",
@@ -5266,7 +5266,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-specijalisticki--margins",
@@ -5295,7 +5295,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ef-doktorski": [
@@ -5323,7 +5323,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-doktorski--font-size",
@@ -5349,7 +5349,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-doktorski--line-spacing",
@@ -5373,7 +5373,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ef-doktorski--margins",
@@ -5402,7 +5402,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-etf-diplomski": [
@@ -5430,7 +5430,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-diplomski--font-size",
@@ -5456,7 +5456,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-diplomski--line-spacing",
@@ -5480,7 +5480,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-diplomski--margins",
@@ -5509,7 +5509,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-etf-specijalisticki": [
@@ -5537,7 +5537,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-specijalisticki--font-size",
@@ -5563,7 +5563,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-specijalisticki--line-spacing",
@@ -5587,7 +5587,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-specijalisticki--margins",
@@ -5616,7 +5616,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-etf-doktorski": [
@@ -5644,7 +5644,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-doktorski--font-size",
@@ -5670,7 +5670,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-doktorski--line-spacing",
@@ -5694,7 +5694,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-etf-doktorski--margins",
@@ -5723,7 +5723,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fa-diplomski": [
@@ -5751,7 +5751,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-diplomski--font-size",
@@ -5777,7 +5777,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-diplomski--line-spacing",
@@ -5801,7 +5801,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-diplomski--margins",
@@ -5830,7 +5830,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fa-specijalisticki": [
@@ -5858,7 +5858,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-specijalisticki--font-size",
@@ -5884,7 +5884,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-specijalisticki--line-spacing",
@@ -5908,7 +5908,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-specijalisticki--margins",
@@ -5937,7 +5937,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fa-doktorski": [
@@ -5965,7 +5965,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-doktorski--font-size",
@@ -5991,7 +5991,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-doktorski--line-spacing",
@@ -6015,7 +6015,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fa-doktorski--margins",
@@ -6044,7 +6044,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ff-diplomski": [
@@ -6072,7 +6072,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-diplomski--font-size",
@@ -6098,7 +6098,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-diplomski--line-spacing",
@@ -6122,7 +6122,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-diplomski--margins",
@@ -6151,7 +6151,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ff-specijalisticki": [
@@ -6179,7 +6179,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-specijalisticki--font-size",
@@ -6205,7 +6205,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-specijalisticki--line-spacing",
@@ -6229,7 +6229,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-specijalisticki--margins",
@@ -6258,7 +6258,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ff-doktorski": [
@@ -6286,7 +6286,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-doktorski--font-size",
@@ -6312,7 +6312,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-doktorski--line-spacing",
@@ -6336,7 +6336,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ff-doktorski--margins",
@@ -6365,7 +6365,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fi-diplomski": [
@@ -6393,7 +6393,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-diplomski--font-size",
@@ -6419,7 +6419,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-diplomski--line-spacing",
@@ -6443,7 +6443,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-diplomski--margins",
@@ -6472,7 +6472,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fi-specijalisticki": [
@@ -6500,7 +6500,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-specijalisticki--font-size",
@@ -6526,7 +6526,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-specijalisticki--line-spacing",
@@ -6550,7 +6550,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-specijalisticki--margins",
@@ -6579,7 +6579,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fi-doktorski": [
@@ -6607,7 +6607,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-doktorski--font-size",
@@ -6633,7 +6633,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-doktorski--line-spacing",
@@ -6657,7 +6657,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fi-doktorski--margins",
@@ -6686,7 +6686,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fmn-diplomski": [
@@ -6714,7 +6714,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-diplomski--font-size",
@@ -6740,7 +6740,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-diplomski--line-spacing",
@@ -6764,7 +6764,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-diplomski--margins",
@@ -6793,7 +6793,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fmn-specijalisticki": [
@@ -6821,7 +6821,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-specijalisticki--font-size",
@@ -6847,7 +6847,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-specijalisticki--line-spacing",
@@ -6871,7 +6871,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-specijalisticki--margins",
@@ -6900,7 +6900,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fmn-doktorski": [
@@ -6928,7 +6928,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-doktorski--font-size",
@@ -6954,7 +6954,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-doktorski--line-spacing",
@@ -6978,7 +6978,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fmn-doktorski--margins",
@@ -7007,7 +7007,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fon-diplomski": [
@@ -7035,7 +7035,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-diplomski--font-size",
@@ -7061,7 +7061,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-diplomski--line-spacing",
@@ -7085,7 +7085,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-diplomski--margins",
@@ -7114,7 +7114,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fon-specijalisticki": [
@@ -7142,7 +7142,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-specijalisticki--font-size",
@@ -7168,7 +7168,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-specijalisticki--line-spacing",
@@ -7192,7 +7192,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-specijalisticki--margins",
@@ -7221,7 +7221,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fon-doktorski": [
@@ -7249,7 +7249,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-doktorski--font-size",
@@ -7275,7 +7275,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-doktorski--line-spacing",
@@ -7299,7 +7299,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fon-doktorski--margins",
@@ -7328,7 +7328,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fptn-diplomski": [
@@ -7356,7 +7356,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-diplomski--font-size",
@@ -7382,7 +7382,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-diplomski--line-spacing",
@@ -7406,7 +7406,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-diplomski--margins",
@@ -7435,7 +7435,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fptn-specijalisticki": [
@@ -7463,7 +7463,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-specijalisticki--font-size",
@@ -7489,7 +7489,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-specijalisticki--line-spacing",
@@ -7513,7 +7513,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-specijalisticki--margins",
@@ -7542,7 +7542,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-fptn-doktorski": [
@@ -7570,7 +7570,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-doktorski--font-size",
@@ -7596,7 +7596,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-doktorski--line-spacing",
@@ -7620,7 +7620,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-fptn-doktorski--margins",
@@ -7649,7 +7649,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ftbl-diplomski": [
@@ -7677,7 +7677,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-diplomski--font-size",
@@ -7703,7 +7703,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-diplomski--line-spacing",
@@ -7727,7 +7727,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-diplomski--margins",
@@ -7756,7 +7756,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ftbl-specijalisticki": [
@@ -7784,7 +7784,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-specijalisticki--font-size",
@@ -7810,7 +7810,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-specijalisticki--line-spacing",
@@ -7834,7 +7834,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-specijalisticki--margins",
@@ -7863,7 +7863,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ftbl-doktorski": [
@@ -7891,7 +7891,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-doktorski--font-size",
@@ -7917,7 +7917,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-doktorski--line-spacing",
@@ -7941,7 +7941,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ftbl-doktorski--margins",
@@ -7970,7 +7970,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-la-diplomski": [
@@ -7998,7 +7998,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-diplomski--font-size",
@@ -8024,7 +8024,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-diplomski--line-spacing",
@@ -8048,7 +8048,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-diplomski--margins",
@@ -8077,7 +8077,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-la-specijalisticki": [
@@ -8105,7 +8105,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-specijalisticki--font-size",
@@ -8131,7 +8131,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-specijalisticki--line-spacing",
@@ -8155,7 +8155,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-specijalisticki--margins",
@@ -8184,7 +8184,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-la-doktorski": [
@@ -8212,7 +8212,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-doktorski--font-size",
@@ -8238,7 +8238,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-doktorski--line-spacing",
@@ -8262,7 +8262,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-la-doktorski--margins",
@@ -8291,7 +8291,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ma-diplomski": [
@@ -8319,7 +8319,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-diplomski--font-size",
@@ -8345,7 +8345,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-diplomski--line-spacing",
@@ -8369,7 +8369,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-diplomski--margins",
@@ -8398,7 +8398,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ma-specijalisticki": [
@@ -8426,7 +8426,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-specijalisticki--font-size",
@@ -8452,7 +8452,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-specijalisticki--line-spacing",
@@ -8476,7 +8476,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-specijalisticki--margins",
@@ -8505,7 +8505,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ma-doktorski": [
@@ -8533,7 +8533,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-doktorski--font-size",
@@ -8559,7 +8559,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-doktorski--line-spacing",
@@ -8583,7 +8583,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ma-doktorski--margins",
@@ -8612,7 +8612,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-mf-diplomski": [
@@ -8640,7 +8640,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-diplomski--font-size",
@@ -8666,7 +8666,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-diplomski--line-spacing",
@@ -8690,7 +8690,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-diplomski--margins",
@@ -8719,7 +8719,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-mf-specijalisticki": [
@@ -8747,7 +8747,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-specijalisticki--font-size",
@@ -8773,7 +8773,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-specijalisticki--line-spacing",
@@ -8797,7 +8797,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-specijalisticki--margins",
@@ -8826,7 +8826,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-mf-doktorski": [
@@ -8854,7 +8854,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-doktorski--font-size",
@@ -8880,7 +8880,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-doktorski--line-spacing",
@@ -8904,7 +8904,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-mf-doktorski--margins",
@@ -8933,7 +8933,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-pf-diplomski": [
@@ -8961,7 +8961,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-diplomski--font-size",
@@ -8987,7 +8987,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-diplomski--line-spacing",
@@ -9011,7 +9011,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-diplomski--margins",
@@ -9040,7 +9040,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-pf-specijalisticki": [
@@ -9068,7 +9068,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-specijalisticki--font-size",
@@ -9094,7 +9094,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-specijalisticki--line-spacing",
@@ -9118,7 +9118,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-specijalisticki--margins",
@@ -9147,7 +9147,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-pf-doktorski": [
@@ -9175,7 +9175,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-doktorski--font-size",
@@ -9201,7 +9201,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-doktorski--line-spacing",
@@ -9225,7 +9225,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-pf-doktorski--margins",
@@ -9254,7 +9254,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ttf-diplomski": [
@@ -9282,7 +9282,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-diplomski--font-size",
@@ -9308,7 +9308,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-diplomski--line-spacing",
@@ -9332,7 +9332,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-diplomski--margins",
@@ -9361,7 +9361,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ttf-specijalisticki": [
@@ -9389,7 +9389,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-specijalisticki--font-size",
@@ -9415,7 +9415,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-specijalisticki--line-spacing",
@@ -9439,7 +9439,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-specijalisticki--margins",
@@ -9468,7 +9468,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-ttf-doktorski": [
@@ -9496,7 +9496,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-doktorski--font-size",
@@ -9522,7 +9522,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-doktorski--line-spacing",
@@ -9546,7 +9546,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-ttf-doktorski--margins",
@@ -9575,7 +9575,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-zf-diplomski": [
@@ -9603,7 +9603,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-diplomski--font-size",
@@ -9629,7 +9629,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-diplomski--line-spacing",
@@ -9653,7 +9653,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-diplomski--margins",
@@ -9682,7 +9682,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-zf-specijalisticki": [
@@ -9710,7 +9710,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-specijalisticki--font-size",
@@ -9736,7 +9736,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-specijalisticki--line-spacing",
@@ -9760,7 +9760,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-specijalisticki--margins",
@@ -9789,7 +9789,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-goce-delcev-stip-zf-doktorski": [
@@ -9817,7 +9817,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-doktorski--font-size",
@@ -9843,7 +9843,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-doktorski--line-spacing",
@@ -9867,7 +9867,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       },
       {
         "ruleId": "mk-univerzitet-goce-delcev-stip-zf-doktorski--margins",
@@ -9896,7 +9896,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "6462edac5aec726f80a6fa29ce2e31fea4463c215f85612784906afc6de7c7ed"
+        "verifiedHash": "8b833aeb77fdf9f902601316e06972fb2a77ce688313db74ffc60388ef6a7fda"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-sve-diplomski": [
@@ -9924,7 +9924,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-sve-diplomski--font-size",
@@ -9950,7 +9950,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-sve-diplomski--line-spacing",
@@ -9974,7 +9974,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-diplomski": [
@@ -10002,7 +10002,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-diplomski--font-size",
@@ -10028,7 +10028,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-diplomski--line-spacing",
@@ -10052,7 +10052,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-praven-fakultet-diplomski": [
@@ -10080,7 +10080,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-praven-fakultet-diplomski--font-size",
@@ -10106,7 +10106,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-praven-fakultet-diplomski--line-spacing",
@@ -10130,7 +10130,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski": [
@@ -10158,7 +10158,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski--font-size",
@@ -10184,7 +10184,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski--line-spacing",
@@ -10208,7 +10208,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski": [
@@ -10236,7 +10236,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski--font-size",
@@ -10262,7 +10262,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski--line-spacing",
@@ -10286,7 +10286,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski": [
@@ -10314,7 +10314,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski--font-size",
@@ -10340,7 +10340,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski--line-spacing",
@@ -10364,7 +10364,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski": [
@@ -10392,7 +10392,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski--font-size",
@@ -10418,7 +10418,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski--line-spacing",
@@ -10442,7 +10442,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski": [
@@ -10470,7 +10470,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski--font-size",
@@ -10496,7 +10496,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       },
       {
         "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski--line-spacing",
@@ -10520,7 +10520,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
+        "verifiedHash": "94c07943a0e738e5d73a10e971c29b2e62c9f5d0fb9019c7decda27f48a89d9a"
       }
     ],
     "mk-evropski-univerzitet-sve-diplomski": [
@@ -10548,7 +10548,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-sve-diplomski--font-size",
@@ -10574,7 +10574,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-sve-diplomski--line-spacing",
@@ -10598,7 +10598,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-evropski-univerzitet-fad-misija-diplomski": [
@@ -10626,7 +10626,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fad-misija-diplomski--font-size",
@@ -10652,7 +10652,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fad-misija-diplomski--line-spacing",
@@ -10676,7 +10676,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-evropski-univerzitet-fdk-misija-diplomski": [
@@ -10704,7 +10704,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fdk-misija-diplomski--font-size",
@@ -10730,7 +10730,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fdk-misija-diplomski--line-spacing",
@@ -10754,7 +10754,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-evropski-univerzitet-fen-misija-diplomski": [
@@ -10782,7 +10782,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fen-misija-diplomski--font-size",
@@ -10808,7 +10808,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fen-misija-diplomski--line-spacing",
@@ -10832,7 +10832,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-evropski-univerzitet-fi-misija-diplomski": [
@@ -10860,7 +10860,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fi-misija-diplomski--font-size",
@@ -10886,7 +10886,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fi-misija-diplomski--line-spacing",
@@ -10910,7 +10910,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-evropski-univerzitet-fpn-misija-diplomski": [
@@ -10938,7 +10938,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fpn-misija-diplomski--font-size",
@@ -10964,7 +10964,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fpn-misija-diplomski--line-spacing",
@@ -10988,7 +10988,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-evropski-univerzitet-fs-misija-diplomski": [
@@ -11016,7 +11016,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fs-misija-diplomski--font-size",
@@ -11042,7 +11042,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       },
       {
         "ruleId": "mk-evropski-univerzitet-fs-misija-diplomski--line-spacing",
@@ -11066,7 +11066,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3"
+        "verifiedHash": "ca9d39bdc6f306305b52b93ba2695fc809db24e5e3e66fe77ea7908e7b64cf2c"
       }
     ],
     "mk-pvopubs-euro-koledz-specijalisticki": [
@@ -11094,7 +11094,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "0ba73f3c853c34df73deb51c3ef25601b978fef0a710c3bd320f9edb1da4c248"
+        "verifiedHash": "c78478a39338859ca90bf7bc52b13d221eb73ac3944dc69eae8ccc7b14fe68d5"
       },
       {
         "ruleId": "mk-pvopubs-euro-koledz-specijalisticki--font-size",
@@ -11120,7 +11120,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "0ba73f3c853c34df73deb51c3ef25601b978fef0a710c3bd320f9edb1da4c248"
+        "verifiedHash": "c78478a39338859ca90bf7bc52b13d221eb73ac3944dc69eae8ccc7b14fe68d5"
       },
       {
         "ruleId": "mk-pvopubs-euro-koledz-specijalisticki--line-spacing",
@@ -11144,7 +11144,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "0ba73f3c853c34df73deb51c3ef25601b978fef0a710c3bd320f9edb1da4c248"
+        "verifiedHash": "c78478a39338859ca90bf7bc52b13d221eb73ac3944dc69eae8ccc7b14fe68d5"
       },
       {
         "ruleId": "mk-pvopubs-euro-koledz-specijalisticki--margins",
@@ -11173,7 +11173,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "0ba73f3c853c34df73deb51c3ef25601b978fef0a710c3bd320f9edb1da4c248"
+        "verifiedHash": "c78478a39338859ca90bf7bc52b13d221eb73ac3944dc69eae8ccc7b14fe68d5"
       }
     ]
   }

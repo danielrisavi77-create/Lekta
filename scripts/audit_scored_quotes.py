@@ -528,6 +528,10 @@ def document_text(rel_path: str) -> str:
     path = os.path.join(ROOT, rel_path.replace("/", os.sep))
     if os.path.exists(path) and path.lower().endswith((".html", ".htm")):
         text = html_text(path)
+    elif os.path.exists(path) and path.lower().endswith(".txt"):
+        # Tekst sluzbenog dokumenta umjesto datoteke (scripts/svijet/tekst.mts).
+        with open(path, encoding="utf-8") as fh:
+            text = squash(fh.read().replace("\f", " "))
     elif os.path.exists(path) and path.lower().endswith(".doc"):
         text = doc97_text(path)
     elif os.path.exists(path) and path.lower().endswith(".docx"):

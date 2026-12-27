@@ -1,0 +1,499 @@
+SVEUČILIŠTA U MOSTARU
+
+AGRONOMSKI I PREHRAMBENO-TEHNOLOŠKI FAKULTET
+
+NAPUTAK ZA PRIJAVU, IZRADU I OBRANU DIPLOMSKOG RADA
+
+Diplomski studij završava izradom i javnom obranom diplomskog rada, a pristupa mu student/ica koji je položio/la ispite i ispunio druge obveze sadržane u nastavnom planu i programu studija.
+
+Diplomski rad je samostalan istraživački ili pregledni rad koji, po težini i opsegu zadatka mora biti takav da ga student/ica može izraditi najdulje za jedan semestar i ima opterećenje studenta u vrijednosti 18 ili 20 ili 27 ECTS (ovisno o studiju).
+
+Izradom i obranom diplomskog rada student/ica dokazuje da je osposobljen/a primjenjivati znanja stečena tijekom studija, korištenje stručnom i znanstvenom literaturom, rješavanje zadanog problema odgovarajućom metodom, pri tome koristeći znanja i vještine stečene tijekom studija koja uključuju instrumentalne i druge istraživacke metode, te uspoređuje rezultate s literaturnim podacima. Teorijski ili praktični istraživacki dio kojeg student/ica obrađuje u diplomskom radu ne mora biti izvorni rad.
+
+Diplomski se rad ocjenjuje i čuva kao dokument od vrijednosti.
+
+Temu diplomskog rada student/ica prijavljuje najkasnije u prvom mjesecu zadnjeg semestra u posljednjoj godini programa studija. Student/ica može prijaviti temu za diplomski rad iz bilo kojeg kolegija, kojeg je slušao, a tema može biti povezana i sa istraživanjima kroz studentsku praksu. Ako to ne učini do navedenog termina Povjerenstvo za diplomske radove mu dodjeljuje temu i mentora.
+
+Temu diplomskog rada student/ica dogovara s nastavnikom kolegija na koji se tema pretežito odnosi. Predmetni nastavnik/ica predlaže voditelja, te povjerenstvo za ocjenu i obranu diplomskog rada koje se sastoji od predsjednika i dva člana. Voditelj upućuje studenta/icu u metodologiju izrade diplomskog rada, postavljanje eksperimenata, način prikupljanja i obrade podataka, literaturu i na druge načine pomaže studentu/ici. O tomu i načinu izrade diplomskog rada voditelj obavještava članove povjerenstva za ocjenu i obranu diplomskog rada i upućuje studenta/icu na konzultacije s navedenim članovima.
+
+Prijava diplomskog rada upućuje se na odgovarajućoj tiskanici (Obr_MSc_2_Prijava_diplomskog_rada_APTF) u jednom primjerku popunjenoj u elektronskom obliku Povjerenstvu za diplomske radove. Povjerenstvo za diplomske radove može prijavu vratiti voditelju rada radi dorade naslova i obrazloženja teme ili izmjene voditelja ili članova povjerenstva za ocjenu i obranu diplomskog rada.
+
+Voditelj/ica može biti nastavnik u zvanju docenta ili u višem zvanju. Članovi povjerenstva za ocjenu i obranu diplomskog rada, osim nastavnika mogu biti suradnici u nastavi u zvanju doktora znanosti. Voditelji/ce ne mogu biti umirovljeni nastavnici.
+
+Tema diplomskog rada može biti na temelju vlastitih istraživanja ili može biti razrada nekog problema, teorijskog pitanja ili analiza slučaja iz prakse. Na temelju literature može se prijaviti samo tema koja do sada još nije sustavno obrađena. 
+
+Naslov diplomskog rada treba sa što manje riječi točno opisati njegov sadržaj, treba imati do 100 znakova s praznim mjestima. Potrebno je izbjegavati kratice i strane riječi. Latinska imena roda i vrsta treba pisati kurzivom (italic).
+
+Temeljna dokumentacijska kartica (Obr_MSc_4_Temeljna dokumentacijska kartica) sadrži osnovne bibliografske podatke (Prilog 1), te sažetak i ključne riječi. 
+
+Basic Documentation Card
+
+Ova stranica sadrži sve podatke iz temeljne dokumentacijske kartice prevedene na engleski jezik (Prilog 1). 
+
+Sažetak uključuje osnovne namjere, metode rada, rezultate i zaključke u maksimalno 200 riječi, bez citata, tablica i grafikona a piše se u jednom odlomku. Poslije sažetka navesti do pet ključnih riječi, odvojenih zarezom.
+
+Sadržaj je popis naslova poglavlja i potpoglavlja s brojem stranice na kojoj se nalazi.
+
+Ukoliko su u radu korištene kratice na posebnoj stranici treba navesti njihov popis i objašnjenje, koji se moraju smjestiti na početku rada prije Uvoda.
+
+Diplomski rad, u pravilu sastoji se od poglavlja: 
+
+uvoda s ciljem istraživanja
+
+pregleda literature
+
+materijala i metode rada,
+
+rezultata istraživanja i rasprave
+
+zaključka
+
+i popisa literature.
+
+U uvodu se opisuje problem i cilj istraživanja, te način rješavanja problema. Uvod daje odgovor na pitanje o čemu je riječ, što se i zašto istraživalo, te što je u tomu izvorno (opseg 1 - 2 stranice). U cilju navesti što se točno istraživanjem želi utvrditi. Prethodno se odredi hipoteza istraživanja o tome što se namjerava istraživanjem provjeriti i kakav se rezultat očekuje. Cilj istraživanja mora omogućiti provjeru hipoteze istraživanja. Cilj istraživanja može biti na kraju uvoda ili kao posebno potpoglavlje, a najbolje ga je definirati koristeći ponuđene glagole u infinitivu.
+
+U pregledu literature navodi se što je pojedini autor(i) ustanovio(li) o predmetu koji se istražuje navodeći samo prezime autora i godinu.
+
+Materijal i metode rada opisuju: članove pokusa ili tretiranja, ispitanike, metode prikupljanja, plan pokusa, osiguravaju ponovljivost, od načina postavljanja i provedbe do statističke analize podataka. Opisuju se i uvjeti izvođenja istraživanja, lokacija i vremenske prilike, sorte, sojevi, pasmine, varijable koje su praćene, analitičke i statističke metode. Navodi se i razdoblje kada je istraživanje provedeno. Ako je provedena metoda ankete ili intervjua navesti osnovni skup, tip uzorka
+
+Rezultati istraživanja pokazuju sve bitne podatke koji su istraživanjem utvrđeni na razumljiv način (pomoću tablica ili grafikona, slika).
+
+Rasprava je poglavlje o značenju rezultata. U raspravi se uspoređuju dobiveni rezultati s onima koje su dobili drugi autori. Mogu se navesti i pretpostavke i tumačenja zašto se nešto moglo dogoditi kako bi se dobio cjelovitiji odgovor na postavljeni problem (cilj istraživanja). Rezultate u raspravi ne ponavljati. Po potrebi se poglavlje Rezultati i Rasprava mogu objediniti u jedno poglavlje, ako će to pomoći boljem razumijevanju.
+
+U zaključku se daje kratki prikaz onoga što je istraživanjem dokazano. Daje se odgovor na postavljene ciljeve istraživanja. U zaključku ne iznositi tuđe stavove niti citirati, već iznijeti isključivo vlastitu prosudbu i moguće upute daljnjih istraživanja
+
+Popis literature je pregled svih autora (i njihovih djela) koji se spominju u diplomskom radu. U popisu literature se ne mogu biti radovi koji nisu citirani u tekstu. Literaturne izvore je potrebno urediti prema harvardskom stilu, sortirati po abecedi i numerirati, a ako su isti autori kronološki.
+
+Diplomski rad može biti i preglednog tipa i kao takav rad ima spoznajnu vrijednost jer daje cjeloviti pregled nekog problema/teme na osnovi već objavljenih radova i studija te zahtijeva proučavanje i analizu iscrpne literature. Korištena literatura obrađuje se tako da se tekst parafrazira, tj. opisuje vlastitim riječima, a po potrebi mogu se koristiti i izravni citati koji moraju biti jasno označeni navodnicima. Proučenu relevantnu literaturu potrebno je u radu izložiti organizirano - svojim riječima sintetizirati spoznaje te ih kritički obraditi. 
+
+Izrada preglednog diplomskog rada s jasno i konkretno definiranom temom podrazumijeva:
+
+	upoznavanje s domaćom i inozemnom literaturom koja je šire ili uže vezana uz zadanu temu ili problem (knjige i udžbenici, stručni i znanstveni članci različitih autora, relevantne web-stranice, monografije itd.), a analizirati minimalno 20 izvora literature značajnih za dogovorenu temu. 
+
+	analizu proučene literature s ciljem izbora relevantnih informacija i stavova, podataka i citata
+
+	sintezu proučenog materijala i organizaciju poglavlja prema logičnom redoslijedu.
+
+Ukratko - Poglavlja povezana s pitanjima na koje treba dati odgovor:
+
+Naslov 		- Što je glavna ideja?( Napomena: naslov razlikovati od teme)
+
+Uvod 		- O čemu je riječ, što će se i zašto istraživati?
+
+Hipoteze     	Kakav se rezultat očekuje? (vjerojatni ishod, temelj rješenja)
+
+Cilj istraživanja 	- Što se želi utvrditi? (sažeto i jasno: 1., 2., 3., ...)
+
+Pregled literature 	- Što se o tom problemu zna?
+
+Materijal 	- Na čemu, kada i gdje se istraživalo? (detaljno, kronološki)
+
+Metode 	- Kako se istraživalo? (laboratorijske, statističke -model?, svrha)
+
+Rezultati 	- Što se utvrdilo? (tablice, grafovi, ...)
+
+Rasprava 	- Što ti rezultati znače?
+
+Zaključak	- Osvrt na postavljene ciljeve i dobivene rezultate!
+
+Nastavnici imaju obvezu pomoći studentima u načinu pisanja literature, kao i citiranju u diplomskom radu.
+
+Pisanje rada
+
+Rad treba pisati na papiru formata A4, s marginama 3 cm lijevo, 2 cm desno, 2,5 cm gore i dolje) i zaglavljem i podnožjem 1,5 cm od ruba stranice. Tekst rada treba logično raščlaniti u odlomke. Stranice teksta trebaju biti postavljene uspravno. Iznimno, ako je potrebno, na nekim stranicama može tekst biti postavljen vodoravno, i to tako da lijevi rub položenog teksta odgovara donjem rubu uspravnog teksta. Svi dijelovi (prilozi) manji od A4 moraju se digitalizirati (skenirati ili fotografirati) i umetnuti u dokument kao slike, a veći presaviti na format A4.
+
+Preporučljiv opseg diplomskog rada je 20 - 50 stranica ispisanih jednostrano, ali bez naslovnica, sadržaja, popisa literature i priloga, numeracija se postavlja u donji desni kut, a polazi od stranice uvoda. 
+
+Stil pisanja                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+
+Diplomski rad piše se standardnim hrvatskim jezikom, gramatički, stilski i pravopisno točno. 
+
+Glagolsko vrijeme prošlo kada pišemo o svojim rezultatima (sažetak, materijal i metode rada, rezultati), a sadašnje kada pišemo o rezultatima drugih autora (uvod, rasprava). Lice, ako je moguće trebalo bi pisati bezlično, odnosno u trećem licu, npr. „..istraživanja su pokazala" ili „..  smatra se."
+
+Izgled teksta
+
+Za unos teksta koristi se font Times New Roman, veličine 12 pt, s obostranim poravnanjem, proreda 1,5 i razmakom između odlomaka 6 pt. Iza svake riječi dolazi prazno mjesto, crtica (-) je duža i piše se s razmacima, s obje strane npr. 10 - 15 literaturnih izvora, dok je spojnica (-) kraća i piše se bez razmaka npr. Hercegovačko-neretvanska županija. Kratice mjernih jedinica pišu se iza numeričke vrijednosti s jednim razmakom.
+
+Druga oblikovanja teksta upotrebljavaju se za:
+
+- tekst na koricama i naslovnoj stranici diplomskog rada: 16 pt
+
+- tekst temeljne dokumentacijske kartice: 10 pt, jednostruki prored
+
+- tekst sadržaja: 10 pt (naslov sadržaja: 12 pt)
+
+- naslove poglavlja (1. UVOD): 16 pt, podebljano, lijevo poravnanje; (na razdjelnim
+
+stranicama)
+
+- naslove potpoglavlja (2.1. , 2.3.1.): 14 pt; podebljano
+
+- tekst bilježaka, tekst zaglavlja i podnožja: 10 pt, jednostruki prored
+
+- tekst u tablicama i slikama: 10 ili 11 pt (po potrebi i manji), jednostruki prored, poravnanje prema potrebi.
+
+Sve ilustracije (slike i tablice) trebaju biti sastavljene i opisane razumljivo i bez čitanja teksta. Naslov tablice piše se iznad same tablice, a naslov slike ispod slike(kao i ostalih ilustracija). Svaka ilustracija mora imati oznaku (Tablica, Slika), broj i naslov (npr. „Tablica 7. Naslov tablice", „Slika 5. Naslov slike").
+
+Ako su preuzeti iz literature, naslovi slika i tablica moraju biti popraćeni odgovarajućim literaturnim citatom. Ako su preuzeti iz strane literature, sav tekst ilustracija potrebno je prevesti na hrvatski jezik. Ako je student autor tablica i ostalih ilustracija onda kao izvor navesti Vlastita izrada ili Izrada autora. Dimenzije tablica i slika ne smiju prelaziti rub margina, a na stranici se tablice i slike centriraju vodoravno. Treba izbjegavati okomite crte u tablicama, a vodoravnim odvajati tek zaglavlje tablice od ostalog dijela. Ako su potrebna dodatna pojašnjenja tablice, pišu se ispod tablice, fontom manje veličine, a slike u naslovu slike. 
+
+Naslov tablice piše se iznad tablice kako to prikazuje Tablica 1..
+
+Tablica 1. Mjesta kupnje svježeg povrća 
+
+ 	Frekvencija	Postotak (%)			Frekvencija	Postotak (%)	
+
+Supermarketi	77	47.5		Trgovina zdrave hrane	20	12.3	
+
+Tržnice 	59	36.4		Internet trgovina	2	1.2	
+
+Izravno od proizvođača	49	30.2		Sam/sama proizvodim	69	42.6	
+
+Lokalna trgovina	61	37.7		Ostalo (navesti što)	3	1.9	
+
+Izvor: … navesti izvor
+
+Nabrajanje
+
+Pri nabrajanju svaka stavka se piše malim početnim slovom. Na kraju rečenice (odnosno posljednjeg retka u nabrajanju) treba staviti točku, npr.:
+
+Homogenizacijom se postiže:
+
+- povećanje viskoznosti i poboljšanje konzistencije fermentiranog proizvoda
+
+- poboljšanje teksture gruša i smanjenje sinereze
+
+- puniji okus proizvoda i bjelja boja i
+
+- poboljšanje probavljivosti proizvoda.
+
+Citiranje
+
+Citirati se može izravno - koristeći navodnike i neizravno - prepričavanjem. Preporuča se neizravno citiranje.
+
+Citiranje jedan autor:
+
+Prema Ivankoviću (2020) klasifikacija je…
+
+Ili
+
+Klasifikacija je …(Ivanković, 2020).
+
+Citiranje -dva autora:
+
+…kako navode Ivanković i Lasić (2020) klasifikacija je…..
+
+Ili
+
+U širokoj primjeni su nove metode navedene u prethodnom poglavlju (Ivanković i Lasić, 2020).
+
+Citiranje - više autora:
+
+…prema Ivankoviću i sur. u primjeni su nove metode…
+
+Ili
+
+U širokoj primjeni su nove metode navedene u prethodnom poglavlju (Ivanković i sur., 2020).
+
+Posredno citiranje izvora:
+
+Ivanković i sur. 2020. (prema Smith, 2020), utvrdili su…
+
+U popisu literature navodi se samo posredni izvor koji je korišten - dakle Smith, 2020.
+
+     Citiranje izvora s Interneta
+
+ako se citira rad, knjiga ili sl. sadržaj koji student preuzme s Interneta način citiranja je isti kao u prethodnim primjerima (Ivanković, 2020) i sl. U konačnom popisu literature se uz podatke o djelu navodi i to da je preuzeto s Interneta i navodi puna adresa web stranice s datumom kada je posjećena pristup 21.1.2025. 
+
+https://scholar.google.com/citations?view_op=view_citation&hl=hr&user=R3Q6SAMAAAAJ&sortby=pubdate&citation_for_view=R3Q6SAMAAAAJ:J_g5lzvAfSwC.
+
+To vrijedi za one sadržaje čiji su autori poznati. No, za nepotpisane radove, članke i sl. u tekstu se samo navede izvor (npr. FAO, 2025), a  u popisu literature navodi se kompletna adresa posjećene web stranice, npr. https://www.fao.org/3/cb4477en/online/cb4477en.html, pristupljeno 21.1.2025.
+
+Primjeri: 
+
+Knjige jedan autor:
+
+Ivanković, S. (2006). Osnovi opće hranidbe i krmiva. Sveučilište u Mostaru.
+
+Knjige više autora:
+
+Knezović, Z., Mandić, A., Primorac, J. (2020). Pokusi u poljoprivredi. Sveučilište u Mostaru.
+
+Rad u časopisu:
+
+Ivanković, A., Ćosić, N., Knezović, Z., Vasilj, V. (2018). Trophic Status of Blidinje Lake (Bosnia and Herzegovina) Based on the Determination of the Trophic State Indeks (TSI). Ekologia (Bratislava). 37 (1), 1-10.
+
+Rad u zborniku radova:
+
+Ćorić, N., Tambić, A., Vujević, L., Knezović, Z., Jurić. A. (2021). Dietary habits of high school population in Mostar, Bosnia and Herzegovina. Book of abstracts, p.p. 286., Food Quality and Safety. Health and Nutrition Congress, Ohrid, Macedonia. 
+
+Jedinica sa interneta:
+
+Imena autora (ako su poznata). Naslov dokumenta. Datum nastanka dokumenta: Adresa s potpunom stazom pristupa prema direktoriju na kojem se nalazi dokument (http://www......) Datum pristupanja.
+
+Na isti načina imenuju se i izvori s web stranica, članci u elektroničkom zapisu ili e-mail poruku.
+
+Nakon završetka pisanja, diplomski rad trebaju pregledati svi članovi povjerenstva za ocjenu i obranu. Ako je diplomski rad negativno ocijenjen od barem jednog člana povjerenstva, student/ica je dužan/a rad dopuniti prema uputama u roku koji mu se odredi.
+
+Voditelj/ica diplomskog rada, u dogovoru s članovima povjerenstva za ocjenu i obranu diplomskog rada određuje datum i vrijeme obrane. O obrani diplomskog rada vodi se zapisnik na odgovarajućoj tiskanici, koja se u jednom primjerku predaje studenskoj službi, odnosno uloži se u dosje studenta.
+
+Obrana diplomskog rada sastoji se od izlaganja studenta/ice (15 minuta) i od pitanja koja povjerenstvo postavlja studentu. Pri izlaganju, student/ica se može služiti tehničkim pomagalima (prezentacija na računaru - 10 do 15 slajdova.
+
+Pitanja povjerenstva upućena studentu/ici moraju biti u vezi s diplomskim radom ili iz područja koje je povezano s diplomskim radom.
+
+Obrana diplomskog rada traje najdulje jedan sat.
+
+Na temelju ocjene diplomskog rada i ocjene obrane diplomskog rada (usmenog ispita) utvrđuje se skupna ocjena koja se unosi u zapisnik i na drugu stranicu diplomskog rada (iza naslova).
+
+Odmah po završetku obrane diplomskog rada povjerenstvo priopćava studentu/ici je li položio/la i s kojom ocjenom.
+
+Ako student/ica ne položi usmeni dio ispita, dužan je položiti samo taj dio u roku koji mu se odredi.
+
+Usmeni dio ispita (obrana) može se ponoviti samo jednom, a iznimno dva puta (opravdani razlog).
+
+Za obranu diplomskog rada treba odrediti prikladnu prostoriju uz mogućnost nazočnosti zainteresiranih osoba (nastavnici, studenti, gosti).
+
+Diplomski rad predaje se u četiri primjerka u A4 formatu, od kojih mora biti barem jedan tvrdo uvezan (za arhivu fakulteta). Forma kao i propisani tekst obvezni su za sve diplomske radove. Na omotu (koricama) u gornjem dijelu je tekst: Sveučilište u Mostaru Agronomski i prehrambeno-tehnološki fakultet. U srednjem dijelu je ime i prezime autora i naziv diplomskog rada. Ispod naslova je tekst: Diplomski rad. U donjem dijelu stoji mjesec (imenom) i godina. Na prvoj stranici (unutar korica omota) u gornjem dijelu je tekst: Sveučilište u Mostaru Agronomski i prehrambeno-tehnološki fakultet. U srednjem dijelu nalazi se ime i prezime autora i naslov diplomskog rada, a odmah ispod: Diplomski rad. U donjem dijelu lijevo je tekst: Voditelj diplomskog rada, te puno zvanje, ime i prezime voditelja, a u sredini dolje je tekst: Mostar, mjesec (imenom) i godina. 
+
+Na drugoj stranici je tekst: 
+
+Ovaj diplomski rad ocijenjen je i obranjen dana__________, s ocjenom __________pred Povjerenstvom u sastavu: (navesti za 1 do 3 člana, puno zvanje, ime i prezime, prostor za potpis). Na trećoj stranici je izjava o autorstvu, a na četvrtoj i petoj temeljne dokumentacijske kartice na hrvatskom i engleskom jeziku, a na šestoj sadržaj diplomskog rada sa stranicama svih poglavlja.
+
+U prilogu ovih uputa nalazi se tiskanica <<Zapisnik o diplomskim radu (Obr_MSc_5_Zapisnik o diplomskom radu)>> te izgled dokumentacijske kartice (Obr_MSc_4_Temeljna dokumentacijska kartica).
+
+Prilog 1. Obr_5_Zapisnik o diplomskom radu
+
+SVEUČILIŠTE U MOSTARU 
+
+AGRONOMSKI I PREHRAMBENO-TEHNOLOŠKI FAKULTET 
+
+ZAPISNIK O DIPLOMSKOM RADU
+
+Ime i prezime: ________________________________
+
+Obrazovni program:________________________  Status studenta/ice: redoviti / izvanredan
+
+Redni broj diplome:_____________ Matični broj:________________
+
+Znanstveno-nastavno vijeće odobrilo je studentu temu diplomskog rada pod naslovom:
+
+Naslov na engleskom jeziku: 
+
+a na prijedlog predmetnog nastavnika, dekan je imenovao tročlano povjerenstvo za ocjenu i obranu diplomskog rada.
+
+Mentor/ica diplomskog rada je____________________________________________________________
+
+Povjerenstvo čine: 
+
+______________________________________, predsjednik/ica
+
+______________________________________, član/ica
+
+______________________________________, član/ica
+
+Povjerenstvo je pregledalo rad opsega ______ stranica, koji uz tekst sadrži _____ slika ___
+
+grafikona, _____tablica i _______podatak korištene literature te rad ocijenilo ocjenom ___________________( ___ ).
+
+Kod obrane diplomskog rada studentu su postavljena sljedeća pitanja:
+
+član:___________________________________________________________________________________________________________________________________
+
+član:____________________________________________________________________________________________________________________________________
+
+član:____________________________________________________________________________________________________________________________________
+
+Povjerenstvo ocjenjuje odgovore kandidata na postavljena pitanja ocjenom________________( ___ )
+
+i na osnovi ocjene diplomskog rada i odgovora studenta povjerenstvo utvrđuje da je student _________________postigao na diplomskom ispitu ocjenu_________________(__) i 
+
+stekao pravo na stručni naziv:
+
+__________________________________________________________________________
+
+(ovaj se zapisnik dostavlja dekanatu Fakulteta radi postupka za izdavanje diplome)
+
+POVJERENSTVO:                                                                                 		1.________________________
+
+2.________________________
+
+3.________________________
+
+Mostar,_____________20_.
+
+Prilog 2. Obr_MSc_4_Temeljna dokumentacijska kartica
+
+TEMELJNA DOKUMENTACIJSKA KARTICA
+
+diplomski rad
+
+Sveučilište u Mostaru
+
+Agronomski i prehrambeno-tehnološki fakultet
+
+Biskupa Čule bb 88 000 Mostar BiH
+
+Znanstveno područje: 
+
+Biotehničke znanosti
+
+Znanstveno polje:
+
+Agronomija
+
+Nastavni predmet:
+
+Naziv predmeta
+
+Tema rada
+
+prihvaćena je na (broj sjednice) sjednici Znanstveno - nastavnog vijeća održanoj (datum).
+
+Mentor/ica: 
+
+Ime i prezime, zvanje
+
+Pomoć pri izradi: 
+
+Ime i prezime, zvanje
+
+NASLOV DIPLOMSKOG RADA
+
+Ime i prezime studenta/ice, matični broj studenta/ice
+
+Sažetak: (najviše 200 riječi)
+
+Ključne riječi:
+
+(do 5 ključnih riječi)
+
+Rad sadrži:
+
+XX stranica
+
+XX slika
+
+XX tablica
+
+XX priloga
+
+XX literaturnih referenci
+
+Jezik izvornika:
+
+hrvatski
+
+Sastav Povjerenstva za obranu:
+
+1.
+
+dr. sc. Ime i prezime, red. prof. / izv. prof. / doc.
+
+predsjednik
+
+2.
+
+dr. sc. Ime i prezime, red. prof. / izv. prof. / doc.
+
+član-mentor
+
+3.
+
+dr. sc. Ime i prezime, red. prof. / izv. prof. / doc.
+
+član
+
+4.
+
+dr. sc. Ime i prezime, red. prof. / izv. prof. / doc.
+
+zamjena člana
+
+Datum obrane:
+
+dan, mjesec, godina (npr. 20. veljače 2008.)
+
+BASIC DOCUMENTATION CARD
+
+graduate thesis
+
+University of Mostar
+
+Faculty of Agriculture and Food Technology 
+
+Scientific area: 
+
+Biotechnical sciences
+
+Scientific field: 
+
+Agriculture
+
+Course title:
+
+Thesis subject
+
+was approved by the Faculty Council of the Faculty of Agriculture and Food Technology at its session no. (...) held on (date, e.g. July 10, 2009.).
+
+Mentor: 
+
+Name and surname, title
+
+Technical assistance: 
+
+Name and surname, title
+
+THESIS TITLE
+
+Student's name and surname, Student identification number
+
+Summary: (up to 200 words)
+
+Keywords: 
+
+(up to five)
+
+Thesis contains:
+
+XX pages
+
+XX figures
+
+XX tables
+
+XX supplements
+
+XX references
+
+Original in:
+
+Croatian
+
+Defense committee:
+
+1.
+
+Name and surname, PhD, prof./associate prof./assistant prof.
+
+chair person
+
+2.
+
+Name and surname, PhD, prof./associate prof./assistant prof.
+
+supervisor
+
+3.
+
+Name and surname, PhD, prof./associate prof./assistant prof.
+
+member
+
+4.
+
+Name and surname, PhD, prof./associate prof./assistant prof.
+
+stand-in
+
+Defense date:
+
+month, day, year (e.g. February 2008.)

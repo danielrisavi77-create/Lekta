@@ -29,6 +29,8 @@ export interface Izvor {
   snapshotPath: string; snapshotHash: string; validityClass: string; lastChecked: string; note?: string;
   /** Otisak prijepisa skena koji su potvrdila dva neovisna citanja (`prijepis.mts`). */
   ocrTranscript?: { textHash: string; verifiedBy: string; verifiedAt: string };
+  /** Sluzbeni dokument se ne cuva: ostaje na `url`, a ovdje su mu vrsta i sha256. `snapshotPath` je tada njegov tekst. */
+  original?: { type: Vrsta; hash: string };
 }
 
 export const sha256 = (bytes: Uint8Array | string): string => createHash('sha256').update(bytes).digest('hex');
@@ -138,6 +140,12 @@ const STRANICA = /^===== PAGE \d+\/\d+ =====\n/gm;
 export const stranicePrijepisa = (tijelo: string): string[] => tijelo.split(STRANICA).slice(1);
 export const putPrijepisa = (snapshotPath: string): string => snapshotPath.replace(/\.pdf$/i, '.snapshot-ocr.txt');
 
+/** Tekst dokumenta umjesto datoteke: cjeline (stranice ili odlomci) dijeli znak za novu stranicu, pa mjesto citata ostaje isto. */
+export const jeTekst = (snapshotPath: string): boolean => snapshotPath.endsWith('.txt');
+const CJELINA = '\n\f\n';
+export const slozenTekst = (dijelovi: readonly string[]): string => `${dijelovi.map((d) => d.replace(/\r\n?/g, '\n').replace(/[\0\f]/g, ' ')).join(CJELINA)}\n`;
+export const cjelineTeksta = (tekst: string): string[] => tekst.replace(/\r\n/g, '\n').replace(/\n$/, '').split(CJELINA);
+
 /** Prijepis skena vrijedi samo uz otisak iste snimke i otisak vlastitog teksta iz registra. */
 function potvrdenPrijepis(root: string, izvor: Pick<Izvor, 'snapshotPath' | 'ocrTranscript'>, hash: string): string[] | null {
   const put = join(root, putPrijepisa(izvor.snapshotPath));
@@ -222,12 +230,16 @@ export function ucitajPotvrdu(root: string, zemlja: string): { potvrda: Potvrda;
 const procitano = new Map<string, Promise<{ dijelovi: string[]; vrsta: Vrsta | null; hash: string }>>();
 
 /** Tekst registrirane snimke; `hash` je sha256 stvarne datoteke, ne prepisan iz registra. */
-export function snimka(root: string, izvor: Pick<Izvor, 'snapshotPath' | 'ocrTranscript'>): Promise<{ dijelovi: string[]; vrsta: Vrsta | null; hash: string }> {
+export function snimka(root: string, izvor: Pick<Izvor, 'snapshotPath' | 'ocrTranscript' | 'original'>): Promise<{ dijelovi: string[]; vrsta: Vrsta | null; hash: string }> {
   const put = join(root, izvor.snapshotPath);
   let posao = procitano.get(put);
   if (!posao) {
     posao = (async () => {
       const bytes = new Uint8Array(readFileSync(put));
+      if (jeTekst(put)) {
+        const tekst = new TextDecoder().decode(bytes);
+        return { dijelovi: cjelineTeksta(tekst), vrsta: izvor.original?.type ?? null, hash: sha256(tekst.replace(/\r\n/g, '\n')) };
+      }
       const vrsta = vrstaDokumenta(bytes);
       const hash = sha256(bytes);
       return { dijelovi: potvrdenPrijepis(root, izvor, hash) ?? (vrsta ? await cjeline(bytes, vrsta) : []), vrsta, hash };

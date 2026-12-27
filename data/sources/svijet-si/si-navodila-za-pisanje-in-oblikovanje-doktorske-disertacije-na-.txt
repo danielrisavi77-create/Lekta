@@ -1,0 +1,730 @@
+1
+Navodila za pisanje in oblikovanje doktorske disertacije na
+Veterinarski fakulteti Univerze v Ljubljani, 2025
+Navodila za pisanje in oblikovanje doktorske disertacije (v nadaljevanju Navodila)
+na Veterinarski fakulteti Univerze v Ljubljani (VF UL) vključujejo vse dopolnitve do
+danes in zamenjujejo vsa prejšnja.
+Navodila so usklajena s Pravilnikom o doktorskem študiju UL (30. 3. 2021),
+Spremembo pravilnika o doktorskem študiju UL (23. 4. 2024) in Pravili o postopkih
+za pridobitev naslova doktor znanosti na interdisciplinarnem doktorskem študijskem
+programu Biomedicina (19. 6. 2025).
+Navodila so obvezujoča in podajajo osnovne napotke za pisanje ter oblikovanje
+doktorskih disertacij z namenom poenotiti njihov videz in obliko. V pomoč pri
+oblikovanju disertacije je predloga, ki je v Prilogi Navodil.
+Lektorirano doktorsko disertacijo, ki mora vsebovati vsa zahtevana poglavja, je
+treba oddati v knjižnico VF (v nadaljevanju knjižnica) 14 dni pred oddajo v oceno
+Komisiji za spremljanje doktorske/ga študentke/študenta od prijave dispozicije do
+ocene disertacije in njenega zagovora (v nadaljevanju komisija). V knjižnici
+doktorsko disertacijo pregledajo, ali je navajanje virov v skladu z Navodili, določijo
+univerzalni decimalni klasifikator (UDK) ter preverijo podobnost vsebine s
+programom Turnitin.
+1 SPLOŠNI DEL – OBLIKOVANJE BESEDILA
+1.1 VELIKOST PAPIRJA IN ROBOVI
+Doktorska disertacija naj bo natisnjena na belem papirju v formatu A4. Robovi lista
+naj bodo oddaljeni od spodnjega roba sprotnega naslova ter spodnjega in
+zunanjega roba besedila 25 mm ter od notranjega roba besedila 30 mm.
+
+2
+1.2 JEZIK, PISAVA IN RAZMIKI MED VRSTICAMI
+Doktorska disertacija naj bo napisana v slovenskem jeziku, prvi osebi množine in
+preteklem času. Izjemoma je doktorska disertacija lahko napisana v tujem jeziku v
+skladu s Pravilnikom o doktorskem študiju UL (2021), Spremembo Pravilnika o
+doktorskem študiju UL (2024), Statutom UL in Pravili o postopkih za pridobitev
+naslova doktor znanosti na interdisciplinarnem doktorskem študijskem programu
+Biomedicina (2025), če je avtorica/avtor tujka/tujec, če so tujke/tujci
+mentorice/mentorji in/ali somentorice/somentorji in/ali zunanje sodelavke/zunanji
+sodelavci in/ali članice/člani komisije ali če je doktorska disertacija sestavljena iz
+izvirnih znanstvenih člankov, objavljenih v angleškem jeziku.
+Besedilo pišemo v pisavi Arial v običajnem slogu (normal). Črke so črne barve in
+velikosti 12 pik. Priporočen razmik med vrsticami je 1,5. Poravnava besedila je
+obojestranska. Odstavke med seboj ločuje po ena prazna vrstica. Besedilo tiskamo
+enostransko, dopušča se tudi obojestransko tiskanje besedila.
+Latinska znanstvena imena pišemo v kurzivi oz. ležečem slogu (italics) ne glede na
+poglavje v nalogi (tudi v naslovu, sprotnem naslovu, izvlečku, literaturi idr.).
+Vsako glavno poglavje (kot npr. uvod, pregled literature, materiali in metode idr.) se
+začne na novi strani. Naslov in podnaslov sta med seboj ločena z eno prazno
+vrstico; enako velja med vsakim (pod)naslovom in besedilom. Naslove poglavij
+pišemo z velikimi tiskanimi črkami in poudarjenim slogom (krepko), naslove
+podpoglavij pišemo z velikimi tiskanimi črkami, naslove vseh naslednjih podpoglavij
+pa z malimi tiskanimi črkami in poudarjenim slogom. Naslovi tabel, slik in prilog ter
+morebitna dodatna pojasnila naj bodo v isti pisavi s črkami velikosti 10 pik. Naslovi
+in podnaslovi se poravnajo na levi rob.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 3
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+1.3 ŠTEVILČENJE STRANI
+Uvodne strani doktorske disertacije (knjigoveški list, naslovna stran, list s
+splošnimi podatki) niso oštevilčene, so pa štete. Zaporedno začnemo številčiti z
+arabskimi številkami s poglavjem Izvleček in nadaljujemo vse do zadnje strani
+naloge. Številke strani zapišemo desno zgoraj s številkami velikosti 10 pik.
+1.4 SPROTNI NASLOV
+Sprotni naslov (pagina viva) se začne izpisovati s stranjo, na kateri je poglavje
+Izvleček, in se konča z zadnjo stranjo naloge. Sprotni naslov zapišemo v dveh
+vrsticah, tako da v prvi vrsti navedemo priimek, priimku sledita vejica in začetnica
+imena avtorja s piko. Za presledkom sledi naslov naloge, po potrebi ga lahko
+smiselno skrajšamo, vendar tako, da zajamemo prve besede naslova, sledijo tri
+pike ( … ) in na koncu zapišemo zadnjo besedo naslova, ki ga zaključimo s piko.
+V drugo vrstico zapišemo ime visokošolske ustanove, leto zagovora in tip
+dokumenta; na koncu je pika. Sprotni naslov pišemo s črkami velikosti 10 pik, od
+ostalega besedila dela ga ločimo s tanko sklenjeno črto čez celotno širino
+besedila.
+Primer:
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije.
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+1.5 TABELE
+Tabele morajo omogočati razumevanje, ne da bi brali besedilo. V tabelah
+navajamo kvantitativne in kvalitativne podatke, ki jih v besedilu ne moremo
+pregledno prikazati. Tabele oštevilčimo zaporedno z arabskimi številkami, za
+številko zapišemo dvopičje. Sledi naslov tabele, ki naj bo kratek in jedrnat s
+pojasnjevalno vrednostjo, naveden nad tabelo in levo poravnan. Za naslovom
+tabele ni pike. Pod tabelo so legenda, opombe in morebitna pojasnila.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 4
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Naslov tabele, legende in opombe navedemo v slovenskem in opcijsko tudi v
+angleškem jeziku.
+1.6 SLIKE
+Slike morajo biti kakovostne in tehnično dovršene, saj pripomorejo k ponazoritvi
+in preglednosti dela za lažje razumevanje. Kot slike označimo slike, fotografije,
+mikrofotografije, grafične prikaze, elektrokardiograme, sheme in drugo, kar
+dopolnjuje besedilo. Slike oštevilčimo zaporedno z arabskimi številkami, za
+številko zapišemo dvopičje. Sledi naslov slike, na koncu naslova ni pike. Vsako
+sliko popolno opremimo, tako da za razumevanje ni potrebno branje celotnega
+besedila. Naslove poravnamo levo.
+Če tabele ali slike povzemamo po drugih virih, podatke navedemo v oklepaju
+takoj za naslovom tabele ali slike. Zaradi zaščite avtorskih pravic za objavo (če
+je to potrebno) pridobimo ustrezno dovoljenje od imetnice/imetnika avtorskih
+pravic, slike oz. tabele ali založbe, ki je publikacijo, v kateri je objavljena tabela
+oz. slika, izdala in jo ustrezno citiramo v podnapisu k sliki.
+Vir povzetih tabel in slik mora biti naveden tudi v poglavju Literatura in viri v skladu
+z navodili o citiranju. Tabele in slike smiselno umestimo čim bližje besedilu, ki se
+nanje navezuje. Če velikost tabele presega prostor ene strani, na koncu prve
+strani desno spodaj napišemo »nadaljevanje tabele X« in na naslednjo stran levo
+zgoraj »nadaljevanje tabele X« (napišemo številko tabele) ali tabelo umestimo
+med priloge.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 5
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+2 OBLIKOVANJE IN UREJANJE POSAMEZNIH STRANI IN POGLAVIJ
+2.1 PLATNICA
+Pri oblikovanju platnice uporabimo predlogo, ki je v Prilogi Navodil.
+Platnica, ki predstavlja zunanjo naslovno stran, naj bo enobarvna, v trdi vezavi,
+usnju ali skaju. Črke besedila na platnici naj bodo zlate ali srebrne barve.
+Hrbtni naslov napišemo v velikosti 16 pik od zgornjega roba proti spodnjemu v
+sledečem zaporedju: Priimek, I. Doktorska disertacija (brez pike)
+2.2 KNJIGOVEŠKI LIST
+Prvi list je knjigoveški list in je obenem stran za popravke napak, ki smo jih
+ugotovili po tisku ali vezavi naloge.
+2.3 NASLOVNICA
+Naslovnica je na drugem listu in je prva notranja tiskana stran, na kateri so
+navedeni vsi podatki s platnice, pri čemer dodamo pod navedbo fakultete ime
+študijskega programa (Interdisciplinarni doktorski študij program Biomedicina in
+znanstveno področje (Veterinarska medicina) ter vrstilec UDK.
+Pri oblikovanju naslovnice uporabimo predlogo, ki je v Prilogi Navodil.
+2.4 LIST S SPLOŠNIMI PODATKI
+Na drugi notranji tiskani strani so zajeti naslednji podatki:
+Ime in priimek avtorice/avtorja
+Naslov naloge
+Delo je bilo opravljeno (npr. UL VF na Inštitutu …)
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 6
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Javni zagovor je bil opravljen:
+Mentorica/mentor: naziv, ime in priimek, ustanova zaposlitve
+Somentorica/somentor: naziv, ime in priimek, ustanova zaposlitve
+Zunanja svetovalka/zunanji svetovalec: naziv, ime in priimek, ustanova
+zaposlitve
+Članice/člani komisije:
+Predsednica/predsednik: naziv, ime in priimek, ustanova zaposlitve
+Članica/član: naziv, ime in priimek, ustanova zaposlitve
+Članica/član: naziv, ime in priimek, ustanova zaposlitve
+Izjava ob oddaji avtorskega dela:
+Izjavljam, da je doktorska disertacija rezultat lastnega raziskovalnega dela, da so
+rezultati korektno navedeni, da nisem kršil-a avtorskih pravic in intelektualne
+lastnine drugih, ter da je elektronski izvod identičen tiskanemu.
+Avtorica/avtor izjavo podpiše.
+2.5 STRAN ZA POSVETILO, MISEL, VERZ, IZREK
+Stran ni obvezna. Če zapišemo verz ali izrek z znanim virom, tega navedemo v
+oklepaju.
+2.6 IZVLEČEK
+Na četrtem oz. petem listu je Izvleček s ključnimi besedami oz. deskriptorji. Sledi
+besedilo Izvlečka, ki je skrajšana oblika dela. V Izvlečku so v zgoščeni obliki
+predstavljeni bistveni podatki, ki so potrebni za razumevanje naloge, in sicer
+namen, uporabljeni materiali in metode dela ter rezultati in sklepi. Praviloma je
+Izvleček omejen na največ 300 besed. Slog pisanja naj bo jedrnat, podatkov iz
+literature v izvlečku ne navajamo, prav tako ne podrobnosti. Napišemo ga brez
+odstavkov in v preteklem času, praviloma na koncu, ko imamo zbrane vse
+potrebne podatke.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 7
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+2.7 ABSTRACT
+Abstract je angleški prevod besedila v izvlečku.
+2.8 KAZALO VSEBINE
+Naslov Kazalo vsebine napišemo z velikimi tiskanimi črkami velikosti 12 pik in
+poudarjenim slogom. Oblikujemo ga v decimalnem sistemu. V kazalu so zajeti vsi
+popolni naslovi oštevilčenih poglavij in podpoglavij v nalogi. Naslove številčimo
+zaporedno z arabskimi številkami in jih uredimo v hierarhičnih nivojih. Nivoje
+ločimo med seboj s piko, ki je na koncu številke ne pišemo. Za boljšo preglednost
+napišemo naslove in podnaslove z velikimi tiskanimi črkami ter s poudarjenim in
+običajnim slogom, nadaljnja podpoglavja pa napišemo z malimi tiskanimi črkami
+ter poudarjenim slogom.
+Primer:
+1 POGLAVJE
+1.1 PODPOGLAVJE
+1.1.1 Nadaljnje podpoglavje
+Kazalu vsebine sledijo Kazalo slik, Kazalo tabel, Kazalo prilog ter Seznam
+okrajšav in simbolov, ki si praviloma sledijo vsako na svoji strani. Kazalo slik,
+tabel in prilog naslovimo v slovenskem in opcijsko tudi v angleškem jeziku, v tem
+primeru morajo biti vsa kazala ter naslovi slik, tabel in prilog naslovljena tudi v
+angleškem jeziku.
+2.9 KAZALO TABEL
+Kazalo tabel naslovimo z velikimi tiskanimi črkami velikosti 12 pik in poudarjenim
+slogom. V Kazalu tabel navedemo zaporedne številčne oznake in naslove tabel
+ter številke strani, na kateri se nahajajo. Sledijo si od 1 naprej po vrstnem redu.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 8
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Tabela 1: Naslov tabele
+Table 1: The title of the table
+2.10 KAZALO SLIK
+Kazalo slik naslovimo z velikimi tiskanimi črkami velikosti 12 pik in poudarjenim
+slogom. V Kazalu slik navedemo zaporedne številčne oznake in naslove slik ter
+številke strani, na kateri se nahajajo. Sledijo si od 1 naprej po vrstnem redu.
+Slika 1: Naslov slike
+Figure 1: The title of the figure
+2.11 KAZALO PRILOG
+Kazalo prilog naslovimo z velikimi tiskanimi črkami velikosti 12 pik in poudarjenim
+slogom. V Kazalu prilog navedemo zaporedne številčne oznake in naslove prilog
+ter številke strani, na kateri se nahajajo. Sledijo si od 1 naprej po vrstnem redu.
+Priloga 1: Naslov priloge
+Attachment 1: The title of the attachment
+2.12 SEZNAM OKRAJŠAV IN SIMBOLOV
+Seznam okrajšav in simbolov naslovimo z velikimi tiskanimi črkami velikosti 12
+pik in poudarjenim slogom. Uporabljene simbole in okrajšave razvrstimo po
+abecedi ter razvežemo v slovenščini.
+EKG elektrokardiogram
+UZ ultrazvok
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 9
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Kadar razvezava v slovenščini ni mogoča, kratico razvežemo v jeziku, v katerem
+je kratica nastala; največkrat je to angleščina. Če razvezava kratice ni mogoča v
+slovenščini, je potrebno poleg razvezave v tujem jeziku pripisati tudi slovenski
+prevod.
+SNP single nucleotide polymorphism = ponovitve posameznega
+nukleotida
+CD cluster of differentiation = označevalec pripadnosti
+Splošno znanih simbolov (npr. merskih enot) ne razlagamo. V nalogi mora biti
+beseda ali besedna zveza, ki jo skrajšano omenimo prvič, zapisana v polni obliki,
+nato v celotnem besedilu uporabljamo le kratico.
+2.13 SEZNAM ČLANKOV
+Seznam člankov, ki so bili objavljeni iz doktorske disertacije, vključno s
+prispevkom avtorice/avtorja pri posameznih člankih in izjavo o založniških
+pravicah, kjer je to potrebno.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 10
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+3 BESEDILO DISERTACIJE
+Disertacija je pisno zaključno delo, ki je rezultat znanstvenoraziskovalnega dela,
+je strukturirano po standardnem Mednarodnem načelu IMRAD (angl.
+Introduction, Materials/Methods, Results and Discussion) in po vsebini obsega
+uvod, hipoteze ali znanstvenoraziskovalne cilje ali znanstvenoraziskovalna
+vprašanja, materiale in metode ter prikaz rezultatov in razpravo.
+Naslove poglavij in podpoglavij pišemo v enakem slogu kot v kazalu.
+Poglavja si sledijo po naslednjem vrstnem redu:
+1 UVOD
+1.1 NAMEN RAZISKOVALNEGA DELA
+1.2 HIPOTEZE ali ZNANSTVENORAZISKOVALNI CILJI ali
+ZNANSTVENORAZISKOVALNA VPRAŠANJA
+2 PREGLED LITERATURE
+3 MATERIALI IN METODE
+4 REZULTATI
+5 RAZPRAVA
+6 SKLEPI (sklepi naj bodo navedeni v alinejah)
+7 POVZETEK – v primeru pisanja doktorske disertacije v tujem jeziku
+mora doktorska disertacija vsebovati obsežen povzetek (približno
+deset odstotkov besedila doktorske disertacije) z uporabo ustrezne
+znanstvene terminologije v slovenskem jeziku.
+8 SUMMARY
+9 ZAHVALE
+10 LITERATURA IN VIRI
+11 NAČRT RAVNANJA Z RAZISKOVALNIMI PODATKI
+11.1 OBRAZEC NRRP – končna različica
+11.2 DOSTOPNOST RAZISKOVALNIH PODATKOV USTVARJENIH IN
+ZBRANIH ZA POTREBE DOKTORSKE DISERTACIJE
+12 PRILOGE
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 11
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+3.1 OBLIKOVANJE DOKTORSKE DISERTACIJE IZ ČLANKOV –
+STRUKTURA NALOGE
+Doktorska disertacija je lahko sestavljena iz najmanj treh izvirnih znanstvenih
+člankov, pri katerih je doktorandka/doktorand prva/prvi avtorica/avtor, ki so
+rezultat dela na potrjeni dispoziciji doktorske disertacije, objavljenih ali sprejetih
+v objavo v znanstvene revije (s pridobljenim soglasjem založnikov za vključitev
+člankov v tiskano in elektronsko obliko disertacije (če je to potrebno), kar
+umestimo v Priloge). V primeru deljenega avtorstva lahko članek uveljavlja le prvi
+navedeni avtor.
+Delo je sestavljeno iz običajnih sklopov, objavljeni članki so vključeni v jeziku, v
+katerem so objavljeni v znanstveni reviji. Poleg člankov, mora biti v Uvodu in
+Sklepih disertacije napisana predstavitev teoretske in metodološke zasnove
+raziskovanja, avtorica/avtor mora vsebino posameznih člankov povezati ter
+podati ključne ugotovitve. Oblika naj sledi ustaljeni obliki za izdelavo doktorske
+disertacije in naj vsebuje enake začetne strani do Kazala vsebine:
+PLATNICA
+NASLOVNA STRAN
+IZVLEČEK
+ABSTRACT
+KAZALO VSEBINE
+KAZALO TABEL, KAZALO SLIK, KAZALO PRILOG (ne iz člankov, ki so
+sestavni del disertacije)
+SEZNAM OKRAJŠAV IN SIMBOLOV (ne iz člankov, ki so sestavni del
+disertacije)
+SEZNAM ČLANKOV, ki so rezultat dela na potrjeni dispoziciji doktorske
+disertacije.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 12
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+1 UVOD – predstavitev teoretske in metodološke zasnove za
+raziskovanje. Priporočljiva dolžina Uvoda, vključno s Pregledom
+literature je 10 strani.
+1.1 PREGLED LITERATURE
+1.2 NAMEN RAZISKOVALNEGA DELA
+1.3 HIPOTEZE ali ZNANSTVENORAZISKOVALNI CILJI ali
+ZNANSTVENORAZISKOVALNA VPRAŠANJA
+2. OBJAVLJENA ZNANSTVENA DELA
+2.1 PRVI ČLANEK
+- slovenski naslov, angleški naslov, bibliografski podatki z
+identifikatorjem digitalnega objekta (doi), slovenski izvleček
+- prispevek avtorice/avtorja pri članku (če je več soavtorjev)
+- navedba ustrezne licence članka v znanstveni reviji
+- originalni članek v izvirni obliki
+2.2 DRUGI ČLANEK
+2.1 TRETJI ČLANEK
+3 RAZPRAVA – vsebinsko povezuje posamezne članke in poglavja
+4 SKLEPI – podajajo ključne ugotovitve
+5 POVZETEK – v primeru pisanja doktorske disertacije v tujem jeziku
+mora doktorska disertacija vsebovati obsežen povzetek (približno
+deset odstotkov besedila doktorske disertacije) z uporabo ustrezne
+znanstvene terminologije v slovenskem jeziku.
+6 SUMMARY
+7 ZAHVALA
+8 LITERATURA IN VIRI – seznam citirane literature (ne iz člankov, ki
+so sestavni deli disertacije)
+9 NAČRT RAVNANJA Z RAZISKOVALNIMI PODATKI
+9.1 OBRAZEC NRRP – končna različica
+9.2 DOSTOPNOST RAZISKOVALNIH PODATKOV USTVARJENIH IN
+ZBRANIH ZA POTREBE DOKTORSKE DISERTACIJE
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 13
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+10 PRILOGE – v Prilogi se nahajajo pridobljena soglasja za vključitev
+člankov soavtoric/soavtorjev in založnikov, če je to potrebno.
+Priloga 1: Soglasje za objavo 1. članka … Za vsak članek, kjer avtorica/avtor nima
+materialnih pravic, mora priskrbeti dovoljenje založnika za objavo članka v tiskani
+in elektronski obliki doktorske disertacije.
+Priloga 2: Soglasje za objavo 2. članka …
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 14
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+4 NAVODILA ZA CITIRANJE
+4.1 SPLOŠNA NAVODILA
+V doktorski disertaciji povzemamo informacije praviloma iz objavljenih virov, ki
+smo jih proučili v celoti in jih v skladu z navodili, ki sledijo v besedilu, navajamo v
+poglavju Literatura in viri. Če dobesedno navajamo že napisano trditev, takšne
+neposredne citate v besedilu dela zapišemo med narekovaji. Vire iz medmrežja
+navajamo le, če so podatki iz elektronskih knjig, elektronskih revij ali z uradnih
+strani inštitucij. Kadar navajamo vire iz medmrežja z URL naslovom, na koncu v
+okroglem oklepaju zapišemo datum dostopa. Vsebine, ki so citirane in niso
+primerno označene, se opredelijo kot plagiatorske.
+Vsi viri, ki smo jih citirali v besedilu, morajo biti navedeni v poglavju Literatura in
+viri. Vsa dela, ki smo jih navedli v poglavju Literatura in viri, morajo biti citirana v
+doktorski disertaciji vsaj enkrat.
+Osebna komunikacija (npr. pogovor, elektronska pošta idr.) se ne citira in ne
+navaja kot vir v poglavju Literatura in viri.
+4.2 CITIRANJE VIROV MED BESEDILOM
+Na uporabljen vir se med besedilom sklicujemo v harvardskem stilu, pri katerem
+zapišemo v besedilu v okroglem oklepaju priimek avtorice/avtorja in letnico
+objave, ki ju ločimo z vejico (Zabavnik Piano, 2014). Če sta avtorici/avtorja dva,
+navajamo oba in med priimkoma zapišemo veznik »in« oziroma »and« pri
+angleškem besedilu ter za vejico letnico objave (Švara in Gombač, 2020). Če je
+avtoric/avtorjev več, navedemo priimek prve/prvega, dodamo oznako »in sod.«
+ter za vejico zapišemo letnico objave (Žust in sod., 2009). oz. »et al.« pri
+angleškem besedilu (Žust et al., 2009).
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 15
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Kadar za neko trditev navajamo v besedilu več del iste/istega avtorice/avtorja,
+dela navajamo po letu izdaje od najstarejšega proti novejšim. Posamezna dela v
+istem letu označimo z malo tiskano črko za letnico objave dela, brez presledka in
+jih ločimo s podpičjem (Šenk, 2001a; Šenk, 2001b). Te črke navedemo tudi v
+seznamu literature. Kadar se ob eni trditvi sklicujemo na več različnih
+avtoric/avtorjev, te navajamo glede na leto nastanka: najprej najstarejše, nato
+mlajše in jih ločimo med seboj s podpičjem. Če je priimek avtorice/avtorja oz.
+avtoric/avtorjev vključen v poved, za priimkom navedemo letnico objave dela v
+okroglem oklepaju. Če je priimek avtoric/avtorjev enak in leto objave isto ali gre
+za skupno delo, razvrstimo avtorice/avtorje po abecednem redu glede na začetno
+črko imena.
+Kadar delo nima avtorice/avtorja, v besedilu navedemo v okroglem oklepaju
+urednico/urednika ali naslov dela oz. začetni del naslova, če je naslov dolg, in za
+vejico letnico objave dela. Delo ustrezno, upoštevaje priimek urednice/urednika
+oz. naslov publikacije, razvrstimo v poglavju Literatura in viri.
+Standarde, pravilnike in zakone navajamo tako, da je med besedilom toliko
+okrajšan naslov, kot je še potrebno za razločevanje, za presledkom zapišemo tri
+pike, sledita vejica in leto izdaje (Pravilnik o zaščiti rejnih živali, 2010).
+Kadar navajamo v besedilu organizacijo, morebitno kratico razvežemo in za
+vejico zapišemo letnico objave (Veterinarska zbornica Slovenije, 2023).
+Če je članek v tisku, navedemo med besedilom za priimkom in vejico »v tisku«
+(Cotman in sod., v tisku). Kadar je delo napisano v angleškem jeziku, zapišemo
+»ahead of print« (Cotman et al., ahead of print).
+4.3 NAVAJANJE VIROV V POGLAVJU LITERATURA IN VIRI
+V poglavju Literatura in viri je enoten seznam neoštevilčenih citiranih virov, ki so
+urejeni po modificiranem vancouvrskem stilu. Vire razvrstimo po abecedi in v
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 16
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+primeru citiranja več del iste/istega avtorice/avtorja, upoštevamo časovno
+zaporedje objav (od starejšega proti novejšim).
+Kadar je v citirani literaturi navedeno delo do šestih avtoric/avtorjev, navedemo
+vse, če jih je več kot šest, navedemo prve tri in dodamo »et al.«. Avtorice/avtorje
+pišemo v istem vrstnem redu, kot so v dokumentu, ki ga želimo citirati, in jih
+ločimo med seboj z vejico ter presledkom. Kratice imen umestimo za priimki in
+jih, če je kratic več, navajamo skupaj in brez ločil.
+Naslove pred priimki in različno sestavljene priimke, tudi brez vezajev, obdržimo
+v izvorni obliki, kot so napisani, vključno z velikimi ali malimi črkami.
+Primeri:
+- Mitja Hafner-Fink – napišemo Hafner-Fink M
+- Harriet Beecher Stowe – napišemo Stowe HB
+- Anica Mikuš Kos – napišemo Mikuš Kos A
+- Lama Al Bassit – napišemo Al Bassit L
+- Jiddeke M. van de Kamp – napišemo van de Kamp JM
+- Gerard de Pouvourville – napišemo de Pouvourville G
+- Sergio Lopez Moreno – napišemo Lopez Moreno S
+- Jaime Mier y Teran – napišemo Mier y Teran J
+Avtorica/avtor dela je lahko tudi organizacija, npr. univerza, društvo, združenje,
+korporacija, agencija ali vladni organ.
+Kadar navajamo npr. univerzo kot nosilko odgovornosti in so na publikaciji
+navedeni tudi članica, oddelek ali inštitut, pišemo imena posameznih delov v
+padajočem hierarhičnem zaporedju, ločeno z vejico.
+Primeri:
+- Univerza v Ljubljani, Veterinarska fakulteta, Inštitut za perutnino, ptice,
+male sesalce in plazilce.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 17
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+- Univerza v Ljubljani, Veterinarska fakulteta, Inštitut za mikrobiologijo in
+parazitologijo.
+- Veterinarska zbornica Slovenije, Sekcija veterinarjev v izobraževanju,
+raziskovanju in diagnostiki.
+Kadar v publikaciji ni navedena oseba niti organizacija, lahko napišemo kot
+avtorico/avtorja, urednico/urednika. Če ne najdemo niti urednice/urednika,
+začnemo referenco s prvo besedo iz naslova publikacije.
+4.3.1 Navajanje člankov v periodični publikaciji (reviji)
+Naslove revij krajšamo po določilih Nacionalne ameriške medicinske knjižnice
+NLM (National Library of Medicine). Za okrajšavami revij ni ločil. Naslove revij
+pišemo z velikimi začetnimi črkami (J Vet Intern Med). Če je naslov revije le ena
+beseda, se ta izpiše v celoti. Naslove angleških del navajamo po slovničnih
+pravilih, z malimi črkami (The effect of a specific chicken based renal diet as
+monotherapy on clinical, biochemical, urinary and serum oxidative stress
+parameters in cats with CKD stage 1 and 2) oz. kot so navedene v stavku
+besedila v članku. Če navajamo članek v elektronski obliki, prepišemo
+posamezne elemente iz članka.
+Članek navajamo z identifikatorjem digitalnega objekta (doi), če ga ta ima, in ga
+umestimo pod navedbo celotnega zapisa. Preko naslova doi lahko vzpostavimo
+povezavo do polnega besedila članka.
+Navajamo le recenzirane objavljene članke.
+Splošna oblika reference
+Priimek avtorice/avtorja začetnica imena. Naslov članka: podnaslov. Okrajšan
+naslov revije letnica izdaje ali objave; številka letnika (številka zvezka): obseg
+strani (od–do).
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 18
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+doi (povezava, če obstaja)
+Primeri navajanja različnih oblik člankov:
+Abboud M, Rybchyn MS, Liu J, et al. The effect of parathyroid hormone on the
+uptake andretention of 25-hydroxyvitamin D in skeletal muscle cells. J Steroid
+Biochem Mol Biol 2017; 173: 173–9.
+doi: 10.1016/j.jsbmb.2017.01.001
+Molineri AI, Pacini A, Giacobino A, et al. Prevalence of honey bee (Apis
+mellifera) viruses in temperate and subtropical regions from Argentina. Rev
+Argent Microbiol 2017; 49(2): 166−73.
+doi: 10.1016/j.ram.2016.12.004
+Jackova A, Dudasova K, Salamunova S, Mandelik R, Novotny J, Vilcek S.
+Identification and genetic diversity of hepatitis E virus in domestic swine from
+Slovakia. BMC Vet Res 2021; 17(1): 232.
+doi: 10.1186/s12917-021-02936-4
+Lippolis JD, Reinhardt TA, Sacco RA, Nonnecke BJ, Nelson CD. Treatment of
+an intramammary bacterial infection with 25-hydroxyvitamin D 3. PLoS One
+2011; 6(10): e25479.
+doi: 10.1371/journal.pone.0025479
+Lalonde C, Provost C, Gagnon CA. Whole-genome sequencing of Porcine
+reproductive and respiratory syndrome virus from field clinical samples
+improves the genomic surveillance of the virus. J Clin Microbiol 2020; 58(11):
+e00097–20.
+doi: 10.1128/JCM.00097-20
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 19
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Hair PS, Cunnion KM, Krishna NK. Peptide Inhibitor of Complement C1 inhibits
+the peroxidase activity of hemoglobin and myoglobin. Int J Pept 2017; 2017:
+9454583.
+doi: 10.1155/2017/9454583
+DeBoer DJ. The future of immunotherapy for canine atopic dermatitis: a review.
+Vet Dermatol 2017; 28(1): 25-e6.
+doi: 10.1111/vde.12416
+Tsutsumi N, Qu Q, Mavri M, et al. Structural basis for the constitutive activity
+and immunomodulatory properties of the Epstein-Barr virus-encoded G protein-
+coupled receptor BILF1. Immunity 2021; 54(7): 1405–6, e1–e7.
+doi: 10.1016/j.immuni.2021.06.001
+Članek iz suplementa revije z volumnom in številko
+Majdic G. Stem cells in veterinary medicine – from biology to clinic. Slov Vet
+Res 2018; 55 (Suppl. 20): 465–9.
+doi: 10.26873/SVR-676-2018
+Članek je objavljen in podatki o letniku oz. številki še niso znani (online first
+– ahead of print)
+Cotman M, Kotiščak J, Mesarič M. Variation in the ASIP and DUN genes
+responsible for coat colour in Bosnian Mountain Horse. Slov Vet Res (ahead of
+print)
+doi: 10.26873/SVR-1810-2024
+Članek, katerega nosilka/nosilec odgovornosti je organizacija, uredniška
+skupina ali raziskovalna skupina
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 20
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+American Cancer Society. Choices for good health: guidelines for nutrition and
+physical activity for cancer prevention. CA Cancer J Clin 2006; 56(5): 310–2.
+doi: 10.3322/canjclin.56.5.310
+4.3.2 Navajanje monografij (knjige)
+Navajanje knjige, kjer so ena avtorica/ en avtor ali več avtoric/avtorjev
+napisali knjigo v celoti
+Splošna oblika reference
+Priimek avtorice/avtorja začetnica imena. Naslov knjige: podnaslov. Izdaja (če je
+navedena in ni prva). Del/volumen (kadar je v več delih). Naslov dela/volumna
+(če ga ima). Kraj izdaje ali objave: Založnik, letnica izdaje: obseg strani (od–do)*.
+* Če so v knjigi citirani le določene strani ali poglavja, zapišemo obseg strani za
+dvopičjem po letnici izdaje. Če je citirana knjiga v celoti, sledi za letnico izdaje
+pika.
+Pri elektronski knjigi, dostopni na spletu, navedemo doi/URL in datum dostopa (v
+primeru URL). Pazimo, da med številkami strani uporabimo stični pomišljaj in ne
+vezaja.
+Švara T, Gombač M. Patomorfološki praktikum: izbrana poglavja za študente
+veterinarske medicine. Ljubljana: Univerza v Ljubljani, Veterinarska fakulteta,
+2020: 33–49.
+Toplak I. Izbrana poglavja iz epizootiologije. Ljubljana: Univerza v Ljubljani,
+Veterinarska fakulteta, 2022.
+http://knjiznica.vf.uni-lj.si/PortalGenerator/Document.aspx?id=353 (26. 7. 2024).
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 21
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Ware WA. Cardiovascular disease in small animal medicine. London: Manson
+Publishing, 2007: 92–7.
+Navajanje knjige z eno/enim ali več urednicami/uredniki
+Splošna oblika reference
+Priimek urednice/urednika začetnica imena, ed. ali eds*. Naslov knjige:
+podnaslov. Izdaja (če je navedena in ni prva). Del/volumen (kadar je v več delih).
+Naslov dela/volumna (če ga ima). Kraj: Založnik, leto izdaje ali objave: obseg
+strani (od–do)**.
+* kadar sta urednici/urednika dve/dva ali več, navedemo prvo/prvega in za vejico
+eds.
+** če so v knjigi citirani le določene strani ali poglavja, zapišemo obseg strani za
+dvopičjem po letnici izdaje. Če je citirana knjiga v celoti, sledi za letnico izdaje
+pika.
+Pri elektronski knjigi, dostopni na spletu, navedemo doi/URL in datum dostopa (v
+primeru URL).
+Navajanje poglavja v knjigi z eno/enim ali več urednicami/uredniki, kjer so
+ena/en ali več avtoric/avtorjev napisali posamezna poglavja
+Splošna oblika reference
+Priimek avtorice/avtorja poglavja začetnica imena. Naslov poglavja. In: Priimek
+urednice/urednika začetnica imena, ed. ali eds.* Naslov knjige: podnaslov. Izdaja
+(če je navedena in ni prva). Del/volumen (kadar je v več delih). Naslov
+dela/volumna (če ga ima). Kraj: Založnik, leto izdaje ali objave: obseg strani
+poglavja (od–do).
+doi povezava (če obstaja)
+*kadar sta urednici/urednika dve/dva ali več, navedemo prvo/prvega in za vejico
+eds.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 22
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Pri elektronski knjigi, dostopni na spletu, navedemo doi/URL in datum dostopa (v
+primeru URL).
+Primeri:
+Schiller S, Moore GE, Sykes JE. Leptospirosis. In: Sykes JE, ed. Greene's
+infectious diseases of the dog and cat. 5th ed. St. Louis: Elsevier, 2023: 802–23.
+Kerl ME. Renal tubular diseases. In: Ettinger SJ, eds. Textbook of veterinary
+internal medicine: diseases of the dog and cat. 9th ed. Vol. 2. Philadelphia: WB
+Saunders Company, 2024: 2120–6.
+Müller Premru M, Pirš M. Antibiotiki in kemoterapevtiki ter mehanizmi odpornosti
+bakterij proti antibiotikom. In: Ihan A, eds. Medicinska bakteriologija z mikologijo
+in parazitologijo. Ljubljana: Medicinska fakulteta, 2020: 96–113.
+Navajanje poglavja iz knjige, kjer je nosilka/nosilec odgovornosti
+organizacija, združenje ali društvo
+World Health Organisation for Animal Health. Bovine spongiform
+encephalopathy. In: Manual of diagnostic tests and vaccines for terrestrial
+animals. 13th ed. Paris: WOAH, 2024.
+https://www.oie.int/fileadmin/Home/eng/Health_standards/tahm/3.04.05_BSE.pd
+f (22. 8. 2024).
+4.3.3 Navajanje prispevka iz zbornika, posvetovanja ali kongresa
+Referate s posvetovanj, ki so bili objavljeni v revijah, navajamo kot članek v reviji
+in podatkov o posvetovanju ne pišemo.
+Splošna oblika reference
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 23
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Priimek avtorice/avtorja prispevka začetnica imena. Naslov prispevka. In: Naslov
+posvetovanja: podnaslov. Naslov kongresa: zbornik (proceedings). Kraj
+kongresa: Izdajatelj (večinoma organizator kongresa, izdajatelj zbornika, lahko
+fakulteta ali društvo), leto kongresa: obseg strani (od–do).
+Primeri:
+Neiger R. Antibiotic stewardship in private practice. In: 33. Simpozij SZVMŽ:
+zbornik referatov. Portorož: Slovensko združenje za male živali, 2022: 69–71.
+Fischer-Tenhagen C. Pravilno ravnanje z rejnimi živalmi. In: 30. konferenca
+Slovenskega bujatričnega društva: zbornik. Laško: Slovensko bujatrično društvo,
+2022: 21.
+Grilc Fajfar A, Toplak I, Hostnik P, Jenčič V. First detection and partial
+characterization of koi herpesvirus (KHV) in Slovenia. In: 20 years of EVVS:
+integrating classical and molecular virology. 8th International Congress of
+Veterinary Virology: proceedings. Budapest: European Society of Veterinary
+Virology, 2009: 195.
+4.3.4 Navajanje magistrskega dela ali doktorske disertacije
+Splošna oblika reference
+Priimek avtorice/avtorja začetnica imena. Naslov: podnaslov. Kraj zagovora:
+Univerza, Fakulteta, leto izdaje. Doktorska disertacija. Spletna povezava (če
+obstaja) (datum dostopa).
+Primeri:
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 24
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Matavž L. Ugotavljanje zaostankov oksitetraciklinov v medu pri različnih načinih
+dajanja zdravila v panj. Ljubljana: Univerza v Ljubljani, Veterinarska fakulteta,
+2008. Magistrsko delo.
+Zadravec M. Adenovirusi pri pticah v Sloveniji. Ljubljana: Univerza v Ljubljani,
+Veterinarska fakulteta, 2012. Doktorska disertacija.
+http://knjiznica.vf.uni-lj.si/PortalGenerator/document.aspx?ID=92 (3. 4. 2024).
+Tekavec K. Morphological and immunohistochemical characteristics of canine
+nerve sheath tumors. Pisa: University of Pisa, 2022. Doctoral dissertation.
+http://knjiznica.vf.uni-lj.si/PortalGenerator/Document.aspx?id=386 (2. 3. 2024).
+4.3.5 Navajanje pravilnikov, predpisov in zakonov
+Uradni list, slovenski ali evropski, je periodična publikacija, zato ima pri navajanju
+enake elemente kot članek, objavljen v reviji.
+Splošna oblika reference
+Naslov pravilnika ali zakona. Naslov revije leto; volumen (številka): obseg strani
+(od–do). Spletna povezava (če obstaja) (datum dostopa).
+Primeri:
+Zakon o spremembah in dopolnitvah Zakona o veterinarstvu (ZVet-1A).
+Ur List RS 2018; 28(22): 3217–8.
+https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2018-01-0948 (22. 4.
+2024).
+Pravilnik o zaščiti živali med prevozom. Ur List RS 2009; 19(62): 8977.
+https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2024-01-0014 (21. 2.
+2024).
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 25
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Evropska komisija. Izvedbeni sklep Komisije (EU) 2020/1729 z dne 17. novembra
+2020 o spremljanju in poročanju odpornosti zoonotskih in komenzalnih bakterij
+proti protimikrobnim snovem ter o razveljavitvi Izvedbenega sklepa 2013/652/EU.
+Ur List EU 2020; L 387: 8–21.
+https://eur-lex.europa.eu/legal-
+content/SL/TXT/PDF/?uri=CELEX:32020D1729&from=EN (10. 10. 2022).
+Commission Regulation (EC) No. 1170/2009 of 30. November 2009 amending
+Directive 2002/46/EC of the European Parliament and of Council and Regulation
+(EC) No. 1925/2006 of the European Parliament and of the Council as regards
+the lists of vitamin and minerals and their forms that can be added to foods,
+including food supplements. Off J Eur Union 2009; L314: e36–42.
+https://op.europa.eu/en/publication-detail/-/publication/45405cb0-0fc6-48ec-
+b8a08f93b50d6a82/language-en/format-xhtml (3. 11. 2023).
+4.3.6 Navajanje standardov in patentov
+Splošna oblika reference
+Številka standarda. Naslov: podnaslov. Kraj izdaje: Izdajatelj, letnica: obseg strani
+(od–do).
+Primeri:
+SIST EN ISO 10272-1:2017/A1:2023. Mikrobiologija v prehranski verigi –
+Horizontalna metoda za ugotavljanje prisotnosti in števila Campylobacter spp. –
+1. del: Metoda za ugotavljanje prisotnosti – Dopolnilo A1: Vključitev metod za
+molekularno potrditev in identifikacijo toplotno stabilnih bakterij Campylobacter
+spp. z uporabo rastnega dodatka v prestonskem bujonu ter spremembe v
+preskušanju učinkovitosti gojišč (ISO 10272-1:2017/Amd 1:2023). Ljubljana:
+Slovenski inštitut za standardizacijo, 2023: 26 str.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 26
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+ISO 20395:2019. Biotechnology – Requirements for evaluating the performance
+of quantification methods for nucleic acid target sequences – qPCR and dPCR.
+Geneva: International Organization for Standardization, 2019: 50 str.
+Dobeic M, Kenda E. Postopek in naprava za pasterizacijo jajc ter embalaža za
+shranjevanje in distribucijo tako pasteriziranih jajc. Patent: SI 24048 A. Ljubljana:
+Urad Republike Slovenije za intelektualno lastnino, 2010.
+4.3.7 Navajanje različnih spletnih strani
+Splošna oblika reference
+Avtorica/avtor/Organizacija/Naslov. Kraj: Izdajatelj, letnica: obseg strani (od–do).
+URL naslov (datum dostopa).
+Primeri:
+CDC. Foodborne Disease Active Surveillance Network 2015. Atlanta: Center for
+Disease Control and Prevention, 2015.
+https://www.cdc.gov/foodnet/pdfs/foodnet-annual-report-2015-508c.pdf (15. 12.
+2023).
+EFSA. Biological hazard. Parma: European Food Safety Authority, 2023.
+https://www.efsa.europa.eu/en/topics/topic/biological-hazards (15. 11. 2023).
+FAO. Antimicrobial resistance. Rome: Food and Agriculture Organization, 2023.
+https://www.fao.org/antimicrobial-resistance/background/what-is-it/en/
+(12. 12. 2023).
+Grilc E, Praprotnik M, Štorman A, Berce I, Trkov M. Epidemiološko spremljanje
+nalezljivih bolezni v Sloveniji v letu 2019 in 2020: črevesne nalezljive bolezni.
+Ljubljana: Nacionalni inštitut za javno zdravje, 2020: 30 str.
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 27
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+https://nijz.si/wp
+content/uploads/2023/07/epidemiolosko_spremljanje_nalezljivih_bolezni_v_slov
+eniji_v_letu_2019_in_2020_0-8.pdf (21. 7. 2024).
+SI-STAT Podatkovna baza. Kmetijska gospodarstva po velikostnih razredih
+števila prašičev, po kohezijskih regijah, Slovenija 2000, 2010, 2020. Ljubljana:
+Statistični urad Republike Slovenije, 2023.
+https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/15P1003S.px (10. 9. 2023).
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 28
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+5 PRILOGE
+Primer platnice
+ime in priimek avtorice/avtorja
+SLOVENSKI NASLOV DOKTORSKE
+DISERTACIJE
+Doktorska disertacija
+Ljubljana, leto
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 29
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Primer platnice, če je doktorska disertacija napisana v angleškem jeziku
+first and last name of author
+ENGLISH TITLE OF THE DOCTORAL
+DISSERTATION
+Doctoral dissertation
+Ljubljana, year
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 30
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Primer naslovnice
+Interdisciplinarni doktorski študijski program Biomedicina
+Veterinarska medicina
+UDK
+ime in priimek avtorice/avtorja
+SLOVENSKI NASLOV DOKTORSKE DISERTACIJE
+Doktorska disertacija
+ENGLISH TITLE OF THE DOCTORAL DISSERTATION
+Doctoral dissertation
+Ljubljana, leto
+
+Priimek, I. Naslov naloge … zadnja beseda naslova doktorske disertacije. 31
+Univerza v Ljubljani, Veterinarska fakulteta, leto izdelave. Doktorska disertacija.
+Primer naslovnice, če je doktorska disertacija napisana v angleškem jeziku
+Interdisciplinary Doctoral Study Programme in Biomedicine
+Veterinary medicine
+UDK
+first and last name of author
+ENGLISH TITLE OF THE DOCTORAL DISSERTATION
+Doctoral dissertation
+SLOVENSKI NASLOV DOKTORSKE DISERTACIJE
+Doktorska disertacija
+Ljubljana, leto

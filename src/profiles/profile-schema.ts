@@ -190,6 +190,8 @@ export interface SourceEntry {
   fetchedAt: string | null;
   snapshotPath: string | null;
   snapshotHash: string | null;
+  /** Kad je snimka samo tekst dokumenta: vrsta i sha256 originala na `url`. */
+  original?: { type: string; hash: string };
   validityClass: SourceValidityClass;
   lastChecked: string | null;
 }

@@ -1,0 +1,186 @@
+UPUTE ZA IZRADU I OBLIKOVANJE DOKTORSKE DISERTACIJE
+Upute za izradu i oblikovanje doktorske disertacije (u daljnjem tekstu: Upute) sadrže
+osnovne podatke za izradu i oblikovanje doktorske disertacije kao završnoga dijela
+studijskoga programa na Interdisciplinarnome doktorskom studiju Filozofskoga fakulteta
+Sveučilišta u Mostaru.
+Doktorska se disertacija piše na hrvatskome standardnom jeziku ili na nekome drugom
+jeziku kojim se struka služi, a u skladu s Pravilnikom o doktorskim studijima na
+Filozofskome fakultetu Sveučilišta u Mostaru od 18. svibnja 2015. Tekst doktorske
+disertacije mora biti lektoriran.
+Priprema se u računalnome programu za oblikovanje teksta na standardnome formatu
+(papir veličine A4 /210 x 297 mm/) lijeve i desne rubnice od 2,5 cm, a gornje i donje od 3
+cm (naslovnica ima drugačije rubnice) te u proredu 1,5 redak. Tekst se piše fontom Times
+New Roman s 12 tipografskih točaka uz obveznu potporu svih hrvatskih znakova.
+Preporučuje se naslove poglavlja pisati velikim podebljanim (bold) slovima, a naslove
+potpoglavlja i nižih razina malim podebljanim (bold) slovima kako slijedi:
+1. NASLOV PRVE RAZINE NUMERACIJE (Times New Roman 14, bold)
+1.1. Naslov druge razine numeracije (Times New Roman 13, bold)
+1.1.1. Naslov treće razine numeracije (Times New Roman 12, bold).
+Tekst svake stranice treba biti logično razdijeljen u odlomke.
+Brojkama se označavaju stranice (u donjem desnom kutu) od uvoda do kraja disertacije, s
+tim da se uzimaju u obzir i one koje nisu označene (do uvoda).
+U tekst doktorske disertacije koji obrađuje temu i nije manji od 200 kartica (kartica
+podrazumijeva 1500 znakova) ne uračunavaju se popis literature, kazalo imena i pojmova
+te prilozi (tablice, fotografije, ilustracije, ankete, dokumenti, grafikoni, dijagrami itd.).
+Tekst se doktorske disertacije tiska jednostrano.
+Disertacija se dostavlja uvezana (tvrdi uvez). Uvezuje se nakon obrane i predaje u sedam
+(7) primjeraka u tiskanome obliku i tri (3) primjerka u elektroničkome obliku (na CD-u, u
+PDF-u). Elektronička inačica disertacije mora biti istovjetna uvezanoj.
+Doktorska je disertacija samostalni i izvorni znanstvenoistraživački rad doktoranda1 na
+odgovarajućem znanstvenom području ili više znanstvenih područja. Rezultati
+znanstvenoga istraživanja i rada prikupljaju se i uređuju u skladu s etičkim normama. U
+svim pisanim radovima, pa tako i u doktorskoj disertaciji, moraju se razvidno odvojiti tuđi
+tekst, tuđe spoznaje i tuđi podatci od autorova teksta (navodnim znacima, a veće citate
+izdvojeno sa smanjenim proredom i veličinom slova). Detaljne upute o citiranju i
+referiranju autor treba potražiti u odgovarajućoj literaturi koja je prevladavajuća u
+pojedinoj struci (harvardski stil, oksfordski stil, čikaški stil i sl.).
+1 Izrazi koji su u tekstu u muškome rodu odnose se jednako na osobe muškoga i ženskoga spola.
+
+Neprihvatljivo je i podložno sankcijama svako izmišljanje podataka ili rezultata i fiktivno
+predstavljanje te njihovo bilježenje i objavljivanje.
+Plagiranjem se smatra svako prepisivanje dijelova teksta i netekstovnih sadržaja koji se
+prikazuju kao svoji.
+Krivotvorenjem se smatra zlouporaba rezultata istraživanja te mijenjanje i naknadno
+manipuliranje izvornim podatcima i njihovo namjerno zanemarivanje pri analizi.
+STRUKTURA DISERTACIJE
+Doktorska disertacija sadrži:
+a) naslovnicu (ili koricu) na jeziku kojim je pisana
+b) unutarnju stranicu (ili potkoricu) na hrvatskome jeziku
+c) stranicu s podatcima o povjerenstvu, mjestu i vremenu obrane doktorske
+disertacije
+d) posvetu (neobvezno)
+e) zahvalu (neobvezno)
+f) moto (neobvezno)
+g) predgovor (neobvezno)
+h) sažetak s ključnim riječima na hrvatskome i jednome svjetskom jeziku
+i) prošireni sažetak s ključnim riječima na hrvatskome jeziku ako je pisana na
+stranome jeziku
+j) sadržaj
+k) uvod
+l) tekst disertacije, odnosno izlaganje tematike
+m) zaključak
+n) popis literature
+o) popis tablica (ako ih ima)
+p) popis slika (ako ih ima): grafikoni, karte, fotografije, crteži i dijagrami
+q) popis kratica (ako ih ima)
+r) popis simbola (ako ih ima)
+s) prilozi (ako ih ima): anketni listići, tablice i slike s detaljnim podatcima koji
+nisu prikazani u glavnome dijelu rada, crteži, ilustracije, fotografije itd.
+t) kazalo pojmova (neobvezno)
+u) kazalo imena (neobvezno)
+v) autorov životopis.
+Naslovnica (ili korica)
+Tekst na naslovnici ispisuje se zlatnim slovima (Sveučilište u Mostaru, nositelj/nositelji
+studija /naziv sastavnice, ustrojbene jedinice/), ime i prezime autora, naslov doktorske
+disertacije, doktorska disertacija, Mostar, godina). Korice su tamnoplave boje2.
+Tekst na hrptu korica ispisuje se zlatnim slovima (ime i prezime autora, naslov doktorske
+disertacije i godina).
+2 Šifra boje platna za korice: BN ARIANE FUSEE 27034 (BN je kratica za balacron).
+
+Korice i hrbat (na jeziku na kojem je disertacija pisana)
+Ime i prezime autora Naslov rada Godina
+(font: Times New Roman)
+gornja rubnica 3 cm
+rubnica 3 cm
+SVEUČILIŠTE U MOSTARU
+FILOZOFSKI FAKULTET
+(font: Times New Roman 16)
+IME I PREZIME
+(font: Times New Roman 16)
+NASLOV RADA
+(font: Times New Roman 22, bold)
+Podnaslov rada
+(font: Times New Roman 18, bold)
+DOKTORSKA DISERTACIJA
+(font: Times New Roman 16)
+Mostar, godina
+(font: Times New Roman 16)
+rubnica 3 cm
+donja rubnica 3 cm
+
+Prva stranica drugoga lista (unutarnja stranica ili potkorica)
+gornja rubnica 3 cm
+rubnica 3 cm
+SVEUČILIŠTE U MOSTARU
+FILOZOFSKI FAKULTET
+(font: Times New Roman 16)
+IME I PREZIME
+(font: Times New Roman 16)
+NASLOV RADA
+(font: Times New Roman 22, bold)
+Podnaslov rada
+(font: Times New Roman 18, bold)
+DOKTORSKA DISERTACIJA
+(font: Times New Roman 16)
+Mostar, godina
+(font: Times New Roman 16)
+rubnica 3 cm
+donja rubnica 3 cm
+
+Prva stranica trećega lista
+(stranica s podatcima o povjerenstvu, mjestu i vremenu obrane doktorske disertacije)
+Mentor
+(titula, ime i prezime, zvanje)
+Komentor (navesti ako ga ima)
+(titula, ime i prezime, zvanje)
+Doktorska disertacija obranjena je (datum) u Mostaru pred Povjerenstvom:
+_______________________
+1. (titula, ime i prezime, zvanje), predsjednik i član
+_______________________
+2. (titula, ime i prezime, zvanje), mentor i član
+_______________________
+3. (titula, ime i prezime, zvanje), član
+Sažetak s ključnim riječima
+Sažetak (jedna kartica) je skraćeni sadržaj doktorske disertacije i omogućuje
+razumijevanje cilja, metoda i rezultata istraživanja.
+Navodi se od pet do sedam ključnih riječi koje se odvajaju točkom sa zarezom (;).
+Prošireni sažetak s ključnim riječima
+Piše se samo ako je disertacija pisana na stranome jeziku. Sadrži ciljeve, postupke,
+rezultate i zaključke istraživanja (najviše dvije kartice teksta).
+
+Sadržaj
+Navodi se pregled poglavlja, potpoglavlja i nižih cjelina doktorske disertacije s brojevima
+stranica na kojima počinje poglavlje, potpoglavlje odnosno niža cjelina.
+Uvod
+Početni je dio doktorske disertacije koji sadrži problem i predmet istraživanja s osnovnom
+hipotezom i pomoćnim hipotezama (ako postoje), svrhu i ciljeve istraživanja, kratak
+pregled dosadašnjih istraživanja, znanstvene metode, strukturu rada u skladu s odobrenim
+sinopsisom.
+Tekst disertacije
+Najvažniji je dio doktorske disertacije. Čine ga različiti dijelovi (poglavlja, potpoglavlja i
+niže cjeline), a svako poglavlje počinje na novoj stranici. Izlaganje tematike obuhvaća
+pregled dosadašnjih istraživanja (povijesno-teorijski, retrospektivni ili eksplikativni dio),
+analitički dio rada koji obuhvaća problem i predmet istraživanja te raspravu o rezultatima
+istraživanja.
+Autor u razradi teme mora logično i znanstveno povezati relevantne spoznaje,
+informacije, stavove, činjenice, dokaze itd. Pri tome obvezno citira stavove i spoznaje
+drugih istraživača.
+Zaključak
+Zaključak je sustavna i jezgrovita sinteza svih relevantnih spoznaja, informacija, stavova,
+znanstvenih činjenica, teorija i zakona kojima je autor potvrdio postavljene hipoteze.
+Popis literature
+Navode se sve bibliografske jedinice koje su citirane u doktorskoj disertaciji kao i
+bibliografske jedinice na koje se autor poziva prema standardnim pravilima za citiranje. U
+popisu ne smiju biti navedene bibliografske jedinice koje nisu citirane niti bibliografske
+jedinice na koje se u disertaciji ne upućuje. Ako tema disertacije zahtijeva, primarna se
+literatura može razdvojiti od sekundarne literature. Literaturu treba navoditi abecednim
+slijedom prema prezimenu autora.
+Prilozi
+Uz dijelove teksta u disertaciji kao prilozi mogu biti tablice, grafikoni, dijagrami, kazala,
+slike, crteži, sheme i dr. Prilozi trebaju imati odgovarajući naslov i numeriraju se rednim
+brojem za svaku vrstu priloga redoslijedom kojim se pojavljuju i nalaze se odmah uz dio
+
+teksta na koji se odnose. Brojevi i naslovi slika, grafikona, dijagrama i sličnih priloga
+nalaze se uvijek ispod slika, grafikona i sl., a brojevi i naslovi tablica uvijek su iznad
+tablica.
+Ako prilog nije izvorni doprinos autora, obvezno je navođenje izvora (ako je prilog već
+objavljen), odnosno autora (ako prilog još nije objavljen) od kojega je preuzet. Izvor se
+navodi neposredno ispod priloga.
+Ako je prilog reprodukcija umjetničkoga djela, navodi se autor (ako je poznat), naslov te
+ostali podatci relevantni za pojedine umjetničke vrste.
+Prilozi se mogu iznimno (s obzirom na njihovu vrstu) dodati i na kraju doktorske
+disertacije, a označavaju se slovima ili brojkama (PRILOG A, PRILOG B ili PRILOG 1,
+PRILOG 2).
+Autorov životopis
+Treba biti napisan u trećem licu jednine i opsegom ne smije prelaziti 1500 znakova. U
+životopis treba unijeti i popis objavljenih radova.

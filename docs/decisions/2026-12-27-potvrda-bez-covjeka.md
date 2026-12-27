@@ -14,6 +14,13 @@ ih potvrduju skripta i AI. Zamjenjuje dotadasnje pravilo iz `data/profiles/CLAUD
 - `verifiedBy` kaze istinu ("OCR i agent", "agent"), nikad ime covjeka koji nije citao.
 - Otisak snimke i otisak prijepisa ostaju obvezni: promijenjen dokument ili prijepis obara provjeru.
 
+## Sluzbeni dokumenti se ne cuvaju
+
+Odluka vlasnika 27. 12. 2026.: datoteke stranih ustanova ne idu u repozitorij, nego njihov indeksirani tekst
+(`scripts/svijet/tekst.mts`), poveznica na original i sha256 originala. 340 dokumenata: 330 MB postalo je 11 MB.
+Citat se provjerava u tekstu, a tjedna provjera usporeduje otisak originala s webom. Cijena: ako ustanova makne
+dokument, kod nas ostaje tekst, a ne izgled stranice. Hrvatski izvori zasad ostaju kako jesu.
+
 ## Granica
 
 Dva se citanja mogu sloziti i na istoj gresci, pa ovo nije jamstvo bez greske. Zato brojke moraju biti

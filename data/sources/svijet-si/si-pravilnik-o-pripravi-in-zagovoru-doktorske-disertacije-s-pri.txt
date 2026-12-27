@@ -1,0 +1,3520 @@
+1
+Na podlagi 13. točke 48. člena Statuta Univerze v Novem mestu Fakultete za strojništvo
+je Senat Univerze v Novem mestu Fakultete za strojništvo dne 30. 11. 2017 sprejel ter dne
+27. 9. 2023, 23. 1. 2024, 26. 9. 2024 in 24. 2. 2026 sprejel, spremenil in dopolnil Pravilnik
+o postopku priprave in zagovora doktorske disertacije, katerega prečiščeno besedilo se
+glasi:
+PRAVILNIK O POSTOPKU PRIPRAVE IN ZAGOVORA
+DOKTORSKE DISERTACIJE
+na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+1. SPLOŠNE DOLOČBE
+1. člen
+(
+Predmet urejanja in obseg doktorskega študijskega programa)
+Ta pravilnik ureja postopek za prijavo in potrditev dispozicije in teme doktorske
+disertacije, postopek za oceno in zagovor doktorske disertacije (v nadaljevanju: disertacija)
+na Univerzi v Novem mestu Fakulteti za strojništvo (v nadaljevanju: UNM FS) na
+doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v
+strojništvu ter postopek za odvzem doktorata.
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+obsega 180 ECTS kreditnih točk.
+2. člen
+(
+Pogoji za pridobitev doktorata in opredelitev doktorske disertacije)
+Za pridobitev doktorata znanosti mora študent doktorskega študijskega programa (v
+nadaljevanju: kandidat) opraviti vse obveznosti, določene s študijskim programom in
+uspešno zagovarjati doktorsko disertacijo.
+Doktorska disertacija je pisno znanstveno delo kandidata.
+Doktorska disertacija mora biti rezultat samostojnega raziskovalnega dela kandidata, ki
+vsebuje izviren kandidatov prispevek k področju znanosti, na katerega sodi.
+3. člen
+(
+Jezik dokumentov in zagovora)
+Vsi dokumenti, ki nastanejo v postopku priprave in zagovora doktorske disertacije morajo
+biti napisani v slovenskem jeziku. Povzetki, ki jih predvideva ta pravilnik, morajo biti
+napisani v angleškem jeziku. Zagovor poteka v slovenskem jeziku.
+
+2
+O morebitnih izjemah odloča Senat UNM FS na osnovi predhodne in obrazložene prošnje
+kandidata.
+Za jezikovno pravilnost dokumentov je odgovoren kandidat.
+4. člen
+(
+Pomen izrazov)
+V tem pravilniku uporabljeni izrazi imajo naslednji pomen:
+•
+kandidat je študent, vpisan v doktorski študijski program tretje stopnje
+Sonaravne
+tehnologije in sistemi v strojništvu na UNM FS;
+•
+tema doktorske disertacije je vsebinsko opredeljen raziskovalni problem, potrjen v
+skladu s tem pravilnikom;
+•
+dispozicija doktorske disertacije je strukturiran raziskovalni načrt doktorske
+disertacije;
+•
+predlog doktorske disertacije je verzija dela, oddana v postopek ocenjevanja pred
+zagovorom;
+•
+doktorska disertacija je končna različica znanstvenega dela, ki se zagovarja javno;
+•
+referat za študentske zadeve pomeni referat za študentske zadeve UNM FS.
+5. člen
+(
+Splošne določbe o mentorjih, komisijah in rabi izrazov)
+Določbe tega pravilnika, ki se nanašajo na
+mentorja, smiselno veljajo tudi za
+somentorja.
+Člani komisij in mentor ne smejo biti v sorodstvu ali v svaštvu s kandidatom do vključno
+tretjega kolena.
+Izrazi v moški obliki so v tem pravilniku nevtralni in se uporabljajo za osebe moškega in
+ženskega spola.
+6. člen
+(
+Štetje rokov)
+Če ni v tem pravilniku izrecno določeno drugače, se vsi roki štejejo v delovnih dnevih.
+Če zadnji dan roka pade na dela prost dan, se rok izteče prvi naslednji delovni dan.
+7. člen
+(
+Obveznosti in odgovornost kandidata)
+Vse formalne postopke v povezavi z doktorskim študijem je kandidat dolžan spremljati ter
+skrbeti za reden in pravočasen potek postopkov in študija. Pri tem sodeluje z mentorjem,
+morebitnim somentorjem in referatom za študentske zadeve UNM FS.
+
+3
+2. IZVAJALCI ŠTUDIJSKEGA PROGRAMA
+2.1 Mentor, somentor in delovni mentor
+8. člen
+(
+Mentor, somentor in delovni mentor ter pogoji za mentorstvo)
+Kandidat praviloma sam pridobi mentorja in morebitnega somentorja, če gre za
+interdisciplinarno temo. Pri tem se lahko posvetuje z dekanom.
+Mentor na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in
+sistemi v strojništvu na UNM FS je visokošolski učitelj z nazivom najmanj docent, ki ob
+potrditvi mentorstva izpolnjuje naslednje pogoje:
+- je izvoljen in ima veljaven naziv visokošolskega učitelja oz. ekvivalent znanstveni
+sodelavec. Če za predlagano temo na UNM FS ni habilitiranega visokošolskega
+učitelja, je mentor lahko tudi visokošolski učitelj iz drugega visokošolskega zavoda,
+habilitiran po standardih, ki so najmanj enaki standardom UNM FS. UNM FS z
+mentorjem sklene pogodbeno razmerje po potrditvi teme in dispozicije doktorske
+disertacije na senatu,
+- ima dva (2) izvirna znanstvena članka (tipologija 1.01 v COBISS-u) s faktorjem
+vpliva SCI v prvi ali drugi četrtini (Q1 ali Q2),
+- izkazuje mentorstvo vsaj trem (3) magistrom inženirjem po bolonjskem študijskem
+programu. Vsako mentorstvo magistrom inženirjem po bolonjskem študijskem
+programu se lahko nadomesti z dvema (2) mentorstvoma na prvi stopnji, ali z enim
+(1) izvirnim znanstvenim člankom (tipologija 1.01 v COBISS-u) s faktorjem vpliva
+SCI v prvi ali drugi četrtini (dodatno k zahtevam 2. alineje). Največ dve (2)
+mentorstvi pri magisteriju se lahko nadomesti s po dvema (2) somentorstvima na
+katerikoli stopnji študija za vsako nadomeščeno mentorstvo na magistrskem
+študiju,
+- dosega minimalno 130 Z točk iz znanstvenih objav po SICRIS-u, ki so določene v
+podzakonskem predpisu, ki ureja kazalnike raziskovalne uspešnosti, v zadnjih
+petih letih in hkrati doseže več kot 0 točk pri kazalcu pomembnih dosežkov 𝐴`. Če
+mentor v zadnjem obdobju ni bil zaposlen ali samozaposlen v raziskovalni
+dejavnosti, se lahko pri izpolnjevanju kriterija namesto zadnjih petih let upošteva
+zadnje intervalno obdobje, ki vključuje obdobje petih let zaposlitve v raziskovalni
+dejavnosti.
+Mentor je lahko tudi zaslužni profesor, ki izpolnjuje enake kriterije kot zaposleni mentor
+(razen zaposlitve).
+Somentor, če je predlagan, mora izpolnjevati enake pogoje kot mentor.
+Če je predlagan somentor, mora predlagani mentor predložiti
+Komisiji za študijske zadeve
+UNM FS (v nadaljevanju: KŠZ) pisno utemeljitev za potrebo po sodelovanju somentorja.
+Somentor se predlaga v primeru, ko gre za interdisciplinarno temo doktorskega dela, ki je
+mentor z izkazanimi objavami vsebinsko v celoti ne pokriva.
+
+4
+Mentorja in somentorja potrdi senat.
+9. člen
+(
+Delovni mentor)
+Delovni mentor na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije
+in sistemi v strojništvu na UNM FS je visokošolski učitelj z nazivom najmanj docent, ki ob
+registraciji okvirne teme doktorske disertacije in izboru študijskih obveznosti izpolnjuje
+naslednje pogoje:
+- je izvoljen in ima veljaven naziv visokošolskega učitelja oz. ekvivalent znanstveni
+sodelavec. Če za predlagano temo na UNM FS ni habilitiranega visokošolskega
+učitelja, je mentor lahko tudi visokošolski učitelj iz drugega visokošolskega zavoda,
+habilitiran po standardih, ki so najmanj enaki standardom UNM FS. UNM FS z
+mentorjem sklene pogodbeno razmerje po potrditvi teme in dispozicije doktorske
+disertacije na senatu,
+- ima dva (2) izvirna znanstvena članka (tipologija 1.01 v COBISS-u) s faktorjem
+vpliva SCI v prvi ali drugi četrtini (Q1 ali Q2),
+- izkazuje mentorstvo vsaj trem (3) magistrom inženirjem po bolonjskem študijskem
+programu. Vsako mentorstvo magistrom inženirjem po bolonjskem študijskem
+programu se lahko nadomesti z dvema (2) mentorstvoma na prvi stopnji, ali z enim
+(1) izvirnim znanstvenim člankom (tipologija 1.01 v COBISS-u) s faktorjem vpliva
+SCI v prvi ali drugi četrtini (dodatno k zahtevam 2. alineje). Največ dve (2)
+mentorstvi pri magisteriju se lahko nadomesti s po dvema (2) somentorstvima na
+katerikoli stopnji študija za vsako nadomeščeno mentorstvo na magistrskem
+študiju,
+- dosega minimalno 130 Z točk iz znanstvenih objav po SICRIS-u, ki so določene v
+podzakonskem predpisu, ki ureja kazalnike raziskovalne uspešnosti, v zadnjih
+petih letih in hkrati doseže več kot 0 točk pri kazalcu pomembnih dosežkov 𝐴`. Če
+mentor v zadnjem obdobju ni bil zaposlen ali samozaposlen v raziskovalni
+dejavnosti, se lahko pri izpolnjevanju kriterija namesto zadnjih petih let upošteva
+zadnje intervalno obdobje, ki vključuje obdobje petih let zaposlitve v raziskovalni
+dejavnosti.
+Delovni mentor je lahko tudi zaslužni profesor, ki izpolnjuje enake kriterije kot zaposleni
+mentor (razen zaposlitve).
+Delovnega mentorja potrdi senat v postopku registracije okvirne teme doktorske
+disertacije in izboru študijskih obveznosti (DR-1).
+10. člen
+(
+Nadomestitev mentorja in izredni primeri)
+V primeru smrti ali dolgotrajne odsotnosti mentorja, zaradi katere ta ne more več voditi
+kandidata, se kandidatu določi novi mentor, ki mora biti določen po istem postopku kot
+
+5
+prvotni mentor.
+Če ni ustreznega novega mentorja in je delo v zaključni fazi, lahko ob soglasju senata
+kandidat doktorsko disertacijo napiše sam, vendar mora biti komisija za oceno predloga
+doktorske disertacije v tem primeru sestavljena iz vsaj petih (5) članov.
+2.2 Nosilci in izvajalci učnih enot na doktorskem študiju
+11. člen
+(
+Nosilci in izvajalci učnih enot)
+Nosilci in izvajalci učnih enot na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu so visokošolski učitelji, habilitirani na UNM
+FS, ter visokošolski učitelj z drugega visokošolskega zavoda, habilitirani po standardih, ki
+so najmanj enaki standardom UNM FS.
+Nosilci in izvajalci učnih enot na doktorskem študiju morajo imeti vsaj dva (2) izvirna
+znanstvena članka (tipologija 1.01 v COBISS-u) s faktorjem vpliva SCI v prvi ali drugi
+četrtini (Q1 ali Q2).
+Učna enota ima lahko poleg nosilca/ev tudi enega ali več izvajalcev, ki so med seboj
+enakovredni.
+2.3 Člani komisij na doktorskem študiju
+12. člen
+(
+Komisije v postopku doktorskega študija)Komisija za zagovor seminarja (v nadaljevanju: KZS) je komisija, ki jo imenuje Senat
+UNM FS ob potrditvi registracije okvirne teme, delovnega mentorja in izbirnih učnih enot
+(predmetov) na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in
+sistemi v strojništvu. KZS sestavljajo trije (3) člani in delovni mentor.Komisija za oceno primernosti teme in dispozicije doktorske disertacije (v nadaljevanju:
+KOPTD) je komisija, ki jo imenuje Senat UNM FS ob prejemu in obravnavi vloge
+Prijava
+teme in dispozicije doktorske disertacije (DD-1) s prilogami: obrazec
+Soglasje
+predlaganega mentorja in morebitnega somentorja (DD-2, DD-2B), dokument
+Predlog
+dispozicije doktorske disertacije (DD_Dok.-1) in dokazila o izpolnjevanju pogojev za prijavo
+teme in dispozicije doktorske disertacije (potrdilo referata UNM FS o opravljenih
+obveznostih).
+KOPTD sestavljajo trije (3) člani, ki bodo spremljali in ocenjevali usposabljanje kandidata
+na doktorskem študiju. Najmanj en (1) član mora biti izven UNM FS. Zunanji član KOPTD
+je član, ki ni zaposlen na UNM FS in niti ni izvoljen v znanstveni ali pedagoški naziv na
+UNM FS.
+Člani KOPTD so habilitirani visokošolski učitelji ali znanstveni delavci s področja, v
+
+6
+katerega sodi predlagana tema. Vsaj en (1) član komisije mora biti izbran izmed učiteljev
+in znanstvenih delavcev iz drugega visokošolskega zavoda.
+Če je predlagana tema doktorske disertacije interdisciplinarna ali če bodo raziskave v
+okviru doktorske disertacije potekale na tujem visokošolskem zavodu, ima KOPTD lahko
+štiri (4) člane.
+Če je tema doktorske disertacije s področja več znanstvenih disciplin, mora biti KOPTD
+sestavljena tako, da bo zagotovljen interdisciplinarni in multidisciplinarni pristop.
+Mentor ne more biti član KOPTD.
+Naloge KOPTD so:
+- pregledati predlog dispozicije doktorske disertacije,
+- sodelovati na javni predstavitvi predloga dispozicije doktorske disertacije in
+opredeliti potrebne popravke predloga dispozicije doktorske disertacije ter odločati
+o morebitni ponovitvi javne predstavitve popravljenega predloga dispozicije
+doktorske disertacije,
+- ponovno pregledati dopolnjen in popravljen predlog dispozicije doktorske
+disertacije,
+- predložiti ločena pisna poročila o oceni predloga dispozicije doktorske disertacije.Komisija za oceno predloga doktorske disertacije (v nadaljevanju: KOPDD) ima trije (3)
+člane in jo sestavljajo habilitirani visokošolski učitelji ali znanstveni delavci, ki imajo
+doktorat znanosti in so znanstveno aktivni na znanstvenem področju oz. v znanstveni
+disciplini, s katere želi kandidat pridobiti doktorat znanosti.
+En član KOPDD mora biti iz druge visokošolske ustanove ali organizacije. Zunanji član
+KOPDD je član, ki ni zaposlen na UNM FS in niti ni izvoljen v znanstveni ali pedagoški
+naziv na UNM FS.
+Eden od članov KOPDD je predsednik komisije. Predsednik koordinira delo komisije.
+Če je tema doktorske disertacije s področja več znanstvenih disciplin, mora biti KOPDD
+primerno sestavljena.
+Mentor ne more biti član KOPDD.
+Naloge KOPDD so:
+- pregledati predlog doktorske disertacije,
+- sodelovati na javni predstavitvi predloga doktorske disertacije in opredeliti
+potrebne popravke predloga doktorske disertacije ter odločati o morebitni ponovitvi
+javne predstavitve popravljenega predloga doktorske disertacije,
+- ponovno pregledati dopolnjen in popravljen predlog doktorske disertacije,
+- predložiti ločena pisna poročila o oceni predloga doktorske disertacije.
+
+7
+Komisija za zagovor doktorske disertacije (v nadaljevanju: KZDD) je komisija, ki jo Senatu
+UNM FS predlaga KŠZ ob prejemu in potrditvi ocene doktorske disertacije s strani
+predsednika KOPDD. KŠZ potrdi ocene doktorske disertacije in Senatu UNM FS predlaga
+sestavo KZDD.
+KZDD ima do pet (5) članov. Praviloma jo sestavljajo člani KOPDD in mentor ter dekan
+ali s strani dekana pooblaščena oseba kot predsednik.
+Predsednik KZDD je dekan oz. s strani dekana pooblaščena oseba, ki ni kandidatov
+mentor. Predsednik koordinira delo KZDD in ji predseduje na javnem zagovoru doktorske
+disertacije.
+Mentor kandidata je pri javnem zagovoru doktorske disertacije poročevalec o doktorski
+disertaciji.
+3. IZVEDBA DOKTORSKEGA ŠTUDIJSKEGA PROGRAMA
+13. člen
+(
+Registracija okvirne teme doktorske disertacije in izbor študijskih obveznosti)
+Kandidat s pomočjo predlaganega delovnega mentorja na obrazcu
+Predlog registracije
+okvirne teme, delovnega mentorja, izbirnih učnih enot in komisije za zagovor seminarjev
+na doktorskem študijskem programu tretje stopnje Sonaravne tehnologije in sistemi v
+strojništvu (DR-1) pripravi okvirni naslov in obrazložitev teme (področje dela, ocena
+obstoječega stanja, identifikacija raziskovalnega problema, predlagane metode dela ter
+obrazloži cilje in namen predvidenega raziskovalnega dela ter predvidene rezultate).
+V istem postopku kandidat predlaga delovnega mentorja in izbirne učne enote ter sestavo
+Komisije za zagovor seminarjev (KZS). Predlagani delovni mentor nato izpolnjen in
+podpisan obrazec DR-1 predloži
+Komisiji za študijske zadeve (KŠZ) v obravnavo, ta pa ga
+posreduje Senatu UNM FS v potrditev.
+Pod vodstvom predlaganega delovnega mentorja kandidat izbere štiri (4) učne enote iz
+predmetnika doktorskega študijskega programa tretje stopnje
+Sonaravne tehnologije in
+sistemi v strojništvu, pri čemer je potrebno upoštevati omejitev, da se pri istem nosilcu oz.
+izvajalcu (vključno z mentorjem) izbere največ dve (2) učni enoti.
+Kandidat načeloma lahko izbere učne enote tudi iz drugih primerljivih programov drugih
+univerz (v obsegu do največ 20 ECTS), pri čemer se smiselno upoštevajo pravila mobilnosti.
+Izbrane učne enote in predpisani seminarji morajo biti vezani na vsebino, ki je neposredno
+pomembna in potrebna za izvedbo raziskovalnega dela v okviru doktorskega študija.
+14. člen
+(
+Potrjevanje registracije okvirne teme)
+Po obravnavi na KŠZ mora vrsto izvajanja študija, registracijo okvirne teme, predlog za
+delovnega mentorja, izbrane učne enote ter predlog sestave Komisije za zagovor
+
+8
+seminarjev (KZS) obravnavati in potrditi Senat UNM FS.
+Če je obravnavani predlog zavrnjen, sta kandidat in predlagani delovni mentor pisno
+obveščena o razlogih za zavrnitev in predlogih za dopolnitev oz. spremembe. V tem
+primeru je potrebno ponovno predložiti obrazec za registracijo okvirne teme, delovnega
+mentorja, morebitnega delovnega somentorja, izbirnih učnih enot in KZS, obrazec DR-1A,
+z ustreznimi dopolnitvami oz. spremembami v skladu s postopkom, opisanim v tem členu.
+15. člen
+(
+Način opravljanja obveznosti pri izbranih učnih enotah)
+S študijskim programom so predvidene različne oblike organiziranega študijskega dela, in
+sicer predavanja in seminarji ter individualno delo študenta (priprave na izpite, študij
+strokovne literature) ter priprava, predstavitev in zagovor projektnih ali temeljnih,
+aplikativnih ali razvojnih raziskovalnih nalog ter priprava in zagovor doktorske
+disertacije.
+16. člen
+(
+Način opravljanja obveznosti pri učnih enotah Seminar I in Seminar II)
+O opravljenem raziskovalnem delu kandidat poroča na dveh (2) seminarjih, in sicer v
+učnih enotah
+Seminar I in
+Seminar II.
+Seminar je organizirana oblika študija, ki jo kandidat izvaja pod vodstvom svojega
+delovnega mentorja, rezultate dela pa v pisni in ustni obliki predstavi javno pred KZS,
+potrjeno s strani Senata UNM FS ob registraciji teme in izbirnih učnih enot, in ostalimi
+doktorandi in poslušalci.
+Posamezni seminar se opravlja na osnovi predhodne objave (vsaj 8 dni) s strani referata
+za študentske zadeve UNM FS na oglasni deski in spletni strani UNM FS.
+Namen prvega seminarja (učna enota
+Seminar I), ki se izvaja v drugem semestru
+doktorskega študija, je, da kandidat sistematično predstavi pregled znanstvene in
+strokovne literature na ožjem področju svojega raziskovalnega dela. Na tej podlagi
+kandidat opredeli raziskovalni problem, utemelji njegovo znanstveno relevantnost ter
+jasno začrta izhodišča in cilje doktorske disertacije.
+Seminar I predstavlja temeljno fazo
+raziskovalnega dela, v kateri kandidat dokaže razumevanje obstoječega stanja znanja in
+identificira raziskovalno vrzel, ki jo bo naslovil v doktorski disertaciji.
+Namen drugega seminarja (učna enota
+Seminar II), ki se izvaja v tretjem semestru
+doktorskega študija, je nadgradnja prvega seminarja. Kandidat v okviru
+Seminarja II
+predstavi raziskovalni koncept doktorske disertacije, zlasti izbrano raziskovalno
+metodologijo, načrt eksperimentalnega oziroma teoretičnega dela ter predvidene
+raziskovalne postopke. Po potrebi lahko kandidat predstavi tudi preliminarne rezultate
+ali pilotne analize, če so ti že na voljo.
+Seminar II je usmerjen v preverjanje metodološke
+ustreznosti in izvedljivosti raziskave ter predstavlja neposredno osnovo za izdelavo in
+dokončno oblikovanje dispozicije doktorske disertacije.
+
+9
+17. člen
+(
+Način opravljanja obveznosti pri raziskovalnem delu)
+Raziskovalno delo kandidata tekom doktorskega študija spremlja in vrednoti delovni
+mentor oz. mentor, dokazuje pa se na več načinov:
+- z objavo prispevkov v strokovni in/ali znanstveni reviji s faktorjem vpliva SCI in/ali
+s prispevkom na znanstveni konferenci in/ali s podeljenim patentom,
+- s poročilom o delu na raziskovalnem projektu, ki je v tesni povezavi s tematiko
+doktorske disertacije,
+- s poročilom o delu na razvojno-raziskovalnih projektih za industrijo, ki je v tesni
+povezavi s tematiko doktorske disertacije,
+- s poročilom o raziskovalnem delu za namen doktorske disertacije.
+3.1. Prijava in potrditev teme in dispozicije doktorske disertacije ter določitev mentorja
+18. člen
+(
+Pogoji za prijavo teme doktorske disertacije in napredovanje)
+Kandidat lahko prijavi temo in dispozicijo doktorske disertacije, ko izpolni pogoje, določene
+v študijskem programu za napredovanje iz 2. v 3. letnik, zlasti pogoje iz drugega odstavka
+tega člena.
+Kandidat mora v skladu s študijskim programom za napredovanje iz 1. v 2. letnik opraviti
+študijske obveznosti v obsegu najmanj 50 kreditnih točk ECTS, za napredovanje v 3. letnik
+pa mora opraviti vse študijske obveznosti pri organiziranih oblikah študija iz 1. in 2.
+letnika ter imeti potrjeno temo in dispozicijo doktorske disertacije.
+19. člen
+(
+Prijava teme in dispozicije doktorske disertacije)
+Kandidat prijavi temo in dispozicijo doktorske disertacije na obrazcu
+Prijava teme in
+dispozicije doktorske disertacije (DD-1), ki je sestavni del tega pravilnika, v referat za
+študentske zadeve UNM FS in priloži:
+-
+Soglasje predlaganega mentorja in morebitnega somentorja (DD-2, DD-2B),
+- biografijo (življenjepis) kandidata s poudarkom na raziskovalne aktivnosti,
+- bibliografijo oziroma seznam kandidatovih objavljenih znanstvenih, strokovnih,
+projektnih in drugih del,
+-
+Predlog dispozicije doktorske disertacije (DD_Dok.-1), po en (1) izvod v identični
+tiskani in elektronski obliki,
+- dokazila o izpolnjevanju pogojev za prijavo (potrdilo o opravljenih študijskih
+obveznostih),
+- osnutek
+Načrta ravnanja z raziskovalnimi podatki (NRRP) – 1, v skladu z 36.
+členom tega pravilnika (DD-17).
+Kandidat, ki želi doktorsko disertacijo napisati v angleškem jeziku, mora to utemeljiti in
+napisati v
+Prijavi teme in dispozicije doktorske disertacije.
+
+10
+20. člen
+(
+Tema doktorske disertacije in vsebina dispozicije)
+Tema doktorske disertacije je osrednji predmet pisnega znanstvenega dela, ki ga kandidat
+opredeli v dispoziciji doktorske disertacije.
+Dispozicija doktorske disertacije je osnutek doktorske disertacije, ki obsega najmanj 1,5
+avtorske pole oziroma 45.000 znakov brez presledkov in vsebuje naslednja glavna
+poglavja:
+1. Naslov dispozicije doktorske disertacije,
+2. Uvod,
+3. Teoretična izhodišča,
+4. Opredelitev problema in ciljev,
+5. Hipoteze in/ali raziskovalna vprašanja,
+6. Metode raziskovanja,
+7. Pričakovani izvirni prispevek k znanosti in
+8. Temeljna literatura (praviloma najmanj 80 enot v slovenskem in tujem jeziku, ki ni
+starejša od 10 let).
+21. člen
+(
+Raziskovanje v organizacijah in začasna nedostopnost doktorske disertacije)
+V primeru izvedbe raziskave v podjetju ali organizaciji mora študent oddati
+Vlogo za
+pridobitev soglasja organizacije za izvedbo raziskave v okvirju doktorske disertacije (DD-
+19) in pridobiti
+Soglasje organizacije za izvedbo raziskovanja v okviru doktorske
+disertacije (Dok.-8).
+V primeru, da organizacija, ki je izdala soglasje za izvedbo raziskovanja v okviru doktorske
+disertacije (Dok.-7), zaradi zaupnosti podatkov v doktorski disertaciji, lahko zaprosi, da se
+doktorska disertacija za določeno obdobje (do največ dveh (2) let) umakne iz knjižnice. V
+tem primeru kandidat postopa skladno s
+Pravilnikom o preverjanju podobnosti vsebine
+zaključnega dela in pogojih za njegovo začasno nedostopnost, ki je javno objavljen na
+spletni strani Univerze v Novem mestu.
+22. člen
+(
+Predlaganje Komisije za oceno primernosti teme in dispozicije doktorske disertacije)
+Na osnovi oddane
+Prijave teme in dispozicije doktorske disertacije (DD-1) in
+Predloga
+dispozicije doktorske disertacije (DD_Dok.-1) kandidata, mora delovni mentor predlagati
+sestavo
+Komisije za oceno primernosti teme in dispozicije doktorske disertacije (KOPTD)
+na predpisanem obrazcu
+Predlog za sestavo Komisije za oceno primernosti teme in
+dispozicije doktorske disertacije (DD-2A). Pred sejo KŠZ, na kateri se obravnava predlog
+za sestavo KOPTD, mora delovni mentor pridobiti soglasja za vse potencialne člane
+KOPTD.
+
+11
+23. člen
+(
+Komisija za oceno primernosti teme in dispozicije doktorske disertacije)
+KŠZ, po oddaji formalno popolne prijave za potrditev teme in dispozicije doktorske
+disertacije na predlog delovnega mentorja, predlaga Senatu UNM FS praviloma tričlansko
+KOPTD in izmed članov komisije določi njenega predsednika.
+V KOPTD ne more sodelovati mentor kandidata. Lahko pa je povabljen na javno
+predstavitev dispozicije doktorske disertacije k podrobnejši predstavitvi teme in
+dispozicije doktorske disertacije.
+V primeru, da:
+- se predlog delovnega mentorja za sestavo KOPTD razlikuje od mnenja članov KŠZ,
+se mentorja povabi na tekočo sejo KŠZ zaradi dodatnih pojasnil ali pa se pooblasti
+predsednika KŠZ, da uskladi ustrezno rešitev,
+- so pripombe članov KŠZ preobsežne, se mentorja povabi k obravnavi zadevne točke
+na naslednji redni seji KŠZ.
+Ko KŠZ sprejme sestavo KOPTD, predlog njene sestave posreduje v sprejem Senatu UNM
+FS.
+24. člen
+(Obveščanje o potrditvi Komisije za oceno primernosti teme in dispozicije doktorske
+disertacije)
+Po potrditvi KOPTD na Senatu UNM FS odgovorna oseba iz referata za študentske zadeve
+UNM FS s sklepom senata (Dok.-2) obvesti mentorja, imenovane člane KOPTD ter
+kandidata. S sklepom Senata UNM FS se članom KOPTD pošlje tudi gradivo, ki ga je
+predložil kandidat pri oddaji prijave teme (DD-1) in
+Predloga dispozicije doktorske
+disertacije (Dok-1).
+3.2. Javna predstavitev teme in dispozicije doktorske disertacije
+25. člen
+(
+Javna predstavitev teme in dispozicije doktorske disertacije)
+Kandidat, predlagani mentor in imenovani člani KOPTD se dogovorijo za termin javne
+predstavitve teme doktorske disertacije v roku enega (1) meseca po tem, ko senat imenuje
+KOPTD. O usklajenem terminu mora predlagani mentor obvestiti pooblaščeno osebo v
+referatu za študentske zadeve UNM FS in se z njo dogovoriti za objavo javnega zagovora.
+Odgovorna oseba v referatu za študentske zadeve UNM FS mora vsaj osem (8) dni pred
+javno predstavitvijo dispozicije doktorske disertacije obvestilo objaviti na spletni strani in
+oglasni deski, ter obvestilo poslati tudi članom KOPTD in kandidatu.
+
+12
+26. člen
+(
+Dopolnitve in popravki dispozicije doktorske disertacije)
+KOPTD lahko med pregledovanjem predloga dispozicije doktorske disertacije posreduje
+kandidatu obvezujoče predloge za njeno izboljšanje. Kandidat popravljeno dispozicijo
+doktorske disertacije predloži komisiji v enem (1) mesecu po prejemu predloga komisije.
+27. člen
+(
+Ocena teme in dispozicije doktorske disertacije)
+O javni predstavitvi dispozicije doktorske disertacije se vodi
+Zapisnik o poteku
+predstavitve teme in dispozicije doktorske disertacije (DD-3). Komisija za oceno predloga
+teme doktorske disertacije (KOPTD) svojo oceno poda v poročilu, ki je pripravljeno po
+točkah, določenih v dokumentu
+Poročilo komisije o oceni primernosti teme in dispozicije
+doktorske disertacije (Dok.-3).
+Člani KOPTD po predstavitvi napišejo skupno mnenje z eksplicitnimi komentarji o
+ustreznosti predlagane teme in dispozicije doktorske disertacije (ali dajejo predložena
+tema in vprašanja oziroma hipoteze, ki jih namerava kandidat obravnavati v doktorski
+disertaciji, dovolj možnosti za samostojen in izviren prispevek k ustrezni znanstveni
+disciplini).
+KOPTD poda skupno oceno, ki jo podpišejo vsi člani, vsak član pa ima pravico podati ločeno
+mnenje.
+Če je vsaj eden izmed članov KOPTD tujec, se ocena pripravi v slovenskem in angleškem
+jeziku, razen v primeru, ko tujec poda izjavo, da obvlada slovenski jezik na obrazcu
+Izjava
+tujca o poznavanju in razumevanju slovenskega jezika (DD-4).
+Če je ocena teme in dispozicije doktorske disertacije pozitivna, KOPTD Senatu UNM FS
+predlaga potrditev teme in dispozicije doktorske disertacije.
+Če je ocena teme in dispozicije doktorske disertacije negativna, KOPTD Senatu UNM FS
+predlaga zaustavitev postopka.
+28. člen
+(
+Roki in postopek obravnave ocene teme in dispozicije doktorske disertacije)
+KOPTD mora svojo oceno pripraviti praviloma v enem (1) mesecu od javne predstavitve
+teme in dispozicije doktorske disertacije. V primeru, da je kandidatu posredovala
+obvezujoče predloge za izboljšanje dispozicije doktorske disertacije, pa najpozneje v dveh
+(2) mesecih od javne predstavitve.
+Predsednik KOPTD ob oddaji skupnega poročila predloži v referat za študentske zadeve
+UNM FS:
+- zadnjo verzijo predloga teme in dispozicije doktorske disertacije (DD_Dok.-1), na
+osnovi katere je bilo pripravljeno poročilo,
+-
+Zapisnik o poteku predstavitve teme in dispozicije doktorske disertacije (DD-3),
+
+13
+-
+Poročilo komisije o oceni primernosti teme in dispozicije doktorske disertacije
+(Dok.-3).
+Priloženo dokumentacijo obravnava KŠZ najpozneje v dveh (2) mesecih in jo pošlje v
+obravnavo na Senat UNM FS.
+29. člen
+(
+Odločanje senata o temi in dispoziciji doktorske disertacije)
+Senat UNM FS po prejemu sklepa KŠZ in priložene dokumentacije obravnava predlog in
+na njegovi osnovi sprejme sklep o potrditvi teme in dispozicije doktorske disertacije ali o
+zaustavitvi postopka.
+S svojo odločitvijo senat seznani referat za študentske zadeve, KŠZ in Komisijo za razvojno
+in raziskovalno delo ter inovacije Univerze v Novem mestu.
+Če je postopek zaustavljen, se o tem obvesti mentorja in kandidata.
+30. člen
+(
+Obravnava teme doktorske disertacije na ravni univerze)Komisija za razvojno in raziskovalno delo ter inovacije Univerze v Novem mestu
+obravnava predlog teme doktorske disertacije, predlaga zavezujoče spremembe oziroma
+dopolnitve in jih posreduje v potrditev senatu univerze. Senatu univerze predlaga v
+potrditev tudi mentorja ali somentorja teme doktorske disertacije.
+31. člen
+(
+Rok za oddajo predloga doktorske disertacije in njegove posledice)
+V sklepu o potrditvi teme in dispozicije doktorske disertacije ter imenovanju mentorja
+mora biti določen rok oddaje predloga doktorske disertacije, ki znaša največ štiri (4) leta
+od sprejema sklepa Senata Univerze v Novem mestu.
+Predlogi sprememb in dopolnitev
+Komisije za razvojno in raziskovalno delo ter inovacije
+so priloga sklepu in so za kandidata zavezujoči.
+Če senat univerze presodi, da pripombe
+Komisije za razvojno in raziskovalno delo ter
+inovacije izkazujejo nezadostno kakovost predlagane teme in dispozicije doktorske
+disertacije, izda sklep o zaustavitvi postopka. V tem primeru se postopek obravnave začne
+znova.
+S svojo odločitvijo senat univerze seznani kandidata, mentorja ter referat za študentske
+zadeve UNM FS.
+Referat za študentske zadeve UNM FS podatke o odobreni temi in datumu veljavnosti
+teme in dispozicije doktorske disertacije vnese v Študentski informacijski sistem (ŠIS).
+Kandidat, ki iz opravičljivih razlogov predloga doktorske disertacije ne predloži v roku,
+določenem v sklepu o potrditvi teme in dispozicije doktorske disertacije, lahko pred
+
+14
+njegovim potekom na senat fakultete naslovi prošnjo za podaljšanje roka. Senat lahko
+kandidatu podaljša rok za oddajo predloga doktorske disertacije za največ eno (1) leto.
+Če kandidat ne predloži predloga doktorske disertacije v roku, določenem v sklepu o
+potrditvi teme in dispozicije doktorske disertacije, in pred iztekom roka ne zaprosi za
+podaljšanje roka, se šteje, da je odstopil od prijavljene teme.
+3.3. Objava znanstvenih prispevkov
+32. člen
+(
+Objavni pogoji za oddajo doktorske disertacije)
+V času doktorskega študija, pred oddajo doktorske disertacije v oceno, mora kandidat kot
+prvi avtor objaviti najmanj en (1) izvirni znanstveni prispevek (tipologija 1.01 v COBISS-
+u) iz vsebine doktorskega dela v mednarodno priznanih revijah s faktorjem vpliva (JCR –
+Journal Citation Report) v sistemu SCI (
+Science Citation Index). Revija mora biti
+razvrščena najmanj v kvartil Q2.
+Alternativno lahko kandidat objavi dva (2) izvirna znanstvena prispevka v znanstvenih
+revijah, razvrščenih v kvartil Q3.
+Znanstveni prispevek oziroma prispevki, ki jih kandidat uveljavlja v doktorski disertaciji,
+morajo biti objavljeni ali sprejeti v objavo pred oddajo doktorske disertacije v oceno.
+33. člen
+(
+Avtorstvo in institucionalna afiliacija znanstvenih objav)
+Kandidat mora biti prvi avtor članka. Pri vseh objavah, povezanih z raziskovalnim delom
+v okviru doktorskega dela mora biti navedena afiliacija »Univerza v Novem mestu
+Fakulteta za strojništvo«. To velja tudi v primeru, ko so kandidat, mentor in morebitni
+somentor zaposleni v drugi organizaciji.
+V nasprotnem primeru se članek ne upošteva kot ustrezna objava.
+3.4. Izdelava doktorske disertacije
+34. člen
+(
+Priprava predloga doktorske disertacije in pogoji za njegovo oddajo)
+Na podlagi potrjene teme in dispozicije doktorske disertacije kandidat po mentorjevih
+navodilih oblikuje predlog doktorske disertacije (DR_Dok.-4), v skladu z
+Navodili za
+izdelavo in oblikovni izgled doktorske disertacije, pri čemer se lahko njegova vsebina,
+skladno z navodili mentorja in rezultati raziskovanja, v manjši meri razlikuje od potrjene
+dispozicije doktorske disertacije.
+V primeru izdelave doktorske disertacije v angleškem jeziku mora kandidat pripraviti
+razširjen povzetek in zaključek (najmanj 10% obsega disertacije) tudi v slovenskem jeziku.
+Kandidat mora imeti pred oddajo predloga doktorske disertacije za nadaljevanje postopka,
+
+15
+kakor sledi v naslednjih členih:
+− opravljene vse študijske obveznosti in
+− objavljen ali sprejet v objavo v mednarodno priznanih revijah, ki jih indeksira SCI,
+najmanj en (1) znanstveni članek s področja obravnavane tematike v doktorski
+disertaciji, kot je definirano v 32. in 33. členu tega pravilnika. Dokazila o objavi
+kandidat predloži v referat za študentske zadeve UNM FS na obrazcu DD-7.
+35. člen
+(
+Doktorska disertacija v obliki znanstvenih člankov)
+Doktorska disertacija je lahko sestavljena iz najmanj treh (3) kandidatovih izvirnih
+znanstvenih člankov (tipologija 1.01. v COBISS-u), objavljenih ali sprejetih v objavo (z
+dokazilom, da je članek sprejet v objavo).
+Vključena znanstvena dela morajo biti sprejeta v objavo ali objavljena v publikacijah z
+faktorjem vpliva SCI, kot to definirata 32. in 33. člen tega pravilnika.
+Vsaj en (1) članek mora biti objavljen v publikacijah, ki so uvrščene višje od druge četrtine
+(Q2) revij po faktorju vpliva SCI. Pri vseh delih mora biti kandidat prvi avtor in/ali mentor
+pa drugi avtor. Tretji SCI članek je lahko najnižje rangiran v tretji četrtini (Q3). Uvrstitev
+revije v četrtine se šteje na datum objave članka (ko je članek dobil DOI kodo) ali s SCI
+rangom revije za tekoče leto, upošteva se višja vrednost rangiranja.
+Izvirni znanstveni članki morajo biti vsebinsko povezani (komplementarni) in rezultat
+kandidatovega dela na potrjeni dispoziciji doktorske disertacije. Če je zaradi celovitosti
+dela primerno in potrebno, lahko kandidat za vsebinsko povezavo med objavljenimi članki
+doda še neobjavljene rezultate, ki so lahko tudi v obliki še neobjavljenih člankov.
+Pri vseh objavah, povezanih z raziskovalnim delom v okviru doktorskega študija, mora
+biti navedena afiliacija »Univerza v Novem mestu Fakulteta za strojništvo«. To velja tudi
+v primeru, ko so kandidat, mentor in morebitni somentor zaposleni v drugi organizaciji.
+Kandidat mora poleg člankov dodatno napisati Uvod in Sklep doktorske disertacije v
+skupnem obsegu 2 do 3 avtorske pole, s katerima predstavi teoretsko in metodološko
+zasnovo in svojega raziskovanja, poveže vsebino posameznih člankov ter poda ključne
+ugotovitve.
+Za sprejeta, a še neobjavljena znanstvena dela, mora kandidat pisno izjaviti, da je verzija
+v doktoratu identična z verzijo, ki je sprejeta v objavo. Od založnikov, na katere je
+predhodno izključno prenesel/-la materialne avtorske pravice na člankih, mora pridobiti
+soglasja za vključitev člankov v elektronsko obliko disertacije. Soglasja založnikov morajo
+UNM omogočiti neodplačno, neizključno, prostorsko in časovno neomejeno hranjenje
+doktorske disertacije v elektronski obliki in reproduciranje ter dajanje doktorske
+disertacije na voljo javnosti na svetovnem spletu preko Repozitorija samostojnih
+visokošolskih in višješolskih izobraževalnih organizacij (ReVIS).
+Potrdila založnikov je treba vključiti v doktorsko disertacijo v poglavje Priloge.
+
+16
+Če založnik univerzi neizključno ne podeli teh materialnih avtorskih pravic, se kandidat
+z založnikom dogovori za začasno nedostopnost vsebine (embargo) 12 mesecev in zaprosi
+za začasno nedostopnost vsebine dela. Če je embargo daljši (npr. 24 mesecev), mentor in
+kandidat pred iztekom prvih 12 mesecev zaprosita za podaljšanje obdobja začasne
+nedostopnosti za novih 12 mesecev.
+Oblika doktorskega dela iz kandidatovih del naj v največji možni meri sledi ustaljeni
+obliki, to je zahtevam za izdelavo doktorske disertacije na UNM FS.
+Če je doktorska disertacija iz člankov in želi kandidat celotno doktorsko disertacijo
+napisati v tujem jeziku, lahko zaprosi (če še ni) za pisanje doktorske disertacije v tujem
+jeziku. Če je odobreno pisanje doktorske disertacije v tujem jeziku, je treba obsežen
+povzetek (približno deset odstotkov besedila doktorske disertacije) pripraviti tudi v
+slovenskem jeziku. V njem mora biti uporabljeno ustrezno slovensko strokovno
+izrazoslovje.
+Navodila za pripravo doktorske disertacije v obliki znanstvenih člankov so definirana v
+obrazcu
+Doktorsko delo iz člankov – struktura naloge (DR-2).
+3.5 Raziskovalni podatki
+36. člen
+(
+Ravnanje z raziskovalnimi podatki in odprta znanost)
+Raziskovalni podatki, ustvarjeni in zbrani za potrebe doktorske disertacije, morajo biti
+objavljeni ali drugače dostopni na način, ki omogoča njihovo preglednost, dostopnost,
+interoperabilnost ter možnost ponovnega vrednotenja in uporabe. Kandidat odda
+raziskovalne podatke v podatkovni repozitorij oziroma podatkovno središče, s čimer se
+zadosti načelom preverljivosti, transparentnosti in odprte znanosti.
+V doktorski disertaciji se navede, kje so dostopni podatki in kako je mogoče dostopati do
+njih. Izjeme pri deljenju podatkov so upravičene, kadar gre za osebne in občutljive podatke
+ali kadar gre za razloge varovanja intelektualne lastnine oziroma nerazkrivanja ogroženih
+področij, skupin ali vrst.
+V primeru uveljavljanja utemeljenih izjem pri deljenju podatkov doktorand v dogovoru s
+podatkovnim središčem poskrbi za ustrezen način zaščite podatkov in omejitve dostopa do
+podatkov. Za katalog podatkovnega središča morajo biti v tem primeru pripravljeni vsaj
+prosto dostopni metapodatki, iz katerih je razvidno, kje in pod kakšnimi pogoji so
+raziskovalni podatki dostopni.
+3.6 Oddaja predloga doktorske disertacije v oceno
+37. člen
+(
+Oddaja predloga doktorske disertacije in obvezne priloge)
+Ko je raziskovalno delo po presoji mentorja, morebitnega somentorja in kandidata v
+
+17
+zaključni fazi, kandidat odda
+Predlog doktorske disertacije (DR_Dok.-4) v referat za
+študentske zadeve UNM FS. Osnutek predloga doktorske disertacije mora biti pripravljen
+v skladu z
+Navodili za izdelavo in oblikovni izgled doktorskih del na UNM FS, ki so
+objavljeni na spletni strani UNM FS. Osnovne sestavine doktorske disertacije so
+predstavljene na obrazcu
+Sestavine doktorske disertacije (DD-9).
+Kandidat predloži
+Predlog doktorske disertacije (DR_Dok.-4) v petih (5) nevezanih izvodih
+in en (1) izvod v elektronski obliki v referat za študentske zadeve.
+Predlog vsebuje tudi:
+-
+Izjavo kandidata, da je predlog doktorske disertacije izdelal sam in ni kršil avtorskih
+pravic in pravic intelektualne lastnine drugih (DD-5),
+-
+Izjavo mentorja o ustreznosti predloga doktorske disertacije (DD-6),
+-
+Dokazilo, da je kandidat svoja raziskovalna dognanja v doktorski disertaciji objavil
+v ustreznih znanstvenih publikacijah (DD-7),
+-
+Izjavo mentorja o preveritvi predloga doktorske disertacije za ugotavljanje
+plagiatorstva in oddaji poročila o ustreznosti v referat za študentske zadeve UNM
+FS, skladno s
+Pravilnikom o preverjanju podobnosti vsebine zaključnega dela in
+pogojih za njegovo začasno nedostopnost, (DD-8),
+-
+Načrt ravnanja z raziskovalnimi podatki (NRRP) – 2 v skladu s 36. členom tega
+pravilnika (DD-18).
+38. člen
+(
+Dokazila o znanstvenih objavah pred oddajo doktorske disertacije)
+Kandidat mora pred oddajo
+Predloga doktorske disertacije (DR_Dok.-4) v referat za
+študentske zadeve UNM FS predložiti kopije znanstvenih prispevkov iz revij, v katerih so
+bili prispevki objavljeni, ter pisno dokazilo o uvrščenosti revij na lestvici v sistemu SCI.
+Za prispevke, ki so bili sprejeti v objavo, vendar še niso objavljeni, mora kandidat
+predložiti pisno potrdilo uredništva revije o sprejemu prispevka v objavo. Dokazila se
+upoštevajo le, če sta bila prispevka sprejeta v objavo v skladu s 32. in 33. členom tega
+pravilnika.
+39. člen
+(
+Preverjanje podobnosti vsebine doktorske disertacije)
+Mentor na podlagi analize preverjanja podobnosti vsebine v desetih (10) delovnih dneh
+odloči ali je doktorska disertacija primerna za zagovor in podpiše
+Izjavo mentorja o
+preveritvi predloga doktorske disertacije za ugotavljanje plagiatorstva (DD-8).
+Če mentor presodi, da kandidat podobne dele besedila v doktorski disertaciji neustrezno
+označi ali da gre za previsok delež podobnih vsebin, od kandidata zahteva odpravo
+ugotovljenih pomanjkljivosti. Kandidat mora zahtevane popravke vsebine izvesti
+najpozneje v roku desetih (10) delovnih dni od prejema obvestila mentorja.
+Pri preverjanju podobnosti vsebine se smiselno uporabljajo
+Pravilnik o preverjanju
+podobnosti vsebine elektronske oblike pisnega zaključnega dela študija in pogojih za
+
+18
+njegovo začasno nedostopnost ter
+Navodila za oddajo elektronskih oblik pisnih zaključnih
+del študija in preverjanje podobnosti vsebine, ki veljajo na UNM FS.
+3.7 Ocena predloga doktorske disertacije in ustreznost izvirnega znanstvenega članka
+40. člen
+(
+Imenovanje Komisije za oceno predloga doktorske disertacije)
+Po sprejemu
+Predloga doktorske disertacije (DR_Dok.-4) s prilogami iz 37. člena tega
+pravilnika odgovorna oseba v referatu za študentske zadeve UNM FS predlog posreduje
+KŠZ.
+KŠZ na svoji prvi redni seji obravnava predlog doktorske disertacije kandidata in predlaga
+Senatu UNM FS sestavo
+Komisije za oceno predloga doktorske disertacije (KOPDD).
+KOPDD je praviloma sestavljena iz istih članov kot je bila KOPTD.
+Senat UNM FS najkasneje v tridesetih (30) dneh od prejema predloga, imenuje KOPDD
+in določi njenega predsednika s
+Sklepom o imenovanju komisije za oceno predloga
+doktorske disertacije (Dok.-5).
+41. člen
+(
+Posredovanje gradiva Komisiji za oceno predloga doktorske disertacije)
+Odgovorna oseba v referatu za študentske zadeve UNM FS pošlje
+Sklep o imenovanju
+komisije za oceno predloga doktorske disertacije (Dok.-5),
+Predlog doktorske disertacije
+(DR_Dok.-4) s prilogami iz 37. člena tega pravilnika ter dokumentacijo za pripravo ocene
+predloga doktorske disertacije (DD-10) vsem članom KOPDD.
+Če član KOPDD zavrne sodelovanje pri oceni predloga doktorske disertacije, mora o tem
+v roku 5 delovnih dni od prejema sklepa pisno obvestiti dekana, ta pa da pobudo senatu,
+da imenuje novega člana.
+42. člen
+(
+Javna predstavitev predloga doktorske disertacije)
+Predstavitev je javna in se izvede v dveh (2) mesecih od imenovanja članov KOPDD na
+Senatu UNM FS.
+Kandidat na javni predstavitvi doktorske disertacije, na kateri so navzoči člani KOPDD
+in mentor ter morebitni somentor, predstavi rezultate raziskovalnega dela, s poudarkom
+na glavnih ugotovitvah in prispevku k znanosti ter posodobljeno različico načrta ravnanja
+z raziskovalnimi podatki v skladu s 36. členom tega pravilnika.
+O predstavitvi predloga doktorske disertacije predsednik KOPDD piše
+Zapisnik o javni
+predstavitvi predloga doktorske disertacije (DD-10), v katerem se navedejo ali h kateremu
+se priložijo pisna vprašanja oziroma pripombe članov komisije in sklep o
+uspešnosti/neuspešnosti predstavitve z obrazložitvijo.
+
+19
+V primeru potrebnih popravkov predloga doktorske disertacije predsednik komisije
+kandidatu določi rok za predložitev popravljenega predloga doktorske disertacije, ki ne
+sme biti daljši od roka, določenega za oddajo doktorske disertacije. Člani komisije se pred
+koncem predstavitve na kratko sestanejo, da dokončajo zapisnik in ga na koncu
+predstavitve vročijo kandidatu.
+Predstavitev rezultatov raziskovalnega dela, ki je bila neuspešna, se lahko ponovi le
+enkrat. Komisija določi rok za ponovno javno predstavitev, ki se izvede najkasneje v 12
+mesecih od prve predstavitve. Če je tudi druga predstavitev neuspešna, se postopek
+zaključi in kandidat tega programa na istem področju ne more dokončati.
+V primeru zavrnitve kandidata, pri drugi predstavitvi rezultatov raziskovalnega dela,
+sodelujeta mentor in morebitni somentor kot pridružena člana.
+43. člen
+(
+Potek in izid javne predstavitve predloga doktorske disertacije)
+Ko kandidat predloži članom KOPDD popravljen predlog doktorske disertacije, člani
+komisije pripravijo mnenje o ustreznosti predloga doktorske disertacije v obliki
+Poročila
+komisije o oceni predloga doktorske disertacije (Dok.-6).
+Vsak član KOPDD mora napisati ločeno poročilo.
+Vsak član KOPDD predlaga sprejem ali zavrnitev predloga doktorske disertacije. Poročilo
+mora poslati v zaprti kuverti s pripisom »Ocena o predlogu doktorske disertacije
+'naslov
+doktorske disertacije'– ne odpiraj!« dekanu fakultete.
+Tuji člani KOPDD napišejo poročilo v angleškem jeziku.
+KOPDD mora svojo oceno pripraviti praviloma v dveh (2) mesecih od imenovanja.Poročilo o oceni predloga disertacije mora obsegati (Dok.-6):
+- naslov »Ocena predloga doktorske disertacije« (ime in priimek kandidata) z
+naslovom (naslov predloga doktorske disertacije);
+- analizo strukture predloga doktorske disertacije in uporabljenih metod oz.
+metodologije;
+- oceno znanstvene relevantnosti in doktorski ravni ustrezajoče zahtevnosti
+predloženega predloga doktorske disertacije;
+- oceno ustreznosti, izvirnosti in aktualnosti predloga doktorske disertacije,
+veljavnost njenega dokazovanja in skladnost teme s predlogom doktorske
+disertacije;
+- oceno stilistične in jezikovne ravni doktorske disertacije ter;
+- oceno ustreznosti predloga doktorske disertacije.
+44. člen
+(
+Javna dostopnost doktorske disertacije in ocen)
+Po oddaji doktorske disertacije v referat za študentske zadeve UNM FS in po prejemu
+
+20
+ločenih ocen vseh članov KOPDD, odgovorna oseba v referatu za študentske zadeve UNM
+FS zagotovi en (1) izvod doktorske disertacije in vse ločene ocene doktorske disertacije za
+obdobje štirinajstih (14) dni v vpogled zaposlenim na UNM FS in zainteresirani javnosti.
+Doktorska disertacija in ocene se dajo na vpogled na sedežu UNM FS, praviloma v
+prostoru, ki ga določi dekan. O javni dostopnosti doktorske disertacije in ocen odgovorna
+oseba v referatu za študentske zadeve UNM FS obvesti javnost z objavo na oglasni deski
+in spletni strani UNM FS.
+45. člen
+(
+Odločanje senata UNM FS o predlogu doktorske disertacije)
+Če so vsi člani KOPDD v svojih poročilih navedli, da se predlog doktorske disertacije
+sprejme, je senat ne sme zavrniti.
+V primeru, da sta dva člana KOPDD v svojih poročilih navedla, da se predlog doktorske
+disertacije sprejme, senat odloča z večino glasov o sprejetju ali zavrnitvi. V primeru, da
+sta dva ali vsi trije člani KOPDD v svojih poročilih navedli, da se predlog doktorkse
+disertacije zavrne, senat predlog doktorske disertacije zavrne.
+Zavrnjenega predloga doktorske disertacije kandidat ne more ponovno predložiti, da bi z
+njim pridobil doktorat znanosti.
+3.8 Pogoji za zagovor doktorske disertacije
+46. člen
+(
+Imenovanje Komisije za zagovor doktorske disertacije)
+Sočasno s sprejemom predloga doktorske disertacije, Senat UNM FS imenuje
+Komisijo za
+zagovor doktorske disertacije (KZDD) in določi njenega predsednika s
+Sklepom o
+imenovanju komisije za zagovor doktorske disertacije (Dok.-7).
+Če imenovani član zavrne sodelovanje v KZDD, mora o tem v roku petih (5) delovnih dni
+po prejemu sklepa pisno obvestiti dekana, ta pa da pobudo Senatu UNM FS, da imenuje
+novega člana.
+47. člen
+(
+Oddaja končnih izvodov doktorske disertacije)
+Kandidat mora najkasneje v roku treh (3) mesecev od imenovanja KZDD po opravljenem
+tehničnem pregledu v referat za študentske zadeve oddati do deset (10) identičnih izvodov
+doktorske disertacije (konkretno število določi dekan), vezanih v trde platnice modre
+barve, in oddati v ŠIS tiskanim verzijam identično pdf verzijo doktorske disertacije in
+raziskovalne podatke v skladu s 36. členom tega pravilnika, kjer se izvede postopek
+preverjanja podobnosti vsebine.
+
+21
+Vezani izvodi so natisnjeni obojestransko, razen naslovnih in uvodnih rimsko oštevilčenih
+strani, ki se začnejo na lihi strani. Ob oddaji mora kandidat predložiti naslednje
+dokumente:
+-
+Izjavo lektorja o lektoriranju doktorske disertacije (DD-11),
+-
+Izjavo lektorja o lektoriranju povzetka, ključnih besed in naslova doktorske
+disertacije v angleškem jeziku (DD-12),
+-
+Potrdilo o tehničnem pregledu doktorske disertacije (DD-13),
+- dokazila, da je kandidat svoja raziskovalna dognanja v doktorski disertaciji objavil
+v ustreznih znanstvenih publikacijah, če pred oddajo predloga doktorske disertacije
+še niso bila objavljena (DD-7).Izjavo o avtorstvu in istovetnosti tiskane in elektronske oblike doktorske disertacije (Dok.-
+9) kandidat veže v tiskano verzijo doktorske disertacije.
+48. člen
+(
+Tehnični pregled doktorske disertacije)
+Tehnični pregled doktorske disertacije opravi referat za študentske zadeve UNM FS pred
+vezavo na osnovi obrazca
+Potrdilo o tehničnem pregledu doktorske disertacije (DD-13).
+Referat opravlja tehnični pregled v času uradnih ur, vse delovne dni v letu, razen prvih
+pet (5) delovnih dni v mesecu, ko je čas za oddajo doktorskih disertacij.
+49. člen
+(
+Javna dostopnost in začasna nedostopnost doktorske disertacije)
+Najmanj sedem (7) dni pred dnevom zagovora doktorske disertacije fakulteta objavi na
+svoji oglasni deski in na spletni strani fakultete ime in priimek kandidata, temo doktorske
+disertacije ter čas in kraj javnega zagovora z navedbo, da je doktorska disertacija pred
+zagovorom na vpogled v tajništvu fakultete in da je zagovor javen.
+Vpogled javnosti v doktorsko disertacijo se izvede tako, da se javnosti omogoči vpogled v
+predlog doktorske disertacije v času od javne objave iz prvega odstavka tega člena do
+zagovora.
+Obvezen tiskan izvod doktorske disertacije je javno dostopen v knjižnici UNM FS, dva
+tiskana izvoda v Narodni in univerzitetni knjižnici (NUK), elektronska verzija pa preko
+repozitorija ReVIS.
+Če doktorska disertacija vsebuje varovane ali zaupne podatke, lahko dekan UNM FS na
+pisno prošnjo kandidata ali imetnika pravic odloči o začasni nedostopnosti doktorske
+disertacije za čim krajše obdobje, vendar največ za eno (1) leto od dneva zaključka
+doktorskega študija.
+Če po poteku navedenega obdobja še vedno obstajajo utemeljeni razlogi za omejitev
+dostopnosti, lahko dekan UNM FS na predlog mentorja in doktoranda obdobje začasne
+nedostopnosti podaljša za nadaljnje obdobje do enega (1) leta. O odobritvi začasne
+nedostopnosti se izda pisni sklep.
+
+22
+50. člen
+(
+Določitev termina in roka zagovora doktorske disertacije)
+Po imenovanju KZDD, predsednik KŠZ na predlog članov KZDD in v sporazumu s
+kandidatom in mentorjem določi dan, uro in kraj zagovora.
+Zagovor doktorske disertacije se mora opraviti praviloma v roku šestih (6) mesecev od
+dneva, imenovanja KZDD iz 46. člena tega pravilnika.
+3.9 Potek zagovora doktorske disertacije
+51. člen
+(
+Potek in odločanje na javnem zagovoru doktorske disertacije)
+Odgovorna oseba v referatu za študentske zadeve UNM FS mora najmanj osem (8)
+koledarskih dni pred zagovorom na oglasni deski in spletni strani UNM FS objaviti
+obvestilo o javnem zagovoru doktorske disertacije z vsemi bistvenimi podatki o zagovoru.
+Obvestilo o javnem zagovoru doktorske disertacije se posreduje tudi Univerzi v Novem
+mestu za objavo v koledarju dogodkov univerze.
+Javni zagovor se začne ob določeni uri. Predsednik KZDD predstavi kandidata, njegovo
+dosedanje znanstvenoraziskovalno delo ter izpolnjevanje pogojev za javni zagovor
+doktorske disertacije.
+Predsednik KZDD prebere povzetek poročila članov KOPDD, sklep senata o sprejetju
+predloga doktorske disertacije in imenovanju KZDD. Nato pozove kandidatovega
+mentorja, ki je poročevalec o doktorski disertaciji, da posreduje svoje poročilo o predlogu
+doktorske disertacije.
+Na poziv predsednika KZDD kandidat ustno predstavi teoretična izhodišča, opredelitev
+problema in ciljev, hipoteze in/ali raziskovalna vprašanja, metode raziskovanja in glavne
+znanstvene rezultate doktorske disertacije. Na voljo ima od 45 do 60 minut, pri tem
+uporablja različne avdiovizualne pripomočke in predlogo za zagovor doktorske disertacije,
+ki je objavljena na spletni strani UNM FS.
+Po zaključku kandidatove predstavitve predsednik KZDD pozove člane KZDD, da
+kandidatu podajo pripombe na zagovor in zahtevajo pojasnila ter mu zastavijo vprašanja,
+ki jih predložijo tudi v pisni obliki. Z odobritvijo predsednika KZDD lahko postavijo
+vprašanja tudi drugi prisotni na zagovoru.
+Kandidat odgovarja na vprašanja praviloma do 60 minut.
+Vsa vprašanja članov komisije in ostalih navzočih se zapišejo v
+Zapisnik o zagovoru
+doktorske disertacije (DD-14), pri čemer se zavede tudi ime in priimek izpraševalcev.
+Ko kandidat odgovori na vsa postavljena vprašanja, predsednik KZDD zaključi javni
+zagovor doktorske disertacije in povabi člane KZDD na posvetovanje. Na posvetovanju
+
+23
+člani KZDD glasujejo o uspešnosti zagovora. Možna sta samo dva izida glasovanja:
+»Zagovor doktorske disertacije je uspešen.« oziroma »Zagovor doktorske disertacije ni
+uspešen.« Vzdržan ali neveljaven glas šteje kot pozitiven. Ocena se zapiše v zapisnik.
+Sestavni deli zapisnika o zagovoru doktorske disertacije so:
+- poročila članov KOPDD,
+- sklep Senata UNM FS o sprejetju predloga doktorske disertacije,
+- sklep Senata UNM FS o imenovanju KZDD,
+- mentorjevo poročilo o predlogu doktorske disertacije in
+- vprašanja članov KZDD in ostalih navzočih.
+Predsednik KZDD javno razglasi rezultat glasovanja in zaključi zagovor. Zapisnik
+podpišejo vsi člani KZDD.
+Z razglasitvijo uspešnega zagovora doktorske disertacije kandidat pridobi znanstveni
+naslov
+doktor/doktorica znanosti.
+Predsednik KZDD v roku treh (3) delovnih dni posreduje dekanu zapisnik o zagovoru in
+vso dokumentacijo.
+52. člen
+(
+Neudeležba kandidata na javnem zagovoru in njegove posledice)
+Če kandidat ne pride na javni zagovor doktorske disertacije, se šteje, da je od njega
+odstopil. O tem se napiše
+Zapisnik o neizvedenem zagovoru doktorske disertacije (DD-15).
+Zapisnik podpišejo vsi člani KZDD, predsednik pa ga posreduje dekanu fakultete.
+V primeru opravičljivih razlogov za odsotnost KZDD določi nov datum zagovora.
+Odstop od zagovora ima enake posledice kot neuspešen zagovor doktorske disertacije.
+53. člen
+(
+Javnost, arhiviranje in hramba doktorske disertacije)
+Doktorska disertacija je javni dokument.
+En izvod doktorske disertacije se arhivira v knjižnici fakultete, dva (2) izvoda fakulteta
+posreduje Narodni in univerzitetni knjižnici (NUK), ostale izvode pa prejmejo člani
+komisije za zagovor.
+Elektronska oblika doktorske disertacije se hrani in objavi v repozitoriju ReVIS.
+4. IZDAJA POTRDILA O DOKTORIRANJU IN PROMOCIJA DOKTORJEV IN
+DOKTORIC ZNANOSTI
+54. člen
+(
+Izdaja potrdila o doktoriranju in obvestilo o izidu zagovora)
+
+24
+Potrdilo o doktoriranju (DD-16) se doktorandu izda v roku sedmih (7) delovnih dni po
+uspešnem zagovoru doktorske disertacije.
+V primeru neuspešnega zagovora doktorske disertacije dobi kandidat pisno obvestilo.
+55. člen
+(
+Slovesna promocija doktorjev znanosti in evidenca doktoratov)
+Slovesno promocijo novih doktorjev/doktoric znanosti opravi rektor UNM.
+Fakulteta vodi posebno Knjigo doktorjev znanosti.
+5. ODVZEM DOKTORATA
+56. člen
+(
+Odvzem in razveljavitev doktorata znanosti)
+Doktorat znanosti se lahko odvzame v skladu s
+Pravilnikom o postopku odvzema
+strokovnega in znanstvenega naslova Univerze v Novem mestu Fakultete za strojništvo.
+Sklep o odvzemu doktorata znanosti se objavi v Uradnem listu Republike Slovenije,
+oziroma se prekliče veljavnost izdane diplome o doktoratu znanosti.
+6. PREHODNE IN KONČNE DOLOČBE
+57. člen
+(
+Preklic veljavnosti predhodnih pravilnikov)
+S sprejemom tega pravilnika na Senatu UNM FS prenehata veljati:
+−
+Pravilnik o pripravi in zagovoru doktorske disertacije (čistopis), ki ga je, ob
+upoštevanju tretjega odstavka 1. člena Akta o ustanovitvi Univerze v Novem mestu
+Fakultete za strojništvo z dne 16. 04. 2018 in na podlagi sklepa Senata UNM FS z
+dne 17. 03.2021, izdal dekan Univerze v Novem mestu Fakultete za strojništvo dne
+29.06.2021.
+−
+Pravilnik o pripravi in zagovoru doktorske disertacije, št. UNM FS-57-13/2024 z
+dne 26.9.2024.
+58. člen
+(
+Začetek veljavnosti pravilnika)
+Ta pravilnik začne veljati naslednji dan po sprejemu na Senatu UNM FS. Pravilnik se
+objavi na spletni strani fakultete.
+Številka: UNM FS-13-10/2026
+Novo mesto, 25. 2. 2026.
+Dekan:
+doc. dr. Elvis Hozdić
+
+25
+Sestavni deli pravilnika so priloge in obrazci:
+− DR-1: Predlog registracije okvirne teme, delovnega mentorja, morebitnega
+somentorja, izbirnih učnih enot in komisije za zagovor seminarjev na doktorskem
+študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu,
+− DR-2: Doktorsko delo iz člankov – struktura naloge,
+− DD-1: Prijava teme in dispozicije doktorske disertacije,
+− DD-2: Soglasje predlaganega mentorja,
+− DD-2A: Predlog za sestavo Komisije za oceno primernosti teme in dispozicije
+doktorske disertacije,
+− DD-2B: Soglasje morebitnega somentorja,
+− DD-3: Zapisnik o poteku predstavitve teme in dispozicije doktorske disertacije,
+− DD-4: Izjava tujca o poznavanju in razumevanju slovenskega jezika,
+− DD-5: Izjava kandidata, da je predlog doktorske disertacije izdelal sam in ni kršil
+avtorskih pravic in pravic intelektualne lastnine drugih,
+− DD-6: Izjava mentorja o ustreznosti predloga doktorske disertacije,
+− DD-7: Dokazilo o objavi najmanj enega (1) izvirnega znanstvenega članka iz
+vsebine doktorske disertacije v ustrezni znanstveni publikaciji pred oddajo
+predloga doktorske disertacije,
+− DD-8: Izjava mentorja o preveritvi predloga doktorske disertacije za ugotavljanje
+plagiatorstva,
+− DD-9: Sestavine doktorske disertacije,
+− DD-10: Zapisnik o javni predstavitvi predloga doktorske disertacije,
+− DD-11: Izjava lektorja o lektoriranju doktorske disertacije,
+− DD-12: Izjava lektorja o lektoriranju povzetka, ključnih besed in naslova doktorske
+disertacije v angleškem jeziku,
+− DD-13: Potrdilo o tehničnem pregledu,
+− DD-14: Zapisnik o zagovoru doktorske disertacije,
+− DD-15: Zapisnik o neizvedenem zagovoru doktorske disertacije,
+− DD-16: Potrdilo o doktoriranju,
+− DD-17: Načrt ravnanja z raziskovalnimi podatki (NRRP) – 1,
+− DD-18: Načrt ravnanja z raziskovalnimi podatki (NRRP) – 2,
+− DD-19: Vloga za pridobitev soglasja organizacije za izvedbo raziskave v okviru
+doktorske disertacije,
+− DD_Dok.-1: Predlog dispozicije doktorske disertacije,
+− Dok.-2: Sklep o imenovanju komisije za oceno primernosti teme in dispozicije
+doktorske disertacije,
+− Dok.-3: Poročilo komisije o oceni primernosti teme in dispozicije doktorske
+disertacije,
+− DR_Dok.-4: Predlog doktorske disertacije,
+− Dok.-5: Sklep o imenovanju komisije za oceno predloga doktorske disertacije,
+− Dok.-6: Poročilo komisije o oceni predloga doktorske disertacije,
+− Dok.-7: Sklep o imenovanju komisije za zagovor doktorske disertacije,
+− Dok.-8: Soglasje organizacije za izvedbo raziskave v okviru doktorske disertacije,
+− Dok.-9: Izjava o avtorstvu in istovetnosti tiskane in elektronske oblike doktorske
+disertacije,
+− Navodila za izdelavo in oblikovni izgled doktorske disertacije.
+
+DR-1
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_DR-1
+PREDLOG REGISTRACIJE OKVIRNE TEME, DELOVNEGA
+MENTORJA, IZBIRNIH UČNIH ENOT IN KOMISIJE ZA ZAGOVOR
+SEMINARJEV
+na doktorskem študijskem programu III. stopnje
+Sonaravne tehnologije in sistemi v strojništvuOpombe:
+Kandidat s pomočjo predlaganega delovnega mentorja na obrazcu Predlog registracije
+okvirne teme, delovnega mentorja, izbirnih učnih enot in komisije za zagovor seminarjev
+na doktorskem študijskem programu tretje stopnje Sonaravne tehnologije in sistemi v
+strojništvu (DR-1) pripravi okvirni naslov in obrazložitev teme (področje dela, ocena
+obstoječega stanja, identifikacija raziskovalnega problema, predlagane metode dela ter
+obrazloži cilje in namen predvidenega raziskovalnega dela ter predvidene rezultate).
+V istem postopku kandidat predlaga delovnega mentorja in izbirne učne enote ter sestavo
+Komisije za zagovor seminarjev (KZS). Predlagani delovni mentor nato izpolnjen in
+podpisan obrazec DR-1 predloži Komisiji za študijske zadeve (KŠZ) v obravnavo, ta pa ga
+posreduje Senatu UNM FS v potrditev.
+Pod vodstvom predlaganega delovnega mentorja kandidat izbere štiri (4) učne enote iz
+predmetnika doktorskega študijskega programa tretje stopnje Sonaravne tehnologije in
+sistemi v strojništvu, pri čemer je potrebno upoštevati omejitev, da se pri istem nosilcu oz.
+izvajalcu (vključno z mentorjem) izbere največ dve (2) učni enoti.
+Kandidat načeloma lahko izbere učne enote tudi iz drugih primerljivih programov drugih
+univerz (v obsegu do največ 20 ECTS), pri čemer se smiselno upoštevajo pravila mobilnosti.
+Izbrane učne enote in predpisani seminarji morajo biti vezani na vsebino, ki je neposredno
+pomembna in potrebna za izvedbo raziskovalnega dela v okviru doktorskega študija.
+Podatki o kandidatu – kandidatki
+Ime in priimek:_______________________________________________________________________
+Naslov:______________________________________________________________________________
+Tel. št.:______________________________________________________________________________
+
+2
+UNM FS_DR-1
+Vpisan(a) v 1. letnik doktorskega študijskega programa - III. stopnja:
+Sonaravne tehnologije
+in sistemi v strojništvu v študijskem letu ______________________.
+Vpisna številka: ______________________________________________________________
+Predlog teme
+Okvirni naslov teme
+Obrazložitev teme
+(področje dela, ocena obstoječega stanja, identifikacija raziskovalnega problema, predlagane
+metode dela, glavni cilji raziskave, predvideni rezultati) – (0,5 – 1 stran)
+
+3
+UNM FS_DR-1
+Podatki o predlaganem mentorju – mentorici (in somentorju – somentorici)
+Ime in priimek mentorja/-ice:___________________________________________________________
+Ime in priimek somentorja/-ice (ni obvezen):_____________________________________________
+Utemeljitev somentorstva (če je somentor imenovan):
+Predlog izbirnih učnih enot in komisije za zagovor seminarjev
+1. izbirna učna enota
+2. izbirna učna enota
+3. izbirna učna enota
+4. izbirna učna enota
+Komisija za zagovor
+seminarjev (vsaj 2 člana
+poleg mentorja)
+V ___________________, dne _____________
+____________________________ _________________________
+(podpis kandidata/kandidatke) (podpis mentorja/-ice)
+
+DR-2
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_DR-2
+DOKTORSKO DELO IZ ČLANKOV – STRUKTURA NALOGE
+Naslovne strani
+Kazalo vsebine
+Kazalo znanstvenih del (navedeni naj bodo v skladu z navodili za navajanje literature)
+Kazalo tabel (iz predstavitve problematike in hipotez, razprave in sklepov; ne iz člankov)
+Kazalo slik (iz predstavitve problematike in hipotez, razprave in sklepov; ne iz člankov)
+Kazalo prilog (obvezne priloge so dovoljenja založnikov za objavo člankov v tiskani in
+elektronski verziji doktorske disertacije)
+Okrajšave in simboli (iz predstavitve problematike in hipotez, razprave in sklepov; ne iz
+člankov)
+1 UVOD S PREDSTAVITVIJO PROBLEMATIKE, CILJEV IN
+HIPOTEZ/ZNANSTVENIH VPRAŠANJ
+Predstavitev problematike in hipoteze v slovenskem jeziku (ali v angleškem jeziku, če je
+odobreno pisanje dela v angleščini). Priporočilo: najmanj 2 avtorski poli besedila.
+2 ZNANSTVENA DELA
+Pred vključitvijo vsakega znanstvenega članka je treba predstaviti povezavo vsebine članka z
+dispozicijo (pokrivanje teorije, metode, raziskovalnih vprašanj z dispozicijo) (1,5−2 strani)
+2.1 NASLOV PRVEGA OBVEZNEGA ZNANSTVENEGA ČLANKA V SLOVENSKEM
+JEZIKU
+Sledi naslov dela v originalnem jeziku, avtorji, revija, letnica, letnik, številka, strani,
+izvleček v slovenščini, nato originalni članek.
+2.2 NASLOV DRUGEGA OBVEZNEGA ZNANSTVENEGA ČLANKA V SLOVENSKEM
+JEZIKU
+….
+Druga varianta, če ima kandidat še neobjavljena dela …
+2 ZNANSTVENA DELA
+2.1 OBJAVLJENA ZNANSTVENA DELA
+
+2
+UNM FS_DR-2
+2.1.1 Naslov prvega obveznega znanstvenega članka v slovenskem jeziku
+Sledi naslov dela v originalnem jeziku, avtorji, revija, letnica, letnik, številka, strani,
+izvleček v slovenščini, nato originalen članek.
+2.1.2 Naslov drugega obveznega znanstvenega članka v slovenskem jeziku
+….
+2.2 OSTALO POVEZOVALNO ZNANSTVENO DELO
+Sem sodijo še neobjavljena dela, ki so ključnega pomena za doktorsko disertacijo ...
+To besedilo se vstavi v disertacijo na mesto, kamor po vsebini sodi (lahko pred ali za
+točko 2.1)
+3 RAZPRAVA IN SKLEPI
+V slovenskem jeziku (ali v angleškem jeziku, če je odobreno pisanje dela v angleščini).
+Priporočilo: najmanj 1 avtorska pola besedila.
+3.1 RAZPRAVA
+3.2 SKLEPI
+4 POVZETEK (SUMMARY)
+Povzetek mora biti napisan v slovenskem in angleškem jeziku. Če je odobreno pisanje
+dela v angleškem jeziku, naj bo slovenski povzetek dolg najmanj 8 strani. V tem
+povzetku morajo biti združeni uvod, hipoteze, metode, sklepi in rezultati ter uporabljeno
+ustrezno strokovno izrazoslovje z znanstvenega področja disertacije.
+4.1 POVZETEK
+4.2 SUMMARY
+5 VIRI
+(iz predstavitve problematike in hipotez, razprave, sklepov; ne iz člankov)
+ZAHVALA
+PRILOGE (obvezne priloge so dovoljenja založnikov za objavo člankov v tiskani in
+elektronski verziji doktorske disertacije)
+
+DD-1
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-1
+Ime in priimek:____________________________________________________________________
+Vpisna številka:___________________________________________________________________
+Datum rojstva:____________________________________________________________________
+Kraj rojstva:______________________________________________________________________
+Naslov stalnega bivališča:__________________________________________________________
+Naslov začasnega bivališča:________________________________________________________
+Najvišji pridobljeni strokovni ali znanstveni naslov:__________________________________
+PRIJAVA TEME IN DISPOZICIJE DOKTORSKE DISERTACIJE
+Podpisani-a___________________________________________________________, vpisan-a na
+doktorski študij _______________________________________________, prosim za potrditev
+teme in dispozicije doktorske disertacije.
+Predlog naslova doktorske disertacije:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Mentor-ica: ______________________________________________________________________.
+Datum: Podpis kandidata/-ke:
+Kraj:
+Priloge:
+1. soglasje predlaganega mentorja in morebitnega somentorja (Obrazec DD2, DD2B),
+2. predlog dispozicije doktorske disertacije (DD_Dok.-1),
+3. dokazila o izpolnjevanju pogojev za prijavo (potrdilo o opravljenih obveznostih).
+
+DD-2
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-2
+SOGLASJE PREDLAGANEGA MENTORJA
+Podpisani-a ______________________________________________________________________,
+dne __________________ izvoljen-a v naziv __________________________________________
+za področje _________________________________________________________________,
+zaposlen-a na/pri _________________________________________________________________
+soglašam s predlagano temo in dispozicijo doktorske disertacije.
+Datum: Podpis mentorja/-ice:
+Kraj:
+
+DD-2A
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-2A
+PREDLOG ZA SESTAVO KOMISIJE ZA OCENO PRIMERNOSTI
+TEME IN DISPOZICIJE DOKTORSKE DISERTACIJE
+Na podlagi Pravilnika o postopku priprave in zagovora doktorske disertacije na
+doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v
+strojništvu za izvedbo in oceno primernosti teme in doktorske disertacije z naslovom:
+_________________________________________________________________________________
+_________________________________________________________________________________
+_________________________________________________________________________________
+kot mentor kandidatu/-ki: ________________________________________________________
+predlagam Komisijo za oceno primernosti teme in dispozicije doktorske disertacije v
+sestavi:
+Član/-ica:
+Član/-ica:
+Član/-ica:
+V Novem mestu, dne _____________
+(podpis mentorja/-ice)
+
+DD-2B
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-2B
+SOGLASJE MOREBITNEGA SOMENTORJA
+Podpisani-a ______________________________________________________________________,
+dne __________________ izvoljen-a v naziv __________________________________________
+za področje _________________________________________________________________,
+zaposlen-a na/pri _________________________________________________________________
+soglašam s predlagano temo in dispozicijo doktorske disertacije.
+Datum: Podpis somentorja/-ice:
+Kraj:
+
+DD-3
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_DD-3
+ZAPISNIK O POTEKU PREDSTAVITVE TEME IN DISPOZICIJE
+DOKTORSKE DISERTACIJE
+Spoštovani profesorji, kandidat/-ka, študenti in ostali prisotni poslušalci,
+Dne,___________ je potekala predstavitev predloga teme in dispozicije doktorske
+disertacije kandidata/-ke ___________________________________________________ na
+Univerzi v Novem mestu Fakulteti za strojništvo.
+Sestava Komisije za oceno primernosti teme in dispozicije doktorske disertacije kandidata:
+1. _____________________________________ (predsednik/-ca),
+2. _____________________________________ (član/ -ica),
+3. _____________________________________ (član/ -ica),
+je bila imenovana na ___. seji Senata Univerze v Novem mestu Fakultete za strojništvo,
+na osnovi 12. in 23. člena Pravilnika o pripravi in zagovoru doktorske disertacije na
+doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v
+strojništvu.
+Predstavitev teme in dispozicije doktorske disertacije kandidata/-ke je javna.
+Izvedena je bila v skladu z določili 25. člena Pravilnika o pripravi in zagovoru doktorske
+disertacije na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in
+sistemi v strojništvu.
+
+2
+UNM FS_DD-3
+POTEK PREDSTAVITVE
+Kandidat/-ka ________________________________________ je v študijskem letu
+________________ pričel/-a kot izredni/-a študent/-ka na doktorskem študijskem programu
+tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu, ki ga izvaja Univerza v
+Novem mestu Fakulteta za strojništvo.
+Na osnovi priloženih dokazil Komisije za oceno primernosti teme in dispozicije doktorske
+disertacije kandidata/-ke ________________________________ je ugotovila, da je kandidat/-
+ka ____________________________ upravičen/-a, da pristopi k današnji javni predstavitvi
+predloga teme in dispozicije doktorske disertacije.
+Pod vodstvom predlaganega mentorja, _______________________________________, je
+kandidat/-ka pripravil/-a predlog predstavitve teme in dispozicije doktorske disertacije z
+naslovom:
+NASLOV TEME
+in ga predlagal/ -a za današnjo javno predstavitev.
+Spoštovani/ -a_____________________________,
+danes pristopate k javni predstavitvi teme in dispozicije doktorske disertacije. Skupni čas
+predstavitve predvidoma traja do 60 min. Za predstavitev vaše teme in dispozicije
+doktorske disertacije imate na voljo do 45 min. Temu sledijo vprašanja predsednika in
+članov komisije.
+Izvolite.
+(Po zaključku predstavitve sledijo vprašanja komisije in odgovori kandidata/-ke.)
+
+3
+UNM FS_DD-3
+Vprašanja:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Komisija za oceno primernosti teme in dispozicije disertacije bo svojo oceno pripravila v
+enem (1) mesecu od javne predstavitve predloga teme in dispozicije doktorske disertacije
+in jo posredovala kandidatu/-ki, predlaganemu mentorju in Senatu UNM FS.
+Datum:
+______________________________
+(predsednik-ica KOPTD)
+
+DD-4
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-4
+IZJAVA TUJCA O POZNAVANJU IN RAZUMEVANJU
+SLOVENSKEGA JEZIKA
+Podpisani/-a ______________________________________________________________________,
+dne __________________ izvoljen/-a v naziv ___________________________________________
+za področje _______________________________________________________________________,
+kot član/-ica komisije za oceno primernosti teme in dispozicije doktorske disertacije
+izjavljam, da razumem slovenski jezik in se ocena lahko pripravi le v slovenskem jeziku.
+Datum: Podpis člana/-ice komisije:
+Kraj:
+
+DD-5
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-5
+IZJAVA KANDIDATA, DA JE PREDLOG DOKTORSKE
+DISERTACIJE IZDELAL SAM IN NI KRŠIL AVTORSKIH PRAVIC
+IN PRAVIC INTELEKTUALNE LASTNINE DRUGIH
+Ime in priimek kandidata/-ke _______________________________________________________
+Vpisna številka: ___________________________________________________________________
+Študijski program: ________________________________________________________________
+Naslov doktorske disertacije:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Mentor/-ica: ______________________________________________________________________
+Somentor/-ica: ____________________________________________________________________
+Podpisani/‐a________________________________________________ izjavljam, da sem
+predlog doktorske disertacije izdelal/-a sam/-a in pri tem nisem kršil/-a avtorskih pravic
+in pravic intelektualne lastnine drugih.
+Kraj in datum: _____________________
+Podpis kandidata/‐ke:
+________________________
+
+DD-6
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-6
+IZJAVA MENTORJA
+O USTREZNOSTI PREDLOGA DOKTORSKE DISERTACIJE
+Podpisani-a __________________________________________________, mentor-ica
+doktorskemu/-i kandidatu/-ki, izjavljam, da je predlog doktorske disertacije z naslovom:
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________,
+ki jo je izdelal/-a doktorski-a kandidat/-ka ___________________________________________,
+v skladu z odobreno temo in dispozicijo,
+Pravilnikom o pripravi in zagovoru doktorske
+disertacije, Pravilnikom o preverjanju podobnosti vsebine zaključnega dela in pogojih za
+njegovo začasno nedostopnost ter mojimi navodili in predstavlja izviren prispevek k
+razvoju znanstvene discipline.
+Kraj in datum: Podpis mentorja-ice:
+
+DD-7
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-7
+DOKAZILO O OBJAVI NAJMANJ ENEGA ČLANKA IZ VSEBINE
+DOKTORSKE DISERTACIJE V USTREZNI ZNANSTVENI
+PUBLIKACIJI PRED ODDAJO PREDLOGA DOKTORSKE
+DISERTACIJE
+I. Potrjujem, da sem objavil/-a svoja raziskovalna dognanja v doktorski disertaciji v
+ustrezni znanstveni publikaciji (napišete naslov publikacije in ISSN):
+1. ___________________________________________________________________________
+2. ___________________________________________________________________________
+3. ___________________________________________________________________________
+4. ___________________________________________________________________________
+II. Potrjujem, da je sprejet v objavo vsaj en članek iz vsebine disertacije v reviji, indeksirani
+v SCI, SSCI, AHCI ali SCOPUS za družboslovje in humanistiko: (napišete naslov
+publikacije in ISSN):
+1. ___________________________________________________________________________
+2. ___________________________________________________________________________
+3. ___________________________________________________________________________
+Kot dokazila prilagam (ustrezno obkroži):
+1. primarne vire,
+2. fotokopije člankov/prispevkov in fotokopije naslovnih strani primarnega
+dokumenta z vsemi bibliografskimi podatki,
+3. izpis iz sistema COBISS,
+4. urednikova pisna izjava, da je prispevek sprejet v objavo.
+Datum: Podpis kandidata/-ke:
+Kraj:
+
+DD-8
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-8
+IZJAVA MENTORJA O PREVERITVI PREDLOGA DOKTORSKE
+DISERTACIJE ZA UGOTAVLJANJE PLAGIATORSTVA
+Podpisani/-a ______________________________________________________________________,
+mentor/-ica doktorskemu/-i kandidatu/-ki, izjavljam, da je predlog doktorske disertacije z
+naslovom
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________,
+ki jo je izdelal-a doktorski-a kandidat/-ka ___________________________________________,
+preverjen s programsko opremo za ugotavljanje plagiatorstva.
+Preverjanje je pokazalo, da (ustrezno obkroži):
+1. Kandidat/-ka ni kršil/-a avtorskih pravic in intelektualne lastnine drugih.
+2. Kandidat/-ka je kršil/-a avtorskih pravic in intelektualne lastnine drugih.
+Datum in kraj: Podpis mentorja/-ice:
+
+DD-9
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-9
+SESTAVINE DOKTORSKE DISERTACIJE
+a) platnice:
+zgoraj:
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+na sredini:
+NASLOV DOKTORSKE DISERTACIJE
+DOKTORSKA DISERTACIJA
+na sredini:
+ime in priimek avtorja doktorske disertacije
+na sredini spodaj:
+Novo mesto, mesec, leto
+b) 1. stran:
+zgoraj:
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+na sredini:
+DOKTORSKA DISERTACIJA
+NASLOV DOKTORSKE DISERTACIJE
+na sredini:
+ime in priimek avtorja doktorske disertacije
+mentor:
+naziv, ime in priimek
+na sredini spodaj:
+Novo mesto, mesec, leto
+c) Izjava o avtorstvu in istovetnosti tiskane in elektronske oblike doktorske disertacije.
+č) naslednji list: povzetek v slovenskem jeziku in angleški prevod naslova in povzetka.
+d) naslednji list: če je doktorska disertacija pripravljena v tujem jeziku, tu sledi razširjen
+povzetek v slovenskem jeziku (10 % obsega doktorske disertacije).
+e) naslednji list: kazalo.
+f) naslednji list: vsebina doktorske disertacije v skladu s sprejeto dispozicijo.
+g) naslednji list: morebitne priloge.
+h) naslednji list: delovni življenjepis kandidata.
+
+DD-10
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-10
+ZAPISNIK O JAVNI PREDSTAVITVI PREDLOGA DOKTORSKE
+DISERTACIJE
+z naslovom ________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+kandidata/-ke ____________________________________________________________________.
+Predstavitev je bila dne ____________ ob ________ uri v _______________________________.
+Prisotni:
+1. ___________________________________________________,predsednik/-ica,
+2. ___________________________________________________, član/-ica,
+3. ___________________________________________________, član/-ica,
+4. ___________________________________________________, član/-ica,
+5. ___________________________________________________, mentor/-ica,
+6. ___________________________________________________,somentor/-ica.
+Ostali prisotni:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Vprašanja oziroma pripombe članov komisije, ki so lahko tudi priložena:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+
+UNM FS_DD-10
+Komisija za zagovor doktorske disertacije je sprejela naslednji sklep:
+»doktorski kandidat ____________________________________________________________,
+je dne _____________________ javno in uspešno / neuspešno (ustrezno obkroži)
+predstavil/-a doktorsko disertacijo z naslovom
+_________________________________________________________________________________
+_________________________________________________________________________________
+________________________________________________________________________________.«
+Obrazložitev sklepa:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________.
+Rok za predložitev popravljenega predloga disertacije članom komisije: _________________
+Predsednik/-ca komisije: ______________________________________
+Ostali člani komisije:
+1. ___________________________________________________,mentor/-ica,
+2. ___________________________________________________, somentor/-ica,
+3. ___________________________________________________,član/-ica,
+4. ___________________________________________________, član/-ica,
+5. ___________________________________________________,član/-ica.
+
+DD-11
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-11
+IZJAVA LEKTORJA
+O LEKTORIRANJU DOKTORSKE DISERTACIJE
+Podpisani/–a ____________________________________________________________________
+po izobrazbi _____________________________________________________________ izjavljam,
+da sem lektoriral/-a doktorsko disertacijo študenta/-ke
+__________________________________________________________________________________
+z naslovom
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________.
+Datum: Lektor/-ica:
+Opomba: Lektor/-ica je lahko profesor maternega jezika, ki lahko svojo formalno izobrazbo
+izkaže z ustrezno listino o pridobljenem strokovnem naslovu.
+
+DD-12
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-12
+IZJAVA LEKTORJA
+O LEKTORIRANJU POVZETKA, KLJUČNIH BESED IN NASLOVA
+DOKTORSKE DISERTACIJE V ANGLEŠKEM JEZIKU
+Podpisani/-a _____________________________________________________________________
+po izobrazbi
+_________________________________________________________________________izjavljam,
+da sem lektoriral/-a povzetek, ključne besede in naslov doktorske disertacije v tujem jeziku
+študenta/-ke ______________________________________________________________________
+z naslovom
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________.
+Datum: Lektor/-ica:
+Opomba: Lektor/-ica je lahko profesor ustreznega tujega jezika, ki lahko svojo formalno
+izobrazbo izkaže z ustrezno listino o pridobljenem strokovnem naslovu.
+
+DD-13
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-13
+POTRDILO O TEHNIČNEM PREGLEDU
+DOKTORSKE DISERTACIJE
+1. PLATNICE _______________________________________________________________
+2. PRVA STRAN _______________________________________________________________
+3. IZJAVA O AVTORSTVU ________________________________________________________
+4. POVZETKI _______________________________________________________________
+5. KLJUČNE BESEDE ________________________________________________________
+6. KAZALO _______________________________________________________________
+7. UVOD _______________________________________________________________
+8. TEORETIČNA IZHODIŠČA / PREGLED STANJA OBRAVNAVANE
+PROBLEMATIKE _______________________________________________________________
+9. METODOLOGIJA RAZISKAVE _________________________________________________
+10. REZULTATI IN RAZPRAVA O REZULTATIH ___________________________________
+11. SKLEP _______________________________________________________________
+12. TEMELJNA LITERATURA ____________________________________________________
+13. PRILOGE ________________________________________________________
+14. ŽIVLJENJEPIS ________________________________________________________
+Pregled opravljen dne, ______________________
+Referent/-ka:
+
+DD-14
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_DD-15
+ZAPISNIK O ZAGOVORU DOKTORSKE DISERTACIJE
+z naslovom
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+kandidata/-ke _____________________________________________________________.
+Zagovor je bil dne ____________ ob ________ uri v _____________________________.
+Prisotni:
+1. ______________________, predsednik/-ca,
+2. ______________________, član/-ica,
+3. ______________________, član/-ica,
+4. ______________________, član/-ica,
+5. ______________________, mentor/-ica - poročevalec o doktorski disertaciji,
+6. ______________________, somentor/-ica.
+Ostali prisotni:
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+(Opis poteka zagovora. Vsa vprašanja članov komisije in ostalih navzočih se
+zapišejo v zapisnik, pri čemer se zavede tudi ime in priimek izpraševalcev.)
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+
+2
+UNM FS_DD-14
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________.
+Komisija za zagovor doktorske disertacije je v skladu s Statutom Univerze v Novem
+mestu Fakultete za strojništvo sprejela naslednji sklep:
+Doktorski kandidat_____________________________________________________,
+rojen/-a dne ______________, v kraju ____________________________________, je
+dne _____________________ javno in uspešno/neuspešno (ustrezno obkroži)
+zagovarjal/-a doktorsko disertacijo z naslovom
+__________________________________________________________________________
+__________________________________________________________________________
+__________________________________________________________________________
+in s tem pridobil/-a znanstveni naslov DOKTOR/-ICA ZNANOSTI s področja
+strojništva.
+Predsednik/-ca komisije:
+__________________________________________
+Ostali člani komisije:
+1.______________________________, mentor/-ica,
+2. ______________________________, somentor/-ica,
+3. ______________________________, član/-ica,
+4. ______________________________, član/-ica,
+5. ______________________________, član/-ica.
+
+3
+UNM FS_DD-14
+Zapisal/-a:
+____________________________________
+Datum: ______________________________
+Priloge zapisnika:
+− poročila članov komisije za oceno predloga disertacije,
+− sklep senata o sprejetju predloga disertacije,
+− sklep senata o imenovanju komisije za zagovor,
+− mentorjevo poročilo o predlogu doktorske disertacije in
+− vprašanja članov komisije in ostalih navzočih.
+
+DD-15
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_DD-15
+ZAPISNIK O NEIZVEDENEM ZAGOVORU DOKTORSKE
+DISERTACIJE
+Na podlagi sklepa Senata Univerze v Novem mestu Fakultete za strojništvo,
+št._____________, z dne __________________, je bil za dan ___________________ ob
+__________ uri v ________________________ predviden zagovor doktorske disertacije
+kandidata/-ke:
+Ime in priimek: ___________________________________________________________________
+Študijski program: ________________________________________________________________
+Naslov doktorske disertacije:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Sestava Komisije za zagovor doktorske disertacije:
+1. ___________________________, predsednik/-ica,
+2. ___________________________, član/-ica,
+3. ___________________________, član/-ica,
+4. ___________________________, član/-ica,
+5. ___________________________, mentor/-ica – poročevalec o doktorski disertaciji,
+6. ___________________________, somentor/-ica.
+Ugotovitev:
+Zagovor doktorske disertacije ni bil izveden, ker
+
+2
+UNM FS_DD-15
+[1 ] kandidat/-ka ni pristopil/-a k zagovoru;
+[2 ] komisija ni bila sklepčna;
+[3 ] so nastopile nepredvidene okoliščine;
+[4 ] drugo: ____________________________.
+Opis razloga:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Sklep:
+Komisija ugotavlja, da zagovor doktorske disertacije ni bil izveden. O novem terminu
+zagovora bo kandidat/-ka obveščen/-a v skladu z veljavnim
+Pravilnikom o postopku
+priprave in zagovora doktorske disertacije.
+Zapisnik je bil sestavljen dne __________________, v___________________________.
+Podpisi članov komisije:
+1. ___________________________,
+(predsednik/-ica),
+2. ___________________________,
+(član/-ica),
+3. ___________________________,
+(član/-ica),
+4. ___________________________,
+(član/-ica),
+5. ___________________________,
+(mentor/-ica),
+6. ___________________________,
+(somentor/-ica).
+
+DD-16
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-16
+Številka: ____________________
+Datum: ____________________
+Na osnovi 54. člena Pravilnika o pripravi in zagovoru doktorske disertacije izdajam
+POTRDILO O DOKTORIRANJU
+Univerza v Novem mestu Fakultete za strojništvo potrjuje, da je g./ga.
+________________________________________________________(strok. oz. znanst. naslov),
+rojen/-a ___________________v kraju____________________________________, opravil/-a vse
+obveznosti po doktorskem študijskem programu
+Sonaravne tehnologije in sistemi v
+strojništvu in dne ___________________________ javno in uspešno zagovarjal/-a doktorsko
+disertacijo z naslovom
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+in s tem ob izpolnjevanju pogoja iz 134. člena Statuta Univerze v Novem mestu Fakultete
+za strojništvo pridobil-a znanstveni naslov doktor/-ica znanosti s področja strojništva.
+Datum: Dekan:
+
+DD-17
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-17
+NAČRT RAVNANJA Z RAZISKOVALNIMI PODATKI (NRRP) – 1
+Osnutek NRRP - ob prijavi dispozicije doktorske disertacije
+Ime in priimek doktoranda/doktorandke:
+Doktorski program in področje:
+Predlagani naslov doktorske disertacije:
+Tip podatkov in metode njihovega zbiranja in/ali ustvarjanja
+1. Katere podatke boste zbirali oziroma pridobivali in/ali ustvarjali?
+2. Na kakšen način boste zbirali oziroma pridobivali in/ali ustvarjali nove podatke
+in kako boste uporabljali že obstoječe za potrebe vaše doktorske disertacije?
+3. Ali boste delali z občutljivimi podatki? Če da, kako boste poskrbeli za etično
+pridobivanje in/ali ustvarjanje podatkov?
+Način hranjenja in zaščita podatkov med raziskovalnim delom za doktorsko disertacijo
+1. Na kakšen način boste hranili podatke?
+2. Če boste delali z občutljivimi podatki, kako boste skrbeli za njihovo varovanje
+in zaščito? (v nasprotnem primeru to vprašanje preskočite)
+Dolgotrajna dostopnost in hranjenje podatkov
+1. Kje oziroma v katerem podatkovnem repozitoriju boste hranili podatke na dolgi
+rok po zaključku raziskovalnega dela in omogočili njihovo dostopnost v skladu z
+zahtevo 18a. člena Pravilnika o pripravi in zagovoru doktorske disertacije?
+2. Ali načrtujete za določen čas omejiti dostop do podatkov? Če da, pojasnite
+razloge (npr. zaradi zaščite intelektualne lastnine ali patenta, ali navedite drug
+razlog).
+
+DD-18
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-18
+NAČRT RAVNANJA Z RAZISKOVALNIMI PODATKI (NRRP) – 2
+NRRP - ob predstavitvi rezultatov raziskovalnega dela oziroma ob oddaji doktorske
+disertacije
+Ime in priimek doktoranda/doktorandke:
+Doktorski program in področje:
+Naslov doktorske disertacije:
+Tip podatkov in metode njihovega zbiranja in/ali ustvarjanja
+1. Katere podatke ste zbirali oziroma pridobivali in/ali ustvarjali?
+2. Na kakšen način ste zbirali oziroma pridobivali in/ali ustvarjali nove podatke in
+kako ste uporabljali že obstoječe za potrebe vaše doktorske disertacije?
+3. Ali ste delali z občutljivimi podatki? Če da, kako ste poskrbeli za etično
+pridobivanje in/ali ustvarjanje podatkov?
+Način hranjenja in zaščita podatkov med raziskovalnim delom za doktorsko disertacijo
+1. Na kakšen način ste hranili podatke?
+2. Če ste delali z občutljivimi podatki, kako ste skrbeli za njihovo varovanje in zaščito?
+(v nasprotnem primeru to vprašanje preskočite)
+Dolgotrajna dostopnost in hranjenje podatkov
+1. Kje oziroma v katerem podatkovnem repozitoriju boste hranili podatke na dolgi
+rok po zaključku raziskovalnega dela in omogočili njihovo dostopnost v skladu z
+zahtevo 26. člena Pravilnika o pripravi in zagovoru doktorske disertacije?
+2. Ali načrtujete za določen čas omejiti dostop do podatkov? Če da, pojasnite
+razloge (npr. zaradi zaščite intelektualne lastnine ali patenta, ali navedite drug
+razlog).
+
+DD-19
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_DD-19
+VLOGA ZA PRIDOBITEV SOGLASJA ZAVODA ZA IZVEDBO
+RAZISKOVANJA V OKVIRU DOKTORSKE DISERTACIJE
+Podatki o študentu / študentki
+Ime in priimek __________________________________________________________________,
+naslov ________________________________________________tel. št. ____________________
+e- naslov:______________________________________ status REDNI / IZREDNI (obkroži),
+vpisan/-a v doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v
+strojništvu, vpisna številka:_______________________.
+Na Univerzi v Novem mestu Fakulteti za strojništvo zaključujem študij na doktorskem
+študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu in
+želim prijaviti doktorsko disertacijo z naslovom:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Pod mentorstvom: _________________________________________________________________
+Vsebina in terminska izvedba raziskave:
+
+UNM FS_DD-19
+Prosim vas za vaše soglasje za izvedbo raziskave v vaši organizaciji.
+V _____________________, dne ______________
+(podpis študenta/-ke)
+
+UNM FS DD_Dok.-1
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+NASLOV TEME
+Dispozicija doktorske disertacije na doktorskem študijskem programu
+tretje stopnje Sonaravne tehnologije in sistemi v strojništvu
+Predložil Univerzi v Novem mestu Fakulteti za strojništvo
+za potrditev teme doktorske disertacije
+Ime in priimek kandidata/-ke
+Mentor: točen naziv (npr. prof. dr.) Ime in priimek, univ. dipl. inž.
+Somentor: točen naziv (npr. izr. prof. dr.) Ime in priimek, univ. dipl. inž.
+Novo mesto, marec 2026
+
+II
+UNM FS DD_Dok.-1
+Splošno o pisanju dispozicije doktorske disertacije
+Tema doktorske disertacije je osrednji predmet pisnega znanstvenega dela, ki ga kandidat
+opredeli v dispoziciji doktorske disertacije.
+Dispozicija doktorske disertacije je osnutek doktorske disertacije, ki obsega najmanj 1,5
+avtorske pole oziroma 45.000 znakov brez presledkov in vsebuje naslednja glavna poglavja:
+1. Naslov dispozicije doktorske disertacije,
+2. Uvod,
+3. Teoretična izhodišča,
+4. Opredelitev problema in ciljev,
+5. Hipoteze in/ali raziskovalna vprašanja,
+6. Metode raziskovanja,
+7. Pričakovani izvirni prispevek k znanosti in
+8. Temeljna literatura (praviloma najmanj 80 enot v slovenskem in tujem jeziku).
+Dispozicija doktorske disertacije mora biti napisana v slovenskem jeziku (če ni po sklepu
+senata UNM FS določeno drugače), v nedoločniku v skladu s pravopisnimi pravili knjižnega
+jezika. Terminologija naj sledi Slovenskemu jezikovnemu priročniku za tehnike in
+Splošnemu tehniškemu slovarju.
+Vsebina, oblika in obseg dispozicije morajo biti v skladu s Pravilnikom o pripravi in
+zagovoru doktorske disertacije. V kolikor temu ni tako, ima mentor pravico zahtevati od
+kandidata, da dispozicijo ustrezno popravi.
+Vsaka slika, tabela in enačba morajo imeti v besedilu ustrezen sklic in opis. Izpis naj bo
+izveden obojestransko z laserskim ali enakovrednim tiskalnikom, razen naslovnih in
+uvodnih rimsko številčenih strani, ki se začnejo na lihi strani. Če so v besedilu dispozicije
+vključene barvne fotografije, slike ali diagrami, je potrebno izpis teh strani izvesti z barvnim
+tiskalnikom. Barvni izpis naj se uporablja le izjemoma, ko se z njim bistveno poveča
+preglednost.
+
+III
+UNM FS DD_Dok.-1
+Oblika strani
+Dispozicijo doktorske disertacije pišete s presledkom 1,5 vrstice in na A4 formatu znotraj
+okvira 30 mm (levo), 30 mm (zgoraj), 25 mm (desno) in 25 mm (spodaj). Tisk naj bo
+obojestranski. Naslovna stran in vse rimsko številčene strani se začnejo na lihi strani
+(enostranski tisk).
+Oblikovanje besedila
+Besedilo dispozicije doktorske disertacije naj bo obojestransko oblikovano, razen poglavja
+Temeljna literatura, kjer naj bo besedilo levo poravnano. Naslovi poglavij in podpoglavij so
+levo poravnani. Naslove poglavij pišete z veliki črkami. Razmik med besedilom in naslovom
+novega podpoglavja naj bo dve prazni vrstici v velikosti pisave 12 točk (enojni razmik med
+vrsticami).
+Poglavja (naslov prve ravni) se vedno začnejo na novi strani, oblikovanje naslova mora
+vključevati razmik 144 pt pred naslovom ter 42 pt za naslovom. Poglavje vedno pričeti na
+lihi strani. Posamezni odstavki besedila se naj začnejo v novi vrstici brez zamika. Razmik
+med vrsticami besedila naj bo 1,5 vrstice. Za pisanje dispozicije doktorske disertacije
+uporabljajte dokument Predlog dispozicije doktorske disertacije (Dok.-1), v njem so že
+prednastavljeni slogi, ki so oblikovani v skladu z Pravilnikom o pripravi in zagovoru
+doktorske disertacije in Navodili za izdelavo in oblikovni izgled doktorskih del, ki so sestavni
+del omenjenega pravilnika.
+Oblika in velikost pisave
+Obstaja veliko število pisav. Uporabite proporcionalno obliko pisave kot je Times (New)
+Roman. Če takšnih pisav nimate, uporabite najbolj podobne. Velikosti pisav za posamezne
+dele vsebine so navedene v spodnji tabeli.
+
+IV
+UNM FS DD_Dok.-1
+Tabela1.1: Velikosti uporabljenih pisav vsebine dispozicije doktorske disertacije
+Vrsta besedila Velikost pisave (točk) Videz pisave
+Spuščeno in dvignjeno Spuščeno in dvignjeno
+Osnovno besedilo 12 Normalno
+Naslovi slik, tabel 12 Ležeče (npr. Slika, Tabele)
+Naslov podpoglavja (3. nivo) 14 Krepko, ležeče
+Naslov podpoglavja (2. nivo) 16 Krepko
+Naslov poglavja 18 KREPKO
+Oblika slik, tabel in enačb
+Vsaka slika mora biti sredinsko poravnana. Nad vsako sliko mora biti naslov, ki kratko in
+jedrnato opisuje pomen slike. Naslov, ki je levo poravnan, se začne z besedo Slika in
+ustrezno številko. Slike morajo biti narejene v skladu s pravili tehniškega risanja. V primeru,
+da je slika sestavljena iz več delov (označenih z a), b), c) …), naj bodo oznake zapisane pod
+sliko, sredinsko poravnane in v enaki pisavi ter velikosti kot preostalo besedilo dispozicije
+doktorske disertacije. Vse slike morajo biti omenjene v besedilu in tudi širše pojasnjene.
+Slika 1.1: Proizvodno inženirstvo
+Vsaka tabela mora biti sredinsko poravnana. Nad vsako tabelo mora biti naslov tabele, ki
+kratko in jedrnato opisuje pomen tabele. Naslov, ki je levo poravnan, se začne z besedo
+Tabela in ustrezno številko. Tabele naj bodo berljive, jasne in pregledne. Tabela naj bo
+
+V
+UNM FS DD_Dok.-1
+smiselno umeščena v besedilo. Vse tabele morajo biti omenjene v besedilu in tudi širše
+pojasnjene.
+V dispoziciji doktorske disertacije mora kandidat/-ka uporabljati predpisani slog tabele, ki
+je prikazan v teh navodilih. Namen enotne predloge je zagotoviti vizualno usklajenost in
+enotno oblikovanje vseh tabel v dispoziciji doktorske disertacije.
+Oblika tabele (pisava, velikost pisave, obrobe, poravnava besedila, razmiki, označevanje
+naslovov) je določena v vzorčni tabeli, vključeni v tem dokumentu.
+Tabela 1.2: Vzorec tabele
+Prostorsko centrirana
+kubična (PrCK)
+Ploskovno centrirana
+kubična (PlCK)
+Heksagonalna gosto
+zložena (HGZ)
+krom (Cr)
+železo (Fe)
+molibden (Mo)
+tantal (Ta)
+wolfram (W)
+aluminij (Al)
+baker (Cu)
+zlato (Au)
+svinec (Pb)
+srebro (Ag)
+nikelj (Ni)
+magnezij (Mg)
+titan (Ti)
+cink (Zn)
+Enačbe so sredinsko poravnane, njihove številske oznake naj bodo desno poravnane. Za
+označevanje veličin in enot upoštevajte navodila mentorja oziroma smiselno uporabljajte
+Krautov strojniški priročnik in določila standarda SIST ISO 31 (Veličine in enote). Simbole
+za skalarne veličine pišete ležeče (npr. 𝑥, 𝛼). Predlagamo, da vektorske veličine pišite ležeče
+in krepko (npr. 𝑭), tenzorske veličine pa normalno in krepko (npr. 𝐓). Za znak minus
+uporabljajte podaljšani vezaj (–). V izogib možnim nejasnostim v zapisu uporabljajte
+oklepaj. V primeru drugačnega sloga zapisa za vektorske in tenzorske veličine je potrebno
+zapis poenotiti v celotnem dokumentu (npr. zapis vektorskih veličin z akcentom, kot na
+primer 𝐹⃗). Uporabljene indekse ne pišemo poševno. Primer zapisa enačbe:
+𝑞̇ = 𝜆 ⋅ 𝑇1 − 𝑇2
+𝑙 (4.1)
+Simbole, uporabljene v enačbi, pojasnite na seznamu uporabljenih simbolov in kratic na
+začetku dispozicije doktorske disertacije. Simboli morajo biti napisani v besedilu v enaki
+
+VI
+UNM FS DD_Dok.-1
+obliki kot v enačbi. Simboli, ki so uporabljeni v besedilu, morajo imeti poleg njih tudi enoto,
+ki naj bo zapisana v oglatem oklepaju (npr. 𝑇1[K] ).
+Pisanje okrajšav in kratic
+Ob prvem pojavu izraza v besedilu naj se navede polni slovenski izraz, v oklepaju pa njegov
+angleški oziroma tuji izraz (ležeča pisava), čemur sledi kratica (navadna pisava). V
+nadaljevanju besedila se nato uporablja zgolj kratica. Vse simbole in kratice, ki so
+uporabljeni v dispoziciji doktorske disertacije morate navesti v seznamih kratic in simbolov
+na začetku dispozicije doktorske disertacije.
+Primer:
+Aditivna proizvodnja (angl. Additive Manufacturing – AM),
+Številčenje
+Začetne strani dispozicije doktorske disertacije (razen prve strani) do prvega poglavja
+(UVOD) se s sredinsko poravnavo številčijo z rimskimi zaporednimi številkami v nogi
+strani. Vsebina dispozicije doktorske disertacije (od vključno poglavja UVOD naprej) se
+številči z arabskimi zaporednimi številkami.
+Poglavja se morajo številčiti z arabskimi zaporednimi številkami. Prvo poglavje je 1 UVOD,
+zadnje Y SKLEP, kjer je Y ustrezna številka poglavja. Poglavje Temeljna literatura ter
+morebitne priloge nimajo številke poglavja, so pa napisane v kazalu in imajo strani tekoče
+zaporedno oštevilčene.
+Vsako poglavje ima lahko podpoglavja, ki so oštevilčena s številko poglavja in zaporedno
+številko podpoglavja, ločena s piko. Označba 4.5 pomeni, da gre za peto podpoglavje
+četrtega poglavja. Podpoglavje lahko delite še na razdelek (npr. 4.5.1).
+V primeru, da je nujna nadaljnja delitev, naslov podrazdelka napišete s krepko pisavo v svojo
+vrstico brez številčne oznake. Podrazdelka brez številčne oznake ne pišete v kazalo.
+Slike, tabele in enačbe številčite z arabskima številkama, ki ju ločite s piko. Prva številka
+pomeni številko poglavja, druga pa zaporedno številko slike, tabele ali enačbe. Bodite
+dosledni pri navajanju virov iz katerih črpate slike ali tabele.
+Vire (literaturo) številčite zaporedoma in jo navajajte v oglatih oklepajih. Sklicujete se na
+številko vira (npr. [1]).
+
+VII
+UNM FS DD_Dok.-1
+Kazalo
+1 UVOD ........................................................................................................................................ 1
+2 TEORETIČNA IZHODIŠČA .................................................................................................... 2
+3 OPREDELITEV PROBLEMA IN CILJEV............................................................................... 3
+4 HIPOTEZE IN/ALI RAZISKOVALNA VPRAŠANJA ........................................................... 4
+5 METODE RAZISKOVANJA .................................................................................................... 5
+6 PRIČAKOVANI IZVIRNI PRISPEVEK K ZNANOSTI ......................................................... 6
+TEMELJNA LITERATURA ............................................................................................................. 7
+PRILOGE
+
+VIII
+UNM FS DD_Dok.-1
+Kazalo slik
+Nobenega vnosa v kazalo slik ni bilo mogoče najti.
+
+IX
+UNM FS DD_Dok.-1
+Kazalo tabel
+Nobenega vnosa v kazalo slik ni bilo mogoče najti.
+
+X
+UNM FS DD_Dok.-1
+Seznam uporabljenih oznak in kratic
+(dodati, če so uporabljeni v dispoziciji doktorske disertacije)
+AM Aditivna proizvodnja (angl. Additive Manufacturing – AM)
+PLA Polilaktična kislina (angl. Polylactic Acid – PLA)
+IR Infrardeče (angl. Infrared – IR)
+Seznam uporabljenih simbolov
+(obvezno navesti vse uporabljene simbole v enačbah)
+𝐴 [m2] površina
+𝐶D koeficient zračnega upora
+𝐶L koeficient vzgona
+𝐹D [N] sila zračnega upora
+𝐹L [N] sila vzgona
+𝑝 [Pa] tlak
+
+1
+UNM FS DD_Dok.-1
+1 UVOD
+Poglavje Uvod je namenjeno predstavitvi splošnega opisa oziroma razlage obravnavane
+tematike in njenega širšega znanstvenega ter družbenega konteksta. Kandidat/-ka naj
+predstavi temeljna izhodišča dispozicije doktorske disertacije, opredeli raziskovalno
+problematiko ter utemelji njen pomen za izbrano znanstveno področje. V uvodu naj bo jasno
+nakazano, zakaj je izbrana tema relevantna in aktualna ter kakšno vrzel v obstoječem znanju
+naslavlja. Uvodno poglavje ne vključuje predstavitve rezultatov raziskave niti končnih
+sklepov.
+
+2
+UNM FS DD_Dok.-1
+2 TEORETIČNA IZHODIŠČA
+Poglavje Teoretična izhodišča je namenjeno sistematičnemu pregledu in kritični obravnavi
+relevantnih teorij, konceptov, modelov, standardov, metod in dosedanjih raziskav, ki se
+nanašajo na obravnavano temo dispozicije doktorske disertacije. Kandidat/-ka naj predstavi
+ključne teoretične pristope ter opredeli temeljne pojme, ki so pomembni za razumevanje
+raziskovalnega problema. Poseben poudarek naj bo namenjen kritični analizi obstoječe
+literature ter utemeljitvi izbire teoretičnega okvira, na katerem temelji raziskava. Poglavje
+naj jasno pokaže poznavanje aktualnega stanja raziskav na izbranem področju in predstavlja
+izhodišče za nadaljnjo opredelitev raziskovalnega problema, ciljev in metod.
+
+3
+UNM FS DD_Dok.-1
+3 OPREDELITEV PROBLEMA IN CILJEV
+Poglavje Opredelitev problema in ciljev je namenjeno jasni in natančni opredelitvi
+osrednjega raziskovalnega problema, ki izhaja iz predstavljenih teoretičnih izhodišč.
+Kandidat/-ka naj utemelji raziskovalni problem, pojasni njegovo znanstveno relevantnost ter
+izpostavi raziskovalno vrzel, ki jo namerava zapolniti. V nadaljevanju naj jasno opredeli
+namen raziskave ter splošne in specifične cilje dispozicije doktorske disertacije. Cilji morajo
+biti smiselno povezani z raziskovalnim problemom in zasnovani tako, da omogočajo njihovo
+preverjanje z izbranimi raziskovalnimi metodami.
+
+4
+UNM FS DD_Dok.-1
+4 HIPOTEZE IN/ALI RAZISKOVALNA
+VPRAŠANJA
+Poglavje Hipoteze in/ali raziskovalna vprašanja je namenjeno natančni opredelitvi
+hipotez in/ali raziskovalnih vprašanj, ki izhajajo iz raziskovalnega problema, ciljev in
+teoretičnih izhodišč dispozicije doktorske disertacije. Hipoteze morajo biti jasno in
+nedvoumno oblikovane ter empirično preverljive. Raziskovalna vprašanja naj bodo
+zastavljena tako, da omogočajo poglobljeno obravnavo raziskovalnega problema. Izbor
+hipotez in/ali raziskovalnih vprašanj mora biti utemeljen in skladen z načrtovanimi
+raziskovalnimi metodam.
+
+5
+UNM FS DD_Dok.-1
+5 METODE RAZISKOVANJA
+Poglavje Metode raziskovanja je namenjeno predstavitvi načrtovanega raziskovalnega
+pristopa in uporabljenih znanstveno-raziskovalnih metod. Kandidat/-ka naj opredeli vrsto
+raziskave ter utemelji izbiro metod glede na raziskovalni problem, cilje ter hipoteze in/ali
+raziskovalna vprašanja. V poglavju naj bodo opisani uporabljeni modeli, eksperimentalne
+metode, merilni postopki, računalniške simulacije in orodja ter metode obdelave in analize
+podatkov. Opis metod mora biti dovolj natančen in pregleden, da omogoča presojo
+ustreznosti in izvedljivosti predlagane raziskave.
+
+6
+UNM FS DD_Dok.-1
+6 PRIČAKOVANI IZVIRNI PRISPEVEK K
+ZNANOSTI
+Poglavje Pričakovani izvirni prispevek k znanosti je namenjeno predstavitvi predvidenih
+znanstvenih prispevkov doktorske disertacije. Kandidat/-ka naj opredeli, v čem se
+predlagana raziskava razlikuje od obstoječih raziskav ter kakšen nov prispevek prinaša k
+razvoju znanstvenega področja. Prispevek se lahko nanaša na razvoj novih ali izboljšanih
+teoretičnih pristopov, metod, modelov, postopkov ali na poglobljeno razumevanje
+obravnavanih pojavov. Opisati je treba pomen pričakovanih rezultatov za nadaljnji razvoj
+znanstvenega področja.
+
+7
+UNM FS DD_Dok.-1
+TEMELJNA LITERATURA
+Poglavje Temeljna literatura mora vsebovati pregled relevantnih znanstvenih virov, ki se
+nanašajo na obravnavano temo doktorskega dela. Kandidat/-ka naj navede praviloma
+najmanj 80 bibliografskih enot v slovenskem in tujem jeziku, pri čemer morajo prevladovati
+aktualni in mednarodno uveljavljeni znanstveni viri. Citiranje in navajanje literature mora
+biti izvedeno v skladu s standardom IEEE.
+Primeri citiranja v skladu z IEEE standardom
+Prispevki v revijah (članki)
+Oblika:
+[#] Začetnice imena. Priimek avtorja članka, "Naslov članka", Naslov revije, vol. ali let. #,
+no. ali št. #, pp. ali str. xxx–yyy, mesec leto.
+Primer:
+En avtor
+[1] E. Hozdić, "Characterization and Comparative Analysis of Mechanical Parameters of
+FDM- and SLA-Printed ABS Materials," Applied Sciences, let. 14, št. 2, str. 649, januar
+2024.
+Dva avtorja
+[2] E. Hozdić in E. Hozdić, "Mechanical Parameters and Microstructural Evolution of
+FDM-Printed PLA and PLA+CF Under Variable Infill Architecture and Lubricant
+Exposure," Polymers, let. 18, št. 1, str. 72, december 2025.
+
+8
+UNM FS DD_Dok.-1
+Več avtorjev (pri standardu IEEE praviloma navajamo do 6 avtorjev)
+[3] A. Rogelj, D. Liović, E. Hozdić, M. Franulović in B. Mijović, "Influence of Cooling
+Lubricants and Structural Parameters on the Tensile Properties of FFF 3D-Printed PLA and
+PLA/Carbon Fiber Composites," Polymers, vol. 17, no. 13, p. 1797, junij 2025,
+doi:10.3390/polym17131797.
+Knjige
+Oblika:
+[#] Začetnice imena. Priimek avtorja knjige, Naslov: podnaslov, izdaja (če ni prva), Naslov
+serije, vol. ali let. #, no. ali št. #, ed. ali ur. (urednik). Kraj izida: Izdajatelj, leto izdaje.
+Primer:
+En avtor
+[1] B. Kraut, Krautov strojniški priročnik, 15. izdaja. Ljubljana: Littera picta, 2011.
+Dva avtorja
+[2] E. Hozdić in M. Soković, Proizvodne tehnologije 1. Primarno oblikovanje in
+preoblikovanje materialov. Novo mesto, Slovenija: Založba Univerze v Novem mestu,
+2025.
+Več avtorjev:
+[3] J. Kramberger, S. Pehan in S. Glodež, Konstruiranje strojev in naprav. Maribor,
+Slovenija: Fakulteta za strojništvo, Univerza v Mariboru, Univerzitetna založba, 2023,
+doi:10.18690/um.fs.3.2023.
+Poglavja v knjigah
+Oblika:
+[#] Začetnice imen. Priimek avtorja, "Naslov poglavja," v Naslov knjige: podnaslov, izdaja
+(če ni prva), Naslov serije, vol. ali let. #, no. ali št. #, ed. ali ur. (urednik). Kraj izida:
+Izdajatelj, leto izdaje, strani.
+
+9
+UNM FS DD_Dok.-1
+Primer:
+[1] E. Hozdić, “Osnove za modeliranje naprednih proizvodnih sistemov,” v Napredni
+proizvodni sistemi: osnove za strukturiranje, modeliranje, upravljanje, vodenje in
+krmiljenje, Novo mesto, Slovenija: Založba Univerze v Novem mestu, 2023, str. 73–99.
+Prispevek na konferenci (v zborniku)
+Oblika:
+[#] Začetnice imen. Priimek avtorja, "Naslov prispevka na konferenci," v Naslov konference,
+Urednik(i). Kraj izida, leto izdaje, strani.
+Primer:
+[1] Sven Novšak, Alen Nahtigal, Lidija Tkalčec, Klemen Simerl, Jan Stušek, Elvis Hozdić,
+"Analysis of the influence of emulsion on the flexural mechanical parameters of FDM 3D-
+printed PLA and PLA+CF materials", V: DEMI 2025 : proceedings, Dejan Branković
+(ur.), Banja Luka: Faculty of Mechanical Engineering, 2025, str. 65-75, ilustr., ISBN 978-
+99976-11-08-6. [COBISS.SI-ID 238545667] kategorija: 4C (Z); tip dela je verificiral
+OSICT
+Spletni dokumenti
+Oblika:
+[#] Začetnice imena. Priimek avtorja. Naslov dokumenta. (datum internetne objave). Ime
+spletne strani [Oblika]. Dosegljivo: internetni naslov. [Datum dostopa: dan. mesec. leto].
+Primer:
+[1] E. Hozdić. Napredne informacijsko-komunikacijske tehnologije in sistemi za prehod iz
+Industrije 4.0 v Industrijo 5.0. Univerza v Novem mestu, Fakulteta za strojništvo.
+Dosegljivo: https://fs.uni-nm.si/raziskovalna_dejavnost/programi_in_projekti/ste_a_m/ [19.
+01. 2026].
+Spletne strani
+[1] Univerza v Novem mestu, Fakulteta za strojništvo [splet], Dosegljivo: https://fs.uni-
+nm.si/ [Datum dostopa: dan. mesec. leto].
+
+10
+UNM FS DD_Dok.-1
+Zakoni in uradne objave
+Oblika:
+[#] Naslov zakona. Uradni list RS, letnica izdaje, številka izdaje, stran, na kateri se začne
+besedilo zakona.
+Primer:
+[1] Zakon o visokem šolstvu (ZViS-1). Uradni list RS, 2025, 56, str. 6520.
+Standardi
+Oblika:
+[#] Oznaka, "Naslov standarda", Številka standarda, letnica (ali datum) objave.
+Primer:
+[1] SIST ISO 9001:2015, "Sistem vodenja kakovosti", SIST, Ljubljana. 2015.
+Patenti
+Oblika:
+[#] Začetnice imena. Priimek avtorja(ev), "Naslov patenta," Številka patenta, leto (ali datum)
+objave.
+Primer:
+[1] Peter Novak, "Prenosnik toplote: patent: SI 23402 (A)," 2011-12-30, Ljubljana: Urad
+Republike Slovenije za intelektualno lastnino, 2011, str. 13.
+
+UNM FS DD_Dok.-1
+PRILOGE
+(po potrebi)
+
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS DD_Dok.-2
+Na osnovi 48. člena Statuta Univerze v Novem mestu Fakultete za strojništvo, 12. in 23.
+člena Pravilnika o pripravi in zagovoru doktorske disertacije na Univerzi v Novem mestu
+Fakulteti za strojništvo je senat z dne _____________________ sprejel
+SKLEP O IMENOVANJU KOMISIJE ZA OCENO PRIMERNOSTI
+TEME IN DISPOZICIJE DOKTORSKE DISERTACIJE
+ki jo je prijavil kandidat/-ka ________________________________________________________.
+Predlog teme doktorske disertacije:
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________.
+Mentor-ica: _________________________________________________
+Somentor-ica: ________________________________________________
+V komisijo so imenovani:
+1. __________________________________, predsednik/-ica,
+2. __________________________________, član/-ica,
+3. __________________________________, član/-ica.
+V skladu z 28. členom
+Pravilnika o pripravi in zagovoru doktorske disertacije je komisija
+dolžna pripraviti svojo oceno praviloma v enem (1) mesecu, najpozneje pa v dveh (2)
+mesecih od imenovanja in ga predložiti dekanu fakultete. Če član komisije ni pripravljen
+sodelovati v komisiji za oceno doktorske disertacije, mora o tem v roku 5 delovnih dni od
+prejema tega sklepa pisno obvestiti dekana fakultete.
+Pravni pouk: Zoper ta sklep je možna pritožba na senat članice v roku 5 delovnih dni.
+
+2
+UNM FS DD_Dok.-2
+Datum: Dekan:
+Kraj:
+Obvestiti:
+1. člane komisije,
+2. kandidata/-ko,
+3. arhiv.
+
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_Dok.3
+POROČILO KOMISIJE O OCENI PRIMERNOSTI
+TEME IN DISPOZICIJE DOKTORSKE DISERTACIJE
+z naslovom:
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________.
+Kandidat/-ka: ____________________________________________________________________
+(ime in priimek)
+Mentor/-ica: ______________________________________________________________________
+(znanstveni naslov, ime in priimek, področje in trajanje izvolitve)
+Somentor/-ica: ____________________________________________________________________
+(znanstveni naslov, ime in priimek, področje in trajanje izvolitve)
+Komisija:
+1. _______________________________________________________________, predsednik/-ica,
+2. _______________________________________________________________, član/-ica,
+3. _______________________________________________________________, član/-ica,
+4. _______________________________________________________________, član/-ica.
+(člani komisije z navedbo področja in trajanja izvolitve ter inštitucije, na kateri so v
+delovnem razmerju)
+Mnenje o primernosti teme in dispozicije doktorske disertacije:
+1 Tema in dispozicija
+1.1 Primernost predlaganega naslova teme (ocena ali lahko kandidat z obravnavo
+predlagane teme ustvari samostojen in izviren prispevek k znanstveni disciplini)
+1.2 Teoretična izhodišča
+1.3 Opredelitev problema in ciljev
+1.4 Ustreznost hipotez/raziskovalnih vprašanj
+
+2
+UNM FS_Dok.3
+1.5 Ustreznost predvidenih metod raziskovanja (vzorec, merski instrumentarij,
+postopek)
+1.6 Pričakovani izvirni prispevek k znanosti
+2 Mnenje o predlagani temeljni literaturi
+3 Mnenje o kandidatovem/-kinem dosedanjem študiju in znanstveni bibliografiji
+Datum:
+1. ______________________________, predsednik/-ica,
+2. ______________________________, član/-ica,
+3. ______________________________, član/-ica,
+4. ______________________________, član/-ica.
+
+UNM FS DR_Dok.-4
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+NASLOV TEME
+Doktorska disertacija na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+Ime in priimek kandidata/-ke
+Novo mesto, marec 2026
+
+UNM FS DR_Dok.-4
+
+UNM FS DR_Dok.-4
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+NASLOV TEME
+Doktorska disertacija na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+Ime in priimek kandidata/-ke
+Mentor: točen naziv (npr. prof. dr.) Ime in priimek, univ. dipl. inž.
+Somentor: točen naziv (npr. izr. prof. dr.) Ime in priimek, univ. dipl. inž.
+Novo mesto, marec 2026
+
+UNM FS DR_Dok.-4
+SKLEP SENATA UNM FS Potrditev teme doktorske disertacije
+
+UNM FS DR_Dok.-4
+SKLEP SENATA UNM: Potrditev teme doktorske disertacije in mentorja
+
+UNM FS DR_Dok.-4
+IZJAVA O AVTORSTVU IN ISTOVENOSTI TISKANE IN ELEKTRONSKE OBLIKE
+DOKTORSKE DISERTACIJE (Dok.-9)
+
+I
+UNM FS DR_Dok.-4
+Zahvala
+
+II
+UNM FS DR_Dok.-4
+Tek. štev.: UDK:_______
+(Opomba: Kandidat/-ka dobi UDK v knjižnici)
+NASLOV TEME DOKTORSKE DISERTACIJE
+Ime in priimek avtorja:
+Ključne besede: beseda 1
+beseda 2
+beseda 3
+beseda 4
+beseda 5
+(Praviloma od 5 do 10 ključnih besed)
+Izvleček:
+Izvleček je zgoščena predstavitev vsebine doktorske disertacije brez pojasnjevanj ali
+kritičnih osvetlitev. Omejen je na največ 1000 znakov s presledki.
+
+III
+UNM FS DR_Dok.-4
+No.: UDC:________
+(Kandidat/-ka dobi UDC v knjižnici)
+NASLOV TEME DOKTORSKE DISERTACIJE V ANGLEŠKEM JEZIKU
+Name and surname of author:
+Key words: word 1
+word 2
+word 3
+word 4
+word 5
+(Praviloma od 5 do 10 ključnih besed)
+Abstract:
+Izvleček je zgoščena predstavitev vsebine doktorske disertacije brez pojasnjevanj ali
+kritičnih osvetlitev. Omejen je na največ 1000 znakov s presledki.
+
+IV
+UNM FS DR_Dok.-4
+Splošno o pisanju doktorske disertacije
+Doktorska disertacija naj vsebuje naslednja glavna poglavja:
+1. Uvod
+1.1 Namen in cilj doktorske disertacije
+1.2 Predstavitev problematike
+1.3 Hipoteze in/ali Raziskovalna vprašanja
+1.4 Pregled strukture disertacije
+2. Teoretična izhodišča / Pregled stanja obravnavane problematike
+3. Metodologija raziskave
+4. Rezultati in razprava o rezultatih
+5. Sklep doktorske disertacije
+5.1 Opravljeno delo
+5.2 Izvirni prispevek disertacije
+5.3 Smernice za nadaljnje delo
+6. Temeljna literatura (praviloma najmanj 80 enot v slovenskem in tujem jeziku).
+Kandidat lahko doktorsko disertacijo dopolni tudi z dodatnimi, poljubno poimenovanimi
+poglavji, vendar mora obvezno ohraniti naslednja poglavja: Uvod (z vsemi pripadajočimi
+podpoglavji), Rezultati in razprava o rezultatih ter Sklep doktorske disertacije (prav tako z
+vsemi pripadajočimi podpoglavji).
+Drugo poglavje se glede na področje in vsebino disertacije oblikuje kot Teoretična izhodišča
+ali kot Pregled stanja obravnavane problematike.
+Doktorska disertacija mora biti napisana v slovenskem jeziku (če ni po sklepu senata UNM
+FS določeno drugače), v nedoločniku v skladu s pravopisnimi pravili knjižnega jezika.
+Terminologija naj sledi Slovenskemu jezikovnemu priročniku za tehnike in Splošnemu
+tehniškemu slovarju.
+Vsebina, oblika in obseg disertacije morajo biti v skladu s Pravilnikom o pripravi in
+zagovoru doktorske disertacije in Navodili za izdelavo in oblikovni izgled doktorske
+
+V
+UNM FS DR_Dok.-4
+disertacije. V kolikor temu ni tako, ima mentor pravico zahtevati od kandidata, da disertacijo
+ustrezno popravi.
+Vsaka slika, tabela in enačba morajo imeti v besedilu ustrezen sklic in opis. Izpis naj bo
+izveden obojestransko z laserskim ali enakovrednim tiskalnikom, razen naslovnih in
+uvodnih rimsko številčenih strani, ki se začnejo na lihi strani. Če so v besedilu doktorske
+disertacije vključene barvne fotografije, slike ali diagrami, je potrebno izpis teh strani izvesti
+z barvnim tiskalnikom. Barvni izpis naj se uporablja le izjemoma, ko se z njim bistveno
+poveča preglednost.
+Oblika strani
+Doktorsko disertacijo pišete s presledkom 1,5 vrstice in na A4 formatu znotraj okvira 30 mm
+(levo), 30 mm (zgoraj), 25 mm (desno) in 25 mm (spodaj). Tisk naj bo obojestranski.
+Naslovna stran in vse rimsko številčene strani se začnejo na lihi strani (enostranski tisk).
+Oblikovanje besedila
+Besedilo doktorske disertacije naj bo obojestransko oblikovano, razen poglavja Temeljna
+literatura, kjer naj bo besedilo levo poravnano. Naslovi poglavij in podpoglavij so levo
+poravnani. Naslove poglavij pišete z veliki črkami. Razmik med besedilom in naslovom
+novega podpoglavja naj bo dve prazni vrstici v velikosti pisave 12 točk (enojni razmik med
+vrsticami).
+Poglavja (naslov prve ravni) se vedno začnejo na novi strani, oblikovanje naslova mora
+vključevati razmik 144 pt pred naslovom ter 42 pt za naslovom. Poglavje vedno pričeti na
+lihi strani. Posamezni odstavki besedila se naj začnejo v novi vrstici brez zamika. Razmik
+med vrsticami besedila naj bo 1,5 vrstice. Za pisanje doktorske disertacije uporabljajte
+dokument Predlog doktorske disertacije (Dok.-4), v njem so že prednastavljeni slogi, ki so
+oblikovani v skladu z Pravilnikom o pripravi in zagovoru doktorske disertacije in Navodili
+za izdelavo in oblikovni izgled doktorskih del, ki so sestavni del omenjenega pravilnika.
+Oblika in velikost pisave
+Obstaja veliko število pisav. Uporabite proporcionalno obliko pisave kot je Times (New)
+Roman. Če takšnih pisav nimate, uporabite najbolj podobne. Velikosti pisav za posamezne
+dele vsebine so navedene v spodnji tabeli.
+
+VI
+UNM FS DR_Dok.-4
+Tabela1.1: Velikosti uporabljenih pisav vsebine doktorske disertacije
+Vrsta besedila Velikost pisave (točk) Videz pisave
+Spuščeno in dvignjeno Spuščeno in dvignjeno
+Osnovno besedilo 12 Normalno
+Naslovi slik, tabel 12 Ležeče (npr. Slika, Tabele)
+Naslov podpoglavja (3. nivo) 14 Krepko, ležeče
+Naslov podpoglavja (2. nivo) 16 Krepko
+Naslov poglavja 18 KREPKO
+Oblika slik, tabel in enačb
+Vsaka slika mora biti sredinsko poravnana. Nad vsako sliko mora biti naslov, ki kratko in
+jedrnato opisuje pomen slike. Naslov, ki je levo poravnan, se začne z besedo Slika in
+ustrezno številko. Slike morajo biti narejene v skladu s pravili tehniškega risanja. V primeru,
+da je slika sestavljena iz več delov (označenih z a), b), c) …), naj bodo oznake zapisane pod
+sliko, sredinsko poravnane in v enaki pisavi ter velikosti kot preostalo besedilo doktorske
+disertacije. Vse slike morajo biti omenjene v besedilu in tudi širše pojasnjene.
+Slika 1.1: Proizvodno inženirstvo
+Vsaka tabela mora biti sredinsko poravnana. Nad vsako tabelo mora biti naslov tabele, ki
+kratko in jedrnato opisuje pomen tabele. Naslov, ki je levo poravnan, se začne z besedo
+Tabela in ustrezno številko. Tabele naj bodo berljive, jasne in pregledne. Tabela naj bo
+
+VII
+UNM FS DR_Dok.-4
+smiselno umeščena v besedilo. Vse tabele morajo biti omenjene v besedilu in tudi širše
+pojasnjene.
+V doktorskih disertaciji mora kandidat/-ka uporabljati predpisani slog tabele, ki je prikazan
+v teh navodilih. Namen enotne predloge je zagotoviti vizualno usklajenost in enotno
+oblikovanje vseh tabel v doktorski disertaciji.
+Oblika tabele (pisava, velikost pisave, obrobe, poravnava besedila, razmiki, označevanje
+naslovov) je določena v vzorčni tabeli, vključeni v tem dokumentu.
+Tabela 1.2: Vzorec tabele
+Prostorsko centrirana
+kubična (PrCK)
+Ploskovno centrirana
+kubična (PlCK)
+Heksagonalna gosto
+zložena (HGZ)
+krom (Cr)
+železo (Fe)
+molibden (Mo)
+tantal (Ta)
+wolfram (W)
+aluminij (Al)
+baker (Cu)
+zlato (Au)
+svinec (Pb)
+srebro (Ag)
+nikelj (Ni)
+magnezij (Mg)
+titan (Ti)
+cink (Zn)
+Enačbe so sredinsko poravnane, njihove številske oznake naj bodo desno poravnane. Za
+označevanje veličin in enot upoštevajte navodila mentorja oziroma smiselno uporabljajte
+Krautov strojniški priročnik in določila standarda SIST ISO 31 (Veličine in enote). Simbole
+za skalarne veličine pišete ležeče (npr. 𝑥, 𝛼). Predlagamo, da vektorske veličine pišite ležeče
+in krepko (npr. 𝑭), tenzorske veličine pa normalno in krepko (npr. 𝐓). Za znak minus
+uporabljajte podaljšani vezaj (–). V izogib možnim nejasnostim v zapisu uporabljajte
+oklepaj. V primeru drugačnega sloga zapisa za vektorske in tenzorske veličine je potrebno
+zapis poenotiti v celotnem dokumentu (npr. zapis vektorskih veličin z akcentom, kot na
+primer 𝐹⃗). Uporabljene indekse ne pišemo poševno. Primer zapisa enačbe:
+𝑞̇ = 𝜆 ⋅ 𝑇1 − 𝑇2
+𝑙 (1.1)
+Simbole, uporabljene v enačbi, pojasnite na seznamu uporabljenih simbolov in kratic na
+začetku doktorske disertacije. Simboli morajo biti napisani v besedilu v enaki obliki kot v
+
+VIII
+UNM FS DR_Dok.-4
+enačbi. Simboli, ki so uporabljeni v besedilu, morajo imeti poleg njih tudi enoto, ki naj bo
+zapisana v oglatem oklepaju (npr. 𝑇1[K] ).
+Pisanje okrajšav in kratic
+Ob prvem pojavu izraza v besedilu naj se navede polni slovenski izraz, v oklepaju pa njegov
+angleški oziroma tuji izraz (ležeča pisava), čemur sledi kratica (navadna pisava). V
+nadaljevanju besedila se nato uporablja zgolj kratica. Vse simbole in kratice, ki so
+uporabljeni v doktorski disertaciji morate navesti v seznamih kratic in simbolov na začetku
+doktorske disertacije.
+Primer:
+Aditivna proizvodnja (angl. Additive Manufacturing – AM),
+Številčenje
+Začetne strani doktorske disertacije (razen prve strani) do prvega poglavja (UVOD) se s
+sredinsko poravnavo številčijo z rimskimi zaporednimi številkami v nogi strani. Vsebina
+doktorske disertacije (od vključno poglavja UVOD naprej) se številči z arabskimi
+zaporednimi številkami.
+Poglavja se morajo številčiti z arabskimi zaporednimi številkami. Prvo poglavje je 1 UVOD,
+zadnje Y SKLEP, kjer je Y ustrezna številka poglavja. Poglavje Temeljna literatura ter
+morebitne priloge nimajo številke poglavja, so pa napisane v kazalu in imajo strani tekoče
+zaporedno oštevilčene.
+Vsako poglavje ima lahko podpoglavja, ki so oštevilčena s številko poglavja in zaporedno
+številko podpoglavja, ločena s piko. Označba 4.5 pomeni, da gre za peto podpoglavje
+četrtega poglavja. Podpoglavje lahko delite še na razdelek (npr. 4.5.1).
+V primeru, da je nujna nadaljnja delitev, naslov podrazdelka napišete s krepko pisavo v svojo
+vrstico brez številčne oznake. Podrazdelka brez številčne oznake ne pišete v kazalo.
+Slike, tabele in enačbe številčite z arabskima številkama, ki ju ločite s piko. Prva številka
+pomeni številko poglavja, druga pa zaporedno številko slike, tabele ali enačbe. Bodite
+dosledni pri navajanju virov iz katerih črpate slike ali tabele.
+Vire (literaturo) številčite zaporedoma in jo navajajte v oglatih oklepajih. Sklicujete se na
+številko vira (npr. [1]).
+
+IX
+UNM FS DR_Dok.-4
+Kazalo
+1 UVOD ........................................................................................................................................ 1
+1.1 Namen in cilj doktorske disertacije .................................................................................... 1
+1.2 Predstavitev problematike .................................................................................................. 1
+1.3 Hipoteze in/ali raziskovalna vprašanja ............................................................................... 2
+1.4 Pregled strukture disertacije ............................................................................................... 2
+2 TEORETIČNA IZHODIŠČA / PREGLED OBRAVNAVANE PROBLEMATIKE ................ 3
+3 METODOLOGIJA RAZISKAVE ............................................................................................. 4
+4 REZULTATI IN RAZPRAVA O REZULTATIH .................................................................... 5
+5 SKLEP DOKTORSKE DISERTACIJE..................................................................................... 6
+5.1 Opravljeno delo .................................................................................................................. 6
+5.2 Izvirni prispevek disertacije ............................................................................................... 6
+5.3 Smernice za nadaljnje delo ................................................................................................. 7
+TEMELJNA LITERATURA ............................................................................................................. 8
+PRILOGE
+ŽIVLJENJEPIS KANDIDATA/-KE
+
+X
+UNM FS DR_Dok.-4
+Kazalo slik
+Nobenega vnosa v kazalo slik ni bilo mogoče najti.
+
+XI
+UNM FS DR_Dok.-4
+Kazalo tabel
+Nobenega vnosa v kazalo slik ni bilo mogoče najti.
+
+XII
+UNM FS DR_Dok.-4
+Seznam uporabljenih oznak in kratic
+(dodati, če so uporabljeni v doktorski disertaciji)
+AM Aditivna proizvodnja (angl. Additive Manufacturing – AM)
+PLA Polilaktična kislina (angl. Polylactic Acid – PLA)
+IR Infrardeče (angl. Infrared – IR)
+Seznam uporabljenih simbolov
+(obvezno navesti vse uporabljene simbole v enačbah)
+𝐴 [m2] površina
+𝐶D koeficient zračnega upora
+𝐶L koeficient vzgona
+𝐹D [N] sila zračnega upora
+𝐹L [N] sila vzgona
+𝑝 [Pa] tlak
+
+1
+UNM FS DR_Dok.-4
+1 UVOD
+Poglavje Uvod je namenjeno predstavitvi splošnega opisa oziroma razlage obravnavane
+tematike in njenega širšega znanstvenega ter družbenega konteksta. Kandidat/-ka naj
+predstavi temeljna izhodišča doktorske disertacije, opredeli raziskovalno problematiko ter
+utemelji njen pomen za izbrano znanstveno področje.
+V uvodu naj bo jasno nakazano, zakaj je izbrana tema relevantna in aktualna ter kakšno vrzel
+v obstoječem znanju naslavlja. Uvod mora bralcu omogočiti razumevanje konteksta
+raziskave, njene znanstvene in družbene relevantnosti ter osnovne strukture dela.
+Poglavje mora vsebovati tudi spodnja podpoglavja: Namen in cilj, Predstavitev
+problematike, Hipoteze in/ali raziskovalna vprašanja, Pregled strukture disertacije.
+1.1 Namen in cilj doktorske disertacije
+V podpoglavju Namen in cilj doktorske disertacije mora kandidat jasno in nedvoumno
+opredeliti namen raziskave in glavne cilje raziskave.
+Namen mora biti predstavljen širše in utemeljen z vidika znanstvene relevantnosti. Cilji
+morajo biti konkretni, merljivi oziroma preverljivi ter usklajeni z raziskovalnim problemom.
+Če disertacija vključuje razvoj modela, metodologije, teoretičnega okvira ali aplikativnih
+rešitev, mora biti to jasno opredeljeno kot cilj raziskave.
+1.2 Predstavitev problematike
+Podpoglavje Predstavitev problematike mora vsebovati jasno opredelitev raziskovalnega
+problema. Kandidat/-ka v tem poglavju predstavi širše raziskovalno področje, opredeli
+
+2
+UNM FS DR_Dok.-4
+aktualno stanje raziskav, identificira raziskovalno vrzel, utemelji znanstveno in/ali
+aplikativno pomembnost raziskave.
+Raziskovalni problem mora biti predstavljen argumentirano in podprt z relevantnimi
+znanstvenimi spoznanji. Posebej mora biti poudarjeno, katera vprašanja ostajajo nerešena,
+nejasna ali premalo raziskana ter kako bo disertacija prispevala k njihovemu razjasnjevanju.
+Predstavitev problematike mora logično voditi do oblikovanja raziskovalnih vprašanj ali
+hipotez.
+1.3 Hipoteze in/ali raziskovalna vprašanja
+V podpoglavju Hipoteze in/ali raziskovalna vprašanja kandidat opredeli temeljna
+raziskovalna izhodišča, ki usmerjajo empirični del disertacije. Glede na naravo raziskave
+oblikuje hipoteze in/ali raziskovalna vprašanja.
+Hipoteze predstavljajo vsebinske domneve, ki izhajajo iz teoretičnih izhodišč in dosedanjih
+raziskav. Oblikovane morajo biti jasno, smiselno povezane z raziskovalnim problemom ter
+omogočati empirično preverjanje.
+Ne glede na pristop morajo biti hipoteze oziroma raziskovalna vprašanja logično usklajena
+z namenom in cilji disertacije ter predstavljati jasno izhodišče za izbiro metodologije.
+1.4 Pregled strukture disertacije
+V podpoglavju Pregled strukture disertacije mora kandidat/-ka na kratko predstaviti
+strukturo celotne disertacije. Namen pregleda je bralcu omogočiti razumevanje strukture
+dela. Opis mora vsebovati:
+navedbo posameznih poglavij in kratko vsebinsko predstavitev vsakega poglavja.
+
+3
+UNM FS DR_Dok.-4
+2 TEORETIČNA IZHODIŠČA / PREGLED
+OBRAVNAVANE PROBLEMATIKE
+Drugo poglavje se glede na področje, naravo raziskave in vsebino doktorske disertacije
+oblikuje bodisi kot Teoretična izhodišča bodisi kot Pregled stanja obravnavane
+problematike. Izbira naslova in vsebinskega poudarka mora biti utemeljena z značilnostmi
+raziskovalnega področja ter metodološkim pristopom disertacije.
+Poglavje je namenjeno sistematičnemu pregledu in kritični obravnavi relevantnih teorij,
+konceptov, modelov, standardov, metod in dosedanjih raziskav, ki se nanašajo na
+obravnavano temo doktorske disertacije. Kandidat/-ka naj predstavi ključne teoretične
+pristope ter opredeli temeljne pojme, ki so pomembni za razumevanje raziskovalnega
+problema. Poseben poudarek naj bo namenjen kritični analizi obstoječe literature ter
+utemeljitvi izbire teoretičnega okvira, na katerem temelji raziskava. Poglavje naj jasno
+pokaže poznavanje aktualnega stanja raziskav na izbranem področju in predstavlja izhodišče
+za nadaljnjo opredelitev raziskovalnega problema, ciljev in metod.
+
+4
+UNM FS DR_Dok.-4
+3 METODOLOGIJA RAZISKAVE
+Poglavje Metodologija raziskave je namenjeno predstavitvi načrtovanega raziskovalnega
+pristopa in uporabljenih znanstveno-raziskovalnih metod. Kandidat/-ka naj opredeli vrsto
+raziskave ter utemelji izbiro metod glede na raziskovalni problem, cilje ter hipoteze in/ali
+raziskovalna vprašanja. V poglavju naj bodo opisani uporabljeni modeli, eksperimentalne
+metode, merilni postopki, računalniške simulacije in orodja ter metode obdelave in analize
+podatkov. Opis metodološkega pristopa mora biti dovolj natančen, pregleden in
+argumentiran, da omogoča strokovno presojo ustreznosti, znanstvene utemeljenosti in
+izvedljivosti predlagane raziskave ter zagotavlja možnost ponovljivosti raziskovalnega
+postopka.
+
+5
+UNM FS DR_Dok.-4
+4 REZULTATI IN RAZPRAVA O REZULTATIH
+Poglavje Rezultati in razprava o rezultatih je namenjeno celoviti predstavitvi ugotovitev
+raziskave ter njihovi strokovni interpretaciji. V njem kandidat/-ka sistematično predstavi
+rezultate in jih hkrati kritično ovrednoti glede na zastavljene hipoteze oziroma raziskovalna
+vprašanja ter teoretična izhodišča.
+Rezultati morajo biti prikazani jasno, pregledno in logično strukturirano, v neposredni
+povezavi z raziskovalnimi cilji. Predstavitev lahko vključuje tabele, grafe, sheme ali druge
+ustrezne prikaze podatkov, ki morajo biti ustrezno označeni in vsebinsko pojasnjeni.
+Razprava mora biti vsebinsko integrirana s predstavitvijo rezultatov ali jasno ločena znotraj
+poglavja, pri čemer mora kandidat/-ka pojasniti pomen ključnih ugotovitev, navesti, ali
+rezultati potrjujejo ali zavračajo postavljene hipoteze oziroma kako odgovarjajo na
+raziskovalna vprašanja, rezultate primerjati z ugotovitvami obstoječih raziskav, izpostaviti
+morebitna odstopanja ter njihovo razlago, opredeliti znanstvene in/ali aplikativne
+implikacije ugotovitev.
+
+6
+UNM FS DR_Dok.-4
+5 SKLEP DOKTORSKE DISERTACIJE
+Poglavje Sklep predstavlja zaključni del doktorske disertacije. Namenjeno je strnjeni
+predstavitvi ključnih ugotovitev raziskave, poudarku znanstvenega prispevka ter opredelitvi
+možnosti za nadaljnje raziskovanje. Poglavje mora biti vsebinsko zaokroženo, jasno in
+analitično, pri čemer ne sme uvajati novih podatkov ali vsebin, ki v disertaciji niso bile
+predhodno obravnavane.
+Sklep praviloma vključuje naslednja podpoglavja: Opravljeno delo, Izvirni prispevek
+disertacije in Smernice za nadaljnje delo.
+5.1 Opravljeno delo
+V tem podpoglavju kandidat/-ka povzame bistvene elemente izvedene raziskave. Povzetek
+mora vključevati: izhodiščni raziskovalni problem, namen in cilje disertacije, uporabljeni
+metodološki pristop, ključne rezultate raziskave.
+Povzetek naj bo strnjen in analitičen ter naj jasno pokaže, v kolikšni meri so bili zastavljeni
+cilji doseženi oziroma hipoteze potrjene ali zavrnjene. Podpoglavje ne sme biti zgolj
+ponovitev posameznih delov disertacije, temveč mora predstavljati njihovo smiselno
+sintezo.
+5.2 Izvirni prispevek disertacije
+V tem podpoglavju mora kandidat/-ka jasno in argumentirano opredeliti izvirni znanstveni
+prispevek disertacije. Posebej mora biti razvidno, kako disertacija prispeva k razvoju
+
+7
+UNM FS DR_Dok.-4
+znanosti oziroma stroke.
+5.3 Smernice za nadaljnje delo
+V tem podpoglavju kandidat/-ka opredeli odprta vprašanja in možnosti za nadaljnje
+raziskovanje, ki izhajajo iz izvedene raziskave. Pri tem mora upoštevati: ugotovljene
+omejitve raziskave, nova vprašanja, ki so se pojavila med raziskovanjem, možnosti
+nadgradnje. Smernice za nadaljnje delo morajo biti realne, vsebinsko utemeljene in povezane
+z rezultati disertacije.
+
+8
+UNM FS DR_Dok.-4
+TEMELJNA LITERATURA
+Poglavje Temeljna literatura mora vsebovati pregled relevantnih znanstvenih virov, ki se
+nanašajo na obravnavano temo doktorskega dela. Kandidat/-ka naj navede praviloma
+najmanj 80 bibliografskih enot v slovenskem in tujem jeziku, pri čemer morajo prevladovati
+aktualni in mednarodno uveljavljeni znanstveni viri. Citiranje in navajanje literature mora
+biti izvedeno v skladu s standardom IEEE.
+Primeri citiranja v skladu z IEEE standardom
+Prispevki v revijah (članki)
+Oblika:
+[#] Začetnice imena. Priimek avtorja članka, "Naslov članka", Naslov revije, vol. ali let. #,
+no. ali št. #, pp. ali str. xxx–yyy, mesec leto.
+Primer:
+En avtor
+[1] E. Hozdić, "Characterization and Comparative Analysis of Mechanical Parameters of
+FDM- and SLA-Printed ABS Materials," Applied Sciences, let. 14, št. 2, str. 649, januar
+2024.
+Dva avtorja
+[2] E. Hozdić in E. Hozdić, "Mechanical Parameters and Microstructural Evolution of
+FDM-Printed PLA and PLA+CF Under Variable Infill Architecture and Lubricant
+Exposure," Polymers, let. 18, št. 1, str. 72, december 2025.
+
+9
+UNM FS DR_Dok.-4
+Več avtorjev (pri standardu IEEE praviloma navajamo do 6 avtorjev)
+[3] A. Rogelj, D. Liović, E. Hozdić, M. Franulović in B. Mijović, "Influence of Cooling
+Lubricants and Structural Parameters on the Tensile Properties of FFF 3D-Printed PLA and
+PLA/Carbon Fiber Composites," Polymers, vol. 17, no. 13, p. 1797, junij 2025,
+doi:10.3390/polym17131797.
+Knjige
+Oblika:
+[#] Začetnice imena. Priimek avtorja knjige, Naslov: podnaslov, izdaja (če ni prva), Naslov
+serije, vol. ali let. #, no. ali št. #, ed. ali ur. (urednik). Kraj izida: Izdajatelj, leto izdaje.
+Primer:
+En avtor
+[1] B. Kraut, Krautov strojniški priročnik, 15. izdaja. Ljubljana: Littera picta, 2011.
+Dva avtorja
+[2] E. Hozdić in M. Soković, Proizvodne tehnologije 1. Primarno oblikovanje in
+preoblikovanje materialov. Novo mesto, Slovenija: Založba Univerze v Novem mestu,
+2025.
+Več avtorjev:
+[3] J. Kramberger, S. Pehan in S. Glodež, Konstruiranje strojev in naprav. Maribor,
+Slovenija: Fakulteta za strojništvo, Univerza v Mariboru, Univerzitetna založba, 2023,
+doi:10.18690/um.fs.3.2023.
+Poglavja v knjigah
+Oblika:
+[#] Začetnice imen. Priimek avtorja, "Naslov poglavja," v Naslov knjige: podnaslov, izdaja
+(če ni prva), Naslov serije, vol. ali let. #, no. ali št. #, ed. ali ur. (urednik). Kraj izida:
+Izdajatelj, leto izdaje, strani.
+
+10
+UNM FS DR_Dok.-4
+Primer:
+[1] E. Hozdić, “Osnove za modeliranje naprednih proizvodnih sistemov,” v Napredni
+proizvodni sistemi: osnove za strukturiranje, modeliranje, upravljanje, vodenje in
+krmiljenje, Novo mesto, Slovenija: Založba Univerze v Novem mestu, 2023, str. 73–99.
+Prispevek na konferenci (v zborniku)
+Oblika:
+[#] Začetnice imen. Priimek avtorja, "Naslov prispevka na konferenci," v Naslov konference,
+Urednik(i). Kraj izida, leto izdaje, strani.
+Primer:
+[1] Sven Novšak, Alen Nahtigal, Lidija Tkalčec, Klemen Simerl, Jan Stušek, Elvis Hozdić,
+"Analysis of the influence of emulsion on the flexural mechanical parameters of FDM 3D-
+printed PLA and PLA+CF materials", V: DEMI 2025 : proceedings, Dejan Branković
+(ur.), Banja Luka: Faculty of Mechanical Engineering, 2025, str. 65-75, ilustr., ISBN 978-
+99976-11-08-6. [COBISS.SI-ID 238545667] kategorija: 4C (Z); tip dela je verificiral
+OSICT
+Spletni dokumenti
+Oblika:
+[#] Začetnice imena. Priimek avtorja. Naslov dokumenta. (datum internetne objave). Ime
+spletne strani [Oblika]. Dosegljivo: internetni naslov. [Datum dostopa: dan. mesec. leto].
+Primer:
+[1] E. Hozdić. Napredne informacijsko-komunikacijske tehnologije in sistemi za prehod iz
+Industrije 4.0 v Industrijo 5.0. Univerza v Novem mestu, Fakulteta za strojništvo.
+Dosegljivo: https://fs.uni-nm.si/raziskovalna_dejavnost/programi_in_projekti/ste_a_m/ [19.
+01. 2026].
+Spletne strani
+[1] Univerza v Novem mestu, Fakulteta za strojništvo [splet], Dosegljivo: https://fs.uni-
+nm.si/ [Datum dostopa: dan. mesec. leto].
+
+11
+UNM FS DR_Dok.-4
+Zakoni in uradne objave
+Oblika:
+[#] Naslov zakona. Uradni list RS, letnica izdaje, številka izdaje, stran, na kateri se začne
+besedilo zakona.
+Primer:
+[1] Zakon o visokem šolstvu (ZViS-1). Uradni list RS, 2025, 56, str. 6520.
+Standardi
+Oblika:
+[#] Oznaka, "Naslov standarda", Številka standarda, letnica (ali datum) objave.
+Primer:
+[1] SIST ISO 9001:2015, "Sistem vodenja kakovosti", SIST, Ljubljana. 2015.
+Patenti
+Oblika:
+[#] Začetnice imena. Priimek avtorja(ev), "Naslov patenta," Številka patenta, leto (ali datum)
+objave.
+Primer:
+[1] Peter Novak, "Prenosnik toplote: patent: SI 23402 (A)," 2011-12-30, Ljubljana: Urad
+Republike Slovenije za intelektualno lastnino, 2011, str. 13.
+
+UNM FS DR_Dok.-4
+PRILOGE
+(po potrebi)
+
+UNM FS DR_Dok.-4
+ŽIVLJENJEPIS KANDIDATA/-KE
+
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+1
+UNM FS_Dok.-5
+Na osnovi 40. člena Pravilnika o pripravi in zagovoru doktorske disertacije in sklepa
+senata z dne ______________________ izdajam
+SKLEP O IMENOVANJU KOMISIJE
+ZA OCENO PREDLOGA DOKTORSKE DISERTACIJE
+z naslovom
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________,
+ki jo je predložil kandidat/-ka _____________________________________________________.
+V komisijo imenujem člane:
+1. ___________________________________________, član/-ica,
+2. ___________________________________________, član/-ica,
+3. ___________________________________________, član/-ica,
+4. ___________________________________________, član/-ica.
+Vsak član komisije za oceno predloga disertacije je dolžan v roku dveh (2) mesecev od
+imenovanja pregledati disertacijo in podati pisno poročilo o oceni in ga s predlogom o
+sprejemu, zavrnitvi ali morebitnih popravkih poslati v zaprti kuverti s pripisom »Ocena
+doktorske disertacije 'naslov doktorske disertacije' – ne odpiraj!« dekanu fakultete. Tuji
+člani komisije napišejo poročilo v ustreznem tujem jeziku.
+Če član komisije zavrne sodelovanje pri oceni predloga disertacije, mora o tem v roku 5
+delovnih dni od prejema tega sklepa pisno obvestiti dekana fakultete.
+Pravni pouk: Zoper ta sklep je možna pritožba na senat v roku 5 delovnih dni.
+
+2
+UNM FS_Dok.-5
+Datum: Dekan:
+Kraj:
+Obvestiti:
+− člane komisije,
+− kandidata/-ko,
+− arhiv.
+
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_Dok.-6
+POROČILO KOMISIJE O OCENI PREDLOGA DOKTORSKE
+DISERTACIJE
+z naslovom:
+__________________________________________________________________________________
+__________________________________________________________________________________
+__________________________________________________________________________________
+Ime in priimek kandidat/-ke: _______________________________________________________
+Predlagani/-a mentor/-ica:
+__________________________________________________________________________________
+(znanstveni naslov, ime in priimek, področje in trajanje izvolitve)
+Predlagani/-a somentor/-ica:
+__________________________________________________________________________________
+(znanstveni naslov, ime in priimek, področje in trajanje izvolitve)
+Član/-ica komisije za ceno predloga doktorske disertacije:
+__________________________________________________________________________________
+(področja in trajanja izvolitve ter inštitucije, na kateri so v delovnem razmerju)
+Poročilo o oceni predloga doktorske disertacije obsega:
+1. analizo strukture predloga doktorske disertacije in uporabljenih metod oz.
+metodologije;
+2. oceno znanstvene relevantnosti in doktorski ravni ustrezajoče zahtevnosti predložene
+disertacije;
+3. oceno ustreznosti, izvirnosti in aktualnosti predloga doktorske disertacije, veljavnost
+njenega dokazovanja in skladnost teme s predloga doktorske disertacije;
+4. oceno ustreznosti objave najmanj enega članka iz vsebine disertacije;
+5. oceno stilistične in jezikovne ravni disertacije ter
+6. ocena ustreznosti predloga doktorske disertacije:
+a) se sprejme,
+b) se zavrne.
+Datum: Član/-ica komisije:
+
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_____________________________________________________________________________________________________________________________________________________________________________________
+UNM FS_Dok.-7
+Na osnovi 46. člena Pravilnika o pripravi in zagovoru doktorske disertacije in sklepa
+senata z dne ___________________ izdajam
+SKLEP O IMENOVANJU KOMISIJE
+ZA ZAGOVOR DOKTORSKE DISERTACIJE
+z naslovom
+__________________________________________________________________________________
+__________________________________________________________________________________
+_________________________________________________________________________________,
+ki jo je predložil kandidat/-ka _____________________________________________________.
+V komisijo imenujem naslednje člane:
+7. __________________________, predsednik/-ca,
+8. __________________________, član/-ica,
+9. __________________________, član/-ica,
+10. __________________________, član/-ica,
+11. _______________________, mentor/-ica – poročevalec o doktorski disertaciji,
+12. __________________________, somentor/-ica.
+Če imenovani član komisije zavrne sodelovanje v komisiji za zagovor doktorske disertacije,
+mora o tem v roku 5 delovnih dni po prejemu tega sklepa pisno obvestiti dekana. Datum,
+kraj in ura zagovora bodo določeni naknadno (lahko se jih navede tudi, če so že znani).
+Pravni pouk: Zoper ta sklep je možna pritožba na senat v roku 5 delovnih dni.
+Datum: Dekan:
+Kraj:
+Obvestiti:
+− člane komisije,
+− mentorja,
+− kandidata-tko,
+− arhiv.
+
+UNM FS_Dok.-8
+SOGLASJE ORGANIZACIJE ZA IZVEDBO RAZISKAVE V OKVIRU
+DOKTORSKE DISERTACIJE
+Organizacija:_____________________________________________________________________
+Odgovorna oseba (ime, priimek, delovno mesto): _____________________________________
+__________________________________________________________________________________
+Študentu/-ki: _______________________________________________ pod vodstvom mentorja
+_______________________________________ na Univerzi v Novem mestu Fakulteti za
+strojništvo (ustrezno označite):
+❑ dovoljujemo opravljanje raziskave v naši organizaciji in uporabo imena
+organizacije v doktorski disertaciji,
+❑ dovoljujemo objavo rezultatov raziskave v znanstvenih in strokovnih člankih,
+❑ ne dovoljujemo izvedbe raziskave,
+❑ drugo: ____________________________________________________________________.
+Univerzi v Novem mestu Fakulteti za strojništvo se dovoljuje uporaba vsebine
+predstavljene v doktorski disertaciji kot izkaz raziskovalno-razvojnega sodelovanja z
+industrijo.
+Zaradi zaupnosti podatkov v doktorski disertaciji prosimo, da se delo umakne iz knjižnice
+za dobo:
+❑ enega leta
+❑ dveh let
+Organ organizacije ________________________________________________________________
+je izdal sklep, da se navedena raziskava
+ne more opraviti v naši organizaciji.
+Kratka razlaga, zakaj raziskave ni mogoče izvesti v vašem zavodu (po želji):
+V _____________________, dne __________
+(podpis odgovorne osebe)
+ŽIG
+
+UNM FS_Dok.-9
+
+Doktorski študijski program tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+_______________________________________________________________________________________________________________________________________________________________________________
+SESTAVNI DEL PRAVILNIKA O PRIPRAVI IN ZAGOVORU DOKTORSKE
+DISERTACIJE NA
+UNIVERZI V NOVEM MESTU FAKULTETI ZA STROJNIŠTVO
+(sprejetega na 191. seji Senata UNM FS, dne 24. 2. 2026)
+NAVODILO ZA IZDELAVO IN OBLIKOVNI IZGLED
+DOKTORSKE DISERTACIJE
+
+1
+1 SPLOŠNO O PISANJU DOKTORSKE
+DISERTACIJE
+Doktorska disertacija naj vsebuje naslednja glavna poglavja:
+1. Uvod
+1.1 Namen in cilj doktorske disertacije
+1.2 Predstavitev problematike
+1.3 Hipoteze in/ali Raziskovalna vprašanja
+1.4 Pregled strukture disertacije
+2. Teoretična izhodišča / Pregled stanja obravnavane problematike
+3. Metodologija raziskave
+4. Rezultati in razprava o rezultatih
+5. Sklep doktorske disertacije
+5.1 Opravljeno delo
+5.2 Izvirni prispevek disertacije
+5.3 Smernice za nadaljnje delo
+Temeljna literatura (praviloma najmanj 80 enot v slovenskem in tujem jeziku).
+Kandidat lahko doktorsko disertacijo dopolni tudi z dodatnimi, poljubno poimenovanimi
+poglavji, vendar mora obvezno ohraniti naslednja poglavja: Uvod (z vsemi pripadajočimi
+podpoglavji), Rezultati in razprava o rezultatih ter Sklep doktorske disertacije (prav tako z
+vsemi pripadajočimi podpoglavji).
+
+2
+Drugo poglavje se glede na področje in vsebino disertacije oblikuje kot Teoretična izhodišča
+ali kot Pregled stanja obravnavane problematike.
+Doktorska disertacija mora biti napisana v slovenskem jeziku (če ni po sklepu senata UNM
+FS določeno drugače), v nedoločniku v skladu s pravopisnimi pravili knjižnega jezika.
+Terminologija naj sledi Slovenskemu jezikovnemu priročniku za tehnike in Splošnemu
+tehniškemu slovarju.
+Vsebina, oblika in obseg disertacije morajo biti v skladu s Pravilnikom o pripravi in
+zagovoru doktorske disertacije in Navodili za izdelavo in oblikovni izgled doktorske
+disertacije. V kolikor temu ni tako, ima mentor pravico zahtevati od kandidata, da disertacijo
+ustrezno popravi.
+Vsaka slika, tabela in enačba morajo imeti v besedilu ustrezen sklic in opis. Izpis naj bo
+izveden obojestransko z laserskim ali enakovrednim tiskalnikom, razen naslovnih in
+uvodnih rimsko številčenih strani, ki se začnejo na lihi strani. Če so v besedilu doktorske
+disertacije vključene barvne fotografije, slike ali diagrami, je potrebno izpis teh strani izvesti
+z barvnim tiskalnikom. Barvni izpis naj se uporablja le izjemoma, ko se z njim bistveno
+poveča preglednost.
+
+3
+2 SESTAVINE DOKTORSKE DISERTACIJE
+a) platnice:
+zgoraj:
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+na sredini:
+NASLOV DOKTORSKE DISERTACIJE
+DOKTORSKA DISERTACIJA
+na sredini:
+ime in priimek avtorja doktorske disertacije
+na sredini spodaj:
+Novo mesto, mesec, leto
+b) 1. stran:
+zgoraj:
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+na sredini:
+DOKTORSKA DISERTACIJA
+NASLOV DOKTORSKE DISERTACIJE
+na sredini:
+ime in priimek avtorja doktorske disertacije
+mentor:
+naziv, ime in priimek
+na sredini spodaj:
+Novo mesto, mesec, leto
+c) Izjava o avtorstvu in istovetnosti tiskane in elektronske oblike doktorske disertacije.
+č) naslednji list: povzetek v slovenskem jeziku in angleški prevod naslova in povzetka.
+d) naslednji list: če je doktorska disertacija pripravljena v tujem jeziku, tu sledi
+razširjen povzetek v slovenskem jeziku (10 % obsega doktorske disertacije).
+e) naslednji list: kazalo.
+f) naslednji list: vsebina doktorske disertacije v skladu s sprejeto dispozicijo.
+
+4
+g) naslednji list: morebitne priloge.
+h) naslednji list: delovni življenjepis kandidata.
+
+5
+3 VSEBINA DOKTORSKE DISERTACIJE
+Doktorska disertacija naj vsebuje naslednja glavna poglavja:
+1. Uvod
+1.1 Namen in cilj doktorske disertacije
+1.2 Predstavitev problematike
+1.3 Hipoteze in/ali Raziskovalna vprašanja
+1.4 Pregled strukture disertacije
+2. Teoretična izhodišča / Pregled stanja obravnavane problematike
+3. Metodologija raziskave
+4. Rezultati in razprava o rezultatih
+5. Sklep doktorske disertacije
+5.1 Opravljeno delo
+5.2 Izvirni prispevek disertacije
+5.3 Smernice za nadaljnje delo
+6. Temeljna literatura (praviloma najmanj 80 enot v slovenskem in tujem jeziku).
+Kandidat lahko doktorsko disertacijo dopolni tudi z dodatnimi, poljubno poimenovanimi
+poglavji, vendar mora obvezno ohraniti naslednja poglavja: Uvod (z vsemi pripadajočimi
+podpoglavji), Rezultati in razprava o rezultatih ter Sklep doktorske disertacije (prav tako z
+vsemi pripadajočimi podpoglavji).
+Drugo poglavje se glede na področje in vsebino disertacije oblikuje kot Teoretična izhodišča
+ali kot Pregled stanja obravnavane problematike.
+
+6
+UVOD
+Poglavje Uvod je namenjeno predstavitvi splošnega opisa oziroma razlage obravnavane
+tematike in njenega širšega znanstvenega ter družbenega konteksta. Kandidat/-ka naj
+predstavi temeljna izhodišča doktorske disertacije, opredeli raziskovalno problematiko ter
+utemelji njen pomen za izbrano znanstveno področje.
+V uvodu naj bo jasno nakazano, zakaj je izbrana tema relevantna in aktualna ter kakšno vrzel
+v obstoječem znanju naslavlja. Uvod mora bralcu omogočiti razumevanje konteksta
+raziskave, njene znanstvene in družbene relevantnosti ter osnovne strukture dela.
+Poglavje mora vsebovati tudi spodnja podpoglavja: Namen in cilj, Predstavitev
+problematike, Hipoteze in/ali raziskovalna vprašanja, Pregled strukture disertacije.
+V podpoglavju Namen in cilj doktorske disertacije mora kandidat jasno in nedvoumno
+opredeliti namen raziskave in glavne cilje raziskave.
+Namen mora biti predstavljen širše in utemeljen z vidika znanstvene relevantnosti. Cilji
+morajo biti konkretni, merljivi oziroma preverljivi ter usklajeni z raziskovalnim problemom.
+Če disertacija vključuje razvoj modela, metodologije, teoretičnega okvira ali aplikativnih
+rešitev, mora biti to jasno opredeljeno kot cilj raziskave.
+Podpoglavje Predstavitev problematike mora vsebovati jasno opredelitev raziskovalnega
+problema. Kandidat/-ka v tem poglavju predstavi širše raziskovalno področje, opredeli
+aktualno stanje raziskav, identificira raziskovalno vrzel, utemelji znanstveno in/ali
+aplikativno pomembnost raziskave. Raziskovalni problem mora biti predstavljen
+argumentirano in podprt z relevantnimi znanstvenimi spoznanji. Posebej mora biti
+poudarjeno, katera vprašanja ostajajo nerešena, nejasna ali premalo raziskana ter kako bo
+disertacija prispevala k njihovemu razjasnjevanju.
+Predstavitev problematike mora logično voditi do oblikovanja raziskovalnih vprašanj ali
+hipotez.
+V podpoglavju Hipoteze in/ali raziskovalna vprašanja kandidat opredeli temeljna
+raziskovalna izhodišča, ki usmerjajo empirični del disertacije. Glede na naravo raziskave
+oblikuje hipoteze in/ali raziskovalna vprašanja.
+Hipoteze predstavljajo vsebinske domneve, ki izhajajo iz teoretičnih izhodišč in dosedanjih
+
+7
+raziskav. Oblikovane morajo biti jasno, smiselno povezane z raziskovalnim problemom ter
+omogočati empirično preverjanje.
+Ne glede na pristop morajo biti hipoteze oziroma raziskovalna vprašanja logično usklajena
+z namenom in cilji disertacije ter predstavljati jasno izhodišče za izbiro metodologije.
+V podpoglavju Pregled strukture disertacije mora kandidat/-ka na kratko predstaviti
+strukturo celotne disertacije. Namen pregleda je bralcu omogočiti razumevanje strukture
+dela. Opis mora vsebovati:
+navedbo posameznih poglavij in kratko vsebinsko predstavitev vsakega poglavja.
+TEORETIČNA IZHODIŠČA / PREGLED OBRAVNAVANE PROBLEMATIKE
+Drugo poglavje se glede na področje, naravo raziskave in vsebino doktorske disertacije
+oblikuje bodisi kot Teoretična izhodišča bodisi kot Pregled stanja obravnavane
+problematike. Izbira naslova in vsebinskega poudarka mora biti utemeljena z značilnostmi
+raziskovalnega področja ter metodološkim pristopom disertacije.
+Poglavje je namenjeno sistematičnemu pregledu in kritični obravnavi relevantnih teorij,
+konceptov, modelov, standardov, metod in dosedanjih raziskav, ki se nanašajo na
+obravnavano temo doktorske disertacije. Kandidat/-ka naj predstavi ključne teoretične
+pristope ter opredeli temeljne pojme, ki so pomembni za razumevanje raziskovalnega
+problema. Poseben poudarek naj bo namenjen kritični analizi obstoječe literature ter
+utemeljitvi izbire teoretičnega okvira, na katerem temelji raziskava. Poglavje naj jasno
+pokaže poznavanje aktualnega stanja raziskav na izbranem področju in predstavlja izhodišče
+za nadaljnjo opredelitev raziskovalnega problema, ciljev in metod.
+METODOLOGIJA RAZISKAVE
+Poglavje Metodologija raziskave je namenjeno predstavitvi načrtovanega raziskovalnega
+pristopa in uporabljenih znanstveno-raziskovalnih metod. Kandidat/-ka naj opredeli vrsto
+raziskave ter utemelji izbiro metod glede na raziskovalni problem, cilje ter hipoteze in/ali
+raziskovalna vprašanja. V poglavju naj bodo opisani uporabljeni modeli, eksperimentalne
+metode, merilni postopki, računalniške simulacije in orodja ter metode obdelave in analize
+podatkov. Opis metodološkega pristopa mora biti dovolj natančen, pregleden in
+argumentiran, da omogoča strokovno presojo ustreznosti, znanstvene utemeljenosti in
+
+8
+izvedljivosti predlagane raziskave ter zagotavlja možnost ponovljivosti raziskovalnega
+postopka.
+REZULTATI IN RAZPRAVA O REZULTATIH
+Poglavje Rezultati in razprava o rezultatih je namenjeno celoviti predstavitvi ugotovitev
+raziskave ter njihovi strokovni interpretaciji. V njem kandidat/-ka sistematično predstavi
+rezultate in jih hkrati kritično ovrednoti glede na zastavljene hipoteze oziroma raziskovalna
+vprašanja ter teoretična izhodišča.
+Rezultati morajo biti prikazani jasno, pregledno in logično strukturirano, v neposredni
+povezavi z raziskovalnimi cilji. Predstavitev lahko vključuje tabele, grafe, sheme ali druge
+ustrezne prikaze podatkov, ki morajo biti ustrezno označeni in vsebinsko pojasnjeni.
+Razprava mora biti vsebinsko integrirana s predstavitvijo rezultatov ali jasno ločena znotraj
+poglavja, pri čemer mora kandidat/-ka pojasniti pomen ključnih ugotovitev, navesti, ali
+rezultati potrjujejo ali zavračajo postavljene hipoteze oziroma kako odgovarjajo na
+raziskovalna vprašanja, rezultate primerjati z ugotovitvami obstoječih raziskav, izpostaviti
+morebitna odstopanja ter njihovo razlago, opredeliti znanstvene in/ali aplikativne
+implikacije ugotovitev.
+SKLEP DOKTORSKE DISERTACIJE
+Poglavje Sklep predstavlja zaključni del doktorske disertacije. Namenjeno je strnjeni
+predstavitvi ključnih ugotovitev raziskave, poudarku znanstvenega prispevka ter opredelitvi
+možnosti za nadaljnje raziskovanje. Poglavje mora biti vsebinsko zaokroženo, jasno in
+analitično, pri čemer ne sme uvajati novih podatkov ali vsebin, ki v disertaciji niso bile
+predhodno obravnavane.
+Sklep praviloma vključuje naslednja podpoglavja: Opravljeno delo, Izvirni prispevek
+disertacije in Smernice za nadaljnje delo.
+Opravljeno delo
+V tem podpoglavju kandidat/-ka povzame bistvene elemente izvedene raziskave. Povzetek
+mora vključevati: izhodiščni raziskovalni problem, namen in cilje disertacije, uporabljeni
+
+9
+metodološki pristop, ključne rezultate raziskave.
+Povzetek naj bo strnjen in analitičen ter naj jasno pokaže, v kolikšni meri so bili zastavljeni
+cilji doseženi oziroma hipoteze potrjene ali zavrnjene. Podpoglavje ne sme biti zgolj
+ponovitev posameznih delov disertacije, temveč mora predstavljati njihovo smiselno
+sintezo.
+Izvirni prispevek disertacije
+V tem podpoglavju mora kandidat/-ka jasno in argumentirano opredeliti izvirni znanstveni
+prispevek disertacije. Posebej mora biti razvidno, kako disertacija prispeva k razvoju
+znanosti oziroma stroke.
+TEMELJNA LITERATURA
+Poglavje Temeljna literatura mora vsebovati pregled relevantnih znanstvenih virov, ki se
+nanašajo na obravnavano temo doktorskega dela. Kandidat/-ka naj navede praviloma
+najmanj 80 bibliografskih enot v slovenskem in tujem jeziku, pri čemer morajo prevladovati
+aktualni in mednarodno uveljavljeni znanstveni viri. Citiranje in navajanje literature mora
+biti izvedeno v skladu s standardom IEEE.
+
+10
+4 OBLIKA DOKTORSKE DISERTACIJE
+4.1 Oblika strani
+Doktorsko disertacijo pišete s presledkom 1,5 vrstice in na A4 formatu znotraj okvira 30
+mm (levo), 30 mm (zgoraj), 25 mm (desno) in 25 mm (spodaj). Tisk naj bo obojestranski.
+Naslovna stran in vse rimsko številčene strani se začnejo na lihi strani (enostranski tisk).
+4.2 Oblikovanje besedila
+Besedilo doktorske disertacije naj bo obojestransko oblikovano, razen poglavja Temeljna
+literatura, kjer naj bo besedilo levo poravnano. Naslovi poglavij in podpoglavij so levo
+poravnani. Naslove poglavij pišete z veliki črkami. Razmik med besedilom in naslovom
+novega podpoglavja naj bo dve prazni vrstici v velikosti pisave 12 točk (enojni razmik med
+vrsticami).
+Poglavja (naslov prve ravni) se vedno začnejo na novi strani, oblikovanje naslova mora
+vključevati razmik 144 pt pred naslovom ter 42 pt za naslovom. Poglavje vedno pričeti na
+lihi strani. Posamezni odstavki besedila se naj začnejo v novi vrstici brez zamika. Razmik
+med vrsticami besedila naj bo 1,5 vrstice. Za pisanje doktorske disertacije uporabljajte
+dokument Predlog doktorske disertacije (Dok.-4), v njem so že prednastavljeni slogi, ki so
+oblikovani v skladu z Pravilnikom o pripravi in zagovoru doktorske disertacije in Navodili
+za izdelavo in oblikovni izgled doktorskih del, ki so sestavni del omenjenega pravilnika.
+
+11
+4.3 Oblika in velikost pisave
+Obstaja veliko število pisav. Uporabite proporcionalno obliko pisave kot je Times (New)
+Roman. Če takšnih pisav nimate, uporabite najbolj podobne. Velikosti pisav za posamezne
+dele vsebine so navedene v tabeli 4.1.
+Tabela 4.1: Velikosti uporabljenih pisav vsebine doktorske disertacije
+Vrsta besedila Velikost pisave (točk) Videz pisave
+Spuščeno in dvignjeno Spuščeno in dvignjeno
+Osnovno besedilo 12 Normalno
+Naslovi slik, tabel 12 Ležeče (npr. Slika, Tabele)
+Naslov podpoglavja (3. nivo) 14 Krepko, ležeče
+Naslov podpoglavja (2. nivo) 16 Krepko
+Naslov poglavja 18 KREPKO
+4.4 Oblika slik, tabel in enačb
+Vsaka slika mora biti sredinsko poravnana. Nad vsako sliko mora biti naslov, ki kratko in
+jedrnato opisuje pomen slike. Naslov, ki je levo poravnan, se začne z besedo Slika in
+ustrezno številko. Slike morajo biti narejene v skladu s pravili tehniškega risanja. V primeru,
+da je slika sestavljena iz več delov (označenih z a), b), c) …), naj bodo oznake zapisane pod
+sliko, sredinsko poravnane in v enaki pisavi ter velikosti kot preostalo besedilo doktorske
+disertacije. Vse slike morajo biti omenjene v besedilu in tudi širše pojasnjene.
+Slika 1.1: Proizvodno inženirstvo
+
+12
+Vsaka tabela mora biti sredinsko poravnana. Nad vsako tabelo mora biti naslov tabele, ki
+kratko in jedrnato opisuje pomen tabele. Naslov, ki je levo poravnan, se začne z besedo
+Tabela in ustrezno številko. Tabele naj bodo berljive, jasne in pregledne. Tabela naj bo
+smiselno umeščena v besedilo. Vse tabele morajo biti omenjene v besedilu in tudi širše
+pojasnjene.
+V doktorskih disertaciji mora kandidat/-ka uporabljati predpisani slog tabele, ki je prikazan
+v teh navodilih. Namen enotne predloge je zagotoviti vizualno usklajenost in enotno
+oblikovanje vseh tabel v doktorski disertaciji.
+Oblika tabele (pisava, velikost pisave, obrobe, poravnava besedila, razmiki, označevanje
+naslovov) je določena v vzorčni tabeli, vključeni v tem dokumentu.
+Tabela 4.2: Vzorec tabele
+Prostorsko centrirana
+kubična (PrCK)
+Ploskovno centrirana
+kubična (PlCK)
+Heksagonalna gosto
+zložena (HGZ)
+krom (Cr)
+železo (Fe)
+molibden (Mo)
+tantal (Ta)
+wolfram (W)
+aluminij (Al)
+baker (Cu)
+zlato (Au)
+svinec (Pb)
+srebro (Ag)
+nikelj (Ni)
+magnezij (Mg)
+titan (Ti)
+cink (Zn)
+Enačbe so sredinsko poravnane, njihove številske oznake naj bodo desno poravnane. Za
+označevanje veličin in enot upoštevajte navodila mentorja oziroma smiselno uporabljajte
+Krautov strojniški priročnik in določila standarda SIST ISO 31 (Veličine in enote). Simbole
+za skalarne veličine pišete ležeče (npr. 𝑥, 𝛼). Predlagamo, da vektorske veličine pišite ležeče
+in krepko (npr. 𝑭), tenzorske veličine pa normalno in krepko (npr. 𝐓). Za znak minus
+uporabljajte podaljšani vezaj (–). V izogib možnim nejasnostim v zapisu uporabljajte
+oklepaj. V primeru drugačnega sloga zapisa za vektorske in tenzorske veličine je potrebno
+zapis poenotiti v celotnem dokumentu (npr. zapis vektorskih veličin z akcentom, kot na
+primer 𝐹⃗). Uporabljene indekse ne pišemo poševno. Primer zapisa enačbe:
+𝑞̇ = 𝜆 ⋅ 𝑇1 − 𝑇2
+𝑙 (4.1)
+
+13
+Simbole, uporabljene v enačbi, pojasnite na seznamu uporabljenih simbolov in kratic na
+začetku doktorske disertacije. Simboli morajo biti napisani v besedilu v enaki obliki kot v
+enačbi. Simboli, ki so uporabljeni v besedilu, morajo imeti poleg njih tudi enoto, ki naj bo
+zapisana v oglatem oklepaju (npr. 𝑇1[K] ).
+4.5 Pisanje okrajšav in kratic
+Ob prvem pojavu izraza v besedilu naj se navede polni slovenski izraz, v oklepaju pa njegov
+angleški oziroma tuji izraz (ležeča pisava), čemur sledi kratica (navadna pisava). V
+nadaljevanju besedila se nato uporablja zgolj kratica. Vse simbole in kratice, ki so
+uporabljeni v doktorski disertaciji morate navesti v seznamih kratic in simbolov na začetku
+doktorske disertacije.
+Primeri:
+Aditivna proizvodnja (angl. Additive Manufacturing – AM),
+Polilaktična kislina (angl. Polylactic Acid – PLA),
+Infrardeče (angl. Infrared – IR).
+4.6 Številčenje
+Začetne strani doktorske disertacije (razen prve strani) do prvega poglavja (UVOD) se s
+sredinsko poravnavo številčijo z rimskimi zaporednimi številkami v nogi strani. Vsebina
+doktorske disertacije (od vključno poglavja UVOD naprej) se številči z arabskimi
+zaporednimi številkami.
+Poglavja se morajo številčiti z arabskimi zaporednimi številkami. Prvo poglavje je 1 UVOD,
+zadnje Y SKLEP, kjer je Y ustrezna številka poglavja. Poglavje Temeljna literatura ter
+morebitne priloge nimajo številke poglavja, so pa napisane v kazalu in imajo strani tekoče
+zaporedno oštevilčene.
+Vsako poglavje ima lahko podpoglavja, ki so oštevilčena s številko poglavja in zaporedno
+številko podpoglavja, ločena s piko. Označba 4.5 pomeni, da gre za peto podpoglavje
+četrtega poglavja. Podpoglavje lahko delite še na razdelek (npr. 4.5.1).
+V primeru, da je nujna nadaljnja delitev, naslov podrazdelka napišete s krepko pisavo v svojo
+vrstico brez številčne oznake. Podrazdelka brez številčne oznake ne pišete v kazalo.
+
+14
+Slike, tabele in enačbe številčite z arabskima številkama, ki ju ločite s piko. Prva številka
+pomeni številko poglavja, druga pa zaporedno številko slike, tabele ali enačbe. Bodite
+dosledni pri navajanju virov iz katerih črpate slike ali tabele.
+Vire (literaturo) številčite zaporedoma in jo navajajte v oglatih oklepajih. Sklicujete se na
+številko vira (npr. [1]).
+4.7 Citiranje
+V besedilu doktorske disertacije sta začetek in konec citata označena z narekovaji. Na koncu
+citata mora biti naveden vir. Pri povzemanju vsebine iz določene literature ali pri sklicevanju
+na določeno literaturo je potrebno na ustreznem mestu navesti podatke o viru.
+
+15
+TEMELJNA LITERATURA
+Literatura in viri so pomemben del doktorske disertacije, zato morajo biti popolni in točni.
+Navesti je potrebno le literaturo in vire, ki so bili uporabljeni v doktorski disertaciji in na
+katere se sklicujete v besedilu. S sklicevanjem med besedilom, napotimo bralca na
+podrobnejšo informacijo o viru, ki jo navedemo na koncu besedila v poglavju Temeljna
+literatura, kjer je zapisan seznam vseh uporabljenih virov in literature.
+Seznam citirane literature in virov naj bo levo poravnan, urejen po zaporednem vrstnem redu
+navajanja v besedilu naloge in oštevilčen z ustreznimi zaporednimi številkami v oglatih
+oklepajih. Vire in literaturo navajajte po priporočilih standarda IEEE. Povzetek priporočil
+navajanja po standardu IEEE je v nadaljevanju.
+Citiranje oz. sklicevanje na izvirnega avtorja je obvezno v naslednjih primerih:
+• dobesednega navajanja besedila,
+• povzemanja besedila in tudi v primeru, ko
+• besedilo razlagamo s svojimi besedami (parafraziranje).
+V primeru dobesednih navedb besedila sta začetek in konec citata v besedilu označena z
+narekovaji. Na koncu citata mora biti natančno naveden vir. Tudi pri povzemanju določene
+literature ali sklicevanju na določeno literaturo (ko ne navajamo dobesedno) je treba na
+ustreznem mestu natančno navesti podatke o viru.
+Literatura in viri so pomemben del zaključnega dela, torej naj bodo popolni in točni. V
+seznamu uporabljenih virov navedite le literaturo in vire, katere ste pri delu dejansko
+uporabljali in na katere se v besedilu sklicujete (citirate). Pri priimku in imenu avtorjev ne
+navajamo akademskih nazivov.
+
+16
+Primeri citiranja v skladu z IEEE standardom
+Prispevki v revijah (članki)
+Oblika:
+[#] Začetnice imena. Priimek avtorja članka, "Naslov članka", Naslov revije, vol. ali let. #,
+no. ali št. #, pp. ali str. xxx–yyy, mesec leto.
+Primer:
+En avtor
+[1] E. Hozdić, "Characterization and Comparative Analysis of Mechanical Parameters of
+FDM- and SLA-Printed ABS Materials," Applied Sciences, let. 14, št. 2, str. 649, januar
+2024.
+Dva avtorja
+[2] E. Hozdić in E. Hozdić, "Mechanical Parameters and Microstructural Evolution of
+FDM-Printed PLA and PLA+CF Under Variable Infill Architecture and Lubricant
+Exposure," Polymers, let. 18, št. 1, str. 72, december 2025.
+Več avtorjev (pri standardu IEEE praviloma navajamo do 6 avtorjev)
+[3] A. Rogelj, D. Liović, E. Hozdić, M. Franulović in B. Mijović, "Influence of Cooling
+Lubricants and Structural Parameters on the Tensile Properties of FFF 3D-Printed PLA and
+PLA/Carbon Fiber Composites," Polymers, vol. 17, no. 13, p. 1797, junij 2025,
+doi:10.3390/polym17131797.
+Knjige
+Oblika:
+[#] Začetnice imena. Priimek avtorja knjige, Naslov: podnaslov, izdaja (če ni prva), Naslov
+serije, vol. ali let. #, no. ali št. #, ed. ali ur. (urednik). Kraj izida: Izdajatelj, leto izdaje.
+Primer:
+En avtor
+[1] B. Kraut, Krautov strojniški priročnik, 15. izdaja. Ljubljana: Littera picta, 2011.
+Dva avtorja
+
+17
+[2] E. Hozdić in M. Soković, Proizvodne tehnologije 1. Primarno oblikovanje in
+preoblikovanje materialov. Novo mesto, Slovenija: Založba Univerze v Novem mestu,
+2025.
+Več avtorjev:
+[3] J. Kramberger, S. Pehan in S. Glodež, Konstruiranje strojev in naprav. Maribor,
+Slovenija: Fakulteta za strojništvo, Univerza v Mariboru, Univerzitetna založba, 2023,
+doi:10.18690/um.fs.3.2023.
+Poglavja v knjigah
+Oblika:
+[#] Začetnice imen. Priimek avtorja, "Naslov poglavja," v Naslov knjige: podnaslov, izdaja
+(če ni prva), Naslov serije, vol. ali let. #, no. ali št. #, ed. ali ur. (urednik). Kraj izida:
+Izdajatelj, leto izdaje, strani.
+Primer:
+[1] E. Hozdić, “Osnove za modeliranje naprednih proizvodnih sistemov,” v Napredni
+proizvodni sistemi: osnove za strukturiranje, modeliranje, upravljanje, vodenje in
+krmiljenje, Novo mesto, Slovenija: Založba Univerze v Novem mestu, 2023, str. 73–99.
+Prispevek na konferenci (v zborniku)
+Oblika:
+[#] Začetnice imen. Priimek avtorja, "Naslov prispevka na konferenci," v Naslov konference,
+Urednik(i). Kraj izida, leto izdaje, strani.
+Primer:
+[1] Sven Novšak, Alen Nahtigal, Lidija Tkalčec, Klemen Simerl, Jan Stušek, Elvis Hozdić,
+"Analysis of the influence of emulsion on the flexural mechanical parameters of FDM 3D-
+printed PLA and PLA+CF materials", V: DEMI 2025 : proceedings, Dejan Branković
+(ur.), Banja Luka: Faculty of Mechanical Engineering, 2025, str. 65-75, ilustr., ISBN 978-
+99976-11-08-6. [COBISS.SI-ID 238545667] kategorija: 4C (Z); tip dela je verificiral
+OSICT
+
+18
+Spletni dokumenti
+Oblika:
+[#] Začetnice imena. Priimek avtorja. Naslov dokumenta. (datum internetne objave). Ime
+spletne strani [Oblika]. Dosegljivo: internetni naslov. [Datum dostopa: dan. mesec. leto].
+Primer:
+[1] E. Hozdić. Napredne informacijsko-komunikacijske tehnologije in sistemi za prehod iz
+Industrije 4.0 v Industrijo 5.0. Univerza v Novem mestu, Fakulteta za strojništvo.
+Dosegljivo: https://fs.uni-nm.si/raziskovalna_dejavnost/programi_in_projekti/ste_a_m/ [19.
+01. 2026].
+Spletne strani
+[1] Univerza v Novem mestu, Fakulteta za strojništvo [splet], Dosegljivo: https://fs.uni-
+nm.si/ [Datum dostopa: dan. mesec. leto].
+Zakoni in uradne objave
+Oblika:
+[#] Naslov zakona. Uradni list RS, letnica izdaje, številka izdaje, stran, na kateri se začne
+besedilo zakona.
+Primer:
+[1] Zakon o visokem šolstvu (ZViS-1). Uradni list RS, 2025, 56, str. 6520.
+Standardi
+Oblika:
+[#] Oznaka, "Naslov standarda", Številka standarda, letnica (ali datum) objave.
+Primer:
+[1] SIST ISO 9001:2015, "Sistem vodenja kakovosti", SIST, Ljubljana. 2015.
+Patenti
+Oblika:
+[#] Začetnice imena. Priimek avtorja(ev), "Naslov patenta," Številka patenta, leto (ali datum)
+objave.
+
+19
+Primer:
+[1] Peter Novak, "Prenosnik toplote: patent: SI 23402 (A)," 2011-12-30, Ljubljana: Urad
+Republike Slovenije za intelektualno lastnino, 2011, str. 13.
+
+20
+Format poročila: A4 – KNJIŽNI IZVOD
+Vezava: VEZANO – KNJIŽNI IZVOD
+Opomba: Pred oddajo dela pri mentorju preverite, če se strinja z oddajo vaše disertacije in
+ga prosite, da v VIS-u odda svoje soglasje za oddajo zaključnega dela. Disertacije, ki bodo
+v referat posredovane brez mentorjevega soglasja namreč ne bomo obravnavali.
+V VIS-u mentor z oddajo svojega soglasja za oddajo zaključnega dela potrdi, da je pregledal
+oddano delo in se strinja z oddajo.
+Priloge navodil:
+Priloge od 1 do 3b (vzorci za izdelavo)
+
+Priloga 1
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+NASLOV TEME
+Doktorska disertacija na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+Ime in priimek kandidata/-ke
+Novo mesto, marec 2026
+
+Priloga 2
+UNIVERZA V NOVEM MESTU
+Fakulteta za strojništvo
+NASLOV TEME
+Doktorska disertacija na doktorskem študijskem programu tretje stopnje
+Sonaravne tehnologije in sistemi v strojništvu
+Ime in priimek kandidata/-ke
+Mentor: točen naziv (npr. prof. dr.) Ime in priimek, univ. dipl. inž.
+Somentor: točen naziv (npr. izr. prof. dr.) Ime in priimek, univ. dipl. inž.
+Novo mesto, marec 2026
+
+Priloga 3a
+Tek. štev.: UDK:_______
+(Opomba: Kandidat/-ka dobi UDK v knjižnici)
+NASLOV TEME
+Ime in priimek avtorja:
+Ključne besede: beseda 1
+beseda 2
+beseda 3
+beseda 4
+beseda 5
+(Praviloma od 5 do 10 ključnih besed)
+Izvleček:
+Izvleček je zgoščena predstavitev vsebine doktorske disertacije brez pojasnjevanj ali kritičnih
+osvetlitev. Omejen je na največ 1000 znakov s presledki.
+
+Priloga 3b
+No.: UDC:________
+(Kandidat/-ka dobi UDC v knjižnici)
+NASLOV TEME V ANGLEŠKEM JEZIKU
+Name and surname of author:
+Key words: word 1
+word 2
+word 3
+word 4
+word 5
+(Praviloma od 5 do 10 ključnih besed)
+Abstract:
+Izvleček je zgoščena predstavitev vsebine doktorske disertacije brez pojasnjevanj ali kritičnih
+osvetlitev. Omejen je na največ 1000 znakov s presledki.
+
+Hrbtišče zaključnega dela
+(stran, ki gleda iz knjižne police)
+Odmik besedila od zgornjega roba naloge naj bo 3 cm. Zgornji del–tekoča številka
+doktorske disertacije–napis naj se začne od spodaj navzgor (glej primer). Velikost
+pisave naj bo 16 pt, krepko.
+Odmik besedila od spodnjega roba naloge naj bo 3 cm. Spodnji del–ime in priimek–
+napis naj se začne od spodaj navzgor (glej primer). Velikost pisave naj bo 16 pt.
+Platnice doktorske disertacije morajo biti temno modre barve, tisk na naslovni
+strani pa srebrne barve.
+Ime in priimek DR___

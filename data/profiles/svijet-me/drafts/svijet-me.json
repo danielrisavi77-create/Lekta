@@ -28,7 +28,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni--font-size",
@@ -54,7 +54,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni--line-spacing",
@@ -78,7 +78,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni--margins",
@@ -107,7 +107,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       }
     ],
     "me-fakultet-za-mediteranske-poslovne-studije-sve-diplomski": [
@@ -137,7 +137,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-diplomski--font-size",
@@ -163,7 +163,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-diplomski--line-spacing",
@@ -187,7 +187,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-diplomski--margins",
@@ -216,7 +216,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       }
     ],
     "me-fakultet-za-mediteranske-poslovne-studije-sve-specijalisticki": [
@@ -244,7 +244,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-specijalisticki--font-size",
@@ -270,7 +270,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-specijalisticki--line-spacing",
@@ -294,7 +294,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni": [
@@ -322,7 +322,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni--font-size",
@@ -348,7 +348,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni--line-spacing",
@@ -372,7 +372,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni--margins",
@@ -401,7 +401,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-diplomski": [
@@ -431,7 +431,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-diplomski--font-size",
@@ -457,7 +457,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-diplomski--line-spacing",
@@ -481,7 +481,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-diplomski--margins",
@@ -510,7 +510,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-specijalisticki": [
@@ -538,7 +538,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-specijalisticki--font-size",
@@ -564,7 +564,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-specijalisticki--line-spacing",
@@ -588,7 +588,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni": [
@@ -616,7 +616,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni--font-size",
@@ -642,7 +642,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni--line-spacing",
@@ -666,7 +666,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni--margins",
@@ -695,7 +695,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-diplomski": [
@@ -725,7 +725,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-diplomski--font-size",
@@ -751,7 +751,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-diplomski--line-spacing",
@@ -775,7 +775,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-diplomski--margins",
@@ -804,7 +804,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-specijalisticki": [
@@ -832,7 +832,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-specijalisticki--font-size",
@@ -858,7 +858,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-specijalisticki--line-spacing",
@@ -882,7 +882,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       }
     ],
     "me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni": [
@@ -910,7 +910,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni--font-size",
@@ -936,7 +936,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni--line-spacing",
@@ -960,7 +960,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni--margins",
@@ -989,7 +989,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       }
     ],
     "me-fakultet-za-mediteranske-poslovne-studije-pfbar-diplomski": [
@@ -1019,7 +1019,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-diplomski--font-size",
@@ -1045,7 +1045,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-diplomski--line-spacing",
@@ -1069,7 +1069,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-diplomski--margins",
@@ -1098,7 +1098,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       }
     ],
     "me-fakultet-za-mediteranske-poslovne-studije-pfbar-specijalisticki": [
@@ -1126,7 +1126,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-specijalisticki--font-size",
@@ -1152,7 +1152,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-specijalisticki--line-spacing",
@@ -1176,7 +1176,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni": [
@@ -1204,7 +1204,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--font-size",
@@ -1230,7 +1230,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--line-spacing",
@@ -1254,7 +1254,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--margins",
@@ -1283,7 +1283,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
+        "verifiedHash": "e93ecb233c9a0ba67fb2578da966dff0c4e0d055ab32df2a17af091db722987b"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski": [
@@ -1313,7 +1313,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--font-size",
@@ -1339,7 +1339,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--line-spacing",
@@ -1363,7 +1363,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--margins",
@@ -1392,7 +1392,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
+        "verifiedHash": "ff45a70783164ebe3e807aa4b153c36f97fcde820beb1072ef33cee34a57966e"
       }
     ],
     "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki": [
@@ -1420,7 +1420,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki--font-size",
@@ -1446,7 +1446,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       },
       {
         "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki--line-spacing",
@@ -1470,7 +1470,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
+        "verifiedHash": "f8e96988e9a698750f96b03d7ed224a420f9230fe80a652806fa8eff3e62c66e"
       }
     ],
     "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja": [
@@ -1498,7 +1498,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7ff227600b413b1963491ee37f2473ad6de1e2964f508ea6fd6d755d19da0a44"
+        "verifiedHash": "42d34285291fca35beb5631c8812d5dd99496c159986058bdd78cae2999990cc"
       },
       {
         "ruleId": "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja--font-size",
@@ -1524,7 +1524,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7ff227600b413b1963491ee37f2473ad6de1e2964f508ea6fd6d755d19da0a44"
+        "verifiedHash": "42d34285291fca35beb5631c8812d5dd99496c159986058bdd78cae2999990cc"
       },
       {
         "ruleId": "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja--line-spacing",
@@ -1548,7 +1548,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7ff227600b413b1963491ee37f2473ad6de1e2964f508ea6fd6d755d19da0a44"
+        "verifiedHash": "42d34285291fca35beb5631c8812d5dd99496c159986058bdd78cae2999990cc"
       },
       {
         "ruleId": "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja--margins",
@@ -1577,7 +1577,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "7ff227600b413b1963491ee37f2473ad6de1e2964f508ea6fd6d755d19da0a44"
+        "verifiedHash": "42d34285291fca35beb5631c8812d5dd99496c159986058bdd78cae2999990cc"
       }
     ],
     "me-university-of-montenegro-biocan-diplomski": [
@@ -1605,7 +1605,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03"
+        "verifiedHash": "73c15ccac3cc92f38a23503124c24d707fe38e636ff66069501c2955095dda60"
       },
       {
         "ruleId": "me-university-of-montenegro-biocan-diplomski--font-size",
@@ -1631,7 +1631,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03"
+        "verifiedHash": "73c15ccac3cc92f38a23503124c24d707fe38e636ff66069501c2955095dda60"
       },
       {
         "ruleId": "me-university-of-montenegro-biocan-diplomski--line-spacing",
@@ -1655,7 +1655,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03"
+        "verifiedHash": "73c15ccac3cc92f38a23503124c24d707fe38e636ff66069501c2955095dda60"
       }
     ],
     "me-univerzitet-crne-gore-muzicka-akademija-seminarski": [
@@ -1684,7 +1684,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+        "verifiedHash": "fef800eeef5046d7b39bcebf98eeaeb645395d6e3cafeaae64927da751564424"
       },
       {
         "ruleId": "me-univerzitet-crne-gore-muzicka-akademija-seminarski--line-spacing",
@@ -1708,7 +1708,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+        "verifiedHash": "fef800eeef5046d7b39bcebf98eeaeb645395d6e3cafeaae64927da751564424"
       }
     ],
     "me-univerzitet-crne-gore-centar-za-interdisciplinarne-seminarski": [
@@ -1737,7 +1737,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+        "verifiedHash": "fef800eeef5046d7b39bcebf98eeaeb645395d6e3cafeaae64927da751564424"
       },
       {
         "ruleId": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-seminarski--line-spacing",
@@ -1761,7 +1761,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694"
+        "verifiedHash": "fef800eeef5046d7b39bcebf98eeaeb645395d6e3cafeaae64927da751564424"
       }
     ],
     "me-faculty-for-state-and-european-studies-sve-seminarski": [
@@ -1790,7 +1790,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "bf50bd75aac9e40b6e59982c5ff6781e024e51cade72140c1ef5ae75caef3390"
+        "verifiedHash": "237d935cf7aff096ef5f150441a6d1b1bbaf7a989619f1c11bfc455f2b6af941"
       },
       {
         "ruleId": "me-faculty-for-state-and-european-studies-sve-seminarski--font-size",
@@ -1816,7 +1816,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "bf50bd75aac9e40b6e59982c5ff6781e024e51cade72140c1ef5ae75caef3390"
+        "verifiedHash": "237d935cf7aff096ef5f150441a6d1b1bbaf7a989619f1c11bfc455f2b6af941"
       },
       {
         "ruleId": "me-faculty-for-state-and-european-studies-sve-seminarski--line-spacing",
@@ -1840,7 +1840,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "bf50bd75aac9e40b6e59982c5ff6781e024e51cade72140c1ef5ae75caef3390"
+        "verifiedHash": "237d935cf7aff096ef5f150441a6d1b1bbaf7a989619f1c11bfc455f2b6af941"
       },
       {
         "ruleId": "me-faculty-for-state-and-european-studies-sve-seminarski--margins",
@@ -1869,7 +1869,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "bf50bd75aac9e40b6e59982c5ff6781e024e51cade72140c1ef5ae75caef3390"
+        "verifiedHash": "237d935cf7aff096ef5f150441a6d1b1bbaf7a989619f1c11bfc455f2b6af941"
       }
     ],
     "me-faculty-for-state-and-european-studies-sve-diplomski": [
@@ -1898,7 +1898,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "8c6f3d8c8eb45efbcb82c672180bae5b957f6c434b36a68aeaf8edf99e10c707"
+        "verifiedHash": "1777249da6271371ab4d382c35cd9a6dfdaddf3a96018ff50eed6ed7e0f082bd"
       },
       {
         "ruleId": "me-faculty-for-state-and-european-studies-sve-diplomski--line-spacing",
@@ -1922,7 +1922,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "8c6f3d8c8eb45efbcb82c672180bae5b957f6c434b36a68aeaf8edf99e10c707"
+        "verifiedHash": "1777249da6271371ab4d382c35cd9a6dfdaddf3a96018ff50eed6ed7e0f082bd"
       },
       {
         "ruleId": "me-faculty-for-state-and-european-studies-sve-diplomski--margins",
@@ -1951,7 +1951,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "8c6f3d8c8eb45efbcb82c672180bae5b957f6c434b36a68aeaf8edf99e10c707"
+        "verifiedHash": "1777249da6271371ab4d382c35cd9a6dfdaddf3a96018ff50eed6ed7e0f082bd"
       }
     ],
     "me-fakultet-za-poslovni-menadzment-u-baru-sve-seminarski": [
@@ -1979,7 +1979,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "d02159872608bbc9cbddb977f1982ce9cb8ae29989907fb13bdccefca52b02d2"
+        "verifiedHash": "65bc4b8a6cec28eb1024ec94f4f2e7d4eb1a4717a66f7da8529130243cc3838b"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-seminarski--font-size",
@@ -2005,7 +2005,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "d02159872608bbc9cbddb977f1982ce9cb8ae29989907fb13bdccefca52b02d2"
+        "verifiedHash": "65bc4b8a6cec28eb1024ec94f4f2e7d4eb1a4717a66f7da8529130243cc3838b"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-seminarski--line-spacing",
@@ -2029,7 +2029,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "d02159872608bbc9cbddb977f1982ce9cb8ae29989907fb13bdccefca52b02d2"
+        "verifiedHash": "65bc4b8a6cec28eb1024ec94f4f2e7d4eb1a4717a66f7da8529130243cc3838b"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-seminarski--margins",
@@ -2058,7 +2058,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "d02159872608bbc9cbddb977f1982ce9cb8ae29989907fb13bdccefca52b02d2"
+        "verifiedHash": "65bc4b8a6cec28eb1024ec94f4f2e7d4eb1a4717a66f7da8529130243cc3838b"
       }
     ],
     "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-diplomski": [
@@ -2086,7 +2086,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "791a95e84924d51860409e816f3563cb37d2cc672cb272eb80ec7052467d17f9"
+        "verifiedHash": "41ed211406272c56f2fd8bc13c52692bc51ac1a4e7aa7a6d62eaf0bb31dc1db3"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-diplomski--font-size",
@@ -2112,7 +2112,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "791a95e84924d51860409e816f3563cb37d2cc672cb272eb80ec7052467d17f9"
+        "verifiedHash": "41ed211406272c56f2fd8bc13c52692bc51ac1a4e7aa7a6d62eaf0bb31dc1db3"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-diplomski--line-spacing",
@@ -2136,7 +2136,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "791a95e84924d51860409e816f3563cb37d2cc672cb272eb80ec7052467d17f9"
+        "verifiedHash": "41ed211406272c56f2fd8bc13c52692bc51ac1a4e7aa7a6d62eaf0bb31dc1db3"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-diplomski--margins",
@@ -2165,7 +2165,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "791a95e84924d51860409e816f3563cb37d2cc672cb272eb80ec7052467d17f9"
+        "verifiedHash": "41ed211406272c56f2fd8bc13c52692bc51ac1a4e7aa7a6d62eaf0bb31dc1db3"
       }
     ],
     "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski": [
@@ -2196,7 +2196,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fc78df0f29912e97ec95fe38815c074f2ec2fc593e63bd801ae26603be4bb9da"
+        "verifiedHash": "fb06127f40f9f7b6580f830ba5a2896be46bd85d1b1842877b990c4ecc12c7f0"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski--font-size",
@@ -2222,7 +2222,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fc78df0f29912e97ec95fe38815c074f2ec2fc593e63bd801ae26603be4bb9da"
+        "verifiedHash": "fb06127f40f9f7b6580f830ba5a2896be46bd85d1b1842877b990c4ecc12c7f0"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski--line-spacing",
@@ -2246,7 +2246,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fc78df0f29912e97ec95fe38815c074f2ec2fc593e63bd801ae26603be4bb9da"
+        "verifiedHash": "fb06127f40f9f7b6580f830ba5a2896be46bd85d1b1842877b990c4ecc12c7f0"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski--margins",
@@ -2275,7 +2275,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fc78df0f29912e97ec95fe38815c074f2ec2fc593e63bd801ae26603be4bb9da"
+        "verifiedHash": "fb06127f40f9f7b6580f830ba5a2896be46bd85d1b1842877b990c4ecc12c7f0"
       }
     ],
     "me-fakultet-za-poslovni-menadzment-u-baru-sve-specijalisticki": [
@@ -2303,7 +2303,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fbb9391da27c19619b6211187ee6ad4377c509ac0e8158fa93781386d012fd77"
+        "verifiedHash": "dcd8edd0f1e8e69681c7745a63bb64d4cc877dfc48fcaabe72cbc0a0c5a611c5"
       },
       {
         "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-specijalisticki--font-size",
@@ -2329,7 +2329,7 @@
         "reviewedBy": null,
         "lastVerified": "2026-12-27",
         "confirmedVia": "agent-owner-order",
-        "verifiedHash": "fbb9391da27c19619b6211187ee6ad4377c509ac0e8158fa93781386d012fd77"
+        "verifiedHash": "dcd8edd0f1e8e69681c7745a63bb64d4cc877dfc48fcaabe72cbc0a0c5a611c5"
       }
     ]
   }

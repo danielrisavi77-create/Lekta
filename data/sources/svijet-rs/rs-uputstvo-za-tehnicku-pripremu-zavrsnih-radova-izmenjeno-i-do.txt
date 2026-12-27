@@ -1,0 +1,147 @@
+Opšte uputstvo za tehničku obradu svih završnih radova
+
+Završni radovi su:
+
+Diplomski rad
+
+Master rad
+
+Doktorska disertacija
+
+U nastavku je dato opšte uputstvo za tehničku obradu svih završnih radova.
+
+Na koricama završnog rada treba da stoji: 
+
+Na sredini strane u gornjem delu:
+
+Univerzitet u Novom Sadu
+
+Tehnički fakultet »Mihajlo Pupin«
+
+Zrenjanin
+
+LEVO od naziva fakulteta  ZNAK UNIVERZITETA
+
+DESNO od naziva univerziteta  ZNAK FAKULTETA
+
+U sredini:
+
+Tema završnog rada (koja je odobrena u prijavi) i
+
+ispod nje naziv teme na engleskom jeziku.
+
+Ispod toga treba da stoji naziv tipa završnog rada:
+
+- Diplomski rad -
+
+- Master rad -
+
+-  Doktorska disertacija -
+
+U donjem desnom uglu ime i prezime studenta (autora rada), 
+
+broj dosijea i smer.
+
+U sredini donjeg reda:
+
+ Zrenjanin,  godina
+
+Prva, naslovna strana  iza korica treba da izgleda kao i korice, s tim da u donjem levom uglu, u istom redu gde stoji ime autora, treba da stoji ime mentora, sa titulama.
+
+Sledi stranica za Sadržaj.
+
+Sadržaj formatirati pomoću MS Office Word programa automatski. 
+
+Stranice teksta.  Rad se piše na srpskom jeziku. Rad treba da bude otkucan u programu
+
+Word for Windows, samo sa jedne strane listova A4 (210X297mm). Koristiti margine:
+
+3,5 cm leva, a po 2,5 gornja, donja i desna. Rad kucati obi čnim proredom i dvostrukim proredom između pasusa. Stranice treba da budu numerisane.
+
+U radu koristiti Times New Roman u sledećim veličinama:
+
+naslov rada 18 pt bold,
+
+numerisane podnaslove u radu 14 pt bold, ostatak teksta 12 pt, kao normal text, početak pasusa kucati od početka kolone,
+
+fusnote 10 pt, normal, navode se ispod teksta na odgovarajućoj strani i označavaju se od broja 1 do n.
+
+Jednačine pisati sa numeracijom uz desnu ivicu, kao:
+
+JEDNAČINA                                                                           (1)
+
+Slike, tabele i ostale grafičke celine prilagoditi stranici. Svaka slika i tabela treba da ima broj i naziv ispod slike, odnosno tabele, u italic tekstu 12 pt. Dokumentacioni izvori ili napomene navode se ispod numeracije slike na sledeći način:
+
+<neka slika>
+
+Izvor: Rot, N. (2000). Opšta psihologija. Beograd: Zavod za udžbenike I nastavna sredstva.
+
+                                                                                    <neka tabela>
+
+Tabela 1. Mreža procene rizika
+
+Navođenje literature:
+
+Navođenje literature vrši se po Harvardskoj metodi i može se vršiti na sledeće načine:
+
+Može se navoditi ime autora i godina izdanja nakon teksta, na sledeći način:
+
+.....(Rot, 2000).
+
+Može se navoditi broj pod kojim se data referenca nalazi u spisku literature na kraju rada, na sledeći način:
+
+.....[1].    ili ......... 
+
+Napomena:		Sva tri načina navođenja literature i citata su važeća i prihvatljiva. 
+
+Kada jednom prihvatite određeni način navođenja literature uz dogovor sa mentorom, morate ga koristiti kroz ceo rad.
+
+Prilozi
+
+Poslovni dokumenti, tabele, statistički pregledi, itd.
+
+Umnožavanje i povezivanje završnog rada
+
+Završni rad (diplomski, master rad, doktorska disertacija) se umnožava u onoliko  primeraka koliko ima članova komisije + jedan primerak za biblioteku Fakulteta + jedan primerak zadržava kandidat. Završni rad se koriči u tvrd povez. Diplomski rad, master rad i doktorsku disertaciju obavezno dostaviti i u elektronskoj formi narezanu na jedan CD . Posebno se jedan tvrdo ukoričen primerak završnog rada šalje u Biblioteku Matice Srpske od strane studentske službe.
+
+DIPLOMSKI RAD 
+
+Diplomski rad radi se i štampa  isključivo jednostrano.
+
+Korice diplomskog rada treba da sadrže znak Univerziteta i Fakulteta, natpis " Univerzitet u Novom Sadu, Tehnički fakultet „ Mihajlo Pupin", Zrenjanin. Na koricama diplomskog rada obavezno staviti koja je vrsta završnog rada, pa ispod toga naslov (temu diplomskog rada) na srpskom i engleskom jeziku.  Zatim u desnom uglu stoji ime studenta zajedno sa smerom i brojem iz dosijea studenta (broj indeksa) i godina upisa studija ( primer: IT 1/21). Nakon korica rada trebalo bi ostaviti jednu blanko (belu) stranicu.
+
+Nakon toga ide naslovna strana  formatirana po uputstvu sa početka (pogledati na samom početku Opšte uputstvo za tehničku obradu svih završnih radova na sajtu Fakulteta ).
+
+U samom diplomskom radu obratiti pažnju na slovne greške kao i na numeraciju stranica samog diplomskog rada i numeraciju priloga (tabele, slike, grafici). Prilozi se nalaze nakon dela sa literaturom i ako se numerišu  numeracija se nastavlja ( klasična numeracija stranica) ili se to radi posebno i nezavisno od drugih delova diplomskog rada. Ako se posebno numerišu stranice priloga, stavljaju se  rimski brojevi
+
+(I, IV; X)  ili se pravi nova numeracija  pomoću velikih slova latinice I arapskih brojeva (primer: Prilog 1 može imati stranice označene kao A-1, A-2 i sl.).
+
+MASTER RAD
+
+Kao i kod diplomskog rada, master rad radi se i štampa isključivo jednostrano.
+
+Korice master rada treba da imaju istu formu kao I kod diplomskog rada, s tim što je razlika u nazivu završnog rada (master rad).
+
+Kao i kod diplomskog rada, pravila koje se odnose na slovne greške, numeraciju stranica u radu i priloga su ista. Naslovna strana se formatira po istim pravilima kao za diplomski rad (pogledati na samom početku Opšte uputstvo za tehničku obradu svih završnih radova na sajtu Fakulteta ).
+
+Na početku master rada a nakon naslovne strane obavezan je prilog Ključna dokumentacijska informacija (pogledati prilog Ključna dokumentacijska informacija na sajtu Fakulteta). Ključna dokumentacijska informacija treba da bude na srpskom i engleskom jeziku. . Ključna dokumentacijska informacija se ne numeriše.
+
+Prilikom koričenja (tvrdog koričenja) master rada potrebno je da Ključna dokumentacijska informacija bude sastavni deo master rada. 
+
+DOKTORSKA DISERTACIJA
+
+Kao i kod diplomskog i master rada, doktorska disertacija radi se i štampa isključivo jednostrano.
+
+ Korice doktorske disertacije treba da imaju istu formu kao i kod diplomskog rada I master rada, s tim što je razlika u nazivu završnog rada (doktorska disertacija).
+
+Kao i kod ostalih završnih radova (diplomski I master rad), i kod doktorske disertacije pravila koje se odnose na slovne greške, numeraciju stranica u radu i priloga su ista. Naslovna strana se formatira po istim pravilima kao za diplomski i master rad (pogledati na samom početku Opšte uputstvo za tehničku obradu svih završnih radova na sajtu Fakulteta ).
+
+Na početku doktorske disertacije a nakon naslovne strane obavezan je prilog Ključna dokumentacijska informacija. Ključna dokumentacijska informacija treba da bude na srpskom i engleskom jeziku i ne numeriše se. Na kraju doktorske disertacije, posle literature, nalazi se obavezno Plan tretmana podataka (pogledati prilog Plan tretmana podataka na sajtu Fakulteta).
+
+Pre postavljanja doktorske disertacije na javni uvid potrebno je da mentor kandidata dostavi biblioteci Fakulteta elektronsku verziju disertacije na proveru na plagijarizam. Nakon izvršene provere i dobijenog Izveštaja o podudarnosti kreće se sa prikupljanjem podataka o kandidatu  i pripremama za javni uvid.
+
+Prilikom postavljanja doktorske disertacije na javni uvid na sajtu Univerziteta u Novom Sadu, potrebno je biblioteci Fakulteta dostaviti jedan primerak  spiralno koričene disertacije i CD sa narezanom disertacijom. Doktorska disertacija se nalazi 30 dana na javnom uvidu na sajtu Univerziteta.
+
+Nakon toga, spiralno koričen primerak disertacije stajaće u studentskoj službi Fakulteta, u dosijeu kandidata (studenta doktorskih studija).
+
+Prilikom koričenja (tvrdog koričenja) doktorske disertacije potrebno je da Ključna dokumentacijska informacija bude na početku disertacije, dok se na kraju, posle literature, nalazi obrazac Plan tretmana podataka (pogledati prilog Plan tretmana podataka na sajtu Fakulteta). Plan tretmana podataka je numerisan tako da prvu stranicu čini stranica sa natpisom Plan tretmana podataka.

@@ -1,0 +1,71 @@
+Naputak za uređivanje disertacije 1
+NAPUTAK ZA UREĐIVANJE IZVANJSKOG IZGLEDA I DIJELOVA DISERTACIJE
+1. Format stranica je A4 (21 x 29.7 cm). Margine: lijeva 3,5 cm (radi uveza), ostale 2,5
+cm. Tekst pisati računalnim programom. U programu Word pisati slovima Times New Roman
+veličine 12 dpi ili drugim slovima jednake veličine. Prored 1,5 retka.
+2. Disertacija se uvezuje nakon pozitivne ocjene gotove disertacije a prije obrane iste.
+Osam uvezanih primjeraka predaje se Fakultetu. Naslovnica se otiskuje na koricu tamnoplave boje,
+a na korici se otiskuju slova „srebrene“ boje.
+3. Na koricama se navodi
+3.1. Sveučilište u Mostaru
+3.2. Medicinski fakultet
+3.3. Ime i prezime autora
+3.4. Naslov disertacije
+3.5. Kategorija rada: Disertacija
+3.6. Mjesto i nadnevak obrane: (Mostar; mjesec i godina kada je disertacija
+pozitivno ocijenjena i obranjena)
+3.7. Na hrbatu (sa strane, na debljini) se u dnu navodi ime autora, a u vrhu
+Disertacija
+4. Na prvoj stranici drugog lista ispisuje se tekst kao na koricama
+5. Na prvoj stranici trećeg lista navode se ovi podaci:
+5.1. Naziv institucije (zavoda instituta i sl.) u kojoj je disertacija izrađena
+5.2. Mentor disertacije (titula, ime i prezime)
+5.3. Disertacija je obranjena pred Povjerenstvom u sastavu..... (navesti sastav
+Povjerenstva za obranu) dana .....(navesti nadnevak obrane)
+5.4. Na poleđini trećeg lista može se upisati namjena, posveta ili zahvala
+6. Disertacija mora imati ove dijelove
+6.1. Sadržaj prema poglavljima
+6.2. Popis oznaka i skraćenica
+6.3. Uvod
+6.4. Cilj istraživanja (tj. što se namjerava istražiti)
+6.5. Svrhu istraživanja (tj. što se istraživanjem želi postići)
+6.6. Polaznu pretpostavku (hipotezu) koja se disertacijom želi dokazati ili
+provjeriti
+6.7. Metode (postupke) i materijal (odnosno ispitanike)
+6.8. Rezultate
+6.9. Raspravu
+6.10. Zaključak
+6.11. Kratak sažetak na hrvatskom jeziku(do 200 riječi)
+6.12. Kratak sažetak i naslov disertacije na engleskom jeziku(do 200 riječi)
+6.13.Popis literature (po Vancouverskom sustavu)
+6.14.Popis priloga (v. točku 8)
+6.15.Kratak životopis autora
+
+Naputak za uređivanje disertacije 2
+7. Stranice označiti brojevima. U zaglavljima stranica (engl. header) mogu se navesti
+nazivi odjeljaka (Uvod, Materijal i ispitanici, Rezultati, Rasprava, Literatura....)
+8. Numerirati slike, crteže i tablice te označiti njihove nazive i legende. Nazivi tablica
+pišu se iznad tijela tablice, a nazivi slika ispod tijela slika. Ako su slike ili tablice preuzete iz
+literature treba točno navesti izvor. Dužnost je pristupnika pribaviti suglasnost nositelja autorskog
+prava (copyright).
+9. Dopunski prilozi (primjerice anketni upitnici, slike u boji otisnute na kvalitetnom
+papiru, CD s audiovizualnim zapisom i sl.) prilažu se na kraju disertacije, po potrebi u poseban
+džep, a njihov popis s odgovarajućim brojevima i nazivima navodi se nakon popisa literature. Na
+listu formata A4 može se otisnuti nekoliko tablica ili slika. U tekstu disertacije treba označiti
+priloge navodeći njihove brojeve.
+10. Disertacija mora biti napisana u skladu s pravopisom hrvatskoga jezika, a ako je pisana
+engleskim jezikom mora biti u skladu s jednom od njegovih varijanti (američkom ili britanskom).
+To se odnosi i na sažetak na engleskom jeziku. Pristupnik je dužan osigurati stručnu hrvatsku i
+englesku lekturu teksta.
+11. Nazivlje mora biti u skladu s prihvaćenim pravilima struke, a ako se radi o posve
+novim nazivima, pristupnik je dužan pri izboru termina kontaktirati stručnog lektora te sve nove
+pojmove na prikladan način objasniti i opisati.
+12. Za oznake u formulama upotrijebiti uvijek jednake simbole u cijelom redu. Konačne
+formule numerirati.
+13. Navesti izvore svih numeričkih podataka i upotrijebljenih gotovih formula.
+Korisna literatura
+1) Vlatko Silobrčić: Kako sastaviti, objaviti i ocijeniti znanstveno djelo. Peto izdanje. Medicinska
+naklada, Zagreb,2003. (200 stranica)
+2) Ana Marušić: 16. Građa znanstvenoga članka. 17. Pisanje znanstvenoga članka. U: Marušić M i
+sur. Uvod u znanstveni rad u medicini. Treće, obnovljeno i dopunjeno izdanje. Medicinska
+naklada, Zagreb, 2004, str. 146-152 i 154-156

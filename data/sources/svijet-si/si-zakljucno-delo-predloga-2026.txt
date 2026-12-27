@@ -1,0 +1,559 @@
+Univerza v Ljubljani
+
+Fakulteta za elektrotehniko
+
+Ime kandidatke ali kandidata
+
+Naslov
+
+Diplomsko delo / Magistrsko delo
+
+Visokošolski strokovni študijski program Aplikativna elektrotehnika
+
+Univerzitetni študijski program Elektrotehnika / Multimedija
+
+Magistrski študijski program Elektrotehnika
+
+(Izberite vaš program)
+
+Mentor: naziv ter ime in priimek
+
+Ljubljana, 2025
+
+Iz Studisa izvozite naslovnico ter podpisano in žigosano temo. Oba dokumenta nato vstavite na začetek svoje verzije zaključne naloge.
+
+Zahvala
+
+V zahvali se kandidatka oziroma kandidat lahko zahvali mentorju in/ali poimensko tudi vsem sodelavcem in/ali prijateljem ali drugim, ki so pomagali in prispevali pri delu v laboratoriju, na računalniku, v delavnici, pri tehnični izdelavi dela ali drugje.
+
+Povzetek
+
+V tem dokumentu so predstavljena navodila za izdelavo zaključnega dela na Fakulteti za elektrotehniko v Ljubljani. Zaključno delo predstavlja diplomsko delo na prvi in magistrsko delo na drugi stopnji izobraževalnega programa.
+
+Obseg povzetka je za Repozitorij Univerze v Ljubljani omejen na 20.000 znakov.
+
+Povzetek na začetku vsebuje opis tematike iz naslova, ki mu sledi definicija problema oziroma namen zaključnega dela. 
+
+Nadaljuje se z opisom uporabljenih metod in postopkov, ki so privedli do modelov, analiz in rešitev. 
+
+Na koncu so opisani rezultati dela in glavni zaključki, ki iz rezultatov izhajajo. 
+
+V povzetku v slovenščini in na naslednji strani v angleščini kandidat navede glavne rezultate dela, zato naj povzetek seznani bralca z jedrom dela na način, ki je običajen za pisanje krajših člankov ali referatov.
+
+Za povzetkom se na isti strani navede še ključne besede.
+
+Ključne besede: beseda1, beseda2, beseda3
+
+Abstract
+
+The abstract at the beginning contains a description of the topic from the title, followed by the definition of the problem or the purpose of the final work.
+
+Description of the methods used and the procedures applied follows. 
+
+Description of the models, the analyses and the solutions follow.
+
+Finally, the results of the work and the main conclusions derived from the results are described.
+
+The candidate states the main results of the work, so the abstract should acquaint the reader with the core of the work in the usual way for writing research articles.
+
+Below the abstract, the keywords are listed.
+
+Keywords: Keyword1, Keyword2, Keyword3 
+
+Kazalo
+
+1Uvod1
+
+1.1Namen2
+
+1.2Izbira teme zaključnega dela2
+
+1.3Opravljanje zaključnega dela3
+
+1.3.1Pisanje zaključnega dela4
+
+1.3.2Oblika zaključnega dela4
+
+1.4Zgradba zaključnega dela4
+
+2Metode7
+
+2.1Vključitev vsebin7
+
+2.2Enačbe7
+
+2.3Navajanje literature7
+
+3Zagovor zaključnega dela8
+
+4Analiza in rezultati9
+
+4.1Slike9
+
+4.2Tabele9
+
+4.3Programska koda10
+
+5Uporaba slogov11
+
+6Zaključek13
+
+7Literatura14
+
+Seznam slik
+
+Slika 41: Oblika signala v časovnem prostoru in v frekvenčnem prostoru.9
+
+Slika 51: Prikaz spreminjanja sloga, prvi korak (Word 2016)12
+
+Slika 52: Prikaz spreminjanja sloga, drugi korak (Word 2016)12
+
+Seznam tabel
+
+Tabela 21: Prebojne trdnosti izolantov in priključne napetosti.9
+
+Seznam kratic
+
+aPPFAvtomatični proces za povrnitev frekvence
+
+aRPFAvtomatična rezerva za povrnitev frekvence
+
+DCEnosmerni tok (ang. Direct Current)
+
+EESElektroenergetski sistem
+
+ENTSO-EEuropean Network, Transmission System Operaters for Electricity (Združenje evropskih sistemskih operaterjev prenosnih omrežij)
+
+HTTPSHypertext Transfer Protocol Secure  (Varen protokol prenosa hiperteksta)
+
+IECInternational Electrotechnical Commission (Mednarodna komisija za elektrotehniko)
+
+IEEEInstitute of Electrical and Electronics Engineers (Inštitut inženirjev elektrotehnike in elektronike)
+
+NNNizka napetost
+
+OVEObnovljivi viri energije
+
+rPPFRočni proces za povrnitev frekvence
+
+rRPFRočna rezerva za povrnitev frekvence
+
+RTPRazdelilna transformatorska postaja
+
+RVRazpršeni vir
+
+SCADASupervisory Control and Data Aquisition (Informacijski sistem za neposredno vodenje in nadzor)
+
+SNSrednja napetost
+
+SODO Sistemski operater distribucijskega omrežja 
+
+SONPOSistemska obratovalna navodila prenosnega omrežja
+
+SOPOSistemski operater prenosnega omrežja
+
+UPSUniterruptable power supply (Sistem za neprekinjeno napajanje)
+
+UTCCoordinated Universal Time (Univerzalni koordinirani čas)
+
+VNVisoka napetost
+
+Seznam simbolov
+
+Veličina/Oznaka
+
+Enota
+
+Ime
+
+Simbol
+
+Ime
+
+Simbol
+
+čas
+
+t
+
+sekunda
+
+s
+
+električni tok
+
+I
+
+Amper
+
+A
+
+frekvenca
+
+f
+
+Hertz
+
+Hz
+
+masa
+
+m
+
+kilogram
+
+kg
+
+naboj elektrona
+
+q
+
+Amper sekunda
+
+As
+
+napetost odprtih sponk
+
+UOC
+
+Volt
+
+V
+
+serijska upornost
+
+RS
+
+Ohm
+
+Ω
+
+tok kratkega stika
+
+ISC
+
+Amper
+
+A
+
+vhodna napetost
+
+Uvh
+
+Volt
+
+V
+
+vzporedna upornost
+
+RP
+
+Ohm
+
+Ω
+
+Natančnejši pomen simbolov ter njihovih indeksov je razviden iz ustreznih slik ali pa je pojasnjen v spremljajočem besedilu, kjer je simbol uporabljen.
+
+Uvod
+
+V tem dokumentu so predstavljena navodila za izdelavo zaključnega dela na Fakulteti za elektrotehniko v Ljubljani. Zaključno delo predstavlja diplomsko delo na prvi in magistrsko delo na drugi stopnji izobraževalnega programa.
+
+Študentka oz. študent kot pisec zaključnega dela z Alt + Ctrl + Shift + S v programu Word (če ga izbere) vklopi sloge in z njihovo pomočjo lažje upravlja z datoteko in z besedilom.
+
+Uvod na začetku vsebuje opis tematike iz naslova, da uvede bralca v tematiko zaključnega dela.  V njem kandidat razčleni zahteve in cilje zaključnega dela, po literaturi povzame znane rešitve in oceni njihov pomen za zaključno delo. Opis tematike iz naslova je lahko podkrepljen s pregledom literature z ugotovitvami, kakšne so prednosti in slabosti dosedanjih objav. Literatura, ki je lahko v pomoč pri pisanju zaključnega dela, je vključena v seznam literature [1], [2], [3], [4]. Sklicevanje na literaturo se v besedilu označi s številko v oglatem oklepaju, ki jo ima ta v seznamu uporabljenih virov oz. literature [1]. Po potrebi lahko navede tudi strani vira [2, stran 5].
+
+Naslovna stran zaključnega dela vsebuje naslov velik 22 pik, font Times New Roman, krepki tisk (slog Title).
+
+Pod naslovom je besedilo velikosti 16 pik, font Times New Roman (slog subtitle) v odvisnosti od vrste študija:
+
+Diplomsko delo:
+
+Visokošolski strokovni študijski program Aplikativna elektrotehnika
+
+Univerzitetni študijski program Elektrotehnika
+
+Univerzitetni študijski program Multimedija
+
+Magistrsko delo: 
+
+Magistrski študijski program Elektrotehnika
+
+Magistrski študijski program Uporabna statistika
+
+Namen
+
+V okviru uvoda, najbolje v posebnem podpoglavju je opisan namen dela, oziroma hipoteza. Ta je napisan na osnovi besedila namena, ki ga mentor skupaj z vodstvom fakultete pripravi preko sistema Studis (potrjevanje preko sistema: mentor, predstojnik katedre, dekan) in ga študent izvozi preko sistema. Ta dokument se kasneje priloži zaključnemu delu.
+
+Izbira teme zaključnega dela
+
+Zaključno delo je zasnovano na znanju, sposobnostih in veščinah, ki jih je študent pridobil med študijem. V zaključnem delu študent samostojno obdela strokovni problem, pri katerem izkaže svojo ustvarjalno sposobnost za razvojno in raziskovalno delo, predvsem pa zmožnost, da pridobljeno znanje uspešno in celovito uporabi pri izdelavi svojega dela. Delo na zaključni temi ni in ne more biti le pridobivanje novega znanja. Z njim študent dokaže sposobnost analiziranja, kritičnega ocenjevanja, uporabe literature, samostojnega sklepanja in presoje in s tem usposobljenost za strokovno delo in reševanje strokovnih problemov. Zaključno delo je lahko tudi rezultat dela več študentov, pri čimer mora biti jasno razviden prispevek posameznega študenta.
+
+Fakultetni učitelji imajo pravico in dolžnost predlagati okvirne teme zaključnega dela. Pri tem lahko po svoji presoji vključijo tudi somentorja, kadar zajame tema širše oziroma interdisciplinarno področje. Študent izbere temo zaključnega dela praviloma s tistih elektrotehniških področij, ki so ključna za oblikovanje profila določene smeri študija. Pravica študenta pa je, da samostojno izbira temo, kar lahko stori na dva načina:
+
+1. lahko si izbere katero izmed tem, ki jih fakulteta oziroma posamezni fakultetni učitelji razpisujejo za tekoče študijsko leto,
+
+2. lahko si najprej izbere mentorja iz vrst habilitiranih učiteljev za določeno strokovno področje in se z njim dogovori za temo zaključnega dela. V tem primeru lahko ta zajema tudi problematiko neke gospodarske organizacije, štipenditorja in podobno.
+
+Pri izbiri teme zaključnega dela je treba upoštevati aktualnost problema, materialne možnosti in potreben čas za izdelavo dela. Z mentorjem je potrebno uskladiti pričakovan obseg dela. Postopek za prijavo teme zaključnega dela je opisan na spletnih straneh Študentske pisarne FE:
+
+https://fe.uni-lj.si/studij/studentska-pisarna/zakljucno-delo/ 
+
+Urejeno zaključno delo študent izdela in odda v predvidenem času glede na posamezen študijski program. Podrobnosti ureja Izpitni pravilnik UL FE.
+
+Opravljanje zaključnega dela
+
+Zaključno delo je kandidatovo prvo večje samostojno strokovno delo, zato naj se ga loti sistematično in z vso resnostjo.
+
+Zaključno delo lahko kandidat opravi na fakulteti, v gospodarski družbi, pri štipenditorju ali drugje, o čimer se dogovori z mentorjem.
+
+Pri opravljanju zaključnega dela mora kandidat upoštevati pravila o varstvu pri delu, hišni red in ostala pravila fakultete ali gospodarske organizacije, v kateri opravlja zaključno delo.
+
+Za uspešno delo je zelo pomembno dobro sodelovanje kandidata z mentorjem, zato se kandidat redno in po dogovoru posvetuje s svojim mentorjem ter ga sproti obvešča o opravljenem delu. Morebitno sodelovanje z drugimi sodelavci na fakulteti ali zunaj nje poteka v soglasju z mentorjem.
+
+Za kvalitetno zaključno delo je pomembna tudi uporaba vseh razpoložljivih domačih in tujih strokovnih ter znanstvenih virov.
+
+Če pride med opravljanjem zaključnega dela do nesoglasja med kandidatom in mentorjem (ali somentorjem), ki onemogoči ustvarjalno sodelovanje, ima kandidat na podlagi sklepa Študijske komisije pravico do zamenjave mentorja (ali somentorja). Za to je potrebno z navedbo razlogov pisno zaprositi Študijsko komisijo FE, ki na podlagi sklepa odobri zamenjavo in določi novega mentorja (ali somentorja). Kandidat ima pravico do zamenjave mentorja (ali somentorja) le enkrat. Tudi mentor (ali somentor) lahko po enakem postopku odkloni mentorstvo (oziroma somentorstvo).
+
+Pisanje zaključnega dela
+
+Pri pisanju zaključnega dela izkazuje kandidat poleg strokovne usposobljenosti tudi splošno razgledanost.
+
+Zaključno delo je praviloma napisano v slovenskem jeziku in mora biti jezikovno neoporečno. Kandidatu se dovoli pisanje zaključnega dela v tujem jeziku na osnovi utemeljene prošnje. Priporočamo, da pisni izdelek pred oddajo pregleda lektor.
+
+Obseg (dolžina) zaključnega dela se določi v dogovoru z mentorjem.
+
+Kadar za določen strokovni termin ni splošno sprejetega domačega izraza, se prvič, ko se slovenski izraz pojavi, v oklepaju navede originalni izraz, povzet iz uporabljene literature, npr. impedančno vodenje (ang. impedance control).
+
+Plagiatorstvo, ne glede na obliko in način predstavljanja tujega avtorskega dela kot svojega, je v nasprotju z akademsko etiko in pomeni hujšo kršitev pravil ter predpisov, ki to področje urejajo in je podlaga za odvzem strokovnega naslova.
+
+Oblika zaključnega dela
+
+Besedilo mora biti napisano na beli podlagi. Razmik med vrsticami naj bo 1,5 vrstice, okvirna postavitev besedila pa naj bo 20 mm od zunanjega in zgornjega roba ter 30 mm od notranjega in spodnjega roba.
+
+Odda se v elektronski verziji v PDF/A obliki v Studis. Tiskane verzije ni več potrebno oddati, lahko pa si natisnete izvod za vaš arhiv ali po dogovoru za mentorja.
+
+Zgradba zaključnega dela
+
+Naslovna stran je po odobritvi oddaje v Studis-u s strani mentorja na voljo v sistemu Studis. V primeru dela v tujem jeziku, je prva stran zaključnega dela v tujem jeziku, sledi pa ji še ena prva stran v slovenskem jeziku.
+
+Dokument s kratko vsebino naloge (temo) si izvozite iz sistema Studis s podpisom dekana in žigom fakultete.
+
+Izjavo o avtorstvu obkrožite elektronsko, ob oddaji dela v studisu. 
+
+Sledi morebitna zahvala, v kateri se kandidat lahko zahvali mentorju in poimensko tudi vsem sodelavcem in prijateljem, ki so pomagali in prispevali pri delu v laboratoriju, na računalniku, v delavnici, pri tehnični izdelavi dela ali drugje.
+
+Morebitno posvetilo.
+
+V povzetku v slovenščini in v enem izmed tujih jezikov, ki praviloma obsega največ eno stran, kandidat navede glavne rezultate dela, zato naj povzetek seznani bralca z jedrom dela na način, ki je običajen za pisanje krajših člankov ali referatov. Za posameznim povzetkom se na isti strani navede še ključne besede v ustreznem jeziku. V primeru tujejezičnega dela, mora povzetek zaključnega dela v slovenskem jeziku obsegati 3 do 5 strani (razširjen povzetek).
+
+Kazalo, seznam slik, tabel in uporabljenih simbolov, ki morajo biti enotni v celotnem delu, ne glede na označevanje v uporabljenih virih.
+
+Uvodni del nima označb strani ali pa se uporabi male tiskane rimske številke (kot v pričujočem dokumentu). Glavni del zaključnega dela obsega:
+
+Uvod v zaključno delo ima namen, da uvede bralca v tematiko zaključnega dela. V njem kandidat razčleni zahteve in cilje zaključnega dela, po literaturi povzame znane rešitve in oceni njihov pomen za zaključno delo. Sklicevanje na literaturo se v besedilu označi s številko v oglatem oklepaju, ki jo ima ta v seznamu uporabljenih virov, in po potrebi navede strani, npr. [2, stran 5].
+
+Glavni del, ki je smiselno razdeljen na več oštevilčenih poglavij ter podpoglavij (npr. pregled področja, teoretični del, praktični del, analizo rezultatov), vsebuje sistematično opisano opravljeno delo, računske rezultate, opis merilnih vezav, merilnih rezultatov in oceno točnosti rezultatov. Slog mora biti kratek, jedrnat, informativen, strokovno eksakten in korekten.
+
+Zmotno je mnenje, da je zajetno zaključno delo nujno tudi znak kandidatovega obsežnega dela. V zaključnem delu kandidat ne prevaja ali prepisuje del in daljših razlag drugih avtorjev. Navaja le njihove rezultate, navede izhodiščne predpostavke in področje veljavnosti.
+
+Sklepne ugotovitve naj prikažejo oceno opravljenega dela ter povzamejo težave, na katere je kandidat naletel. Kot rezultat dela so lahko navedene tudi ideje, nastale med delom, ki bi lahko bile predmet novih raziskav.
+
+Vire se navaja v posebnem seznamu v vrstnem redu, kot so prvič omenjeni v besedilu. Vselej se omejuje samo na pomembne vire in dolg seznam še zdaleč ni dokaz, da kandidat tak pregled nad literaturo tudi resnično ima. 
+
+Podrobna navodila za navajanje posameznih vrst dokumentov so podana v spletnem dokumentu [9]. Nekaj pogostih primerov navedkov:
+
+Primer stavka, ki citira knjigo [2].
+
+Primer stavka, ki citira članek [4].
+
+Primer stavka, ki citira prispevek iz zbornika s konference [7].
+
+Primer stavka, ki citira vir s spletne strani [8].
+
+Morebitne priloge (daljše računalniške izpise, risbe, konstrukcijske načrte, registracijo merilnih rezultatov, daljša izvajanja in podobno) kandidat izdela kot posebno poglavje po glavnem delu naloge. Vsaka priloga mora biti naslovljena in označena. Primer: priloga A.
+
+Metode
+
+V poglavju metode, ki je lahko tudi drugače naslovljeno, da je bližje konkretni vsebini metod, je potrebno predstaviti uporabljene metode in postopke. Poglavij je lahko tudi več, lahko pa so združena po podpoglavjih.
+
+Vključitev vsebin
+
+Navajanje tehničnih podatkov v tehniških besedilih zahteva določeno obliko. V tem poglavju so prikazani najpogostejši primeri vključevanja vsebin. Nekaj koristnih napotkov se najde v spletnem dokumentu [3].
+
+Enačbe
+
+Podrobna navodila za pisanje enačb in formul so podana. Oblika zapisa veličin in enačb naj bo usklajena s standardom SIST-V IS-O/IEC Vodilo 99 [5] in s serijo standardov SIST EN ISO 80000 [6]. V osnovi standard priporoča, da so simboli za spremenljive veličine zapisani v poševnem tisku (tudi če nastopajo kot indeks), simboli za nespremenljive veličine in enote pa pokončno. Formule in enačbe je potrebno oštevilčiti z zaporedno številko v oklepaju in se nanje tako tudi sklicevati. Vektorji in matrike so zapisani s poudarjeno pisavo. V besedilu je potrebno pojasniti pomen posameznih parametrov.
+
+Enačba (2.1) opisuje hitrost točke v, ki se nahaja na telesu.
+
+v=vo+ ω*r 
+
+(2.1)
+
+Parameter vo predstavlja hitrost izhodišča koordinatnega sistema, ω kotno hitrost, r pa vektor od izhodišča do točke.
+
+Navajanje literature
+
+Navajanje literature je možno na več načinov. Najpreprosteje je zapisati seznam referenc v slogu »List Number«, kot je v tem dokumentu spodaj. Nato na mestu reference v besedilu dodamo z navskrižmim sklicevanjem ustrezno številko (References/Cross-reference/Reference type/ Numbered Item) in z miško preko tekočega kurzorja na desni strani okna označimo ustrezno referenco in kliknemo insert.
+
+Zagovor zaključnega dela
+
+Zagovor zaključnega dela je javen. Vodi ga predsednik komisije za oceno in zagovor zaključnega dela. Predstavitev je ustna, kandidat pa ne sme brati vnaprej pripravljenega besedila, razen številskih podatkov in citatov. Po uvodnem nagovoru predsednika komisije, kandidat začne s kratko, največ 15 minutno predstavitvijo svojega dela. Kandidat mora v razmeroma kratkem času znati podati članom komisije in drugim poslušalcem poglaviten opis svojega dela.
+
+V predstavitvi kandidat uvodoma razloži predmet svojega dela, katerih problemov se je lotil, kakšne so bile zahteve in kakšne vire je imel na voljo za njihovo rešitev. Sledi opis reševanja problemov v skladu s podanimi specifikacijami, npr. razvoja in izdelave elektronske naprave s pripadajočo programsko opremo, razvojnega projekta tehnološkega ali energetskega procesa, preverjanja delovnih hipotez s pomočjo meritev, razvoja novih merilnih metod ali strategij vodenja oziroma upravljanja itd. V zaključku kandidat kritično oceni rezultate svojega dela ter poda ideje in smernice za njegovo nadaljevanje.
+
+Kandidat naj predstavitev zaključnega dela popestri z ilustrativnim prikazom dosežkov. Pri tem lahko v dogovoru z mentorjem uporabi vsa primerna sredstva, vključno z multimedijskimi. Vse pripomočke mora kandidat po zagovoru takoj pospraviti, da se v diplomski sobi lahko nadaljujejo drugi zagovori.
+
+Po ustni predstavitvi člani komisije postavijo kandidatu vprašanja. Kandidat odgovarja na vprašanja iz celotne tematike zaključnega dela, iz usmerjenega znanja programa študija, na katerega se opira zaključno delo ter iz splošnega temeljnega znanja elektrotehnike. Na vprašanja mora kandidat odgovoriti jasno, kratko in suvereno.
+
+Zagovor zaključnega dela traja največ 1 uro. Po končanem zagovoru se komisija za oceno in zagovor zaključnega dela oddalji ter oceni zaključno delo in zagovor. Po vrnitvi v prostor zagovora, predsednik komisije za oceno in zagovor ustno sporoči izid zagovora zaključnega dela. Pri pozitivno opravljenem zaključnem izpitu prizna kandidatu tudi vse pravice, ki izvirajo iz pravkar pridobljenega strokovnega naslova. Če se kandidat z oceno dela ali zagovora ne strinja, se lahko po Statutu UL pritoži.
+
+Analiza in rezultati
+
+Poglavje o analizi in rezultatih, ki ga lahko študentka ali študent drugače poimenuje, vsebuje modele, ki so bili narejeni in njihove opise, analize, ki so bile narejene in njihove razlage ter rezultate, ki so bili dobljeni skupaj z njihovimi opisi. 
+
+Slike
+
+Slik, ki skrajšujejo besedilo, ali pripomorejo k razumljivosti, naj bo čim več. Slike, grafi in fotografije morajo biti oštevilčeni in citirani v besedilu ter podnaslovljeni tako, da je razvidno, kaj predstavljajo. Primer je naveden v naslednjem stavku. Slika 21 kaže obliko signala v časovnem prostoru in njegovo preslikavo v frekvenčnem prostoru. V besedilo so slike vstavljene približno tam, kjer se nanje sklicujemo. Morajo biti pregledne in jasno prikazati samo potrebno informacijo. Grafi na slikah morajo imeti pravilno označene osi, skalo, enote in legendo. Grafi so praviloma v enem izmed vektorskih zapisov, ki omogočajo višjo kvaliteto prikaza in tiska ter po nepotrebnem ne izgubljajo informacije. Napisi na sliki morajo biti v slovenskem jeziku. 
+
+Slika 41: Oblika signala v časovnem prostoru in v frekvenčnem prostoru.
+
+Tabele
+
+Tabele morajo biti, podobno kot slike, oštevilčene in citirane v besedilu ter podnaslovljene tako, da je razvidno, kaj vsebujejo. V besedilo so vstavljene približno tam, kjer se nanje sklicujemo. Podatki v tabelah morajo biti poimenovani in navedeni z enotami v obliki, ki jo priporoča standard [6]. Napisi morajo biti v slovenskem jeziku. Primer sledi.
+
+Tabela 21 vsebuje električne prebojne trdnosti različnih snovi in priključne napetosti.
+
+Tabela 21: Prebojne trdnosti snovi Ep in priključne napetosti U.
+
+Snov (pri 20°C)
+
+Ep  (V/m)
+
+U (V)
+
+zrak
+
+3
+
+30
+
+trd papir
+
+10
+
+40
+
+trda guma
+
+10
+
+36
+
+transformatorsko olje
+
+15
+
+34,5
+
+Decimalne številke pišemo z uporabo decimalne vejice, na primer 3,14.
+
+Programska koda
+
+Manjši deli programske kode so lahko navedeni in opisani v besedilu. Oblika besedila programske kode se loči od oblike ostalega besedila. Primer sledi.
+
+Funkcija, ki omogoča prenos podatkov, je naslednja:
+
+1 void I2C_Transfer ( unsigned Addr , unsigned Data ) {2 I2CAddress = Addr ;3 I2CData = Data ;45 I2CONCLR = 0 x000000FF ; // Izbris I2C nastavitev6 I2CONSET = 0 x00000040 ; // Vklop I2C prenosa7 I2CONSET = 0 x00000020 ; // Start signal8 }1 void I2C_Transfer ( unsigned Addr , unsigned Data ) {2 I2CAddress = Addr ;3 I2CData = Data ;45 I2CONCLR = 0 x000000FF ; // Izbris I2C nastavitev6 I2CONSET = 0 x00000040 ; // Vklop I2C prenosa7 I2CONSET = 0 x00000020 ; // Start signal8 }
+
+1 void I2C_Transfer ( unsigned Addr , unsigned Data ) {
+
+2 I2CAddress = Addr ;
+
+3 I2CData = Data ;
+
+4
+
+5 I2CONCLR = 0 x000000FF ; // Izbris I2C nastavitev
+
+6 I2CONSET = 0 x00000040 ; // Vklop I2C prenosa
+
+7 I2CONSET = 0 x00000020 ; // Start signal
+
+8 }
+
+1 void I2C_Transfer ( unsigned Addr , unsigned Data ) {
+
+2 I2CAddress = Addr ;
+
+3 I2CData = Data ;
+
+4
+
+5 I2CONCLR = 0 x000000FF ; // Izbris I2C nastavitev
+
+6 I2CONSET = 0 x00000040 ; // Vklop I2C prenosa
+
+7 I2CONSET = 0 x00000020 ; // Start signal
+
+8 }
+
+Uporaba slogov
+
+Dosledna in pravilna uporaba slogov (style) v programu Word olajša pripravo zaključne naloge. Ukazno polje »Slogi« odpremo z Alt+Ctrl+Shift+S ali s klikom na majhno puščico v desnem spodnjem okviru galerije »Slogi«.
+
+Za oblikovanje dokumenta lahko namesto neposrednega oblikovanja uporabite sloge in tako hitro ter preprosto uporabite enoten nabor možnosti oblikovanja v celotnem dokumentu.
+
+Slog je nabor značilnosti oblikovanja, kot so ime pisave, velikost, barva, poravnava odstavka in razmiki. Nekateri slogi vključujejo obrobe in senčenje. 
+
+Če želite na primer za naslov uporabiti krepko pisavo Times New Roman velikosti 16 točk, lahko to namesto v treh ločenih korakih naredite v enem samem koraku, tako da uporabite vgrajeni slog »Naslov 1« (Heading 1). Značilnosti sloga »Naslov 1« se vam ni treba zapomniti. Kliknite posamezen naslov v dokumentu (izbrati vam ni treba niti celotnega besedila) in nato v galeriji slogov kliknite Naslov 1.
+
+Če se odločite za uporabo podnaslovov, uporabite vgrajeni slog »Naslov 2« (Heading 2), ki je oblikovan drugače kot slog »Naslov 1«.
+
+Hitri slogi, ki so prikazani v galeriji slogov, so oblikovani za medsebojno dopolnjevanje. Hitri slog »Naslov 2« je na primer oblikovan tako, da je podrejen hitremu slogu »Naslov 1«.
+
+Besedilo v telesu dokumenta je samodejno oblikovano s hitrim slogom »Navaden«.
+
+Spreminjanje posameznega sloga (style) poteka na naslednji način.
+
+S kurzorjem se postavimo na ime sloga in desno od njega se pokaže puščica. Ko kurzor postavimo nanjo, se pokaže okvir. Ko kliknemo nanj, se pokažejo meniji urejanja in kliknemo na »Spremeni« (Modify). Slika 51 kaže način spreminjanja sloga, prvi korak.
+
+Slika 51: Prikaz spreminjanja sloga, prvi korak (Word 2016)
+
+Prikažejo se nam meniji urejanja sloga (Style) in desno spodaj kliknemo na »Uredi« (Format) in prikaže se stolpec z meniji urejanja, ki so vsak v svoji vrstici: pisava (Font), odstavek (Paragraph), Tabs, Meje (Border), jezik (Language), okvir (Frame), številčenje (Numbering), bližnjica (Shortcut Key) in učinki besedila (Text effects). Slika 52 kaže način spreminjanja sloga, drugi korak.
+
+Slika 52: Prikaz spreminjanja sloga, drugi korak (Word 2016)
+
+Katerokoli zadevo spremenimo in potrdimo (ali jih spremenimo več in vsako spremembo potrdimo), pomeni, da se je slog (Style) spremenil. Posledično bo na vseh lokacijah v besedilu, kjer je označen ta slog, besedilo ustrezno spremenjeno (ustrezno spremembi sloga).
+
+Dosledna uporaba slogov, ter avtomatsko številčenje naslovov poglavij, tabel, slik, referenc in navzkrižnega sklicevanja nanje olajša pripravo zaključne naloge.
+
+Zaključek
+
+Zaključek zaključnega dela vsebuje realizacijo namena dela. Zapisano je, kako so bili cilji doseženi, oziroma kako je bila hipoteza potrjena ali zavržena. 
+
+Zaključek vsebuje splošno razlago rezultatov in njihovega pomena. Vsebuje prednosti in slabosti modelov, analiz in rezultatov.
+
+Včasih zaključek vsebuje priporočila za nadaljnje delo in smernice za njegovo nadaljevanje.
+
+Literatura
+
+D. Miklavčič, “Objavljanje rezultatov raziskav – pisanje člankov,” Elektrotehniški vestnik, vol. 77, no. 1, str. 75–84, 2010.
+
+S. Južnič, B. Markič in P. Južnič, Diplomska naloga: napotki za izdelavo. Ljubljana: Založba Amalietti & Amalietti, 1992.
+
+B. Murovec, “Napotki za pisanje diplomskih nalog in drugih tehničnih besedil.” Dosegljivo: http://lie.fe.uni-lj.si/Napotki_TehnicnaBesedila.pdf. [Dostopano: 24. 10. 2013].
+
+I. Kuščer, “O strokovnem pisanju,” Obzornik, vol. 11, no. 1, str. 73–79, 1996.
+
+“Mednarodni slovar meroslovja - osnovni in splošni koncepti ter z njimi povezanimi izrazi (VIM),” standard, SIST-V ISO/IEC Vodilo 99, 2012.
+
+“Veličine in enote,” standard, SIST EN ISO 80000, 2013.
+
+L. Ambrožič, R. Kamnik in M. Munih, “Sledenje ravnotežnih parametrov pri hoji po stopnicah za vodenje robotske proteze,” v Zbornik enaidvajsete mednarodne Elektrotehniške in računalniške konference ERK 2012 (B. Zajc in A. Trost, ur.), zv. B v Zbornik enaidvajsete mednarodne Elektrotehniške in računalniške konference ERK 2012, (Portorož), str. 119–122, Slovenska sekcija IEEE, sept. 2012.
+
+B. Plestenjak, “Ne najkrajši uvod v LaTeX 2ε [Online].” Dosegljivo: http: //www-lp.fmf.uni-lj.si/plestenjak/vaje/latex/lshort.pdf. [Dostopano: 12. 6. 2013].
+
+Z. Oven, “Navodila za sklicevanje (citiranje) in navajanje uporabljenih virov v IEEE načinu.” Dosegljivo: http://www.fe.uni-lj.si/o_fakulteti/knjiznica/navajanje_virov/. [Dostopano: 24. 02. 2019].
+
+T. Oetiker, H. Partl, I. Hyna in E. Schlegl, Ne najkrajši uvod v LaTeX 2ε, The not so short introduction to LaTeX 2ε. Elektronska verzija dostopna na http://www-lp.fmf.uni-lj.si/plestenjak/vaje/latex/lshort.pdf, 2006. Bor Plestenjak, Slovenski prevod in priredba.

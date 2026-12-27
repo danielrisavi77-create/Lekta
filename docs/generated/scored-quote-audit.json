@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "audited": 5953,
-  "unreadable": 46,
+  "audited": 3556,
+  "unreadable": 2443,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -477,22 +477,11 @@
       ]
     },
     {
-      "profileId": "ba-unsa-fasto-diplomski",
-      "ruleId": "ba-unsa-fasto-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-pravila-izrade-master-rada",
-      "snapshot": "data/sources/svijet-ba/ba-pravila-izrade-master-rada.pdf",
-      "quote": "1,5 prored, justify (obostrano poravnanje teksta)",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: IzdvajanjeTimes New Roman 12 pt.Kurziv-ukoso-italic FusnotaTimes New Roman 10 pt.1 prored, justify (obostrano "
-      ]
-    },
-    {
       "profileId": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
       "ruleId": "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke--margins",
       "checkId": "margins",
       "sourceId": "ba-upute-zavrsni-rad-ii-ciklus-2026",
-      "snapshot": "data/sources/svijet-ba/ba-upute-zavrsni-rad-ii-ciklus-2026.pdf",
+      "snapshot": "data/sources/svijet-ba/ba-upute-zavrsni-rad-ii-ciklus-2026.txt",
       "quote": "margine podesiti na sljedeći način: Top 1\", Left 1\", Bottom 1\", Right 1\"",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54)"
@@ -503,241 +492,10 @@
       "ruleId": "ba-unibl-etf-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt",
-      "snapshot": "data/sources/svijet-ba/ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt.pdf",
+      "snapshot": "data/sources/svijet-ba/ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt.txt",
       "quote": "са размаком (проредом) од једне и по тачке",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "ba-unmo-gf-diplomski",
-      "ruleId": "ba-unmo-gf-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-osnovne-tehnicke-upute-za-izradu-diplomskog-rada",
-      "snapshot": "data/sources/svijet-ba/ba-osnovne-tehnicke-upute-za-izradu-diplomskog-rada.pdf",
-      "quote": " Odabrati font Times New Roman, veličinu slova 12",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: pts i prored 1.5 pts, poravnjanje teksta Justify;  Za bilješke (\"fusnote\" / \"endnote\") odabrati veličinu slov"
-      ]
-    },
-    {
-      "profileId": "ba-unvi-sve-doktorski",
-      "ruleId": "ba-unvi-sve-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski",
-      "ruleId": "ba-unvi-fakultet-informacionih-tehnologija-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski",
-      "ruleId": "ba-unvi-fakultet-poslovne-ekonomije-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski",
-      "ruleId": "ba-unvi-fakultet-zdravstvenih-studija-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-unvi-pravni-fakultet-doktorski",
-      "ruleId": "ba-unvi-pravni-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izradu-dr-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-dr-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-upa-sve-doktorski",
-      "ruleId": "ba-upa-sve-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f.pdf",
-      "quote": "U pisanju završnog rada koristiti prored 1,5",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: lines, osim fusnota koje se pišu u single proredu Iznad svakog prikaza, slike, tabele, grafikona ili dijagrama"
-      ]
-    },
-    {
-      "profileId": "ba-upa-ekf-doktorski",
-      "ruleId": "ba-upa-ekf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f.pdf",
-      "quote": "U pisanju završnog rada koristiti prored 1,5",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: lines, osim fusnota koje se pišu u single proredu Iznad svakog prikaza, slike, tabele, grafikona ili dijagrama"
-      ]
-    },
-    {
-      "profileId": "ba-upa-ftn-doktorski",
-      "ruleId": "ba-upa-ftn-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f.pdf",
-      "quote": "U pisanju završnog rada koristiti prored 1,5",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: lines, osim fusnota koje se pišu u single proredu Iznad svakog prikaza, slike, tabele, grafikona ili dijagrama"
-      ]
-    },
-    {
-      "profileId": "ba-upa-fzn-doktorski",
-      "ruleId": "ba-upa-fzn-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f.pdf",
-      "quote": "U pisanju završnog rada koristiti prored 1,5",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: lines, osim fusnota koje se pišu u single proredu Iznad svakog prikaza, slike, tabele, grafikona ili dijagrama"
-      ]
-    },
-    {
-      "profileId": "ba-upa-pef-doktorski",
-      "ruleId": "ba-upa-pef-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f.pdf",
-      "quote": "U pisanju završnog rada koristiti prored 1,5",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: lines, osim fusnota koje se pišu u single proredu Iznad svakog prikaza, slike, tabele, grafikona ili dijagrama"
-      ]
-    },
-    {
-      "profileId": "ba-upa-ppf-doktorski",
-      "ruleId": "ba-upa-ppf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izradu-doktorske-disertacije-ab7d7f.pdf",
-      "quote": "U pisanju završnog rada koristiti prored 1,5",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: lines, osim fusnota koje se pišu u single proredu Iznad svakog prikaza, slike, tabele, grafikona ili dijagrama"
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-pim-sve-diplomski",
-      "ruleId": "ba-univerzitet-pim-sve-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-izrada-zavrsnog-rada-tehnicka-uputstva",
-      "snapshot": "data/sources/svijet-ba/ba-izrada-zavrsnog-rada-tehnicka-uputstva.pdf",
-      "quote": "12pt naslovi u tekstu i sam tekst, izuzev pisanja naslova tabela, grafikonili slika",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , teksta u tabelama, na slikama, grafikonima i upisa fusnote, koji su veličine 10pt),  Uvlačenje (Indentation"
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski",
-      "ruleId": "ba-univerzitet-pim-fakultet-racunarskih-nauka-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-izrada-zavrsnog-rada-tehnicka-uputstva",
-      "snapshot": "data/sources/svijet-ba/ba-izrada-zavrsnog-rada-tehnicka-uputstva.pdf",
-      "quote": "12pt naslovi u tekstu i sam tekst, izuzev pisanja naslova tabela, grafikonili slika",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , teksta u tabelama, na slikama, grafikonima i upisa fusnote, koji su veličine 10pt),  Uvlačenje (Indentation"
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-pim-pravnifakultet-diplomski",
-      "ruleId": "ba-univerzitet-pim-pravnifakultet-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-izrada-zavrsnog-rada-tehnicka-uputstva",
-      "snapshot": "data/sources/svijet-ba/ba-izrada-zavrsnog-rada-tehnicka-uputstva.pdf",
-      "quote": "12pt naslovi u tekstu i sam tekst, izuzev pisanja naslova tabela, grafikonili slika",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , teksta u tabelama, na slikama, grafikonima i upisa fusnote, koji su veličine 10pt),  Uvlačenje (Indentation"
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-finra-tuzla-sve-doktorski",
-      "ruleId": "ba-univerzitet-finra-tuzla-sve-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izdradu-doktorske-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izdradu-doktorske-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-doktorski",
-      "ruleId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izdradu-doktorske-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izdradu-doktorske-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-doktorski",
-      "ruleId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izdradu-doktorske-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izdradu-doktorske-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-doktorski",
-      "ruleId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izdradu-doktorske-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izdradu-doktorske-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
-      "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-uputstvo-za-izdradu-doktorske-disertacije",
-      "snapshot": "data/sources/svijet-ba/ba-uputstvo-za-izdradu-doktorske-disertacije.pdf",
-      "quote": "Osnovni tekst koristi veličinu fonta 12 pt",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , dok se naslovi poglavlja ističu veličinom 14 pt i podebljanim stilom."
-      ]
-    },
-    {
-      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-diplomski",
-      "ruleId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-pravilnik-o-izradi-i-odbrani-diplomskog-rada-za-cetverogodis",
-      "snapshot": "data/sources/svijet-ba/ba-pravilnik-o-izradi-i-odbrani-diplomskog-rada-za-cetverogodis.pdf",
-      "quote": "Slova tipa Times New Roman, veličine 12 pts u tekstu",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , a za pisanje fusnota veličina 10 pts, * Margine po 2 cm, izuzev lijeve 3,5 cm radi koričenja, * Prored u tek"
       ]
     },
     {
@@ -745,7 +503,7 @@
       "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog",
-      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.pdf",
+      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.txt",
       "quote": "Prored je uvijek single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -756,7 +514,7 @@
       "ruleId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog",
-      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.pdf",
+      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.txt",
       "quote": "Prored je uvijek single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -767,7 +525,7 @@
       "ruleId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog",
-      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.pdf",
+      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.txt",
       "quote": "Prored je uvijek single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -778,7 +536,7 @@
       "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog",
-      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.pdf",
+      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.txt",
       "quote": "Prored je uvijek single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -789,7 +547,7 @@
       "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog",
-      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.pdf",
+      "snapshot": "data/sources/svijet-me/me-uputstva-za-pisanje-zavrsnog-specijalistickog-i-magistarskog.txt",
       "quote": "Prored je uvijek single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -800,21 +558,10 @@
       "ruleId": "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "me-template-za-seminarski-rad",
-      "snapshot": "data/sources/svijet-me/me-template-za-seminarski-rad.doc",
+      "snapshot": "data/sources/svijet-me/me-template-za-seminarski-rad.txt",
       "quote": "pt, Justified, početak pasusa kucati od početka kolone, Spacing: Before=6 pt, After=0 pt, Line spacing=Single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "me-university-of-montenegro-biocan-diplomski",
-      "ruleId": "me-university-of-montenegro-biocan-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "me-diplomski-rad-sablon",
-      "snapshot": "data/sources/svijet-me/me-diplomski-rad-sablon.docx",
-      "quote": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: pt sa proredom od 1,5 reda naslovi poglavlja: pišu se fontom Times New Roman, bold, veličine 16 pt, velikim sl"
       ]
     },
     {
@@ -822,7 +569,7 @@
       "ruleId": "me-faculty-for-state-and-european-studies-sve-seminarski--margins",
       "checkId": "margins",
       "sourceId": "me-uputstvo-za-pisanje-seminarskih-radova",
-      "snapshot": "data/sources/svijet-me/me-uputstvo-za-pisanje-seminarskih-radova.pdf",
+      "snapshot": "data/sources/svijet-me/me-uputstvo-za-pisanje-seminarskih-radova.txt",
       "quote": "1’’ gore i dolje; 0,75’’ lijevo i desno",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,91, 1.91, 2,54, 2.54)"
@@ -833,21 +580,10 @@
       "ruleId": "me-faculty-for-state-and-european-studies-sve-diplomski--margins",
       "checkId": "margins",
       "sourceId": "me-pravilnik-o-diplomskom-radu1",
-      "snapshot": "data/sources/svijet-me/me-pravilnik-o-diplomskom-radu1.pdf",
+      "snapshot": "data/sources/svijet-me/me-pravilnik-o-diplomskom-radu1.txt",
       "quote": "marginama 1' na vrhu i dnu stranice, odnosno 0,75' na lijevoj i desnoj strani",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,91, 1.91, 2,54, 2.54)"
-      ]
-    },
-    {
-      "profileId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski",
-      "ruleId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "me-539-pravilnik-o-master-radu",
-      "snapshot": "data/sources/svijet-me/me-539-pravilnik-o-master-radu.pdf",
-      "quote": "Prored je 1.5 lines za tekst",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , a single prored za naslove i podnaslove (koji su u više redova), naslove tabela, slika, grafika, fusnote, ci"
       ]
     },
     {
@@ -855,10 +591,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sve-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -867,10 +602,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-arh-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -879,10 +613,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-gf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -891,10 +624,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -903,22 +635,10 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski",
-      "ruleId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski--font",
-      "checkId": "font",
-      "sourceId": "mk-files",
-      "snapshot": "data/sources/svijet-mk/mk-files.pdf",
-      "quote": "се внесува во фонт SkolaSerifCnOff со македонска поддршка",
-      "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: се внесува во фонт skolaserifcnoff со македонска поддршка)"
       ]
     },
     {
@@ -926,10 +646,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-feit-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -938,10 +657,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-tmf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -950,10 +668,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -962,10 +679,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -974,10 +690,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -986,10 +701,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fvm-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -998,10 +712,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1010,10 +723,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fzf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1022,10 +734,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fznh-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1034,10 +745,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flu-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1046,10 +756,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fmu-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1058,10 +767,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-fdu-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1070,10 +778,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-pmf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1082,10 +789,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-medf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1094,10 +800,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-sf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1106,10 +811,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1118,10 +822,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-finki-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1130,10 +833,9 @@
       "ruleId": "mk-univerzitet-sv-kiril-i-metodij-flf-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru",
-      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.doc",
+      "snapshot": "data/sources/svijet-mk/mk-o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-tru.txt",
       "quote": "Проред: single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1142,7 +844,7 @@
       "ruleId": "rs-univerzitet-u-beogradu-stomatoloski-fakultet-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-rada-2013",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-2013.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-2013.txt",
       "quote": "Rad se piše dvostrukim proredom",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
@@ -1153,10 +855,9 @@
       "ruleId": "rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-usvojen-predlog-pravilnika-o-zavrsnom-radu-na-mas",
-      "snapshot": "data/sources/svijet-rs/rs-usvojen-predlog-pravilnika-o-zavrsnom-radu-na-mas.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-usvojen-predlog-pravilnika-o-zavrsnom-radu-na-mas.txt",
       "quote": "проред један",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред један)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1165,10 +866,9 @@
       "ruleId": "rs-univerzitet-u-beogradu-medicinski-fakultet-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-prilog-1-uputstvo-za-pisanje-diplomskog-rada-studenata-mfub-",
-      "snapshot": "data/sources/svijet-rs/rs-prilog-1-uputstvo-za-pisanje-diplomskog-rada-studenata-mfub-.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-prilog-1-uputstvo-za-pisanje-diplomskog-rada-studenata-mfub-.txt",
       "quote": "Начин писања рада: Текст рада треба куцати у програму за обраду текста Word, са двоструким проред",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: начин писања рада текст рада треба куцати у програму за обраду текста word са двоструким п)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
       ]
     },
@@ -1177,10 +877,9 @@
       "ruleId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-zavrsni-rad-uputstvo",
-      "snapshot": "data/sources/svijet-rs/rs-zavrsni-rad-uputstvo.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-zavrsni-rad-uputstvo.txt",
       "quote": "обичним проредом",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: обичним проредом)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1189,10 +888,9 @@
       "ruleId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-rada-na-sas-i-mas",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-na-sas-i-mas.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-na-sas-i-mas.txt",
       "quote": "single) проредом",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: single проредом)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1201,10 +899,9 @@
       "ruleId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-specijalisticki--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-rada-na-sas-i-mas",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-na-sas-i-mas.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-na-sas-i-mas.txt",
       "quote": "single) проредом",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: single проредом)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1213,7 +910,7 @@
       "ruleId": "rs-univerzitet-u-beogradu-poljoprivredni-fakultet-specijalisticki--font",
       "checkId": "font",
       "sourceId": "rs-pravilnik-o-specijalistickim-akademskim-studijama-2016",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-specijalistickim-akademskim-studijama-2016.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-specijalistickim-akademskim-studijama-2016.txt",
       "quote": "Фонт Тimes Nеw Roman",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1224,10 +921,9 @@
       "ruleId": "rs-univerzitet-u-beogradu-saobracajni-fakultet-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-i-izgled-zavrsnog-rada",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-i-izgled-zavrsnog-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-i-izgled-zavrsnog-rada.txt",
       "quote": "обичним (Single) проредом",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: обичним single проредом)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1236,7 +932,7 @@
       "ruleId": "rs-univerzitet-u-novom-sadu-mf-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-diplomskog-svi-sem-nege-i-spec-stud",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-diplomskog-svi-sem-nege-i-spec-stud.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-diplomskog-svi-sem-nege-i-spec-stud.txt",
       "quote": "Проред: дупли",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
@@ -1247,10 +943,9 @@
       "ruleId": "rs-univerzitet-u-novom-sadu-polj-veterinarska-medicina--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini.txt",
       "quote": "проред један",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред један)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1259,7 +954,7 @@
       "ruleId": "rs-univerzitet-u-novom-sadu-tfzr-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-tehnicku-pripremu-zavrsnih-radova-izmenjeno-i-do",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-tehnicku-pripremu-zavrsnih-radova-izmenjeno-i-do.doc",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-tehnicku-pripremu-zavrsnih-radova-izmenjeno-i-do.txt",
       "quote": "Rad kucati obi čnim proredom",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1270,10 +965,9 @@
       "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-i-diplomskog-rada-26",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-i-diplomskog-rada-26.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-i-diplomskog-rada-26.txt",
       "quote": "проред један",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред један)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1282,55 +976,10 @@
       "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-i-diplomskog-rada-26",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-i-diplomskog-rada-26.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-i-diplomskog-rada-26.txt",
       "quote": "проред један",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред један)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni",
-      "ruleId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni--font",
-      "checkId": "font",
-      "sourceId": "rs-oas-zavrsni-uputstvo-za-izradu",
-      "snapshot": "data/sources/svijet-rs/rs-oas-zavrsni-uputstvo-za-izradu.html",
-      "quote": "Фoрмaт тeкстa: A4 (210x297 мм), мaргинe свe пo 2 цм, прoрeд 1,5, фoнт Times New Roman",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
-      ]
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni",
-      "ruleId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-oas-zavrsni-uputstvo-za-izradu",
-      "snapshot": "data/sources/svijet-rs/rs-oas-zavrsni-uputstvo-za-izradu.html",
-      "quote": "Фoрмaт тeкстa: A4 (210x297 мм), мaргинe свe пo 2 цм, прoрeд 1,5, фoнт Times New Roman 12",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
-      ]
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni",
-      "ruleId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-oas-zavrsni-uputstvo-za-izradu",
-      "snapshot": "data/sources/svijet-rs/rs-oas-zavrsni-uputstvo-za-izradu.html",
-      "quote": "Фoрмaт тeкстa: A4 (210x297 мм), мaргинe свe пo 2 цм, прoрeд 1,5",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
-      ]
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni",
-      "ruleId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "rs-oas-zavrsni-uputstvo-za-izradu",
-      "snapshot": "data/sources/svijet-rs/rs-oas-zavrsni-uputstvo-za-izradu.html",
-      "quote": "Фoрмaт тeкстa: A4 (210x297 мм), мaргинe свe пo 2 цм",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
       ]
     },
     {
@@ -1338,7 +987,7 @@
       "ruleId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-zavrsnom-i-diplomskom-radu",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-i-diplomskom-radu.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-i-diplomskom-radu.txt",
       "quote": "проред 1, 5",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1349,10 +998,9 @@
       "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-o-prijavi-izradi-i-odbrani-zavrsnog-i-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-o-prijavi-izradi-i-odbrani-zavrsnog-i-master-rada.docx",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-o-prijavi-izradi-i-odbrani-zavrsnog-i-master-rada.txt",
       "quote": "проред један",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред један)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1361,10 +1009,9 @@
       "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-images",
-      "snapshot": "data/sources/svijet-rs/rs-images.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-images.txt",
       "quote": "проред један",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред један)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1373,7 +1020,7 @@
       "ruleId": "rs-univerzitet-u-nisu-sve-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1384,7 +1031,7 @@
       "ruleId": "rs-univerzitet-u-nisu-elfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1395,7 +1042,7 @@
       "ruleId": "rs-univerzitet-u-nisu-gaf-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1406,7 +1053,7 @@
       "ruleId": "rs-univerzitet-u-nisu-pmf-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-dokument",
-      "snapshot": "data/sources/svijet-rs/rs-dokument.doc",
+      "snapshot": "data/sources/svijet-rs/rs-dokument.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1417,7 +1064,7 @@
       "ruleId": "rs-univerzitet-u-nisu-filfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1428,7 +1075,7 @@
       "ruleId": "rs-univerzitet-u-nisu-poljfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1439,7 +1086,7 @@
       "ruleId": "rs-univerzitet-u-nisu-fsfv-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file",
-      "snapshot": "data/sources/svijet-rs/rs-download-file.doc",
+      "snapshot": "data/sources/svijet-rs/rs-download-file.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1450,7 +1097,7 @@
       "ruleId": "rs-univerzitet-u-nisu-eknfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1461,7 +1108,7 @@
       "ruleId": "rs-univerzitet-u-nisu-pfvr-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1472,7 +1119,7 @@
       "ruleId": "rs-univerzitet-u-nisu-znrfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1483,7 +1130,7 @@
       "ruleId": "rs-univerzitet-u-nisu-artf-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1494,7 +1141,7 @@
       "ruleId": "rs-univerzitet-u-nisu-tf-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1505,7 +1152,7 @@
       "ruleId": "rs-univerzitet-u-nisu-masfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-oblikovanje-objavljivanje-i-dostavljanje-doktors",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-oblikovanje-objavljivanje-i-dostavljanje-doktors.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-oblikovanje-objavljivanje-i-dostavljanje-doktors.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1516,7 +1163,7 @@
       "ruleId": "rs-univerzitet-u-nisu-prafak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-d2-uputstvo-za-disertacije-uni-v2015ubn",
-      "snapshot": "data/sources/svijet-rs/rs-d2-uputstvo-za-disertacije-uni-v2015ubn.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-d2-uputstvo-za-disertacije-uni-v2015ubn.txt",
       "quote": "размаком (проредом) од једне и по тачке",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1527,7 +1174,7 @@
       "ruleId": "rs-univerzitet-u-nisu-medfak-doktorski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.txt",
       "quote": "проредом) од једне и по",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1538,7 +1185,7 @@
       "ruleId": "rs-univerzitet-u-pristini-medicinski-fakultet-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-polaganju-zavrsnog-diplomskog-ispita",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-polaganju-zavrsnog-diplomskog-ispita.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-polaganju-zavrsnog-diplomskog-ispita.txt",
       "quote": "Проред: дупли",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
@@ -1549,7 +1196,7 @@
       "ruleId": "rs-megatrend-univerzitet-sve-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1560,7 +1207,7 @@
       "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1571,7 +1218,7 @@
       "ruleId": "rs-univerzitet-megatrend-fakultet-za-poslovne-studije-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1582,7 +1229,7 @@
       "ruleId": "rs-univerzitet-megatrend-pravni-fakultet-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1593,7 +1240,7 @@
       "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1604,7 +1251,7 @@
       "ruleId": "rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1615,7 +1262,7 @@
       "ruleId": "rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1626,7 +1273,7 @@
       "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski--font",
       "checkId": "font",
       "sourceId": "rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1",
-      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-q3-01-02-uputstvo-za-izradu-seminarskog-rada-izdanje-1-1-1.txt",
       "quote": "font Tajms Nju Roman, 12",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1637,54 +1284,10 @@
       "ruleId": "rs-univerzitet-privredna-akademija-fsu-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-rada-f097dd",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-f097dd.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada-f097dd.txt",
       "quote": "проред 1, 5",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
-      ]
-    },
-    {
-      "profileId": "rs-educons-university-sve-diplomski",
-      "ruleId": "rs-educons-university-sve-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat",
-      "snapshot": "data/sources/svijet-rs/rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat.pdf",
-      "quote": "посебним страницама следи: – Изјава (Прилог 1) – Назив Установе, у којој је рад израђен (Times New Roman 12",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
-      ]
-    },
-    {
-      "profileId": "rs-educons-university-tims-diplomski-magistarski",
-      "ruleId": "rs-educons-university-tims-diplomski-magistarski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat",
-      "snapshot": "data/sources/svijet-rs/rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat.pdf",
-      "quote": "посебним страницама следи: – Изјава (Прилог 1) – Назив Установе, у којој је рад израђен (Times New Roman 12",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
-      ]
-    },
-    {
-      "profileId": "rs-educons-university-ffbg-diplomski",
-      "ruleId": "rs-educons-university-ffbg-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat",
-      "snapshot": "data/sources/svijet-rs/rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat.pdf",
-      "quote": "посебним страницама следи: – Изјава (Прилог 1) – Назив Установе, у којој је рад израђен (Times New Roman 12",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
-      ]
-    },
-    {
-      "profileId": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-diplomski",
-      "ruleId": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat",
-      "snapshot": "data/sources/svijet-rs/rs-tehnicko-uputstvo-za-izradu-i-odbranu-master-radova-studenat.pdf",
-      "quote": "посебним страницама следи: – Изјава (Прилог 1) – Назив Установе, у којој је рад израђен (Times New Roman 12",
-      "problems": [
-        "BROJEVI iz citata ne stoje u odlomku koji citat opisuje (rijeci se poklapaju 100%)"
       ]
     },
     {
@@ -1692,7 +1295,7 @@
       "ruleId": "rs-uunt-fpsp-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci.txt",
       "quote": "Проред између поглавља, пасуса и редова - једноредан (single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1703,43 +1306,10 @@
       "ruleId": "rs-uunt-fpsp-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci.txt",
       "quote": "Проред између поглавља, пасуса и редова - једноредан (single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
-      ]
-    },
-    {
-      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-zavrsni",
-      "ruleId": "rs-akademija-tehnicko-vaspitackih-strukovni-zavrsni--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-atvssnis-uputstvo-o-formi-za-zavrsni-rad-2025",
-      "snapshot": "data/sources/svijet-rs/rs-atvssnis-uputstvo-o-formi-za-zavrsni-rad-2025.docx",
-      "quote": "Veličina slova glavnog teksta treba da bude 12",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , podnaslovi veličine 14, a glavni naslovi 16."
-      ]
-    },
-    {
-      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-diplomski",
-      "ruleId": "rs-akademija-tehnicko-vaspitackih-strukovni-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-atvssnis-uputstvo-o-formi-za-zavrsni-master-rad-2025",
-      "snapshot": "data/sources/svijet-rs/rs-atvssnis-uputstvo-o-formi-za-zavrsni-master-rad-2025.docx",
-      "quote": "Veličina slova glavnog teksta treba da bude 12",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , podnaslovi veličine 14, a glavni naslovi 16."
-      ]
-    },
-    {
-      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-specijalisticki",
-      "ruleId": "rs-akademija-tehnicko-vaspitackih-strukovni-specijalisticki--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-atvssnis-uputstvo-o-formi-za-specijalisticki-rad-2025",
-      "snapshot": "data/sources/svijet-rs/rs-atvssnis-uputstvo-o-formi-za-specijalisticki-rad-2025.docx",
-      "quote": "Veličina slova glavnog teksta treba da bude 12",
-      "problems": [
-        "citat odsjecen, recenica se nastavlja: , podnaslovi veličine 14, a glavni naslovi 16."
       ]
     },
     {
@@ -1747,7 +1317,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1758,7 +1328,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1769,7 +1339,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1780,7 +1350,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1791,7 +1361,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1802,7 +1372,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1813,7 +1383,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.txt",
       "quote": "проред single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1824,7 +1394,7 @@
       "ruleId": "rs-akademija-strukovnih-studija-zapadna-srbija-vpts-seminarski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-sem-rada-azs-ver4",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-sem-rada-azs-ver4.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-sem-rada-azs-ver4.txt",
       "quote": "By 0.5)  Празнина између пасуса Before 3 pt After 3 pt  Проред између линија: Single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1835,10 +1405,9 @@
       "ruleId": "rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-pisanje-zavrsnog-rada",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-pisanje-zavrsnog-rada.html",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-pisanje-zavrsnog-rada.txt",
       "quote": "Проред: једнострук",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред једнострук)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1847,10 +1416,9 @@
       "ruleId": "rs-visoka-tehnicka-skola-strukovnih-studija-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1.txt",
       "quote": "проред (Single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1859,10 +1427,9 @@
       "ruleId": "rs-visoka-tehnicka-skola-strukovnih-studija-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1.txt",
       "quote": "проред (Single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1871,10 +1438,9 @@
       "ruleId": "rs-visoka-tehnicka-skola-strukovnih-studija-specijalisticki--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-specijalistickog-i-master-rada-1.txt",
       "quote": "проред (Single",
       "problems": [
-        "vrijednost pravila lezi u parafrazi, ne u doslovnom dijelu citata (najdulje sidro: проред single)",
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
       ]
     },
@@ -1883,7 +1449,7 @@
       "ruleId": "rs-its-visoka-skola-strukovnih-studija-za-informacione-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-za-izradu-zavrsnog-rada",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-zavrsnog-rada.txt",
       "quote": "Line spacing: Single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1894,7 +1460,7 @@
       "ruleId": "rs-its-visoka-skola-strukovnih-studija-za-informacione-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "rs-uputstvo-o-izradi-master-strukovnog-rada",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-o-izradi-master-strukovnog-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-uputstvo-o-izradi-master-strukovnog-rada.txt",
       "quote": "Line spacing: Single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -1905,7 +1471,7 @@
       "ruleId": "rs-visoka-skola-modernog-biznisa-sve-zavrsni--font",
       "checkId": "font",
       "sourceId": "rs-pravilnik-o-nacinu-i-postupku-izrade-i-odbrane-zavrsnog-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-nacinu-i-postupku-izrade-i-odbrane-zavrsnog-rada.pdf",
+      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-nacinu-i-postupku-izrade-i-odbrane-zavrsnog-rada.txt",
       "quote": "Формат текста :А4 (210x297мм), маргине све по 2,5 цм, проред 1.5, фонт Тимес Неw Роман",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: Times New Roman)"
@@ -1916,7 +1482,7 @@
       "ruleId": "si-univerza-v-novi-gorici-fakulteta-za-vinogradnistvo-in-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "si-navodila-za-pisanje-magistrskih-nalog-na-fvv-2026-oxrwr8p",
-      "snapshot": "data/sources/svijet-si/si-navodila-za-pisanje-magistrskih-nalog-na-fvv-2026-oxrwr8p.pdf",
+      "snapshot": "data/sources/svijet-si/si-navodila-za-pisanje-magistrskih-nalog-na-fvv-2026-oxrwr8p.txt",
       "quote": "SPACING) Razmak med vrsticami naj bo vrstico in pol",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
@@ -1927,7 +1493,7 @@
       "ruleId": "si-univerza-v-novi-gorici-fakulteta-za-znanosti-o-okolju-diplomski--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "si-navodila-za-pisanje-magistrske",
-      "snapshot": "data/sources/svijet-si/si-navodila-za-pisanje-magistrske.pdf",
+      "snapshot": "data/sources/svijet-si/si-navodila-za-pisanje-magistrske.txt",
       "quote": "Line spacing) Razmak med vrsticami naj bo enojen.",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
@@ -2165,744 +1731,5 @@
       ]
     }
   ],
-  "unverifiable": [
-    {
-      "profileId": "ba-unibl-etf-doktorski",
-      "ruleId": "ba-unibl-etf-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt",
-      "snapshot": "data/sources/svijet-ba/ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "ba-unibl-etf-doktorski",
-      "ruleId": "ba-unibl-etf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt",
-      "snapshot": "data/sources/svijet-ba/ba-pravilnik-o-sadrzajuizgledu-i-digitalnom-repozitorijumu-dokt.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski",
-      "ruleId": "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads-234ddd",
-      "snapshot": "data/sources/svijet-mk/mk-uploads-234ddd.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-sve-diplomski",
-      "ruleId": "mk-evropski-univerzitet-sve-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-fad-misija-diplomski",
-      "ruleId": "mk-evropski-univerzitet-fad-misija-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-fdk-misija-diplomski",
-      "ruleId": "mk-evropski-univerzitet-fdk-misija-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-fen-misija-diplomski",
-      "ruleId": "mk-evropski-univerzitet-fen-misija-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-fi-misija-diplomski",
-      "ruleId": "mk-evropski-univerzitet-fi-misija-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-fpn-misija-diplomski",
-      "ruleId": "mk-evropski-univerzitet-fpn-misija-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "mk-evropski-univerzitet-fs-misija-diplomski",
-      "ruleId": "mk-evropski-univerzitet-fs-misija-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "mk-uploads",
-      "snapshot": "data/sources/svijet-mk/mk-uploads.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-u-novom-sadu-mf-diplomski",
-      "ruleId": "rs-univerzitet-u-novom-sadu-mf-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-uputstvo-za-izradu-diplomskog-svi-sem-nege-i-spec-stud",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-izradu-diplomskog-svi-sem-nege-i-spec-stud.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-zavrsni",
-      "ruleId": "rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-zavrsni--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-izradi-odbrani-i-oceni-zavrsnog-rada-na-osnovnim",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-odbrani-i-oceni-zavrsnog-rada-na-osnovnim.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-sve-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-sve-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-sve-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-sve-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-prijavi-izradi-i-odbrani-doktorske-disertacije-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-sve-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-sve-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-elfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-elfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-gaf-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-gaf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-pmf-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-pmf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-dokument",
-      "snapshot": "data/sources/svijet-rs/rs-dokument.doc",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-filfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-filfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-poljfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-poljfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-fsfv-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-fsfv-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file",
-      "snapshot": "data/sources/svijet-rs/rs-download-file.doc",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-eknfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-eknfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-pfvr-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-pfvr-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-znrfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-znrfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-artf-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-artf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-tf-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-tf-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-masfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-masfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-uputstvo-za-oblikovanje-objavljivanje-i-dostavljanje-doktors",
-      "snapshot": "data/sources/svijet-rs/rs-uputstvo-za-oblikovanje-objavljivanje-i-dostavljanje-doktors.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-prafak-diplomski",
-      "ruleId": "rs-univerzitet-u-nisu-prafak-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-tehnicko-uputstvo-za-izradu-master-rada-mart-2015",
-      "snapshot": "data/sources/svijet-rs/rs-tehnicko-uputstvo-za-izradu-master-rada-mart-2015.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-prafak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-prafak-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-d2-uputstvo-za-disertacije-uni-v2015ubn",
-      "snapshot": "data/sources/svijet-rs/rs-d2-uputstvo-za-disertacije-uni-v2015ubn.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-prafak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-prafak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-d2-uputstvo-za-disertacije-uni-v2015ubn",
-      "snapshot": "data/sources/svijet-rs/rs-d2-uputstvo-za-disertacije-uni-v2015ubn.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-nisu-medfak-doktorski",
-      "ruleId": "rs-univerzitet-u-nisu-medfak-doktorski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-download-file-c9320b",
-      "snapshot": "data/sources/svijet-rs/rs-download-file-c9320b.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-univerzitet-u-pristini-medicinski-fakultet-diplomski",
-      "ruleId": "rs-univerzitet-u-pristini-medicinski-fakultet-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-polaganju-zavrsnog-diplomskog-ispita",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-polaganju-zavrsnog-diplomskog-ispita.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-privredna-akademija-faculty-pharmacy-doktorski",
-      "ruleId": "rs-univerzitet-privredna-akademija-faculty-pharmacy-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-doktorskim-akademskim-studijama",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-doktorskim-akademskim-studijama.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-privredna-akademija-pravni-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-privredna-akademija-pravni-fakultet-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-doktorskim-akademskim-studijama-od-2025",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-doktorskim-akademskim-studijama-od-2025.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-privredna-akademija-pravni-fakultet-doktorski",
-      "ruleId": "rs-univerzitet-privredna-akademija-pravni-fakultet-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-doktorskim-akademskim-studijama-od-2025",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-doktorskim-akademskim-studijama-od-2025.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-metropolitan-sve-zavrsni",
-      "ruleId": "rs-univerzitet-metropolitan-sve-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-metropolitan-sve-diplomski",
-      "ruleId": "rs-univerzitet-metropolitan-sve-diplomski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-metropolitan-sve-doktorski",
-      "ruleId": "rs-univerzitet-metropolitan-sve-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-files",
-      "snapshot": "data/sources/svijet-rs/rs-files.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-univerzitet-metropolitan-sve-doktorski",
-      "ruleId": "rs-univerzitet-metropolitan-sve-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-files",
-      "snapshot": "data/sources/svijet-rs/rs-files.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
-      "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
-      "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
-      "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-files",
-      "snapshot": "data/sources/svijet-rs/rs-files.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
-      "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-files",
-      "snapshot": "data/sources/svijet-rs/rs-files.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fefa-zavrsni",
-      "ruleId": "rs-metropolitan-univerzitet-fefa-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fefa-diplomski",
-      "ruleId": "rs-metropolitan-univerzitet-fefa-diplomski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-zavrsnom-radu-na-oas-i-mas-01-03-2024.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fefa-doktorski",
-      "ruleId": "rs-metropolitan-univerzitet-fefa-doktorski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-files",
-      "snapshot": "data/sources/svijet-rs/rs-files.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-metropolitan-univerzitet-fefa-doktorski",
-      "ruleId": "rs-metropolitan-univerzitet-fefa-doktorski--margins",
-      "checkId": "margins",
-      "sourceId": "rs-files",
-      "snapshot": "data/sources/svijet-rs/rs-files.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-uunt-fpsp-zavrsni",
-      "ruleId": "rs-uunt-fpsp-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-uunt-fpsp-diplomski",
-      "ruleId": "rs-uunt-fpsp-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-zavrsnih-radova-oas-i-mas-fpsp-2026-preci.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": false
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-zavrsni",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-diplomski",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-zavrsni",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-diplomski",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-zavrsnog-ra.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski",
-      "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izmeni-pravilnika-o-izradi-i-odbrani-master-rada.pdf",
-      "reason": "ostecen tekstualni sloj",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sirmijum-zavrsni",
-      "ruleId": "rs-akademija-strukovnih-studija-sirmijum-zavrsni--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-izradi-i-odbrani-zavrsnog-rada-01-1474-3-15-12-2",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-izradi-i-odbrani-zavrsnog-rada-01-1474-3-15-12-2.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    },
-    {
-      "profileId": "rs-visoka-skola-strukovnih-studija-za-obraz-3-diplomski",
-      "ruleId": "rs-visoka-skola-strukovnih-studija-za-obraz-3-diplomski--font-size",
-      "checkId": "font-size",
-      "sourceId": "rs-pravilnik-o-master-strukovnim-studijama",
-      "snapshot": "data/sources/svijet-rs/rs-pravilnik-o-master-strukovnim-studijama.pdf",
-      "reason": "skenirane stranice",
-      "hasSidecar": true
-    }
-  ]
+  "unverifiable": []
 }

@@ -1,0 +1,598 @@
+UL, FAKULTETA ZA GRADBENIŠTVO IN GEODEZIJO
+NAVODILA ZA PISANJE ZAKLJUČNIH DEL NA UL FGG
+2. dopolnjena in spremenjena izdaja
+Navodila za pisanje zaključnih del na UL FGG je sprejel Senat UL FGG na
+12. redni seji 25. 11. 2026
+LJUBLJANA, 2026
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+I
+BIBLIOGRAFSKO-DOKUMENTACIJSKA STRAN IN IZVLEČEK
+UDK: 001(083.13)
+Avtor: UL, FAKULTETA ZA GRADBENIŠTVO IN GEODEZIJO
+Sodelujoči pri
+navodilih:
+Maks Alič, Sebastjan Bratina, Nina Hočevar, Mateja Klun,
+Elizabeta Kralj, Iztok Lovišček, Gašper Mrak, Gorazd Novak, Luka
+Pajek, Polona Pavlovčič Prešeren, Jernej Tekavec, Žiga Turk, Ines
+Zadel
+Naslov: Navodila za pisanje zaključnih del na UL FGG
+Tip dokumenta: Navodila
+Obseg in oprema: V, 16 str., 2 pregl., 9 sl., 1 en., 2 pril., 4 vir.
+Ključne besede
+navodila, zaključna dela, UL FGG, navajanje virov
+Izvleček
+V Navodilih za pisanje zaključnih del na UL FGG so predstavljena pravila glede oblike in
+vsebine zaključnih del na Fakulteti za gradbeništvo in geodezijo Univerze v Ljubljani.
+To delo je objavljeno pod licenco Creative Commons Priznanje avtorstva 4.0 Mednarodna.
+CC BY
+Uporabnikom je dovoljeno tako nekomercialno kot tudi komercialno reproduciranje, distribuiranje, dajanje v najem,
+javna priobčitev in predelava avtorskega dela, pod pogojem, da navedejo avtorja izvirnega dela.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+II
+Title: Guidelines for writing final theses at UL FGG
+Keywords
+guidelines, final thesis, UL FGG
+Abstract
+The Guidelines for writing final theses at UL FGG set out the rules regarding the form and
+content of final theses at the Faculty of Civil and Geodetic Engineering, University of
+Ljubljana.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+III
+KAZALO VSEBINE
+1 UVOD ............................................................................................................................ 1
+2 TEHNIČNA NAVODILA ZA PISANJE ZAKLJUČNEGA DELA ....................................... 2
+2.1 Naslovnica ...................................................................................................................... 2
+2.2 Pisava, številčenje, poglavja in razmiki ........................................................................... 2
+2.2.1 Pisava ........................................................................................................................ 2
+2.2.2 Oblika strani............................................................................................................... 2
+2.2.3 Razmiki ...................................................................................................................... 2
+2.2.4 Številčenje strani........................................................................................................ 2
+2.2.5 Poglavja ..................................................................................................................... 3
+2.2.6 Velikost, vrsta pisave in poravnava za različne namene uporabe............................... 3
+3 OBVEZNA OBLIKA ....................................................................................................... 5
+3.1 Izvleček in ključne besede .............................................................................................. 5
+3.2 Preglednice in slike ......................................................................................................... 5
+3.2.1 Preglednice ................................................................................................................ 6
+3.2.2 Slike ........................................................................................................................... 7
+3.3 Enačbe ......................................................................................................................... 10
+3.4 Opombe pod črto .......................................................................................................... 10
+3.5 Priloge .......................................................................................................................... 11
+4 SESTAVNI DELI ZAKLJUČNEGA DELA ......................................................................12
+4.1 Uvod ............................................................................................................................. 12
+4.2 Osrednji del .................................................................................................................. 12
+4.3 Zaključek ...................................................................................................................... 13
+VIRI IN LITERATURA...........................................................................................................14
+Posebnosti pri navajanju virov .............................................................................................. 15
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+IV
+KAZALO SLIK
+Slika 1: Primer slike. .............................................................................................................. 6
+Slika 2: Primer slike, pridobljene s spletne strani (KoeleWijn, 2025). ..................................... 7
+Slika 3: Primer slike, ki je v javni domeni in ni zahtevana objava avtorstva, lahko pa vseeno
+vključimo avtorja (Griffin, b. d.) .............................................................................................. 8
+Slika 4: Primer slike, pridobljene iz tiskanega vira (Jarc, 2013, str. 12). ................................. 8
+Slika 5: Primer slike, pridobljene s spletne strani [1]. ............................................................. 9
+Slika 6: Primer slike, ki je v javni domeni in ni zahtevana objava avtorstva, lahko pa vseeno
+vključimo avtorja [2]. .............................................................................................................. 9
+Slika 7: Primer slike, pridobljene iz tiskanega vira [3]. ..........................................................10
+Slika 8: Platnica doktorske disertacije. ................................................................................... 2
+Slika 9: Hrbet doktorske disertacije........................................................................................ 2
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+V
+KAZALO PREGLEDNIC
+Preglednica 1: Velikost, vrsta in poravnava pisave za različne namene uporabe................... 3
+Preglednica 2: Realni indeksi vrednosti opravljenih gradbenih del, Slovenija (Podatki o
+indeksu vrednosti opravljenih gradbenih del, 2025). .............................................................. 6
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+VI
+SEZNAM PRILOG
+Priloga A: Dodatna navodila za pisanje doktorske disertacije
+Priloga B: Pisanje doktorske disertacije iz člankov
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+1
+1 UVOD
+Pravila in postopki za izdelavo zaključnih del (za diplomsko in magistrsko delo) so
+predstavljeni v Pravilniku o študiju na prvi in drugi stopnji na UL FGG oz. Pravilniku o
+doktorskem študiju Univerze v Ljubljani (za doktorsko disertacijo), ki sta objavljena na spletni
+strani fakultete. Priloga navodilom je Predloga za zaključna dela UL FGG v Word-u in LateX-
+u, ki dosledno sledi tem navodilom. Upoštevanje tehničnih navodil je odgovornost tako
+študenta kot mentorja, strokovno podporo pri iskanju in navajanju virov pa nudi osebje
+knjižnice UL FGG. Pri pisanju zaključnega dela mora študent upoštevati tudi Pravilnik o
+preverjanju podobnosti vsebine elektronske oblike pisnega zaključnega dela študija in
+pogojih za začasno nedostopnost vsebine pisnega zaključnega dela študija.
+Zaključno delo je končna študijska obveznost študentov. Z izdelavo zaključnega dela študent
+pridobi in dokaže strokovno podkovanost ter sposobnost natančnega, strokovnega in
+razumljivega pisnega izražanja, širi in poglablja teoretično znanje ter ga skuša uporabiti v
+praksi. V zaključnem delu izrazi sposobnost analiziranja, kritičnega ocenjevanja, uporabe
+virov, samostojnega sklepanja in presoje ter usposobljenost za strokovno delo in reševanje
+strokovnih problemov.
+Zaključno delo mora biti napisano v skladu s pravopisnimi pravili slovenskega knjižnega
+jezika. Mentor/-ica lahko od študenta zahteva lektoriranje zaključnega dela, če presodi, da ni
+pravopisno ustrezno.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+2
+2 TEHNIČNA NAVODILA ZA PISANJE ZAKLJUČNEGA DELA
+Za uspešno pripravo zaključnega dela je poleg vsebine ključnega pomena tudi njegova
+tehnična in oblikovna urejenost. Skladnost z določenimi oblikovnimi smernicami omogoča
+enotnost in preglednost vseh zaključnih del ter olajša njihovo branje in razumevanje. V
+nadaljevanju so podrobno predstavljene osnovne smernice, ki vključujejo uporabo ustrezne
+pisave, pravilno številčenje, strukturiranje poglavij in razmike med posameznimi elementi
+besedila.
+Spoštovanje teh navodil pri pripravi zaključnega dela je obvezno za vse študente UL FGG.
+2.1 Naslovnica
+Oblika naslovnice je predstavljena v Predlogi za zaključna dela UL FGG, ki je priloga tem
+navodilom. Vsebuje barvni logotip UL FGG, ime in priimek avtorja zaključnega dela, naslov
+zaključnega dela, tip zaključnega dela, smer študija avtorja, kraj in letnico nastanka dela.
+2.2 Pisava, številčenje, poglavja in razmiki
+2.2.1 Pisava
+Pri pisavi uporabljamo:
+- Arial, Times New Roman ali Latin Modern (ena vrsta pisave v celotnem zaključnem
+delu),
+- za enačbe, ki so zapisane v programu Word, uporabljamo pisavo Cambria Math,
+- besedilo v velikosti 11 pik (pt),
+- levo poravnavo.
+2.2.2 Oblika strani
+Strani oblikujemo tako, da imajo 2,5 cm razmika od vsakega roba strani do besedila.
+2.2.3 Razmiki
+Pri razmikih upoštevamo:
+- med vrsticami besedila razmik 1,15,
+- med odstavki ena vrstica,
+- nad slikami ena vrstica,
+- nad in pod opisom/naslovom slike in preglednice ena vrstica.
+2.2.4 Številčenje strani
+Strani v zaključnem delu številčimo na sredini spodnjega roba strani. Uvodne strani (zahvala,
+bibliografsko-dokumentacijska stran, kazala, seznam prilog, okrajšave) označujemo z
+rimskimi številkami. Priloge na koncu zaključnega dela označujemo z velikimi tiskanimi
+črkami A, B, C, D itd., sledi vezaj, nato zaporedna arabska številka strani priloge (npr. A-1).
+Vsako prilogo številčimo posebej od začetka (npr. B-1, C-1).
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+3
+S poglavjem Uvod se začne številčenje z arabskimi številkami (1, 2, 3 …), ki se nadaljuje vse
+do zadnje strani VIROV IN LITERATURE, na kateri je naveden seznam uporabljenih virov
+oziroma citiranih del. Strani I in 1 naj bosta na lihi strani v PDF dokumentu.
+Besedilo v glavi (pagini vivi) je sredinsko poravnano v velikosti 8 pik in vsebuje naslednje
+podatke:
+Priimek, Začetnica imena. Leto. Naslov zaključnega dela.
+2.2.5 Poglavja
+Vsako glavno poglavje (poglavje 1. reda) se začne na novi strani, levo poravnano, zapisano
+z velikimi črkami in v krepkem slogu, pri čemer za številko poglavja ni pike. Razmik med
+besedilom in naslovom novega poglavja je 12 pik (pt).
+Vsako poglavje je lahko razdeljeno na podpoglavja. Številčimo poglavja do 3. reda. Ko
+številčimo poglavja, uporabljamo arabske številke, pri čemer rede ločimo s pikami (na primer:
+1.2 Naslov poglavja drugega reda ali pa 1.3.5 Naslov poglavja tretjega reda). Naslovi poglavij
+so levo poravnani. Naslovi poglavij prvega reda so zapisani z velikimi tiskanimi črkami, ostali
+pa z malimi tiskanimi črkami, vsi v skladu s pravopisnimi pravili ter v krepki pisavi. Naslovi do
+vključno tretjega reda imajo zamik levo 0 cm, viseče 1,2 cm. Primer oblike poglavij je
+prikazan spodaj:
+Primer:
+1 NASLOV POGLAVJA PRVEGA REDA
+1.1 Naslov poglavja drugega reda
+1.1.1 Naslov poglavja tretjega reda
+2.2.6 Velikost, vrsta pisave in poravnava za različne namene uporabe
+Velikost, vrsta pisave, postavitev in namen uporabe v posameznih delih zaključnega dela so
+predstavljeni v preglednici 1.
+Preglednica 1: Velikost, vrsta in poravnava pisave za različne namene uporabe.
+Velikost
+pisave Namen uporabe Vrsta pisave Poravnava
+14 POGLAVJA
+PRVEGA REDA VELIKE TISKANE ČRKE, krepko leva
+11 Poglavja drugega in
+tretjega reda
+Male tiskane črke (upoštevamo rabo
+velike začetnice), krepko leva
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+4
+Velikost
+pisave Namen uporabe Vrsta pisave Poravnava
+11 Navadno besedilo Male tiskane črke (upoštevamo rabo
+velike začetnice) leva
+min. 8,
+maks 11 Preglednice Male tiskane črke (upoštevamo rabo velike začetnice) Preglednica levo
+poravnana
+11 Opis/Naslov
+preglednice
+Male tiskane črke (upoštevamo rabo
+velike začetnice, zaključimo s piko) levo
+min. 8, maks
+11 Slike Male tiskane črke (upoštevamo rabo velike začetnice) Pod sliko, levo
+11 Opis/Naslov slike Male tiskane črke (upoštevamo rabo
+velike začetnice, zaključimo s piko) levo
+11 Enačbe
+Števila, funkcije, oklepaje, enote in
+besedilne opise v matematičnih izrazih
+zapišemo s pokončnimi
+nepoudarjenimi simboli,
+oznake spremenljivk zapišemo ležeče
+s črkami latinske ali grške abecede,
+oznake za matrike in vektorje
+zapišemo s poudarjenimi pokončnimi
+črkami.
+leva,
+priporočen 1
+cm razmika
+med robom in
+enačbo
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+5
+3 OBVEZNA OBLIKA
+Zaključno delo se začne z naslovnico, katere predpisana oblika je del Predloge za zaključna
+dela UL FGG.
+Nato sledijo uvodne strani, oštevilčene z velikimi rimskimi številkami. Poglavja imajo obliko
+poglavij 1. reda. Oblika le-teh je razvidna iz predloge. Uvodne strani sestavljajo:
+- zahvalo (neobvezno),
+- bibliografsko-dokumentacijsko stran,
+- izvleček in ključne besede v angleškem jeziku,
+- kazalo vsebine,
+- kazalo slik (po potrebi),
+- kazalo preglednic (po potrebi),
+- seznam prilog (po potrebi),
+- okrajšave in simbole (po potrebi).
+Sledi vsebina zaključnega dela, ki je opisana v 4. poglavju teh navodil.
+3.1 Izvleček in ključne besede
+Izvleček v slovenskem jeziku obsega največ 250 besed ter zgoščeno in natančno povzema
+glavno temo, naravo obravnavanega problema, namen zaključnega dela, uporabljene
+metode reševanja, ključne ugotovitve, sklepe in predloge. Angleški izvleček je prevod
+slovenskega izvlečka, pri čemer število besed ni omejeno.
+Ključne besede so besede ali besedne zveze, ki označujejo glavne tematike, obravnavane
+v zaključnem delu. Navedemo od štiri do največ sedem posameznih pojmov, med seboj
+ločenih z vejicami. Ključne besede so napisane z malimi tiskanimi črkami. Na koncu
+seznama ključnih besed ni pike.
+3.2 Preglednice in slike
+V zaključnem delu slike in preglednice omenimo v besedilu in se nanje smiselno sklicujemo.
+Vsaka preglednica ali slika mora biti označena z naslovom, ki mu sledi navedba vira v
+oklepaju, zapisana v skladu s pravili za navajanje virov. Naslov se zaključi s piko.
+Če je preglednica ali slika (npr. graf, grafikon, načrt ipd.) avtorsko delo študenta, podatka o
+avtorstvu ne navajamo. Vso uporabljeno literaturo in druge vire (slike, preglednice) vključimo
+v poglavje VIRI IN LITERATURA in jih navedemo v skladu s pravili za navajanje virov.
+Slike in preglednice številčimo zaporedno od začetka dokumenta; primer je prikazan na sliki
+1. Številki dodamo dvopičje, nato pa naslov, ki ga začnemo z veliko začetnico in zaključimo s
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+6
+piko. Če element vsebuje vir, ga navedemo pred končnim ločilom, tako kot v tekočem
+besedilu. Če je slika vaše avtorsko delo, potem zapis o viru ni potreben.
+Slika 1: Primer slike.
+3.2.1 Preglednice
+Naslov preglednice, ki vključuje zaporedno številko in celotno besedilo, pišemo nad
+preglednico, levo poravnano, z velikostjo pisave 11 pik. Vsebina preglednice je lahko v
+manjši pisavi kot glavno besedilo, a z velikostjo vsaj 8 pik. Tudi same preglednice naj bodo
+levo poravnane.
+Vsaka preglednica mora biti ustrezno opremljena – vključevati mora enote in vse druge
+informacije, potrebne za razumevanje brez dodatnega branja besedila zaključnega dela.
+Merske enote navedemo v naslovni vrstici in jih zapišemo v oglatih oklepajih.
+Spodaj je prikazan primer preglednice.
+Preglednica 2: Realni indeksi vrednosti opravljenih gradbenih del, Slovenija (Podatki o
+indeksu vrednosti opravljenih gradbenih del, 2025).
+marec 2025
+februar 2025
+marec 2025
+marec 2024
+sprememba [%]
+Gradbeništvo –4,0 –11,7
+Gradnja stavb –7,9 –9,7
+Gradnja inženirskih objektov –3,7 –20,5
+Specializirana gradbena dela –1,1 –1,8
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+7
+3.2.2 Slike
+Med slike štejemo grafikone, grafe, fotografije, risbe, načrte, zemljevide, mape oziroma
+katero koli drugo obliko ilustracije. V zaključnem delu jih poravnamo na sredino strani.
+Naslov slike zapišemo levo poravnano pod sliko (slika 2).
+Pri uporabi slik s spletnih strani obvezno preverimo avtorske pravice in pogoje uporabe.
+Na izvorni spletni strani slike poiščemo podatke o avtorju in licenci (npr. Creative Commons,
+CC0 ali javna domena) ter preverimo, ali licenca dovoljuje uporabo slike za naš namen in
+pod kakšnimi pogoji. Če licenca ali pogoji uporabe niso jasno navedeni,
+predpostavljamo, da slike ni dovoljeno uporabiti!
+Primeri slik, navedenih po APA 7
+Slika 2: Primer slike, pridobljene s spletne strani (KoeleWijn, 2025).
+Navedba v virih po APA 7:
+KoeleWijn, J. (2025, januar 21). Best Crane Photos. Pexels.
+https://www.pexels.com/search/crane/
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+8
+Slika 3: Primer slike, ki je v javni domeni in ni zahtevana objava avtorstva, lahko pa vseeno
+vključimo avtorja (Griffin, b. d.)
+Navedba v virih po APA 7:
+Griffin, P. (b. d.). Land Surveyor’s Equipment. Public Domain Pictures. Pridobljeno 19.
+oktober 2026, s https://www.publicdomainpictures.net/en/view-
+image.php?image=18547&picture=land-surveyor-s-equipment
+Slika 4: Primer slike, pridobljene iz tiskanega vira (Jarc, 2013, str. 12).
+Navedba v virih po APA 7:
+Jarc, G. (2013). Podpora nadzornega sistema predelave odvečnega blata čistilnih naprav v
+trdno gorivo [Diplomska naloga]. Univerza v Ljubljani, Fakulteta za gradbeništvo in
+geodezijo.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+9
+Primeri slik, navedenih po IEEE
+Slika 5: Primer slike, pridobljene s spletne strani [1].
+Navedba v virih po IEEE:
+[1] J. KoeleWijn, »Best Crane Photos«, Pexels. Pridobljeno: 11. oktober 2026. [Na
+spletu]. Dostopno na: https://www.pexels.com/search/crane/
+Slika 6: Primer slike, ki je v javni domeni in ni zahtevana objava avtorstva, lahko pa vseeno
+vključimo avtorja [2].
+Navedba v virih po IEEE:
+[2] P. Griffin, »Land Surveyor’s Equipment«, Public Domain Pictures. Pridobljeno: 19.
+oktober 2026. [Na spletu]. Dostopno na:
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+10
+https://www.publicdomainpictures.net/en/view-image.php?image=18547&picture=land-
+surveyor-s-equipment
+Slika 7: Primer slike, pridobljene iz tiskanega vira [3].
+Navedba v virih po IEEE:
+[3] G. Jarc, »Podpora nadzornega sistema predelave odvečnega blata čistilnih naprav v
+trdno gorivo«, Diplomska naloga, Univerza v Ljubljani, Fakulteta za gradbeništvo in
+geodezijo, 2013.
+3.3 Enačbe
+Oštevilčene ali neoštevilčene enačbe pišemo v samostojnih vrsticah, poravnane so na levi
+rob z odmikom 1 cm. Če je enačba oštevilčena, mora biti številka enačbe zapisana v okroglih
+oklepajih in poravnana na desni rob. Tudi v besedilu pri sklicevanju na enačbe dosledno
+uporabljamo navedbo v okroglih oklepajih.
+Osnovna pravila za pisanje enačb so:
+- za enačbe, ki so zapisane v programu Word, uporabljamo pisavo Cambria Math,
+- števila, funkcije, oklepaje, enote in besedilne opise v matematičnih izrazih zapišemo s
+pokončnimi nepoudarjenimi simboli,
+- oznake spremenljivk zapišemo ležeče s črkami latinske ali grške abecede,
+- oznake za matrike in vektorje zapišemo s poudarjenimi pokončnimi črkami.
+Primer:
+𝑠 = 𝑣 ⋅ 𝑡 (1)
+3.4 Opombe pod črto
+Opombe uporabljamo za vsebinska pojasnila, če le-ta ne sodijo v osnovno besedilo, so pa z
+vidika celote pomembna in služijo za dodatne utemeljitve problema. Sem sodijo tudi citati v
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+11
+izvirnem jeziku, če smo v besedilu uporabili prevod. Številčenje opomb teče skozi celotno
+besedilo in jih pišemo pod črto. Velikost pisave je 8 pik, brez razmika med vrsticami.
+3.5 Priloge
+V prilogah zajamemo informacije, ki so pomembne za celovit prikaz, vendar bi lahko z
+odvračanjem pozornosti od glavne teme motile potek sporočila zaključnega dela. V prilogah
+lahko vključimo anketne vprašalnike, izpise statistične obdelave podatkov, tehnične načrte,
+skice, zemljevide, tabele z meritvami in drugo dodatno gradivo. Na nekatere rezultate se
+lahko sklicujemo tudi v samem besedilu zaključnega dela (npr. glej Prilogo A). Priloge v
+naslovu označimo z velikimi tiskanimi črkami: A, B, C, D itd. Prilog ne navajamo v kazalu
+vsebine, temveč v seznamu prilog.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+12
+4 SESTAVNI DELI ZAKLJUČNEGA DELA
+Zaključno delo pišemo v prvi osebi množine (npr. ugotovili smo, razvili smo, izdelali smo).
+4.1 Uvod
+Prvo poglavje zaključnega dela je uvod, ki praviloma obsega:
+- opredelitev teme, problema in raziskovalna vprašanja,
+- namen in cilje zaključnega dela,
+- teoretična izhodišča in pregled dosedanjih raziskav (predstavimo teoretično podlago in
+pregledane vire, ki so ključni za zaključno delo, se do njih opredelimo in poudarimo
+tiste vidike, ki se tičejo raziskovane teme),
+- kratko opisano zgradbo celotnega dela.
+Opredelitev problema ima ključno vlogo pri pisanju zaključnega dela, saj mora bralcem
+podati jasno sliko o raziskovanem problemu. Ustrezno opredeljen problem in predmet
+raziskovanja predstavljata osnovo za oblikovanje namena, ciljev, raziskovalnega vprašanja
+in/ali hipotez zaključnega dela. V okviru opisa problema predstavimo tudi argumente, s
+katerimi utemeljimo pomen dela ter pojasnimo pričakovani doprinos dela na področju
+gradbeništva, geodezije, okoljskega inženirstva ali širše družbe. Pri opisu problema moramo
+upoštevati logičen vrstni red, da zagotovimo smiselni prikaz problematike.
+4.2 Osrednji del
+Osrednji del oz. jedro zaključnega dela je smiselno razdeljeno na poglavja. V osrednjem delu
+je bistveno, da preko poglavij in podpoglavij predstavljamo podatke urejeno in smiselno, jih
+analiziramo, povezujemo, kritično vrednotimo, interpretiramo ter vključujemo lastne zamisli in
+komentarje.
+Pregled stanja (ki je lahko tudi del uvoda) zajema predstavitev obstoječih virov in raziskav ter
+dosežkov drugih avtorjev, ki predstavljajo izhodišče za nadaljnje raziskave ali so neposredno
+povezani s temo zaključnega dela. V tem delu primerjamo obstoječe raziskave, ki so bile že
+opravljene na tem področju. Na koncu povzamemo, zakaj je pomembno raziskovati izbrani
+problem in kakšen je prispevek naše raziskave k že obstoječemu znanju in praksam v
+gradbeništvu, geodeziji ali okoljskem inženirstvu.
+Osrednji del vsebuje podroben opis obravnavanega problema in predstavitev izbranih metod
+dela. Natančno opišemo postopek raziskave, praktično izvedbo ali uporabo modelov in
+morebitne izzive, s katerimi smo se srečali. Če naštevamo v alinejah, naj se vsak sklop alinej
+obvezno začne z uvodnim stavkom.
+Rezultati so najpomembnejši del zaključnega dela, saj vsebujejo izsledke raziskave. V tem
+poglavju jasno in natančno predstavimo ključne rezultate v pretekliku ter po logičnem
+zaporedju, ne nujno po časovnem poteku raziskave.
+Razprava je namenjena interpretaciji rezultatov in njihovi primerjavi s teoretičnimi osnovami,
+predstavljenimi v jedru zaključnega dela. V tem delu ne uvajamo novih teoretičnih izhodišč ali
+dodatnih rezultatov, temveč izpostavimo ključne ugotovitve ter morebitna odprta vprašanja, ki
+bi lahko vodila v nadaljnje raziskave.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+13
+4.3 Zaključek
+Zaključek je pomemben del, kjer povzamemo ključne ugotovitve raziskave in ovrednotimo
+dosežene cilje. V njem ne smemo uvajati novih informacij, temveč le strnemo bistvena
+spoznanja, ki smo jih pridobili skozi raziskavo. V zaključek običajno vključimo naslednje
+elemente:
+- povzetek ključnih ugotovitev – jedrnato predstavimo glavne rezultate raziskave in
+odgovorimo na raziskovalno vprašanje ali hipoteze,
+- povezavo z zastavljenimi cilji – ocenimo, ali smo dosegli zastavljene cilje in kako se
+rezultati ujemajo z našimi pričakovanji,
+- prispevek raziskave – izpostavimo, kakšen je doprinos raziskave k strokovnemu
+področju (npr. gradbeništvu), kakšno praktično vrednost ima in kako jo lahko uporabimo
+v realnem okolju,
+- omejitve raziskave – navedemo morebitne omejitve, s katerimi smo se soočali med
+raziskovanjem (npr. omejen vzorec podatkov, metodološke omejitve, dostopnost virov),
+- priporočila za nadaljnje raziskave – predlagamo smeri za prihodnje raziskave ali
+izboljšave na obravnavanem področju.
+Zaključek mora biti jedrnat, jasen in logično povezan s celotnim delom. Z njim zaključimo
+raziskavo in bralcu podamo končno misel o njenem pomenu in uporabnosti.
+Zaključku sledi neoštevilčeno poglavje z viri in literaturo.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+14
+VIRI IN LITERATURA
+To poglavje vključimo v kazalo vsebine, vendar ga ne številčimo. Vse vire, ki so navedeni v
+seznamu virov, moramo vsaj enkrat povzeti ali citirati v besedilu zaključnega dela.
+Za navajanje virov uporabljamo enega od dveh načinov: APA 7 ali IEEE.
+Pri načinu APA 7 vire v seznamu razvrstimo po abecednem vrstnem redu priimkov avtorjev
+oz. naslovov del, če avtor dela ni znan. Besedilo v seznamu citiranih virov je levostransko
+viseče poravnano. Pred njih ne dodajamo oznak za naštevanje (ang. bullets), temveč jih
+navajamo kot nove odstavke, pri čemer je druga vrstica zaradi preglednosti pomaknjena
+nekoliko bolj v desno oz. naredimo viseči zamik odstavka.
+Pri načinu IEEE vire v besedilu navajamo z zaporednimi številkami v oglatih oklepajih, npr.
+[1]. Za vstavljanje navedb in pripravo seznama virov lahko uporabimo Zotero ali Mendeley, ki
+vire samodejno oštevilčita in jih v seznamu virov razvrstita po vrstnem redu njihovega prvega
+pojavljanja v besedilu. Tako je vsak vir v besedilu povezan z ustrezno zaporedno številko v
+seznamu virov.
+Če je le mogoče, preverimo in uporabimo prvotni (primarni) vir. Ko to ni mogoče ali smiselno,
+moramo natančno navesti tudi stran(i) v sekundarnem viru, kjer je povzet ali citiran prvotni
+vir.
+Pri izdelavi zaključnega dela uporabljamo verodostojne in po možnosti novejše vire, zlasti pri
+statističnih podatkih, kjer je pomembno upoštevati najnovejše dostopne informacije. Viri
+morajo izhajati iz strokovnih publikacij in uradnih spletnih strani. Pri iskanju relevantnih virov
+si pomagamo z bazami, kot so WoS, Scopus, Google Scholar.
+Neprimerna za strokovno rabo so gradiva, kot so študentski zapiski s predavanj in vsebine s
+portalov za medvrstniško deljenje študijskih gradiv (npr. studentski.net) ali nestrokovne
+enciklopedije (npr. Wikipedia).
+Kaj je citiranje virov?
+Poznamo dve vrsti citiranja, in sicer:
+- neposredno – dobesedno navajamo besede avtorja
+- posredno – navajamo izvirni vir, tako da ideje iz njega povzamemo s svojimi besedami.
+Neposredno oz. dobesedno citiranje vira je natančen prepis izvirnega besedila, kjer od
+besede do besede navajamo besedilo drugega avtorja. Dobesedni citat (navedek) označimo
+z narekovaji in ga ne smemo spreminjati (če uporabimo le del, manjkajoči del nadomestimo s
+tremi pikami). Za dobesednim citatom v okroglem oklepaju navedemo avtorja oz. avtorje, leto
+izida vira in številko strani, na kateri je bil citat objavljen. Če se citat tudi v izvirniku konča s
+piko, to piko postavimo pred končni narekovaj. V tem primeru za navedbo vira pike ne
+dodajamo.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+15
+Primer neposrednega navajanja po APA 7:
+»Predori zmanjšajo posege v naravne habitate, skrajšajo potovalne razdalje in s tem dolžino
+zgrajenih prometnic. Sočasno pa se za gradnjo predorov porabi veliko materialov, predvsem
+betona. Tako je pomembna preudarna izbira načina gradnje predorov in materialov, ki jih
+uporabimo.« (Rupnik, 2024, str. 13)
+Tudi pri posrednem citiranju literature, torej povzemanju, kjer izvirno besedilo zapišemo z
+lastnimi besedami (tj. na novo predstavimo, razložimo oziroma razjasnimo že obravnavano
+tematiko), je treba na ustreznem mestu natančno navesti vir povzetega besedila. Za
+navedkom v okroglem oklepaju navedemo avtorja oziroma avtorje, leto izida citiranega vira in
+številko strani, na kateri je bil navedek objavljen. V tem primeru piko postavimo za oklepajem
+z navedbo vira.
+Primer posrednega navajanja po APA 7:
+Predori zmanjšujejo vpliv na okolje in krajšajo poti, a zahtevajo veliko betona, zato je
+pomembna premišljena izbira gradnje in materialov (Rupnik, 2024, str. 13).
+Navedba v virih po APA 7:
+Rupnik, A. (2024). Geotehnika v prometnem inženirstvu—Trajnostne rešitve [Diplomsko
+delo]. Univerza v Ljubljani, Fakulteta za gradbeništvo in geodezijo.
+Primer neposrednega navajanja po IEEE:
+»Predori zmanjšajo posege v naravne habitate, skrajšajo potovalne razdalje in s tem dolžino
+zgrajenih prometnic. Sočasno pa se za gradnjo predorov porabi veliko materialov, predvsem
+betona. Tako je pomembna preudarna izbira načina gradnje predorov in materialov, ki jih
+uporabimo.« [4, str. 13]
+Primer posrednega navajanja po IEEE:
+Predori zmanjšujejo vpliv na okolje in krajšajo poti, a zahtevajo veliko betona, zato je
+pomembna premišljena izbira gradnje in materialov [4, str. 13].
+Navedba v virih po IEEE:
+[4] A. Rupnik, »Geotehnika v prometnem inženirstvu - trajnostne rešitve«, Diplomsko
+delo, Univerza v Ljubljani, Fakulteta za gradbeništvo in geodezijo, 2024.
+Posebnosti pri navajanju virov
+- če isti avtor (ali skupina avtorjev) v istem letu izda več del, letnici dodamo črke a, b, c;
+enako storimo tudi v seznamu virov (npr. Mikoš, 2004a, 2004b),
+- če je avtor vira državna organizacija, lahko pri citiranju po standardu APA 7 od druge
+navedbe dalje v besedilu uporabljamo kratico organizacije, če smo jo ob prvi navedbi
+zapisali skupaj s polnim imenom. V seznamu virov ime organizacije vedno zapišemo
+v celoti in s kratico v okroglem oklepaju, npr. Geodetska uprava Republike Slovenije
+(GURS),
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+16
+- povezavo na spletno stran zapišemo kot aktivno povezavo, vendar mora biti
+oblikovana z običajno črno pisavo in brez podčrtavanja,
+- pred oddajo zaključnega dela v tehnični pregled preverimo, ali so vse navedene
+spletne povezave še vedno delujoče,
+- pri navajanju virov preverimo leto objave, saj letnica avtorskih pravic (©) ni nujno
+enaka letu objave,
+- e-vire navajamo na enak način kot tiskane, le da pri njih na koncu dodamo povezavo
+na spletno stran (URL ali DOI),
+- če v viru ni navedenega leta oz. datuma izida/objave vira, ta podatek nadomestimo s
+kratico b. d., ki pomeni »brez datuma«, če vir ni javno dostopen (npr. interni načrti,
+pogodbe ali poročila podjetja) oziroma je dostop do njega omejen (npr. gradivo v
+spletni učilnici ali gradivo, zaščiteno z geslom), to ustrezno označimo v bibliografski
+navedbi. Oznako gradiva zapišemo v oglatem oklepaju za naslovom [interno gradivo],
+ali [interno gradivo v spletni učilnici].
+- osebno komunikacijo (npr. intervju, pogovor, e-pošta, sporočilo prek družbenega
+omrežja …) s strokovnjakom z določenega področja v besedilu navedemo s priimkom
+in začetnico imena osebe, s katero smo komunicirali, in datumom komunikacije, v
+seznam virov pa je ne vključimo (npr. Može, P., osebna komunikacija, 10. 1. 2025).
+Priporočljivo je, da avtorja osebne komunikacije prosimo za dovoljenje za citiranje.
+Kopijo citiranega vira, pridobljenega v pisni obliki, shranimo.
+- v primeru, da pri pisanju dela uporabimo generativno orodje umetne inteligence,
+moramo slediti smernicam za uporabo umetne inteligence, ki jih je izdala Univerza v
+Ljubljani in so dostopne na spletni strani.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+A-1
+PRILOGA A: DODATNA NAVODILA ZA PISANJE DOKTORSKE
+DISERTACIJE
+Ključne zahteve za pripravo zaključnih del na doktorskem študiju Grajeno okolje so:
+1. Dvostransko oblikovanje
+Robovi strani naj bodo:
+- 2,5 cm zgoraj in spodaj,
+- 3 cm na notranji strani lista,
+- 2 cm na zunanji strani lista.
+2. Glava strani
+Poravnava glave strani je leva oziroma desna glede na liho oziroma sodo številko
+strani. Postavitev mora omogočati levo/desno poravnavo glede na liho/sodo
+zaporedno številko strani (primerno za tisk).
+3. Naslovnica doktorske disertacije
+Naslovnica doktorske disertacije je del predloge za pisanje doktorske disertacije.
+4. Izjava o avtorstvu
+Izjavo o avtorstvu, ki jo je obvezno priložiti doktorski disertaciji samo v tiskani obliki,
+za naslovnico dobi študent v Referatu za doktorski študij UL FGG.
+5. Številčenje enačb, slik in preglednic
+Enačbe, slike in preglednice so lahko številčene po sistemu poglavje.številka (npr. 3.
+poglavje in 5. enačba v 3. poglavju: En. 3. 5). To priporočamo predvsem v primerih,
+ko je teh elementov v nalogi veliko.
+6. Možnost vključitve posameznih strani večjega formata
+Možno je vključiti posamezne strani večjega formata (npr. A3 za načrte), ob
+ohranjanju zaporedja strani, ustreznega številčenja in glave strani.
+7. Tipografska skladnost zapisanih besedil in enačb
+V dokumentu naj bo zagotovljena čim boljša tipografska skladnost med besedilom,
+besedilom na slikah in enačbami.
+8. Platnica in hrbet doktorske disertacije
+Platnica vezane doktorske disertacije je enaka naslovnici doktorske disertacije kot
+prikazuje slika 8.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+A-2
+Na hrbtu vezane doktorske disertacije morajo biti navedeni PRIIMEK, IME in LETO, (z
+velikimi tiskanimi črkami) kot je prikazano na sliki 9.
+Slika 8: Platnica doktorske disertacije.
+Slika 9: Hrbet doktorske disertacije.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+B-1
+PRILOGA B: PISANJE DOKTORSKE DISERTACIJE IZ ČLANKOV
+Doktorska disertacija je lahko sestavljena iz kandidatovih člankov s področja disertacije, ki so
+bili objavljeni ali sprejeti v objavo v revijah, ki jih indeksirajo SCI, SSCI ali A&CI.
+Študent, ki bo pisal doktorsko disertacijo v obliki člankov, mora od založnikov, na katere je
+predhodno izključno prenesel materialne avtorske pravice na člankih, pridobiti soglasja za
+vključitev člankov v tiskano in elektronsko obliko disertacije, ki bo objavljena v Digitalnem
+repozitoriju UL (RUL). Potrdila založnikov priloži dokumentaciji, poslani v Referat za študijske
+zadeve. Če so besedila objavljena v odprtem dostopu, potrdila niso potrebna!
+NASLOV PRVEGA ZNANSTVENEGA ČLANKA V SLOVENSKEM
+JEZIKU
+Podatke o članku navedemo v skladu s spodnjim primerom. Sledi izvleček v slovenščini.
+Primer članka:
+Kočman P. idr. (2025). A simple beam-like finite element model for the analysis of concrete
+beams prestressed with unbonded tendons. Computers & Structures, 107894, 316.
+https://doi.org/10.1016/j.compstruc.2025.107894
+Originalne članke vstavimo v besedilo kot priloge. Razširjeni povzetek mora na pregleden
+način izpostaviti povezanost članka s temo doktorske disertacije.
+
+UL FGG. 2026. Navodila za pisanje zaključnih del na UL FGG.
+B-2

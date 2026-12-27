@@ -1,7 +1,7 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { slozi, zamijeni, dopuniDnevnik, PROVJERIO } from '../scripts/svijet/profili-core.mts';
-import { cjeline, ispravi, nadiCitat, pokrivaVrstu, uskladi, vrstaDokumenta, ucitajPotvrdu, type Izvor, type Potvrda, type Zapis } from '../scripts/svijet/izvori.mts';
+import { cjelineTeksta, ispravi, jeTekst, nadiCitat, pokrivaVrstu, slozenTekst, snimka, uskladi, vrstaDokumenta, ucitajPotvrdu, type Izvor, type Potvrda, type Zapis } from '../scripts/svijet/izvori.mts';
 import catalog from '../data/catalog/svijet-catalog.json';
 import departments from '../data/profiles/svijet-departments.json';
 import drafts from '../data/profiles/svijet-ba/drafts/svijet-ba.json';
@@ -141,16 +141,27 @@ describe('zapisani podaci za Bosnu i Hercegovinu', () => {
     expect((departments as Obj[]).filter((d) => !ids.has(d.unitId))).toEqual([]);
   });
 
-  it('uzorak bodovanih citata doslovno stoji u registriranoj snimci', async () => {
+  it('svaki bodovani citat doslovno stoji u tekstu izvora, a sluzbena datoteka se ne cuva u repou', async () => {
     const registar = JSON.parse(readFileSync('data/sources/source-registry.json', 'utf8')) as Izvor[];
     const po = new Map(registar.map((s) => [s.id, s]));
-    const uzorak = [...new Map(unosi.filter((e) => e.scored).map((e) => [e.sourceId, e])).values()]
-      .filter((e) => po.get(e.sourceId)?.snapshotPath.endsWith('.docx'));
-    expect(uzorak.length).toBeGreaterThan(5);
-    for (const e of uzorak) {
-      const dijelovi = await cjeline(new Uint8Array(readFileSync(po.get(e.sourceId)!.snapshotPath)), 'docx');
-      expect(nadiCitat(dijelovi, e.quote), `${e.profil}/${e.checkId}`).toBeGreaterThan(0);
-    }
+    const strani = registar.filter((s) => s.snapshotPath?.startsWith('data/sources/svijet-'));
+    expect(strani.length).toBeGreaterThan(300);
+    expect(strani.filter((s) => !jeTekst(s.snapshotPath) || !/^[a-f0-9]{64}$/.test(s.original?.hash ?? '')).map((s) => s.id)).toEqual([]);
+    const mape = readdirSync('data/sources').filter((m) => m.startsWith('svijet-'));
+    const datoteke = mape.flatMap((m) => readdirSync(`data/sources/${m}`).map((d) => `data/sources/${m}/${d}`));
+    expect(datoteke.sort()).toEqual(strani.map((s) => s.snapshotPath).sort());
+    const krivo: string[] = [];
+    for (const s of strani) if ((await snimka('.', s)).hash !== s.snapshotHash) krivo.push(s.id);
+    for (const e of unosi.filter((x) => x.scored)) if (!nadiCitat((await snimka('.', po.get(e.sourceId)!)).dijelovi, e.quote)) krivo.push(`${e.profil}/${e.checkId}`);
+    expect(krivo).toEqual([]);
+  });
+
+  it('tekst dokumenta cuva cjeline, pa stranica citata ostaje ista', () => {
+    const stranice = ['Naslov\r\nUvod', '', 'Font: Arial, veličina 12\f'];
+    const natrag = cjelineTeksta(slozenTekst(stranice));
+    expect(natrag).toHaveLength(3);
+    expect(nadiCitat(natrag, 'Font: Arial, veličina 12')).toBe(3);
+    expect(nadiCitat(natrag, 'Font: Arial, veličina 11')).toBe(0);
   });
 
   it('nijedan ispravak nije zastario', () => {
