@@ -1,7 +1,10 @@
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { dodaj, konkretnihPodataka, neskladCitata, odlomci, odziv, zaCitanje, type Procitano } from '../scripts/svijet/citanje.mts';
 import { cjeline, imaVrste } from '../scripts/svijet/izvori.mts';
+import { izmjeriKrugove, ogledniDokumenti } from '../scripts/svijet/mjerilo.mts';
 import { jezikZemlje } from '../discovery/svijet/jezik.mjs';
 
 const popis = { ustanove: [{ naziv: 'Sveuciliste A', sastavnice: [{ id: 'xx-a-sve', naziv: 'Sveuciliste A' }, { id: 'xx-a-pravo', naziv: 'Pravo' }] }] };
@@ -64,6 +67,39 @@ describe('slaganje potvrde', () => {
 });
 
 describe('zemlja prije objave', () => {
+  it('samo neovisne upute s oblikovanjem dopunjuju vlastiti popis, bez dvostrukog brojanja', () => {
+    const vlastiti = [{ url: 'https://a.example/1' }, { url: 'https://a.example/2' }];
+    const uputa = { ...vlastiti[0]!, oblikovanje: true, sha: 'a'.repeat(24) };
+    const postupak = { url: 'https://a.example/3', oblikovanje: false };
+    const fakulteti = [{ upute: [postupak, uputa] }, {}, { upute: [uputa, { url: 'https://a.example/4' }] }];
+    expect(ogledniDokumenti(vlastiti, fakulteti)).toEqual([uputa, vlastiti[1]]);
+  });
+  it('prag mjeri samo vazeca potvrdena izdanja zemlje, s OCR-om istog kruga', () => {
+    const mapa = mkdtempSync(join(tmpdir(), 'zemlja-'));
+    const drugi = mkdtempSync(join(tmpdir(), 'zemlja-'));
+    try {
+      const zapisi = (dir: string, ime: string, redci: unknown[]) =>
+        writeFileSync(join(dir, ime + '.jsonl'), redci.map((r) => JSON.stringify(r)).join('\n'));
+      const svi = ['upute', 'mozda', 'sken', 'sken', 'vanjsko', 'upute', 'upute'].map((presuda, i) =>
+        ({ url: `https://a.example/${i}`, ustanova: i === 6 ? 'yy-a' : 'xx-a', presuda, sha: String(i).repeat(24) }));
+      zapisi(mapa, 'upute', svi);
+      zapisi(mapa, 'vazece', svi.filter((_, i) => i !== 5));
+      zapisi(drugi, 'upute', []);
+      zapisi(drugi, 'vazece', []);
+      const ocr = (i: number, presuda: string) => ({ sha256: String(i).repeat(64), presuda });
+      zapisi(drugi, 'ocr', [ocr(3, 'upute')]);
+      const izmjeri = () => izmjeriKrugove('xx', [mapa, drugi], svi);
+      expect(izmjeri().mjera.nadeno).toBe(2);
+      zapisi(mapa, 'ocr', [ocr(2, 'mozda'), ocr(3, 'ne')]);
+      const { nalazi, mjera } = izmjeri();
+      expect(mjera).toEqual({ nadeno: 3, propusteno: svi.slice(3).map((d) => d.url) });
+      expect(nalazi).toEqual(svi.slice(0, 5));
+      zapisi(mapa, 'vazece', []);
+      expect(izmjeri().mjera.nadeno).toBe(0);
+    } finally {
+      for (const dir of [mapa, drugi]) rmSync(dir, { recursive: true, force: true });
+    }
+  });
   it('selidbu domene priznaje po otisku sadrzaja, a ne samo po istom imenu', () => {
     const sha = '0123456789abcdef01234567';
     const url = 'https://a.example/x/Upute%20za%20zavrsni%20rad.pdf';

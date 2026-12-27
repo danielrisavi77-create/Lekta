@@ -26,9 +26,16 @@ export function potvrdeniNalazi(upute, ocr) {
     (x.presuda === 'sken' && x.sha && procitano.some((z) => z.sha256?.startsWith(x.sha))));
 }
 
-export function nalaziKruga(mapa, obvezanOcr = true) {
+/** Zadrzi i neprocitane skenove za naknadni OCR, ali ih ne broj u odziv. */
+export function izdanjaKruga(mapa, obvezanOcr = true) {
+  const vazeci = izdanja(mapa);
   const put = join(mapa, 'ocr.jsonl');
-  return potvrdeniNalazi(izdanja(mapa), obvezanOcr || existsSync(put) ? jsonl(put) : []);
+  const potvrdeni = potvrdeniNalazi(vazeci, obvezanOcr || existsSync(put) ? jsonl(put) : []);
+  return { vazeci, potvrdeni };
+}
+
+export function nalaziKruga(mapa, obvezanOcr = true) {
+  return izdanjaKruga(mapa, obvezanOcr).potvrdeni;
 }
 
 /** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru. */
