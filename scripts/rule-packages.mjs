@@ -97,12 +97,25 @@ export function allProfileIds(lektaDir) {
   return [...new Set(listDrafts(lektaDir).flatMap((d) => Object.keys(d.profiles)))].sort();
 }
 
+const REGISTRY_CACHE = new Map();
+
+/** `sourceId -> snapshotPath` (prvi zapis); registar ima vise MB, pa se cita jednom po izmjeni, a ne po izvoru. */
+function snapshotPaths(registryFile) {
+  const st = statSync(registryFile);
+  const key = `${st.size}\0${st.mtimeMs}`;
+  const hit = REGISTRY_CACHE.get(registryFile);
+  if (hit?.key === key) return hit.paths;
+  const paths = new Map();
+  for (const r of JSON.parse(readFileSync(registryFile, 'utf8'))) if (!paths.has(r.id)) paths.set(r.id, r.snapshotPath);
+  REGISTRY_CACHE.set(registryFile, { key, paths });
+  return paths;
+}
+
 /** Putanja (od korijena Lekte) izvornog dokumenta `sourceId`: snapshot iz registra, inace ime datoteke. */
 export function findSource(lektaDir, sourceId) {
   const registryFile = join(lektaDir, 'data', 'sources', 'source-registry.json');
   if (existsSync(registryFile)) {
-    const registry = JSON.parse(readFileSync(registryFile, 'utf8'));
-    const snapshot = registry.find((r) => r.id === sourceId)?.snapshotPath;
+    const snapshot = snapshotPaths(registryFile).get(sourceId);
     if (typeof snapshot === 'string' && existsSync(join(lektaDir, snapshot))) return snapshot;
   }
   const root = join(lektaDir, 'data', 'sources');
