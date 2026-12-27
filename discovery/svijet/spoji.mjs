@@ -13,11 +13,20 @@ import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/
 import { createFetcher } from '../../scripts/source-watch/fetcher.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { fileMightNamePerson } from '../../scripts/source-watch/text.mjs';
-import { jePravilo, sastaviPojmove } from './pojmovi.mjs';
+import { cistiNaziv } from './jedinice.mjs';
+import { imaIme } from './osobe.mjs';
+import { jePravilo, sastaviPojmove, svedi } from './pojmovi.mjs';
 import { bezPonavljanja, imaPravila, procitajDokument, stanje, zadrziPoznato } from './pretrazi.mjs';
 
 const MAPA = dirname(fileURLToPath(import.meta.url));
 const PO_JEDINICI = 12;
+
+const CASOPIS = /(?:^|[.\/])(?:revistas?|periodicos?|journals?|ojs|dergi\w*|czasopisma)(?:[.\/-]|$)|dergipark|\/about\/submissions|\/index\.php\/[^/]+\/(?:about|article|libraryFiles)/i;
+const TUDJI_RAD = /versao (?:da banca|final)|(?:tese|dissertacao|tcc|monografia) final\b|versao corrigida|final version of/;
+/** "Tese - Ime Prezime 2022": vrsta rada, ime i godina, a nijedna rijec o uputi. */
+const NAZIV_RADA = /^(?:tese|dissertacao|tez|disertace|rozprawa) (?:de |d[ao] )?[a-z]+ [a-z]+(?: [a-z]+)* \d{4}\b/;
+/** Poveznica je katkad slika ili ima prijelome redaka; bez teksta naslov je ime datoteke. */
+const naslovDokumenta = (naziv, putanja) => (cistiNaziv(String(naziv ?? '').replace(/<[^>]*(?:>|$)/g, ' ')) || decoded(putanja).split('/').filter(Boolean).at(-1) || '').slice(0, 160);
 
 /**
  * Kandidati po jedinici. Isti dokument brzi crawler prijavi i sveucilistu i fakultetu, pa pripada jedinici ciji je
@@ -30,14 +39,21 @@ export function rasporedi(upute, ustanove) {
   const po = new Map(jedinice.map(({ s, u }) => [s.id, { s, u, kandidati: new Map() }]));
   const red = { upute: 0, mozda: 1 };
   for (const x of [...upute].sort((a, b) => (red[a.presuda] ?? 2) - (red[b.presuda] ?? 2))) {
-    if (!po.has(x.ustanova)) continue;
+    // "vanjsko" je poveznica na tudji spremnik (SharePoint, Drive) koji crawler nije otvorio, pa nema sto citati.
+    if (!po.has(x.ustanova) || x.presuda === 'vanjsko') continue;
     const { hostname, pathname } = new URL(x.url);
     const cilj = po.get(weba.find((w) => belongsTo(hostname, [w.host]))?.id ?? x.ustanova);
     // Neovisna provjera 26. 12. 2026.: "upute" su tocne 102 od 113, a "mozda" samo 10 od 47. Zato uz "mozda" i naziv mora govoriti o uputi za rad.
     if (x.presuda !== 'upute' && !jePravilo(String(x.naziv ?? ''), decoded(pathname), pojmovi.get(cilj.u.id))) continue;
+    // Upute autorima casopisa i konacna verzija neciji rada nisu uputa za pisanje rada; druga uz to zna nositi ime studenta.
+    const datoteka = svedi(decoded(pathname).split('/').at(-1)); const tekst = svedi(cistiNaziv(String(x.naziv ?? ''))); const kuca = `${cilj.u.naziv} ${cilj.s.naziv}`;
+    if (CASOPIS.test(`${hostname}${pathname}`) || [tekst, datoteka].some((t) => TUDJI_RAD.test(t) || (NAZIV_RADA.test(t) && !pojmovi.get(cilj.u.id).pravilo.test(t))) || imaIme(datoteka, kuca)) continue;
+    // Ime u naslovu poveznice moze biti dekan koji je potpisao odluku; uputa tada ostaje, ali pod imenom datoteke.
+    const saImenom = imaIme(tekst, kuca);
+    if (saImenom && (/^(?:tese|disser|disert|tez|praca|rozprawa|diplom|tcc|monogra)/.test(tekst) || !jePravilo('', datoteka, pojmovi.get(cilj.u.id)))) continue;
     // Naziv datoteke moze nositi ime studenta; takva adresa ne ide u javni repozitorij.
     if (/\.(?:pdf|docx?|odt|rtf)$/i.test(pathname) && !jePravilo('', decoded(pathname.split('/').at(-1)), pojmovi.get(cilj.u.id)) && fileMightNamePerson(x.url)) continue;
-    if (cilj.kandidati.size < PO_JEDINICI) cilj.kandidati.set(pageKey(x.url), { url: x.url, naslov: String(x.naziv ?? '').trim().slice(0, 160) });
+    if (cilj.kandidati.size < PO_JEDINICI) cilj.kandidati.set(pageKey(x.url), { url: x.url, naslov: naslovDokumenta(saImenom ? '' : x.naziv, pathname) });
   }
   return [...po.values()].map(({ s, kandidati }) => ({ s, kandidati: [...kandidati.values()] }));
 }

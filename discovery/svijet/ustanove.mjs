@@ -12,7 +12,8 @@ import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/
 import { createFetcher, resolveUrl } from '../../scripts/source-watch/fetcher.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { createPreglednik } from './preglednik.mjs';
-import { oznaka, urediJedinice } from './jedinice.mjs';
+import { ustanove as ustanoveIzRegistra, mozeBitiVisoko } from '../../scripts/svijet-crawler/registar.mjs';
+import { jedanPoNazivu, oznaka, urediJedinice } from './jedinice.mjs';
 import { POPIS, SASTAVNICA, svedi } from './pojmovi.mjs';
 
 const [kod, jezik = 'en', ...opcije] = process.argv.slice(2);
@@ -26,27 +27,11 @@ const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: 24
 
 /** Registar cesto vodi na englesku podstranicu; pravilnici su na izvornoj naslovnici. */
 const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `${u.protocol}//${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
-let izostalo = 0;
 async function izRegistra() {
-  // Registar istu ustanovu zna vratiti na dvije stranice, a drugu preskociti (tako je izostao Beograd). Zato se uz
-  // popis zemlje pita i po rijecima, dok broj razlicitih ustanova ne dosegne broj koji registar sam navodi.
-  const sve = new Map(); let ukupno = Infinity;
-  for (const rijec of ['', 'university', 'faculty', 'school', 'academy', 'institute', 'college', 'center', 'centre', 'high', 'science', 'arts', 'business', 'education', 'national', 'international', 'technical', 'health']) {
-    if (sve.size >= ukupno) break;
-    for (let str = 1; ; str += 1) {
-      const got = await fetcher.get(`https://api.ror.org/v2/organizations?${rijec && `query=${rijec}&`}filter=country.country_code:${kod.toUpperCase()},types:education,status:active&page=${str}`);
-      if (got.kind !== 'dohvaceno') throw new Error(`registar ustanova: ${got.reason ?? got.kind}`);
-      const { number_of_results: broj, items } = JSON.parse(Buffer.from(got.bytes).toString('utf8'));
-      if (!rijec) ukupno = broj;
-      for (const o of items) sve.set(o.id, o);
-      if (!items.length || str * 20 >= broj) break;
-    }
-  }
-  izostalo = ukupno - sve.size;
-  return [...sve.values()].map((o) => ({
+  return (await ustanoveIzRegistra(kod.toUpperCase())).filter(mozeBitiVisoko).map((o) => ({
     ror: o.id, naziv: (o.names.find((n) => n.lang === jezik) ?? o.names.find((n) => n.types.includes('ror_display'))).value,
     web: naslovnicaUstanove(o.links.find((l) => l.type === 'website')?.value),
-  }));
+  })).sort((a, b) => a.ror.localeCompare(b.ror));
 }
 
 const STRANICA = 60;
@@ -56,7 +41,7 @@ const DRUSTVENE = /facebook|twitter|instagram|linkedin|youtube|google|(?:^|\.)x\
 /** "Clanice", "Fakulteti", "Faculties": popis sam. Stranica jednog fakulteta: tek na njoj je cesto njegova adresa. */
 const vaznost = (tekst, putanja) => {
   const t = svedi(tekst); const p = svedi(decoded(putanja)).split('/').filter(Boolean).at(-1) ?? '';
-  if (/^(?:\w+ )?(?:fakulteti|clanice|sastavnice|akademije|faculties|schools|colleges|facultades|facultes|fakultaten|wydzialy|fakulty|facolta|dipartimenti|departments)\b/.test(t) || /^(?:fakulteti|clanice|clanove|sastavnice|faculties|org-jedinica|schools)$/.test(p)) return 10;
+  if (/^(?:\w+ )?(?:fakulteti|clanice|sastavnice|akademije|faculties|schools|colleges|facultades|facultes|fakultaten|wydzialy|fakulty|fakulteler|enstituler|faculdades|unidades academicas|facolta|dipartimenti|departments)\b/.test(t) || /^(?:fakulteti|clanice|clanove|sastavnice|faculties|org-jedinica|schools)$/.test(p)) return 10;
   if (tekst.length < 110 && SASTAVNICA.test(t) && !/dekan|godisnj|vijest|izlozb|upis|natjecaj|konkurs|javna rasprava/.test(t)) return 8;
   return POPIS.test(`${t} ${p}`) ? 2 : 0;
 };
@@ -105,7 +90,7 @@ async function sastavnice(u, reader, tudje) {
     }
     // Fakultet bez vlastite domene zivi u mapi sveucilista ("/etf"); pretrazivac tada ostaje u toj mapi.
     const put = new URL(got.url).pathname.split('/').filter(Boolean);
-    if (ime && !vlastita && put.length === 1 && !/\.\w+$/.test(put[0]) && /^(?:\w+ ){0,4}fakultet(?:$| )/.test(svedi(ime)) && svedi(ime).split(' ').length < 8 && !podstranice.some((x) => x.web === got.url || x.naziv === ime)) podstranice.push({ naziv: ime, web: got.url });
+    if (ime && !vlastita && put.length === 1 && !/\.\w+$/.test(put[0]) && /^(?:\w+ ){0,4}(?:fakultet|fakulta|fakultesi|wydzial|faculdade)(?:$| )/.test(svedi(ime)) && svedi(ime).split(' ').length < 8 && !podstranice.some((x) => x.web === got.url || x.naziv === ime)) podstranice.push({ naziv: ime, web: got.url });
   }
   const potvrdene = podstranice.map(({ naziv, web }) => ({ id: `${u.id}-${oznaka(new URL(web).pathname)}`, naziv, web, podstranica: true }));
   await Promise.all([...kandidati].map(async ([h, k]) => {
@@ -159,5 +144,5 @@ if (opcije.includes('--usporedi') && postoji) {
   popisano.ustanove = urediJedinice(popisano.ustanove);
   writeFileSync(izlaz, `${JSON.stringify(popisano, null, 1)}\n`);
   console.log(`dodano ${dodano} jedinica`);
-} else writeFileSync(izlaz, `${JSON.stringify({ zemlja: kod.toUpperCase(), izvor: 'ROR (CC0) i stranice ustanova', ...(izostalo > 0 && { izostaloIzRegistra: izostalo }), ustanove: urediJedinice(gotovo) }, null, 1)}\n`);
+} else writeFileSync(izlaz, `${JSON.stringify({ zemlja: kod.toUpperCase(), izvor: 'ROR (CC0) i stranice ustanova', ustanove: urediJedinice(jedanPoNazivu(gotovo)) }, null, 1)}\n`);
 process.exit(0);

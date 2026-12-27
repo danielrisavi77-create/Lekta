@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { izvuciPravila } from '../discovery/svijet/izvuci.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { procitajDokument } from '../discovery/svijet/pravila.mjs';
+import { procitajDokument, stranicaUmjestoDokumenta } from '../discovery/svijet/pravila.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { bezSpojnica } from '../scripts/source-watch/read.mjs';
 
@@ -43,6 +43,41 @@ describe('vrijednosti pravila iz teksta pravilnika', () => {
     ['Rad se štampa sa marginama od 20 - 30 mm sa svih strana.', undefined],
   ])('margine: %s', (tekst, ocekivano) => { expect(iz(tekst).pravila.margine?.vrijednost).toEqual(ocekivano); });
 
+  it.each([
+    ['cs', 'Základní text práce: písmo Times New Roman, velikost 12 b., řádkování 1,5. Okraje stránky: horní 2,5 cm, dolní 2,5 cm, levý 3,5 cm, pravý 2 cm. Nadpisy kapitol velikost 14.', { gore: 2.5, dolje: 2.5, lijevo: 3.5, desno: 2 }],
+    ['pl', 'Tekst pracy: czcionka Times New Roman, rozmiar 12 pkt, interlinia 1,5 wiersza. Marginesy: górny 2,5 cm, dolny 2,5 cm, lewy 3,5 cm, prawy 2 cm. Przypisy: rozmiar 10 pkt.', { gore: 2.5, dolje: 2.5, lijevo: 3.5, desno: 2 }],
+    ['pt', 'O texto deve ser digitado em fonte Times New Roman, tamanho 12, com espaçamento 1,5 entre linhas. Margens: superior e esquerda de 3 cm; inferior e direita de 2 cm. Notas de rodapé em tamanho 10.', { gore: 3, dolje: 2, lijevo: 3, desno: 2 }],
+    ['tr', 'Tez metni Times New Roman yazı tipi ile 12 punto ve 1,5 satır aralığı ile yazılmalıdır. Kenar boşlukları: soldan 4 cm, üstten 3 cm, alttan 2,5 cm, sağdan 2,5 cm. Dipnotlar 10 punto yazılır.', { gore: 3, dolje: 2.5, lijevo: 4, desno: 2.5 }],
+  ])('cita pravila na jeziku %s', (_jezik, tekst, margine) => {
+    const { pravila, sporno } = iz(tekst);
+    expect(sporno).toEqual({});
+    expect([pravila.font?.vrijednost, pravila.velicina?.vrijednost, pravila.prored?.vrijednost, pravila.margine?.vrijednost]).toEqual([['Times New Roman'], 12, 1.5, margine]);
+  });
+  it('uvlaka, izbor velicina i margina s brojem ispred ne daju krivu vrijednost', () => {
+    expect(iz('Tekst wyjustowany z pojedynczą interlinią, wcięcie pierwszego wiersza akapitu 1,25').pravila.prored?.vrijednost).toBe(1);
+    expect(iz('Tekst pracy: czcionka o rozmiarze 10 lub 11 pkt.').pravila.velicina).toBeUndefined();
+    expect(iz('Text in tables and figures: font 10.').pravila.velicina).toBeUndefined();
+    expect(iz('Tekst pracy: po 2,5 cm marginesy górny, dolny i prawy, natomiast margines lewy 3,0 cm.').pravila.margine).toBeUndefined();
+  });
+  it('stranica za provjeru posjetitelja nije dokument bez pravila', () => {
+    const html = (t: string) => new TextEncoder().encode(`<html><title>${t}</title></html>`);
+    const je = (url: string, contentType: string, t: string) => stranicaUmjestoDokumenta({ url, contentType, bytes: html(t) });
+    expect(je('https://a.xx/upute.pdf', 'text/html', 'One moment, please...')).toBe(true);
+    expect(je('https://a.xx/upute', 'text/html; charset=utf-8', 'Just a moment...')).toBe(true);
+    expect(je('https://a.xx/upute', 'text/html', 'Upute za diplomski rad')).toBe(false);
+    expect(je('https://a.xx/upute.pdf', 'application/pdf', 'x')).toBe(false);
+  });
+  it('novine, jedan redak i mjere naslova nisu pravilo teksta', () => {
+    expect(iz('Haber metni: The New York Times, 2019.').pravila.font).toBeUndefined();
+    expect(iz('O texto deve usar fonte Times ou Arial.').pravila.font?.vrijednost).toEqual(['Arial', 'Times']);
+    expect(iz('Texto do setor empresarial.').pravila.font).toBeUndefined();
+    expect(iz('Tez adı metin içinde büyük harflerle tek satır yazılır.').pravila.prored).toBeUndefined();
+    expect(iz('Ana metin 12 punto, dip notlar 10 punto yazılır.').pravila.velicina?.vrijednost).toBe(12);
+  });
+  it('raspon velicina i pismo jednadzbe nisu vrijednost teksta', () => {
+    expect(iz('Doporučená velikost písma základního textu je 11 až 12 bodů.').pravila.velicina).toBeUndefined();
+    expect(iz('Pod rovnicí se uvádí vysvětlení použitých symbolů písmem Calibri.').pravila.font).toBeUndefined();
+  });
   it('velicina naslova i fusnote ne postaje velicina teksta', () => {
     expect(iz('Besedilo v kazalih je pisano v pisavi Arial 11.').pravila.velicina).toBeUndefined();
     expect(iz('Naslovi poglavlja: Times New Roman, veličina 14. Tekst rada piše se slovima veličine 12. Fusnote veličine 10.').pravila.velicina.vrijednost).toBe(12);

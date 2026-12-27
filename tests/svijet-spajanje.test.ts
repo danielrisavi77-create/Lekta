@@ -3,6 +3,8 @@ import { readFileSync } from 'node:fs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { dopuni, rasporedi } from '../discovery/svijet/spoji.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
+import { citatBezOsobe, imaIme, nazivBezOsobe } from '../discovery/svijet/osobe.mjs';
+// @ts-expect-error alat je obican .mjs bez tipova
 import { jePravilo, sastaviPojmove } from '../discovery/svijet/pojmovi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { oblikovanje } from '../discovery/svijet/pretrazi.mjs';
@@ -19,11 +21,43 @@ describe('povezivanje brzog crawlera s nalazima', () => {
       u('xx-a-sve', 'https://fk.a.xx/navodila-diplomsko-delo.pdf', 'mozda'), u('xx-a-fk', 'https://fk.a.xx/navodila-diplomsko-delo.pdf', 'upute'),
       u('xx-a-sve', 'https://a.xx/pravilnik-zakljucna-dela.pdf', 'upute'), u('nepoznata', 'https://b.xx/navodila.pdf', 'upute'),
       { ...u('xx-a-sve', 'https://a.xx/dan-odprtih-vrat.html', 'mozda'), naziv: 'Dan odprtih vrat' },
+      u('xx-a-sve', 'https://a.sharepoint.com/pravilnik-diplomsko-delo.pdf', 'vanjsko'),
       u('xx-a-sve', 'https://a.xx/janez-novak-diplomsko-delo.pdf', 'mozda'),
     ], ustanove) as Red[];
     expect(red.map((r) => [r.s.id, r.kandidati.map((k) => k.url)])).toEqual([
       ['xx-a-sve', ['https://a.xx/pravilnik-zakljucna-dela.pdf']], ['xx-a-fk', ['https://fk.a.xx/navodila-diplomsko-delo.pdf']],
     ]);
+  });
+
+  it('naslov je bez HTML-a, a poveznica bez teksta dobiva ime datoteke', () => {
+    const red = rasporedi([
+      { ustanova: 'xx-a-fk', url: 'https://fk.a.xx/smernice-diplomsko-delo.pdf', presuda: 'upute', naziv: '<img src="x.png" alt="' },
+      { ustanova: 'xx-a-fk', url: 'https://fk.a.xx/navodila-diplomsko-delo.pdf', presuda: 'upute', naziv: 'Navodila\n   za&nbsp;delo' },
+    ], ustanove) as { kandidati: { naslov: string }[] }[];
+    expect(red.flatMap((r) => r.kandidati.map((k) => k.naslov)).sort()).toEqual(['Navodila za delo', 'smernice-diplomsko-delo.pdf']);
+  });
+
+  it('tudji rad s imenom i upute autorima casopisa ne ulaze', () => {
+    const k = (url: string, naziv: string) => ({ ustanova: 'xx-a-fk', url, presuda: 'upute', naziv });
+    const red = rasporedi([
+      k('https://fk.a.xx/navodila-disertacija-Marko-Novak.pdf', 'Navodila'), k('https://fk.a.xx/d.pdf', 'Tese - Izmisljena Osoba 2022'),
+      k('https://fk.a.xx/revija/about/submissions', 'Submissions'), k('https://revista.a.xx/navodila-diplomsko-delo.pdf', 'Navodila'),
+    ], ustanove) as { kandidati: unknown[] }[];
+    expect(red.flatMap((r) => r.kandidati)).toEqual([]);
+    const kalendar = rasporedi([k('https://fk.a.xx/tez-navodila-diplomsko-delo-2017.pdf', 'Navodila')], ustanove) as { kandidati: unknown[] }[];
+    expect(kalendar.flatMap((r) => r.kandidati)).toHaveLength(1);
+    const odluka = rasporedi([k('https://fk.a.xx/navodila-diplomsko-delo.pdf', 'Odlok dekana Marko Novak')], ustanove) as { kandidati: { naslov: string }[] }[];
+    expect(odluka.flatMap((r) => r.kandidati.map((x) => x.naslov))).toEqual(['navodila-diplomsko-delo.pdf']);
+  });
+
+  it('imena celnika i e-posta ne ulaze ni u naziv ni u citat', () => {
+    expect(nazivBezOsobe('İlahiyat Fakültesi Dekan Prof. Dr. Ali IZMISLJEN ilahiyat@a.edu.tr')).toBe('İlahiyat Fakültesi');
+    expect(nazivBezOsobe('Turizm Fakültesi turizm@a.edu.tr')).toBe('Turizm Fakültesi');
+    expect(nazivBezOsobe('Prof. Dr. Fuat Sezgin Enstitüsü')).toBe('Prof. Dr. Fuat Sezgin Enstitüsü');
+    expect(citatBezOsobe('Daniel Izmisljen Autor b) Fonte Arial 12')).toBe('b) Fonte Arial 12');
+    expect(citatBezOsobe('info@a.br 5 Letra Arial')).toBe('5 Letra Arial');
+    expect(citatBezOsobe('Ana Metin Times New Roman 12 punto')).toBe('Ana Metin Times New Roman 12 punto');
+    expect(imaIme('ana metin kurallari')).toBe(false);
   });
 
   it('ulazi samo dokument s pravilima ili sken, a poznati dokument ostaje', () => {

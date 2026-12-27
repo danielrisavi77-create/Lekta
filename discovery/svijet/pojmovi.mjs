@@ -46,9 +46,9 @@ export const KNJIZNICA = {
 const SUM = /natjecaj|konkurs|razpis|stipendij|izbor|imenovan|komisij|povjerenst|nabav|javna o[bd]?brana|raspored o[bd]?bran|obavijest o|obavjestenje o|spisak|lista tema|teme za|izvjestaj|izvestaj|zapisnik|odluk|rezultat|prijavljen/;
 
 /** Kako se sastavnica zove na stranici sveucilista. */
-export const SASTAVNICA = /(?:^|[^a-z])(?:fakultet|akademij|visok\w* (?:poslovn|medicinsk|tehnick|strukovn)?\w* ?skol|odjel za|fakultet[ai]\b|faculty of|school of|college of|facult[ae]|escuela|ecole|hochschule|wydzial|fakulta|fakultat|fachbereich|facolta|dipartimento)/;
+export const SASTAVNICA = /(?:^|[^a-z])(?:fakultet|akademij|visok\w* (?:poslovn|medicinsk|tehnick|strukovn)?\w* ?skol|odjel za|fakultet[ai]\b|faculty of|school of|college of|facult[ae]|escuela|ecole|hochschule|wydzial|fakulta|fakultat|fachbereich|facolta|dipartimento|fakulte(?:si|ler)|enstitusu|yuksekokulu|konservatuvari|faculdade|escola (?:de|politecnica|superior)|instituto de|centro de (?:ciencias|tecnologia|educacao|letras|artes|humanidades|filosofia|estudos)|instytut|kolegium|filia )/;
 /** Stranica s popisom sastavnica. */
-export const POPIS = /fakultet|sastavnic|clanic|organizacijsk|organizaci|o univerzitet|o sveucilist|akademij|facult|schools|departments|institute|einrichtung|struktur|faculdade|facultad|wydzial/;
+export const POPIS = /fakultet|sastavnic|clanic|organizacijsk|organizaci|o univerzitet|o sveucilist|akademij|facult|schools|departments|institute|einrichtung|struktur|faculdade|facultad|wydzial|fakulte|enstitu|yuksekokul|akademik birim|unidades|centros|institutos|jednostki|soucasti/;
 
 /** Rijeci zajednickog rjecnika kao uzorak; razmak na kraju znaci cijelu rijec. */
 const uPravilo = (rijeci) => rijeci.map((r) => svedi(r).replace(/[.*?^$()[\]{}|\\]/g, '\\$&') + (r.endsWith(' ') ? '\\b' : ''));
