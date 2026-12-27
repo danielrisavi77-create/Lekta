@@ -35,22 +35,35 @@ jobs:
       - run: cargo test --locked --release
         working-directory: scripts/svijet-crawler
 
-  krug:
+  # Provjera ide prva da kriv unos ne trosi gradnju.
+  drzave:
     if: github.event_name == 'workflow_dispatch' && github.repository == 'danielrisavi77-create/Lekta' && github.ref == 'refs/heads/master' && github.triggering_actor == github.repository_owner
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 5
+    outputs:
+      popis: ${{ steps.popis.outputs.popis }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      # Provjera ide prva da kriv unos ne trosi gradnju. Kljuc kesa ne smije imati zarez.
-      - name: Drzave
-        id: drzave
+      - id: popis
         env:
           DRZAVE: ${{ inputs.drzave }}
         run: |
           [[ "$DRZAVE" =~ ^[A-Z]{2}(,[A-Z]{2})*$ ]] || { echo "::error::drzave: ocekujem npr. HR,SI"; exit 1; }
-          echo "kljuc=${DRZAVE//,/-}" >> "$GITHUB_OUTPUT"
+          echo "popis=$(jq -cn --arg d "$DRZAVE" '$d | split(",") | unique')" >> "$GITHUB_OUTPUT"
+
+  # Svaka drzava ima svoj posao i svoje stanje, pa pamcenje prijasnjih krugova ne ovisi o tome s kim se pokrece.
+  krug:
+    needs: drzave
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        drzava: ${{ fromJSON(needs.drzave.outputs.popis) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24'
@@ -62,14 +75,17 @@ jobs:
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/stanje
-          key: svijet-stanje-${{ steps.drzave.outputs.kljuc }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: svijet-stanje-${{ steps.drzave.outputs.kljuc }}-
+          key: svijet-drzava-${{ matrix.drzava }}-${{ github.run_id }}-${{ github.run_attempt }}
+          # Drugi redak nasljeduje stare krugove jedne drzave: broj iza oznake iskljucuje mijesane kljuceve (`HR-HU-...`).
+          restore-keys: |
+            svijet-drzava-${{ matrix.drzava }}-
+            svijet-stanje-${{ matrix.drzava }}-5
       - name: Krug
         env:
-          DRZAVE: ${{ inputs.drzave }}
+          DRZAVA: ${{ matrix.drzava }}
           RAD: ${{ runner.temp }}
         run: |
-          node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVE"
+          node scripts/svijet-crawler/sjeme.mjs sve "$RAD/sjeme.jsonl" "$DRZAVA"
           stanje=(); if [ -f "$RAD/stanje/stranice.jsonl" ]; then stanje=(--stanje "$RAD/stanje"); fi
           scripts/svijet-crawler/target/release/svijet --sjeme "$RAD/sjeme.jsonl" --izlaz "$RAD/izlaz" "${stanje[@]}" --zahtjeva 200 --po-hostu 100 --rok 360
           mkdir -p "$RAD/stanje" && cp "$RAD/izlaz/stranice.jsonl" "$RAD/izlaz/sazetak.json" "$RAD/stanje/"
@@ -79,7 +95,7 @@ jobs:
       # Samo adrese i presude; tekst dokumenata alat ne sprema.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: svijet-krug
+          name: svijet-krug-${{ matrix.drzava }}
           path: |
             ${{ runner.temp }}/sjeme.jsonl
             ${{ runner.temp }}/izlaz/upute.jsonl
