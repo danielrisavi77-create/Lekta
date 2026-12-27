@@ -17,7 +17,11 @@ use std::time::{Duration, Instant};
 use tokio::sync::Semaphore;
 
 #[derive(Deserialize, Clone, Debug)]
-pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String> }
+pub struct Ustanova { pub id: String, pub drzava: String, pub jezik: String, pub url: String, #[serde(default)] pub uz: Vec<String>, #[serde(skip)] pub kandidati: Vec<String> }
+
+/// Adresa iz javnog popisa (`rezerva.mjs`). `rucno`: web se brani od robota, pa je samo za covjeka.
+#[derive(Deserialize)]
+pub struct Kandidat { pub ustanova: String, pub url: String, pub ocjena: i32, #[serde(default)] pub rucno: bool }
 
 /// `ukupno` vrijedi za ustanovu, a `zahtjeva` i `po_hostu` (bez uputa) za svaki njezin host: fakultet na poddomeni ima svoj broj.
 #[derive(Clone)]
@@ -90,6 +94,8 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let (mut mapa, mut trazeno, mut http, mut u_letu) = (0, HashSet::<String>::new(), false, FuturesUnordered::new());
     vidjeno.insert(kljuc(&polazna));
     red.push(Zadatak { ocjena: 100, plitko: 9, veza: Veza { ocjena: 100, vrsta: Vrsta::Pocetna, url: polazna.to_string(), naziv: String::new() }, skokova: 0, ponovno: false, zadnje: false });
+    // Dokument na koji web vise nigdje ne vodi: adresa je iz javnog popisa, a cita se kao i svaka druga.
+    dodaj_veze(&u.kandidati.iter().filter_map(|k| Url::parse(k).ok()).filter(|k| pripada(k, &domene, p.proba)).map(|k| Veza { ocjena: 9, vrsta: if dokument(&k) { Vrsta::Dokument } else { Vrsta::Stranica }, url: k.into(), naziv: String::new() }).collect::<Vec<_>>(), 6, &iskustvo, &mut red, &mut vidjeno);
 
     loop {
         let sada = Instant::now();

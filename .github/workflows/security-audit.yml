@@ -200,6 +200,13 @@ jobs:
           # gitleaks skenira sve refove pa i dalje pada. Allowlista je na LITERALU, ne na putanji,
           # ista politika kao za `lekta.katedra-handoff-result.v0.1` iznad.
           '''lekta\.orders\.v1''',
+          # Oznaka zapisa u discovery/svijet/potvrda/<zemlja>.json, npr. "ba-...-fens-80". Polje `zapis`
+          # sadrzi slova "api", pa ga generic-api-key cita kao kljuc. Dopusten je samo oblik oznake:
+          # kod zemlje i kratki dijelovi do 24 znaka; dulji niz (token, sazetak) i dalje je nalaz.
+          '''^apis": "[a-z]{2}(?:-[a-z0-9]{1,24})+"''',
+          # Izmisljeni niz iz negativne kontrole te iznimke, zapisan u jednom starom commitu (2026-12-27).
+          # Na literalu: gitleaks nalaz iza merge commita pripise tom mergeu, pa fingerprint nije stalan.
+          '''^apis": "sk_live_a1b2c3"''',
           ]
           # Harvestirani sluzbeni izvori (HTML snapshoti) mogu nositi benigne eyJ/base64 blobove.
           # Lockfile nosi integritetske hasheve, ne aplikacijske tajne.
