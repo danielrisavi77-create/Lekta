@@ -55,6 +55,21 @@ describe('inacice istog dokumenta', () => {
     expect(inacice(nalazi).redci).toMatchObject([{ najnovija: null, starije: [], sigurnost: 'nejasno', razlog }]);
   });
 
+  it('PDF i Word iste godine su jedna inacica, pa se starija oznacuje', () => {
+    const [stara, pdf, docx] = [`${W}/u-diplomski-2021.pdf`, `${W}/u-diplomski-2024.pdf`, `${W}/u-diplomski-2024.docx`];
+    const { redci } = inacice([n(docx, U, '3'), n(stara, U, '1'), n(pdf, U, '2')]);
+    expect(redci).toMatchObject([{ najnovija: { url: pdf, oblici: [pdf, docx] }, starije: [{ url: stara }], sigurnost: 'visoka' }]);
+    expect(inacice([n(docx, U, '3'), n(pdf, U, '2')]).sazetak).toEqual({ skupina: 1, starijih: 0, nejasnih: 0 });
+  });
+
+  it.each([
+    ['dva razlicita PDF-a', [`${W}/u-diplomski-2024.pdf`, `${W}/u-diplomski-2024-1.pdf`]],
+    ['dva PDF-a i Word', [`${W}/u-diplomski-2024.pdf`, `${W}/u-diplomski-2024-1.pdf`, `${W}/u-diplomski-2024.docx`]],
+    ['razliciti mjeseci u imenu', [`${W}/u-diplomski-rujan-2024.pdf`, `${W}/u-diplomski-srpanj-2024.docx`, `${W}/u-diplomski-2024.pdf`]],
+  ])('negativna kontrola oblika: %s ostaje nejasno', (_, adrese) => {
+    expect(inacice(adrese.map((a) => n(a, U))).redci).toMatchObject([{ najnovija: null, starije: [], sigurnost: 'nejasno' }]);
+  });
+
   it('isti sha na dvije adrese je jedan dokument, a druga ustanova se ne mijesa', () => {
     const a = `${W}/2020/01/upute-diplomski.pdf`;
     expect(inacice([n(a, U, '1'), n(`${W}/2024/01/upute-diplomski.pdf`, U, '1')]).redci).toEqual([]);

@@ -97,7 +97,8 @@ function dokument(kopije) {
   const izImena = kopije.flatMap((k) => k.datumi);
   const putovi = kopije.map((k) => k.put).filter(Boolean);
   const d = izImena.length ? Math.max(...izImena) : putovi.length ? Math.min(...putovi) : 0;
-  return { url: kopije[0].url, d, izvor: izImena.length ? 'naziv' : d ? 'mapa' : null, put: putovi.length ? Math.min(...putovi) : 0, verzija: Math.max(...kopije.map((k) => k.verzija)) };
+  const nastavak = /\.(pdf|docx?|odt|rtf)$/i.exec(new URL(kopije[0].url).pathname)?.[1].toLowerCase();
+  return { oblik: nastavak && (nastavak === 'pdf' ? 'pdf' : 'word'), url: kopije[0].url, d, izvor: izImena.length ? 'naziv' : d ? 'mapa' : null, put: putovi.length ? Math.min(...putovi) : 0, verzija: Math.max(...kopije.map((k) => k.verzija)) };
 }
 
 /** > 0 kad je x sigurno noviji od y, 0 kad se ne moze reci. */
@@ -109,7 +110,25 @@ function noviji(x, y) {
   return x.izvor === y.izvor && Math.floor(x.d / 100) % 100 && Math.floor(y.d / 100) % 100 ? x.d - y.d : 0;
 }
 
-const javno = (x) => ({ url: x.url, godina: Math.floor(x.d / 10000) || null, izvorGodine: x.izvor });
+/** PDF i Word iste godine su jedna inacica s dvije adrese; dva ista oblika ostaju dva dokumenta. */
+function spojiOblike(docs) {
+  const po = new Map();
+  for (const x of docs) {
+    const k = x.d >= 10000 ? `${Math.floor(x.d / 10000)} ${x.verzija}` : x;
+    po.set(k, [...(po.get(k) ?? []), x]);
+  }
+  return [...po.values()].flatMap((par) => {
+    const [pdf, word] = ['pdf', 'word'].map((o) => par.find((x) => x.oblik === o));
+    // Dva razlicita mjeseca ili dana u imenima su dvije inacice, ne dva oblika.
+    const razniDatumi = pdf?.izvor === 'naziv' && word?.izvor === 'naziv' && pdf.d % 10000 && word.d % 10000 && pdf.d !== word.d;
+    if (par.length !== 2 || !pdf || !word || razniDatumi) return par;
+    const glavni = word.izvor === 'naziv' && pdf.izvor !== 'naziv' ? word : pdf;
+    const putovi = [pdf.put, word.put].filter(Boolean);
+    return [{ ...glavni, url: pdf.url, put: putovi.length ? Math.min(...putovi) : 0, oblici: [pdf.url, word.url] }];
+  });
+}
+
+const javno = (x) => ({ url: x.url, godina: Math.floor(x.d / 10000) || null, izvorGodine: x.izvor, ...(x.oblici && { oblici: x.oblici }) });
 
 export function inacice(nalazi) {
   const skupine = new Map();
@@ -126,7 +145,7 @@ export function inacice(nalazi) {
   const redci = [];
   for (const { ustanova, kljuc, odredjen, po } of skupine.values()) {
     if (po.size < 2) continue;
-    const docs = [...po.values()].map(dokument).sort((a, b) => b.d - a.d || b.verzija - a.verzija);
+    const docs = spojiOblike([...po.values()].map(dokument)).sort((a, b) => b.d - a.d || b.verzija - a.verzija);
     const [prvi, ...ostali] = docs;
     let razlog = null;
     if (!odredjen) razlog = 'naziv ne kaze o cemu je';
