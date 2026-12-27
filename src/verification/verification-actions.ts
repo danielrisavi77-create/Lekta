@@ -115,7 +115,7 @@ export function confirmVerification(
     sourceId: entry.sourceId ?? null,
     sourcePage: updated.sourcePage ?? null,
     quote: updated.quote ?? null,
-    note: 'Covjek potvrdio uz otvoren snapshot izvora; verifiedHash zabiljezen.',
+    note: 'Potvrdjeno uz otvoren snapshot izvora; verifiedHash zabiljezen.',
   };
   return { ok: true, entry: updated, ledger };
 }

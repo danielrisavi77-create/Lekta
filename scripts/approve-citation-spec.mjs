@@ -1,15 +1,16 @@
 #!/usr/bin/env node
 // scripts/approve-citation-spec.mjs
 //
-// LJUDSKI approve citatnog speca (uzor: approve-profile.mjs). Pokrece ga COVJEK nakon
-// pregleda dosjea (data/verification/citation-dossiers/<fac>.md). AI ovo NE pokrece.
+// Potvrda citatnog speca. Pokrece je agent nakon sto procita dosje
+// (data/verification/citation-dossiers/<fac>.md); potvrda covjeka nije uvjet. Drugi argument je
+// istinit potvrditelj, za agenta `PROVJERIO` iz scripts/svijet/profili-core.mts.
 //
-//   node scripts/approve-citation-spec.mjs <facultyId> "<Ime Prezime>" [--flag t1,t2] [--dry]
+//   node scripts/approve-citation-spec.mjs <facultyId> "<potvrditelj>" [--flag t1,t2] [--dry]
 //
 // Radi: drafts/<fac>.json -> verified/<fac>.json uz status:"verified", verifiedBy/At,
 // verifiedHash = snapshotHash izvora (drift sidro); --flag <sourceTypes> ostavlja pojedine
 // predloske u needs-recheck (spec i dalje NE izlazi u build dok je ijedan flagiran);
-// append u data/verification/ledger.json (jedan zapis po sourceType, human-verified);
+// append u data/verification/ledger.json (jedan zapis po sourceType, verified);
 // DUAL-WRITE: dokaz ide i kao citation-style ruleEntry potvrda u ledger (profil vec nosi
 // token; ovime je token potkrijepljen citatom + stranicom iz sluzbenog izvora).
 
@@ -25,14 +26,14 @@ const LEDGER_PATH = path.join(ROOT, 'data/verification/ledger.json');
 const REGISTRY_PATH = path.join(ROOT, 'data/sources/source-registry.json');
 
 function today() {
-  // Namjerno datum iz sata stroja: ovo pokrece covjek, zapis je trenutak njegove odluke.
+  // Namjerno datum iz sata stroja: zapis je trenutak potvrde.
   return new Date().toISOString().slice(0, 10);
 }
 
 function main() {
   const [fac, approver, ...rest] = process.argv.slice(2);
   if (!fac || !approver) {
-    console.error('Upotreba: node scripts/approve-citation-spec.mjs <facultyId> "<Ime Prezime>" [--flag t1,t2] [--dry]');
+    console.error('Upotreba: node scripts/approve-citation-spec.mjs <facultyId> "<potvrditelj>" [--flag t1,t2] [--dry]');
     process.exit(1);
   }
   const dry = rest.includes('--dry');
@@ -65,28 +66,28 @@ function main() {
   for (const st of spec.sourceTypes ?? []) {
     const isFlagged = flagged.includes(st.type);
     ledgerEntries.push({
-      id: `led-citation-spec--${fac}--${st.type}-${isFlagged ? 'rechecked' : 'human-verified'}-${date}`,
+      id: `led-citation-spec--${fac}--${st.type}-${isFlagged ? 'rechecked' : 'verified'}-${date}`,
       ruleId: `citation-spec--${fac}--${st.type}`,
       profileId: fac,
-      action: isFlagged ? 'rechecked' : 'human-verified',
+      action: isFlagged ? 'rechecked' : 'verified',
       actor: approver,
       timestamp: date,
       sourceId: spec.sourceId,
       sourcePage: st.provenance?.sourcePage ?? null,
       quote: st.provenance?.quoteRaw ?? null,
       note: isFlagged
-        ? `Citatni spec predlozak (${st.type}) flagiran za doradu pri ljudskom pregledu dosjea.`
-        : `Ljudski pregled dosjea: renderer reproducira ${st.provenance?.kind ?? '?'} za ${st.type} (${spec.styleToken}).`,
+        ? `Citatni spec predlozak (${st.type}) flagiran za doradu pri pregledu dosjea.`
+        : `Pregled dosjea: renderer reproducira ${st.provenance?.kind ?? '?'} za ${st.type} (${spec.styleToken}).`,
     });
   }
   // dual-write potvrda tokena: citation-style dokaz na razini fakulteta.
   // Za style-pin dokaz je spec.evidence (pin nema sourceTypes predloske).
   const tokenProv = spec.outcome === 'style-pin' ? spec.evidence : spec.sourceTypes?.[0]?.provenance;
   ledgerEntries.push({
-    id: `led-citation-style--${fac}--token-human-verified-${date}`,
+    id: `led-citation-style--${fac}--token-verified-${date}`,
     ruleId: `citation-style--${fac}--${spec.styleToken}`,
     profileId: fac,
-    action: 'human-verified',
+    action: 'verified',
     actor: approver,
     timestamp: date,
     sourceId: spec.sourceId,

@@ -2,18 +2,19 @@
 
 Kako se cinjenica (npr. rok predaje) ili pravilo pusta live BEZ da za svaki ceka rucnu
 potvrdu, a da proizvod i dalje ne laze. Vlasnikova odluka (2026-07-09): auto-provjeren
-podatak ide live, ali ODVOJENO i iskreno oznaceno od ljudske potvrde.
+podatak ide live, ali ODVOJENO i iskreno oznaceno. Od 27. 12. 2026. potvrdu daje agent, ne covjek
+([odluka](decisions/2026-12-27-potvrda-bez-covjeka.md)).
 
 Vjezba se veze na [VERIFICATION_PIPELINE.md](VERIFICATION_PIPELINE.md) (disciplina za bodovana
 pravila) i CLAUDE.md (bez izmisljanja; bodovano samo iz sluzbenih izvora).
 
 ## Dva stupnja povjerenja (nikad se ne mijesaju)
 
-- `confirmed: true` je ZLATNI standard: covjek je pogledao izvor i potvrdio. Rezerviran za
-  ljudski pass, kao `verifiedBy` u pipelineu pravila.
+- `confirmed: true`: rok je pojedinacno potvrden protiv izvora, uz doslovan citat koji je skripta
+  nasla. Potvrduje agent; tko je potvrdio pise u biljesci.
 - `verification.autoVerified: true` je AI visestruka provjera. Smije ici live, ali UI to
-  iskreno oznaci ("automatski provjereno, ceka zavrsnu rucnu potvrdu"). Vlasnik naknadno
-  flipne na `confirmed: true` kad pregleda.
+  iskreno oznaci i upucuje studenta da ga provjeri na stranici fakulteta. Agent ga prebaci na
+  `confirmed: true` kad ga pojedinacno potvrdi.
 
 Motor prikaza (`findUpcomingDeadline` -> `isDeadlineTrusted`) tretira oba kao "smije se
 prikazati", ali nosi zapis pa UI zna koji je koji. Neprovjereno (`confirmed:false` bez
@@ -48,7 +49,7 @@ broj primijenjenih leca.
   studenta rok. Zabiljezi kao "data-blocked" i predaj vlasniku. Ovo je leca 2 koja radi.
 - **Cinjenice vs prosudbe.** Loop je pouzdan za tvrde cinjenice (datum iz datirane odluke).
   Za BODOVANA pravila (font, citiranje, autoritet) auto-provjera je najvise PRED-filter:
-  ljudski `verifiedBy` ostaje obavezan (vidi VERIFICATION_PIPELINE.md, sekcija 4). Ne
+  `verifiedBy` i citat po pravilu ostaju obavezni (vidi VERIFICATION_PIPELINE.md, sekcija 4). Ne
   flipaj scored pravilo na temelju samog loopa.
 
 ## Kako se zapisuje (rokovi)

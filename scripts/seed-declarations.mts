@@ -196,5 +196,5 @@ if (notInRegistry.length) {
   for (const file of notInRegistry) console.log(`  ${file}`);
 }
 console.log('');
-console.log('Svi zapisi su `status: draft`. AI ne proglasava verified: prijepis iz viseslupcanog');
-console.log('PDF-a treba ljudsku potvrdu prije nego zapis postane mjerodavan.');
+console.log('Svi zapisi su `status: draft`. Prijepis iz viseslupcanog');
+console.log('PDF-a agent potvrdjuje protiv slike stranice prije nego zapis postane mjerodavan.');

@@ -2,7 +2,7 @@
 //
 // Cista funkcija (bez DOM-a, bez mreze). Ocekuje da je registar vec ucitan
 // (import iz data/submission/academic-deadlines.json). Vraca SAMO rokove kojima
-// vjerujemo: ljudski potvrdene (confirmed) ILI auto-provjerene (verification.
+// vjerujemo: potvrdene (confirmed) ILI auto-provjerene (verification.
 // autoVerified). Oboje smiju ici live; UI iskreno oznaci koji je koji. Neprovjereno
 // (confirmed:false bez autoVerified) se NE koristi, isto nacelo kao VERIFICATION_PIPELINE.md.
 //
@@ -20,7 +20,7 @@ export interface DeadlineLookupInput {
   workType: string;
 }
 
-/** Unos je pouzdan (smije se prikazati) ako ga je covjek potvrdio ILI je prosao auto-provjeru. */
+/** Unos je pouzdan (smije se prikazati) ako je potvrden ILI je prosao auto-provjeru. */
 export function isDeadlineTrusted(entry: AcademicDeadlineEntry): boolean {
   return entry.confirmed === true || entry.verification?.autoVerified === true;
 }

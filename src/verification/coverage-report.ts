@@ -54,7 +54,7 @@ export interface CoverageCell {
   /**
    * SVA bodovana pravila (verified, sljedivo, snapshotiran izvor), ukljucujuci ona koja se ne
    * mogu strojno provjeriti (`citation-style`, `required-sections`, `reference-count`). Ovo je
-   * populacija koju covjek mora proci u verifikacijskom worklistu.
+   * populacija koja se pojedinacno potvrdjuje u verifikacijskom worklistu.
    */
   scoredTotal: number;
   /** Broj strojno provjerljivih pravila (nazivnik udjela). */
