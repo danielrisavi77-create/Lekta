@@ -7,12 +7,12 @@
  * rucno provjeren; s `--usporedi` se samo ispise razlika, a `--dopuni` doda samo domene kojih na popisu
  * nema i postojece ne dira.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { belongsTo, decoded, pageKey, siteOf } from '../../scripts/source-watch/core.mjs';
 import { createFetcher, resolveUrl } from '../../scripts/source-watch/fetcher.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { createPreglednik } from './preglednik.mjs';
-import { ustanove as ustanoveIzRegistra, mozeBitiVisoko } from '../../scripts/svijet-crawler/registar.mjs';
+import { ustanove as ustanoveIzRegistra, mozeBitiVisoko, nadredenaNaIstomWebu, nazivUstanove } from '../../scripts/svijet-crawler/registar.mjs';
 import { jedanPoNazivu, oznaka, urediJedinice } from './jedinice.mjs';
 import { POPIS, SASTAVNICA, svedi } from './pojmovi.mjs';
 
@@ -31,10 +31,11 @@ const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: RA
 const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `https://${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
 async function izRegistra() {
   const prikaz = (o) => o.names.find((n) => n.types.includes('ror_display')).value;
-  return (await ustanoveIzRegistra(kod.toUpperCase())).filter(mozeBitiVisoko).map((o) => ({
+  const sve = await ustanoveIzRegistra(kod.toUpperCase()); const poId = new Map(sve.map((o) => [o.id, o]));
+  return sve.filter((o) => mozeBitiVisoko(o) && !nadredenaNaIstomWebu(o, poId)).map((o) => ({
     // Naziv na japanskom ne daje oznaku od slova a-z, pa se ona ondje slaze iz engleskog naziva u registru.
-    slova: [(o.names.find((n) => jezik.split(',').includes(n.lang))?.value), prikaz(o)].find((n) => n && oznaka(n).length > 3) ?? new URL(o.links[0]?.value ?? 'https://x/').hostname,
-    ror: o.id, naziv: (o.names.find((n) => jezik.split(',').includes(n.lang)) ?? o.names.find((n) => n.types.includes('ror_display'))).value,
+    slova: [nazivUstanove(o, jezik.split(',')), prikaz(o)].find((n) => n && oznaka(n).length > 3) ?? new URL(o.links[0]?.value ?? 'https://x/').hostname,
+    ror: o.id, naziv: nazivUstanove(o, jezik.split(',')),
     web: naslovnicaUstanove(o.links.find((l) => l.type === 'website')?.value),
   })).sort((a, b) => a.ror.localeCompare(b.ror));
 }
@@ -119,17 +120,23 @@ const samoNedostupne = opcije.includes('--nedostupne');
 const poznate = samoNedostupne ? new Map(JSON.parse(readFileSync(izlaz, 'utf8')).ustanove.map((u) => [u.ror, u])) : new Map();
 const popis = (await izRegistra()).filter((u) => u.web);
 const domena = (u) => siteOf(new URL(u.web).hostname.replace(/^www\./, ''));
-const preglednik = createPreglednik();
+const preglednik = createPreglednik({ istodobno: Number(process.env.PREGLEDNIKA ?? 2) });
 const citaci = Array.from({ length: 6 }, () => createReader());
+// Velika zemlja traje satima: uz `TIJEK=<datoteka.jsonl>` prekinut prolaz nastavlja od zadnje gotove ustanove.
+const TIJEK = process.env.TIJEK;
+const napravljeno = new Map(TIJEK && existsSync(TIJEK)
+  ? readFileSync(TIJEK, 'utf8').split('\n').filter((l) => l.endsWith('}')).map((l) => JSON.parse(l)).map((x) => [x.ror, x]) : []);
 let i = 0; const gotovo = [];
 await Promise.all(Array.from({ length: RADNIKA }, async (_, r) => {
   while (i < popis.length) {
     const mjesto = i++; const u = { ...popis[mjesto], id: `${kod}-${oznaka(popis[mjesto].slova)}` };
     const staro = poznate.get(u.ror);
     if (samoNedostupne && staro && !staro.zapreka) { gotovo[mjesto] = staro; continue; }
+    if (napravljeno.has(u.ror)) { gotovo[mjesto] = napravljeno.get(u.ror); continue; }
     const { sastavnice: s, zapreka } = await sastavnice(u, citaci[r % 6], new Set(popis.filter((x) => x.ror !== u.ror).map(domena))).catch((e) => ({ sastavnice: [], zapreka: String(e.message).slice(0, 100) }));
     // I samo sveuciliste ima pravila (zajednicki pravilnik), pa je uvijek jedna od jedinica.
     gotovo[mjesto] = { id: u.id, naziv: u.naziv, ror: u.ror, jezici: [...new Set([...jezik.split(','), 'en'])], ...(zapreka && { zapreka }), sastavnice: [{ id: `${u.id}-sve`, naziv: u.naziv, web: u.web }, ...s] };
+    if (TIJEK) appendFileSync(TIJEK, `${JSON.stringify(gotovo[mjesto])}\n`);
   }
 }));
 citaci.forEach((c) => c.close());

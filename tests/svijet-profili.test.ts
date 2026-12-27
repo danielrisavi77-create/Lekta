@@ -211,3 +211,19 @@ describe('slovenski skupni nazivi i web stranica kao izvor', () => {
     expect(vrstaDokumenta(b('<html><title>One moment, please...</title>'))).toBeNull();
   });
 });
+
+describe('zemlje s drugim pismom i drugim znacenjem iste rijeci', () => {
+  it('japanski fakulteti ne stapaju se u jedan i svaki dobiva svoje pravilo', () => {
+    const jp = [{ id: 'xx-jp', naziv: '京都大学', sastavnice: [{ id: 'xx-jp-sve', naziv: '京都大学' }, { id: 'xx-jp-a', naziv: '工学部' }, { id: 'xx-jp-b', naziv: '法学部' }] }];
+    const z = { ...zapis('xx-jp-b', { prored: pravilo(1.5) }), ustanova: '京都大学', jedinica: '法学部' };
+    const out = slozi({ zemlja: { kod: 'XX', naziv: 'Primjer' }, ustanove: jp, potvrda: { zemlja: 'XX', provjereno: '2026-12-27', provjerio: 'agent', zapisi: [z] }, dokaz: () => ({ izvor, mjesto: 'str. 1' }) } as unknown as Parameters<typeof slozi>[0]) as unknown as { katalog: Obj[]; profili: Obj[] };
+    expect(out.katalog[0].units.map((u: Obj) => u.name)).toEqual(expect.arrayContaining(['工学部', '法学部']));
+    expect(out.profili.map((p) => p.id)).toEqual(['xx-jp-b-zavrsni']);
+  });
+  it('"dissertation" je u Indiji i Portugalu magisterij, a bez zemlje doktorat', () => {
+    const u = 'https://x.test/dissertation-guidelines.pdf';
+    expect([pokrivaVrstu('magistarski', u, [], 'in'), pokrivaVrstu('doktorski', u, [], 'in'), pokrivaVrstu('doktorski', u, []), pokrivaVrstu('magistarski', u, [])]).toEqual([true, false, true, false]);
+    expect(pokrivaVrstu('završni', 'https://x.test/a.pdf', ['卒業論文の書き方'], 'jp')).toBe(true);
+    expect(pokrivaVrstu('doktorski', 'https://x.test/a.pdf', ['卒業論文の書き方'], 'jp')).toBe(false);
+  });
+});

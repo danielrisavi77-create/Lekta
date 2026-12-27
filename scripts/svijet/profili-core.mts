@@ -66,8 +66,11 @@ const RAZINE = [
 ] as const;
 const VRSTE: ReadonlySet<string> = new Set(RAZINE.flatMap((r) => [...r.vrste]));
 
-const slug = (s: string): string => toLatin(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
+const latinicno = (s: string): string => toLatin(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
   .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** Naziv na pismu koje se ne prenosi u latinicu (japansko, devanagari) nosi otisak, inace bi svi takvi fakulteti dobili istu praznu oznaku. */
+const NEPRENOSIVO = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Devanagari}]/u;
+const slug = (s: string): string => (NEPRENOSIVO.test(s) ? [latinicno(s), sha256(s.normalize('NFKC').replace(/\s+/g, '')).slice(0, 8)].filter(Boolean).join('-') : latinicno(s));
 const zaCijelu = (id: string): boolean => id.endsWith('-sve');
 const kljuc = (z: Zapis): string => z.unos ?? z.id;
 

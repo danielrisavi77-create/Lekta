@@ -44,7 +44,7 @@ for (const z of potvrda.zapisi) {
     if (!izvor || !existsSync(put(izvor.snapshotPath))) continue;
     const s = await snimka(ROOT, izvor);
     if (s.hash !== izvor.snapshotHash) throw new Error(`snimka ${izvor.id} ne odgovara sha256 iz registra`);
-    for (const vrsta of z.vrste.filter((v) => pokrivaVrstu(v, url, s.dijelovi))) {
+    for (const vrsta of z.vrste.filter((v) => pokrivaVrstu(v, url, s.dijelovi, zemlja))) {
       for (const [dim, p] of Object.entries(z.pravila)) {
         if (dokazi.has(kljuc(z, dim, vrsta)) || !s.vrsta) continue;
         const broj = nadiCitat(s.dijelovi, p.citatPoVrsti?.[vrsta] ?? p.citat);

@@ -4,6 +4,7 @@ import { ZAGREB_CATALOG } from '../src/catalog/catalog-loader';
 import { departmentsFor } from '../src/profiles/department-registry';
 import { LEGAL_DEPARTMENT_REGISTRY } from '../src/profiles/profile-registry';
 import { readCover } from '../src/ui/cover-reading';
+import { detectWorldCover } from '../src/ui/world-cover';
 import { detectContextFromText } from '../src/ui/profile-detect';
 import { toLatin } from '../src/utils/cyrillic';
 import { sectionName } from '../src/utils/helpers';
@@ -51,7 +52,7 @@ describe('naslovnice iz Bosne i Hercegovine', () => {
     const krivo: string[] = [];
     let tocno = 0;
     for (const i of WORLD_CATALOG) for (const u of i.units) {
-      const got = read(i.name.toUpperCase(), u.name.toUpperCase(), 'Završni rad').ctx?.unitId;
+      const got = detectWorldCover(WORLD_CATALOG, `${i.name.toUpperCase()}\n${u.name.toUpperCase()}\nZavršni rad`, () => null)?.unitId;
       if (got === u.id) tocno += 1; else if (got) krivo.push(`${u.id} -> ${got}`);
     }
     expect(krivo).toEqual([]);
@@ -140,5 +141,26 @@ describe('kartica Lekta Pravilnik', () => {
     expect(lektaPravilnikNote(p('Hrvatska', { definitionId: 'x' }))).toBe('');
     expect(lektaPravilnikNote(p('Bosna i Hercegovina'))).toContain('još nemamo provjerena pravila');
     expect(lektaPravilnikNote(p('Bosna i Hercegovina', { definitionId: 'x' }))).toContain('Lekta Pravilnik · Bosna i Hercegovina: pravila su');
+  });
+});
+
+describe('naslovnice iz Indije, Japana i Portugala', () => {
+  it.each([
+    [['A THESIS', 'Submitted for the award of the degree of', 'DOCTOR OF PHILOSOPHY', 'School of Sciences', 'Christ University'], 'in-christ-deemed-to-be-university-saints', 'doctoral'],
+    [['Christ University', 'School of Sciences', 'B.Tech Project Report'], 'in-christ-deemed-to-be-university-saints', 'final'],
+    [['修士論文', '中部大学 国際関係学部'], 'jp-chubu-university-www3', 'graduate'],
+    [['中部大学', '国際関係学部', '卒業論文'], 'jp-chubu-university-www3', 'final'],
+    [['Universidade do Minho', 'Escola de Engenharia', 'Dissertação de Mestrado'], 'pt-universidade-do-minho-eng', 'graduate'],
+    [['Universidade do Minho', 'Escola de Psicologia', 'Tese de Doutoramento'], 'pt-universidade-do-minho-psi', 'doctoral'],
+  ])('%j', (lines, unit, work) => {
+    const r = read(...(lines as string[]));
+    expect([r.ctx?.unitId, r.work]).toEqual([unit, work]);
+  });
+  it('ime u padezu prepoznaje se i kroz kazalo imena', () => {
+    expect(read('Pravni fakultet Univerziteta u Sarajevu', 'Univerzitetu u Sarajevu', 'Pravni fakultet').ctx?.unitId).toBe('ba-unsa-pfsa');
+  });
+  it('tema koja spominje sveuciliste nije pripadnost', () => {
+    expect(read('A Study of Christ University Students', 'School of Sciences and Society in Kerala').ctx?.unitId ?? null).toBeNull();
+    expect(read('京都大学の歴史に関する研究', '卒業論文').ctx?.unitId ?? null).toBeNull();
   });
 });

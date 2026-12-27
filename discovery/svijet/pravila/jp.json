@@ -1,0 +1,3232 @@
+{
+ "zemlja": "JP",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "jp-aoyama-gakuin-university-sve",
+   "naziv": "青山学院大学",
+   "url": "https://www.agulin.aoyama.ac.jp/wysiwyg/file/download/9/889",
+   "naslov": "『ライティング研究』日本語用投稿テンプレート（2026年度改訂版）.docx",
+   "sha256": "51082501b58f82832111a0b69c35b57a0e94ba281c7a9b340f0d9743df62c222",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文10.5",
+     "mjesto": "odlomak 25"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "ゴシック"
+      ],
+      "citat": "――学部生のライティング指導の枠組み――【全角ダッシュ２字分で挟む。ゴシック体",
+      "mjesto": "odlomak 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "＊1青山学院大学教育人間科学部，＊2青山学院大学理工学部 【明朝体",
+      "mjesto": "odlomak 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "A Model for Undergraduate Writing 【Arial",
+      "mjesto": "odlomak 9",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "＊2College of Science and Engineering, Aoyama Gakuin University【Times New Roman",
+      "mjesto": "odlomak 13",
+      "nejasno": true
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2023/07/2023_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2023_博士学位請求論文作成の手引き",
+   "sha256": "5bd5cbf75e7a7ba125fa8c0ee722d834cd789f5d5c035ca0bfec98001f9a71dc",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2023/07/2023_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2023_修士学位請求論文作成の手引き",
+   "sha256": "3c6608e2c00d74a7ef2ca4990b7e38531b1be5f15763740c5ad055964ff976a3",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2022/03/2022_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2022_修士学位請求論文作成の手引き",
+   "sha256": "f2da96aa6802eea173e69acebf1eb93dba521737caa8b818d4fe307d2d24fb6b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2022/03/2022%E5%B9%B4%E5%BA%A6-%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2022年度 博士学位請求論文作成の手引き",
+   "sha256": "f68fd07cb069d8468edeaa5e7b758fecf4cc24ce91e38dfe91f910ae618cd094",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2021/03/2021_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2021_修士学位請求論文作成の手引き",
+   "sha256": "9cdc1015699fea57cc5ec2d7ba281bbcb9e15bb1fb122ecefc65df8388a5b549",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2021/03/2021%E5%B9%B4%E5%BA%A6_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2021年度_博士学位請求論文作成の手引き",
+   "sha256": "4e5dbde7dffb8d9af68bee9b57115d85963dcb17c4b292872d6742a0dea814ba",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2020/06/%E2%91%A42020%E5%B9%B4%E5%BA%A6%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "⑤2020年度修士学位請求論文作成の手引き",
+   "sha256": "628efd6e0f154679e3f2f5a0c11553867d3db4208e578c4bd16b20607b3ebdb9",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 12"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2020/04/%E2%91%A92020%E5%B9%B4%E5%BA%A6%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "⑩2020年度博士学位請求論文作成の手引き",
+   "sha256": "cdff459422d721529d574fea2709fb581165d9d5df61df5ab66335b45199ec98",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/11/%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D%E2%91%A5.pdf",
+   "naslov": "修士学位請求論文作成の手引き⑥",
+   "sha256": "3b2e418bbd298519c0c0eef324e3f9e470418ffce210ae132ccba79836436b20",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/07/2024_%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2024_博士学位請求論文作成の手引き",
+   "sha256": "65204639a62922bed6e180fd9c92b32c9cf86c859a20eeccce1d2fa393af83fc",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文） １０.５",
+     "mjesto": "stranica 11"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-mukogawa-women-s-university-sve",
+   "naziv": "武庫川女子大学",
+   "url": "https://rinkyoh.mukogawa-u.ac.jp/wp-content/uploads/2019/07/2024_%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%8B%E6%B1%82%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf",
+   "naslov": "2024_修士学位請求論文作成の手引き",
+   "sha256": "25e1628f80c844e3039853726240ff9a2b562da177b68e5d5727bfd6ff8fb735",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文＞ ３２字×２５行 １ページ合計 800 字 フォントサイズ 10.5",
+     "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-fukuoka-institute-of-technology-sve",
+   "naziv": "福岡工業大学",
+   "url": "https://www.grd.fit.ac.jp/zaigaku/gakui/syushi_tyuui",
+   "naslov": "修士学位論文作成・提出上の注意｜学位論文｜在学生向け教務情報｜福岡工業大学大学院",
+   "sha256": "0b62092b08f809386faa3ceac572690e7f015e5e655c481185d127660a0cb749",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字フォントは原則として標準サイズ（10.5",
+     "mjesto": "odlomak 128",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-fukuoka-institute-of-technology-sve",
+   "naziv": "福岡工業大学",
+   "url": "https://www.grd.fit.ac.jp/zaigaku/gakui/hakushi_tyuui",
+   "naslov": "博士学位論文作成・提出上の注意｜学位論文｜在学生向け教務情報｜福岡工業大学大学院",
+   "sha256": "95d33200a35966a44eb052e77d43e51ff01060886763dc9219195d881e501580",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "文字フォントは原則として標準サイズ（10.5",
+     "mjesto": "odlomak 128",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-onomichi-city-university-sve",
+   "naziv": "尾道市立大学",
+   "url": "https://www.lib.onomichi-u.ac.jp/wysiwyg/file/download/1/349",
+   "naslov": "日経テレコン_レポートサクセスガイド",
+   "sha256": "947ebc3f710137bc498d162a39033c96eec68f20d02f3552d055c447250a6da6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-hyogo-university-of-teacher-education-sve",
+   "naziv": "兵庫教育大学",
+   "url": "https://www.hyogo-u.ac.jp/facility/alumni-collaboration-center/b8d7a6b793832388d41a910766c19284.pdf",
+   "naslov": "実践研究論文の様式(PDF形式: 210KB)",
+   "sha256": "c922b76e915fa0386b697df7865efa2be702e0221f7893d6ff4435669c007f76",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "本文 MS 明朝",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "本文 MS 明朝 10",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "・・・・・・・・・・・・・・・・・・・・・・・・・ ・・・・・・・・・・・・・・・・・・・・・・・・・ ・・・・・・・・・・・・・・・・・・・・・・・・・ 用紙の設定 A4 縦 余白 上 25mm,下 25mm,右 20mm,左 20mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokyo-metropolitan-university-sve",
+   "naziv": "東京都立大学",
+   "url": "https://www.lib.tmu.ac.jp/arakawa/dissertation/sagyo/master/2021/m21307.html?d=assets/files/arakawa/dissertation/master/M21307.pdf",
+   "naslov": "大学生における長期休暇中の睡眠の質と生活様式の関係性の検討 ( 83KB) （別ウィンドウがポップアップします）",
+   "sha256": "c826ba7dc1f37e4652329cbdf207d96845a9fce6b5c20f4b524afaf38129c13d",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokyo-metropolitan-university-sve",
+   "naziv": "東京都立大学",
+   "url": "https://www.lib.tmu.ac.jp/arakawa/dissertation/sagyo/master/2019/m19309.html?d=assets/files/arakawa/dissertation/master/2019/M19309.pdf",
+   "naslov": "化粧行為評価表試作版の開発 －質問項目の作成と内容妥当性の検討－ ( 92KB) （別ウィンドウがポップアップします）",
+   "sha256": "6dde206e82086823232bcf793391a5c9bd521e0468618b2d390c68f4614392ca",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokyo-metropolitan-university-sve",
+   "naziv": "東京都立大学",
+   "url": "https://www.lib.tmu.ac.jp/arakawa/dissertation/sagyo/master/2009/09304.html?d=assets/files/arakawa/dissertation/master/2009/09304.pdf",
+   "naslov": "「通所施設満足・意欲自己評価調査紙」の作成～ICFに基づくリハビリサービスの主観的評価尺度～ ( 107KB) （別ウィンドウがポップアップします）",
+   "sha256": "14c4f0410a0996dbd7524063efecde0346bc81fe3310aa578debf19d2e1e86b0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokyo-metropolitan-university-sve",
+   "naziv": "東京都立大学",
+   "url": "https://www.lib.tmu.ac.jp/arakawa/dissertation/sagyo/master/2009/09302.html?d=assets/files/arakawa/dissertation/master/2009/09302.pdf",
+   "naslov": "「コミュニケーションツールとしての精神科デイケア初期適応質問紙」と「精神科デイケア初期適応援助に関するスタッフチェックリスト」の作成と妥当性に関する研究 ( 104KB) （別ウィンドウがポップアップします）",
+   "sha256": "c13bd1054f6484f882c43de008b564abb2eded2cfaa304b9c525818633a3621f",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokyo-metropolitan-university-sve",
+   "naziv": "東京都立大学",
+   "url": "https://www.lib.tmu.ac.jp/arakawa/dissertation/rigaku/doctoral/2010/10211.html?d=assets/files/arakawa/dissertation/doctor/2010/10211.pdf",
+   "naslov": "Ventilatory effects of Manual Breathing Assist Technique (MBAT) and Shaking in central nervous system disease sufferers（重症心身障害者における徒手的呼吸介助手技およびシェイキングが換気に及ぼす影響） ",
+   "sha256": "d9a229af9fee182aad0fcb328bf55578494e2c89b0128a7d12bc80a12ef524a8",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokyo-university-of-the-arts-sve",
+   "naziv": "東京芸術大学",
+   "url": "http://musicology.geidai.ac.jp/wp/wp-content/uploads/2020/06/07df0adf1dcb06ee37412a98f4237ea7-1.pdf",
+   "naslov": "♪論文作成の手引き（楽理科作成）2019年度改訂版",
+   "sha256": "d8e5fed4ae804fdfd0ae27908bdaf4c706fc132c2625daedf5b97bd1738d1ae0",
+   "sken": true,
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "参考に、 自身の論文に最も適切と思われる方法を選択すること。しかしその際、 採用した一つの方式を 終始一貫して用い、人金体を統一すること。 2.3 ページのレイアウト | 1 ) 余白は少なくとも、上35mm、左右25mm、下20mm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-osaka-metropolitan-university-lib",
+   "naziv": "医学部 医学科",
+   "url": "https://lib.omu.ac.jp/wysiwyg/file/download/11/4698",
+   "naslov": "9階 企画展示『論文・レポートの書き方2026』(6月8日 - 8月5日)",
+   "sha256": "5597ceb0336ada1b2902d7a43f1ea6782300e543d928ed8a974bb848b25315af",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-osaka-metropolitan-university-lib",
+   "naziv": "医学部 医学科",
+   "url": "https://lib.omu.ac.jp/wysiwyg/file/download/11/4210",
+   "naslov": "企画展示「論文・レポートの書き方2025」（6月3日-7月3日）",
+   "sha256": "334dcbf0b430b3452b6c9e04152bd5cdbd2a16c1a710fd8a286e5cc628b198df",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-shizuoka-graduate-university-of-public-health-sve",
+   "naziv": "静岡社会健康医学大学院大学",
+   "url": "https://s-sph.ac.jp/archives/001/202609/%E5%8D%9A%E5%A3%AB%E5%89%8D%E6%9C%9F%E8%AA%B2%E7%A8%8B_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%83%BB%E8%AA%B2%E9%A1%8C%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8%E5%AF%A9%E6%9F%BB%E8%A6%81%E9%A0%98.pdf",
+   "naslov": "博士前期課程_修士論文・課題研究報告書審査要領",
+   "sha256": "d66000c481c5b83622319dd77b7354fa9d4cb88608c49f8d72529b1b1880c736",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文は 3 ページ目から記述（3 ページ目には課題名・ 所属等の記載は不要） 記載要領 左右上下とも 2.5cm の余白を取る。 文字の大きさは 10.5",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS ゴシック",
+       "MS 明朝"
+      ],
+      "citat": "考察と結論 ※作成上の注意（青字は提出時に削除すること） ・フォントは MS 明朝または MS ゴシック",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "ージ目から記述（3 ページ目には課題名・ 所属等の記載は不要） 記載要領 左右上下とも 2.5cm の余白を取る。 文字の大きさは 10.5p。 原則半角カタカナは使用しない。 書体は MS 明朝",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-international-university-of-japan-sve",
+   "naziv": "国際大学",
+   "url": "https://www.iuj.ac.jp/assets/img/Thesis%20Research%20Report%20Guidelines.pdf",
+   "naslov": "Thesis/ Research Report Guideline for Class of 2027",
+   "sha256": "891c51685c523060b21182f9f8a51936809ea2000f52bb8eb73f71c596842a36",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "on A4 metric size paper (21 cm x 29.7 cm) in a clear and legible font (e.g., Times 12 or Arial",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins A margin of AT LEAST 4.0 cm MUST be left at the top and left side of each page and a margin of AT LEAST 2.5 cm on the right and bottom",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-international-university-of-japan-sve",
+   "naziv": "国際大学",
+   "url": "https://www.iuj.ac.jp/assets/img/Guideline%20for%20Front%20Pages%20of%20Thesis.pdf",
+   "naslov": "Guideline for Front Pages of Thesis",
+   "sha256": "b9d0732c42ec8cc53d97ec8836eadb2906569a2491148d9ade9584073e2811de",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Times New Roman 12 or Arial",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-international-university-of-japan-sve",
+   "naziv": "国際大学",
+   "url": "https://www.iuj.ac.jp/assets/img/ResearchReport-Thesis_Research_Seminar_Guidelines_for_2526enrollees.pdf",
+   "naslov": "For 1-year program students who enrolled in 2025/2026 Academic Year",
+   "sha256": "495d85bccaaf0b58d5b130cae1333f0f251e6771235f515fd4b30549103a43ab",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Times New Roman 12-point or Arial",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     }
+    ],
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 4,
+       "dolje": 4,
+       "lijevo": 4,
+       "desno": 4
+      },
+      "citat": "Margins All copies of a research report must have the following uniform margins throughout the entire document:  Left: 4.0 cm",
+      "mjesto": "stranica 5"
+     },
+     {
+      "vrijednost": {
+       "gore": 2.5,
+       "dolje": 2.5,
+       "lijevo": 4,
+       "desno": 2.5
+      },
+      "citat": "Margins All copies of a research report must have the following uniform margins throughout the entire document:  Left: 4.0 cm  Top: 2.5 cm  Right: 2.5 cm  Bottom: 2.5 cm",
+      "mjesto": "stranica 5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-international-university-of-japan-sve",
+   "naziv": "国際大学",
+   "url": "https://www.iuj.ac.jp/assets/img/ResearchReport-Thesis_Advanced_Seminar_Guidelines_for_2526enrollees.pdf",
+   "naslov": "For 2-year program students who enrolled in 2025/2026 Academic Year",
+   "sha256": "6a6d8b937fe9ba803d5c70e1ebb9ce468890c7cad0c700d34faf61404396ad88",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman 12",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Times New Roman",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Times New Roman 12-point or Arial",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     }
+    ],
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 4,
+       "dolje": 4,
+       "lijevo": 4,
+       "desno": 4
+      },
+      "citat": "Margins All copies of a thesis or research report must have the following uniform margins throughout the entire document:  Left: 4.0 cm",
+      "mjesto": "stranica 6"
+     },
+     {
+      "vrijednost": {
+       "gore": 2.5,
+       "dolje": 2.5,
+       "lijevo": 4,
+       "desno": 2.5
+      },
+      "citat": "Margins All copies of a thesis or research report must have the following uniform margins throughout the entire document:  Left: 4.0 cm  Top: 2.5 cm  Right: 2.5 cm  Bottom: 2.5 cm",
+      "mjesto": "stranica 6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-ryukoku-university-sve",
+   "naziv": "龍谷大学",
+   "url": "https://rishu.ryukoku.ac.jp/curriculum/graduate-world/s04/",
+   "naslov": "教育課程（修士課程） ｜ 龍谷大学 履修要項Webサイト",
+   "sha256": "76f1f7615d7497eac38059d0f815e9d0413f4fe4204f0baa7d99aa862fafa1da",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "英文等での提出の場合は、12",
+     "mjesto": "odlomak 287",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2.5,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "マージン：上および左右の余白20mm、下余白25mm",
+     "mjesto": "odlomak 285"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-ehime-university-cri",
+   "naziv": "社会共創学部",
+   "url": "https://www.cri.ehime-u.ac.jp/cri_k5m4gn7/wp-content/uploads/2026/03/cadc2e21e4aa7f999dc0554014bb25a4-1.pdf",
+   "naslov": "投稿要領",
+   "sha256": "b21224a12e72b884af674f60aa3cf5730d5f9d8aa2f4c6d14cdea013f10764b2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "本文 MS 明朝 10pt English : Times New Roman 10",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "本文 基本設定 余白 上下 20ｍｍ、左右 20ｍｍ",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "本文 MS 明朝",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文 MS 明朝 10pt English : Times New Roman",
+      "mjesto": "stranica 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-tohoku-university-sve",
+   "naziv": "東北大学",
+   "url": "https://www.intcul.tohoku.ac.jp/files/2026/12/17/2.%E5%8D%9A%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E5%8F%8A%E3%81%B3%E6%8F%90%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E6%97%A5%EF%BC%89.pdf",
+   "naslov": "博⼠論⽂提出要項 (PDF)",
+   "sha256": "93f2c5751308966924fa6567946535a56d2d93fbdc6d33ca8da20ff43e2fc9f5",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文（和文）：Ａ４判縦長・横書は 40 字×30 行を目安とする。 Ａ４判横長・縦書は 30 字×40 行を目安とする。 フォントサイズは 10.5",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-tohoku-university-sve",
+   "naziv": "東北大学",
+   "url": "https://www.intcul.tohoku.ac.jp/files/2026/10/21/5.%EF%BC%882027.3%E4%BF%AE%E4%BA%86%EF%BC%89%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%81%AE%E6%8F%90%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E4%BD%9C%E6%88%90%E8%A6%8B%E6%9C%AC%EF%BC%89.pdf",
+   "naslov": "修⼠論⽂作成⾒本（PDF）",
+   "sha256": "b76f973bb9a4d9e5a1cf12348ab8e6469f2e58db21cd9d5dffa8eba14ef0b618",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "writing their thesis in English, we suggest 72 characters × 25 lines per page (A4), and font size 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2026/03/2026_graduation_thesis_guidelines.pdf",
+   "naslov": "2026年度 卒業論文執筆要領",
+   "sha256": "729ffc42aebb60a3001801a08c5e9736defc29514fc8aa02b7bca19cf67b0b15",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "英文の場合の字数は、1 枚あたり 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/f295f9884531a57ef7d5d275a7bba726.pdf",
+   "naslov": "【確定版】2022年度_卒業論文論執筆要領_221117改訂",
+   "sha256": "1293ed27909508ce20ad71b11ec161331046b507363eaf6473b3e83201673ea7",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "本文のフォントは明朝体とする。 【英文の場合】 書式 ：A4 判縦長、白地に黒印字とする。 語数 ：1 枚あたり約 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/f295f9884531a57ef7d5d275a7bba726-1.pdf",
+   "naslov": "【確定版】2022年度_卒業論文論執筆要領_221117改訂",
+   "sha256": "cdb0236c026aff0af6515079792d8ece9f0f87a5d9d31b25808dc78122e20d14",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "本文のフォントは明朝体とする。 【英文の場合】 書式 ：A4 判縦長、白地に黒印字とする。 語数 ：1 枚あたり約 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/e179ecb511a9f9294868d4c446e3d1be.pdf",
+   "naslov": "2023年度_卒業論文論執筆要領",
+   "sha256": "c6aa7ee50682de6e225ca6d7371d68f072f92fa46c964331efc3e6f2aa830da5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "英文の場合の字数は、1 枚あたり 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、 右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/af2854f339a17c0fe87ea6cc29ad7174.pdf",
+   "naslov": "【確定版】2021年度_卒業論文論執筆要領",
+   "sha256": "81c85283e08b8e2fc153cfee2ffbad90617220425ae737c13734f6b42cfc35bd",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "本文のフォントは明朝体とする。 【英文の場合】 書式 ：A4 判縦長、白地に黒印字とする。 語数 ：1 枚あたり約 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/7ade425e93f364f014a8f5acc2a448b7.pdf",
+   "naslov": "2023年度_卒業論文論執筆要領(231114リンク修正版)",
+   "sha256": "deaeb28e150cbbd2220694a7750714ef64a0c14166b6eb98b1b43f9e5f9cc391",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "英文の場合の字数は、1 枚あたり 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、 右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/5dab5f59b444bc0f325a2eb7cd37fcb8.pdf",
+   "naslov": "2024年度_卒業論文論執筆要領",
+   "sha256": "d8393c1b3d16cd4d4e15ad652a3df9737835127ecc319a4f46fed943f5b0bd52",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "英文の場合の字数は、1 枚あたり 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/510ec5f8870353db16edafde82191265.pdf",
+   "naslov": "【確定版】2020年度_卒業論文論執筆要領",
+   "sha256": "074e037634d68f8992a42ce4da855821b02ea34c884b3e8ef064ae58157d4a58",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "で英文を用いる際には下記「英文の場合」のフォントに従う。 【英文の場合】 書式 ：A4 判縦長、白地に黒印字とする。 語数 ：1 枚あたり約 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、 右 20mm",
+     "mjesto": "stranica 3"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文のフォントは明朝体",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文のフォントは Times New Roman",
+      "mjesto": "stranica 3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/4f41f9ec84a561625af541f590decc2d.pdf",
+   "naslov": "【211014_確定版】2021年度_卒業論文論執筆要領",
+   "sha256": "4c90f87451591a0859d827e19f2c078f1e882bcb978d7706b1157f5b15edb807",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "本文のフォントは明朝体とする。 【英文の場合】 書式 ：A4 判縦長、白地に黒印字とする。 語数 ：1 枚あたり約 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/2025_graduation_thesis_guidelines.pdf",
+   "naslov": "2025年度卒業論文執筆要領",
+   "sha256": "2f245b320f603a9c006a9556551b95e4377541d68dcf70fc90f26a38064d5588",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "英文の場合の字数は、1 枚あたり 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-doshisha-university-sve",
+   "naziv": "同志社大学",
+   "url": "https://psych.doshisha.ac.jp/admin/wp-content/uploads/2019/06/0a7261030cbc5bee427a5adb574a7975.pdf",
+   "naslov": "【確定版】2022年度_卒業論文論執筆要領",
+   "sha256": "4e840f27d06ba0ce122762366481b3ef2fa9b5c99d3e8af5c415dc564ae4e5ba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文のフォントは明朝体",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "本文のフォントは明朝体とする。 【英文の場合】 書式 ：A4 判縦長、白地に黒印字とする。 語数 ：1 枚あたり約 350 ワード（30 行を目安とする）で、余白は上下 30mm、左 30mm、右 20mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-sophia-university-fh",
+   "naziv": "Faculty of Humanities",
+   "url": "https://fh.sophia.ac.jp/wp/wp-content/uploads/2026/03/thesis-writing-guide-masters-doctoral-2013-update-1.pdf",
+   "naslov": "執筆ガイドはこちら",
+   "sha256": "77834171148633e5b918bc026e95f144da61bd8c43a92fc6000c1aba4a421470",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文は明朝体",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "紙に換算して枚数 を明記すること。作成例は以下のとおり。*換算計算例 40 字×36 行（1 頁あたり）×50（頁数） ÷400=180 ⚫ ページ当たりの字数は、読みやすい字間と行間をとること。1",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10.5,
+      "citat": "りの字数は、読みやすい字間と行間をとること。1 ページあたりの標準活字は MS ワードソフトの A4 サイズ標準設定値で 40 文字×36 行（1 ページ 1440 字）、字送り 10.5",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 10,
+      "citat": "定の位置に証紙を貼ること。 ⚫ サンプルの扉は以下のとおり。 使用機種名：FUJITSU BIBLO (MS ワード 2010 使用) 1 ページあたり：40 字×36 行 標準活字：10",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-oita-university-fwhs",
+   "naziv": "福祉健康科学部",
+   "url": "https://www.fwhs.oita-u.ac.jp/gsssa/zaigaku/suke/fil/20191206112607_09_03_%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E5%AF%A9%E6%9F%BB%E9%A1%98%E3%80%80%E4%BB%A4%E5%92%8C.pdf",
+   "naslov": "様式７",
+   "sha256": "eaddaeddc1097e2b0664bcd220bdcda0578ff11bf6ad749f5b05f447ff70d13c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-oita-university-fwhs",
+   "naziv": "福祉健康科学部",
+   "url": "https://www.fwhs.oita-u.ac.jp/gsssa/zaigaku/suke/fil/20191206111916_07_05.1%E4%BF%AE%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%B4%B0%E5%89%87%E5%88%A5%E8%A1%A8%E3%80%80%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%A1%8C%E7%9B%AE%E5%A4%89%E6%9B%B4%E5%B1%8A%E3%80%80%E4%BB%A4%E5%92%8C_004.pdf",
+   "naslov": "様式５ (変更届)",
+   "sha256": "adaea6da5a1ae9e19af206c21f55ff720327eb0cfd42a82514d6c402b8ea53aa",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-oita-university-fwhs",
+   "naziv": "福祉健康科学部",
+   "url": "https://www.fwhs.oita-u.ac.jp/gsssa/zaigaku/suke/fil/20191206111240_06_01_%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%A1%8C%E7%9B%AE%E5%B1%8A%20-%20%E4%BB%A4%E5%92%8C.pdf",
+   "naslov": "様式４",
+   "sha256": "6bf41ea6a72a47472d8a2a77d953a5ccf764766dc06f6f0c001d64553072d58a",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-aichi-gakuin-university-phar",
+   "naziv": "薬学研究科",
+   "url": "https://www.phar.agu.ac.jp/graduate_school/files/judgment_and_completion/06.pdf",
+   "naslov": "学位論文作成要領",
+   "sha256": "8b8bb7080be1dda027bb9c4b50a6c9f6f9520d615b2a911e17f77f3972f3a94c",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "） （1）Microsoft Word で原稿を作成すること。 （2）A４版用紙を用い、横書きとする。 （3）マージン：上下3 cm、左右3 cmのマージンをとること。 （4）フォントは12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "リシア文字はSymbol を用いること。文字化けするおそれの ある文字や記号の使用は避けること。句読点は「、」と「。」を使用するこ と。 （5）行数は、25行程度（適宜調整可）とし、行間は、1",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "ント）を記載すること。右下に番号を付けること（ただし、表紙に は付けない。） （1）Microsoft Word で原稿を作成すること。 （2）A４版用紙を用い、横書きとする。 （3）マージン：上下3 cm、左右3 cm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "Word で原稿を作成すること。 （2）A４版用紙を用い、横書きとする。 （3）マージン：上下3 cm、左右3 cmのマージンをとること。 （4）フォントは12 ポイントとし、日本語はMS 明朝",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "こと。 （2）A４版用紙を用い、横書きとする。 （3）マージン：上下3 cm、左右3 cmのマージンをとること。 （4）フォントは12 ポイントとし、日本語はMS 明朝，アルファベットはTimes New Roman",
+      "mjesto": "stranica 1",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-chubu-gakuin-daigaku-tanki-daigakubu-sve",
+   "naziv": "中部学院大学短期大学部",
+   "url": "https://www.chubu-gu.ac.jp/department/graduate/mgij3a00000035lt-att/tr28pv0000004065.pdf",
+   "naslov": "博士学位論文執筆計画書［大学院博士課程］（203KB）",
+   "sha256": "5b873795184a9cc32dbea81d28555b06b8fe073fe5e05419c584850e3a936ebb",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-university-of-occupational-and-environmental-health-japan-sve",
+   "naziv": "産業医科大学",
+   "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4725/12641183618.pdf",
+   "naslov": "論文作成要領",
+   "sha256": "eaadd5a0ec5df22076572d69b82c19bb06eb8a043c3a06b983af24b4515962d3",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文書き出し,半角,Times New Roman,10.5",
+     "mjesto": "stranica 11"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "ジは、和文の場合は 1 行 40 字（全角、MS 明朝体、10.5 ポイント）×30 行、 英文の場合 1 行 80 字（半角、Times New Roman、10.5 ポイント、ダブルスペース",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "本文書き出し,全角,MS明朝",
+      "mjesto": "stranica 10"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文書き出し,半角,Times New Roman",
+      "mjesto": "stranica 11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-university-of-occupational-and-environmental-health-japan-sve",
+   "naziv": "産業医科大学",
+   "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4656/12641143458.pdf",
+   "naslov": "博士論文作成要領",
+   "sha256": "b04297e2728a42370296304ea297a77a345c038871208c449c4fd838cfb482cd",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "3) 余白は上下左右 25mm とし，和文の場合は全角，MS 明朝体，10.5 ポイント，英文の場合は 半角，Times New Roman，10.5 ポイントで印字する．行間は 1",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "3) 余白は上下左右 25mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "本文書き出し（全角MS明朝",
+      "mjesto": "stranica 12"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文書き出し,半角,Times New Roman",
+      "mjesto": "stranica 14"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "本文より行間を小さくする（行間 12",
+      "mjesto": "stranica 4"
+     },
+     {
+      "vrijednost": 10.5,
+      "citat": "本文書き出し,半角,Times New Roman,10.5",
+      "mjesto": "stranica 14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-university-of-occupational-and-environmental-health-japan-sve",
+   "naziv": "産業医科大学",
+   "url": "https://www.uoeh-u.ac.jp/var/rev0/0090/4655/12641143438.pdf",
+   "naslov": "修士論文作成要領",
+   "sha256": "8c6bc4cc6784a9bd4e53257928040a05b1b2f620685f5c1ab768af6d50b6e649",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "3) 余白は上下左右 25mm とし，和文の場合は全角，MS 明朝体，10.5 ポイント，英文の場合は 半角，Times New Roman，10.5 ポイントで印字する．行間は 1",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "3) 余白は上下左右 25mm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "本文書き出し（全角MS明朝",
+      "mjesto": "stranica 12"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文書き出し,半角,Times New Roman",
+      "mjesto": "stranica 14"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "本文より行間を小さくする（行間 12",
+      "mjesto": "stranica 4"
+     },
+     {
+      "vrijednost": 10.5,
+      "citat": "本文書き出し,半角,Times New Roman,10.5",
+      "mjesto": "stranica 14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-meisei-university-sve",
+   "naziv": "明星大学",
+   "url": "https://library.meisei-u.ac.jp/category/staff/recommend/star-books/",
+   "naslov": "教職員（star books) ｜ 明星大学図書館",
+   "sha256": "d4bb2687a428636f21a0b305a0e864b7f48b9eb7c43023628d9a6c33db5cdb98",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-kobe-design-university-sve",
+   "naziv": "神戸芸術工科大学",
+   "url": "https://www.mlib.kobe-du.ac.jp/bulletin/bulletin_QA.html",
+   "naslov": "神戸芸術工科大学紀要「芸術工学」投稿Q&A",
+   "sha256": null,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "id": "jp-the-polytechnic-university-of-japan-sve",
+   "naziv": "職業能力開発総合大学校",
+   "url": "https://www.uitec.jeed.go.jp/kenkyu/paper/ka7cok0000002zg5-att/a1561101837534.docx",
+   "naslov": "原稿作成要領（論文）（テンプレート）（",
+   "sha256": "ac9a98b710e497e1dd0088e1c05ce76cd0d5df390af3feb5b903c64421d482ad",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文と同じフォントで大きさを8ポイントとしてください．日本語は明朝",
+      "mjesto": "odlomak 61"
+     },
+     {
+      "vrijednost": [
+       "ゴシック"
+      ],
+      "citat": "本文と同じ大きさ（9ポイント）のゴシック",
+      "mjesto": "odlomak 49"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 14,
+      "citat": "本文のフォントは9ポイントで行間は14",
+      "mjesto": "odlomak 24"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "本文の12",
+      "mjesto": "odlomak 48"
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "jp-the-polytechnic-university-of-japan-sve",
+   "naziv": "職業能力開発総合大学校",
+   "url": "https://www.uitec.jeed.go.jp/kenkyu/paper/ka7cok0000002zg5-att/a1559713690340.docx",
+   "naslov": "原稿作成要領（解説）（テンプレート）",
+   "sha256": "adccbe06f3b65898f838b49a6aeeca708b5230176cd18232eb6699a832071d19",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文と同じフォントで大きさを8ポイントとしてください．日本語は明朝",
+      "mjesto": "odlomak 56"
+     },
+     {
+      "vrijednost": [
+       "ゴシック"
+      ],
+      "citat": "本文と同じ大きさ（9ポイント）のゴシック",
+      "mjesto": "odlomak 44"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 14,
+      "citat": "本文のフォントは9ポイントで行間は14",
+      "mjesto": "odlomak 21"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "本文の12",
+      "mjesto": "odlomak 43"
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "jp-the-polytechnic-university-of-japan-sve",
+   "naziv": "職業能力開発総合大学校",
+   "url": "https://www.uitec.jeed.go.jp/kenkyu/paper/ka7cok0000002zg5-att/a1559713671211.docx",
+   "naslov": "原稿作成要領（技能・技術報告）（テンプレート）",
+   "sha256": "0e47a3f770dbd70839e4c043a5fa95b75b5652d3a97247870e1045066707d0ff",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文と同じフォントで大きさを8ポイントとしてください．日本語は明朝",
+      "mjesto": "odlomak 56"
+     },
+     {
+      "vrijednost": [
+       "ゴシック"
+      ],
+      "citat": "本文と同じ大きさ（9ポイント）のゴシック",
+      "mjesto": "odlomak 44"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 14,
+      "citat": "本文のフォントは9ポイントで行間は14",
+      "mjesto": "odlomak 21"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "本文の12",
+      "mjesto": "odlomak 43"
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "jp-the-polytechnic-university-of-japan-sve",
+   "naziv": "職業能力開発総合大学校",
+   "url": "https://www.uitec.jeed.go.jp/kenkyu/paper/ka7cok0000002zg5-att/a1559713646740.docx",
+   "naslov": "原稿作成要領（ショートノート）（テンプレート）",
+   "sha256": "dbadfc13f5ce7eb65555eae4aa0608239b2bb4e0d265a747d3aa44f772ad2829",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文と同じフォントで大きさを8ポイントとしてください．日本語は明朝",
+      "mjesto": "odlomak 61"
+     },
+     {
+      "vrijednost": [
+       "ゴシック"
+      ],
+      "citat": "本文と同じ大きさ（9ポイント）のゴシック",
+      "mjesto": "odlomak 49"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 14,
+      "citat": "本文のフォントは9ポイントで行間は14",
+      "mjesto": "odlomak 24"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "本文の12",
+      "mjesto": "odlomak 48"
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "jp-keio-university-sve",
+   "naziv": "慶應義塾大学",
+   "url": "https://www.keio.ac.jp/files/f2736d7b258d798c5c5b11d75ad8e644c5808a9a8c2803357e56b6f4d3a050fc",
+   "naslov": "『三田商学研究 学生論文集』執筆要項",
+   "sha256": "f2736d7b258d798c5c5b11d75ad8e644c5808a9a8c2803357e56b6f4d3a050fc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "要約 8.5pt ＭＳ明朝（英数字は Century）左 3 字下げ 行送り 14pt 日本語要約：300 字以内 英語要約：120 words 以内 ・ キーワード 8.5pt ＭＳ明朝",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "字下げ １） ２）･･･を使用 ※上との間はあけないでください。 ・ 注 8pt ＭＳ明朝（英数字は Century） 1 字下げ 2 行目からは 2 字下げ 行送り 10",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4.7,
+      "dolje": 4.7,
+      "lijevo": 3.2,
+      "desno": 3.2
+     },
+     "citat": "・ サイズ A4 判 ※出来上がる雑誌は B5 判ですが，A4 判での設定を記してあります ので，A4 判を指定してください。 ・ 段組み 横一段組み ・ ページ設定 余白：上 47mm 下 47mm 右 32mm 左 32mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-econ",
+   "naziv": "経済学部",
+   "url": "https://www.econ.kyoto-u.ac.jp/cgi-bin/wp/wp-content/uploads/2026/01/9319dbec788e7f125cda182aad5e7316.pdf",
+   "naslov": "06_学位論文公開審査会報告書様式(山本彰子)",
+   "sha256": "d25e8bc084ae385d52d11e3b236a03bc39c2e0d3b0aa9da0d636423d19de8128",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-econ",
+   "naziv": "経済学部",
+   "url": "https://www.econ.kyoto-u.ac.jp/cgi-bin/wp/wp-content/uploads/2026/01/468ae3fa815dbed533df3973efde02a0.pdf",
+   "naslov": "05_学位論文公開審査会報告書様式（片岡亮）",
+   "sha256": "cd5180bd76cec04f76cc5930ecb7ea13d7d94a8934c5329a4e00503996c07c32",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-econ",
+   "naziv": "経済学部",
+   "url": "https://www.econ.kyoto-u.ac.jp/cgi-bin/wp/wp-content/uploads/2025/01/f73d0a74024d9d2c902b010663c79962.pdf",
+   "naslov": "05_学位論文公開審査会報告書様式-LIU JINGWEN",
+   "sha256": "e0d7713f9afb7efb9311c2fedbbcfcb75261cb83eba9ffa8c5dc23d99d624dc2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-econ",
+   "naziv": "経済学部",
+   "url": "https://www.econ.kyoto-u.ac.jp/cgi-bin/wp/wp-content/uploads/2021/03/5047763430efc61f4db9b856144c2a39.pdf",
+   "naslov": "【学生提出用】様式３ 博士学位論文の剽窃に関する確認書【PDF版】",
+   "sha256": "0b9b679a6ce24115c55e1f74867574ddd50605bb45afc5a06a4787f70b4d766a",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-educ",
+   "naziv": "教育学部",
+   "url": "https://adm.educ.kyoto-u.ac.jp/cms/uploads/2026/04/doctoral_dissertation_preparation_guidelines_2026-2.pdf",
+   "naslov": "博士学位論文作成要領2026 – 2",
+   "sha256": "7d91496493fd6446ce4c66192c4074e35518f994bce6138ba196e384572de048",
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文 1 ページは、ダブルスペース",
+     "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-educ",
+   "naziv": "教育学部",
+   "url": "https://adm.educ.kyoto-u.ac.jp/cms/uploads/2026/03/guidelines-for-preparing-a-doctoral-dissertation-2026.pdf",
+   "naslov": "博士学位論文作成要領2026",
+   "sha256": "45e90bf10b2e2d9ec759d83a4b8ade660e422f9574a9aac783209f7558549975",
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文 1 ページは、ダブルスペース",
+     "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-educ",
+   "naziv": "教育学部",
+   "url": "https://adm.educ.kyoto-u.ac.jp/cms/uploads/2025/09/%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%982025.pdf",
+   "naslov": "博士学位論文作成要領2025",
+   "sha256": "5c9b03477081beb9445d679e62aba927264936db659b6621facad4dd067f3fff",
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文 1 ページは、ダブルスペース",
+     "mjesto": "stranica 15"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kyoto-university-kais",
+   "naziv": "農学部",
+   "url": "https://www.reseco.kais.kyoto-u.ac.jp/wp-content/uploads/2014/12/d5eacd5d704f8cf106a447508b42280a.pdf",
+   "naslov": "修士論文・卒業論文の執筆要領 (PDF 619KB)",
+   "sha256": "03a7a9ae0301a1a87534d477994a43dfcfcd3615545965e0c693ada93b176f1a",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "ついて （1）行数・文字数は原則として下記の通りとする。 和文：28 行、40 文字 （2）文字体は原則として下記の通りとする。 和文：文字サイズ 10.5〜11 ポイント、フォント：明朝体",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-okayama-university-e",
+   "naziv": "経済学部",
+   "url": "https://www.e.okayama-u.ac.jp/staff-research/oea/treatise/",
+   "naslov": "学生優秀論文賞 | 岡山大学経済学部",
+   "sha256": "41c8c16b679ec3c322da1951e36e650c97439901dec6681842caaa7690ed8710",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-okinawa-institute-of-science-and-technology-graduate-univers-sve",
+   "naziv": "沖縄科学技術大学院大学",
+   "url": "https://www.oist.jp/education/policies-regulations/gs-policies",
+   "naslov": "Graduate School Policies | Okinawa Institute of Science and Technology OIST",
+   "sha256": "c2291c82111706647f82b3727f2fb3fd0b6c94f329aeb4e0e09c74c04b7b7969",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman, 12",
+     "mjesto": "odlomak 936",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Spacing: Spacing should be 1.5 line spac",
+     "mjesto": "odlomak 933",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margins: The left margin should be 3 cm. Top, right, and bottom margins should be 2.5 cm",
+     "mjesto": "odlomak 932"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Font: Times New Roman",
+      "mjesto": "odlomak 936",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Helvetica"
+      ],
+      "citat": "Arial, Helvetica or Calibri",
+      "mjesto": "odlomak 944",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-okinawa-institute-of-science-and-technology-graduate-univers-sve",
+   "naziv": "沖縄科学技術大学院大学",
+   "url": "https://www.oist.jp/ja/education/policies-regulations/gs-policies",
+   "naslov": "Graduate School Policies | 沖縄科学技術大学院大学（OIST）",
+   "sha256": "d96c81d988d03f72bbaebc88dcd6b7be6736a887842190ea2fdcd31a45220b8f",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman, 12",
+     "mjesto": "odlomak 936",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Spacing: Spacing should be 1.5 line spac",
+     "mjesto": "odlomak 933",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "Margins: The left margin should be 3 cm. Top, right, and bottom margins should be 2.5 cm",
+     "mjesto": "odlomak 932"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Font: Times New Roman",
+      "mjesto": "odlomak 936",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Helvetica"
+      ],
+      "citat": "Arial, Helvetica or Calibri",
+      "mjesto": "odlomak 944",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-hirosaki-university-remcp",
+   "naziv": "保健学研究科",
+   "url": "https://remcp.hirosaki-u.ac.jp/rem/instructions-for-authors/",
+   "naslov": "Instructions for Authors and Reviewers｜弘前大学被ばく医療連携推進機構",
+   "sha256": "73ca6e8103354a272bd706a5b6ca66c95ea31b156cafa9dbb826b1523ae95255",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-hirosaki-university-remcp",
+   "naziv": "保健学研究科",
+   "url": "https://remcp.hirosaki-u.ac.jp/en/rem/instructions-for-authors/",
+   "naslov": "Instructions for Authors and Reviewers / Radiation Emergency Medicine and Cooperation Promotion",
+   "sha256": "6a3146895c2dfb90f965eb56986e3e714bb35a1d2f744f4de6494faa34e17d9d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-saitama-junshin-junior-college-sve",
+   "naziv": "埼玉純真短期大学",
+   "url": "https://www.sai-junshin.ac.jp/junshin/wp-content/uploads/2023/04/cad7429257df0716b37ac2ffee4165fa.pdf",
+   "naslov": "研究論文集15号-101-103",
+   "sha256": "89cde81d7aafe7872ae7f74bb6a713db38ad59603a5925f6d640709e1d9ede03",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "いを用いてパソコン ( 原則として Word、Excel) で作 成し、A4 判縦置きの用紙に 22 字× 46 行× 2 段で印字する。フォントは 10.5 ポイント、日本語は MS 明朝",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "原稿 英文原稿はパソコン（原則として Word、Excel）で作成し、A4 判用紙に周囲 3㎝程度の余白を残し てダブル・スペースでタイプする。フォントは Century 半角 10.5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-university-of-the-ryukyus-sve",
+   "naziv": "琉球大学",
+   "url": "https://rais.skr.u-ryukyu.ac.jp/wordpress/wp-content/uploads/binran/R8/02daigakuin/04rikogaku/gses_guidelines_thesis.pdf",
+   "naslov": "Graduate School of Engineering and Science Guidelines for Writing and Submission of Master’s and Doctoral Thesis",
+   "sha256": "975594aa47a4137f4572bccc92c3768e10ac2e98f163d591fa6e913c1ead5154",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(5) Font style should be in Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "(7) Page margins should be set at 2.5 cm (1 inch) for the left, right, top and bottom",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kanazawa-seiryo-university-sve",
+   "naziv": "金沢星稜大学",
+   "url": "https://start.seiryo-u.ac.jp/download/ke199b0000000913-att/ke199b0000000a3n.pdf",
+   "naslov": "卒業研究論文作成マニュアル［経済学部］",
+   "sha256": "7753572cf27abf31b3436a0ca194694b7c05f8da06012b5a6c7296d2142b8aba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文は名前から 1 行空ける 10.5 ポイント明朝",
+     "mjesto": "stranica 30"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文は 10.5",
+     "mjesto": "stranica 38"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "を 記している。 23 2.4 卒業研究論文及び卒業研究概要書のフォーマット 2.4.1 卒業研究論文のフォーマット ﾁｪｯｸ チェック項目 参照 ﾍﾟｰｼﾞ 余白は上下 25mm、左右 25mm",
+     "mjesto": "stranica 38"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-jikei-university-school-of-medicine-sve",
+   "naziv": "東京慈恵会医科大学",
+   "url": "https://www.jikei.ac.jp/wp-content/uploads/2026/07/%E6%A7%98%E5%BC%8F%EF%BC%95_%E5%87%BA%E9%A1%98%E8%B3%87%E6%A0%BC%E8%AA%8D%E5%AE%9A%E5%AF%A9%E6%9F%BB%E8%AA%B2%E9%A1%8C%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%80%90%E5%8D%9A%E5%A3%AB%E5%89%8D%E6%9C%9F%E8%AA%B2%E7%A8%8B%E3%80%91%E2%80%BB%E8%A6%81%E8%87%AA%E7%AD%86%E8%91%97%E5%90%8D.pdf",
+   "naslov": "様式5_出願資格認定審査課題レポート 自筆著名箇所は黒のボールペンで記載してください。",
+   "sha256": "814102cb22184513de2da49ac726294de027cb07b24565e6c99bc7c3b87f359c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-yamaguchi-university-sve",
+   "naziv": "山口大学",
+   "url": "https://www.yamaguchi-u.ac.jp/hes/wp-content/uploads/2026/05/24d906dc2ac5fc8c20e30a9ba5531efd.docx",
+   "naslov": "学位論文および要旨提出要領",
+   "sha256": "ce572f49c1046121292d43de5550aef3f3c9db97c6843e96ca05d48c60771d03",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "・フォント ：10.5",
+     "mjesto": "odlomak 76",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "A4、 余白 上下 25 mm、 左右 25 mm",
+     "mjesto": "odlomak 31"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Times New Roman",
+       "ゴシック"
+      ],
+      "citat": "12 point、ゴシック、 Arial または Times New Roman",
+      "mjesto": "odlomak 15",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "日本語の場合「明朝",
+      "mjesto": "odlomak 77",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Times New Roman"
+      ],
+      "citat": "日本語の場合「明朝」，英語の場合「Arial」または「Times New Roman",
+      "mjesto": "odlomak 77",
+      "nejasno": true
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-sve",
+   "naziv": "神奈川県立保健福祉大学",
+   "url": "https://www.kuhs.ac.jp/att/00239_26044_010.pdf",
+   "naslov": "博士課程審査用論文等提出等要領（PDF:131KB）",
+   "sha256": "0df48ecef7f8d3d0e96ec092074c1f5f466c5263dff44087bc3916036a22e0b7",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、Times New Roman、ダブルスペース",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、Times New Roman、ダブルスペース、左揃え ④余白 上 30 ㎜・下 30 ㎜・右 30 ㎜・左 30 ㎜",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、Times New Roman",
+      "mjesto": "stranica 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-sve",
+   "naziv": "神奈川県立保健福祉大学",
+   "url": "https://www.kuhs.ac.jp/att/00239_18081_010.pdf",
+   "naslov": "修士論文及び課題研究報告書提出等要領（PDF:168KB）",
+   "sha256": "fa1d4948cb451581520257bde3ddf4cd67a65a98c23d0861e5137eb7869ca956",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文の記載 ①縦置き横書き ②４０字×３５行（１頁） ③文字フォント 明朝、標準、10.5",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文の記載 ①縦置き横書き ②４０字×３５行（１頁） ③文字フォント 明朝、標準、10.5 ポイント ※英文の場合は、Times New Roman、ダブルスペース",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "本文の記載 ①縦置き横書き ②４０字×３５行（１頁） ③文字フォント 明朝、標準、10.5 ポイント ※英文の場合は、Times New Roman、ダブルスペース、 左揃え ④余白 上 30 ㎜・下 30 ㎜・右 30 ㎜・左 30 ㎜",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "明朝"
+      ],
+      "citat": "本文の記載 ①縦置き横書き ②４０字×３５行（１頁） ③文字フォント 明朝",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "本文の記載 ①縦置き横書き ②４０字×３５行（１頁） ③文字フォント 明朝、標準、10.5 ポイント ※英文の場合は、Times New Roman",
+      "mjesto": "stranica 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-sve",
+   "naziv": "神奈川県立保健福祉大学",
+   "url": "https://www.kuhs.ac.jp/att/00239_03894_010.pdf",
+   "naslov": "博士後期課程審査用 論文等提出等要領（PDF:122KB）",
+   "sha256": "2653db4994da20cd81e4e3b73b07dc4477fcb8fb026041237b16b478c6d5cd3d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、ダブルスペース",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、ダブルスペース、左揃え ④余白 上 30 ㎜・下 30 ㎜・右 30 ㎜・左 30 ㎜",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kanagawa-university-of-human-services-sve",
+   "naziv": "神奈川県立保健福祉大学",
+   "url": "https://www.kuhs.ac.jp/att/00239_03885_010.pdf",
+   "naslov": "博士前期課程 審査用論文等提出等要領（PDF:119KB）",
+   "sha256": "2f1903319788e0058104fad3b995f14b0a8630b63879799dd1dd1b92fd76a91b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、ダブルスペース",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "本文の記載 ①縦置き横書き ②40 字×35 行（１ページにつき） ③文字フォント 明朝・標準・10.5 ポイント ※英文の場合は、ダブルスペース、左揃え ④余白 上 30 ㎜・下 30 ㎜・右 30 ㎜・左 30 ㎜",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-tsuruga-nursing-university-sve",
+   "naziv": "敦賀市立看護大学",
+   "url": "https://tsuruga-nu.ac.jp/relays/download/262/739/869//?file=/files/libs/4739/202603061502363289.pdf&file_name=%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%98",
+   "naslov": "修士論文作成要領、提出・審査スケジュール",
+   "sha256": "523258681985e2c14847763125315c1410f72c4ab5d02354b8086fc7b72c0ee8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "和文は UD フォント，英文は Times New Roman",
+     "mjesto": "stranica 13",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白は上下 30 mm，左右 25 mm",
+     "mjesto": "stranica 13"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10.5,
+      "citat": "文字の大きさは 10.5",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": 12,
+      "citat": "・・・・・・・・・・・・1 Ⅱ 文献検討・・・・・・・・・・・・・・・・・・・・・・・・3 Ⅲ 用語の定義・・・・・・・・・・・・・・・・・・・・・・・5 Ⅳ 研究目的 （12",
+      "mjesto": "stranica 19",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-japan-healthcare-university-sve",
+   "naziv": "日本医療大学",
+   "url": "https://www.jhu.ac.jp/common/img/content/content_20260603_094149.pdf",
+   "naslov": "学位論文（修士）提出の手引き",
+   "sha256": "fa193a6b10b77e8b28c733a03e845929129d1b9a20a7db671ca87228b9cb1841",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文 マージン：上 25mm、下 25mm、右 25mm、左 25mm ポイント等：10.5 ポイント／明朝体",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文 マージン：上 25mm、下 25mm、右 25mm、左 25mm ポイント等：10.5",
+     "mjesto": "stranica 8"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "本文 マージン：上 25mm、下 25mm、右 25mm、左 25mm",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kagoshima-university-sve",
+   "naziv": "鹿児島大学",
+   "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/06/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.6%E6%9C%88%E7%89%88.pdf",
+   "naslov": "★学位論文関係諸手続【修士論文】R8.6月版",
+   "sha256": "063f985157d99ed4ffbf102f733cada8c8f34236e7c268ebcc668d223bb577f8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文の和文フォントは「明朝",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "本文の和文フォントは「明朝」、英文は「Times」あるいはそれらの類似フォントとし、サイズは 和文10～10.5 ポイント、英文は12",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "ントとし、サイズは 和文10～10.5 ポイント、英文は12 ポイントとする。行数は35 行程度とし、データで提出するもの には行番号をつける。 ５）英文の場合は、A ４判を使用し、ダブルスペース",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kagoshima-university-sve",
+   "naziv": "鹿児島大学",
+   "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/06/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.6%E6%9C%88%E7%89%88-1.pdf",
+   "naslov": "★学位論文関係諸手続【修士論文】R8.6月版",
+   "sha256": "0da902a9761274efe5de09cdb36449fd7ef4cf6655b76dfa00c647b575c3d3d4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文の和文フォントは「明朝",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "本文の和文フォントは「明朝」、英文は「Times」あるいはそれらの類似フォントとし、サイズは 和文10～10.5 ポイント、英文は12",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "ントとし、サイズは 和文10～10.5 ポイント、英文は12 ポイントとする。行数は35 行程度とし、データで提出するもの には行番号をつける。 ５）英文の場合は、A ４判を使用し、ダブルスペース",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kagoshima-university-sve",
+   "naziv": "鹿児島大学",
+   "url": "https://www2.kufm.kagoshima-u.ac.jp/wpo/wp-content/uploads/2026/11/%E2%98%85%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E9%96%A2%E4%BF%82%E8%AB%B8%E6%89%8B%E7%B6%9A%E3%80%90%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E3%80%91R8.11%E6%9C%88%E7%89%88.pdf",
+   "naslov": "★学位論文関係諸手続【修士論文】R8.11月版",
+   "sha256": "b6e5d543ce132618694b8e36af52d8407e59739b782030f43e05a872e010664e",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文の和文フォントは「明朝",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "本文の和文フォントは「明朝」、英文は「Times」あるいはそれらの類似フォントとし、サイズは 和文10～10.5 ポイント、英文は12",
+     "mjesto": "stranica 8"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "ントとし、サイズは 和文10～10.5 ポイント、英文は12 ポイントとする。行数は35 行程度とし、データで提出するもの には行番号をつける。 ５）英文の場合は、A ４判を使用し、ダブルスペース",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kagoshima-university-sve",
+   "naziv": "鹿児島大学",
+   "url": "https://www.kufm.kagoshima-u.ac.jp/~g-health/wpo/wp-content/uploads/2026/02/27_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E9%A0%85.pdf",
+   "naslov": "27_修士論文作成要項",
+   "sha256": "a4d699a5b317097177879da47cbb08ef72de2a2229ef17995144d42f1fe6872f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "併記）を５単語以内で記載す る。 ４）論文はＡ４版，縦位置，横書き，片面印刷とし，上下 3.5 ㎝，左右 3.0 ㎝の余白 を設ける。 ５）和文の活字は，10~10.5 ポイント，明朝体",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "3.5 ㎝，左右 3.0 ㎝の余白 を設ける。 ５）和文の活字は，10~10.5 ポイント，明朝体とし，行数は 35 行程度とする。英文の 活字は，12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "- 2 - ９）英文の場合は，A４版を使用し，ダブルスペース",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kagoshima-university-sve",
+   "naziv": "鹿児島大学",
+   "url": "https://www.kufm.kagoshima-u.ac.jp/~g-health/wpo/wp-content/uploads/2026/02/26_%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E7%AD%89_%E5%90%84%E7%A8%AE%E6%A7%98%E5%BC%8F.doc",
+   "naslov": "26_修士論文等_各種様式",
+   "sha256": "e10c60d9c3f19589c6b323755423892e9453fbcbbc22faae9c3eade7b6e14d74",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "・活字字体は、10ないし11",
+     "mjesto": "odlomak 63",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kagoshima-university-homeugs",
+   "naziv": "連合農学研究科",
+   "url": "https://homeugs.agri.kagoshima-u.ac.jp/wp_homeugs/wp-content/uploads/2023/05/Requirements-for-the-Main-Paper-Prescribed-in-the-Agreement-on-the-Review-of-Doctoral-Theses2023.4.pdf",
+   "naslov": "Requirements for the Main Paper Prescribed in the Agreement on the Review of Doctoral Theses(2023.4).pdf",
+   "sha256": "ae7a727310701289cf63e0f45e5452a73dfc7557bdd87bc86b2ea09e23a8dc59",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-kobe-university-sve",
+   "naziv": "神戸大学",
+   "url": "https://promis.cla.kobe-u.ac.jp/promis-wp/wp-content/uploads/2023/10/%E3%80%90%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%882023%E3%80%91%E8%AB%96%E6%96%87%E7%AD%89.docx",
+   "naslov": "【テンプレート2023】論文等",
+   "sha256": "ced8043016e674d16fa5a1ea0c32803a59a6b1c84695cbae40c140c494900e31",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "jp-kobe-university-sve",
+   "naziv": "神戸大学",
+   "url": "https://promis.cla.kobe-u.ac.jp/promis-wp/wp-content/uploads/2023/03/%E3%80%90%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%80%91%E8%AB%96%E6%96%87%E7%AD%89.docx",
+   "naslov": "【テンプレート】論文等",
+   "sha256": "ba2ad051f2abf4d73016b1f25d7bd42d99012c96c3537b0661a539a0c208ee39",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "jp-kobe-university-sve",
+   "naziv": "神戸大学",
+   "url": "https://promis.cla.kobe-u.ac.jp/promis-wp/wp-content/uploads/2022/10/%E3%80%90%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%882024%E3%80%91%E7%A0%94%E7%A9%B6%E4%BC%9A%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-1.docx",
+   "naslov": "【テンプレート】研究会レポート",
+   "sha256": "c5f10e3710ee71a0ef79ed1a581a53a5f298db203e3b218416e7e6769518d5e9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "游明朝"
+     ],
+     "citat": "本文：10.5pt，（日）游明朝（英）游明朝",
+     "mjesto": "odlomak 15"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文：10.5",
+     "mjesto": "odlomak 15"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "jp-yokohama-national-university-sve",
+   "naziv": "横浜国立大学",
+   "url": "https://www.ynu.ac.jp/gsiss/english/project/pdf/guideline_dissertation_leaver_202603_en.pdf",
+   "naslov": "Application Procedure (For March Submission)",
+   "sha256": "85d3a839796ab6c9fe372b05fde958a20053a23ec6f2ea1ad67e5b813518be55",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-yokohama-national-university-sve",
+   "naziv": "横浜国立大学",
+   "url": "https://www.ynu.ac.jp/gsiss/english/project/pdf/guideline_dissertation_leaver_202512_en.pdf",
+   "naslov": "Application Procedure (For December Submission)",
+   "sha256": "8b7639642b199a97307c9fd30e26ca8621514bb4b9ecaf721f18df28e855d827",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-tokushima-university-sve",
+   "naziv": "徳島大学",
+   "url": "https://www.tokushima-u.ac.jp/fs/4/9/5/2/3/1/_/20260120___________.pdf",
+   "naslov": "医学研究科修士課程学位申請の手引き",
+   "sha256": "742a78e2a312369e3abbce063f29d59773202343901ac8b299fcf8dc4f74f0b2",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-gunma-university-sve",
+   "naziv": "群馬大学",
+   "url": "https://www.gunma-u.ac.jp/wp-content/uploads/2026/07/b409e58adb5f47028fbee41bbb4ba70d.pdf",
+   "naslov": "03 2026_解答例提出様式（医学科小論文）",
+   "sha256": "c8a9d37564f378bc7117e68c0e44c1fa046978a4b7d8e0c58157dbc1052df06e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-yamaguchi-prefectural-university-sve",
+   "naziv": "山口県立大学",
+   "url": "https://www.yamaguchi-pu.ac.jp/st/contents/20190513/f0cfed79dcb87597f6893a1e69cfe6f2b9ff97d6.pdf",
+   "naslov": "博士論文の体裁（様式7）（PDF）",
+   "sha256": "d2086250ced36adc24a1d4550c277f52b84028987dfaa1e4420a997e93ae0db0",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-iwate-university-ugas",
+   "naziv": "連合農学研究科",
+   "url": "https://ugas.agr.iwate-u.ac.jp/wp-content/uploads/2022/01/R3%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E6%8F%90%E5%87%BA%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D%EF%BC%88%E8%AB%96%E6%96%87%E5%8D%9A%E5%A3%AB%EF%BC%89.doc",
+   "naslov": "R3学位論文提出の手引き（論文博士）",
+   "sha256": "3498f3d8dd4fd3a9799033d10f6a6a31434b9383a6623ab1a2a0c06d10f11bf0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "ゴシック"
+     ],
+     "citat": "学位論文題 ○○○○○○○○○○○○○○○○○○○○○○○○（ゴシック",
+     "mjesto": "odlomak 449",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-iwate-university-ugas",
+   "naziv": "連合農学研究科",
+   "url": "https://ugas.agr.iwate-u.ac.jp/wp-content/uploads/2022/01/R3%E5%AD%A6%E4%BD%8D%E8%AB%96%E6%96%87%E6%8F%90%E5%87%BA%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D%EF%BC%88%E8%AA%B2%E7%A8%8B%E5%8D%9A%E5%A3%AB%EF%BC%89.doc",
+   "naslov": "R3学位論文提出の手引き（課程博士）",
+   "sha256": "699648b530bdf7c2bfead6b4d8acaa05b3fde63ef0a2f49f9675610a0412a052",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "ゴシック"
+     ],
+     "citat": "学位論文題 ○○○○○○○○○○○○○○○○○○○○○○○○（ゴシック",
+     "mjesto": "odlomak 306",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-nagoya-university-med",
+   "naziv": "医学部医学科",
+   "url": "https://www.med.nagoya-u.ac.jp/medical_J/graduate/pdf/a54034890b71b75b01f2e0a2ae0beb1fcb01de48.pdf",
+   "naslov": "申請要領（論文博士）",
+   "sha256": "41ccf36c325d497a324452d9a8d4adf3aac16468ae777ae7584365ca9c150c88",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "方法③結果④考察⑤その他等の順に）し、レイアウトのページ設定でＡ４判横書き（横38字、縦 38行）フォント明朝体",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-nagoya-university-www4",
+   "naziv": "国際開発研究科",
+   "url": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2022/10/91c7b0b9cbd70f765d05d9d91cc736ec.pdf",
+   "naslov": "036,27_21-02DJE_博士論文作成要領",
+   "sha256": "556ae76d52b85d00d3ccbdbcc0897c920a77d3787530b94656c3be133b612adf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman, 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-nagoya-university-www4",
+   "naziv": "国際開発研究科",
+   "url": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2021/09/0ffdffe17d25a3cb3c7bbd6286682cce.pdf",
+   "naslov": "210912-博士論文作成要領-WEB (JE)",
+   "sha256": "0d431449c978dc71032a5deaae00529a5b97d910b3f2c13f49209dd7e6e8eb1b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman, 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-nagoya-university-www4",
+   "naziv": "国際開発研究科",
+   "url": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2026/06/cdc76326a4ca8e1ab219318444ed357d.pdf",
+   "naslov": "作成要領",
+   "sha256": "f32a8f3d383fcd2e8936d1598efb3e03380ccc5bf80a4d7cf799be45abb43f31",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman, 12",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-iwate-medical-university-sve",
+   "naziv": "岩手医科大学",
+   "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/dd6360cdd84b20ead7372d672a8680e2.pdf",
+   "naslov": "学位申請の手引き【博士課程（甲）】",
+   "sha256": null,
+   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "id": "jp-graduate-school-of-health-care-sciences-jikei-institute-sve",
+   "naziv": "滋慶医療科学大学院大学",
+   "url": "https://graduate.juhs.ac.jp/wpapp/wp-content/uploads/2021/04/%E8%AB%96%E6%96%87%E4%BD%9C%E6%88%90%E8%A6%81%E7%B6%B1.pdf",
+   "naslov": "論文作成要綱",
+   "sha256": "d509867d37960112439c718db83200d7e9ddce2efc9441990667e270ae058bfb",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "限りではない。 ４ 修士学位論文の文字フォントは、日本語の場合は明朝体、10.5 ポイントとし、句読点は 全角とする。英文の場合は Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "字フォントは、日本語の場合は明朝体、10.5 ポイントとし、句読点は 全角とする。英文の場合は Times New Roman を使用し「,」「.」は半角で、フォントのサ イズは 10.5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "の場合は明朝体、10.5 ポイントとし、句読点は 全角とする。英文の場合は Times New Roman を使用し「,」「.」は半角で、フォントのサ イズは 10.5 ポイント、ダブルスペース",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-osaka-university-of-economics-sve",
+   "naziv": "大阪経済大学",
+   "url": "https://www.osaka-ue.ac.jp/file/general/5711",
+   "naslov": "Ⅱ 卒業論文の書き方",
+   "sha256": "954a8b362f38b151c3fd328716ff5ec9d7d5724667501aa99d65639be4cccbad",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-osaka-university-of-economics-sve",
+   "naziv": "大阪経済大学",
+   "url": "https://www.osaka-ue.ac.jp/file/general/5710",
+   "naslov": "Ⅰ レポートの書き方",
+   "sha256": "f352a309dc75af1d4cca6a8d55aa48f12e0d82e3afad9df6dd6968a55d482004",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-hannan-university-sve",
+   "naziv": "阪南大学",
+   "url": "https://lib.hannan-u.ac.jp/lib/information/portal/pdf/8.pdf",
+   "naslov": "レポート・論文作成の手順（P8）",
+   "sha256": "a82906c05fb25f30fd666372e700632b1045f95929e554d5276d368f682b935e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-seisa-university-sve",
+   "naziv": "星槎大学",
+   "url": "https://star.seisa.ac.jp/file/308094",
+   "naslov": "共生研究・卒業論文履修と提出の手引き_2024年2月末まで暫定版.pdf",
+   "sha256": "07c536b654ce242ccff6aed3f13d2fcfacd7dd1d6feb401961a4a00d3100b0b9",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "の取り扱いについては、星槎大学研究倫理規程に従っていること。 【卒業論文】 [書式] (1) A4 サイズ（縦）を使用し、横書きとする。字数は 20,000 字程度、文字の大きさは 10.5",
+     "mjesto": "stranica 14",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "用し、横書きとする。字数は 20,000 字程度、文字の大きさは 10.5 ポイン ト、1 ページあたり 35 字×32 行～35 行とする。 (2)以下の書式を基本とする。 ページの余白は上下左右とも 3cm",
+     "mjesto": "stranica 14"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "MS 明朝"
+      ],
+      "citat": "の大きさは 10.5 ポイン ト、1 ページあたり 35 字×32 行～35 行とする。 (2)以下の書式を基本とする。 ページの余白は上下左右とも 3cm を基本とする。 字体は和文 MS 明朝",
+      "mjesto": "stranica 14",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "り 35 字×32 行～35 行とする。 (2)以下の書式を基本とする。 ページの余白は上下左右とも 3cm を基本とする。 字体は和文 MS 明朝、英字･数字 Century または Times New Roman",
+      "mjesto": "stranica 12",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-kyoto-university-of-foreign-studies-sve",
+   "naziv": "京都外国語大学",
+   "url": "https://www.kufs.ac.jp/news/detail.html?id=hm4FBO6q",
+   "naslov": "基本から分かるレポート・Eメールの書き方（Word操作も！設定も！）【資料】｜新着情報｜京都外国語大学・京都外国語短期大学",
+   "sha256": "e484c84a65859c3ed857851b28b00b2c3c843591b4b2fcf17733a2890b36ca02",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-sve",
+   "naziv": "北海道医療大学",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili09.pdf",
+   "naslov": "博士学位論文作成マニュアル",
+   "sha256": "d1e97696ad34e5bba34965edc54e2a8f97a851f35c2adc5e5976a85b6fa10286",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "(中央揃え，MS 明朝",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "(中央揃え，MS 明朝，10．5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "（４）余白 上下左右 30 ㎜",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": {
+       "gore": 1.5,
+       "dolje": 1.5,
+       "lijevo": 1.5,
+       "desno": 1.5
+      },
+      "citat": "※余白は上下 15 ㎜，左右 15 ㎜",
+      "mjesto": "stranica 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-sve",
+   "naziv": "北海道医療大学",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2026/in_rehabili/in_rehabili07.pdf",
+   "naslov": "修士学位論文作成マニュアル",
+   "sha256": "b7e4c41d94136021fe203413d5dd77d738d640154279566aa174765aea9b17cf",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "(中央揃え，MS 明朝",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "(中央揃え，MS 明朝，10.5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "（４）余白 上下左右 30 ㎜",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": {
+       "gore": 1.5,
+       "dolje": 1.5,
+       "lijevo": 1.5,
+       "desno": 1.5
+      },
+      "citat": "※余白は上下 15 ㎜，左右 15 ㎜",
+      "mjesto": "stranica 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-sve",
+   "naziv": "北海道医療大学",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2025/in_rehabili/in_rehabili09.pdf",
+   "naslov": "博士学位論文作成マニュアル",
+   "sha256": "dbdbe47b9881fecc24ddfb8ee07078f6fb5665fb8aa5421478ce49b4f384d419",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "(中央揃え，MS 明朝",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "(中央揃え，MS 明朝，10．5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "（４）余白 上下左右 30 ㎜",
+      "mjesto": "stranica 5"
+     },
+     {
+      "vrijednost": {
+       "gore": 1.5,
+       "dolje": 1.5,
+       "lijevo": 1.5,
+       "desno": 1.5
+      },
+      "citat": "※余白は上下 15 ㎜，左右 15 ㎜",
+      "mjesto": "stranica 8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-sve",
+   "naziv": "北海道医療大学",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2025/in_rehabili/in_rehabili07.pdf",
+   "naslov": "修士学位論文作成マニュアル",
+   "sha256": "792717bf44281fbb0667c4e360c8d90d83c5a1834a0c905400a7be2eb9b5e149",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "(中央揃え，MS 明朝",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "(中央揃え，MS 明朝，10.5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "（４）余白 上下左右 30 ㎜",
+      "mjesto": "stranica 5"
+     },
+     {
+      "vrijednost": {
+       "gore": 1.5,
+       "dolje": 1.5,
+       "lijevo": 1.5,
+       "desno": 1.5
+      },
+      "citat": "※余白は上下 15 ㎜，左右 15 ㎜",
+      "mjesto": "stranica 8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-sve",
+   "naziv": "北海道医療大学",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2024/in_rehabili/in_rehabili09.pdf",
+   "naslov": "博士学位論文作成マニュアル",
+   "sha256": "0350083c7755d73bd100fca97cfbd6aca1709201844142846e67fc3a73bed5f3",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "MS 明朝"
+     ],
+     "citat": "(中央揃え，MS 明朝",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "(中央揃え，MS 明朝，10．5",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "（４）余白 上下左右 30 ㎜",
+      "mjesto": "stranica 5"
+     },
+     {
+      "vrijednost": {
+       "gore": 1.5,
+       "dolje": 1.5,
+       "lijevo": 1.5,
+       "desno": 1.5
+      },
+      "citat": "※余白は上下 15 ㎜，左右 15 ㎜",
+      "mjesto": "stranica 8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-health-sciences-university-of-hokkaido-sve",
+   "naziv": "北海道医療大学",
+   "url": "https://www.hoku-iryo-u.ac.jp/assets/pdf/for/student/syllabus/fy2024/in_rehabili/in_rehabili07.pdf",
+   "naslov": "修士学位論文作成マニュアル",
+   "sha256": "8842c5bd53213985ae2b7ba9eb1f6f4001a4153293413dfd87ef9cde47507d76",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "明朝"
+     ],
+     "citat": "本文は、明朝体",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "(中央揃え，MS 明朝，10.5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "margine": [
+     {
+      "vrijednost": {
+       "gore": 3,
+       "dolje": 3,
+       "lijevo": 3,
+       "desno": 3
+      },
+      "citat": "（４）余白 上下左右 30 ㎜",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": {
+       "gore": 1.5,
+       "dolje": 1.5,
+       "lijevo": 1.5,
+       "desno": 1.5
+      },
+      "citat": "※余白は上下 15 ㎜，左右 15 ㎜",
+      "mjesto": "stranica 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-niigata-university-gens",
+   "naziv": "大学院現代社会文化研究科",
+   "url": "https://www.gens.niigata-u.ac.jp/site/wp-content/uploads/2015/03/76_File.pdf",
+   "naslov": "博士前期課程学位論文作成資格審査申請書の提出について",
+   "sha256": "8fe4c6cb22046409035907270e2ce8c16e6dbcf62c3633f0428cf7070c8e4c52",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "jp-bunkyo-university-sve",
+   "naziv": "文教大学",
+   "url": "https://www.koshigaya.bunkyo.ac.jp/koshigak/wp-content/uploads/sites/8/2026/06/41850957bf2cea8e7cb47efc5d0869bb.docx",
+   "naslov": "チャレンジ育英制度（論文奨励）応募用紙【様式２】",
+   "sha256": "0530516e13cd6cc750362eca312f902bf285941628771e63b317030ec00a2b25",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "jp-hiroshima-bunkyo-university-sve",
+   "naziv": "広島文教大学",
+   "url": "https://www.h-bunkyo.ac.jp/university/wp-content/themes/bunkyo/assets/img/about/airing/%E4%BF%AE%E5%A3%AB%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf?v=202601030",
+   "naslov": "修士論文執筆ガイドライン",
+   "sha256": "e31c245cdfa5fdf62aeed1bfd71d12a2ac7bc644404be11ff027f306189d0134",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "パートは必要に応じてつける。 ４４４４．．．．執筆要領執筆要領執筆要領執筆要領 １） A4 サイズの紙を用い、明朝体活字で１ページ文字数を 34 字×30 行＝1,020 字とする。 余白設定は上下左右とも 30mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-kurume-university-sve",
+   "naziv": "久留米大学",
+   "url": "https://www.kurume-u.ac.jp/uploaded/attachment/14649.pdf",
+   "naslov": "論文および選択必修科目報告書の執筆要領",
+   "sha256": "ed14b840a71e71b0ec9a4a5b7a79fffef23c8b8f5e42446e61d7635c430e7b6b",
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "ページ設定 (ア) 文字数と行数は、「行数だけを指定する」にチェックを入れ、行数を「36」とする。図 1 を 参照のこと。（デフォルト設定の使用） (イ) 余白設定は、上左右を 25ｍｍ、下を 30ｍｍ",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "游明朝"
+      ],
+      "citat": "本文は、フォント「游明朝",
+      "mjesto": "stranica 4"
+     },
+     {
+      "vrijednost": [
+       "游ゴシック"
+      ],
+      "citat": "本文の開始・・・。○○○○○○○○○○○○○＜中略＞○○○○○○○○○○○○ 游ゴシック",
+      "mjesto": "stranica 8"
+     }
+    ],
+    "velicina": [
+     {
+      "vrijednost": 10.5,
+      "citat": "本文の開始・・・。○○○○○○○○○○○○○＜中略＞○○○○○○○○○○○○ 游ゴシック Light、12pt、中央揃え 先頭を揃える 先頭を揃える 12pt、太字 10.5",
+      "mjesto": "stranica 8"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "本文の開始・・・。○○○○○○○○○○○○○＜中略＞○○○○○○○○○○○○ 游ゴシック Light、12pt、中央揃え 先頭を揃える 先頭を揃える 12",
+      "mjesto": "stranica 8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jp-kurume-university-sve",
+   "naziv": "久留米大学",
+   "url": "https://www.kurume-u.ac.jp/uploaded/attachment/14647.docx",
+   "naslov": "論文および選択必修科目報告書の執筆要領",
+   "sha256": "8792aa395a8f2ca8757b0d822d26848bc91deb6236eaf745e63e2c0ae2228a44",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "游明朝"
+     ],
+     "citat": "本文は、フォント「游明朝",
+     "mjesto": "odlomak 81"
+    },
+    "velicina": {
+     "vrijednost": 10.5,
+     "citat": "本文は、フォント「游明朝」でフォントサイズ「10.5",
+     "mjesto": "odlomak 81"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 3,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "余白設定は、上左右を25ｍｍ、下を30ｍｍ",
+     "mjesto": "odlomak 52"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "jp-the-university-of-tokyo-sve",
+   "naziv": "東京大学",
+   "url": "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/JP_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf",
+   "naslov": "642KB",
+   "sha256": "dcb4265d6b3423a4ed9e5057b4f4c36b910a640fdc3788e29dd15b6426ecb65b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "してください。 ⚫ 法学政治学ディシプリンの場合：Chicago Manual of Style を基本としつつ、指導（協力） 教員の意見を参考に執筆してください。 4) フォントは Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "る場合は漢字で、それ以外の場合 はアルファベットで記載してください。漢字とアルファベットの併記は可とします。 ① 博士論文（本製本）について ⚫ 原則として A4 判、文字サイズは 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-sve",
+   "naziv": "東京大学",
+   "url": "https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2026/05/EN_AY2026_GraSPP_Guidelines-for-Thesis-Submission.pdf",
+   "naslov": "479KB",
+   "sha256": "c05fabd74111f36c3edf37b2e6ae6a6d72a42b3c3ee037237ffda969356eefd4",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "by the supervisor (and collaborating professor) 4) Prepare thesis as follows: font: Times New Roman",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "① Doctoral thesis (in a hardbound form) ⚫ In principle, a thesis must be printed on A4-size paper using a 12",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2026/11/2026%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+   "naslov": "2026年度卒業論文執筆のガイドライン",
+   "sha256": "055775864fdc5fa3beaece88b4a427d55b7b0792f72459b8a7ba31e35ba9e09b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": " 文字： フォントは任意，サイズ 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": " 余白： 上 25mm，下 20mm，左 20mm，右 20mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2025/11/2025%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+   "naslov": "2025年度卒業論文執筆のガイドライン",
+   "sha256": "c63d3644d25d91c215eb058ae59f11eac25aa5bbf4f322d1b6146cf076d9bba8",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": " 文字： フォントは任意，サイズ 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": " 余白： 上 25mm，下 20mm，左 20mm，右 20mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2024/11/2024%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+   "naslov": "2024年度卒業論文執筆のガイドライン",
+   "sha256": "27576df4e2c040211b1f9f5a8534111dd2af308371f7cbea3bcbbaee2fa4b586",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "文字： フォントは任意，サイズ 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "余白： 上 25mm，下 20mm，左 20mm，右 20mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2023/11/2023%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+   "naslov": "2023年度卒業論文執筆のガイドライン",
+   "sha256": "4fe2cbfc4bd960553b3d05f00e6596c4a52c451c9977fa958384ff15cae1ee8b",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "文字： フォントは任意，サイズ 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "余白： 上 25mm，下 20mm，左 20mm，右 20mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2022/12/2022%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf",
+   "naslov": "2022年度卒業論文執筆のガイドライン",
+   "sha256": "f2adbeaec192ba5c226aecc469e7fe73f2ce271219eb2be3576456d4b0ef106c",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "文字： フォントは任意，サイズ 11",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "余白： 上 25mm，下 20mm，左 20mm，右 20mm",
+     "mjesto": "stranica 1"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2021/12/2021%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.docx",
+   "naslov": "2021年度卒業論文執筆のガイドライン",
+   "sha256": "0207881621aa00800b196058d18589d16274fc386c734bb835a1e8524a5e22b6",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "文字： フォントは任意，サイズ11",
+     "mjesto": "odlomak 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "余白： 上25mm，下20mm，左20mm，右20mm",
+     "mjesto": "odlomak 6"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "jp-the-university-of-tokyo-t",
+   "naziv": "工学部",
+   "url": "https://www.si.t.u-tokyo.ac.jp/wp/wp-content/uploads/2021/12/2020%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E8%AB%96%E6%96%87%E5%9F%B7%E7%AD%86%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.docx",
+   "naslov": "2020年度卒業論文執筆のガイドライン",
+   "sha256": "62f3263b10afb7860369b814738d76d00dba340786ec79157b6b0fe2c9f957f8",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "文字： フォントは任意，サイズ11",
+     "mjesto": "odlomak 7",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 2,
+      "desno": 2
+     },
+     "citat": "余白： 上25mm，下20mm，左20mm，右20mm",
+     "mjesto": "odlomak 6"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  }
+ ]
+}

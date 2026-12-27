@@ -1,0 +1,217 @@
+Universidade do Minho
+
+Escola de Engenharia
+
+Nome do Aluno
+
+Título do trabalho
+
+[mês] de [ano]
+
+Universidade do Minho
+
+Escola de Engenharia
+
+Nome do Aluno
+
+Título do trabalho
+
+Dissertação de Mestrado em …..
+
+Trabalho efetuado sob a orientação do (a)
+
+Professor(a) Doutor(a) [Nome Orientador]
+
+[mês] de [ano]
+
+Direitos de Autor e Condições de Utilização do Trabalho por Terceiros
+
+Este é um trabalho académico que pode ser utilizado por terceiros desde que respeitadas as regras e boas práticas internacionalmente aceites, no que concerne aos direitos de autor e direitos conexos.
+
+Assim, o presente trabalho pode ser utilizado nos termos previstos na licença abaixo indicada.
+
+Caso o utilizador necessite de permissão para poder fazer um uso do trabalho em condições não previstas no licenciamento indicado, deverá contactar o autor, através do RepositóriUM da Universidade do Minho.
+
+Licença concedida aos utilizadores deste trabalho
+
+NOTA: A licença pode ser diferente! Ver despacho!
+
+Atribuição CC BY 
+
+https://creativecommons.org/licenses/by/4.0/
+
+Agradecimentos
+
+…
+
+DECLARAÇÃO DE INTEGRIDADE 
+
+Declaro ter atuado com integridade na elaboração do presente trabalho académico e confirmo que não recorri à prática de plágio nem a qualquer forma de utilização indevida ou falsificação de informações ou resultados em nenhuma das etapas conducente à sua elaboração. 
+
+Mais declaro que conheço e que respeitei o Código de Conduta Ética da Universidade do Minho.
+
+DECLARAÇÃO DE USO DE FERRAMENTAS DE INTELIGÊNCIA ARTIFICIAL (IA)
+
+Declaro ter atuado com integridade na elaboração do presente trabalho académico e confirmo que não recorri a qualquer forma de utilização indevida de ferramentas de Inteligência Artificial (IA), nem à falsificação ou omissão de informações, fontes, dados, resultados ou processos em nenhuma das etapas conducentes à sua elaboração. Declaro ainda que qualquer utilização de ferramentas de IA foi feita de forma transparente e responsável, encontrando-se devidamente assinalada/descrita no trabalho, e que procedi à verificação crítica da exatidão do conteúdo produzido com o seu apoio, assumindo integralmente a responsabilidade pelo que submeto. Mais declaro que conheço e que respeitei o Código de Ética e Conduta da Universidade do Minho, bem como as normas aplicáveis de integridade académica e de proteção de dados.
+
+Título da dissertação
+
+Resumo
+
+…
+
+Nota: O resumo e as palavras chave deverão ter a extensão máxima de uma página!
+
+Palavras-Chave
+
+...
+
+Nota: Três a cinco palavras chave, escritas por ordem alfabética
+
+Master dissertation title
+
+Abstract
+
+…
+
+Keywords
+
+...
+
+Índice
+
+Agradecimentosiii
+
+Resumov
+
+Abstractvi
+
+Índicevii
+
+Índice de Figurasviii
+
+Índice de Tabelasix
+
+Lista de Abreviaturas, Siglas e Acrónimosx
+
+1.Introdução1
+
+1.1XXX11
+
+1.1.1YYY11
+
+1.1.2YYY21
+
+1.2XXX21
+
+2.Nome Capítulo 22
+
+2.1Nome da seção 2.12
+
+2.2Nome da seção 2.12
+
+2.2.1Seção 2.2.12
+
+2.2.2Seção 2.2.22
+
+Referências Bibliográficas3
+
+Apêndices4
+
+Apêndice 1 – Nome do Apêndice 15
+
+Apêndice 2 – Nome do Apêndice 26
+
+Anexos7
+
+Anexo 1 – Nome do Anexo 18
+
+Índice de Figuras
+
+Figura 1 – Nome da figura2
+
+Figura 2 – Nome da figura5
+
+Figura 3 – Nome da figura6
+
+Figura 4 – Nome da figura8
+
+Índice de Tabelas
+
+Tabela 1 – Agile measurement2
+
+Lista de Abreviaturas, Siglas e Acrónimos
+
+…
+
+Introdução
+
+Neste capítulo…
+
+O trabalho deve ser organizado em frente e verso, em contínuo (sem páginas em branco), com margens de 2,5cm, usando a fonte NewsGotT (esta fonte deve ser instalada no PC) e uma dimensão de 12, para a letra do texto, e de 8, para a letra das notas de rodapé (caso se aplique). 
+
+O espaçamento entre linhas deve ser de 1.5, salvo nas referências bibliográficas e anexos onde pode ser considerado um espaçamento entre linhas de 1. 
+
+XXX1
+
+Nesta seção….
+
+YYY1
+
+Efghi.
+
+YYY2
+
+Jklmno.
+
+XXX2
+
+...
+
+Nome Capítulo 2
+
+...
+
+Nome da seção 2.1
+
+…
+
+Nome da seção 2.1
+
+Seção 2.2.1
+
+…
+
+Seção 2.2.2
+
+…
+
+Figura 1 – Nome da figura
+
+(Nota: Se for necessário citar, colocar a citação na linha por baixo da legenda da figura, sem espaço após a legenda, como está aqui)
+
+(PMI, 2017)
+
+Tabela 1 – Agile measurement
+
+Referências Bibliográficas
+
+PMI. (2017). Agile Practice Guide. (Project Management Institute, Ed.) (First Edit). Newtown Square, Pennsylvania: Project Management Institute, Inc.
+
+[utilizar preferencialmente uma aplicação de gestão de referências bibliográficas, e.g., mendeley]
+
+Apêndices
+
+Apêndice 1 – Nome do Apêndice 1
+
+Figura 2 – Nome da figura
+
+Apêndice 2 – Nome do Apêndice 2
+
+Figura 3 – Nome da figura
+
+Anexos
+
+Anexo 1 – Nome do Anexo 1
+
+Figura 4 – Nome da figura

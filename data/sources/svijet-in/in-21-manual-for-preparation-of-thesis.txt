@@ -1,0 +1,360 @@
+1
+Version 1
+MANUAL FOR PREPARATION OF Ph.D THESIS
+(Prescribed Format and Specification)
+1. GENERAL:
+The manual is intended to provide broad guidelines to the Ph.D Scholars in the preparation of
+the Thesis. In general, the thesis shall report, in an organized and scholarly fashion, an account of
+original research work of the research scholar leading to the discovery of new facts or techniques or
+correlation of facts already known (analytical, experimental, hardware oriented etc.) and demonstrating
+a quality as to make a definite contribution to the advancement of knowledge and the research
+scholar’s ability to undertake sustained research and present the findings in an appropriate manner with
+actual accomplishments of the work plainly stated and honestly appraised.
+2. NUMBER OF COPIES TO BE SUBMITTED FOR EVALUATION:
+Ph.D Thesis: Two copies of the thesis are to be submitted to the Institute for the verification of
+thesis format by Thesis Scrutiny Committee constituted by Sathyabama Institute of Science &
+Technology. Further, three copies of the thesis with a soft copy (PDF format) are to be submitted after
+carrying out the inch committee recommendations and suggestions to the Dean along with the Inch
+committee report. (To check whether corrections are carried out or not)
+3. SIZE OF THE THESIS:
+The size of thesis should be a minimum of 150 pages, but not to exceed 300 pages typed
+matter reckoned from the first page of Chapter 1 to last page of the Appendix.
+4. ARRANGEMENT OF CONTENT OF THESIS:
+The Sequence in which the thesis material should be arranged and bound should be as
+follows.
+1. Cover page & Title page
+2. Bonafide certificate
+3. Acknowledgement
+4. Abstract
+5. Table of Contents
+6. List of Tables
+7. List of Figures
+8. List of Symbols, Abbreviations and Nomenclature
+9. Chapters
+10. Appendices
+11 References
+12 List of Publications
+13. Curriculum Vitae
+The tables and Figures shall be introduced in the appropriate places.
+5. PAGE DIMENSIONS AND MARGIN:
+The dimensions of the final bound 5 copies with a soft copy(PDF format) of the thesis report
+should be 290mm x 205mm Standard A4 size(297mmx210mm) paper may be used for preparing the
+copies.
+
+2
+The thesis (at the time of submission) should have the following page margins:
+Top edge : 30 to 35 mm
+Bottom edge : 25 to 30 mm
+Left side : 40 to 45 mm
+Right side : 20 to 25 mm
+The thesis should be prepared on good quality white paper preferably not lower than 80 gsm.
+Tables and figures should confirm the margin specifications. Large size figures should be
+photographically or otherwise reduced to the appropriate size before insertion.
+6. MANUSCRIPT PREPARATION:
+The Scholar shall supply a typed copy of the manuscript to the supervisor for the purpose of
+approval. In the preparation of the manuscript, care should be taken to ensure that all textual matter is
+typewritten to the extent possible in the same format as may be required for the final thesis.
+Hence some of the information required for the final typing of thesis is included also in this
+section.
+The headings of all items 2 to 12 listed in section 4 should be typed in capital letters without
+punctuation and centered 50mm below the top of the page. The text should commence 4 spaces
+below this heading. The page numbering for all items 1 to 8 should be done using lower case Roman
+numerals and the pages there after should be numbered using Arabic numerals.
+6.1 Cover page & Title page – A specimen copy of the cover page & title page for thesis are given
+in Annexure I.
+6.2 Bonafide Certificate – The Bonafide Certificate shall be in double line spacing using Font
+Style Times New Roman font Size 14, as per the format shown in Annexure II.
+The certificate shall carry the supervisor’s signature and shall be followed by the
+supervisor’s name, academic designation (not any other responsibilities of
+administrative nature), department and full address of the institution where the
+supervisor has guided the research scholar.
+6.3 Abstract: Abstracts should be an essay type of narration not exceeding two pages outlining
+the research problem, the methodology used for tackling it and summary of the findings, to be
+typed with double line spacing, Font style Times New Roman and Font size 14.
+6.4 Table of Contents: The table of contents should list all material following it as well as any
+material which precedes it. The title page, Bonafide certificate and Acknowledgement will not
+find a place among the items listed in the Table of Contents but the page numbers in lower
+case Roman letters are to be accounted for them. One and a half spacing should be adopted
+for typing the matter under this head. A specimen copy of the Table of Contents for thesis is
+given in Annexure III.
+6.5 List of Tables: The list should use exactly the same captions as they appear above the tables
+in the text. One and half spacing should be adopted for typing the matter under this head given
+in Annexure IV.
+6.6 List of Figures: The list should use exactly the same captions as they appear below the
+figures in the text. One and a half spacing should be adopted for typing the matter under this
+head given in Annexure V.
+6.7 List of Symbols, Abbreviations and Nomenclature: One and half spacing should be
+adopted for typing the matter under this head. Standard symbols, abbreviations etc. should be
+used in Annexure VI.
+
+3
+6.8 Chapters: The chapters may be broadly divided in to 3 parts (i) Introductory chapter, (ii)
+Chapters developing the main theme of the thesis, (iii) Results, Discussion and Conclusion.
+The main text will be divided into several chapters and each chapter may be further divided into
+several divisions and sub-divisions.
+ Each chapter should be given an appropriate title.
+ Tables and figures in a chapter should be placed in the immediate vicinity of the
+reference where they are citied.
+ Footnotes should be used sparingly. They should be typed single space and placed
+directly underneath in the very same page, which refers to the material they annotate.
+6.9 Appendices: Appendices are provided to give supplementary information, which if included
+in the main text may serve as a distraction and could be the central theme under discussion.
+ Appendices should be numbered using Arabic numerals, e.g. Appendix 1, Appendix
+2, etc.,
+ Appendices, Tables and References appearing in appendices should be numbered
+and referred to at appropriate places just as in the case of chapters.
+ Appendices shall carry the title of the work reported and the same title shall be made
+in the contents page also.
+ The list of publications made by research scholar during the period of research, shall
+be brought in the Appendix titled, as List of Publications and the same shall be
+reported in the contents.
+6.10 List of References: Any works of other researchers, if used either directly or indirectly, the
+origin of the material thus referred to at appropriate places in the thesis should be indicated. A
+paper, a monograph or a book may be designated by the name of the first author followed by
+the year of publication, placed inside brackets at the appropriate places in the thesis should be
+indicated. The citation may assume any one of the following forms.
+The authors publications during the period of research should not be included in the references
+and can be separately mentioned as in 6.9.
+Example of Citation:
+(i) An improved algorithm has been adopted in literature ( Tsychiya 1980)
+(ii) Jankins and Walts(1968) have dealt at length this principle
+(iii) The problem of mechanical manupulators has been studied by Shin et al (1948)
+and certain limitations of the method used, has been pointed out by Shin et al
+(1948 a)
+The listing should be typed 4 spaces below the heading “REFERENCES” in alphabetical order
+in single spacing left-justified. The reference material should be listed in the alphabetical order
+of the first author. The name of the author/authors should be immediately followed by the year
+and other details. A typical illustrative list given below relates to the citation example quoted
+above.
+REFERENCES
+[1] Mitall. K and Trivedi. L (2007) : Title of the paper, International Journal of Physical
+Sciences, Vol. No: 32(3), pp.1103-1126.
+[2] Kannadasan .T and Gopalakrishnan .K (2009), “Issues and Challenges of Academic
+
+4
+Research in India”, Manufacturing Technology and Management,Journal of IIPE, Vol.3,
+No.2, pp.131-138.
+[3] Devadasan .S.R., et. al. (2007), “Study of Various Quality Models in Engineering
+Educational Institutions”, Proceedings of the International Conference : TEAM TECH 2007,
+IISc, Bangalore, India, October 4-6, pp.115-122
+6.11 Curriculam Vitae – Vitae mentioning the salient potentialities of the author shall
+be made at the end of the Thesis and shall be made double spacing, not exceeding one page..
+The Vitae shall be prepared in double spacing and shall be restricted to a single page.
+6.12 Tables and figures: By the word Table, is meant tabulated numerical data in the body of the
+thesis as well as in the appendices. All other non-verbal material used in the body of the thesis
+and appendices such as charts, graphs, maps, photographs and diagrams may be designated
+as figures.
+ A Table or figure including caption should be accommodated within the prescribed
+margin limits and appear on the page following the page where their first reference is
+made
+ Tables and figures on half page or less in length may appear on the same page along
+with the text. However, they should be separated from the text both above and below
+by triple spacing.
+ All tables and figures should be prepared on the same paper or material used for the
+preparation of the rest of the thesis.
+ The caption, numerals, Symbols or characters used in tables or figures, should be only
+typed and not to be hand written.
+ Two or more small tables or figures may be grouped if necessary in a single page.
+ Wherever possible, the entire photograph(s) may be reproduced on a full sheet of
+photographic paper.
+ Photographs if any should be included in the colour Xerox form only. More than one
+photograph can be included in a page.
+ Samples of Fabric, Leather, etc., if absolutely necessary may be attached evenly in a
+page and fixed/pasted suitably and should be treated as figures.
+7. TYPING INTRUCTIONS
+7.1 General
+This section includes additional information for final typing of the thesis. Some information
+given earlier under ‘Manuscript preparation’ shall also be referred.
+The impressions on the typed/duplicated/printed copies should be black in colour.
+If Computer printer are used uniformity of the font in the same thesis shall be observed.
+Certain symbols, characters or markings not found on a standard typewriter may be hand
+written using Indian ink of Stylus pen(in case stencil sheets are used). Corrections, interlineations and
+crossing out of letters or words will not be permitted in any of the copies of the thesis intended for
+submission. Erasures, if made, should be neatly carried out in all copies.
+A sub-heading at the bottom of a page must have at least two full lines below it or else it should
+be carried over to the next page.
+The last word of any page should not be split using a hyphen.
+
+5
+One and a half spacing should be used for typing the general text. The general text shall be
+typed in Font-Style Times New Roman and Font Size 14.
+Single spacing should be used for typing:
+(i) Long Tables
+(ii) Long quotations
+(iii) Foot notes
+(iv) Multilane captions
+(v) References
+All quotations exceeding one line should be typed in an indented space-the indentation
+being15 mm either margin.
+7.2 Chapters
+The format for typing Chapter headings, Divisions headings and sub-division headings are
+explained through the following illustrative example.
+Chapter heading : CHAPTER 1
+INTRODUCTION
+Division heading : 1.1 OUTLINE OF THESIS
+Sub-division heading : 1.1.2 Literature review
+The word CHAPTER without punctuation should be centered 50mm down from the top of the
+page. Two spaces below, the title of the chapter should be typed centrally in capital letters. The text
+should commence 4 spaces below this title, the first letter of the text starting 20mm. Inside from the left
+hand margin.
+The division and sub-division captions along with their numbering should be left-justified. The
+typed material directly below division (or) subdivision heading should commence two spaces below it
+and should be offset 20mm from the left hand margin. Within division or sub-division paragraphs are
+permitted. Even paragraph should commence 3 spaced below the last line of the preceding paragraph,
+the first letter in the paragraph being offset from the left hand margin by 20mm.
+8. NUMBERING INSTRUCTIONS
+8.1 Page Numbering:
+All page numbers (whether it is in Roman or Arabic numbers) should be typed without
+punctuation on the upper right hand corner 20mm from top with the last digit in line with the right hand
+margin. The preliminary pages of the thesis (such as Title page, Acknowledgement, Table of Contents
+etc.) should be numbered in lower case Roman numerals. The title page will be numbered as (i) but
+this should not be typed. The page immediately following the title page shall be numbered (ii) and it
+should appear at the top right hand corner as already specified. Pages of main text, starting with
+Chapter1 should be consecutively numbered using Arabic numerals.
+8.2 Numbering of Chapters, Divisions and Sub-Division
+The numbering of chapters, divisions and sub-divisions should be done using Arabic numerals
+only and further decimal notation should be used for numbering the divisions and sub-divisions within a
+chapter. For example sub-division 4 under division 3 belonging to chapter 2 should be numbered as
+2.3.4. The caption for the sub-division should immediately
+follow the number assigned to it.
+
+6
+Every chapter beginning with first chapter should be serially numbered using Arabic numerals.
+Appendices included should also be numbered in an identical manner starting with Appendix 1.
+8.3 Numbering of Tables and Figures
+Tables and figures appearing anywhere in the thesis should bear appropriate numbers. The
+rule for assigning such numbers is illustrated through an example. Thus, if a figure in Chapter 3,
+happens to be the fourth then assign 3.4 to that figure. Identical rules apply for tables except that the
+word Figure is replaced by the word Table. If figures (or tables) appear in appendices then figure 3 in
+Annexure 2 will be designated as Figure A2.3. If a table to be continued into the next page this may be
+done, but no line should be drawn underneath an unfinished table. The top line of the table continued
+into the next page should, for example read Table 2.1 (continued) placed centrally and underlined.
+8.4 Numbering Equations
+Equations appearing in each Chapter or Appendix should be numbered serially, the numbering
+should commence freshly for each Chapter or Appendix. Thus for example, an equation
+appearing in Chapter 2, if it happens to be the eighth equation in that Chapter should be numbered
+(2.8) thus:
+E
+σxy = ( εx,y + vεy,x ) (2.8)
+( 1 — v2 )
+With referring to this equation in the body of the thesis it should be referred to as Equation (2.8)
+9. BINDING SPECIFICATIONS
+ Three copies of the thesis are to be submitted along with soft copy (CD form-PDF
+format) should be bound using flexible cover of thick white art paper. The cover
+should be printed in black letters and the text for printing should be identical to what
+has been prescribed in the title page.
+ The fourth copy of the Ph.D thesis should be reduced to A5 size with printing on both
+sides with hard bound binding and submitted after the viva-voce examination duly
+certified by the supervisor that all the corrections suggested by the examiner have
+been carried out with signature. The recommendations of the Viva Board Examiners
+should be placed between the Title page and Bonafide certificate on binding.
+
+7
+ANNEXURE I
+(A typical Specimen of Cover Page & Title Page)
+<Font Style Times New Roman – Bold>
+STUDY OF COMBUSTION PHENOMENA IN PETROL
+ENGINE FOR PROPER DEVELOPMENT OF POWER
+WITH LESS KNOCKING
+<Font Size 18><1.5 line spacing>
+A THESIS
+<Font Size 14>
+Submitted by
+<Font Size 14><Italic>
+R.SUBASH CHANDRA BOSE
+[ Reg. No. 2004194104]
+<Font Size 16>
+in partial fulfillment for the award of the degree
+of
+<Font size 14> <1.5 line spacing>
+DOCTOR OF PHILOSOPHY
+<Font Size 16>
+FACULTY OF MECHANICAL ENGINEERING <Font Size 16>
+SATHYABAMA <Font Size 20>
+INSTITUTE OF SCIENCE AND TECHNOLOGY <Font Size 14>
+JEPPIAAR NAGAR, CHENNAI – 119 <Font Size 14>
+MARCH 2008
+<Font Size 14>
+
+8
+ANNEXURE II
+( Typical Specimen of Bonafide Certificate)
+<Font Style Times New Roman, Font size 16 >
+BONAFIDE CERTIFICATE
+Certified that this thesis titled “_________________________________________
+__________________________________________________________________________
+___________________________________________________________” is the bonafide
+work of Mr./Ms. ____________________________ [Reg. No._____________ ] who
+carried out the research under my/our supervision.
+Certified further, that to the best of my/our knowledge the work reported herein and in
+the publications by the scholar does not form part of any other thesis or dissertation, on
+the basis of which a degree or award was conferred on an earlier occasion of thesis of
+any other candidate.
+SUPERVISOR
+Signature of the Supervisor with official Seal
+JOINT-SUPERVISOR
+(if any)
+Signature of the Supervisor with official Seal
+
+9
+ANNEXURE III
+(A typical Specimen of Table of Contents)
+<Font style Times New Roman, Font size 14>
+TABLE OF CONTENTS
+CHAPTER No. TITLE PAGE No.
+ABSTRACT iii
+LIST OF TABLES xvi
+LIST OF FIGURES xviii
+LIST OF SYMBOLS xxvii
+1 INTRODUCTION 1
+1.1 GENERAL 1
+1.2 USE OF VARIOUS FUELS IN I.C.ENGINES 2
+1.2.1 General 7
+1.2.2 Liquid & Gaseous fuels 18
+1.2.3 Test on C I Engine and C I Engine 23
+1.2.3.1 General 32
+1.2.3.2 Various types of Combustion 36
+1.2.3.3 Test on C I Engine and C I Engine 41
+1.3 COMPARISON OF LIQUID FUELS & GASEOUS FUELS 51
+2 REVIEW OF LITERATURE
+2.1 GENERAL 73
+2.2 ALTERNATE FUELS IN I.C.ENGINES 86
+2.3 KNOCKING 113
+
+10
+ANNEXURE IV
+LIST OF TABLES
+<Font style Times New Roman, Font size 14>
+TABLE No. TITLE PAGE No.
+<Font style Times New Roman, Font size 12>
+
+11
+ANNEXURE V
+LIST OF FIGURES
+<Font style Times New Roman, Font size 14>
+FIGURE No. TITLE PAGE No.
+<Font style Times New Roman, Font size 12>
+
+12
+ANNEXURE VI
+LIST OF SYMBOLS
+<Font style Times New Roman, Font size 14>
+Φik - Mode shape co-efficient at floor i in mode k
+ε - Strain
+<Font style Times New Roman, Font size 12>
+
+13
+ACKNOWLEDGEMENT
+My first and foremost thanks to the Almighty for His blessings
+and grace towards me for guiding me towards the path of success.
+I wish to express my wholehearted thanks and gratitude to our
+beloved Founder Chancellor Col.Dr.Jeppiaar,M.A.,B.L., Ph.D.,
+Chancellor Dr.Mariazeena Johnson, B.E.,M.B.A.,M.Phil.,Ph.D., and
+President Dr. Marie Johnson, B.E.,M.B.A.,M.Phil., Ph.D., Sathyabama
+Institute of Science and Technology, Chennai for extending their support
+in completing this research.
+I wish to express my sincere thanks to Vice Chancellor, Pro
+Vice- Chancellors, Director (Research), Registrar, Controller of
+Examinations and Director (Administration), Sathyabama Institute of
+Science and Technology, Chennai, for their guidance and support.
+Then as you wish

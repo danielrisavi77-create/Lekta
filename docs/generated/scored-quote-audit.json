@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "audited": 3556,
-  "unreadable": 2443,
+  "unreadable": 3464,
   "findings": [
     {
       "profileId": "adu-snimanje-diplomski",
@@ -499,6 +499,1986 @@
       ]
     },
     {
+      "profileId": "in-noida-international-university-sve-doktorski",
+      "ruleId": "in-noida-international-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-and-submission-of-ph-d-thesis-1-5",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-ph-d-thesis-1-5.txt",
+      "quote": "Double-spacing should be used in the Abstract and text of the thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-tamil-nadu-dr-m-g-r-medical-university-sve-m-sc-nursing",
+      "ruleId": "in-tamil-nadu-dr-m-g-r-medical-university-sve-m-sc-nursing--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-mscn-dissertation-oct2025",
+      "snapshot": "data/sources/svijet-in/in-mscn-dissertation-oct2025.txt",
+      "quote": "typed matter (Double Line Spacing and One side only)",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-gcoen-sve-b-tech",
+      "ruleId": "in-gcoen-sve-b-tech--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-b-tech-project-report-writing-2021-22",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-b-tech-project-report-writing-2021-22.txt",
+      "quote": "All material should be typed in double spacing using times new roman",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-sve-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-sve-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-acetedu-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-acetedu-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-acetedu-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-acsce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-acsce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-acsce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-agmrcet-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-agmrcet-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-agmrcet-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-apsce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-apsce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-apsce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-bce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-bce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-bce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-bestedu-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-bestedu-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-bestedu-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-bgssap-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-bgssap-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-bgssap-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-bmsca-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-bmsca-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-bmsca-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-bmssa-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-bmssa-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-bmssa-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-drsmce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-drsmce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-drsmce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-dsca-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-dsca-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-dsca-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-eastpoint-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-eastpoint-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-eastpoint-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-hmsit-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-hmsit-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-hmsit-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-isab-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-isab-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-isab-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-jce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-jce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-jce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-jcethbl-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-jcethbl-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-jcethbl-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-klecet-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-klecet-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-klecet-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-klescet-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-klescet-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-klescet-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-kssem-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-kssem-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-kssem-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-msa-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-msa-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-msa-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-mycem-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-mycem-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-mycem-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-navkisce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-navkisce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-navkisce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-nittesoa-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-nittesoa-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-nittesoa-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-pace-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-pace-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-pace-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-rrsa-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-rrsa-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-rrsa-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-rvca-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-rvca-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-rvca-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-sapthagiri-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-sapthagiri-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-sapthagiri-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-seaedu-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-seaedu-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-seaedu-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-sjbsap-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-sjbsap-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-sjbsap-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-sjce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-sjce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-sjce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-tce-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-tce-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-tce-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-zavrsni",
+      "ruleId": "in-visvesvaraya-technological-university-vcetputtur-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-diplomski",
+      "ruleId": "in-visvesvaraya-technological-university-vcetputtur-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-examination-guidelines",
+      "snapshot": "data/sources/svijet-in/in-examination-guidelines.txt",
+      "quote": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-doktorski",
+      "ruleId": "in-visvesvaraya-technological-university-vcetputtur-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-24aguideline-for-pre-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-24aguideline-for-pre-of-phd-thesis.txt",
+      "quote": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,905, 1.905, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-iihmr-sve-pgdm-hospital-health-management",
+      "ruleId": "in-iihmr-sve-pgdm-hospital-health-management--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-iihmr-delhi-dissertation-guidelines",
+      "snapshot": "data/sources/svijet-in/in-iihmr-delhi-dissertation-guidelines.txt",
+      "quote": "The body of the text should be typed with double spacing",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-techno-india-university-sve-doktorski",
+      "ruleId": "in-techno-india-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-thesis-preparation",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-thesis-preparation.txt",
+      "quote": "The general text of the manuscript should be in double spacing",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-manav-rachna-university-sve-doktorski",
+      "ruleId": "in-manav-rachna-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-a-17-thesis-format-guidelines",
+      "snapshot": "data/sources/svijet-in/in-a-17-thesis-format-guidelines.txt",
+      "quote": "The line spacing in the main text must be between one-and-a-half",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-j-c-bose-university-of-science-technology-ymca-sve-m-tech-department-of-mechanical-engineering",
+      "ruleId": "in-j-c-bose-university-of-science-technology-ymca-sve-m-tech-department-of-mechanical-engineering--margins",
+      "checkId": "margins",
+      "sourceId": "in-m-tech-dissertation-guidelines",
+      "snapshot": "data/sources/svijet-in/in-m-tech-dissertation-guidelines.txt",
+      "quote": "LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-cmr-university-sve-doktorski",
+      "ruleId": "in-cmr-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-thesis-format",
+      "snapshot": "data/sources/svijet-in/in-thesis-format.txt",
+      "quote": "Top Edge: 1 inch (25 mm) Left Side: 1 1⁄2 inch (38 mm) Bottom Edge: 1 inch (25 mm) Right Side: 1 inch (25 mm)",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sathyabama-engineering-college-sve-doktorski",
+      "ruleId": "in-sathyabama-engineering-college-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-21-manual-for-preparation-of-thesis",
+      "snapshot": "data/sources/svijet-in/in-21-manual-for-preparation-of-thesis.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-sathyabama-engineering-college-grievance-doktorski",
+      "ruleId": "in-sathyabama-engineering-college-grievance-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-21-manual-for-preparation-of-thesis",
+      "snapshot": "data/sources/svijet-in/in-21-manual-for-preparation-of-thesis.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-nit-hamirpur-sve-b-tech-b-arch",
+      "ruleId": "in-nit-hamirpur-sve-b-tech-b-arch--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-topics",
+      "snapshot": "data/sources/svijet-in/in-topics.txt",
+      "quote": "11⁄2 space throughout the text on both side of the paper",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-dit-university-sve-zavrsni",
+      "ruleId": "in-dit-university-sve-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+      "snapshot": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+      "quote": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-dit-university-sve-diplomski",
+      "ruleId": "in-dit-university-sve-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+      "snapshot": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+      "quote": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-dit-university-sve-doktorski",
+      "ruleId": "in-dit-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+      "snapshot": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+      "quote": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-dit-university-erp-zavrsni",
+      "ruleId": "in-dit-university-erp-zavrsni--margins",
+      "checkId": "margins",
+      "sourceId": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+      "snapshot": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+      "quote": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-dit-university-erp-diplomski",
+      "ruleId": "in-dit-university-erp-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+      "snapshot": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+      "quote": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-dit-university-erp-doktorski",
+      "ruleId": "in-dit-university-erp-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-appendix-guidelines-for-writing-project-report-thesis-disser",
+      "snapshot": "data/sources/svijet-in/in-appendix-guidelines-for-writing-project-report-thesis-disser.txt",
+      "quote": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-annamalai-university-faculty-of-agriculture-department-of-entomology",
+      "ruleId": "in-annamalai-university-faculty-of-agriculture-department-of-entomology--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-entomology-ph-d-2022-23",
+      "snapshot": "data/sources/svijet-in/in-ph-d-entomology-ph-d-2022-23.txt",
+      "quote": "One and a half line spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-sve-doktorski",
+      "ruleId": "in-christ-deemed-to-be-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-phd-thesis-printing-guidelines-revised",
+      "snapshot": "data/sources/svijet-in/in-phd-thesis-printing-guidelines-revised.txt",
+      "quote": "Margins: Top Edge: 1 inch (25 mm) Left Side: 1.5 inch (38 mm) Bottom edge: 1 inch (25 mm) Right side: 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-saints-doktorski",
+      "ruleId": "in-christ-deemed-to-be-university-saints-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-phd-thesis-printing-guidelines-revised",
+      "snapshot": "data/sources/svijet-in/in-phd-thesis-printing-guidelines-revised.txt",
+      "quote": "Margins: Top Edge: 1 inch (25 mm) Left Side: 1.5 inch (38 mm) Bottom edge: 1 inch (25 mm) Right side: 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-maims-sve-ballb",
+      "ruleId": "in-maims-sve-ballb--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-for-submission-of-dissertation-for-ballb-xth-seme",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-submission-of-dissertation-for-ballb-xth-seme.txt",
+      "quote": "Margin from the left should be 1.5 inches, with top, bottom and right handmargin at I inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-sve-diplomski",
+      "ruleId": "in-sri-balaji-vidyapeeth-university-sve-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-sbv-dissertation-template",
+      "snapshot": "data/sources/svijet-in/in-sbv-dissertation-template.txt",
+      "quote": "Maintain a 1.5” left-hand margin and 1” for top, bottom, and right-hand margins",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-sve-doktorski",
+      "ruleId": "in-sri-balaji-vidyapeeth-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-sbv-phd-2024-regulations",
+      "snapshot": "data/sources/svijet-in/in-sbv-phd-2024-regulations.txt",
+      "quote": "Double spacing is required for the text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-application-diplomski",
+      "ruleId": "in-sri-balaji-vidyapeeth-university-application-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-sbv-dissertation-template",
+      "snapshot": "data/sources/svijet-in/in-sbv-dissertation-template.txt",
+      "quote": "Maintain a 1.5” left-hand margin and 1” for top, bottom, and right-hand margins",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-application-doktorski",
+      "ruleId": "in-sri-balaji-vidyapeeth-university-application-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-sbv-phd-2024-regulations",
+      "snapshot": "data/sources/svijet-in/in-sbv-phd-2024-regulations.txt",
+      "quote": "Double spacing is required for the text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-ssscon-diplomski",
+      "ruleId": "in-sri-balaji-vidyapeeth-university-ssscon-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-sbv-dissertation-template",
+      "snapshot": "data/sources/svijet-in/in-sbv-dissertation-template.txt",
+      "quote": "Maintain a 1.5” left-hand margin and 1” for top, bottom, and right-hand margins",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-ssscon-doktorski",
+      "ruleId": "in-sri-balaji-vidyapeeth-university-ssscon-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-sbv-phd-2024-regulations",
+      "snapshot": "data/sources/svijet-in/in-sbv-phd-2024-regulations.txt",
+      "quote": "Double spacing is required for the text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-blde-deemed-to-be-university-sve-doktorski",
+      "ruleId": "in-blde-deemed-to-be-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-regulations-2022",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulations-2022.txt",
+      "quote": "single column with single spacing used between the lines",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "in-blde-deemed-to-be-university-sve-doktorski",
+      "ruleId": "in-blde-deemed-to-be-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-ph-d-regulations-2022",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulations-2022.txt",
+      "quote": "Margins at the binding (left) edge must be 1.5'' (38 mm) and other margins 1.0'' (25 mm)",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sacred-heart-college-sve-diplomski",
+      "ruleId": "in-sacred-heart-college-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-sh-college-dissertation-format",
+      "snapshot": "data/sources/svijet-in/in-sh-college-dissertation-format.txt",
+      "quote": "Body of text: double spacing",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sacred-heart-college-shsc-diplomski",
+      "ruleId": "in-sacred-heart-college-shsc-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-sh-college-dissertation-format",
+      "snapshot": "data/sources/svijet-in/in-sh-college-dissertation-format.txt",
+      "quote": "Body of text: double spacing",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-sve-doktorski",
+      "ruleId": "in-chettinad-academy-of-research-and-education-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-phd-regulations-2025",
+      "snapshot": "data/sources/svijet-in/in-phd-regulations-2025.txt",
+      "quote": "Left side 1.5 inches, (2.54cm) other sides 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-sve-md-ms",
+      "ruleId": "in-chettinad-academy-of-research-and-education-sve-md-ms--margins",
+      "checkId": "margins",
+      "sourceId": "in-md-ms-dissertation-website-rules",
+      "snapshot": "data/sources/svijet-in/in-md-ms-dissertation-website-rules.txt",
+      "quote": "left side (binding edge) - 1.5 inches & other three sides - 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-admission-doktorski",
+      "ruleId": "in-chettinad-academy-of-research-and-education-admission-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-phd-regulations-2025",
+      "snapshot": "data/sources/svijet-in/in-phd-regulations-2025.txt",
+      "quote": "Left side 1.5 inches, (2.54cm) other sides 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sunrise-university-sve-doktorski",
+      "ruleId": "in-sunrise-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-guideline-for-thesis",
+      "snapshot": "data/sources/svijet-in/in-guideline-for-thesis.txt",
+      "quote": "Left Side - 1.5 inch B. Upper Side – 1 inch C. Lower Side – 1 inch D. Right Side – 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-alliance-university-sve-doktorski",
+      "ruleId": "in-alliance-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-annexure-19-guidelines-for-thesis-preparation",
+      "snapshot": "data/sources/svijet-in/in-annexure-19-guidelines-for-thesis-preparation.txt",
+      "quote": "Left Margin: 1.5 inch Right Margin: 1 inch Top Margin: 1 inch Bottom Margin: 1 inch",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski",
+      "ruleId": "in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-submission-of-thesis",
+      "snapshot": "data/sources/svijet-in/in-submission-of-thesis.txt",
+      "quote": "the Thesis should be typed in single space and on both the sides of the paper",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "in-rajasthan-university-of-veterinary-and-animal-sciences-doktorski",
+      "ruleId": "in-rajasthan-university-of-veterinary-and-animal-sciences-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-submission-of-thesis",
+      "snapshot": "data/sources/svijet-in/in-submission-of-thesis.txt",
+      "quote": "the Thesis should be typed in single space and on both the sides of the paper",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "in-centurion-university-of-technology-and-management-sve-doktorski",
+      "ruleId": "in-centurion-university-of-technology-and-management-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-17-manual-for-preparation-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-17-manual-for-preparation-of-phd-thesis.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-uttarakhand-technical-university-sve-diplomski",
+      "ruleId": "in-uttarakhand-technical-university-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparing-the-ph-d-thesis-1",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparing-the-ph-d-thesis-1.txt",
+      "quote": "Single spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "in-uttarakhand-technical-university-sve-doktorski",
+      "ruleId": "in-uttarakhand-technical-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparing-the-ph-d-thesis-1",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparing-the-ph-d-thesis-1.txt",
+      "quote": "Single spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "in-sids-sve-diplomski",
+      "ruleId": "in-sids-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-pg-dissertation-guidelines-dr-ysruhs",
+      "snapshot": "data/sources/svijet-in/in-pg-dissertation-guidelines-dr-ysruhs.txt",
+      "quote": "Line spacing: double line",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sids-sve-diplomski",
+      "ruleId": "in-sids-sve-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "in-pg-dissertation-guidelines-dr-ysruhs",
+      "snapshot": "data/sources/svijet-in/in-pg-dissertation-guidelines-dr-ysruhs.txt",
+      "quote": "Page margins: 1” on all sides",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54)"
+      ]
+    },
+    {
+      "profileId": "in-nalanda-international-university-sve-shs-ma-programme",
+      "ruleId": "in-nalanda-international-university-sve-shs-ma-programme--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-shs-ma-programme",
+      "snapshot": "data/sources/svijet-in/in-shs-ma-programme.txt",
+      "quote": "Double space: abstract, acknowledgments, table of contents, and body of the thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-charotar-university-of-science-and-technology-sve-doktorski",
+      "ruleId": "in-charotar-university-of-science-and-technology-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-for-writing-phd-thesis-2024",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-writing-phd-thesis-2024.txt",
+      "quote": "Text Margins Left: 1.25’’ Right: 1.25’’ Top: 1.00’’ Bottom: 1.00",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-bir-tikendrajit-university-sve-doktorski",
+      "ruleId": "in-bir-tikendrajit-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-for-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-thesis.txt",
+      "quote": "Margins Left: 1.5 inches Right : 1.0 inches Top: 1.25 inches Bottom: 1.25 inches",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,175, 3,81, 3.175, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-dr-subhash-university-sve-doktorski",
+      "ruleId": "in-dr-subhash-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-dsu-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-dsu-thesis-guidelines.txt",
+      "quote": "Margins: Left – 1.25” | Right – 0.50” | Top and Bottom – 1”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,27, 1.27, 2,54, 2.54, 3,175, 3.175)"
+      ]
+    },
+    {
+      "profileId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887-doktorski",
+      "ruleId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-of-ph-d-synopsis-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-of-ph-d-synopsis-thesis.txt",
+      "quote": "Spacing: One and Half",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16-doktorski",
+      "ruleId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-of-ph-d-synopsis-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-of-ph-d-synopsis-thesis.txt",
+      "quote": "Spacing: One and Half",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-tamil-university-sve-doktorski",
+      "ruleId": "in-tamil-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-phd-regulations-updated-on-29-jan-2021-30012021",
+      "snapshot": "data/sources/svijet-in/in-phd-regulations-updated-on-29-jan-2021-30012021.txt",
+      "quote": "in Times Roman / Arial Unicode MS font For Tamil 12, with 1 and 1⁄2 space",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-sve-diplomski",
+      "ruleId": "in-dr-m-g-r-educational-and-research-institute-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-regulation-2016",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulation-2016.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-sve-doktorski",
+      "ruleId": "in-dr-m-g-r-educational-and-research-institute-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-regulation-2016",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulation-2016.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-law-diplomski",
+      "ruleId": "in-dr-m-g-r-educational-and-research-institute-law-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-regulation-2016",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulation-2016.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-law-doktorski",
+      "ruleId": "in-dr-m-g-r-educational-and-research-institute-law-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-regulation-2016",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulation-2016.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-mangalayatan-university-sve-doktorski",
+      "ruleId": "in-mangalayatan-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-for-preparing-the-ph-d-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparing-the-ph-d-thesis.txt",
+      "quote": "LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-sve-doktorski",
+      "ruleId": "in-rk-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-fdsr-doktorski",
+      "ruleId": "in-rk-university-fdsr-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-sas-doktorski",
+      "ruleId": "in-rk-university-sas-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-sds-doktorski",
+      "ruleId": "in-rk-university-sds-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-soe-doktorski",
+      "ruleId": "in-rk-university-soe-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-som-doktorski",
+      "ruleId": "in-rk-university-som-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-sop-doktorski",
+      "ruleId": "in-rk-university-sop-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-sos-doktorski",
+      "ruleId": "in-rk-university-sos-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-rk-university-spt-doktorski",
+      "ruleId": "in-rk-university-spt-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-synopsis-and-thesis-guidelines",
+      "snapshot": "data/sources/svijet-in/in-synopsis-and-thesis-guidelines.txt",
+      "quote": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-chitkara-university-sve-m-e-fellowship-program",
+      "ruleId": "in-chitkara-university-sve-m-e-fellowship-program--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-conduct-of-m-e-thesis-final",
+      "snapshot": "data/sources/svijet-in/in-guidelines-conduct-of-m-e-thesis-final.txt",
+      "quote": "typed on one side only with 1.5 line spacing with a margin 1.5\" cm on the left, 1\" on the top, on the right and at bottom",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-uka-tarsadia-university-shrimad-rajchandra-college-of-mpt",
+      "ruleId": "in-uka-tarsadia-university-shrimad-rajchandra-college-of-mpt--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-for-mpt-dissertation-submission",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-mpt-dissertation-submission.txt",
+      "quote": "Text Margins Left: 1.5’’ Right: 1.00’’ Top: 1.00’’ Bottom: 1.00’’",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "in-sndt-women-s-university-sve-doktorski",
+      "ruleId": "in-sndt-women-s-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-and-submission-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-phd-thesis.txt",
+      "quote": "Double-spacing should be used in the Abstract and text of the Thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sndt-women-s-university-mdshahmahilacollege-doktorski",
+      "ruleId": "in-sndt-women-s-university-mdshahmahilacollege-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-and-submission-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-phd-thesis.txt",
+      "quote": "Double-spacing should be used in the Abstract and text of the Thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sndt-women-s-university-mmpshahcollege-doktorski",
+      "ruleId": "in-sndt-women-s-university-mmpshahcollege-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-and-submission-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-phd-thesis.txt",
+      "quote": "Double-spacing should be used in the Abstract and text of the Thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-sndt-women-s-university-svt-doktorski",
+      "ruleId": "in-sndt-women-s-university-svt-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-and-submission-of-phd-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-and-submission-of-phd-thesis.txt",
+      "quote": "Double-spacing should be used in the Abstract and text of the Thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-kanpur-sve-diplomski",
+      "ruleId": "in-indian-institute-of-technology-kanpur-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guideline-thesis",
+      "snapshot": "data/sources/svijet-in/in-guideline-thesis.txt",
+      "quote": "The general text of the manuscript should be in double spacing",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-kanpur-sve-doktorski",
+      "ruleId": "in-indian-institute-of-technology-kanpur-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guideline-thesis",
+      "snapshot": "data/sources/svijet-in/in-guideline-thesis.txt",
+      "quote": "The general text of the manuscript should be in double spacing",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-st-peter-s-institute-of-higher-education-and-research-doktorski",
+      "ruleId": "in-st-peter-s-institute-of-higher-education-and-research-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-guidelines-for-preparation-of-synopsis-and-thesis",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-preparation-of-synopsis-and-thesis.txt",
+      "quote": "One and a half spacing should be used for typing the general text",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "in-davangere-university-sve-b-a-bsw-bva",
+      "ruleId": "in-davangere-university-sve-b-a-bsw-bva--margins",
+      "checkId": "margins",
+      "sourceId": "in-guidelines-for-project-report-viva-voce-ba-bswbva",
+      "snapshot": "data/sources/svijet-in/in-guidelines-for-project-report-viva-voce-ba-bswbva.txt",
+      "quote": "Left margin: 1.75 inches ¢ Right, top, and bottom margins: 1 inch each",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 4,445, 4.445)"
+      ]
+    },
+    {
+      "profileId": "in-s-v-university-sve-doktorski",
+      "ruleId": "in-s-v-university-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "in-ph-d-regulations",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulations.txt",
+      "quote": "Double spacing shall be provided through out the dissertation / thesis",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "in-s-v-university-sve-doktorski",
+      "ruleId": "in-s-v-university-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "in-ph-d-regulations",
+      "snapshot": "data/sources/svijet-in/in-ph-d-regulations.txt",
+      "quote": "The lay-out should provide 11⁄2 inch on the left side, 1 inch on top and bottom1 inch on the right side",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2,54, 2.54, 3,81, 3.81)"
+      ]
+    },
+    {
+      "profileId": "jp-international-university-of-japan-graduate-schoo-aa22d5-diplomski",
+      "ruleId": "jp-international-university-of-japan-graduate-schoo-aa22d5-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "jp-thesis-research-report-guidelines",
+      "snapshot": "data/sources/svijet-jp/jp-thesis-research-report-guidelines.txt",
+      "quote": "The body of the thesis must be double spaced",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "jp-international-university-of-japan-graduate-schoo-652fe4-diplomski",
+      "ruleId": "jp-international-university-of-japan-graduate-schoo-652fe4-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "jp-researchreport-thesis-research-seminar-guidelines-for-2526en",
+      "snapshot": "data/sources/svijet-jp/jp-researchreport-thesis-research-seminar-guidelines-for-2526en.txt",
+      "quote": "The body of the research paper must be double spaced",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "jp-kagoshima-university-jgsvm-7-bbf326fb",
+      "ruleId": "jp-kagoshima-university-jgsvm-7-bbf326fb--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "jp-fn401-ronbun-tebiki-r7",
+      "snapshot": "data/sources/svijet-jp/jp-fn401-ronbun-tebiki-r7.txt",
+      "quote": "A4 判洋白紙にダブルスペースで印刷したもの",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-diplomski",
+      "ruleId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "jp-uploads-6f42d7",
+      "snapshot": "data/sources/svijet-jp/jp-uploads-6f42d7.txt",
+      "quote": "本文は全角40字30行(ダブルスペース",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
+      "profileId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-doktorski",
+      "ruleId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-doktorski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "jp-uploads-6f42d7",
+      "snapshot": "data/sources/svijet-jp/jp-uploads-6f42d7.txt",
+      "quote": "本文は全角40字30行(ダブルスペース",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 2)"
+      ]
+    },
+    {
       "profileId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni",
       "ruleId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni--line-spacing",
       "checkId": "line-spacing",
@@ -837,6 +2817,72 @@
       "quote": "Проред: single",
       "problems": [
         "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1)"
+      ]
+    },
+    {
+      "profileId": "pt-universidade-aberta-sve-diplomski",
+      "ruleId": "pt-universidade-aberta-sve-diplomski--margins",
+      "checkId": "margins",
+      "sourceId": "pt-normas-tesesdissertacoes",
+      "snapshot": "data/sources/svijet-pt/pt-normas-tesesdissertacoes.txt",
+      "quote": "Margem superior e margem inferior: 3 cm Margem direita: 2 cm Margem esquerda (lado da encadernação): 3, 5 cm",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,5, 3.5)"
+      ]
+    },
+    {
+      "profileId": "pt-universidade-aberta-sve-doktorski",
+      "ruleId": "pt-universidade-aberta-sve-doktorski--margins",
+      "checkId": "margins",
+      "sourceId": "pt-normas-tesesdissertacoes",
+      "snapshot": "data/sources/svijet-pt/pt-normas-tesesdissertacoes.txt",
+      "quote": "Margem superior e margem inferior: 3 cm Margem direita: 2 cm Margem esquerda (lado da encadernação): 3, 5 cm",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 3,5, 3.5)"
+      ]
+    },
+    {
+      "profileId": "pt-universidade-do-minho-psi-diplomski",
+      "ruleId": "pt-universidade-do-minho-psi-diplomski--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "pt-criterios-avaliacao-dissertacao-estudantes",
+      "snapshot": "data/sources/svijet-pt/pt-criterios-avaliacao-dissertacao-estudantes.txt",
+      "quote": "Espaçamento: Espaço e meio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "pt-u-porto-fpce-programa-doutoral-em-psicologia",
+      "ruleId": "pt-u-porto-fpce-programa-doutoral-em-psicologia--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "pt-orientacoes-tese-pdpsi",
+      "snapshot": "data/sources/svijet-pt/pt-orientacoes-tese-pdpsi.txt",
+      "quote": "utilizando um entrelinhamento de espaço e meio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "pt-u-porto-fpce-programa-doutoral-em-ciencias-da-educacao",
+      "ruleId": "pt-u-porto-fpce-programa-doutoral-em-ciencias-da-educacao--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "pt-orientacoes-tese-pdce",
+      "snapshot": "data/sources/svijet-pt/pt-orientacoes-tese-pdce.txt",
+      "quote": "tamanho 12 (p. ex. Times New Roman), com um espaçamento entre linhas de espaço e meio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
+      ]
+    },
+    {
+      "profileId": "pt-u-porto-fpce-mestrado-em-ciencias-da-educacao",
+      "ruleId": "pt-u-porto-fpce-mestrado-em-ciencias-da-educacao--line-spacing",
+      "checkId": "line-spacing",
+      "sourceId": "pt-orientacoes-para-a-elaboracao-da-dissertacao-16abril2021",
+      "snapshot": "data/sources/svijet-pt/pt-orientacoes-para-a-elaboracao-da-dissertacao-16abril2021.txt",
+      "quote": "utilizando um entrelinhamento de espaço e meio",
+      "problems": [
+        "vrijednost pravila ne stoji u vlastitom citatu (nedostaje: 1,5, 1.5)"
       ]
     },
     {

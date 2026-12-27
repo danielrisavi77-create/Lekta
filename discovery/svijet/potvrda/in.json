@@ -1,0 +1,2985 @@
+{
+ "zemlja": "in",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani lokalnim OCR-om",
+ "zapisi": [
+  {
+   "id": "in-alliance-university-sve",
+   "unos": "in-alliance-university-sve-1",
+   "ustanova": "Alliance University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Body Text Chapter: Times New Roman 12, Regular, Line Spacing: Double"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Body Text Chapter: Times New Roman 12, Regular, Line Spacing: Double"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Body Text Chapter: Times New Roman 12, Regular, Line Spacing: Double"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Left Margin: 1.5 inch Right Margin: 1 inch Top Margin: 1 inch Bottom Margin: 1 inch"
+    }
+   },
+   "dokumenti": [
+    "https://www.alliance.edu.in/wp-content/uploads/2026/04/Annexure-19-Guidelines-for-Thesis-Preparation.docx"
+   ]
+  },
+  {
+   "id": "in-annamalai-university-faculty-of-agriculture",
+   "unos": "in-annamalai-university-faculty-of-agriculture-1",
+   "ustanova": "Annamalai University",
+   "jedinica": "Faculty of Agriculture",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "Department of Entomology"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font style Times New Roman and Font size 13"
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "The general text shall be typed in Font style Times New Roman and Font size 13"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "One and a half line spacing should be used for typing the general text"
+    }
+   },
+   "napomena": "Margine su dane rasponima, izostavljene.",
+   "dokumenti": [
+    "https://www.annamalaiuniversity.ac.in/studport/download/Handbook/2022-23/Agri/Ph.D.Entomology%20Ph.D.%202022-23.pdf"
+   ]
+  },
+  {
+   "id": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-engineering-sve",
+   "unos": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-engineering-sve-1",
+   "ustanova": "Bharatiya Vidya Bhavan's Sardar Patel College of Engineering",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    }
+   },
+   "napomena": "Smjernice University of Mumbai. Gornja margina 15 mm sa zaglavljem, 30 mm bez njega (dolje 22, lijevo 30, desno 20 mm), zato su margine izostavljene.",
+   "dokumenti": [
+    "https://www.spce.ac.in/Documents/Scheme&Syllabus/Guidelines%20thesis%20dissertaion%20report-%20Ph.D,%20B.%20Tech.%20,%20M.%20Tech.pdf"
+   ]
+  },
+  {
+   "id": "in-bir-tikendrajit-university-sve",
+   "unos": "in-bir-tikendrajit-university-sve-1",
+   "ustanova": "Bir Tikendrajit University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 3.175,
+      "dolje": 3.175,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Margins Left: 1.5 inches Right : 1.0 inches Top: 1.25 inches Bottom: 1.25 inches"
+    }
+   },
+   "napomena": "Font (Times New Roman ili Arial), 12 pt i prored 1.5 samo su preferirani, izostavljeni.",
+   "dokumenti": [
+    "https://www.birtikendrajituniversity.ac.in/documents/Guidelines_for_thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-blde-deemed-to-be-university-sve",
+   "unos": "in-blde-deemed-to-be-university-sve-1",
+   "ustanova": "BLDE (Deemed to be University)",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font style shall be “Times New Roman” with font size 11 for running text"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Font style shall be “Times New Roman” with font size 11 for running text"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "single column with single spacing used between the lines"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Margins at the binding (left) edge must be 1.5'' (38 mm) and other margins 1.0'' (25 mm)"
+    }
+   },
+   "dokumenti": [
+    "https://bldedu.ac.in/wp-content/uploads/2023/08/Ph.D.-Regulations-2022.pdf"
+   ]
+  },
+  {
+   "id": "in-centurion-university-of-technology-and-management-sve",
+   "unos": "in-centurion-university-of-technology-and-management-sve-1",
+   "ustanova": "Centurion University of Technology and Management",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font Style “Times New Roman” and Font Size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in Font Style “Times New Roman” and Font Size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "One and a half spacing should be used for typing the general text"
+    }
+   },
+   "napomena": "Margine su dane rasponima, izostavljene.",
+   "dokumenti": [
+    "https://cutm.ac.in/wp-content/uploads/PhD/2024/17.%20Manual%20for%20preparation%20of%20PhD%20thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-chandigarh-university-sve",
+   "unos": "in-chandigarh-university-sve-1",
+   "ustanova": "Chandigarh University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "All content should be typed only in Times New Roman font"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The general text of the manuscript should be in 1.5-line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.75,
+      "desno": 2.5
+     },
+     "citat": "A margin of 3.75 cm (1.5 inch) is to be given on the binding edge while on the other side it is to be 2.5 cm (1inch). To accommodate binding area Top 2.54 cm Bottom 2.54 cm"
+    }
+   },
+   "napomena": "Velicina 12 pt stoji samo u tablici preporucenih (suggested) vrijednosti, izostavljena.",
+   "dokumenti": [
+    "https://www.cuchd.in/phd-me-admissions/brochure/guidelines-for-preparation-of-phd-thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-chandigarh-university-unnao-sve",
+   "unos": "in-chandigarh-university-unnao-sve-1",
+   "ustanova": "Chandigarh University Uttar Pradesh",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "e. Font : Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line Spacing :1.5 line in place of 2.0"
+    }
+   },
+   "napomena": "Donja margina je u OCR-u necitka (1] inch), margine izostavljene: gore 1.5, lijevo 1.5, desno 1 inch. Velicina glavnog teksta nije navedena.",
+   "dokumenti": [
+    "https://www.culko.in/docs/phd/guidelines-thesis.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "in-charotar-university-of-science-and-technology-sve",
+   "unos": "in-charotar-university-of-science-and-technology-sve-1",
+   "ustanova": "Charotar University of Science and Technology",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "General Text: Arial 12 Normal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "General Text: Arial 12 Normal"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 Spacing shall be there between text Lines"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.175,
+      "desno": 3.175
+     },
+     "citat": "Text Margins Left: 1.25’’ Right: 1.25’’ Top: 1.00’’ Bottom: 1.00"
+    }
+   },
+   "dokumenti": [
+    "https://www.charusat.ac.in/assets/files/PHD/Guidelines%20for%20writing%20PhD%20Thesis%202024.pdf"
+   ]
+  },
+  {
+   "id": "in-chettinad-academy-of-research-and-education-sve",
+   "unos": "in-chettinad-academy-of-research-and-education-sve-1",
+   "ustanova": "Chettinad Academy of Research and Education",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "MD/MS"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Running Text: Times New Roman 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Running Text: Times New Roman 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 line spacing and 1 tab"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "left side (binding edge) - 1.5 inches & other three sides - 1 inch"
+    }
+   },
+   "dokumenti": [
+    "https://care.edu.in/wp-content/uploads/2022/09/MD_MS_Dissertation_website_rules.docx"
+   ]
+  },
+  {
+   "id": "in-chettinad-academy-of-research-and-education-sve",
+   "unos": "in-chettinad-academy-of-research-and-education-sve-2",
+   "ustanova": "Chettinad Academy of Research and Education",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font :Times New Roman 12 (larger font for title & Chapter headings"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font :Times New Roman 12 (larger font for title & Chapter headings"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Left side 1.5 inches, (2.54cm) other sides 1 inch"
+    }
+   },
+   "napomena": "Prored je proturjecan: 1.5 (2 lines), izostavljen.",
+   "dokumenti": [
+    "https://care.edu.in/wp-content/uploads/2025/07/PhD_Regulations_2025.pdf"
+   ]
+  },
+  {
+   "id": "in-chitkara-university-sve",
+   "unos": "in-chitkara-university-sve-1",
+   "ustanova": "Chitkara University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.E. (Fellowship Program)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The thesis shall be computer typed (English- British, Font -Times Roman, Size-12 point"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "typed on one side only with 1.5 line spacing with a margin 1.5\" cm on the left, 1\" on the top, on the right and at bottom"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "typed on one side only with 1.5 line spacing with a margin 1.5\" cm on the left, 1\" on the top, on the right and at bottom"
+    }
+   },
+   "napomena": "Font je naveden kao Times Roman, izostavljen.",
+   "dokumenti": [
+    "https://www.chitkara.edu.in/wp-content/uploads/2014/02/Guidelines-conduct-of-M.E.-Thesis-final.doc"
+   ]
+  },
+  {
+   "id": "in-christ-deemed-to-be-university-sve",
+   "unos": "in-christ-deemed-to-be-university-sve-1",
+   "ustanova": "Christ University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "opseg": {
+    "odsjek": "disertacije po stilu APA"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The font used in the main text and references as well as typed appendices will be Times New Roman, and the font size will be 12 for headers, section separators, and main text"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font used in the main text and references as well as typed appendices will be Times New Roman, and the font size will be 12 for headers, section separators, and main text"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "default paragraph setting for main text is 1.5 spacing"
+    }
+   },
+   "dokumenti": [
+    "https://christuniversity.in/uploads/userfiles/file/PhD%20Thesis%20printing%20Guidelines%20-%20APA%20-%20Updated%2022%20July%202025.pdf"
+   ]
+  },
+  {
+   "id": "in-christ-deemed-to-be-university-sve",
+   "unos": "in-christ-deemed-to-be-university-sve-2",
+   "ustanova": "Christ University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Margins: Top Edge: 1 inch (25 mm) Left Side: 1.5 inch (38 mm) Bottom edge: 1 inch (25 mm) Right side: 1 inch"
+    }
+   },
+   "napomena": "Zajednicke upute za sve discipline; font je propisan samo za uvodne stranice.",
+   "dokumenti": [
+    "https://christuniversity.in/uploads/userfiles/file/ADMISSIONS/2027/BCC/PhD_Thesis_Printing_Guidelines_Revised.pdf"
+   ]
+  },
+  {
+   "id": "in-cmr-university-sve",
+   "unos": "in-cmr-university-sve-1",
+   "ustanova": "CMR University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Top Edge: 1 inch (25 mm) Left Side: 1 1⁄2 inch (38 mm) Bottom Edge: 1 inch (25 mm) Right Side: 1 inch (25 mm)"
+    }
+   },
+   "dokumenti": [
+    "https://cmr.edu.in/wp-content/uploads/2025/09/Thesis-format.pdf"
+   ]
+  },
+  {
+   "id": "in-coep-sve",
+   "unos": "in-coep-sve-1",
+   "ustanova": "COEP Technological University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "A margin on left side 1.5 inch; Font: Arial"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Printing should be on both sides and 1.5 line spacing"
+    }
+   },
+   "napomena": "Propisana je samo lijeva margina (1.5 inch).",
+   "dokumenti": [
+    "https://www.coeptech.ac.in/wp-content/uploads/2025/10/Guidelines-Rules-and-Regulations-Governing-Ph.D-Programs.pdf"
+   ]
+  },
+  {
+   "id": "in-davangere-university-sve",
+   "unos": "in-davangere-university-sve-1",
+   "ustanova": "Davangere University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "B.A., BSW, BVA"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Body Text: 12 pt"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Main text: 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 4.445,
+      "desno": 2.54
+     },
+     "citat": "Left margin: 1.75 inches ¢ Right, top, and bottom margins: 1 inch each"
+    }
+   },
+   "dokumenti": [
+    "https://davangereuniversity.ac.in/wp-content/uploads/2026/06/Guidelines-for-Project-Report-Viva-Voce-BA-BSWBVA.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "in-deccan-college-sve",
+   "unos": "in-deccan-college-sve-1",
+   "ustanova": "Deccan College Post Graduate and Research Institute",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.A. in A.I.H.C. & Archaeology, Linguistics and Sanskrit & Lexicography"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The running text should be in Times New Roman with font size of 12 with line spacing option of 1.5 only"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The running text should be in Times New Roman with font size of 12 with line spacing option of 1.5 only"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The running text should be in Times New Roman with font size of 12 with line spacing option of 1.5 only"
+    }
+   },
+   "napomena": "Za Sanskrit & Lexicography dopusten je i Unicode font za devanagari, 14 pt.",
+   "dokumenti": [
+    "https://www.dcpune.ac.in/pdf/MA%20Dissertation%20rules.pdf"
+   ]
+  },
+  {
+   "id": "in-dibrugarh-university-sve",
+   "unos": "in-dibrugarh-university-sve-1",
+   "ustanova": "Dibrugarh University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "B.A. i B.Sc. (Honours), Dissertation/Project Work (DSE)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "in 12 Point Times New Roman Font and the lines to be double spaced"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in 12 Point Times New Roman Font and the lines to be double spaced"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "in 12 Point Times New Roman Font and the lines to be double spaced"
+    }
+   },
+   "napomena": "Za asamski i druge jezike font i velicina mogu biti drukciji.",
+   "dokumenti": [
+    "https://oldweb.dibru.ac.in/wp-content/uploads/2022/05/Notification-Guidelines-for-Preparation-Submission-and-Evaluation-of-Dissertations.pdf"
+   ]
+  },
+  {
+   "id": "in-dit-university-sve",
+   "unos": "in-dit-university-sve-1",
+   "ustanova": "Dehradun Institute of Technology University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Normal Text Size : Times New Roman, font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Normal Text Size : Times New Roman, font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 spacing is to be provided throughout the Thesis"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.81,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Margins : 1.5 inches on the left and top, 1 inch at the bottom and 1 inch on the right"
+    }
+   },
+   "dokumenti": [
+    "https://www.dituniversity.edu.in/blog/appendix-guidelines-for-writing-project-report-thesis-dissertation"
+   ]
+  },
+  {
+   "id": "in-doon-university-sve",
+   "unos": "in-doon-university-sve-1",
+   "ustanova": "Doon University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text of the manuscript should be in 12 points in double spacing"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The general text of the manuscript should be in 12 points in double spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Top Margin: 2.5 cm  Header: 1.25 cm  Bottom Margin: 2.5 cm  Footer: 1 cm  Left Margin: 3 cm  Right Margin: 2 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.doonuniversity.ac.in/library/wp-content/uploads/2021/03/Guidelines_for_writing_master_degree_dissertation.pdf"
+   ]
+  },
+  {
+   "id": "in-dr-m-g-r-educational-and-research-institute-sve",
+   "unos": "in-dr-m-g-r-educational-and-research-institute-sve-1",
+   "ustanova": "Dr. M.G.R. Educational and Research Institute",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Times New Roman/Font Size12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in Times New Roman/Font Size12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "One and a half spacing should be used for typing the general text"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "Top edge : 30mm Bottom edge : 25mm Left Side : 35mm Right Side : 20mm"
+    }
+   },
+   "dokumenti": [
+    "https://drmgrdu.ac.in/uploads/Research/Regulations/Ph.D_Regulation_2016.pdf"
+   ]
+  },
+  {
+   "id": "in-dr-subhash-university-sve",
+   "unos": "in-dr-subhash-university-sve-1",
+   "ustanova": "Dr. Subhash University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font type: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Normal text: 12 pts"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "must be used with 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.175,
+      "desno": 1.27
+     },
+     "citat": "Margins: Left – 1.25” | Right – 0.50” | Top and Bottom – 1”"
+    }
+   },
+   "dokumenti": [
+    "https://dsuni.ac.in/wp-content/uploads/2026/12/DSU-Thesis-Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "in-garden-city-university-sve",
+   "unos": "in-garden-city-university-sve-1",
+   "ustanova": "Garden City University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font Style Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text Font Size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Between Line Spacing 1.5"
+    }
+   },
+   "napomena": "Margine su rasponi, izostavljene.",
+   "dokumenti": [
+    "https://www.gardencity.university/pdfs/Thesis%20Preparation%20Manual%20&%20Format-2021.docx"
+   ]
+  },
+  {
+   "id": "in-gcoen-sve",
+   "unos": "in-gcoen-sve-1",
+   "ustanova": "Government College of Engineering, Nagpur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "B.Tech."
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "All material should be typed in double spacing using times new roman"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "All material should be typed in double spacing using times new roman"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.8,
+      "desno": 2.5
+     },
+     "citat": "margins are 25 mm (1 inch) for top, bottom, right and left with an extra 13 mm (0.5 inch) for binding on the left",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su \"recommended\": 25 mm sa svih strana i dodatnih 13 mm lijevo za uvez (zbroj 38 mm).",
+   "dokumenti": [
+    "https://gcoen.ac.in/downloads/Guidelines_for-B_Tech_Project_Report_Writing_2021-22.DOCX"
+   ]
+  },
+  {
+   "id": "in-glocal-university-sve",
+   "unos": "in-glocal-university-sve-1",
+   "ustanova": "Glocal University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The font should be in Times New Roman-12 point with 1.5 spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The font should be in Times New Roman-12 point with 1.5 spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The font should be in Times New Roman-12 point with 1.5 spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "margin should be at least 1.5 inch in left margin and 1 inch in rest side in the entire thesis",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su \"at least\".",
+   "dokumenti": [
+    "https://www.glocaluniversity.edu.in/assets/pdf/Guidelines_of_PhD_Thesis_Preparation.pdf"
+   ]
+  },
+  {
+   "id": "in-i-k-gujral-punjab-technical-university-sve",
+   "unos": "in-i-k-gujral-punjab-technical-university-sve-1",
+   "ustanova": "Punjab Technical University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.Tech/M.Pharmacy/M.Sc."
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Use the Calibri font for everything except the title of the thesis"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Paragraph font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing of the paragraphs should be 1.5 all through the text"
+    }
+   },
+   "napomena": "Naslov rada je Times New Roman.",
+   "dokumenti": [
+    "https://ptu.ac.in/wp-content/uploads/2026/08/Thesis-File-Format.pdf"
+   ]
+  },
+  {
+   "id": "in-iihmr-sve",
+   "unos": "in-iihmr-sve-1",
+   "ustanova": "International Institute of Health Management Research, Delhi",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "PGDM (Hospital & Health Management)"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Sections must be typed using Times New Roman, font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Sections must be typed using Times New Roman, font size 12"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The body of the text should be typed with double spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "Top : 2.0 cm Right : 2.0 cm Left : 4.0 cm Bottom : 2.0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.iihmrdelhi.edu.in/uploads/documents/about/IIHMR%20Delhi_Dissertation%20Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "in-iit-bombay-sve",
+   "unos": "in-iit-bombay-sve-1",
+   "ustanova": "Indian Institute of Technology Bombay",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    }
+   },
+   "napomena": "Margine izostavljene: gornja 15 mm uz zaglavlje, 30 mm bez njega; donja 22, lijeva 30, desna 20 mm.",
+   "dokumenti": [
+    "https://acad.iitb.ac.in/sites/default/files/Guidelines%20for%20preparation%20for%20synopsis-thesis-dissertations-reports.pdf"
+   ]
+  },
+  {
+   "id": "in-indian-institute-of-public-health-gandhinagar-sve",
+   "unos": "in-indian-institute-of-public-health-gandhinagar-sve-1",
+   "ustanova": "Indian Institute of Public Health Gandhinagar",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: TIMES NEW ROMAN"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size-12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Spacing – 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1,
+      "dolje": 1,
+      "lijevo": 1.5,
+      "desno": 1
+     },
+     "citat": "Page Alignment- T (1.0 cm) B (1.0cm); LS (1.5cm) RS (1.0cm)",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine od 1,0 cm doslovno su u izvoru, moguca zamjena za inch.",
+   "dokumenti": [
+    "https://iiphg.edu.in/images/pdfs/PHD/PhD_Annexure_10_Form_PhD_Thesis_Submission.pdf"
+   ]
+  },
+  {
+   "id": "in-indian-institute-of-science-education-and-research-kolkata-sve",
+   "unos": "in-indian-institute-of-science-education-and-research-kolkata-sve-1",
+   "ustanova": "Indian Institute of Science Education and Research Kolkata",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font type and Size: Times New Roman, 12 Pts."
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "v. Line Spacing: 1.5"
+    }
+   },
+   "napomena": "Velicina izostavljena: \"12 Pts. or any other equivalent font size\". Izdanje 2023-24.",
+   "dokumenti": [
+    "https://www.iiserkol.ac.in/assets/images/ck_editor_image/1763526705_academic_guidelines_phd_23-24.pdf"
+   ]
+  },
+  {
+   "id": "in-indian-institute-of-technology-kanpur-sve",
+   "unos": "in-indian-institute-of-technology-kanpur-sve-1",
+   "ustanova": "Indian Institute of Technology Kanpur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The general text of the manuscript should be in double spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "The top, bottom and right side margins should be 25 mm, whereas the left side margin should be 35 mm"
+    }
+   },
+   "dokumenti": [
+    "https://www.iitk.ac.in/doaa/data/GUIDELINE_THESIS.pdf"
+   ]
+  },
+  {
+   "id": "in-indian-institute-of-technology-patna-sve",
+   "unos": "in-indian-institute-of-technology-patna-sve-1",
+   "ustanova": "Indian Institute of Technology Patna",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "The font type should be Times New Roman or Arial"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The line spacing in the main text should be one and a half (1.5)"
+    }
+   },
+   "napomena": "Velicina 12 je \"preferred\" (najmanje 11), izostavljena. Margine: 3,75 cm uz uvez, \"other side\" 2,5 cm, bez gornje i donje.",
+   "dokumenti": [
+    "https://academics.iitp.ac.in/files/phd_forms/PHD_thesis_manual.docx"
+   ]
+  },
+  {
+   "id": "in-itm-university-gurgaon-sve",
+   "unos": "in-itm-university-gurgaon-sve-1",
+   "ustanova": "The NorthCap University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font Style “Times New Roman” with Font Size of 12 for the general text"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font Style “Times New Roman” with Font Size of 12 for the general text"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The line spacing of the text should be 1.5"
+    }
+   },
+   "napomena": "Margine su rasponi, izostavljene.",
+   "dokumenti": [
+    "https://www.ncuindia.edu/wp-content/uploads/2026/11/1.Guidelines-for-Preparation-of-PhD-Thesis-Nov-2026.pdf"
+   ]
+  },
+  {
+   "id": "in-itm-university-sve",
+   "unos": "in-itm-university-sve-1",
+   "ustanova": "ITM University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text (12 with 1.5 spacing)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Text (12 with 1.5 spacing)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "Margin: Top,Left, Right and bottom; 3 Cm. each"
+    }
+   },
+   "dokumenti": [
+    "https://resources.itmuniversity.ac.in/newweb/pdf/phdformat_students/9.%20Ph.D._Guideliens_Thesis%20Submission.pdf"
+   ]
+  },
+  {
+   "id": "in-j-c-bose-university-of-science-technology-ymca-sve",
+   "unos": "in-j-c-bose-university-of-science-technology-ymca-sve-1",
+   "ustanova": "J.C. Bose University of Science & Technology, YMCA",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.Tech., Department of Mechanical Engineering"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in the font style ‘Times New Roman’ and Font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in the font style ‘Times New Roman’ and Font size 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”"
+    }
+   },
+   "napomena": "Prored proturjecan (1.5 i single za isti tekst), izostavljen.",
+   "dokumenti": [
+    "https://jcboseust.ac.in/assets/mechanical/uploads/media/M_Tech_Dissertation_Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "in-jagannath-university-jaipur-sve",
+   "unos": "in-jagannath-university-jaipur-sve-1",
+   "ustanova": "Jagannath University Jaipur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text (Font: Times of New Roman, Size: 12)"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text (Font: Times of New Roman, Size: 12)"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing: 1.5"
+    }
+   },
+   "napomena": "Margine: samo lijeva 2\" i desna 1\", izostavljene.",
+   "dokumenti": [
+    "https://cdn.jagannathuniversity.org/docs/forms/thesis-outlines-ugc-rules-2016.pdf"
+   ]
+  },
+  {
+   "id": "in-jorhat-engineering-college-sve",
+   "unos": "in-jorhat-engineering-college-sve-1",
+   "ustanova": "Jorhat Engineering College",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "B.E. Mechanical Engineering"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font Style : Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font Size : 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Spacing between rows: 1.5"
+    }
+   },
+   "dokumenti": [
+    "https://jecassam.ac.in/wp-content/uploads/2023/11/FORMAT-FOR-PREPARATION-OF-PROJECT-REPORT.pdf"
+   ]
+  },
+  {
+   "id": "in-kannur-university-sve",
+   "unos": "in-kannur-university-sve-1",
+   "ustanova": "Kannur University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman font with 12 point and 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman font with 12 point and 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman font with 12 point and 1.5 line spacing"
+    }
+   },
+   "dokumenti": [
+    "https://research.kannuruniversity.ac.in/upload3/Guidelines_for_Submission_of_PhD_Final_Thesis_compressed.pdf"
+   ]
+  },
+  {
+   "id": "in-kerala-veterinary-and-animal-sciences-university-sve",
+   "unos": "in-kerala-veterinary-and-animal-sciences-university-sve-1",
+   "ustanova": "Kerala Veterinary and Animal Sciences University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font 12-point Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font 12-point Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line space 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3.5,
+      "dolje": 3.5,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Margins 3.5 cm at all sides of each page"
+    }
+   },
+   "dokumenti": [
+    "https://www.kvasu.ac.in/files/1796898536_Guidelines+for+thesis+preparation+2nd+edition+Printed+file.pdf"
+   ]
+  },
+  {
+   "id": "in-madras-university-sve",
+   "unos": "in-madras-university-sve-1",
+   "ustanova": "University of Madras",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1.5 or 2.0 line space, and 12 font size"
+    }
+   },
+   "napomena": "Prored 1.5 ili 2.0, izostavljen.",
+   "dokumenti": [
+    "https://www.unom.ac.in/webportal/uploads/downloads/phd_regualtion_2021.pdf"
+   ]
+  },
+  {
+   "id": "in-mahatma-gandhi-central-university-sve",
+   "unos": "in-mahatma-gandhi-central-university-sve-1",
+   "ustanova": "Mahatma Gandhi Central University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.Tech. (CSE)"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman of 12 pts with 1.5 line spacing"
+    }
+   },
+   "napomena": "Font i margine proturjecni u istom dokumentu (Times New Roman / Times New Roman or Sans Serif; 30/22/30/20 mm / 25/25/35/25 mm), izostavljeni.",
+   "dokumenti": [
+    "https://mgcub.ac.in/storage/syllabus_attendance/attachments/202107110720400ddd1da72a.pdf"
+   ]
+  },
+  {
+   "id": "in-maims-sve",
+   "unos": "in-maims-sve-1",
+   "ustanova": "Maharaja Agrasen Institute of Management Studies",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "BALLB"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "text shall be in Times New Roman, Font Size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "text shall be in Times New Roman, Font Size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "line spacing of 1.5 inch and Justified alignment"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Margin from the left should be 1.5 inches, with top, bottom and right handmargin at I inch"
+    }
+   },
+   "napomena": "Izvor pise \"line spacing of 1.5 inch\" (misli se na 1,5 redak) i \"I inch\" za 1 inch.",
+   "dokumenti": [
+    "https://maims.ac.in/wp-content/uploads/2022/02/Guidelines-for-Submission-of-Dissertation-for-BALLB-Xth-Semester-Students.pdf"
+   ]
+  },
+  {
+   "id": "in-manav-rachna-university-sve",
+   "unos": "in-manav-rachna-university-sve-1",
+   "ustanova": "Manav Rachna University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size of the text in the report is 12 point"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The line spacing in the main text must be between one-and-a-half"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2.2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Top Margin 15 mm Bottom Margin 22 mm Footer 3 mm Left Margin 30 mm Right Margin 20 mm"
+    }
+   },
+   "napomena": "Font Times New Roman samo je \"preferred\", izostavljen.",
+   "dokumenti": [
+    "https://mru.edu.in/wp-content/uploads/2024/02/A-17-Thesis-Format-Guidelines.docx"
+   ]
+  },
+  {
+   "id": "in-mangalayatan-university-sve",
+   "unos": "in-mangalayatan-university-sve-1",
+   "ustanova": "Mangalayatan University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in the font style ‘Times New Roman’ and Font size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in the font style ‘Times New Roman’ and Font size 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "LEFT = 1.50”, RIGHT = 1.00”, TOP = 1.00”, BOTTOM = 1.00”"
+    }
+   },
+   "napomena": "Prored proturjecan (1.5 i single za isti tekst), izostavljen. Margine za prednju stranu lista, na poledjini lijeva i desna zamijenjene.",
+   "dokumenti": [
+    "https://www.mangalayatan.in/Uploaded/PHD-2025/GUIDELINES-FOR-PREPARING-THE-PH.D-THESIS.pdf"
+   ]
+  },
+  {
+   "id": "in-manipal-university-jaipur-sve",
+   "unos": "in-manipal-university-jaipur-sve-1",
+   "ustanova": "Manipal University Jaipur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font size: 12px, Font family: Times New Roman, Line space: 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size: 12px, Font family: Times New Roman, Line space: 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font size: 12px, Font family: Times New Roman, Line space: 1.5"
+    }
+   },
+   "napomena": "Izvor pise \"12px\".",
+   "dokumenti": [
+    "https://jaipur.manipal.edu/img/pdf/PhD%20Regulations%20Jan%202022.pdf"
+   ]
+  },
+  {
+   "id": "in-nalanda-international-university-sve",
+   "unos": "in-nalanda-international-university-sve-1",
+   "ustanova": "Nalanda University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "SHS MA Programme"
+   },
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "equivalent in scale to 12pt"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double space: abstract, acknowledgments, table of contents, and body of the thesis"
+    }
+   },
+   "napomena": "Font: bilo koji, \"preferably\" Times New Roman.",
+   "dokumenti": [
+    "https://nalandauniv.edu.in/programmes/shs-ma-programme/"
+   ]
+  },
+  {
+   "id": "in-national-institute-of-technical-teachers-training-and-resear-2-sve",
+   "unos": "in-national-institute-of-technical-teachers-training-and-resear-2-sve-1",
+   "ustanova": "National Institute of Technical Teachers Training and Research, Chandigarh",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "ME, Electronics and Communication Engineering"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text Font: Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text (script) Size 12"
+    }
+   },
+   "dokumenti": [
+    "http://www.nitttrchd.ac.in/ece/pdf/student/METhesis%20Guidelines%20with%20ppt%20and%20report%20format%20for%20ECE%20-%2013_4_2026.pdf"
+   ]
+  },
+  {
+   "id": "in-national-institute-of-technology-silchar-sve",
+   "unos": "in-national-institute-of-technology-silchar-sve-1",
+   "ustanova": "National Institute Of Technology Silchar",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "with a font size of 12 points"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "Top and bottom margins should be 25 mm, right margin should be 20 mm, and the left margin should be 35 mm"
+    }
+   },
+   "napomena": "Font \"Times New Roman or Sans Serif\" (nije imenovan drugi font), izostavljen. Prored 1.5 za prvu predaju, 1 za konacnu, izostavljen.",
+   "dokumenti": [
+    "https://www.nits.ac.in/acrules/Academic_Rules_&_Regulations/Thesis_Preparation_Submission_Guidelines_PhD_PG_10.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "in-national-institute-of-technology-surat-sve",
+   "unos": "in-national-institute-of-technology-surat-sve-1",
+   "ustanova": "Sardar Vallabhbhai National Institute of Technology Surat",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "B.Tech. Mechanical Engineering"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5-line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5-line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5-line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2.21,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "Top margin 1.5 cm 2 Bottom margin 2.21 cm 3 Inside 3.0 cm 4 Outside 2.0 cm"
+    }
+   },
+   "napomena": "Unutarnja 3,0 i vanjska 2,0 cm.",
+   "dokumenti": [
+    "https://www.svnit.ac.in/Data/Notice/2026/October/BTech%20Project%20Report%20GuideLine%20%20(2).pdf"
+   ]
+  },
+  {
+   "id": "in-national-institute-of-technology-tiruchirappalli-sve",
+   "unos": "in-national-institute-of-technology-tiruchirappalli-sve-1",
+   "ustanova": "National Institute of Technology Tiruchirappalli",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.8,
+      "desno": 2.5
+     },
+     "citat": "Top edge : 1 inch (25 mm) Left side : 1 1⁄2 inch (38 mm) Bottom edge : 1 inch (25 mm) Right side : 1 inch (25 mm)"
+    }
+   },
+   "dokumenti": [
+    "https://www.nitt.edu/home/academics/pg_section/Thesis_Guidelines%20.pdf"
+   ]
+  },
+  {
+   "id": "in-neotia-university-sve",
+   "unos": "in-neotia-university-sve-1",
+   "ustanova": "The Neotia University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times Roman font with 1.5 / 2.0 Line space should be provided"
+    }
+   },
+   "napomena": "Izvor pise \"Times Roman\". Prored 1.5 / 2.0, izostavljen.",
+   "dokumenti": [
+    "https://www.tnu.in/wp-content/uploads/2025/05/phd-guideline-of-tnu.pdf"
+   ]
+  },
+  {
+   "id": "in-niet-2-sve",
+   "unos": "in-niet-2-sve-1",
+   "ustanova": "Noida Institute of Engineering and Technology",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.Tech."
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in font Style Times New Roman and Font Size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in font Style Times New Roman and Font Size 12"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Line spacing of 1.15 should be used for typing the general text"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "Top edge : 25 mm, Bottom edge : 25 mm Left side : 35 mm, Right side : 25 mm"
+    }
+   },
+   "dokumenti": [
+    "https://www.niet.co.in/assets/frontend/pdf/GUIDELINES-FOR-PREPARING-THE%20M.TECH-THESIS.pdf"
+   ]
+  },
+  {
+   "id": "in-nit-hamirpur-sve",
+   "unos": "in-nit-hamirpur-sve-1",
+   "ustanova": "National Institute of Technology Hamirpur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "opseg": {
+    "odsjek": "B.Tech./B.Arch."
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman font of size 12 must be followed consistently throughout the project report"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman font of size 12 must be followed consistently throughout the project report"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "11⁄2 space throughout the text on both side of the paper"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.8,
+      "desno": 2.5
+     },
+     "citat": "Margins: Left - 38 mm, Right – 25 mm, Top – 25mm, Bottom – 25mm"
+    }
+   },
+   "napomena": "Stariji UG prirucnik (2015).",
+   "dokumenti": [
+    "https://nith.ac.in/uploads/topics/15826279581924.pdf"
+   ]
+  },
+  {
+   "id": "in-noida-international-university-sve",
+   "unos": "in-noida-international-university-sve-1",
+   "ustanova": "Noida International University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double-spacing should be used in the Abstract and text of the thesis"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "at least 4.0 cm must be left at the top and left side of each page and a margin of at least 2.5 cm on the right and bottom",
+     "preporuka": true
+    }
+   },
+   "napomena": "Font i velicina samo \"e.g.\", izostavljeni. Margine su \"at least\".",
+   "dokumenti": [
+    "https://niu.edu.in/wp-content/uploads/2022/09/GUIDELINES-FOR-PREPARATION-AND-SUBMISSION-OF-Ph.D.-THESIS-1-5.pdf"
+   ]
+  },
+  {
+   "id": "in-parul-university-sve",
+   "unos": "in-parul-university-sve-1",
+   "ustanova": "Parul University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "TIMES NEW ROMAN Font Size-12 Spacing – 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "TIMES NEW ROMAN Font Size-12 Spacing – 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "TIMES NEW ROMAN Font Size-12 Spacing – 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1,
+      "dolje": 1,
+      "lijevo": 1.5,
+      "desno": 1
+     },
+     "citat": "T (1.0 cm) B (1.0cm) LS (1.5cm) RS (1.0cm)",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su neobicno male (1 cm), ali tako doslovno pise.",
+   "dokumenti": [
+    "https://www.paruluniversity.ac.in/wp-content/uploads/2025/12/Format_for_thesis_submission_along_with_certificates_by_the_PhD_scholars.pdf"
+   ]
+  },
+  {
+   "id": "in-poornaprajna-institute-of-management-sve",
+   "unos": "in-poornaprajna-institute-of-management-sve-1",
+   "ustanova": "Poornaprajna Institute of Management",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The Project Report has to be submitted with Times New Roman Font style, size of 12, Paragraph spacing of 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The Project Report has to be submitted with Times New Roman Font style, size of 12, Paragraph spacing of 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The Project Report has to be submitted with Times New Roman Font style, size of 12, Paragraph spacing of 1.5"
+    }
+   },
+   "napomena": "Projektni rad u 3. i 4. semestru poslijediplomskog studija (MBA).",
+   "dokumenti": [
+    "https://pim.ac.in/research/student-project-guidelines/"
+   ]
+  },
+  {
+   "id": "in-rajasthan-university-of-veterinary-and-animal-sciences-sve",
+   "unos": "in-rajasthan-university-of-veterinary-and-animal-sciences-sve-1",
+   "ustanova": "Rajasthan University of Veterinary and Animal Sciences",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1,
+     "citat": "the Thesis should be typed in single space and on both the sides of the paper"
+    }
+   },
+   "napomena": "Fontovi su samo pozeljni (10 pt dopusteno), pa su izostavljeni.",
+   "dokumenti": [
+    "https://rajuvas.ac.in/wp-content/uploads/2023/06/submission-of-Thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-rajiv-gandhi-national-university-of-law-sve",
+   "unos": "in-rajiv-gandhi-national-university-of-law-sve-1",
+   "ustanova": "Rajiv Gandhi National University of Law",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Thesis text: 12 pt. for English: Times New Roman; Line 1.5 spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Thesis text: 12 pt. for English: Times New Roman; Line 1.5 spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Thesis text: 12 pt. for English: Times New Roman; Line 1.5 spacing"
+    }
+   },
+   "dokumenti": [
+    "https://www.rgnul.ac.in/PDF/94126f3f-6445-4656-927d-c57aefa601bc.pdf"
+   ]
+  },
+  {
+   "id": "in-rimt-sve",
+   "unos": "in-rimt-sve-1",
+   "ustanova": "RIMT University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The general text of the manuscript should be in 1.5 spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.75,
+      "desno": 2.5
+     },
+     "citat": "Binding Side 3.75cm Al other sides 2.5cm"
+    }
+   },
+   "napomena": "Times New Roman 12 je samo \"preferred\", izostavljeno. Strana uveza uzeta kao lijeva.",
+   "dokumenti": [
+    "https://rimt.ac.in/wp-content/uploads/2024/01/Research-Thesis-Guidelines.pdf"
+   ]
+  },
+  {
+   "id": "in-rk-university-sve",
+   "unos": "in-rk-university-sve-1",
+   "ustanova": "RK University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "The entire thesis must be written in Arial font (black color), size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The entire thesis must be written in Arial font (black color), size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The required line spacing would be 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "The margin should be 1.5” away from the left (to leave some space for binding) and 1” away from the right, top, and bottom"
+    }
+   },
+   "dokumenti": [
+    "https://rku.ac.in/rkunotification/notification/synopsis-and-thesis-guidelines.pdf"
+   ]
+  },
+  {
+   "id": "in-s-v-university-sve",
+   "unos": "in-s-v-university-sve-1",
+   "ustanova": "Sri Venkateswara University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Typing should be done on the 12 font size letter, Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Typing should be done on the 12 font size letter, Times New Roman"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double spacing shall be provided through out the dissertation / thesis"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "The lay-out should provide 11⁄2 inch on the left side, 1 inch on top and bottom1 inch on the right side"
+    }
+   },
+   "dokumenti": [
+    "https://svuniversity.edu.in/ph-d-regulations/"
+   ]
+  },
+  {
+   "id": "in-sacred-heart-college-sve",
+   "unos": "in-sacred-heart-college-sve-1",
+   "ustanova": "Sacred Heart College",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Body of text: double spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "At least 1 inch for all margins",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su najmanje vrijednosti. Fontovi i velicine (10 do 12) samo su preporuceni.",
+   "dokumenti": [
+    "https://www.shcollege.ac.in/wp-content/uploads/Sh-College-Dissertation-Format.pdf"
+   ]
+  },
+  {
+   "id": "in-sage-sve",
+   "unos": "in-sage-sve-1",
+   "ustanova": "SAGE University Bhopal",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "Margins: Left, 4 cm; top, bottom, and right, 2.5 cm"
+    }
+   },
+   "napomena": "Prored 1.5 ili 2, fontovi bez zatvorenog popisa: izostavljeno.",
+   "dokumenti": [
+    "https://sageuniversity.edu.in/assets/pdf/PhD/PhD-Thesis-Manual.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "in-sankalchand-patel-university-faculty-of-commerce",
+   "unos": "in-sankalchand-patel-university-faculty-of-commerce-1",
+   "ustanova": "Sankalchand Patel University",
+   "jedinica": "Faculty of Commerce",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "Master of Commerce"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font size 12, Font Style: Times New Roman, Printing Single side, Paper size A4, Line spacing 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size 12, Font Style: Times New Roman, Printing Single side, Paper size A4, Line spacing 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font size 12, Font Style: Times New Roman, Printing Single side, Paper size A4, Line spacing 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1,
+      "dolje": 1,
+      "lijevo": 1.5,
+      "desno": 1
+     },
+     "citat": "Page Margin: 1.5 cm. left side and 1cm. other",
+     "preporuka": true
+    }
+   },
+   "napomena": "Desna, gornja i donja margina 1 cm doslovno.",
+   "dokumenti": [
+    "https://spu.ac.in/wp-content/uploads/2021/04/1CM2010421_RESEARCH-REPORT-DISSERTATION.pdf"
+   ]
+  },
+  {
+   "id": "in-sathyabama-engineering-college-sve",
+   "unos": "in-sathyabama-engineering-college-sve-1",
+   "ustanova": "Sathyabama Institute of Science and Technology",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font-Style Times New Roman and Font Size 14"
+    },
+    "velicina": {
+     "vrijednost": 14,
+     "citat": "The general text shall be typed in Font-Style Times New Roman and Font Size 14"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "One and a half spacing should be used for typing the general text"
+    }
+   },
+   "napomena": "Margine su rasponi. Isti prirucnik postoji i kao .doc.",
+   "dokumenti": [
+    "https://sist.sathyabama.ac.in/download/phd_forms/new/21.%20Manual%20for%20Preparation%20of%20Thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-sher-e-kashmir-university-of-agricultural-sciences-and-techn-sve",
+   "unos": "in-sher-e-kashmir-university-of-agricultural-sciences-and-techn-sve-1",
+   "ustanova": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "(Font size – 12) Times New Roman Line space 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(Font size – 12) Times New Roman Line space 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "(Font size – 12) Times New Roman Line space 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 4,
+      "lijevo": 3.5,
+      "desno": 3.5
+     },
+     "citat": "Top margin: 4 cm • Right margin: 3.5 cm • Left margin: 3.5 cm • Bottom margin: 4 cm"
+    }
+   },
+   "napomena": "Font, velicina i prored iz oglednih stranica poglavlja; zahvala i sazetak imaju prored 1.",
+   "dokumenti": [
+    "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=SKUASTK%20Thesis%20Format%202026.pdf"
+   ]
+  },
+  {
+   "id": "in-sids-sve",
+   "unos": "in-sids-sve-1",
+   "ustanova": "Sibar Institute of Dental Sciences",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Font Arial"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Line spacing: double line"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Page margins: 1” on all sides"
+    }
+   },
+   "napomena": "Upute sveucilista Dr. YSR UHS (prije Dr. NTR UHS) za poslijediplomske radove, objavljene na stranici ustanove; starija inacica iz 2022. ima iste vrijednosti.",
+   "dokumenti": [
+    "https://sids.ac.in/wp-content/uploads/2023/01/PG-Dissertation-Guidelines-Dr.-YSRUHS.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "in-sigma-sve",
+   "unos": "in-sigma-sve-1",
+   "ustanova": "Sigma University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Times New Roman font, size 12 point, with 10 to 12 characters per inch must be used, and the text should be formatted with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Times New Roman font, size 12 point, with 10 to 12 characters per inch must be used, and the text should be formatted with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Times New Roman font, size 12 point, with 10 to 12 characters per inch must be used, and the text should be formatted with 1.5 line spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "The top and bottom margins should be set to 25 mm, the right margin to 20 mm, and the left margin to 35 mm"
+    }
+   },
+   "dokumenti": [
+    "https://sigmauniversity.ac.in/wp-content/uploads/2025/06/1.-Research-Policy-Thesis-format-guidelines.pdf"
+   ]
+  },
+  {
+   "id": "in-sndt-women-s-university-sve",
+   "unos": "in-sndt-women-s-university-sve-1",
+   "ustanova": "Shreemati Nathibai Damodar Thackersey Women's University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double-spacing should be used in the Abstract and text of the Thesis"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 4,
+      "dolje": 2.5,
+      "lijevo": 4,
+      "desno": 2.5
+     },
+     "citat": "A margin of at least 4.0 cm must be left at the top and left side of each page and a margin of at least 2.5 cm on the right and bottom",
+     "preporuka": true
+    }
+   },
+   "napomena": "Margine su najmanje vrijednosti. Font je naveden samo kao primjer (e.g.).",
+   "dokumenti": [
+    "https://sndt.ac.in/pdf/courses/phd/2024/guidelines-for-preparation-and-submission-of-phd-thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-sri-balaji-vidyapeeth-university-sve",
+   "unos": "in-sri-balaji-vidyapeeth-university-sve-1",
+   "ustanova": "Sri Balaji Vidyapeeth University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Text Font: Times New Roman font size 12 unless specified"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Text Font: Times New Roman font size 12 unless specified"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "Double spacing is required for the text"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 5,
+      "desno": 2.5
+     },
+     "citat": "Margins: Left: 5 cm; top, bottom, and right: 2.5 cm"
+    }
+   },
+   "dokumenti": [
+    "https://images.sbvu.ac.in/wp-content/uploads/2024/09/SBV-PhD-2024-Regulations.pdf"
+   ]
+  },
+  {
+   "id": "in-sri-balaji-vidyapeeth-university-sve",
+   "unos": "in-sri-balaji-vidyapeeth-university-sve-2",
+   "ustanova": "Sri Balaji Vidyapeeth University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Maintain a 1.5” left-hand margin and 1” for top, bottom, and right-hand margins"
+    }
+   },
+   "napomena": "Predlozak za rad M.D.; prored glavnog teksta nije propisan.",
+   "dokumenti": [
+    "https://sbvu.ac.in/wp-content/uploads/2021/07/SBV-Dissertation-Template.pdf"
+   ]
+  },
+  {
+   "id": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidyalaya-sve",
+   "unos": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidyalaya-sve-1",
+   "ustanova": "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman 12 for text and 14 for headings"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman 12 for text and 14 for headings"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Spacing: One and Half"
+    }
+   },
+   "napomena": "Margine su rasponi.",
+   "dokumenti": [
+    "https://kanchiuniv.ac.in/wp-content/uploads/2022/07/Guidelines-for-Preparation-of-Ph.D.-Synopsis-Thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-st-peter-s-institute-of-higher-education-and-research-sve",
+   "unos": "in-st-peter-s-institute-of-higher-education-and-research-sve-1",
+   "ustanova": "St. Peter's Institute of Higher Education and Research",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Font Style Times New Roman and Font Size 13"
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "The general text shall be typed in Font Style Times New Roman and Font Size 13"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "One and a half spacing should be used for typing the general text"
+    }
+   },
+   "napomena": "Margine su rasponi u mm, a u incima druge vrijednosti: izostavljeno.",
+   "dokumenti": [
+    "https://spiher.ac.in/wp-content/uploads/2026/05/Guidelines-for-Preparation-of-Synopsis-and-Thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-sunrise-university-sve",
+   "unos": "in-sunrise-university-sve-1",
+   "ustanova": "Sunrise University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "English – Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "In English a. Head Title – 16 b. Sub Title – 14 c. Matter –12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The space between the line will 1.5 in Both (Hindi & English)"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Left Side - 1.5 inch B. Upper Side – 1 inch C. Lower Side – 1 inch D. Right Side – 1 inch"
+    }
+   },
+   "napomena": "Vrsta rada nije navedena (thesis). Za hindski Agra ili Arjun, 14 pt.",
+   "dokumenti": [
+    "https://www.sunriseuniversity.in/assets/images/Guideline-for-Thesis.pdf"
+   ]
+  },
+  {
+   "id": "in-sxcran-sve",
+   "unos": "in-sxcran-sve-1",
+   "ustanova": "St. Xavier's College, Ranchi",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font: Times New Roman (Mangal for Hindi) Font size: 12 Line Spacing: 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font: Times New Roman (Mangal for Hindi) Font size: 12 Line Spacing: 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font: Times New Roman (Mangal for Hindi) Font size: 12 Line Spacing: 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 2
+     },
+     "citat": "Margin- Top 3 cm, Bottom 3cm, Left 4cm, Right 2cm"
+    }
+   },
+   "napomena": "FYUGP, cetverogodisnji preddiplomski. Za hindski Mangal. Margine iz \"Inside of thesis\" (korice imaju druge).",
+   "dokumenti": [
+    "https://sxcran.ac.in/doc/eBooks/Guideelines_Research_Dissertation_revised.pdf"
+   ]
+  },
+  {
+   "id": "in-tamil-nadu-dr-m-g-r-medical-university-sve",
+   "unos": "in-tamil-nadu-dr-m-g-r-medical-university-sve-1",
+   "ustanova": "Tamil Nadu Dr. M.G.R. Medical University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.Sc. Nursing"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The typed matter should be in Times New Roman Font, Size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The typed matter should be in Times New Roman Font, Size 12"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "typed matter (Double Line Spacing and One side only)"
+    }
+   },
+   "dokumenti": [
+    "https://www.tnmgrmu.ac.in/wp-content/uploads/2026/01/MScN-Dissertation-Oct2025.pdf"
+   ]
+  },
+  {
+   "id": "in-tamil-nadu-dr-m-g-r-medical-university-sve",
+   "unos": "in-tamil-nadu-dr-m-g-r-medical-university-sve-2",
+   "ustanova": "Tamil Nadu Dr. M.G.R. Medical University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "12 pt, Times New Roman Font with 1.15 line space"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 pt, Times New Roman Font with 1.15 line space"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "12 pt, Times New Roman Font with 1.15 line space"
+    }
+   },
+   "dokumenti": [
+    "https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/Ph.D.-Regulations-2025-Revised.pdf"
+   ]
+  },
+  {
+   "id": "in-tamil-nadu-open-university-sve",
+   "unos": "in-tamil-nadu-open-university-sve-1",
+   "ustanova": "Tamil Nadu Open University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "using “Times New Roman style - 13 points (for English) and Unicode style – 13 points (for Tamil)”"
+    },
+    "velicina": {
+     "vrijednost": 13,
+     "citat": "using “Times New Roman style - 13 points (for English) and Unicode style – 13 points (for Tamil)”"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The thesis may be printed in 1.5 line spacing on one side of the paper",
+     "preporuka": true
+    }
+   },
+   "napomena": "Formulacija \"may be printed\". Za tamilski Unicode font 13 pt.",
+   "dokumenti": [
+    "https://tnou.ac.in/wp-content/uploads/2020/09/Ph.D.-REGULATIONS-2019f.pdf"
+   ]
+  },
+  {
+   "id": "in-tamil-university-sve",
+   "unos": "in-tamil-university-sve-1",
+   "ustanova": "Tamil University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in Times Roman / Arial Unicode MS font For Tamil 12, with 1 and 1⁄2 space"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "in Times Roman / Arial Unicode MS font For Tamil 12, with 1 and 1⁄2 space"
+    }
+   },
+   "napomena": "Velicina je navedena uz tamilski; font za engleski nije jasno odvojen, izostavljen.",
+   "dokumenti": [
+    "https://www.tamiluniversity.ac.in/tamil/wp-content/uploads/2021/01/PHD-Regulations-Updated-on-29-jan-2021_30012021.pdf"
+   ]
+  },
+  {
+   "id": "in-techno-india-university-sve",
+   "unos": "in-techno-india-university-sve-1",
+   "ustanova": "Techno India University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "12 points for MS Word in Times New Roman font"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "The general text of the manuscript should be in double spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2.5
+     },
+     "citat": "The top, bottom and right side margins should be 25 mm, whereas the left side margin should be 35 mm"
+    }
+   },
+   "napomena": "Za LaTeX 11 pt. Zrcalne margine: 35 mm lijevo na neparnim, desno na parnim stranicama. Font: Times New Roman ili bilo koji sans serif, izostavljen.",
+   "dokumenti": [
+    "https://www.technoindiauniversity.ac.in/doc/PhD%20Regulation/Guidelines%20for%20Thesis%20Preparation.pdf"
+   ]
+  },
+  {
+   "id": "in-uem-jaipur-sve",
+   "unos": "in-uem-jaipur-sve-1",
+   "ustanova": "University of Engineering & Management, Jaipur",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "in font size 12” in Times New Roman font with line-spacing 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "in font size 12” in Times New Roman font with line-spacing 2"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "in font size 12” in Times New Roman font with line-spacing 2"
+    }
+   },
+   "dokumenti": [
+    "https://jaipur.uem.edu.in/department-phd/submission-of-thesis/"
+   ]
+  },
+  {
+   "id": "in-uka-tarsadia-university-shrimad-rajchandra-college-of-physiother",
+   "unos": "in-uka-tarsadia-university-shrimad-rajchandra-college-of-physiother-1",
+   "ustanova": "Uka Tarsadia University",
+   "jedinica": "Shrimad Rajchandra College of Physiotherapy",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "MPT"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "General Text: Times New Roman 12 Normal"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "General Text: Times New Roman 12 Normal"
+    },
+    "prored": {
+     "vrijednost": 2,
+     "citat": "2.0 Spacing between text Lines and Paragraphs"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Text Margins Left: 1.5’’ Right: 1.00’’ Top: 1.00’’ Bottom: 1.00’’"
+    }
+   },
+   "dokumenti": [
+    "https://www.utu.ac.in/srcp/download/Guidelines%20for%20MPT%20Dissertation%20Submission.pdf"
+   ]
+  },
+  {
+   "id": "in-university-of-agricultural-sciences-bangalore-sve",
+   "unos": "in-university-of-agricultural-sciences-bangalore-sve-1",
+   "ustanova": "University of Agricultural Sciences, Bangalore",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text and references in the Thesis will have 12 font sizes with New Times New Roman type letters and 1.5 space between lines"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text and references in the Thesis will have 12 font sizes with New Times New Roman type letters and 1.5 space between lines"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The general text and references in the Thesis will have 12 font sizes with New Times New Roman type letters and 1.5 space between lines"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "A uniform margin of 2.5 cm at top, 2 cm at bottom, 3 cm at left side and 2 cm on right side should be provided"
+    }
+   },
+   "dokumenti": [
+    "https://www.uasbangalore.edu.in/images/academics/Thesis-writing-Guidelines.pdf"
+   ],
+   "sken": true
+  },
+  {
+   "id": "in-university-of-kota-sve",
+   "unos": "in-university-of-kota-sve-1",
+   "ustanova": "University of Kota",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font Type: Times New Roman, Font Size: 12, unbold, Line Spacing: 1.5, Justified"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font Type: Times New Roman, Font Size: 12, unbold, Line Spacing: 1.5, Justified"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font Type: Times New Roman, Font Size: 12, unbold, Line Spacing: 1.5, Justified"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 3.81,
+      "desno": 2.54
+     },
+     "citat": "Margins: Left: 1.5 inch (3.81 cm), Right/Top/Below: 1.0 inch (2.54cm)"
+    }
+   },
+   "napomena": "Hindski: Mangal 12, prored 1.15; urdu: Noori Nastaliq 15, prored 1.15.",
+   "dokumenti": [
+    "https://uok.ac.in/Ordinance-Related-to-Research"
+   ]
+  },
+  {
+   "id": "in-uttarakhand-open-university-sve",
+   "unos": "in-uttarakhand-open-university-sve-1",
+   "ustanova": "Uttarakhand Open University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "opseg": {
+    "odsjek": "M.A. Geography"
+   },
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The standard font shall be Times New Roman of 12 pts with 1.5 line spacing"
+    }
+   },
+   "dokumenti": [
+    "https://www.uou.ac.in/sites/default/files/announcement-2026-12/dg8923.pdf"
+   ]
+  },
+  {
+   "id": "in-uttarakhand-technical-university-sve",
+   "unos": "in-uttarakhand-technical-university-sve-1",
+   "ustanova": "Uttarakhand Technical University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "The general text shall be typed in Times New Roman and Font Size 12"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The general text shall be typed in Times New Roman and Font Size 12"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Single spacing should be used for typing the general text"
+    }
+   },
+   "napomena": "M.Tech., M.Pharm. i Ph.D. Margine su rasponi.",
+   "dokumenti": [
+    "https://uktech.ac.in/newsletter/GUIDELINES-FOR-PREPARING-THE-Ph.D_Thesis-1.pdf"
+   ]
+  },
+  {
+   "id": "in-uttaranchal-university-sve",
+   "unos": "in-uttaranchal-university-sve-1",
+   "ustanova": "Uttaranchal University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "The text should be typed in Times New Roman/ Arial with font size 12 and spacing of 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The text should be typed in Times New Roman/ Arial with font size 12 and spacing of 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "The text should be typed in Times New Roman/ Arial with font size 12 and spacing of 1.5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 4,
+      "desno": 3
+     },
+     "citat": "a margin of 4 cm on left hand side and 3 cm on right hand side as well as 3 cm at the top and 3 cm at the bottom"
+    }
+   },
+   "dokumenti": [
+    "https://uudoon.in/phd-programs/includes/pdf/SOP_for_Pre-thesis_Thesis_Submission-2027.pdf"
+   ]
+  },
+  {
+   "id": "in-vidyasagar-university-sve",
+   "unos": "in-vidyasagar-university-sve-1",
+   "ustanova": "Vidyasagar University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Font size - 12, Font - Times New Roman, Line spacing - 1.5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font size - 12, Font - Times New Roman, Line spacing - 1.5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Font size - 12, Font - Times New Roman, Line spacing - 1.5"
+    }
+   },
+   "dokumenti": [
+    "http://old.vidyasagar.ac.in/Downloads/ShowPdf.aspx?file=/policies_regulations/phd_regulation_2022.pdf"
+   ]
+  },
+  {
+   "id": "in-vignan-s-engineering-college-sve",
+   "unos": "in-vignan-s-engineering-college-sve-1",
+   "ustanova": "Vignan's Foundation for Science, Technology & Research",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "<text matter in times new roman font - 12 size>"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "<text matter in times new roman font - 12 size>"
+    }
+   },
+   "dokumenti": [
+    "https://vignan.ac.in/pdf/THESIS_SUBMISSION_FORMAT_Formatted.docx"
+   ]
+  },
+  {
+   "id": "in-visvesvaraya-technological-university-sve",
+   "unos": "in-visvesvaraya-technological-university-sve-1",
+   "ustanova": "Visvesvaraya Technological University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "završni",
+    "magistarski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The body or the text of the report should have font size 12"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.905,
+      "dolje": 1.905,
+      "lijevo": 3.175,
+      "desno": 2.54
+     },
+     "citat": "The margins should be: Left – 1.25′′, Right – 1′′, Top and Bottom – 0.75′′"
+    }
+   },
+   "napomena": "B.E./B.Tech. i M.Tech. projektni rad, iste vrijednosti. Prored 1.5 ili 2, izostavljen.",
+   "dokumenti": [
+    "https://vtu.ac.in/en/examination-guidelines/"
+   ]
+  },
+  {
+   "id": "in-visvesvaraya-technological-university-sve",
+   "unos": "in-visvesvaraya-technological-university-sve-2",
+   "ustanova": "Visvesvaraya Technological University",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "The body or the text of the report should have font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Reports should be typed neatly on one side of the paper with 1.5 spacing"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.905,
+      "dolje": 1.905,
+      "lijevo": 3.175,
+      "desno": 2.54
+     },
+     "citat": "The margins should be: Left – 1.25”,Right – 1”, Top and Bottom 0.75”"
+    }
+   },
+   "napomena": "Ph.D. i M.Sc.(Engg.).",
+   "dokumenti": [
+    "https://vtu.ac.in/wp-content/uploads/2019/03/24aGuideline_for_pre_of_PHD_thesis.pdf"
+   ]
+  }
+ ]
+}

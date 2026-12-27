@@ -7,7 +7,7 @@ import { readHtml } from './html.mjs';
 import { fold, squash } from './text.mjs';
 
 // Japanski i kineski PDF cesto ne nosi tablicu znakova. unpdf je trazi na adresi file://, koju Node ne cita, pa bi tekst ostao prazan.
-const TABLICE_ZNAKOVA = join(dirname(createRequire(import.meta.url).resolve('pdfjs-dist/package.json')), 'cmaps') + sep;
+export const TABLICE_ZNAKOVA = join(dirname(createRequire(import.meta.url).resolve('pdfjs-dist/package.json')), 'cmaps') + sep;
 const MAX_HTML_BYTES = 4 * 1024 * 1024;
 
 export function documentFormat(url, contentType, bytes) {

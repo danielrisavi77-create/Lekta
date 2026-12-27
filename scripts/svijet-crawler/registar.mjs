@@ -6,8 +6,10 @@ export const VISOKO = /universi|univerz|uniwersy|sveučili|veleučili|visoka|vis
 const NIZE = /high school|lisesi|liceum|gymn[aá]zi|mateřsk|základní|střední|\bMŠ |hospital|dětsk|diagnostický|szkoł[ay] podstawow|przedszkol|colégio|ensino médio|directorate|anadolu lisesi/i;
 /** Sigurno nije fakultet, kako god se jos zvala: skola koja se zavrsava prije studija ili istrazivacki centar. */
 const NIJE = /(?:高等学校|高校|中学校|小学校|幼稚園|(?:high|elementary|primary|secondary) school)$|^centro (?:interuniversit|de (?:investiga|geof|biotec|estudos (?!superiores)))|^unidade de |^cl[ií]nica /i;
+/** Registar pod "obrazovanje" vodi i laboratorije, zaklade, glazbene skole i nakladnike; rad se na njima ne predaje. */
+const NIJE_USTANOVA = /^(?:laborat[oó]rio|grupo de|centro (?!.*(?:universit|ensino|superior|federal|educa))|observat[oó]rio|n[uú]cleo|associa[cç][aã]o|funda[cç][aã]o (?!.*(?:universidade|ensino superior|faculdade))|c[aá]tedra|agrupamento de escolas|externato|escola (?:b[aá]sica|de m[uú]sica|secund)|academia de m[uú]sica|conservat[oó]rio|teatro|editora|edi[cç][oõ]es) ?|(?:センター|研究所|病院|学校法人)$/i;
 /** Ustanova upisana samo kraticom (SGH, FGV, CEFET-MG) ostaje: ispada tek ono sto se samo predstavlja kao niza skola. */
-export const mozeBitiVisoko = (o) => !o.names.some((n) => NIJE.test(n.value)) && (o.names.some((n) => VISOKO.test(n.value)) || !o.names.some((n) => NIZE.test(n.value)));
+export const mozeBitiVisoko = (o) => !o.names.some((n) => NIJE.test(n.value) || n.types?.includes('ror_display') && NIJE_USTANOVA.test(n.value)) && !NIJE_USTANOVA.test(o.names.find((n) => ['ja', 'pt'].includes(n.lang) && n.types?.includes('label'))?.value ?? '') && (o.names.some((n) => VISOKO.test(n.value)) || !o.names.some((n) => NIZE.test(n.value)));
 // Listanje ROR-a ponavlja i preskace zapise (HR: 54 od 61), pa se svaka drzava dijeli po pocetku oznake dok odgovor ne stane na jednu stranicu.
 const ZNAKOVI = [...'0123456789abcdefghjkmnpqrstvwxyz'];
 
@@ -45,6 +47,27 @@ export async function ustanove(drzava) {
   }
   if (nadjeno.size !== ukupno) throw new Error(`ROR ${drzava}: ${nadjeno.size} od ${ukupno} ustanova`);
   return dopuni(drzava, [...nadjeno.values()]);
+}
+
+const KANA = /^[\u3040-\u309f]+$/;
+/** Registar uz naziv vodi i kratice ("AKU") i citanje hiraganom; za prikaz vrijedi puni naziv na jeziku zemlje. */
+export function nazivUstanove(o, jezici) {
+  const puni = o.names.filter((n) => !n.types.includes('acronym') && !KANA.test(n.value));
+  const naJeziku = jezici.flatMap((j) => ['ror_display', 'label', 'alias'].map((v) => puni.find((n) => n.lang === j && n.types.includes(v)))).find(Boolean);
+  return (naJeziku ?? puni.find((n) => n.types.includes('ror_display')) ?? puni[0] ?? o.names[0]).value;
+}
+const webUstanove = (o) => o.links?.find((l) => l.type === 'website')?.value;
+/**
+ * Institut upisan s adresom svojeg sveucilista ("up.pt/icbas") nije vlasnik tog weba: zadrzava ga sveuciliste.
+ * Presuduje veza iz registra, jer isti web dijele i ustanove koje jedna drugoj nisu nadredene.
+ */
+export function nadredenaNaIstomWebu(o, poId) {
+  if (!webUstanove(o)) return null;
+  for (const r of o.relationships ?? []) {
+    const p = r.type === 'parent' ? poId.get(r.id) : null;
+    if (p && p !== o && webUstanove(p) && mozeBitiVisoko(p) && host(webUstanove(p)) === host(webUstanove(o)) && !(p.names.some((n) => /法人|corporation/i.test(n.value)))) return p;
+  }
+  return null;
 }
 
 export const host = (url) => new URL(url).hostname.replace(/^www\./, '');

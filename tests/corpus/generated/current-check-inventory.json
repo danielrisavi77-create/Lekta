@@ -149,7 +149,9 @@
       "me-faculty-for-state-and-european-studies-sve-diplomski",
       "si-univerza-v-ljubljani-fa-diplomski",
       "rs-univerzitet-umetnosti-u-beogradu-fakultet-muzicke-doktorski",
-      "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-diplomski"
+      "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-diplomski",
+      "in-national-institute-of-technology-silchar-sve-diplomski",
+      "in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski"
     ],
     "scannedSourceFiles": [
       "src/analysis/analyze-docx.ts",
@@ -184,7 +186,7 @@
     "uniqueIssueTitles": 77,
     "intakeRejectCodes": 6,
     "compiledCheckIds": 39,
-    "profiles": 1231,
+    "profiles": 1568,
     "checksWithoutSource": 25,
     "checksWithStableId": 0
   },
@@ -27186,6 +27188,6746 @@
       "dims": {
         "font": 1,
         "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-noida-international-university-sve-doktorski",
+      "unitId": "in-noida-international-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-national-institute-of-technology-silchar-sve-diplomski",
+      "unitId": "in-national-institute-of-technology-silchar-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-national-institute-of-technology-silchar-sve-doktorski",
+      "unitId": "in-national-institute-of-technology-silchar-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-jagannath-university-jaipur-sve-doktorski",
+      "unitId": "in-jagannath-university-jaipur-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-itm-university-sve-doktorski",
+      "unitId": "in-itm-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-coep-sve-doktorski",
+      "unitId": "in-coep-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-tamil-nadu-dr-m-g-r-medical-university-sve-doktorski",
+      "unitId": "in-tamil-nadu-dr-m-g-r-medical-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-uttaranchal-university-sve-doktorski",
+      "unitId": "in-uttaranchal-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-uttaranchal-university-uhdc-doktorski",
+      "unitId": "in-uttaranchal-university-uhdc",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-indian-institute-of-science-education-and-research-doktorski",
+      "unitId": "in-indian-institute-of-science-education-and-research",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sve-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-acetedu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-acetedu",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acetedu-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-acetedu",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-acsce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-acsce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-acsce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-acsce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-agmrcet",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-agmrcet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-agmrcet-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-agmrcet",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-apsce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-apsce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-apsce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-apsce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-bce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-bce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-bce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-bestedu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-bestedu",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bestedu-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-bestedu",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-bgssap",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-bgssap",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bgssap-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-bgssap",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-bmsca",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-bmsca",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmsca-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-bmsca",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-bmssa",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-bmssa",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-bmssa-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-bmssa",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-drsmce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-drsmce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-drsmce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-drsmce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-dsca",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-dsca",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-dsca-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-dsca",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-eastpoint",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-eastpoint",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-eastpoint-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-eastpoint",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-hmsit",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-hmsit",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-hmsit-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-hmsit",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-isab",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-isab",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-isab-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-isab",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-jce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-jce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-jce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-jcethbl",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-jcethbl",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-jcethbl-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-jcethbl",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-klecet",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-klecet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klecet-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-klecet",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-klescet",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-klescet",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-klescet-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-klescet",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-kssem",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-kssem",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-kssem-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-kssem",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-msa",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-msa",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-msa-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-msa",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-mycem",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-mycem",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-mycem-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-mycem",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-navkisce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-navkisce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-navkisce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-navkisce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-nittesoa",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-nittesoa",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-nittesoa-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-nittesoa",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-pace",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-pace",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-pace-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-pace",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-rrsa",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-rrsa",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rrsa-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-rrsa",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-rvca",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-rvca",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-rvca-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-rvca",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-sapthagiri",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-sapthagiri",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sapthagiri-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-sapthagiri",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-seaedu",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-seaedu",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-seaedu-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-seaedu",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-sjbsap",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-sjbsap",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjbsap-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-sjbsap",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-sjce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-sjce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-sjce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-sjce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-tce",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-tce",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-tce-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-tce",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-zavrsni",
+      "unitId": "in-visvesvaraya-technological-university-vcetputtur",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-diplomski",
+      "unitId": "in-visvesvaraya-technological-university-vcetputtur",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-visvesvaraya-technological-university-vcetputtur-doktorski",
+      "unitId": "in-visvesvaraya-technological-university-vcetputtur",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sher-e-kashmir-university-of-agricultural-sciences-and-diplomski",
+      "unitId": "in-sher-e-kashmir-university-of-agricultural-sciences-and",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sher-e-kashmir-university-of-agricultural-sciences-and-doktorski",
+      "unitId": "in-sher-e-kashmir-university-of-agricultural-sciences-and",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-kerala-veterinary-and-animal-sciences-university-sve-diplomski",
+      "unitId": "in-kerala-veterinary-and-animal-sciences-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-kerala-veterinary-and-animal-sciences-university-sve-doktorski",
+      "unitId": "in-kerala-veterinary-and-animal-sciences-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-techno-india-university-sve-doktorski",
+      "unitId": "in-techno-india-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-kannur-university-sve-doktorski",
+      "unitId": "in-kannur-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-kannur-university-journal-doktorski",
+      "unitId": "in-kannur-university-journal",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-manav-rachna-university-sve-doktorski",
+      "unitId": "in-manav-rachna-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-tamil-nadu-open-university-sve-doktorski",
+      "unitId": "in-tamil-nadu-open-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-cmr-university-sve-doktorski",
+      "unitId": "in-cmr-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-doon-university-sve-diplomski",
+      "unitId": "in-doon-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rajiv-gandhi-national-university-of-law-sve-doktorski",
+      "unitId": "in-rajiv-gandhi-national-university-of-law-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sathyabama-engineering-college-sve-doktorski",
+      "unitId": "in-sathyabama-engineering-college-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sathyabama-engineering-college-grievance-doktorski",
+      "unitId": "in-sathyabama-engineering-college-grievance",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sage-sve-doktorski",
+      "unitId": "in-sage-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-patna-sve-doktorski",
+      "unitId": "in-indian-institute-of-technology-patna-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dit-university-sve-zavrsni",
+      "unitId": "in-dit-university-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dit-university-sve-diplomski",
+      "unitId": "in-dit-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dit-university-sve-doktorski",
+      "unitId": "in-dit-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dit-university-erp-zavrsni",
+      "unitId": "in-dit-university-erp",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dit-university-erp-diplomski",
+      "unitId": "in-dit-university-erp",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dit-university-erp-doktorski",
+      "unitId": "in-dit-university-erp",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-poornaprajna-institute-of-management-sve-diplomski",
+      "unitId": "in-poornaprajna-institute-of-management-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-sve-doktorski",
+      "unitId": "in-christ-deemed-to-be-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-christ-deemed-to-be-university-saints-doktorski",
+      "unitId": "in-christ-deemed-to-be-university-saints",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-parul-university-sve-doktorski",
+      "unitId": "in-parul-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-vidyasagar-university-sve-doktorski",
+      "unitId": "in-vidyasagar-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-sve-diplomski",
+      "unitId": "in-sri-balaji-vidyapeeth-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-sve-doktorski",
+      "unitId": "in-sri-balaji-vidyapeeth-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-application-diplomski",
+      "unitId": "in-sri-balaji-vidyapeeth-university-application",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-application-doktorski",
+      "unitId": "in-sri-balaji-vidyapeeth-university-application",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-ssscon-diplomski",
+      "unitId": "in-sri-balaji-vidyapeeth-university-ssscon",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-balaji-vidyapeeth-university-ssscon-doktorski",
+      "unitId": "in-sri-balaji-vidyapeeth-university-ssscon",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-blde-deemed-to-be-university-sve-doktorski",
+      "unitId": "in-blde-deemed-to-be-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sacred-heart-college-sve-diplomski",
+      "unitId": "in-sacred-heart-college-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sacred-heart-college-shsc-diplomski",
+      "unitId": "in-sacred-heart-college-shsc",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-iit-bombay-sve-zavrsni",
+      "unitId": "in-iit-bombay-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-iit-bombay-sve-diplomski",
+      "unitId": "in-iit-bombay-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-iit-bombay-sve-doktorski",
+      "unitId": "in-iit-bombay-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-chandigarh-university-unnao-sve-doktorski",
+      "unitId": "in-chandigarh-university-unnao-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-garden-city-university-sve-doktorski",
+      "unitId": "in-garden-city-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-itm-university-gurgaon-sve-doktorski",
+      "unitId": "in-itm-university-gurgaon-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-itm-university-gurgaon-schoolofbusiness-doktorski",
+      "unitId": "in-itm-university-gurgaon-schoolofbusiness",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-sve-doktorski",
+      "unitId": "in-chettinad-academy-of-research-and-education-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-chettinad-academy-of-research-and-education-admission-doktorski",
+      "unitId": "in-chettinad-academy-of-research-and-education-admission",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sunrise-university-sve-doktorski",
+      "unitId": "in-sunrise-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-vignan-s-engineering-college-sve-doktorski",
+      "unitId": "in-vignan-s-engineering-college-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-alliance-university-sve-doktorski",
+      "unitId": "in-alliance-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sxcran-sve-zavrsni",
+      "unitId": "in-sxcran-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski",
+      "unitId": "in-rajasthan-university-of-veterinary-and-animal-sciences",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rajasthan-university-of-veterinary-and-animal-sciences-doktorski",
+      "unitId": "in-rajasthan-university-of-veterinary-and-animal-sciences",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-centurion-university-of-technology-and-management-sve-doktorski",
+      "unitId": "in-centurion-university-of-technology-and-management-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-university-of-agricultural-sciences-bangalore-sve-diplomski",
+      "unitId": "in-university-of-agricultural-sciences-bangalore-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-university-of-agricultural-sciences-bangalore-sve-doktorski",
+      "unitId": "in-university-of-agricultural-sciences-bangalore-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-uttarakhand-technical-university-sve-diplomski",
+      "unitId": "in-uttarakhand-technical-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-uttarakhand-technical-university-sve-doktorski",
+      "unitId": "in-uttarakhand-technical-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sids-sve-diplomski",
+      "unitId": "in-sids-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-neotia-university-sve-doktorski",
+      "unitId": "in-neotia-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-manipal-university-jaipur-sve-doktorski",
+      "unitId": "in-manipal-university-jaipur-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-charotar-university-of-science-and-technology-sve-doktorski",
+      "unitId": "in-charotar-university-of-science-and-technology-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-bir-tikendrajit-university-sve-doktorski",
+      "unitId": "in-bir-tikendrajit-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-national-institute-of-technology-tiruchirappalli-sve-zavrsni",
+      "unitId": "in-national-institute-of-technology-tiruchirappalli-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-national-institute-of-technology-tiruchirappalli-sve-diplomski",
+      "unitId": "in-national-institute-of-technology-tiruchirappalli-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-national-institute-of-technology-tiruchirappalli-sve-doktorski",
+      "unitId": "in-national-institute-of-technology-tiruchirappalli-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-madras-university-sve-doktorski",
+      "unitId": "in-madras-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-university-of-kota-sve-doktorski",
+      "unitId": "in-university-of-kota-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dr-subhash-university-sve-doktorski",
+      "unitId": "in-dr-subhash-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-glocal-university-sve-doktorski",
+      "unitId": "in-glocal-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-glocal-university-glocalayurvedacollege-doktorski",
+      "unitId": "in-glocal-university-glocalayurvedacollege",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887-doktorski",
+      "unitId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16-doktorski",
+      "unitId": "in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-zavrsni",
+      "unitId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-diplomski",
+      "unitId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-doktorski",
+      "unitId": "in-bharatiya-vidya-bhavan-s-sardar-patel-college-of",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-tamil-university-sve-doktorski",
+      "unitId": "in-tamil-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-sve-diplomski",
+      "unitId": "in-dr-m-g-r-educational-and-research-institute-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-sve-doktorski",
+      "unitId": "in-dr-m-g-r-educational-and-research-institute-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-law-diplomski",
+      "unitId": "in-dr-m-g-r-educational-and-research-institute-law",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-dr-m-g-r-educational-and-research-institute-law-doktorski",
+      "unitId": "in-dr-m-g-r-educational-and-research-institute-law",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rimt-sve-diplomski",
+      "unitId": "in-rimt-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rimt-sve-doktorski",
+      "unitId": "in-rimt-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-mangalayatan-university-sve-doktorski",
+      "unitId": "in-mangalayatan-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-sve-doktorski",
+      "unitId": "in-rk-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-fdsr-doktorski",
+      "unitId": "in-rk-university-fdsr",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-sas-doktorski",
+      "unitId": "in-rk-university-sas",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-sds-doktorski",
+      "unitId": "in-rk-university-sds",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-soe-doktorski",
+      "unitId": "in-rk-university-soe",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-som-doktorski",
+      "unitId": "in-rk-university-som",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-sop-doktorski",
+      "unitId": "in-rk-university-sop",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-sos-doktorski",
+      "unitId": "in-rk-university-sos",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-rk-university-spt-doktorski",
+      "unitId": "in-rk-university-spt",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-indian-institute-of-public-health-gandhinagar-sve-doktorski",
+      "unitId": "in-indian-institute-of-public-health-gandhinagar-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sndt-women-s-university-sve-doktorski",
+      "unitId": "in-sndt-women-s-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sndt-women-s-university-mdshahmahilacollege-doktorski",
+      "unitId": "in-sndt-women-s-university-mdshahmahilacollege",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sndt-women-s-university-mmpshahcollege-doktorski",
+      "unitId": "in-sndt-women-s-university-mmpshahcollege",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sndt-women-s-university-svt-doktorski",
+      "unitId": "in-sndt-women-s-university-svt",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-uem-jaipur-sve-doktorski",
+      "unitId": "in-uem-jaipur-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-kanpur-sve-diplomski",
+      "unitId": "in-indian-institute-of-technology-kanpur-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-indian-institute-of-technology-kanpur-sve-doktorski",
+      "unitId": "in-indian-institute-of-technology-kanpur-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-st-peter-s-institute-of-higher-education-and-research-doktorski",
+      "unitId": "in-st-peter-s-institute-of-higher-education-and-research",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sigma-sve-zavrsni",
+      "unitId": "in-sigma-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sigma-sve-diplomski",
+      "unitId": "in-sigma-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-sigma-sve-doktorski",
+      "unitId": "in-sigma-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-chandigarh-university-sve-doktorski",
+      "unitId": "in-chandigarh-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "in-s-v-university-sve-doktorski",
+      "unitId": "in-s-v-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-sapporo-city-university-fc9a49d-doktorski",
+      "unitId": "jp-sapporo-city-university-fc9a49d",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-mukogawa-women-s-university-fe05e69-diplomski",
+      "unitId": "jp-mukogawa-women-s-university-fe05e69",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-mukogawa-women-s-university-fe05e69-doktorski",
+      "unitId": "jp-mukogawa-women-s-university-fe05e69",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-niigata-university-of-rehabilitation-sve-diplomski",
+      "unitId": "jp-niigata-university-of-rehabilitation-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-sve-diplomski",
+      "unitId": "jp-fukuoka-institute-of-technology-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-sve-doktorski",
+      "unitId": "jp-fukuoka-institute-of-technology-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-ee-diplomski",
+      "unitId": "jp-fukuoka-institute-of-technology-ee",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-fukuoka-institute-of-technology-ee-doktorski",
+      "unitId": "jp-fukuoka-institute-of-technology-ee",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-osaka-metropolitan-university-f33ff25-doktorski",
+      "unitId": "jp-osaka-metropolitan-university-f33ff25",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-international-university-of-japan-graduate-schoo-aa22d5-diplomski",
+      "unitId": "jp-international-university-of-japan-graduate-schoo-aa22d5",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-international-university-of-japan-graduate-schoo-652fe4-diplomski",
+      "unitId": "jp-international-university-of-japan-graduate-schoo-652fe4",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-ryukoku-university-ff1e9e3-diplomski",
+      "unitId": "jp-ryukoku-university-ff1e9e3",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-ryukoku-university-ff1e9e3-doktorski",
+      "unitId": "jp-ryukoku-university-ff1e9e3",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-mie-university-f67a86e-doktorski",
+      "unitId": "jp-mie-university-f67a86e",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kobe-gakuin-university-kobegakuin-economics-zavrsni",
+      "unitId": "jp-kobe-gakuin-university-kobegakuin-economics",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-doshisha-university-fd5da1e-zavrsni",
+      "unitId": "jp-doshisha-university-fd5da1e",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-doshisha-university-fce98ee-diplomski",
+      "unitId": "jp-doshisha-university-fce98ee",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-doshisha-university-f1144f3-zavrsni",
+      "unitId": "jp-doshisha-university-f1144f3",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-aichi-gakuin-university-phar-doktorski",
+      "unitId": "jp-aichi-gakuin-university-phar",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kumamoto-university-f5ef720-diplomski",
+      "unitId": "jp-kumamoto-university-f5ef720",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kyoto-university-asafas-doktorski",
+      "unitId": "jp-kyoto-university-asafas",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kyoto-university-kais-diplomski",
+      "unitId": "jp-kyoto-university-kais",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-okayama-university-pharm-diplomski",
+      "unitId": "jp-okayama-university-pharm",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-okinawa-institute-of-science-and-technology-graduate-doktorski",
+      "unitId": "jp-okinawa-institute-of-science-and-technology-graduate",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-j-f-oberlin-university-sve-diplomski",
+      "unitId": "jp-j-f-oberlin-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-chubu-university-www3-zavrsni",
+      "unitId": "jp-chubu-university-www3",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-university-of-the-ryukyus-fcfc7dd-diplomski",
+      "unitId": "jp-university-of-the-ryukyus-fcfc7dd",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-university-of-the-ryukyus-fcfc7dd-doktorski",
+      "unitId": "jp-university-of-the-ryukyus-fcfc7dd",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kanazawa-seiryo-university-ff49f7f-zavrsni",
+      "unitId": "jp-kanazawa-seiryo-university-ff49f7f",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-yamaguchi-university-f1741d4-diplomski",
+      "unitId": "jp-yamaguchi-university-f1741d4",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-f15889b-diplomski",
+      "unitId": "jp-kanagawa-university-of-human-services-f15889b",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-f15889b-doktorski",
+      "unitId": "jp-kanagawa-university-of-human-services-f15889b",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-fac2b4d-diplomski",
+      "unitId": "jp-kanagawa-university-of-human-services-fac2b4d",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kanagawa-university-of-human-services-fac2b4d-doktorski",
+      "unitId": "jp-kanagawa-university-of-human-services-fac2b4d",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-tsuruga-nursing-university-fc9a49d-diplomski",
+      "unitId": "jp-tsuruga-nursing-university-fc9a49d",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-japan-healthcare-university-f910cf0-diplomski",
+      "unitId": "jp-japan-healthcare-university-f910cf0",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kagoshima-university-f95f297-diplomski",
+      "unitId": "jp-kagoshima-university-f95f297",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-kobe-university-web-doktorski",
+      "unitId": "jp-kobe-university-web",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-nagoya-university-www4-diplomski",
+      "unitId": "jp-nagoya-university-www4",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-iwate-medical-university-fbe3b88-doktorski",
+      "unitId": "jp-iwate-medical-university-fbe3b88",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-biwako-seikei-sport-college-sve-diplomski",
+      "unitId": "jp-biwako-seikei-sport-college-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-graduate-school-of-health-care-sciences-jikei-institute-diplomski",
+      "unitId": "jp-graduate-school-of-health-care-sciences-jikei-institute",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-seisa-university-sve-zavrsni",
+      "unitId": "jp-seisa-university-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-diplomski",
+      "unitId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve-doktorski",
+      "unitId": "jp-national-institute-of-fitness-and-sports-in-kanoya-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-health-sciences-university-of-hokkaido-f3ae2a2-diplomski",
+      "unitId": "jp-health-sciences-university-of-hokkaido-f3ae2a2",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-health-sciences-university-of-hokkaido-f3ae2a2-doktorski",
+      "unitId": "jp-health-sciences-university-of-hokkaido-f3ae2a2",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-miyazaki-prefectural-nursing-university-sve-diplomski",
+      "unitId": "jp-miyazaki-prefectural-nursing-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-miyazaki-prefectural-nursing-university-sve-doktorski",
+      "unitId": "jp-miyazaki-prefectural-nursing-university-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-niigata-university-gens-diplomski",
+      "unitId": "jp-niigata-university-gens",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-niigata-university-gens-doktorski",
+      "unitId": "jp-niigata-university-gens",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-hiroshima-bunkyo-university-sve-diplomski",
+      "unitId": "jp-hiroshima-bunkyo-university-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "jp-the-university-of-tokyo-f133cd0-doktorski",
+      "unitId": "jp-the-university-of-tokyo-f133cd0",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 0,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-atlantico-business-school-sve-seminarski",
+      "unitId": "pt-atlantico-business-school-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-atlantico-business-school-sve-zavrsni",
+      "unitId": "pt-atlantico-business-school-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-politecnico-da-maia-sve-diplomski",
+      "unitId": "pt-instituto-politecnico-da-maia-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd-diplomski",
+      "unitId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd-doktorski",
+      "unitId": "pt-universidade-de-lisboa-faculdade-de-medicina-715acd",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-isla-sve-diplomski",
+      "unitId": "pt-isla-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-s-francisco-das-seminarski",
+      "unitId": "pt-escola-superior-de-enfermagem-s-francisco-das",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-s-francisco-das-zavrsni",
+      "unitId": "pt-escola-superior-de-enfermagem-s-francisco-das",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-s-francisco-das-diplomski",
+      "unitId": "pt-escola-superior-de-enfermagem-s-francisco-das",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-politecnico-de-coimbra-estesc-diplomski",
+      "unitId": "pt-instituto-politecnico-de-coimbra-estesc",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve-diplomski",
+      "unitId": "pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-aberta-sve-diplomski",
+      "unitId": "pt-universidade-aberta-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-aberta-sve-doktorski",
+      "unitId": "pt-universidade-aberta-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-do-minho-eng-diplomski",
+      "unitId": "pt-universidade-do-minho-eng",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-do-minho-psi-diplomski",
+      "unitId": "pt-universidade-do-minho-psi",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-seminarski",
+      "unitId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-zavrsni",
+      "unitId": "pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-sve-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-cqe-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-cqe",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-df-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-df",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-ibb-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-ibb",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-idmec-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-idmec",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-ipfn-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-ipfn",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-iti-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-iti",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-tecnico-welcome-diplomski",
+      "unitId": "pt-instituto-superior-tecnico-welcome",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-u-porto-fba-diplomski",
+      "unitId": "pt-u-porto-fba",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-politecnico-de-lisboa-estc-diplomski",
+      "unitId": "pt-instituto-politecnico-de-lisboa-estc",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-politecnico-de-lisboa-iscal-diplomski",
+      "unitId": "pt-instituto-politecnico-de-lisboa-iscal",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-de-administracao-e-gestao-sve-seminarski",
+      "unitId": "pt-instituto-superior-de-administracao-e-gestao-sve",
+      "status": "partial",
+      "workType": "seminar",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-de-administracao-e-gestao-sve-zavrsni",
+      "unitId": "pt-instituto-superior-de-administracao-e-gestao-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-instituto-superior-de-administracao-e-gestao-sve-diplomski",
+      "unitId": "pt-instituto-superior-de-administracao-e-gestao-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 1,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-portucalense-sve-zavrsni",
+      "unitId": "pt-universidade-portucalense-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-portucalense-sve-diplomski",
+      "unitId": "pt-universidade-portucalense-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-portucalense-sve-doktorski",
+      "unitId": "pt-universidade-portucalense-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 0,
+        "size": 1,
+        "spacing": 0,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-sve-zavrsni",
+      "unitId": "pt-universidade-lusofona-sve",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-sve-diplomski",
+      "unitId": "pt-universidade-lusofona-sve",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-sve-doktorski",
+      "unitId": "pt-universidade-lusofona-sve",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-cead-zavrsni",
+      "unitId": "pt-universidade-lusofona-cead",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-cead-diplomski",
+      "unitId": "pt-universidade-lusofona-cead",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-cead-doktorski",
+      "unitId": "pt-universidade-lusofona-cead",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-dcc-zavrsni",
+      "unitId": "pt-universidade-lusofona-dcc",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-dcc-diplomski",
+      "unitId": "pt-universidade-lusofona-dcc",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-dcc-doktorski",
+      "unitId": "pt-universidade-lusofona-dcc",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-direito-zavrsni",
+      "unitId": "pt-universidade-lusofona-direito",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-direito-diplomski",
+      "unitId": "pt-universidade-lusofona-direito",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-direito-doktorski",
+      "unitId": "pt-universidade-lusofona-direito",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-eceo-zavrsni",
+      "unitId": "pt-universidade-lusofona-eceo",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-eceo-diplomski",
+      "unitId": "pt-universidade-lusofona-eceo",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-eceo-doktorski",
+      "unitId": "pt-universidade-lusofona-eceo",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-ects-zavrsni",
+      "unitId": "pt-universidade-lusofona-ects",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-ects-diplomski",
+      "unitId": "pt-universidade-lusofona-ects",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-ects-doktorski",
+      "unitId": "pt-universidade-lusofona-ects",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-epcv-zavrsni",
+      "unitId": "pt-universidade-lusofona-epcv",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-epcv-diplomski",
+      "unitId": "pt-universidade-lusofona-epcv",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-epcv-doktorski",
+      "unitId": "pt-universidade-lusofona-epcv",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-escolaverao-zavrsni",
+      "unitId": "pt-universidade-lusofona-escolaverao",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-escolaverao-diplomski",
+      "unitId": "pt-universidade-lusofona-escolaverao",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-escolaverao-doktorski",
+      "unitId": "pt-universidade-lusofona-escolaverao",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fe-zavrsni",
+      "unitId": "pt-universidade-lusofona-fe",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fe-diplomski",
+      "unitId": "pt-universidade-lusofona-fe",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fe-doktorski",
+      "unitId": "pt-universidade-lusofona-fe",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fefd-zavrsni",
+      "unitId": "pt-universidade-lusofona-fefd",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fefd-diplomski",
+      "unitId": "pt-universidade-lusofona-fefd",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fefd-doktorski",
+      "unitId": "pt-universidade-lusofona-fefd",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fmv-zavrsni",
+      "unitId": "pt-universidade-lusofona-fmv",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fmv-diplomski",
+      "unitId": "pt-universidade-lusofona-fmv",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-fmv-doktorski",
+      "unitId": "pt-universidade-lusofona-fmv",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-lusoglobe-zavrsni",
+      "unitId": "pt-universidade-lusofona-lusoglobe",
+      "status": "partial",
+      "workType": "final",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-lusoglobe-diplomski",
+      "unitId": "pt-universidade-lusofona-lusoglobe",
+      "status": "partial",
+      "workType": "graduate",
+      "dims": {
+        "font": 1,
+        "size": 0,
+        "spacing": 1,
+        "margins": 1,
+        "paper": 0,
+        "justify": 0,
+        "toc": 0,
+        "pagenums": 0,
+        "sections": 0,
+        "words": 0,
+        "struktura": 0,
+        "fusnote": 0
+      }
+    },
+    {
+      "profileId": "pt-universidade-lusofona-lusoglobe-doktorski",
+      "unitId": "pt-universidade-lusofona-lusoglobe",
+      "status": "partial",
+      "workType": "doctoral",
+      "dims": {
+        "font": 1,
+        "size": 0,
         "spacing": 1,
         "margins": 1,
         "paper": 0,

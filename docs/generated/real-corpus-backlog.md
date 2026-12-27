@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **1226/1231**.
+Ukupno profila bez uzorka: **1563/1568**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -1456,6 +1456,768 @@ Ukupno profila bez uzorka: **1226/1231**.
 
 - **hig-zavrsni** — 0 ponudjenih opcija
 
+## in-alliance-university-sve (in-alliance-university-sve)
+
+- **in-alliance-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-bharatiya-vidya-bhavan-s-sardar-patel-college-of (in-bharatiya-vidya-bhavan-s-sardar-patel-college-of)
+
+- **in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-diplomski** — 0 ponudjenih opcija
+- **in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-doktorski** — 0 ponudjenih opcija
+- **in-bharatiya-vidya-bhavan-s-sardar-patel-college-of-zavrsni** — 0 ponudjenih opcija
+
+## in-bir-tikendrajit-university-sve (in-bir-tikendrajit-university-sve)
+
+- **in-bir-tikendrajit-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-blde-deemed-to-be-university-sve (in-blde-deemed-to-be-university-sve)
+
+- **in-blde-deemed-to-be-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-centurion-university-of-technology-and-management-sve (in-centurion-university-of-technology-and-management-sve)
+
+- **in-centurion-university-of-technology-and-management-sve-doktorski** — 0 ponudjenih opcija
+
+## in-chandigarh-university-sve (in-chandigarh-university-sve)
+
+- **in-chandigarh-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-chandigarh-university-unnao-sve (in-chandigarh-university-unnao-sve)
+
+- **in-chandigarh-university-unnao-sve-doktorski** — 0 ponudjenih opcija
+
+## in-charotar-university-of-science-and-technology-sve (in-charotar-university-of-science-and-technology-sve)
+
+- **in-charotar-university-of-science-and-technology-sve-doktorski** — 0 ponudjenih opcija
+
+## in-chettinad-academy-of-research-and-education-admission (in-chettinad-academy-of-research-and-education-admission)
+
+- **in-chettinad-academy-of-research-and-education-admission-doktorski** — 0 ponudjenih opcija
+
+## in-chettinad-academy-of-research-and-education-sve (in-chettinad-academy-of-research-and-education-sve)
+
+- **in-chettinad-academy-of-research-and-education-sve-doktorski** — 0 ponudjenih opcija
+
+## in-christ-deemed-to-be-university-saints (in-christ-deemed-to-be-university-saints)
+
+- **in-christ-deemed-to-be-university-saints-doktorski** — 0 ponudjenih opcija
+
+## in-christ-deemed-to-be-university-sve (in-christ-deemed-to-be-university-sve)
+
+- **in-christ-deemed-to-be-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-cmr-university-sve (in-cmr-university-sve)
+
+- **in-cmr-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-coep-sve (in-coep-sve)
+
+- **in-coep-sve-doktorski** — 0 ponudjenih opcija
+
+## in-dit-university-erp (in-dit-university-erp)
+
+- **in-dit-university-erp-diplomski** — 0 ponudjenih opcija
+- **in-dit-university-erp-doktorski** — 0 ponudjenih opcija
+- **in-dit-university-erp-zavrsni** — 0 ponudjenih opcija
+
+## in-dit-university-sve (in-dit-university-sve)
+
+- **in-dit-university-sve-diplomski** — 0 ponudjenih opcija
+- **in-dit-university-sve-doktorski** — 0 ponudjenih opcija
+- **in-dit-university-sve-zavrsni** — 0 ponudjenih opcija
+
+## in-doon-university-sve (in-doon-university-sve)
+
+- **in-doon-university-sve-diplomski** — 0 ponudjenih opcija
+
+## in-dr-m-g-r-educational-and-research-institute-law (in-dr-m-g-r-educational-and-research-institute-law)
+
+- **in-dr-m-g-r-educational-and-research-institute-law-diplomski** — 0 ponudjenih opcija
+- **in-dr-m-g-r-educational-and-research-institute-law-doktorski** — 0 ponudjenih opcija
+
+## in-dr-m-g-r-educational-and-research-institute-sve (in-dr-m-g-r-educational-and-research-institute-sve)
+
+- **in-dr-m-g-r-educational-and-research-institute-sve-diplomski** — 0 ponudjenih opcija
+- **in-dr-m-g-r-educational-and-research-institute-sve-doktorski** — 0 ponudjenih opcija
+
+## in-dr-subhash-university-sve (in-dr-subhash-university-sve)
+
+- **in-dr-subhash-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-garden-city-university-sve (in-garden-city-university-sve)
+
+- **in-garden-city-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-glocal-university-glocalayurvedacollege (in-glocal-university-glocalayurvedacollege)
+
+- **in-glocal-university-glocalayurvedacollege-doktorski** — 0 ponudjenih opcija
+
+## in-glocal-university-sve (in-glocal-university-sve)
+
+- **in-glocal-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-iit-bombay-sve (in-iit-bombay-sve)
+
+- **in-iit-bombay-sve-diplomski** — 0 ponudjenih opcija
+- **in-iit-bombay-sve-doktorski** — 0 ponudjenih opcija
+- **in-iit-bombay-sve-zavrsni** — 0 ponudjenih opcija
+
+## in-indian-institute-of-public-health-gandhinagar-sve (in-indian-institute-of-public-health-gandhinagar-sve)
+
+- **in-indian-institute-of-public-health-gandhinagar-sve-doktorski** — 0 ponudjenih opcija
+
+## in-indian-institute-of-science-education-and-research (in-indian-institute-of-science-education-and-research)
+
+- **in-indian-institute-of-science-education-and-research-doktorski** — 0 ponudjenih opcija
+
+## in-indian-institute-of-technology-kanpur-sve (in-indian-institute-of-technology-kanpur-sve)
+
+- **in-indian-institute-of-technology-kanpur-sve-diplomski** — 0 ponudjenih opcija
+- **in-indian-institute-of-technology-kanpur-sve-doktorski** — 0 ponudjenih opcija
+
+## in-indian-institute-of-technology-patna-sve (in-indian-institute-of-technology-patna-sve)
+
+- **in-indian-institute-of-technology-patna-sve-doktorski** — 0 ponudjenih opcija
+
+## in-itm-university-gurgaon-schoolofbusiness (in-itm-university-gurgaon-schoolofbusiness)
+
+- **in-itm-university-gurgaon-schoolofbusiness-doktorski** — 0 ponudjenih opcija
+
+## in-itm-university-gurgaon-sve (in-itm-university-gurgaon-sve)
+
+- **in-itm-university-gurgaon-sve-doktorski** — 0 ponudjenih opcija
+
+## in-itm-university-sve (in-itm-university-sve)
+
+- **in-itm-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-jagannath-university-jaipur-sve (in-jagannath-university-jaipur-sve)
+
+- **in-jagannath-university-jaipur-sve-doktorski** — 0 ponudjenih opcija
+
+## in-kannur-university-journal (in-kannur-university-journal)
+
+- **in-kannur-university-journal-doktorski** — 0 ponudjenih opcija
+
+## in-kannur-university-sve (in-kannur-university-sve)
+
+- **in-kannur-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-kerala-veterinary-and-animal-sciences-university-sve (in-kerala-veterinary-and-animal-sciences-university-sve)
+
+- **in-kerala-veterinary-and-animal-sciences-university-sve-diplomski** — 0 ponudjenih opcija
+- **in-kerala-veterinary-and-animal-sciences-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-madras-university-sve (in-madras-university-sve)
+
+- **in-madras-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-manav-rachna-university-sve (in-manav-rachna-university-sve)
+
+- **in-manav-rachna-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-mangalayatan-university-sve (in-mangalayatan-university-sve)
+
+- **in-mangalayatan-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-manipal-university-jaipur-sve (in-manipal-university-jaipur-sve)
+
+- **in-manipal-university-jaipur-sve-doktorski** — 0 ponudjenih opcija
+
+## in-national-institute-of-technology-silchar-sve (in-national-institute-of-technology-silchar-sve)
+
+- **in-national-institute-of-technology-silchar-sve-diplomski** — 0 ponudjenih opcija
+- **in-national-institute-of-technology-silchar-sve-doktorski** — 0 ponudjenih opcija
+
+## in-national-institute-of-technology-tiruchirappalli-sve (in-national-institute-of-technology-tiruchirappalli-sve)
+
+- **in-national-institute-of-technology-tiruchirappalli-sve-diplomski** — 0 ponudjenih opcija
+- **in-national-institute-of-technology-tiruchirappalli-sve-doktorski** — 0 ponudjenih opcija
+- **in-national-institute-of-technology-tiruchirappalli-sve-zavrsni** — 0 ponudjenih opcija
+
+## in-neotia-university-sve (in-neotia-university-sve)
+
+- **in-neotia-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-noida-international-university-sve (in-noida-international-university-sve)
+
+- **in-noida-international-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-parul-university-sve (in-parul-university-sve)
+
+- **in-parul-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-poornaprajna-institute-of-management-sve (in-poornaprajna-institute-of-management-sve)
+
+- **in-poornaprajna-institute-of-management-sve-diplomski** — 0 ponudjenih opcija
+
+## in-rajasthan-university-of-veterinary-and-animal-sciences (in-rajasthan-university-of-veterinary-and-animal-sciences)
+
+- **in-rajasthan-university-of-veterinary-and-animal-sciences-diplomski** — 0 ponudjenih opcija
+- **in-rajasthan-university-of-veterinary-and-animal-sciences-doktorski** — 0 ponudjenih opcija
+
+## in-rajiv-gandhi-national-university-of-law-sve (in-rajiv-gandhi-national-university-of-law-sve)
+
+- **in-rajiv-gandhi-national-university-of-law-sve-doktorski** — 0 ponudjenih opcija
+
+## in-rimt-sve (in-rimt-sve)
+
+- **in-rimt-sve-diplomski** — 0 ponudjenih opcija
+- **in-rimt-sve-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-fdsr (in-rk-university-fdsr)
+
+- **in-rk-university-fdsr-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-sas (in-rk-university-sas)
+
+- **in-rk-university-sas-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-sds (in-rk-university-sds)
+
+- **in-rk-university-sds-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-soe (in-rk-university-soe)
+
+- **in-rk-university-soe-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-som (in-rk-university-som)
+
+- **in-rk-university-som-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-sop (in-rk-university-sop)
+
+- **in-rk-university-sop-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-sos (in-rk-university-sos)
+
+- **in-rk-university-sos-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-spt (in-rk-university-spt)
+
+- **in-rk-university-spt-doktorski** — 0 ponudjenih opcija
+
+## in-rk-university-sve (in-rk-university-sve)
+
+- **in-rk-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-s-v-university-sve (in-s-v-university-sve)
+
+- **in-s-v-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-sacred-heart-college-shsc (in-sacred-heart-college-shsc)
+
+- **in-sacred-heart-college-shsc-diplomski** — 0 ponudjenih opcija
+
+## in-sacred-heart-college-sve (in-sacred-heart-college-sve)
+
+- **in-sacred-heart-college-sve-diplomski** — 0 ponudjenih opcija
+
+## in-sage-sve (in-sage-sve)
+
+- **in-sage-sve-doktorski** — 0 ponudjenih opcija
+
+## in-sathyabama-engineering-college-grievance (in-sathyabama-engineering-college-grievance)
+
+- **in-sathyabama-engineering-college-grievance-doktorski** — 0 ponudjenih opcija
+
+## in-sathyabama-engineering-college-sve (in-sathyabama-engineering-college-sve)
+
+- **in-sathyabama-engineering-college-sve-doktorski** — 0 ponudjenih opcija
+
+## in-sher-e-kashmir-university-of-agricultural-sciences-and (in-sher-e-kashmir-university-of-agricultural-sciences-and)
+
+- **in-sher-e-kashmir-university-of-agricultural-sciences-and-diplomski** — 0 ponudjenih opcija
+- **in-sher-e-kashmir-university-of-agricultural-sciences-and-doktorski** — 0 ponudjenih opcija
+
+## in-sids-sve (in-sids-sve)
+
+- **in-sids-sve-diplomski** — 0 ponudjenih opcija
+
+## in-sigma-sve (in-sigma-sve)
+
+- **in-sigma-sve-diplomski** — 0 ponudjenih opcija
+- **in-sigma-sve-doktorski** — 0 ponudjenih opcija
+- **in-sigma-sve-zavrsni** — 0 ponudjenih opcija
+
+## in-sndt-women-s-university-mdshahmahilacollege (in-sndt-women-s-university-mdshahmahilacollege)
+
+- **in-sndt-women-s-university-mdshahmahilacollege-doktorski** — 0 ponudjenih opcija
+
+## in-sndt-women-s-university-mmpshahcollege (in-sndt-women-s-university-mmpshahcollege)
+
+- **in-sndt-women-s-university-mmpshahcollege-doktorski** — 0 ponudjenih opcija
+
+## in-sndt-women-s-university-sve (in-sndt-women-s-university-sve)
+
+- **in-sndt-women-s-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-sndt-women-s-university-svt (in-sndt-women-s-university-svt)
+
+- **in-sndt-women-s-university-svt-doktorski** — 0 ponudjenih opcija
+
+## in-sri-balaji-vidyapeeth-university-application (in-sri-balaji-vidyapeeth-university-application)
+
+- **in-sri-balaji-vidyapeeth-university-application-diplomski** — 0 ponudjenih opcija
+- **in-sri-balaji-vidyapeeth-university-application-doktorski** — 0 ponudjenih opcija
+
+## in-sri-balaji-vidyapeeth-university-ssscon (in-sri-balaji-vidyapeeth-university-ssscon)
+
+- **in-sri-balaji-vidyapeeth-university-ssscon-diplomski** — 0 ponudjenih opcija
+- **in-sri-balaji-vidyapeeth-university-ssscon-doktorski** — 0 ponudjenih opcija
+
+## in-sri-balaji-vidyapeeth-university-sve (in-sri-balaji-vidyapeeth-university-sve)
+
+- **in-sri-balaji-vidyapeeth-university-sve-diplomski** — 0 ponudjenih opcija
+- **in-sri-balaji-vidyapeeth-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887 (in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887)
+
+- **in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-340887-doktorski** — 0 ponudjenih opcija
+
+## in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16 (in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16)
+
+- **in-sri-chandrasekharendra-saraswathi-viswa-mahavidy-b08f16-doktorski** — 0 ponudjenih opcija
+
+## in-st-peter-s-institute-of-higher-education-and-research (in-st-peter-s-institute-of-higher-education-and-research)
+
+- **in-st-peter-s-institute-of-higher-education-and-research-doktorski** — 0 ponudjenih opcija
+
+## in-sunrise-university-sve (in-sunrise-university-sve)
+
+- **in-sunrise-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-sxcran-sve (in-sxcran-sve)
+
+- **in-sxcran-sve-zavrsni** — 0 ponudjenih opcija
+
+## in-tamil-nadu-dr-m-g-r-medical-university-sve (in-tamil-nadu-dr-m-g-r-medical-university-sve)
+
+- **in-tamil-nadu-dr-m-g-r-medical-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-tamil-nadu-open-university-sve (in-tamil-nadu-open-university-sve)
+
+- **in-tamil-nadu-open-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-tamil-university-sve (in-tamil-university-sve)
+
+- **in-tamil-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-techno-india-university-sve (in-techno-india-university-sve)
+
+- **in-techno-india-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-uem-jaipur-sve (in-uem-jaipur-sve)
+
+- **in-uem-jaipur-sve-doktorski** — 0 ponudjenih opcija
+
+## in-university-of-agricultural-sciences-bangalore-sve (in-university-of-agricultural-sciences-bangalore-sve)
+
+- **in-university-of-agricultural-sciences-bangalore-sve-diplomski** — 0 ponudjenih opcija
+- **in-university-of-agricultural-sciences-bangalore-sve-doktorski** — 0 ponudjenih opcija
+
+## in-university-of-kota-sve (in-university-of-kota-sve)
+
+- **in-university-of-kota-sve-doktorski** — 0 ponudjenih opcija
+
+## in-uttarakhand-technical-university-sve (in-uttarakhand-technical-university-sve)
+
+- **in-uttarakhand-technical-university-sve-diplomski** — 0 ponudjenih opcija
+- **in-uttarakhand-technical-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-uttaranchal-university-sve (in-uttaranchal-university-sve)
+
+- **in-uttaranchal-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-uttaranchal-university-uhdc (in-uttaranchal-university-uhdc)
+
+- **in-uttaranchal-university-uhdc-doktorski** — 0 ponudjenih opcija
+
+## in-vidyasagar-university-sve (in-vidyasagar-university-sve)
+
+- **in-vidyasagar-university-sve-doktorski** — 0 ponudjenih opcija
+
+## in-vignan-s-engineering-college-sve (in-vignan-s-engineering-college-sve)
+
+- **in-vignan-s-engineering-college-sve-doktorski** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-acetedu (in-visvesvaraya-technological-university-acetedu)
+
+- **in-visvesvaraya-technological-university-acetedu-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-acetedu-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-acetedu-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-acsce (in-visvesvaraya-technological-university-acsce)
+
+- **in-visvesvaraya-technological-university-acsce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-acsce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-acsce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-agmrcet (in-visvesvaraya-technological-university-agmrcet)
+
+- **in-visvesvaraya-technological-university-agmrcet-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-agmrcet-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-agmrcet-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-apsce (in-visvesvaraya-technological-university-apsce)
+
+- **in-visvesvaraya-technological-university-apsce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-apsce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-apsce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-bce (in-visvesvaraya-technological-university-bce)
+
+- **in-visvesvaraya-technological-university-bce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-bestedu (in-visvesvaraya-technological-university-bestedu)
+
+- **in-visvesvaraya-technological-university-bestedu-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bestedu-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bestedu-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-bgssap (in-visvesvaraya-technological-university-bgssap)
+
+- **in-visvesvaraya-technological-university-bgssap-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bgssap-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bgssap-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-bmsca (in-visvesvaraya-technological-university-bmsca)
+
+- **in-visvesvaraya-technological-university-bmsca-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bmsca-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bmsca-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-bmssa (in-visvesvaraya-technological-university-bmssa)
+
+- **in-visvesvaraya-technological-university-bmssa-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bmssa-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-bmssa-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-drsmce (in-visvesvaraya-technological-university-drsmce)
+
+- **in-visvesvaraya-technological-university-drsmce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-drsmce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-drsmce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-dsca (in-visvesvaraya-technological-university-dsca)
+
+- **in-visvesvaraya-technological-university-dsca-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-dsca-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-dsca-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-eastpoint (in-visvesvaraya-technological-university-eastpoint)
+
+- **in-visvesvaraya-technological-university-eastpoint-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-eastpoint-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-eastpoint-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-hmsit (in-visvesvaraya-technological-university-hmsit)
+
+- **in-visvesvaraya-technological-university-hmsit-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-hmsit-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-hmsit-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-isab (in-visvesvaraya-technological-university-isab)
+
+- **in-visvesvaraya-technological-university-isab-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-isab-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-isab-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-jce (in-visvesvaraya-technological-university-jce)
+
+- **in-visvesvaraya-technological-university-jce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-jce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-jce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-jcethbl (in-visvesvaraya-technological-university-jcethbl)
+
+- **in-visvesvaraya-technological-university-jcethbl-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-jcethbl-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-jcethbl-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-klecet (in-visvesvaraya-technological-university-klecet)
+
+- **in-visvesvaraya-technological-university-klecet-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-klecet-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-klecet-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-klescet (in-visvesvaraya-technological-university-klescet)
+
+- **in-visvesvaraya-technological-university-klescet-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-klescet-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-klescet-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-kssem (in-visvesvaraya-technological-university-kssem)
+
+- **in-visvesvaraya-technological-university-kssem-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-kssem-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-kssem-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-msa (in-visvesvaraya-technological-university-msa)
+
+- **in-visvesvaraya-technological-university-msa-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-msa-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-msa-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-mycem (in-visvesvaraya-technological-university-mycem)
+
+- **in-visvesvaraya-technological-university-mycem-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-mycem-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-mycem-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-navkisce (in-visvesvaraya-technological-university-navkisce)
+
+- **in-visvesvaraya-technological-university-navkisce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-navkisce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-navkisce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-nittesoa (in-visvesvaraya-technological-university-nittesoa)
+
+- **in-visvesvaraya-technological-university-nittesoa-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-nittesoa-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-nittesoa-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-pace (in-visvesvaraya-technological-university-pace)
+
+- **in-visvesvaraya-technological-university-pace-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-pace-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-pace-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-rrsa (in-visvesvaraya-technological-university-rrsa)
+
+- **in-visvesvaraya-technological-university-rrsa-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-rrsa-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-rrsa-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-rvca (in-visvesvaraya-technological-university-rvca)
+
+- **in-visvesvaraya-technological-university-rvca-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-rvca-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-rvca-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-sapthagiri (in-visvesvaraya-technological-university-sapthagiri)
+
+- **in-visvesvaraya-technological-university-sapthagiri-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sapthagiri-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sapthagiri-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-seaedu (in-visvesvaraya-technological-university-seaedu)
+
+- **in-visvesvaraya-technological-university-seaedu-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-seaedu-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-seaedu-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-sjbsap (in-visvesvaraya-technological-university-sjbsap)
+
+- **in-visvesvaraya-technological-university-sjbsap-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sjbsap-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sjbsap-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-sjce (in-visvesvaraya-technological-university-sjce)
+
+- **in-visvesvaraya-technological-university-sjce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sjce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sjce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-sve (in-visvesvaraya-technological-university-sve)
+
+- **in-visvesvaraya-technological-university-sve-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sve-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-sve-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-tce (in-visvesvaraya-technological-university-tce)
+
+- **in-visvesvaraya-technological-university-tce-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-tce-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-tce-zavrsni** — 0 ponudjenih opcija
+
+## in-visvesvaraya-technological-university-vcetputtur (in-visvesvaraya-technological-university-vcetputtur)
+
+- **in-visvesvaraya-technological-university-vcetputtur-diplomski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-vcetputtur-doktorski** — 0 ponudjenih opcija
+- **in-visvesvaraya-technological-university-vcetputtur-zavrsni** — 0 ponudjenih opcija
+
+## jp-aichi-gakuin-university-phar (jp-aichi-gakuin-university-phar)
+
+- **jp-aichi-gakuin-university-phar-doktorski** — 0 ponudjenih opcija
+
+## jp-biwako-seikei-sport-college-sve (jp-biwako-seikei-sport-college-sve)
+
+- **jp-biwako-seikei-sport-college-sve-diplomski** — 0 ponudjenih opcija
+
+## jp-chubu-university-www3 (jp-chubu-university-www3)
+
+- **jp-chubu-university-www3-zavrsni** — 0 ponudjenih opcija
+
+## jp-doshisha-university-f1144f3 (jp-doshisha-university-f1144f3)
+
+- **jp-doshisha-university-f1144f3-zavrsni** — 0 ponudjenih opcija
+
+## jp-doshisha-university-fce98ee (jp-doshisha-university-fce98ee)
+
+- **jp-doshisha-university-fce98ee-diplomski** — 0 ponudjenih opcija
+
+## jp-doshisha-university-fd5da1e (jp-doshisha-university-fd5da1e)
+
+- **jp-doshisha-university-fd5da1e-zavrsni** — 0 ponudjenih opcija
+
+## jp-fukuoka-institute-of-technology-ee (jp-fukuoka-institute-of-technology-ee)
+
+- **jp-fukuoka-institute-of-technology-ee-diplomski** — 0 ponudjenih opcija
+- **jp-fukuoka-institute-of-technology-ee-doktorski** — 0 ponudjenih opcija
+
+## jp-fukuoka-institute-of-technology-sve (jp-fukuoka-institute-of-technology-sve)
+
+- **jp-fukuoka-institute-of-technology-sve-diplomski** — 0 ponudjenih opcija
+- **jp-fukuoka-institute-of-technology-sve-doktorski** — 0 ponudjenih opcija
+
+## jp-graduate-school-of-health-care-sciences-jikei-institute (jp-graduate-school-of-health-care-sciences-jikei-institute)
+
+- **jp-graduate-school-of-health-care-sciences-jikei-institute-diplomski** — 0 ponudjenih opcija
+
+## jp-health-sciences-university-of-hokkaido-f3ae2a2 (jp-health-sciences-university-of-hokkaido-f3ae2a2)
+
+- **jp-health-sciences-university-of-hokkaido-f3ae2a2-diplomski** — 0 ponudjenih opcija
+- **jp-health-sciences-university-of-hokkaido-f3ae2a2-doktorski** — 0 ponudjenih opcija
+
+## jp-hiroshima-bunkyo-university-sve (jp-hiroshima-bunkyo-university-sve)
+
+- **jp-hiroshima-bunkyo-university-sve-diplomski** — 0 ponudjenih opcija
+
+## jp-international-university-of-japan-graduate-schoo-652fe4 (jp-international-university-of-japan-graduate-schoo-652fe4)
+
+- **jp-international-university-of-japan-graduate-schoo-652fe4-diplomski** — 0 ponudjenih opcija
+
+## jp-international-university-of-japan-graduate-schoo-aa22d5 (jp-international-university-of-japan-graduate-schoo-aa22d5)
+
+- **jp-international-university-of-japan-graduate-schoo-aa22d5-diplomski** — 0 ponudjenih opcija
+
+## jp-iwate-medical-university-fbe3b88 (jp-iwate-medical-university-fbe3b88)
+
+- **jp-iwate-medical-university-fbe3b88-doktorski** — 0 ponudjenih opcija
+
+## jp-j-f-oberlin-university-sve (jp-j-f-oberlin-university-sve)
+
+- **jp-j-f-oberlin-university-sve-diplomski** — 0 ponudjenih opcija
+
+## jp-japan-healthcare-university-f910cf0 (jp-japan-healthcare-university-f910cf0)
+
+- **jp-japan-healthcare-university-f910cf0-diplomski** — 0 ponudjenih opcija
+
+## jp-kagoshima-university-f95f297 (jp-kagoshima-university-f95f297)
+
+- **jp-kagoshima-university-f95f297-diplomski** — 0 ponudjenih opcija
+
+## jp-kanagawa-university-of-human-services-f15889b (jp-kanagawa-university-of-human-services-f15889b)
+
+- **jp-kanagawa-university-of-human-services-f15889b-diplomski** — 0 ponudjenih opcija
+- **jp-kanagawa-university-of-human-services-f15889b-doktorski** — 0 ponudjenih opcija
+
+## jp-kanagawa-university-of-human-services-fac2b4d (jp-kanagawa-university-of-human-services-fac2b4d)
+
+- **jp-kanagawa-university-of-human-services-fac2b4d-diplomski** — 0 ponudjenih opcija
+- **jp-kanagawa-university-of-human-services-fac2b4d-doktorski** — 0 ponudjenih opcija
+
+## jp-kanazawa-seiryo-university-ff49f7f (jp-kanazawa-seiryo-university-ff49f7f)
+
+- **jp-kanazawa-seiryo-university-ff49f7f-zavrsni** — 0 ponudjenih opcija
+
+## jp-kobe-gakuin-university-kobegakuin-economics (jp-kobe-gakuin-university-kobegakuin-economics)
+
+- **jp-kobe-gakuin-university-kobegakuin-economics-zavrsni** — 0 ponudjenih opcija
+
+## jp-kobe-university-web (jp-kobe-university-web)
+
+- **jp-kobe-university-web-doktorski** — 0 ponudjenih opcija
+
+## jp-kumamoto-university-f5ef720 (jp-kumamoto-university-f5ef720)
+
+- **jp-kumamoto-university-f5ef720-diplomski** — 0 ponudjenih opcija
+
+## jp-kyoto-university-asafas (jp-kyoto-university-asafas)
+
+- **jp-kyoto-university-asafas-doktorski** — 0 ponudjenih opcija
+
+## jp-kyoto-university-kais (jp-kyoto-university-kais)
+
+- **jp-kyoto-university-kais-diplomski** — 0 ponudjenih opcija
+
+## jp-mie-university-f67a86e (jp-mie-university-f67a86e)
+
+- **jp-mie-university-f67a86e-doktorski** — 0 ponudjenih opcija
+
+## jp-miyazaki-prefectural-nursing-university-sve (jp-miyazaki-prefectural-nursing-university-sve)
+
+- **jp-miyazaki-prefectural-nursing-university-sve-diplomski** — 0 ponudjenih opcija
+- **jp-miyazaki-prefectural-nursing-university-sve-doktorski** — 0 ponudjenih opcija
+
+## jp-mukogawa-women-s-university-fe05e69 (jp-mukogawa-women-s-university-fe05e69)
+
+- **jp-mukogawa-women-s-university-fe05e69-diplomski** — 0 ponudjenih opcija
+- **jp-mukogawa-women-s-university-fe05e69-doktorski** — 0 ponudjenih opcija
+
+## jp-nagoya-university-www4 (jp-nagoya-university-www4)
+
+- **jp-nagoya-university-www4-diplomski** — 0 ponudjenih opcija
+
+## jp-national-institute-of-fitness-and-sports-in-kanoya-sve (jp-national-institute-of-fitness-and-sports-in-kanoya-sve)
+
+- **jp-national-institute-of-fitness-and-sports-in-kanoya-sve-diplomski** — 0 ponudjenih opcija
+- **jp-national-institute-of-fitness-and-sports-in-kanoya-sve-doktorski** — 0 ponudjenih opcija
+
+## jp-niigata-university-gens (jp-niigata-university-gens)
+
+- **jp-niigata-university-gens-diplomski** — 0 ponudjenih opcija
+- **jp-niigata-university-gens-doktorski** — 0 ponudjenih opcija
+
+## jp-niigata-university-of-rehabilitation-sve (jp-niigata-university-of-rehabilitation-sve)
+
+- **jp-niigata-university-of-rehabilitation-sve-diplomski** — 0 ponudjenih opcija
+
+## jp-okayama-university-pharm (jp-okayama-university-pharm)
+
+- **jp-okayama-university-pharm-diplomski** — 0 ponudjenih opcija
+
+## jp-okinawa-institute-of-science-and-technology-graduate (jp-okinawa-institute-of-science-and-technology-graduate)
+
+- **jp-okinawa-institute-of-science-and-technology-graduate-doktorski** — 0 ponudjenih opcija
+
+## jp-osaka-metropolitan-university-f33ff25 (jp-osaka-metropolitan-university-f33ff25)
+
+- **jp-osaka-metropolitan-university-f33ff25-doktorski** — 0 ponudjenih opcija
+
+## jp-ryukoku-university-ff1e9e3 (jp-ryukoku-university-ff1e9e3)
+
+- **jp-ryukoku-university-ff1e9e3-diplomski** — 0 ponudjenih opcija
+- **jp-ryukoku-university-ff1e9e3-doktorski** — 0 ponudjenih opcija
+
+## jp-sapporo-city-university-fc9a49d (jp-sapporo-city-university-fc9a49d)
+
+- **jp-sapporo-city-university-fc9a49d-doktorski** — 0 ponudjenih opcija
+
+## jp-seisa-university-sve (jp-seisa-university-sve)
+
+- **jp-seisa-university-sve-zavrsni** — 0 ponudjenih opcija
+
+## jp-the-university-of-tokyo-f133cd0 (jp-the-university-of-tokyo-f133cd0)
+
+- **jp-the-university-of-tokyo-f133cd0-doktorski** — 0 ponudjenih opcija
+
+## jp-tsuruga-nursing-university-fc9a49d (jp-tsuruga-nursing-university-fc9a49d)
+
+- **jp-tsuruga-nursing-university-fc9a49d-diplomski** — 0 ponudjenih opcija
+
+## jp-university-of-the-ryukyus-fcfc7dd (jp-university-of-the-ryukyus-fcfc7dd)
+
+- **jp-university-of-the-ryukyus-fcfc7dd-diplomski** — 0 ponudjenih opcija
+- **jp-university-of-the-ryukyus-fcfc7dd-doktorski** — 0 ponudjenih opcija
+
+## jp-yamaguchi-university-f1741d4 (jp-yamaguchi-university-f1741d4)
+
+- **jp-yamaguchi-university-f1741d4-diplomski** — 0 ponudjenih opcija
+
 ## me-faculty-for-state-and-european-studies-sve (me-faculty-for-state-and-european-studies-sve)
 
 - **me-faculty-for-state-and-european-studies-sve-diplomski** — 0 ponudjenih opcija
@@ -1808,6 +2570,184 @@ Ukupno profila bez uzorka: **1226/1231**.
 
 - **pravst-diplomski** — 0 ponudjenih opcija
 - **pravst-zavrsni** — 0 ponudjenih opcija
+
+## pt-atlantico-business-school-sve (pt-atlantico-business-school-sve)
+
+- **pt-atlantico-business-school-sve-seminarski** — 0 ponudjenih opcija
+- **pt-atlantico-business-school-sve-zavrsni** — 0 ponudjenih opcija
+
+## pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve (pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve)
+
+- **pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-seminarski** — 0 ponudjenih opcija
+- **pt-escola-superior-de-enfermagem-de-sao-jose-de-cluny-sve-zavrsni** — 0 ponudjenih opcija
+
+## pt-escola-superior-de-enfermagem-s-francisco-das (pt-escola-superior-de-enfermagem-s-francisco-das)
+
+- **pt-escola-superior-de-enfermagem-s-francisco-das-diplomski** — 0 ponudjenih opcija
+- **pt-escola-superior-de-enfermagem-s-francisco-das-seminarski** — 0 ponudjenih opcija
+- **pt-escola-superior-de-enfermagem-s-francisco-das-zavrsni** — 0 ponudjenih opcija
+
+## pt-instituto-politecnico-da-maia-sve (pt-instituto-politecnico-da-maia-sve)
+
+- **pt-instituto-politecnico-da-maia-sve-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-politecnico-de-coimbra-estesc (pt-instituto-politecnico-de-coimbra-estesc)
+
+- **pt-instituto-politecnico-de-coimbra-estesc-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-politecnico-de-lisboa-estc (pt-instituto-politecnico-de-lisboa-estc)
+
+- **pt-instituto-politecnico-de-lisboa-estc-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-politecnico-de-lisboa-iscal (pt-instituto-politecnico-de-lisboa-iscal)
+
+- **pt-instituto-politecnico-de-lisboa-iscal-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-de-administracao-e-gestao-sve (pt-instituto-superior-de-administracao-e-gestao-sve)
+
+- **pt-instituto-superior-de-administracao-e-gestao-sve-diplomski** — 0 ponudjenih opcija
+- **pt-instituto-superior-de-administracao-e-gestao-sve-seminarski** — 0 ponudjenih opcija
+- **pt-instituto-superior-de-administracao-e-gestao-sve-zavrsni** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-cqe (pt-instituto-superior-tecnico-cqe)
+
+- **pt-instituto-superior-tecnico-cqe-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-df (pt-instituto-superior-tecnico-df)
+
+- **pt-instituto-superior-tecnico-df-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-ibb (pt-instituto-superior-tecnico-ibb)
+
+- **pt-instituto-superior-tecnico-ibb-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-idmec (pt-instituto-superior-tecnico-idmec)
+
+- **pt-instituto-superior-tecnico-idmec-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-ipfn (pt-instituto-superior-tecnico-ipfn)
+
+- **pt-instituto-superior-tecnico-ipfn-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-iti (pt-instituto-superior-tecnico-iti)
+
+- **pt-instituto-superior-tecnico-iti-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-sve (pt-instituto-superior-tecnico-sve)
+
+- **pt-instituto-superior-tecnico-sve-diplomski** — 0 ponudjenih opcija
+
+## pt-instituto-superior-tecnico-welcome (pt-instituto-superior-tecnico-welcome)
+
+- **pt-instituto-superior-tecnico-welcome-diplomski** — 0 ponudjenih opcija
+
+## pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve (pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve)
+
+- **pt-isla-instituto-politecnico-de-gestao-e-tecnologia-sve-diplomski** — 0 ponudjenih opcija
+
+## pt-isla-sve (pt-isla-sve)
+
+- **pt-isla-sve-diplomski** — 0 ponudjenih opcija
+
+## pt-u-porto-fba (pt-u-porto-fba)
+
+- **pt-u-porto-fba-diplomski** — 0 ponudjenih opcija
+
+## pt-universidade-aberta-sve (pt-universidade-aberta-sve)
+
+- **pt-universidade-aberta-sve-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-aberta-sve-doktorski** — 0 ponudjenih opcija
+
+## pt-universidade-de-lisboa-faculdade-de-medicina-715acd (pt-universidade-de-lisboa-faculdade-de-medicina-715acd)
+
+- **pt-universidade-de-lisboa-faculdade-de-medicina-715acd-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-de-lisboa-faculdade-de-medicina-715acd-doktorski** — 0 ponudjenih opcija
+
+## pt-universidade-do-minho-eng (pt-universidade-do-minho-eng)
+
+- **pt-universidade-do-minho-eng-diplomski** — 0 ponudjenih opcija
+
+## pt-universidade-do-minho-psi (pt-universidade-do-minho-psi)
+
+- **pt-universidade-do-minho-psi-diplomski** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-cead (pt-universidade-lusofona-cead)
+
+- **pt-universidade-lusofona-cead-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-cead-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-cead-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-dcc (pt-universidade-lusofona-dcc)
+
+- **pt-universidade-lusofona-dcc-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-dcc-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-dcc-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-direito (pt-universidade-lusofona-direito)
+
+- **pt-universidade-lusofona-direito-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-direito-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-direito-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-eceo (pt-universidade-lusofona-eceo)
+
+- **pt-universidade-lusofona-eceo-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-eceo-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-eceo-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-ects (pt-universidade-lusofona-ects)
+
+- **pt-universidade-lusofona-ects-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-ects-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-ects-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-epcv (pt-universidade-lusofona-epcv)
+
+- **pt-universidade-lusofona-epcv-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-epcv-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-epcv-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-escolaverao (pt-universidade-lusofona-escolaverao)
+
+- **pt-universidade-lusofona-escolaverao-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-escolaverao-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-escolaverao-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-fe (pt-universidade-lusofona-fe)
+
+- **pt-universidade-lusofona-fe-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-fe-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-fe-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-fefd (pt-universidade-lusofona-fefd)
+
+- **pt-universidade-lusofona-fefd-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-fefd-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-fefd-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-fmv (pt-universidade-lusofona-fmv)
+
+- **pt-universidade-lusofona-fmv-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-fmv-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-fmv-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-lusoglobe (pt-universidade-lusofona-lusoglobe)
+
+- **pt-universidade-lusofona-lusoglobe-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-lusoglobe-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-lusoglobe-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-lusofona-sve (pt-universidade-lusofona-sve)
+
+- **pt-universidade-lusofona-sve-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-sve-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-lusofona-sve-zavrsni** — 0 ponudjenih opcija
+
+## pt-universidade-portucalense-sve (pt-universidade-portucalense-sve)
+
+- **pt-universidade-portucalense-sve-diplomski** — 0 ponudjenih opcija
+- **pt-universidade-portucalense-sve-doktorski** — 0 ponudjenih opcija
+- **pt-universidade-portucalense-sve-zavrsni** — 0 ponudjenih opcija
 
 ## rs-aass-sve (rs-aass-sve)
 
