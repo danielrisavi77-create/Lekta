@@ -1,15 +1,24 @@
 /**
  * Pojmovi za trazenje pravila pisanja, neovisni o zemlji. Tekst se prvo svede na mala slova latinice bez
  * dijakritike, pa "Упутство за мастер рад" i "Uputstvo za master rad" pogadjaju isti uzorak.
- * Nova zemlja dodaje svoj jezik ovdje, bez promjene pretrazivanja.
+ * Rijeci dijele oba crawlera (scripts/svijet-crawler/rjecnik.json), pa nova zemlja dodaje svoj
+ * jezik ondje. Uzorci u `JEZICI` samo ga dopunjuju za jezike koje pretrazuje i `pretrazi.mjs`.
  */
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const RJECNIK = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '../../scripts/svijet-crawler/rjecnik.json'), 'utf8'));
+/** Bosanski i crnogorski nemaju svoj popis: pokrivaju ih srpske i hrvatske rijeci. */
+const SRODNI = { bs: ['sr', 'hr'], cnr: ['sr', 'hr'] };
+
 export const CIRILICA = {
   а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', ђ: 'd', ѓ: 'g', е: 'e', ж: 'z', з: 'z', ѕ: 'dz', и: 'i', ј: 'j', к: 'k', ќ: 'k', л: 'l',
   љ: 'lj', м: 'm', н: 'n', њ: 'nj', о: 'o', п: 'p', р: 'r', с: 's', т: 't', ћ: 'c', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'c', џ: 'dz', ш: 's',
 };
 
 export const svedi = (tekst) => String(tekst ?? '').toLowerCase().replace(/[\u0400-\u04ff]/g, (z) => CIRILICA[z] ?? z)
-  .replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-_/+%.]+/g, ' ').replace(/\s+/g, ' ').trim();
+  .replace(/đ/g, 'd').replace(/ł/g, 'l').replace(/ı/g, 'i').replace(/ø/g, 'o').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-_/+%.]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 /** `rad` = vrsta rada, `pravilo` = vrsta dokumenta. Kratice jezika su ISO 639-1; `cnr` je crnogorski. */
 export const JEZICI = {
@@ -41,11 +50,16 @@ export const SASTAVNICA = /(?:^|[^a-z])(?:fakultet|akademij|visok\w* (?:poslovn|
 /** Stranica s popisom sastavnica. */
 export const POPIS = /fakultet|sastavnic|clanic|organizacijsk|organizaci|o univerzitet|o sveucilist|akademij|facult|schools|departments|institute|einrichtung|struktur|faculdade|facultad|wydzial/;
 
+/** Rijeci zajednickog rjecnika kao uzorak; razmak na kraju znaci cijelu rijec. */
+const uPravilo = (rijeci) => rijeci.map((r) => svedi(r).replace(/[.*?^$()[\]{}|\\]/g, '\\$&') + (r.endsWith(' ') ? '\\b' : ''));
+export const uzorakRijeci = (rijeci) => new RegExp(`\\b(?:${uPravilo(rijeci).join('|')})`);
+const zajednicke = (jezik, kljuc) => uPravilo((SRODNI[jezik] ?? [jezik]).flatMap((j) => RJECNIK[j]?.[kljuc] ?? []));
+
 export function sastaviPojmove(jezici) {
-  const nepoznat = jezici.find((j) => !JEZICI[j]);
+  const nepoznat = jezici.find((j) => !JEZICI[j] && !RJECNIK[j]);
   if (nepoznat) throw new Error(`nema pojmova za jezik "${nepoznat}"`);
-  const spoji = (kljuc) => new RegExp(`\\b(?:${[...new Set(jezici.flatMap((j) => JEZICI[j][kljuc].split(/\|(?![^(]*\))/)))].join('|')})`);
-  return { rad: spoji('rad'), pravilo: spoji('pravilo') };
+  const spoji = (kljuc, zajednicki) => new RegExp(`\\b(?:${[...new Set(jezici.flatMap((j) => [...(JEZICI[j]?.[kljuc].split(/\|(?![^(]*\))/) ?? []), ...zajednicke(j, zajednicki)]))].join('|')})`);
+  return { rad: spoji('rad', 'rad'), pravilo: spoji('pravilo', 'uputa') };
 }
 
 /** Sam rad, a ne razina studija: "diplomski rad" da, "diplomski studij" ne. */

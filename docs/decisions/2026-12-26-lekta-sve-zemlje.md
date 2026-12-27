@@ -6,11 +6,23 @@ Odluka vlasnika, 26. 12. 2026.: Lekta se gradi tako da u njoj moze biti bilo koj
 
 1. `discovery/svijet/ustanove.mjs <zemlja> <jezik>` uzima ustanove iz ROR-a (otvoreni svjetski registar, CC0, bez kljuca), a njihove sastavnice sa stranica samih ustanova.
 2. `discovery/svijet/pretrazi.mjs <zemlja>` u svakoj sastavnici trazi dokumente s pravilima pisanja: izbornik, karta weba, trazilica stranice i knjiznica datoteka. Stranicu koju slaze JavaScript otvara preglednikom.
-3. `discovery/svijet/pravila.mjs <zemlja>` cita nadjene dokumente (sken cita `tesseract` rjecnikom jezika ustanove) i izvlaci font, velicinu, prored i margine glavnog teksta, svaku vrijednost s doslovnim citatom i stranicom.
-4. `discovery/svijet/usporedi.mjs <mapa>` usporedjuje novi krug s prethodnim. Posao `svijet.yml` svake srijede provjerava poznate dokumente, a prvi tjedan u mjesecu pretrazuje i cijele stranice. Nacrt PR-a otvara samo kad se pravilnik promijenio, pojavio ili nestao.
-5. `discovery/svijet/izmjeri.mjs <zemlja>` usporedjuje nalaz s dokumentima koji su nadjeni neovisno, pa se vidi koliko pretrazivac propusta.
+3. Brzi crawler (`scripts/svijet-crawler`) obidje iste sastavnice u jednom krugu, a `discovery/svijet/spoji.mjs <krug> <zemlja>` ponovno cita njegove kandidate i u nalaze prenosi samo one koji propisuju oblikovanje. Nova zemlja ide samo tim putem.
+4. `discovery/svijet/pravila.mjs <zemlja>` cita nadjene dokumente (sken cita `tesseract` rjecnikom jezika ustanove) i izvlaci font, velicinu, prored i margine glavnog teksta, svaku vrijednost s doslovnim citatom i stranicom.
+5. `discovery/svijet/usporedi.mjs <mapa>` usporedjuje novi krug s prethodnim. Posao `svijet.yml` svake srijede provjerava poznate dokumente, a prvi tjedan u mjesecu pretrazuje i cijele stranice. Nacrt PR-a otvara samo kad se pravilnik promijenio, pojavio ili nestao.
+6. `discovery/svijet/izmjeri.mjs <zemlja>` usporedjuje nalaz s dokumentima koji su nadjeni neovisno, pa se vidi koliko pretrazivac propusta.
 
-Nema poziva modela ni placene usluge. Nova zemlja trazi popis ustanova i, ako jezik jos nije podrzan, rijeci u `pojmovi.mjs`. Dohvat je isti kao u tjednom pregledu izvora: postuje `robots.txt`, razmak i granice.
+Nema poziva modela ni placene usluge. Nova zemlja trazi popis ustanova i, ako jezik jos nije podrzan, rijeci u `scripts/svijet-crawler/rjecnik.json` i `oblik.json`, koje citaju oba crawlera. Dohvat je isti kao u tjednom pregledu izvora: postuje `robots.txt`, razmak i granice.
+
+## Usporedba crawlera, 26. 12. 2026.
+
+Iste sastavnice, prije povezivanja. "S pravilima" je broj sastavnica za koje crawler ima dokument s pravilima.
+
+| | Sporiji | Brzi | Oba | Zajedno |
+| --- | --- | --- | --- | --- |
+| BiH (191) | 48 | 41 | 21 | 68 |
+| Slovenija (122) | 20 | 39 | 12 | 47 |
+
+Na neovisnom mjerilu (`discovery/svijet-provjera`) isti dokument nadje sporiji 8 od 18 u BiH i 0 od 10 u Sloveniji, a brzi 7 i 2. Nijedan nije dovoljan sam, a zajedno pokrivaju znatno vise; zato rade nad istim popisom i istim rjecnikom.
 
 ## Granice
 

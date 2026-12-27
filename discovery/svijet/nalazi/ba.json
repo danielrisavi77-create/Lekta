@@ -293,9 +293,24 @@
      "oblik": [],
      "godine": [],
      "sha256": "3f1f8ad008cc020114e83a8d8d604102417b9af786c6a2f5be0071d7cd9864ea"
+    },
+    {
+     "url": "https://fasto.unsa.ba/wp-content/uploads/2014/10/Pravila_izrade_master_rada.pdf",
+     "naslov": "Pravila_izrade_master_rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "851e4ff1bb54c0f31ff8192050fde51f6c5c49b3ebdc5003e8bbf245e401b098"
     }
    ],
-   "stanje": "dokument bez pravila oblikovanja"
+   "stanje": "pravila"
   },
   {
    "id": "ba-unsa-fkn",
@@ -1240,6 +1255,36 @@
      "oblik": [],
      "godine": [],
      "sha256": "deba5052e464486b46c184e7a5d2524076eaea0dede9faf41141911e4ddbf32c"
+    },
+    {
+     "url": "https://aptf.sum.ba/images/preuzimanje/zavrsni/Obr_BS_1_naputak_za_zavrni_rad.doc",
+     "naslov": "Naputak za završni rad",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8b5861631dd87ff69488b80f70e6a8e5cb7e9b12251fb8366e4fb4b29c3747ca"
+    },
+    {
+     "url": "https://aptf.sum.ba/images/preuzimanje/diplomski/Obr_MSc_1_naputak_za_diplomski_rad.doc",
+     "naslov": "Naputak za diplomski rad",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d4b5b9ee31ba55b70df220ca5fd2acd370ae3a7d3a15960550578789c0962dbb"
     }
    ],
    "stanje": "pravila"
@@ -1431,6 +1476,50 @@
      ],
      "godine": [],
      "sha256": "8c49bc9b38ca29902e7e307d0438d05904e10aea89094c48faf9ff40ff63b008"
+    },
+    {
+     "url": "https://arhiva.ff.sum.ba/sites/default/files/slike-staticke-stranice/Upute%20za%20izradu%20Zavrsnog%20rada%2C%20Studij%20psihologije.pdf",
+     "naslov": "Upute za izradu Završnog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "5dd993192a4c518427bd2a17d09785bcee22a3c2f387ef3f2762852048070aa6"
+    },
+    {
+     "url": "https://arhiva.ff.sum.ba/sites/default/files/slike-staticke-stranice/Upute%20za%20izradu%20Diplomskog%20rada%2C%20Studij%20psihologije.pdf",
+     "naslov": "Upute za izradu Diplomskog rada",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e48cc4f47307f9c884a629eb476cc09ac7c00e80b01371b4c4f6df693050a53c"
+    },
+    {
+     "url": "https://arhiva.ff.sum.ba/sites/default/files/dokumenti-obrasci/Upute%20za%20izradu%20i%20oblikovanje%20doktorske%20disertacije.pdf",
+     "naslov": "Upute za izradu i oblikovanje doktorske disertacije",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "8b89646179bf9c0adaf860b065df9fb4888aa895b437adf75f591e321455c8bd"
     }
    ],
    "stanje": "pravila"
@@ -1614,6 +1703,21 @@
      "godine": [],
      "sha256": "92c908c93115de65dca751d1b0c50b71ae467d47a9c1ed586832431619866665",
      "sken": true
+    },
+    {
+     "url": "https://fzs.sum.ba/wp-content/uploads/2023/04/Upute-za-oblikovanje-doktorske-disertacije.pdf",
+     "naslov": "Upute za oblikovanje doktorske disertacije",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "439a5df24444d95ea6d35d8a4c7eb3677d2af7cdcde66576390f667d04c3a446"
     }
    ],
    "stanje": "pravila"
@@ -2004,8 +2108,24 @@
    "web": "https://mf.unibl.org/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://mf.unibl.org/wp-content/uploads/documents/Dokumenti/Uputstvo%20za%20pisanje%20zavrsnog%20rada%20MF%202018.docx",
+     "naslov": "Упутство за писање завршног рада МФ 2018",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "bd9b8d11a5deb30eb6551fadfa0ade91be06f2d9bdcc626a53c475b3a1321df2"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "ba-unibl-pf",
@@ -3595,8 +3715,24 @@
    "web": "https://fit.ba/",
    "stranica": 17,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://fit.ba/content/f6fe1f8a-fb3e-4252-90ee-351fbccd1568",
+     "naslov": "Pravila studiranja",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1bcd4d3c31bdc83b74f4209add1e09c9fbcfda62545e17838e76e8d0b4cf8651"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "ba-univerzitet-dzemal-bijedic-u-mostaru-sve",
@@ -4018,6 +4154,21 @@
      ],
      "godine": [],
      "sha256": "0e61e4d852e886b788c9e10d624cb53c4ebd0271a5ff89eed9cfb1666764a85f"
+    },
+    {
+     "url": "https://akademski-pregled.ubn.rs.ba/index.php/ap/libraryFiles/downloadPublic/1",
+     "naslov": "Uputstvo za tehničku pripremu rada Uputstvo i šablon za tehničku pripremu rada",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "ca8378959a220802daa36c08c4fd4b87d3833954d3de5f60898ead458d42d41d"
     }
    ],
    "stanje": "pravila"
@@ -4123,8 +4274,183 @@
    "web": "https://www.ius.edu.ba/en",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_psy_2025.docx",
+     "naslov": "PHD Thesis Template PSY 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "76145bf6169b532655e6bcd8f879e29f5ee4a9d927ff6759e1dc473667319d0b"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/phd_thesis_template_cse_2025.docx",
+     "naslov": "PHD Thesis Template CSE 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d93c5ee8793fa97fae530b903c0de746621b8ce81a16a16086ae2f3862fe89be"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_se_2025.docx",
+     "naslov": "MSc Project and Thesis Template SE 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e740e686e69bb82eda9213cbbd716ec40fcf6f02fde4c1095e3a7d3d6def87d8"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/msc_project_and_thesis_template_cse_2025.docx",
+     "naslov": "MSc Project and Thesis Template CSE 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "15ab31219a6d443bbd9a1a2f85f93ceac4962140a5f9c60dd4f3f85cdad5953c"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/me_phd_thesis_template_2025_17032025.docx",
+     "naslov": "ME_PHD Thesis Template 2025_17032025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e38dca05d3a00dcf8dd19867b4ea488dba33416a354db423d9175684f0c8265e"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/me_msc_project_and_thesis_template_2025.docx",
+     "naslov": "ME_MSc Project and Thesis Template 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4e8d6cfb4e6dec9252bc04130c5e6428c5f51d9b3eaba0ce8fa44dfb470ef773"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/ma_project_and_thesis_template_psy_2025.docx",
+     "naslov": "MA Project and Thesis Template PSY 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "99d2d38e991051ac1cfd1c3dc19695a4c4f8c4a6f242ee0d63d1be97b6d8f243"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/gbe_phd_dissertation_template_2025.docx",
+     "naslov": "GBE PhD Dissertation Template 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "84051d15af386f67c5f6ab0ba6dd1a8f7d9abba323c248cb41b19d948df72b12"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/gbe_msc_project_and_thesis_template_2025.docx",
+     "naslov": "GBE MSc Project and Thesis Template 2025",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "50afe6899d7fb13cab9978dd304fadfd276c997440f37e085ef2c08085e42171"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/elit_ma_thesis_template.docx",
+     "naslov": "ELIT MA Thesis Template",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "0a45b71eb6be7748efadbb4e8e75bef8231f4d41477a8794b61b9f74b99ef458"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/eee_phd_thesis_template_manual.docx",
+     "naslov": "EEE_PhD Thesis__Template_Manual",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "670e2a9ee3b0f2817d83e3ea6facdfde6782e1042f95fdc690f69e9aef995706"
+    },
+    {
+     "url": "https://graduateoffice.ius.edu.ba/sites/default/files/docs/eee_master_thesis_template_manual.docx",
+     "naslov": "EEE_Master Thesis__Template_Manual",
+     "format": "word",
+     "oblik": [
+      "font",
+      "velicina",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "e9bd7793d6aeb952b562bfb0e833d4b6ed93c5cf20eaed732f3dd1ec32bf805a"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-aide",
@@ -4370,8 +4696,24 @@
    "web": "https://med.ius.edu.ba/",
    "stranica": 1,
    "zapreka": "stranica se slaže tek u pregledniku",
-   "dokumenti": [],
-   "stanje": "nedostupno"
+   "dokumenti": [
+    {
+     "url": "https://med.ius.edu.ba/sites/default/files/docs/4.-fba-comprehensive-manual-for-projects-theses-and-dissertations.pdf",
+     "naslov": "1 - Comprehensive Manual for Projects, Thesis, and Dissertation",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "001777697fbb5da6443240144a43e7a20b4dc141e190c874da052b1f92a1faae"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "ba-internacionalni-univerzitet-u-sarajevu-psir",
@@ -4457,8 +4799,24 @@
    "web": "https://ipi-akademija.ba/",
    "stranica": 24,
    "zapreka": null,
-   "dokumenti": [],
-   "stanje": "ništa"
+   "dokumenti": [
+    {
+     "url": "https://ipi-akademija.ba/file/pravilnik-zavrsni-rad-precisceni-tekst/24",
+     "naslov": "Pravilnik o završnom radu i završnom ispitu Preuzmi datoteku PRAVILNIK ZAVRSNI RAD (prečišćeni tekst)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "060d122534ea6b5fe1836164fd14d41bb479ec235aeaa9e149cc6f9b02a9de7c"
+    }
+   ],
+   "stanje": "pravila"
   },
   {
    "id": "ba-americki-univerzitet-u-bosni-i-hercegovini-sve",
