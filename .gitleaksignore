@@ -104,7 +104,3 @@ ad1bb23ea886eb16e476bbe4a81503fe8b52eb86:tests/repair-local-release-gate.test.ts
 2bd1d33a0c033b6a910d6b2e5ed279bfed3d165e:tests/fixtures/generated-pages-golden.json:generic-api-key:62
 2bd1d33a0c033b6a910d6b2e5ed279bfed3d165e:tests/fixtures/generated-pages-golden.json:generic-api-key:108
 2bd1d33a0c033b6a910d6b2e5ed279bfed3d165e:tests/fixtures/generated-pages-golden.json:generic-api-key:133
-
-# 2026-12-27: izmisljeni niz u negativnoj kontroli iznimke za polje `zapis` (tests/security-gitleaks-allowlist.test.ts).
-# Nikad nije bio kljuc; test ga sada sastavlja iz dijelova, a ovaj commit ostaje u povijesti.
-c2545c0fdfe897a13163630effeb650260d7d9a3:tests/security-gitleaks-allowlist.test.ts:generic-api-key:62
