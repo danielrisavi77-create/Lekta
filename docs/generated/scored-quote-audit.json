@@ -327,7 +327,7 @@
       "ruleId": "kifst-diplomski--line-spacing-2026",
       "checkId": "line-spacing",
       "sourceId": "kifst-upute-strucna-tema-2026",
-      "snapshot": "data/sources/kifst/kifst-upute-strucna-tema-2026.txt",
+      "snapshot": "data/sources/kifst/kifst-upute-strucna-tema-2026.docx",
       "quote": "Oblikovanje teksta - koristiti prored 1,5",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"
@@ -349,7 +349,7 @@
       "ruleId": "kifst-zavrsni--line-spacing",
       "checkId": "line-spacing",
       "sourceId": "kifst-upute-strucna-tema-2026",
-      "snapshot": "data/sources/kifst/kifst-upute-strucna-tema-2026.txt",
+      "snapshot": "data/sources/kifst/kifst-upute-strucna-tema-2026.docx",
       "quote": "Oblikovanje teksta - koristiti prored 1,5",
       "problems": [
         "citat odsjecen, recenica se nastavlja: Font- tekst : Times New Roman 12 pt Font – naslovi: Times New Roman 14pt BOLD Font – podnaslovi: Times New Rom"
