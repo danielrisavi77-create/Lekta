@@ -21,7 +21,13 @@ async fn main() -> std::io::Result<()> {
     std::fs::create_dir_all(izlaz)?;
     let mut ustanove = udruzi(citaj(Path::new(&opcija("--sjeme").expect("--sjeme"))));
     let (mut staro, mut krug) = (HashMap::<String, Vec<Zapis>>::new(), 1);
-    if let Some(s) = opcija("--stanje") { let z = citaj::<Zapis>(&Path::new(&s).join("stranice.jsonl")); krug = z.iter().map(|z| z.krug + 1).max().unwrap_or(1); staro = preuzmi(z, &ustanove); }
+    if let Some(s) = opcija("--stanje") { 
+        let mut z = citaj::<Zapis>(&Path::new(&s).join("stranice.jsonl"));
+        krug = z.iter().map(|z| z.krug + 1).max().unwrap_or(1);
+        let prije = std::fs::read(Path::new(&s).join("sazetak.json")).ok().and_then(|b| serde_json::from_slice::<serde_json::Value>(&b).ok());
+        if prije.is_none_or(|x| x["rjecnik"] != Rjecnik::otisak()) { z.iter_mut().for_each(|z| z.zastari(krug)) }
+        staro = preuzmi(z, &ustanove);
+    }
     // Webovi koji odmaraju ne dobivaju nijedan zahtjev; `--odmah` preskace odmor procitanih, ali ne i onih koji su robota odbili.
     let (sada, odmah) = (std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs()), a.iter().any(|x| x == "--odmah"));
     let odmori: Arc<HashMap<String, Odmor>> = Arc::new(opcija("--stanje").map(|s| citaj::<Odmor>(&Path::new(&s).join("odmor.jsonl"))).unwrap_or_default().into_iter().map(|o| (o.id.clone(), o)).collect());
@@ -83,7 +89,7 @@ async fn main() -> std::io::Result<()> {
     let (nadjeno, mozda) = (razlicitih(&nalazi, Presuda::Upute), razlicitih(&nalazi, Presuda::Mozda));
     let (b, s) = (&o.mreza.broj, t.elapsed().as_secs_f64());
     let z = b.zahtjeva.load(Relaxed);
-    let sazetak = serde_json::json!({ "krug": krug, "ustanova": n, "spojeno": spojeno, "dostupno": dostupno, "sUputama": s_uputama, "uputa": nadjeno, "mozda": mozda, "odmara": sami().filter(|r| r.odmara).count(), "dovrseno": sami().filter(|r| r.dovrseno).count(), "sekundi": s, "zahtjeva": z, "zahtjevaUSekundi": z as f64 / s, "najviseOdjednom": b.najvise.load(Relaxed), "megabajta": b.bajtova.load(Relaxed) / 1_000_000, "iscrtano": o.preglednik.as_ref().map_or(0, |p| p.iscrtano.load(Relaxed)), "nepromijenjeno": b.nepromijenjeno.load(Relaxed), "kvarova": b.gresaka.load(Relaxed), "krivulja": krivulja });
+    let sazetak = serde_json::json!({ "krug": krug, "rjecnik": Rjecnik::otisak(), "ustanova": n, "spojeno": spojeno, "dostupno": dostupno, "sUputama": s_uputama, "uputa": nadjeno, "mozda": mozda, "odmara": sami().filter(|r| r.odmara).count(), "dovrseno": sami().filter(|r| r.dovrseno).count(), "sekundi": s, "zahtjeva": z, "zahtjevaUSekundi": z as f64 / s, "najviseOdjednom": b.najvise.load(Relaxed), "megabajta": b.bajtova.load(Relaxed) / 1_000_000, "iscrtano": o.preglednik.as_ref().map_or(0, |p| p.iscrtano.load(Relaxed)), "nepromijenjeno": b.nepromijenjeno.load(Relaxed), "kvarova": b.gresaka.load(Relaxed), "krivulja": krivulja });
     std::fs::write(izlaz.join("sazetak.json"), serde_json::to_string_pretty(&sazetak)?)?;
     stranice.flush()?; webovi.flush()?; upute.flush()?; odmor.flush()?;
     println!("{sazetak}");

@@ -73,6 +73,9 @@ zahtjeva. Uputa pripada fakultetu pod cijom putanjom stoji ili s cijih stranica 
 sveucilistu. Poddomenu koja ima svoj redak u sjemenu sveuciliste ne cita ponovno. Kad ustanova u sjemenu promijeni
 oznaku, pamcenje prelazi onome na cijem je webu.
 
+Zapamcena stranica cuva samo poveznice koje je tadasnji rjecnik priznao. Kad se `rjecnik.json` promijeni (`rjecnik` u
+`sazetak.json`), prvi iduci krug cita stranice iznova, pa nova rijec vrijedi i na webu koji se nije mijenjao.
+
 Raspored (`src/raspored.rs`, `odmor.jsonl`): web procitan do kraja opet je na redu za 6 dana, a onaj koji robota odbije
 (403, 429, provjera posjetitelja) nakon 3, pa 6, 12 i 24 dana. Dok odmara ne dobiva nijedan zahtjev, a prijasnji nalazi
 ostaju. `--odmah` (u workflowu `odmah`) preskace odmor procitanih webova, nikad onih koji su odbili.
