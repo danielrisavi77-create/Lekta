@@ -8,7 +8,7 @@ import { test } from 'vitest';
 import { signali } from './dohvat.mjs';
 import { zapis } from './pregledano.mjs';
 import { uzorak } from './uzorak.mjs';
-import { mjerila, izdanja, domena, usporedi } from './usporedi.mjs';
+import { mjerila, nalaziKruga, izdanja, domena, usporedi } from './usporedi.mjs';
 
 const u = (ime) => ({ url: `https://${ime}`, oblikovanje: true });
 const mjerilo = [{
@@ -122,4 +122,21 @@ test('svaka zemlja mjeri istih 15 ustanova koje bira sjeme iz neovisnog okvira',
     assert.equal(id(fakulteti).size, 15, zemlja);
     assert.deepEqual(id(fakulteti), id(odabrani), zemlja);
   }
+});
+
+test('jedan i dva kruga jednako vrednuju vanjske poveznice i potvrdene skenove', () => {
+  const mapa = mkdtempSync(join(tmpdir(), 'nalazi-'));
+  try {
+    const svi = ['upute', 'mozda', 'vanjsko', 'sken', 'sken', 'sken'].map((presuda, i) =>
+      ({ url: 'https://a.hr/' + i, presuda, sha: i === 5 ? undefined : 'abc' + i }));
+    const zapisi = (ime, redci) => writeFileSync(join(mapa, ime + '.jsonl'), redci.map((x) => JSON.stringify(x)).join('\n'));
+    zapisi('upute', svi);
+    zapisi('vazece', svi);
+    assert.deepEqual(nalaziKruga(mapa, false), svi.slice(0, 2));
+    assert.throws(() => nalaziKruga(mapa), /ocr.jsonl/);
+    zapisi('ocr', [{ sha256: 'abc3ff', presuda: 'upute' }, { sha256: 'abc4ff', presuda: 'ne' }]);
+    for (const obvezan of [false, true]) assert.deepEqual(nalaziKruga(mapa, obvezan), [svi[0], svi[1], svi[3]]);
+    zapisi('vazece', []);
+    assert.deepEqual(nalaziKruga(mapa, false), []);
+  } finally { rmSync(mapa, { recursive: true, force: true }); }
 });

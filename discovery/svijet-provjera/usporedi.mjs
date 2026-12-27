@@ -18,6 +18,19 @@ export function izdanja(mapa) {
   return vazece(sve, inacice(sve).redci);
 }
 
+// Sken i vanjska poveznica sami ne dokazuju citanje. OCR mora potvrditi isti sadrzaj.
+export function potvrdeniNalazi(upute, ocr) {
+  const pozitivno = (x) => x.presuda === 'upute' || x.presuda === 'mozda';
+  const procitano = ocr.filter(pozitivno);
+  return upute.filter((x) => pozitivno(x) ||
+    (x.presuda === 'sken' && x.sha && procitano.some((z) => z.sha256?.startsWith(x.sha))));
+}
+
+export function nalaziKruga(mapa, obvezanOcr = true) {
+  const put = join(mapa, 'ocr.jsonl');
+  return potvrdeniNalazi(izdanja(mapa), obvezanOcr || existsSync(put) ? jsonl(put) : []);
+}
+
 /** Sveucilisne poddomene dijele registriranu domenu, kao i u crawleru. */
 export function domena(url) {
   let host;
@@ -127,6 +140,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     if (!existsSync(put)) throw new Error(`nema ${put}`);
     return jsonl(put);
   };
-  const podaci = { upute: izdanja(krug), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme), pregledano: existsSync(join(krug, 'pregledano.jsonl')) ? ulaz('pregledano.jsonl') : [] };
+  const podaci = { upute: nalaziKruga(krug, false), webovi: ulaz('webovi.jsonl'), stranice: existsSync(join(krug, 'stranice.jsonl')) ? ulaz('stranice.jsonl') : [], sjeme: jsonl(sjeme), pregledano: existsSync(join(krug, 'pregledano.jsonl')) ? ulaz('pregledano.jsonl') : [] };
   console.log(ispisi(usporedi([...mjerila(), ...dodatnoBa()], podaci), opcija === '--propusti'));
 }

@@ -3,7 +3,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { jsonl } from './uzorak.mjs';
-import { izdanja, mjerila, usporedi } from './usporedi.mjs';
+import { nalaziKruga, mjerila, usporedi } from './usporedi.mjs';
+export { potvrdeniNalazi as nalazi } from './usporedi.mjs';
 
 export function izmjeri(mjerilo, podaci) {
   const { zemlja } = mjerilo;
@@ -21,21 +22,13 @@ export function lazni(nalazi, ocjene) {
   return new Set(nalazi.map((x) => x.sha).filter((sha) => negativni.has(sha))).size;
 }
 
-// Sken i vanjska poveznica sami ne dokazuju citanje. OCR mora potvrditi isti sadrzaj.
-export function nalazi(upute, ocr) {
-  const pozitivno = (x) => x.presuda === 'upute' || x.presuda === 'mozda';
-  const procitano = ocr.filter(pozitivno);
-  return upute.filter((x) => pozitivno(x) ||
-    (x.presuda === 'sken' && x.sha && procitano.some((z) => z.sha256?.startsWith(x.sha))));
-}
-
 function ucitaj(mjerilo, mapa) {
   const put = join(mapa, 'svijet-krug-' + mjerilo.zemlja);
   const izlaz = (ime) => jsonl(join(put, 'izlaz', ime + '.jsonl'));
   const adresa = new URL('./tocnost/', import.meta.url);
   const ocjene = readdirSync(adresa).filter((ime) => ime.split(/[.-]/)[0] === mjerilo.zemlja.toLowerCase() && ime.endsWith('.json'))
     .flatMap((ime) => JSON.parse(readFileSync(new URL(ime, adresa), 'utf8')).nalazi);
-  const upute = nalazi(izdanja(join(put, 'izlaz')), izlaz('ocr'));
+  const upute = nalaziKruga(join(put, 'izlaz'));
   const rezultat = izmjeri(mjerilo, {
     sjeme: jsonl(join(put, 'sjeme.jsonl')), webovi: izlaz('webovi'), upute,
     pregledano: izlaz('pregledano'), stranice: [],
