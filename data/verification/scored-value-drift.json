@@ -3,7 +3,6 @@
   "kanarinac": "LEKTA-KANARINAC-PROPRIETARY-DATA-43381f0d95ad",
   "schemaVersion": 1,
   "counts": {
-    "unapplied": 6,
     "citation:not-applied": 10,
     "citation:non-canonical-token": 2,
     "citation:pending": 63,
@@ -11,74 +10,7 @@
     "profilesDemoted": 0
   },
   "demotedByProfile": {},
-  "findings": [
-    {
-      "profileId": "alu-zavrsni",
-      "ruleId": "alu-zavrsni--font",
-      "checkId": "font",
-      "sourceId": "alu-pravilnik-zavrsni-2026",
-      "sourcePage": "Prilog, str. 8",
-      "kind": "unapplied",
-      "claimValue": [
-        "Times New Roman"
-      ]
-    },
-    {
-      "profileId": "alu-zavrsni",
-      "ruleId": "alu-zavrsni--font-size",
-      "checkId": "font-size",
-      "sourceId": "alu-pravilnik-zavrsni-2026",
-      "sourcePage": "Prilog, str. 8",
-      "kind": "unapplied",
-      "claimValue": [
-        12
-      ]
-    },
-    {
-      "profileId": "alu-zavrsni",
-      "ruleId": "alu-zavrsni--line-spacing",
-      "checkId": "line-spacing",
-      "sourceId": "alu-pravilnik-zavrsni-2026",
-      "sourcePage": "Prilog, str. 8",
-      "kind": "unapplied",
-      "claimValue": 1.5
-    },
-    {
-      "profileId": "alu-zavrsni",
-      "ruleId": "alu-zavrsni--margins",
-      "checkId": "margins",
-      "sourceId": "alu-pravilnik-zavrsni-2026",
-      "sourcePage": "Prilog, str. 8",
-      "kind": "unapplied",
-      "claimValue": {
-        "top": 2.5,
-        "right": 2.5,
-        "bottom": 2.5,
-        "left": 2.5,
-        "minimum": false
-      }
-    },
-    {
-      "profileId": "alu-zavrsni",
-      "ruleId": "alu-zavrsni--justify",
-      "checkId": "justify",
-      "sourceId": "alu-pravilnik-zavrsni-2026",
-      "sourcePage": "Prilog, str. 8",
-      "kind": "unapplied",
-      "claimValue": true
-    },
-    {
-      "profileId": "alu-zavrsni",
-      "ruleId": "alu-zavrsni--paper-size",
-      "checkId": "paper-size",
-      "sourceId": "alu-pravilnik-zavrsni-2026",
-      "sourcePage": "Prilog, str. 8",
-      "kind": "unapplied",
-      "claimValue": [
-        "A4"
-      ]
-    }
-  ],
+  "findings": [],
   "citationStyle": [
     {
       "profileId": "fhs-zavrsni",

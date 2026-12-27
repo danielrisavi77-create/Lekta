@@ -358,14 +358,7 @@
       "kind": "rule-shape-unusable",
       "scoredCheckIds": [
         "char-count",
-        "font",
-        "font-size",
-        "justify",
         "keyword-languages",
-        "keywords",
-        "line-spacing",
-        "margins",
-        "paper-size",
         "required-sections"
       ],
       "gates": []
@@ -455,7 +448,7 @@
     "rule-shape-unusable": 10,
     "total": 58
   },
-  "generatedAt": "2026-12-27T17:51:27.662Z",
-  "generatedFromCommit": "46735efdf6f1bf08c09269d9389f443d5b038b31",
+  "generatedAt": "2026-12-27T18:09:09.367Z",
+  "generatedFromCommit": "b2f42501a3190aa9774fd88113cfdaa4a9d39f9e",
   "generator": "npm run repair-gap"
 }

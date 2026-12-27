@@ -7,6 +7,6 @@ Upisuje se u `ruleEntry`. Tri razine izvora: `mechanical` (strojni uzorak), `age
 (recommendation/permission/condition) upisuje onaj tko je citat procitao, ne uzorak, pa je ovdje.
 
 Jedinica: 0. Grupirano po razlogu, jer razlog odredjuje kako se slucaj cita.
-Jos 1320 jedinica imalo je razlog za covjeka, ali su im sva pravila u medjuvremenu
+Jos 1319 jedinica imalo je razlog za covjeka, ali su im sva pravila u medjuvremenu
 upisana, pa ne cekaju nista; ostaju u `docs/generated/claim-modality-proposals.json`.
 

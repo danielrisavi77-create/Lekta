@@ -262,11 +262,11 @@
     },
     {
       "profileId": "alu-zavrsni",
-      "scoredMachineCheckable": 10,
-      "scoredTotal": 10,
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
       "machineCheckable": 10,
-      "advisory": 0,
-      "ratio": 1,
+      "advisory": 7,
+      "ratio": 0.3,
       "state": "scored",
       "lastVerified": "2026-12-27"
     },
@@ -29551,8 +29551,8 @@
       "lastVerified": "2026-12-24"
     }
   ],
-  "scoredMachineCheckable": 10276,
-  "scoredTotal": 10386,
+  "scoredMachineCheckable": 10269,
+  "scoredTotal": 10379,
   "scoredNonMachineCheckable": 110,
   "nonMachineCheckableByCheckId": {
     "citation-style": 71,
