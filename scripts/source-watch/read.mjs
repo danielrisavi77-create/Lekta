@@ -1,10 +1,13 @@
 /** Citanje preuzetih dokumenata (HTML, PDF, Word, ZIP) u obican tekst. Nista iz njih se ne izvrsava. */
 import { createRequire } from 'node:module';
+import { dirname, join, sep } from 'node:path';
 import { inflateRawSync } from 'node:zlib';
 import { extractText, getDocumentProxy } from 'unpdf';
 import { readHtml } from './html.mjs';
 import { fold, squash } from './text.mjs';
 
+// Japanski i kineski PDF cesto ne nosi tablicu znakova. unpdf je trazi na adresi file://, koju Node ne cita, pa bi tekst ostao prazan.
+const TABLICE_ZNAKOVA = join(dirname(createRequire(import.meta.url).resolve('pdfjs-dist/package.json')), 'cmaps') + sep;
 const MAX_HTML_BYTES = 4 * 1024 * 1024;
 
 export function documentFormat(url, contentType, bytes) {
@@ -73,7 +76,7 @@ export async function readDocument({ url, contentType = '', bytes }) {
   const empty = { title: '', links: [], tables: [] };
   if (format === 'html') return bytes.length > MAX_HTML_BYTES ? null : htmlDocument(decodeHtml(bytes, contentType));
   if (format === 'pdf') {
-    const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes)), { mergePages: false });
+    const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes), { cMapUrl: TABLICE_ZNAKOVA }), { mergePages: false });
     const joined = text.join('\n\n');
     return {
       ...empty, format, text: joined, scanned: joined.replace(/\s/g, '').length <= 200,

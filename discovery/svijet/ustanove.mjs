@@ -20,16 +20,21 @@ const [kod, jezik = 'en', ...opcije] = process.argv.slice(2);
 if (!/^[a-z]{2}$/.test(kod ?? '')) { console.error('navedi dvoslovni kod zemlje i jezik, npr. si sl'); process.exit(1); }
 const izlaz = new URL(`./ustanove/${kod}.json`, import.meta.url);
 const postoji = existsSync(izlaz);
-if (postoji && !opcije.includes('--prepisi') && !opcije.includes('--usporedi') && !opcije.includes('--dopuni')) { console.error(`ustanove/${kod}.json vec postoji; --usporedi, --dopuni ili --prepisi`); process.exit(1); }
+if (postoji && !opcije.includes('--prepisi') && !opcije.includes('--usporedi') && !opcije.includes('--dopuni') && !opcije.includes('--nedostupne')) { console.error(`ustanove/${kod}.json vec postoji; --usporedi, --dopuni ili --prepisi`); process.exit(1); }
 
+/** Velika zemlja (Indija ima oko 2400 ustanova) trazi vise istodobnih ustanova; svaka i dalje ceka svoj razmak. */
+const RADNIKA = Number(process.env.RADNIKA ?? 24);
 const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
-const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: 24, budgetMs: 3 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
+const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: RADNIKA, budgetMs: 6 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
 
 /** Registar cesto vodi na englesku podstranicu; pravilnici su na izvornoj naslovnici. */
-const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `${u.protocol}//${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
+const naslovnicaUstanove = (web) => { if (!web) return null; const u = new URL(web); return `https://${u.host.replace(/^(?:en|eng|english)\./, 'www.')}/`; };
 async function izRegistra() {
+  const prikaz = (o) => o.names.find((n) => n.types.includes('ror_display')).value;
   return (await ustanoveIzRegistra(kod.toUpperCase())).filter(mozeBitiVisoko).map((o) => ({
-    ror: o.id, naziv: (o.names.find((n) => n.lang === jezik) ?? o.names.find((n) => n.types.includes('ror_display'))).value,
+    // Naziv na japanskom ne daje oznaku od slova a-z, pa se ona ondje slaze iz engleskog naziva u registru.
+    slova: [(o.names.find((n) => jezik.split(',').includes(n.lang))?.value), prikaz(o)].find((n) => n && oznaka(n).length > 3) ?? new URL(o.links[0]?.value ?? 'https://x/').hostname,
+    ror: o.id, naziv: (o.names.find((n) => jezik.split(',').includes(n.lang)) ?? o.names.find((n) => n.types.includes('ror_display'))).value,
     web: naslovnicaUstanove(o.links.find((l) => l.type === 'website')?.value),
   })).sort((a, b) => a.ror.localeCompare(b.ror));
 }
@@ -46,6 +51,8 @@ const vaznost = (tekst, putanja) => {
   return POPIS.test(`${t} ${p}`) ? 2 : 0;
 };
 
+/** "Fakulteti i programi" je naslov izbornika; ime tada daje naslov same stranice. */
+const ZBIRNO = /^(?:fakulteti|faculties|programi|programs|programmes)\b/;
 /** Poveznica na fakultet u drugoj zemlji (partner, projekt) nije sastavnica. */
 const strana = (h) => { const tld = h.split('.').at(-1); return ['edu', 'gov', 'mil'].includes(tld) || tld.length === 2 && tld !== kod && !['eu', 'me', 'co', 'io'].includes(tld); };
 
@@ -61,7 +68,7 @@ async function sastavnice(u, reader, tudje) {
     let got = await fetcher.get(url);
     if (got.kind !== 'dohvaceno' && v === 99) {
       const w = new URL(url); const drugi = w.hostname.startsWith('www.') ? goli(w.hostname) : `www.${w.hostname}`;
-      for (const x of [url.replace(/^http:/, 'https:'), url.replace(w.hostname, drugi).replace(/^http:/, 'https:'), `https://${w.hostname}/`, `https://${drugi}/`]) if (got.kind !== 'dohvaceno') got = await fetcher.get(x);
+      for (const x of [url.replace(/^http:/, 'https:'), url.replace(w.hostname, drugi).replace(/^http:/, 'https:'), `https://${drugi}/`, `http://${w.hostname}/`, `http://${drugi}/`]) if (got.kind !== 'dohvaceno') { got = await fetcher.get(x); if (got.kind === 'dohvaceno') u.web = x; }
     }
     if (got.kind !== 'dohvaceno') { if (v === 99) zapreka = got.reason ?? got.kind; continue; }
     stranica += 1;
@@ -75,7 +82,7 @@ async function sastavnice(u, reader, tudje) {
       const x = new URL(cilj); const h = goli(x.hostname);
       if (h !== domacin) {
         // Na stranici jednog fakulteta njegova je adresa cesto ispisana kao gola poveznica, bez naziva.
-        const naziv = SASTAVNICA.test(svedi(text)) && text.length < 120 ? text.trim() : belongsTo(h, domaci) && !naslovnica.has(h) && ime ? ime : null;
+        const naziv = SASTAVNICA.test(svedi(text)) && !ZBIRNO.test(svedi(text)) && text.length < 120 ? text.trim() : belongsTo(h, domaci) && !naslovnica.has(h) && ime ? ime : null;
         if (v === 99) naslovnica.add(h);
         if (!belongsTo(h, domaci) && (strana(h) || belongsTo(h, [...tudje]))) continue;
         // Tudja domena vrijedi samo kad poveznica nosi ime sastavnice; poddomena sveucilista provjerava se naslovom.
@@ -89,7 +96,7 @@ async function sastavnice(u, reader, tudje) {
       if (w && !videno.has(pageKey(cilj)) && !/\.(?:pdf|docx?|jpe?g|png|xlsx?)$/i.test(x.pathname)) { videno.add(pageKey(cilj)); red.push({ url: cilj, v: w, ime: SASTAVNICA.test(svedi(text)) && text.length < 110 ? text.trim() : null }); }
     }
     // Fakultet bez vlastite domene zivi u mapi sveucilista ("/etf"); pretrazivac tada ostaje u toj mapi.
-    const put = new URL(got.url).pathname.split('/').filter(Boolean);
+    const put = new URL(got.url).pathname.split('/').filter((x, n) => x && !(n === 1 && /^[a-z]{2}$/.test(x)));
     if (ime && !vlastita && put.length === 1 && !/\.\w+$/.test(put[0]) && /^(?:\w+ ){0,4}(?:fakultet|fakulta|fakultesi|wydzial|faculdade)(?:$| )/.test(svedi(ime)) && svedi(ime).split(' ').length < 8 && !podstranice.some((x) => x.web === got.url || x.naziv === ime)) podstranice.push({ naziv: ime, web: got.url });
   }
   const potvrdene = podstranice.map(({ naziv, web }) => ({ id: `${u.id}-${oznaka(new URL(web).pathname)}`, naziv, web, podstranica: true }));
@@ -108,17 +115,21 @@ async function sastavnice(u, reader, tudje) {
   return { sastavnice: potvrdene.sort((a, b) => a.id.localeCompare(b.id)), zapreka };
 }
 
+const samoNedostupne = opcije.includes('--nedostupne');
+const poznate = samoNedostupne ? new Map(JSON.parse(readFileSync(izlaz, 'utf8')).ustanove.map((u) => [u.ror, u])) : new Map();
 const popis = (await izRegistra()).filter((u) => u.web);
 const domena = (u) => siteOf(new URL(u.web).hostname.replace(/^www\./, ''));
 const preglednik = createPreglednik();
 const citaci = Array.from({ length: 6 }, () => createReader());
 let i = 0; const gotovo = [];
-await Promise.all(Array.from({ length: 24 }, async (_, r) => {
+await Promise.all(Array.from({ length: RADNIKA }, async (_, r) => {
   while (i < popis.length) {
-    const mjesto = i++; const u = { ...popis[mjesto], id: `${kod}-${oznaka(popis[mjesto].naziv)}` };
+    const mjesto = i++; const u = { ...popis[mjesto], id: `${kod}-${oznaka(popis[mjesto].slova)}` };
+    const staro = poznate.get(u.ror);
+    if (samoNedostupne && staro && !staro.zapreka) { gotovo[mjesto] = staro; continue; }
     const { sastavnice: s, zapreka } = await sastavnice(u, citaci[r % 6], new Set(popis.filter((x) => x.ror !== u.ror).map(domena))).catch((e) => ({ sastavnice: [], zapreka: String(e.message).slice(0, 100) }));
     // I samo sveuciliste ima pravila (zajednicki pravilnik), pa je uvijek jedna od jedinica.
-    gotovo[mjesto] = { id: u.id, naziv: u.naziv, ror: u.ror, jezici: [...new Set([jezik, 'en'])], ...(zapreka && { zapreka }), sastavnice: [{ id: `${u.id}-sve`, naziv: u.naziv, web: u.web }, ...s] };
+    gotovo[mjesto] = { id: u.id, naziv: u.naziv, ror: u.ror, jezici: [...new Set([...jezik.split(','), 'en'])], ...(zapreka && { zapreka }), sastavnice: [{ id: `${u.id}-sve`, naziv: u.naziv, web: u.web }, ...s] };
   }
 }));
 citaci.forEach((c) => c.close());

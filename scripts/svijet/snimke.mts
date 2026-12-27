@@ -7,10 +7,13 @@
  * dokumente koji neki citat doista nose. Vec registriran URL se ne preuzima ponovno, pa je drugi
  * prolaz bez izmjene. Mreza se koristi SAMO ovdje; `profili.mts` radi iz registriranih snimki.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { USER_AGENT } from '../source-watch/fetcher.mjs';
+import { toLatin } from '../../src/utils/cyrillic';
 import { cjeline, nadiCitat, pokrivaVrstu, sha256, snimka, ucitajPotvrdu, vrstaDokumenta, type Izvor, type Zapis } from './izvori.mts';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -26,7 +29,7 @@ const slug = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/
   .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
 const datoteka = (url: string): string => {
-  const zadnji = decodeURIComponent(new URL(url).pathname).split('/').filter((d) => /[a-z]{4}/i.test(d)).at(-1) ?? 'dokument';
+  const zadnji = toLatin(decodeURIComponent(new URL(url).pathname)).split('/').filter((d) => /[a-z]{4}/i.test(d)).at(-1) ?? 'dokument';
   return zadnji.replace(/\.(pdf|docx?|dotx?)$/i, '').replace(/[-_+\s]+/g, ' ').trim();
 };
 
@@ -52,16 +55,22 @@ function naslov(z: Zapis, ime: string): string {
   return sDijakritikom(`${tko}: ${tekst[0].toUpperCase()}${tekst.slice(1)}`);
 }
 
+/** Sustavni certifikati i meducertifikati koje dio ustanova ne salje (discovery/svijet/lanac.mjs). */
+const SUSTAV = [process.env.CURL_CA_BUNDLE, process.env.SSL_CERT_FILE, '/etc/ssl/certs/ca-certificates.crt'].find((p) => p && existsSync(p));
+const KARIKE = join(ROOT, 'discovery/svijet/meducertifikati.pem');
+const LANAC = join(mkdtempSync(join(tmpdir(), 'lanac-')), 'ca.pem');
+if (SUSTAV) writeFileSync(LANAC, `${readFileSync(SUSTAV, 'utf8')}\n${existsSync(KARIKE) ? readFileSync(KARIKE, 'utf8') : ''}`);
+
 /** curl jer postuje proxy i sustavne certifikate okoline; Nodeov fetch ne. */
 function preuzmi(url: string): Uint8Array | null {
   try {
-    return new Uint8Array(execFileSync('curl', ['-sSfL', '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+    return new Uint8Array(execFileSync('curl', ['-sSfL', '-A', USER_AGENT, ...(SUSTAV ? ['--cacert', LANAC] : []), '--max-time', '90', '--retry', '4', '--retry-all-errors', '--retry-delay', '5', url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
   } catch {
     return null;
   }
 }
 
-const SKEN = 'Skenirani PDF bez tekstnog sloja: citat je procitan sa slike, pa ga strojna provjera ne moze potvrditi. Pravila ostaju nacrt dok covjek ne potvrdi prijepis (ocrTranscript).';
+const SKEN = 'Skenirani PDF: citat je procitan sa slike. Boduje se tek kad se s njim slozi neovisan OCR (scripts/svijet/prijepis.mts, ocrTranscript).';
 
 function noviIzvor(z: Zapis, url: string, bytes: Uint8Array, vrsta: string, note?: string): Izvor {
   const ime = datoteka(url);
@@ -115,7 +124,7 @@ for (const z of potvrda.zapisi) {
     let dijelovi: string[] = [];
     try { dijelovi = await cjeline(bytes, vrsta); } catch (e) { bezDokaza.push(`${z.unos ?? z.id}: ne moze se procitati ${url} (${(e as Error).message.slice(0, 80)})`); continue; }
     if (nadi(url, dijelovi)) registriraj(noviIzvor(z, url, bytes, vrsta), bytes);
-    else if (!dijelovi.join('').trim()) registriraj(noviIzvor(z, url, bytes, vrsta, SKEN), bytes);
+    else if (z.sken || !dijelovi.join('').trim()) registriraj(noviIzvor(z, url, bytes, vrsta, SKEN), bytes);
   }
   for (const k of trazi.keys()) bezDokaza.push(`${z.unos ?? z.id}: citat za ${k} nije nadjen ni u jednom dokumentu`);
 }
@@ -124,6 +133,13 @@ for (const s of registar.filter((x) => x.id.startsWith(`${zemlja}-`))) {
   const title = sDijakritikom(s.title);
   if (title !== s.title) { s.title = title; preimenovano += 1; }
 }
-if (dodano || preimenovano) writeFileSync(registarPut, `${JSON.stringify(registar, null, 2)}\n`);
+if (dodano || preimenovano) {
+  // Zemlje i prijepisi skenova smiju teci istodobno: u svjez registar ulazi samo ono sto je ovaj prolaz promijenio.
+  const svjez = JSON.parse(readFileSync(registarPut, 'utf8')) as Izvor[];
+  const naslovi = new Map(registar.filter((x) => x.id.startsWith(`${zemlja}-`)).map((x) => [x.id, x.title]));
+  for (const s of svjez) s.title = naslovi.get(s.id) ?? s.title;
+  const ima = new Set(svjez.map((s) => s.id));
+  writeFileSync(registarPut, `${JSON.stringify([...svjez, ...registar.filter((s) => !ima.has(s.id))], null, 2)}\n`);
+}
 console.log(`snimke ${zemlja}: dodano ${dodano}, bez dokaza ${bezDokaza.length}`);
 for (const r of bezDokaza) console.log(`  - ${r}`);

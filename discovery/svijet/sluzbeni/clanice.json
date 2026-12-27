@@ -1,0 +1,488 @@
+{
+ "mk": {
+  "Универзитет „Св.Кирил и Методиј“": {
+   "izvor": "https://ukim.edu.mk/sostav/fakulteti/",
+   "clanice": [
+    {
+     "naziv": "Архитектонски факултет",
+     "web": "https://arh.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Градежен факултет",
+     "web": "https://gf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Економски факултет",
+     "web": "https://eccf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Машински факултет",
+     "web": "https://mf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за електротехника и информациски технологии",
+     "web": "https://feit.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Технолошко-металуршки факултет",
+     "web": "https://tmf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Правен факултет „Јустинијан Први“",
+     "web": "https://pf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Педагошки факултет „Св. Климент Охридски“",
+     "web": "https://pfsko.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Стоматолошки факултет",
+     "web": "https://stomfak.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за ветеринарна медицина",
+     "web": "https://fvm.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за дизајн и технологии на мебел и ентериер",
+     "web": "https://fdtme.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Фармацевтски факултет",
+     "web": "https://ff.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Филозофски факултет",
+     "web": "https://fzf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за земјоделски науки и храна",
+     "web": "https://fznh.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за ликовни уметности",
+     "web": "https://flu.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за музичка уметност",
+     "web": "https://fmu.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за драмски уметности",
+     "web": "https://fdu.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Природно-математички факултет",
+     "web": "https://pmf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Медицински факултет",
+     "web": "https://medf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за шумарски науки, пејзажна архитектура и екоинженеринг „Ханс Ем“",
+     "web": "https://sf.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за физичко образование, спорт и здравје",
+     "web": "https://ffosz.ukim.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за информатички науки и компјутерско инженерство",
+     "web": "https://www.finki.ukim.mk/"
+    },
+    {
+     "naziv": "Филолошки факултет „Блаже Конески“",
+     "web": "https://flf.ukim.mk/"
+    }
+   ]
+  },
+  "Универзитет „Гоце Делчев“": {
+   "izvor": "https://www.ugd.edu.mk/fakulteti-akademii/",
+   "clanice": [
+    {
+     "naziv": "Економски факултет",
+     "web": "https://ef.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Електротехнички факултет",
+     "web": "https://etf.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Филмска академија",
+     "web": "https://fa.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Филолошки факултет",
+     "web": "https://ff.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за информатика",
+     "web": "https://fi.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за медицински науки",
+     "web": "https://fmn.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за образовни науки",
+     "web": "https://fon.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за природни и технички науки",
+     "web": "https://fptn.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за туризам и бизнис логистика",
+     "web": "https://ftbl.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Ликовна академија",
+     "web": "https://la.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Музичка академија",
+     "web": "https://ma.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Машински факултет",
+     "web": "https://mf.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Правен факултет",
+     "web": "https://pf.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Технолошко-технички факултет",
+     "web": "https://ttf.ugd.edu.mk/"
+    },
+    {
+     "naziv": "Земјоделски факултет",
+     "web": "https://zf.ugd.edu.mk/"
+    }
+   ]
+  },
+  "Универзитет „Св.Климент Охридски“": {
+   "izvor": "https://uklo.edu.mk/edinici/",
+   "clanice": [
+    {
+     "naziv": "Економски факултет, Прилеп",
+     "web": "https://eccfp.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за биотехнички науки, Битола",
+     "web": "https://fbn.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Технички факултет, Битола",
+     "web": "https://tfb.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Педагошки факултет, Битола",
+     "web": "https://pfbt.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за туризам и угостителство, Охрид",
+     "web": "https://ftu.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за безбедност, Скопје",
+     "web": "https://fb.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Правен факултет, Кичево",
+     "web": "https://pfk.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Технолошко-технички факултет, Велес",
+     "web": "https://ttfv.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Висока медицинска школа, Битола",
+     "web": "https://vmsb.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Ветеринарен факултет, Битола",
+     "web": "https://vfb.uklo.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за информатички и комуникациски технологии, Битола",
+     "web": "https://fikt.uklo.edu.mk/"
+    }
+   ]
+  },
+  "Универзитет во Тетово": {
+   "izvor": "https://unite.edu.mk/portfolio_category/fakultetet/",
+   "clanice": [
+    {
+     "naziv": "Fakulteti i Administrimit të Biznesit",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-administrimit-te-biznesit/"
+    },
+    {
+     "naziv": "Fakulteti i Arteve",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-arteve/"
+    },
+    {
+     "naziv": "Fakulteti i Bujqësisë dhe Bioteknologjisë",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-bujqesise-dhe-bioteknologjise/"
+    },
+    {
+     "naziv": "Fakulteti Ekonomik",
+     "web": "https://unite.edu.mk/faculty/fakulteti-ekonomik/"
+    },
+    {
+     "naziv": "Fakulteti Filologjik",
+     "web": "https://unite.edu.mk/faculty/fakulteti-filologjik/"
+    },
+    {
+     "naziv": "Fakulteti Filozofik",
+     "web": "https://unite.edu.mk/faculty/fakultetit-filozofik/"
+    },
+    {
+     "naziv": "Fakulteti Juridik",
+     "web": "https://unite.edu.mk/faculty/fakulteti-juridik/"
+    },
+    {
+     "naziv": "Fakulteti i Kulturës Fizike",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-kultures-fizike/"
+    },
+    {
+     "naziv": "Fakulteti Pedagogjik",
+     "web": "https://unite.edu.mk/faculty/fakulteti-pedagogjik/"
+    },
+    {
+     "naziv": "Fakulteti i Shkencave Matematike-Natyrore",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-shkencave-matematike-natyrore/"
+    },
+    {
+     "naziv": "Fakulteti i Shkencave Mjekësore",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-shkencave-mjekesore/"
+    },
+    {
+     "naziv": "Fakulteti i Shkencave të Zbatuara",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-shkencave-te-zbatuara/"
+    },
+    {
+     "naziv": "Fakulteti i Teknologjisë Ushqimore dhe të Ushqyerit",
+     "web": "https://unite.edu.mk/faculty/fakulteti-i-teknologjise-ushqimore-dhe-te-ushqyerit/"
+    }
+   ]
+  },
+  "Универзитет на Југоисточна Европа": {
+   "izvor": "https://www.seeu.edu.mk/mk/faculties",
+   "clanice": [
+    {
+     "naziv": "Факултет за бизнис и економија",
+     "web": "https://www.seeu.edu.mk/mk/faculties/be"
+    },
+    {
+     "naziv": "Правен факултет",
+     "web": "https://www.seeu.edu.mk/mk/faculties/Law"
+    },
+    {
+     "naziv": "Факултет за јазици, култури и комуникација",
+     "web": "https://www.seeu.edu.mk/mk/faculties/LCC"
+    },
+    {
+     "naziv": "Факултет за современи општествени науки",
+     "web": "https://www.seeu.edu.mk/mk/faculties/css"
+    },
+    {
+     "naziv": "Факултет за современи науки и технологии",
+     "web": "https://www.seeu.edu.mk/mk/faculties/cst"
+    },
+    {
+     "naziv": "Факултет за здравствени науки",
+     "web": "https://www.seeu.edu.mk/mk/faculties/hs"
+    },
+    {
+     "naziv": "Факултет за технички науки",
+     "web": "https://www.seeu.edu.mk/mk/faculties/ts"
+    }
+   ]
+  },
+  "Универзитет „Мајка Тереза“": {
+   "izvor": "https://unt.edu.mk/",
+   "clanice": [
+    {
+     "naziv": "Faculty of Computer Science",
+     "web": "https://unt.edu.mk/faculties/faculty-of-computer-science/"
+    },
+    {
+     "naziv": "Faculty of Construction and Architecture",
+     "web": "https://unt.edu.mk/faculties/faculty-of-construction-and-architecture/"
+    },
+    {
+     "naziv": "Faculty of Economics",
+     "web": "https://unt.edu.mk/faculties/faculty-of-economics/"
+    },
+    {
+     "naziv": "Faculty of Humanities",
+     "web": "https://unt.edu.mk/faculties/faculty-of-humanities/"
+    },
+    {
+     "naziv": "Faculty of Law",
+     "web": "https://unt.edu.mk/faculties/faculty-of-law/"
+    },
+    {
+     "naziv": "Faculty of Social Sciences",
+     "web": "https://unt.edu.mk/faculties/faculty-of-social-sciences/"
+    },
+    {
+     "naziv": "Faculty of Technical Sciences",
+     "web": "https://unt.edu.mk/faculties/faculty-of-technical-sciences/"
+    },
+    {
+     "naziv": "Faculty of Technological Sciences",
+     "web": "https://unt.edu.mk/faculties/faculty-of-technological-sciences/"
+    }
+   ]
+  },
+  "Универзитет за информатички науки и технологии „Св.Апостол Павле“": {
+   "izvor": "https://uist.edu.mk/",
+   "clanice": [
+    {
+     "naziv": "Faculty of Information Systems, Visualization, Multimedia and Animation",
+     "web": "https://uist.edu.mk/academics/bachelors/isvma/"
+    },
+    {
+     "naziv": "Faculty of Computer Science and Engineering",
+     "web": "https://uist.edu.mk/academics/bachelors/cse/"
+    },
+    {
+     "naziv": "Faculty of Communication Networks and Security",
+     "web": "https://uist.edu.mk/academics/bachelors/cns/"
+    },
+    {
+     "naziv": "Faculty of Information and Communication Sciences",
+     "web": "https://uist.edu.mk/academics/bachelors/ics/"
+    },
+    {
+     "naziv": "Faculty of Applied IT, Machine Intelligence and Robotics",
+     "web": "https://uist.edu.mk/academics/bachelors/aitmir/"
+    }
+   ]
+  },
+  "Универзитет Американ Колеџ": {
+   "izvor": "https://uacs.edu.mk/",
+   "clanice": [
+    {
+     "naziv": "School of Business Economics and Management",
+     "web": "https://uacs.edu.mk/programs/undergraduate/school-of-business-economics-and-management"
+    },
+    {
+     "naziv": "School of Architecture and Design",
+     "web": "https://uacs.edu.mk/programs/undergraduate/school-of-architecture-and-design"
+    },
+    {
+     "naziv": "School of Computer Science and Information Technology",
+     "web": "https://uacs.edu.mk/programs/undergraduate/school-of-computer-science-and-information-technology"
+    },
+    {
+     "naziv": "School of Political Science",
+     "web": "https://uacs.edu.mk/programs/undergraduate/school-of-political-science"
+    },
+    {
+     "naziv": "School of Foreign Languages",
+     "web": "https://uacs.edu.mk/programs/undergraduate/school-of-foreign-languages"
+    }
+   ]
+  },
+  "Меѓународен универзитет „Визион“": {
+   "izvor": "https://vision.edu.mk/en/faculties",
+   "clanice": [
+    {
+     "naziv": "Faculty of Engineering and Architecture",
+     "web": "https://vision.edu.mk/en/faculties/engineering-and-architecture"
+    },
+    {
+     "naziv": "Faculty of Social Sciences",
+     "web": "https://vision.edu.mk/en/faculties/social-sciences"
+    },
+    {
+     "naziv": "Faculty of Law",
+     "web": "https://vision.edu.mk/en/faculties/law"
+    },
+    {
+     "naziv": "Faculty of Health Sciences",
+     "web": "https://vision.edu.mk/en/faculties/health-sciences"
+    }
+   ]
+  },
+  "Меѓународен универзитет во Струга": {
+   "izvor": "https://iust.edu.mk/fakultetet/",
+   "clanice": [
+    {
+     "naziv": "Fakulteti i Shkencave Politike",
+     "web": "https://iust.edu.mk/fakultetet/fakulteti-i-shkencave-politike/"
+    },
+    {
+     "naziv": "Fakulteti i Shkencave Ekonomike",
+     "web": "https://iust.edu.mk/fakultetet/fakulteti-i-shkencave-ekonomike/"
+    },
+    {
+     "naziv": "Fakulteti i Shkencave Juridike",
+     "web": "https://iust.edu.mk/fakultetet/fakulteti-i-shkencave-juridike/"
+    },
+    {
+     "naziv": "Fakulteti i Teknologjisë Informative",
+     "web": "https://iust.edu.mk/fakultetet/fakulteti-i-teknologjise-informative/"
+    }
+   ]
+  },
+  "Eвропски универзитет": {
+   "izvor": "https://www.eu.edu.mk/",
+   "clanice": [
+    {
+     "naziv": "Факултет за арт и дизајн",
+     "web": "https://www.eu.edu.mk/fad-misija/"
+    },
+    {
+     "naziv": "Факултет за детективи и криминалистика",
+     "web": "https://www.eu.edu.mk/fdk-misija/"
+    },
+    {
+     "naziv": "Факултет за економски науки",
+     "web": "https://www.eu.edu.mk/fen-misija/"
+    },
+    {
+     "naziv": "Факултет за информатика",
+     "web": "https://www.eu.edu.mk/fi-misija/"
+    },
+    {
+     "naziv": "Факултет за правни науки",
+     "web": "https://www.eu.edu.mk/fpn-misija/"
+    },
+    {
+     "naziv": "Факултет за стоматологија",
+     "web": "https://www.eu.edu.mk/fs-misija/"
+    }
+   ]
+  },
+  "Универзитет за туризам и менаџмент": {
+   "izvor": "https://www.utms.edu.mk/",
+   "clanice": [
+    {
+     "naziv": "Економски факултет",
+     "web": "https://ef.utms.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за информатика",
+     "web": "https://fi.utms.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за менаџмент на човечки ресурси",
+     "web": "https://fmcr.utms.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за меѓународен маркетинг менаџмент",
+     "web": "https://fmmm.utms.edu.mk/"
+    },
+    {
+     "naziv": "Факултет за туризам",
+     "web": "https://ft.utms.edu.mk/"
+    }
+   ]
+  }
+ }
+}

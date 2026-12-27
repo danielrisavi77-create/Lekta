@@ -176,5 +176,713 @@
         "url": "https://ff.unze.ba/wp-content/uploads/2016/12/upute-za-pisanje-seminarskih-i-diplomskih-radova.pdf"
       }
     ]
+  },
+  {
+    "id": "ba-unmo-nf-doktorski-studij-iz-oblasti-kineziologije",
+    "unitId": "ba-unmo-nf",
+    "name": "Doktorski studij iz oblasti kineziologije",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Doktorski studij iz oblasti kineziologije"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Nastavnički fakultet, Univerzitet \"Džemal Bijedić\" u Mostaru: Uputstvo o izgledu i formi doktorske disertacije",
+        "url": "https://nf.unmo.ba/media/aualraex/uputstvo-o-izgledu-i-formi-doktorske-disertacije.pdf"
+      }
+    ]
+  },
+  {
+    "id": "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja",
+    "unitId": "me-university-of-montenegro-mf",
+    "name": "Osnove bezbjednosti saobraćaja",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Osnove bezbjednosti saobraćaja"
+    ],
+    "rules": {
+      "font": [
+        "Cambria"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Cambria",
+      "Veličina slova: 12 pt",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Машински факултет, Универзитет Црне Горе: Template za seminarski rad",
+        "url": "https://www.ucg.ac.me/skladiste/blog_22373/objava_41120/fajlovi/Template%20za%20seminarski%20rad.doc"
+      }
+    ]
+  },
+  {
+    "id": "si-univerza-v-ljubljani-ntf-oddelek-za-geologijo",
+    "unitId": "si-univerza-v-ljubljani-ntf",
+    "name": "Oddelek za geologijo",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Oddelek za geologijo"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Garamond"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Garamond",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Navodila za izdelavo zakljucnega dela na 1 in 2 stopnji OG",
+        "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/08/Navodila-za-izdelavo-zakljucnega-dela-na-1-in-2-stopnji-OG.docx"
+      }
+    ]
+  },
+  {
+    "id": "si-univerza-v-ljubljani-ntf-oddelek-za-materiale-in-metalurgijo",
+    "unitId": "si-univerza-v-ljubljani-ntf",
+    "name": "Oddelek za materiale in metalurgijo",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Oddelek za materiale in metalurgijo"
+    ],
+    "rules": {
+      "margins": {
+        "top": 2.5,
+        "right": 2,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Garamond (preporuka)",
+      "Veličina slova: 12 pt (preporuka)",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Times New Roman ili Garamond.",
+      "Preporuka izvora, veličina slova: 12 pt."
+    ],
+    "sources": [
+      {
+        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Predloga diplomskih in magistrskih del OMM in OGRO",
+        "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/09/Predloga-diplomskih-in-magistrskih-del-OMM-in-OGRO.docx"
+      }
+    ]
+  },
+  {
+    "id": "si-univerza-v-ljubljani-ntf-oddelek-za-tekstilstvo-grafiko-in-oblikovanje",
+    "unitId": "si-univerza-v-ljubljani-ntf",
+    "name": "Oddelek za tekstilstvo, grafiko in oblikovanje",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Oddelek za tekstilstvo, grafiko in oblikovanje"
+    ],
+    "rules": {},
+    "facts": [
+      "Font: Arial ili Times New Roman (preporuka)",
+      "Veličina slova: 11 pt (preporuka)"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [
+      "Preporuka izvora, font: Arial ili Times New Roman.",
+      "Preporuka izvora, veličina slova: 11 pt."
+    ],
+    "sources": [
+      {
+        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Predloga zakljucnih del 2024",
+        "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/11/Predloga_zakljucnih_del-2024.docx"
+      }
+    ]
+  },
+  {
+    "id": "si-univerza-v-ljubljani-pef-kognitivna-znanost",
+    "unitId": "si-univerza-v-ljubljani-pef",
+    "name": "Kognitivna znanost",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Kognitivna znanost"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman",
+        "Arial"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman ili Arial",
+      "Veličina slova: 12 pt",
+      "Prored: 1"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Pedagoška fakulteta, Univerza v Ljubljani: Magistrsko delo",
+        "url": "https://www.pef.uni-lj.si/studij/kognitivna-znanost/magistrsko-delo/"
+      }
+    ]
+  },
+  {
+    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek",
+    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+    "name": "STŠŠ, program TEK",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar",
+      "final"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "STŠŠ, program TEK"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije: Navodila za izdelavo pisnih nalog SC PET STSS TEK",
+        "url": "https://www.scpet.si/wp-content/uploads/2026/12/Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSS-TEK.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs-univerzitet-u-beogradu-fakultet-bezbednosti-sociologija-politike",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-bezbednosti",
+    "name": "Sociologija politike",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Sociologija politike"
+    ],
+    "rules": {
+      "spacing": 1.15,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.54,
+        "right": 2.54,
+        "bottom": 2.54,
+        "left": 2.54
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Prored: 1,15",
+      "Margine: gore 2,54, dolje 2,54, lijevo 2,54, desno 2,54 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Факултет безбедности, Универзитет у Београду: Sociologija politike Uputstvo za pisanje seminarskog rada 2018",
+        "url": "https://fb.bg.ac.rs/wp-content/uploads/2018/07/Sociologija-politike-Uputstvo-za-pisanje-seminarskog-rada-2018.doc"
+      }
+    ]
+  },
+  {
+    "id": "rs-univerzitet-u-beogradu-pravni-fakultet-osnovi-ekonomije",
+    "unitId": "rs-univerzitet-u-beogradu-pravni-fakultet",
+    "name": "Osnovi ekonomije",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Osnovi ekonomije"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 2.5
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1",
+      "Margine: gore 2,5, dolje 2,5, lijevo 2,5, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Правни факултет, Универзитет у Београду: Uputstvo za pisanje seminarskog rada OE",
+        "url": "https://ius.bg.ac.rs/wp-content/uploads/2022/09/Uputstvo-za-pisanje-seminarskog-rada-OE.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs-univerzitet-u-beogradu-pravni-fakultet-krivicnopravna-uza-naucna-oblast",
+    "unitId": "rs-univerzitet-u-beogradu-pravni-fakultet",
+    "name": "Krivičnopravna uža naučna oblast",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Krivičnopravna uža naučna oblast"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Правни факултет, Универзитет у Београду: Uputstvo za izradu master radova Skulic Bajovic",
+        "url": "https://ius.bg.ac.rs/wp-content/uploads/2021/10/uputstvo-za-izradu-master-radova-Skulic-Bajovic.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs-univerzitet-u-novom-sadu-polj-veterinarska-medicina",
+    "unitId": "rs-univerzitet-u-novom-sadu-polj",
+    "name": "Veterinarska medicina",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Veterinarska medicina"
+    ],
+    "rules": {
+      "font": [
+        "Arial"
+      ],
+      "checkFont": true,
+      "size": [
+        10
+      ],
+      "checkSize": true,
+      "spacing": 1,
+      "checkSpacing": true
+    },
+    "facts": [
+      "Font: Arial",
+      "Veličina slova: 10 pt",
+      "Prored: 1"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Пољопривредни факултет, Универзитет у Новом Саду: Pravilnik o diplomskom radu na veterinarskoj medicini",
+        "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs-univerzitet-u-novom-sadu-polj-veterinarska-medicina-specijalisticki",
+    "unitId": "rs-univerzitet-u-novom-sadu-polj",
+    "name": "Veterinarska medicina",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "specialist"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Veterinarska medicina"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 3,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 3 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Пољопривредни факултет, Универзитет у Новом Саду: Pravilnik o specijalistickim studijama veterinarske medicine",
+        "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-specijalistickim-studijama-veterinarske-medicine.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-odsek-za-umetnost-i-dizajn",
+    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za",
+    "name": "Odsek za umetnost i dizajn",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Odsek za umetnost i dizajn"
+    ],
+    "rules": {
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "spacing": 1.5,
+      "checkSpacing": true,
+      "margins": {
+        "top": 2.5,
+        "right": 2.5,
+        "bottom": 2.5,
+        "left": 3
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Veličina slova: 12 pt",
+      "Prored: 1,5",
+      "Margine: gore 2,5, dolje 2,5, lijevo 3, desno 2,5 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za taj odsjek, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Одсек за уметност и дизајн Београд, Београдска академија пословних и уметничких струковних студија: Uputstvo za pisanje master rada Odsek za umetnost i dizajn",
+        "url": "https://vslpu.edu.rs/wp-content/uploads/2023/11/Uputstvo-za-pisanje-master-rada_Odsek-za-umetnost-i-dizajn.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs-visoka-poslovna-skola-strukovnih-studija-2-nacionalna-ekonomija",
+    "unitId": "rs-visoka-poslovna-skola-strukovnih-studija-2",
+    "name": "Nacionalna ekonomija",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Nacionalna ekonomija"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.57,
+        "right": 3.17,
+        "bottom": 2.57,
+        "left": 3.17
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,57, dolje 2,57, lijevo 3,17, desno 3,17 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Висока пословна школа струковних студија, Висока пословна школа струковних студија: NE uputstvo za izradu seminarskog rada",
+        "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2022/03/NE-uputstvo-za-izradu-seminarskog-rada.doc"
+      }
+    ]
+  },
+  {
+    "id": "rs-visoka-poslovna-skola-strukovnih-studija-2-medunarodna-trgovina",
+    "unitId": "rs-visoka-poslovna-skola-strukovnih-studija-2",
+    "name": "Međunarodna trgovina",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Međunarodna trgovina"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.57,
+        "right": 3.17,
+        "bottom": 2.57,
+        "left": 3.17
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,57, dolje 2,57, lijevo 3,17, desno 3,17 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Висока пословна школа струковних студија, Висока пословна школа струковних студија: MT uputstvo za pisanje seminarskog rada",
+        "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2021/03/MT-uputstvo-za-pisanje-seminarskog-rada.doc"
+      }
+    ]
+  },
+  {
+    "id": "rs-visoka-poslovna-skola-strukovnih-studija-2-osnovi-ekonomije",
+    "unitId": "rs-visoka-poslovna-skola-strukovnih-studija-2",
+    "name": "Osnovi ekonomije",
+    "status": "partial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "seminar"
+    ],
+    "ruleAuthority": "official-sources-only",
+    "prepoznaj": [
+      "Osnovi ekonomije"
+    ],
+    "rules": {
+      "font": [
+        "Times New Roman"
+      ],
+      "checkFont": true,
+      "size": [
+        12
+      ],
+      "checkSize": true,
+      "margins": {
+        "top": 2.57,
+        "right": 3.17,
+        "bottom": 2.57,
+        "left": 3.17
+      },
+      "checkMargins": true
+    },
+    "facts": [
+      "Font: Times New Roman",
+      "Veličina slova: 12 pt",
+      "Margine: gore 2,57, dolje 2,57, lijevo 3,17, desno 3,17 cm"
+    ],
+    "note": "Lekta Pravilnik: ovo vrijedi samo za te predmete, ne za cijeli fakultet. Pravila je iz službenog dokumenta pročitao i s njim usporedio agent, a ne čovjek.",
+    "manualChecks": [],
+    "sources": [
+      {
+        "title": "Висока пословна школа струковних студија, Висока пословна школа струковних студија: OE uputstvo za izradu seminarskog rada",
+        "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2022/03/OE-uputstvo-za-izradu-seminarskog-rada.doc"
+      }
+    ]
   }
 ]

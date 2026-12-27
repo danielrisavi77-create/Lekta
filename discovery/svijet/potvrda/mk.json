@@ -1,0 +1,676 @@
+{
+ "zemlja": "mk",
+ "provjereno": "2026-12-27",
+ "provjerio": "agent, po izricitom nalogu vlasnika",
+ "nacin": "svaki citat usporeden sa svjeze preuzetim dokumentom, skenovi procitani sa slike",
+ "zapisi": [
+  {
+   "id": "mk-evropski-univerzitet-sve",
+   "unos": "mk-evropski-univerzitet-sve-32",
+   "ustanova": "Eвропски универзитет",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "во фонт Times New Roman со македонска јазична поддршка"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "со големина на букви 12, во основен текст"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "проред 1,5, за основен текст"
+    }
+   },
+   "sken": true,
+   "dokumenti": [
+    "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-ПРИЛАВУВАНЕ-ПОДГОТОВКА-ОЦЕНКА-И-ОДБРАНА-НА-МАГИСТЕРСКИ-ТРУД-НА-ВТОР-ЦИКЛУС-СТУДИИ-СПОРЕД-ЕКТС.pdf"
+   ]
+  },
+  {
+   "id": "mk-pvopubs-euro-koledz",
+   "unos": "mk-pvopubs-euro-koledz-35",
+   "ustanova": "ПВОПУБС „Еуро Колеџ“",
+   "jedinica": "ПВОПУБС „Еуро Колеџ“",
+   "vrste": [
+    "specijalistički"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "MS Word, на А4 формат, со употреба на Times New Roman со МК поддршка за кирилско писмо и Times New Roman",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "MS Word, на А4 формат, со употреба на Times New Roman со МК поддршка за кирилско писмо и Times New Roman со EN поддршка за латинично писмо, со фонт 12",
+     "mjesto": "stranica 1"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "за кирилско писмо и Times New Roman со EN поддршка за латинично писмо, со фонт 12, во проред 1,5",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "маргини: долу, горе, лево и десно (2,54 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.eurocollege.edu.mk/wp-content/uploads/2026/08/Правилник-за-специјалистички-труд.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-goce-delcev-stip-sve",
+   "unos": "mk-univerzitet-goce-delcev-stip-sve-d6462edac5a",
+   "ustanova": "Универзитет „Гоце Делчев“",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "specijalistički",
+    "magistarski",
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "употреба на Arial со МК поддршка"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "со фонт 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "во проред 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "маргини: долу, горе, лево и десно (2,54 cm)"
+    }
+   },
+   "dokumenti": [
+    "https://www.ugd.edu.mk/images/pravilnici_studiranje/pravilnik%20za%20izrabotka%20na%20trudovi.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-sve",
+   "unos": "mk-univerzitet-na-jugoistocna-evropa-sve-d5b34b9a27f",
+   "ustanova": "Универзитет на Југоисточна Европа",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "font size 12, Calibri"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "font size 12"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "1.5 spacing"
+    }
+   },
+   "dokumenti": [
+    "https://www.seeu.edu.mk/files/docs/rules.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-eccf",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-eccf-3",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Економски факултет",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Дипломскиот труд се пишува со:  Фонт: Times New Roman",
+     "mjesto": "stranica 17"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " Големина на фонт: 12",
+     "mjesto": "stranica 17"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": " Проред: 1,5",
+     "mjesto": "stranica 17"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": " Лева и десна маргина: 2,54 cm или 1 inch;  Горна и долна маргина: 2,54 cm",
+     "mjesto": "stranica 17"
+    }
+   },
+   "dokumenti": [
+    "https://eccf.ukim.edu.mk/wp-content/uploads/2021/05/Упатство-за-дипломски-труд.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-ff-13",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Фармацевтски факултет",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 88"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 88"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 88"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 88"
+    }
+   },
+   "dokumenti": [
+    "http://www.ff.ukim.edu.mk/wp-content/uploads/2026/03/Упатство-за-дипломска-работа_2026_v3.docx"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-ff-15",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Фармацевтски факултет",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 70"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 70"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 70"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 70"
+    }
+   },
+   "dokumenti": [
+    "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/02/Упатство-за-семинарска-работа_2023_v2.docx"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-ff-8",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Фармацевтски факултет",
+   "vrste": [
+    "magistarski",
+    "specijalistički"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 99"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 99"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 99"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 99"
+    }
+   },
+   "dokumenti": [
+    "http://www.ff.ukim.edu.mk/wp-content/uploads/2026/03/Упатство-за-магистерски_специјалистички-труд_2026_v3.docx"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-flf-29",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Филолошки факултет „Блаже Конески“",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "големината на фонтот треба да биде 12 (Times New Roman",
+     "mjesto": "stranica 6"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "големината на фонтот треба да биде 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "со стил на фонтот – обичен – (Regular), со приближно 50 букви и знаци во еден ред со проред 1.5",
+     "mjesto": "stranica 6"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "маргини на документот од сите страни поставени нормално (Normal) (2.54"
+    }
+   },
+   "dokumenti": [
+    "https://flf.ukim.mk/wp-content/uploads/2020/05/Nasoki-za-pisuvanje-diplomski-trud.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-flu-22",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Факултет за ликовни уметности",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "SkolaSerifCnOffc"
+     ],
+     "citat": "е; - на македонски јазик во кириличен фонт SkolaSerifCnOffc (линк за"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "1,5 проред и 12 големина"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "- со 1,5 проред",
+     "mjesto": "odlomak 5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2
+     },
+     "citat": "маргини: горе, десно и долу - 2 см, лево - 3 см"
+    }
+   },
+   "dokumenti": [
+    "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/2024_%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE%20%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4_%D0%A4%D0%9B%D0%A3.docx"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fznh",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-fznh-20",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Факултет за земјоделски науки и храна",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": "Се пишува во македонска поддршка со фонт Times New Roman или Arial",
+     "mjesto": "stranica 5"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Се пишува во македонска поддршка со фонт Times New Roman или Arial, со големина на букви 12",
+     "mjesto": "stranica 5"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "проред 1,5"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "маргини на страниците 2.5 см горе и долу, 3.5 см лево и 2.0 см десно"
+    }
+   },
+   "dokumenti": [
+    "https://www.fznh.ukim.edu.mk/datoteki/fznh/magisterski/upatstvo_za_prijava_izrabotka_i_odbrana_na_magisterski_trud_2019.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-fznh",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-fznh-21",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Факултет за земјоделски науки и храна",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Arial"
+     ],
+     "citat": " Треба да биде напишан во македонска поддршка, со фонт Times New Roman или Arial",
+     "mjesto": "stranica 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": " Треба да биде напишан во македонска поддршка, со фонт Times New Roman или Arial, со големина 12",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "биде напишан во македонска поддршка, со фонт Times New Roman или Arial, со големина 12 и проред 1,5",
+     "mjesto": "stranica 2"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 3.5,
+      "desno": 2
+     },
+     "citat": "маргини на страниците 2,5 cm горе, 2,5 cm долу, 3,5 cm лево и 2.0 cm"
+    }
+   },
+   "dokumenti": [
+    "https://www.fznh.ukim.edu.mk/datoteki/fznh/2019/upatstvo_za_izrabotka_na_diplomskiot_trud_za_studenti_.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-gf-2",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Градежен факултет",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "SkolaSerifCnOffc"
+     ],
+     "citat": "поточно фонтот SkolaSerifCnOffc"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Текстот треба да биде со големина 11",
+     "mjesto": "odlomak 123"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Текстот треба да биде со големина 11 pt., со проред 1.15",
+     "mjesto": "odlomak 123"
+    }
+   },
+   "dokumenti": [
+    "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/%D0%A3%D1%80%D0%BD%D0%B5%D0%BA-%D0%B7%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-medf",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-medf-26",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Медицински факултет",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "Garamond",
+      "Cambria",
+      "Minion",
+      "Book Antiqua",
+      "Free Serif",
+      "Linux Libertine"
+     ],
+     "citat": "напишан докторскиот труд треба да биде од видот на антиква (серифни фонтови како што се: Times New Roman, Garamond, Cambria, Minion, Book Antiqua",
+     "mjesto": "stranica 1"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Текстот се пишува со букви со големина од 12",
+     "mjesto": "stranica 6"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Проредот на основниот текст треба да е со проред од 1,5",
+     "mjesto": "stranica 1"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 3,
+      "dolje": 3,
+      "lijevo": 3,
+      "desno": 3
+     },
+     "citat": "маргини од 30 mm"
+    }
+   },
+   "dokumenti": [
+    "https://medf.ukim.edu.mk/wp-content/uploads/2022/06/O18-%D0%94%D0%A2-%D0%98%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4-%D0%B8-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%BE%D1%82-%D1%82%D1%80%D1%83%D0%B4.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-mf-4",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Машински факултет",
+   "vrste": [
+    "diplomski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Georgia"
+     ],
+     "citat": "Се користи фонт Georgia",
+     "mjesto": "odlomak 2"
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Се користи фонт Georgia, 11",
+     "mjesto": "odlomak 2"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Се користи фонт Georgia, 11pt со проред од 1,15",
+     "mjesto": "odlomak 2"
+    }
+   },
+   "dokumenti": [
+    "https://www.mf.ukim.edu.mk/sites/default/files/files/QMS/Obrasci/OB%208610%20Upatstvo%20za%20tehnichko%20oformuvanje%20na%20diplomska%20rabota.docx"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-mf-5",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Машински факултет",
+   "vrste": [
+    "magistarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "SkolaSerifCnOffc"
+     ],
+     "citat": "се внесува во фонт SkolaSerifCnOff со македонска поддршка"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "lowercase, големина 12"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "проред Multiple, at 1,15"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Маргини: Normal 25,4 mm"
+    }
+   },
+   "dokumenti": [
+    "https://www.mf.ukim.edu.mk/sites/default/files/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%B0%20%D0%B8%20%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4.pdf"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-sve",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-sve-0",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "seminarski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman",
+      "SkolaSerifCnOffc",
+      "Verdana"
+     ],
+     "preporuka": true,
+     "citat": "Се препорачува користење на Times New Roman"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Основниот труд 12 типографски точки"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Проред: single",
+     "mjesto": "odlomak 6"
+    }
+   },
+   "napomena": "Margine smiju biti 3 ili 2,5 cm, pa se ne ocjenjuju.",
+   "dokumenti": [
+    "https://ukim.edu.mk/wp-content/uploads/2025/04/o10-st-upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud.doc"
+   ]
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-sve",
+   "unos": "mk-univerzitet-sv-kiril-i-metodij-sve-1",
+   "ustanova": "Универзитет „Св.Кирил и Методиј“",
+   "jedinica": "Cijela ustanova",
+   "vrste": [
+    "doktorski"
+   ],
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Фонт: При изработката на трудот потребно е користење на системскиот фонт Times New Roman",
+     "mjesto": "odlomak 36"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Основниот труд 12 типографски точки"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "проред 1,5, конечниот текст на докторскиот труд се печати двострано без зголемување на проредот (single",
+     "mjesto": "odlomak 10"
+    }
+   },
+   "napomena": "Prijedlog rada tiska se s proredom 1,5, a konačni rad s jednostrukim. Margine smiju biti 3 ili 2,5 cm, pa se ne ocjenjuju.",
+   "dokumenti": [
+    "https://ukim.edu.mk/wp-content/uploads/2025/04/o18-dt-upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx"
+   ]
+  }
+ ]
+}

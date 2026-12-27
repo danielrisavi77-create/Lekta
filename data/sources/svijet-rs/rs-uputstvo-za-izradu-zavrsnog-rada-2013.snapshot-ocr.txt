@@ -1,0 +1,125 @@
+# snapshotHash: 964d9019e12455e4ab022cd9e9cff5c116eb044573573239e38a284c80fbc25c
+# ocrTextHash: e0d1e5b2d80a3b31d38fd17af1a07bcc8377dbc3a353e9361105cae9b6ec4b68
+===== PAGE 1/3 =====
+Komisija za diplomske radove
+UPUTSTVO ZA IZRADU DIPLOMSKOG RADA
+
+
+===== PAGE 2/3 =====
+TEHNIČKA UPUTSTVA ZA IZRADU DIPLOMSKOG RADA
+
+Rad mora sadržati najmanje 10, a najviše 25 stranica. Mora biti pisan na belom
+papiru ISO A4 (210x297 mm) tako da na jednom listu bude štampana samo jedna
+stranica. Obavezno je ostaviti slobodnu marginu od 4 cm na levoj strani (zbog poveza),
+4 cm gore, 2,5 cm dole i 2,5 cm na desnoj strani. Na svakoj stranici je najviše jedna
+kartica, 1800 slovnih mesta u tridestak redova. Rad se piše dvostrukim proredom,
+pismom veličine 12 tipografskih tačaka s obaveznim korišćenja srpskih karaktera (Times New Roman).
+
+Broje se sve stranice počevši od Uvoda, a broj se ispisuje u donjem desnom uglu.
+Listovi koji sadrže samo broj ı naziv poglavlja se broje, ali se broj ne piše.
+
+Tekst mora biti napisan srpskim književnim jezikom.
+
+POVEZ I KORICE
+
+Diplomski rad se koriči. Na naslovnoj strani poveza ispisuje se ime i prezime
+autora, godina objavljivanja ı oznaka „diplomski rad“. Unutrašnja stranica korica i prva
+stranica koja se naslanja na korice ostaje neispisana.
+
+Korice povezanog rada i prva stranica su identični i moraju sadržati:
+
+naziv Univerziteta kojem pripada Fakultet (Times New Roman 14, velika slova)
+
+naziv Fakulteta na kojem se brani diplomski rad (Times New Roman 14, velika
+
+slova
+
+ime i prezime autora (Times New Roman 14, mala slova)
+
+naslov diplomskog rada (Times New Roman 20D, velika slova)
+
+oznaku diplomski rad (Times New Roman 14, velika slova)
+
+mesto, mesec i godinu izrade (Times New Roman 14, mala slova)
+
+Svaki diplomski rad mora da sadrži sledeća poglavlja:
+Preliminarne stranice
+Sadržaj
+Popis skraćenica ı akronima
+Uvod -
+Svrha rada
+Rasprava
+Zakljkučci
+Sažetak
+Literatura
+Biografija
+
+PRELIMINARNE STRANICE
+
+OBAVEZNE STRANICE
+
+a) Prva stranica je sadržajno i tehnički identična koricama.
+
+b) Druga stranica mora da sadrži:
+Rad je ostvaren u ( klinika itd.)
+Mentor rada (ime i prezime, akademsko zvanje, ustanova)
+Rad sadrži: .....stranica
+
+
+===== PAGE 3/3 =====
+NEOBAVEZNE STRANICE
+
+Treća stranica je fakultativna i na njoj se može pisati predgovor, posveta ili
+
+zahvalnica.
+
+Predgovor treba da sadrži podatke važne za istraživanje, na primer naziv i
+oznaku projekta u sklopu koga je istraživanje provedeno.
+
+SADRŽAJ RADA
+
+Sadržaj rada sadrži popis svih poglavlja i podpoglavlja uz stranice na kojima
+isti započinju.
+
+POPIS SKRAĆENICA | AKRONIMA
+
+Potrebno je navesti sve pojmove za koje će se u radu koristiti skraćenice. U
+naslovu rada ne smeju se koristiti skračenice osim ako njihovo značenje nije opšte
+poznato.
+
+UVOD je prvo poglavlje diplomskog rada u kojem autor pojašnjava problem i motive
+za izbor teme i samu svrhu rada.
+
+ZAKLJUČAK u kojem autor nakon razrade teme naglašava najbitnije iz prethodno
+napisanog preglednog ili stručnog rada, odnosno ključno iz izvedenog eksperimenta
+ukoliko se radi o naučnom radu.
+
+SAŽETAK se nalazi iza zaključka i ukratko, na jednoj stranici s maksimalno 250 reči
+skraćeno prikazuje najbitnije u diplomskom radu.
+
+LITERATURA se nalazi iza sažetka, a navodi literaturu koju je autor koristio tokom
+izrade diplomskog rada. Popis literature piše se tokom navođenja u tekstu, prema
+propisima International Comitee of Medical Journal Editors www.icmie.org (ranije:
+Vancouverski stil). Časopise treba prikazati skraćenicom koja se koristi u Index
+Medicusu (www.nlm.nih.gov). Pravila citiranja dobija svaki pristupnik u biblioteci
+fakulteta.
+
+BIOGRAFIJA treba da bude napisana u trećem licu jednine u najviše 200 reči
+
+DODACI
+
+Uz pripadajući tekst navode se tabele i slike (grafikoni, crteži). Označavaju se
+arapskim brojevima po redu pojavljivanja u tekstu. Sve tabele sadrže broj i naslov
+iznad tabele, a slike ispod slike. Neizvorne slike moraju da sadrže izvor odakle je slika
+preuzeta (Prezime autora, Inicijal imena, skraćenica časopisa, godina, volumen:
+stranica). Izuzetno, uz oznaku dodatak, dodatak se može navesti na kraju ukoliko se
+radi o kompjuterskom ispisu, uzorku upitnika, CD i si.
+
+ZAŠTITA PRAVA NA PRIVATNOST
+
+Ukoliko su u rad uključeni pacijenti pre same izrade rada potrebno je imati
+
+saglasnost etičkog odbora.
+Ukoliko se umesto diplomskog rada predaje naučni studentski rad, tada
+sadržina rada odgovara pravilima naučnog rada. .
+

@@ -23,9 +23,11 @@ pokvari. Profili i pravila su najcesca vrsta zadatka u `docs/agents/tasks.json`.
   (T76). Ako izvor ne imenuje vrstu rada, pravilo se degradira ili ostaje `identity-evidence-needed`.
 - Modalitet (`obligation`, `recommendation` i ostali) stroj smije predloziti, ali ublazeni modalitet
   upisuje samo covjek (`src/citations/CLAUDE.md`).
-- `status: "verified"`, `scored: true` i `verifiedBy` upisuje samo covjek. Agent draftira
-  (`.claude/agents/rule-drafter.md`).
-- `ocrTranscript` u registru upisuje samo vlasnik ili osoba koju imenuje.
+- Potvrda covjeka nije uvjet (odluka vlasnika 2026-12-27): `status: "verified"`, `scored: true` i
+  `ocrTranscript` smiju upisati skripta i agent kad je dokaz strojno provjerljiv, tj. citat doslovno
+  stoji u registriranoj snimci. `verifiedBy` istinito kaze tko je potvrdio; ime covjeka se ne upisuje
+  umjesto njega. Postupak: `docs/decisions/2026-12-27-potvrda-bez-covjeka.md`.
+- Sken: dva neovisna citanja (agent sa slike i OCR) s istim brojkama; neslaganje ostaje nacrt.
 
 ## Raskorak i demotija
 

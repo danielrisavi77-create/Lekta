@@ -1,112 +1,7 @@
 {
  "zemlja": "MK",
- "inacica": 3,
+ "inacica": 4,
  "dokumenti": [
-  {
-   "id": "mk-evropski-univerzitet-sve",
-   "naziv": "Европски универзитет",
-   "url": "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-ПРИЛАВУВАНЕ-ПОДГОТОВКА-ОЦЕНКА-И-ОДБРАНА-НА-МАГИСТЕРСКИ-ТРУД-НА-ВТОР-ЦИКЛУС-СТУДИИ-СПОРЕД-ЕКТС.pdf",
-   "naslov": "ПРАВИЛНИК ЗА ПРИЛАВУВАНЕ, ПОДГОТОВКА, ОЦЕНКА И ОДБРАНА НА МАГИСТЕРСКИ ТРУД НА ВТОР ЦИКЛУС СТУДИИ, СПОРЕД ЕКТС",
-   "sha256": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3",
-   "sken": true,
-   "pravila": {},
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 12,
-      "citat": "во компјутерска техника, во фонт Титез Мем Вотап со македонска јазична поддршка, со големина на букви 12",
-      "mjesto": "stranica 3"
-     },
-     {
-      "vrijednost": 10,
-      "citat": "со големина на букви 12, во основен текст и проред 1,5, за основен текст, како и големина на буквите 10",
-      "mjesto": "stranica 3"
-     }
-    ],
-    "prored": [
-     {
-      "vrijednost": 1.5,
-      "citat": "Мем Вотап со македонска јазична поддршка, со големина на букви 12, во основен текст и проред 1,5",
-      "mjesto": "stranica 3"
-     },
-     {
-      "vrijednost": 1,
-      "citat": "12, во основен текст и проред 1,5, за основен текст, како и големина на буквите 10, со проред 1",
-      "mjesto": "stranica 3"
-     }
-    ]
-   }
-  },
-  {
-   "id": "mk-evropski-univerzitet-sve",
-   "naziv": "Европски универзитет",
-   "url": "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-НАЧИНОТ-НА-ПРИЗАВУВАНЕ-ИЗРАБОТКА-И-ОДБРАНА-НА-ДИПЛОМСКИ-ТРУДОВИ-СТРУЧНИ-ТРУДОВИ-И-ЕСЕИ.pdf",
-   "naslov": "ПРАВИЛНИК ЗА НАЧИНОТ НА ПРИЗАВУВАНЕ, ИЗРАБОТКА И ОДБРАНА НА ДИПЛОМСКИ ТРУДОВИ, СТРУЧНИ ТРУДОВИ И ЕСЕИ",
-   "sha256": "8a8e9bc4d8b648d3c396e7c0d1fb13fdae94794193c33043924152f7781433d3",
-   "sken": true,
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi-sve",
-   "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
-   "url": "https://eucenje.msu.edu.mk/upatstva/magisterski-trud/",
-   "naslov": "Упатство за подготовка на магистерски труд – МСУ Е-учење Онлајн",
-   "sha256": "5c76d81d1b6d7fdd8f292d05abe47fb7db44267cc7860737dd40c80a7c08572e",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Се пишува со големи здебелени букви во фонт Times New Roman",
-     "mjesto": "odlomak 178",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "10 до 15 страни во формат А4, со фонт Times New Roman со македонска јазична подршка, со (големина) 12",
-     "mjesto": "odlomak 145",
-     "nejasno": true
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "и проред 1,5",
-     "mjesto": "odlomak 145",
-     "nejasno": true
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi-sve",
-   "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
-   "url": "https://eucenje.msu.edu.mk/upatstva/diplomska-rabota/",
-   "naslov": "Упатство за подготовка на дипломска работа – МСУ Е-учење Онлајн",
-   "sha256": "54d98f545cc405da847c022a86f7199b74ec232e0258bbd73a0aa87ce305a14a",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Се пишува со големи здебелени букви во фонт Times New Roman",
-     "mjesto": "odlomak 160",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "10 до 15 страни во формат А4, со фонт Times New Roman со македонска јазична подршка, со (големина) 12",
-     "mjesto": "odlomak 151",
-     "nejasno": true
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "и проред 1,5",
-     "mjesto": "odlomak 151",
-     "nejasno": true
-    }
-   },
-   "sporno": {}
-  },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-sve",
    "naziv": "Универзитет Св. Кирил и Методиј",
@@ -178,7 +73,8 @@
       "mjesto": "odlomak 75"
      }
     ]
-   }
+   },
+   "izPredloska": null
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-sve",
@@ -188,6 +84,57 @@
    "sha256": "5bd6f5c717791d0212cf8857fabf51f7d0742a33b06857c8db2b4585b2a4cff2",
    "pravila": {},
    "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-arh",
+   "naziv": "Архитектонски факултет",
+   "url": "https://www.arh.ukim.edu.mk/images/03_STUDENTI/01_NASTAVA/06_MAGISTERSKI/04_PROCEDURI_OBRASCI_DOKUMENTI/2026/Nasoki_za_izrabotka_na_teoretski_del_od_magisterska_teza_AFS.pdf",
+   "naslov": "Насоки за изработка на теоретски дел од магистерска теза - Архитектонски Факултет",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+   "naziv": "Факултети",
+   "url": "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/Упатство-за-пријава-оцена-и-одбрана-на-магистерски-труд_финално-3.docx",
+   "naslov": "Упатство-за-пријава-оцена-и-одбрана-на-магистерски-труд_финално-3",
+   "sha256": "909545ba764824c6bf99ba3d53eaec1000ff25ca13e848168bb2e192647de006",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+   "naziv": "Факултети",
+   "url": "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/%D0%A3%D1%80%D0%BD%D0%B5%D0%BA-%D0%B7%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "Template for the technical formatting of a Master's thesis",
+   "sha256": "7fbca3b06f3358f9a08e2bffb2c664aa22bc90c4f64d498c72ff4d3b9086acea",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Текстот треба да биде со големина 11",
+     "mjesto": "odlomak 123"
+    },
+    "prored": {
+     "vrijednost": 1.15,
+     "citat": "Текстот треба да биде со големина 11 pt., со проред 1.15",
+     "mjesto": "odlomak 123"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "SkolaSerifCnOffc"
+    ],
+    "velicina": 11,
+    "prored": 1.15,
+    "margine": {
+     "gore": 2.5,
+     "dolje": 2.5,
+     "lijevo": 2.5,
+     "desno": 2.5
+    }
+   }
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-eccf",
@@ -236,58 +183,61 @@
    "naslov": "Темплејт АНГ (MBA in SHRM)",
    "sha256": "235c36fd418d16ae49dd79dd6832a1fdfbf81142429ad05345b26af14a6126ec",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-finki",
-   "naziv": "Факултет за информатички науки и компјутерско инженерство",
-   "url": "https://finki.ukim.mk/wp-content/uploads/2026/06/pravilnik_doktorski_studii_po_stara_programa.pdf",
-   "naslov": "Pravilnik_doktorski_studii_po_stara_programa",
-   "sha256": "273dea92a2c78ba69aca561bf066ce41d231284997c8ff7d203fc87ed027756c",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O18-ДТ-Упатство-за-изгледот-и-содржината-на-докторскиот-труд.docx",
-   "naslov": "O18-ДТ &#8211; Упатство за изгледот и содржината на докторскиот труд",
-   "sha256": "a4356140650c5b9b9ee7d2445a0d34f6d1009b4e2eb1ed34d329a43ef7a098e8",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
+   "naziv": "Факултети",
+   "url": "https://www.mf.ukim.edu.mk/sites/default/files/files/QMS/Obrasci/OB%208610%20Upatstvo%20za%20tehnichko%20oformuvanje%20na%20diplomska%20rabota.docx",
+   "naslov": "Упатство за техничко оформување на дипломска работа ОБ 8.6/10",
+   "sha256": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b",
    "pravila": {
     "font": {
      "vrijednost": [
-      "Times New Roman"
+      "Georgia"
      ],
-     "citat": "Фонт: При изработката на трудот потребно е користење на системскиот фонт Times New Roman",
-     "mjesto": "odlomak 36"
+     "citat": "Се користи фонт Georgia",
+     "mjesto": "odlomak 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Се користи фонт Georgia, 11",
+     "mjesto": "odlomak 2",
+     "nejasno": true
     },
     "prored": {
-     "vrijednost": 1,
-     "citat": "проред 1,5, конечниот текст на докторскиот труд се печати двострано без зголемување на проредот (single",
-     "mjesto": "odlomak 10"
+     "vrijednost": 1.15,
+     "citat": "Се користи фонт Georgia, 11pt со проред од 1,15",
+     "mjesto": "odlomak 2",
+     "nejasno": true
     }
    },
-   "sporno": {
-    "velicina": [
-     {
-      "vrijednost": 10,
-      "citat": "Текстот се пишува со букви од 10",
-      "mjesto": "odlomak 71"
-     },
-     {
-      "vrijednost": 12,
-      "citat": "Овој текст се пишува со 12 типографск",
-      "mjesto": "odlomak 75"
-     }
-    ]
-   }
+   "sporno": {},
+   "izPredloska": null
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O10-СТ-Упатство-за-изгледот-и-содржината-на-семинарскиот-труд.doc",
-   "naslov": "O10-СТ &#8211; Упатство за изгледот и содржината на семинарскиот труд",
-   "sha256": "557da0f182da2fc0af77838bca5cf151b6277a329ef14281c7e178c60d5b9c3f",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
+   "naziv": "Факултети",
+   "url": "https://www.mf.ukim.edu.mk/sites/default/files/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%B0%20%D0%B8%20%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4.pdf",
+   "naslov": "Упатство за структурна и техничка подготовка на магистерски труд",
+   "sha256": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Текстот во овој сегмент се внесува со големина на букви 12",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
+   "naziv": "Факултети",
+   "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2026/09/O10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud.doc",
+   "naslov": "DOCO10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud",
+   "sha256": "09c5af17525c1e2fb8d126740dad13abe64e9bcebc9ccfda31cb11b7bab0b36c",
    "pravila": {
     "velicina": {
      "vrijednost": 10,
@@ -321,231 +271,145 @@
    }
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-22-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
-   "naslov": "Образец 22 – Барање за продолжување на рок за одбрана на дипломски трудDOCX",
-   "sha256": "ff31364e788dd62375513600ccc255d7c7c9f4eb6f70bbbaffcc7054aad328a8",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-24-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
-   "naslov": "Образец 24 – Барање за промена на тема за дипломски трудDOCX",
-   "sha256": "fdf16f2f030a7a967630b96921b92805a1fd3ea389f2be036c269ba7dbf7d27c",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-25-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
-   "naslov": "Образец 25 – Барање за определување термин за одбрана на дипломски трудDOCX",
-   "sha256": "a5fecda7ddc12addcf1dc761deef3b004c447682764dcfc2484b8e4a7014a4ce",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-19-2-%D1%86%D0%B8%D0%BA%D0%BB%D1%83%D1%81-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA%D0%BE%D1%82-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
-   "naslov": "Образец 19 – Барање за продолжување на рокот за изработка на магистерски трудDOCX",
-   "sha256": "5e68597dcefc8485dcec6ec4d8a7fe7f9323fc8b70e8d30406dc6c1b14facebe",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/2020/05/Nasoki-za-pisuvanje-diplomski-trud.pdf",
-   "naslov": "Насоки за пишување дипломска работаPDF",
-   "sha256": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
+   "naziv": "Факултети",
+   "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2026/09/O18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx",
+   "naslov": "DOCXO18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud",
+   "sha256": "c60c112f6adaa8f0e66b9c1569bb7a187ec8f96807ecc9a33860ee67f5101289",
    "pravila": {
     "font": {
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "големината на фонтот треба да биде 12 (Times New Roman",
-     "mjesto": "stranica 6",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "големината на фонтот треба да биде 12",
-     "mjesto": "stranica 6",
-     "nejasno": true
-    },
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "со стил на фонтот – обичен – (Regular), со приближно 50 букви и знаци во еден ред со проред 1.5",
-     "mjesto": "stranica 6",
-     "nejasno": true
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-23-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
-   "naslov": "Образец 23 – Барање за продолжување на рок за пријавување на тема за дипломски трудDOCX",
-   "sha256": "57e56fe2a11d268ebbc4f03739491a22da037d1fdda20116896e4549ae1fead7",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%98%D0%B7%D1%98%D0%B0%D0%B2%D0%B0-%D0%BF%D1%80%D0%B8-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.docx",
-   "naslov": "Образец ДТ – Изјава при изработка на дипломска работаDOCX",
-   "sha256": "d6a16a810d493e6a791247460565d0bd55462a6dea802f793a8690dfd8044854",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-35-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.doc",
-   "naslov": "Образец 35 – Пријава за тема за дипломска работаDOC",
-   "sha256": "e708ba1abc971dbb4db83561ae0a362d7eedb0f80eb2e44fb5a646749fe49f99",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-%D0%94%D0%A2-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.doc",
-   "naslov": "Пријава за тема за изработка на дипломска работаDOC",
-   "sha256": "3f52365d116f6fe0bb0d93f7379822a7386f79a25c77e6270eabed914e681f44",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O21-%D0%9E%D0%90-%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4%D0%BE%D1%82-%D0%B8-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5.docx",
-   "naslov": "O21-ОА &#8211; Упатство за изгледот и содржината на авторезиме",
-   "sha256": "68738c5b12475ec710877341947f99689313b9984b00eefad7872b93f4e29206",
-   "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Големина на писмото (фонт): Основниот труд 12",
-     "mjesto": "odlomak 5",
-     "nejasno": true
+     "citat": "Фонт: При изработката на трудот потребно е користење на системскиот фонт Times New Roman",
+     "mjesto": "odlomak 36"
     },
     "prored": {
      "vrijednost": 1,
-     "citat": "Проред: single",
-     "mjesto": "odlomak 6",
-     "nejasno": true
-    }
-   },
-   "sporno": {
-    "font": [
-     {
-      "vrijednost": [
-       "Times New Roman"
-      ],
-      "citat": "Се препорачува користење на Times New Roman, а за курзивен текст на македонски јазик Times New Roman",
-      "mjesto": "odlomak 4"
-     },
-     {
-      "vrijednost": [
-       "Verdana"
-      ],
-      "citat": "текст на македонски јазик Times New Roman MK Italic 2 или SkolаSerifOffc, SkolaSansOffc), Verdana",
-      "mjesto": "odlomak 4"
-     }
-    ]
-   }
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
-   "naziv": "Филолошки факултет „Блаже Конески“",
-   "url": "https://flf.ukim.mk/wp-content/uploads/2020/06/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D1%82%D0%B5.pdf",
-   "naslov": "Техничко-упатство-за-авторите",
-   "sha256": "17c1a288f52b88580e5a8416c4f609d033db2676b379df7a0e3f6d2b6e513a58",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "користи табулатор Подредување на текст: порамнето (Justify) Главен дел од текстот: фонт Times New Roman",
-     "mjesto": "stranica 2"
+     "citat": "проред 1,5, конечниот текст на докторскиот труд се печати двострано без зголемување на проредот (single",
+     "mjesto": "odlomak 10"
     }
    },
    "sporno": {
     "velicina": [
      {
+      "vrijednost": 10,
+      "citat": "Текстот се пишува со букви од 10",
+      "mjesto": "odlomak 71"
+     },
+     {
       "vrijednost": 12,
-      "citat": "не се користи табулатор Подредување на текст: порамнето (Justify) Главен дел од текстот: фонт Times New Roman, големина на букви 12",
-      "mjesto": "stranica 2"
-     },
-     {
-      "vrijednost": 11,
-      "citat": "редови) се издвојуваат од текстот во посебен пасус, со вовлекување лево и десно 0,5 см, големина на букви 11",
-      "mjesto": "stranica 5"
-     }
-    ],
-    "prored": [
-     {
-      "vrijednost": 1.5,
-      "citat": "порамнето (Justify) Главен дел од текстот: фонт Times New Roman, големина на букви 12, со проред 1.5",
-      "mjesto": "stranica 2"
-     },
-     {
-      "vrijednost": 1,
-      "citat": "Прореди:  помеѓу текст и пример што следи: 1",
-      "mjesto": "stranica 6"
+      "citat": "Овој текст се пишува со 12 типографск",
+      "mjesto": "odlomak 75"
      }
     ]
-   }
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
-   "naziv": "Факултети",
-   "url": "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/2024_%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE%20%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4_%D0%A4%D0%9B%D0%A3.docx",
-   "naslov": "2024_Упатство за техничко уредување на магистерски труд_ФЛУ",
-   "sha256": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7",
-   "pravila": {
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "- со 1,5 проред",
-     "mjesto": "odlomak 5",
-     "nejasno": true
-    }
    },
-   "sporno": {}
+   "izPredloska": null
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
    "naziv": "Факултети",
-   "url": "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/Guidelines%20for%20the%20technical%20layout%20of%20the%20master's%20thesis,%20FLU%20(2024).docx",
-   "naslov": "Guidelines for the technical layout of the master’s thesis, FLU (2024)",
-   "sha256": "32a48c5e082b9acda781f0680873b38bc90400f9601b1a42d1bba5b22a766a91",
-   "pravila": {},
-   "sporno": {},
-   "nestalo": true
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
-   "naziv": "Факултети",
-   "url": "https://flu.ukim.edu.mk/download/%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%b5%d1%86-1%d0%b0-%d0%bf%d1%80%d0%b8%d1%98%d0%b0%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d0%ba%d0%b8-%d1%82%d1%80%d1%83%d0%b4/",
-   "naslov": "Образец 1а Пријава за магистерски труд ФЛУ",
-   "sha256": "7d771cad9fe7a14c834023ec480636f0173606676e931d8488ae2410c6238cdc",
+   "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2025/03/Glasnik-614-Правилник-за-дипломски-исчит.pdf",
+   "naslov": "Glasnik-614 Правилник за дипломски исчит",
+   "sha256": "5f02f6d36b582cfdbfc712b72435adb25f662fdd69f79d1fa81bcd4d6e83286e",
    "pravila": {},
    "sporno": {}
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
-   "naziv": "Факултети",
-   "url": "https://flu.ukim.edu.mk/download/%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%b5%d1%86-1-%d0%bf%d1%80%d0%b8%d1%98%d0%b0%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d0%ba%d0%b8-%d1%82%d1%80%d1%83%d0%b4-%d1%84/",
-   "naslov": "Образец 1 Пријава за магистерски труд ФЛУ",
-   "sha256": "cacf9a45dc85a90ac9baf275e8c5337e02ed7c24148d64af4fdad80a95e22a01",
-   "pravila": {},
-   "sporno": {}
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2025/02/10.-Упатство-за-изработка-на-стручен-магистерски-труд.doc",
+   "naslov": "10.-Упатство-за-изработка-на-стручен-магистерски-труд",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/06/10.-Упатство-за-изработка-на-стручен-магистерски-труд.doc",
+   "naslov": "10.-Упатство-за-изработка-на-стручен-магистерски-труд",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/05/10.-Упатство-за-изработка-на-стручен-магистерски-труд-1.doc",
+   "naslov": "10.-Упатство-за-изработка-на-стручен-магистерски-труд (1)",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/03/9.-1.-Упатство-за-изработка-на-стручен-магистерски-труд-2-Copy.doc",
+   "naslov": "9.-1.-Упатство-за-изработка-на-стручен-магистерски-труд-2 &#8211; Copy",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2021/08/9.-1.-Упатство-за-изработка-на-стручен-магистерски-труд-2.doc",
+   "naslov": "9. 1. Упатство за изработка на стручен-магистерски труд (2)",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2021/08/6.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-%D0%94%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%81%D1%82%D1%80%D1%83%D1%87%D0%B5%D0%BD-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "6.Образец – Достава на готов магистерски/стручен труд",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/04/O10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud-2.doc",
+   "naslov": "O10-СТ-Упатство за изгледот и содржината на семинарскиот труд",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/04/O18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx",
+   "naslov": "O18-ДТ-Упатство за изгледот и содржината на докторскиот труд",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/03/O18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx",
+   "naslov": "",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2026/09/%D0%B1%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0.pdf",
+   "naslov": "Образец – Барање за разгледување и одбрана на дипломска работа",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2025/02/9.-1.-Упатство-за-изработка-на-пријава-на-стручен-магистерски-труд-3-2.doc",
+   "naslov": "9.-1.-Упатство-за-изработка-на-пријава-на-стручен-магистерски-труд-3-2",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-stomfak",
+   "naziv": "Стоматолошки факултет",
+   "url": "https://stomfak.ukim.edu.mk/wp-content/uploads/2022/07/9.-1.-Упатство-за-изработка-на-пријава-на-стручен-магистерски-труд-3-2.doc",
+   "naslov": "9.-1.-Упатство-за-изработка-на-пријава-на-стручен-магистерски-труд-3 (2)",
+   "sha256": null,
+   "zapreka": "poslužitelj šalje stranicu za provjeru posjetitelja"
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-fvm",
@@ -554,7 +418,8 @@
    "naslov": "ПРАВИЛНИК ЗА ДИПЛОМСКИ ТРУД",
    "sha256": "b05545eaf7ad54e12f0b093a695d24e5ec1cadf4c786c5621348308f4b112ba9",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-fvm",
@@ -563,7 +428,8 @@
    "naslov": "Упатство за изработка на дипломски труд НОВО",
    "sha256": "d25590af5e0d9c8649da663967dc75a2dda2bca1273fb62c1efe3481d543fe99",
    "pravila": {},
-   "sporno": {}
+   "sporno": {},
+   "izPredloska": null
   },
   {
    "id": "mk-univerzitet-sv-kiril-i-metodij-fvm",
@@ -580,6 +446,503 @@
    "url": "https://fvm.ukim.edu.mk/documents/UKIM-Pravilnik-za-doktorski%20studii.pdf",
    "naslov": "УКИМ Правилник за докторски студии",
    "sha256": "1449cba3be25ee5ebc7ebc5c30ec704d25571abe1d2e93150c9ddca2d2334587",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2026/03/Упатство-за-магистерски_специјалистички-труд_2026_v3.docx",
+   "naslov": "Упатство-за-магистерски_специјалистички-труд_2026_v3",
+   "sha256": "1955db2a67ad360f26663c0f97962f765c35d802ffd77a62627f97e67c20c141",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 99"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 99"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 99"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/02/Упатство-за-магистерски_специјалистички-труд_2023_v2.docx",
+   "naslov": "Упатство за магистерски_специјалистички труд_2023_v2",
+   "sha256": "5c116b58fcaf5233d36a10fe2f60c11a4dd11b2788117f385ef0df11508efa5c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 99"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 99"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 99",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 99"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/01/Упатство-за-магистерски_специјалистички-труд_2023.docx",
+   "naslov": "Упатство за магистерски_специјалистички труд_2023",
+   "sha256": "5fb68537eb69f14e6b48909e69b41793c8b9be39f41633b94b5c9df632065658",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 97"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 97"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 97",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 97"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/01/T-5-Упатство-за-магистерски_специјалистички-труд_2023.docx",
+   "naslov": "T-5 Упатство за магистерски_специјалистички труд_2023",
+   "sha256": "fee952aa37f6b1c4472f4e2866e9f3c940fcdb774c71f7fc06e9029ab2b92544",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 97"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Трудот треба да биде напишан на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 97"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 97",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 97"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2021/09/O10-СТ-Упатство-за-подготовка-на-семинарски-труд.pdf",
+   "naslov": "O10-СТ-Упатство за подготовка на семинарски труд",
+   "sha256": "9dc413a053cb7c7b70a239315afca07c50c576edd6df7d8a103fd7ce6a7f7cf3",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 10,
+     "citat": "Текстот се пишува со букви од 10",
+     "mjesto": "stranica 3"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Проред: single",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Се препорачува користење на Times New Roman, а за курзивен текст на македонски јазик Times New Roman",
+      "mjesto": "stranica 1"
+     },
+     {
+      "vrijednost": [
+       "Verdana"
+      ],
+      "citat": "текст на македонски јазик Times New Roman MK Italic 2 или SkolаSerifOffc, SkolaSansOffc), Verdana",
+      "mjesto": "stranica 1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2026/03/Упатство-за-дипломска-работа_2026_v3.docx",
+   "naslov": "Упатство-за-дипломска-работа_2026_v3",
+   "sha256": "f34cffab9d8369736c2ccf58d28023abdc580cee868b9eb12fa924a6f99f11d5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 88"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 88"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 88",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 88"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/02/Упатство-за-дипломска-работа_2023_v2.docx",
+   "naslov": "Упатство за дипломска работа_2023_v2",
+   "sha256": "fd864ca8a26ad74bf6aa5c634fbb1a40443d02aa94d06a73b181d15f0d96de0b",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 88"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 88"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 88",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 88"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/02/Упатство-за-семинарска-работа_2023_v2.docx",
+   "naslov": "Упатство за семинарска работа_2023_v2",
+   "sha256": "25d32fa8b8ad2094b812f5c1623bbd0437c25911e1884989c6a03dd4c6904210",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 70"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 70"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 70",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 70"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/01/Упатство-за-дипломска-работа_2023.docx",
+   "naslov": "Упатство за дипломска работа_2023",
+   "sha256": "e43f3e07035bcf712665b933981fe69b260205da1e8c06c4e8c74475b598ecb2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 86"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 86"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 86",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 86"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/01/T-5-Упатство-за-семинарска-работа_2023.docx",
+   "naslov": "T-5 Упатство за семинарска работа_2023",
+   "sha256": "224e0d379bd0e4cfae590c5da2c11cfb49e2d33a78560487363e3ad1b5eb7542",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 68"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 68"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 68",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 68"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2024/01/T-5-Упатство-за-дипломска-работа_2023.docx",
+   "naslov": "T-5 Упатство за дипломска работа_2023",
+   "sha256": "cd6fc76a3575bc52c6a3440fcdfa1fcdab1e8a62548ed95092a55ba8448e4190",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman",
+     "mjesto": "odlomak 85"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "работа треба да биде напишана на А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12",
+     "mjesto": "odlomak 85"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "А4 (21 х 29,7 cm) формат, во портрет ориентација со фонт Times New Roman со големина 12, проред 1,5",
+     "mjesto": "odlomak 85",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.54,
+      "dolje": 2.54,
+      "lijevo": 2.54,
+      "desno": 2.54
+     },
+     "citat": "Roman со големина 12, проред 1,5 и порамнет текст од двете страни: Justified Alignment, лева и десна маргина: 2,54 cm (1 inch), горна и долна маргина: 2,54 cm",
+     "mjesto": "odlomak 85"
+    }
+   },
+   "sporno": {},
+   "izPredloska": {
+    "font": [
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
+   }
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-ff",
+   "naziv": "Фармацевтски факултет",
+   "url": "http://www.ff.ukim.edu.mk/wp-content/uploads/2022/02/Упатство-за-пријавува-на-ДИПЛОМСКА-РАБОТА-ФФ-2022_03022022.pdf",
+   "naslov": "Упатство за пријавува на ДИПЛОМСКА РАБОТА ФФ 2022_03022022",
+   "sha256": "cca2e223186f1509f04160fbd07bf0dd768c746d1417d323b77fa6aaa56bad79",
    "pravila": {},
    "sporno": {}
   },
@@ -728,32 +1091,116 @@
    "sporno": {}
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
    "naziv": "Факултети",
-   "url": "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/Упатство-за-пријава-оцена-и-одбрана-на-магистерски-труд_финално-3.docx",
-   "naslov": "Упатство-за-пријава-оцена-и-одбрана-на-магистерски-труд_финално-3",
-   "sha256": "909545ba764824c6bf99ba3d53eaec1000ff25ca13e848168bb2e192647de006",
+   "url": "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/2024_%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE%20%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4_%D0%A4%D0%9B%D0%A3.docx",
+   "naslov": "2024_Упатство за техничко уредување на магистерски труд_ФЛУ",
+   "sha256": "60a6603a52a2c22b38e6cfd6bdd80a77abbf2ca760a122dbd7e9ef1b78b331b7",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "- со 1,5 проред",
+     "mjesto": "odlomak 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
+   "naziv": "Факултети",
+   "url": "https://flu.ukim.edu.mk/wp-content/uploads/flu-documents/Guidelines%20for%20the%20technical%20layout%20of%20the%20master's%20thesis,%20FLU%20(2024).docx",
+   "naslov": "Guidelines for the technical layout of the master’s thesis, FLU (2024)",
+   "sha256": "32a48c5e082b9acda781f0680873b38bc90400f9601b1a42d1bba5b22a766a91",
+   "pravila": {},
+   "sporno": {},
+   "nestalo": true
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
+   "naziv": "Факултети",
+   "url": "https://flu.ukim.edu.mk/download/%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%b5%d1%86-1%d0%b0-%d0%bf%d1%80%d0%b8%d1%98%d0%b0%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d0%ba%d0%b8-%d1%82%d1%80%d1%83%d0%b4/",
+   "naslov": "Образец 1а Пријава за магистерски труд ФЛУ",
+   "sha256": "7d771cad9fe7a14c834023ec480636f0173606676e931d8488ae2410c6238cdc",
    "pravila": {},
    "sporno": {}
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-gf",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flu",
    "naziv": "Факултети",
-   "url": "https://gf.ukim.edu.mk/wp-content/uploads/2025/03/%D0%A3%D1%80%D0%BD%D0%B5%D0%BA-%D0%B7%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
-   "naslov": "Template for the technical formatting of a Master's thesis",
-   "sha256": "7fbca3b06f3358f9a08e2bffb2c664aa22bc90c4f64d498c72ff4d3b9086acea",
+   "url": "https://flu.ukim.edu.mk/download/%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%b5%d1%86-1-%d0%bf%d1%80%d0%b8%d1%98%d0%b0%d0%b2%d0%b0-%d0%b7%d0%b0-%d0%bc%d0%b0%d0%b3%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d0%ba%d0%b8-%d1%82%d1%80%d1%83%d0%b4-%d1%84/",
+   "naslov": "Образец 1 Пријава за магистерски труд ФЛУ",
+   "sha256": "cacf9a45dc85a90ac9baf275e8c5337e02ed7c24148d64af4fdad80a95e22a01",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+   "naziv": "Факултети",
+   "url": "https://www.pmf.ukim.edu.mk/filemanager/2021/%20%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%2029.11.pdf",
+   "naslov": "Упатство 2: за пријавување, оцена и одбрана на дипломска работа на прв циклус (додипломски) студии на Универзитетот „Св. Кирил и Методиј“ во Скопје, Природно-ма",
+   "sha256": "2254792389afa73f4b26c33879b201f6f611821228de07e45b6ac3b5fcf5fcc3",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+   "naziv": "Факултети",
+   "url": "https://ih.pmf.ukim.edu.mk/tabs/view/0507249e18d15c08fce82c4f97982fe0",
+   "naslov": "Институт за хемија, ПМФ",
+   "sha256": "9798ef90f15271fc98e5bea2e780edf9de1d70f5f7450328d3ad11bfa8645331",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+   "naziv": "Факултети",
+   "url": "https://ih.pmf.ukim.edu.mk/materials/download/6cf6ee0e89eeb4f7203b98993555a313",
+   "naslov": "Дипломска работа, образец",
+   "sha256": "fcb6e66300e1ab1914e2239dda8d72ba46cbcf85ce55aea2c831b2cd5eb6e195",
    "pravila": {
     "velicina": {
-     "vrijednost": 11,
-     "citat": "Текстот треба да биде со големина 11",
-     "mjesto": "odlomak 123"
+     "vrijednost": 12,
+     "citat": "Проредот на содржината да биде 1,5 додека големината на буквите 12",
+     "mjesto": "odlomak 39",
+     "nejasno": true
     },
     "prored": {
-     "vrijednost": 1.15,
-     "citat": "Текстот треба да биде со големина 11 pt., со проред 1.15",
-     "mjesto": "odlomak 123"
+     "vrijednost": 1.5,
+     "citat": "Проредот на содржината да биде 1,5",
+     "mjesto": "odlomak 39",
+     "nejasno": true
     }
    },
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+   "naziv": "Факултети",
+   "url": "https://ih.pmf.ukim.edu.mk/tabs/view/77930dc31710aae7e3ddf3b18ebe5eca?l=eng",
+   "naslov": "Institute of Chemistry, PMF",
+   "sha256": "13cb1ac1350ca17338e7fb3e560d78906d464780330506f316c52ebbbdb9abbc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "font-family:\"Times New Roman",
+     "mjesto": "odlomak 2415",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
+   "naziv": "Факултети",
+   "url": "https://ih.pmf.ukim.edu.mk/files/Attachment/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE_%D0%B7%D0%B0_%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_1.pdf",
+   "naslov": "Упатство",
+   "sha256": "e343b9c6ba5b8284384267396506b50fff26c07a3fae4ff284fa8623aa200c72",
+   "sken": true,
+   "pravila": {},
    "sporno": {}
   },
   {
@@ -915,56 +1362,56 @@
    "sporno": {}
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
-   "naziv": "Факултети",
-   "url": "https://www.mf.ukim.edu.mk/sites/default/files/files/QMS/Obrasci/OB%208610%20Upatstvo%20za%20tehnichko%20oformuvanje%20na%20diplomska%20rabota.docx",
-   "naslov": "Упатство за техничко оформување на дипломска работа ОБ 8.6/10",
-   "sha256": "2211765c28e0f73a4d03b3bfbb6d49a7e1200dbc7dd31a0427b466a82e1c384b",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-finki",
+   "naziv": "Факултет за информатички науки и компјутерско инженерство",
+   "url": "https://finki.ukim.mk/wp-content/uploads/2026/06/pravilnik_doktorski_studii_po_stara_programa.pdf",
+   "naslov": "Pravilnik_doktorski_studii_po_stara_programa",
+   "sha256": "273dea92a2c78ba69aca561bf066ce41d231284997c8ff7d203fc87ed027756c",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O18-ДТ-Упатство-за-изгледот-и-содржината-на-докторскиот-труд.docx",
+   "naslov": "O18-ДТ &#8211; Упатство за изгледот и содржината на докторскиот труд",
+   "sha256": "a4356140650c5b9b9ee7d2445a0d34f6d1009b4e2eb1ed34d329a43ef7a098e8",
    "pravila": {
     "font": {
      "vrijednost": [
-      "Georgia"
+      "Times New Roman"
      ],
-     "citat": "Се користи фонт Georgia",
-     "mjesto": "odlomak 2",
-     "nejasno": true
-    },
-    "velicina": {
-     "vrijednost": 11,
-     "citat": "Се користи фонт Georgia, 11",
-     "mjesto": "odlomak 2",
-     "nejasno": true
+     "citat": "Фонт: При изработката на трудот потребно е користење на системскиот фонт Times New Roman",
+     "mjesto": "odlomak 36"
     },
     "prored": {
-     "vrijednost": 1.15,
-     "citat": "Се користи фонт Georgia, 11pt со проред од 1,15",
-     "mjesto": "odlomak 2",
-     "nejasno": true
+     "vrijednost": 1,
+     "citat": "проред 1,5, конечниот текст на докторскиот труд се печати двострано без зголемување на проредот (single",
+     "mjesto": "odlomak 10"
     }
    },
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-mf",
-   "naziv": "Факултети",
-   "url": "https://www.mf.ukim.edu.mk/sites/default/files/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B7%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%B0%20%D0%B8%20%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%20%D1%82%D1%80%D1%83%D0%B4.pdf",
-   "naslov": "Упатство за структурна и техничка подготовка на магистерски труд",
-   "sha256": "b13d855d9000ffe5568532d472df5a1fd326cb525432e60fa9621ffad69619a7",
-   "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Текстот во овој сегмент се внесува со големина на букви 12",
-     "mjesto": "stranica 5"
-    }
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 10,
+      "citat": "Текстот се пишува со букви од 10",
+      "mjesto": "odlomak 71"
+     },
+     {
+      "vrijednost": 12,
+      "citat": "Овој текст се пишува со 12 типографск",
+      "mjesto": "odlomak 75"
+     }
+    ]
    },
-   "sporno": {}
+   "izPredloska": null
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
-   "naziv": "Факултети",
-   "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2026/09/O10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud.doc",
-   "naslov": "DOCO10-ST-Upatstvo-za-izgledot-i-sodzhinata-na-seminarskiot-trud",
-   "sha256": "09c5af17525c1e2fb8d126740dad13abe64e9bcebc9ccfda31cb11b7bab0b36c",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O10-СТ-Упатство-за-изгледот-и-содржината-на-семинарскиот-труд.doc",
+   "naslov": "O10-СТ &#8211; Упатство за изгледот и содржината на семинарскиот труд",
+   "sha256": "557da0f182da2fc0af77838bca5cf151b6277a329ef14281c7e178c60d5b9c3f",
    "pravila": {
     "velicina": {
      "vrijednost": 10,
@@ -998,66 +1445,188 @@
    }
   },
   {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
-   "naziv": "Факултети",
-   "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2026/09/O18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud.docx",
-   "naslov": "DOCXO18-DT-Upatstvo-za-izgledot-i-sodrzhinata-na-doktorskiot-trud",
-   "sha256": "c60c112f6adaa8f0e66b9c1569bb7a187ec8f96807ecc9a33860ee67f5101289",
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-22-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "Образец 22 – Барање за продолжување на рок за одбрана на дипломски трудDOCX",
+   "sha256": "ff31364e788dd62375513600ccc255d7c7c9f4eb6f70bbbaffcc7054aad328a8",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-24-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "Образец 24 – Барање за промена на тема за дипломски трудDOCX",
+   "sha256": "fdf16f2f030a7a967630b96921b92805a1fd3ea389f2be036c269ba7dbf7d27c",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-25-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD-%D0%B7%D0%B0-%D0%BE%D0%B4%D0%B1%D1%80%D0%B0%D0%BD%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "Образец 25 – Барање за определување термин за одбрана на дипломски трудDOCX",
+   "sha256": "a5fecda7ddc12addcf1dc761deef3b004c447682764dcfc2484b8e4a7014a4ce",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-19-2-%D1%86%D0%B8%D0%BA%D0%BB%D1%83%D1%81-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA%D0%BE%D1%82-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "Образец 19 – Барање за продолжување на рокот за изработка на магистерски трудDOCX",
+   "sha256": "5e68597dcefc8485dcec6ec4d8a7fe7f9323fc8b70e8d30406dc6c1b14facebe",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/2020/05/Nasoki-za-pisuvanje-diplomski-trud.pdf",
+   "naslov": "Насоки за пишување дипломска работаPDF",
+   "sha256": "3a4ca5efe20cc0403e1189d0778b5908078142ce8238b0f7048afa49e1b5fef6",
    "pravila": {
     "font": {
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "Фонт: При изработката на трудот потребно е користење на системскиот фонт Times New Roman",
-     "mjesto": "odlomak 36"
+     "citat": "големината на фонтот треба да биде 12 (Times New Roman",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "големината на фонтот треба да биде 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "со стил на фонтот – обичен – (Regular), со приближно 50 букви и знаци во еден ред со проред 1.5",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-23-%D0%91%D0%B0%D1%80%D0%B0%D1%9A%D0%B5-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0-%D0%BF%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.docx",
+   "naslov": "Образец 23 – Барање за продолжување на рок за пријавување на тема за дипломски трудDOCX",
+   "sha256": "57e56fe2a11d268ebbc4f03739491a22da037d1fdda20116896e4549ae1fead7",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%98%D0%B7%D1%98%D0%B0%D0%B2%D0%B0-%D0%BF%D1%80%D0%B8-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.docx",
+   "naslov": "Образец ДТ – Изјава при изработка на дипломска работаDOCX",
+   "sha256": "d6a16a810d493e6a791247460565d0bd55462a6dea802f793a8690dfd8044854",
+   "pravila": {},
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-35-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.doc",
+   "naslov": "Образец 35 – Пријава за тема за дипломска работаDOC",
+   "sha256": "e708ba1abc971dbb4db83561ae0a362d7eedb0f80eb2e44fb5a646749fe49f99",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-%D0%94%D0%A2-%D0%9F%D1%80%D0%B8%D1%98%D0%B0%D0%B2%D0%B0-%D0%B7%D0%B0-%D1%82%D0%B5%D0%BC%D0%B0-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.doc",
+   "naslov": "Пријава за тема за изработка на дипломска работаDOC",
+   "sha256": "3f52365d116f6fe0bb0d93f7379822a7386f79a25c77e6270eabed914e681f44",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/2022/06/O21-%D0%9E%D0%90-%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%B3%D0%BB%D0%B5%D0%B4%D0%BE%D1%82-%D0%B8-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%B7%D0%B8%D0%BC%D0%B5.docx",
+   "naslov": "O21-ОА &#8211; Упатство за изгледот и содржината на авторезиме",
+   "sha256": "68738c5b12475ec710877341947f99689313b9984b00eefad7872b93f4e29206",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Големина на писмото (фонт): Основниот труд 12",
+     "mjesto": "odlomak 5",
+     "nejasno": true
     },
     "prored": {
      "vrijednost": 1,
-     "citat": "проред 1,5, конечниот текст на докторскиот труд се печати двострано без зголемување на проредот (single",
-     "mjesto": "odlomak 10"
+     "citat": "Проред: single",
+     "mjesto": "odlomak 6",
+     "nejasno": true
     }
    },
    "sporno": {
-    "velicina": [
+    "font": [
      {
-      "vrijednost": 10,
-      "citat": "Текстот се пишува со букви од 10",
-      "mjesto": "odlomak 71"
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Се препорачува користење на Times New Roman, а за курзивен текст на македонски јазик Times New Roman",
+      "mjesto": "odlomak 4"
      },
      {
-      "vrijednost": 12,
-      "citat": "Овој текст се пишува со 12 типографск",
-      "mjesto": "odlomak 75"
+      "vrijednost": [
+       "Verdana"
+      ],
+      "citat": "текст на македонски јазик Times New Roman MK Italic 2 или SkolаSerifOffc, SkolaSansOffc), Verdana",
+      "mjesto": "odlomak 4"
+     }
+    ]
+   },
+   "izPredloska": null
+  },
+  {
+   "id": "mk-univerzitet-sv-kiril-i-metodij-flf",
+   "naziv": "Филолошки факултет „Блаже Конески“",
+   "url": "https://flf.ukim.mk/wp-content/uploads/2020/06/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%BE-%D1%83%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D1%82%D0%B5.pdf",
+   "naslov": "Техничко-упатство-за-авторите",
+   "sha256": "17c1a288f52b88580e5a8416c4f609d033db2676b379df7a0e3f6d2b6e513a58",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "треба да бидат подготвени во MS Word, DOCX формат, А4 големина на страница, фонт Times New Roman",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "редови) се издвојуваат од текстот во посебен пасус, со вовлекување лево и десно 0,5 см, големина на букви 11",
+     "mjesto": "stranica 5"
+    }
+   },
+   "sporno": {
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "порамнето (Justify) Главен дел од текстот: фонт Times New Roman, големина на букви 12, со проред 1.5",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": 1,
+      "citat": "Прореди:  помеѓу текст и пример што следи: 1",
+      "mjesto": "stranica 6"
      }
     ]
    }
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-pfsko",
-   "naziv": "Факултети",
-   "url": "https://pfsko.ukim.edu.mk/wp-content/uploads/2025/03/Glasnik-614-Правилник-за-дипломски-исчит.pdf",
-   "naslov": "Glasnik-614 Правилник за дипломски исчит",
-   "sha256": "5f02f6d36b582cfdbfc712b72435adb25f662fdd69f79d1fa81bcd4d6e83286e",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
-   "naziv": "Факултети",
-   "url": "https://www.pmf.ukim.edu.mk/filemanager/2021/%20%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%2029.11.pdf",
-   "naslov": "Упатство 2: за пријавување, оцена и одбрана на дипломска работа на прв циклус (додипломски) студии на Универзитетот „Св. Кирил и Методиј“ во Скопје, Природно-ма",
-   "sha256": "2254792389afa73f4b26c33879b201f6f611821228de07e45b6ac3b5fcf5fcc3",
-   "pravila": {},
-   "sporno": {}
-  },
-  {
-   "id": "mk-univerzitet-sv-kiril-i-metodij-pmf",
-   "naziv": "Факултети",
-   "url": "https://ih.pmf.ukim.edu.mk/tabs/view/0507249e18d15c08fce82c4f97982fe0",
-   "naslov": "Институт за хемија, ПМФ",
-   "sha256": "9798ef90f15271fc98e5bea2e780edf9de1d70f5f7450328d3ad11bfa8645331",
-   "pravila": {},
-   "sporno": {}
   },
   {
    "id": "mk-univerzitet-goce-delcev-stip-fi",
@@ -1066,6 +1635,339 @@
    "naslov": "Правилник за условите, критериумите и правилата за запишување и студирање на трет циклус на академски студии - докторски студии",
    "sha256": "acb439602758561f64fe94367d4be8236bac4d93b4e88518b9411ad02416a08f",
    "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-ekonomija",
+   "naziv": "Факултет за бизнис и економија",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-ekonomija",
+   "naziv": "Факултет за бизнис и економија",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-praven-fakultet",
+   "naziv": "Правен факултет",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-praven-fakultet",
+   "naziv": "Правен факултет",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-kulturi-i-komunikacij",
+   "naziv": "Факултет за јазици, култури и комуникација",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-kulturi-i-komunikacij",
+   "naziv": "Факултет за јазици, култури и комуникација",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovremeni-opstestveni-nauki",
+   "naziv": "Факултет за современи општествени науки",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovremeni-opstestveni-nauki",
+   "naziv": "Факултет за современи општествени науки",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovremeni-nauki-i-tehnologii",
+   "naziv": "Факултет за современи науки и технологии",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovremeni-nauki-i-tehnologii",
+   "naziv": "Факултет за современи науки и технологии",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-nauki",
+   "naziv": "Факултет за здравствени науки",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-nauki",
+   "naziv": "Факултет за здравствени науки",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-nauki",
+   "naziv": "Факултет за технички науки",
+   "url": "https://www.seeu.edu.mk/files/Master%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на магистерскиот труд",
+   "sha256": "8a27b52c9db2f73d68ed2332c7ffecfad2524515d3d90ad4cf10d2d2bcb8853b",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-nauki",
+   "naziv": "Факултет за технички науки",
+   "url": "https://www.seeu.edu.mk/files/dg/4/PhD%20Thesis%20Proposal%20-%20Template%20(MK)%20(1).doc",
+   "naslov": "Формулар за пријавување на докторска теза",
+   "sha256": "e55a2ba4c36551cb92608f558d3c7d144dfcb4fc2747eeb9409b5f8c605c1a56",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-evropski-univerzitet-sve",
+   "naziv": "Европски универзитет",
+   "url": "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-ПРИЛАВУВАНЕ-ПОДГОТОВКА-ОЦЕНКА-И-ОДБРАНА-НА-МАГИСТЕРСКИ-ТРУД-НА-ВТОР-ЦИКЛУС-СТУДИИ-СПОРЕД-ЕКТС.pdf",
+   "naslov": "ПРАВИЛНИК ЗА ПРИЛАВУВАНЕ, ПОДГОТОВКА, ОЦЕНКА И ОДБРАНА НА МАГИСТЕРСКИ ТРУД НА ВТОР ЦИКЛУС СТУДИИ, СПОРЕД ЕКТС",
+   "sha256": "13bb449c3d0623609e479b7a2e5ff031980b60232721c23dda8927c0b5b8f7b3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "во компјутерска техника, во фонт Титез Мем Вотап со македонска јазична поддршка, со големина на букви 12",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 10,
+      "citat": "со големина на букви 12, во основен текст и проред 1,5, за основен текст, како и големина на буквите 10",
+      "mjesto": "stranica 3"
+     }
+    ],
+    "prored": [
+     {
+      "vrijednost": 1.5,
+      "citat": "Мем Вотап со македонска јазична поддршка, со големина на букви 12, во основен текст и проред 1,5",
+      "mjesto": "stranica 3"
+     },
+     {
+      "vrijednost": 1,
+      "citat": "12, во основен текст и проред 1,5, за основен текст, како и големина на буквите 10, со проред 1",
+      "mjesto": "stranica 3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mk-evropski-univerzitet-sve",
+   "naziv": "Европски универзитет",
+   "url": "https://www.eu.edu.mk/wp-content/uploads/2026/02/ПРАВИЛНИК-ЗА-НАЧИНОТ-НА-ПРИЗАВУВАНЕ-ИЗРАБОТКА-И-ОДБРАНА-НА-ДИПЛОМСКИ-ТРУДОВИ-СТРУЧНИ-ТРУДОВИ-И-ЕСЕИ.pdf",
+   "naslov": "ПРАВИЛНИК ЗА НАЧИНОТ НА ПРИЗАВУВАНЕ, ИЗРАБОТКА И ОДБРАНА НА ДИПЛОМСКИ ТРУДОВИ, СТРУЧНИ ТРУДОВИ И ЕСЕИ",
+   "sha256": "8a8e9bc4d8b648d3c396e7c0d1fb13fdae94794193c33043924152f7781433d3",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-engineering-and-architecture",
+   "naziv": "Faculty of Engineering and Architecture",
+   "url": "https://vision.edu.mk/storage/2737/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.pdf",
+   "naslov": "Упатство за изработка на магистерски труд Преземи ↓",
+   "sha256": "e372cf9414b406798943300f1a3d3fe93aacd0e24efc64a4799122b3f2a10a16",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-engineering-and-architecture",
+   "naziv": "Faculty of Engineering and Architecture",
+   "url": "https://vision.edu.mk/storage/2722/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%B7%D0%B0-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B0.pdf",
+   "naslov": "Rregullorja për Përmbajtjen dhe Formatin e Diplomës dhe Shtojcës së Diplomës Shkarko ↓",
+   "sha256": "a31f06f040117664d7bc656c3c19e938f987f7c3408211b745406b11f4ac6007",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-social-sciences",
+   "naziv": "Faculty of Social Sciences",
+   "url": "https://vision.edu.mk/storage/2737/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.pdf",
+   "naslov": "Упатство за изработка на магистерски труд Преземи ↓",
+   "sha256": "e372cf9414b406798943300f1a3d3fe93aacd0e24efc64a4799122b3f2a10a16",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-social-sciences",
+   "naziv": "Faculty of Social Sciences",
+   "url": "https://vision.edu.mk/storage/2722/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%B7%D0%B0-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B0.pdf",
+   "naslov": "Rregullorja për Përmbajtjen dhe Formatin e Diplomës dhe Shtojcës së Diplomës Shkarko ↓",
+   "sha256": "a31f06f040117664d7bc656c3c19e938f987f7c3408211b745406b11f4ac6007",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-law",
+   "naziv": "Faculty of Law",
+   "url": "https://vision.edu.mk/storage/2737/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.pdf",
+   "naslov": "Упатство за изработка на магистерски труд Преземи ↓",
+   "sha256": "e372cf9414b406798943300f1a3d3fe93aacd0e24efc64a4799122b3f2a10a16",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-law",
+   "naziv": "Faculty of Law",
+   "url": "https://vision.edu.mk/storage/2722/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%B7%D0%B0-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B0.pdf",
+   "naslov": "Rregullorja për Përmbajtjen dhe Formatin e Diplomës dhe Shtojcës së Diplomës Shkarko ↓",
+   "sha256": "a31f06f040117664d7bc656c3c19e938f987f7c3408211b745406b11f4ac6007",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-health-sciences",
+   "naziv": "Faculty of Health Sciences",
+   "url": "https://vision.edu.mk/storage/2737/%D0%A3%D0%BF%D0%B0%D1%82%D1%81%D0%B2%D0%BE-%D0%B7%D0%B0-%D0%B8%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D1%82%D1%80%D1%83%D0%B4.pdf",
+   "naslov": "Упатство за изработка на магистерски труд Преземи ↓",
+   "sha256": "e372cf9414b406798943300f1a3d3fe93aacd0e24efc64a4799122b3f2a10a16",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-univerzitet-vizion-faculty-of-health-sciences",
+   "naziv": "Faculty of Health Sciences",
+   "url": "https://vision.edu.mk/storage/2722/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%B7%D0%B0-%D1%81%D0%BE%D0%B4%D1%80%D0%B6%D0%B8%D0%BD%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B0.pdf",
+   "naslov": "Rregullorja për Përmbajtjen dhe Formatin e Diplomës dhe Shtojcës së Diplomës Shkarko ↓",
+   "sha256": "a31f06f040117664d7bc656c3c19e938f987f7c3408211b745406b11f4ac6007",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi-sve",
+   "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
+   "url": "https://eucenje.msu.edu.mk/upatstva/magisterski-trud/",
+   "naslov": "Упатство за подготовка на магистерски труд – МСУ Е-учење Онлајн",
+   "sha256": "a9a5038e74e1944943309f202ee129f78db57d21eaeb6862649efbd7c7ee4f09",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Се пишува со големи здебелени букви во фонт Times New Roman",
+     "mjesto": "odlomak 178",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "10 до 15 страни во формат А4, со фонт Times New Roman со македонска јазична подршка, со (големина) 12",
+     "mjesto": "odlomak 145",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "и проред 1,5",
+     "mjesto": "odlomak 145",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "mk-megunaroden-slavjanski-univerzitet-gavrilo-romanovic-derzavi-sve",
+   "naziv": "Меѓународен Славјански Универзитет Гаврило Романович Державин",
+   "url": "https://eucenje.msu.edu.mk/upatstva/diplomska-rabota/",
+   "naslov": "Упатство за подготовка на дипломска работа – МСУ Е-учење Онлајн",
+   "sha256": "fc84c7d71700b1bfe13e5a1a700ad02f7c3a0035de6e874c52a33e268a5043fc",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Се пишува со големи здебелени букви во фонт Times New Roman",
+     "mjesto": "odlomak 160",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "10 до 15 страни во формат А4, со фонт Times New Roman со македонска јазична подршка, со (големина) 12",
+     "mjesto": "odlomak 151",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "и проред 1,5",
+     "mjesto": "odlomak 151",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "mk-pvopubs-euro-koledz",
+   "naziv": "ПВОПУБС „Еуро Колеџ“",
+   "url": "https://www.eurocollege.edu.mk/wp-content/uploads/2026/08/Правилник-за-специјалистички-труд.pdf",
+   "naslov": "Правилник за специјалистички труд",
+   "sha256": "0ba73f3c853c34df73deb51c3ef25601b978fef0a710c3bd320f9edb1da4c248",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "MS Word, на А4 формат, со употреба на Times New Roman со МК поддршка за кирилско писмо и Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "MS Word, на А4 формат, со употреба на Times New Roman со МК поддршка за кирилско писмо и Times New Roman со EN поддршка за латинично писмо, со фонт 12",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "за кирилско писмо и Times New Roman со EN поддршка за латинично писмо, со фонт 12, во проред 1,5",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
    "sporno": {}
   }
  ]

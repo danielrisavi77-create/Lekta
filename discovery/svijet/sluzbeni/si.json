@@ -1,0 +1,861 @@
+{
+ "zemlja": "SI",
+ "izvor": "https://api.portal.nakvis.si/api/v1/higher-education-institutions",
+ "procitano": "2026-12-27",
+ "zapisi": [
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Akademija umetnosti",
+   "web": null,
+   "kratica": "UNG AU",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Akademija za glasbo",
+   "web": null,
+   "kratica": "UL AG",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Akademija za glasbo",
+   "web": null,
+   "kratica": "UM AG",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Akademija za gledališče, radio, film in televizijo",
+   "web": null,
+   "kratica": "UL AGRFT",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Akademija za likovno umetnost in oblikovanje",
+   "web": null,
+   "kratica": "UL ALUO",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Akademija za vizualne umetnosti",
+   "naziv": "Akademija za vizualne umetnosti",
+   "web": null,
+   "kratica": "AVA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ALMA MATER EUROPAEA - Akademija za ples",
+   "naziv": "ALMA MATER EUROPAEA - Akademija za ples",
+   "web": null,
+   "kratica": "AP",
+   "dozvola": true
+  },
+  {
+   "ustanova": "AREMA - Visoka šola za logistiko in management Rogaška Slatina",
+   "naziv": "AREMA - Visoka šola za logistiko in management Rogaška Slatina",
+   "web": null,
+   "kratica": "AREMA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "B2 Visoka šola za poslovne vede, zavod",
+   "naziv": "B2 Visoka šola za poslovne vede, zavod",
+   "web": null,
+   "kratica": "VŠPV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Biotehniška fakulteta",
+   "web": null,
+   "kratica": "UL BF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "naziv": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "web": null,
+   "kratica": "DOBA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Ekonomska fakulteta",
+   "web": null,
+   "kratica": "UL EF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Ekonomsko-poslovna fakulteta",
+   "web": null,
+   "kratica": "UM EPF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ERUDIO Visokošolsko središče",
+   "naziv": "ERUDIO Visokošolsko središče",
+   "web": null,
+   "kratica": "ERUDIO VS",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Evro-sredozemska univerza",
+   "naziv": "Evro-sredozemska univerza",
+   "web": null,
+   "kratica": "EMUNI univerza",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Nova univerza",
+   "naziv": "Evropska pravna fakulteta",
+   "web": null,
+   "kratica": "NU EVRO-PF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Evropska univerza za ekonomijo, politične znanosti in pravo - Mednarodna zveza univerz, Nova Gorica",
+   "naziv": "Evropska univerza za ekonomijo, politične znanosti in pravo - Mednarodna zveza univerz, Nova Gorica",
+   "web": null,
+   "kratica": "Evropska univerza",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za arhitekturo",
+   "web": null,
+   "kratica": "UL FA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za dizajn, samostojni visokošolski zavod",
+   "naziv": "Fakulteta za dizajn, samostojni visokošolski zavod",
+   "web": null,
+   "kratica": "FD",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za družbene vede",
+   "web": null,
+   "kratica": "UL FDV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Nova univerza",
+   "naziv": "Fakulteta za državne in evropske študije",
+   "web": null,
+   "kratica": "NU FDŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za ekonomijo in informatiko",
+   "web": null,
+   "kratica": "UNM FEI",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za elektrotehniko",
+   "web": null,
+   "kratica": "UL FE",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za elektrotehniko, računalništvo in informatiko",
+   "web": null,
+   "kratica": "UM FERI",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za energetiko",
+   "web": null,
+   "kratica": "UM FE",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za ergonomske in kineziološke študije",
+   "web": null,
+   "kratica": "UP FENIKS",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za farmacijo",
+   "web": null,
+   "kratica": "UL FFA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za gradbeništvo in geodezijo",
+   "web": null,
+   "kratica": "UL FGG",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo",
+   "web": null,
+   "kratica": "UM FGPA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za grajeno okolje",
+   "web": null,
+   "kratica": "UP FGO",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za humanistične študije",
+   "web": null,
+   "kratica": "UP FHŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Fakulteta za humanistiko",
+   "web": null,
+   "kratica": "UNG FH",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za industrijski inženiring Novo mesto",
+   "web": null,
+   "kratica": "FINI",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za informacijske študije",
+   "web": null,
+   "kratica": "FIŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "web": null,
+   "kratica": "UM FKKT",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+   "web": null,
+   "kratica": "UL FKKT",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za kmetijstvo in biosistemske vede",
+   "web": null,
+   "kratica": "UM FKBV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za komercialne in poslovne vede",
+   "naziv": "Fakulteta za komercialne in poslovne vede",
+   "web": null,
+   "kratica": "FKPV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za logistiko",
+   "web": null,
+   "kratica": "UM FL",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za management",
+   "web": null,
+   "kratica": "UP FM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za matematiko in fiziko",
+   "web": null,
+   "kratica": "UL FMF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za matematiko, naravoslovje in informacijske tehnologije",
+   "web": null,
+   "kratica": "UP FAMNIT",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za medije",
+   "naziv": "Fakulteta za medije",
+   "web": null,
+   "kratica": "FaM",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Fakulteta za naravoslovje",
+   "web": null,
+   "kratica": "UNG FN",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za naravoslovje in matematiko",
+   "web": null,
+   "kratica": "UM FNM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za organizacijske študije v Novem mestu",
+   "web": null,
+   "kratica": "FOŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za organizacijske vede",
+   "web": null,
+   "kratica": "UM FOV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Fakulteta za podiplomski študij",
+   "web": null,
+   "kratica": "UNG FPŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za pomorstvo in promet",
+   "web": null,
+   "kratica": "UL FPP",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za poslovne in upravne vede",
+   "web": null,
+   "kratica": "UNM FPUV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za pravo in ekonomijo",
+   "naziv": "Fakulteta za pravo in ekonomijo",
+   "web": null,
+   "kratica": "FPE",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Nova univerza",
+   "naziv": "Fakulteta za psihoterapijo",
+   "web": null,
+   "kratica": "NU FP",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za računalništvo in informatiko",
+   "web": null,
+   "kratica": "UL FRI",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Nova univerza",
+   "naziv": "Fakulteta za slovenske in mednarodne študije",
+   "web": null,
+   "kratica": "NU FSMŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za socialno delo",
+   "web": null,
+   "kratica": "UL FSD",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za strojništvo",
+   "web": null,
+   "kratica": "UNM FS",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za strojništvo",
+   "web": null,
+   "kratica": "UL FS",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za strojništvo",
+   "web": null,
+   "kratica": "UM FS",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za šport",
+   "web": null,
+   "kratica": "UL FŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za tehnologijo polimerov",
+   "web": null,
+   "kratica": "UP FTPO",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za turistične študije - Turistica",
+   "web": null,
+   "kratica": "UP FTŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za turizem",
+   "web": null,
+   "kratica": "UM FT",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za uporabne družbene študije v Novi Gorici",
+   "naziv": "Fakulteta za uporabne družbene študije v Novi Gorici",
+   "web": null,
+   "kratica": "FUDŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Fakulteta za upravo",
+   "web": null,
+   "kratica": "UL FU",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za varnostne vede",
+   "web": null,
+   "kratica": "UM FVV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za varstvo okolja",
+   "naziv": "Fakulteta za varstvo okolja",
+   "web": null,
+   "kratica": "FVO",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Fakulteta za vede o zdravju",
+   "web": null,
+   "kratica": "UP FVZ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Fakulteta za vinogradništvo in vinarstvo",
+   "web": null,
+   "kratica": "UNG VŠVV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "naziv": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "web": null,
+   "kratica": "FZSV SG",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Fakulteta za zdravstvene vede",
+   "web": null,
+   "kratica": "UNM FZV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Fakulteta za zdravstvene vede",
+   "web": null,
+   "kratica": "UM FZV",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za zdravstvene vede v Celju",
+   "naziv": "Fakulteta za zdravstvene vede v Celju",
+   "web": null,
+   "kratica": "FZVCE",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Fakulteta za zdravstvo Angele Boškin",
+   "naziv": "Fakulteta za zdravstvo Angele Boškin",
+   "web": null,
+   "kratica": "FZAB",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Fakulteta za znanosti o okolju",
+   "web": null,
+   "kratica": "UNG FZO",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Filozofska fakulteta",
+   "web": null,
+   "kratica": "UL FF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Filozofska fakulteta",
+   "web": null,
+   "kratica": "UM FF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Gea College - Fakulteta za podjetništvo",
+   "naziv": "Gea College - Fakulteta za podjetništvo",
+   "web": null,
+   "kratica": "GEA College - FP",
+   "dozvola": true
+  },
+  {
+   "ustanova": "IAM Visoka šola za multimedije",
+   "naziv": "IAM Visoka šola za multimedije",
+   "web": null,
+   "kratica": "IAM VŠMM",
+   "dozvola": false
+  },
+  {
+   "ustanova": "IBS Mednarodna poslovna šola Ljubljana",
+   "naziv": "IBS Mednarodna poslovna šola Ljubljana",
+   "web": null,
+   "kratica": "IBS",
+   "dozvola": true
+  },
+  {
+   "ustanova": "IEDC - Poslovna šola Bled, Fakulteta za podiplomski študij managementa",
+   "naziv": "IEDC - Poslovna šola Bled, Fakulteta za podiplomski študij managementa",
+   "web": null,
+   "kratica": "IEDC",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Medicinska fakulteta",
+   "web": null,
+   "kratica": "UM MF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Medicinska fakulteta",
+   "web": null,
+   "kratica": "UL MF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Mediteranska fakulteta za sodobne in interdisciplinarne študije",
+   "naziv": "Mediteranska fakulteta za sodobne in interdisciplinarne študije",
+   "web": null,
+   "kratica": "MEDIFAIS",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "web": null,
+   "kratica": "MFDPŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Mednarodna podiplomska šola Jožefa Stefana",
+   "naziv": "Mednarodna podiplomska šola Jožefa Stefana",
+   "web": null,
+   "kratica": "MPŠ",
+   "dozvola": true
+  },
+  {
+   "ustanova": "MLC Fakulteta za management in pravo Ljubljana",
+   "naziv": "MLC Fakulteta za management in pravo Ljubljana",
+   "web": null,
+   "kratica": "MLC",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Naravoslovnotehniška fakulteta",
+   "web": null,
+   "kratica": "UL NTF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "NOA visoka šola",
+   "naziv": "NOA visoka šola",
+   "web": null,
+   "kratica": "NOA",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Nova univerza",
+   "naziv": "Nova univerza",
+   "web": null,
+   "kratica": "NU",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Pedagoška fakulteta",
+   "web": null,
+   "kratica": "UP PEF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Pedagoška fakulteta",
+   "web": null,
+   "kratica": "UL PEF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Pedagoška fakulteta",
+   "web": null,
+   "kratica": "UM PEF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Podiplomska šola ZRC SAZU",
+   "naziv": "Podiplomska šola ZRC SAZU",
+   "web": null,
+   "kratica": "PŠ ZRC SAZU",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Poslovno-tehniška fakulteta",
+   "web": null,
+   "kratica": "UNG PTF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Pravna fakulteta",
+   "web": null,
+   "kratica": "UL PF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Pravna fakulteta",
+   "web": null,
+   "kratica": "UM PF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Šola za risanje in slikanje",
+   "naziv": "Šola za risanje in slikanje",
+   "web": null,
+   "kratica": "VŠRS",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Teološka fakulteta",
+   "web": null,
+   "kratica": "UL TEOF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza Alma Mater Europaea",
+   "naziv": "Univerza Alma Mater Europaea",
+   "web": null,
+   "kratica": "UAMEU",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza Alma Mater Europaea",
+   "naziv": "Univerza Alma Mater Europaea - Fakulteta ISH",
+   "web": null,
+   "kratica": "Fakulteta ISH",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza Alma Mater Europaea",
+   "naziv": "Univerza Alma Mater Europaea – Fakulteta ECM",
+   "web": null,
+   "kratica": "Fakulteta ECM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza na Primorskem",
+   "naziv": "Univerza na Primorskem",
+   "web": null,
+   "kratica": "UP",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza Sigmunda Freuda Dunaj - podružnica Ljubljana",
+   "naziv": "Univerza Sigmunda Freuda Dunaj - podružnica Ljubljana",
+   "web": null,
+   "kratica": "SFU Ljubljana",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Univerza v Ljubljani",
+   "web": null,
+   "kratica": "UL",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Mariboru",
+   "naziv": "Univerza v Mariboru",
+   "web": null,
+   "kratica": "UM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novem mestu",
+   "naziv": "Univerza v Novem mestu",
+   "web": null,
+   "kratica": "UNM",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Univerza v Novem mestu (javna)",
+   "web": null,
+   "kratica": "UNM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Novi Gorici",
+   "naziv": "Univerza v Novi Gorici",
+   "web": null,
+   "kratica": "UNG",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Veterinarska fakulteta",
+   "web": null,
+   "kratica": "UL VF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka strokovna šola za oblikovanje materialov Sežana",
+   "naziv": "Visoka strokovna šola za oblikovanje materialov Sežana",
+   "web": null,
+   "kratica": "VSOM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola na Ptuju",
+   "naziv": "Visoka šola na Ptuju",
+   "web": null,
+   "kratica": "VŠP",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola Ravne na Koroškem",
+   "naziv": "Visoka šola Ravne na Koroškem",
+   "web": null,
+   "kratica": "VŠRNK",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Visoka šola za gradbeno inženirstvo Kranj, samostojni visokošolski zavod, pridružena članica Nove univerze",
+   "naziv": "Visoka šola za gradbeno inženirstvo Kranj, samostojni visokošolski zavod, pridružena članica Nove univerze",
+   "web": null,
+   "kratica": "VŠGI",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola za management Bled",
+   "naziv": "Visoka šola za management Bled",
+   "web": null,
+   "kratica": "VM Bled",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola za proizvodno inženirstvo",
+   "naziv": "Visoka šola za proizvodno inženirstvo",
+   "web": null,
+   "kratica": "VŠPI",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola za računovodstvo in finance",
+   "naziv": "Visoka šola za računovodstvo in finance",
+   "web": null,
+   "kratica": "VŠR",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola za trajnostni razvoj, samostojni visokošolski zavod",
+   "naziv": "Visoka šola za trajnostni razvoj, samostojni visokošolski zavod",
+   "web": null,
+   "kratica": "VŠTR",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visoka šola za trajnostni turizem ERUDIO, samostojni visokošolski zavod",
+   "naziv": "Visoka šola za trajnostni turizem ERUDIO, samostojni visokošolski zavod",
+   "web": null,
+   "kratica": "VŠTT",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Univerza v Novem mestu (javna)",
+   "naziv": "Visoka šola za upravljanje podeželja Grm Novo mesto",
+   "web": null,
+   "kratica": "VŠ GRM",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Visokošolski zavod Fizioterapevtika",
+   "naziv": "Visokošolski zavod Fizioterapevtika",
+   "web": null,
+   "kratica": "VZF",
+   "dozvola": true
+  },
+  {
+   "ustanova": "VIST - Fakulteta za aplikativne vede",
+   "naziv": "VIST - Fakulteta za aplikativne vede",
+   "web": null,
+   "kratica": "VIST",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Univerza v Ljubljani",
+   "naziv": "Zdravstvena fakulteta",
+   "web": null,
+   "kratica": "UL ZF",
+   "dozvola": true
+  }
+ ]
+}

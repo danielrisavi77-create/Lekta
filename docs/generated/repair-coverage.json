@@ -2082,6 +2082,10 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-unsa-kbf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-unsa-mf-zavrsni",
       "offeredOptionCount": 0
     },
@@ -2110,6 +2114,10 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-sum-ef-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-sum-ef-doktorski",
       "offeredOptionCount": 0
     },
@@ -2131,6 +2139,14 @@
     },
     {
       "profileId": "ba-sum-ff-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-fpmoz-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sum-fpmoz-diplomski",
       "offeredOptionCount": 0
     },
     {
@@ -2482,6 +2498,14 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-sinergija-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-sinergija-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-ubn-sve-seminarski",
       "offeredOptionCount": 0
     },
@@ -2806,11 +2830,23 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-univerzitet-finra-tuzla-sve-zavrsni",
       "offeredOptionCount": 0
     },
     {
       "profileId": "ba-univerzitet-finra-tuzla-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-seminarski",
       "offeredOptionCount": 0
     },
     {
@@ -2822,11 +2858,27 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-univerzitet-finra-tuzla-biotehnicki-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni",
       "offeredOptionCount": 0
     },
     {
       "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-ekonomski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-seminarski",
       "offeredOptionCount": 0
     },
     {
@@ -2838,11 +2890,23 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
       "offeredOptionCount": 0
     },
     {
       "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
       "offeredOptionCount": 0
     },
     {
@@ -2895,6 +2959,1970 @@
     },
     {
       "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "ba-visoka-poslovno-tehnicka-skola-doboj-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-mediteranske-poslovne-studije-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-mediteranske-poslovne-studije-sve-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-mediteranske-poslovne-studije-pfbar-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-university-of-montenegro-biocan-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-crne-gore-muzicka-akademija-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-faculty-for-state-and-european-studies-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-faculty-for-state-and-european-studies-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "me-fakultet-za-poslovni-menadzment-u-baru-sve-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-arh-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-arh-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-gf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-gf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-gf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-eccf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-eccf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-mf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-mf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-feit-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-feit-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-tmf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-tmf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-pf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-pf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-pfsko-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-stomfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fvm-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fvm-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fdtme-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-ff-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-ff-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-ff-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-ff-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fzf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fzf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fznh-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fznh-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fznh-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-flu-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-flu-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-flu-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fmu-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fmu-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fdu-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-fdu-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-pmf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-pmf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-medf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-medf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-sf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-sf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-ffosz-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-finki-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-finki-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-flf-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-flf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-sv-kiril-i-metodij-flf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-sve-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ef-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ef-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-etf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-etf-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-etf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fa-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fa-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fa-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ff-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ff-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ff-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fi-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fi-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fi-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fmn-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fmn-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fmn-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fon-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fon-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fon-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fptn-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fptn-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-fptn-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ftbl-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ftbl-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ftbl-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-la-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-la-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-la-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ma-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ma-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ma-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-mf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-mf-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-mf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-pf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-pf-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-pf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ttf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ttf-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-ttf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-zf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-zf-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-goce-delcev-stip-zf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-praven-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-fad-misija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-fdk-misija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-fen-misija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-fi-misija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-fpn-misija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-evropski-univerzitet-fs-misija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "mk-pvopubs-euro-koledz-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-novi-gorici-fakulteta-za-humanistiko-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-novi-gorici-fakulteta-za-vinogradnistvo-in-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-novi-gorici-fakulteta-za-znanosti-o-okolju-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-ag-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-agrft-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-aluo-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-aluo-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-bf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-bf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fa-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fe-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-ffa-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-ffa-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fgg-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fgg-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fpp-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fpp-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fsd-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fs-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fs-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-fs-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-pef-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-teoloska-fakulteta-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-teoloska-fakulteta-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-veterinarska-fakulteta-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-ljubljani-veterinarska-fakulteta-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-doba-fakulteta-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-doba-fakulteta-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-doba-fakulteta-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-feri-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-feri-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fgpa-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fgpa-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fkkt-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fnm-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fnm-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fs-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fs-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-ft-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-ft-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fvv-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-fvv-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-ff-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-ff-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-pef-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-mariboru-pef-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-evropska-pravna-fakulteta-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-evropska-pravna-fakulteta-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-fakulteta-za-dizajn-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-fakulteta-za-dizajn-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-fakulteta-za-dizajn-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fei-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fei-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fei-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-novem-mestu-javna-fakulteta-za-informacijske-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fs-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fs-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fzv-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fzv-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-unm-fzv-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-v-novem-mestu-javna-visoka-sola-za-upravljanje-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-na-primorskem-fvz-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-na-primorskem-fvz-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-na-primorskem-fvz-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-na-primorskem-pef-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-univerza-na-primorskem-pef-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-fakultete-za-komercialne-in-poslovne-vede-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-fakulteta-za-varstvo-okolja-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-visoka-sola-za-gradbeno-inzenirstvo-kran-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-visoka-sola-za-management-bled-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-visoka-sola-za-proizvodno-inzenirstvo-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-visoka-sola-za-proizvodno-inzenirstvo-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-biotehniski-center-naklo-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-ekonomska-sola-novo-mesto-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-ekonomska-sola-novo-mesto-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-solski-center-sentjur-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-solski-center-novo-mesto-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-solski-center-nova-gorica-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-solski-center-nova-gorica-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "si-solski-center-nova-gorica-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-bezbednosti-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-ekonomski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-stomatoloski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-stomatoloski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-filoloski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-fizicku-hemiju-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-geografski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-geografski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-tehnicki-fakultet-u-boru-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-sporta-i-fizickog-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-sumarski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-matematicki-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-bioloski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-filozofski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-gradjevinski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-arhitektonski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-pravoslavni-bogoslovski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-medicinski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-medicinski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-politickih-nauka-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-politickih-nauka-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-farmaceutski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-elektrotehnicki-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-pravni-fakultet-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-pravni-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-masinski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-poljoprivredni-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-poljoprivredni-fakultet-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-poljoprivredni-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-saobracajni-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-saobracajni-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-hemijski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-hemijski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-beogradu-fizicki-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-umetnosti-u-beogradu-fakultet-muzicke-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-umetnosti-u-beogradu-fakultet-likovnih-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-mf-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-ef-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-polj-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-tfzr-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-tfzr-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-akademija-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-akademija-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-sadu-pf-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-agronomski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-kragujevcu-pravni-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-elfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-gaf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-pmf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-filfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-poljfak-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-poljfak-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-poljfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-fsfv-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-eknfak-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-eknfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-pfvr-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-pfvr-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-znrfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-artf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-tf-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-masfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-prafak-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-prafak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-nisu-medfak-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-pristini-medicinski-fakultet-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-pristini-medicinski-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-drzavni-univerzitet-u-novom-pazaru-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-singidunum-fdsl-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-singidunum-fdsl-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-megatrend-univerzitet-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-megatrend-univerzitet-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-poslovne-studije-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-poslovne-studije-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-pravni-fakultet-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-pravni-fakultet-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-faculty-pharmacy-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-fsu-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-pravni-fakultet-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-pravni-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-pravni-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-fimek-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-fimek-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-privredna-akademija-fimek-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-tims-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-tims-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-tims-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-tims-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-tims-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-ffbg-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-ffbg-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-ffbg-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-educons-university-ffbg-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-metropolitan-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-metropolitan-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-metropolitan-sve-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fefa-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fefa-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-metropolitan-univerzitet-fefa-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-union-pravni-fakultet-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-union-pravni-fakultet-doktorski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-uunt-fpsp-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-uunt-fpsp-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-uunt-famns-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-pazaru-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-univerzitet-u-novom-pazaru-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-vaspitacko-medicinskih-strukov-odsek-4e4ce1-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-vaspitacko-medicinskih-strukov-odsek-4e4ce1-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-juzna-srbija-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-juzna-srbij-odsek-za-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-juzna-srbija-vpsle-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-juzna-srbija-vsov-gbr-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-aass-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-aass-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-studija-za-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-studija-za-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-atuss-ict-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-atuss-ict-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-atuss-vzs-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-atuss-viser-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-atuss-viser-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-atuss-viser-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-pec-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-zapadna-srbija-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-zapadna-srbija-vpts-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-zapadna-srbija-vpts-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-zapadna-srbija-va-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sirmijum-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-tehnicka-skola-strukovnih-studija-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-tehnicka-skola-strukovnih-studija-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-tehnicka-skola-strukovnih-studija-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-zdravstvena-skola-strukovnih-stud-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-zdravstvena-skola-strukovnih-stud-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-zdravstvena-skola-strukovnih-stud-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-sportska-i-zdravstvena-skola-stru-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-sportska-i-zdravstvena-skola-stru-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-medicinska-skola-strukovnih-studi-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-medicinska-skola-strukovnih-studi-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-its-visoka-skola-strukovnih-studija-za-informacione-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-its-visoka-skola-strukovnih-studija-za-informacione-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-strukovnih-studija-sportska-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-strukovnih-studija-za-obraz-2-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-strukovnih-studija-za-krimi-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-strukovnih-studija-za-obraz-3-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-strukovnih-studija-za-obraz-3-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-strukovnih-studija-za-obraz-3-specijalisticki",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-medicinska-skola-strukovnih-studi-2-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-poslovna-skola-strukovnih-studija-2-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-modernog-biznisa-sve-seminarski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-modernog-biznisa-sve-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-modernog-biznisa-sve-diplomski",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-akademija-za-hotelijerstvo-zavrsni",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-visoka-skola-akademija-za-hotelijerstvo-diplomski",
       "offeredOptionCount": 0
     }
   ],
@@ -20242,7 +22270,7 @@
     }
   ],
   "summary": {
-    "profileCount": 724,
+    "profileCount": 1231,
     "profileOptionCount": 2121,
     "rowCount": 2121,
     "fixerCount": 6,

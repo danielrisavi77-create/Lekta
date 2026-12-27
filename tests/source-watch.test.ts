@@ -133,6 +133,11 @@ describe('dohvat', () => {
     expect([rules.allows('/a.pdf'), rules.allows('/a.pdf?x')]).toEqual([false, true]);
   });
 
+  it('ugasen http:// ne proglasava nedostupnim i https:// istog domacina', async () => {
+    const { get } = fakeWeb({ 'http://a.example.hr/robots.txt': netError(), 'http://a.example.hr/': netError(), 'https://a.example.hr/': { body: 'radi' } });
+    expect((await get('http://a.example.hr/')).kind).toBe('nedostupno');
+    expect((await get('https://a.example.hr/')).kind).toBe('dohvaceno');
+  });
   it('ime koje pokazuje na privatnu adresu se ne dohvaca; javno ime prolazi', async () => {
     const calls: string[] = [];
     const get = (address: string) => createFetcher({ sleep: async () => {}, resolveHost: async () => [{ address }], fetchImpl: async (url: string) => { calls.push(url); return new Response('x', { headers: { 'content-type': 'text/plain' } }); } }).get('https://a.example.hr/x');

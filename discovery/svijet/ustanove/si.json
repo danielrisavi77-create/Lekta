@@ -1,753 +1,295 @@
 {
  "zemlja": "SI",
- "izvor": "ROR (CC0) i stranice ustanova",
- "izostaloIzRegistra": 1,
+ "provjereno": "2026-12-27",
+ "napomena": "Popis je slozen iz sluzbenog registra: https://api.portal.nakvis.si/api/v1/higher-education-institutions",
  "ustanove": [
   {
-   "id": "si-biotehniski-center-naklo",
-   "naziv": "Biotehniški Center Naklo",
-   "ror": "https://ror.org/0461qh336",
+   "id": "si-univerza-v-novi-gorici",
+   "naziv": "Univerza v Novi Gorici",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-biotehniski-center-naklo-sve",
-     "naziv": "Biotehniški Center Naklo",
-     "web": "http://www.bc-naklo.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-s-t-slovenija",
-   "naziv": "S&T Slovenija",
-   "ror": "https://ror.org/04bfpy692",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
-   "sastavnice": [
-    {
-     "id": "si-s-t-slovenija-sve",
-     "naziv": "S&T Slovenija",
-     "web": "http://www.snt.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-institut-za-projektni-management-in-informacijsko-tehnologij",
-   "naziv": "Institut za projektni management in informacijsko tehnologijo",
-   "ror": "https://ror.org/04eac2y27",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-institut-za-projektni-management-in-informacijsko-tehnologij-sve",
-     "naziv": "Institut za projektni management in informacijsko tehnologijo",
-     "web": "http://www.ipmit.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-skupina-iri-ljubljana",
-   "naziv": "Skupina IRI Ljubljana",
-   "ror": "https://ror.org/04am65f10",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-skupina-iri-ljubljana-sve",
-     "naziv": "Skupina IRI Ljubljana",
-     "web": "http://www.iri-lj.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-kmetijsko-gozdarska-zbornica-slovenije",
-   "naziv": "Kmetijsko Gozdarska Zbornica Slovenije",
-   "ror": "https://ror.org/04hqqqx81",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-kmetijsko-gozdarska-zbornica-slovenije-sve",
-     "naziv": "Kmetijsko Gozdarska Zbornica Slovenije",
-     "web": "http://www.kgzs.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-tehnolosko-raziskovalni-center-jub",
-   "naziv": "Tehnološko raziskovalni center JUB",
-   "ror": "https://ror.org/0563w4015",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-tehnolosko-raziskovalni-center-jub-sve",
-     "naziv": "Tehnološko raziskovalni center JUB",
-     "web": "http://www.jub.eu/"
-    }
-   ]
-  },
-  {
-   "id": "si-sola-za-ravnatelje",
-   "naziv": "Šola za ravnatelje",
-   "ror": "https://ror.org/052pha961",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
-   "sastavnice": [
-    {
-     "id": "si-sola-za-ravnatelje-sve",
-     "naziv": "Šola za ravnatelje",
-     "web": "http://www.solazaravnatelje.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-zavod-republike-slovenije-za-solstvo",
-   "naziv": "Zavod Republike Slovenije za Šolstvo",
-   "ror": "https://ror.org/04j6r2795",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-zavod-republike-slovenije-za-solstvo-sve",
-     "naziv": "Zavod Republike Slovenije za Šolstvo",
-     "web": "http://www.zrss.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-iedc-bled-school-of-management",
-   "naziv": "IEDC-Bled School of Management",
-   "ror": "https://ror.org/02qnwnc62",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-iedc-bled-school-of-management-sve",
-     "naziv": "IEDC-Bled School of Management",
-     "web": "http://www.iedc.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-fakultete-za-komercialne-in-poslovne-vede",
-   "naziv": "Fakultete za Komercialne in Poslovne Vede",
-   "ror": "https://ror.org/044b9hy83",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
-     "naziv": "Fakultete za Komercialne in Poslovne Vede",
-     "web": "http://www.fkpv.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije",
-   "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
-   "ror": "https://ror.org/01nwz9n42",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
-     "naziv": "Mednarodna Fakulteta za Družbene in Poslovne Študije",
-     "web": "https://mfdps.si/"
+     "id": "si-univerza-v-novi-gorici-au",
+     "naziv": "Akademija umetnosti",
+     "web": "https://au.ung.si/"
     },
     {
-     "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-staging",
-     "naziv": "Fakulteta",
-     "web": "https://staging.mfdps.si/"
+     "id": "si-univerza-v-novi-gorici-fakulteta-za-humanistiko",
+     "naziv": "Fakulteta za humanistiko",
+     "web": "https://ung.si/sl/fakultete/fakulteta-za-humanistiko/"
+    },
+    {
+     "id": "si-univerza-v-novi-gorici-fakulteta-za-naravoslovje",
+     "naziv": "Fakulteta za naravoslovje",
+     "web": "https://ung.si/sl/fakultete/fakulteta-za-naravoslovje/"
+    },
+    {
+     "id": "si-univerza-v-novi-gorici-fakulteta-za-podiplomski-studij",
+     "naziv": "Fakulteta za podiplomski študij",
+     "web": "https://ung.si/sl/fakultete/fakulteta-za-podiplomski-studij/"
+    },
+    {
+     "id": "si-univerza-v-novi-gorici-fakulteta-za-vinogradnistvo-in-vinarstvo",
+     "naziv": "Fakulteta za vinogradništvo in vinarstvo",
+     "web": "https://ung.si/sl/fakultete/fakulteta-za-vinogradnistvo-in-vinarstvo/"
+    },
+    {
+     "id": "si-univerza-v-novi-gorici-fakulteta-za-znanosti-o-okolju",
+     "naziv": "Fakulteta za znanosti o okolju",
+     "web": "https://ung.si/sl/fakultete/fakulteta-za-znanosti-o-okolju/"
+    },
+    {
+     "id": "si-univerza-v-novi-gorici-poslovno-tehniska-fakulteta",
+     "naziv": "Poslovno-tehniška fakulteta",
+     "web": "https://ung.si/sl/fakultete/poslovno-tehniska-fakulteta/"
+    },
+    {
+     "id": "si-univerza-v-novi-gorici-sve",
+     "naziv": "Univerza v Novi Gorici",
+     "web": "https://ung.si/"
     }
    ]
   },
   {
-   "id": "si-graduate-school-of-government-and-european-studies",
-   "naziv": "Graduate School of Government and European Studies",
-   "ror": "https://ror.org/04jj9d877",
+   "id": "si-univerza-v-ljubljani",
+   "naziv": "Univerza v Ljubljani",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-graduate-school-of-government-and-european-studies-sve",
-     "naziv": "Graduate School of Government and European Studies",
-     "web": "https://fds.nova-uni.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-alma-mater-europaea",
-   "naziv": "Alma Mater Europaea",
-   "ror": "https://ror.org/028a67802",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-ag",
+     "naziv": "Akademija za glasbo",
+     "web": "https://www.ag.uni-lj.si/"
+    },
     {
-     "id": "si-alma-mater-europaea-sve",
-     "naziv": "Alma Mater Europaea",
-     "web": "http://www.almamater.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-sola-za-risanje-in-slikanje",
-   "naziv": "Šola za Risanje in Slikanje",
-   "ror": "https://ror.org/01p4pqq97",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-agrft",
+     "naziv": "Akademija za gledališče, radio, film in televizijo",
+     "web": "https://www.agrft.uni-lj.si/"
+    },
     {
-     "id": "si-sola-za-risanje-in-slikanje-sve",
-     "naziv": "Šola za Risanje in Slikanje",
-     "web": "https://www.arthouse-si.com/"
-    }
-   ]
-  },
-  {
-   "id": "si-visoka-sola-za-storitve",
-   "naziv": "Visoka šola za storitve",
-   "ror": "https://ror.org/02n78dn25",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-aluo",
+     "naziv": "Akademija za likovno umetnost in oblikovanje",
+     "web": "https://www.aluo.uni-lj.si/"
+    },
     {
-     "id": "si-visoka-sola-za-storitve-sve",
-     "naziv": "Visoka šola za storitve",
-     "web": "https://vist.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-doba-fakulteta",
-   "naziv": "DOBA Fakulteta",
-   "ror": "https://ror.org/04bmtez11",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-bf",
+     "naziv": "Biotehniška fakulteta",
+     "web": "https://www.bf.uni-lj.si/"
+    },
     {
-     "id": "si-doba-fakulteta-sve",
-     "naziv": "DOBA Fakulteta",
-     "web": "https://www.dobabusiness-school.eu/"
-    }
-   ]
-  },
-  {
-   "id": "si-visokosolsko-sredisce-novo-mesto",
-   "naziv": "Visokošolsko Središče Novo Mesto",
-   "ror": "https://ror.org/00ak23720",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-ef",
+     "naziv": "Ekonomska fakulteta",
+     "web": "https://www.ef.uni-lj.si/"
+    },
     {
-     "id": "si-visokosolsko-sredisce-novo-mesto-sve",
-     "naziv": "Visokošolsko Središče Novo Mesto",
-     "web": "http://www.vs-nm.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-visoka-sola-za-upravljanje-in-poslovanje-novo-mesto",
-   "naziv": "Visoka sola za upravljanje in poslovanje Novo mesto",
-   "ror": "https://ror.org/03m2qyw61",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-fa",
+     "naziv": "Fakulteta za arhitekturo",
+     "web": "https://www.fa.uni-lj.si/"
+    },
     {
-     "id": "si-visoka-sola-za-upravljanje-in-poslovanje-novo-mesto-sve",
-     "naziv": "Visoka sola za upravljanje in poslovanje Novo mesto",
-     "web": "http://vsup.vs-nm.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-gea-college",
-   "naziv": "GEA College",
-   "ror": "https://ror.org/01r2j4a39",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-fdv",
+     "naziv": "Fakulteta za družbene vede",
+     "web": "https://www.fdv.uni-lj.si/"
+    },
     {
-     "id": "si-gea-college-sve",
-     "naziv": "GEA College",
-     "web": "http://gea-college.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-evro-sredozemska-univerza",
-   "naziv": "Evro-sredozemska univerza",
-   "ror": "https://ror.org/03761pf32",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-fe",
+     "naziv": "Fakulteta za elektrotehniko",
+     "web": "https://fe.uni-lj.si/"
+    },
     {
-     "id": "si-evro-sredozemska-univerza-sve",
-     "naziv": "Evro-sredozemska univerza",
-     "web": "https://emuni.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-fakulteta-za-tehnologijo-polimerov",
-   "naziv": "Fakulteta za Tehnologijo Polimerov",
-   "ror": "https://ror.org/0198m6535",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-ffa",
+     "naziv": "Fakulteta za farmacijo",
+     "web": "https://www.ffa.uni-lj.si/"
+    },
     {
-     "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
-     "naziv": "Fakulteta za Tehnologijo Polimerov",
-     "web": "https://www.ftpo.eu/"
-    }
-   ]
-  },
-  {
-   "id": "si-visoka-sola-za-varstvo-okolja",
-   "naziv": "Visoka šola za varstvo okolja",
-   "ror": "https://ror.org/02kqed404",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "robots.txt vraća HTTP 500",
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-fgg",
+     "naziv": "Fakulteta za gradbeništvo in geodezijo",
+     "web": "https://www.fgg.uni-lj.si/"
+    },
     {
-     "id": "si-visoka-sola-za-varstvo-okolja-sve",
-     "naziv": "Visoka šola za varstvo okolja",
-     "web": "http://www.vsvo.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-ekonomska-sola-novo-mesto",
-   "naziv": "Ekonomska Šola Novo Mesto",
-   "ror": "https://ror.org/02k22h248",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-fkkt",
+     "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
+     "web": "https://fkkt.uni-lj.si/"
+    },
     {
-     "id": "si-ekonomska-sola-novo-mesto-sve",
-     "naziv": "Ekonomska Šola Novo Mesto",
-     "web": "http://www.esnm.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-institut-rs-za-socialno-varstvo",
-   "naziv": "Inštitut RS za Socialno Varstvo",
-   "ror": "https://ror.org/05fk67q44",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+     "id": "si-univerza-v-ljubljani-fmf",
+     "naziv": "Fakulteta za matematiko in fiziko",
+     "web": "https://www.fmf.uni-lj.si/"
+    },
     {
-     "id": "si-institut-rs-za-socialno-varstvo-sve",
-     "naziv": "Inštitut RS za Socialno Varstvo",
-     "web": "http://www.irssv.si/"
+     "id": "si-univerza-v-ljubljani-fpp",
+     "naziv": "Fakulteta za pomorstvo in promet",
+     "web": "https://www.fpp.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-fri",
+     "naziv": "Fakulteta za računalništvo in informatiko",
+     "web": "https://www.fri.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-fsd",
+     "naziv": "Fakulteta za socialno delo",
+     "web": "https://www.fsd.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-fs",
+     "naziv": "Fakulteta za strojništvo",
+     "web": "https://www.fs.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-fsp",
+     "naziv": "Fakulteta za šport",
+     "web": "https://www.fsp.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-fu",
+     "naziv": "Fakulteta za upravo",
+     "web": "https://www.fu.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-ff",
+     "naziv": "Filozofska fakulteta",
+     "web": "https://www.ff.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-mf",
+     "naziv": "Medicinska fakulteta",
+     "web": "https://www.mf.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-ntf",
+     "naziv": "Naravoslovnotehniška fakulteta",
+     "web": "https://www.ntf.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-pef",
+     "naziv": "Pedagoška fakulteta",
+     "web": "https://www.pef.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-pf",
+     "naziv": "Pravna fakulteta",
+     "web": "https://www.pf.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-teoloska-fakulteta",
+     "naziv": "Teološka fakulteta",
+     "web": "https://www.teof.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-sve",
+     "naziv": "Univerza v Ljubljani",
+     "web": "https://www.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-veterinarska-fakulteta",
+     "naziv": "Veterinarska fakulteta",
+     "web": "https://www.vf.uni-lj.si/"
+    },
+    {
+     "id": "si-univerza-v-ljubljani-zf",
+     "naziv": "Zdravstvena fakulteta",
+     "web": "https://www.zf.uni-lj.si/"
     }
    ]
   },
   {
-   "id": "si-ava-academy-of-visual-arts",
-   "naziv": "AVA – Academy of Visual Arts",
-   "ror": "https://ror.org/01vnc0w82",
+   "id": "si-akademija-za-vizualne-umetnosti",
+   "naziv": "Akademija za vizualne umetnosti",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-ava-academy-of-visual-arts-sve",
-     "naziv": "AVA – Academy of Visual Arts",
+     "naziv": "Akademija za vizualne umetnosti",
      "web": "https://www.ava.si/"
     }
    ]
   },
   {
-   "id": "si-visja-prometna-sola-maribor",
-   "naziv": "Višja prometna šola Maribor",
-   "ror": "https://ror.org/02cq3zx12",
+   "id": "si-alma-mater-europaea-akademija-za-ples",
+   "naziv": "ALMA MATER EUROPAEA - Akademija za ples",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: 0",
+   "popisIzvor": "registar",
+   "sastavnice": [],
+   "bezStranice": [
+    "ALMA MATER EUROPAEA - Akademija za ples"
+   ]
+  },
+  {
+   "id": "si-arema-visoka-sola-za-logistiko-in-manage",
+   "naziv": "AREMA - Visoka šola za logistiko in management Rogaška Slatina",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-visja-prometna-sola-maribor-sve",
-     "naziv": "Višja prometna šola Maribor",
-     "web": "http://www.vpsmb.net/"
+     "id": "si-arema-visoka-sola-za-logistiko-in-manage",
+     "naziv": "AREMA - Visoka šola za logistiko in management Rogaška Slatina",
+     "web": "https://www.arema.si/default.aspx"
     }
    ]
   },
   {
-   "id": "si-institut-za-intelektualno-lastnino",
-   "naziv": "Inštitut za intelektualno lastnino",
-   "ror": "https://ror.org/000372389",
+   "id": "si-b2-visoka-sola-za-poslovne-vede-zavod",
+   "naziv": "B2 Visoka šola za poslovne vede, zavod",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-institut-za-intelektualno-lastnino-sve",
-     "naziv": "Inštitut za intelektualno lastnino",
-     "web": "http://www.ipi.si/"
+     "id": "si-b2-visoka-sola-za-poslovne-vede-zavod",
+     "naziv": "B2 Visoka šola za poslovne vede, zavod",
+     "web": "https://www.vspv.si/sl/studijski-programi"
     }
    ]
   },
   {
-   "id": "si-visoka-sola-za-proizvodno-inzenirstvo",
-   "naziv": "Visoka Sola Za Proizvodno Inzenirstvo",
-   "ror": "https://ror.org/01j157486",
+   "id": "si-doba-fakulteta-za-uporabne-poslovne-in-d",
+   "naziv": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-visoka-sola-za-proizvodno-inzenirstvo-sve",
-     "naziv": "Visoka Sola Za Proizvodno Inzenirstvo",
-     "web": "http://www.vspi.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-b-b",
-   "naziv": "B & B",
-   "ror": "https://ror.org/025t37b39",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-b-b-sve",
-     "naziv": "B & B",
-     "web": "http://www.bb.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-bic-ljubljana",
-   "naziv": "BIC Ljubljana",
-   "ror": "https://ror.org/01kjvw753",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-bic-ljubljana-sve",
-     "naziv": "BIC Ljubljana",
-     "web": "http://www.bic-lj.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-visoka-zdravstvena-sola-v-celju",
-   "naziv": "Visoka zdravstvena šola v Celju",
-   "ror": "https://ror.org/011aefy29",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-visoka-zdravstvena-sola-v-celju-sve",
-     "naziv": "Visoka zdravstvena šola v Celju",
-     "web": "http://www.vzsce.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-izobrazevalni-center-piramida-maribor",
-   "naziv": "Izobraževalni Center Piramida Maribor",
-   "ror": "https://ror.org/03v7b8950",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-izobrazevalni-center-piramida-maribor-sve",
-     "naziv": "Izobraževalni Center Piramida Maribor",
-     "web": "http://www.icp-mb.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-bled",
-   "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Bled",
-   "ror": "https://ror.org/054ywmw83",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-bled-sve",
-     "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Bled",
-     "web": "http://www.vgs-bled.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-maribor",
-   "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Maribor",
-   "ror": "https://ror.org/02412rh32",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
-    {
-     "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-maribor-sve",
-     "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Maribor",
-     "web": "http://www.vsgt-mb.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-institut-in-akademija-za-multimedije",
-   "naziv": "Inštitut in Akademija za Multimedije",
-   "ror": "https://ror.org/0123m2387",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "HTTP 403",
-   "sastavnice": [
-    {
-     "id": "si-institut-in-akademija-za-multimedije-sve",
-     "naziv": "Inštitut in Akademija za Multimedije",
-     "web": "http://www.iam.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
-   "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
-   "ror": "https://ror.org/04wnmck86",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
-    {
-     "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
-     "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
-     "web": "http://www.scpet.net/"
-    }
-   ]
-  },
-  {
-   "id": "si-solski-center-postojna",
-   "naziv": "Šolski Center Postojna",
-   "ror": "https://ror.org/030bz9353",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
-    {
-     "id": "si-solski-center-postojna-sve",
-     "naziv": "Šolski Center Postojna",
-     "web": "http://www2.scpo.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-solski-center-sentjur",
-   "naziv": "Šolski Center Šentjur",
-   "ror": "https://ror.org/01v59d868",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-solski-center-sentjur-sve",
-     "naziv": "Šolski Center Šentjur",
-     "web": "http://www.sc-s.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-solski-center-skofja-loka",
-   "naziv": "Šolski Center Škofja Loka",
-   "ror": "https://ror.org/00da5h096",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-solski-center-skofja-loka-sve",
-     "naziv": "Šolski Center Škofja Loka",
-     "web": "http://www.scsl.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-solski-center-slovenj-gradec",
-   "naziv": "Šolski center Slovenj Gradec",
-   "ror": "https://ror.org/03z86v888",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
-   "sastavnice": [
-    {
-     "id": "si-solski-center-slovenj-gradec-sve",
-     "naziv": "Šolski center Slovenj Gradec",
-     "web": "http://www.sc-sg.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-solski-center-ptuj",
-   "naziv": "Šolski Center Ptuj",
-   "ror": "https://ror.org/03pwaa786",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-solski-center-ptuj-sve",
-     "naziv": "Šolski Center Ptuj",
-     "web": "https://scptuj.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-katoliski-institut-izredni-studij-prava-in-ekonomije-na-faku",
-   "naziv": "Katoliski institut Izredni študij prava in ekonomije na Fakulteti za pravo in ekonomijo",
-   "ror": "https://ror.org/05pnr3x95",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-katoliski-institut-izredni-studij-prava-in-ekonomije-na-faku-sve",
-     "naziv": "Katoliski institut Izredni študij prava in ekonomije na Fakulteti za pravo in ekonomijo",
-     "web": "https://www.katoliski-institut.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-univerzitetni-rehabilitacijski-institut",
-   "naziv": "Univerzitetni Rehabilitacijski Inštitut",
-   "ror": "https://ror.org/00vsmb158",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
-   "sastavnice": [
-    {
-     "id": "si-univerzitetni-rehabilitacijski-institut-sve",
-     "naziv": "Univerzitetni Rehabilitacijski Inštitut",
-     "web": "https://www.uri-soca.si/"
+     "id": "si-doba-fakulteta-sve",
+     "naziv": "DOBA Fakulteta za uporabne poslovne in družbene študije Maribor",
+     "web": "https://www.dobabusiness-school.eu/"
     }
    ]
   },
   {
    "id": "si-univerza-v-mariboru",
    "naziv": "Univerza v Mariboru",
-   "ror": "https://ror.org/01d5jce07",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
-    {
-     "id": "si-univerza-v-mariboru-sve",
-     "naziv": "Univerza v Mariboru",
-     "web": "https://www.um.si/"
-    },
-    {
-     "id": "si-univerza-v-mariboru-biologija",
-     "naziv": "Oddelek za biologijo Fakultete za naravoslovje in matematiko",
-     "web": "https://biologija.fnm.um.si/"
-    },
     {
      "id": "si-univerza-v-mariboru-epf",
      "naziv": "Ekonomsko-poslovna fakulteta",
      "web": "https://www.epf.um.si/"
-    },
-    {
-     "id": "si-univerza-v-mariboru-fe",
-     "naziv": "Fakulteta za energetiko",
-     "web": "https://www.fe.um.si/"
     },
     {
      "id": "si-univerza-v-mariboru-feri",
@@ -755,9 +297,9 @@
      "web": "https://feri.um.si/"
     },
     {
-     "id": "si-univerza-v-mariboru-ff",
-     "naziv": "Filozofska fakulteta",
-     "web": "https://ff.um.si/"
+     "id": "si-univerza-v-mariboru-fe",
+     "naziv": "Fakulteta za energetiko",
+     "web": "https://www.fe.um.si/"
     },
     {
      "id": "si-univerza-v-mariboru-fgpa",
@@ -765,14 +307,14 @@
      "web": "https://www.fgpa.um.si/"
     },
     {
-     "id": "si-univerza-v-mariboru-fkbv",
-     "naziv": "Fakulteta za kmetijstvo in biosistemske vede",
-     "web": "https://www.fkbv.um.si/"
-    },
-    {
      "id": "si-univerza-v-mariboru-fkkt",
      "naziv": "Fakulteta za kemijo in kemijsko tehnologijo",
      "web": "https://www.fkkt.um.si/"
+    },
+    {
+     "id": "si-univerza-v-mariboru-fkbv",
+     "naziv": "Fakulteta za kmetijstvo in biosistemske vede",
+     "web": "https://www.fkbv.um.si/"
     },
     {
      "id": "si-univerza-v-mariboru-fl",
@@ -810,6 +352,11 @@
      "web": "https://www.fzv.um.si/"
     },
     {
+     "id": "si-univerza-v-mariboru-ff",
+     "naziv": "Filozofska fakulteta",
+     "web": "https://ff.um.si/"
+    },
+    {
      "id": "si-univerza-v-mariboru-mf",
      "naziv": "Medicinska fakulteta",
      "web": "https://www.mf.um.si/"
@@ -823,205 +370,139 @@
      "id": "si-univerza-v-mariboru-pf",
      "naziv": "Pravna fakulteta",
      "web": "https://www.pf.um.si/"
+    },
+    {
+     "id": "si-univerza-v-mariboru-sve",
+     "naziv": "Univerza v Mariboru",
+     "web": "https://www.um.si/"
     }
    ]
   },
   {
-   "id": "si-institut-informacijskih-znanosti-maribor",
-   "naziv": "Institut informacijskih znanosti, Maribor",
-   "ror": "https://ror.org/055q8rh54",
+   "id": "si-erudio-visokosolsko-sredisce",
+   "naziv": "ERUDIO Visokošolsko središče",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-institut-informacijskih-znanosti-maribor-sve",
-     "naziv": "Institut informacijskih znanosti, Maribor",
-     "web": "https://izum.si/"
+     "id": "si-erudio-visokosolsko-sredisce",
+     "naziv": "ERUDIO Visokošolsko središče",
+     "web": "https://www.erudio.si/"
     }
    ]
   },
   {
-   "id": "si-jozef-stefan-international-postgraduate-school",
-   "naziv": "Jožef Stefan International Postgraduate School",
-   "ror": "https://ror.org/01hdkb925",
+   "id": "si-evro-sredozemska-univerza",
+   "naziv": "Evro-sredozemska univerza",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-jozef-stefan-international-postgraduate-school-sve",
-     "naziv": "Jožef Stefan International Postgraduate School",
-     "web": "https://www.mps.si/"
+     "id": "si-evro-sredozemska-univerza-sve",
+     "naziv": "Evro-sredozemska univerza",
+     "web": "https://emuni.si/"
     }
    ]
   },
   {
-   "id": "si-evropska-pravna-fakulteta",
-   "naziv": "Evropska pravna fakulteta",
-   "ror": "https://ror.org/005q8d646",
+   "id": "si-nova-univerza",
+   "naziv": "Nova univerza",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-evropska-pravna-fakulteta-sve",
      "naziv": "Evropska pravna fakulteta",
      "web": "https://epf.nova-uni.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-univerza-sigmunda-freuda-dunaj-podruznica-ljubljana",
-   "naziv": "Univerza Sigmunda Freuda Dunaj - podružnica Ljubljana",
-   "ror": "https://ror.org/056kkbk56",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
+    },
+    {
+     "id": "si-graduate-school-of-government-and-european-studies-sve",
+     "naziv": "Fakulteta za državne in evropske študije",
+     "web": "https://fds.nova-uni.si/"
+    },
     {
      "id": "si-univerza-sigmunda-freuda-dunaj-podruznica-ljubljana-sve",
-     "naziv": "Univerza Sigmunda Freuda Dunaj - podružnica Ljubljana",
+     "naziv": "Fakulteta za psihoterapijo",
      "web": "https://www.sfu-ljubljana.si/"
+    },
+    {
+     "id": "si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu",
+     "naziv": "Fakulteta za slovenske in mednarodne študije",
+     "web": "https://fsms.nova-uni.si/"
+    },
+    {
+     "id": "si-nova-univerza",
+     "naziv": "Nova univerza",
+     "web": "https://www.nova-uni.si/"
     }
    ]
   },
   {
-   "id": "si-univerza-v-novi-gorici",
-   "naziv": "Univerza v Novi Gorici",
-   "ror": "https://ror.org/00mw0tw28",
+   "id": "si-evropska-univerza-za-ekonomijo-politicne",
+   "naziv": "Evropska univerza za ekonomijo, politične znanosti in pravo - Mednarodna zveza univerz, Nova Gorica",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
+   "sastavnice": [],
+   "bezStranice": [
+    "Evropska univerza za ekonomijo, politične znanosti in pravo - Mednarodna zveza univerz, Nova Gorica"
+   ]
+  },
+  {
+   "id": "si-fakulteta-za-dizajn-samostojni-visokosol",
+   "naziv": "Fakulteta za dizajn, samostojni visokošolski zavod",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-univerza-v-novi-gorici-sve",
-     "naziv": "Univerza v Novi Gorici",
-     "web": "https://ung.si/"
-    },
-    {
-     "id": "si-univerza-v-novi-gorici-au",
-     "naziv": "Akademija umetnosti",
-     "web": "https://au.ung.si/"
-    },
-    {
-     "id": "si-univerza-v-novi-gorici-register-event",
-     "naziv": "Akademija umetnosti",
-     "web": "https://register-event.ung.si/"
-    },
-    {
-     "id": "si-univerza-v-novi-gorici-repozitorij",
-     "naziv": "Athletes studying at the School of Environmental Sciences",
-     "web": "https://repozitorij.ung.si/"
+     "id": "si-fakulteta-za-dizajn-sve",
+     "naziv": "Fakulteta za dizajn, samostojni visokošolski zavod",
+     "web": "https://fd.si/"
     }
    ]
   },
   {
-   "id": "si-college-of-accounting",
-   "naziv": "College of Accounting",
-   "ror": "https://ror.org/01e5pnf26",
+   "id": "si-univerza-v-novem-mestu-javna",
+   "naziv": "Univerza v Novem mestu (javna)",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
-    {
-     "id": "si-college-of-accounting-sve",
-     "naziv": "College of Accounting",
-     "web": "https://www.vsr.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-fzsv-sg",
-   "naziv": "FZSV SG",
-   "ror": "https://ror.org/05x6tam33",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-fzsv-sg-sve",
-     "naziv": "FZSV SG",
-     "web": "https://www.fzsv.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-univerza-na-primorskem",
-   "naziv": "Univerza na Primorskem",
-   "ror": "https://ror.org/05xefg082",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-univerza-na-primorskem-sve",
-     "naziv": "Univerza na Primorskem",
-     "web": "https://www.upr.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-famnit",
-     "naziv": "UP Fakulteta za matematiko, naravoslovje in informacijske tehnologije",
-     "web": "https://www.famnit.upr.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-fhs",
-     "naziv": "UP Fakulteta za humanistične študije",
-     "web": "https://fhs.upr.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-fm-kp",
-     "naziv": "UP Fakulteta za management",
-     "web": "https://www.fm-kp.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-fvz",
-     "naziv": "UP Fakulteta za vede o zdravju",
-     "web": "https://fvz.upr.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-pef",
-     "naziv": "UP Pedagoška fakulteta",
-     "web": "https://www.pef.upr.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-turistica",
-     "naziv": "UP Fakulteta za turistične študije - Turistica",
-     "web": "https://www.turistica.si/"
-    },
-    {
-     "id": "si-univerza-na-primorskem-zrc-sazu",
-     "naziv": "Znanstvenoraziskovalni center Slovenske akademije znanosti in umetnosti (ZR SAZU)",
-     "web": "https://www.zrc-sazu.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-unm",
-   "naziv": "UNM",
-   "ror": "https://ror.org/019rh9q73",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-unm-sve",
-     "naziv": "UNM",
-     "web": "https://uni-nm.si/"
-    },
     {
      "id": "si-unm-fei",
      "naziv": "Fakulteta za ekonomijo in informatiko",
      "web": "https://fei.uni-nm.si/"
+    },
+    {
+     "id": "si-unm-fini-sve",
+     "naziv": "Fakulteta za industrijski inženiring Novo mesto",
+     "web": "https://www.fini-unm.si/"
+    },
+    {
+     "id": "si-univerza-v-novem-mestu-javna-fakulteta-za-informacijske-studije",
+     "naziv": "Fakulteta za informacijske študije",
+     "web": "https://www.fis.unm.si/"
+    },
+    {
+     "id": "si-univerza-v-novem-mestu-javna-fakulteta-za-organizacijske-studije-v-no",
+     "naziv": "Fakulteta za organizacijske študije v Novem mestu",
+     "web": "https://www.fos-unm.si/si/"
     },
     {
      "id": "si-unm-fpuv",
@@ -1037,33 +518,110 @@
      "id": "si-unm-fzv",
      "naziv": "Fakulteta za zdravstvene vede",
      "web": "https://fzv.uni-nm.si/"
+    },
+    {
+     "id": "si-unm-sve",
+     "naziv": "Univerza v Novem mestu (javna)",
+     "web": "https://uni-nm.si/"
+    },
+    {
+     "id": "si-univerza-v-novem-mestu-javna-visoka-sola-za-upravljanje-podezelja-grm",
+     "naziv": "Visoka šola za upravljanje podeželja Grm Novo mesto",
+     "web": "https://vup.unm.si/"
     }
    ]
   },
   {
-   "id": "si-unm-fini",
-   "naziv": "UNM FINI",
-   "ror": "https://ror.org/03gg7ec21",
+   "id": "si-univerza-na-primorskem",
+   "naziv": "Univerza na Primorskem",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "si-unm-fini-sve",
-     "naziv": "UNM FINI",
-     "web": "https://www.fini-unm.si/"
+     "id": "si-univerza-na-primorskem-fhs",
+     "naziv": "Fakulteta za humanistične študije",
+     "web": "https://fhs.upr.si/"
+    },
+    {
+     "id": "si-univerza-na-primorskem-fm-kp",
+     "naziv": "Fakulteta za management",
+     "web": "https://www.fm-kp.si/"
+    },
+    {
+     "id": "si-univerza-na-primorskem-famnit",
+     "naziv": "Fakulteta za matematiko, naravoslovje in informacijske tehnologije",
+     "web": "https://www.famnit.upr.si/"
+    },
+    {
+     "id": "si-fakulteta-za-tehnologijo-polimerov-sve",
+     "naziv": "Fakulteta za tehnologijo polimerov",
+     "web": "https://www.ftpo.eu/"
+    },
+    {
+     "id": "si-univerza-na-primorskem-turistica",
+     "naziv": "Fakulteta za turistične študije - Turistica",
+     "web": "https://www.turistica.si/"
+    },
+    {
+     "id": "si-univerza-na-primorskem-fvz",
+     "naziv": "Fakulteta za vede o zdravju",
+     "web": "https://fvz.upr.si/"
+    },
+    {
+     "id": "si-univerza-na-primorskem-pef",
+     "naziv": "Pedagoška fakulteta",
+     "web": "https://www.pef.upr.si/"
+    },
+    {
+     "id": "si-univerza-na-primorskem-sve",
+     "naziv": "Univerza na Primorskem",
+     "web": "https://www.upr.si/"
     }
    ]
   },
   {
-   "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
-   "naziv": "Fakulteta za uporabne družbene študije v Novi Gorici",
-   "ror": "https://ror.org/03pmgn266",
+   "id": "si-fakulteta-za-komercialne-in-poslovne-ved",
+   "naziv": "Fakulteta za komercialne in poslovne vede",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-fakultete-za-komercialne-in-poslovne-vede-sve",
+     "naziv": "Fakulteta za komercialne in poslovne vede",
+     "web": "https://www.fkpv.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-fakulteta-za-pravo-in-ekonomijo",
+   "naziv": "Fakulteta za pravo in ekonomijo",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-katoliski-institut-izredni-studij-prava-in-ekonomije-na-faku-sve",
+     "naziv": "Fakulteta za pravo in ekonomijo",
+     "web": "https://www.katoliski-institut.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-fakulteta-za-uporabne-druzbene-studije-v",
+   "naziv": "Fakulteta za uporabne družbene študije v Novi Gorici",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
@@ -1073,277 +631,734 @@
    ]
   },
   {
+   "id": "si-fakulteta-za-varstvo-okolja",
+   "naziv": "Fakulteta za varstvo okolja",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-fakulteta-za-varstvo-okolja",
+     "naziv": "Fakulteta za varstvo okolja",
+     "web": "https://fvo.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-fakulteta-za-zdravstvene-in-socialne-ved",
+   "naziv": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-fzsv-sg-sve",
+     "naziv": "Fakulteta za zdravstvene in socialne vede Slovenj Gradec",
+     "web": "https://www.fzsv.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-fakulteta-za-zdravstvene-vede-v-celju",
+   "naziv": "Fakulteta za zdravstvene vede v Celju",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [],
+   "bezStranice": [
+    "Fakulteta za zdravstvene vede v Celju"
+   ]
+  },
+  {
+   "id": "si-fakulteta-za-zdravstvo-angele-boskin",
+   "naziv": "Fakulteta za zdravstvo Angele Boškin",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-fakulteta-za-zdravstvo-angele-boskin",
+     "naziv": "Fakulteta za zdravstvo Angele Boškin",
+     "web": "https://www.fzab.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-gea-college-fakulteta-za-podjetnistvo",
+   "naziv": "Gea College - Fakulteta za podjetništvo",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-gea-college-sve",
+     "naziv": "Gea College - Fakulteta za podjetništvo",
+     "web": "https://gea-college.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-ibs-mednarodna-poslovna-sola-ljubljana",
+   "naziv": "IBS Mednarodna poslovna šola Ljubljana",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-ibs-mednarodna-poslovna-sola-ljubljana",
+     "naziv": "IBS Mednarodna poslovna šola Ljubljana",
+     "web": "https://www.ibs.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-iedc-poslovna-sola-bled-fakulteta-za-pod",
+   "naziv": "IEDC - Poslovna šola Bled, Fakulteta za podiplomski študij managementa",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-iedc-bled-school-of-management-sve",
+     "naziv": "IEDC - Poslovna šola Bled, Fakulteta za podiplomski študij managementa",
+     "web": "https://www.iedc.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-mednarodna-fakulteta-za-druzbene-in-posl",
+   "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+     "naziv": "Mednarodna fakulteta za družbene in poslovne študije Celje",
+     "web": "https://mfdps.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-mednarodna-podiplomska-sola-jozefa-stefa",
+   "naziv": "Mednarodna podiplomska šola Jožefa Stefana",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-jozef-stefan-international-postgraduate-school-sve",
+     "naziv": "Mednarodna podiplomska šola Jožefa Stefana",
+     "web": "https://www.mps.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-noa-visoka-sola",
+   "naziv": "NOA visoka šola",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [],
+   "bezStranice": [
+    "NOA visoka šola"
+   ]
+  },
+  {
+   "id": "si-podiplomska-sola-zrc-sazu",
+   "naziv": "Podiplomska šola ZRC SAZU",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-univerza-na-primorskem-zrc-sazu",
+     "naziv": "Podiplomska šola ZRC SAZU",
+     "web": "https://www.zrc-sazu.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-sola-za-risanje-in-slikanje",
+   "naziv": "Šola za risanje in slikanje",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-sola-za-risanje-in-slikanje-sve",
+     "naziv": "Šola za risanje in slikanje",
+     "web": "https://www.arthouse-si.com/"
+    }
+   ]
+  },
+  {
+   "id": "si-univerza-alma-mater-europaea",
+   "naziv": "Univerza Alma Mater Europaea",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-alma-mater-europaea-sve",
+     "naziv": "Univerza Alma Mater Europaea",
+     "web": "https://www.almamater.si/"
+    },
+    {
+     "id": "si-univerza-alma-mater-europaea-univerza-alma-mater-europaea-fakulteta-i",
+     "naziv": "Univerza Alma Mater Europaea - Fakulteta ISH",
+     "web": "https://www.almamater.si/"
+    },
+    {
+     "id": "si-univerza-alma-mater-europaea-univerza-alma-mater-europaea-fakulteta-e",
+     "naziv": "Univerza Alma Mater Europaea – Fakulteta ECM",
+     "web": "https://www.almamater.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-strokovna-sola-za-oblikovanje-mat",
+   "naziv": "Visoka strokovna šola za oblikovanje materialov Sežana",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-strokovna-sola-za-oblikovanje-mat",
+     "naziv": "Visoka strokovna šola za oblikovanje materialov Sežana",
+     "web": "https://vsom.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-sola-na-ptuju",
+   "naziv": "Visoka šola na Ptuju",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-sola-na-ptuju",
+     "naziv": "Visoka šola na Ptuju",
+     "web": "https://www.vsptuj.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-sola-za-gradbeno-inzenirstvo-kran",
+   "naziv": "Visoka šola za gradbeno inženirstvo Kranj, samostojni visokošolski zavod, pridružena članica Nove univerze",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-sola-za-gradbeno-inzenirstvo-kran",
+     "naziv": "Visoka šola za gradbeno inženirstvo Kranj, samostojni visokošolski zavod, pridružena članica Nove univerze",
+     "web": "https://www.vsgi.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-sola-za-management-bled",
+   "naziv": "Visoka šola za management Bled",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-sola-za-management-bled",
+     "naziv": "Visoka šola za management Bled",
+     "web": "https://vm-bled.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-sola-za-proizvodno-inzenirstvo",
+   "naziv": "Visoka šola za proizvodno inženirstvo",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-sola-za-proizvodno-inzenirstvo-sve",
+     "naziv": "Visoka šola za proizvodno inženirstvo",
+     "web": "http://www.vspi.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-sola-za-racunovodstvo-in-finance",
+   "naziv": "Visoka šola za računovodstvo in finance",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-college-of-accounting-sve",
+     "naziv": "Visoka šola za računovodstvo in finance",
+     "web": "https://www.vsr.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visoka-sola-za-trajnostni-razvoj-samosto",
+   "naziv": "Visoka šola za trajnostni razvoj, samostojni visokošolski zavod",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-sola-za-trajnostni-razvoj-samosto",
+     "naziv": "Visoka šola za trajnostni razvoj, samostojni visokošolski zavod",
+     "web": "https://www.vstr.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-visokosolski-zavod-fizioterapevtika",
+   "naziv": "Visokošolski zavod Fizioterapevtika",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visokosolski-zavod-fizioterapevtika",
+     "naziv": "Visokošolski zavod Fizioterapevtika",
+     "web": "https://www.fizioterapevtika.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-vist-fakulteta-za-aplikativne-vede",
+   "naziv": "VIST - Fakulteta za aplikativne vede",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visoka-sola-za-storitve-sve",
+     "naziv": "VIST - Fakulteta za aplikativne vede",
+     "web": "https://vist.si/"
+    }
+   ]
+  },
+  {
+   "id": "si-biotehniski-center-naklo",
+   "naziv": "Biotehniški Center Naklo",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-biotehniski-center-naklo-sve",
+     "naziv": "Biotehniški Center Naklo",
+     "web": "http://www.bc-naklo.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-ekonomska-sola-novo-mesto",
+   "naziv": "Ekonomska Šola Novo Mesto",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-ekonomska-sola-novo-mesto-sve",
+     "naziv": "Ekonomska Šola Novo Mesto",
+     "web": "http://www.esnm.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-visja-prometna-sola-maribor",
+   "naziv": "Višja prometna šola Maribor",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visja-prometna-sola-maribor-sve",
+     "naziv": "Višja prometna šola Maribor",
+     "web": "http://www.vpsmb.net/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-b-b",
+   "naziv": "B & B",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-b-b-sve",
+     "naziv": "B & B",
+     "web": "http://www.bb.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-bic-ljubljana",
+   "naziv": "BIC Ljubljana",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-bic-ljubljana-sve",
+     "naziv": "BIC Ljubljana",
+     "web": "http://www.bic-lj.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-izobrazevalni-center-piramida-maribor",
+   "naziv": "Izobraževalni Center Piramida Maribor",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-izobrazevalni-center-piramida-maribor-sve",
+     "naziv": "Izobraževalni Center Piramida Maribor",
+     "web": "http://www.icp-mb.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-visja-strokovna-sola-za-gostinstvo-in-tu",
+   "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Bled",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-bled-sve",
+     "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Bled",
+     "web": "http://www.vgs-bled.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-visja-strokovna-sola-za-gostinstvo-in-tu",
+   "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Maribor",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-maribor-sve",
+     "naziv": "Višja Strokovna Šola za Gostinstvo in Turizem Maribor",
+     "web": "http://www.vsgt-mb.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-institut-in-akademija-za-multimedije",
+   "naziv": "Inštitut in Akademija za Multimedije",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-institut-in-akademija-za-multimedije-sve",
+     "naziv": "Inštitut in Akademija za Multimedije",
+     "web": "http://www.iam.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-solski-center-za-posto-ekonomijo-in-tele",
+   "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+     "naziv": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije",
+     "web": "http://www.scpet.net/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-solski-center-postojna",
+   "naziv": "Šolski Center Postojna",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-solski-center-postojna-sve",
+     "naziv": "Šolski Center Postojna",
+     "web": "http://www2.scpo.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-solski-center-sentjur",
+   "naziv": "Šolski Center Šentjur",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-solski-center-sentjur-sve",
+     "naziv": "Šolski Center Šentjur",
+     "web": "http://www.sc-s.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-solski-center-skofja-loka",
+   "naziv": "Šolski Center Škofja Loka",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-solski-center-skofja-loka-sve",
+     "naziv": "Šolski Center Škofja Loka",
+     "web": "http://www.scsl.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-solski-center-slovenj-gradec",
+   "naziv": "Šolski center Slovenj Gradec",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-solski-center-slovenj-gradec-sve",
+     "naziv": "Šolski center Slovenj Gradec",
+     "web": "http://www.sc-sg.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
+   "id": "si-solski-center-ptuj",
+   "naziv": "Šolski Center Ptuj",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sl"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "si-solski-center-ptuj-sve",
+     "naziv": "Šolski Center Ptuj",
+     "web": "https://scptuj.si/"
+    }
+   ],
+   "izvanRegistra": true
+  },
+  {
    "id": "si-solski-center-novo-mesto",
    "naziv": "Šolski center Novo mesto",
-   "ror": "https://ror.org/051qxpt90",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-solski-center-novo-mesto-sve",
      "naziv": "Šolski center Novo mesto",
      "web": "http://www.sc-nm.si/"
     }
-   ]
-  },
-  {
-   "id": "si-univerza-v-ljubljani",
-   "naziv": "Univerza v Ljubljani",
-   "ror": "https://ror.org/05njb9z20",
-   "jezici": [
-    "sl",
-    "en"
    ],
-   "sastavnice": [
-    {
-     "id": "si-univerza-v-ljubljani-sve",
-     "naziv": "Univerza v Ljubljani",
-     "web": "https://www.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-ag",
-     "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
-     "web": "https://www.ag.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-agrft",
-     "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
-     "web": "https://www.agrft.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-aluo",
-     "naziv": "Spletna stran akademije (Odpre se v novem oknu)",
-     "web": "https://www.aluo.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-bf",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.bf.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-ef",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.ef.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-en",
-     "naziv": "Faculty of civil and geodetic engineering | University of Ljubljana",
-     "web": "https://www.en.fgg.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fa",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fa.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fdv",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fdv.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fe",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://fe.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-ff",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.ff.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-ffa",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.ffa.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fgg",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fgg.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fkkt",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://fkkt.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fmf",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fmf.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fpp",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fpp.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fri",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fri.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fs",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fs.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fsd",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fsd.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fsp",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fsp.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-fu",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.fu.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-mf",
-     "naziv": "Spletna stran fakultete (Odpre se v novem oknu)",
-     "web": "https://www.mf.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-ntf",
-     "naziv": "Faculty of Natural Sciences and Engineering",
-     "web": "https://www.ntf.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-pef",
-     "naziv": "Faculty of Education",
-     "web": "https://www.pef.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-pf",
-     "naziv": "Faculty of Law",
-     "web": "https://www.pf.uni-lj.si/"
-    },
-    {
-     "id": "si-univerza-v-ljubljani-zf",
-     "naziv": "Faculty of Health Sciences",
-     "web": "https://www.zf.uni-lj.si/"
-    }
-   ]
-  },
-  {
-   "id": "si-fakulteta-za-dizajn",
-   "naziv": "Fakulteta za Dizajn",
-   "ror": "https://ror.org/04bw0hg47",
-   "jezici": [
-    "sl",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "si-fakulteta-za-dizajn-sve",
-     "naziv": "Fakulteta za Dizajn",
-     "web": "https://fd.si/"
-    }
-   ]
+   "izvanRegistra": true
   },
   {
    "id": "si-school-centre-celje",
    "naziv": "School Centre Celje",
-   "ror": "https://ror.org/02zxpkz02",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-school-centre-celje-sve",
      "naziv": "School Centre Celje",
      "web": "http://www.sc-celje.si/"
     }
-   ]
+   ],
+   "izvanRegistra": true
   },
   {
    "id": "si-solski-center-kranj",
    "naziv": "Šolski center Kranj",
-   "ror": "https://ror.org/059qxwv46",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-solski-center-kranj-sve",
      "naziv": "Šolski center Kranj",
      "web": "http://www.sckr.si/"
     }
-   ]
+   ],
+   "izvanRegistra": true
   },
   {
    "id": "si-ekonomska-sola-celje",
    "naziv": "Ekonomska Šola Celje",
-   "ror": "https://ror.org/03p5txy82",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-ekonomska-sola-celje-sve",
      "naziv": "Ekonomska Šola Celje",
      "web": "http://www.escelje.si/"
     }
-   ]
+   ],
+   "izvanRegistra": true
   },
   {
    "id": "si-solski-center-nova-gorica",
    "naziv": "Šolski center Nova Gorica",
-   "ror": "https://ror.org/02dd2e850",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-solski-center-nova-gorica-sve",
      "naziv": "Šolski center Nova Gorica",
      "web": "http://www.scng.si/"
     }
-   ]
+   ],
+   "izvanRegistra": true
   },
   {
    "id": "si-solski-center-velenje",
    "naziv": "Šolski Center Velenje",
-   "ror": "https://ror.org/02jr12631",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-solski-center-velenje-sve",
      "naziv": "Šolski Center Velenje",
      "web": "http://www.scv.si/"
     }
-   ]
+   ],
+   "izvanRegistra": true
   },
   {
    "id": "si-tehniski-solski-center-maribor",
    "naziv": "Tehniški Solski Center Maribor",
-   "ror": "https://ror.org/053wngn77",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sl",
-    "en"
+    "sl"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "si-tehniski-solski-center-maribor-sve",
      "naziv": "Tehniški Solski Center Maribor",
      "web": "http://www.tscmb.si/"
     }
-   ]
+   ],
+   "izvanRegistra": true
   }
  ]
 }

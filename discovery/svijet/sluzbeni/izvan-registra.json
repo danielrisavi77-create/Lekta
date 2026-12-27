@@ -1,0 +1,32 @@
+{
+ "rs": {
+  "rs-univerzitet-beopolis-sve": "privatno sveuciliste s vlastitom stranicom, nije u vodicu NAT-a"
+ },
+ "mk": {
+  "mk-univerzitet-evro-balkan-sve": "privatno sveuciliste s vlastitom stranicom, nije u registru AKVO"
+ },
+ "si": {
+  "si-biotehniski-center-naklo-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-ekonomska-sola-novo-mesto-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-visja-prometna-sola-maribor-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-b-b-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-bic-ljubljana-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-izobrazevalni-center-piramida-maribor-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-visja-strokovna-sola-za-gostinstvo-in-turizem-bled-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-visja-strokovna-sola-za-gostinstvo-in-turizem-maribor-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-institut-in-akademija-za-multimedije-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-postojna-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-sentjur-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-skofja-loka-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-slovenj-gradec-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-ptuj-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-novo-mesto-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-school-centre-celje-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-kranj-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-ekonomska-sola-celje-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-nova-gorica-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-solski-center-velenje-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista",
+  "si-tehniski-solski-center-maribor-sve": "visja strokovna sola; registar NAKVIS-a vodi samo visoka ucilista"
+ }
+}

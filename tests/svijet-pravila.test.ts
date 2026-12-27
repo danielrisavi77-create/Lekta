@@ -4,7 +4,7 @@ import { izvuciPravila } from '../discovery/svijet/izvuci.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { procitajDokument, stranicaUmjestoDokumenta } from '../discovery/svijet/pravila.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { bezSpojnica } from '../scripts/source-watch/read.mjs';
+import { bezSpojnica, readDocument } from '../scripts/source-watch/read.mjs';
 
 type Vrijednost = { vrijednost: unknown; citat: string; mjesto: string };
 const iz = (...tekst: string[]) => izvuciPravila(tekst.map((text, i) => ({ text, locator: `stranica ${i + 1}` }))) as { pravila: Record<string, Vrijednost>; sporno: Record<string, Vrijednost[]> };
@@ -66,6 +66,40 @@ describe('vrijednosti pravila iz teksta pravilnika', () => {
     expect(je('https://a.xx/upute', 'text/html; charset=utf-8', 'Just a moment...')).toBe(true);
     expect(je('https://a.xx/upute', 'text/html', 'Upute za diplomski rad')).toBe(false);
     expect(je('https://a.xx/upute.pdf', 'application/pdf', 'x')).toBe(false);
+  });
+  it('cita japanske upute', () => {
+    const r = iz('本文は明朝体、英数字はTimes New Romanとし、文字の大きさは10.5ポイントとする。余白は上下左右とも各３０ｍｍとする。行間は1.5とする。');
+    expect(r.pravila.font?.vrijednost).toEqual(['Times New Roman', '明朝']);
+    expect(r.pravila.velicina?.vrijednost).toBe(10.5);
+    expect(r.pravila.margine?.vrijednost).toEqual(m(3, 3, 3, 3));
+    expect(r.pravila.prored?.vrijednost).toBe(1.5);
+    expect(r.pravila.velicina?.citat).toMatch(/^本文は.*10\.5$/);
+    expect(iz('余白：上35mm、下30mm、左右25mm').pravila.margine?.vrijednost).toEqual(m(3.5, 3, 2.5, 2.5));
+  });
+  it('japanski PDF bez ugradene tablice znakova daje tekst', async () => {
+    // "本文は明朝体で10.5ポイントとする。" u kodiranju Shift JIS; font i tablica znakova nisu u datoteci.
+    const sadrzaj = 'BT /F1 10 Tf 60 700 Td <967b95b682cd96be92a991cc82c531302e35837c83438393836782c682b782e98142> Tj ET';
+    const objekti = ['<</Type/Catalog/Pages 2 0 R>>', '<</Type/Pages/Kids[3 0 R]/Count 1>>',
+      '<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Contents 4 0 R/Resources<</Font<</F1 5 0 R>>>>>>', `<</Length ${sadrzaj.length}>>stream\n${sadrzaj}\nendstream`,
+      '<</Type/Font/Subtype/Type0/BaseFont/MS-Mincho/Encoding/90ms-RKSJ-H/DescendantFonts[6 0 R]>>',
+      '<</Type/Font/Subtype/CIDFontType2/BaseFont/MS-Mincho/CIDSystemInfo<</Registry(Adobe)/Ordering(Japan1)/Supplement 2>>/DW 1000/FontDescriptor 7 0 R>>',
+      '<</Type/FontDescriptor/FontName/MS-Mincho/Flags 6/FontBBox[0 -200 1000 900]/ItalicAngle 0/Ascent 859/Descent -140/CapHeight 700/StemV 80>>'];
+    let pdf = '%PDF-1.4\n'; const mjesta = objekti.map((o, i) => { const m0 = pdf.length; pdf += `${i + 1} 0 obj${o}endobj\n`; return m0; });
+    const xref = pdf.length;
+    pdf += `xref\n0 8\n0000000000 65535 f \n${mjesta.map((x) => `${String(x).padStart(10, '0')} 00000 n \n`).join('')}trailer<</Size 8/Root 1 0 R>>\nstartxref\n${xref}\n%%EOF`;
+    const doc = await readDocument({ url: 'https://a.jp/x.pdf', contentType: 'application/pdf', bytes: new TextEncoder().encode(pdf) }) as { blocks: { text: string }[] };
+    expect(izvuciPravila(doc.blocks).pravila.velicina?.vrijednost).toBe(10.5);
+  });
+  it('japanski naslov, biljeska i raspon nisu pravilo teksta', () => {
+    expect(iz('見出しはMSゴシック、12ポイントとする。脚注は10ポイント。').pravila).toEqual({});
+    expect(iz('文字の大きさは10〜12ポイントとする。文字は10ポイント以上とする。').pravila.velicina).toBeUndefined();
+    expect(iz('見出しはゴシック体、本文は明朝体とする。').pravila.font?.vrijednost).toEqual(['明朝']);
+  });
+  it('margine u incima postaju centimetri', () => {
+    expect(iz('The margins should be: left 1.5 inches, right 1 inch, top 1 inch and bottom 1 inch.').pravila.margine?.vrijednost).toEqual(m(2.54, 2.54, 3.81, 2.54));
+    expect(iz('Margins: left: 4 cm (1.6 inches); bottom: 3 cm (1.2 inches); top and right: 2.5 cm').pravila.margine?.vrijednost).toEqual(m(2.5, 3, 4, 2.5));
+    expect(iz('Main text line spacing 1 ½').pravila.prored?.vrijednost).toBe(1.5);
+    expect(iz('Margins: 1" on all sides.').pravila.margine?.vrijednost).toEqual(m(2.54, 2.54, 2.54, 2.54));
   });
   it('novine, jedan redak i mjere naslova nisu pravilo teksta', () => {
     expect(iz('Haber metni: The New York Times, 2019.').pravila.font).toBeUndefined();
