@@ -132,10 +132,11 @@ test('Z32: CTA je otvoren odmah, a rok i profil ostaju neobavezni', async ({ pag
   // Rok se i dalje moze dodati bez utjecaja na dostupnost uploada.
   await expect(gumb(page)).toHaveAttribute('aria-disabled', 'false');
   await expect(page.locator('[data-intake-rok-pecat]')).toBeHidden();
-  await expect(page.locator('[data-intake-deadline-summary]')).toHaveText('Rok još nije unesen');
 
-  // Dodir ili klik lista otvara odabir datoteke odmah.
+  // Dodir ili klik lista otvara odabir datoteke odmah. Slusac stoji prije zadnje tvrdnje jer presretanje
+  // izbornika mora biti ukljuceno prije klika.
   const odabir = page.waitForEvent('filechooser');
+  await expect(page.locator('[data-intake-deadline-summary]')).toHaveText('Rok još nije unesen');
   await page.locator('.intake-title').click();
   await odabir;
 });

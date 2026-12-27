@@ -24,7 +24,7 @@ Uz `sve` se za Hrvatsku i Bosnu i Hercegovinu uzimaju i nasi popisi fakulteta (`
 
 Na GitHubu: Actions, `svijet-crawler`, Run workflow, oznake drzava. Pokrece ga samo vlasnik, rucno, besplatno na javnom
 repozitoriju. Svaka drzava obilazi se u svom poslu: rezultat je artefakt `svijet-krug-<drzava>` (30 dana;
-`pregledano.jsonl` popisuje sve procitane adrese), a stanje za iduci krug cuva se u kesu po drzavi. Zato svaki krug
+`pregledano.jsonl` popisuje sve procitano, a odbijene stranice samo kao otisak adrese jer znaju nositi ime studenta), a stanje za iduci krug cuva se u kesu po drzavi. Zato svaki krug
 nastavlja gdje je prosli stao, bez obzira na to koje se drzave pokrecu zajedno; prvi krug drzave uvijek nadje manje.
 
 Izlaz: `upute.jsonl` (kandidati), `webovi.jsonl` (stanje svake ustanove i `propusteno`: vrijedne adrese koje se nisu dale

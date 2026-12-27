@@ -121,6 +121,15 @@ jobs:
           # Javni popis Common Crawla daje samo adrese; crawler ih iduci krug cita s pravog weba.
           node scripts/svijet-crawler/rezerva.mjs "$RAD/izlaz" "$RAD/sjeme.jsonl" "$RAD/izlaz/rezerva.jsonl" --rok 600
           cp "$RAD/izlaz/rezerva.jsonl" "$RAD/stanje/"
+      # Adresa odbijene stranice zna nositi ime studenta, a artefakt je javan: ostaje samo otisak, inace se popis ne objavljuje.
+      - name: Otisci odbijenih adresa
+        if: always()
+        env:
+          RAD: ${{ runner.temp }}
+        run: |
+          f="$RAD/izlaz/pregledano.jsonl"; [ -f "$f" ] || exit 0
+          mv "$f" "$RAD/pregledano-s-adresama.jsonl"
+          node discovery/svijet-provjera/pregledano.mjs < "$RAD/pregledano-s-adresama.jsonl" > "$f"
       # Samo adrese i presude; tekst dokumenata alat ne sprema.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

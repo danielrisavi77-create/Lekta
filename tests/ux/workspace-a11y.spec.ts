@@ -1,5 +1,5 @@
 import path from 'node:path';
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type FileChooser, type Page } from '@playwright/test';
 import { potvrdiProfil } from './confirm-profile';
 import { cekajApp, cekajKorak } from './app-ready';
 
@@ -240,14 +240,17 @@ test.describe('pristupacnost radnog prostora', () => {
     expect(bezPrstena, 'kontrola dobiva fokus tipkovnicom bez vidljivog prstena').toEqual([]);
 
     // Enter i Space na imenovanom gumbu otvaraju IZVORNI izbornik datoteke; mjeri se dogadjaj
-    // preglednika, ne poziv funkcije.
-    for (const tipka of ['Enter', 'Space'] as const) {
+    // preglednika, ne poziv funkcije. Slusac stoji cijelo vrijeme i ukljucen je PRIJE citanja fokusa:
+    // Playwright presretanje izbornika ukljucuje tek uz slusaca, pa je `waitForEvent` tik uz pritisak
+    // znao zakasniti i pravi izbornik se otvorio mimo testa.
+    const izbornici: FileChooser[] = [];
+    page.on('filechooser', (fc) => { izbornici.push(fc); });
+    for (const [i, tipka] of (['Enter', 'Space'] as const).entries()) {
       await page.locator('#browseBtn').focus();
       expect((await aktivno(page, '#wizardView')).id, 'sentinel: gumb za odabir nije primio fokus').toBe('browseBtn');
-      const izbornik = page.waitForEvent('filechooser', { timeout: 5_000 });
       await page.keyboard.press(tipka);
-      const fc = await izbornik;
-      expect(fc.isMultiple(), `${tipka}: izbornik je otvoren, ali za vise datoteka`).toBe(false);
+      await expect.poll(() => izbornici.length, { timeout: 5_000, message: `${tipka} nije otvorio izbornik datoteke` }).toBe(i + 1);
+      expect(izbornici[i]!.isMultiple(), `${tipka}: izbornik je otvoren, ali za vise datoteka`).toBe(false);
     }
   });
 
