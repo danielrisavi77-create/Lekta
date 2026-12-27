@@ -1,0 +1,898 @@
+Leitfaden f¨ur die Erstellung
+wissenschaftlicher Arbeiten
+Inhaltliche und formale Anforderungen
+Studiengang Gesundheits¨okonomie
+Autor: Thomas Neusius
+Stand: 10.07.2025
+Version: 2.0.9
+
+Prof. Dr. Thomas Neusius
+Wiesbaden Business School
+Hochschule RheinMain
+Bleichstr. 44
+65 183 Wiesbaden
+thomas.neusius@hs-rm.de
+© Thomas Neusius 2024
+Satz mit LATEX 2ε
+
+iii
+Vorwort
+Der Leitfaden f¨ur die Erstellung von akademischen Arbeiten mit wissenschaft-
+lichem Anspruch soll Ihnen eine Hilfestellung bieten f¨ur die Abfassung von
+Hausarbeiten und insbesondere von Bachelor- und Masterarbeiten.
+Die in diesem Leitfaden dargestellten Anforderungen sind Standardvorga-
+ben, die im Studiengang Gesundheits¨okonomie sowohl f¨ur den Bachelor-
+Studiengang als auch f¨ur den Master-Studiengang Anwendung finden. Die Re-
+gelungen erfassen einen weiten Bereich von Einsatzfeldern, haben jedoch nicht
+den Anspruch alle erdenklichen Einzelfall-Konstellationen zu behandeln. In
+Zweifelsf¨allen sind die Betreuerinnen und Betreuer von Abschlussarbeiten Ihre
+Ansprechpartner. Sie k¨onnen mit Ihnen auch abweichende Regelungen treffen.
+Wir hoffen, dass der vorliegende Leitfaden Ihnen bei der Abfassung Ihrer
+ersten akademischen Texte eine Orientierung bietet und Ihnen hilft, sich eine
+wissenschaftliche Arbeitsweise anzueignen.
+F¨ur den Studiengang Gesundheits¨okonomie
+Thomas Neusius
+
+iv
+
+Inhaltsverzeichnis
+1 Ablauf von Abschlussarbeiten 1
+1.1 Zuordnung zur Betreuerin/Betreuer . . . . . . . . . . . . . . . . . . . . . . 1
+1.2 Proposal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+1.3 Durchf¨uhrung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2 Inhaltliche Aspekte 3
+2.1 Thema . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.2 Aufbau einer wissenschaftlichen Arbeit . . . . . . . . . . . . . . . . . . . . 4
+2.2.1 Darstellung der Problemstellung . . . . . . . . . . . . . . . . . . . . 4
+2.2.2 Methoden und Arbeitsweise . . . . . . . . . . . . . . . . . . . . . . 4
+2.2.3 Ergebnisse der Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2.2.4 Diskussion, Fazit, Ausblick . . . . . . . . . . . . . . . . . . . . . . . 5
+2.3 Referenzen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3 Formale Anforderungen 9
+3.1 Sprache und Stil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+3.2 Formatierung der Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+3.3 Formaler Aufbau . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+3.3.1 Glossar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+3.3.2 Verzeichnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+3.3.3 Anhang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+3.3.4 Eidesstattliche Versicherung . . . . . . . . . . . . . . . . . . . . . . 13
+3.4 Gliederung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+3.5 Formeln . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+3.6 Literaturverzeichnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+3.7 Zitate und Literaturverweise . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+v
+
+vi INHALTSVERZEICHNIS
+3.8 Fußnoten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+3.9 Abbildungen und Tabellen . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+3.10 Verzeichnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+Anhang 27
+Anlage A. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+Anlage B. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+Anlage C. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Anlage D. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+Anlage E. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Anlage F. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+
+Kapitel 1
+Ablauf von Abschlussarbeiten
+1.1 Zuordnung zur Betreuerin/Betreuer
+Im Laufe der Anmeldung zu einer Abschlussarbeit w¨ahlen Sie eine Reihenfolge von The-
+mengebieten gem¨aß Ihrer inhaltlichen Interessen aus. Innerhalb der Themengebiete k¨onnen
+Sie weiterhin angeben, welchen der Dozenten Sie als Betreuer bevorzugen. Das Pr¨ufungsamt
+versucht, die Zuteilung zu den Betreuern so vorzunehmen, dass Ihre W¨unsche ber¨ucksichtigt
+werden. W¨ahlen jedoch zu viele Studentinnen und Studenten den selben Betreuer, so ent-
+scheidet das Los. Alle, deren Wahl nicht ber¨ucksichtigt werden konnte, werden dann mit
+dem jeweiligen Alternativwunsch abgeglichen. Auch hier entscheidet bei zu großem Inter-
+esse das Los, bis alle Angemeldeten einem Betreuer zugeordnet wurden.
+Diese Zuordnung wird Ihnen gem¨aß Zeitplanung des Pr¨ufungsamtes vor dem Beginn
+der Arbeit mitgeteilt.
+1.2 Proposal
+Sie sind aufgefordert, vor dem Beginn der Arbeit zwei Themenvorschl¨age als Proposal
+auszuarbeiten. Dies bedeutet, dass Sie in knapper Form auf zwei bis drei DIN-A4-Seiten
+1. das Thema vorstellen,
+2. aufzeigen, welche Aspekte Sie untersuchen m¨ochten,
+3. erl¨autern, mit welchen Methoden Sie das Thema analysieren wollen,
+1
+
+2 KAPITEL 1. ABLAUF VON ABSCHLUSSARBEITEN
+4. m¨ogliche Informationsquellen benennen,
+5. insbesondere einen ersten ¨Uberblick ¨uber verf¨ugbare Fachliteratur geben
+6. und eine Gliederung f¨ur die Abschlussarbeit erstellen.
+Wenn eines der Proposals der Betreuerin/dem Betreuer ¨uberzeugend erscheint, so kann
+das vorgeschlagene Thema f¨ur die Abschlussarbeit vereinbart werden. Dies hat f¨ur Sie
+den Vorteil, dass Ihre Vorarbeit f¨ur das Proposal Ihnen einen schnelleren Start in die
+eigentliche Themenbearbeitung erm¨oglicht. Allerdings besteht kein Anspruch darauf, dass
+die Betreuerin/der Betreuer eines der von Ihnen vorgeschlagenen Proposals als Thema
+akzeptiert.
+1.3 Durchf¨uhrung
+In einem pers¨onlichen Gespr¨ach w¨ahrend der vom Pr¨ufungsamt festgesetzten Periode teilt
+Ihnen die Betreuerin/der Betreuer mit, wie das von Ihnen zu bearbeitende Thema lauten
+wird. Dies wird in einem Protokoll festgehalten. Mit diesem Gespr¨ach beginnt die Bearbei-
+tungszeit der Abschlussarbeit. Diese ist derzeit1 festgesetzt auf
+• neun Wochen bei Bacheor-Arbeiten (PO2020),
+• sechs Wochen bei Bachelor-Arbeiten (PO2013),
+• 21 Wochen Monate bei Master-Arbeiten.
+Die Betreuung w¨ahrend der Bearbeitungszeit wird von den einzelnen Dozentinnen und
+Dozenten unterschiedlich gehandhabt. Dieser Punkt wird im Gespr¨ach mit Ihnen abge-
+stimmt.
+Die Abgabe der Arbeit muss fristgerecht beim Pr¨ufungsamt oder mit Beleg durch den
+Fristenbriefkasten erfolgen.
+1Die jeweils aktuelle Fassung der Pr¨ufungsordnung regelt die Bearbeitungszeit von Abschlussarbeiten
+verbindlich. Bitte informieren Sie sich in Zweifelsf¨allen auf der WBS-Homepage ¨uber die jeweils g¨ultigen
+Regeln.
+
+Kapitel 2
+Inhaltliche Aspekte
+Eine wissenschaftliche Arbeit unterscheidet sich von anderen Texten in verschiedener Hin-
+sicht. Formale Anforderungen werden im n¨achsten Kapitel aufgef¨uhrt. Inhaltlich ist bedeut-
+sam, dass die Arbeit einem logischen und m¨oglichst leicht nachvollziehbaren Gedankengang
+folgt. Dabei ist es wichtig, sich immer wieder in die Lage eines Lesers zu versetzen, der die
+Thematik der Arbeit noch nicht kennt und daher in die Lage versetzt werden muss, die
+Argumentation der Arbeit zu verstehen.
+2.1 Thema
+Das Thema einer Abschlussarbeit muss sich mit Fragen und Aspekten der Gesundheits-
+¨okonomie befassen. Zwar weisen manche Gebiete der Gesundheits¨okonomie auch Schnitt-
+mengen zu anderen Disziplinen auf, wie medizinische oder sozialpolitische Fragestellungen.
+Themen ohne jeden ¨okonomischen Bezug sind jedoch zu vermeiden und werden in der Regel
+von den Betreuern abgelehnt.
+Das Thema muss ausreichend weit gefasst sein, um eine interessante Bearbeitung und
+Bez¨uge zu grundlegenden wirtschaftswissenschaftlichen Problemstellungen zu erm¨oglichen.
+Es soll andererseits hinreichend bestimmt sein, um einen Arbeitsauftrag abzustecken, der
+in der gegebenen Frist in gewisser Tiefe bearbeitet werden kann.
+3
+
+4 KAPITEL 2. INHALTLICHE ASPEKTE
+2.2 Aufbau einer wissenschaftlichen Arbeit
+2.2.1 Darstellung der Problemstellung
+Die Einleitung muss wenigstens folgende inhaltliche Teile umfassen: Problemstellung, Ziel-
+setzung und Aufbau der Arbeit.
+Die Einleitung soll die Thematik der Arbeit einbetten in das Gef¨uge der Gesund-
+heits¨okonomie. Es soll deutlich werden, wieso das gew¨ahlte Thema von Bedeutung ist,
+wieso sich die Verfasserin/der Verfasser mit dem gew¨ahlten Thema befasst und welche
+Aspekte in der Arbeit aufgegriffen werden. Die Einleitung soll dem Leser erm¨oglichen,
+einen Zugang zur Relevanz der bearbeiteten Fragestellungen zu finden und sein Interesse
+wecken. Sie soll zudem Verbindungen zu benachbarten Fragestellungen und Themenfeldern
+kenntlich machen.
+Weiterhin soll klar werden, welche Zielsetzung verfolgt wird, d.h., welches Ergebnis die
+Untersuchung anstrebt. Die Beschreibung der Zielsetzung sollte nicht lediglich eine Nen-
+nung des Thesisthemas beinhalten. Das Forschungsziel k¨onnte zum Beispiel durch Auf-
+stellen einer These dargestellt werden, welche in der Arbeit kritisch hinterfragt und als
+Ergebnis ggf. best¨atigt, widerlegt oder modifiziert wird.
+Bei umfangreichen wissenschaftlichen Arbeiten ist es wichtig, den Aufbau der Arbeit
+kurz zu erl¨autern und das Vorgehen im Rahmen der Bearbeitung zu begr¨unden, z.B. durch
+eine koh¨arente Paraphrasierung der Hauptgliederungspunkte.
+2.2.2 Methoden und Arbeitsweise
+Wenn neben der Literaturrecherche weitere Informationen in die Arbeit einfließen, wie z.B.
+eigene Umfragen, Interviews oder Sekund¨ardaten, so sollte in einem eigenen Abschnitt
+erl¨autert werden, wie diese gesammelt, verarbeitet und ausgewertet wurden.
+Bei reinen Literaturarbeiten kann an dieser Stelle erl¨autert werden, wie die Fachliteratur
+zusammengetragen wurde. Eine M¨oglichkeit dazu stellt das Vorgehen entsprechend der
+PRISMA guidelines dar Page u. a. 2021b; Page u. a. 2021a.
+2.2.3 Ergebnisse der Arbeit
+In diesem Hauptteil der Arbeit tragen Sie die Ergebnisse Ihrer Recherchen, Untersuchungen
+und Berechnungen zusammen. Hier m¨ussen die wesentlichen Einsichten in ausreichender
+
+2.3. REFERENZEN 5
+Detailtiefe nachvollziehbar zusammengestellt werden. Dabei soll deutlich werden, wenn es
+zu den Punkten der Arbeit unterschiedliche Positionen in der Fachliteratur gibt. Diese
+voneinander abweichenden Standpunkte sind unbedingt darzustellen. Aussagen, die bei
+den Ergebnissen gemacht werden, m¨ussen begr¨undet und belegt werden mit empirischen
+Befunden oder zuverl¨assigen Quellen. Die Darstellung der wissenschaftlichen Diskussion
+sollte ausreichende Distanz zur Sichtweise der Autorin/des Autors aufweisen.
+2.2.4 Diskussion, Fazit, Ausblick
+In diesem Teil der Arbeit sollen die Einsichten des Hauptteils verdichtet und die wesent-
+lichen Argumente herausgearbeitet werden. In der Diskussion soll die Autorin/der Autor
+Stellung beziehen und die Argumente der wissenschaftlichen Diskussion gewichten. Auch
+dabei wird es erwartet, dass die Einsch¨atzung der Autorin/des Autors nachvollziehbar
+begr¨undet wird. Jedoch ist es zul¨assig, in diesem Teil der Arbeit st¨arker eine eigene Ak-
+zentuierung vorzunehmen als bei den Ergebnissen. Die Verfasserin/der Verfasser soll einen
+eigenen Standpunkt zur Problemstellung einnehmen und begr¨undet wiedergeben. Falls
+m¨oglich, kann in diesem Teil der Arbeit auch ein Ausblick gegeben werden, welche wei-
+teren Fragestellungen im Laufe der Arbeit aufgekommen sind und anschließend an die
+vorliegende Arbeit von Interesse sein k¨onnten.
+Keinesfalls in das Fazit geh¨ort der Beginn einer Diskussion ¨uber v¨ollig neue Sachver-
+halte, die im bisherigen Verlauf der Arbeit keine Rolle gespielt haben.
+2.3 Referenzen
+Die Angabe von Quellen durch Literaturverweise (auch Referenzen genannt) und generell
+die Darstellung der Herkunft von Informationen dient in wissenschaftlichen Arbeiten einem
+dreifachen Zweck.
+1. Es soll dem Leser erm¨oglicht werden, das Thema zu vertiefen und schnell weitere Li-
+teratur zu finden. Sie selbst tun gut daran, f¨ur Ihre Arbeit die relevanten Fachbeitr¨age
+nicht nur zu lesen, sondern auch die dort referenzierten Quellen zu sichten.
+2. Referenzen dienen dazu, die eigenen Aussagen zu belegen und dem Leser eine Nach-
+pr¨ufung zu erm¨oglichen. Sie schaffen damit Transparenz und steigern die Zuverl¨assig-
+keit, weil Fehler schneller entdeckt werden k¨onnen.
+
+6 KAPITEL 2. INHALTLICHE ASPEKTE
+3. Durch Referenzen wird deutlich, wenn die Autorin/der Autor auf den Ergebnissen
+anderer Wissenschaftlerinnen und Wissenschaftler aufgebaut hat. Damit werden die
+neuen Erkenntnisse der Autorin/des Autors von denen anderer abgegrenzt. Dies ist
+der Grund f¨ur die hohe Bedeutung von Quellenangaben: Eine fehlende Referenzierung
+kann den Eindruck entstehen lassen, dass ein Autor fremde Ideen als seine eigenen
+ausgibt – eine Form geistigen Diebstahls.
+Indirekt geben die Referenzen auch Auskunft dar¨uber, welche Bereiche des Themas in
+der wissenschaftlichen Diskussion verfolgt wurden. In dieser Hinsicht ist es wichtig, dass
+sich die f¨ur ein Thema aktuellen und besonders wichtigen Fachartikel und B¨ucher fin-
+den. Werden relevante Fachbeitr¨age nicht erw¨ahnt, muss unterstellt werden, dass diese
+der Autorin/dem Autor nicht bekannt sind. Die Qualit¨at der Quellen ist ein nicht zu
+untersch¨atzender Aspekt, denn Abschlussarbeiten sollen sich mit der wissenschaftlichen
+Diskussion befassen. Dazu sind Artikel (”Paper“) in den renommierten Fachzeitschriften,
+ggf. auch internationale, in der Regel die erste Wahl. Buchbeitr¨age aus Fachb¨uchern sind
+vor allem f¨ur Hintergrundinformationen oder etablierte Erkenntnisse sinnvolle Quellen,
+aber h¨aufig entsprechen sie nicht mehr dem neuesten Stand. Offizielle Mitteilungen von
+Beh¨orden, Pressemitteilungen, Institutsberichte und und Dokumente der Ministerien oder
+Parlamente sind vor allem bei sehr aktuellen Fragestellungen zu beachten. Hingegen sind
+Beitr¨age, die sich an ein allgemeines, nicht akademisches Publikum richten (”Apotheken-
+umschau“), Werbeprospekte, Flyer, Infomaterial ohne Ausrichtung auf Fachpublikum und
+Texte auf Homepages und Blogs meist ungeeignet und wenn m¨oglich zu vermeiden. Pr¨ufen
+Sie in solchen F¨allen stets, ob die referenzierte Information relevant ist, ob sie richtig ist, ob
+die Quelle ¨uberhaupt ausreichend zuverl¨assig ist und ob keine anderen, geeignetere Quellen
+zur Verf¨ugung stehen. Vermeiden Sie unwissenschaftliche und insbesondere unzuverl¨assige
+Quellen. Die Qualit¨at der Auswahl geeigneter Quellen ist ein wesentliches Bewertungskri-
+terium. Dies ist nicht gleichbedeutend mit einer großen Anzahl an Quellen.
+In der Anlage ist eine Liste mit f¨ur die Gesundheits¨okonomie relevanten Zeitschriften
+aufgef¨uhrt (S. 34). Je nach Themenstellung kann die Recherche in weiteren Zeitschriften
+erforderlich sein. Aufgrund des richtungsweisenden Charakters und des Neuartigkeitsan-
+spruchs wissenschaftlicher Arbeiten sollte auch die Diskussion im angels¨achsischen Schrift-
+tum Beachtung finden. Vor allem im Rahmen umfangreicher wissenschaftlicher Arbeiten
+sollten Einzelwerke und Beitr¨age von Wissenschaftlern in englischer Sprache ausgewertet
+werden. Ist die Problemstellung von internationalem Interesse bzw. eine l¨ander¨ubergreifende
+Perspektive geboten, kann die Auswertung weiterer fremdsprachlicher Literatur sinnvoll
+
+2.3. REFERENZEN 7
+sein.
+Werden benutzte Quellen nicht angegeben, so f¨uhrt dies unweigerlich zu
+einer Bewertung der Arbeit mit ”nicht ausreichend“. Ebenfalls zu nicht ausrei-
+chender Bewertung f¨uhrt falsches Zitieren, d.h. die unterlassene Kennzeichnung
+eines Zitats als Zitat oder die falsche oder sinnentstellende Wiedergabe eines
+Zitats.
+Tipp: Die Hochschul- und Landesbibliothek (Standort Bertramstraße) bietet in jedem
+Semester (meist gegen Ende des Semesters) Kurse zur Literaturrecherche an. In diesen Ver-
+anstaltungen werden viele n¨utzliche Hinweise bez¨uglich Literaturrecherche gegeben. Wir
+empfehlen den Besuch dieser Kurse zur Literaturrecherche bereits w¨ahrend des Hauptstu-
+diums und nicht erst unmittelbar vor dem Abfassen der Abschlussarbeit.
+Online-Quellen, elektronische Quellen
+Informationen von Homepages, Blogs o.¨a. sind i.d.R. ungeeignete Quellen f¨ur eine akade-
+mische Abhandlung, da ihre Verf¨ugbarkeit nicht dauerhaft gesichert ist und die Inhalte
+sich ¨andern k¨onnen.
+Aktuelle Informationen, wie statistische Daten des Statistischen Bundesamtes oder
+von Ministerien, sowie Gutachten sind manchmal nur ¨uber das Internet als elektronische
+Quellen verf¨ugbar. Elektronische oder Online-Quellen m¨ussen auf einer CD oder einem
+USB-Stick gespeichert und mit der Arbeit abgegeben werden. Jedes Exemplar der Arbeit
+sollte mit einem zugeh¨origen Datentr¨ager (CD, USB-Stick) abgegeben werden. Die Online-
+Quellen sind unter Angabe der URL (Webadresse) im Literaturverzeichnis aufzuf¨uhren.
+Nicht zu den elektronischen Quellen geh¨oren regul¨are Zeitschriften, auf die
+online zugegriffen wird. Diese Zeitschriften sind z.B. daran erkennbar, dass f¨ur
+den Artikel eine DOI-Angabe oder eine ISSN verf¨ugbar ist, die die dauerhaf-
+te Verf¨ugbarkeit des Online-Zugriffs sicherstellen. Ebenso sind B¨ucher, die als
+PDF-Datei von den Verlagen angeboten werden, keine elektronischen Quellen,
+sofern eine ISBN vergeben wurde. Diese Zeitschriften und B¨ucher sind im Li-
+teraturverzeichnis wie ihre Druckfassung zu referenzieren, also ohne explizite
+URL. Ein Hinterlegen der URL als Hyperlink hinter dem Eintrag im Litera-
+turverzeichnis ist m¨oglich, wenn die URL nicht gedruckt wird, sondern nur im
+pdf als klickbarer Verweis gestaltet wird.
+Dem Datentr¨ager (CD-ROM) ist ein Inhaltsverzeichnis als ”Homepage“ (HTML-Datei
+
+8 KAPITEL 2. INHALTLICHE ASPEKTE
+mit Namen inhalt.htm) oder eine Word-Datei beizuf¨ugen, die als ”elektronisches Inhalts-
+verzeichnis“ Links zu den auf der CD gespeicherten Kopien enth¨alt, d.h. die gespeicherte
+Internet-Quelle muss durch ”Anklicken“ im Inhaltsverzeichnis aufrufbar sein.
+Die Internet-Quellen m¨ussen alle Graphiken enthalten (Werbebanner k¨onnen ausge-
+blendet werden, soweit sie f¨ur das Thema unwesentlich sind).
+Pr¨ufen Sie stets, ob Internet-Quellen oder elektronische Quellen wirklich
+notwendig sind! Vermeiden Sie diese Quellen, wenn es m¨oglich ist!
+Nicht zitierf¨ahige Quellen
+Es d¨urfen grunds¨atzlich nur solche Quellen zitiert werden, die einer interessierten ¨Offentlich-
+keit jederzeit zug¨anglich sind. Dies trifft in der Regel nicht f¨ur Prospekte, Vorlesungsma-
+nuskripte, firmeninterne Papiere und Pr¨asentationen zu. Grunds¨atzlich nicht zitierf¨ahig
+sind Beitr¨age in Boulevardzeitungen und -zeitschriften. Eine Verwendung der genannten
+Quellen ist zu vermeiden und bei begr¨undeten Ausnahmef¨allen in jedem Fall mit der Be-
+treuerin/dem Betreuer abzustimmen.
+Die Online-Enzyklopedie Wikipedia ist nicht zitierf¨ahig, da die dortigen Angaben ei-
+ne hohe zeitliche Fluktuation aufweisen. Die Einsch¨atzung der Qualit¨at ist grunds¨atzlich
+schwierig, da viele Autoren beteiligt sind und enorme Schwankungen beobachtet werden
+k¨onnen. Die besseren Wikipedia-Artikel enthalten selbst eine ¨Ubersicht mit Referenzen, die
+ggf. konsultiert und bei Eignung ins Literaturverzeichnis der Arbeit aufgenommen werden
+k¨onnen.
+
+Kapitel 3
+Formale Anforderungen
+3.1 Sprache und Stil
+Der Schreibstil einer wissenschaftlichen Arbeit sollte sachlich, n¨uchtern und pr¨azise sein.
+Die Regeln der deutschen Sprache (Grammatik, Rechtschreibung) sind zu beachten. Tipp-
+fehler k¨onnen mithilfe eines Rechtschreibassistenten in den meisten Textverarbeitungspro-
+grammen automatisch aufgesp¨urt werden und sollten deswegen weitgehend vermeidbar
+sein.
+Das Fachvokabular ist zu verwenden, nicht um den Leser zu beeindrucken, sondern um
+sprachliche Ungenauigkeiten zu vermeiden.
+In der Darstellung der Ergebnisse, insbesondere in der Wiedergabe der wissenschaftli-
+chen Diskussion, sollte mit ausreichender Distanz und Neutralit¨at berichtet werden. In der
+Diskussion der Ergebnisse kann dann deutlicher eine Standpunkt der Autorin/des Autors
+formuliert werden. Dieser muss jedoch unbedingt begr¨undet und argumentativ
+hergeleitet werden. Der ge¨außerte Standpunkt muss in Beziehung stehen zu den Ar-
+gumenten, die in der Arbeit diskutiert wurden. Jedoch ist auch dann auf eine sachliche
+Sprache zu achten.
+Die Sprache sollte m¨oglichst einfach und klar gehalten werden. F¨ullw¨orter sind zu ver-
+meiden.
+9
+
+10 KAPITEL 3. FORMALE ANFORDERUNGEN
+3.2 Formatierung der Arbeit
+Sowohl Seminararbeiten als auch Bachelor- bzw. Masterthesis sind mit einem 1,5-fachen
+Zeilenabstand in der Schriftart Times New Roman oder einem vergleichbaren Schrifttyp,
+Schriftgr¨oße 12 Punkt zu verfassen. Es ist Blocksatz und eine sinnvolle Silbentrennung zu
+verwenden. Die Seitenr¨ander m¨ussen oben, unten, links und rechts jeweils 3,5 cm betra-
+gen. Vermeiden Sie Unterstreichnungen und verwenden Sie stattdessen zur Hervorhebung
+kursive Schrift, Fettdruck oder ggf. andere Schriftstile.
+Sofern der Betreuer keine abweichende Regelung zul¨asst, ist die maximal zul¨assige Sei-
+tenzahl von Seminararbeiten auf 12 Textseiten, die der Bachelorthesis auf 25 (bei regul¨arer
+Bearbeitungszeit von sechs Wochen) bzw. 30 Seiten (bei regul¨arer Bearbeitungszeit von
+neun Wochen) und der Masterthesis auf 50 Textseiten einschließlich der in den Text in-
+tegrierten Abbildungen begrenzt. Die angegebenen Seitenzahlenbegrenzungen sollten aber
+auch nicht allzu stark unterschritten werden. Obgleich die geschriebene Seitenzahl nicht
+notwendigerweise R¨uckschl¨usse auf die inhaltliche Qualit¨at der Arbeit zul¨asst, erfordert
+eine nach dem vorgegebenen Zeitrahmen erstellte Arbeit in der Regel ungef¨ahr eine Be-
+handlung im Bereich der genannten zul¨assigen Seitenzahlen. Das Titelblatt, das Inhalts-
+verzeichnis sowie die Verzeichnisse der Arbeit z¨ahlen dabei nicht zum Umfang der Arbeit.
+Besteht die Arbeit aus sehr umfangreichen und im Verh¨altnis zum Textteil der Arbeit zahl-
+reichen Abbildungen oder Tabellen, kann es sinnvoll sein, diese in den Anhang der Arbeit
+aufzunehmen.
+Zu den formalen Anforderungen geh¨ort auch ein insgesamt ansprechendes Erscheinungs-
+bild der Arbeit. Dazu sollten die folgenden Punkte beachtet werden.
+• qualitativ hochwertige Kopien oder Ausdrucke,
+• Graphiken und Tabellen im Regelfall in den Textk¨orper integrieren,
+• Seitenformat DIN-A4,
+• f¨ur Abschlussarbeiten eine Klebe- oder Buchbindung,
+• f¨ur Seminararbeiten sind auch Schnell- oder Klemmhefter zul¨assig (keine Ringbin-
+dungen!).
+Alle Exemplare, die eingereicht werden, sollten identisch hinsichtlich Inhalt und auch Art
+der Bindung sein.
+
+3.3. FORMALER AUFBAU 11
+Zus¨atzlich zu der Druckfassung ist ein Datentr¨ager mit jeder Druckfassung
+abzugeben, auf dem sich eine elektronische Version der Arbeit im PDF/A-
+Format befindet. Dieser Datentr¨ager kann ggf. auch f¨ur die Dokumentation elektroni-
+scher Quellen verwendet werden (s. Abs. 2.3).
+3.3 Formaler Aufbau
+Der formale Aufbau hat folgende Struktur
+1. Titelblatt
+2. Inhaltsverzeichnis
+3. Textteil
+4. Literaturverzeichnis
+5. (ggf.) Glossar
+6. (ggf.) Abk¨urzungsverzeichnis
+7. (ggf.) Symbolverzeichnis
+8. (ggf.) Abbildungsverzeichnis
+9. (ggf.) Verzeichnis der Darstellungen/Tabellen
+10. (ggf.) Anhang (mit den Anlagen (Anlage 1, Anlage 2 usw.))...
+11. Eidesstattliche Versicherung
+Titelblatt
+Die Arbeit beginnt mit einem Titelblatt, wie es im Anhang f¨ur die verschiedenen Arten
+von akademischen Arbeiten dargestellt ist (28ff).
+
+12 KAPITEL 3. FORMALE ANFORDERUNGEN
+Vorwort
+L¨angeren Arbeiten wird gelegentlich ein (kurzes) Vorwort vorangestellt. Insbesondere, wenn
+im Rahmen der Arbeit in gr¨oßerem Umfang auf die Hilfe und Unterst¨utzung von Partnern
+(Unternehmen oder wissenschaftlichen Instituten) zur¨uckgegriffen wurde, ist es ¨ublich, in
+einem Vorwort seinen Dank auszudr¨ucken.
+F¨ur Seminararbeiten entf¨allt das Vorwort stets, bei Bachelor- und Masterarbeiten ist es
+zumindest un¨ublich. Sollte aus besonderen Gr¨unden dennoch ein Vorwort notwendig sein,
+so ist es vor dem Inhaltsverzeichnis einzuf¨ugen.
+Textteil
+Der Textteil enth¨alt die inhaltliche Ausarbeitung. Die Seitenz¨ahlung in arabischen Ziffern
+beginnt bei der ersten Seite des Textteils. Alle Seiten zuvor werden mit kleinen r¨omischen
+Ziffern nummeriert – wie es dieser Leitfaden beispielhaft demonstriert. Verzeichnisse und
+Anh¨ange werden mit der nach dem Textteil fortlaufenden arabischen Seitenz¨ahlung verse-
+hen.
+Literaturverzeichnis
+Enth¨alt die verwendete Literatur. Zur Formatierung siehe Abschnitt 3.6.
+3.3.1 Glossar
+Wissenschaftliche Arbeiten bed¨urfen der Verwendung zahlreicher Fachbegriffe. Zur Un-
+terst¨utzung des Leseflusses sowie im Sinne der besseren Verst¨andlichkeit kann es in man-
+chen F¨allen geboten sein, die Kernelemente der aufgezeigten Begriffswelt definitorisch zu
+erl¨autern. Dies kann bei Bedarf – nach dem Vorbild eines Lexikons – in einem den Arbeits-
+inhalten gewidmeten Glossar erfolgen. Bei ¨uberschaubaren begrifflichen Exkursen empfiehlt
+es sich, diese in einer Fußnote der Arbeit zu integrieren.
+3.3.2 Verzeichnisse
+Ein Abk¨urzungsverzeichnis, Symbolverzeichnis, Abbildungsverzeichnis und Tabellenver-
+zeichnis k¨onnen manchmal eine sinnvolle Erg¨anzung sein, vgl. Abschnitt 3.10.
+
+3.4. GLIEDERUNG 13
+3.3.3 Anhang
+Material, dass in Erg¨anzung zum Textteil beigef¨ugt ist, wie großformatige Tabellen, Auf-
+listungen, Kartenmaterial etc. kann in einem Anhang der Arbeit beigef¨ugt werden. Die
+einzelnen Anh¨ange sind durchzunummerieren (Anhang A, Anhang B, Anhang C,... bzw.
+Anhang 1, Anhang 2, ...).
+3.3.4 Eidesstattliche Versicherung
+Diese ist auch bei Hausarbeiten erforderlich. Die Versicherung, eine Arbeit selbst¨andig an-
+gefertigt zu haben, heißt nicht, dass man sich dabei nicht hat helfen lassen. Es wird z.B.
+nicht erwartet, dass der Verfasser die Arbeit auch selbst getippt hat. Ebenso ist das Korrek-
+turlesen bez¨uglich Rechtschreibung, Grammatik und Ausdruck nicht nur unproblematisch
+sondern sinnvoll. Der Inhalt der Arbeit muss aber ausschließlich vom Verfasser stammen.
+Alle Gedanken und Formulierungen, die nicht von ihm selbst stammen, sind als solche
+kenntlich zu machen (vgl. Abs. 2.3 und Abs. 3.7). Ein Verstoß gegen diese Anforderung
+f¨uhrt zwingend zum Nichtbestehen.
+3.4 Gliederung
+Der Gliederungsaufbau offenbart die Qualit¨at der Gedankenf¨uhrung. Dazu tr¨agt auch bei,
+aussagekr¨aftige Abschnitts¨uberschriften zu verwenden. Pr¨agnante Formulierungen sind de-
+wegen einzelnen Begriffen oder generischen Stichworten vorzuziehen.
+Um die Gedanken folgerichtig und in sich geschlossen darzustellen, sollten folgende
+Hinweise beachtet werden:
+• Gliederungspunkte auf der gleichen Gliederungsebene m¨ussen inhaltlich den gleichen
+Rang einnehmen und von dem jeweils gemeinsamen Gliederungspunkt ausgehen. Das
+verwendete Kriterium f¨ur die Gliederung sollte eindeutig zu erkennen sein.
+• Wenn ein Gliederungspunkt weiter untergliedert wird, sind mindestens zwei Unter-
+punkte zu bilden.
+• Die Gliederungspunkte sollten einerseits knapp, andererseits vor allem aussagekr¨aftig
+formuliert werden. Frageformen und Satzzeichen sind zu vermeiden. Keinesfalls ist in
+¨Uberschriften das Ergebnis der Ausf¨uhrungen vorwegzunehmen.
+
+14 KAPITEL 3. FORMALE ANFORDERUNGEN
+• Das Thema der wissenschaftlichen Arbeit darf nicht wortw¨ortlich als Gliederungs-
+punkt in der Gliederung auftauchen.
+• Wiederholungen bzw. Zusammenfassungen einzelner Gliederungspunkte in ¨uberge-
+ordneten Gliederungsabschnitten (z.B. 1 Marketing und Vertrieb im Versicherungs-
+unternehmen, 1.1 Marketing, 1.2 Vertrieb) sind ebenso zu vermeiden wie sprachliche
+Allgemeinpl¨atze (z.B. ”Allgemeine Bemerkungen“).
+• Das Inhaltsverzeichnis, Abbildungsverzeichnis, Symbolverzeichnis, Literaturverzeich-
+nis und die eidesstattliche Versicherung sind nicht mit Gliederungsnummern zu ver-
+sehen.
+Die Tiefe der Gliederung bestimmt sich aus der L¨ange der Arbeit und der Art des
+Themas.
+Die Einleitung sollte nicht untergliedert werden. Nur Ausnahmsweise, wenn es der Um-
+fang einer Arbeit rechtfertigt, kann davon abgewichen werden. Auch die Schlussbemer-
+kung wird i.d.R. nicht weiter untergliedert. Einleitung und Schlussbemerkung werden auf
+der gleichen Gliederungsebene gef¨uhrt, wie die obersten Abschnitte des Hauptteils (siehe
+Schema unten).
+Es ist das so genannte numerische Gliederungsschema zu verwenden:
+1 Einf¨uhrung
+2 Hauptteil/ ¨Uberschrift des Kapitels
+2.1 ¨Uberschrift des Abschnitts
+2.1.1 Erste Unter¨uberschrift des ersten Abschnitts
+2.1.2 Zweite Unter¨uberschrift des ersten Abschnitts 2.1.3
+2.2 ...
+2.3 ...
+2.4 ...
+3 Hauptteil, neues Kapitel
+3.1 ¨Uberschrift des Abschnitts
+3.2 ¨Uberschrift des Abschnitts
+...
+4 Schlussbemerkung (oder: Fazit, Zusammenfassung, Aus-
+blick, Diskussion)
+
+3.5. FORMELN 15
+Will der Autor einen Gliederungspunkt nicht kommentarlos belassen, so kann zwischen
+den einzelnen Gliederungspunkten ein ¨Uberleitungstext stehen, der jedoch keine Ergebnis-
+vorwegnahme oder kein Res¨umee darstellen darf. Ein ¨Uberleitungstext soll lediglich der
+fl¨ussigeren Lesbarkeit dienen. Unter einem Gliederungspunkt m¨ussen mindestens zwei Un-
+tergliederungspunkte stehen. Ein einziger Untergliederungspunkt w¨are nicht logisch. Das
+folgende Beispiel w¨are gliederungstechnisch logisch:
+1
+1.1
+1.1.1
+1.1.2
+1.2 ...
+Hingegen w¨are der Untergliederungspunkt ”1.1.1“ in der folgenden Gliederung nicht
+korrekt.
+1
+1.1
+1.1.1
+1.2
+Bitte beachten: Eine zu tiefe Untergliederung der Arbeit sollte unbedingt vermieden
+werden. Der einem Untergliederungspunkt folgende Text sollte eine halbe DIN A4-Seite
+nicht unterschreiten. Bei einer 50-seitigen Arbeit sind daher maximal vier Untergliede-
+rungsebenen (eher drei) zu empfehlen.
+¨Uberschriften unterschiedlicher Ebenen sollten auch durch unterschiedliche Formatie-
+rung unterscheidbar sein. Hier kommen insbesondere die Punktgr¨oße und ggf. Fettdruck
+in Betracht.2
+3.5 Formeln
+In Formeln verwendete Symbole und Variablen sind im Text zu benennen. Mathematische
+Ausdr¨ucke wie die Grundrechenarten, Ableitungen, Integrale, Summenzeichen oder dgl.
+2In Einzelf¨allen kann auch die Verwendung unterschiedlicher Schriftschnitte akzeptabel sein. Dies gilt
+jedoch eher f¨ur l¨angere Arbeiten mit ausgepr¨agter Kapitelstruktur.
+
+16 KAPITEL 3. FORMALE ANFORDERUNGEN
+k¨onnen als bekannt vorausgesetzt werden. Bei Beobachtungs- oder Messgr¨oßen m¨ussen
+zudem die Einheiten genannt werden.
+Zur Formatierung von Formeln ist ein geeigneter Formeleditor zu verwenden.
+Kleinere Formeln, wie f (x) = 2x2 + 7, k¨onnen in den Text eingebettet werden. Gr¨oßere
+Formeln, wie z.B. die Formel f¨ur den Kapitalwert
+K0 = −A0 +
+nX
+t=1
+Et − At
+(1 + r)t + L(1 + r)n,
+werden abgesetzt vom Text und zentriert eingef¨ugt.
+In einer Arbeit mit Formeln oder l¨angeren Berechnungen kann es sinnvoll sein, die
+verwendeten Symbole in einem Symbolverzeichnis aufzuf¨uhren (vgl. 3.10)
+3.6 Literaturverzeichnis
+Im Literaturverzeichnis werden die verwendeten Quellen aufgelistet. Dabei wird nach den
+Nachnamen der Autorinnen und Autoren in alphabetischer Reihenfolge sortiert. Nur der
+Nachname des ersten Autors wird vorangestellt, alle anderen Autorennamen stehen in der
+normalen Anordnung. Die Autorinnen und Autoren werden stets ohne akademische Titel,
+wie ”Dr.“ oder ”Prof.“ benannt.
+Detaillierte Anweisungen, wie ein Literaturverzeichnis zu erstellen ist, gibt die Arbeits-
+hilfe Bahr und Frackmann (2011).
+F¨ur weitere Spezialf¨alle k¨onnen auch die Leitf¨aden zum richtigen Zitieren der Har-
+vard Business School (2015) und der Anglia Ruskin University Library (2015)
+herangezogen werden. Achten Sie in jedem Fall auf eine einheitliche und konsistente
+Formatierung der Eintr¨age im Literaturverzeichnis!
+Tageszeitungen
+Referenzieren Sie bei Tageszeitungen wie ¨ublich ¨uber die Kombination von Autor und Jahr,
+z.B. (Eisenberg 2018). Im Literaturverzeichnis wird der Name und das Jahr angegeben,
+dann Titel des Artikels, Name der Zeitung, evtl. Nummer und Seite. Zus¨atzlich aber auch
+das vollst¨andige Datum! Ein Beispiel finden Sie im Literaturverzeichnis dieses Leitfadens.
+
+3.6. LITERATURVERZEICHNIS 17
+Gesetzestexte und Gerichtsurteile
+Gesetzestexte, Gerichtsurteile und Bundestags-, Bundesrats- und Landtagsdrucksachen
+werden nicht im Literaturverzeichnis aufgef¨uhrt. Die etablierte Referenzierung von Rechts-
+texten kann direkt in einem Kurzbeleg verwendet werden. Bei Verweis auf mehrere Quellen
+oder bei weiteren Kommentaren greift man statt Kurzbeleg auf Fußnoten zur¨uck.
+Gerichtsentscheidungen
+<Gericht-Abk.> v. <Datum> - <Az.> - <Zeitschrift-Abk.> <Jahrgang vierstellig>,
+<Fundstellenseite = Beginn des Zitats>, <ggf. genaue Fundstelle>,
+(<Entscheidungsname>)
+Beispiele:
+• BGH v. 09.04.2002 - XI ZR 91/99 - BGHZ 150, 248, 255
+• BSG v. 28. 05 2003 - B 3 P 6/02 R - SozR 4-3300 § 15 Nr. 1
+• BayVGH v. 20.01.2014 - 12 ZB 12/2766 - JAmt 2014, 399
+• LSG Nordrhein-Westfalen v. 29.01.2015 - L 6 AS 2085/14 B ER - NZS 2015, 469
+EuGH v. 26.03.2015 - C-67/14 - Alimanovic
+• EuG v. 12.12.1991 - T-30/89 - Slg. 1991, II-1439
+• EuGH v. 17.12.1981 - 22/81 - Slg. 1981, 3357 - Regina
+Zitatketten werden in ihren Bestandteilen jeweils komplett mit Wiederholung des Gerichts
+zitiert.
+Beispiel: LSG Berlin-Brandenburg v. 27.05.2014 - L 34 AS 1150/14 B ER - juris Rn.
+12 f.: LSG Berlin-Brandenburg v. 15.08.2014 - L 10 AS 1593/14 B ER - juris Rn. 1 ff.
+Entscheidungen der Europ¨aischen Kommission
+Europ¨aische Kommission v. <Datum> - <Az. > - ABl.EG <Nr. des Amtsblatts>,
+<Datum der Ausgabe>
+Beispiel: Europ¨aische Kommission v. 17.09.2001 - COMP/34.493 - ABl.EG L 319 v.
+04.12.2001, (DSD AG)
+
+18 KAPITEL 3. FORMALE ANFORDERUNGEN
+Vorschriftenzitate
+Beispiele:
+• § 1 Abs. 3 Satz 1 KSchG
+• § 124 Abs. 3 Satz 1 Nr. 2 SGB III §640 Abs. 1 HS. 1 ZPO
+• §812 Abs. 1 Satz 1 Alt. 1 BGB §§989, 990 BGB
+• Art. 3 Abs. 2 Satz 1 GG Art. 220, 236 EGBGB
+Bei europ¨aischen Rechtsnormen je nach Fassung:
+• Art. 36 AEUV oder Art. 30 EG oder Art. 30 EGVtr oder Art. 36 EWGVtr
+• Art. 2 EGRL 104/93 oder Art. 4 EWGRL 987/80 oder Art. 5 RL 78/2000/EG
+• Art. 1 EGV 1606/98 oder Art. 69 EWGV 1408/71 oder Art. 58 VO (EG) 883/2004
+Verk¨undungsbl¨atter und Gesetzesmaterialien
+Beispiele:
+• BGBl I 1997, 2512; BAnz 2004 Nr. 242, 24463
+• BT-Drs. 15/50, S. 13 BR-Drs. 558/03, S. 103 ABl.EG L 319 v. 04.12.2001
+3.7 Zitate und Literaturverweise
+Wie bereits in Abs. 2.3 erl¨autert, geh¨ort es zu einer akademischen Arbeitsweise, die Her-
+kunft von Informationen nachvollziehbar in der Arbeit darzustellen. Dies gilt auch f¨ur die
+Einsch¨atzungen und Gedanken, die Sie aus der Lekt¨ure anderer Publikationen kennen. Be-
+sondere Anforderungen gelten, wenn Sie Formulierungen w¨ortlich ¨ubernehmen, d.h., wenn
+Sie Zitate verwenden.
+W¨ortliche Zitate sollten Sie nur verwenden, wenn Sie die Originalver¨offentlichung gele-
+sen haben.3
+3Die Wiedergabe von Zitaten, die Sie selbst nur aus Zitaten Dritter kennen, sind nur in seltenen Aus-
+nahmef¨allen sinnvoll. Solche Ausnahmef¨alle k¨onnen vorliegen, wenn die ¨Außerung besonders wichtig f¨ur
+einen zentralen Aspekt der Arbeit ist und die Originalquelle nicht oder nur mit hohem Aufwand zug¨anglich
+ist.
+
+3.7. ZITATE UND LITERATURVERWEISE 19
+Wenn andere Personen oder Schriftst¨ucke w¨ortlich zitiert werden, so ist
+dies immer eindeutig zu kennzeichnen. W¨ortliche Zitate, wie Descartes (1637) Be-
+merkung ”Ich denke, also bin ich“, werden in Anf¨uhrungszeichen gesetzt. L¨angere w¨ortliche
+¨Ubernahmen werden vom Text abgesetzt. Dann kann das Zitat auch ohne Anf¨uhrungszeichen
+als solches erkannt werden:
+Gesundheits¨okonomik ist eine volkswirtschaftliche Disziplin, die sich der Analy-
+se wirtschaftlicher Aspekte des Gesundheitswesens widmet. Sie verwendet dazu
+Methoden und Theorien aus der ¨Okonomie und wendet diese unter Hinzuzie-
+hung der Erkenntnisse der Medizin (Epidemiologie sowie die Facheinzeldiszipli-
+nen) an.
+Schulenburg und Greiner (2013), S. 2
+In jedem Fall ist direkt zu kennzeichnen, wer zitiert wird und wo das Originalzitat zu finden
+ist. Die Referenz steht unmittelbar hinter dem w¨ortlich zitierten Teil.4
+Auch inhaltliche ¨Ubernahmen von anderen Personen, Artikeln, B¨uchern o.¨a. stellen
+ein Zitat dar, ein sog. indirektes Zitat. Diese sind zwar nicht in Anf¨uhrungszeichen zu
+setzen, m¨ussen jedoch durch die Angabe der Quelle referenziert werden. Wenn Inhalte
+aus einer Quelle wiedergegeben werden, so sind die Aussagen in Form der indirekten
+Rede wiederzugeben, insbesondere bei Ergebnissen, die nicht als gesichert und allgemein
+akzeptiert angesehen werden k¨onnen.
+Teilweise werden indirekte Zitate zus¨atzlich durch ein dem Beleg vorangestelltes vgl. ge-
+kennzeichnet. Da jedoch durch die Verwendung von Anf¨uhrungszeichen bzw. Formatierung
+direkte Zitate ohnehin als solche erkennbar sind, empfehlen wir, das vgl. wegzulassen.
+Der Verweis auf benutzte Quellen erfolgt ¨uber die sog. Harvard-Methode. Die wesentliche
+Idee ist es dabei, Literaturverweise im Text zu belassen und zu diesem Zweck keine Fußno-
+ten zu verwenden. Im Text werden ¨uber die Angabe von Autorin/Autor (nur Nachname)
+und Jahreszahl die Quellen referenziert, welche dann im Literaturverzeichnis nachgeschla-
+gen werden k¨onnen. Dabei soll auch die Seite der Fundstelle angegeben werde. Juristische
+Texte und Gutachten (z.B. vom Sachverst¨andigenrat) verwenden zudem Randziffern, die
+ein noch schnelleres Auffinden der jeweiligen Textstelle erm¨oglichen. Wenn vorhanden sind
+diese ebenfalls anzugeben. Sofern die Randziffern eine eindeutige Zuordnung erm¨oglichen,
+kann auf eine zus¨atzliche Angabe der Seitenzahl verzichtet werden.
+4Sollte es sich um eine Zitat aus einer Sekund¨arquelle handeln, so ist dies zu kennzeichnen. D.h. Se-
+kund¨arquelle und Originalquelle m¨ussen angegeben werden und es muss erkennbar sein, dass die Original-
+quelle nicht benutzt wurde.
+
+20 KAPITEL 3. FORMALE ANFORDERUNGEN
+Seitenzahlen und Randziffern, die eine Fundstelle bezeichnen, sind stets im Text beim
+Verweis anzugeben. Im Literaturverzeichnis finden sich nur dann Seitenzahlen, wenn diese
+Teil der Herkunftsangabe sind, z.B. bei Fachzeitschriften oder Sammelb¨anden. Autoren
+werden im Text i.d.R. nur mit dem Nachnamen und in jedem Fall ohne akademische Titel
+referenziert.
+Eine ausf¨uhrliche Darstellung der Harvard-Methode wird in Bahr und Frackmann
+(2011) gegeben. Die dort im einzelnen erl¨auterten Zitiertechniken k¨onnen als Standard
+f¨ur den Geltungsbereich dieses Leitfadens betrachtet werden, sofern nicht ausdr¨ucklich
+abweichende Regelungen in diesem Leitfaden vorgegeben werden.
+TIPP: Als Studentinnen und Studenten der WBS haben Sie freien Zugang zum Litera-
+turverwaltungsprogramm Citavi. Einf¨uhrungen bietet die Hochschul- und Landesbiblio-
+thek (Standort Bertramstraße) regelm¨aßig an.
+3.8 Fußnoten
+Fußnoten erlauben es, Anmerkungen zu machen, die im eigentlichen Text zur St¨orung
+des Leseflusses f¨uhren k¨onnten. Stets ist darauf zu achten, dass die Argumentation des
+Haupttextes auch ohne Fußnote vollst¨andig und nachvollziehbar ist. Die Fußnote gibt nur
+eine zus¨atzliche, aber nicht unverzichtbare Information wieder.
+Fußnoten sind als echte Fußnoten auf der selben Seite aufzuf¨uhren und nicht als End-
+noten am Ende des Textes.5
+F¨ur Fußnoten ist die Schriftgr¨oße 10 Punkt und ein 1-zeiliger Abstand zu w¨ahlen.
+3.9 Abbildungen und Tabellen
+Abbildungen und Tabellen erlauben es oftmals, komplizierte Sachverhalte ansprechender
+und ¨ubersichtlicher darzustellen als in reiner Textform. Zudem lockern Abbildungen und
+Tabellen das Erscheinungsbild auf und gestatten es dem Leser, wesentliche Ergebnisse mit
+wenigen Blicken zu erfassen.
+Allerdings sollten Abbildungen stets im Text aufgegriffen und die dargestellten Sachver-
+halte erl¨autert werden. Abbildungen oder Grafiken ohne inhaltlichen Bezug zum Thema
+st¨oren oder lenken ab. F¨ur Tabellen gelten analoge Anforderungen, wie in Tab. 3.1 zu
+5Hier sehen Sie ein Beispiel f¨ur die richtige Formatierung einer Fußnote.
+
+3.9. ABBILDUNGEN UND TABELLEN 21
+Abbildung 3.1: Altersquotient - 65-J¨ahrige und ¨Altere je 100 Personen im Alter von
+20 bis 64 Jahren. Quelle: SVRW - Sachverst¨andigenrat zur Begutachtung der
+gesamtwirtschaftlichen Entwicklung (SVRW 2011, S. 16)
+
+22 KAPITEL 3. FORMALE ANFORDERUNGEN
+sehen.
+Wenn einzelne Abbildungen verwendet werden, so sollten diese i.d.R. in den Textk¨orper
+eingebunden sein. Abbildungen werden abgesetzt und zentriert in den Text eingef¨ugt (vgl.
+Abb. 3.1). Die Abbildung selbst muss ausreichend beschriftet sein (z.B. Achsenbeschriftung
+bei Diagrammen einschl. der Einheiten). Weiterhin werden Abbildungen in geeigneter Form
+nummeriert und mit diesen Nummern im Text aufgegriffen. Die Nummer steht am Beginn
+eines Textblockes, der hinter der Nummer einen Abbildungstitel enthalten kann. Anschlie-
+ßend folgt ein erl¨auternder Text und ggf. eine Quellenangabe. Die Abbildung sollte auf der
+Basis der Erl¨auterung unabh¨angig vom Fließtext verstehbar sein, d.h. es sollten keine wich-
+tigen Informationen fehlen, die nur im Haupttext stehen. Verschiedene Graphen in einer
+Abbildung m¨ussen mit einer Legende versehen werden oder im Abbildungstext erl¨autert
+werden.
+Jahr Bev¨olkerungsw. Lohnw. Zins [10j-Bund]
+2002 0,24% 1,4% 4,5%
+2012 0,25% 2,5% 2,1%
+Tabelle 3.1: Aaron-Bedingung - Bev¨olkerungswachstum, Lohnwachstum und Umlauf-
+rendite der Bundesanleihe mit 10-j¨ahriger Restlaufzeit f¨ur die Jahre 2002 und 2012.
+3.10 Verzeichnisse
+In das Abk¨urzungsverzeichnis sind alle verwendeten Abk¨urzungen aufzunehmen. Mit
+Abk¨urzungen sollte – von begr¨undeten Ausnahmef¨allen abgesehen – vorsichtig umgegan-
+gen werden. Werden sie exzessiv verwandt, k¨onnen sie die Lesbarkeit einer Arbeit stark
+beeintr¨achtigen. Andererseits sind in bestimmten Themenbereichen Abk¨urzungen fest eta-
+bliert, die dem Leser nicht bekannt sein m¨ussen. Diese sollten im Abk¨urzungsverzeichnis
+aufgef¨uhrt werden. Allgemein ¨ubliche Abk¨urzungen (z.B., etc., ggf., usw.) geh¨oren nicht
+ins Abk¨urzungsverzeichnis. Wurden ausschließlich solche Abk¨urzungen verwendet, so kann
+auf das Abk¨urzungsverzeichnis verzichtet werden.
+Generell empfiehlt es sich, Abk¨urzungen erst im Text einzuf¨uhren. Beispiel:
+Auch der Sachverst¨andigenrat (SVR) bem¨angelt in seinem Jahresgutachten die
+Entscheidung der Finanzministerin. Insbesondere missf¨allt es dem SVR, dass
+[...]
+
+3.10. VERZEICHNISSE 23
+Werden nur sehr wenige Abk¨urzungen eingef¨uhrt und verwendet, so kann insbesondere
+bei einem geringeren Seitenumfang wie in Hausarbeiten oder Bachelorarbeiten auf ein
+Abk¨urzungsverzeichnis verzichtet werden.
+Bei formal orientierten Arbeiten ist ein Symbolverzeichnis anzulegen. Es ist auf die
+Vollst¨andigkeit des Verzeichnisses, die Eindeutigkeit und Einheitlichkeit der Symbole zu
+achten.
+Wenn in einer Arbeit viele Abbildungen zu finden sind, kann ein Abbildungsverzeich-
+nis dem Leser helfen, schnell eine gesuchte Abbildung aufzufinden. Gleiches gilt f¨ur ein se-
+parates Tabellenverzeichnis. Bei Seitenumf¨angen wie in Abschlussarbeiten ¨ublich ist die
+N¨utzlichkeit solcher Verzeichnisse jedoch begrenzt. Deswegen k¨onnen i.d.R. Abbildungs-
+und Tabellenverzeichnisse entfallen. Insbesondere sollten solche Verzeichnisse nicht f¨ur ein-
+zelne wenige Abbildungen und Objekte angelegt werden. Unter vier einzelnen Eintr¨agen
+ist es empfehlenswert, auf gesonderte Verzeichnisse zu verzichten.
+
+24 KAPITEL 3. FORMALE ANFORDERUNGEN
+
+Literatur
+Anglia Ruskin University Library (2015). Guide to the Harvard Style of Referencing.
+5th edition. url: http://libweb.anglia.ac.uk/referencing/harvard.htm.
+Bahr, Jonas und Malte Frackmann (2011). Richtig zitieren nach der Harvard-Methode.
+Online-Quelle. url: http://www.institut-praxisforschung.com/app/download/
+6167762784/Harvard-Zitierweise.pdf.
+Descartes, Ren´e (1637). Discours de la m´ethode pour bien conduire sa raison et chercher
+la verit´e dans les sciences. Leiden.
+Eisenberg, Peter (2018). ”Wenn das Genus mit dem Sexus“. In: Frankfurter Allgemeine
+50. Ausgabe vom 28.02.2018, S. 9.
+Harvard Business School (2015). Citation Guide 2015-2016 Academic Year. url:
+www.library.hbs.edu/guides/citationguide.pdf.
+Page, Matthew J. u. a. (2021a). ”PRISMA 2020 explanation and elaboration: updated
+guidance and exemplars for reporting systematic reviews“. In: BMJ 372. doi: 10 .
+1136/bmj.n160.
+Page, Matthew J. u. a. (2021b). ”The PRISMA 2020 statement: an updated guideline for
+reporting systematic reviews“. In: BMJ 372. doi: 10.1136/bmj.n71.
+Schulenburg, Johann-Matthias Graf von der und Wolfgang Greiner (2013). Gesund-
+heits¨okonomik. 3., neu bearbeitete Auflage. T¨ubingen: Mohr Siebeck.
+SVRW - Sachverst¨andigenrat zur Begutachtung der gesamtwirtschaftli-
+chen Entwicklung (2011). Herausforderungen des demografischen Wandels. Exper-
+tise im Auftrag der Bundesregierung. Wiesbaden.
+25
+
+26 LITERATUR
+
+Anhang
+27
+
+28 Anhang
+Anlage A
+Titel der Seminararbeit –
+manchmal ¨uber mehrere Zeilen
+von
+Vorname Name
+Matrikel-Nr.: XXXXXX
+erstellt im Rahmen der Veranstaltung
+Veranstaltungstitel, WiSe/SoSe, Jahr
+Name des Dozenten
+Abgabe: Datum
+
+ANLAGE A. 29
+
+30 Anhang
+Anlage B
+Titel der Bachelorarbeit –
+manchmal ¨uber mehrere Zeilen
+Bachelor Thesis
+zur Erlangung des Grades
+Bachelor of Science
+in Gesundheits¨okonomie - Health Care Economics
+an der Wiesbaden Business School der
+Hochschule RheinMain
+eingereicht von
+Vorname Name
+Matrikel-Nr.: XXXXXX
+Referenten:
+Name Erstgutachter
+Name Zweitgutachter
+Abgabe: Datum
+
+ANLAGE B. 31
+
+32 Anhang
+Anlage C
+Titel der Masterarbeit –
+manchmal ¨uber mehrere Zeilen
+Master Thesis
+zur Erlangung des Grades
+Master of Arts
+in Management im Gesundheitswesen
+an der Wiesbaden Business School der
+Hochschule RheinMain
+eingereicht von
+Vorname Name
+Matrikel-Nr.: XXXXXX
+Referenten:
+Name Erstgutachter
+Name Zweitgutachter
+Abgabe: Datum
+
+ANLAGE D. 33
+Anlage D
+Eidesstattliche Versicherung
+Hiermit versichere ich, dass ich die vorliegende Arbeit selbst¨andig und ohne Benutzung
+anderer als der angegebenen Hilfsmittel angefertigt habe. Alle Stellen, die w¨ortlich oder
+sinngem¨aß aus ver¨offentlichten oder nicht ver¨offentlichten Quellen entnommen sind oder
+auf Mitteilungen beruhen, sind als solche kenntlich gemacht. Hiervon ausgenommen sind
+sprachliche und inhaltliche Korrekturvorschl¨age durch die Betreuerinnen und Betreuer der
+Arbeit.
+Die Arbeit hat in gleicher oder ¨ahnlicher Form noch keiner anderen Pr¨ufungsbeh¨orde vor-
+gelegen.
+Ort, Datum Unterschrift
+
+34 Anhang
+Anlage E
+F¨ur die Recherche in einer akademischen Arbeit kommen eine Vielzahl von Fachzeit-
+schriften in Frage. Selbst die Zahl der Fachzeitschriften, die im engeren Sinne gesund-
+heits¨okonomische Themen behandeln, w¨are zu groß um sie hier vollst¨andig aufzulisten.
+Zudem kommen je nach Thema Journale auch aus angrenzenden Disziplinen in Betracht.
+Die folgende Liste hat daher nur einen exemplarischen Charakter und kann Ihnen einen
+ersten Einstieg erleichtern. Achten Sie bei der Literaturrecherche unbedingt darauf, auch
+auf wissenschaftliche Publikationen zur¨uckzugreifen und sich nicht nur auf Lehrb¨ucher oder
+Sekund¨arliteratur zu beziehen.
+Hilfreich zur Orientierung kann auch ein Blick auf das Rating Management im Gesund-
+heitswesen sein, welches das VHB Jourqual ver¨offentlicht.
+Empfehlenswerte Zeitschriften f¨ur die Recherche im Rahmen wissenschaftlicher Arbei-
+ten im Studiengang Gesundheits¨okonomie (Auswahl):
+Der Aktuar
+Betriebs-Berater (BB)
+BMJ Quality and Safety
+British Medical Journal (BMJ)
+Der Betrieb (DB)
+Die Betriebswirtschaft (DBW)
+Betriebswirtschaftliche Forschung und Praxis
+(BFuP)
+Die BKK
+Capital
+Controlling+Management (vorm. KRP)
+The European Journal of Health Economics
+Expert Review of Pharmacoeconomics and Outco-
+mes Research
+Financial markets and portfolio management
+Finanz Betrieb (FB) Frankfurter
+F¨uhren & Wirtschaften im Krankenhaus
+Global Social Policy
+Harvard Manager
+Harvard Business Review Impulse
+Health Affairs
+Health Economics
+International Journal for Quality in Health Care
+IO Management Zeitschrift
+Journal of European Social Policy
+Journal of Health Economics
+Management und Krankenhaus
+Marketing Zeitschrift f¨ur Forschung und Praxis
+Marketing Review St. Gallen (vorm. Thexis)
+The Milbank Quarterly
+Neue Juristische Wochenschrift (NJW)
+KU Gesundheitsmanagement
+Das Krankenhaus
+Personal Personalf¨uhrung Personalwirtschaft
+PharmacoEconomics
+PharmacoEconomics and Outcomes News
+Quality and Safety in Health Care
+Quality of Life Research
+Risiko Manager Sales Business
+Schmalenbachs Zeitschrift f. Betriebswirtschaftl.
+Forschung (ZfbF)
+Social Policy & Administration
+Sozialer Fortschritt
+Value in Health
+Die Versicherungspraxis
+Versicherungsrecht
+
+ANLAGE E. 35
+Wirtschaftspr¨ufung Wirtschaftsstudium (Wisu)
+Zeitschrift f¨ur Betriebswirtschaft (ZfB)
+Zeitschrift f¨ur die gesamte Versicherungswissen-
+schaft (ZVersWiss)
+Zeitschrift f¨ur Organisation (ZfO)
+Zeitschrift f¨ur Personalf¨uhrung (ZfP)
+Zeitschrift f¨ur Versicherungswesen (ZfV)
+Zeitschrift f¨ur Sozialreform
+ZEFQ - Zeitschrift f¨ur Evidenz, Qualit¨at und Fort-
+bildung im Gesundheitswesen
+
+36 Anhang
+Anlage F
+¨Anderungshistorie
+Datum Version Beschreibung
+23.08.2016 2.0.2 Klarstellung zur Seitenz¨ahlung in Abs. 3.3, Punkt Textteil
+23.08.2016 2.0.2 Klarstellung in Abs. 3.10, dass die Verzeichnisse bei wenigen Eintr¨agen
+entfallen k¨onnen.
+23.08.2016 2.0.2 Klarstellung in Abs. 3.6, dass im Literaturverzeichnis keine akademischen
+Titel aufgef¨uhrt werden.
+09.09.2016 2.0.2 Klarstellung, dass auf das vgl. bei Zitaten verzichtet werden soll.
+14.09.2016 2.0.2 Hinweis auf indirekte Rede in Abs. 3.7.
+21.02.2017 2.0.3 Hinweis auf Formatierung der ¨Uberschriften in Abs. 3.4.
+15.03.2017 2.0.3 Hinweis auf CD/Datentr¨ager bei allen Exemplaren.
+25.04.2017 2.0.3 Hinweis auf identische Exemplare in Abs. 3.2.
+25.04.2017 2.0.3 Hinweis auf Arbeit als PDF/A in Abs. 3.2.
+25.04.2017 2.0.3 Hinweis auf VHB Jourqual Rating, Teilbereich Management im Gesund-
+heitswesen im Anhang Anlage E.
+29.04.2017 2.0.3 Zitate von Rechtstexten in Abs. 3.6.
+16.03.2018 2.0.4 Zitate von Tageszeitungen in Abs. 3.6.
+27.05.2021 2.0.4 Seitenangabe und Randziffern bei Gutachten Abs. 3.7.
+23.06.2022 2.0.5 Seitenzahl f¨ur Bachelorarbeit, Abs. 3.2.
+24.06.2022 2.0.6 Seitenzahl f¨ur Bachelorarbeit, Abs. 1.3.
+25.10.2022 2.0.7 Hinweis auf veralteten Citavi-Stil entfernt, Abs. 3.7
+31.05.2024 2.0.8 Hinweis auf Zitate aus Sekund¨arquellen, Abs. 3.7
+31.05.2024 2.0.8 Methoden der Literaturrecherche, PRISMA, Abs. 2.2.2
+31.05.2024 2.0.8 Formulierung von ¨Uberschriften, Abs. 3.4
+10.07.2025 2.0.9 Bearbeitungszeit Master Thesis, Abs. 1.3

@@ -1,0 +1,4241 @@
+1Stand: August 2023
+Leitfaden.
+Empfehlungen für das
+wissenschaftliche Arbeiten
+in der Kunstwissenschaft an der
+Kunsthochschule Kassel
+Universität Kassel
+Kunsthochschule Kassel FB 20
+Studiengang Kunstwissenschaft
+Herausgegeben vom Fachbereich
+Kunstwissenschaft der Kunsthoch-
+schule Kassel
+
+1. Einleitung
+2. Wissenschaftliches Arbeiten
+2.1. Themenfindung
+2.2. Fragestellung und These, Hypothese
+2.3. Recherche
+2.3.1. Literaturrecherche
+2.3.2. Recherche von Bildern (und anderen Kunstformen)
+2.4. Lesen
+2.5. (Be-)Schreiben
+2.5.1. Aufbau einer Argumentation
+2.5.2. Werkbeschreibung
+2.5.3. Wissenschaftliche Schreibweise
+2.5.4. Schreibprozess
+2.5.5. Gendern
+2.6. Zitieren
+2.6.1. Grundlagen des Zitierens
+2.6.2. Direkte Zitate: Das wörtliche Zitat
+2.6.2.1. Direkte Zitate im Text
+2.6.2.2. Änderungen in direkten Zitaten
+2.6.3. Indirekte Zitate: Die Paraphrase
+2.6.4. Voll- und Kurzbeleg
+2.6.4.1. Autor:in-Jahr-System
+2.6.4.2. Ebenda
+2.6.5. Überblick über verschiedene Publikationsformen
+2.6.5.1. Monographien
+2.6.5.2. Unselbstständige Literatur
+2.7. Umgang mit neuen Medien
+2.7.1. Schriftliche Posts auf Social-Media-Plattformen
+2.7.2. Filme und Serien
+2.7.3. Video und Podcasts
+2.7.4. Nutzung von KI
+2.8. Verzeichnisse
+2.8.1. Literaturverzeichnis
+4
+4
+5
+6
+7
+7
+9
+12
+13
+14
+15
+18
+19
+20
+22
+23
+24
+25
+26
+28
+29
+30
+31
+32
+32
+35
+39
+40
+41
+41
+42 b
+43
+44
+Inhalt
+
+2.8.2. Abbildungsverzeichnis und Abbildungsnachweis
+3. Studien- und Prüfungsleistungen
+3.1. Allgemeine Formalia
+3.2. Referat
+3.2.1. Präsentation
+3.2.2. Formatierung
+3.2.3. Vortrag
+3.2.4. Moderation der Diskussion
+3.2.5. Handout, Thesenpapier und verschriftlichte Referate
+3.3. Protokoll
+3.3.1. Überprüfung der Mitschriften
+3.3.2. Aufbau
+3.4. Portfolio
+3.4.1. Umfang
+3.4.2. Aufbau
+3.5. Schriftliche Berichte
+3.5.1. Praktikumsbericht
+3.5.2. Werkstattbericht
+3.5.3. Aufbau und Formalia
+3.5.4. Tutoriumsbericht
+3.6. Prüfungen
+3.6.1. Vorbereitung
+3.6.2. Durchführung einer mündlichen Prüfung
+3.6.3. Durchführung einer Klausur
+3.7. Hausarbeit
+3.7.1. Formatierung
+3.7.2. Aufbau
+3.7.3. Anhang
+3.7.4. Abkürzungen
+4. Abschlussarbeiten – Bachelor und Master
+4.1. Bachelorarbeit
+4.2. Masterarbeit
+4.3. Themenfindung bei Abschlussarbeiten
+4.4. Ratschläge zum Schreibprozess
+4.5. Bachelor- und Masterkolloquium
+46
+48
+48
+51
+52
+52
+53
+53
+54
+55
+55
+56
+56
+56
+57
+57
+58
+59
+60
+62
+63
+63
+64
+64
+65
+65
+66
+68
+69
+71
+72
+72
+73
+73
+75
+
+4
+1. Einleitung
+„Ein größenwahnsinniges Huhn hatte den Entschluss ge-
+fasst, eine Abhandlung zu schreiben. ‚Worüber?‘, fragten sei-
+ne Mithühner. ‚Über alles‘, antwortete das größenwahnsinni-
+ge Huhn. Seine Mithühner zeigten sich skeptisch und gaben
+ihm zu bedenken, alles sei vielleicht doch ein bisschen zu viel.
+Das größenwahnsinnige Huhn korrigierte daraufhin sein Vor-
+haben und sagte, es werde eine Abhandlung über fast alles
+schreiben.“1
+Dieses größenwahnsinnige Huhn hat sich offenbar noch nie mit
+den Grundlagen des wissenschaftlichen Arbeitens beschäftigt.
+Diese besondere Arbeitsweise ist ein wesentlicher Bestandteil
+des universitären Betriebs. Doch was bedeutet ‚wissenschaft-
+liches Arbeiten‘ eigentlich? Welche Fähigkeiten sind hierbei von
+Nöten? Und welche Herausforderungen bringt das wissenschaft-
+liche Arbeiten spezifisch im Kontext der Kunstwissenschaft mit
+sich?
+In diesem Leitfaden wird nun der Versuch unternommen,
+derartige Fragen zu beantworten. Hierbei sollen Informationen
+und Tipps an die Hand gegeben werden, die einen Einstieg in die
+wissenschaftliche Arbeitsweise erleichtern. Er stellt also eine
+Hilfestellung dar, die zur Orientierung in diesem komplexen Ge-
+biet dienen soll.
+Um dieses Ziel zu erreichen, ist dieser Leitfaden in zwei
+Hauptpunkte unterteilt: Er soll einerseits eine theoretische
+Grundlage des wissenschaftlichen Arbeitens in der Kunstwis-
+senschaft (Teil 2) vorstellen und andererseits deren praktische
+Umsetzung (Teil 3 und Teil 4) thematisieren. Der theoretische
+Abschnitt (Teil 2) betrifft dementsprechend sowohl die Basis-
+anforderungen im Umgang mit Literatur und Bildmedien als
+auch die Methodik der Werkbetrachtung und des Schreibens.
+Der praxisbezogene Teil (Teil 3 und 4) behandelt die Anwendung
+dieser theoretischen Grundlagen im Studien- und Prüfungsbe-
+trieb.2
+2.Wissenschaftliches
+Arbeiten
+„Wissenschaftliches Arbeiten zeigt sich in einer systema-
+tischen und methodisch kontrollierten Verbindung eigen-
+ständiger und kreativer Gedanken mit bereits vorliegenden
+wissenschaftlichen Befunden. Das Vorgehen ist sorgfältig,
+begriffsklärend und fach- bzw. disziplinbezogen.“3
+1 Niederhauser, Jürg:
+Die
+schriftliche Arbeit kom-
+pakt. von der Ideenfindung
+bis zur fertigen Arbeit, 2.
+aktual. und überarb. Aufl.,
+Berlin 2015 (Duden-Rat-
+geber), S. 14.
+2 Anmerkung: Die Anwen-
+dung genderreflektierter
+Sprache erfolgt im ge-
+samten Leitfaden mittels
+‚Gender-Doppelpunkt‘,
+da diese Variante bei der
+Übertragung in ein Audio-
+format barrierefrei ist
+(s. 2.5.5. Gendern, S. 20).
+3 Bohl, Thorsten:
+Wissen-
+schaftliches Arbeiten im
+Studium der Pädagogik.
+Arbeitsprozesse, Referate,
+Hausarbeiten, mündliche
+Prüfungen und mehr, 3.
+Aufl., Weinheim und Basel
+2008, S. 13.
+
+5
+Das wissenschaftliche Arbeiten ist also eine besondere Technik
+der Bearbeitung von verschiedenen Inhalten, wobei diese nicht
+bloß wiederholt, sondern in eigenständiger Weise bearbeitet
+werden. Diese Bearbeitung sollte außerdem strukturiert und
+methodisch, sorgfältig, begriffserklärend und fach- bzw. diszi-
+plinbezogen sein. Darüber hinaus sind das kritische Hinterfra-
+gen von gegebenen Forschungsständen und die Entwicklung ei-
+ner eigenen These bzw. Forschungsfrage wesentlich. Außerdem
+müssen spezifische Regeln im Umgang mit Literatur beachtet
+werden. Das bedeutet, dass es stets einsichtig und überprüf-
+bar sein muss, auf welche bereits bestehenden Text- oder Bild-
+quellen zurückgegriffen wurde (s. 2.6. Zitieren, S. 22). Zusätzlich
+gibt es auch beim Schreiben besondere Regeln: Hierbei sollte
+auf ein adressatenorientiertes Vorgehen geachtet werden, d.h.,
+dass ein Text für einen/eine Leser:in sowohl strukturell als auch
+sprachlich nachvollziehbar sein muss (s. 2.5.3. Wissenschaftli-
+che Schreibweise, S. 18).
+Es ist ersichtlich, dass das wissenschaftliche Arbeiten einer
+Vielzahl von Kriterien folgt. Doch was genau kann man sich nun
+unter all diesen Aspekten vorstellen? Und gibt es noch andere
+Punkte, die ebenso wesentlich für diese spezifische Arbeitswei-
+se sind? Diesen Fragen wird im Folgenden nachgegangen.
+2.1. Themenfindung
+Die Themenfindung ist der erste Schritt einer wissenschaftli-
+chen Arbeit. Im universitären Kontext bildet das übergeordne-
+te Vorlesungs- oder Seminarthema den Bezugsrahmen für das
+Thema einer Studien- oder Prüfungsleistung.
+Doch wie findet sich ein Thema? Diese Suche kann als ein
+Prozess verstanden werden:
+a Ideenfindung:
+Die Ideenfindung stellt eine kreative Suche dar, welche an
+Seminar- und Vortragsthemen orientiert sein muss.
+b Themenprüfung:
+Die Themenprüfung erweist sich als sorgfältige Überprüfung
+desausgewählten Gegenstandbereiches, um sowohl seine
+Forschungsrelevanz, als auch den Bestand nutzbarer Literatur
+auszuloten.
+c Themenauswahl:
+Die Themenauswahl ist die finale Entscheidung für das
+Thema.
+
+6
+2.2. Fragestellung, These und Hypothese
+Wenn nun das Themenfeld festgelegt ist, soll im nächsten Schritt
+eine eigene These, Hypothese oder Forschungsfrage entwickelt
+werden. Dabei wird festgelegt, mit welchem Erkenntnisinteresse
+das Thema bearbeitet wird. Das heißt, dass die Auseinanderset-
+zung, mit einem spezifischen Themenbereich, immer in Hinblick
+auf die eigene These, Hypothese bzw. Fragestellung verläuft.
+Doch was ist eine These? Was ist unter einer Hypothese zu
+verstehen? Und was macht eine Forschungsfrage aus? Eine gute
+These ist im Grunde eine zugespitzte, prägnante und optional
+kontroverse Behauptung, die wissenschaftlich belegt werden
+muss. Es sollte vorzugsweise möglich sein, mindestens eine Ge-
+genthese aufstellen zu können, um eine wissenschaftliche De-
+batte zu erzeugen. Wahlweise kann statt einer These auch eine
+Hypothese entwickelt werden. Diese ist, im Gegensatz zur The-
+se, eine Vorannahme, welche im weiteren Verlauf entweder er-
+härtet oder widerlegt wird. Eine Forschungsfrage ist hingegen
+eine klar formulierte Fragestellung, die auf der Grundlage wis-
+senschaftlicher Ergebnisse beantwortet wird. Sie soll unmiss-
+verständlich und klar formuliert sein, sodass ihre stichhaltige
+Beantwortung möglich ist.
+Es ist hilfreich, eine vorläufige ‚Arbeitshypothese‘ aufzu-
+stellen, die nach der weiteren Auseinandersetzung mit Literatur
+angepasst und präzisiert werden kann (s. 2.3. Recherche, S. 7).
+Durch diesen Präzisierungsprozess wird es möglich, die aufge-
+stellte These, Hypothese oder Frage im Anschluss zielführend
+zu bearbeiten. Diese präzisierende Begrenzung kann beispiels-
+weise entweder anhand von inhaltlichen, geographischen und
+zeitlichen Aspekten oder in Hinblick auf die Zugänglichkeit zur
+Quellenlage vollzogen werden.
+Es ist für eine strukturierte, tiefgehende und detailreiche
+wissenschaftliche Arbeit unerlässlich, die aufgestellte Hypo-
+these, These oder Forschungsfrage so klar wie möglich zu for-
+mulieren.
+Info:
+Thema und Hypothese, These oder Fragestellung
+müssen mit den zuständigen Dozent:innen abgestimmt
+werden.
+
+7
+2.3. Recherche
+Unter Recherche wird die gezielte Suche nach Informationen
+verstanden. Hierbei sollen Inhalte ermittelt werden, die das aus-
+gewählte Thema betreffen und für die Bearbeitung der Hypo-
+these (These oder Fragestellung) als relevant erscheinen.
+Doch wie genau können solche Informationen gefunden
+werden? Und was gibt es beim Recherchieren außerdem zu be-
+achten? Diesen Fragen soll im Anschluss nachgegangen wer-
+den, wobei zwischen Literatur- und Bildrecherche differenziert
+wird.
+2.3.1. Literaturrecherche
+Die gezielte Suche nach Literatur wird als Literaturrecherche
+bezeichnet. Diese ist ein wesentlicher Bestandteil des wissen-
+schaftlichen Arbeitens.
+Für das Erstellen eines eigenen Textes ist demnach die Aus-
+einandersetzung mit bereits bestehender Literatur unabding-
+bar. Erst dadurch kann eine umfassende Kenntnis über das
+ausgewählte Themenfeld gewonnen werden, sodass es möglich
+wird, die eigene Hypothese, These oder Frage zielführen zu be-
+arbeiten. Darüber hinaus wird durch die Bezugnahme auf be-
+stehende Literatur die eigene wissenschaftliche Arbeit an den
+Forschungsdiskurs angebunden.
+Bei der Literaturrecherche ist lohnend, zunächst möglichst
+aktuelle Literatur auszuwählen. (Eine Ausnahme bildet die ge-
+zielt gewünschte und/oder geforderte Auseinandersetzung mit
+älteren Texten oder Publikationen.) Diese gibt nicht nur den
+gegenwärtigen Stand der Forschung wieder, sondern berück-
+sichtigt zudem auch ältere Publikationen. Zu empfehlen ist au-
+ßerdem, die Suche zunächst auf allgemeine Hand- und Lehr-
+bücher auszurichten. Durch solche Werke kann zumeist ein
+erster Überblick über das ausgewählte Themenfeld gewonnen
+werden. Darüber hinaus können dem Literaturverzeichnis sol-
+cher Hand- und Lehrbücher Hinweise auf weiterführende Publi-
+kationen entnommen werden, die inhaltlich anschließen. Hinzu-
+kommend besteht die Möglichkeit zur Fernleihe, um Literatur
+aus Beständen in ganz Deutschland zu beschaffen. Dabei wird
+ein sogenanntes Fernleihkonto an der Servicetheke der Univer-
+sitätsbibliothek eingerichtet.4 Auch der Blick in den Semester-
+apparat bietet sich an, wenn man in Bezug auf ein Seminar für
+ein Referat oder eine Hausarbeit recherchiert. Diese werden von
+4 Anmerkung: Weiterfüh-
+rende Informationen zum
+Thema ‚Fernleihe‘ lassen
+sich auf der Website der
+Universitätsbibliothek
+finden: Universitätsbiblio-
+thek Kassel → Ausleihen
+→ Fernleihe, Lieferdienste,
+abrufbar unter: https://
+www.uni-kassel.de/ub/
+ausleihen/fernleihe-liefer-
+dienste (Letzter Zugriff:
+2.02.22).
+
+8
+den verantwortlichen Dozent:innen mit themenbezogener Lite-
+ratur bestückt. Die Semesterapparate der Kunstwissenschaft
+befinden sich in der Bibliothek der Kunsthochschule und laufen
+dort sortiert unter den Namen der Seminar-verantwortlichen
+Dozent:innen.
+Um zu überprüfen, ob die verwendeten Quellen seriös sind,
+gilt es, auf Indikatoren wie Transparenz, korrekte Gramma-
+tik und Rechtschreibung sowie auf die Kennzeichnung als re-
+nommierte (Fach-) Zeitung zu achten. Insbesondere digitales
+Textmaterial muss über ein Impressum mit Kontaktmöglich-
+keiten verfügen und sich z. B. durch eine vom Text abgetrenn-
+te Werbung auszeichnen. Daneben sollen die dort angegebe-
+nen Informationen mit Hilfe anderer Quellen belegbar sein.
+Vorsicht ist bei Anonymität der/des Verfasser:in geboten.5
+Zuletzt gilt es außerdem noch hervorzuheben, unbedingt die
+Literaturempfehlungen der/des Dozent:in oder Betreuer:in zu
+berücksichtigen.
+Des Weiteren besteht die Möglichkeit einer digitalen Li-
+teraturrecherche (u.a. mit KARLA). Diese kann mit den von
+George Boole (1815-1864) eingeführten ‚Booleschen Opera-
+toren‘ ergänzt werden. Damit ist es möglich, das Suchergebnis
+zu verfeinern und zu präzisen Ergebnissen zu kommen. Doch
+wie funktionieren die ‚Booleschen Operatoren‘? Durch die Ope-
+ratoren ‚AND‘, ‚NOT‘ und ‚OR‘, bzw. ‚UND‘, ‚NICHT‘ und ‚ODER‘
+werden die Suchbegriffe in Beziehung gesetzt. In Abhängigkeit
+von den genutzten Operatoren erscheinen unterschiedliche Ergeb-
+nisse.6
+Beispiel:
+a Vincent van Gogh UND Zeichnung:
+Dieser Operator zeigt alle Treffer, in denen sowohl
+‚Vincent van Gogh‘ als auch ‚Zeichnung‘ vorkommt.
+b Vincent van Gogh ODER Zeichnung:
+Dieser Operator zeigt alle Treffer, in denen entweder
+‚Vincent van Gogh‘ oder ‚Zeichnungen vorliegen.
+c Vincent van Gogh NICHT Zeichnung:
+Dieser Operator zeigt alle Treffer, in denen ‚Vincent
+van Gogh‘ aber nicht ‚Zeichnung‘ aufzufinden ist.
+5 Vgl. funk:
+So erkennst
+du seriöse Quellen
+(Instagram-Post), in:
+Instagram, 10.02.2022,
+abrufbar unter: https://
+www.instagram.com/p/
+CZwcwcfquvv/?utm_
+source=ig_web_copy_
+link (Letzter Zugriff:
+12.02.2022).
+6 Vgl. Karasch, Arnela:
+Erfolgreich recherchieren
+– Kunstgeschichte, 1. Aufl.,
+Berlin 2012, S. 10.
+
+9
+2.3.2. Recherche von Bildern
+(und anderen Kunstformen)
+Bei einer kunstwissenschaftlichen Arbeit kann auf den Einsatz
+von Bildmaterial (und gegebenenfalls den Verweis auf andere
+Kunstformen wie Performance, Videokunst etc.) nicht verzich-
+tet werden. Dementsprechend ist die Recherche von besonde-
+rer Relevanz. Bei der Verwendung von Abbildungen oder dem
+Verweis auf andere, vor allem mediale Kunstformen innerhalb
+von wissenschaftlichen Arbeiten sollten möglichst vollstän-
+dige Bilddaten angegeben werden. Deshalb empfiehlt es sich,
+bereits bei der Recherche darauf zu achten, ob die ermittelte
+Darstellung mit den notwendigen Angaben versehen ist. Im All-
+gemeinen handelt es sich hierbei um:7
+a Bildnachweis für Malerei/Skulptur/Installation/
+Fotografie:
+Künstler:in/Fotograf:in,
+Titel, Entstehungsjahr, Maße,
+Material, Standort/Institution, Aufbewahrungsort.
+Beispiel 1 – Malerei:
+Carl Spitzweg,
+Der Bücherwurm, um 1850, 49,4 x 26,9 cm,
+Öl auf Leinwand, Sammlung Georg Schäfer,
+Schweinfurt.
+7 Siehe dazu: Albert-Lud-
+wigs-Universität Freiburg:
+Leitfaden zur Anfertigung
+von wissenschaftlichen
+Hausarbeiten, B.A.- und
+Master-Arbeiten am
+Kunstgeschichtlichen
+Institut Freiburg, abrufbar
+unter: https://www.kunst-
+geschichte.uni-freiburg.
+de/studieninformationen/
+ba/ba-hf/leitfaeden-vor-
+lagen-richtlinien/leitfa-
+den_info (Letzter Zugriff:
+24.02.2022).
+Info:
+Die Universität Kassel arbeitet mit dem digitalen
+Katalogportal KARLA, das als Recherche-, Literatur- und
+Auskunftsportal der Universitätsbibliothek (UB) dient.
+Schulungen im Umgang mit diesem digitalen Recherche-
+werkzeug werden von der UB angeboten und sind der Web-
+site zu entnehmen.
+Universitätsbibliothek Kassel → Lernen → Kurse und
+Schulungen.
+Abrufbar unter:
+https://www.uni-kassel.de/ub/lernen/kurse-schulungen
+(Letzter Zugriff: 12.02.2022).
+
+10
+Beispiel 2 – Installation:
+Tomás Saraceno,
+Galaxies Forming along Filaments,
+like Droplets along the Strands of a Spider’s Web,
+2009, Installation aus elastischen Seilen, 53. Biennale
+di Venezia.
+b Bildnachweis für Grafik/Zeichnung:
+Künstler:in, Titel, Entstehungsjahr, Material/Technik,
+Maße, Standort/Institution, Aufbewahrungsort
+(, Inventarnummer).
+Beispiel:
+Albrecht Dürer,
+Adam und Eva (Der Sündenfall), 1504,
+Papier/Kupferstich, 24,6 x 19 cm, Schlossmuseum Schloss
+Friedenstein, Gotha, Inventar-Nr. 7,1/270, alte
+Inventar-Nr. 61219; 5921 (russ. Nr.).
+c Bildnachweis für Architektur:
+Gebäudename, Standort, Bauzeit, Architekt:in, Art der
+Ansicht.
+Beispiel:
+Sammlung Georg Schäfer, Schweinfurt, 1997-2000,
+Staab Architekten, Westansicht.
+d Bildnachweis für Aktionskunst:
+Künstler:in, Titel der Aktion, Bezeichnung der Abbildung
+(Artefakt der Aktion, Fotografie (mit Fotograf:in), ...)
+Datum der Aktion, Ort der Aktion, (Aufbewahrungsort des
+Artefakts o.ä.).
+Beispiel8:
+Joseph Beuys,
+Wie man dem toten Hasen die Bilder erklärt,
+Künstler mit Goldmaske und Hasen (Fotografie von
+Ute Klophaus), 26. November 1965, Galerie Schmela,
+Düsseldorf.
+8 Vgl. Albert-Ludwigs-
+Universität Freiburg:
+Leit-
+faden zur Anfertigung
+von wissenschaftlichen
+Hausarbeiten, B.A.- und
+Master-Arbeiten am
+Kunstgeschichtlichen
+Institut Freiburg, S.8.
+
+11
+e Bildnachweis für Videokunst:
+Künstler:in, Bezeichnung der Abbildung,
+Titel der Arbeit,
+Aufnahmeart, Soundsystem, Dauer des Videos. Datierung
+(Ort der Aufführung/Präsentationsart), (Rechteinhaber,
+wenn nicht mehr Künstler:in selbst).
+Beispiel9:
+Bill Viola, Filmstill,
+Vegetable Memory, Videoband,
+Farbe, Mono-Aufnahme 15:13 min, 1978-80.
+Info:
+Copyright: Bei wissenschaftlichen Arbeiten, die
+veröffentlicht werden sollen, müssen zudem rechtliche Hin-
+weise wie Verwertungsrechte (Werkrechte, Bildrechte)
+angegeben sein.
+Technische Daten, wie Aufnahmetechnik, Bildauflösung, Farbab-
+gleich oder Ähnliches werden nur genannt, wenn dies für die Ar-
+gumentation der Arbeit von Bedeutung ist. Außerdem muss dar-
+auf geachtet werden, dass die Abbildungen weder verpixelt noch
+angeschnitten sind. Im Zuge dessen ist auch die Farbgebung der
+Darstellung zu überprüfen. Diese sollte mit der Farbigkeit des Ori-
+ginals übereinstimmen.
+Darüber hinaus ist auch eine digitale Bildrecherche mög-
+lich. Hier sind Datenbanken wie u.a. der ‚Bilderindex der Kunst
+und Architektur‘, der ‚Digitale Portraitindex der druckgraphi-
+schen Bildnisse der frühen Neuzeit‘ und ‚Prometheus‘ empfeh-
+lenswert.
+Die Suche nach passendem Bildmaterial kann mittels On-
+line-Datenbanken erfolgen. Darstellungen können zusätzlich
+aus Büchern oder Katalogen gescannt oder abfotografiert wer-
+den. Hier ist hervorzuheben, dass die Universität Kassel hoch-
+auflösende Scanner zu Verfügung stellt.
+Info:
+In der Kunsthochschule Kassel werden Schulungen
+zum Umgang mit der Bilddatenbank ‚Prometheus‘ ange-
+boten.
+9 Albert-Ludwigs-Uni-
+versität Freiburg: Leitfa-
+den zur Anfertigung von
+wissenschaftlichen Haus-
+arbeiten, B.A.- und
+Master-Arbeiten am
+Kunstgeschichtlichen
+Institut Freiburg, S.8.
+
+12
+2.4. Lesen
+Beim wissenschaftlichen Arbeiten ist ein sicherer Umgang mit
+Texten erforderlich. Das heißt, dass Schriftstücke gewinnbrin-
+gend gelesen werden sollen. Doch was heißt ‚gewinnbringend
+Lesen‘? Auf welche Weise wird ein größtmöglicher Erkenntnis-
+gewinn durch das Lesen erzielt?
+Um diese Fragen zu beantworten, sollen an dieser Stelle
+verschiedene Lesetechniken vorgestellt werden. Hier gilt es an-
+zumerken, dass diese lediglich als Empfehlungen zu verstehen
+sind.
+a Scannen:
+Das ‚Scannen‘ beschreibt die Suche nach spezifischen
+‚Schlüsselbegriffen‘ bei einer oberflächlichen Textüber-
+schau. Dabei soll eine Einschätzung darüber erlangt werden,
+ob diese ‚Schlüsselbegriffe‘ auch im weiteren Textverlauf be-
+handelt werden.
+b Diagonales Lesen:
+Das ‚Diagonale Lesen‘ beschreibt die flüchtige, oberfläch-
+liche Lektüre vereinzelter Textabschnitte, die einen ersten
+Überblick über den Inhalt ermöglichen soll.
+c Punktuelles Lesen:
+Beim ‚Punktuellen Lesen‘ wird durch die Begutachtung des
+Inhaltsverzeichnisses ermittelt, welche Kapitel hinsichtlich
+der eigenen Hypothese (These oder Frage) relevant sein
+könnten. Die dabei ausgewählten Kapitel werden im An-
+schluss aufmerksam und sorgfältig durchgearbeitet.
+d Intensives Lesen:
+Beim ‚Intensiven Lesen‘ soll die Aufmerksamkeit nicht nur
+auf den Inhalt gelegt werden. Auch die Textsorte, die Text-
+absicht, den Argumentationsaufbau oder die genutzten rhe-
+torischen Mittel gilt es zu untersuchen.
+e SQ3R-Methode:
+‚SQ3R‘ steht für ‚Survey‘ (Übersicht über die Gliederung),
+‚Question‘ (Was ist das Ziel des Textes?), ‚Read and Recite‘
+(Beim Lesen Notizen erstellen) und ‚Review‘ (nochmaliges
+Lesen). Das heißt, dass der Text in sinnhafte Abschnitte un-
+tergliedert und durch eigene Anmerkungen (Notizen, Fragen,
+Assoziationen) kommentiert werden soll. Diese Lesetechnik
+kann auch als ‚Kursorisches Lesen‘ bezeichnet werden.10
+10 Vgl. Universität Pader-
+born:
+Wissenschaftliche
+Lesetechniken, 12.06.2021,
+abrufbar unter: https://
+groups.uni-paderborn.de/
+zsb-fit-fuers-studium/
+index.php/wissenschaft-
+liches-lesen-recherchie-
+ren/wissenschaftliche-
+lesetechniken/ (Letzter
+Zugriff: 17.02.2022).
+
+13
+Unabhängig von der gewählten Lesetechnik müssen bei jeder
+Textlektüre stets hermeneutische Aspekte berücksichtigt
+werden. Die Hermeneutik ist eine spezifische Art der Textin-
+terpretation, die die Kontextbedingungen der Textentstehung
+reflektiert. Das heißt, dass ein vorliegendes Schriftstück stets
+als‚ Zeuge seiner Zeit‘ verstanden werden muss. Es ist also ein
+Abbild der zeitgenössischen historisch-sozialen Umstände und
+des gegebenen Wissensstandes. Um Fehlinterpretationen eines
+Textes zu vermeiden, sollten also ebenso derartige hermeneuti-
+schen Aspekte beachtet werden.11
+2.5. (Be-)Schreiben
+Das (Be-)Schreiben sollte im universitären Kontext in einer wis-
+senschaftlichen Arbeitsweise erfolgen. Diese bringt besondere
+Anforderungen mit sich, welche in diesem Abschnitt erläutert
+werden. Hierbei wird zwischen strukturellen und sprachlichen
+Kriterien, die das (Be-)Schreiben befolgen sollte, differenziert.
+Demnach geht es in diesem Abschnitt um die Frage, wie ein wis-
+senschaftlicher Text aufgebaut und formuliert werden muss.
+Grundlegend und unerlässlich für das wissenschaftliche Ar-
+beiten ist ein reflektiertes methodisches Vorgehen bei der Be-
+antwortung einer speziellen Forschungsfrage bzw. der Bearbei-
+tung einer aufgestellten These oder Hypothese. Dies bedeutet,
+dass man sich mit dem eigenen methodischen Vorgehen und/
+oder einer bereits etablierten bestehenden Methode auseinan-
+dersetzt und die einzelnen Schritte der Arbeitsweise darlegt,
+die zu einem bestimmten Ergebnis führen können. Gleichzeitig
+wird auf diese Weise die eigene wissenschaftliche Abhandlung
+strukturiert und die erarbeiteten Ergebnisse werden für ande-
+re nachvollziehbar. Gleichzeitig wird auf diese Weise die eigene
+wissenschaftliche Abhandlung strukturiert und die erarbeite-
+ten Ergebnisse werden für andere nachvollziehbar. Darüber hi-
+naus erlaubt ein solches Vorgehen die Einbettung der eigenen
+Arbeit in den bereits bestehenden wissenschaftlichen Diskurs.12
+In der Kunstwissenschaft gibt es, wie in anderen Diszipli-
+nen/Wissenschaften auch, unterschiedliche spezielle, bereits
+etablierte Methoden, die im Laufe des kunstwissenschaftli-
+chen Studiums erlernt und vermittelt werden. Hierzu zählen,
+insbesondere bei der Analyse von Kunstwerken, unter anderem
+Ikonologie und Ikonographie sowie formalistische bzw. stilge-
+schichtliche Ansätze. Darüber hinaus gibt es fachübergreifende
+Methoden, die auf Ansätzen anderer Disziplinen, wie etwa den
+Sozialwissenschaften, beruhen.
+11 Vollhardt, Friedrich:
+Ein-
+leitung, in: Schönert, Jörg;
+Friedrich Vollhardt (Hrsg.):
+Geschichte der Herme-
+neutik und die Methodik
+der textinterpretierenden
+Disziplinen, Berlin/ New
+York 2005 (Historia Her-
+meneutica, Series Studia;
+Bd. 1), S. 9–14.
+12 Anmerkung: Der Be-
+griff ‚Methode‘ hat seinen
+Ursprung im griechischen
+‚methodos‘. Dieser
+Ausdruck ist seinerseits
+zusammengesetzt aus
+‚meta‘ (,nach‘, ‚mit‘) und
+‚hodos‘ (Weg). Dieser
+griechischen Wortbedeu-
+tung folgend kann der
+Begriff ‚Methode‘ also als
+‚etwas folgen‘ oder ‚etwas
+auf einem Weg beglei-
+ten‘ verstanden werden.
+Dementsprechend ist sie
+eine spezifische Weise
+der sukzessiven Annähe-
+rung an den jeweiligen
+Gegenstand. Siehe dazu:
+Schulz, Dieter:
+Wandern
+und Methode Thoreaus
+Essay ‚Walking‘ (1862) im
+Lichte Gadamers, in: Funk,
+Joachim; Wink, Michael
+(Hrsg.):
+Perspek tiven der
+Mobilität. Heidelberger
+Jahrbücher Online, Gesel-
+lschaft der Freunde
+Universität Heidelberg e.V.,
+Bd. 3, Heidelberg 2018,
+S. 53-71. DOI: https://
+doi.org/10.17885/heiup.
+hdjbo.2018.0.23819
+
+14
+Tipp:
+Für die nähere Auseinandersetzung kunstwissenschaft-
+licher Methoden empfiehlt sich unter anderem der
+‚Me-
+thoden-Reader Kunstgeschichte: Texte zur Methodik und
+Geschichte der Kunstwissenschaft von Hubertus Kohle
+und Wolfgang Brassat, erschienen im Deubner Verlag
+für Kunst, Theorie und Praxis (2003)‘.
+2.5.1. Aufbau einer Argumentation
+Was zeichnet den Aufbau eines wissenschaftlichen Textes aus?
+Und wie können verschiedene Argumente derart angeordnet
+werden, dass sie zielführend aufeinander aufbauen? Das heißt:
+Wie kann eine Untersuchung in ein strukturiertes wissenschaft-
+liches Schriftstück überführt werden?
+Strukturiert bedeutet, dass der Argumentationsgang lo-
+gisch nachvollziehbar ist und ein inhaltlich kohärenter Zusam-
+menhang gewahrt wird. Außerdem ist es relevant, dass stets ein
+Ergebnis in Ausblick steht, auf das eine Argumentation ausge-
+richtet ist. Sie soll dementsprechend also auch zielführend und
+ergebnisorientiert sein.
+Im Folgenden sollen zwei Beispiel eines schlüssig aufgebau-
+ten Argumentationsgangs vorgestellt werden, wobei natürlich
+anzumerken ist, dass noch eine Vielzahl alternativer Optionen
+besteht.1313 Siehe dazu: Rosenberg,
+Jay F.:
+Philosophieren. Ein
+Handbuch für Anfänger,
+Frankfurt a. M. 1986.
+Beispiel 1:
+a Formulierung der These (Hypothese bzw. Fragestel-
+lung). Ggf. eine Einbettung der Fragestellung in einen
+bestehenden Diskurs, oder die Anknüpfung an bereits
+existierende Forschungsfragen.
+b Sammlung und Darlegung der Argumente, die zur
+Entfaltung der These (bzw. Beantwortung der Frage-
+stellung) beitragen.
+c Schrittweise Entfaltung der eigenen These (bzw. Hypo-
+these oder Fragestellung).
+d Überprüfung der eigenen Argumentation hinsichtlich
+der Richtigkeit oder Falschheit der formulierten These
+(bzw. der Hypothese oder Fragestellung)
+
+15
+Darüber hinaus besteht die Möglichkeit, eine reflektierte
+Stellungnahme zu möglichen Gegenpositionen vorzuneh-
+men:
+e Ggf. Berücksichtigung von alternativen Ansätzen. Dabei
+sollen Gründe genannt werden, warum diese Ansätze
+für die Entfaltung der These (bzw. Beantwortung der
+Frage) als ungeeignet erscheinen.
+f Ggf. eine Stellungnahme zu Argumenten, die der
+eigenen These (oder Frage) entgegengebracht
+werden könnten.
+2.5.2. Werkbeschreibung
+In der Kunstwissenschaft wird nicht nur mit Textwerken ge-
+arbeitet. Einen besonderen Stellenwert nehmen zudem auch
+Kunstwerke jeglicher Art ein. Doch wie kann man sich einem
+solchen Gegenstand angemessen widmen?
+Im Rahmen der Kunstwissenschaft werden also visuell
+wahrnehmbare Kunstobjekte (Zeichnung, Gemälde, Skulptur,
+Plastik, Installation, Architektur, etc.) strukturiert beschrie-
+ben. Hierbei findet die Übertragung eines visuell wahrnehmba-
+ren Phänomens in eine sprachliche Darstellungsform statt, „[…]
+insofern sie [die Werkbeschreibung] das Werk allererst sprach-
+lich repräsentiert“14.
+Beispiel 2:
+a Formulierung der These, Hypothese bzw. Fragestellung.
+Ggf. eine Einbettung der Fragestellung in einen be-
+stehenden Diskurs, oder eine Anknüpfung an bereits
+existierende Forschungsfragen.
+b Darstellung einer Position A, die sich der Beantwortung
+der Frage/These widmet.
+c Bewertung von Position A hinsichtlich der Angemessen-
+heit ihrer Antwort auf die Frage/These.
+d Darstellung einer anderen Position B, die sich ebenfalls
+der Beantwortung der Frage/These widmet.
+e Bewertung von Position B hinsichtlich der Angemessen-
+heit ihrer Antwort auf die Frage/These.
+f Begründete Entscheidung für Position A oder B.
+(Oder eine Begründung, warum keine Entschei-
+dung gefällt werden kann.)
+14 Raphael, Max:
+Bild-Be-
+schreibung. Natur, Raum
+und Geschichte in der
+Kunst, Frankfurt a. M./
+New York 1987.
+
+16
+Eine Werkbeschreibung soll im Gesamten eine nachvollziehba-
+re Annäherung an das Kunstwerk darstellen. Ihr Aufbau ist im
+Detail stets abhängig vom jeweils betrachteten Werk. Es ist bei
+jeder Werkbeschreibung zu beachten, dass sich alle beschriebe-
+nen Merkmale anhand des Werkes belegen lassen müssen.
+Unabhängig von der Art des Kunstwerks sind stets die voll-
+ständigen Grunddaten zu nennen (Name des/der Künstler:in,
+Werktitel, Entstehungsjahr, Maße, Technik/Material, Standort).
+Erst auf Basis einer Werkbeschreibung, kann eine stichhaltige
+Interpretation entwickelt werden.
+Im Folgenden werden zwei Beispiele einer möglichen Vor-
+gehensweise bei Werkbeschreibungen vorgestellt. Diese sollen
+allerdings nur als Empfehlung und Hilfestellung dienen, da beim
+Beschreiben stets die Einzigartigkeit jedes einzelnen Kunst-
+objekts berücksichtigt werden muss und dementsprechend ein
+starres Schema nur bedingt angewendet werden kann. Hinsicht-
+lich der Beschreibung architektonischer Werke sei angemerkt,
+dass diese vorgestellten Beschreibungsmodelle nicht praktika-
+bel sind.
+Beispiel 1 – Der Aufbau einer Bildbeschreibung
+(Gemälde/Skizze):
+a Sujet:
+Hier wird das Thema des Bildes anhand des Bildinhalts/
+Bildgegenstands in all seinen Relationen, Positionen
+und ggf. Handlungsstrukturen wiedergegeben.
+b Komposition:
+Es soll der Bildaufbau des Werkes vorgestellt werden.
+Dabei sind dessen Bildachsen (Diagonalen, Horizon-
+tale, Vertikale), Proportionen und die Verhältnisse zum
+Standpunkt des/der Betrachter:in zu beachten.
+c Stil:
+Hierbei soll die Art und Weise der Darstellung behandelt
+werden, um den Epochenstil und/oder Individualstil
+des/der Künstler:in herauszuarbeiten. Dabei richtet sich
+die Aufmerksamkeit unter anderem auf das Kolorit
+(farblicher Gesamteindruck), Farbkontraste, Licht-
+führung und den Pinselduktus (Pinselführung).
+
+17
+Beispiel 2 – Der Aufbau einer Werkbeschreibung
+(Skulptur/Installation/Plastik):
+a Einteilung:
+Hierbei handelt es sich um eine Bestimmung des Wer-
+kes anhand seines Herstellungsverfahrens. Unterschie-
+den wird hierbei in Skulptur, Plastik, Installation oder
+Objekt.
+b Körper-Raum-Beziehung:
+Ein jeder dieser geschilderten Werktypen befindet sich
+in einem Raum, der ebenfalls in die Beschreibung inte-
+griert werden muss. Die Art des Raumes (real oder vir-
+tuell) sowie die Beziehung zwischen Körper und Raum
+werden betrachtet.
+c Beschreibung:
+Die Beschreibung stellt die nähere Untersuchung des
+Werkes dar. Hierbei werden unter anderem Licht- und
+Schattenverhältnisse, Materialität, Farbigkeit, Oberflä-
+chenstruktur und Ausrichtung thematisiert. Auch die
+Bewegung (sowohl die dargestellte Bewegung als auch
+die Bewegung des/der Betrachter:in um das Werk her-
+um) und die Zeit (sowohl die dargestellte Zeit als auch
+die Zeit, die der/die Betrachter:in für die Begutachtung
+des Werkes benötigt), Komposition, Proportion und Stil
+sind von Interesse.
+d Gewicht und Größe:
+Hinsichtlich des Gewichtes kann Verschiedenes the-
+matisiert werden: Zum einen ist der Einfluss der Materi-
+alität auf den empfundenen Gewichtseindruck relevant.
+Zum anderen sollten aber auch mögliche Unterschiede
+zwischen tatsächlichem Gewicht und der visuellen
+Schwerewirkung berücksichtigt werden. Auch können
+die Maße des Werkes untersucht werden, um Größe
+und Gewicht in ein Verhältnis zu setzen.
+e Präsentation und Ansichtigkeit:
+Bezüglich der Werkpräsentation ist es für die Wirkung
+maßgeblich, in welcher Weise es präsentiert wird. Eine
+eventuell angestrebte Ansichtigkeit kann näher
+definiert werden.
+
+18
+Tipp:
+Mittels eines ‚roten Fadens’ ist es möglich, eine klar
+strukturierte Werkbeschreibung zu erzielen. Dementspre-
+chend kann die Analyse beispielsweise von außen nach in-
+nen, von links nach rechts, von oben nach unten oder auch
+vom Oberflächlichen ins Detail vorgenommen werden.
+2.5.3. Wissenschaftliche Schreibweise
+Wie sollte ein wissenschaftlicher Text formuliert werden? Und
+was genau zeichnet die wissenschaftliche Schreibweise aus?
+Diesen Fragen soll im Folgenden nachgegangen werden. Dabei
+ist es das Ziel, einige Tipps vorzustellen, die als Hilfestellung die-
+nen können. Gewonnene Ergebnisse sollen mittels eines wissen-
+schaftlichen Sprachgebrauchs dargestellt werden. Auch wenn
+sich die Art zu Schreiben von Person zu Person unterscheidet,
+gibt es jedoch gewisse allgemeingültige Grundlagen, die beach-
+tet werden sollten:15
+a ‚Roter Faden‘:
+Ein wesentliches Kriterium für die Qualität eines wissen-
+schaftlichen Textes ist der ‚rote Faden‘. Das bedeutet, dass
+es gelingen muss, einen für den/die Leser:in nachvollzieh-
+baren Lesefluss zu entwickeln.
+b Struktur:
+Die Struktur (s. 2.5.1. Aufbau einer Argumentation, S. 14) soll
+so gefasst sein, dass die Hypothese (oder die Leitfrage) ziel-
+führend bearbeitet werden kann.
+c Neutralität:
+Bei einer wissenschaftlichen Arbeit steht weniger die eige-
+ne, persönliche Meinung im Vordergrund – vielmehr gilt es,
+zu einem möglichst objektiven Ergebnis auf Grundlage der
+eigenen Argumentation zu kommen.
+d Präzision:
+Alle gewählten Formulierungen sollten möglichst eindeutig
+und unmissverständlich sein. Auch sollten ausschweifende
+Exkurse und unnötige Wiederholungen vermieden werden,
+da diese sowohl die Struktur, als auch die Nachvollziehbar-
+keit des ‚roten Fadens‘ stören.
+15 Siehe dazu: Fischer,
+Simone: Erfolgreiches wis-
+senschaftliches Schreiben,
+Stuttgart 2015.
+
+19
+e Kürze:
+Beim wissenschaftlichen Schreiben gilt es, sich auf das zu
+konzentrieren, was wesentlich für die Bearbeitung der Hy-
+pothese, These oder Leitfrage erscheint. Dabei sollte von
+unnötigen Ausschmückungen abgesehen werden.
+f Anschaulichkeit:
+Insofern stets für ein Zielpublikum geschrieben wird, soll
+das Sprachniveau an die Leser:innen angepasst werden. Es
+gilt also darauf zu achten, dass der eigene Text für das Ziel-
+publikum verständlich ist.
+g Darauf besser verzichten:
+Zu alltäglicher Sprachgebrauch, ‚Ich-Formulierungen‘, ‚Wir-
+Formulierungen‘ und Wiederholungen sollten möglichst ver-
+mieden werden.
+Wie können diese Punkte folglich im konkreten Schreibprozess
+umgesetzt werden? Dies wird im nächsten Abschnitt (s. 2.5.4.
+Schreibprozess, S. 19) genauer betrachtet.
+2.5.4. Schreibprozess
+Um den Lesefluss nicht zu stören, sollte darauf geachtet
+werden, dass die gesamte Arbeit in einem einheitlichen Stil
+verfasst ist. Der Begriff ‚einheitlicher Stil‘ soll an dieser Stelle
+sowohl hinsichtlich des sprachlichen Ausdrucks als auch be-
+züglich der konkreten Darstellungsform (s. 3.1. Allgemeine
+Formalia, S. 48) verstanden werden.
+Für die Struktur ist es wiederum förderlich, den verfass-
+ten Text in Sinnabschnitte zu unterteilen (und ggf. mit Kapi-
+telüberschriften zu versehen). Dabei sollte allerdings nicht der
+sinnhafte Gesamtzusammenhang – der rote Faden – aus dem
+Blick verloren werden. Das bedeutet, dass solche Unterteilun-
+gen stets mit Überleitungen in Verbindung gebracht werden
+müssen.
+Im Text selbst gilt es, übermäßig komplexe Satzstrukturen
+(Schachtelsätze) und unnötige rhetorische Stilmittel zu vermei-
+den. Dies ist darin begründet, dass eine wissenschaftliche Ar-
+beit selbst primär als Medium verstanden werden sollte, deren
+Ziel es ist, einen Inhalt zu vermitteln. Sie soll also nicht selbst
+ein ‚rhetorisches Kunstwerk‘ sein, sondern stattdessen ein The-
+ma in klarer und nachvollziehbarer Weise darstellen.
+Wiederholungen sind möglichst zu vermeiden. Inhaltliche
+Wiederholungen verlängern einen Text unnötig und wirken der
+Klarheit des Argumentationsaufbaus entgegen. Es sollte aber
+
+20
+auch die übermäßige Nutzung spezifischer Begriffe umgangen
+werden. Dabei können Synonymverzeichnisse und -wörterbü-
+cher mögliche Alternativen bieten.
+Es ist zudem anzuraten, die Verwendung von Fachbegriffen
+auf ein notwendiges Minimum zu reduzieren. Die Nutzung von
+alltäglichen Redewendungen sollte hingegen gänzlich vermie-
+den werden. Auch auf die Verwendung von Abkürzungen ist mit
+wenigen Ausnahmen (s. 3.7.4. Abkürzungen, S. 69) zu verzichten.
+Hinsichtlich angebrachter Hervorhebungen gilt es zu dif-
+ferenzieren: Während direkte Zitate mit doppelten Anführungs-
+zeichen („direktes Zitat“) markiert werden, müssen hervorgeho-
+bene Begriffe durch alternative Anführungszeichen (>Beispiel</
+‚Beispiel‘) gekennzeichnet werden. Buchtitel, Aufsatztitel und
+Werktitel werden stets kursiv geschrieben. Bei fremdsprachigen
+Wörtern gilt keine feste Regelung. Es ist lediglich relevant, dass
+die ausgewählte Darstellungsweise im gesamten Dokument
+konsequent umgesetzt wird.
+Tipp:
+Mit Korrekturprogrammen (Beispiel: Microsoft Word)
+sollte kritisch umgegangen werden: Zwar werden Tippfehler
+zumeist festgestellt, Grammatik- und Stilfehler sowie
+Fehler bei der Groß- und Kleinschreibung werden jedoch
+häufig nicht korrigiert.
+Es ist empfehlenswert die fertige Arbeit vor der Ab-
+gabe von einer weiteren Person Korrekturlesen zu lassen.
+Ebenso ist es hilfreich, sich den eigenen Text selbst laut
+vorzulesen, um Fehler oder Unstimmigkeiten in der Formu-
+lierung festzustellen, die beim stillen Lesen oft nicht
+auffallen.
+2.5.5. Gendern
+Die Debatte darüber, inwieweit Sprache geschlechtergerecht
+sein sollte, hat auch Einzug in die Hochschulen und Universitä-
+ten gehalten. Daher sollen an dieser Stelle grundlegende, dem
+öffentlichen Diskurs entnommene Aspekte des Genderns vor-
+gestellt werden, ohne dabei die Nützlichkeit und Erfolgsaussicht
+des Genderns zu bewerten. In einer öffentlichen Stellungnahme
+der Universität Kassel heißt es:
+
+21
+„Vorgaben zur Verwendung geschlechtergerechter Sprache
+in Prüfungen können unter bestimmten Voraussetzungen
+zulässig sein. Voraussetzung ist allerdings immer, dass da-
+bei ein hinreichender fachlicher bzw. berufsqualifizierender
+Bezug bei der konkreten Prüfung gegeben ist. Die Berück-
+sichtigung geschlechtergerechter Sprache als sog. ‚Element
+prüfungs-spezifischer Bewertung‘ darf dabei nicht willkürlich
+ausfallen. Generell ist der Grundsatz der Verhältnismäßig-
+keit zu wahren. Soweit über die Zulässigkeit der Vorgabe kei-
+ne letzte Klarheit besteht, bleibt der ‚Antwortspielraum des
+Prüflings‘ zu respektieren, dem ein abweichender Sprachge-
+brauch dann nicht zum Nachteil gereichen darf.“16
+Das Ziel des Genderns besteht darin, die Berücksichtigung und
+die Inklusion aller geschlechtlichen Identitäten in der Spra-
+che auszudrücken und somit Gleichberechtigung auch mittels
+sprachlicher Ausdrucksformen herzustellen.
+Bezüglich der Art und Weise des Genderns gibt es ein Re-
+pertoire verschiedener Möglichkeiten. Die folgenden Optionen
+sind der Internetseite der Universität Kassel entnommen17:
+a Gender Star:
+Beispiel: Student*innen
+b Gender Gap:
+Beispiel: Student_innen
+c Gender Doppelpunkt:
+Beispiel: Student:innen
+Anzumerken ist, dass bei Variante a (Gender Star) und Varian-
+te b (Gender Gap) Stern und Unterstrich von Text-zu-Sprache-
+Programmen selbst vorgelesen werden, so dass der Hörfluss be-
+einträchtigt ist. Dies ist bei Variante c (Gender Doppelpunkt)
+nicht der Fall, sodass diese Möglichkeit barrierefrei ist.
+Neben diesen Optionen bestehen weitere Varianten einen Text
+inklusiv zu gestalten:
+a Substantivierte Partizipien und Adjektive:
+Beispiel: die Studierenden
+b Umschreibungen:
+Beispiel: Menschen/Personen, die im Bereich X arbeiten.
+c Passivformulierungen:
+Beispiel: ‚Y muss getan werden.‘ statt ‚X muss Y tun‘.
+17 Internetseite der Uni-
+versität Kassel, Abschnitt
+‚Varianten geschlechter-
+gerechter Sprache‘, abruf-
+bar unter: https://www.
+uni-kassel.de/hochschul-
+verwaltung/themen/
+gleichstellung-familie-
+und-diversity/geschlech-
+tergerechte-sprache/
+varianten-geschlechter-
+gerechter-sprache
+(Letzter Zugriff: Februar
+2022).
+16 Internetseite der Uni-
+versität Kassel, Abschnitt
+‚Prüfungen‘, abrufbar
+unter: https://www.uni-
+kassel.de/uni/studium/
+im-studium/pruefungs-
+ordnungen/pruefungen-
+hinweise-rechte-und-
+pflichten (Letzter Zugriff:
+02.02.2022).
+
+22
+d Doppelformen:
+Beispiel: Studenten und Studentinnen; StudentInnen; Stu-
+dent/-innen. Diese Variante berücksichtigt jedoch keine an-
+deren Geschlechteridentitäten als Mann und Frau. Gender
+Star, Gender Gap und Gender Doppelpunkt stehen stellver-
+tretend für Menschen, die sich auf diese Weise identifizieren.
+Tipp:
+Es ist empfehlenswert, mit den jeweiligen Dozierenden
+abzusprechen, auf welche Weise mit dem Gendern
+umgegangen werden soll.
+2.6. Zitieren18
+In Arbeiten, die während des Studiums angefertigt werden,
+sollen eigene Ideen, Fragestellungen und Argumentationen zu
+kunstwissenschaftlichen Themen entwickelt werden. Dies ge-
+schieht anhand von kritischer Auseinandersetzung mit den
+Wissensbeständen bisheriger Forschungsleistungen. Dabei sind
+einige Regeln zu beachten: Die wichtigste ist das korrekte Zi-
+tieren. Doch was bedeutet ‚korrektes Zitieren‘? Was muss dabei
+beachtet werden?
+Ein korrektes Zitat kennzeichnet den Rückgriff auf fremdes
+Gedankengut in eindeutiger Weise. Das heißt, dass durch das
+korrekte Zitieren klar nachvollzogen werden kann, auf welche
+fremden Argumente Bezug genommen wurde. Unterbleibt dies,
+wird das als Plagiat bezeichnet. Ein solcher Täuschungsver-
+such wird zumeist mit schwerwiegenden Konsequenzen geahn-
+det (Nicht-Bestehen der Seminararbeit, Aberkennung der Ab-
+schlussarbeit usw.).
+Es kann zwischen verschiedenen Formen von Plagiaten unter-
+schieden werden:19
+a Textplagiat:
+Wörtliche Übernahmen von Textstellen, ohne die Quelle zu
+nennen
+b Paraphrasenplagiat, Ideenplagiat:
+Paraphrasierte Gedankengänge ohne Verweis auf die Quelle
+c Übersetzungsplagiat:
+Übersetzte Textpassagen ohne Angaben der Herkunft
+18 Anmerkung: Die im
+gesamten Kapitel ver-
+wendeten Kürzel werden
+in Kapitel ‚Abkürzungen‘
+erläutert (s. 3.7.4. Abkür-
+zungen, S. 69).
+Die Inhalte von Kapitel
+2.6. und seiner Unter-
+kapitel wurden folgenden
+Publikationen entnommen:
+Vgl. Gommel, Andreas
+u.a.: Leitfaden zum wissen-
+schaftlichen Arbeiten
+im Fach Kunstgeschichte,
+Institut für Kunstge-
+schichte der Ludwig-
+Maximilians-Universität
+München, München 2021,
+S. 63-68 und S. 72–89,
+abrufbar unter: https://
+www.kunstgeschichte.
+uni-muenchen.de/stu-
+dium/leitfaden_wiss-
+arbeiten.pdf (Letzter
+Zugriff: 17.02.2022). / Vgl.
+Kunsthistorisches Institut
+der Universität Bonn:
+Wis-
+senschaftliches Arbeiten.
+Leitfaden zur Erarbeitung
+von Studien- und Prü-
+fungsleistungen am
+Kunsthistorischen Institut
+der Universität Bonn, 7.
+Aufl., 2021, S. 25–37 und
+S. 54–64, abrufbar unter:
+https://www.khi.uni-bonn.
+de/de/textdokumente/
+leitfaeden-vorlagen/KHI_
+Leitfaden_7.pdf (Letzter
+Zugriff: 17.02.2022). /
+Vgl. Niederhauser, Jürg:
+Die schriftliche Arbeit
+kompakt. Von der Ideen-
+findung bis zur fertigen
+Arbeit, 2. aktual. und
+überarb. Aufl., Berlin 2015
+(Duden-Ratgeber),
+S. 57–79. / Vgl. Rost,
+Friedrich; Stary, Joachim:
+Schriftliche Arbeiten in
+Form bringen. Zitieren,
+belegen, Literaturverzeich-
+nis anlegen, in: Franck,
+Norbert; Stary, Joachim
+(Hrsg.):
+Die Technik wis-
+senschaftlichen Arbeitens.
+Eine praktische Anleitung,
+17. überarb. Aufl., Pader-
+born 2013, S. 173–190.
+
+23
+d Zitatsplagiat:
+Das Unterlassen der Kennzeichnung von Zitaten aus zweiter
+Hand
+e Imitationsplagiat:
+Prägnante Formulierungen werden ohne Beleg übernommen
+f Das Einreichen einer fremden Arbeit unter eigenem Namen
+g Unbeabsichtigte Plagiate durch Nachlässigkeit im Umgang
+mit Literatur und anderen Text- bzw. Bildquellen
+Tipp:
+Die korrekte Einbindung von Zitaten kann sowohl
+durch das Ex zerpieren als auch durch die Verwendung von
+Literaturverwaltungs-Programmen erleichtert werden.
+Damit kann die Gefahr, unfreiwillig ein Plagiat zu er-
+stellen, von Anfang an minimiert werden.
+Info:
+Die hier vorgestellten geläufigen Zitierweisen sollen
+als Vorschlag gelten, andere sind jedoch möglich. Erfolgt
+bei der Absprache mit dem/der Dozent:in keine explizite
+Festlegung, kann sich für eine Zitiervariante frei entschie-
+den werden.
+2.6.1. Grundlagen des Zitierens
+Zitate bestehen aus drei Teilen: Zitat, Fußnotenbeleg und Li-
+teraturverzeichnis. Im Text stellt der zitierte Inhalt das eigent-
+liche Zitat dar. Es kann direkt und indirekt zitiert werden (s.
+2.6.2. Direkte Zitate, S. 24 und 2.6.3. Indirekte Zitate S. 28). Der
+Nachweis für den übernommenen Inhalt wird als Zitationsbeleg
+in einer Fußnote aufgeführt. Beim ersten Literaturnachweis wird
+der Vollbeleg, bei nochmaligem Zitieren der Kurzbeleg verwen-
+det (s. 2.6.4. Voll- und Kurzbeleg, S. 29). Am Ende der Arbeit
+werden im Anhang alle zitierten Nachweise in einem Literatur-
+verzeichnis (s. 2.8.1. Literaturverzeichnis, S. 44) gesammelt.
+Was muss außerdem beachtet werden? Wenn nun ein Zitat
+im Fließtext integriert ist, so wird dahinter eine hochgestellte
+Ziffer gesetzt. Dieselbe Ziffer befindet sich auch in der Fußnote,
+in der hinter dieser Zahl der Literaturnachweis für das zugehöri-
+ge Zitat angeführt wird. Ein Literaturnachweis sollte außerdem
+19 Angepasste Aufzäh-
+lung nach: Universität
+Duisburg-Essen:
+Plagiate
+(Definition), 18.11.2020,
+abrufbar unter: https://
+www.uni-due.de/de/gute-
+wissenschaftliche-praxis/
+plagiate.php (Letzter
+Zugriff: 26.01.2022).
+
+24
+immer mit einem Großbuchstaben beginnen und mit einem
+Punkt enden. Der gesamte Fußnotenbereich ist durch eine Li-
+nie, in einer kleineren Schriftgröße und einfachen Zeilenab-
+stand visuell vom Fließtext abgetrennt.
+Fußnoten können außerdem zusätzliche Anmerkungen
+und Ergänzungen enthalten, durch die z. B. auf weiterführende
+Aspekte oder Literatur verwiesen wird. Dabei muss allerdings
+beachtet werden, dass die wesentlichen Argumente im Fließtext
+entwickelt werden. Dieser soll auch ohne die ergänzenden An-
+merkungen und Verweise in der Fußnote verständlich sein.
+Insgesamt ist also festzustellen, dass es erfordert ist, alles,
+was an fremden Gedanken, Sachinformationen und wörtlichen
+Aussagen übernommen wurde, klar nachvollziehbar zu belegen.
+Wie der Aufbau des Fußnotenapparates und ein längeres,
+wörtliches Zitat in abgesetzter Form aussehen könnte, wird
+anhand folgender Beispielabbildung20 deutlich:
+2.6.2. Direkte Zitate: Das wörtliche Zitat
+Direkte Zitate sind Textabschnitte, die ohne Änderung im Wort-
+laut der Originalquelle übernommen werden. Sie werden immer
+in den Text- und Argumentationsfluss eingebunden und durch
+doppelte Anführungszeichen („direktes Zitat“) markiert.
+Der Verweis auf die Fußnote folgt direkt hinter dem abge-
+schlossenen Zitat mittels einer hochgestellten Zahl. Außerdem
+werden längere wörtliche Zitate (ab ca. 3 Zeilen) als Blockzi-
+tat abgesetzt, eingerückt und um eine Schriftgröße verkleinert
+(10pt Schriftgröße, 1-zeilig). Außerdem sollten diese in den Text
+eingebunden werden. Es empfiehlt sich, dass Zitate sowohl ein-
+geleitet als auch anschließend ausgewertet werden. Ausnahmen
+20 Anmerkung: Eigens er-
+stelltes Beispiel, um den
+Aufbau von Fußnoten zu
+verdeutlichen.
+
+25
+bilden hierbei allerdings Zitate, die am Anfang von Kapiteln ste-
+hen. Diese können alleine - d.h. ohne Einleitung und Auswer-
+tung - zu Beginn eines Kapitels platziert werden.
+Doch wie genau können nun direkte Zitate in einem Fließ-
+text integriert werden? Dieser Frage widmet sich der folgende
+Abschnitt.
+2.6.2.1. Direkte Zitate im Text
+Beispiel Anmerkung
+Einge-
+bundenes
+Zitat
+Nanette Salomon macht darauf
+aufmerksam, „dass dem Kunst-
+historiker die Autorität zuge-
+sprochen wird, zu entscheiden,
+was Qualität hat und wertvoll
+ist“¹.
+¹ Salomon, Nanette:
+Der kunst-
+historische Kanon – Unterlassungs-
+sünden, in: Zimmermann, Anja
+(Hrsg.):
+Kunstgeschichte und Gender.
+Eine Einführung, Berlin 2006,
+S. 37–52, hier S. 38 f.
+Auf die Stellung
+der Fußnotenziffer
+achten, die direkt
+hinter dem wörtlich-
+en Zitat gesetzt
+wird.
+Längeres
+Zitat
+s. dazu die Beispielabbildung
+im vorangegangenen Kapitel
+(Grundlagen des Zitierens)
+Auch längere, ab-
+gesetzte Zitate
+sind in die Argumen-
+tation eingebunden,
+sollten aber nicht
+zu häufig verwendet
+werden. Trotz der
+optischen Hervor-
+hebung werden diese
+in Anführungszei-
+chen gesetzt.
+Kurzzitat/
+Fach-
+begriff
+In der Renaissance entwickelte
+sich die Vorstellung des
+divino
+artista¹…
+¹ Zum Begriff des
+divino artista siehe
+Kris, Ernst; Kurz, Otto:
+Die Legende
+vom Künstler. Ein geschichtlicher
+Versuch, Frankfurt a. M. 1995, S. 84.
+Der Fußnotenver-
+weis kommt direkt
+hinter den zu bele-
+genden Begriff.
+Anglei-
+chung
+der
+Satz-
+zeichen
+„Die Anekdote in diesem Sinne
+darf als ‚Urzelle‘ der Biographik
+gelten.“¹
+¹Kris und Kurz:
+Die Legende vom
+Künstler, 1995, S. 33.
+Stehen innerhalb
+des Zitats doppelte
+Anführungszei-
+chen werden diese
+in einfache umge-
+wandelt.
+
+26
+Zitate
+aus zwei-
+ter Hand
+(Zitieren
+nach)
+„Was der sogenannte Zufall
+einem gibt, ist ganz verschieden
+von dem was willentlicher Auf-
+trag der Farbe einem gibt.“¹
+¹ Sylvester, David:
+Gespräche mit
+Francis Bacon, München 1983,
+S. 101, zit. n. Wegener, Mai: Zufall,
+in:
+Ränder der Enzyklopädie, hrsg.
+von Christine Blättler und Erik
+Porath; Berlin 2012, S. 183.
+Zitate aus zweiter
+Hand sollten mög-
+lichst vermieden
+werden. Nur in Aus-
+nahmefällen, z. B.
+wenn die Quelle
+unzugänglich bleibt
+(meistens nicht
+der Fall) kann ‚aus
+zweiter Hand‘ zitiert
+werden. Dies wird
+dann mit ‚zit. n.‘
+(zitiert nach) ge-
+kennzeichnet.
+2.6.2.2. Änderungen in direkten Zitaten
+Beim wörtlichen Zitieren darf das Zitat nicht verändert werden.
+Änderungen können jedoch vorgenommen werden in Form von
+Kürzungen, Hervorhebungen (z. B. durch Kursivschrift) und
+grammatikalischen Anpassungen des Zitats. Diese Änderun-
+gen müssen dann kenntlich gemacht werden. Bei möglichen Va-
+rianten ist darauf zu achten, diese einheitlich zu verwenden.
+Beispiel Anmerkung
+Kürzun-
+gen des
+Zitats
+„Erstens erweist sich die techni-
+sche Reproduktion dem Original
+gegenüber selbstständiger als
+die manuelle. Sie kann […] in der
+Photographie Ansichten des
+Originals hervorheben, die nur
+der verstellbaren […] Linse, nicht
+aber dem menschlichen Auge
+zugänglich sind […].“¹
+¹ Benjamin, Walter:
+Das Kunstwerk
+im Zeitalter seiner technischen
+Reproduzierbarkeit. Drei Studien
+zur Kunstsoziologie, Frankfurt a. M.
+2012, S. 12.
+Auslassungen
+(Ellipsen) werden
+durch eckige Klam-
+mern und durch
+drei Punkte kennt-
+lich gemacht.
+Anpas-
+sungen
+und
+Einschü-
+be
+„Sie [die manuelle Reproduktion]
+kann […] in der Photographie
+Ansichten des Originals hervor-
+heben […].“
+Wenn ein zu zitieren-
+der Satz unver-
+ständlich bleibt, wird
+das erläuternde
+Wort in eine eckige
+Klammer hinter das
+zu erläuternde Wort
+gesetzt.
+
+27
+„Sie [die manuelle Reproduktion,
+A. B.] kann […] in der Photographie
+Ansichten des Originals hervor-
+heben […].“
+Optional: mit
+Autor:innenkürzel
+(eigene Initialen)
+Busch macht darauf aufmerksam,
+dass „[d]er Funktionsbegriff in
+den einzelnen Spezialwissen-
+schaften […] sehr unterschiedliche
+Bedeutungen [hat].“¹
+¹ Busch, Werner: Kunst und Funktion.
+Zur Einführung in die Fragestellung,
+in: Ders. (Hrsg.): Funkkolleg Kunst.
+Eine Geschichte der Kunst im Wan-
+del ihrer Funktionen, Bd. 1, München
+1987, S. 17.
+Grammatikalische
+Anpassung
+Hervor-
+heben
+von
+Änderun-
+gen
+„
+Die Reproduktionstechnik, so
+ließe sich allgemein formulieren,
+löst das Reproduzierte aus dem
+Bereich der Tradition ab.“¹
+¹ Benjamin, Walter:
+Das Kunstwerk
+im Zeitalter seiner technischen
+Reproduzierbarkeit. Drei Studien
+zur Kunstsoziologie, Frankfurt a. M.
+2012, S. 13 [Herv. im Original].
+Wenn die Hervor-
+hebung im Ori-
+ginalzitat (hier im
+Beispiel kursiv) ge-
+geben ist, kann dies
+mit ‚Hervorhebung
+im Original‘ ge-
+kennzeichnet wer-
+den (optional).
+„Die Reproduktionstechnik, so
+ließe sich allgemein formulieren,
+löst das Reproduzierte aus dem
+Bereich der Tradition ab.“¹
+¹ Benjamin:
+Kunstwerk, 2012, S. 13
+[Herv. d. Verf. getilgt].
+Wenn die Hervor-
+hebungen selbst
+hinzugefügt wurde,
+muss dies kenntlich
+gemacht werden.
+Das gilt auch für das
+mögliche Löschen
+von Hervorhebungen.
+(Herv. d. Verf. =
+Hervorhebung durch
+Verfasser:in)
+„Das
+Hier und Jetzt des Originals
+macht den Begriff seiner Echt-
+heit aus.“¹
+¹ Benjamin:
+Kunstwerk, 2012, S. 12
+[Herv. v. A. B.].
+oder [Herv. d. Verf.] oder [Herv. d.
+Autor:in].
+Eine Markierung
+einer eigenen Her-
+vorhebung (hier
+im Beispiel kursiv)
+kann mit den eigenen
+Initialen in eckigen
+Klammern eingefügt
+oder mit ‚Hervor-
+hebung durch Ver-
+fasser:in‘ oder
+‚Hervorhebung des/
+der Autor:in‘ geken-
+nzeichnet werden.
+
+28
+Recht-
+schreib-
+fehler im
+Zitat
+„Ich bin ein besipielzitat [sic!]
+welches zeigen soll, wie man mit
+Fehlern im Originalzitat umgeht.“
+Rechtschreibfehler
+und veraltete
+Schreibweise werden
+übernommen und
+mit [sic!] oder [sic]
+kenntlich gemacht.
+„in der erweiterung des sehbildes
+ist selbst das heutige, unvoll-
+kommene objektiv schon nicht
+mehr an die engen grenzen
+unseres auges gebunden.“¹
+¹ Moholy-Nagy, László:
+Fotografie ist
+Lichtgestaltung, in:
+Bauhaus: Zeit-
+schrift für Bau und Gestaltung Jg. 2
+(1928) H. 1, S. 4 [Kleinschreibung im
+Original].
+Bei sprachlichen
+Besonderheiten,
+z. B. bei älterer
+Rechtschreibung,
+kann gesondert
+darauf hingewiesen
+werden.
+2.6.3. Indirekte Zitate: Die Paraphrase
+Durch was unterscheiden sich direkte und indirekte Zitate?
+Während bei einem direkten Zitat der originale Wortlaut (bis auf
+wenige Ausnahmen) unverändert übernommen wird, stellt ein
+indirektes Zitat die Wiedergabe eines fremden Argumentes in
+eigenen Worten dar.
+Wenn also ein Argument aus der Literatur entnommen und
+in eigenständiger Ausdrucksweise wiedergegeben wird, wird das
+als Paraphrase bezeichnet. Hierbei muss allerdings stets beach-
+tet werden, dass der ursprüngliche Inhalt nicht verfälscht wird.
+Auch sollte der Bezug auf das fremde Gedankengut durch die
+Verwendung von Synonymen, indirekter Rede und dem Kon-
+junktiv kenntlich gemacht werden.
+Wesentlich ist außerdem der Beleg der Paraphrase: Dieser
+wird am Anfang der Fußnote mit ‚Vgl‘. (Vergleiche) gekennzeich-
+net und großgeschrieben, insofern es am Anfang der Fußnote
+steht (s. 2.6.1. Grundlagen des Zitierens, S. 23). Zusätzlich kann
+unterschieden werden, ob sich die Paraphrase nur auf einen
+Satz oder auf einen ganzen Abschnitt bezieht. Bezieht sich die
+Paraphrase lediglich auf den Satz, kann ‚Vgl. hierzu‘ verwendet
+werden, bei einem Bezug auf einen ganzen Abschnitt ‚Vgl. zum
+Folgenden‘. Jedoch sollte zu Beginn der eigenen Arbeit eine
+Entscheidung für ‚Vgl.‘ oder ‚Vgl. hierzu‘ und ‚Vgl. zum Folgenden‘
+getroffen und konsequent umgesetzt werden.
+
+29
+Info:
+Beim Paraphrasieren gilt es, besonders aufmerksam
+mit der Gefahr des Plagiierens umzugehen:
+Es sollte unbedingt vermieden werden, dass sich die Para-
+phrase und der originale Wortlaut in irgendeinem Satzteil
+gleichen. Das heißt, dass die Paraphrase und das fremde
+Gedankengut keine identischen Formulierungen auf-
+weisen dürfen. Wenn solche sprachlichen Entsprechungen
+dennoch vorhanden wären, müssten diese als wörtliche
+Zitate gekennzeichnet werden (also in doppelte Anfüh-
+rungszeichen gesetzt werden). Wenn dies nicht beachtet
+wird, besteht die Gefahr, dass der eigene Text als Plagiat
+eingeschätzt werden könnte.
+2.6.4. Voll- und Kurzbeleg
+Dieser Abschnitt behandelt den Literaturnachweis im Fußno-
+tenapparat: Wenn zum ersten Mal aus einer Literaturquelle zi-
+tiert wird, muss der Literaturnachweis vollständig als sog. Voll-
+beleg angegeben werden. Beim weiteren Zitieren aus derselben
+Quelle wird die Literatur hingegen in einer Kurzform – dem
+Kurzbeleg – nachgewiesen.
+Beispiel:
+Vollbeleg
+¹ Christadler, Maike:
+Kreativität und Genie. Legenden der
+Kunstgeschichte, in: Zimmermann, Anja (Hrsg.):
+Kunst-
+geschichte und Gender. Eine Einführung, Berlin 2006,
+S. 253–272, hier S. 254.
+Kurzbeleg
+² Christadler: Kreativität, 2006, S. 254.
+Anmerkung zur Abkürzungsweise der Titel: Titel können ab-
+gekürzt werden, indem entweder der Haupttitel oder nur ein
+Substantiv daraus übernommen wird.
+
+30
+Beispiel:
+Christadler:
+Kreativität und Genie, 2006, S. 254.
+Oder
+Christadler:
+Kreativität, 2006, S. 254.
+Diese Art des Kurzbelegs wird auch dann verwendet, wenn ver-
+schiedene Aufsätze aus demselben Sammelband nachgewiesen
+werden sollen (s. 2.6.5.2. Unselbstständige Literatur, S. 35): Das
+heißt, dass bereits ein Aufsatz aus einem Sammelband als Zita-
+tionsgrundlage genutzt und vollständig in der Fußnote nachge-
+wiesen wurde. Wenn nun in der Folge aus einem anderen Aufsatz
+zitiert werden soll, der sich in demselben Sammelband befindet,
+darf der Titel des Bandes gekürzt werden.
+Wie genau funktioniert das? Es soll in diesem Fall der Auf-
+satztitel vollständig angegeben werden, während der Titel des
+Sammelbandes, in dem der Aufsatz erschienen ist, in abgekürz-
+ter Form genannt werden kann.
+Beispiel:
+Schade, Sigrid:
+Körper und Körpertheorien in der Kunst-
+geschichte, in: Zimmermann (Hrsg.):
+Kunstgeschichte und
+Gender, 2006, S. 61–72, hier S. 62.
+Oder nur:
+… in: Zimmermann (Hrsg.):
+Kunstgeschichte, 2006 …
+2.6.4.1. Autor:in-Jahr-System
+Dieser Punkt betrifft abermals den Literaturnachweis im Fuß-
+notenapparat: Das ‚Autor:in-Jahr-System‘ kann anstelle des
+obigen Kurzbelegs verwendet werden. Der Nachweis wird in die-
+sem Fall jedoch nicht im Text, wie eigentlich bei dieser Zitierwei-
+se üblich21, sondern auch in einer Fußnote aufgeführt.
+Beispiel:
+Christadler 2006, S. 254.
+Doch wie soll vorgegangen werden, wenn mehrere Publikationen
+desselben/derselben Autor:in als Zitationsgrundlage genutzt
+werden? Damit jede Literaturangabe im Literaturverzeichnis
+21 Anmerkung: Die Ver-
+wendung von Fußnoten
+wird vor allem im deutsch-
+sprachigen, geisteswis-
+senschaftlichen Kontext
+verwendet. Eine weitere
+Möglichkeit besteht in der
+Kurzzitierweise (Autor:in-
+Jahr-System bzw. Harvard-
+Zitierweise), bei der die
+Verweise direkt im Text
+hinter der zu belegenden
+Stelle auftauchen.
+
+31
+wiedergefunden werden kann, muss folgendermaßen vorgegan-
+gen werden: Wenn eine weitere zitierte Publikation des-/der-
+selben Autor:in im gleichen Jahr erschienen ist, wird das mit-
+tels einer Buchstabenzählung kenntlich gemacht (Christadler
+2006a, Christadler 2006b). Diese Unterscheidung wird dann im
+Literaturverzeichnis aufgeschlüsselt (s. 2.8.1. Literaturverzeich-
+nis, S. 44).
+2.6.4.2. Ebenda
+Wenn nun in der unmittelbar anschließenden Fußnote aus der-
+selben Quelle zitiert wird, dann kann dies mit einem ‚Ebd.‘ ge-
+kennzeichnet werden. ‚Ebd.‘ steht für ‚Ebenda‘ und zeigt auf, dass
+ein Bezug auf die unmittelbar vorausgegangene Quelle herge-
+stellt werden soll. Anstelle von ‚Ebd.‘ kann auch ‚Ibid.‘22 verwen-
+det werden, hier ist auch wieder auf eine einheitliche Verwen-
+dung zu achten.
+Beispiel:
+¹ Christadler, Maike:
+Kreativität und Genie. Legenden der
+Kunstgeschichte, in: Zimmermann, Anja (Hrsg.):
+Kunst-
+geschichte und Gender. Eine Einführung, Berlin 2006, S.
+253–272, hier S. 254.
+² Ebd.
+Oder nach Kurzbeleg:
+¹ Christadler:
+Kreativität, 2006, S. 254.
+² Ebd.
+Wenn der Literaturnachweis gleichbleibt, die Seiten-
+zahl aber variiert:
+³ Ebd., S. 270.
+Die Nutzung von ‚Ebd.‘ ist allerdings nur erlaubt, wenn direkt an-
+einander anschließend aus derselben Quelle zitiert wird. Wenn
+ein anderer Literaturnachweis diese Folge unterbricht, kann das
+‚Ebd.‘ im Anschluss nicht mehr verwendet werden, um einen Be-
+zug auf dieselbe Quelle herzustellen. Stattdessen muss die Li-
+teraturangabe wiederholt werden. Auch ist es üblich, bei einem
+Seitenwechsel auf die Verwendung von ‚Ebd.‘ zu verzichten. Bei
+Verweis auf ein direktes Zitat schreibt sich ‚Ebd.‘ am Satzanfang
+groß. Wird jedoch auf ein indirektes Zitat verwiesen, bei dem die
+Fußnotenangabe mit ‚Vgl.‘ beginnt, schließt diesem ein kleinge-
+schriebenes ‚ebd.‘ an.
+22 Anmerkung: ‚Ebenda‘
+entstammt dem latei-
+nischen Wort ‚ibidem‘
+(genau, gerade dort),
+von welchem ‚Ibid‘ die
+Kurzform ist. Siehe dazu:
+Corrieri, Luca:
+Ebenda
+(ebd.) zitieren und Bedeu-
+tung, in: Scribbr, 25.07.19,
+aktual. 26.08.20, abruf-
+bar unter: https://www.
+scribbr.de/richtig-zi-
+tieren/ebenda/ (Letzter
+Zugriff: 18.02.2022).
+
+32
+2.6.5. Überblick über verschiedene
+Publikationsformen
+In diesem Abschnitt soll die Frage behandelt werden, inwieweit
+sich die Form der Literaturangabe unterscheidet in Abhängig-
+keit davon, um was für eine Publikationsform (Print oder Online)
+es sich handelt.
+Die grundsätzliche Abfolge von Autor – Titel – ggf. Un-
+tertitel – Ort – Jahr – Seitenangabe bleibt immer bestehen.
+Je nachdem, um was für eine Publikationsform es sich handelt,
+müssen diese Angaben allerdings ergänzt werden. Außerdem
+müssen diese Informationen mittels Satzzeichen untergliedert
+sein. Hierbei gibt es nur grobe Richtlinien und dementsprechend
+eine gewisse Variabilität: Es ist z. B. möglich, Kommata zur Ab-
+trennung von Autor:in und Titel zu verwenden oder Schrägstri-
+che anstelle von Semikola bei mehreren Autor:innen. Dabei ist
+auf eine einheitliche Verwendung zu achten. Es wird kein Satz-
+zeichen zwischen Ort und Jahr gesetzt. Außerdem können die
+Titel kursiv geschrieben werden.
+Wenn sich auf die darauffolgende Seite bezogen wird, kann
+f. (folgend) verwendet werden. Bei mehreren Seiten sollte das
+früher übliche ff. (fortfolgend) jedoch nicht länger verwendet
+werden, stattdessen wird die genaue Seitenangabe angegeben.
+Beispiel:
+S. 1 f.
+S. 1–3.
+Im Folgenden werden verschiedene Publikationsformen vorge-
+stellt, um zu zeigen, welche spezifischen Ergänzungen (Aufla-
+gen, Reihentitel, usw.) relevant sind. Ein Großteil dieser Anga-
+ben gilt auch für unselbstständige Literatur23.
+2.6.5.1. Monographien
+Vollbeleg
+(Fußnote)
+Name, Vorname: Titel. Untertitel, Ort Jahr,
+Seitenangabe.
+Prochno, Renate: Das Studium der Kunstgeschichte.
+Eine praxisbetonte Einführung, Berlin 1999, S. 160.
+23 Anmerkung: Der Begriff
+‚unselbständige Literatur‘
+bezeichnet Publikationen,
+die als Teilbeiträge er-
+schienen sind, also z. B.
+Aufsätze in Zeitschriften.
+Der Begriff ‚selbstständig‘
+hingegen bezeichnet Li-
+teraturformen wie Mono-
+graphien (meist Bücher zu
+einem einzelnen Thema),
+aber auch Qualifikations-
+schriften, z. B. Disserta-
+tionen.
+
+33
+Kurzbeleg
+(Fußnote)
+Prochno: Das Studium der Kunstgeschichte, 1999,
+S. 160.
+Oder Autor:in-Jahr-System
+Prochno 1999, S. 160.
+Literatur-
+verzeich-
+nis
+Prochno, Renate: Das Studium der Kunstgeschichte.
+Eine praxisbetonte Einführung, Berlin 1999.
+Auflage:
+Wenn es sich nicht um die Erstauflage handelt, wird dies ge-
+kennzeichnet.
+Fußnote Name, Vorname: Titel. Untertitel, Auflage, Ort Jahr,
+Seitenangabe.
+Prochno, Renate:
+Das Studium der Kunstgeschichte.
+Eine praxisbetonte Einführung. 3. überarb. Aufl., Berlin
+2008, S. 160.
+Kurzbeleg Prochno:
+Studium der Kunstgeschichte, 2008, S. 160.
+Oder Autor:in-Jahr-System
+Prochno 2008, S. 160.
+Literatur-
+verzeich-
+nis
+Prochno, Renate:
+Das Studium der Kunstgeschichte.
+Eine praxisbetonte Einführung, 3. überarb. Aufl., Berlin
+2008.
+Weitere Beispiele:
+Beispiel Anmerkung
+Original-
+auflage
+Autor:in: Titel. Untertitel, Ort
+Jahr (Originauflage), Seiten-
+angabe.
+Ernst H. Gombrich:
+Mediationen
+über ein Steckenpferd. Von den
+Wurzeln und Grenzen der Kunst,
+Stuttgart 1979 (OA:
+Mediation
+on a Hobby Horse 1963).
+oder
+…(zuerst englisch: Mediation on a
+Hobby Horse 1963).
+oder
+…(zuerst 1963).
+Manchmal kann es
+sinnvoll sein, die
+Originalausgabe zu
+erwähnen, z. B.
+wenn ein gewisser
+Zeitraum zwischen
+dieser und einer
+(übersetzten) Neu-
+auflage besteht
+(OA= Originalauf-
+lage)
+Neu-
+auflage
+Braunfels, Wolfgang: Geschichte
+der Kunst Italiens, veränd. Neu-
+ausg, Köln 2005 (zuerst als: Kleine
+italienische Kunstgeschichte
+1984).
+
+34
+Mehrere
+Autor:in-
+nen
+Autor:in (ggf. u.a.): Titel. Unter-
+titel, Ort Jahr, Seitenangabe.
+Gramaccini, Norberto; Meier,
+Hans Jakob: Die Kunst der Inter-
+pretation. Französische Repro-
+duktionsgraphik 1648–1792,
+München, Berlin 2003.
+Bei mehr als drei
+Autor:innen kann
+mit ‚u.a.‘ abgekürzt
+werden.
+Mehrere
+Erschei-
+nungsorte
+München, Berlin 2003.
+oder
+München/Berlin 2003.
+Berlin [u. a.] 1994.
+oder
+Berlin u. a. 1994.
+Bei mehr als drei
+Orten kann mit
+‚u.a.‘ abgekürzt
+werden.
+Fehlender
+Ort;
+fehlendes
+Erschei-
+nungsjahr
+Autor:in: Titel, o. O. 1900.
+Autor:in: Titel, München. o. J..
+Kann der Publikati-
+onsort oder das Jahr
+nicht ermittelt
+werden, wird ‚o. O.‘
+(ohne Ort) oder
+‚o. J.‘ (ohne Jahr) an-
+gegeben.
+Mehrere
+Bände
+Autor:in: Titel. Untertitel
+(ggf. Hrsg.), Bandangabe, Ort
+Jahr, Seitenangabe.
+Panofsky, Erwin: Die altnieder-
+ländische Malerei. Ihr Ursprung
+und Wesen, übers. und hrsg.
+von Jochen Sander und Stephan
+Kemperdick, Bd. 1 (Textbd.), Köln
+2006 (OA: Early Netherlandish
+Painting 1953).
+Reihen-
+titel
+Autor:in oder Hrsg.: Titel.
+Untertitel, Ort Jahr (Reihentitel,
+Band), Seitenangabe.
+Schweitzer, Stefan; Stabenow,
+Jörg (Hrsg.): Bauen als Kunst und
+historische Praxis. Architektur
+und Stadtraum im Gespräch zwi-
+schen Kunstgeschichte und
+Geschichtswissenschaft, 2 Bde,
+Göttingen 2006 (Göttinger
+Gespräche zur Geschichtswissen-
+schaft; 26).
+Oftmals erscheint
+eine Publikation in
+einer wissenschaft-
+lichen Reihe. Diese
+muss dann mit der
+Bandangabe ange-
+geben werden.
+Qualifi-
+kations-
+schrift
+Autor: Titel. Univ. Diss., Ort
+Jahr, Seitenangabe.
+Paul, Jürgen: Die mittelalterlichen
+Kommunalpaläste in Italien, Univ.
+Diss., Freiburg 1963.
+Qualifikations-
+schriften sind
+Dissertationen und
+Habilitationen.
+
+35
+Bibel Buch, Kapitel, Vers.
+Ps, 23,1.
+Buch, Kapitel, Vers (Überset-
+zung).
+Ps, 23, 1 (LU).
+Beim Verweis auf
+eine Bibelstelle
+wird nicht die kom-
+plette Angabe der
+benutzten Ausgabe
+angegeben. Bei
+direkten Zitaten
+wird die verwendete
+Übersetzung ange-
+geben (z. B. LU=
+Luther rev. 1984).
+2.6.5.2. Unselbstständige Literatur
+Unter dem Begriff ‚Unselbstständige Literatur‘ werden Publi-
+kationen verstanden, die selbst Teilbeiträge eines Werkes sind.
+Das sind beispielsweise Aufsätze in Sammelbänden oder Zeit-
+schriften. Sammelbände (und Zeitschriften) sind also eine Zu-
+sammenstellung verschiedener Texte von unterschiedlichen
+Autoren:innen.
+Zumeist wird beim Zitieren nicht auf die gesamte Zeitschrift
+(oder Sammelband) Bezug genommen, sondern nur einzelne
+Aufsätze werden thematisiert. Wenn nun ein Text aus einem
+Sammelband angegeben werden soll, so wird auch der/die Her-
+ausgeber:in des Bandes genannt – das Signalwort ist hier ‚Hrsg.‘
+(oder Hg.). Falls ein Aufsatz aus einer Zeitschrift entnommen
+wird, dann wird auch der Titel des Magazins angegeben – hier
+ist das Signalwort ‚in‘.
+Was muss außerdem beachtet werden?
+a Angegeben wird beim Erstbeleg der gesamte Seitenumfang
+des Artikels. Beim Erstbeleg wird die Seite, auf die sich bezo-
+gen wird, mit ‚hier‘ kenntlich gemacht.
+b Beiträge aus Zeitschriften, Sammelbänden und Lexika kön-
+nen auch in Anführungszeichen gesetzt werden.
+c Ist der/die Autor:in auch der/die Herausgeber:in, kann bei
+der Bandangabe ‚Ders.‘ (Autor) bzw. ‚Dies.‘ (Autorin) ver-
+wendet werden.
+d Für Spalteneinträge bei Lexikonartikeln wird die Abkürzung
+‚Sp.‘ verwendet.
+
+36
+Sammelband:
+Ganzer
+Band
+Name, Vorname (Hrsg.): Titel. Untertitel, Ort Jahr.
+Zimmermann, Anja (Hrsg.):
+Kunstgeschichte und Gen-
+der. Eine Einführung, Berlin 2006.
+Aufsatz
+Vollbeleg
+(Fußnote)
+Name, Vorname: Titel. Untertitel, in: Herausgeber:in
+(Hrsg.) Ausgabentitel, Ort Jahr, Seitenumfang, Sei-
+tenangabe.
+Christadler, Maike:
+Kreativität und Genie. Legenden der
+Kunstgeschichte, in: Zimmermann, Anja (Hrsg.):
+Kunst-
+geschichte und Gender. Eine Einführung, Berlin 2006,
+S. 253–272, hier S. 254.
+oder
+Name, Vorname: Titel. Untertitel, in: Ausgabentitel,
+hrsg. von Herausgeber:in, Ort Jahr, Seitenumfang,
+Seitenangabe.
+Christadler, Maike:
+Kreativität und Genie. Legenden der
+Kunstgeschichte, in:
+Kunstgeschichte und Gender. Eine
+Einführung, hrsg. von Anja Zimmermann, Berlin 2006,
+S. 253–272, hier S. 254.
+Autor:in entspricht Herausgeber:in
+Zimmermann, Anja:
+Einführung. Gender als Kategorie
+kunsthistorischer Forschung, in: Dies. (Hrsg.):
+Kunstge-
+schichte und Gender. Eine Einführung, Berlin 2006, S.
+9–35, hier S. 10.
+Weitere Beispiele:
+Beispiel Anmerkung
+Aufsatz
+aus Sam-
+melband
+online
+Autor:in: Titel. Untertitel, in:
+Herausgeber:innen (Hrsg.):
+Titel des Sammelbandes, Web-
+site/Institution, Jahr, Seiten-
+angabe, DOI oder URL (Letztes
+Zugriffsdatum bei URL).
+Meister, Carolin:
+Überfahrt.
+Marcel Broodthaers’ Archäologie
+der Vervielfältigung, in: Effinger,
+Maria u.a. (Hrsg.):
+Von analogen
+und digitalen Zugängen zur Kunst:
+Festschrift für Hubertus Kohle
+zum 60. Geburtstag, Heidelberg:
+arthistoricum.net, 2019, S. 225–
+239. DOI: https://doi.org/
+10.11588/arthistoricum.493.
+c6580
+Wenn ein DOI
+(Digital Object Iden-
+tifier) oder andere
+Permalinks ange-
+boten werden, sind
+diese der URL aus
+dem Browser zu be-
+vorzugen. Achtung:
+Ein DOI benötigt
+kein letztes Zugriffs-
+datum, eine URL
+hingegen schon.
+Die Punktsetzung
+erfolgt dann hinter
+der Seitenangabe.
+
+37
+Zeit-
+schrif-
+tenartikel
+Autor:in: Titel, in: Zeitschrift,
+Jahrgang (Jahr) Heftnummer,
+Seitenangabe.
+Müller-Jentsch, Walther:
+Der
+Künstler als Kippfigur. Artisten
+in der postmodernen Arbeits-
+welt?, in:
+Leviathan. Berliner Zeit-
+schrift für Sozialwissenschaft,
+Jg. 44 (2016) H. 3, S. 476–481,
+hier S. 476.
+Artikel aus Fach-
+zeitschriften gehö-
+ren zu den Periodika,
+d. h. sie erscheinen
+in einem regelmä-
+ßigen Turnus, der im
+Nachweis mittels
+Jahrgangsnummer,
+Erscheinungsjahr
+und Heftnummer
+aufgeführt wird.
+Online
+Knoch, Caroline:
+Zwischen Bild
+und Text. Von Guillaume Apol-
+linaires Calligrammes zur digi-
+talen Kommunikation, in:
+Image.
+Zeitschrift für interdisziplinäre
+Bildwissenschaft 34 (2021)
+URL: https://www.gib.uni-
+tuebingen.de/own/journal/
+upload/0ce4e83636511808d23
+d75593bd47030.pdf
+(Letzter Zugriff: 05.02.2022).
+Schumm, Gerhard:
+Arbeit der
+Filmmontage, in:
+montage AV.
+Zeitschrift für Theorie und
+Geschichte audiovisueller Kom-
+munikation, Jg. 20 (2011), Nr. 1,
+S. 83–93. DOI: https://doi.
+org/10.25969/mediarep/368
+Eine URL benötigt
+das Datum des letz-
+ten Zugriffs.
+
+38
+Lexikon-
+und Enzy-
+klopädie-
+artikel
+Autor:in: Art.: Titel, in: Lexikon-
+titel, Bandnummer, hrsg. von
+Herausgeber:in, Ort Jahr, Sei-
+tenangabe.
+Kittler, Friedrich: Art.:
+Techniken,
+künstlerische, in: Ästhetische
+Grundbegriffe (ÄGB). Historisch-
+es Wörterbuch in sieben Bänden,
+Studienausgabe, Bd. 6, hrsg. von
+Karlheinz Barck u.a., Stuttgart,
+Weimar 2010, S. 15–23., hier
+S. 15.
+oder
+Autor:in: „Titel“, in: Heraus-
+geber:in (Hrsg.): Lexikontitel,
+Bandnummer, Ort Jahr, Seiten-
+angabe.
+Kittler, Friedrich: „Techniken,
+künstlerische“, in: Karlheinz
+Barck u.a (Hrsg.): Ästhetische
+Grundbegriffe (ÄGB). Histo-
+risches Wörterbuch in sieben
+Bänden, Studienausgabe, Bd. 6,
+Stuttgart Weimar 2010, S. 15–
+23, hier S. 15.
+Artikel in Lexika
+und Enzyklopädien
+haben eine/n Ver-
+fasser:in. Bei mehr-
+bändigen Werken
+wird der verwendete
+Band angegeben.
+Titel von Fachlexika
+bzw. Enzyklopädien
+können mit einer
+Sigle gekennzeichnet
+werden, welche
+hinter den Titel des
+Vollbelegs in Klam-
+mern gesetzt wird.
+(Die verwendete Ab-
+kürzung wird dann
+im Abkürzungs-
+verzeichnis aufge-
+schlüsselt).
+Kittler: Art.:
+Techniken, künstle-
+rische, in: ÄGB 6 (2010) S. 23.
+Bei nochmaliger
+Verwendung des-
+selben Lexikons
+kann auf diese Sigle
+zurückgegriffen
+werden.
+Ausstel-
+lungs-
+und
+Samm-
+lungska-
+taloge
+Herausgeber:in: Titel, Ausst.-
+Kat. Ausstellungsort, Institu-
+tion, Ausstellungsdatum,
+Verlagsort Jahr, Seitenangabe.
+Nerdinger, Winfried (Hrsg.):
+Architektur wie sie im Buche
+steht. Fiktive Bauten und
+Städte in der Literatur, Ausst.-
+Kat. München, Architekturmu-
+seum TU München, 8.12. 2006–
+11.3.2007, Salzburg 2006, S.10.
+Ausstellungskatalog
+bzw. Sammlungs-
+kataloge werden
+wie normale Sammel
+bände angeben,
+wenn es Herausge-
+ber:innen gibt. Der
+Ausstellungszeit-
+raum kann komplett
+aufgeführt oder
+abgekürzt werden.
+Kurzbeleg
+Ausst.-Kat. Ort Jahr, Seiten-
+angabe.
+Ausst.-Kat. München 2006, S.
+10.
+Der Kurzbeleg kann
+mit der Umstellung
+des Katalogs an den
+Anfang erfolgen.
+
+39
+Herausgeber:in: Titel, Samml.-
+Kat. Institution, Verlagsort
+Jahr.
+Grape-Albers, Heide (Hrsg.):
+Die
+holländischen und flämischen
+Gemälde des 17. Jhs., Samml.-
+Kat. Niedersächsisches Landes-
+museum Hannover Landes-
+galerie, Hannover 2000.
+Verweis auf Katalogtext
+Voss, Julia: Kat.-Nr. 97,
+Max
+Beckmann, Eisgang, in: Gross,
+Raphael (Hrsg.):
+documenta.
+Politik und Kunst, Ausst.-Kat.
+Berlin, Deutsches Historisches
+Museum 2021/22, München
+u.a. 2001, S. 92.
+Rezension Rezensent:in: Rezensionstitel,
+Rez. von: Rezensierter Titel,
+in: Zeitschrift Band (Jahr)
+Heftnummer, Seitenangabe.
+Janzen, Svea:
+Was Jan van Eyck
+sah und wusste, Rez. von: Maxi-
+miliaan Martens u.a. (Hrsg.),
+Van
+Eyck: Eine optische Revolution,
+Ausst.-Kat. Museum voor Schone
+Kunsten Gent 2020, Stuttgart
+2020, in:
+Zeitschrift für Satz-
+zeichen 84 (2021) H.1, S. 138–
+143.
+2.7. Umgang mit neuen Medien
+Auch neue Medien (Social Media, Videoquellen, Podcasts,
+usw.) können im Rahmen einer wissenschaftlichen Arbeit ge-
+nutzt werden. Sie können zum einen selbst das Forschungsob-
+jekt einer Untersuchung darstellen, oder zum anderen als (Se-
+kundär-)quelle herangezogen werden. In beiden Fällen jedoch
+gilt es zu beachten, dass ein vorsichtiger und kritischer Umgang
+mit diesen neuen Medien gefordert ist. Weder ihre Seriosität
+noch ihre Objektivität oder wissenschaftliche Fundiertheit sind
+unmittelbar festzustellen. Dementsprechend sollte stets die
+wissenschaftliche Fachliteratur als primäre Informationsquel-
+le herangezogen werden. Dennoch können neue Medien eine
+spannende Ergänzung darstellen.
+Im Folgenden soll vorgestellt werden, welche Kriterien beim
+Zitieren von Online-Medienformen zu beachten ist.24
+24 Siehe dazu: Theel, Mandy;
+Bachmann, Hannah:
+Regeln und Beispiele der
+richtigen Quellenangabe,
+in: Scribbr, 18.01.2018,
+überarb. 18.06.2021, ab-
+rufbar unter: https://www.
+scribbr.de/richtig-zitieren/
+quellenangabe/ (Letzter
+Zugriff: 14.02.2022).
+
+40
+2.7.1. Schriftliche Posts auf
+Social-Media-Plattformen
+Da Textbeiträge auf Social Media zumeist keinen Titel aufwei-
+sen, müssen stattdessen die ersten 20 Worte des Posts wieder-
+gegeben werden. Als Autor:innentitel ist wiederum der Userna-
+me anzugeben.
+a Im Fließtext:
+„Zitat aus einem Post“1
+b In der Fußnote:
+1 Autor:in:
+Titel (Format), in: Plattform, Datum, abrufbar
+unter: URL (Abrufdatum).
+c Im Literaturverzeichnis:
+Autor:in (Username):
+Titel (Format), in: Plattform, Datum.
+Abrufbar unter: URL (Abrufdatum).
+Beispiel
+a Im Fließtext:
+„Geht es nach Robert Filliou, dürfen wir der Kunst
+heute zu ihrem 1.000.059. Geburtstag gratulieren.“1
+b In der Fußnote:
+1 Staatliche Kunstsammlungen Dresden:
+Geht es nach
+Robert Filliou, dürfen wir der Kunst heute zu ihrem
+1.000.059. Geburtstag gratulieren. 1963 proklamierte
+der französische Fluxus-Künstler… (Feedpost), in:
+Instagram, 19.01.2022, https://www.instagram.com/p/
+CY1dwyeIpwk/ (Letzter Zugriff: 21.01.2022).
+c Im Literaturverzeichnis:
+Staatliche Kunstsammlungen Dresden (skd.museum):
+Geht es nach Robert Filliou, dürfen wir der Kunst heute
+zu ihrem 1.000.059. Geburtstag gratulieren. 1963 pro-
+klamierte der französische Fluxus-Künstler…
+(Feedpost), in: Instagram, 19.01.2022. Abrufbar unter:
+https://www.instagram.com/p/CY1dwyeIpwk/
+(Letzter Zugriff: 21.01.2022)
+
+41
+2.7.2. Filme und Serien
+a Im Fließtext:
+„Zitat aus einem Film/einer Serie“1
+b In der Fußnote:
+Regisseur:in; Produzent:in:
+Titel (Format), Produktionsort:
+Produktionsfirma, Jahr, Zeitangabe in 00:00:00-00:00:00.
+c Im Literaturverzeichnis:
+Regisseur:in, Produzent:in:
+Titel (Format), Produktionsort:
+Produktionsfirma. Jahr.
+Beispiel:
+a Im Fließtext:
+„Meine kleinen Bilderchen sind außer für mich für nie-
+manden von Bedeutung.“1
+b In der Fußnote:
+1 Taymor, Julie:
+Frida (Film), Mexiko: United States:
+Handprint Entertainment, 2002, 01:27:45-01:27:49.
+c Im Literaturverzeichnis:
+Taymor, Julie (Regie):
+Frida (Film), Mexiko: United
+States: Handprint Entertainment. 2002.
+2.7.3. Videos und Podcasts
+a Im Fließtext:
+„Zitat aus einem Video“1
+b In der Fußnote:
+Sprechername, Benutzername:
+Titel, Erscheinungsjahr
+(Format), Plattform, URL (Abrufdatum), Zeitangabe in
+00:00-00:00.
+c Im Literaturverzeichnis:
+Sprechername, Benutzername (Erscheinungsdatum):
+Titel
+(Format), Plattform. Abrufbar unter: URL (Abrufdatum).
+
+42
+Beispiel
+a Im Fließtext:
+„Rembrandts Gemälde
+Der Jakobssegen, wie es meist
+genannt wird, zeigt den Künstler auf dem Höhepunkt
+seines Schaffens als Historienmaler.“1
+b In der Fußnote:
+1 Museumslandschaft Hessen Kassel:
+Rembrandt
+van Rijn, Jakob segnet Ephraim und Manasse, 1656,
+2019 (Video), YouTube, https://www.youtube.com/
+watch?v=DlPxDsMJx7M (Letzter Zugriff:10.02.2022),
+00:12-00:20.
+c Im Literaturverzeichnis:
+Museumslandschaft Hessen Kassel (02.09.2019):
+Rembrandt van Rijn, Jakob segnet Ephraim und
+Manasse, 1656 (Video), YouTube. Abrufbar unter:
+https://www.youtube.com/watch?v=DlPxDsMJx7M
+(Letzter Zugriff:10.02.2022).
+a Im Fließtext:
+„Zitat aus einem Podcast“1
+b In der Fußnote:
+Moderierende:
+Titel (Format), in: Name Podcast,
+Herausgeber:in: Datum, URL (Abrufdatum), Zeitangabe in
+00:00-00:00.
+c Im Literaturverzeichnis:
+Moderierende, Datum:
+Titel (Format), in: Name Podcast,
+Herausgeber:in. Abrufbar unter: URL (Abrufdatum).
+Zeitangabe in 00:00-00:00.
+Beispiel
+a Im Fließtext:
+„Caravaggio dürfte schon ziemlich früh mitbekommen
+haben, wie die vornehmeren Leute leben.“1
+
+42 a
+b In der Fußnote:
+1Illies, Florian; di Lorenzo, Giovanni:
+Caravaggio oder:
+Darf ein Mörder Madonnen malen? (Audio-Podcast),
+in: Augen zu, Zeit Online: 21.07.2021, https://open.
+spotify.com/show/283vYRJqzoEr9ZnDxcroZv?si=de-
+7cefb1e9374333 (Letzter Zugriff: 21.01.2022), 03:49-
+03:55.
+c Im Literaturverzeichnis:
+Illies, Florian: di Lorenzo, Giovanni, 27.07.2021:
+Cara-
+vaggio oder: Darf ein Mörder Madonnen malen?
+(Audio-Podcast), in: Augen zu, Zeit Online. Abrufbar
+unter: https://open.spotify.com/show/283vYRJqzo-
+Er9ZnDxcroZv?si=de7cefb1e9374333 (Letzter
+Zugriff: 21.01.2022).
+2.7.4 Nutzung von KI
+Wann ist generative KI nicht erlaubt?
+Wie in Abschnitt 2.6. zum Thema „Zitieren“ angegeben, ist für das
+wissenschaftliche Schreiben der genaue Nachweis der genutzten
+Literatur/Quellen notwendig. Autor:innen beziehen sich auf Schriften
+anderer Autor:innen und verarbeiten eigenständig die Informationen
+aus ihren Texten. Die Anwendung von generativen KI-Tools kann
+zwar den Prozess der Auswahl der Literatur, des Exzerpierens, der
+Konzepterstellung bis hin zur (Vor)Formulierung einer Textvorlage
+beschleunigen und vereinfachen, aber dabei wird den Autor:innen
+ein wesentlicher Teil ihrer wissenschaftlichen Arbeit abgenommen.
+Daher ist der Einsatz für diese Arbeitsschritte im Rahmen von
+Studien- und Prüfungsleistungen im Studiengang Kunst-
+wissenschaft an der Universität Kassel/ Kunsthochschule Kassel
+nicht zulässig.
+
+42b
+Mangelnde Nachvollziehbarkeit der Ergebnisse und Quellen der KI
+Die Operationsweise generativer KI-Tools (Large Language
+Models) widerspricht den Prinzipien guter wissenschaftlicher
+Praxis grundlegend, da sie auf automatisierten
+Mustererkennungsprozessen einer operativen Black Box
+basiert. Es ist für die Nutzer:innen nicht nachvollziehbar, wie
+KI-Tools zu den Ergebnissen kommen, die sie erzeugen.
+Daher ist die Arbeit mit generativen KI-Tools nicht mit dem
+Anspruch einer selbständigen, wissenschaftlichen Arbeitsweise
+vereinbar.
+Gute wissenschaftliche Praxis besteht darin, dass Texte mit
+nachweisbarer Autor:innenschaft gelesen und der Ursprung
+der darin ausgeführten Thesen und ihre ideengeschichtliche
+Entwicklung nachvollzogen wird. Die eigenen Thesen
+entwickeln die Student:innen selbstständig und als Resultat
+ihrer persönlichen Forschungsinteressen.
+Wann ist KI erlaubt?
+KI-Tools können (neben anderen internetbasierten
+Hilfsmitteln) zweckdienlich sein bei der Literaturrecherche, der
+sprachlichen Glättung, Rechtschreibprüfung und Formatierung
+von selbst verfassten Texten sowie beim Übersetzen
+fremdsprachiger Texte, sofern die Ergebnisse gründlich
+durchgesehen und geprüft werden.
+Kritische Reflexion von KI-Tools an der Hochschule
+Dass KI-Tools wissenschaftliches Arbeiten der/des Einzelnen
+nicht, auch nicht teilweise ersetzen können, hat auch etwas
+mit dem demokratischen Selbstverständnis der Institution
+Hochschule zu tun: Sie ist (neben z. B. Museen) einer der
+wenigen verbliebenen Orte kritischer (Selbst-)Reflexion und
+hat daher die Pflicht, andere Erzählungen über die
+Vereinbarkeit von technologischen Potentialitäten und
+partizipativen gesellschaftlichen Verständigungsprozessen zu
+erarbeiten als die, die uns Akteur:innen privatwirtschaftlich
+fundierter Technokratien aufdrängen wollen.
+
+43
+Tipp
+Es gibt Literaturverwaltungsprogramme, die bei der
+Orga nisation der genutzten Quellen und Literatur sowie
+dem Erstellen eines Literaturverzeichnisses hilfreich sein
+können. Die UB Kassel bietet Einführungskurse zu
+Citavi
+an, und stellt auch Lizenzen zur Verfügung. Darüber
+hinaus gibt es noch das Open-Source Programm
+Zotero,
+welches lizenz- und kostenfrei nutzbar ist, sowie
+EndNote,
+für das wiederum eine Lizenz benötigt wird.
+Außerdem bietet die ULB Münster mittels des ‚LOTSE‘-
+Programms weitere Hilfestellung zum Umgang mit Literatur
+an. Siehe dazu: https://www.ulb.uni-muenster.de/lotse/
+(Letzter Zugriff: 13.02.2022).
+2.8. Verzeichnisse
+Im folgenden Abschnitt sollen verschiedene Verzeichnisse be-
+handelt werden, die an eine wissenschaftliche Arbeit angehängt
+werden müssen. Hierbei muss u.a. zwischen dem Literatur- und
+dem Abbildungsverzeichnis unterschieden werden.
+Im Literaturverzeichnis soll die gesamte verwendete Li-
+teratur vollständig und geordnet wiedergegeben werden. Das
+Abbildungsverzeichnis wiederum kann aus zwei verschiedenen
+Teilen bestehen – dem Abbildungsverzeichnis selbst und des-
+sen Nachweisen, die entweder ein separates Verzeichnis erhal-
+ten oder in das Literaturverzeichnis aufgenommen werden.
+
+44
+2.8.1. Literaturverzeichnis
+Die Quellen und Literatur, aus denen direkte Zitate oder indirek-
+te Paraphrasen entnommen wurden, müssen vollständig im an-
+gehängten Literaturverzeichnis aufgelistet werden. Hierbei gilt
+es, zwischen Primär- und Sekundärliteratur zu unterscheiden.
+Info:25
+Primärliteratur bezeichnet die Originalquellen,
+Sekundärliteratur die Forschungsliteratur, die sich in wis-
+senschaftlicher Weise mit diesen Quellen auseinandersetzt.
+Im Literaturverzeichnis werden die Werke alphabetisch anhand
+des Nachnamens des/der Autor:in sortiert. Wenn mehrere Wer-
+ke desselben/derselben Autor:in genutzt werden, dann müssen
+diese zusätzlich noch nach dem Erscheinungsjahr in aufstei-
+gender Reihenfolge geordnet werden.
+Außerdem gilt es, die Literatur hier als Vollbeleg (s. 2.6.4.
+Voll- und Kurzbeleg, S. 29) anzugeben, und jeden vollständigen
+Nachweis mit einem Punkt abzuschließen.
+a Monographien:
+Verfassernachname, Verfasservorname:
+Werktitel. Werk-
+untertitel, Auflage, Erscheinungsort, Erscheinungsjahr.
+Beispiel:
+Prochno, Renate:
+Das Studium der Kunstgeschichte. Eine
+praxisbetonte Einführung, 3. überarb. Aufl., Berlin,
+2008.
+b Aufsätze in Sammelbänden:
+Verfassernachname, Verfasservorname: Aufsatztitel. Auf-
+satzuntertitel, in: Nachname des/der Herausgeber:in,
+Vorname des/der Herausgeber:in (Hrsg.):
+Sammelbandtitel.
+Sammelbanduntertitel, Band, Erscheinungsort, Erschei-
+nungsjahr, Seitenzahlen des Aufsatzes.
+25 Vgl. Rettig, Heike: Wis-
+senschaftliche Arbeiten
+schreiben, Stuttgart 2017,
+S. 100.
+
+45
+Beispiel:
+Prange, Regine: Mayer Schapiro (1904-1996), in Pfisterer,
+Ulrich (Hrsg.):
+Klassiker der Kunstgeschichte.
+Von Panofsky zu Greenberg, Bd. 2, München, 2008,
+S. 150-163.
+c Aufsätze in Zeitschriften:
+Verfassernachname, Verfasservorname: Aufsatztitel,
+Aufsatzuntertitel,
+Zeitschriftentitel, Volumen (Ausgabe),
+Erscheinungsjahr, Seitenzahlen des Aufsatzes.
+Beispiel:
+Schmied, Herbert:
+Die Savanne. Ein sensibles Öko-
+system. National Geographic, 9(4), 2001, Seite 15-23.
+Wie beim Kapitel zum Autor:in-Jahr-System (s. 2.6.4.1. Au-
+tor:in-Jahr-System, S. 30) schon angekündigt wurde, muss bei
+der Verwendung dieses Systems auch im Literaturverzeichnis
+anders vorgegangen werden, damit eine eindeutige Zuordnung
+möglich ist.
+Auch hier wird alphabetisch-chronologisch sortiert, aller-
+dings das Autor:in-Jahr-Kürzel vorangestellt, um dann in der
+Zeile darunter den Literaturvollbeleg aufzuführen:
+Beispiel:
+Prochno 2008
+Prochno, Renate:
+Das Studium der Kunstgeschichte.
+Eine praxisbetonte Einführung, 3. überarb. Aufl.,
+Berlin 2008.
+Wenn verschiedene Publikationen im selben Jahr erschienen
+sind, dann müssen diese mittels Buchstaben sortiert werden.
+
+46
+Beispiel:
+Belting 2008a
+Belting, Hans: Florenz und Bagdad. Eine westöstliche Ge-
+schichte des Blicks, München 2008.
+Belting 2008b
+Belting, Hans: Das Werk im Kontext, in: Ders. u.a. (Hrsg.):
+Kunst geschichte. Eine Einführung, 7. überarb. und erw.
+Aufl., Berlin 2008, S. 239–246.
+Es ist außerdem möglich, eine Darstellung in Tabellenform (ohne
+Rahmen) vorzunehmen:
+Prochno
+2008
+Prochno, Renate: Das Studium der Kunstgeschichte.
+Eine praxisbetonte Einführung, 3. überarb. Aufl.,
+Berlin 2008.
+2.8.2. Abbildungsverzeichnis und
+Abbildungsnachweis
+Im Abbildungsverzeichnis (auch Abbildungsteil genannt)
+sollten alle im Text analysierten bzw. für die Erläuterung ge-
+nutzten, relevanten Bilder (sowie Graphiken und Tabellen) mög-
+lichst in Farbe und gut kenntlich abgebildet werden, um das
+Textverständnis der/des Leser:in zu steigern. Der Verweis auf
+die Abbildung erfolgt innerhalb des Textverlaufs unmittelbar
+nach der ersten Bezugnahme auf das Bild (die Graphik oder
+Tabelle) mittels Klammer (Bsp. ‚(Abb.1)‘). Mit der Nennung der
+Abbildungsnummer im Text wird somit auf die Abbildung im
+Abbildungsverzeichnis verwiesen. Im Umkehrschluss ist wichtig,
+dass im Abbildungsverzeichnis die Abbildungen entsprechend
+den Bildverweisen im Fließtext (Abb. 1, Abb. 2 usw.) fortlaufend
+durchnummeriert werden und die Zuordnung exakt ist. Die vi-
+suelle Wiedergabe im Verzeichnis sollte der chronologischen
+Reihenfolge des Haupttextes entsprechen und kann durch eine
+Seitenangabe (Bsp. ‚(Abb. 1, S.2)‘) ergänzt werden, um die Zu-
+ordnung im Text zu vereinfachen.
+Die Bildangaben (s. 2.3.2. Recherche von Bildern, S. 9) und
+Nachweise der Abbildungen können unterschiedlich erfolgen,
+es sollte sich jedoch konsequent für eine Variante entschieden
+werden:
+
+47
+Beispiel 1
+Im Abbildungsverzeichnis werden die Bildangaben direkt
+unter dem Bild (der Graphik oder Tabelle) neben der
+Nummerierung positioniert. So hat der/die Leser:in schnell
+Zugriff auf relevante Informationen. Der jeweilige Bild-
+nachweis wird wie ein direktes Zitat behandelt und erfolgt
+entweder direkt hinter den Bildangaben (siehe Beispiel
+unten) oder mittels Fußnote (s. 2.6. Zitieren, S. 22), deren
+Nummer hinter den Bildangaben erscheint, im Fußnoten-
+apparat. Die Bildquelle (bspw. Literatur- und Quellenangabe
+(s. 2.8.1. Literaturverzeichnis, S. 44) kann einsortiert im
+Literaturverzeichnis erscheinen oder in einem separaten
+Abbildungsnachweis wiedergeben werden. Sollte man
+sich für das separate Verzeichnis entscheiden, empfiehlt sich
+eine Auflistung entsprechend der Reihenfolge im Abbil-
+dungsverzeichnis. Für ein besseres Verständnis sollten den
+Bildquellen jedes Titels vorweg die Abbildungsnummer
+zugeordnet werden.
+Beispiel 2:
+Die Abbildungen im Abbildungsverzeichnis erhalten aus-
+schließlich Ihre Nummerierungen und in einem separaten
+Abbildungsnachweis wird entsprechend ihrer Wiedergabe
+eine Auflistung erstellt, bei der jeder Abbildungsnummer
+sowohl die Bildangabe als auch die vollständige Bild-
+quelle (bspw. Literatur- bzw. Quellenangabe (s. 2.8.1. Lite-
+raturverzeichnis, S.33)) des jeweiligen Bildes (Graphik
+oder Tabelle) hinzugefügt werden.
+Info26:
+Sollten in der Arbeit Abbildungen verwendet werden,
+die nicht aus Datenbanken oder Publikationen, sondern
+direkt von Museen oder Künstler:innen stammen, müssen
+dieRechteinhaber:innen, Fotograf:innen und/oder sonstige
+Informationen angegeben werden, um die Herkunft nach-
+vollziehbar zu machen.
+26 Vgl. Arbeitsgruppe ‘Wis-
+senschaftliches Arbeiten’:
+Leitfaden. Empfehlungen
+für das wissenschaftliche
+Arbeiten, Institut für
+Kunst- und Bildgeschichte
+der Humboldt-Universität,
+Version 2.0, Berlin, 2015,
+S.18, abrufbar unter: http://
+www.kunstgeschichte.
+hu-berlin.de/wp-content/
+uploads/2015/12/HU-Leit-
+faden_2.0_Web.pdf
+(Letzter Zugriff:
+24.02.2022).
+
+48
+3. Studien- und
+Prüfungsleistungen
+Studien- und Prüfungsleistungen sind eigenständig erarbeitete
+wissenschaftliche Arbeiten, die im Laufe der jeweiligen Semester
+erbracht werden müssen. Dabei wird bei einer Studienleistung
+ein unbenoteter Schein erlangt, während eine Prüfungsleistung
+mit einem benoteten Schein bewertet wird. Art und Umfang der
+jeweiligen Leistungen variieren in Abhängigkeit vom Studien-
+gang (BA oder MA) und vom jeweiligen Modul. Welches Modul
+welche Leistungsform erfordert, kann der Prüfungsordnung
+entnommen werden.
+3.1. Allgemeine Formalia
+Bei jeder Studien- und Prüfungsleistung müssen spezifische
+formale Aspekte beachtet werden.
+a Damit Leistungen überhaupt von den Dozent:innen be-
+urteilt werden können, ist es unabdingbar, dass bestimmte
+wesentliche Daten, meist auf dem Deckblatt, angegeben
+werden:
+Beispiel:
+Im Text
+Im Gegensatz zu Michelangelos
+David (Abb. 1) ist die Skulp-
+tur des
+Davids von Donatello (Abb. 2) aus Bronze gefertigt.
+Im Abbildungsverzeichnis mit Bildangaben und -nach-
+weis
+Abb. 1: Michelangelo Buonarroti,
+David, 1501–1504, Höhe
+517 cm, Marmor, Galleria dell’Accademia, Florenz, Inv. Scult.
+n. 1076, aus: The Collections of Galleria Dell’Accademia di
+Firenze, abrufbar unter: https://www.galleriaaccademiafi-
+renze.it/en/artworks/david-michelangelo/ (Letzter
+Zugriff: 12.02.2022).
+
+49
+Info:
+Die Daten, die bei Studien- und Prüfungsleistungen
+angegeben werden müssen, sind identisch:
+Name der Institution – Titel der Veranstaltung – Datum
+– Namen des/der Dozent:innen – Namen des/der Stu-
+dent:innen – Semester zahl – Matrikelnummer (bei Doku-
+menten, die ausschließlich in die Hände des/der Dozent:in
+gehen) – E-Mail-Adresse des/der Student:innen – Titel
+der Arbeit.
+b Darüber hinaus sollte bei jeder Studien- und Prüfungsleis-
+tung eine einheitliche Formatierung eingehalten werden:
+Info27:
+🅐 Schriftarten:
+a Arial (Schriftgröße 11pt.)
+b Times New Roman (Schriftgröße 12pt.)
+🅐 1,5-facher Zeilenabstand
+🅐 Seitenränder rechts und links zwischen 2,5-4 cm
+(variiert je nach Anforderung der/des Dozent:innen).
+🅐 Paginierung (Seitenzählung):
+a Der Fließtext wird mit arabischen Ziffern nummeriert.
+b Deckblatt und Inhaltsverzeichnis werden nicht in die
+Paginierung aufgenommen.
+c Ein möglicher Anhang erfährt eine eigenständige,
+neu beginnende Seitenzählung mit römischen Ziffern.
+🅐 bei digitalen Abgaben: PDF
+🅐 Blocksatz
+Für den Fall, dass abweichende Vorgaben bestehen, sollte
+immer Rücksprache mit den Dozierenden gehalten werden.
+27 Siehe dazu: Sandberg,
+Berit:
+Wissenschaftlich
+Arbeiten von Abbildung bis
+Zitat. Lehr- und Übungs-
+buch für Bachelor, Master
+und Promotion, Olden-
+burg/München 2012.
+
+50
+c Auch beim Inhaltsverzeichnis gilt es, einige Aspekte zu
+beachten: Durch ein Inhaltsverzeichnis soll die Gliederung
+der Arbeit in strukturierter Form wiedergeben werden. Das
+soll dem/der Leser:in ermöglichen, einen Überblick über den
+Aufbau und die zu erwartenden Inhalte zu erhalten. Außer-
+dem gibt es an, auf welchen Seiten die jeweiligen Kapitel
+und Unterkapitel beginnen. Darüber hinaus wird die Hierar-
+chie der Ober- und Unterpunkte durch abgestufte Schrift-
+größen und durch Einrücken optisch verständlich gemacht.
+Zu beachten ist hierbei, dass eine neue Gliederungsebene
+erst nach mindestens zwei Unterpunkten begonnen werden
+darf.
+Beispiel:
+1.2. Zusammenfassung der Ergebnisse…….........…........…...........S.1
+1.2.1. Funde in Museumskatalogen………….............…........…...........S.2
+1.2.2. Berichte in zeitgenössischer Literatur………..………..........S.4
+🅐 eingerückt & Schriftgrößenvariation
+🅐 2 Unterpunkte pro Ebene
+🅐 Seitenzahlen sind angegeben
+d Die Abgabe der erbrachten Leistung sollte fristgerecht
+(Fristen werden von den jeweiligen Dozierenden vorgege-
+ben) und unter Beifügung des ausgefüllten Leistungsnach-
+weis BA/MA Kunstwissenschaft erfolgen.
+e Wenn Leistungen via E-Mail abgegeben werden, ist der Leis-
+tungsnachweis der Datei als Anhang anzufügen. Dabei ist zu
+beachten, dass derartige offizielle Formulare stets mit einer
+handschriftlichen Unterschrift versehen werden müssen. Das
+bedeutet im Konkreten, dass der Leistungsnachweis ausge-
+druckt, ausgefüllt und unterschrieben werden muss, um an-
+schließend eingescannt der Datei angehängt zu werden.
+Tipp:
+Der Leistungsnachweis BA/MA Kunstwissenschaft
+kann auf der Website der Kunsthochschule Kassel unter →
+Studium → Downloads → Kunstwissenschaft heruntergeladen
+werden. Abrufbar unter: https://kunsthochschulekassel.de/
+studium/downloads/kunstwissenschaft.html
+(Letzter Zugriff: 10.02.2022).
+
+51
+f Auch eine unterschriebene Eidesstattliche Erklärung darf
+im Anhang nicht fehlen. Damit wird versichert, dass die vor-
+gelegte Arbeit eigenständig und nur mit Hilfe der angegebe-
+nen Quellen entwickelt wurde.
+Tipp:
+Die Eidesstattliche Erklärung kann auf der Website der
+Kunsthochschule Kassel unter → Studium → Downloads
+→ Kunstwissenschaft heruntergeladen werden. Abrufbar
+unter: https://kunsthochschulekassel.de/fileadmin/presse/
+DOWNLOADS/Kunstwissenschaft/Ehrenwo__rtli-
+che_Erkla__rung.pdf (Letzter Zugriff: 04.02.2022).
+Info:
+Die Universität Kassel hat verschiedene kostenlose
+Software und Campuslizenzen, wie zum Beispiel Office
+365, die für Studierende frei zugänglich sind. Die Anmel-
+dung erfolgt über die Uni-Website.
+Website der Uni Kassel → Studium → Account, Medien und
+Technik → Software/Campuslizenzen → Anmeldung.
+Abrufbar unter: https://www.uni-kassel.de/its/dienstleis-
+tungen/it-arbeitsplatz-management/software/campusli-
+zenzen/anmeldung/microsoft-campus
+(Letzter Zugriff: 31.01.2022).
+3.2. Referat
+Referate werden meist innerhalb von Seminaren (und nicht in
+Vorlesungen) erbracht. Es beinhaltet nicht nur den gesproche-
+nen Vortrag, sondern auch eine anschließende Diskussion im
+Plenum. Bei dieser können die Referierenden als Moderatoren,
+Mitdiskutanten oder Antwortgeber auftreten.
+Zumeist werden Referatsthemen von den Dozierenden vor-
+gegeben, können aber nach Absprache hinsichtlich eigener
+Ideen mitunter abgewandelt werden. Das Thema des Referates
+sollte sich in den Zusammenhang des übergeordneten Semi-
+narthemas eingliedern lassen und inhaltliche Verbindungslinien
+aufweisen. Ein Referat kann sich außerdem als eine Hilfe bei der
+Findung eines Hausarbeitsthemas erweisen, weshalb es sich an-
+bietet, aufkommende Fragen zum Thema bei der Recherche be-
+reits zu notieren (s. 2.1. Themenfindung, S. 5).28
+28 Siehe dazu: Gommel,
+Andreas u.a.: Leitfaden
+zum wissenschaftlichen
+Arbeiten im Fach Kunst-
+geschichte, 2021, S.42-53.
+
+52
+3.2.1. Präsentation
+Jedes Referat sollte von einer Präsentation (empfohlen wird da-
+bei das Programm ‚PowerPoint‘) begleitet werden. Die Länge
+des Vortrags kann in Abhängigkeit der Vorgaben der jeweiligen
+Dozierenden stark variieren (10-45 Minuten) und sollte dem-
+entsprechend vorbereitet werden. Hierfür empfiehlt es sich, auf
+der Titelfolie die wesentlichen Daten (s. 3.1. Allgemeine Forma-
+lia, S. 48) zu notieren. Dringend erforderlich ist wiederum eine
+weitere Folie, die eine knappe und übersichtliche Gliederung
+des Referatsinhalts bietet.
+Die restliche Präsentation ist mit Bildbeispielen bestückt,
+die dem Vortragsverlauf entsprechen und diesen unterstützen.
+Die hierbei genutzten Abbildungen sollten von möglichst hoher
+Qualität sein (nicht verpixelt, kein Bildstempel). Auch gilt es zu
+beachten, dass das recherchierte Bildmaterial mit allen notwen-
+digen Bilddaten versehen ist (s. 2.3.2 Recherche von Bildern, S. 9).
+3.2.2. Formatierung
+Hinsichtlich der konkreten Formatierung der Präsentation gibt
+es keine expliziten Vorgaben. Ein schlichtes Foliendesign
+eignet sich jedoch besonders, um nicht von den verwendeten
+Bildbeispielen abzulenken. Dementsprechend sollte auch eine
+neutrale Schriftart (beispielsweise Calibri, Arial oder Times
+New Roman) verwendet, und die Textpassagen, bei denen es
+sich vor allem um Bildangaben handelt, möglichst zurückhal-
+tend gestaltet werden. Außerdem empfiehlt es sich, möglichst
+wenig Abbildungen auf derselben Folie zu positionieren, um
+Unübersichtlichkeit zu vermeiden.
+Tipp:
+Von der Verwendung weißer Schrift auf schwarzem Grund
+ist abzuraten, da diese in den hinteren Reihen nicht mehr
+lesbar ist. Auch wirken Animationen und Übergänge eher
+unseriös. Die Folienfarbe orientiert sich am vorgestellten
+Objekt; so bietet sich z.B bei alten Meistern eine dunkl-
+ere, gesättigte Farbe an.
+
+53
+3.2.3. Vortrag
+Welche Kriterien zeichnen einen gelungenen Vortrag aus? Zum
+einen gilt es, eine kurze Einführung in das Referatsthema zu
+bieten, zum anderen sollte aber stets die Gliederung und der
+argumentative Gesamtzusammenhang präsent bleiben. Dies
+kann geschehen, indem die Beziehung zum übergeordneten Se-
+minarthema hergestellt wird. Während des Hauptteils wird das
+Ergebnis durch ein klar strukturiertes Vorgehen entwickelt, wo-
+bei auf unnötige Abschweifungen verzichtet werden sollte. Im
+abschließenden Fazit werden die relevantesten Aspekte, die zum
+Ergebnis geführt haben, zusammengefasst. Es ist u.a. für die
+Steigerung der Aufmerksamkeit des Publikums zu empfehlen,
+möglichst frei zu sprechen, auch wenn Stichpunkte und Noti-
+zen (z. B. auf Karteikarten) zur Unterstützung für ein schlüssige
+Argumentation herangezogen werden dürfen.
+Tipp:
+Vor dem Vortrag muss der Seminarraum vorbereitet
+werden. Das heißt, dass die Präsentation mittels USB-Stick
+auf dem universitätseigenen PC gestartet und die
+rauminterne Lichtsituation angepasst werden muss.
+3.2.4. Moderation der Diskussion
+An den Vortrag schließt für gewöhnlich eine Plenumsdiskussion
+an. Diese kann entweder von der/dem Referent:in, oder von der/
+dem Dozent:in moderiert werden. Sofern der/die Referent:in die
+Diskussion übernehmen soll, sind folgende Aspekte zu beach-
+ten:
+a Struktur der Redebeiträge kontrollieren (d. h. wer darf
+wann und wie lange sprechen?)
+b nach ausschweifenden Beiträgen wieder zurück zum Thema
+führen
+c Ergebnisse und Argumente festhalten (Stichpunkte notieren
+oder merken)
+d Beiträge zusammenfassend wiedergeben, falls es Ver-
+ständlichständlichkeitsprobleme gibt
+e bei den Beiträgen zwischen Behauptungen und begrün-
+deten Aussagen differenzieren, so wie evtl. unbeachtete
+Aspekte ergänzen
+
+54
+Der Einstieg in die anschließende Plenumsdiskussion kann
+durch vorab vorbereitete Diskussionsfragen erleichtert wer-
+den. Diese Fragen sollten dem Referatsthema entsprechen und
+die wesentlichen Punkte nochmals aufgreifen. Hierbei kann es
+sinnvoll sein, sich bereits mögliche Antworten im Voraus zu no-
+tieren, um sich erstens zu erinnern, worauf die Frage abzielte,
+und zweitens eventuell selbst Antworten geben zu können. Da-
+bei gilt es zu beachten, dass die Diskussionsergebnisse nicht
+aus einer persönlichen Erwartungshaltung heraus verfälscht
+werden. Stattdessen sollte stets eine möglichst neutrale und
+objektive Haltung eingenommen werden.
+3.2.5. Handout, Thesenpapier und
+verschriftlichte Referate
+Der Begriff ‚Handout‘ bezeichnet eine kurze schrift-
+liche Zusammenfassung des Ergebnisses (auf 1-2 Sei-
+ten), das im Referat erarbeitet wurde.29 Dabei sollen al-
+lerdings nicht nur das Resultat, sondern die wesentlichen
+Argumente wiedergegeben werden. Auch dürfen die Angaben
+zu Künstler:in und Werk nicht fehlen. Die wesentlichen Lite-
+raturquellen, auf denen die Argumentation des Vortrags auf-
+baut, sollten ebenfalls in einem Handout angegeben werden.
+Ob ein Handout gewünscht ist, wird von den Dozierenden
+direkt mitgeteilt oder kann durch explizite Nachfrage in Erfah-
+rung gebracht werden.
+Der Begriff ‚Thesenpapier‘ bezeichnet wiederum eine
+schriftliche Ausarbeitung, die bei Referaten und mündlichen
+Prüfungen verlangt wird. Während bei einem Handout die we-
+sentlichen Informationen des Vortrags strukturiert zusammen-
+gefasst sind, hat das Thesenpapier eine andere Funktion: Dieses
+wird vielmehr als Hilfsmittel für ein Referat oder eine mündli-
+che Prüfung herangezogen.
+Auf einem Thesenpapier soll zunächst das Thema ge-
+nannt und knapp vorgestellt werden. Daran schließen präg-
+nant formulierte Thesen in durchnummerierter Reihenfolge
+an. Der Schluss ist für gewöhnlich durch das Ergebnis mar-
+kiert, das sich aus den vorangegangenen Thesen ergibt.30
+Der Umfang eines Thesenpapiers beträgt etwa 1-3 Seiten.
+Diesbezüglich sollte aber unbedingt nochmals Rücksprache mit
+den jeweiligen Dozierenden gehalten werden.
+Ein verschriftlichtes Referat ist ein Vortrag, der als Fließ-
+text zusammengefasst ist. Das heißt, dass ein Referatsthema
+30 Vgl. Studybees:
+Was
+genau ist ein Thesenpa-
+pier?, in: Studybees, o.D.,
+abrufbar unter: https://
+studybees.de/magazin/
+was-ist-ein-thesen-
+papier/ (Letzter Zugriff:
+26.01.2022).
+29 Vgl. Schröder, Christian:
+Handout: Tipps zum Auf-
+bau, Beispiele und Muster,
+in: Präsentationstipps,
+02.09.2018, abrufbar unter:
+https://www.praesenta-
+tionstipps.de/handout-
+tipps-aufbau-beispiele-
+muster/ (Letzter Zugriff:
+26.01.2022).
+
+55
+schriftlich ausgearbeitet wird. Dieser Text kann bei einigen Do-
+zent:innen ein mündlich vorgetragenes Referat ersetzen.
+Auch kann eine Verschriftlichung des Referates verlangt
+werden, wenn der Vortrag am vereinbarten Termin krankheits-
+bedingt ausfallen musste. Ob und in welcher Form (und wel-
+chem Umfang) ein verschriftlichtes Referat als Studienleistung
+abgegeben werden darf, ist mit den jeweiligen Dozent:innen ab-
+zusprechen.
+3.3. Protokoll
+Ein Protokoll ist eine strukturierte Mitschrift einer Vorlesungs-
+oder Seminarsitzung. Die Anforderungen an ein Protokoll kön-
+nen durchaus unterschiedlich sein, abhängig von der Veranstal-
+tungsart und der zuständigen Lehrperson.
+Auch wenn es eine Vielzahl verschiedener Protokollty-
+pen gibt, handelt es sich im universitären Rahmen zumeist
+um ein Ergebnisprotokoll. Hierbei soll nicht der tatsächli-
+che Verlauf der Sitzung wiedergegeben werden (Beispiel: „und
+dann hat die Dozentin das Fenster geöffnet“). Stattdessen
+wird verlangt, dass die wesentlichen Argumentationsschrit-
+te und das daraus entwickelte Ergebnis der protokollierten
+Sitzung zusammengefasst werden. Zu beachten ist hier-
+bei außerdem, dass es nicht im Konjunktiv formuliert wird.31
+Auch das Seminarprotokoll ist ein Protokolltyp, der im
+Kontext der Universität genutzt wird. Hierbei werden sowohl der
+Verlauf der Sitzung („Student X hält ein Referat über Y“) wieder-
+gegeben als auch die Argumentation und das Ergebnis.
+3.3.1. Überprüfung der Mitschriften
+Die im Protokoll genannten Daten (Namen, Jahreszahlen, Werk-
+titel usw.) müssen jeweils auf ihre korrekte Schreibweise über-
+prüft werden. Dies ist zumeist durch eine Recherche in der Bib-
+liothek oder via Internet (s. 2.3. Recherche, S. 7) möglich, wobei
+sich im ersteren Fall der Semesterapparat empfiehlt.
+Info:
+Vorlesungen und Seminare dürfen ohne explizite Er-
+laubnis des/der Dozent:in weder in Ton noch in Video auf-
+gezeichnet werden.
+31 Vgl.: Schröder, Topsy:
+Protokollarten. Ein Über-
+blick für Ihre Meetings,
+in: meetinn, o. D., abrufbar
+unter: https://www.mee-
+tinn.de/knowledgebase/
+protokollarten/ (Letzter
+Zugriff: 26.01.2022).
+
+56
+3.3.2. Aufbau
+Die Grundstruktur des Textaufbaus richtet sich nach der klassi-
+schen Unterteilung in Einleitung, Hauptteil und Schluss. Der
+Aufbau der Argumentation ist hingegen abhängig vom In-
+halt der protokollierten Sitzung und von der Protokollform
+(Ergebnisprotokoll, Seminarprotokoll), die gefordert ist. Ob das
+Protokoll als Fließtext oder in Stichworten zu verfassen ist, muss
+mit der/dem jeweiligen Dozent:in abgesprochen werden. Auch
+der Umfang unterliegt der Entscheidung der Lehrperson.
+Die Nutzung des Konjunktivs sollte bei einem Protokoll un-
+bedingt unterlassen werden. Es soll eine möglichst objektiv-neu-
+trale Perspektive eingenommen und nicht aus der persönlichen
+Sicht des/der Protokollierenden geschrieben werden.
+Außerdem müssen auf einem Protokoll die relevanten Daten
+(s. 3.1. Allgemeine Formalia, S. 48) angegeben werden. Zuletzt
+ist das Anfügen der Eidesstattlichen Erklärung und des Leis-
+tungsnachweises BA/MA Kunstwissenschaft erfordert.
+.
+Info:
+Modul VI b) Vortragsreihe: In diesem Modul kann die
+Prüfungsleistung durch Protokolle erbracht werden.
+Es werden drei Protokolle zu einer Vortragsreihe der Kunst-
+hochschule Kassel erwartet, die sich mit dem gleichen
+Thema, aber nicht der gleichen Sitzung beschäftigen.
+3.4. Portfolio
+Der Begriff ‚Portfolio‘ bezeichnet eine Sammelmappe, in der
+die gesamten Lerninhalte einer Veranstaltung innerhalb eines
+Semesters zusammengetragen werden. Es soll dazu dienen, die
+Veranstaltungsinhalte sowohl zu dokumentieren als auch zu
+reflektieren und (kritisch) zu beurteilen. Hierbei wird zwischen
+einem ‚Kursportfolio’ und einem ‚Seminarportfolio’ (oder auch
+‚Veranstaltungsportfolio’) unterschieden.32
+3.4.1. Umfang
+Umfang, Inhalt und Gestaltung eines Portfolios richten sich in
+hohem Maße nach den Vorgaben der jeweiligen Dozierenden.
+Sobald die notwendigen Rahmenbedingungen abgesprochen
+32 Vgl. Rost, Friedrich:
+Lern- und Arbeitstechnik-
+en für das Studium. 8.
+vollständig überarb. und
+aktual. Aufl., Berlin 2018,
+S. 255. / Vgl. Pietsch,
+Susanne:
+Das Portfolio, in:
+Lenzen, Klaus-Dieter;
+Pietsch, Susanne (Hrsg.):
+Von H wie Hausarbeit bis
+P wie Portfolio, Kassel
+2005 (Studium und For-
+schung; 9), S. 52, abruf-
+bar unter: https://www.
+uni-kassel.de/upress/on-
+line/frei/978-3-89958-
+157-7.volltext.frei.pdf
+(Letzter Zugriff: 27.03.22).
+
+57
+sind, gilt es, bei der Erstellung des Portfolios eigenverantwort-
+lich vorzugehen. Das beinhaltet zum einen eine selbstständige
+Reflexion der Lehrinhalte, wie auch zum anderen ihre struktu-
+rierte Darstellung.
+Doch aus was für Bestandteilen wird ein Portfolio zu-
+sammengestellt? Es können u.a. Protokolle (s. 3.3. Proto-
+koll, S. 55), Referats- oder Diskussionsmitschriften sein.
+Auch dürfen Vor- oder Nachbereitungen zu spezifischen Sit-
+zungsterminen wie auch vertiefende Auseinandersetzungen
+mit Inhalten in ein Portfolio integriert werden. Auch Werk-
+stücke, Fragestellungen oder bearbeitete Hausaufgaben
+können Bestandteile einer solchen Sammelmappe sein.33
+Bei dieser Zusammenstellung ist allerdings zu beachten,
+dass das übergeordnete Seminarthema stets im Blick behalten
+wird.
+Die gesamte Mappe sollte am Ende dem Umfang einer
+Hausarbeit entsprechen, also ungefähr 15 Seiten zählen. Da
+hier allerdings die Vorgaben zum Teil voneinander abweichen,
+ist es erforderlich, diesbezüglich nochmals Rücksprache mit den
+zuständigen Dozierenden zu halten.
+3.4.2. Aufbau
+Hinsichtlich des Aufbaus eines Portfolios können nur wenige
+standardisierte Angaben erbracht werden.34
+a Obligatorisch ist die Anordnung der verschiedenen Inhalte
+nach dem chronologischen Veranstaltungsverlauf.
+b Zu Beginn stehen ein Deckblatt sowie ein Inhaltsver-
+zeichnis. (s. 3.1. Allgemeine Formalia, S. 48)
+c Ggf. wird eine zusammenfassende Reflexion in Bezug auf
+das Seminarthema verlangt.35
+d Es ist notwendig, die vielfältigen inhaltlichen Beiträge in
+einer ein heitlichen Darstellungsform zu präsentieren (ein-
+heitliche Schriftart- und größe) (s. 3.1. Allgemeine Formalia,
+S. 48).
+3.5. Die schriftlichen Berichte
+Schriftliche Berichte werden im Rahmen des Praktikumsmo-
+duls, beim Werkstattprojekt sowie dem Tutorium verlangt.
+Innerhalb des Bachelor-Studiengangs sind entweder ein 2-mo-
+natiges Praktikum, drei Werkstattkurse oder die Leitung eines
+Tutoriums zu absolvieren. Während das Tutorium zeitlich an die
+33 Vgl. Rost, S. 255.
+34 Vgl. Rost, S. 256.
+35 Vgl. Schindler, Kirsten:
+Klausur, Protokoll, Essay.
+Kleine Texte optimal ver-
+fassen, Paderborn 2011,
+S. 115.
+
+58
+Vorlesungszeit des Semesters gebunden ist, finden Praktika für
+gewöhnlich in der vorlesungsfreien Phase statt.36 Angebote für
+Werkstattkurse finden sich auf der Homepage der Kunsthoch-
+schule Kassel. In allen drei Fällen ist ein abschließender schrift-
+licher Bericht gefordert.
+Die Anmeldung für ein Praktikum, Werkstattprojekt oder
+Tutorium erfolgt über ein Formular, welches auf der offiziellen
+Homepage der Kunsthochschule Kassel aufzufinden ist:
+.Info:
+Website der Kunsthochschule Kassel → Studium →
+Downloads → Kunstwissenschaft → Sonstige: Anmeldung
+und Leitfaden Berichte für Praktikum, Werkstattprojekt,
+Tutorium (BA 1.0/2.0/2.1).
+Abrufbar unter:
+https://kunsthochschulekassel.de/fileadmin/presse/
+DOWNLOADS/Kunstwissenschaft/Anmeldung_und_
+Leitfaden_Berichte_fuer_Praktikum_Werkstattprojekt_
+Tutorium_BA_Mai19.pdf (Letzter Zugriff: 14.02.2022).
+3.5.1. Praktikumsbericht
+Das Praktikum dient dazu, einen Einblick in zukünftige berufli-
+che Möglichkeiten zu gewinnen. Diese Eindrücke sollen in Form
+eines Praktikumsberichts festgehalten werden. Hierbei sind
+verschiedene Aspekte relevant:
+a Welche Praktikumsstelle wurde aus welchen Gründen
+gewählt?
+Zunächst ist die Institution, für die sich entschieden wurde,
+von Interesse. Warum wurde sie ausgewählt? Welche Arbei-
+ten werden in der ausgewählten Institution getätigt? Hierbei
+geht es nicht darum, ob es etwa ein großes und bekanntes
+Museum oder ein kleiner Betrieb ist, an dem das Praktikum
+umgesetzt wird. Das heißt, dass nicht die Qualität der Ins-
+titution in die Bewertung des Praktikumsberichts mit ein-
+bezogen wird. Vielmehr wird die Qualität des Erkenntnisge-
+winns bewertet.
+36 Vgl. Kunsthochschule
+Kassel:
+Fachprüfungsord-
+nung für den Bachelor-
+studiengang Kunstwissen-
+schaft der Kunsthoch-
+schule Kassel der Univer-
+sität Kassel vom 5. No-
+vember 2014. S. 4, abruf-
+bar unter: https://kunst-
+hochschulekassel.de/
+fileadmin/presse/DOWN-
+LOADS/Kunstwissen-
+schaft/PO_KuWi_Ba_
+neu.pdf (Letzter Zugriff:
+14.02.2022).
+
+59
+b Welche Tätigkeiten wurden während des Praktikums
+übernommen und welchem Zweck dienen diese Tätig-
+keiten?
+Auch sollte dem Praktikumsbericht zu entnehmen sein, wel-
+che Aufgaben während des Praktikums übernommen wur-
+den. Welche Arbeiten mussten getätigt werden? In welchem
+Maß sind die eigenen Tätigkeiten relevant für die Institution?
+c Inwieweit sind innerhalb des Praktikumskontextes
+kunstwissenschaftliche Inhalte aufzufinden? Konnte
+durch das Praktikum eine Aussicht auf zukünftige
+berufliche Perspektiven hergestellt werden?
+Der Praktikumsbericht soll darstellen, inwiefern beim Prakti-
+kum Züge des kunstwissenschaftlichen Studiums wiederzu-
+finden sind und eine Verbindung der praktisch erworbenen
+Kenntnisse und den bereits erlernten theoretischen Grund-
+lagen hergestellt werden konnte. Darüber hinaus sollte aus-
+formuliert werden, in welcher Weise das Praktikum förder-
+lich für die eigene beruflichen Zukunft war.
+Es ist außerdem empfehlenswert, sich inhaltlich auf das Prakti-
+kum vorzubereiten, indem einführende Fachliteratur oder Pub-
+likationen der Praktikumseinrichtung gesichtet werden. Durch
+die Vorbereitung wird es möglich, einen größtmöglichen Er-
+kenntnis- und Erfahrungsgewinn zu erzielen. Um für den an-
+schließenden Praktikumsbericht eine umfassende Grundlage
+zu haben, lohnt es sich außerdem, während des Praktikums
+ein Tagebuch zu führen, in dem die Einzelheiten jedes Tages
+festgehalten werden.37
+3.5.2. Werkstattbericht
+Die aktive Werkstattpräsenz kann inner- und außerhalb der
+Kunsthochschule stattfinden. Insgesamt ist hier die kunst-
+wissenschaftliche Begleitung der Entstehungsphase eines
+Kunstobjekts gefordert. Dabei soll der Herstellungsprozess
+des Werkes dokumentiert werden. Diese Dokumentation soll-
+te die ausgeübte Tätigkeit sowie die gewonnenen Erkenntnis-
+se reflektiert und strukturiert wiedergeben. Außerdem gilt es,
+eine Beziehung zwischen der Werkstattpräsenz und dem
+Studium der Kunstwissenschaft herzustellen. Das heißt,
+dass die Relevanz des Erfahrungsgewinns für das zukünftige
+kunstwissenschaftliche Studium erläutert werden soll.38
+Die Kunsthochschule Kassel hat insgesamt 14 Studienwerk-
+stätten, an denen ein Werkstattprojekt absolviert werden kann.
+37 Vgl. Fachgruppe Ge-
+schichte der Universität
+Kassel:
+Leitfaden für
+den Praktikumsbericht.
+Für Praktika im Fach
+Geschichte am FB 05
+der Universität Kassel,
+09.05.2019, S. 1-3, ab-
+rufbar unter: https://
+www.uni-kassel.de/fb05/
+index.php?eID=dump-
+File&t=f&f=1616&to-
+ken=40f58ec3e-
+2ca0fbfb66cd83193fbe-
+af8f1ccf6f7 (Letzter
+Zugriff: 14.02.2022).
+38 Vgl. Studiengang Kunst-
+wissenschaft:
+Fach-
+prüfungsordnung für den
+Bachelorstudiengang,
+2014, S. 4.
+
+60
+Angeboten werden hier verschiedene Kurse, Workshops, Semi-
+nare und Projekte.39
+3.5.3. Aufbau und Formalia
+Bei Werkstatt- und Praktikumsbericht müssen die üblichen For-
+malia eingehalten werden. Das sind einerseits die vollständigen
+Daten und andererseits das spezifische Format (s. 3.1. Allgemei-
+ne Formalia, S. 48). Dennoch sollte hier nochmals Rücksprache
+mit dem/der jeweiligen Werkstattleiter:in oder Modulverant-
+wortlichen gehalten werden. Zusätzlich ist ggf. noch eine of-
+fizielle Praktikumsbescheinigung beizulegen, die Auskunft
+über die absolvierten Arbeitszeiten gibt. Der Umfang von Prak-
+tikums- bzw. Werkstattbericht soll in etwa fünf Seiten fassen,
+auch wenn dies abhängig von den jeweiligen Dozierenden vari-
+ieren kann. Zusätzliche Anhänge können bei Bedarf hinzugefügt
+werden, zählen aber nicht zum geforderten Umfang des eigent-
+lichen Werkstatt- oder Praktikumsberichts.
+Darüber hinaus muss der Praktikums- bzw. Werkstattbe-
+richt einen Leistungsnachweis BA/MA Kunstwissenschaft,
+ein Deckblatt und ggf. ein Inhaltsverzeichnis enthalten (s. 3.1.
+Allgemeine Formalia, S. 48).40
+Die Gliederung eines Praktikums- bzw. Werkstattberichts kann
+in die folgenden Aspekte unterteilt werden:
+a Einleitung:
+In der Einleitung soll eine knappe Darstellung der Prak-
+tikumsstelle bzw. des Werkstattprojekts, der eigenen
+Tätigkeiten und des eigenen Aufgabenbereichs während
+der Praxisphase enthalten.41 Auch soll hier die Wahl der Ins-
+titution bzw. des Werkstattkurses begründet und die Erwar-
+tungen an das Werkstattprojekt bzw. das Praktikum formu-
+liert werden.42 Hilfreiche Fragestellungen sind dabei:
+🅐 Was war die Motivation, sich bei der Institution/Werkstatt
+zu bewerben?
+🅐 Wie wurden Sie auf die Institution/Werkstatt aufmerksam?
+🅐 Inwieweit war eine Vorbereitung auf das Praktikum/den
+Werkstattkurs notwendig?
+40 Vgl. Fachgruppe Ge-
+schichte der Universität
+Kassel:
+Leitfaden für den
+Praktikumsbericht, 2019,
+S 1.
+41 Vgl. Fachgruppe Ge-
+schichte der Universität
+Kassel:
+Leitfaden für den
+Praktikumsbericht, 2019,
+S 2.
+42 Vgl. Studiengang Kunst-
+wissenschaft der Kunst-
+hochschule Kassel:
+An-
+meldung und Leitfaden für
+Berichte zu Praktikum,
+Werkstattprojekt, Tutorium
+für den Bachelor-Studien-
+gang Kunstwissenschaft,
+21.05.2019, S. 2, abruf-
+bar unter: https://
+kunsthochschulekassel.
+de/fileadmin/pres-
+se/DOWNLOADS/
+Kunstwissenschaft/
+Anmeldung_und_Leit-
+faden_Berichte_fuer_
+Praktikum_Werkstatt-
+projekt_Tutorium_BA_
+Mai19.pdf (Letzter Zugriff:
+14.02.2022).
+39 Vgl. Kunsthochschule
+Kassel:
+Die Studienwerk-
+stätten der Kunsthoch-
+schule, abrufbar unter:
+https://kunsthochschul-
+ekassel.de/studium/stu-
+dienwerkstaetten.html
+(Letzter Zugriff:
+14.02.2022).
+
+61
+b Darstellung und Einordnung des Praktikums bzw. des
+Werkstattprojekts:
+An dieser Stelle soll ein kurzes, aber aussagekräftiges Pro-
+fil des Praktikumsplatzes bzw. der Werkstatt erstellt wer-
+den. Hierbei sollen sowohl der geschichtliche Hintergrund
+der Einrichtung wiedergegeben als auch die verschiedenen
+Abteilungen, Aufgabenbereiche und die Stellung im gesell-
+schaftlichen Kontext benannt werden. Die folgenden Fra-
+gen können hierbei hilfreich sein:
+🅐 Welche Prinzipien, Strategien, Arbeitsmethoden und Ziele
+werden in der besuchten Einrichtung umgesetzt?
+🅐 Gibt es Mitarbeiter:innen, die ein Studium der Kunst wis-
+senschaft absolviert haben? Und falls ja – welchen Tätig-
+keiten gehen sie nach? Welche Position haben sie inne?
+🅐 Hat die Institution/Werkstatt noch andere Standorte? Wie
+groß ist die Institution?43
+c strukturierte Beschreibung der Tätigkeiten:
+Es sollen außerdem die Tätigkeitsschwerpunkte und der
+alltägliche Ablauf des Praktikums bzw. des Werkstattpro-
+jekts wiedergegeben werden. Hierbei geht es darum, die
+eigenen Arbeitsabläufe in strukturierter Form vorzustellen.
+Die folgenden Fragestellungen können bei der Beschrei-
+bung helfen:
+🅐 Konnten während des Praktikums bzw. Werkstattprojekts
+verschiedene Aufgaben selbstständig übernommen wer-
+den? Oder wurde stets im Team gearbeitet?
+🅐 Gab es spezifische Routinetätigkeiten? Durften Sie selbst
+solche übernehmen?
+🅐 Welche Ziele werden bei den ausgeübten Verrichtungen
+verfolgt?
+🅐 Gab es Schwierigkeiten bei der Erfüllung der Aufgaben?44
+d Reflexion:
+In diesem Punkt gilt es vornehmlich, einen Zusammenhang
+zwischen der erworbenen Praxiserfahrungen und der be-
+reits erlernten Theoriegrundlage zu entwickeln. Hierbei soll
+sowohl eine Relation zum Studium als auch eine Beziehung
+zu späteren beruflichen Perspektiven hergestellt werden.
+Das heißt, dass erstens darüber nachgedacht werden soll,
+inwieweit das Praktikum bzw. das Werkstattprojekt an das
+Kunstwissenschaftsstudium anzubinden ist. Zweitens soll
+reflektiert werden, inwiefern das Praktikum bzw. Werkstatt-
+projekt hilfreich für die eigene Berufsorientierung war.45
+43 Vgl. Fachgruppe Ge-
+schichte der Universität
+Kassel:
+Leitfaden für den
+Praktikumsbericht, 2019,
+S 2.
+44 Vgl. Fachgruppe Ge-
+schichte der Universität
+Kassel:
+Leitfaden für den
+Praktikumsbericht, 2019,
+S 2.
+45 Vgl. Studiengang Kunst-
+wissenschaft:
+Anmeldung
+und Leitfaden für Berich-
+te, 2019, S. 2.
+
+62
+Auch muss beachtet werden, dass eine Gegenüberstellung
+der anfänglichen Erwartungen und dem tatsächlichen Er-
+fahrungsgewinn vollzogen wird. Hilfreiche Fragestellungen
+sind unter anderem:
+🅐 Konnten im kunstwissenschaftlichen Studium erlernte
+Kompetenzen angewendet werden? Inwieweit war ein
+Bezug zum Studium herstellbar?
+🅐 Welchen Einfluss hat das Praktikum bzw. das Werkstatt-
+projekt auf die eigene Berufsorientierung? Konnte eine
+Perspektive für das zukünftige Arbeitsfeld entwickelt
+werden?
+🅐 Welche Beziehung kann zwischen den praktischen Tätig-
+keiten innerhalb des Projekts/Praktikums und dem theo-
+retischen Vorwissen hergestellt werden? Auf welche Weise
+hängen Theorie und Praxis zusammen?
+e Schluss:
+Der Schluss fasst nochmals die wesentlichen Aspekte
+des vorausgegangenen Berichts in knapper Form zusam-
+men. Er bietet außerdem einen abschließenden Vergleich
+zwischen der Erwartungshaltung zu Beginn der Praxis-
+phase und den tatsächlich gemachten Erfahrungen.
+Hier soll beantwortet werden, ob die anfänglichen Erwar-
+tungen enttäuscht, erfüllt oder gar übertroffen wurden.46
+3.5.4. Tutoriumsbericht
+Die Übernahme eines Tutoriums setzt zuerst eine Absprache
+mit dem/der zugewiesenen Dozent:in voraus. Außerdem ist ein
+entsprechendes Formular (s. 3.5. Die schriftlichen Berichte, S. 57)
+auszufüllen. Der Tutoriumsbericht selbst soll sowohl den Ablauf
+als auch die vermittelten Inhalte und die pädagogische Zielset-
+zung in strukturierter Form festhalten. Dem etwa 5-seitigen
+Text müssen außerdem ein Leistungsnachweis BA/MA Kunst-
+wissenschaft und ein Deckblatt hinzugefügt werden.47
+Die folgenden Fragestellungen bieten eine Orientierung für den
+Inhalt des Tutoriumsberichts:
+🅐 Was war die Motivation für die Übernahme eines Tutoriums?
+Weshalb möchten Sie ein Tutorium leiten? (Umfang: ca. ½ Seite)
+🅐 Welcher methodische und pädagogische Zugang wurde im
+Tutorium umgesetzt? Auf welche Weise haben Sie welche in-
+haltlichen Schwerpunkte vermittelt? (Umfang: ca. 1 ½ Seiten)
+46 Vgl. Fachgruppe Ge-
+schichte der Universität
+Kassel:
+Leitfaden für den
+Praktikumsbericht, 2019,
+S 3.
+47 Vgl. Studiengang Kunst-
+wissenschaft:
+Prüfungs-
+ordnung B. A., 2014, S.
+4-5.
+
+63
+🅐 Außerdem ist eine selbstkritische Reflexion des Tutoriums
+gefordert: Inwieweit deckt sich der tatsächliche Verlauf des
+Tutoriums mit den anfänglichen Erwartungen? Was hat gut
+funktioniert? Und was müsste in Zukunft verbessert werden?
+(Umfang: ca. drei Seiten)48
+3.6. Prüfungen
+Bei Prüfungen handelt es sich um eine strukturierte Wieder-
+gabe des Seminar- oder Vorlesungsinhaltes, die anschlie-
+ßend benotet wird. Anhand einer Prüfung wird nachgewiesen,
+ob die Kandidat:innen Zusammenhänge des Themengebiets
+der entsprechenden Lehrveranstaltung erkennen und demnach
+fachspezifische Fragestellungen einordnen können. Dabei soll
+festgestellt werden, ob die erforderlichen Kompetenzen erwor-
+ben und die Lernziele des Seminars bzw. der Vorlesung erreicht
+wurden.
+3.6.1. Vorbereitung
+Um eine Prüfung erfolgreich absolvieren zu können, ist es un-
+erlässlich, regelmäßig und aktiv an den Seminar- bzw. Vor-
+lesungsveranstaltungen teilzunehmen. Auch eine konsequente
+Vor- und Nachbereitung der einzelnen Veranstaltungstermine
+ist hilfreich. Dazu zählt vor allem das systematische Verfassen
+von Mitschriften und das Lesen inhaltlich anschließender
+Texte. Hinsichtlich der konkreten Prüfungsvorbereitung können
+verschiedene Techniken vorgeschlagen werden. Ob der größte
+Erfolg mit dem Erstellen von Stichwortzetteln, Schemata oder
+durch das stille oder laute Lesen und Vortragen erzielt wird, ist
+höchst individuell. Entscheidend ist ein ausreichender Vorlauf –
+am besten im Verlauf der gesamten Lehrveranstaltung – und
+die eigenständige kreative Auseinandersetzung mit den Inhal-
+ten abseits der Mitschriften.
+48 Vgl. Studiengang Kunst-
+wissenschaft:
+Anmeldung und Leitfaden
+für Berichte, 2019, S. 2.
+
+64
+.
+Info:
+Der Bibliotheksbestand der Universität Kassel be-
+inhaltet u.a. auch Publikationen, die die Frage des frucht-
+baren und gewinnbringenden Lernens thematisieren.
+Zudem bietet die ‚Allgemeine Studienberatung‘ regelmäßig
+kostenlose Workshops an, in denen verschiedene Lern-
+strategien vorgestellt werden. Diese sind auf der Website
+der Universität Kassel zu finden unter:
+→ Studium → Kontakt und Beratung → Workshopangebot
+der Allgemeinen Studienberatung. Abrufbar unter: https://
+www.uni-kassel.de/uni/studium/kontakt-und-beratung/
+veranstaltungskalender/workshopangebot-der-allgemei-
+nen-studienberatung (Letzter Zugriff 10.02.2022).
+3.6.2. Durchführung einer mündlichen
+Prüfung
+Die mündliche Prüfung findet nach Abschluss der Lehrveran-
+staltung statt und bezieht sich auf die vermittelten Lerninhalte.
+Bewertet wird der Prüfling von dem/der die Lehrveranstal-
+tung betreuenden Dozent:in. In der Regel ist zudem ein/eine
+‚Beisitzer:in‘ anwesend, der/die das Prüfungsgespräch protokol-
+liert. Ob es sich um eine Einzel- oder Gruppenprüfung handelt
+und welchen Umfang die mündliche Prüfung hat (zumeist zwi-
+schen 15-45 Minuten), ist abhängig von dem/der Dozent:in.
+3.6.3. Durchführung einer Klausur
+Auch die Klausur findet nach Abschluss der Lehrveranstal-
+tung statt und setzt sich ebenfalls mit den vermittelten Lernin-
+halten auseinander. Ob bei einer bestimmten Veranstaltung die
+Möglichkeit besteht, eine Klausur abzulegen, kann den Angaben
+im digitalen Veranstaltungsverzeichnis entnommen werden. Im
+Fall einer Klausur ist der zeitliche Rahmen abhängig von den
+Vorgaben des/der Dozent:in und der Veranstaltungsart, sodass
+es dementsprechend zu Variationen kommen kann (zwischen
+90 und 240 Minuten).
+
+65
+Tipp:
+Da eine Klausur eine schriftliche Abfrage von Lerninhalten
+ist, müssen zum Klausurtermin unbedingt eigene Schreib-
+utensilien (Stift, Ersatzstift, Papier, usw.) mitgebracht
+werden.
+3.7. Hausarbeit
+Bei einer Hausarbeit handelt es sich um eine Prüfungsleistung,
+die im Anschluss an ein Seminar verfasst wird, und gewöhnlich
+auf einem zuvor gehaltenen Referat aufbaut. Abweichende The-
+men sind gelegentlich nach Absprache mit den entsprechenden
+Dozent:innen möglich. Ziel der Arbeit ist es, eine zentrale These
+oder Fragestellung zum jeweiligen Themenfeld auf Grundlage
+möglichst aktueller Literatur zu bearbeiten. Eine Ausnahme bil-
+den Arbeiten, die sich mit der Aufarbeitung oder dem Vergleich
+älterer Texte beschäftigen. Idealerweise sollen die Rechercheer-
+gebnisse sachlich und strukturiert dargestellt, kritisch interpre-
+tiert und in einem argumentativen Strang verarbeitet werden.49
+3.7.1. Formatierung
+Der Umfang einer Hausarbeit beträgt für gewöhnlich nicht
+weniger als zehn und nicht mehr als 15 Textseiten (à 2000
+Zeichen) in der Form eines Fließtextes (20 Seiten im Master-
+studium).50 Dieser wird außerdem noch durch ein Deckblatt, ein
+Inhaltsverzeichnis und mögliche Anhänge ergänzt. Zusätzlich
+müssen der Leistungsnachweis BA/MA Kunstwissenschaft
+und die Eidesstattliche Erklärung gesondert beigefügt werden
+(s. 3.1. Allgemeine Formalia, S. 48).
+Für manche Module bestehen allerdings auch abweichende
+Anforderungen – die genauen Angaben sind den Modulerläute-
+rungen der jeweiligen Veranstaltung zu entnehmen.
+In ‚analoger‘ Form wird eine Hausarbeit für gewöhnlich
+in einer Klemmmappe auf einseitig bedrucktem Papier im
+DIN-A4-Format abgegeben.51
+Eine ‚digitale‘ Abgabe der Hausarbeit als PDF erfolgt hin-
+gegen via E-Mail. Die Art der Abgabe sollte direkt mit den je-
+weiligen Dozent:innen besprochen werden.
+Wie bei allen schriftlichen Leistungen muss auch bei einer
+Hausarbeit auf eine einheitliche Formatierung geachtet wer-
+50 Vgl. Kunsthochschule
+Kassel:
+Fachprüfungs-
+ordnung für den Bachelor-
+studiengang, 2014. S.
+233f.
+51 Vgl. o. N.
+Grundsätze
+zur äußeren Gestaltung
+der Hausarbeit, 2022,
+in: Wissenschaftliches
+Arbeiten, 2022, abrufbar
+unter: https://www.wis-
+senschaftliches-arbeiten.
+org/hausarbeit/layout/
+grundsaetze.html (Letzter
+Zugriff 25.01.2022).
+49 Vgl. Arbeitsgruppe
+‚Wissenschaftliches
+Arbeiten’:
+Leitfaden, 2015,
+S.13-19.
+
+66
+den (s. 3.1. Allgemeine Formalia, S. 48), da auch die Qualität
+der äußeren Darstellungsform in die Bewertung durch den/die
+Dozent:in einfließt.
+3.7.2. Aufbau
+Die Hausarbeit lässt sich in die drei klassischen Grundbausteine
+gliedern – Einleitung, Hauptteil und Schluss. Dabei hat jeder
+dieser Abschnitte eine spezifische Funktion im gesamten Text-
+zusammenhang.
+Auch zeichnen sich Einleitung, Hauptteil und Schluss durch
+einen unterschiedlichen Umfang aus: Während die Einleitung
+und der Schluss jeweils maximal 10% der Gesamtlänge (d.h.
+1-2 Seiten) ausmachen dürfen, liegt der Schwerpunkt auf dem
+Hauptteil, der 80% des gesamten Textumfangs einnimmt (d.h.
+8-13 Seiten) Diese Angaben sind als Anhaltspunkte zur Orien-
+tierung zu verstehen und können abhängig vom individuellen
+Thema und durch vorab festgelegte Bestimmungen der/des Do-
+zierenden variieren.
+a Einleitung
+Eine Einleitung hat mehrere Funktionen: Zum einen wird ein
+erster Kontakt zum/r Leser:in aufgenommen. Das heißt, dass
+dieser Textabschnitt das Leseinteresse wecken sollte. Zum
+anderen muss in der Einleitung das behandelte Thema klar
+benannt werden. Außerdem muss auch die These (alterna-
+tiv: Hypothese oder Fragestellung) vorgestellt werden, die
+im Laufe der folgenden Ausarbeitung entfaltet (oder beant-
+wortet) wird. Darüber hinaus ist es anzuraten, das eigene
+Vorgehen (s. 2.5. (Be-)Schreiben, S. 13) vorzustellen. Damit
+ist nicht eine Nacherzählung des Inhaltsverzeichnisses ge-
+meint, sondern dass vorgestellt und somit nachvollziehbar
+wird, in welchen Schritten die vorliegende Hausarbeit die an-
+gegebene These behandelt. Dementsprechend wird in einer
+Einleitung nicht nur das Interesse der Leser:innen geweckt,
+sondern auch ein strukturierter Ausblick auf die folgende
+Arbeit geliefert, sodass der/die Leserin erfährt, was er/sie in
+der folgenden Arbeit zu erwarten hat.
+Für eine möglichst transparente Hausarbeit kann es von
+Vorteil sein, die Einleitung inhaltlich durch entsprechen-
+de Unterpunkte wie z. B. ‚Fragestellung/These/Hypothese‘
+(s. 2.2. Fragestellung, These und Hypothese, S. 6), ‚Methode‘
+(s. 2.5. (Be-)Schreiben, S. 13) und ‚Verwendete Literatur/For-
+schungsstand‘ zu untergliedern. Informationen über die zu-
+
+67
+grundeliegende Literatur, den gegenwärtigen Forschungs-
+stand und die zeitgenössische Relevanz des bearbeiteten
+Themas spiegeln den reflektierten wissenschaftlichen Um-
+gang des/der Autor:in mit seiner/ihrer eigenen Arbeit wider.
+Folgende ‚Anfangssätze‘ können den Einstieg in die Einlei-
+tung erleichtern:
+🅐 „In der Hausarbeit wird das Thema … behandelt“
+🅐 „In der vorliegenden Hausarbeit wird das Ziel verfolgt, …“
+🅐 „Die Hausarbeit ist in … Themenabschnitte gegliedert. Im
+ersten Teil dieser Arbeit wird sich … gewidmet.“
+🅐 „Das Thema …, das in der Hausarbeit behandelt werden
+soll, ist von Relevanz, weil…“
+Tipp:
+In einigen Fällen kann es geschickter sein, die Ein-
+leitung erst nach Fertigstellung des Hauptteils zu verfassen.
+Andere empfinden es wiederum als nützlich, zu Anfang
+einen Entwurf der Einleitung zu verfassen, der wichtigen Halt
+für den Schreibprozess bieten und die fortlaufende Rückver-
+sicherung nach dem Ziel der Arbeit erleichtern kann.
+b Hauptteil
+Im Hauptteil soll das Vorgehen, das in der Einleitung ange-
+kündigt wurde, sorgsam und strukturiert ausgeführt werden.
+Das heißt, dass die betreffende These (oder Leitfrage), die
+ein entsprechendes spezifisches Themengebiet behan-
+delt, in den angekündigten Schritten bearbeitet werden
+soll. Hierbei gilt es, im Besonderen auf einen kohärenten
+Zusammenhang der einzelnen Schritte zu achten (Stich-
+wort: ‚Roter Faden‘). Außerdem muss jedes Argument mit-
+tels passender Belege aus der Primär- oder Sekundärlite-
+ratur belegt werden. Diese müssen entweder korrekt zitiert
+oder paraphrasiert und mit einer Fußnote mit der jeweiligen
+Quelle verknüpft werden (s. 2.6. Zitieren, S. 22). Darüber hi-
+naus sollte der Hauptteil in aufeinander aufbauende Sinn-
+abschnitte untergliedert werden, die ggf. mit Kapitelüber-
+schriften versehen sind.
+Es ist außerdem gefordert, dass der/die Verfasser:in
+sowohl einen kritisch-reflektierten Umgang mit der ge-
+nutzten Literatur zeigt als auch ein strukturiertes Vorge-
+hen bei der Bearbeitung der These (oder Frage) verfolgt.
+
+68
+Tipp:
+Es kann hilfreich sein, zu Beginn eines neuen Kapitels noch
+einmal deutlich zu machen, was zuvor behandelt wurde
+und inwieweit das mit dem nun folgenden Aspekt zusam-
+menhängt. Gleiches kann am Ende eines Kapitels durch-
+geführt werden: Was wurde bisher deutlich und wie geht es
+im Folgenden weiter?
+Auch kann an solchen Stellen die Beziehung zur über-
+geordneten These (oder Fragestellung) nochmals ver-
+deutlicht werden.
+c Schluss
+Auch der Schluss hat mehrere Funktionen: Zum einen wird
+hier die Argumentation des vorausgegangenen Hauptteils
+in den wesentlichen Punkten kurz und präzise zusam-
+mengefasst. Zum anderen soll das gewonnene Ergebnis
+nochmals dargestellt und damit die übergeordnete These
+oder Fragestellung beantwortet werden. Zuletzt dient der
+Schluss dazu, die besagte Leitfrage (oder -these) zu kontext-
+ualisieren und weiterführende Fragen anzugeben, die ggf.
+auf bestehende Forschungslücken aufmerksam machen
+können. In diesem Abschnitt der Hausarbeit sollen dement-
+sprechend keine neue Literatur, keine neuen Beispiele und
+keine neuen Argumente eingeführt werden.52
+Der Schluss ist außerdem als Antwort auf die Einleitung
+zu verstehen, die auf Basis des Hauptteils gegeben wird.
+Dementsprechend muss auf einen Zusammenhang zwi-
+schen Schluss und Einleitung geachtet werden.
+Folgende ‚Schlusssätze‘ können bei der Formulierung hilf-
+reich sein:
+🅐 „Mit dieser Hausarbeit sollte aufgezeigt werden, dass …“
+🅐 „Zusammenfassend lässt sich anführen, dass …“
+🅐 „Somit ist abschließend festzuhalten, dass …“
+🅐 „Im Gesamten soll deutlich geworden sein, dass …“
+3.7.3. Anhang
+In einer Hausarbeit folgen auf den abgeschlossenen Textteil das
+Abbildungsverzeichnis sowie dessen Nachweise und das Li-
+teraturverzeichnis (s. 2. Wissenschaftliches Arbeiten, S. 4). De-
+ren Seitenzahlen werden nicht nummeriert (da sie keine Kapitel
+52 Vgl. Esselborn-Krum-
+biegel, Helga:
+Die erste
+Hausarbeit. FAQ, 2021,
+S. 160.
+
+69
+der Arbeit darstellen) und gelten als Anhang. Um diese Teile
+dennoch zu strukturieren, können ‚Buchstaben‘ oder ‚Römische
+Ziffern‘ verwendet werden.
+Zudem folgen alle verwendeten und ggf. nicht leicht zu-
+gänglichen Quellen, die zur Bewertung der Arbeit abrufbar sein
+müssen. Dazu gehören beispielsweise (transkribierte) Inter-
+views, Brief- oder E-Mail-Verkehr, der mit Expert:innen geführt
+wurde, und andere Dokumente, die nur dem/der Autor:in vor-
+liegen. Eine Ausnahme bildet das – insofern vorhandene – Ab-
+kürzungsverzeichnis (s. 3.7.4. Abkürzungen, S. 69).
+Weitere Dokumente, die der Arbeit beigefügt werden müs-
+sen, aber nicht in die Bindung aufgenommen werden dürfen, ist
+ein Leistungsnachweis Kunstwissenschaft BA/MA und die
+Eidesstattliche Erklärung. (s. 3.1. Allgemeine Formalia, S. 48).
+Info:
+Ein Vordruck der Eidesstattlichen Erklärung (Ehren-
+wörtliche Erklärung) kann auf der Homepage der Kunst-
+hochschule Kassel unter Studium → Downloads → Kunst-
+wissenschaft abgerufen werden.
+https://kunsthochschulekassel.de/fileadmin/presse/
+DOWNLOADS/Kunstwissenschaft/Ehrenwo__rtliche_Er-
+kla__rung.pdf (Letzter Zugriff 04.02.2022)
+3.7.4. Abkürzungen
+Um häufig vorkommende Fachbegriffe, Literaturtitel oder Phra-
+sen nicht vollständig ausschreiben zu müssen, kann ein Abkür-
+zungsverzeichnis in den Anhang aufgenommen oder dem
+Textteil der schriftlichen Arbeit vorangestellt werden. Jeder
+Begriff, der im Text in gekürzter Form verwendet wird, muss bei
+seiner ersten Erwähnung ausgeschrieben und mit dem in der
+Folge verwendeten Kürzel in Klammern versehen werden.
+In der folgenden Tabelle werden alle geläufigen Abkürzun-
+gen aufgelistet, die ohne Erklärung verwendet werden dürfen:
+
+70
+Info:53
+Abb. Abbildung
+Anm. d.
+Verf.
+Anmerkung der Verfasserin/des Verfassers; kann
+in eckigen Klammern in ein Zitat eingeschoben
+werden
+Aufl. Auflage
+Bd./Bde. Band/Bände
+bspw. beispielsweise
+d. h. das heißt
+ders./
+dies.
+derselbe/dieselbe; verweist auf die Verwendung
+derselben Autor:in wie in der unmittelbar vorange-
+gangenen Fußnote
+ebd. ebenda; verweist auf die Verwendung derselben
+Literaturangabe wie in der unmittelbar vorange-
+gangenen Fußnote
+et. al. (lat. et alia = und andere) Kürzel für Literaturan-
+gaben mit mehr als drei Autor:innen/Hrsg., wird
+nach den ersten drei ausgeschriebenen Namen
+angehängt
+f. folgende Seite; zeigt hinter einer Seitenzahl an,
+dass auch auf die unmittelbar folgende Seite ver-
+wiesen wird
+ff. folgende Seiten; zeigt hinter einer Seitenzahl an,
+dass auf mehrere der unmittelbar folgenden
+Seiten verwiesen wird. Präziser ist jedoch eine
+konkrete Seitenangabe
+ggf. gegebenenfalls
+Hrsg./
+Hg.
+Herausgeber:in (Plural wird manchmal als Hrsgg./
+Hgg. angegeben)
+Nr. Nummer
+o. J. ohne Jahr; üblich für Literatur-/Bilddatenangabe
+o. O. ohne Ort; üblich für Literatur-/Bilddatenangabe
+o. V. ohne Verlag; üblich für Literaturangabe
+OA Originalausgabe
+53 Vgl. Arbeitsgruppe ‚Wis-
+senschaftliches Arbeiten’:
+Leitfaden, 2015, S.19.
+
+71
+op. cit. (lat. ‚opus citatum’ bzw. ‚opere citato’ = im ange-
+führten Werk) hat ähnliche Bedeutung wie ebd.
+und ist üblich in der Altertumsforschung
+s. siehe; Abkürzung für einen Verweis in der Fußnote
+S. Seite
+s. v. (lat. ‚sub verbo’ oder ‚sub voce’ = unter dem Wort)
+Kürzel für Literaturangaben, die sich auf einen be-
+stimmten Eintrag in einem Lexikonartikel beziehen
+sic/sic! (lat. für ‚so’) Kennzeichnet im Zitat, dass ein in-
+haltlicher/grammatikalischer Fehler originalgetreu
+übernommen wurde (um deutlich zu machen, dass
+es kein eigener Fehler ist)
+Sp. Spalte; wird z. B. bei Verweisen auf Lexikonartikel
+verwendet
+u. a. unter anderem
+vgl. vergleiche; Abkürzung verweist auf weitere Anga-
+ben in der Fußnote
+z. B. zum Beispiel
+4. Abschlussarbeiten –
+Bachelor und Master
+Der Bachelor-Abschluss gilt in Europa als der niedrigste aka-
+demische Grad. Ein Master dagegen wird als zweiter akademi-
+scher Abschluss verstanden und zeichnet sich durch ein deut-
+lich höheres Niveau aus.
+Beide Abschlussarbeiten werden mit Beaufsichtigung und
+Hilfestellung von Betreuer:innen angefertigt. Die Auswahl der
+betreuenden Lehrperson und die Absprache mit dieser obliegt
+hierbei allerdings vollständig der Verantwortung der Studie-
+renden. Es ist daher ratsam, sich frühzeitig über die Fach- und
+Forschungsgebiete der Dozent:innen zu informieren. Hierbei
+können die eigenen Interessensschwerpunkte mit der jeweiligen
+Lehrperson abgeglichen werden.
+
+72
+4.1. Bachelorarbeit
+Die Bachelorarbeit stellt eine 30-seitige schriftliche Ausar-
+beitung dar, für die eine Bearbeitungszeit von etwa sechs Wo-
+chen angesetzt ist. Ziel dieser Abschlussarbeit ist es zu zeigen,
+dass das wissenschaftliche Arbeiten beherrscht wird und ein
+ausgewähltes Thema anhand von Fachliteratur eigenständig be-
+arbeiten werden kann. Wie bei einer Hausarbeit ist die differen-
+zierte und strukturierte Bearbeitung einer eigenen These oder
+Fragestellung von großer Wichtigkeit (s. 3.7. Hausarbeit, S. 65).
+Wenn die schriftliche Arbeit bestanden wurde, folgt ein 30-mi-
+nütiges Kolloquium, in dem die Inhalte der Bachelorarbeit im
+Beisein der Prüfer:innen zusammengefasst und diskutiert wer-
+den (s. 4.5. Bachelor- und Masterkolloquium, S. 75).
+4.2. Masterarbeit
+Eine Masterarbeit ist eine 60-seitige schriftliche Ausarbei-
+tung, deren Bearbeitungszeit bei etwa 16 Wochen liegen sollte.
+Auch das anschließende Kolloquium hat einen größeren Um-
+fang als das des Bachelors – nämlich 50-60 Minuten (s. 4.5.
+Bachelor- und Masterkolloquium, S. 75).
+Der inhaltliche Anspruch geht ebenfalls über den einer
+Bachelorarbeit hinaus. Hier wird eine eigenständige Weiter-
+entwicklung gegebener Inhalte und die Generierung neuer Er-
+kenntnisse verlangt.
+Info:
+Die Anmeldung der Abschlussarbeit ist zweimal im Se-
+mester möglich. Die genauen Zeiträume sind unter den
+Downloads für das Fach Kunstwissenschaft zu finden.
+Website der Kunsthochschule Kassel → Studium →
+Downloads → Kunstwissenschaft. Abrufbar unter:
+https://kunsthochschulekassel.de/studium/downloads/
+kunstwissenschaft.html, (Letzter Zugriff: 3.02.2022).
+Tipp:
+Die Anmelde- und Abgabefristen müssen unbedingt
+eingehalten werden!
+
+73
+4.3. Themenfindung bei
+Abschlussarbeiten
+Im Hinblick auf die Themenfindung (s. 2.1. Themenfindung, S. 5)
+eignet sich eine Orientierung am eigenen Interesse, das sich z. B.
+im Kontext einer Lehrveranstaltung oder in der Auseinander-
+setzung mit Originalen ergeben hat. Vor allem bei Abschluss-
+arbeiten empfiehlt es sich, den Zugang zu einer möglichen
+Forschungsfrage über die Sekundärliteratur (s. 2.3.1. Litera-
+turrecherche, S. 7) zu ermitteln, wie etwa durch Hinweise der
+Autor:innen auf eventuelle Forschungslücken oder im Dialog
+mit Betreuer:innen. Auch die medienübergreifende Recher-
+che (s. 2.7. Umgang mit neuen Medien, S. 39) kann dabei helfen,
+auf aktuelle Debatten aufmerksam zu werden und so das eigene
+Forschungsinteresse zu konkretisieren.
+Insgesamt gestaltet sich bei einer Abschlussarbeit die The-
+menfindung ein wenig freier und selbstständiger als bei schrift-
+lichen Arbeiten im Seminar- und Vorlesungskontext. Da bei der
+Entwicklung einer Forschungsthese oder -frage tendenziell zu
+einer zu weit gefassten Formulierung geneigt wird, ist es sinn-
+voll, beispielsweise die Grenzen des Fachs, sowie die zeitlichen
+Beschränkungen der Epochen zu beachten. Der Dialog mit
+dem/der Betreuer:in hilft dabei, gemeinsam das Themengebiet
+abzustecken und die eigene These (oder Frage) weiter zu präzi-
+sieren. Eine klare These (oder Forschungsfrage) ist für das Ge-
+lingen der Abschlussarbeit maßgeblich.
+Tipp:
+Es kann hilfreich sein, eine Mind-Map für Beobachtungen
+und erste Eindrücke zu erstellen. Auch ist es möglich, die
+Lektüre nach spezifischen Fragen auszurichten: Was macht
+stutzig? Was weckt Neugier? Wo sind mögliche Leer-
+stellen bzw. offene Fragen?
+4.4. Ratschläge zum Schreibprozess
+Bevor man mit dem Schreibprozess beginnt, sollte zunächst ein
+Antrag auf Zulassung zur Bachelor- bzw. Masterarbeit ein-
+gereicht werden. Die hierbei geltenden Voraussetzungen sind
+der jeweils aktuellen Prüfungsordnung zu entnehmen. Schon in
+der Planungsphase der Abschlussarbeit ist es von Vorteil, den
+
+74
+Umfang der Arbeitsphase großzügig einzuschätzen, um Zeit-
+druck zu vermeiden. Daher empfiehlt es sich, zu Beginn einen
+Übersichtsplan zu erstellen und ausreichend Zeit für Korrektur
+und Formatierung der Arbeit einzuplanen.
+Hinsichtlich der Literaturbearbeitung ist es anzuraten, be-
+reits während des Lesens Notizen zu erstellen, Fragen zu no-
+tieren und wesentliche Argumente festzuhalten. Die unter-
+suchten Quellen müssen dabei stets auf ihre Verlässlichkeit und
+ihr Verhältnis zum aktuellen Forschungsstand geprüft werden
+(s. 2.3.1. Literaturrecherche, S. 7).
+Während des Schreibprozesses ist es sinnvoll, die Fort-
+schritte jedes einzelnen Arbeitstages auf zwei voneinander un-
+abhängigen Datenträgern zu speichern, um bei möglichen tech-
+nischen Ausfällen keine Verluste verzeichnen zu müssen.
+Häufig erweist sich außerdem die Formulierung der einlei-
+tenden ‚Anfangssätze‘ als ein großes Hindernis. Hier können Zi-
+tate oder Beispiele einen möglichen Anfangspunkt bieten, von
+dem aus die weitere Arbeit entwickelt werden kann. Zudem hel-
+fen Schreibtechniken und entsprechende Handbücher bei an-
+fänglichen Schreibblockaden. Sollten sich Zweifel oder Phasen
+häufen, in denen sich das Vorankommen als schwierig erweist,
+sollte so bald wie möglich das Gespräch mit Freund:innen, Kom-
+militon:innen oder dem/der Dozent:in gesucht werden, um wie-
+der Klarheit über das Ziel zu gewinnen und mögliche Hindernisse
+schnell aus dem Weg zu räumen. Außerdem muss das Abbil-
+dungsmaterial rechtzeitig zusammengestellt werden, wobei da-
+rauf geachtet werden muss, ausschließlich qualitative Dar-
+stellungen zu verwenden (s. 2.3.2. Recherche von Bildern, S. 9).
+Vor Abgabe der Abschlussarbeit sollte eine letzte sorgfälti-
+ge Revision durchgeführt werden: Zum einen sollte kontrolliert
+werden, ob die eigene Arbeit auch mit den formalen Anforde-
+rungen der aktuell gültigen Prüfungsordnung übereinstimmt.
+Zum anderen ist es sinnvoll, die Abschlussarbeit mehrfach aus
+einer möglichst objektiven Perspektive kritisch zu hinterfragen.
+Auch das ‚Vier-Augen-Prinzip‘ – also das Korrekturlesen durch
+eine andere Person – kann auf manche Fehler aufmerksam ma-
+chen. Zuletzt ist sowohl auf eine angemessene Formatierung
+zu achten als auch die Korrektur der letzten angefallenen Kri-
+tikpunkte umzusetzen.
+Zuletzt muss sowohl die Bachelor- als auch Masterarbeit in
+drei gebundenen Exemplaren beim Prüfungsausschuss vorge-
+legt werden.
+
+75
+4.5. Bachelor- und Masterkolloquium
+Der Begriff ‚Kolloquium‘ beschreibt eine wissenschaftliche,
+mündliche Präsentation und Verteidigung der Abschluss-
+arbeit in einem vorab definierten zeitlichen Rahmen. Eine Ein-
+ladung per Mail sowie per Brief gibt Auskunft über den Termin
+des Gesprächs.
+Im Fachbereich Kunstwissenschaft hat das Kolloquium des
+Bachelorstudiengangs einen Umfang von ca. 30 Minuten.
+Dabei sind 10 Minuten für den Vortrag und 20 Minuten für
+die anschließende Diskussion eingeplant. Ein Masterkollo-
+quium nimmt hingegen eine Dauer von ca. 50-60 Minuten in
+Anspruch. In diesem Fall soll der Vortrag etwa 15-20 Minuten
+dauern und die verbleibende Zeit wird zur Diskussion ge-
+nutzt, auch wenn hier die Vorgaben mehr als ungefähre Richt-
+werte zu verstehen sind. Das Kolloquium ist dazu da, die Ar-
+beit ergänzend zu erläutern, zentrale Thesen zu diskutieren und
+mögliche Defizite und Unklarheiten der Argumentation auszu-
+füllen, die ggf. erst nach Abgabe der schriftlichen Ausarbeitung
+erkannt worden sind. Dabei sollte sich zudem über den gegen-
+wärtigen Forschungsstand des Themas erkundigt werden. Da-
+rüber hinaus ist eine zusätzliche Vorbereitung von Informatio-
+nen zur Peripherie der Thematik hilfreich und empfehlenswert.
+Bei der Organisation des Kolloquiums ist es sinnvoll, sich
+auf mögliche Fragen einzustellen. Die Rahmenbedingungen und
+technischen Voraussetzungen sind frühzeitig abzuklären. Auch
+muss der Präsentationsraum vorbereitet werden (s. 3.2.3. Vor-
+trag, S. 53). Zeitvorgaben sollten unbedingt eingehalten werden.
+Die Vor- und Nachbereitung erfolgt eigenverantwortlich.
+
+76
+Literaturempfehlungen
+2. Wissenschaftliche Arbeiten
+Fischer, Simone:
+Erfolgreiches wissenschaftliches Schreiben,
+Stuttgart 2015.
+Niederhauser, Jürg:
+Die schriftliche Arbeit kompakt. Von der
+Ideenfindung bis zur fertigen Arbeit, 2. aktual. und überarb.
+Aufl., Berlin 2015 (Duden-Ratgeber).
+Voss, Rödiger:
+Wissenschaftliches Arbeiten … leicht verständ-
+lich, 3. Aufl., Konstanz 2014.
+2.3 Recherche
+Niedermair, Klaus:
+Recherchieren und Dokumentieren. Der
+richtige Umgang mit Literatur im Studium, Konstanz 2010.
+2.4. Lesen
+Lange, Ulrike:
+Fachtexte lesen-verstehen-wiedergeben,
+2. überarb. Aufl., Stuttgart 2018.
+2.5. (Be-)Schreiben
+Wiegand, Friederike:
+Die Kunst des Sehens. Ein Leitfaden zur
+Bildbetrachtung, Münster 2012.
+Baumann, Antje; Meinunger, André (Hrsg.):
+Die Teufelin steckt
+im Detail. Zur Debatte um Gender und Sprache, Berlin 2017.
+2.6. Zitieren
+Frank, Andrea u.a.:
+Schlüsselkompetenzen. Schreiben im
+Studium und Beruf, 2. aktual. und erw. Aufl., Stuttgart, Weimar
+2013.
+Rost, Friedrich; Stary, Joachim:
+Schriftliche Arbeiten in Form
+bringen. Zitieren, belegen, Literaturverzeichnis anlegen, in:
+Franck, Norbert; Stary, Joachim (Hrsg.):
+Die Technik wissen-
+schaftlichen Arbeitens. Eine praktische Anleitung, 17. überarb.
+Aufl., Paderborn 2013, S. 173–190.
+2.8. Verzeichnisse
+LOTSE – Kompass zum wissenschaftlichen Zitieren ULB
+Münster:
+Zitieren elektronischer Quellen, abrufbar unter:
+https://www.ulb.uni-muenster.de/lotse/arbeiten_schreiben/zi-
+tieren/Zitieren_eQuellen.html (Letzter Zugriff: 17.02.2022).
+
+77
+2.9. Neue Medien
+Theel, Mandy; Bachmann, Hannah:
+Regeln und Beispiele der
+richtigen Quellenangabe, in: Scribbr, 18.01.2018, überarbeitet
+18.06.2021, abrufbar unter: https://www.scribbr.de/richtig-zi-
+tieren/quellenangabe/ (Letzter Zugriff: 14.02.2022).
+3. Studien- und Prüfungsleistungen
+Bensberg, Gabriele:
+Survivalguide Schreiben. Ein Schreibcoa-
+ching fürs Studium. Bachelor-, Master- und andere Abschluss-
+arbeiten. Vom Schreibmuffel zum Schreibfan!, Berlin, Heidel-
+berg 2013.
+Echterhoff, Gerald; Neumann, Birgit:
+Projekt- und Zeitmanage-
+ment. Strategien für ein erfolgreiches Studium, Stuttgart
+2009.
+Rost, Friedrich:
+Lern- und Arbeitstechniken für das Studium,
+8. vollständig überarb. und aktual. Aufl., Berlin 2018.
+3.3. Protokoll
+Schröder, Topsy:
+Protokollarten. Ein Überblick für Ihre
+Meetings, in: meetinn, o. D., abrufbar unter:
+https://www.meetinn.de/knowledgebase/protokollarten/
+(Letzter Zugriff: 26.01.2022).
+3.4. Portfolio
+Rost, Friedrich:
+Lern- und Arbeitstechniken für das Studium,
+8. vollständig überarb. und aktual. Aufl., Berlin 2018.
+Schindler, Kirsten:
+Klausur, Protokoll, Essay. Kleine Texte
+optimal verfassen, Paderborn 2011.
+3.5. Schriftliche Berichte
+Fachgruppe Geschichte der Universität Kassel:
+Leitfaden für
+den Praktikumsbericht. Für Praktika im Fach Geschichte am
+FB 05 der Universität Kassel, 09.05.2019, abrufbar unter:
+https://www.uni-kassel.de/fb05/index.php?eID=dumpFi-
+le&t=f&f=1616&token=40f58ec3e2ca0fbfb66cd83193fbe-
+af8f1ccf6f7 (Letzter Zugriff: 14.02.2022).
+
+78
+Studiengang Kunstwissenschaft der Kunsthochschule Kassel:
+Anmeldung und Leitfaden für Berichte zu Praktikum,
+Werkstattprojekt, Tutorium für den Bachelor-Studiengang
+Kunstwissenschaft, 21.05.2019, abrufbar unter:
+https://kunsthochschulekassel.de/fileadmin/presse/DOWN-
+LOADS/Kunstwissenschaft/Anmeldung_und_Leitfaden_Be-
+richte_fuer_Praktikum_Werkstattprojekt_Tutorium_BA_
+Mai19.pdf (Letzter Zugriff: 14.02.2022).
+3.7. Hausarbeit
+Esselborn-Krumbiegel, Helga:
+Die erste Hausarbeit - FAQ,
+2. aktual. Aufl., Stuttgart 2021.
+Rost, Friedrich:
+Lern- und Arbeitstechniken für das Studium,
+8. vollständig überarb. und aktual. Aufl., Berlin 2018.
+Winter, Wolfgang:
+Wissenschaftliche Arbeiten schreiben.
+Hausarbeiten, Seminar- und Projektarbeiten, Bachelor- und
+Masterarbeiten, Dissertationen, München 2010.
+4. Abschlussarbeiten – Bachelor und Master
+Krajewski, Markus:
+Lesen, Schreiben, Denken. Zur wissen-
+schaftlichen Abschlussarbeit in 7 Schritten, Köln 2013.
+Thomas-Johaentges, Ursula:
+Praxishandbuch Seminar-,
+Examens- und Doktorarbeit. Sprachliche, zeitliche und emotio-
+nale Blockaden des wissenschaftlichen Schreibens erfolgreich
+überwinden, Norderstedt 2008.
+
+79
+Literaturverzeichnis
+Sekundärquellen
+Bohl, Thorsten:
+Wissenschaftliches Arbeiten im Studium der
+Pädagogik. Arbeitsprozesse, Referate, Hausarbeiten, mündliche
+Prüfungen und mehr, 3. Aufl., Weinheim und Basel 2008.
+Esselborn-Krumbiegel, Helga:
+Die erste Hausarbeit - FAQ,
+2. aktual. Aufl., Stuttgart 2021.
+Fischer, Simone:
+Erfolgreiches wissenschaftliches Schreiben,
+Stuttgart 2015.
+Franck, Norbert; Stary, Joachim (Hrsg.):
+Die Technik wissen-
+schaftlichen Arbeitens. Eine praktische Anleitung,
+17. überarb. Aufl., Paderborn 2013.
+Funk, Joachim; Wink, Michael (Hrsg.):
+Perspektiven der
+Mobilität. Heidelberger Jahrbücher Online, Gesellschaft der
+Freunde Universität Heidelberg e.V., Bd. 3, Heidelberg 2018.
+DOI: https://doi.org/10.17885/heiup.hdjbo.2018.0
+Karasch, Arnela:
+Erfolgreich recherchieren – Kunstgeschichte,
+1. Aufl., Berlin 2012.
+Niederhauser, Jürg:
+Die schriftliche Arbeit kompakt. Von der
+Ideenfindung bis zur fertigen Arbeit, 2. aktual. und überarb.
+Aufl., Berlin 2015 (Duden-Ratgeber).
+Raphael, Max:
+Bild-Beschreibung. Natur, Raum und Geschichte
+in der Kunst, Frankfurt a. M. / New York 1987.
+Rettig, Heike:
+Wissenschaftliche Arbeiten schreiben, Stuttgart
+2017.
+Rosenberg, Jay F.:
+Philosophieren. Ein Handbuch für Anfänger,
+Frankfurt a. M. 1986.
+Rost, Friedrich; Stary, Joachim:
+Schriftliche Arbeiten in Form
+bringen. Zitieren, belegen, Literaturverzeichnis anlegen, in:
+Franck, Norbert; Stary, Joachim (Hrsg.):
+Die Technik wissen-
+schaftlichen Arbeitens. Eine praktische Anleitung, 17. überarb.
+Aufl., Paderborn 2013.
+
+80
+Rost, Friedrich:
+Lern- und Arbeitstechniken für das Studium,
+8., vollständig überarb. und aktual. Aufl., Berlin 2018.
+Sandberg, Berit:
+Wissenschaftlich Arbeiten von Abbildung bis
+Zitat. Lehr- und Übungsbuch für Bachelor, Master und Promo-
+tion, Oldenburg/München 2012.
+Schönert, Jörg; Friedrich Vollhardt (Hrsg.):
+Geschichte der
+Hermeneutik und die Methodik der textinterpretierenden
+Disziplinen, Berlin / New York 2005 (Historia Hermeneutica,
+Series Studia; Bd. 1).
+Schulz, Dieter:
+Wandern und Methode Thoreaus Essay
+‚Walking‘ (1862) im Lichte Gadamers, in: Funk, Joachim; Wink,
+Michael (Hrsg.):
+Perspektiven der Mobilität. Heidelberger
+Jahrbücher Online, Gesellschaft der Freunde Universität
+Heidelberg e.V., Bd. 3, Heidelberg 2018, S.53-71. DOI: https://doi.
+org/10.17885/heiup.hdjbo.2018.0.23819
+Schindler, Kirsten:
+Klausur, Protokoll, Essay. Kleine Texte
+optimal verfassen, Paderborn 2011.
+Vollhardt, Friedrich:
+Einleitung, in: Schönert, Jörg; Friedrich
+Vollhardt (Hrsg.):
+Geschichte der Hermeneutik und die Me-
+thodik der textinterpretierenden Disziplinen, Berlin/ New York
+2005 (Historia Hermeneutica, Series Studia; Bd. 1), S. 9–14.
+Internetquellen
+Albert-Ludwigs-Universität Freiburg:
+Leitfaden zur Anfertigung
+von wissenschaftlichen Hausarbeiten, B.A.- und Master-
+Arbeiten am Kunstgeschichtlichen Institut Freiburg, abrufbar
+unter: https://www.kunstgeschichte.uni-freiburg.de/studien-
+informationen/ba/ba-hf/leitfaeden-vorlagen-richtlinien/leitfa-
+den_info (Letzter Zugriff: 24.02.2022).
+Arbeitsgruppe ‚Wissenschaftliches Arbeiten’:
+Leitfaden. Emp-
+fehlungen für das wissenschaftliche Arbeiten, Institut für
+Kunst- und Bildgeschichte der Humboldt-Universität, Version
+2.0, Berlin, 2015, abrufbar unter: http://www.kunstgeschichte.
+hu-berlin.de/wp-content/uploads/2015/12/HU-Leitfaden_2.0_
+Web.pdf (Letzter Zugriff: 24.02.2022).
+
+81
+Corrieri, Luca:
+Ebenda (ebd.) zitieren und Bedeutung, in:
+Scribbr, 25.07.19, aktual. 26.08.20, abrufbar unter:
+https://www.scribbr.de/richtig-zitieren/ebenda/ (Letzter
+Zugriff: 18.02.2022).
+Fachgruppe Geschichte der Universität Kassel:
+Leitfaden für
+den Praktikumsbericht. Für Praktika im Fach Geschichte am
+FB 05 der Universität Kassel, 09.05.2019, abrufbar unter:
+https://www.uni-kassel.de/fb05/index.php?eID=dumpFi-
+le&t=f&f=1616&token=40f58ec3e2ca0fbfb66cd83193fbe-
+af8f1ccf6f7 (Letzter Zugriff: 14.02.2022).
+funk:
+So erkennst du seriöse Quellen (Instagram-Post), in:
+Instagram, 10.02.22, abrufbar unter: https://www.instagram.
+com/p/CZwcwcfquvv/?utm_source=ig_web_copy_link,
+(Letzter Zugriff: 17.02.22).
+Gommel, Alexander u.a.:
+Leitfaden zum wissenschaftlichen
+Arbeiten im Fach Kunstgeschichte, Institut für Kunstgeschichte
+Ludwig-Maximilians-Universität München, München 2021,
+abrufbar unter: https://www.kunstgeschichte.uni-muen-
+chen.de/studium/leitfaden_wissarbeiten.pdf (Letzter Zugriff:
+17.02.2022).
+Internetseite der Universität Kassel:
+Prüfungen – Hinweise,
+Rechte und Pflichten., abrufbar unter: https://www.uni-kas-
+sel.de/uni/studium/im-studium/pruefungsordnungen/
+pruefungen-hinweise-rechte-und-pflichten (Letzter Zugriff:
+23.03.2022).
+Internetseite der Universität Kassel:
+Varianten geschlechter-
+gerechter Sprache, abrufbar unter: https://www.uni-kassel.de/
+hochschulverwaltung/themen/gleichstellung-familie-und-di-
+versity/geschlechtergerechte-sprache/varianten-geschlechter-
+gerechter-sprache (Letzter Zugriff: 23.03.2022).
+Kunsthistorisches Institut der Universität Bonn:
+Wissenschaft-
+liches Arbeiten. Leitfaden zur Erarbeitung von Studien- und
+Prüfungsleistungen am Kunsthistorischen Institut der
+Universität Bonn, 7. Aufl. 2021, abrufbar unter: https://www.khi.
+uni-bonn.de/de/textdokumente/leitfaeden-vorlagen/KHI_Leit-
+faden_7.pdf (Letzter Zugriff: 17.02.2022).
+
+82
+Kunsthochschule Kassel:
+Die Studienwerkstätten der Kunst-
+hochschule, abrufbar unter: https://www.kunsthochschule
+kassel.de/studium/studienwerkstaetten.html (Letzter Zugriff:
+14.02.2022).
+Lenzen, Klaus-Dieter; Pietsch, Susanne (Hrsg.):
+Von H wie
+Hausarbeit bis P wie Portfolio, Kassel 2005, S. 52–57, abrufbar
+unter: https://www.uni-kassel.de/upress/online/frei/978-3-
+89958-157-7.volltext.frei.pdf (Letzter Zugriff: 27.03.22).
+Kunsthochschule Kassel:
+Fachprüfungsordnung für den
+Bachelorstudiengang Kunstwissenschaft der Kunsthochschule
+Kassel der Universität Kassel vom 5. November 2014, abruf-
+bar unter: https://kunsthochschulekassel.de/fileadmin/presse/
+DOWNLOADS/Kunstwissenschaft/PO_KuWi_Ba_neu.pdf
+(Letzter Zugriff: 14.02.2022).
+o. N.:
+Grundsätze zur äußeren Gestaltung der Hausarbeit,
+2022, in:
+Wissenschaftliches Arbeiten, 2022, abrufbar unter:
+https://www.wissenschaftliches-arbeiten.org/hausarbeit/lay-
+out/grundsaetze.html (Letzter Zugriff 25.01.2022).
+Pietsch, Susanne:
+Das Portfolio, in: Lenzen, Klaus-Dieter;
+Pietsch, Susanne (Hrsg.):
+Von H wie Hausarbeit bis P wie Port-
+folio, Kassel 2005, S. 52–57, abrufbar unter: https://www.uni-
+kassel.de/upress/online/frei/978-3-89958-157-7.volltext.frei.
+pdf (Letzter Zugriff: 27.03.22).
+Schröder, Christian: Handout:
+Tipps zum Aufbau, Beispiele und
+Muster, in: Präsentationstipps, 02.09.2018, abrufbar unter:
+https://www.praesentationstipps.de/handout-tipps-aufbau-
+beispiele-muster/ (Letzter Zugriff: 26.01.2022).
+Schröder, Topsy:
+Protokollarten. Ein Überblick für Ihre
+Meetings, in: meetinn, o. D., abrufbar unter:
+https://www.meetinn.de/knowledgebase/protokollarten/
+(Letzter Zugriff: 26.01.2022).
+
+83
+Studiengang Kunstwissenschaft der Kunsthochschule Kassel:
+Anmeldung und Leitfaden für Berichte zu Praktikum,
+Werkstattprojekt, Tutorium für den Bachelor-Studiengang
+Kunstwissenschaft, 21.05.2019, abrufbar unter: https://
+kunsthochschulekassel.de/fileadmin/presse/DOWNLOADS/
+Kunstwissenschaft/Anmeldung_und_Leitfaden_Berichte_
+fuer_Praktikum_Werkstattprojekt_Tutorium_BA_Mai19.pdf
+(Letzter Zugriff: 14.02.2022).
+Studiengang Kunstwissenschaft der Kunsthochschule Kassel:
+Fachprüfungsordnung für den Bachelorstudiengang Kunst-
+wissenschaft der Kunsthochschule Kassel der Universität
+Kassel, 05.11.2014, abrufbar unter: https://kunsthochschul-
+ekassel.de/fileadmin/presse/DOWNLOADS/Kunstwissen-
+schaft/PO_KuWi_Ba_neu.pdf (Letzter Zugriff: 14.02.2022).
+Studybees:
+Was genau ist ein Thesenpapier?, in: Studybees,
+o.D., abrufbar unter: https://studybees.de/magazin/was-ist-ein-
+thesenpapier/ (Letzter Zugriff: 26.01.2022).
+Theel, Mandy; Bachmann, Hannah:
+Regeln und Beispiele der
+richtigen Quellenangabe, in: Scribbr, 18.01.2018, überarb.
+18.06.2021, abrufbar unter: https://www.scribbr.de/richtig-zi-
+tieren/quellenangabe/ (Letzter Zugriff: 14.02.2022).
+Universität Duisburg-Essen:
+Plagiate (Definition), 18.11.2020,
+abrufbar unter: https://www.uni-due.de/de/gute-wissenschaft-
+liche-praxis/plagiate.php (Letzter Zugriff: 26.01.2022).
+Universität Paderborn:
+Wissenschaftliche Lesetechniken,
+12.06.2021, abrufbar unter: https://groups.uni-paderborn.de/
+zsb-fit-fuers-studium/index.php/wissenschaftliches-lesen-re-
+cherchieren/wissenschaftliche-lesetechniken/ (Letzter
+Zugriff: 17.02.2022).
+
+84
+Dieses Dokument ist entstanden durch die groß-
+artige Zusammenarbeit von Phineas Ebner, Christine
+Hauck, Luca Hilke, Isabell Krüger, Sarah Mickel,
+Frederick Pietrzyk, Selma Roser und Seda Yilmaz im
+Rahmen des Projektseminar des Wintersemester
+21/22 unter der Leitung von Carolin Oetterer.
+Besonders engagiert haben sich
+Lea Riese als aufmerksame Lektorin
+und Ingeborg Mayer, die das Projekt
+von Beginn an intensiv begleitete.
+Ein Dank für Ihre unterstützende Tätigkeit
+als Lektor:innen gilt den Kolleg:innen aus
+der Germanistik, Sarah Engelhardt und aus
+der Kunstwissenschaft, Dr. Marvin Altner,
+Dr. Ute Famulla, Prof. Dr. Kai-Uwe Hemken,
+Leonie Kortmann, Dr. Susanne Märtens,
+Johanna Wurz und in besonderem Maße
+Benjamin Kiel.

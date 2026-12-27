@@ -1,0 +1,1703 @@
+Leitfaden zur Erstellung
+wissenschaftlicher Arbeiten an der
+Northern Business School –
+University of Applied Sciences
+Stand: September 2025
+
+I
+Inhalt
+1. Einführung in das wissenschaftliche Arbeiten ............................................................................................ 1
+1.1 Einordnung als wissenschaftliche Arbeit ........................................................................................... 1
+1.2 Thema und Forschungsfrage ................................................................................................................. 3
+2. Grundsätzliche Bearbeitungsweise ................................................................................................................. 5
+2.1 Zeitmanagement ........................................................................................................................................ 5
+2.2 Recherche und Umgang mit Quellen und Literatur ..................................................................... 6
+2.3 Logische Struktur und Gliederung des Textes ................................................................................ 7
+2.4 Formulierungen .......................................................................................................................................... 8
+3. Formale Anforderungen ....................................................................................................................................10
+3.1 Formale Bestandteile der Arbeit ........................................................................................................10
+3.2 Seiten- und Textformatierung .............................................................................................................14
+3.3 Umfang der Arbeiten ..............................................................................................................................15
+3.4 Tabellen und Abbildungen ...................................................................................................................15
+3.5 Formeln ........................................................................................................................................................17
+3.5.1 Formeln in Word erstellen ..............................................................................................................17
+3.5.2 Formeln im Text referenzieren ......................................................................................................17
+4. Quellenarbeit und Zitierung ............................................................................................................................18
+4.1 Eignung und Auswahl von Quellen ...................................................................................................18
+4.2 Zitierweise ...................................................................................................................................................19
+4.2.1 Direkte Zitate ........................................................................................................................................19
+4.2.2 Indirekte Zitate ....................................................................................................................................21
+4.2.3 Fußnoten ................................................................................................................................................21
+4.2.4 Quellen- und Literaturverzeichnis ................................................................................................21
+4.3 Spezifische Quellen .................................................................................................................................22
+4.3.1 Zitieren von Aufsätzen in Sammelbänden und Zeitschriften ............................................22
+4.3.2 Zitieren von Internetquellen ...........................................................................................................24
+4.3.3 Zitieren von mündlichen Quellen (Interviews etc.) ................................................................24
+
+II
+4.4 Weitere Zitierregeln und Varianten ..................................................................................................24
+4.4.1 Erstmalige Verwendung einer Quelle .........................................................................................25
+4.4.2 Nachfolgende Zitierweise................................................................................................................25
+4.4.3 Mehrfaches Zitieren eines Verfassers/einer Verfasserin .....................................................26
+4.4.4 Zitierweise nach APA .........................................................................................................................26
+4.5 Nutzung von Generativer KI im wissenschaftlichen Arbeiten ..........................................................27
+4.5.1 Potenziale und Grenzen von KI-gestützten Tools ........................................................................28
+4.5.2 Wissenschaftliche Standards und Transparenz .............................................................................28
+4.5.3 Zitierweise und Quellennachweis........................................................................................................29
+4.5.4 Empfehlungen für den verantwortungsvollen Einsatz ................................................................29
+5. Endredaktion, Grenzen des Lektorats ..........................................................................................................31
+6. Musterformulierungen .......................................................................................................................................32
+6.1 Sperrvermerk..............................................................................................................................................32
+6.2 Ehrenwörtliche Erklärung ......................................................................................................................32
+7. Quellen- und Literaturverzeichnis .................................................................................................................33
+8. Anhang .....................................................................................................................................................................34
+Anlage 1: Besonderheiten wissenschaftlichen Arbeitens im Bereich Sozialwissenschaften ........34
+Anlage 2: Checkliste für die Erstellung einer empirischen Arbeit ..........................................................33
+Anlage 3: Plagiate .....................................................................................................................................................38
+Anlage 4: Checkliste zur Korrektur der Arbeit................................................................................................40
+Anlage 5: Bewertungskriterien Format und Formalia .................................................................................41
+Anlage 6: Statement of Compliance zur Nutzung generativer KI ..........................................................42
+Anlage 7: Beispiele KI-Nutzung ...........................................................................................................................43
+
+1
+1. Einführung in das wissenschaftliche Arbeiten
+Dieser Leitfaden zum wissenschaftlichen Arbeiten an der Northern Business School – Uni-
+versity of Applied Sciences (im Folgenden: NBS) beinhaltet Mindeststandards, die es zu
+erfüllen gilt, wenn Seminar- und Abschlussarbeiten an der Hochschule angefertigt wer-
+den. Er beinhaltet zudem praktische Tipps und Tricks für die richtige Erstellung von wis-
+senschaftlichen Arbeiten.
+In Ergänzung zu diesem Leitfaden wird als Dokumentenvorlage das „Schema_Wissen-
+schaftliches Arbeiten“ bereitgestellt. Dieses Template dient als Formatierungsvorlage, die
+„nur noch“ mit Inhalten gefüllt werden muss. Beide Dateien finden Studierende im Onli-
+neCampus der NBS.
+Liebe:r Studierende: Sieh die hier dargestellten Empfehlungen und Muster als Orientie-
+rung für dein eigenes Arbeiten. Darüber hinaus gilt: Jede Fachdisziplin hat ihre Eigenhei-
+ten, wenn es darum geht, mit wissenschaftlichen Standards zu arbeiten bzw. diese zu
+berücksichtigen. Dies können beispielsweise unterschiedliche Mindestinhalte, Gliederun-
+gen oder Zitierweisen sein. Gerade aus diesem Grund ist es besonders wichtig, dass du
+dich im Vorfeld der Arbeit mit deiner/deinem Betreuer:in darüber verständigst, was die
+spezifischen Anforderungen und Standards sind.
+Generell stehen zu Basisthemen des wissenschaftlichen Arbeitens, zu unterschiedlichen
+Zitierweisen und zu vielen Einzelthemen (z. B. Gestaltung von Umfragen) zahlreiche Lite-
+raturquellen zur Verfügung. Die Lektüre wird zur Einarbeitung und Vertiefung im Bereich
+des wissenschaftlichen Arbeitens ausdrücklich empfohlen.
+1.1 Einordnung als wissenschaftliche Arbeit
+Eine wissenschaftliche Arbeit umfasst die systematische, kritische, logische und quellen-
+basierte Auseinandersetzung mit einem bestimmten Themengebiet. Sie soll insgesamt
+keinen deskriptiven Charakter haben. Die reine Zusammenfassung (selbst exzellenter)
+Fachbücher ist noch keine wissenschaftliche Arbeit, sondern vielmehr eine Wiedergabe
+
+2
+bereits vorhandenen Wissens (was bei entsprechender Quellenangabe aber nicht mit ei-
+nem Plagiat1 gleichzusetzen ist).
+Die Einordnung eines vorgelegten Textes als wissenschaftliche Arbeit ist dann möglich,
+wenn eine konkrete Forschungsfrage beantwortet wird und dies unter Nutzung einer
+wissenschaftlichen Methodik erfolgt. Jede wissenschaftliche Arbeit stellt einen individu-
+ellen Beitrag zur wissenschaftlichen Diskussion eines Themas dar. Ein gewisser Innovati-
+onsgrad ist dabei unerlässlich. Das entsprechende Niveau ist selbstverständlich von der
+Art der Arbeit abhängig. Bei Seminar- und Abschlussarbeiten im Bachelorstudium reicht
+häufig eine Übertragungsleistung (z. B. die Anwendung einer Theorie aus dem Fachge-
+biet auf eine spezifische Praxissituation). Bei weitergehenden Leistungen, z. B im Rahmen
+von Masterarbeiten und Dissertationen, ist eine eigene Modellentwicklung und/oder
+eine fundierte Empirie mit entsprechendem Erkenntnisgewinn anzustreben.
+Keinesfalls sollen bereits abschließend bearbeitete und bereits publizierte Themen noch-
+mals bearbeitet werden, sofern durch die neue Arbeit nicht wenigstens eine Fortschrei-
+bung oder Validierung zu erreichen ist. Hierfür ist es unerlässlich, sich zu Beginn in die
+vorhandene Literaturbasis einzuarbeiten und eventuelle Forschungslücken zu eruieren.
+Im Zweifel können der/die Betreuer:in oder fachbezogen arbeitende Wissenschaftler:in-
+nen und Praktiker:innen bei der notwendigen Recherche und Einordnung unterstützen.
+Nutze deine wissenschaftliche Arbeit zum Aufbau deiner Kompetenzen insbesondere
+hinsichtlich der grundsätzlichen Methodik. Das Erlernen wissenschaftlichen Arbeitens ist
+die Schlüsselqualifikation eines Studiums. Der verbreitete Glaube, dass es in einem Stu-
+dium vor allem um das Erlernen relevanten Fachwissens geht, ist ein Trugschluss. Ein
+bestimmtes Fachwissen existiert oft nur temporär. So können Informationen etwa aus
+dem ersten Semester zum Zeitpunkt der Abschlussarbeit schon überholt und – in Ext-
+remfällen – sogar widerlegt worden sein. Die eigentliche Kompetenz, die das Hochschul-
+studium vermittelt, ist es, Informationen zu recherchieren, zu analysieren und in einem
+wissenschaftlich-adäquaten Stil so darzustellen, dass eigene Antworten auf gestellte For-
+schungsfragen gegeben werden. Dies geschieht nicht zuletzt im Rahmen einer kritischen
+Auseinandersetzung mit der aktuellen Literatur im Forschungsgebiet.
+1 Weitere Informationen zum Thema „Plagiat“ findest du in Anlage 3.
+
+3
+Es ist somit eine zentrale Aufgabe von Wissenschaftler:innen und Studierenden, die For-
+schung und fachwissenschaftliche Entwicklung voranzutreiben. Werden nur bereits vor-
+handene Beiträge dargestellt, so bleibt die Wissenschaft langfristig an einem Punkt ste-
+hen und führt ihre Existenzberechtigung ad absurdum. Die wissenschaftliche Arbeit be-
+ginnt in diesem Sinne mit der kritischen Überprüfung bisheriger Quellen, Theorien und
+Annahmen. Häufig werden dazu aktuelle empirische Daten genutzt.
+Im Wesentlichen kennzeichnet das wissenschaftliche Arbeiten also die systematische
+Auseinandersetzung mit einem zu untersuchenden Gegenstand bzw. einer formulierten
+Leit-/Forschungsfrage. Diese erlaubt es, in einem Text einen klar erkennbaren roten Fa-
+den und eine nachvollziehbare Argumentationskette zu entwickeln. Dabei kommt es da-
+rauf an, dass die eigene Darstellung sinnvoll gegliedert und auf einem angemessenen
+Sprachniveau (Fachbegriffe, Stil) dargestellt wird. Den Ausgang bildet ein mit Untersu-
+chungsgegenstand, Forschungsfrage und Methodik klar definiertes Thema, das in den
+fachwissenschaftlichen Diskurs und den Forschungsbereich eingebettet ist.
+1.2 Thema und Forschungsfrage
+Die Themenfindung, basierend auf einer Forschungsfrage, bildet immer eine große Her-
+ausforderung am Beginn der wissenschaftlichen Arbeit. Die Herausforderung dabei ist,
+eine wissenschaftliche Aufgabe bzw. eine aktuelle Problemstellung zu identifizieren und
+darauf aufbauend ein Thema so zu formulieren, dass die Arbeit insgesamt einen analyti-
+schen Charakter erhält. Unklare, zu allgemeine Frage- bzw. Themenstellungen führen in
+den meisten Fällen zu einer rein deskriptiven Ausgestaltung. Diese ist unter allen Um-
+ständen zu vermeiden, da von ihr kaum wissenschaftlicher Mehrwert zu erwarten ist.
+Eine wissenschaftliche Untersuchung hat nur dann einen Mehrwert, wenn sie folgende
+vier Kriterien erfüllt:
+1. Die Untersuchung behandelt einen klar definierten Gegenstand, der so genau
+formuliert ist, dass er auch für Dritte erkennbar ist.
+2. Die Untersuchung muss Dinge über diesen Gegenstand feststellen, die so noch
+nicht dargestellt worden sind, oder den untersuchten Gegenstand zumindest aus
+einer Sichtweise beleuchten, die dem bisher vorhandenen Forschungsstand neue
+Erkenntnisse hinzufügt.
+
+4
+3. Die Untersuchung muss für den/die Leser:in von Nutzen sein. Hierbei ist jedoch
+stets nur der objektive Nutzen gemeint, nicht ein spezifisches Einzelinteresse. Als
+„Leser:in“ wird dabei eine zur Themenstellung wissenschaftlich vorgebildete Per-
+son unterstellt.
+4. Die Untersuchung muss es ermöglichen, die getroffenen Hypothesen als wahr
+oder falsch überprüfen zu können (Verifizierung, Falsifizierung).2
+Dies beinhaltet zwingend, dass alle Gedankengänge, die nicht der eigenen geistigen Leis-
+tung (etwa durch eine Berechnung, Ableitung etc.) entspringen oder als allgemein be-
+kannt vorausgesetzt werden können, durch Quellenverweise zu belegen sind. Sie müssen
+dem wissenschaftlichen Kriterium der Überprüfbarkeit genügen.
+Eine weitere Anforderung aus diesen Kriterien ist, dass unwissenschaftliche bzw. norma-
+tive Aussagen zu vermeiden sind. Dies umfasst auch von Quellen übernommene Aussa-
+gen, insbesondere wenn diese meinungsbasiert und/oder politisch geprägt sind.
+Ein Beispiel dazu: „Die Einkommensverteilung in Deutschland ist ungerecht“, kann i. d. R.
+kein Ausgangspunkt und auch kein Ergebnis einer wissenschaftlichen Arbeit sein, da das
+Attribut „ungerecht“ meinungsbasiert (= subjektiv) ist und sich damit einer objektiven
+Bewertungsmöglichkeit entzieht. Im wissenschaftlichen Sinne wäre jedoch eine quantita-
+tive, empirische Analyse denkbar. Die Einkommensverteilung in Ländern, Regionen oder
+Bevölkerungsgruppen kann durchaus auf Basis von Daten und Kennzahlen (z. B. Mittel-
+werte, Streuungsmaße, Konzentrationsmaße) dargestellt und verglichen werden. Eine
+Aussage wie „Die Einkommensverteilung in Deutschland ist anders als in Kanada“ ist un-
+ter Nutzung relevanter Datenquellen quantitativ zu testen, lässt sich also wissenschaftlich
+exakt verifizieren oder falsifizieren.
+Die Unterscheidung zwischen (subjektiver) Meinung und (objektiver) Analyse ist anfangs
+nicht immer einfach, wird im Zuge der weiteren wissenschaftlichen Arbeit jedoch zuneh-
+mend klarer. Wichtig ist: Forschungsthema und Forschungsfrage nehmen stets eine ob-
+jektive Perspektive ein.
+2 Vgl. Eco, Umberto: Wie man eine wissenschaftliche Abschlussarbeit schreibt, 12. Auflage, Hei-
+delberg et al. 2007, S. 39ff.
+
+5
+2. Grundsätzliche Bearbeitungsweise
+Der folgende Abschnitt beschäftigt sich mit der grundsätzlichen Herangehensweise an
+eine wissenschaftliche Arbeit und gibt praktische Hinweise zum Zeitmanagement, zum
+Umgang mit Literatur, zur Struktur und Gliederung des Textes sowie zum verwendenden
+Sprachstil. Die Darstellung dient zur Orientierung und soll die Standards der NBS aufzei-
+gen.
+2.1 Zeitmanagement
+Die beim Verfassen wissenschaftlicher Arbeiten häufig vernachlässigte Herausforderung
+ist das effiziente Zeitmanagement. Wie aber sieht ein sinnvolles Zeitmanagement bei ei-
+ner wissenschaftlichen Arbeit aus?
+Zunächst ist es wichtig, dass eine realistische Zeitplanung vorgenommen wird. Die Erfah-
+rung zeigt, dass es wenig wahrscheinlich ist, mehr als fünf Stunden am Tag konzentriert
+an einem wissenschaftlichen Thema zu arbeiten. Zu groß sind die Ablenkungsmöglich-
+keiten an der Hochschule (z. B. durch Kommiliton:innen, Mittagessen) oder zu Hause
+(z. B. Familie, Anrufe). Hier gibt es sicherlich Ausnahmen. Dennoch ist festzustellen, dass
+bei vielen Studierenden der Zeitansatz entweder stark überschätzt wird oder die reser-
+vierte Arbeitszeit nicht tatsächlich durchgängig effizient genutzt wird (Ablenkung und
+Nebenbeschäftigungen, die die effektive Arbeitszeit faktisch reduzieren). Grundsätzlich
+sollte bei der zeitlichen Planung auf ein ausreichendes „Zeitpolster“ zur Sicherung der
+eigenen Flexibilität in der Abfassung der Arbeit geachtet werden. Gerade die Endredak-
+tion eines Textes ist oft zeitaufwendig.
+Unter diesen Voraussetzungen ist bei sorgfältiger Bearbeitung von einem durchschnitt-
+lichen Zeitraum von etwa 35 Tagen für eine 15- bis 20-seitige Hausarbeit auszugehen.
+Nachfolgend sei ein Beispiel für eine mögliche Zeiteinteilung zum Erstellen einer wissen-
+schaftlichen Arbeit entwickelt:
+
+6
+Tabelle 1: Beispielzeitplan zur Erstellung einer wissenschaftlichen Arbeit.3
+Konzeption 3 Tage
+Recherche 7 Tage
+Sichtung und Auswertung
+der Quellen und Literatur
+Erstellung von Exzerpten 5 Tage
+Gliederung 2 Tage
+Schreiben, Grafiken Einleitung 2 Tage
+Hauptteil 7 Tage
+Schluss 2 Tage
+Erstellen der Verzeichnisse 2 Tage
+Korrektur 3 Tage
+Druck & Abgabe 2 Tage
+35 Tage
+Bei empirischen Arbeiten gilt es, dass deutlich mehr Zeit, gerade für die Vorbereitung der
+Untersuchung und die Wartezeit bei Umfragen, veranschlagt wird. Die Rücksprache mit
+den Betreuer:innen und/oder möglichen externen Partner:innen ist besonders arbeitsin-
+tensiv und bedarf gewisser Zeitressourcen.
+2.2 Recherche und Umgang mit Quellen und Literatur
+Die Qualität einer wissenschaftlichen Arbeit hängt vor allem von der Qualität und Vielfalt
+sowie von der Auswertung der verwendeten Quellen ab.
+Die Literatur- und Datenrecherche sollte bereits parallel zur Themenfindung erfolgen, da
+nur so sichergestellt werden kann, dass für die definierten Forschungsfragen und Unter-
+suchungsmethoden ausreichend geeignete Quellen vorhanden sind. Zugleich werden
+bei der Auswertung offene Forschungsfragen bzw. -themen erkennbar.
+Generell ist bei der Auswahl auf den wissenschaftlichen Anspruch zu achten. Dies umfasst
+zum einen den jeweiligen Inhalt und zum anderen auch die Urheberschaft (Autor:in, Da-
+tenquelle). So erfüllen Wikipedia und populärwissenschaftliche Lexika, Internetportale
+3 Eigene Darstellung.
+
+7
+oder Nachschlagewerke keinen wissenschaftlichen Anspruch (Anonymität, zu starken
+Vereinfachung, teils subjektive Darstellungen, einseitige Informationsauswahl). Dies gilt
+ebenso für Firmen- und Werbeprospekte, politisch geprägte Darstellungen, Verbands-
+meinungen etc., sofern diese in der Arbeit nicht primär zur bewussten Gegenüberstellung
+von Meinungen bzw. Marketingaussagen benötigt werden. Tages- und Wochenzeitun-
+gen sollten nur verwendet werden, wenn aufgrund tagesaktueller Entwicklungen keine
+weiteren aktuellen Darstellungen zur Verfügung stehen. Auch hier gibt es natürlich qua-
+litative Unterschiede (Handelsblatt vs. Bild).
+Fachbücher, Fachzeitschriften, Dissertationen und wissenschaftliche Paper bieten sich da-
+gegen als inhaltliche Basis meist an. Erste Übersichten und auch weitergehende Informa-
+tionen bieten die Publikationsseiten und Literaturempfehlungen von Universitäten, For-
+schungsinstituten, Fachjournals und wissenschaftlichen Kongressen des Fachgebiets.
+Qualitätsgesicherte Einzeldaten und Zeitreihen findet man beispielsweise bei Destatis,
+Eurostat, OECD, BVI, Bundesbank und anderen anerkannten Organisationen.
+Grundsätzlich gilt es, auf die Aktualität der Literatur zu achten. Dies bedeutet jedoch
+nicht, dass eine wiederholte Zitierung (spätere Sekundärquelle) zwingend zu einer höhe-
+ren Aktualität führt. Gerade bei wissenschaftlichen Theorien und Modellen ist im Zweifel
+die Originalquelle zu bevorzugen. Versuche also, die zeitliche und fachliche Entwicklung
+von Forschungslinien und Publikationen im Fachgebiet zu identifizieren.
+Neben der Qualität ist auch die Quantität der Literaturauswahl ein oft angesprochenes
+Thema. Da die Auswahl immer davon abhängig ist, welches Thema mit welcher Methodik
+bearbeitet wird, kann keine verbindliche Anzahl von Quellen definiert werden. Bei Unsi-
+cherheiten sollte grundsätzlich der Kontakt zu dem/der Betreuer:in gesucht werden.
+2.3 Logische Struktur und Gliederung des Textes
+Die Arbeit muss eine klare und durchdachte Struktur aufweisen, die sich an der Leitidee
+und dem Untersuchungsziel orientiert. Informationen und Analysen, die thematisch zu-
+sammengehören, werden an einer Stelle bearbeitet und dargestellt. Mehrfache, ggf. auch
+leicht abgewandelte Darstellungen an verschiedenen Stellen der Arbeit führen zu un-
+günstigen Redundanzen und sprechen insgesamt gegen einen klaren „roten Faden“.
+
+8
+Es ist hilfreich, zumindest folgende Fragen anfangs und auch bei der Bearbeitung wie-
+derholt zu prüfen:
+1. Was ist die zentrale Leitidee/Themenstellung?
+2. Was ist hierfür zu untersuchen und inwiefern relevant?
+3. Was ist das wissenschaftliche Ergebnis der Arbeit?
+In den meisten Fällen kann schon ein durchdachter Strukturplan (z. B. als Grafik oder
+Tabelle) helfen.
+Bei der Verwendung jeder Quelle und beim Schreiben jedes Absatzes ist zu hinterfragen,
+ob dies für die konkrete Fragestellung überhaupt relevant ist und ob der „rote Faden“
+noch beachtet wird. Am Ende jedes größeren Abschnittes empfiehlt sich ein kurzes Re-
+sümee, das den Gang der Untersuchung, Zwischenergebnisse zum vorherigen Gedan-
+kengang und die Überleitung zum nächsten Abschnitt beinhaltet. Dies unterstützt die
+Nachvollziehbarkeit des Vorgehens und die Lesbarkeit der Arbeit.
+2.4 Formulierungen
+Über die Sprache der Wissenschaft ließe sich im Prinzip ein eigenes Buch schreiben, je-
+doch gibt es einige wichtige Kriterien, die in einer wissenschaftlichen Arbeit erfüllt sein
+müssen.
+So ist die „Ich-Form“, ebenso wie die „Wir-Form“ in der gesamten Arbeit grundsätzlich
+und immer strikt zu vermeiden. Das Personalpronomen wird nicht verwendet. Bei
+Denke daran:
+Das Schema für wissenschaftliche Arbeiten, das von der NBS zur Verfügung gestellt
+wird, dient lediglich als Formatierungsvorlage. Die dort genannten Kapitelüberschrif-
+ten sind Vorschläge beziehungsweise „Platzhalter“ und sollten nicht eins zu eins über-
+nommen werden. Stattdessen empfiehlt es sich, die Gepflogenheiten der eigenen
+Fachdisziplin zu kennen und die Gliederung mit dem/der Betreuer:in der Arbeit zu be-
+sprechen.
+
+9
+Verweisen auf Quellen bzw. Autor:innen werden akademische Titel regelmäßig nicht ge-
+nannt (Vornamen sind dagegen vom Zitierstil abhängig, einheitliche Behandlung).
+Wissenschaftliche Abhandlungen haben stets den Anspruch, eine objektive Darstellungs-
+weise zu vermitteln. Die Haltung des Autors/der Autorin ergibt sich indirekt durch die
+Auswahl, Anordnung und Einschätzung der dargestellten Positionen.
+Wortwörtliche Übernahmen von Texten sind aus der Literatur als solche kenntlich zu ma-
+chen und zu belegen. Sie sollten nur in einem geringen, sinnvollen Maße genutzt werden,
+etwa wenn die Formulierung einmalig und in ihrer exakten Wiedergabe bedeutend ist
+(z. B. Definitionen, Gesetze). Die kommentarlose Übernahme ganzer Textpassagen aus
+anderen Arbeiten ist verboten und wird ebenso als Plagiat gewertet wie die Aneinander-
+reihung von wörtlichen Zitaten, denn auch hier ist ein Eigenanteil des Autors/der Autorin
+kaum noch erkennbar. Auch eine Quellenangabe heilt diesen erheblichen Mangel nicht.
+Ideal sind überschaubare und transparente Satzkonstruktionen, d. h. keine Schachtel-
+sätze, aber auch keine dominant parataktische Syntax, die nur aus kurzen, unverbunden
+aneinandergereihten Sätzen besteht. Wissenschaftliche Arbeiten sind i. d. R. im Präsens
+abgefasst (Ausnahme historische Bezüge etc.).
+Schnell kann ein allzu journalistischer Stil (Superlative oder Verstärkungen aller Art wie
+„enorm“, „innovativ“, „spannend“, „Quantensprung“ etc.) oder umgangssprachliche For-
+mulierungen („einen Haufen Geld verdienen“, „Rendite machen“, …) den Blick auf das
+eigentliche Thema verstellen. Passagen dieser Art werden zum Manko der schriftlichen
+Arbeit insgesamt. Anzustreben ist stattdessen eine nüchterne und objektive Analyse der
+wissenschaftlichen These bzw. Fragestellung.
+Dies heißt allerdings nicht, dass die Lesbarkeit der Darstellung leiden soll. Jede:r Autor:in
+muss einen eigenen Stil entwickeln, denn es gibt nicht „den einen perfekten“ Schreibstil.
+Darüber hinaus ist es wichtig, das Lesen durch das Wählen sinnvoller Abschnitte zu er-
+leichtern. Aber: Setze nicht nach einem Satz direkt wieder einen Absatz.
+Insgesamt sollte deine Arbeit nicht nur eine angemessene Struktur aufweisen, sondern
+auch formal ansprechend sein. Hier sind abschließend folgende grundsätzliche Empfeh-
+lungen angebracht:
+
+10
+1. Schreib einfach und klar.
+2. Vermeide unnötige Passivsätze.
+3. Verzichte auf den Nominalstil.
+4. Bleib‘ redlich.
+3. Formale Anforderungen
+Die formalen Anforderungen einer wissenschaftlichen Arbeit sollen im Folgenden erläu-
+tert werden.
+3.1 Formale Bestandteile der Arbeit
+Folgende Bestandteile sollte eine wissenschaftliche Arbeit in der beschriebenen Reihen-
+folge enthalten:
+• Deckblatt (mit Titel, Verfasser:in, Matrikel-Nr., Semesterangabe, Betreuer:in, per-
+sönlichen Daten) (ohne Seitenzahl)
+• Sperrvermerk (unterschrieben, ohne Seitenzahl)
+• Inhaltsverzeichnis mit Seitenzahlen (römische Seitenzahlen)
+• Abkürzungsverzeichnis (falls erforderlich, römische Seitenzahlen)
+• Abbildungsverzeichnis mit Seitenzahlen (falls erforderlich, römische Seitenzahlen)
+• Tabellenverzeichnis mit Seitenzahlen (falls erforderlich, römische Seitenzahlen)
+• Fließtext (arabische Seitenzahlen)
+• Quellen- und Literaturverzeichnis (kategorisiert, in alphabetischer Reihenfolge
+der Nachnamen der Autor:innen, mit arabischen Seitenzahlen)
+• Anhang (mit arabischen Seitenzahlen)
+• Ehrenwörtliche Erklärung (unterschrieben, ohne Seitenzahl)
+Das Deckblatt enthält nur die wichtigsten formalen Angaben. Die Gestaltung erfolgt
+sachorientiert, ohne Bilder, Zeichnungen oder ähnliches. Das Verwenden von Hochschul-
+und Unternehmenslogos ist nicht gestattet, da diese urheberrechtlich geschützt sind und
+nur für Veröffentlichungen der Hochschule oder des Unternehmens verwendet werden
+dürfen.
+
+11
+Das Inhaltsverzeichnis gibt einen ersten strukturellen Überblick über die Arbeit. Dabei ist
+zu beachten, dass der rote Faden im Idealfall schon auf den ersten Blick im Inhaltsver-
+zeichnis erkennbar sein sollte. Bei der Gliederung ist zu beachten, dass jeder unterglie-
+derte Punkt mindestens zwei Unterpunkte benötigt.
+In das Abkürzungsverzeichnis werden nur solche Abkürzungen aufgenommen, die nicht
+als allgemein bekannt vorausgesetzt werden können. Generell sollte im Text auf Abkür-
+zungen aus Bequemlichkeit (z. B. „BWL“ statt „Betriebswirtschaft“) verzichtet werden.
+Werden keine Abkürzungen verwendet, so kann das Abkürzungsverzeichnis selbstver-
+ständlich entfallen.
+In das Abbildungs- und in das Tabellenverzeichnis werden die Abbildungen und Tabellen
+in der Reihenfolge ihres jeweiligen Vorkommens im Text aufgenommen und mit der ent-
+sprechenden Seitenzahl versehen. Quellen müssen hier nicht genannt werden, da der
+Quellenverweis direkt im Text erfolgt. Werden keine Abbildungen und/oder Tabellen ver-
+wendet, so kann auf das jeweilige Verzeichnis verzichtet werden.
+Denke daran:
+Das Inhaltsverzeichnis ist die „Visitenkarte“ der Arbeit, die dem/der jeweiligen Leser:in
+direkt an die Hand gegeben wird. Bereits hier muss mit Transparenz und einem roten
+Faden überzeugt werden. Entsprechend ist es unabdingbar, das Inhaltsverzeichnis/die
+Gliederung mit dem/der Lehrenden abzusprechen.
+Die im Schema aufgeführten Überschriften gelten lediglich als Beispiele und sind nicht
+eins zu eins zu übernehmen, sondern zur eigenen Arbeit passende Überschriften zu
+entwickeln.
+Denke daran:
+Hier werden nur Abkürzungen aufgeführt, die der/die Leser:in eventuell nicht direkt
+kennt bzw. nachvollziehen kann. Grundlegende Dinge wie „bspw.“, „bzw.“, „etc.“ sind
+nicht aufzuführen.
+
+12
+Der Fließtext der Arbeit gliedert sich im Wesentlichen in drei Teile: In der Einleitung wird
+zunächst auf das Thema hingeführt und hieraus die konkrete Leitfrage oder -these ent-
+wickelt, die den Leser durch die Darstellung bzw. die Arbeit führt. Wichtig ist zudem die
+Darstellung der objektiven Notwendigkeit der Auseinandersetzung mit dem Thema so-
+wie darauf aufbauend die Formulierung des Ziels der Arbeit und des Gangs der Untersu-
+chung. Die Einleitung schließt mit der Einordnung der eigenen Fragestellung in die For-
+schungslandschaft ab. Im Zuge dessen ist auch die genutzte Literatur vorzustellen und
+eine Aussage über ihre Wertigkeit zu treffen.
+Das Kapitel „Theoretischer Rahmen“ oder „Aktueller Stand der Forschung“ dient der wis-
+senschaftlichen Eingrenzung des bearbeiteten Themas. Hier wird kurz der aktuelle Stand
+der für die Forschungsfrage relevanten wissenschaftlichen Theorien gezeigt. Dabei kön-
+nen aktuelle Erkenntnisse, aber auch aktuell offene Erkenntnislücken oder offene For-
+schungsfragen aufgezeigt werden. Idealerweise schließt die wissenschaftliche Arbeit eine
+dieser aktuellen Forschungslücken.
+Nachbarthemen oder verwandte Theorien werden in diesem Kapitel abgegrenzt. Oftmals
+werden dieselben fachlichen Begrifflichkeiten bei unterschiedlichen Autor:innen mit
+Denke daran:
+Die Quelle wird in der Angabe im Grunde wie der/die Autor:in eines Buches behandelt.
+Wird sich auf eine Quelle insgesamt bezogen, ist die durch „In Anlehnung an …“ zu
+kennzeichnen. Sollten eigene Abbildungen erstellt worden sein, dann ist dies durch
+den folgenden Hinweis zu kennzeichnen: „Quelle: eigene Darstellung“.
+Denke daran:
+Die Beschreibung des Ziels der Arbeit ist nicht mit der Forschungsfrage gleichzusetzen.
+Ggf. können auch die verschiedenen Stichworte (1.1 Ziele, 1.2 Methodik, 1.3 For-
+schungsfragen) als Unterpunkte aufgenommen und thematisch ausgerollt werden.
+Auch hier gilt: Bei Unsicherheiten ist der/die Betreuer:in zu kontaktieren.
+
+13
+unterschiedlichem begrifflichem Verständnis genutzt. Wenn einheitliche Definitionen
+fehlen oder unterschiedliche Verwendungen eines Fachbegriffes in einem Themenfeld
+vorliegen, wird in diesem Kapitel festgelegt, welchem Begriffsverständnis im weiteren
+Verlauf der Arbeit gefolgt wird.
+Der Hauptteil einer wissenschaftlichen Arbeit beinhaltet Elemente wie Theoriebezug, Em-
+pirie, Analyse, Ableitung bzw. Neuentwicklung und Ergebnis. Inwieweit diese Elemente
+einzeln in Abschnitten besprochen oder entlang einer Argumentationslinie direkt mitei-
+nander kombiniert werden, richtet sich nach den jeweiligen Standards im Fachgebiet.
+Besprich dies vorab mit deinem/deiner Betreuer:in.
+Theoretische Argumentationen und Analysen widmen sich Fakten, Methoden, Daten und
+weiteren Inhalten auf einer wissenschaftlich-abstrakten Ebene. Formulierte Thesen oder
+Fragestellungen sind zu beachten. Dies beinhaltet eine kritische Diskussion der For-
+schungsliteratur. Wesentlicher Teil der eigenen Leistung ist die Auseinandersetzung mit
+der eigentlichen Fragestellung. Entsprechend sei nochmals darauf hingewiesen, dass es
+wirklich darauf ankommt, unterschiedliche Meinungen bzw. Perspektive aus der For-
+schungsliteratur konkret darzustellen, auszuwerten und zu diskutieren. Rückbezüge zur
+Literatur sind wichtig, um die eigene Argumentation zu stützen und fortzuentwickeln.
+Empirische Elemente der Arbeit nutzen Quellen wie Umfragen, Datenbanken und Statis-
+tiken, um theoretisches Wissen zu testen oder aber neue Theorien abzuleiten. Oft kann
+damit ein hoher Grad an Aktualität und/oder Erkenntnisgewinn in der Arbeit erreicht
+werden. Dies setzt jedoch eine entsprechende Qualität und Eignung der genutzten Quel-
+len voraus (zu simple Umfragen können also auch kontraproduktiv sein).
+Der Schlussteil dient der Ableitung und Zusammenfassung der Ergebnisse. Er gibt
+dem/der Autor:in auch die Möglichkeit für einen Ausblick zur Weiterentwicklung des
+Themas und zur Definition verwandter Themen- oder Fragestellungen.
+Im Literaturverzeichnis finden sich alle verwendeten Quellen und die genutzte Literatur.
+Umfangreichere Verzeichnisse werden in die Kategorien „Monografien/Sammelbände“,
+„Fachzeitschriften/-zeitungen“, „Internetquellen“ und „Statistiken/Umfragen“ unterteilt,
+wenn diese Strukturierung einen Mehrwert bei der Erfassung bietet (nicht also bei nur
+einer Internet- oder Rechtsquellequelle).
+
+14
+Eine Quelle, die nur zur Hintergrundlektüre gelesen wurde, auf die im Text aber nicht
+Bezug genommen wird, darf nicht in das Literaturverzeichnis aufgenommen werden.
+Nach dem Quellen- und Literaturverzeichnis folgt schließlich die „Ehrenwörtliche Erklä-
+rung“. Diese Versicherung soll noch einmal bewusst machen, dass ein Abweichen von der
+geforderten Eigenleistung prüfungsrechtliche Konsequenzen hat.
+Im Anhang werden alle Ergänzungen zum eigentlichen Textteil, wie z. B. Fragebögen
+und/oder selbsterhobene Statistiken, zusammengestellt. Es ist empfehlenswert, Internet-
+quellen im Anhang als Nachweis zur Verfügung zu stellen, da sich Internetseiten schnell
+verändern und so stets der Nachweis erbracht werden kann, dass die Inhalte zum Zeit-
+punkt der Recherchewie zitiert auf einer nun veränderten Seite verfügbar waren. Bei PDF-
+Dateien bietet es sich an, dass nochmals – im ganz klassischen Sinne – auf die Seite des
+eigentlichen Textbezugs hingewiesen wird. In der digitalen Version der Arbeit können
+solche Dateiformate entsprechend mit eingebettet werden.
+3.2 Seiten- und Textformatierung
+Wissenschaftliche Arbeiten sind immer in maschinengeschriebener Form zu erstellen.
+Folgende Einstellungen sind dabei vorzunehmen:
+Rand: 3 cm rechts (Korrekturrand), 3 cm links,
+oben und unten je 2,5 cm
+Schriftart: Arial
+Schriftgröße Kapitel-
+überschriften: 14
+Denke daran:
+Die Ehrenwörtliche Erklärung muss mit Vor- und Zunamen unterschrieben werden
+(Scan). Ist dies nicht der Fall, kann die Korrektur der Arbeit durch den/die Lehrende:n
+abgelehnt werden.
+
+15
+Schriftgröße andere
+Überschriften: 13
+Schriftgröße Text: 11
+Schriftgröße Fußnoten: 8
+Schriftgröße Tabellen-
+und Abbildungsverzeichnis: 11
+Seitennummerierung: unten, rechts
+Zeilenabstand (Text): 1,5-zeilig
+Zeilenabstand (Fußnoten): 1-zeilig
+Textanordnung: Blocksatz mit Silbentrennung
+3.3 Umfang der Arbeiten
+Für Hausarbeiten wird ein Umfang von 15 Seiten und für Bachelorarbeiten eine Länge
+von 40 bis 60 Seiten als Regelfall definiert. Für eine Masterarbeit sind zwischen 60 und
+80 Seiten einzuplanen. Der Umfang der Praktikumsarbeit beträgt 20 bis 30 Seiten. Wich-
+tig bei allen Arbeiten ist: Gezählt wird nur der eigentliche Fließtext. Grafiken oder Tabellen
+werden nur dann mitgezählt, wenn sie selbst erstellt sind und einen eigenständigen In-
+halt bzw. Mehrwert bieten (keine reinen Kopien oder grafisch nacherstellte Quellenüber-
+nahme; keine unnötige Vergrößerung). Grafiken und Tabellen dienen keinesfalls nur der
+Illustration – sie müssen im Text eingeordnet und interpretiert werden, dürfen also nicht
+einfach nur für sich allein stehen.
+Eine Abweichung der genannten Seitenzahlen um mehr als 10 Prozent bedarf der aus-
+drücklichen Genehmigung durch den/die Betreuer:in.
+3.4 Tabellen und Abbildungen
+Tabellen und Abbildungen sind ebenso wie Zitate mit Quellenangaben zu versehen. Es
+muss erkennbar sein, ob die Tabelle oder die Abbildung aus dem Original übernommen
+wurde oder ob nur die Daten übernommen wurden und die Abbildung selbst erstellt
+wurde.
+
+16
+Tabellen und Abbildungen sind jeweils mit fortlaufenden Ziffern zu versehen (Tab. 1, Tab.
+2, … bzw. Abb. 1, Abb. 2, …). Nach der Nummer der Tabelle oder der Abbildung ist ihr
+Titel anzugeben.
+Beispiel:
+Tab. 2: Altersverteilung der Stichprobe.
+Bei Tabellen stehen Nummer und Titel über der Tabelle. Bei Abbildungen stehen Num-
+mer und Titel unter der Abbildung.
+Abbildungen werden vorteilhaft zwischen den Zeilen zentriert eingebunden, ebenso wer-
+den die Abbildungsunterschriften zentriert. Die Nummerierung erfolgt unter Einbezie-
+hung der Hauptkapitelnummer, als Trennzeichen sollte der Punkt verwendet werden. Ein-
+zelbilder sollten gemäß Abbildung 1.1 so groß wie nötig –Stichwort Auflösung –, doch
+so klein wie möglich dargestellt werden, die scheinbare Papierverschwendung ist hin-
+nehmbar. Die Grenze bildet stets – wie bei Tabellen – der Satzspiegel. Es können ebenso
+mehrere Abbildungen in einer Zeile untergebracht und gemäß Abbildung 1.2 über die
+Stellung (links, mittig, rechts) referenziert werden. Dabei sind die Bilder auf gleiche Höhe
+zu bringen, die Breite kann dann in Summe den Satzspiegel füllen, ein Leerzeichen oder
+Tab trennt die Abbildungen vorteilhaft. Es erfolgt dann z. B. die Referenz auf das Fell des
+Moschusochsen über eine Angabe der Art, vgl. Abbildung 1.2 rechts.
+Im Fall von Bildzitaten erfolgt die Quellenangabe innerhalb der Abbildungsunterschrift
+analog zu Quellenangaben im Text, also entweder Hochzahl mit Fußnote oder Referenz
+in Klammern.
+Bei der Darstellung der Grafiken und Tabellen ist auf eine einheitliche und wissenschaft-
+liche Gestaltung zu achten. Empfehlenswert ist etwa die Wahl einer einheitlichen Schrift-
+größe, Farbgebung, Symbolik etc. Dies schließt ein, dass von der Übernahme unter-
+schiedlicher und oft schlechter Kopien vorhandener Grafiken abgesehen werden sollte,
+sondern die verwendeten Abbildungen in eigener Darstellung „nachgebastelt“ werden
+sollten.
+
+17
+3.5 Formeln
+3.5.1 Formeln in Word erstellen
+Mit dem Formeleditor sind Formeln leicht zu erstellen. Daher:
+Formel schreiben
+𝑒𝑥 = 0
+Formel rechtsbündig setzen
+𝑒𝑥 = 0
+Nummer in Klammern direkt hinter Formel setzen (geht auch mit automatischer
+Beschriftung)
+𝑒𝑥 = 0(3.1)
+Formel mit TABs mittig setzen
+𝑒𝑥 = 0 (3.1)
+Referenzen im Text händisch setzen.
+3.5.2 Formeln im Text referenzieren
+Formeln und Gleichungen werden im Text nicht nur einfach benannt, sondern sinnvoll
+eingearbeitet, wie nachfolgend an der Mathematik des Schweins gezeigt.
+Eine faustformelartige Abschätzung über das Volumen des Schweins kann gegeben wer-
+den, indem das Tier gedanklich vom kleinstmöglichen Quader der Seitenlängen a, b, und
+c des Volumens
+𝑉𝑄 = 𝑎𝑏c (3.2)
+umhüllt wird. Für das Schweinsvolumen muss dann gelten
+𝑉𝑠 ≤ 𝑎 ∙ 𝑏 ∙ 𝑐 . (3.3)
+Da man annehmen kann, dass ein Schwein, wie auch ein Mensch, im Wasser knapp an
+der Oberfläche treibt, sollte seine Dichte ungefähr der des Wassers von
+𝜌𝑊𝑎𝑠𝑠𝑒𝑟 = 1000𝑘𝑔
+𝑚3 (3.4)
+entsprechen. Daher muss mit Gleichung (3.3) für die Schweinsmasse auch gelten
+𝑚𝑠 ≤ 𝜌𝑊𝑎𝑠𝑠𝑒𝑟 ∙ 𝑉𝑠 . (3.5)
+
+18
+4. Quellenarbeit und Zitierung
+Lange Zeit wurde ein grundlegender Kompetenzbereich eines Studiums – nämlich die
+Quellenarbeit – an vielen Universitäten und Hochschulen vernachlässigt. Allenfalls in den
+Geisteswissenschaften fand eine grundlegende Einweisung in wissenschaftliche Arbeits-
+techniken statt, vor allem in den Ingenieurs-, Wirtschafts- und Rechtswissenschaften wur-
+den Fähigkeiten in diesem Bereich jedoch allenfalls am Rande vermittelt.
+Dies führte zum einen dazu, dass inhaltlich teilweise sehr gute Arbeiten mit groben for-
+malen Mängeln behaftet waren, und zum anderen zu einer „Copy & Paste“-Kultur unter
+Studierenden, die teilweise das Kopieren ganzer Arbeiten von fremden Autor:innen zur
+Folge hatte. Begonnen hat diese Entwicklung, die ihren traurigen Höhepunkt in der Dis-
+kussion um mehrere hochrangige Politiker:innen und die teilweise Aberkennung un-
+rechtmäßig erworbener Doktortitel fand, mit Hausarbeitsdatenbanken im Internet. Die
+Entstehung solcher Internetseiten hatte zur Folge, dass immer mehr Studierende den
+Weg eines (Teil-)Plagiats wählten, um auf vermeintlich einfache Art und Weise Haus-,
+Seminar- und Abschlussarbeiten schnell zu erledigen. Sämtliche Arbeiten werden an der
+Northern Business School durch verfügbare Plagiatsprüfungssoftware kontrolliert.
+4.1 Eignung und Auswahl von Quellen
+Die „neuen“ Medien etc. bieten eine Vielzahl von Möglichkeiten, sich mit Informationen
+und Unterlagen zu versorgen. Dies birgt aber auch eine Gefahr, da wirklich „alles“ publi-
+ziert und auf den Markt geworfen wird – eine Vielzahl findet dann auch den Weg in die
+Fach-Community, „Gutes“ wie „Schlechtes“. Grundsätzlich gilt es, alle Literatur, die in die
+eigene Arbeit mit aufgenommen werden soll, kritisch zu prüfen und zu hinterfragen. Eine
+Kontrolle der Herkunft der Quelle oder aber die Prüfung der fachlichen Angebundenheit
+des Autors/der Autorin sind ein absolutes Must-do, wenn es um die Erschließung von
+Quellen und Literatur für Seminar- und Abschlussarbeiten geht. Sinnvoll ist es auch, ge-
+nauer auf den Verlag der Veröffentlichung etc. zu schauen. Bei Online-Quellen ist indes
+besondere Vorsicht geboten. Hier muss immer wieder genau darauf geschaut werden,
+von welchen Institutionen die Links/Web-Seiten kommen. Ein Blick in das Impressum der
+jeweiligen Seite ist da entscheidend.
+
+19
+Wissenschaftliche Literatur muss die Kriterien der Transparenz und Nachvollziehbarkeit
+erfüllen. Insbesondere bei Ratgeber-, Praxis- und Internetliteratur kann oft nicht unter-
+schieden werden, ob die enthaltenen Aussagen die Meinung des Autoren widerspiegeln
+oder wissenschaftlich fundierte Fakten sind. Eine Nachvollziehbarkeit der Aussagen durch
+Quellenangaben oder Referenzen auf Fachtexte fehlt meist. Wissenschaftliche Literatur
+ist daran zu erkennen, dass sie eine Vielzahl an Quellenangaben beinhaltet und Aussa-
+gen, Zahlen oder andere Inhalte mit einer entsprechenden Referenz belegt.
+4.2 Zitierweise
+Für die an der NBS vertretenen Fachdisziplinen gibt es leicht unterschiedliche Gepflogen-
+heiten der Zitierung. Teilweise ergeben sich aber auch deutlich voneinander abwei-
+chende Erfordernisse, insbesondere in den Rechtswissenschaften und in ingenieurwis-
+senschaftlichen Studiengängen. Für wirtschaftswissenschaftliche Arbeiten gelten die fol-
+genden Regelungen. Abweichende Zitierrichtlinien für andere Fachschwerpunkte, die an
+der NBS vertreten sind, finden sich in der Anlage.
+Es ist zu empfehlen, vor Beginn der Arbeit mit dem/der fachlichen Betreuer:in über die
+Zitierweise und Art der Quellenangaben zu sprechen und sich auf einen Umgang zu ei-
+nigen. Generell ist es vor allem wünschenswert, zu Anfang eine Zitierweise auszuwählen
+und diese dann im gesamten Text einheitlich zu verwenden.
+4.2.1 Direkte Zitate
+Direkte Zitate werden verwendet, wenn es auf den eigentlichen Wortlaut der Formulie-
+rung (z. B. bei Definitionen) ankommt oder eine Aussage so gut und auf den Punkt for-
+muliert ist, dass eine Umformulierung seitens der Studierenden keinen Mehrwert hat.
+Denke daran:
+Nimm nicht einfach „blind“ Quellen und Literatur zur Hand, wenn es um die Erstellung
+deiner Arbeit geht. Arbeite quellenkritisch: Hinterfrage, was du liest, und prüfe es im
+Abgleich mit anderen Quellen und anderer Literatur.
+
+20
+Direkte Zitate sollten dennoch nicht zu häufig (maximal ein bis zwei kurze Zitate pro
+Seite) verwendet werden, denn: Eine Aneinanderreihung direkter Zitate ist kein wissen-
+schaftliches Arbeiten, es fehlt die für wissenschaftliche Arbeiten unverzichtbare Eigen-
+ständigkeit.
+Grundsätzlich müssen die direkten Zitate stets so wiedergeben werden, wie sie in der
+Originalquelle zu finden sind (d. h. inklusive eventuell vorhandener Rechtschreibfehler
+o. ä.). Wörtlich übernommene Texte werden in Anführungsstriche gesetzt.
+Auslassungen von Textpassagen sind durch drei Punkte in zwei eckigen Klammern zu
+kennzeichnen, also so: […].
+Beispiel für Auslassung im direkten Zitat: Demgegenüber kann der Auffassung Coenen-
+bergs zugestimmt werden, wenn er darauf hinweist, dass für „einen großen Teil der Mit-
+arbeiter […] die Jahresabschlussinformationen infolge des Bestehens überbetrieblicher
+Tarifverträge nur von untergeordneter Bedeutung“333 sind.
+Im zitierten Text vorgenommene Ergänzungen und/oder Kommentare sind gleicherma-
+ßen mit einer eckigen Klammer zu umschließen und zu kennzeichnen, also: [Wort, Erg. d.
+Verf.]. Solcherlei Ergänzungen sind dann erforderlich, wenn die Notwendigkeit besteht,
+die entsprechenden Zitatstellen in den eigenen Fließtext einzubauen. Sprich: Es dient im
+Wesentlichen der Sicherstellung der Nachweisbarkeit wie auch der Lesbarkeit.
+Beispiel für Ergänzung im direkten Zitat: Kennzeichnend für die besondere Schutzbedürf-
+tigkeit der Kleinanleger am Kapitalmarkt ist die Tatsache, dass diese „im Gegensatz zu
+Denke daran:
+Wissenschaft ist immer auch international zu denken. Zögere daher nicht, auch eng-
+lischsprachige Materialien in der jeweiligen Arbeit zu verwenden. Dabei ist zu beach-
+ten, dass englische Zitate nicht übersetzt werden. Auch diese sind im Original anzu-
+führen.
+
+21
+großen Investoren generell keine Möglichkeit [haben, Erg. d. Verf.], ihr Risiko durch Ver-
+tragsklauseln zu begrenzen.“334
+4.2.2 Indirekte Zitate
+In der Regel erfolgt die Auseinandersetzung mit Quellen durch eine indirekte Zitierweise.
+Hier wird ein ausgewerteter Text sinngemäß wiedergegeben. Hierzu wird für verwendete
+Quellen ein sogenanntes Exzerpt angefertigt: eine zusammenfassende Wiedergabe eines
+Textes in eigenen Worten, in Bezug auf die Frage- oder Themenstellung der Arbeit. Indi-
+rekte Zitate werden in einer Fußnote mit dem Zusatz „vgl.“ gekennzeichnet.
+4.2.3 Fußnoten
+In Fußnoten finden sich zum einen mögliche Erläuterungen zum Text, zum anderen die
+Quellenverweise. Fußnoten werden stets durchgehend nummeriert und es ist darauf zu
+achten, dass eine Fußnote möglichst komplett auf der Seite verzeichnet ist, auf der der
+zugehörige Textteil zu finden ist. Sollte in einem Textabschnitt ein Verweis auf mehrere
+Quellen vonnöten sein, können diese in einer einzigen Fußnote als Sammelfußnote auf-
+geführt und mit einem Komma voneinander getrennt werden. Auf die Verwendung von
+zwei Fußnoten direkt hintereinander („…“335, 336) ist daher zu verzichten.
+4.2.4 Quellen- und Literaturverzeichnis
+Wie im Abschnitt 2.2. „Die formalen Bestandteile der Arbeit“ bereits dargelegt, wird im
+Quellen- und Literaturverzeichnis das im Text direkt oder indirekt zitierte Schrifttum voll-
+ständig aufgenommen und in voller Länge zitiert (keine Kurzzitierweise). Es sind also alle
+im Text zitierten Quellen im Literaturverzeichnis (= Quellenverzeichnis) aufzuführen.
+Umgekehrt dürfen im Literaturverzeichnis keine Veröffentlichungen angegeben
+werden, auf die nicht im Text verwiesen wurde. Die Quellen sind in alphabetischer
+Reihenfolge der Familiennamen der Autor:innen aufzulisten. Ist ein Titel wiederholt
+aufgelegt worden, so ist die für die Arbeit benutzte Auflage anzugeben. Für
+eine bessere Lesbarkeit wird bei der Darstellung der Literaturangabe ab der zweiten Zeile
+ein sog. hängender Einzug verwendet. Auch hier gilt bei der formalen Gestaltung das
+Prinzip der Einheitlichkeit.
+
+22
+Mehrere Publikationen desselben Autors/derselben Autorin werden chronologisch nach
+dem Erscheinungsjahr geordnet aufgelistet, beginnend mit dem ältesten Werk. Bei um-
+fangreichen wissenschaftlichen Arbeiten kann eine Unterteilung in die Kategorien „Mo-
+nografien/Sammelbände“, „Fachzeitschriften/-zeitungen“, „Internetquellen“ und „Statis-
+tiken/Umfragen“ sinnvoll sein.
+Microsoft Word, welches in deinem Office-365-Paket enthalten ist, bietet unter „Ver-
+weise“ diverse Möglichkeiten, zum Beispiel Quellen zu verwalten und aus diesen Infor-
+mationen automatisch ein Literatur- oder ein Abbildungsverzeichnis zu generieren.
+4.3 Spezifische Quellen
+Neben dem Heranziehen von Monografien werden in der Regel während der Literatur-
+recherche auch Aufsätze oder Internetquellen verwendet. Für diese gelten Besonderhei-
+ten in der Zitierweise. Schon hier sei darauf verwiesen: Sollten Datenbankauszüge, Be-
+rechnungen aus eigener Feder etc. mit Grundlage für das Abfassen der Arbeit sein, ist
+mit dem/der Betreuer:in zu besprechen und festzulegen, wie mit diesem Material – vor
+dem Hintergrund der anstehenden Korrektur der Arbeit – umzugehen ist.
+4.3.1 Zitieren von Aufsätzen in Sammelbänden und Zeitschriften
+Für das Zitieren von Aufsätzen aus Sammelbänden oder Zeitschriften werden zusätzliche
+Informationen wie die Herausgeber:innen des Bandes benötigt.
+Für Aufsätze in Sammelwerken werden folgende Angaben benötigt und wie dargestellt
+verzeichnet: Nachname und Vorname des Verfassers. Titel des Aufsatzes, in: Name und
+Vorname des Herausgebers/der Herausgeberin (Hrsg.), Titel des Sammelbandes, Auflage,
+Erscheinungsort und Jahr, Seitenangabe des Aufsatzes (von/bis), hier: zitierte Seite.
+Beispiel der Angabe eines Aufsatzes in einem Sammelband:
+Vgl. Petersen, Marc: Einführung in das wissenschaftliche Arbeiten, in: Helmke, Jan (Hrsg.):
+Grundlagen eines betriebswirtschaftlichen Studiums, 3. Auflage, Wismar 2011, S. 9-35,
+hier: S. 14.
+
+23
+Die Zitierweise bei Zeitungsartikeln ist ähnlich, hier werden folgende Informationen be-
+nötigt: Name und Vorname des Verfassers/der Verfasserin, Titel des Aufsatzes, in: Name
+der Zeitschrift, Jahrgang, Heftnummer und Erscheinungsjahr, Seitenangabe des Aufsat-
+zes (von/bis), hier: zitierte Seite.
+Beispiel der Angabe eines Aufsatzes in einer Zeitschrift:
+Vgl. Priller, Christian/Rathnow, Peter: Die Balanced Scorecard – Instrument zur Steuerung
+des Unternehmens in stürmischen Zeiten, in: ZfO – Zeitschrift für Führung und Orga-
+nisation, 73. Jahrgang, Heft 2/2004, S. 102-106, hier: S. 104.
+Bei weiteren Verweisen auf die jeweilige Quelle steht der Verwendung der Kurzform
+nichts im Wege (dazu weiter unten mehr).
+Grundsätzlich besteht bei Zitaten im Text auch die Möglichkeit bei mehr als drei Autor:in-
+nen bzw. Erscheinungsorten nicht alle Autor:innen/Orten in der Fußnote aufzuzählen,
+sondern nur den/die erste:n Autor:in/Ort mit dem Zusatz et al. Damit lassen sich Fußno-
+ten sinnvoll kürzen, damit diese nicht zu unübersichtlich werden.
+Beispiel für Autor:innen (anglo-amer. Zitierweise):
+1 Vgl. Baetge/Krumnow/Löw/Nölle, [Bilanzrecht, 2003], S. 142.
+1 Vgl. Baetge et al., [Bilanzrecht, 2003], S. 142.
+Beispiel für Orte (klass. Zitierweise):
+2 Vgl. Eco, Umberto: Wie man eine wissenschaftliche Abschlussarbeit schreibt, 12. Auf-
+lage, Heidelberg/München/Landsberg/Berlin 2007, S. 39ff.
+2 Vgl. Eco, Umberto: Wie man eine wissenschaftliche Abschlussarbeit schreibt, 12. Auf-
+lage, Heidelberg et al. 2007, S. 39ff.
+
+24
+4.3.2 Zitieren von Internetquellen
+Für Internetquellen werden folgende Angaben benötigt: Name und Vorname des Ver-
+fassers/der Verfasserin, Titel der Veröffentlichung, Seitenangabe (falls vorhanden), auf:
+vollständiger Link, Veröffentlichungsdatum (wenn vorhanden), Datum und evtl. Uhrzeit
+des letzten Abrufs.
+Beispiel des Zitierens einer Internetquelle:
+Vgl., Schmuck, Otto: Die EU im Krisenmodus: Herausforderungen und Reformimpulse,
+auf: https://www.bpb.de/izpb/europaeische-union-345/324569/eu-im-krisenmodus,
+17.12.2020, zuletzt abgerufen am: 13.07.2021.
+4.3.3 Zitieren von mündlichen Quellen (Interviews etc.)
+Interviews sind und bleiben eine besondere Quellenform, die es bei der Erstellung von
+Seminar- und/oder Abschlussarbeiten gesondert zu berücksichtigen gilt. Die Verwen-
+dung solchen Materials ist auf jeden Fall mit dem/der jeweiligen Betreuer:in abzuspre-
+chen. Ein Interview wissenschaftlich richtig aufzubereiten, bedeutet eine ganze Menge
+Arbeit.
+So kann das Interview weder als MP3 noch als Videomitschnitt eingereicht werden. Bevor
+das Gespräch als „Quelle“ genutzt werden kann, muss dieses daher aufwendig dokumen-
+tiert, in diesem Fall transkribiert werden. Dabei handelt es sich um das wörtliche „Ab-
+schreiben“ des Interviews. Hier ist absolute Wortgenauigkeit gefragt. Je nach Absprache
+mit dem/der Betreuer:in der Arbeit ist es aber auch möglich, eine entsprechende Zusam-
+menfassung zu erstellen, die dann in den Anhang der Arbeit integriert wird. Entscheidend
+ist auch: Die Auswertung eines Interviews ist tunlichst nicht über die gesamte Arbeit zu
+verteilen. Die Konzentration auf ein oder zwei Kapitel ist anzustreben.
+4.4 Weitere Zitierregeln und Varianten
+Eine besondere Herausforderung im Umgang mit den Zitierregeln stellt die Tatsache dar,
+dass es in der Wissenschaft keine fächerübergreifend genormte, verbindliche Regelung
+gibt. Im Prinzip haben die meisten Fachdisziplinen und Fachkulturen an den
+
+25
+unterschiedlichsten Hochschulen eigene Regelungen gefunden. Grundsätzlich ergibt es
+jedoch Sinn, zu untersuchen, welche Zielsetzung Zitierregeln haben. In der Hauptsache
+geht es darum, dem/der Leser:in die Möglichkeit des Nachprüfens der eigenen Aussagen
+zu geben. Nur auf diese Weise kann man sich früher oder später den weiteren fachwis-
+senschaftlichen Diskursen stellen.
+4.4.1 Erstmalige Verwendung einer Quelle
+In den Wirtschaftswissenschaften ist es üblich, bei der erstmaligen Verwendung einer
+Quelle diese in der Fußnote vollständig zu zitieren, z. B.:
+Vgl. Wöhe, Günter: Einführung in die Allgemeine Betriebswirtschaftslehre, 22. Auflage,
+München 2007, S. 345.
+Akademische Grade und Verlage werden grundsätzlich nicht genannt. Elementare Be-
+standteile sind Name, Vorname, vollständiger Titel (den Untertitel nicht vergessen!), Auf-
+lage (falls höher als 1. Auflage), Ort, Jahr, Seitenangabe. Sind der/die Autor:in und/oder
+der Ort der Veröffentlichung unklar, so können die Bezeichnungen „o. V.“ (ohne Verfas-
+ser, bzw. „o. O.“ (ohne Ort) verwendet werden.
+Falls es sich um einen Quellenverweis über mehrere Seiten handelt, so wird mit den Zu-
+sätzen „S. 345f.“ für Seite 345 und 346, oder „S. 345ff.“ für Seite 345 bis 347 oder darüber
+hinaus gearbeitet.
+4.4.2 Nachfolgende Zitierweise
+Bei weiteren Bezugnahmen auf eine zuvor bereits zitierte Quelle kann auch eine Kurzform
+gewählt werden, z. B.:
+Vgl. Wöhe, (2007), S. 345. oder
+Vgl. Wöhe, a.a.O., S. 345.
+Die Abkürzung „a.a.O.“ bedeutet „am angegebenen Ort“. In gleicher Form und Weise
+kann der Hinweis durch „ebenda“ erfolgen.
+
+26
+Generell gilt: Es sollte streng darauf geachtet werden, dass in der vorliegenden Arbeit die
+Einheitlichkeit der Darstellung gewahrt bleibt. Der Wechsel zwischen Abkürzungsformen
+oder Zitierweisen sollte auf jeden Fall vermieden werden.
+4.4.3 Mehrfaches Zitieren eines Verfassers/einer Verfasserin
+Es kommt vor, dass in einer wissenschaftlichen Arbeit verschiedene Werke desselben Au-
+tors/derselben Autorin verwendet werden. Diese müssen also, vor allem bei der verkürz-
+ten Zitierweise, voneinander unterscheidbar sein. Einfach ist es, sofern die Werke in un-
+terschiedlichen Jahren verfasst worden sind, da die Jahreszahl in der nachfolgenden Zi-
+tierweise das jeweilige Zitat eindeutig einem Werk zuordnet. Wurden die Werke im glei-
+chen Jahr verfasst, so wird empfohlen, die Jahreszahl mit „a“ und „b“ zu ergänzen und
+diese Zuordnung im Literaturverzeichnis zu verdeutlichen. Hiervon weicht die anglo-
+amerikanische Zitierweise, wie in Folge dargestellt, ab.
+4.4.4 Zitierweise nach APA
+In vielen wissenschaftlichen Disziplinen hat sich international die Zitierweise nach APA
+(American Psychological Association) durchgesetzt. Sie ist die weltweit am häufigsten
+verwendete Zitierweise und zeichnet sich durch eine klare, einfache und präzise Art der
+Literaturangaben aus. Sie verwendet keine Fußnoten, sondern gibt Quellen oder Litera-
+turreferenzen im fließenden Text an.
+Beispiele:
+Auch in anderen Studien (Müller, 2018) werden diese Ergebnisse bestätigt.
+oder:
+Meier et al. (2020) kamen in ihrer Untersuchung zu dem Ergebnis, dass …
+oder:
+Aktuelle Forschungsergebnisse zeigen einen deutlichen Zusammenhang zwischen den
+beiden Faktoren (Schmidt & Schrader, 2021).
+
+27
+Die Erwähnung von Literaturangaben im fließenden Text ist für viele Studierende auf den
+ersten Blick ungewohnt. Sie hat jedoch den großen Vorteil, dass Sachverhalt und Au-
+tor:innen gleichzeitig gelesen werden können. Das unterstützt die Verknüpfung aus lern-
+psychologischer Sicht und führt zu einem schnelleren Auffassen von Inhalt und Autor:in-
+nenschaft.
+Darüber hinaus ist die APA durch die Einfachheit und Klarheit weniger anfällig für formale
+Zitierfehler. Sonderregelungen, wann „vgl.“ eingesetzt wird und wann nicht, entfallen
+ebenso wie Regelungen zu Erst- oder Folgeerwähnung von Quellen.
+Die internationale Verbreitung in verschiedenen Fachdisziplinen sowie die klaren und
+einfachen Anwendungsregeln bieten sich für Prüfungssituationen an. Insbesondere Ba-
+chelor-Studierende, die in Nachbardisziplinen der Wirtschaftswissenschaften ihren Mas-
+ter-Abschluss anstreben, sollten sich mit dieser Zitierweise auseinandersetzen.
+Grundsätzlich sind Studierende in der Wahl der Zitierweisen frei. Jedoch ist es wichtig,
+dass die einmal gewählte Form der Zitierweise durchgängig verwendet wird. Eine ge-
+mischte Verwendung verschiedener Zitierweisen ist formal nicht zulässig. Darüber hinaus
+ist es empfehlenswert, die Art der Zitierweise vor Verfassen der Arbeit mit dem/der Be-
+treuer:in abzusprechen.
+4.5 Nutzung von Generativer KI im wissenschaftlichen Arbeiten
+Die zunehmende Verfügbarkeit generativer KI-Modelle (z. B. ChatGPT) bietet neue Mög-
+lichkeiten für das wissenschaftliche Arbeiten. Diese Tools können die Themenfindung un-
+terstützen, Schreibprozesse strukturieren und sprachliche Überarbeitungen erleichtern.
+Grundsätzlich stellt ihre Nutzung keinen Verstoß gegen wissenschaftliche Standards dar,
+sofern sie transparent dokumentiert, reflektiert eingesetzt und mit wissenschaftlicher Ei-
+genleistung kombiniert wird.
+Eine unkritische oder verdeckte Nutzung kann jedoch zu Plagiatsvorwürfen und einer
+Gefährdung der akademischen Integrität führen. Um dies zu vermeiden, sind klare Regeln
+für die Nutzung, Dokumentation und Reflexion erforderlich.
+
+28
+4.5.1 Potenziale und Grenzen von KI-gestützten Tools
+Generative KI kann unterstützend im wissenschaftlichen Prozess eingesetzt werden, er-
+setzt diesen jedoch nicht. Studierende müssen lernen, die Steuerung und Kontrolle über
+den wissenschaftlichen Arbeitsprozess zu behalten.
+Potenziale:
+• Ideenfindung, Perspektivenerweiterung
+• Entwicklung von Grobgliederungen
+• sprachliche Überarbeitung und stilistische Verbesserung
+Grenzen:
+• kein inhaltliches Verständnis, keine wissenschaftliche Validität
+• unzuverlässige Quellen („Halluzinationen“)
+• keine methodische oder argumentationslogische Fähigkeit
+4.5.2 Wissenschaftliche Standards und Transparenz
+Die Nutzung generativer KI-Tools ist nur dann zulässig, wenn:
+• der Einsatz vollständig transparent gemacht wird
+• der eigene wissenschaftliche Beitrag klar erkennbar bleibt
+• die Verwendung kritisch reflektiert und dokumentiert wird
+Pflichtbestandteile:
+• Ein „Statement of Compliance“ (vgl. Anhang) ist bei jeder schriftlichen Arbeit bei-
+zulegen.
+• Falls generative KI genutzt wurde, ist dies im Methodenteil oder in einem geson-
+derten Abschnitt der Arbeit zu erläutern.
+• Alle Prompts und KI-Antworten sind im Anhang zu dokumentieren
+Denke daran:
+Verwende generative KI nicht zur finalen Texterstellung, sondern als kollaboratives
+Werkzeug, das in einem iterativen Arbeitsprozess eingesetzt wird (z. B. zur Formulie-
+rung erster Ideen, nicht zur Einreichung von KI-generierten Rohtexten).
+
+29
+• Alle im Schreibprozess verwendete, digital verfügbare Literatur ist der Arbeit bei-
+zulegen.
+4.5.3 Zitierweise und Quellennachweis
+KI-generierte Inhalte sind nicht zitierfähig im klassischen Sinn. Stattdessen gelten fol-
+gende Regeln:
+• Output von KI-Tools nicht als Primärquellen aufführen
+• Bei Verwendung: Einsatz beschreiben, Tool benennen (inkl. Version, Datum der
+Nutzung)
+• Transparente Dokumentation im Anhang: verwendete Prompts, exemplarische
+Outputs
+• Alle realen Quellen, die zur Argumentation beitragen, sind im Literaturverzeichnis
+anzugeben.
+Wichtig: Es liegt in deiner Verantwortung, alle zitierten und verwendeten Quellen voll-
+ständig offenzulegen und der Arbeit beizufügen (z. B. PDF-Dateien von Artikeln oder
+Screenshot der KI-Outputs im Anhang).
+Hinweis: Ergänzende Übungen und Anleitungen zur Nutzung von GenAI werden im Mo-
+dul „Wissenschaftliches Arbeiten“ sowie in den Methodenseminaren (Literaturarbeit,
+qualitative/quantitative Forschung, Arbeiten mit ChatGPT) vermittelt.
+4.5.4 Empfehlungen für den verantwortungsvollen Einsatz
+• Nutze KI unterstützend, nicht ersetzend.
+• Führe ein Arbeitsprotokoll: Wann wurde KI genutzt, mit welchem Ziel?
+• Prüfe jede KI-generierte Aussage auf Korrektheit und Relevanz.
+• Verwende wissenschaftliche Datenbanken für belastbare Literatur.
+Denke daran:
+Eine nicht deklarierte KI-Nutzung gilt als wissenschaftliches Fehlverhalten. Vermeide
+das wörtliche Übernehmen von KI-generierten Texten, ohne eigene Reflexion, Anpas-
+sung oder Quellenprüfung.
+
+30
+• Dokumentiere alle KI-Nutzung schriftlich und nachvollziehbar.
+Der Einsatz generativer KI ist erlaubt, wenn er transparent, reflektiert und kontextbezo-
+gen erfolgt. Die Studierenden tragen die Verantwortung für die wissenschaftliche Quali-
+tät ihrer Arbeit und müssen belegen können, dass der Einsatz von KI-Tools dem Lern-
+und Erkenntnisprozess dient – und nicht der Umgehung desselben.
+Hinweis: Ergänzende Übungen und Anleitungen zur Nutzung von GenAI werden im Mo-
+dul „Wissenschaftliches Arbeiten" sowie in den Methodenseminaren (Literaturarbeit,
+qualitative/quantitative Forschung, Arbeiten mit ChatGPT) vermittelt.
+4.5.5 Missbräuchliche Nutzung von KI-Tools
+Als missbräuchliche Nutzung generativer KI-Tools im wissenschaftlichen Arbeiten gelten
+Handlungen, die gegen die Grundsätze wissenschaftlicher Redlichkeit verstoßen
+und/oder die wesentliche Eigenleistung der oder des Studierenden in erheblichem Maße
+einschränken. Dazu zählen insbesondere:
+• Fehlende, manipulierte oder intransparente Dokumentation des Einsatzes von KI-
+Tools (z. B. unvollständige oder falsche Angaben im
+Statement of Compliance,
+Weglassen relevanter Prompts oder Outputs).
+• Verdeckter Einsatz von KI-Tools zur Erstellung wesentlicher Textpassagen, Daten-
+auswertungen oder Analysen ohne vollständige und nachvollziehbare Deklara-
+tion gemäß den Vorgaben dieses Leitfadens.
+• Unkritische oder ungeprüfte Übernahme von KI-generierten Inhalten, die weder
+auf fachliche Richtigkeit noch auf korrekte Quellenangaben überprüft, angepasst
+oder belegt wurden, insbesondere wenn diese Inhalte den Anschein eigener wis-
+senschaftlicher Arbeit erwecken.
+Eine missbräuchliche Nutzung, die zur nicht mehr erkennbaren wesentlichen Eigenleis-
+tung führt, kann gemäß den Regelungen der jeweils geltenden Rahmenstudien- und Prü-
+fungsordnung als Täuschungsversuch oder wissenschaftliches Fehlverhalten gewertet
+werden. Dies kann zum Nichtbestehen der Prüfungsleistung führen.
+
+31
+5. Endredaktion, Grenzen des Lektorats
+Der Abschluss einer jeden wissenschaftlichen Arbeit ist grundsätzlich der Endredaktion
+des Textes gewidmet. Dabei geht es darum, dass die Darstellung nochmals auf ihre ar-
+gumentative Stimmigkeit und Logik sowie auf eine korrekte Rechtschreibung und For-
+matierung geprüft wird. Darüber hinaus wird empfohlen, die Seitenzahlen des Inhalts-
+verzeichnisses mit denen im Fließtext abzugleichen. Ein ähnliches Vorgehen ist auch bei
+der Überprüfung der Kapitelüberschriften angeraten, da eine Überschrift schnell einmal
+„verrutschen“ kann, was die ganze Form der Arbeit durcheinanderbringen kann.
+Es sei davor gewarnt, die Schlusskorrektur gänzlich allein durchführen zu wollen. Zu oft
+wurde selbst am Text gearbeitet, was es kaum mehr möglich macht, auf Detailfehler zu
+achten. So ist es mehr als ratsam, wenigstens zwei andere Personen auf die Arbeit
+schauen zu lassen. Eine fachlich kompetente Person sollte sich inhaltlich in den Text ver-
+tiefen und diesen auf Stimmigkeit, Verständlichkeit etc. prüfen. Nach Einarbeitung der
+Korrekturen sollte eine zweite Person, die keine thematischen Kenntnisse benötigt, die
+Arbeit auf ihre Rechtschreibung hin überprüfen. Es ist aber weiterhin zu bedenken, dass
+die Arbeit eigenständig verfasst werden muss. Von professionellen Lektoraten ist abzu-
+sehen, da so überarbeitete Arbeiten wie ein Plagiat behandelt werden müssen.
+
+32
+6. Musterformulierungen
+6.1 Sperrvermerk
+Wird die Arbeit mit einem Sperrvermerk versehen, so kann sie lediglich von den betreu-
+enden Dozent:innen gelesen werden. Dies kann z. B. bei der Verwendung firmeninterner
+Daten relevant sein. Sinnvollerweise sollte der Sperrvermerk direkt auf der ersten Seite
+nach dem Deckblatt vermerkt sein. Ein Sperrvermerk kann z. B. wie folgt aussehen:
+Die vorliegende Arbeit mit dem Titel „Titel“ enthält vertrauliche Daten des Unternehmens
+„xyz“. Sie darf nur dem/der Erst- und Zweitgutachter:in sowie befugten Mitarbeiter:innen
+des Prüfungsausschusses zugänglich gemacht werde. Eine Veröffentlichung und Verviel-
+fältigung – auch in Auszügen – ist nicht gestattet.
+Eine Einsichtnahme der Arbeit durch Unbefugte bedarf einer ausdrücklichen Genehmi-
+gung des Verfassers/der Verfasserin und des Unternehmens „xyz“.
+6.2 Ehrenwörtliche Erklärung
+Bitte verwende für die ehrenwörtliche Erklärung folgenden Text:
+Hiermit erkläre ich durch meine Unterschrift, dass ich die vorliegende Arbeit eigenständig
+und ohne fremde Hilfe erstellt und andere als die angegebenen Quellen und Hilfsmittel
+nicht verwendet habe. Alle Texte, die wörtlich oder sinngemäß aus veröffentlichten und
+nicht veröffentlichten Publikationen entnommen wurden, sind als solche kenntlich ge-
+macht. Die Arbeit hat in gleicher oder ähnlicher Form – auch auszugsweise – noch keiner
+anderen Prüfungsbehörde vorgelegen und wurde bisher nicht veröffentlicht.
+Denke daran:
+Ein solcher Vermerk wird wirklich nur dann genutzt, wenn mit sensiblen Daten eines
+Unternehmens etc. gearbeitet wird bzw. diese in der Arbeit ausgewertet werden. Ein
+solcher Sperrvermerk ist also eher eine Ausnahme und muss als solche auch behandelt
+werden.
+
+33
+7. Quellen- und Literaturverzeichnis
+Baetge, Jörg/Krumnow, Jürgen/Löw, Edgar/Noelle, Jennifer: Entwicklung des deutschen
+und europäischen Bilanzrechts, in: Küting, Karlheinz/Weber Claus-Peter (Hrsg.),
+Handbuch der Rechnungslegung: Einzelabschluss, Kommentar zur Bilanzierung
+und Prüfung, 5. Auflage, Loseblatt (Stand: 1. Ergänzungslieferung 2003), Stuttgart
+2003.
+Eco, Umberto: Wie man eine wissenschaftliche Abschlussarbeit schreibt, 12. Auflage, Hei-
+delberg/München/Landsberg/Berlin 2007.
+Petersen, Marc: Einführung in das wissenschaftliche Arbeiten, in: Helmke, Jan (Hrsg.):
+Grundlagen eines betriebswirtschaftlichen Studiums, 3. Auflage, Wismar 2011, S. 9-
+35.
+Priller, Christian/Rathnow, Peter: Die Balanced Scorecard – Instrument zur Steuerung des
+Unternehmens in stürmischen Zeiten, in: ZfO – Zeitschrift für Führung und Organi-
+sation, 73. Jahrgang, Heft 2/2004, S. 102-106.
+Stratenschulte, Eckart: Die Erweiterung der Europäischen Union, auf:
+http://www.bpb.de/internationales/europa/europa-kontrovers/38055/einleitung,
+09.09.2014, 16:10h.
+Wöhe, Günter: Einführung in die Allgemeine Betriebswirtschaftslehre, 26. Auflage, Mün-
+chen 2016.
+
+34
+8. Anhang
+Anlage 1: Besonderheiten wissenschaftlichen Arbeitens im Bereich Sozial-
+wissenschaften
+a) Zitierweise
+Neben wissenschaftlichen Arbeiten aus den Disziplinen Wirtschaftswissenschaften,
+Rechtswissenschaften und Technik kommen insbesondere in den Studiengängen Sicher-
+heitsmanagement und Soziale Arbeit Regelungen für sozialwissenschaftliche Arbeiten
+(Politologie, Soziologie, Psychologie, Kriminologie) zum Tragen. In diesen Disziplinen hat
+sich, auch aufgrund der oft englischsprachigen Publikationen, die anglo-amerikanische
+Zitierweise nach Harvard weitestgehend durchgesetzt. Grundsätzlich gilt aber auch hier:
+Wichtig ist die Einheitlichkeit der gewählten Zitierweise. Sollte sich ein:e Studierende:r
+also dafür entscheiden, die „klassische“ Quellenangabe unter Verwendung von Fußnoten
+zu bevorzugen, ist dies in Absprache mit dem/der Betreuer:in durchaus möglich, muss
+dann aber im gesamten Text verwendet werden.
+Alle Aussagen, Ergebnisse, Daten usw., die anderen Quellen entnommen sind, müssen im
+Text durch eine Angabe der Quelle kenntlich gemacht werden. In der anglo-
+amerikanischen Zitierweise erfolgt direkt im Text – also nicht als Fußnote, sondern in
+Klammern hinter das entsprechende Zitat – eine Kurzangabe (Familienname, Jahreszahl:
+Seitenzahl) der zitierten Quelle. Die vollständige Quellenangabe muss im
+Literaturverzeichnis enthalten sein. Akademische Grade werden weder bei Zitaten im Text
+noch im Literaturverzeichnis angegeben.
+Direkte (wörtliche) Zitate werden in Anführungszeichen gesetzt. Die Angabe der Seite
+des Zitats in der Originalpublikation ist hier zwingend erforderlich. Die Wiedergabe
+erfolgt buchstabengetreu, also auch mit eventuellen Schreibfehlern.
+Beispiel:
+„Irrationales und antisoziales Verhalten ist bei Massenunglücken also keineswegs die
+Regel, sondern die seltene Ausnahme“ (Fiedler, 2012: 58).
+Die Quellenangabe ist auch in folgender Form möglich: (Fiedler, 2012, S. 58).
+Bei indirekten Zitaten kann die Seitenangabe entfallen.
+
+35
+Beispiele für indirekte Zitate mit Kurzangaben:
+1: Naef (1982: 199) vertritt im Zusammenhang mit der Bekämpfung der
+Prüfungsangst die Ansicht, dass sich Prüfungen üben ließen.
+2: Im Zusammenhang mit der Bekämpfung der Prüfungsangst spielt auch das Üben
+der Prüfung eine Rolle (Naef 1982: 199).
+Bei der Angabe einer Quelle sind alle Autor:innen anzugeben. Wird die gleiche Quelle
+wiederholt zitiert, reicht die Angabe der ersten Autorin bzw. des ersten Autors mit dem
+Zusatz et al.
+Beispiel:
+Eid, Gollwitzer & Schmitt (2010)
+Beim zweiten Zitat: Eid. et al (2010).
+Beim wiederholten Zitat mit mehreren Autor:innen sind jedoch im Literaturverzeichnis
+alle Autor:innen aufzuführen.
+Namen von Institutionen und Organisationen (z. B. Bundeskriminalamt,
+Bundesministerium der Justiz, Senat der Freien und Hansestadt Hamburg) werden wie
+Personennamen behandelt.
+Wird auf eine Arbeit verwiesen, die nicht im Original vorlag (Sekundärzitat), ist wie folgt
+zu zitieren: (Robinson, 1961:15, zit. n. Naef, 1982). Im Literaturverzeichnis erscheint dann
+nur die Arbeit von Naef, weil nur diese verwendet wurde.
+Wenn mehrere Quellen als Nachweis für eine Aussage aufgeführt werden, dann sind
+diese chronologisch aufsteigend zu sortieren – also mit dem frühesten Jahr beginnend.
+Innerhalb eines Jahres werden die Quellen in alphabetischer Reihenfolge der Familien-
+namen geordnet.
+Beispiel:
+(Zacherle, 2009; Schneider, 2011; Still, 2011).
+Werden von einem/einer Autor:in (oder von Autor:innen) mehrere Publikationen aus dem
+gleichen Erscheinungsjahr zitiert, dann wird bei der ersten Quellenangabe der Kleinbuch-
+stabe „a“ hinter das Jahr gesetzt, bei der zweiten Quellenangabe ein „b“ etc. Diese
+
+36
+Zusätze erscheinen dann nach der Angabe des Jahres auch im Literaturverzeichnis, damit
+eine eindeutige Zuordnung gewährleistet bleibt.
+Beispiel:
+(Still, 2011a), (Still, 2011b)
+b) Internet-Quellen
+Internetquellen werden im laufenden Text unter Nennung des Autors/der Autorin
+und wenn möglich mit Jahreszahl erwähnt. Die vollständige URL erscheint
+im Literaturverzeichnis unter Angabe des Zugriffsdatums. Sind kein:e Autor:in
+und/oder Erscheinungsjahr angegeben, muss das Datum des Zugriffs und die
+vollständige URL-Adresse, am besten als Fußnote, angegeben werden.
+c) Literaturverzeichnis
+Im Literaturverzeichnis werden die Quellen wie folgt angegeben (Grundform und Bei-
+spiele):
+Monografien
+Grundform: Nachname der Autorin/des Autors, Vorname (abgekürzt), Erscheinungsjahr
+(in Klammern).
+Titel. Auflage, Erscheinungsort.
+Eid, M., Gollwitzer, M, & Schmitt, M. (2010).
+Statistik und Forschungsmethoden. Wein-
+heim.
+Schräder-Naef, R.(2003).
+Rationeller lernen. 21. Aktualisierte Auflage, Weinheim.
+Schwind, H-D. (2007).
+Kriminologie. 17., neu bearbeitete und erweiterte Auflage,
+Heidelberg.
+Aufsätze aus Sammelbänden
+Grundform: Nachname der Autorin/des Autors, Vorname (Erscheinungsjahr). Titel. In:
+Name, Vorname (Hrsg.).
+Titel, Auflage, Erscheinungsort, S _-_.
+Merton, R. K. (1968).
+Sozialstruktur und Anomie. In: Sack, F. & König, R. (Hrsg.).
+Kriminalsoziologie. Frankfurt/M., S. 283-311.
+
+37
+Aufsätze aus Zeitschriften
+Grundform: Nachname der Autorin/des Autors, Vorname (Erscheinungsjahr). Titel.
+In:
+Name der Zeitschrift,
+Jahrgangsband, S. __-__.
+Balloff, R. (1997). Die Beteiligung und Mitwirkung von Kindern und Jugendlichen
+in familienrechtlichen Verfahren. In:
+Praxis der Rechtspsychologie, 7, S. 22-29.
+Reuband, K.-H. (2006). Steigende Punitivität in der Bevölkerung – ein Mythos? In:
+Neue Kriminalpolitik,
+18, S. 99-103.
+Internetquellen
+Internetquellen sind mit der vollständigen Internet-Adresse sowie dem Datum der
+Recherche nach folgendem Muster anzugeben:
+Anderson, J. (1994).
+Genesis of a Serial Killer: Fantasy's integral role in the creation of a
+monster. URL: http://www.angelar.com/~jeremy/genesis.html (Datum der Recherche:
+02.07.2014).
+Unveröffentlichte Arbeiten
+Unveröffentlichte Arbeiten werden nach der Grundform für Monografien angegeben.
+Opp, A. (2005):
+Lebenssituation „illegaler“ Migranten in Deutschland. Unveröffentlichte
+Haussarbeit, Fachhochschule für Öffentliche Verwaltung, Hamburg.
+d) Anhänge
+Anhänge werden durchnumeriert (Anhang 1, Anhang 2, …) und mit einem Titel versehen.
+Beispiel:
+Anhang 1: Ausschreitungen bei Fußballspielen in Norddeutschland seit 2010.
+Jeder einzelne Anhang beginnt auf einer neuen Seite. Die Anhänge sind im
+Inhaltsverzeichnis an letzter Stelle ohne Angabe von Seitenzahlen aufzulisten.
+
+33
+Anlage 2: Checkliste für die Erstellung einer empirischen Arbeit
+Es kann immer wieder sein, dass auch empirische Arbeiten im Laufe des Studiums anzu-
+fertigen sind – also, solche Arbeiten, in denen eigene Daten erhoben und ausgewertet
+werden. Diese unterscheiden sich zum Teil in Art und Gestaltung der „üblichen“ Hausar-
+beiten. So kann es u. a. sein, dass Struktur und Schwerpunkte anders zu formulieren sind.
+Auch folgen diese Arbeiten einem gänzlich anderen roten Faden in der Argumentation
+als es sonst bei reinen Literaturarbeiten der Fall ist. Um auch auf diesen Bereich sinnvoll
+reagieren zu können, findet sich in der Folge eine Checkliste, die auch die Erstellung der
+empirischen Arbeiten ermöglichen soll.
+1. Empirische Abschlussarbeiten
+1. Quantitative Arbeiten
+- Umfrageforschung
+o Wer ist deine Zielgruppe?
+o Wie erreichst du deine Zielgruppe?
+o Wie viele Leute willst du befragen?
+o Wie lange soll die Befragung dauern?
+o Was soll gefragt werden?
+- Fragebogendesign & -validierung
+o Sind die Fragen fachlich begründet (Wiederfinden im Theorieteil)?
+o Sind die Fragen konsistent?
+▪ Reliabilitätsanalyse durchgeführt?
+▪ ggf. Exploratorische Faktorenanalyse durchgeführt?
+▪ Trennschärfe beachtet?
+o Sind die Fragen für die Hypothesen relevant und zielführend?
+- Stichprobenbeschreibung
+o Wer wurde befragt?
+o Wo und wie wurde befragt?
+o Wie lange wurde befragt?
+
+34
+o Wer hat teilgenommen?
+▪ Relevante/übliche soziodemografische Daten (Alter, Geschlecht,
+…)
+o Ist die Stichprobe ausreichend heterogen?
+o (Eine Stichprobe muss nicht zwingend repräsentativ sein!)
+- Häufigkeitenbeschreibung
+o Welche Teilgruppe hat welche Antworten gegeben?
+o Gibt es Antworttendenzen?
+- Zusammenhänge & Kausalitäten
+o Gibt es Zusammenhänge zwischen Gruppenmerkmal (z. B. Alter) und Ant-
+worttendenz? (Korrelation!)
+o Kann der Zusammenhang plausibel begründet werden?
+o Gibt es noch andere plausible Erklärungen?
+o Können andere plausible Erklärungen ausgeschlossen werden?
+2. Qualitative Arbeiten
+- Leitfadendesign
+o Wer soll befragt werden?
+o Was soll gefragt werden?
+o Sind die Fragen zielführend?
+o Sind die Fragen fachlich begründet?
+- Interviewführung (standardisiert, teilstandardisiert)
+o Standardisiert: sehr hohe Vergleichbarkeit, geringe Flexibilität
+o Teil-standardisiert: hohe Vergleichbarkeit, etwas flexibler
+o Sind individuelle Teil-Antworten relevant?
+o Werden generelle Aussage-Muster gesucht?
+- Auswertung und Interpretation
+o Welche Gemeinsamkeiten bei den Antworten gibt es?
+o Welche Unterschiede gibt es?
+o Zu welchen empirischen Erkenntnissen passen die Antworten?
+
+35
+o Welchen empirischen Erkenntnissen widersprechen die Antworten?
+o Sind die Antworten konsistent (widersprechen sich die Interviewpartner
+selbst; wenn ja, an welchen Stellen)?
+2. Non-empirische Abschlussarbeiten
+1. Literaturarbeit
+- Datenerhebung & Recherche
+o Wo wurde nach Literatur gesucht?
+o Wie groß ist die Literaturbasis?
+o Wird die Literaturbasis wie eine Stichprobe nach Kriterien beschrieben?
+- Auswahlkriterien
+o Nach welchen Kriterien wurde Literatur ausgewählt
+▪ Erscheinungsort,
+▪ -jahr,
+▪ bestimmte Autor:innen,
+▪ bestimmte Themen,
+▪ nur empirische Literatur,
+▪ …
+o Warum wurden diese Kriterien gewählt?
+- Kritische Reflexion
+o Wurde die Literatur passend gewählt?
+o Welche Lücken weist die gewählte Literatur auf?
+o Gibt es bei der gewählten Literatur Auffälligkeiten:
+▪ Zitierkreise? (z. B. bestimmte Autor:innen zitieren sich auffällig oft
+gegenseitig)
+▪ Bewertungsmuster (z. B. bestimmte Autor:innen bewerten tenden-
+ziös)
+▪ Methodische Auffälligkeiten (z. B. wenig empirische Literatur, vor-
+handene empirische Literatur weist relevante Lücken auf, …)
+3. Hypothesen
+- Welche Forschungslücke schließt die Hypothese?
+
+36
+- Welche wissenschaftliche Erkenntnis generiert die Hypothese?
+- Haben die Hypothesen eine fachliche Herleitung?
+- Findet sich die Hypothese als aufgezeigte Forschungslücke im Theorieteil wie-
+der?
+- Hypothesen formulieren
+o Um welche Art von Hypothese handelt es sich
+▪ Unterschiedshypothese
+(z. B. Es gibt einen Unterschied zwischen A und B.)
+▪ Zusammenhangshypothese
+(z. B. Es gibt einen (positiven/negativen) Zusammenhang zwi-
+schen A und B.)
+▪ Veränderungshypothese
+(z. B. A verändert sich, wenn B (nicht) zutrifft.)
+▪ Zustandshypothese
+(z. B. Die Erde ist keine Scheibe.)
+- Testen von Hypothesen
+o Liegen geeignete Daten (Erkenntnisse) vor, um die Aussage einer Hypo-
+these zu überprüfen?
+o Zu welchem Ergebnis kommt die Bewertung der Daten?
+▪ Hypothese wird bestätigt.
+▪ Hypothese muss abgelehnt werden.
+▪ Aussage kann mit den vorliegenden Daten nicht geprüft werden.
+o Kann die Anti-These (gegenteilige Aussage zur Hypothese) mit den vor-
+liegenden Daten abgelehnt/bestätigt werden?
+- Erkenntnisgewinn durch Hypothesen
+o Was bedeutet das Ergebnis der Hypothesentestung?
+▪ Welche wissenschaftlichen Erkenntnisse werden erweitert, er-
+gänzt, aktualisiert, bestätigt, ggf. veralten nun?
+▪ Zu welchen anderen Erkenntnissen passt die eigene Erkenntnis?
+
+37
+▪ Welchen anderen Erkenntnissen widerspricht die eigene Erkennt-
+nis?
+- Ausblick und Limitation
+1. Ausblick
+- Implikationen für die Anwendungspraxis
+o Welche Handlungsempfehlungen leiten sich für die Anwendungspraxis
+ab?
+o Welche aktuell üblichen Anwendungen sollten beibehalten oder geändert
+werden?
+o Welche aktuell üblichen Anwendungen erweisen sich als (nicht) wirkungs-
+voll?
+- Implikationen für die weitere wissenschaftliche Arbeit
+o Welche weitere Forschungslücke eröffnet sich nun?
+o Wie könnte diese Forschungslücke geschlossen werden?
+2. Limitationen
+- Kritische Reflexion der Methoden
+o Welche methodischen Stärken hat das gewählte Vorgehen?
+o Welche methodischen Schwächen hat das gewählte Vorgehen?
+o Welches andere oder ergänzende Vorgehen hätte weitere/bessere Er-
+kenntnisse gebracht?
+o Hat die Methode zum Erkenntnisgewinn beigetragen?
+- Bewertung der Aussagekraft (spezifisch, allgemein, …)
+o Sind die gewonnenen Erkenntnisse spezifisch (z. B. nur für einen bestimm-
+ten Zeitraum oder nur für einen bestimmten Personenkreis gültig?)
+o Können die Erkenntnisse verallgemeinert werden?
+o Unter welchen Bedingungen gelten spezifische Erkenntnisse und unter
+welchen Bedingungen gelten verallgemeinerbare Erkenntnisse?
+
+38
+Anlage 3: Plagiate
+Wissenschaftlich gesehen sind Plagiate nichts weiter als Zitierfehler. Fehlende Quellen-
+angaben oder Literaturverweise stellen methodische Fehler im wissenschaftlichen Arbei-
+ten dar. Unabhängig davon, ob eine Täuschungsabsicht vorliegt, kann ein solcher Fehler
+bei häufigem oder systematischem Auftreten dazu führen, dass die wesentliche eigene
+(Prüfungs-)Leistung beim Verfassen einer wissenschaftlichen Arbeit nicht erfüllt werden
+konnte.
+Arten von Plagiaten
+• Komplettplagiat: wörtliche Übernahme ohne entsprechende Quellenangabe
+• Paraphrasierendes Plagiat: veränderte Übernahme ohne entsprechende Quellen-
+angabe
+• Ideenplagiat: Übernahme von Gedankengängen, Argumentationsstrukturen und
+Argumentationsaufbau ohne entsprechende Literatur-/Quellenangabe
+• Übersetzungsplagiat: Übernahme aus einem Text in anderer Sprache ohne ent-
+sprechende Quellenangabe
+• Strukturplagiat: Übernahme einer Struktur (Gliederung, Aufbau der Argumente,
+…) ohne entsprechende Quellenangabe
+• Selbstplagiat: Übernahmen aus eigenen wissenschaftlichen Arbeiten ohne ent-
+sprechende Quellenangabe
+Vermeiden von Plagiaten
+• Zu jeder Behauptung (unbelegte Aussage) muss im Text eine Literatur-Referenz
+angegeben werden.
+• Zu allen Gedanken, Passagen, Ideen, die übernommen wurden, muss eine Quel-
+lenangabe angegeben werden.
+• Zu Ideen oder Gedanken, die inspiriert haben, muss eine Literatur-Referenz an-
+gegeben werden.
+
+39
+• Bei unklaren Passagen oder Unsicherheiten ist die Rücksprache mit dem/der Be-
+treuer:in zu empfehlen.
+
+40
+Anlage 4: Checkliste zur Korrektur der Arbeit
+1. Ist die ehrenwörtliche Erklärung unterschrieben?
+2. Sind noch Fehler im Inhaltsverzeichnis?
+3. Sind die Seitenzahlen in der Arbeit richtig eingestellt?
+4. Sind sinnvolle Sinnabschnitte formuliert worden? Nicht: ein Satz = ein Absatz!
+5. Ist die Bibliografie auf Richtigkeit überprüft worden?
+6. Sind die Fußnoten nochmals geprüft worden?
+7. Sind alle Internetquellen auf Sinnhaftigkeit und Seriosität hin geprüft worden?
+8. Sind Fachbegriffe einheitlich geschrieben und formuliert?
+9. Sind die richtigen Tempi im Text verwandt worden?
+10. Tauchen noch Ich-/Wir-Formulierungen im Text der Arbeit auf?
+
+41
+Anlage 5: Bewertungskriterien Format und Formalia
+Gelbe Karte
+Zu einer unerwünschten Note führen unter anderem:
+• Unklare Fragestellung
+• Keine leserführende, schlüssige Gliederung
+• Kein Erkenntnisziel formuliert, kein roter Faden
+• Gehäufte Rechtschreib-, Grammatik- und Formulierungsfehler
+• Fehlende oder unvollständige Dokumentation der Nutzung von KI-basierten
+Hilfsmitteln (z. B. bei den Angaben im Statement of Compliance, bei
+Prompts/Outputs im Anhang).
+• Unvollständige oder inkonsistente Quellenangaben, die eine Nachvollziehbar-
+keit erschweren oder nicht den Vorgaben entsprechen.
+Rote Karte
+Zum Nicht-Bestehen führen unter anderem:
+• Häufung der „Gelbe-Karte“-Kriterien
+• Plagiat
+• Fehlende oder gehäuft falsche Belege
+• Fehlende oder grob fehlerhafte Verzeichnisse
+• Überwiegende Verwendung unangemessener Literatur
+• Einsatz von KI-basierten Hilfsmitteln ohne Deklaration und in einem Umfang,
+der die wesentliche Eigenleistung der/des Studierenden schwer/kaum erkenn-
+bar macht.
+• Fehlende oder manipulierte Quellenangaben, die eine Überprüfung der inhalt-
+lichen Richtigkeit und wissenschaftlichen Redlichkeit schwer/unmöglich ma-
+chen.
+
+42
+Anlage 6: Statement of Compliance zur Nutzung generativer KI
+Hiermit erkläre ich, dass ich im Rahmen der Erstellung dieser wissenschaftlichen Arbeit
+generative KI folgendermaßen eingesetzt habe:
+1. Eingesetztes Tool (Name, Version, ggf. Zugriffsdatum):
+z. B. ChatGPT (GPT-4), Zugriff am 15.06.2025
+2. Zweck der Nutzung (Mehrfachantworten möglich):
+[ ] Themenfindung/Brainstorming
+[ ] Gliederungsvorschläge
+[ ] Sprachliche Optimierung
+[ ] Umformulierung/Paraphrasierung
+[ ] Erklärung von Begriffen/Methoden
+[ ] Sonstiges: __________________________
+3. Beschreibung des KI-Einsatzes:
+(Bitte kurz erläutern, wie das Tool konkret im Arbeitsprozess verwendet wurde –
+z. B. zur Entwicklung einer Fragestellung, zur Stilverbesserung einzelner Ab-
+schnitte etc.)
+4. Reflexion:
+Ich habe alle KI-generierten Inhalte kritisch geprüft, nicht blind übernommen und
+die Verantwortung für wissenschaftliche Qualität und Korrektheit meiner Arbeit
+übernommen.
+5. Quellen:
+Ich habe alle verwendeten realen Quellen, die in meiner Arbeit referenziert wer-
+den, vollständig angegeben und der Arbeit als Literaturverzeichnis oder Anhang
+beigefügt.
+6. Transparenz:
+(Optional) Ich habe meine Prompts und exemplarische KI-Antworten im Anhang
+dokumentiert.
+Datum/Unterschrift
+
+43
+Anlage 7: Beispiele KI-Nutzung
+Szenario 1: Iterativer Prompt-Ablauf zur Themenfindung (BWL)
+Kontext:
+Modul: Marketing
+Themenbereich: Nachhaltigkeit und Konsumentenverhalten
+Ziel: Entwicklung eines geeigneten Hausarbeitsthemas + erste Eingrenzung
+1. Startprompt – Ideen generieren
+Prompt (Eingabe):
+„Ich studiere BWL und möchte im Modul Marketing eine Hausarbeit schreiben. Ich inte-
+ressiere mich für das Thema Nachhaltigkeit. Bitte nenne mir 3 konkrete, wissenschaftlich
+bearbeitbare Fragestellungen zu diesem Thema, die sich für eine theoretische Literatur-
+arbeit eignen.“
+KI-Output (Beispielauszug):
+1. Wie beeinflussen Nachhaltigkeitslabels das Kaufverhalten von Konsumenten im
+Onlinehandel?
+2. Welche Rolle spielt Greenwashing in der Markenwahrnehmung?
+3. Wie unterscheiden sich Generation Z und Babyboomer im nachhaltigkeitsbezo-
+genen Konsumverhalten?
+
+44
+2. Follow-up-Prompt – Eingrenzung nach Literaturlage
+Prompt:
+„Welche dieser drei Fragen ist aus deiner Sicht besonders gut durch vorhandene wissen-
+schaftliche Literatur abbildbar? Bitte begründe deine Auswahl mit Beispielen für pas-
+sende Quellen oder Theorierahmen.“
+KI-Output:
+„Die Frage zu Greenwashing und Markenwahrnehmung ist besonders geeignet, da es
+zahlreiche Studien zu Corporate Social Responsibility, Verbrauchervertrauen und Mar-
+kenführung gibt. Beispielsweise bieten Artikel in der
+Journal of Business Ethics oder
+Jour-
+nal of Marketing geeignete Rahmenbedingungen.“
+3. Prompt zur Thementitel-Formulierung
+Prompt:
+„Formuliere auf Basis dieser Fragestellung drei mögliche Arbeitstitel für eine Hausarbeit
+im Stil einer theoretischen Literaturarbeit.“
+KI-Output:
+• „Greenwashing und Konsumentenvertrauen – Eine Analyse aktueller Marke-
+tingstrategien“
+• „Zwischen Ethik und Image: Der Einfluss von Greenwashing auf die Markenwahr-
+nehmung“
+• „Nachhaltigkeit im Marketing: Wie Unternehmen mit Greenwashing Vertrauen
+riskieren“
+
+45
+4. Prompt zur Strukturidee – mit Korrekturschleife
+Erster Prompt:
+„Gib mir eine mögliche Gliederung (max. 5 Kapitel) für eine Hausarbeit mit dem Arbeits-
+titel: ‚Zwischen Ethik und Image: Der Einfluss von Greenwashing auf die Markenwahrneh-
+mung‘. Es handelt sich um eine theoretische Literaturarbeit.“
+KI-Output (Beispiel):
+1. Einleitung
+2. Grundlagen zu Nachhaltigkeit und Greenwashing
+3. Markenwahrnehmung und Konsumentenverhalten
+4. Analyse bestehender Studien
+5. Fazit und kritische Reflexion
+Korrektur durch den Studierenden – mit Folgeprompt„Mir fällt auf, dass der Vorschlag kein Kapitel zur methodischen Vorgehensweise enthält.
+Ich plane aber, den Rechercheprozess nach dem PRISMA-Modell zu dokumentieren. Bitte
+gib mir eine überarbeitete Gliederung mit einem Methodenkapitel an geeigneter Stelle.“
+Verbesserter Prompt:
+„Ergänze in der obigen Gliederung ein Kapitel, das mein methodisches Vorgehen be-
+schreibt – insbesondere die systematische Literaturrecherche nach dem PRISMA-State-
+ment. Die Arbeit soll weiterhin maximal 5 Hauptkapitel haben.“
+KI-Output (überarbeitet):
+1. Einleitung
+2. Theoretische Grundlagen zu Nachhaltigkeit, Greenwashing und Markenwahrneh-
+mung
+3. Methodisches Vorgehen: Systematische Literaturrecherche nach PRISMA
+
+46
+4. Analyse bestehender Studien und Ergebnisse
+5. Fazit und kritische Reflexion
+Hinweis zur Dokumentation in der Arbeit
+Im Methodenteil oder im „Statement of Compliance“ sollte folgende Information enthal-
+ten sein:„Zur Strukturierung meiner Arbeit habe ich ChatGPT genutzt. Der erste Gliederungsvor-
+schlag enthielt kein methodisches Kapitel. Ich habe daher gezielt nach einer Einbindung
+meines Rechercheansatzes gemäß PRISMA gefragt. Die finale Gliederung basiert auf mei-
+nem überarbeiteten Prompt und wurde abschließend kritisch angepasst.“
+In der Arbeit sollte Folgendes dokumentiert werden (z. B. im Methodenteil oder im
+„Statement of Compliance“):
+Element Dokumentation
+Genutztes Tool ChatGPT (GPT-4o), Zugriff am 22.06.2025
+Zweck der Nut-
+zung Themenfindung, Eingrenzung, Gliederungsvorschlag
+Reflexion Selbst formuliert, im Anhang oder Methodikteil, Output überarbei-
+tet(siehe Anhänge)
+Optionaler An-
+hang Screenshot der Prompts und Antworten, Links zum Prompt, o.ä.
+
+47
+Szenario 2: Theoriekapitel mit KI-Unterstützung
+Studiengang: BWL
+Modul: Personalmanagement
+Thema: Einfluss transformationaler Führung auf die Mitarbeiterzufriedenheit
+Art der Arbeit: Theoretische Literaturarbeit
+Recherchetools: Scite.ai, ResearchRabbit
+GenAI-Tool: ChatGPT (mit Datei-Upload-Funktion)
+Transparenter, iterativer Arbeitsprozess
+1. Eigene Recherche und Vorauswahl
+Die/der Studierende recherchiert relevante Quellen zur Theorie „Transformationale Füh-
+rung“ (z. B. Bass & Avolio, 1994; Podsakoff et al., 1990, Judge & Piccolo, 2004) über
+Scite.ai oder ResearchRabbit.
+Eigenleistung: Sichtung, Vorauswahl und PDF-Upload von ca. 5–7 Artikeln mit Theorie-
+teilen
+2. Prompt zur inhaltlichen Extraktion aus den Artikeln
+Prompt (Eingabe):
+„Ich schreibe ein Theoriekapitel über transformationale Führung im Kontext von Mitar-
+beiterzufriedenheit. Ich habe fünf Fachartikel hochgeladen. Bitte extrahiere aus diesen
+Texten zentrale Begriffe, Konzepte und theoretische Argumente, die für ein Theoriekapi-
+tel relevant wären. Gib sie als Liste mit Quellbezug aus.“
+KI-Output (gekürzt):
+1. Dimensionen transformationaler Führung (Bass & Avolio, 1994): idealisierte Ein-
+flussnahme, inspirierende Motivation, intellektuelle Stimulierung, individuelle Be-
+rücksichtigung
+
+48
+2. Mitarbeiterzufriedenheit als Outcome: vermehrt belegt in z. B. Podsakoff et al.
+(1990), Judge & Piccolo (2006)
+3. Vermittlerrollen: Vertrauen, wahrgenommene Fairness
+🔹 Studierenden-Kommentar (Reflexion): „Die Auflistung war hilfreich, aber teilweise zu
+oberflächlich. Ich musste manuell prüfen, welche Konzepte mehrfach in verschiedenen
+Artikeln auftauchten. Korrekte Zuordnung war fehlerhaft (z.B. Judge & Piccolo (2004)
+wurde fälschlich als (2006) angegeben.“
+3. Prompt zur Formulierung eines Rohtextabschnitts
+Prompt:
+„Bitte formuliere auf Basis der vorher extrahierten Theoriekonzepte einen Rohtext für ein
+Kapitel (ca. 400 Tokens), in dem die Dimensionen transformationaler Führung erklärt und
+deren Wirkung auf Mitarbeiterzufriedenheit erläutert werden. Verwende die Angaben
+aus den hochgeladenen Quellen und benenne Zitationen im Text.“
+KI-Output (Auszug):„Bass und Avolio (1994) definieren transformationale Führung anhand von vier Dimensi-
+onen (...). Studien wie die von Judge und Piccolo (2006) zeigen, dass Führungskräfte mit
+hohem transformationalem Stil die Zufriedenheit ihrer Mitarbeitenden signifikant stei-
+gern. ...“
+Achtung: Der KI-Text enthält eine fiktive, falsch datierte Quelle („Judge & Piccolo, 2006“
+statt 2004); außerdem wird der Zusammenhang zu „Fairness“ nicht erläutert, obwohl die-
+ser in den Originalartikeln erwähnt wird.
+
+49
+4. Korrekturschleife durch die/den Studierenden
+Manuelle Steuerung & Korrekturanweisung:„Bitte überarbeite den Textabschnitt, indem du: (1) den Verweis auf Judge & Piccolo kor-
+rekt auf die 2004-Studie beziehst, (2) den Begriff ‚perceived fairness‘ als vermittelnden
+Mechanismus explizit einbaust und (3) den Einfluss jeder Führungsdimension kurz erläu-
+terst (nicht nur auflisten).“
+KI-Output (verbessert):„... Neben der intellektuellen Stimulierung, die zur Förderung von Problemlösungsfähig-
+keit führt, betont die individuelle Berücksichtigung den Wert jedes einzelnen Mitarbei-
+tenden, was wiederum wahrgenommene Fairness stärkt (Podsakoff et al., 1990). Judge &
+Piccolo (2004) identifizieren diese Fairness als Vermittler zwischen Führungsstil und Zu-
+friedenheit ...“
+5. Reflexion & Integration in die eigene Arbeit
+Eigenleistung sichtbar machen (im Methodenteil oder „Statement of Compliance“):„Ich habe GenAI genutzt, um zentrale Begriffe aus zuvor recherchierten Artikeln extrahie-
+ren zu lassen. Die KI-generierten Vorschläge habe ich kritisch überprüft, u. a. falsche
+Quellen korrigiert, konzeptuelle Lücken identifiziert und in einer überarbeiteten Version
+erneut an die KI übermittelt. Der finale Textabschnitt wurde sprachlich angepasst, inhalt-
+lich ergänzt und mit Originalzitaten belegt.“
+Zusätzliche Dokumentation (empfohlen):
+Element Empfehlung
+Genutzte Quellen Im Literaturverzeichnis + ggf. Anhang (PDF-Nachweise)
+Prompts & Korrekturschleife Im Anhang dokumentiert oder Methodenteil erwähnt
+
+50
+Element Empfehlung
+KI-Version und Zugriffsdatum z. B. ChatGPT-4, Zugriff am 23.06.2025
+Reflexion der Eigenleistung In Methodik oder gesondertem Abschnitt
+
+51
+Szenario 3: Fazit schreiben mit KI-Unterstützung
+Studiengang: BWL
+Hausarbeitsthema:
+„Zwischen Ethik und Image: Der Einfluss von Greenwashing auf die
+Markenwahrnehmung“
+Art der Arbeit: Theoretische Literaturarbeit
+Ziel: Reflexion der Ergebnisse, Implikationen, Grenzen der Arbeit
+Transparenter, iterativer Arbeitsprozess (Fazit)
+1. Zusammenfassung durch die/den Autor:in (Eigenleistung)
+Bevor GenAI eingesetzt wird, fasst die/der Studierende in eigenen Worten die wichtigs-
+ten Erkenntnisse der Arbeit zusammen – z. B. in Stichpunkten oder Absätzen:
+Stichpunktliste (Eigenleistung):
+• Greenwashing kann Markenimage negativ beeinflussen, v. a. bei informierten
+Konsumenten
+• Wahrgenommene Authentizität ist ein zentraler Moderator
+• Studien zeigen inkonsistente Ergebnisse in Bezug auf Alter der Zielgruppe
+• Theoretische Fundierung durch Attributionstheorie und Signaling Theory
+• Fehlende empirische Studien im deutschen Marktumfeld
+2. Prompt zur Strukturunterstützung durch GenAI
+Prompt (Eingabe):
+„Hier ist eine Zusammenfassung meiner zentralen Ergebnisse (siehe unten). Bitte gib mir
+eine strukturierte Gliederung für ein Fazit, das folgende Elemente abdeckt: (1)
+
+52
+Kernaussagen, (2) anwendungspraktische Implikationen, (3) wissenschaftliche Implikati-
+onen, (4) Limitationen und (5) Forschungsbedarf.“
+KI-Output (Beispiel):
+Fazit-Gliederung:
+1. Zusammenfassung der zentralen Ergebnisse
+2. Bedeutung für Unternehmenskommunikation / Marketingpraxis
+3. Theoretische Beiträge zur CSR- und Markenforschung
+4. Limitationen (z. B. Theoriefokus, keine Empirie)
+5. Empfehlungen für zukünftige Forschung (z. B. Zielgruppenanalysen)Studierende:r nutzt diese Gliederung als Orientierung, passt sie ggf. an das eigene Thema
+an.
+3. Prompt zur sprachlichen Formulierung eines Rohtexts
+Prompt:
+„Formuliere auf Basis dieser Gliederung einen Textentwurf (ca. 300 Tokens) für das Fazit
+meiner Arbeit zum Einfluss von Greenwashing auf die Markenwahrnehmung. Beziehe
+dich auf folgende Ergebnisse (siehe unten). Der Text soll sachlich, argumentativ und nicht
+wertend sein.“
+KI erhält als Input die o. g. Stichpunktliste.
+KI-Output (Auszug):„Die Analyse aktueller Studien zeigt, dass Greenwashing potenziell das Markenimage be-
+schädigt – insbesondere bei Konsumenten mit ausgeprägtem Nachhaltigkeitsbewusst-
+sein. Die Attributionstheorie liefert hierfür eine geeignete Erklärungsebene. Unterneh-
+men sollten daher Authentizität klar kommunizieren und vermeiden, CSR nur oberfläch-
+lich darzustellen. Theoretisch trägt die Arbeit zur Verbindung von CSR-Kommunikation
+und Markenwahrnehmung bei...“
+
+53
+4. Korrekturschleife durch die/den Studierenden (Steuerung)„Bitte überarbeite den Text, damit klar wird, dass es sich um eine theoretische Literatur-
+arbeit handelt. Außerdem sollen die Limitationen nicht verallgemeinert, sondern konkret
+auf meine Vorgehensweise bezogen werden. Kürze den Text auf 250 Tokens.“
+KI-Output (verbessert):„Die vorliegende Literaturarbeit zeigt, dass Greenwashing in der Theorie eine Gefährdung
+für die Markenwahrnehmung darstellt, insbesondere bei informierten Zielgruppen. [...]
+Aufgrund des reinen Literaturansatzes ist keine empirische Validierung der Konzepte
+möglich. Zudem wurde der Fokus auf englischsprachige Literatur gelegt, was die Gene-
+ralisierbarkeit einschränkt.“
+5. Reflexion und Dokumentation der Eigenleistung
+Beispiel für Eintrag im Methodenteil oder „Statement of Compliance“:„Für das Kapitel ‚Fazit‘ habe ich zunächst die wesentlichen Ergebnisse eigenständig zu-
+sammengefasst. ChatGPT wurde verwendet, um mir eine mögliche Gliederung und einen
+ersten sprachlichen Vorschlag zu liefern. Den Text habe ich mehrfach überarbeitet, ver-
+kürzt und inhaltlich an meine Arbeit angepasst. Die KI-Antworten dienten ausschließlich
+als Entwurfsvorlage, nicht als direkt übernommener Inhalt.“
+Zusätzliche Hinweise zur Dokumentation
+Element Empfehlung
+KI-Einsatz im Statement of Compliance benennen (Fazit, Gliederung, Rohtex-
+tentwurf)
+Reflexion im Methodenteil oder in Fußnote erwähnen
+
+54
+Element Empfehlung
+Prompts & Antwor-
+ten optional als Anhang beifügen
+Literatur alle Quellen, auf die sich das Fazit bezieht, korrekt nachweisen
+
+55
+Beispielhafter Ablauf: Generieren & Durchführen einer Literaturrecherche mit
+GenAI-Unterstützung
+1. Prompt zur Entwicklung einer Suchstrategie
+Eingabe (Prompt durch Studierende):„Ich schreibe eine Literaturarbeit zum Thema ‚Psychologische Auswirkungen digitaler
+Führungsstile auf die Arbeitsmotivation im Homeoffice‘. Bitte hilf mir, eine strukturierte
+Suchstrategie für Scite.ai und Google Scholar zu entwickeln. Gib mir:
+•
+a) geeignete Suchbegriffe (inkl. Synonyme),
+•
+b) Kombinationen mit Booleschen Operatoren,
+•
+c) geeignete Filter (Zeitraum, Sprache, etc.).“
+KI-Output (gekürzt):
+a) Schlagworte: "remote leadership", "digital leadership", "work motivation", "virtual
+teams", "psychological effects", "home office", "employee engagement"
+b) Beispiel-Suchkette: ("digital leadership" OR "remote leadership") AND ("work motiva-
+tion" OR "employee engagement") AND ("home office" OR "virtual teams")
+c) Filter: Sprache: Englisch/Deutsch; Zeitraum: ab 2015; Dokumenttyp: peer-reviewed ar-
+ticles
+2. Korrekturschleife durch Studierende„Bitte erweitere die Suchstrategie um deutschsprachige Suchbegriffe und integriere Be-
+griffe aus der Arbeitspsychologie (z. B. Selbstbestimmungstheorie, Motivationstypen).“
+Erweiterter Output (Beispiel):
+Ergänzende Begriffe: "digitale Führung", "Mitarbeitermotivation", "intrinsische Motiva-
+tion", "extrinsische Motivation", "Selbstbestimmungstheorie", "Arbeiten im Homeoffice"
+
+56
+Kombinierte deutsche Suchkette: ("digitale Führung" AND "Homeoffice") AND ("intrinsi-
+sche Motivation" OR "Selbstbestimmungstheorie")
+3. Durchführung der Recherche
+Die/der Studierende nutzt die kombinierte Strategie in mehreren Datenbanken (z. B.
+Scite.ai, Google Scholar, ResearchRabbit, BASE).
+Ergebnisse werden gesichtet, ausgeschlossen, bewertet und gespeichert.
+4. Bewertung der Literatur nach Evidenzgrad (nach Wortmann)
+Beispielhafte Kategorisierung (Evidenzgrade):
+Quelle Jahr Typ Inhalt Evidenz-
+grad
+Müller et al. 2019 empirisch
+(quant.)
+Korrelation zwischen Führung &
+Motivation
+AA
+Schmidt et al. 2020 Metaanalyse Vergleich digitaler Führungsan-
+sätze
+A
+Braun et al. 2021 Theoriearbeit Modell der „virtuellen Autorität“ B
+Bachelorarbeit
+Schulz 2018
+Abschlussar-
+beit explorativ zu New Work & Führung C
+Firmenblog XY 2022 Website subjektive Einschätzung zu Remote
+Work Z
+5. Dokumentation der Recherche im Anhang (PRISMA-konform)
+a) Einschluss- & Ausschlusskriterien (transparent):
+
+57
+Kriterium Einschluss Ausschluss
+Erscheinungs-
+jahr ab 2015 vor 2015
+Sprache Deutsch, Englisch andere Sprachen
+Dokumentart peer-reviewed, Fachbücher
+Blogs, Websites, nicht-verifizierte
+Quellen
+Inhaltlicher Fo-
+kus
+digitale Führung, Motivation,
+Homeoffice
+allgemeine Führung ohne Remote-
+Bezug
+Evidenzgrad A bis B D bis Z
+b) PRISMA-Flussdiagramm (tabellarisch oder als Grafik)
+• Darstellung der Anzahl der gefundenen, geprüften, ein- und ausgeschlossenen
+Artikel
+• Ergänzt um Gründe für Ausschlüsse
+c) Evidence Map (z. B. Tabelle nach Wortmann, S. 6)
+6. Reflexion im Statement of Compliance (Beispielauszug)
+„Für die Erstellung meines Theorieteils habe ich ChatGPT zur Entwicklung und Optimie-
+rung meiner Suchstrategie verwendet. Die KI unterstützte bei der Auswahl relevanter
+Schlagworte und Boolescher Operatoren. Die Recherche wurde eigenständig über
+Scite.ai und Google Scholar durchgeführt. Die Bewertung der Literatur erfolgte anhand
+der Evidenzgrad-Tabelle nach Wortmann (2023), dokumentiert im Anhang (PRISMA und
+Evidence-Map).“

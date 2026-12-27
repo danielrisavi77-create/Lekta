@@ -1,0 +1,593 @@
+Merkbla( für Seminararbeiten und Zita4on
+Stand: September 2026
+Gliederung
+1. Allgemeine Hinweise zum Verfassen wissenscha6licher Arbeiten ................................... 1
+1.1 Vorbemerkungen ...................................................................................................... 1
+1.2 Konzipierung der Fragestellung ................................................................................. 1
+1.3 Absprache mit Prüferinnen ....................................................................................... 2
+2. Formales ........................................................................................................................... 2
+2.1 Umfang und Layout ................................................................................................... 2
+2.2 Inhaltsverzeichnis ...................................................................................................... 4
+2.3 Tabellen / Abbildungen ............................................................................................. 4
+3. ZitaLon im Text.................................................................................................................. 5
+3.1 Das direkte Zitat ........................................................................................................ 5
+3.2 Das indirekte Zitat ..................................................................................................... 7
+3.3 Gutes und schlechtes paraphrasieren ....................................................................... 8
+3.4 SonsLge Hinweise zur ZitaLon im Text .................................................................... 10
+4. Literaturverzeichnis / Bibliographie ................................................................................ 12
+4.1 Monographien ........................................................................................................ 13
+4.2 Aufsätze aus Sammelbänden .................................................................................. 13
+4.3 Aufsätze in Fachzeitschri6en ................................................................................... 14
+4.4 ZeitungsarLkel ......................................................................................................... 15
+4.5 Internetquellen ....................................................................................................... 15
+4.6 Gesetzestexte .......................................................................................................... 15
+4.7 Parlaments-Drucksachen ........................................................................................ 15
+4.8 Weitere Hinweise zum Literaturverzeichnis ............................................................ 15
+5. Weitere Hinweise ............................................................................................................ 16
+6. Checkliste ........................................................................................................................ 17
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+1
+1. Allgemeine Hinweise zum Verfassen wissenscha6licher Arbeiten
+Dieses Merkbla] dient Studierenden als OrienLerungshilfe beim Verfassen wissenscha6licher
+Seminararbeiten am InsLtut für PoliLsche Wissenscha6 (IPW). Es soll zu einem einheitlichen,
+systemaLschen, transparenten und nachvollziehbaren wissenscha6lichen Arbeiten beitragen.
+Die Hinweise sind verbindlich, sofern in einzelnen Lehrveranstaltungen keine abweichenden
+Vorgaben gemacht werden.
+1.1 Vorbemerkungen
+Für das Verfassen einer Seminararbeit ist die Themenfindung und die anschließende
+Entwicklung einer Fragestellung entscheidend. Seminarthemen, Referate, Gespräche mit
+Kommilitoninnen1 oder persönliche Interessen können einen ersten OrienLerungspunkt
+darstellen. Ein Blick in die Fachliteratur (insb. Fachzeitschri6enarLkel) bietet besonders
+geeignete Anknüpfungspunkte, da hier häufig in den entsprechenden Diskussions- bzw.
+Schlussabschni]en offene Fragen, LimitaLonen der Ergebnisse und Anschlussmöglichkeiten
+für weitere Forschung besprochen werden. Auf jeden Fall ist für die Themenfindung und die
+Entwicklung einer Forschungsfrage Literatur aus der jeweiligen Teildisziplin und
+Forschungsstand zu sichten. Bei der Auswahl des Themas ist es ratsam, den Umfang der Arbeit
+zu bedenken.
+Um den aktuellen Forschungsstand sowie potenLell geeignete Literatur zu sichten, steht die
+InsLtutsbibliothek mit Lernplätzen zur Verfügung. Öffnungszeiten der InsLtutsbibliothek
+lassen sich der Homepage des IPW unter Bibliothek entnehmen. Ferner empfiehlt sich ein Blick
+in wissenscha6liche Datenbanken. Im RWTH-Netz besteht Vollzugriff auf zahlreiche Literatur.
+Daher ist es lohnenswert, bei der Recherche online den VPN-Client zu akLvieren.
+InformaLonen zu der InstallaLon und der benöLgten Zwei-Faktor-AuthenLfizierung finden Sie
+auf der Homepage des IT-Centers.
+1.2 Konzipierung der Fragestellung
+Eine wissenscha6liche Arbeit verfolgt ein oder ggf. mehrere Erkenntnisinteressen. Das heißt
+kurzum: was soll die Arbeit herausfinden (was soll sie bestäLgen/widerlegen, oder feststellen,
+sonst überprüfen u.a.)? Hierzu bedarf es einer Forschungsfrage. Dies unterscheidet auch die
+wissenscha6liche Seminararbeit etwa von einem Essay oder einem Bericht. Unterschiedliche
+Betreuungspersonen haben unterschiedliche Erwartungen und SLle. Manche fordern bspw.
+eine explizite Fragestellung (mit erkennbarem Fragezeichen), während andere keine
+ausformulierte Frage als solche erwarten. Jedenfalls ist es sinnvoll, und für den Arbeitsprozess
+erforderlich, so früh wie möglich Klarheit über die eigene Forschungsfrage zu haben bzw. sie
+zu entwickeln. Dies ermöglicht überhaupt eine stringente und kohärente Gliederung der Arbeit
+und fördert die systemaLsche Strukturierung des Aunaus und des Vorgehens. Anhand der
+1 In diesem Lei4aden wird aus Gründen der Textökonomie und besseren Lesbarkeit das generische Femininum
+verwendet, staD geschlechtergerechter Formulierungen (z. B. „Autor:in"), die durch wechselnde Kasus- und
+Genusformen die Lesbarkeit eines ZitaRonslei4adens erheblich erschweren würden. Alle
+Personenbezeichnungen beziehen sich gleichermaßen auf alle Geschlechter.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+2
+Fragestellung lässt sich erheblich klarer entscheiden, was im Rahmen der Arbeit zu behandeln
+und grundsätzlich wie vorzugehen ist.
+1.3 Absprache mit Prüferinnen
+Ist ein potenLelles Thema gefunden, sollte dieses unbedingt mit den Prüferinnen
+abgesprochen werden. Hierfür eignet sich am besten der Besuch einer Sprechstunde, um
+individuelle Fragen zu klären. Sprechstundenzeiten entnehmen Sie bi]e der Homepage des
+IPW. Es ist ratsam vor dem Beginn des Schreibprozesses (möglichst in der Vorlesungszeit)
+zumindest zumindest die zentrale Fragestellung sowie eine (vorläufige) Gliederung
+abzusLmmen.
+2. Formales
+Seminararbeiten unterliegen besonderen formalen sowie inhaltlichen Anforderungen. Die
+folgenden Richtlinien sollen Ihnen bei der Erstellung Ihrer Hausarbeiten am IPW der RWTH
+Aachen helfen. Die Abgabe erfolgt in der Regel digital (als PDF-Datei) über Moodle. Die
+spezifischen Modalitäten der Abgabe entnehmen Sie bi]e der Lehrveranstaltungsleitung.
+Die Verwendung gendergerechter Sprache und der Verzicht auf diskriminierende Begriffe
+werden begrüßt. Die RWTH-Handreichung zur Geschlechtergerechten Sprache lässt sich hier
+abrufen.
+2.1 Umfang und Layout
+Den Umfang einer Seminararbeit im jeweiligen Studiengang (Bachelor, Master, Lehramt)
+entnehmen Sie bi]e der jeweils gülLgen Prüfungsordnung. BesLmmte Vorgaben können von
+Seminar zu Seminar variieren und sind mit der Lehrveranstaltungsleitung abzusprechen.
+Für eine Seminararbeit können Sie sich an folgende Formalia orienLeren:
+Seitenränder Links, rechts, oben jeweils 2,5 cm; unten 2 cm.
+Fließtext Schriftgröße 12pt (Calibri, Times New Roman), 11pt (Arial); Zeilenabstand beträgt 1,5;
+Blocksatz und automatische Silbentrennung.
+Fußnoten Schriftgröße 10pt (Calibri, Times New Roman), 9pt (Arial); einfacher Zeilenabstand;
+Blocksatz und automatische Silbentrennung.
+Paginierung Fortlaufend ab der Einleitung bis zum Literaturverzeichnis.
+Eine kleine technische Herausforderung ist die Paginierung. Diese beginnt auf der ersten
+inhaltlichen Seite; in der Regel mit Seite 3 und endet mit der letzten Seite des
+Literaturverzeichnisses. Falls Sie allerdings ein Abkürzungs- oder ein längeres
+Inhaltsverzeichnis haben, dann beginnen Sie dementsprechend mit Seite 4 oder 5. Das
+Deckbla], das Inhaltsverzeichnis, das Abkürzungsverzeichnis, das Abbildungsverzeichnis und
+die Eigenständigkeitserklärung erhalten keine Seitenzahlen!
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+3
+Die genannten Bestandteile sollten, falls vorhanden, in dieser Reihenfolge angeordnet sein:
+Deckblatt Titel der Arbeit, Angaben zur Veranstaltung, Name der Dozentin,
+Semester, Abgabedatum, Name, Matrikelnummer und E-
+Mailadresse der Verfasserin
+Abkürzungs- / Abbildungsverzeichnis Wenn erforderlich
+Inhaltsverzeichnis Mit Seitenzahlen
+Text Einleitung, Hauptteil, Schluss
+Literaturverzeichnis Alphabetisch sortiert
+Eidesstattliche Erklärung Link zur Vorlage
+Das DeckblaF umfasst folgende Angaben:
+• Name der Universität
+• Angaben zum Seminar: InsRtutsbezeichnung, SeminarRtel, Seminarleiterin
+• Semester der Veranstaltung
+• Titel und ggf. UnterRtel der Hausarbeit
+• Vor- und Nachname der Verfasserin
+• Matrikelnummer, Studienfächer und Fachsemester, E-Mailadresse, Ort und Abgabedatum
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+4
+2.2 Inhaltsverzeichnis
+WichLg beim Inhaltsverzeichnis ist die Einheitlichkeit der gewählten FormaLerung.
+Entscheiden Sie sich für ein Nummerierungsschema und bleiben Sie konsequent. WichLg zu
+beachten: Wenn Sie mit einem Unterpunkt arbeiten, muss ein weiterer Unterpunkt her.
+4.1.1. ergibt keinen Sinn, wenn es kein 4.1.2. gibt. Ein Inhaltsverzeichnis kann so gestaltet sein.
+2.3 Tabellen / Abbildungen
+Falls Sie Tabellen und / oder Abbildungen benutzen, müssen diese mit einem Titel versehen
+und fortlaufend nummeriert werden. Sollten Sie in Ihrer Arbeit fremde Abbildungen
+verwenden wollen, vermeiden Sie copy & paste und stellen die Abbildungen eigenhändig her.
+Zudem bedarf es der Quellenangabe (inkl. Seitenzahl) in der Beschri6ung. Versehen Sie die
+Abbildung / Tabelle mit dem Hinweis „Eigene Darstellung, basiert auf AUTORIN (JAHR)“. Wenn
+Sie eine eigene Darstellung erstellen, müssen Sie dies durch die Angabe „Eigene Darstellung“
+kenntlich machen. Sollten Sie bei der Erstellung unsicher sein, empfiehlt es sich in
+begutachtete Fachzeitschri6enarLkel zu schauen und nach Beispielen zu suchen.
+Ein Abbildungs- oder Tabellenverzeichnis sollten Sie anlegen, wenn die Arbeit mehr als zwei
+Abbildungen oder Tabellen aufweist. Ein Abkürzungsverzeichnis sollten Sie anlegen, wenn Sie
+mehr als fünf Abkürzungen verwenden, die entweder für eine OrganisaLon oder einen
+Fachterminus stehen oder außerhalb des gebräuchlichen Sprachgebrauchs sind. Verwenden
+Sie weniger als fünf Abkürzungen, reicht es, diese in einer Fußnote oder in einer Klammer im
+Text einmalig zu erläutern. Abkürzungen sind bei Ersterwähnung im Text auszuschreiben.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+5
+3. Zita>on im Text
+Wissenscha6liche Texte nehmen stets Bezug auf andere wissenscha6liche Arbeiten, sodass im
+übertragenden Sinne ein kollekLver Arbeitsprozess statindet. In Ihren Seminararbeiten
+knüpfen Sie an bereits geleistete Forschung und Gedanken an und erfinden – leider – das ‚Rad
+nicht neu‘. Aus diesem Grund ist es wichLg nachzuvollziehen auf welche Gedanken / Ideen /
+Forschung / Erkenntnisse u.a. Sie in Ihren Ausführungen rekurrieren. Übernommenes
+Gedankengut müssen Sie als solches kennzeichnen. Dies gilt sowohl für wörtlich ZiLertes
+(direkte Zitate) als auch für sinngemäß Wiedergegebenes (indirekte Zitate). Es muss immer
+erkennbar sein, wann es sich um eigene Ausführungen und wann es sich um Standpunkte /
+ArgumentaLonen anderer Autorinnen handelt.
+Am IPW verwenden wir die Harvard-ZitaLon, die auch als amerikanische ZiLerweise bekannt
+ist. Dabei befinden sich die Literaturangaben im Fließtext in Klammern direkt hinter den
+entsprechenden Textpassagen. Es gibt unterschiedliche Varianten, bspw. (Autorin Jahr). Das
+InsLtut empfiehlt die Variante mit Doppelpunkt, die wir weiter unten mit Beispielen
+veranschaulichen. Innerhalb der Harvard-ZitaLon können Sie unterschiedliche Detailvarianten
+wählen, müssen den gewählten ZitaLonssLl in der gesamten Arbeit jedoch konsequent
+anwenden. Nach Rücksprache mit der jeweiligen Lehrperson, ist es möglich auch andere
+ZiLerweisen, bspw. Fußnoten-ZitaLon, zu verwenden.
+3.1 Das direkte Zitat
+Das direkte Zitat zeichnet sich dadurch aus, dass Textpassagen wortgenau, also direkt
+übernommen werden. Es wird in Anführungszeichen gesetzt. Die Literaturangabe beinhaltet
+die Autorin, das Erscheinungsjahr der verwendeten Ausgabe und die Seitenzahl.
+„Thus, a scholar who studies only American presidents is an Americanist, whereas a scholar who
+studies only French presidents is a comparaIvist. Do not ask me how this makes sense – it does
+not” (Sartori 1991: 243).
+Direkte Zitate, die länger als drei Zeilen sind, werden mit 1-zeiligem Abstand ausgeführt, nach
+oben und nach unten jeweils durch eine Leerzeile vom übrigen Text abgesetzt und in
+SchriNgröße 9 oder 10pt verfasst. Ferner sollten sie zur besseren Lesbarkeit eingerückt
+werden (1,5 cm vom linken und rechten Rand).
+Unterstreichungen, Kursivierungen oder Fe]druck im Original werden übernommen und
+durch [Herv. i.O.] (Hervorhebung im Original) gekennzeichnet.
+„Against the loss of purpose that appears by now to dominate the field, let a purpose be
+forcefully reinstated, namely, and to repeat, that comparing is controlling [Herv. i.O.]. To be sure,
+one may engage in comparaIve work for any number of reasons but the [Herv. i.O.] reason is
+control” (Sartori 1991: 244).
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+6
+Alle Veränderungen des Originaltextes, Ergänzungen sowie eigene Hervorhebungen einzelner
+Wörter oder Passagen müssen in jedem Fall mit [eigene Herv.] bzw. den eigenen IniLalen
+[Herv. X.Y.] gekennzeichnet werden. Verwenden Sie die gewählte Schreibweise durchgängig.
+Eigene Hervorhebungen machen Sie ausschließlich in kursiv kenntlich.
+„Under this formulaIon, pears and apples are, in a number of respects (properIes)
+comparable [Herv. X.Y.]. So are, but less so, men and gorillas” (Sartori 1991: 247).
+Wenn Sie im Zitat eigene Auslassungen vornehmen, machen Sies diese mit (…) kenntlich.
+„Die Qualität von PoliIk wird in diesem Theoriekontext nach der InteressenberücksichIgung
+der Bürgerinnen und Bürger besImmt. Ausgehend von der Annahme, dass demokraIsche
+PoliIk beiden Kriterien genügen muss (…), sind beide ArgumentaIonslinien für die Analyse
+verfassungspoliIscher Probleme und Entscheidungen im Mehrebenensystem relevant“ (Benz
+2009: 22).
+Ist zu einem direkten Zitat eine kontextualisierende Anmerkung notwendig, sollten Sie diese
+in eine eckige Klammer fassen.
+„Deswegen konnte sie [Angela Merkel] so entsetzt wie beherzt rausspringen aus der
+Nibelungentreue zu Kohl“ (Roll 2009: 181).
+In der Regel ist es allerdings vorzuziehen, eine solche Anmerkung durch ein kürzeres Zitat zu
+vermeiden und die Kontextualisierung im eigenen Text zu leisten:
+In dieser Gemengelage konnte Angela Merkel, „so entsetzt wie beherzt rausspringen aus der
+Nibelungentreue zu Kohl“ (Roll 2009: 181).
+Muss ein direktes Zitat, das keinen ganzen Satz umfasst, angepasst werden, damit sich ein
+grammaLkalisch korrekter Satz ergibt, sind die Änderungen in eckige Klammern zu setzen. In
+der Regel lohnt es allerdings, über eine Formulierung nachzudenken, die solche Anpassungen
+unnöLg macht.
+Aufgrund der beschriebenen Umstände vermochte Angela Merkel „so entsetzt wie beherzt
+raus[zu]springen aus der Nibelungentreue zu Kohl“ (Roll 2009: 181).
+Wird eine Autorin ziLert, die wiederum selbst ein direktes Zitat anführt oder
+Anführungszeichen verwendet, so wird dieses „Zitat im Zitat“ mit einfachen
+Anführungszeichen (‚Xyz‘) versehen.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+7
+„IdenItät entspricht für ihn in erster Linie einem ‚Akt des PosiIonierens’. Dabei handelt es sich
+freilich nicht um einen einmaligen Akt, sondern einen ständig fortlaufenden Prozeß (…)“ (Georgi
+2003: 27).
+Zitate, die Sie nicht aus dem Originaltext, sondern aus Texten anderer Autorinnen entnehmen,
+nennt man „Sekundärzitate“. Diese müssen mit einem zit. nach (ziLert nach) gekennzeichnet
+werden. Es ist empfehlenswert, äußerst spärlich mit Sekundärzitaten zu arbeiten, da ihre
+formal und inhaltlich korrekte Wiedergabe nur schwer nachzuvollziehen ist und es beim
+wissenscha6lichen Arbeiten darauf ankommt, die verwendeten InformaLonen selbst auf ihren
+Gehalt zu überprüfen. Nur in Fällen, in denen keinerlei Möglichkeit besteht, auf das Original
+direkt zuzugreifen, sollte man ein Sekundärzitat in Betracht ziehen. Beachten Sie: Ins
+Literaturverzeichnis wird nur die Quelle aufgenommen, die Ihnen vorliegt und aus der ziLert
+wird. Demensprechend würde im folgenden Beispiel nur Pierre Rosanvallon ins
+Literaturverzeichnis aufgenommen werden.
+„Als mit der charte cons1tu1onelle [Herv. i.O.] von 1830 die parlamentarische Monarchie und
+damit das poliIsche System eingeführt wurde, das er schon immer befürwortet hale, begrüßte
+er den Text mit der unvermilelten Bemerkung, dass ‚jede Verfassung ein Akt des Misstrauens’
+(Constant 1829: 53, zit. nach Rosanvallon 2018: 14) sei.”
+Bei der direkten ZitaLon von Gesetzestexten werden in der Klammer die gebräuchliche
+Abkürzung des Titels des Gesetzes, der ziLerte Paragraph oder ArLkel und Absatz angegeben.
+„Die Parteien wirken bei der poliIschen Willensbildung des Volkes mit” (GG Art. 21 Abs. 1).
+3.2 Das indirekte Zitat
+Bei einem indirekten Zitat handelt es sich um die Übernahme fremder Gedanken in freier
+Übertragung, also sinngemäß, aber nicht wortwörtlich. Das indirekte Zitat wird nicht mit
+Anführungszeichen versehen. Dennoch muss auch hier für die Leserin kenntlich gemacht
+werden, auf welche Literaturangabe man sich bezieht. Dies geschieht in der Regel durch den
+Zusatz vgl. (vergleiche) zu Beginn der Klammer. Inzwischen verzichten viele Fachzeitschri6en,
+bspw. Poli:sche Vierteljahresschri<, Zeitschri< für Poli:kwissenscha<, auf den Zusatz.
+In Ihren Seminararbeiten ist die Verwendung fakultaLv. Dennoch sind des besseren
+Verständnisses wegen, die unmi]elbar folgenden Beispiele mit dem Zusatz versehen. Im
+weiteren Verlauf verzichtet das Merkbla] bei den Beispielen der indirekten Zitate bzw. beim
+Paraphrasieren auf „vgl.“.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+8
+Den Medien werden in demokraIschen Gesellscharen – aus Sicht der PoliIkwissenschar – vor
+allem drei grundlegende Aufgaben zugeschrieben: die InformaIons-, die Meinungsbildungs-
+sowie die KriIk- und KontrollfunkIon (vgl. Schmidt 2012: 4).
+Wenn mehrere Literaturangaben verwendet werden, um einen Gedankengang zu
+unterstreichen, dann machen Sie das kenntlich, indem Sie die verschiedenen Literaturangaben
+in eine Klammer setzen und durch ein Semikolon trennen.
+So zeichnen sich DemokraIen stets durch die Geltung des Mehrheitsprinzips aus; ob der
+Konfliktaustragungsmodus auf einer reinen Mehrheitsentscheidung basiert, oder ob
+konsensuelle Formen des gütlichen Einvernehmens vorherrschen, hängt von der Wesensart
+des jeweiligen Systems ab (vgl. Lijphart 1984; 1999).
+To this day, scholars of poliIcal science have been unable to establish a consistent typology
+on governmental systems, as there is sIll disagreement on what criteria are necessary to
+define them. Most authors use two features: (1) the survival and (2) the origin of the execuIve
+branch (vgl. Ganghof 2021; Lijphart 1992; Mainwaring 1993).
+3.3 Gutes und schlechtes paraphrasieren
+Ein indirektes Zitat, auch Paraphrase genannt, bedeutet, einen fremden Gedanken in eigenen
+Worten wiederzugeben. Bi]e beachten Sie: eine fremdsprachige Passage selbstständig ins
+Deutsche zu übersetzen ist kein Paraphrasieren, sondern als direkte Übernahme zu behandeln.
+Markieren Sie sprachlich deutlich, welche Gedanken, Behauptungen und spezifische
+Formulierungen von Ihnen stammen und welche aus der Literatur. Vermeiden Sie es, fremde
+Texte so wiederzugeben, als ob Sie selbst sprächen. Das kann auch als unlautere Übernahme
+fremder Arbeit gewertet werden. Verwenden Sie daher präzisierende Formulierungen wie
+„Autorin X zufolge“ oder „laut Autorin Y“. Wenn weder eine Primärautorin genannt wird noch
+durch eine redeeinleitende Formulierung klar gekennzeichnet ist, dass es sich um fremde
+Gedanken handelt, müssen Sie den KonjunkLv verwenden, um Distanz zu markieren und zu
+verdeutlichen, welche Gedanken von Dri]en stammen.
+Zusätzlich bedürfe es einer asynchronen Abhängigkeit der Regierung; nicht beide, sondern
+nur eine Kammer sei fähig die Regierung abzuberufen, während die Beziehung der anderen
+Kammer zur ExekuIve einer präsidenIellen Logik folge (Ganghof 2016: 35). In der Praxis
+poliIscher Systeme gebe es allenfalls Systeme auf der gliedstaatlichen Ebene in Australien
+und Neuseeland, die sich diesem Typus weitgehend annähern sollen (Ganghof 2016: 35).
+Ganghof (2016: 35) zufolge bedarf es einer asynchronen Abgängigkeit der Regierung, d.h.
+nur eine Kammer muss fähig sein die Regierung abzuberufen, während die Beziehung der
+anderen Kammer zur ExekuIve einer präsidenIellen Logik folgt. Ferner behauptet er, dass
+in der Praxis allenfalls auf der gliedstaatlichen Ebene Systeme gibt, Australien und
+Neuseeland, die sich diesem Typus weitgehend annähern (Ganghof 2016: 35).
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+9
+Offenkundig falsch ist es, trotz texLdenLscher Übernahmen einfach nur die
+Anführungszeichen wegzulassen. Aber auch das bloße Umstellen von Satzgliedern oder das
+Weglassen einzelner Wörter stellen noch keine eigenständige Wiedergabe dar. Vielmehr
+handelt es sich dann nach wie vor um eine Übernahme fremder Formulierungen. Nehmen wir
+diese Originalstelle:
+„Erst die gemeinsame Staatsgründung beziehungsweise der Beitril von Gliedstaaten zu
+einem auf einer gemeinsamen Verfassung beruhenden Staatswesen macht aus einem
+Staatenbund, der losen Form der FöderaIon, den Bundesstaat“ (Sturm 2001: 7).
+Folgende Paraphrase wäre unzureichend, weil dabei nur der Satz leicht umgestellt wird, ohne
+dass es bereits eine eigenständige Formulierung wäre.
+Ein Staatenbund, die lose Form der FöderaIon, wird erst durch eine gemeinsame
+Staatsgründung bzw. durch Beitril von Gliedstaaten zu einem auf einer gemeinsamen
+Verfassung beruhenden Staatswesen zu einem Bundesstaat (Sturm 2001: 7).
+Quasi-wörtliche Übernahmen von längeren Texragmenten in indirekten Zitaten müssen in
+KombinaLon mit unzureichender Kenntlichmachung als Plagiat (sogenanntes
+Paraphrasenplagiat) gewertet werden. Sie sind daher grundsätzlich zu vermeiden.
+Angemessen könnte man die Stelle etwa so indirekt ziLeren:
+Wie unterscheidet sich der Staatenbund von einem Bundesstaat? Roland Sturm (2001: 7)
+nennt als entscheidende Differenz, dass der Bundesstaat notwendigerweise eine
+gemeinsame staatliche Verfasstheit aufweist. Diese könne durch Neugründung oder durch
+Beitril zustande kommen.
+Indirekte Zitate sind dort angebracht, wo z.B. ein Überblick über ein Thema gegeben wird,
+Hintergründe referiert, Thesen zusammengefasst oder Bezüge hergestellt werden.
+Gegen Trotzki betonte schon Arendt (2006: 36), Macht sei keineswegs mit Gewalt idenIsch.
+In explizitem Anschluss an Arendt macht Göhler (2000: 50) eine ähnliche Differenzierung.
+Er spricht nun von transiIver und intransiIver Macht.
+Direkte Zitate sollte man hingegen nutzen, um besonders poinLerte, für eine Autorin oder eine
+PosiLon besonders charakterisLsche oder anderweiLg denkwürdige Stellen wiederzugeben.
+PoliIk, so Webers (1994 [1919]: 88) bekannte Formulierung, ist ein „starkes langsames
+Bohren von harten Brelern“.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+10
+3.4 Sons`ge Hinweise zur Zita`on im Text
+Sowohl für direkte als auch indirekte Zitate gilt, dass Sie kenntlich machen müssen, auf welche
+Seiten einer Literaturangabe Sie sich beziehen. Wird eine Seite und ihre Folgeseite ziLert,
+können Sie dies mit einem f. (folgende) kennzeichnen. ZiLeren Sie eine Seite und zwei
+Folgeseiten, kennzeichnen Sie dies mit ff. (forolgende). Bei mehr als drei Seiten erfolgt in der
+Regel eine Bereichsangabe. Viele Fachzeitschri6en verzichten inzwischen auf die Verwendung
+der Abkürzungen und fordern konkrete Bereichsangaben. In Ihren Seminararbeiten sind beide
+Varianten möglich.
+Der Weg vom Bund zum Vertrag ist der Weg, in dem sich das philosophisch-juridische
+Verständnis der poliIschen Ordnung vom theologischen Diskurs löst (König 2008: 272-
+273). Oder: (König 2018: 272f.)
+Im amerikanischen Regierungssystem sind PoliIkblockaden keine Seltenheit: Weil der
+Präsident im Kongress bei jeder IniIaIve um Gefolgschar werben und SImmen sichern
+muss, kann es zu Spannungen und Widerständen kommen – gerade, wenn der Kongress
+mehrheitlich von der gegensätzlichen Partei kontrolliert wird. Sowohl während der
+Bush-, als auch während der Obama-AdministraIon sind auf diese Weise mehrere
+GesetzesiniIaIven blockiert worden (Braml 2016: 38-40). Oder: (Braml 2016: 38ff.)
+Die Regierung kann die FrakIonsdisziplin instrumentalisieren, um Programme
+durchzusetzen, während das Parlament (ob durch KriIk seitens der OpposiIon oder
+durch die Drohung eines Misstrauensvotums seitens der Parlamentsmehrheit) die
+Regierung kontrollieren kann, sollte diese zu weit von den Parlamentspräferenzen oder
+den Interessen des Volkes abweichen (Steffani 1991: 11-36).
+Wenn Sie die Autorin im Fließtext erwähnen, lassen Sie den Namen in der Klammer weg.
+In Anknüpfung an die klassische Gewaltenteilungslehre hat zum Beispiel Steffani (1979:
+20-35) das Grundkonzept auf folgende sechs Teilungslehren zum Studium
+verfassungsdemokraIscher Systeme ausgeweitet.
+Bei einer Literaturangabe ab drei Autorinnen wird nur die erste Autorin in der Literaturangabe
+aufgeführt und die übrigen dann mit et al. (et alii; und andere) abgekürzt. Bei zwei Autorinnen
+kann ein Slash (/) oder und benutzt werden.
+„Der kurze Abriß der Geschichte der empirischen Sozialforschung und die
+Darstellung der wissenscharstheoreIschen Grundlagen wiesen bereits implizit auf
+unterschiedliche PosiIonen hinsichtlich Ziele, Aufgaben und Methodologie der
+Sozialwissenscharen hin“ (Schnell et al. 2013: 83).
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+11
+Bei der KonkreIsierung einer Problemstellung sowie der Themeneingrenzung
+sollten ebenfalls arbeitstechnische und studienstrategische Aspekte berücksichIgt
+werden (Simonis/Elbers 2003: 100). Oder: (Simonis und Elbers: 2003:100)
+Wird mehrmals die gleiche Literaturangabe ziLert, können Sie ab der zweiten ZitaLon in Folge
+ebd. (ebenda/ebendort) verwenden. Befinden sich die folgenden Zitate auf verschiedenen
+Seiten, ist zusätzlich die entsprechende Seitenzahl hinzuzufügen. Auch hier ist die Verwendung
+fakultaLv, wobei es ratsam ist die Quelle vollständig (Autorin Jahr: XY) zu wiederholen. So
+vermeiden Sie eine mögliche Fehlerquelle, wenn Sie nämlich bei der FerLgstellung Ihrer Arbeit
+noch Zitate umstellen oder einfügen und somit das verwendete ebd. sich auf eine andere
+Quelle bezieht.
+If mistrust fosters centrifugal dynamics, this may in turn be a breeding ground for
+populist and disintegraIve democracy (Mühlfried 2019: 18). However, healthy
+mistrust does not preclude trust but rather includes it, but then also implies
+calculaIng the possibility of failure and preparing for it in anIcipaIon (Mühlfried
+2019: 12). Oder: (ebd.: 12).
+„Der Sinn von PoliIk“ (Arendt 2015: 202) bei den neuzeitlichen Vertretern der
+poliIschen Philosophie ist vor allem „Sicherheit zu gewährleisten, damit Freiheit als
+etwas Nicht-PoliIsches, als ein Inbegriff von TäIgkeiten, die außerhalb des
+poliIschen Bereichs vollzogen werden, möglich sei“ (Arendt 2015: 202). Oder:
+(ebd.).
+Verwenden Sie mehrere Titel derselben Autorin aus demselben Jahr, fügen Sie dem Jahr ein
+kleines a, b usw. an (Autorin 2020a); (Autorin 2020b).
+Später ergänzte Frank Decker (2011a) diese Debale um eine adäquatere
+Regierungsform für die Bundesländer, indem er eine PräsidenIalisierung als
+kompaIbler mit der in den Ländern vorherrschenden direkten DemokraIe sah.
+Diese SImmen zählen bei zusImmungspflichIgen Gesetzen fakIsch wie ,Nein-
+SImmen‘ und verkomplizieren einerseits der Bundesregierung das Regieren,
+andererseits ,zwingen‘ sie die Länderregierung im Bundesrat auf eigene Präferenzen
+zu verzichten (Decker 2011b)
+Wenn ein Text keine Verfasserin hat, dann gibt es die Möglichkeit, die Ins`tu`on als
+Herausgeberin anzugeben (oder der Name der Zeitung bzw. der Name der OrganisaLon etc.).
+Wenn kein Anhaltspunkt für eine OrganisaLon oder einen Namen zur Verfügung steht, kommt
+an die Stelle des Namens o.V. (ohne Verfasserin).
+Wenn das Erscheinungsdatum nicht verfügbar ist, wird das Zitat mit einem o.J. (ohne Jahr)
+anstelle des Jahres gekennzeichnet.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+12
+Die Brookings InsItuIon umfasst weltweit mehr als 300 führende ExperInnen und
+Experten, die eine hohe Qualität an Forschung, poliIschen Empfehlungen und
+Analysen über Fragen der öffentlichen Meinung bieten (Brookings o.J.).
+In einigen Fällen ist es sinnvoll neben dem PublikaLonsjahr der vorliegenden und verwendeten
+Literatur, das Originaljahr der PublikaLon zu erwähnen.
+Im selben Jahr, aber im Kontrast zu Loewenstein, knüpre Douglas Verney (2010
+[1959]) an die dichotome Analysestruktur Bagehots an und differiert zwischen
+parlamentarischen und präsidenIellen Regierungssystemen, die sich durch elf
+Grundprinzipien unterscheiden.
+Zu einigen klassischen Texten gibt es etablierte universelle, textkriLsche Paginierungen (bspw.
+die Stephanus-Paginierung bei Platon oder die Bekker-Zählung bei Aristoteles). Die
+entsprechenden Texte werden üblicherweise nach dieser Zählung und nicht nach den
+Seitenzahlen der verwendeten Buchausgabe ziLert. Das ermöglicht, dass die Textstelle in jeder
+Übersetzung und Ausgabe weltweit sofort wiedergefunden werden kann, da alle
+wissenscha6lich validen Ausgaben dieser Texte immer auch die Angaben zur textkriLschen
+Paginierung (meist innerhalb des Textes) mit beinhalten. Im Fall von Aristoteles besteht die
+entsprechende Angabe nach der textkriLschen Paginierung beispielsweise aus der Angabe der
+Seitenzahl, der Spalte (a oder b) und der Zeilennummer. Das sieht dann so aus: Aristoteles,
+Nikomachische Ethik 1094a 1–3. Im Literaturverzeichnis ziLeren Sie dessen ungeachtet
+einfach die konkrete Textausgabe, die Sie für Ihre Arbeit verwendet haben. Bei Unsicherheiten
+im Umgang mit dieser Art von ZitaLon empfiehlt sich die Rücksprache mit der betreuenden
+Lehrperson.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+13
+4. Literaturverzeichnis / Bibliographie
+Sie müssen jede in der Seminar- / Abschlussarbeit verwendete ZitaLon (direkte sowie
+indirekte) im Literaturverzeichnis vollständig und alphabeLsch sorLert auflisten. Je nach
+Literaturga]ung (Monographie, Sammelband, Fachzeitschri6enarLkel, etc.) unterscheidet sich
+die Darstellung im Literaturverzeichnis. Auch hier gilt: Die nachfolgende Ausführung ist eine
+von vielen möglichen Varianten. Wenn Sie sich hieran orienLeren, machen Sie nichts falsch.
+Jede bibliographische Angabe endet mit einem Punkt. Sie können das Literaturverzeichnis
+händisch erstellen oder mit Hilfe eines Literaturverwaltungsprogramms (Citavi, Zotero, o.ä.)
+erstellen lassen. Auf jeden Fall gilt es hier sorgfälLg vorzugehen und die Regeln konsistent zu
+befolgen.
+4.1 Monographien
+Monographien sind selbstständige Werke meist einer Autorin. Wenn mehrere Autorinnen für
+die Monographie verantwortlich sind, dann wird die erstgenannte Autorin mit Namen,
+Vorname genannt. Die danach folgenden mit Vorname Name. Bei mehr als drei Autorinnen,
+nennen Sie die erste Autorin nach dem bekannten Muster und fügen et. al ein.
+Name, Vorname. Jahr. Titel. Unter+tel, Auflage2, Erscheinungsort: Verlag.
+Marschall, Stefan. 2023. Das poli+sche System der Bundesrepublik
+Deutschland, 5. überarbeitete Auflage, StuBgart: utb.
+Chaisty, Paul, Nic Cheeseman und Timothy J. Power. 2018. Coali+onal
+presiden+alism in compara+ve perspec+ve: Minority presidents in mul+party
+systems. Oxford: Oxford University Press.
+4.2 Aufsätze aus Sammelbänden
+Sammelbände haben keine Verfasserin, sondern (mindestens) eine Herausgeberin. Diese hat
+mehrere Autorinnen in diesem Band versammelt hat, die wiederum mit Aufsätzen einen
+Beitrag zur Entstehung des Bandes geleistet haben. Sammelbände lassen sich auf zwei Weisen
+angeben. Zum einen der Sammelband als solches und zum anderen spezifische, von ihnen
+verwendete, Aufsätze aus dem vorliegenden Band.
+Bei ArLkeln aus Handbüchern oder Lexika gehen Sie bi]e idenLsch vor.
+Name, Vorname. Jahr. Titel des Aufsatzes. UnterPtel des Aufsatzes. In: Titel
+des Sammelbandes. Unter+tel des Sammelbandes, Auflage, Hrsg. Vorname
+der Herausgeberin Name, Erste und letzte Seite des ArPkels. Erscheinungsort:
+Verlag.
+Heinze, Anna-Sophie. 2024. Learning how to respond to the AfD: Uploading
+from the subnaPonal to the naPonal level. In: Contemporary Germany and the
+2 Nur, wenn die Erstausgabe nicht verwendet wird.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+14
+fourth wave of far-right poli+cs, Hrsg. Manés Weißkircher, 189-204. New York:
+Routledge.
+Field, Bonnie N. und Shane MarPn. 2022. The how, why, and how well of
+minority governments. In: Minority governments in compara+ve perspec+ve,
+Hrsg. Bonnie N. Field und Shane MarPn, 19–38. Oxford: Oxford University
+Press.
+Weißkircher, Manés (Hrsg.). 2024. Contemporary Germany and then fourth
+wave of far-right poli+cs. New York: Routledge.
+Muno, Wolfgang, Christoph Wagner, Thomas Kestler und Christoph Mohamad-
+Klotzbach (Hrsg.). 2022. Staat, Rechtsstaat und Demokra+e. Konzep+onelle
+und aktuelle Diskussionen in der vergleichenden Poli+kwissenschaI.
+Wiesbaden: Springer.
+4.3 Aufsätze in FachzeitschriNen
+Neben dem Namen der Autorin und dem Titel des Aufsatzes müssen sie auch den
+Zeitschri6ennamen sowie den Jahrgang und die He6nummer der Ausgabe, in der der ziLerte
+Aufsatz erschienen ist, angeben.
+Es ist möglich, dass Sie bei Ihrer Recherche auf Aufsätze stoßen, die noch nicht physisch in
+einem He6, sondern online first, erschienen sind. Dementsprechend können Sie hier weder
+Jahrgang noch He6nummer angeben. Falls sich Seitenzahlen befinden, beziehen sie sich auf
+das konkrete Dokument und verändern sich, sobald der Aufsatz erschienen ist. Im
+Inhaltsverzeichnis sollten Sie diese Seitenzahlen angeben.
+Name, Vorname. Jahr. Titel des Aufsatzes. UnterPtel des Aufsatzes. In: Titel der
+ZeitschriI Jahrgang (Heenummer): Erste und letzte Seite des Aufsatzes.
+Duverger, Maurice. 1980. A new poliPcal system model: Semi-presidenPal
+government. In: European Journal of Poli+cal Research 8 (2): 165-187.
+Behnke, Nathalie und Sabine Kropp. 2016. Arraying insPtuPonal layers in
+federalism reforms: Lessons from the German case. In: Regional & Federal
+Studies 26 (5): 585-602.
+Markarian, G. AugusPn, Jacob S. Hacker, Mackenzie Lockhart und Zoltan Hajnal
+2025. Race, responsiveness, and representaPon in U.S. Lawmaking. In: American
+Poli+cal Science Review, online first: 1-25.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+15
+4.4 Zeitungsar`kel
+Astheimer, Sven. 2017. Gespaltenes Polen. In: Frankfurter Allgemeine Zeitung, Nr.
+204, 2. September 2017, S. 19.
+Bialdiga, Kirsten, Thomas Reisener. 2017. Was hat die Landesregierung erreicht? In:
+Aachener Nachrichten, Nr. 213, 13. September 2017, S. 9.
+4.5 Internetquellen
+Deutscher Bundestag. 2017. Völkerrechtliche Grundlagen und Grenzen
+kriegsbedingter ReparaIonen unter besonderer BerücksichIgung der deutsch-
+polnischen SituaIon, online:
+hlps://www.bundestag.de/blob/525616/211fd144be8368672e98ecd6a834fe25/wd-
+2-071- 17- pdfdata.pdf, 28. August 2017, [zugegriffen am: 13.09.2017].
+Tria, Giovanni. 2018. Italienischer Finanzminister für den Verbleib in Eurozone, online:
+hlps://www.zeit.de/wirtschar/2018-06/giovanni-tria-finanzminister-italien-euro-
+aus- tril-ablehnung, 10. Juni 2018, [zugegriffen am: 10. Juni 2018].
+4.6 Gesetzestexte
+Bürgerliches Gesetzbuch (BGB), veröffentlicht am 18.08.1896, zuletzt geändert am
+12.09.1990, 32. Aufl., München 1990.
+4.7 Parlaments-Drucksachen
+Deutscher Bundestag. 2018. Gesetzentwurf der FrakIonen der CDU/CDU
+und SPD. Entwurf eines Gesetzes zur Änderung des Parteiengesetzes und
+anderer Gesetze (Bundestags-Drucksache 19/2509), 6. Juni 2018, Berlin.
+4.8 Weitere Hinweise zum Literaturverzeichnis
+Verwenden Sie mehrere Titel derselben Autorin aus demselben Jahr, fügen Sie entsprechend
+der ZitaLon im Text auch hier dem Jahr ein kleines a, b usw. an.
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+16
+Decker, Frank. 2011a. Direktwahl der Ministerpräsidenten? Eine Entgegnung auf
+Everhard Holtmanns Replik in Her 1/2011 der ZParl. In: Zeitschri4 für
+Parlamentsfragen 42 (4): 886-890.
+Decker, Frank. 2011b. Regieren im „Parteienbundesstaat“: Zur Architektur der
+deutschen Poli1k. Wiesbaden: Springer VS.
+ZiLeren Sie eine Onlineressource, ist der Link manchmal blau eingefärbt und mit einer Seite
+verknüp6. Dies soll im Literaturverzeichnis nicht angezeigt werden. Mit einem Rechtsklick
+findet man das Feld „Hyperlink enernen“, mit dem sich die Verknüpfung enernen lässt.
+ZiLeren Sie aus einer Online-PDF-Version einer Fachzeitschri6, sollte diese als Fachzeitschri6
+ziLert werden, wenn Sie mit den Seitenzahlen der gedruckten Version übereinsLmmt.
+Andernfalls sollte sie als Onlineressource ziLert werden. Eine Print- oder PDF-Version ist einer
+HTML-Version vorzuziehen, weil sie durch die mögliche Seitenzahlangabe das Auffinden von
+Belegstellen erleichtert.
+Vergessen Sie nicht, am Ende jeder Literaturangabe im Literaturverzeichnis einen Punkt zu
+setzen!
+5. Weitere Hinweise
+Viele Bücher sowie ArLkel sind beispielsweise über die Bibliothek inzwischen in digitalisierter
+Form verfügbar. Wenn E-Books der Printversion entsprechen, sind sie problemlos ziLerfähig.
+Etwas umständlicher ist es, wenn diese in flexiblen Dateiformaten (z.B.: mobi, epub) abrunar
+sind und in Readern in ihren Darstellungen individuell angepasst werden können und sich
+somit die Seitenzahlen verändern.
+Eine andere Herausforderung sind Fachzeitschri6enarLkel, die zuerst digital (online first)
+erscheinen. Hier können keine Angaben zu der Ausgabe, He6nummer sowie Seitenzahlen
+gemacht werden, da sie erst in der Zukun6 in Print erscheinen. Sta] des Jahrgangs und der
+He6nummer, fügen Sie bi]e ‚online first‘ ein und bei den Seitenzahlen orienLeren Sie sich an
+den Angaben im pdf-Dokument. Bei bestehenden Zweifeln können Sie einen Blick auf die
+Homepage der Zeitschri6 werfen. Dort finden Sie in der Regel unter how to cite this ar:cle
+hilfreiche Angaben.
+Verschiedene poliLkwissenscha6liche Portale sowie Suchmaschinen erleichtern die
+Literaturrecherche erheblich, jedoch ist teilweise Vorsicht geboten. Auch wenn es verlockend
+klingt, eignen sich beispielsweise ArLkel, die auf der Homepage der BpB (Bundeszentrale für
+poliLsche Bildung) erschienen sind, nicht als Quelle für Hausarbeiten. Diese Texte sind zwar in
+der Regel von renommierten PoliLkwissenscha6lerinnen verfasst, jedoch nicht für ein Fach-,
+sondern für ein breites nicht-wissenscha6liches Publikum. Daher sind diese Texte meist
+einführend und eher allgemein gehalten. Indes stellen sie einen guten EinsLeg in die
+
+Merkbla( für Seminararbeiten und Zita4on IPW Aachen University
+17
+Literaturrecherche dar und bieten eine ideale Ausgangsbasis für weitere Recherche. Ähnlich
+ist auch mit der Online-Enzyklopädie ‚Wikipedia‘ umzugehen.
+Sowohl für Seminar- als auch für Abschlussarbeiten, lohnt es sich mit einer Bibliographie-
+Verwaltung zu arbeiten. In diesen Programmen können Sie Ihre gesammelte Literatur ordnen,
+PDFs speichern und darin arbeiten. Zusätzlich können Sie in Ihrem Textbearbeitungsprogramm
+/ Dokument automaLsch ziLeren, eine Bibliographie erstellen lassen und diese mit einem Klick
+an verschiedene, verfügbare ZitaLonsrichtlinien anpassen. Als Studierende der RWTH Aachen
+haben Sie kostenfreien Zugang zur Vollversion von Citavi. Eine mögliche AlternaLve stellt die
+open-source So6ware, Zotero, dar. Sofern Sie das Inhaltsverzeichnis automaLsch erstellen
+lassen, achten Sie bi]e auf die korrekte ZiLerweise und Erstellung der Bibliographie. Auch bzw.
+gerade, wenn alles automaLsch erstellt wird, können sich kleine Fehler einschleichen.
+Grundsätzlich empfiehlt das IPW die Verwendung textgeneraLver KI (Künstliche Intelligenz)
+nicht, da der selbstständige Lese-, Schreib- und Formulierungsprozess einen wesentlichen Teil
+des sozialwissenscha6lichen Studiums und der Entwicklung der eigenen Persönlichkeit
+ausmacht, und durch textgeneraLve KI umgangen oder abgekürzt wird. Ohne Schulung der
+eigenständigen Schreibfähigkeiten verliert das Studium einer Sozialwissenscha6 einen
+zentralen Sinn. Wir möchten Sie darum dazu ermuLgen, sich selbst zu vertrauen und an den
+eigenen Schreibfähigkeiten zu arbeiten; vor diesem Hintergrund ist alles, was Sie schreiben,
+besser als alles, was die KI schreibt. Ausführlichere Hinweise zum Thema KI finden Sie hier.
+6. Checkliste
+Korrektur gelesen bzw. lesen lassen
+Sachliche, gramma8kalisch sowie orthographisch korrekte Sprache
+Formalia (z.B. Schri=bild, Layout) eingehalten
+Seitenzahlen eingefügt
+Titel der Arbeit (DeckblaG) s8mmt mit dem angemeldeten Titel überein
+TitelblaG rich8g, mit vollständigen Angaben
+Inhaltsverzeichnis korrekt, (Unter)Kapitelnamen s8mmen mit Überschri=en überein
+Korrekte Literaturangaben / -verweise im Text
+Literaturverzeichnis ist vollständig / Literaturangaben sind vollständig
+EidesstaGliche Erklärung (Vorlage vom ZPA) ausgefüllt und angefügt

@@ -1,0 +1,223 @@
+1
+Stand: November 2026
+Anforderungen an Haus- und Abschlussarbeiten im Arbeitsbereich Ver-
+gleichende Regierungslehre und Politisches System Deutschlands
+Haus- und Abschlussarbeiten im Arbeitsbereich Vergleichende Regierungslehre und Politisches
+System Deutschlands haben grundsätzlich den Prinzipien wissenschaftlichen Arbeitens zu genügen.
+Das nachfolgende Dokument gibt einige Hinweise, die beim Anfertigen zu beachten sind.
+Folgende Aspekte werden behandelt:
+(A) Anforderungen an den Aufbau einer Haus- oder Abschlussarbeit
+(B) Inhaltliche Anforderungen für Bachelor und Masterarbeiten
+(C) Anforderungen an den Prozess zur Anmeldung einer Abschlussarbeit
+(D) Einreichung der Arbeit
+(E) Kriterien für die Benotung und typische Fehler
+(F) Beispiele bisheriger Abschlussarbeiten
+A. Anforderungen an den Aufbau einer Arbeit
+Eine Haus- oder Abschlussarbeit muss folgenden Mindeststandards genügen:
+1. Die Arbeit enthält im Regelfall die folgenden Komponenten, wobei sich einzelne Komponen-
+ten durchaus über mehrere Abschnitte erstrecken können. Abweichung von dieser Grund-
+struktur sollten nur in begründeten Ausnahmefällen erfolgen.
+(1) Einleitung, Fragestellung und Relevanz
+(2) Forschungsstand
+(3) Theorie(n), Konzepte, Variablen und Hypothesen
+(4) Forschungsdesign, Fallauswahl, Datenbasis und Methoden
+(5) Analyse
+(6) Fazit und Ausblick
+(7) Literaturverzeichnis
+2. Form und Formatierung: Verwenden Sie die Vorlage für Haus- und Abschlussarbeiten von der
+Website des IPW. Füllen Sie das Deckblatt vollständig aus. Die Arbeit enthält ein Inhaltsver-
+zeichnis mit den Seitenzahlen der Kapitel und Unterkapitel. Die Gliederung der Arbeit ist ma-
+ximal dreistufig (1.1.1), numerisch und wird vollständig im Inhaltsverzeichnis dargestellt. Die
+Arbeit wird in Times New Roman 12pt oder Arial 11pt mit 1,5-fachem Zeilenabstand verfasst.
+Der Rand beträgt 2,5 cm an jeder Seite.
+3. Sprache, Stil und Struktur: Die Arbeit zeichnet sich durch korrekte Rechtschreibung, eine ver-
+ständliche Darstellung und eine wissenschaftliche Ausdrucksweise aus. Die Arbeit weist zu-
+dem eine klare logische Struktur auf, bei der die Ausführungen den Gliederungsebenen sinn-
+voll zugeordnet werden.
+
+2
+4. Einleitung, Fragestellung und Relevanz: Es wird ein klar definiertes Erkenntnisinteresse heraus-
+gearbeitet und in einer Fragestellung zusammengefasst und in der Einleitung explizit als Frage
+ausformuliert. Die Fragestellung kann X- oder Y-zentriert sein. Die wissenschaftliche und ge-
+sellschaftliche Relevanz der Fragestellung ist herausgearbeitet und in der Einleitung deutlich
+erkennbar. Weiterhin wird in der Einleitung das Vorgehen der Arbeit kurz dargestellt und ei-
+nen Ausblick auf die Ergebnisse gegeben.
+5. Forschungsstand/Literaturüberblick: Die Arbeit gibt eine Übersicht über den Forschungsstand
+zu der Fragestellung. Der Abschnitt zeigt die Lücke auf, welche die Arbeit füllen möchte. Der
+Forschungsstand berücksichtigt die einschlägige englisch- und deutschsprachige Forschungslite-
+ratur (wissenschaftliche Zeitschriften, Beiträge in Sammelbänden und Monographien).
+6. Theorie(n), Konzepte, Variablen und Hypothesen: Im theoretischen Teil der Arbeit werden
+zentralen Konzepte definiert, abhängige und unabhängigen Variablen herausgearbeitet, sowie
+ein konsistentes Theoriemodell erläutert, welches die Beziehung zwischen der abhängigen und
+den unabhängigen Variablen erklärt. Aus dem Theoriemodell werden Hypothesen abgeleitet,
+die der üblichen Form (wenn... dann..., bzw. je... desto...) folgen, klar erkennbar und optisch
+abgesetzt sind.
+7. Forschungsdesign, Fallauswahl, Datenbasis und Methoden: Dieser Abschnitt enthält die we-
+sentlichen Informationen zum empirischen Vorgehen. Zum ersten wird die Fallauswahl be-
+gründet, ebenso wie gegebenenfalls die verwendeten bzw. zu erhebenden Daten. Zudem wird
+die Auswahl der Methode begründet. Dies beinhaltet auch die Darstellung der Operationali-
+sierung. Im Falle der Analyse quantitativer Daten sind diese sinnvollerweise tabellarisch zusam-
+men mit den relevanten Kenngrößen darzustellen.
+8. Analyse: In der Analyse werden die postulierten Hypothesen getestet und die gefundenen Er-
+gebnisse ebenso wie die Nichtbefunde diskutiert. Dabei wird der Rückbezug zu den theoreti-
+schen Überlegungen explizit hergestellt. In quantitativen Forschungsdesigns beinhaltet dies
+auch die deskriptive Analyse der verwendeten Daten.
+9. Fazit und Ausblick: Im Fazit findet sich die Antwort zur postulierten Fragestellung, eine Dis-
+kussion der vorläufig bestätigten bzw. widerlegten Hypothesen und die wesentlichen Ergeb-
+nisse der Analyse. Darüber hinaus werden die Ergebnisse in den Bezug zur bestehenden For-
+schung gesetzt und mögliche weitere Forschungsschritte genannt. Mögliche Einschränkungen
+des Forschungsdesigns werden ebenfalls thematisiert.
+10. Literaturverzeichnis: Das Literaturverzeichnis ist im jeweils aktuellen APA-Stil (Handreichung
+mit Beispielen) zu formatieren. Es wird empfohlen, ein Literaturverwaltungsprogramm zu nut-
+zen. Eine Zitation mit der Freeware Zotero wird nahegelegt.
+11. Tabellen und Abbildungen: Tabellen und Abbildungen sind an der benötigten Stelle im Fließ-
+text (am besten am Seitenanfang) zu platzieren. Tabellen und Abbildungen werden jeweils
+fortlaufend nummeriert, haben einen Titel und eine separate Quellenangabe (oder den Hin-
+weis „Eigene Darstellung“) sowie ggf. eine Legende; sie sind zudem klar und übersichtlich for-
+matiert. Falls Tabellen oder Abbildungen verwendet werden, ist ein Tabellen- oder Abbil-
+dungsverzeichnis zu erstellen. Werden sowohl Abbildungen als auch Tabellen verwendet,
+müssen zwei getrennte Verzeichnisse erstellt werden.
+12. Appendix: Gegebenenfalls können bestimmte Teile der Empirie in einen Appendix ausgelagert
+werden. Dazu zählen insbesondere Nebenrechnungen und Belegtabellen, die zur Herleitung
+der im Text verwendeten Tabellen und Abbildungen dienen.
+
+3
+B. Inhaltliche Anforderungen für Bachelor und Master
+Betreuung und Themen
+Der Arbeitsbereich betreut Arbeiten aus allen Bereichen der Vergleichenden Regierungslehre und
+dem politischen System Deutschlands. Bitte machen Sie sich mit den Profilen und aktuellen For-
+schungsinteressen der Dozierenden auf der IPW-Webseite vertraut. Die nachfolgende Auflistung
+dient der Orientierung in Bezug auf allgemeine Themen; die Zuordnung der Prüfer:innen zu den
+einzelnen Themenbereichen ist nicht exklusiv.
+• Autoritäre Regime, Defekte Demokratien
+(Plaß)
+• Demokratie, Demokratiequalität (Hönnige)
+• Hochschulpolitik, Higher Education Gover-
+nance (Bauer)
+• Politische Kommunikation (Huber)
+• Politik der BRD & deutsche Bundesländer
+(Hönnige)
+• Zweite Kammer, Verfassungen, Gerichte,
+Direktdemokratie (Hönnige)
+• Konsens-/Mehrheitsdemokratie & Veto-
+Spieler (Hönnige)
+Bei Interesse seitens der Studierenden können die Prüfer:innen auch einen Themenbereich für die
+Abschlussarbeit vorgeben und helfen dann bei der Konkretisierung einer Forschungsfrage.
+Das Anforderungsniveau variiert abhängig vom Studiengang. Bei Abschlussarbeiten muss die Frage-
+stellung in sechs Wochen (Bachelor) bzw. vier Monaten (Master) zu bearbeiten sein.
+Fragestellungen
+Sinnvolle Arbeiten für Bachelor und Master sind beispielsweise:
+a. Bachelor
+§ Test eines bestehenden Theoriemodells anhand bestehender, selbst ausgewerteter Daten
+§ Test eines bestehenden Theoriemodells an Fallstudien
+§ Replikation eines quantitativen Artikels bei Veränderung einer Variablen
+§ Replikation eines quantitativen Artikels unter Hinzuziehung einer zusätzlichen Variablen
+§ Modifikation eines bestehenden Theoriemodells oder Kombination verschiedener Theo-
+rien
+b. Master
+§ Replikation eines quantitativen Artikels unter Hinzuziehung einer zusätzlichen Variablen
+§ Erhebung zusätzlicher Variablen zu einem bestehenden Datensatz und Test ihres Effektes
+§ Ergänzung eines bestehenden Theoriemodells und Test an Fallstudien
+§ Ergänzung eines bestehenden Theoriemodells und Test anhand selbst erhobener und aus-
+gewerteter Daten
+§ Neben der Ergänzung bestehender Theorien können auch verschieden Theoriestränge
+kombiniert werden
+Definitiv nicht geeignete Fragestellungen sind beispielsweise:
+§ Was sind die Auswirkungen der Deutschen Einheit in politischer, rechtlicher und wirt-
+schaftlicher Hinsicht? (zu großer Umfang)
+§ Wird die AfD als Partei überleben? (spekulativ)
+
+4
+§ Wie verlief die Entwicklung des deutschen Parteiensystems? (rein deskriptiv, nicht analy-
+tisch)
+§ Welche Differenzen bestehen im Vergleich des deutschen und islamischen Rechts? (nur
+deskriptiv, Konzepte nicht auf derselben Ebene)
+§ Was sind die Unterschiede zwischen dem Bundespräsidenten und dem belgischen König?
+(rein deskriptiv, kein motivierter Vergleich)
+§ Warum ist der britische Wohlfahrtsstaat besser als der australische? (normativ, schwer
+operationalisierbar, Bewertung in Fragestellung enthalten)
+§ Ist Ungarn eine Autokratie? (reine Zuordnungsfrage, die zu keiner Erklärung einlädt; zu
+geringer Umfang; keine relevante Forschungslücke)
+C. Prozess zur Anmeldung einer Abschlussarbeit
+Bitte melden Sie sich rechtzeitig bei dem/der gewünschten Prüfer:in. Beim Erstkontakt sollten Sie
+eine thematische Idee sowie 2-3 mögliche Fragestellungen mitbringen, damit über die Ausrichtung
+der Arbeit sinnvoll diskutiert werden kann.
+In Absprache mit dem/der Erstprüfer:in sollten Sie sich eine:n Zweitprüfer:in suchen. Bereiten Sie
+Vorschläge für Zweitgutachter:innen vor und setzen Sie sich rechtzeitig mit diesen in Verbindung,
+um zu klären, ob die Übernahme des Zweitgutachtens möglich ist.
+1. Besuch des Kolloquiums
+Eine Betreuung der Abschlussarbeit durch Mitarbeitende des Arbeitsbereichs setzt den Besuch des
+fachspezifischen Kolloquiums des Arbeitsbereichs über das gesamte Semester hinweg voraus. Stu-
+dierende im MA müssen zudem eine Studienleistung erbringen.
+2. Annahme der Arbeit
+Im Kolloquium bzw. zur Annahme der Arbeit ist ein Exposé zu entwerfen (2-3 Seiten im BA, 3-4
+Seiten im MA, zzgl. Literaturverzeichnis). Das Exposé beinhaltet:
+(1) Einleitung, Fragestellung und Relevanz
+(2) Kurzer Forschungsstand
+(3) Theorie(n), Konzepte, Variablen und Hypothesen
+(4) Forschungsdesign, Fallauswahl, Datenbasis und Methoden
+(5) Vorläufige Gliederung
+(6) Zeitplan
+(7) Vorläufiges Literaturverzeichnis (mit ungefähren Seitenzahlen)
+Bitte treffen Sie in ihrem Exposé Aussagen zu allen Punkten und strukturieren Sie es entsprechend.
+Nutzen Sie dabei die Handreichung des Arbeitsbereichs zur Erstellung eines Exposés für Haus- und
+Abschlussarbeiten.
+D. Einreichung der Arbeit
+Die Arbeit ist fristgerecht beim Sekretariat des Instituts für Politikwissenschaft einzureichen. Die
+Einreichung erfolgt sowohl in gedruckter Form (zwei Kopien), wie auch in elektronischer Form
+(PDF) per Email direkt an die Betreuenden.
+
+5
+Wir behalten uns vor, die Korrekturfrist vollständig auszuschöpfen. Bitte informieren Sie uns früh-
+zeitig, falls Sie (z.B. aufgrund eines Jobangebots o.ä.) eine frühere Bestätigung über die bestandene
+Arbeit benötigen.
+E. Kriterien für die Benotung
+Als Notenskala wird die Notenskala der jeweils gültigen Prüfungsordnung angesetzt.
+Bei der Benotung wird bewertet, ob die Vorgaben zum Aufbau einer wissenschaftlichen Arbeit ein-
+gehalten und zugleich das Anforderungsniveau erfüllt wurde. Zu Abzügen führen Abweichungen von
+den erwarteten Komponenten (siehe Punkt A), wie auch die Nicht-, bzw. Teilerfüllung des Anfor-
+derungsniveaus, sowie fehlerhafte Darstellungen oder Analysen.
+Als spezifische Grundlage für die Bewertung dient hierbei der Bewertungsbogen für Haus- und Ab-
+schlussarbeiten des Arbeitsbereichs für Vergleichende Regierungslehre und das politische System
+Deutschlands.
+Nachfolgend sind einige typische und zugleich schwerwiegende Fehler aufgelistet.
+Typische Fehler
+Keine klare Fragestellung
+Wissenschaftliche und/oder gesellschaftliche Relevanz der Fragestellung nicht dargestellt
+Forschungsstand berücksichtigt keine wissenschaftlichen Zeitschriften / internationale Literatur
+Keine kritische Auseinandersetzung mit Quellen
+Konzepte nicht (sauber) definiert
+Abhängige / unabhängige Variablen nicht bzw. nur teilweise zu erkennen
+Keine oder lediglich ad hoc-Hypothesen
+Fallauswahl nicht begründet
+Operationalisierung intransparent
+Häufige Fehler bei Rechtschreibung, Satzbau und Zeichensetzung
+Keine klare Argumentationsführung / roter Faden nicht erkennbar
+Zitationen unsauber / Literaturverzeichnis unvollständig bzw. fehlerhaft
+Plagiat / Teilplagiat
+F. Beispiele bisheriger Abschlussarbeiten
+Die untenstehende Auflistung enthält eine Auswahl sehr guter bzw. guter Bachelor- und Masterar-
+beiten, die in den letzten Jahren am AB3 betreut wurden.
+(1) Bachelorarbeiten
+§ Abweichendes Abstimmungsverhalten von Wahlkreis- und Listenabgeordneten im Deut-
+schen Bundestag.
+§ Architektur der Macht: Kooption, Legitimation und Repression in Asads Syrien. Eine insti-
+tutionalistische Analyse autoritärer Herrschaftssicherung.
+§ Die Bildung inkongruenter Regierungskoalitionen in den deutschen Bundesländern.
+§ Geschlechterunterschiede bei der Besetzung von Ministerposten: Eine Untersuchung an-
+hand der deutschen Bundesländer.
+
+6
+§ Judicial Appointment Power in the Context of Presidential Power. A new index and appli-
+cation to European republics.
+§ Legislative Produktivität und die Vergrößerung des Parteiensystems.
+(2) Masterarbeiten
+§ Die ‚Diskursmacht‘ als Erweiterung der Kategorien zur Messung präsidentieller Macht. Eine
+Untersuchung von Reden der deutschen Bundespräsidenten, 1994-2017.
+§ Die Macht von Vizepräsidenten im internationalen Vergleich.
+§ Gender Equality in autokratischen Systemen – Stärke von Frauenrechten nach Regimetype.
+§ Präsidentielle Impeachments in Südamerika. Die Amtsenthebungen Dilma Rousseffs,
+Fernando Lugos und Pedro Kuczynskis als Beispiel eines verfehlten coalition managements?
+§ Wann sind sezessionistische Parteien erfolgreich? Eine Qualitative Comparative Analysis
+(QCA).
+§ Zeit als Strategie im Gesetzungsgebungsprozess im Kontext des deutschen Bikameralismus

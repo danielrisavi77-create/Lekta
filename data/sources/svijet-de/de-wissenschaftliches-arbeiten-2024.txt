@@ -1,0 +1,644 @@
+Hinweise zum wissenschaftlichen Arbeiten
+und zur formalen und inhaltlichen Gestaltung
+von Papers, Haus-, Bachelor- sowie Masterarbeiten
+an der Theologischen Hochschule Reutlingen
+ursprünglich zusammengestellt von Holger Eschmann,
+überarbeitet und erweitert von Max Bühler und Dorothea Hüsson
+Dieser Leitfaden ersetzt nicht die Angaben in den Modulhandbüchern
+und Studien- und Prüfungsordnungen
+Stand: 09.12.2024
+
+Hinweise zum wissenschaftlichen Arbeiten 2/16
+Inhaltsverzeichnis
+1. Allgemeine Hinweise .................................................................................... 3
+2. Die Phasen wissenschaftlichen Schreibens ................................................... 3
+3. Zu Umfang, Typographie, Gliederung und anderen Formalien ...................... 4
+4. Gendersensible Sprache ............................................................................... 5
+5. Literatursuche für Arbeiten und Referate ..................................................... 5
+5.1. Aktualität ......................................................................................................................... 6
+5.2. Autorität .......................................................................................................................... 6
+5.3. Wirkungsbreite ................................................................................................................ 6
+5.4. Ausgewogenheit .............................................................................................................. 6
+5.5. Keine Regel ohne Ausnahme ........................................................................................... 6
+6. Zur Verfügbarkeit der Bücher und Zeitschriften ............................................ 6
+7. Wissenschaftliches Zitieren und Erstellen des Literaturverzeichnisses ......... 7
+7.1. Zitieren und Erstellen des Literaturverzeichnisses in der Theologie................................ 8
+7.2. Zitieren und Erstellen des Literaturverzeichnisses in der Sozialen Arbeit ..................... 10
+7.3. Nutzung von Literaturverwaltungssoftware – Citavi, Endnote u.a. Lösungen ............... 11
+8. Nutzung von generativen KI-Systemen wie ChatGPT oder Google Gemini .. 12
+9. Plagiate ...................................................................................................... 14
+10. Zur Selbstkontrolle eigener wissenschaftlicher Arbeiten............................. 15
+11. Erklärung des:r Verfassers:in ...................................................................... 15
+12. Drucken und Binden der Arbeit .................................................................. 16
+13. Weiterführende Literatur (Auswahl) ........................................................... 16
+
+Hinweise zum wissenschaftlichen Arbeiten 3/16
+1. Allgemeine Hinweise
+Das Vorgehen beim Schreiben einer wissenschaftlichen Arbeit ist einerseits von verschiede-
+nen Faktoren wie der Themenstellung, dem Umfang der Arbeit und dem persönlichen Ar-
+beitsstil abhängig. Zum anderen sind aber auch wissenschaftliche Vorgaben zu beachten. Die
+wichtigsten Regeln werden nachfolgend beschrieben.
+Ein Kennzeichen wissenschaftlichen Arbeitens ist, dass die getroffenen Feststellungen belegt
+und bewiesen werden und dass Folgerungen nur dann gezogen werden dürfen, wenn die
+Ausgangsgrundlagen hinreichend abgesichert sind und den Leser*innen die Möglichkeit ge-
+geben wird, Grundlagen und Beweise nachzuprüfen und nachzuvollziehen.
+Ein weiteres wichtiges Gebot wissenschaftlichen Arbeitens ist das Bemühen um eine objekti-
+ve Darstellung der Sachverhalte, soweit dies möglich ist. Das ist nicht mit Standpunktlosig-
+keit zu verwechseln. Es sollte vielmehr gewährleistet sein, dass bei der Bildung des Urteils
+alle für die betreffende Sache maßgeblichen Tatsachen berücksichtigt wurden und dass das
+Urteil in Übereinstimmung mit diesen Tatsachen steht, also nicht bestimmte Quellen und
+Tatbestände verdreht oder falsch interpretiert werden.
+Das Thema der Arbeit wird in der Regel in Absprache mit dem Fachdozenten/der Fachdozen-
+tin formuliert. Noch wichtiger als das Thema, das häufig eher allgemein gehalten wird, ist die
+wissenschaftliche Fragestellung, die mit der Arbeit beantwortet werden soll. Diese Fragestel-
+lung kann auch in mehrere Teilfragen gegliedert werden.
+Papers, Hausarbeiten, Bachelor- und Masterarbeiten unterscheiden sich nicht in ihren for-
+malen Ansprüchen und werden daher alle nach den Kriterien der wissenschaftlichen Stan-
+dards erstellt. Lediglich im Umfang und in der inhaltlichen Tiefe gibt es Unterschiede (nähere
+Informationen dazu finden sich in den jeweiligen Modulhandbüchern und Studien- und Prü-
+fungsordnungen der Studiengänge).
+2. Die Phasen wissenschaftlichen Schreibens
+Das Schreiben der Arbeit erfolgt in vier Phasen (nach Lutz von Werder):
+Phase 1: Ideen entwickeln und festhalten. Erste Ideen zum Thema sollten grundsätzlich fest-
+gehalten werden, gleichgültig, was davon später wirklich gebraucht wird. Die Ideen dienen
+der kreativen Inspiration und Motivation im Schreibprozess.
+Phase 2: Planung und Gliederung. Wenn die Arbeit aufgrund der Ideen Konturen annimmt,
+ist eine Zeit- und Projektplanung wichtig. Dazu gehört auch eine Gliederung, die die Ideen
+aus Phase 1 aufnimmt.
+Phase 3: Schreiben. Anhand der erstellten Gliederung kann (weiter-)geschrieben werden.
+Manche neue Idee wird dabei auftauchen, die eingebracht werden kann. Die Gliederung
+kann dadurch nochmals verändert werden. Ein wissenschaftlicher Schreibstil zeichnet sich
+durch eine kurze und prägnante Ausdrucksweise und logische Gedankenführung aus. Er ist
+sachbezogen, möglichst objektiv und es wird nur an wenigen Stellen in der Ich-Form formu-
+liert (z.B. bei der Darstellung einer eigenen Erfahrung).
+Phase 4: Korrigieren. Das Prüfen der Rechtschreibung, der Gliederung, der Aussagen und des
+Schreibstils bleibt dieser vierten Phase vorbehalten, sonst kann es zu Blockaden und Mehr-
+arbeit in den früheren Phasen kommen.
+
+Hinweise zum wissenschaftlichen Arbeiten 4/16
+Für die Organisation und das Schreiben einer wissenschaftlichen Arbeit gibt es technische
+Hilfsmittel. Weit verbreitet sind beispielsweise die Programme Citavi, Mendeley, Scrivener
+Ulysses oder Zotero (vgl. 7.3.). Sie dienen Verwaltung von Literatur, der Organisation der
+Arbeit und der Planung einzelner Schritte und Aufgaben etc. Auch generative KI kann hinzu-
+gezogen werden, wobei auf die strenge Einhaltung wissenschaftlicher Standards zu achten
+ist (vgl. 8.)
+3. Zu Umfang, Typographie, Gliederung und anderen Formalien
+Der Umfang der Arbeit ist in der Regel von der Studien- und Prüfungsordnung, im Modul-
+handbuch oder von den Fachdozent*innen vorgegeben. Es hat sich inzwischen durchgesetzt,
+hier nicht Seitenzahlen, sondern Zeichenzahlen anzugeben, da dies genauer ist. Die Zeichen-
+zahlen lassen sich in den üblichen Textverarbeitungsprogrammen mit Funktionen wie „Wör-
+ter zählen“ ermitteln. Bitte immer Leerzeichen und Fußnoten mitzählen (lassen). Lediglich
+das Deckblatt, Inhaltsverzeichnis, Anhänge, Tabellen, Literaturverzeichnis und die eidesstatt-
+liche Erklärung werden nicht als Zeichen mitgezählt.
+Die Arbeit ist im DIN A4–Format (Hochformat), einseitig beschrieben, zu verfassen. Die Ar-
+beit soll in der Regel im Blocksatz formatiert werden. Die automatische Silbentrennung kann
+gerne aktiviert werden, damit kein unangenehmer Weißraum entsteht. Es ist ein klar lesba-
+rer Zeichensatz in einer Größe von 12 pt (Zeilenabstand mind. 16 pt) zu verwenden. Falls
+Fußnoten verwendet werden, empfiehlt sich als Schriftgröße 10 pt (Zeilenabstand mind. 12
+pt). Auch längere Zitate (mehr als 40 Wörter) dürfen in verkleinerter Schriftgröße (sog. Petit)
+und eingerückt vom Text abgehoben werden. Die Ränder oben, unten und links sollen je-
+weils ca. 3 cm, der rechte Rand soll ca. 4,0 cm (für Anmerkungen und Korrekturen) betragen.
+Wissenschaftliche Arbeiten bestehen aus folgenden Bestandteilen:
+• Titelblatt
+• Inhaltsverzeichnis
+• Tabellenverzeichnis, Abbildungsverzeichnis, Abkürzungsverzeichnis (falls notwendig)
+• Einleitung
+• Hauptteil (einzelne Kapitelüberschriften mit den dazugehörigen Unterkapiteln und
+den thematischen Ausführungen, Darstellung und Diskussion der Inhalte).
+• Schlussteil: („Zusammenfassung und Ausblick“, „Fazit und Handlungsempfehlungen“,
+„Resümee und Ausblick“ etc.).
+• Literaturverzeichnis
+• Anhang falls vorhanden
+• Erklärung des Verfassers/der Verfasserin
+Das Titelblatt kann frei gestaltet werden, hat aber folgende Angaben zu enthalten:
+• Thema der Arbeit
+• Name und Anschrift der Verfasserin/des Verfassers
+• Matrikelnummer des Verfassers/der Verfasserin
+• Name der Hochschule und des Studiengangs
+• Name der Korrektorin/des Korrektors
+• Datum der Abgabe
+• Modulbezeichnung und Name der Lehrveranstaltung
+Das Inhaltsverzeichnis führt alle in der Arbeit enthaltenen Teile und Kapitel (auch Anhänge,
+falls vorhanden!) mit den jeweiligen Seitenzahlen auf.
+
+Hinweise zum wissenschaftlichen Arbeiten 5/16
+Das Deckblatt und das Inhaltsverzeichnis erhalten keine Seitenzahl, werden aber mitgezählt,
+so dass ab der Einleitung eine Seitenzahl integriert wird und dann z.B. mit S. 4 beginnt.
+Wissenschaftliche Arbeiten sollten weitgehend auf Abkürzungen verzichten. Wenn mehr als
+10 Abkürzungen vorkommen, wird ein Abkürzungsverzeichnis erstellt. Als Standard bei den
+Abkürzungen in der wissenschaftlichen Theologie gilt das Abkürzungsverzeichnis der TRE
+(IATG3, hrsg. von Siegfried M. Schwertner, Berlin u.a. 32014).
+Abbildungen und Tabellen sind mit Angaben zu versehen. Abbildungen und Tabellen werden
+fortlaufend nummeriert. Abbildung aus einer fremden Quelle werden mit einer vollständigen
+Quellenangabe versehen. Liegen mehrere Tabellen und/oder Abbildungen vor, ist ein Tabel-
+len- und Abbildungsverzeichnis zu erstellen. Dies wird im Inhaltsverzeichnis vor der Einlei-
+tung platziert
+Für die Gliederung der gesamten Arbeit hat sich bewährt, das klassische Gliederungsschema
+anzuwenden: 1. Einleitung, 2. Hauptteil und 3. Schluss. Untergliederungen ergeben sich aus
+dem Thema und der Art der Arbeit, z.B. um chronologische, systematische oder andere
+Strukturen aufzugreifen. In der Gliederung sollten nach Möglichkeit nicht mehr als 3 Ebenen
+eingezogen werden (Beispiel 1.2.1, 1.2.2 etc.). Neue Gliederungsebenen machen nur Sinn,
+wenn mehr als eine halbe Seite Text zum jeweiligen Gliederungspunkt steht. Ansonsten kann
+eher mit Überschriften gearbeitet werden, die nicht in die Gliederung aufgenommen wer-
+den.
+Das Literaturverzeichnis ist nach den unter Punkt 6 genannten Kriterien zu erstellen.
+In den Anhang werden Materialien, Ergebnisse, Daten und Informationen gestellt, die im
+Fließtext den Lesefluss stören würden, für die inhaltliche Argumentation jedoch sinnvoll und
+nötig sind (z.B. durchgeführte Interviews, empirische Daten, Information zur Nutzung von
+generativer KI). Die einzelnen Elemente der Anlage werden durchnummeriert. Ist der An-
+hang sehr umfangreich, wird ein Anlagenverzeichnis erstellt. Eine Hausarbeit muss nicht
+zwingend eine Anlage aufweisen. Die Anlage dient nicht dazu, den Haupttext auf die Anlagen
+auszuweiten!
+4. Gendersensible Sprache
+Die Verwendung von gendersensibler Sprache ist ein wichtiges Anliegen in der akademi-
+schen Welt, das dazu beiträgt, die Vielfalt aller Geschlechter anzuerkennen. Gendersensible
+Sprache wird in Gestalt von Ausdrücken und Formulierungen realisiert, die alle Geschlechter
+einschließen und Stereotypen vermeiden. Dadurch wird in einer wissenschaftlichen Arbeit
+sichergestellt, dass sich alle Personen, unabhängig von ihrem Geschlecht, repräsentiert füh-
+len und ihre Identität anerkannt wird. Statt das vermeintlich generische Maskulinum zu ver-
+wenden, können gendersensible Alternativen (Student*innen, Student:innen) oder ge-
+schlechtsneutrale Formulierungen (Studierende) genutzt werden. Die Verwendung von gen-
+dersensibler Sprache ist nicht Teil der Bewertung.
+5. Literatursuche für Arbeiten und Referate
+Es wird bei einer wissenschaftlichen Arbeit im Rahmen des Studiums in der Regel nicht mög-
+lich sein, alle vorhandene Literatur zu einem Thema zu erfassen und zu bearbeiten. Deshalb
+sind eine sinnvolle Auswahl und Begrenzung erforderlich. Folgende Kriterien sollen dabei
+helfen:
+
+Hinweise zum wissenschaftlichen Arbeiten 6/16
+5.1. Aktualität
+Wichtig sind vor allem Arbeiten und Untersuchungen neueren Datums, da in ihnen meist
+auch die ältere Literatur verarbeitet ist (bei historischen Untersuchungen liegt der Fall etwas
+anders). Das bietet die Möglichkeit, neben einer aktuellen Auseinandersetzung mit dem
+Thema auch Hinweise auf weitere wichtige Literatur zu bekommen.
+5.2. Autorität
+Eine (erste) Hilfe zur Auswahl bieten Literaturempfehlungen in Lexika, Handbüchern oder
+anderen Grundlagenwerken. Was an diesen Stellen aufgeführt wird, hat meist auch Gewicht.
+5.3. Wirkungsbreite
+Bei der Literatursuche tauchen meist einige Namen und Titel häufiger auf. Sogenannte Stan-
+dardwerke zu einem Thema sollten in einer Literaturliste nicht fehlen. Auch die Auflagenzahl
+eines Buches oder Neudrucke von Aufsätzen weisen auf eine bestimmte Breitenwirkung hin,
+die für die Auswahl der Literatur wichtig sein kann.
+5.4. Ausgewogenheit
+Bei der Literaturauswahl sollte Einseitigkeit vermieden werden. Bekannte Wortführer*innen
+verschiedener Konzeptionen, Forschungs- und Denkrichtungen sollten nach Möglichkeit be-
+rücksichtigt werden.
+5.5. Keine Regel ohne Ausnahme
+Es kann sich – trotz der Punkte 5.1 bis 5.4 – durchaus lohnen, alte, „vergessene“ oder quer
+liegende Texte neu zu entdecken und zu erschließen!
+6. Zur Verfügbarkeit der Bücher und Zeitschriften
+Zunächst kann mit Hilfe des Bibliotheksprogramms der THR (in der Bibliothek oder von zu
+Hause aus) geprüft werden, ob das Buch in der Hochschulbibliothek vorhanden ist. Falls es
+dort nicht verzeichnet ist, lohnt sich ein Blick in folgende Verzeichnisse:
+• Universitätsbibliothek Tübingen (http://opac.ub.uni-tuebingen.de),
+• Bibliothek der Hochschule Reutlingen (https://www.reutlingen-university.de/im-
+studium/lernzentrum/literatur),
+• Bibliothek der Dualen Hochschule DHB Stuttgart (https://bsz.ibs-
+bw.de/aDISWeb/app?service=direct/0/Home/$DirectLink&sp=SOPAC41)
+• Württembergische Landesbibliothek Stuttgart (https://www.wlb-
+stuttgart.de/literatursuche/kataloge),
+• Google-Scholar-Suche
+• Karlsruher Virtueller Katalog (https://www.bibliothek.kit.edu/kvk-kataloge.php),
+in den viele nationale und internationale Bibliotheken eingebunden sind.
+Ein Zugriff auf Zeitschriften und Datenbanken ist über diese Bibliotheken ebenfalls möglich.
+Speziell für die Theologie (und angrenzende Wissenschaften) gibt es den Zeitschriftenin-
+haltsdienst Index Theologicus (https://ixtheo.de), der inzwischen sogar eine Volltextsuche
+anbietet. Der Fachinformationsdienst (FID) der Universität Tübingen stellt eine zunehmende
+Zahl von Buchbeiträgen und Fachartikeln in digitaler Form zur Verfügung (digitale Zweitver-
+öffentlichungen von gedruckt erschienenen). Diese Dateien sind ebenfalls über den Index
+theologicus auffindbar.
+
+Hinweise zum wissenschaftlichen Arbeiten 7/16
+7. Wissenschaftliches Zitieren und Erstellen des
+Literaturverzeichnisses
+Grundsätzliches zur Zitation:
+Ein Zitat ist die wörtliche Wiedergabe einer Aussage oder einer Textstelle. Jedes Zitat muss
+genau, überprüfbar und dem Zweck entsprechend sein. Veränderungen eines Zitates (z.B.
+grammatikalische Anpassung an den vorangehenden Satzteil, inklusive Sprache, Druck-
+fehlerbeseitigung etc.) sind nicht zulässig. Falls sie doch notwendig werden, sind sie nach
+bestimmten Richtlinien zu kennzeichnen (siehe unten).
+Zitate sollen die Glaubwürdigkeit der eigenen vorgetragenen Thesen unterstützen oder die
+eigene bzw. eine gegenteilige Meinung belegen. Die richtige Dosierung von Zitaten verlangt
+Fingerspitzengefühl. Zitiert man zu wenig, wirkt eine Arbeit ungenau oder oberflächlich. Zu-
+dem leidet die Nachprüfbarkeit der aufgestellten Thesen. Wird zu häufig oder zu lang zitiert,
+bekommt man den Eindruck, dass die Arbeit unnötig aufgebläht ist und dass der Verfasser
+selbst nicht viel zum Thema zu sagen hat. Zitate sollten nicht direkt aufeinanderfolgen. Zur
+wörtlichen Wiedergabe des Zitats gehört auch, dass es nicht aus dem Zusammenhang geris-
+sen wird und sich dadurch seine Aussage verändert oder gar ins Gegenteil verkehrt.
+Formalia des Zitierens:
+Zitate sollten sich organisch in den Text der Arbeit eingliedern und – sofern sie wörtlich und
+direkt übernommen werden – grundsätzlich in der Form wiedergegeben werden, wie sie in
+der Originalausgabe angeführt sind. Nur wenn das Original eines*r Autors*in nicht mehr zu
+beschaffen ist, darf nach der Sekundärliteratur zitiert werden (es ist dann anzugeben „zitiert
+nach ...“). Bei Druckfehlern im Original kann hinter dem entsprechenden Wort ein „[sic!]“
+eingefügt werden, um den Leser*innen zu zeigen, dass sich dieser Fehler schon im Original
+befindet. Dabei ist die zur jeweiligen Zeit gültige Rechtschreibung maßgeblich.
+Gibt es in einem Zitat Hervorhebungen (Sperrdruck, Unterstreichungen etc.), sind diese in
+die eigene Arbeit im Kursivdruck zu übernehmen. Will man selbst in einem Zitat etwas her-
+vorheben, schreibt man das entsprechende Wort kursiv und führt in einer Klammer an:
+„(Herv. durch NN1)“.
+Will man aus einem wörtlichen Zitat Teile weglassen, setzt man für alle Auslassungen drei
+Punkte, die in eckige Klammern gesetzt werden „[...]“ behält aber grundsätzlich die Inter-
+punktion des Zitates bei (Beispiel: „Es stellte sich heraus, dass ... weitreichende Umstellun-
+gen eingetreten sind.“).
+Wird in einem Zitat ein weiteres Zitat gebracht, wird dieses zweite Zitat mit einfachen An-
+führungszeichen gekennzeichnet (,...‘).
+Kürzere Zitate in englischer, französischer (bei Theologie auch griechischer, hebräischer und
+lateinischer) Sprache können in der Originalsprache stehen; lange Zitate und Zitate aus ande-
+ren Sprachen sollten ins Deutsche übertragen werden, wobei der Originaltext in der Fußnote
+oder im Anhang zitiert werden kann.
+Kürzere deutsche Zitate können in den Satzzusammenhang eingefügt werden. Muss ein Zitat
+verändert werden, werden nur die Passagen, die wörtlich übernommen werden, in Anfüh-
+rungszeichen gesetzt. Wenn durch die Veränderung ein Verb, das im Original außerhalb des
+1 Für NN setzen Sie bitte Ihre eigenen Initialen ein.
+
+Hinweise zum wissenschaftlichen Arbeiten 8/16
+zitierten Textes steht, aus grammatikalischen Gründen in das Zitat hineingenommen werden
+muss, wird es in Klammern wiedergegeben. Längere Zitate werden im Text eingerückt wie-
+dergegeben. Dabei können die Anführungszeichen entfallen.
+Zur Verdeutlichung kann in Zitaten nach einem Pronomen das Hauptwort in eckigen Klam-
+mern angegeben werden (Beispiel: „Sie [sc. die Studierenden an der Theologischen Hoch-
+schule] sind mit Eifer bei der Sache.“). Die Abkürzung „sc.“ steht für lat. scilicet = nämlich.
+Werden aus einem Werk mehrfach direkt hintereinander unterschiedliche Seiten zitiert,
+können die Angaben zu Autor*in, Titel, Ort etc. durch „A.a.O., S. XY“ (= Am angegebenen
+Ort) ersetzt werden. Direkt aufeinander folgende Hinweise auf dieselbe Seite eines Buches
+geschehen meist durch „Ebd.“ (= Ebenda).
+Aus dem Internet sollte möglichst sparsam und nur dann zitiert werden, wenn die Quelle
+nicht gedruckt vorliegt und der Gegenstand neu bzw. noch nicht publiziert ist.
+Wichtig: In Theologie und Sozialwissenschaft werden jeweils unterschiedliche Zitierweisen
+verwendet. Auch die Literaturverzeichnisse werden auf verschiedene Weise erstellt. Dabei
+gilt grundlegend: Bleiben Sie durchgängig bei demselben Stil und mischen Sie in derselben
+Arbeit nicht verschiedene Zitierweisen!
+7.1. Zitieren und Erstellen des Literaturverzeichnisses in der Theologie
+Wichtig sind zunächst zwei Grundregeln: Die verwendete Literatur muss vollständig und ein-
+heitlich in Fließtext, Fußnoten und Literaturverzeichnis nachgewiesen werden.
+7.1.1. Im Text der wissenschaftlichen Arbeit
+In den theologischen Studiengängen sind Zitate im Text mit Fußnoten zu versehen, die alle
+für die Nachprüfbarkeit des Zitats notwendigen bibliographischen Angaben enthalten. Der
+erste Buchstabe in der Fußnote wird grundsätzlich großgeschrieben, und die Fußnote endet
+immer mit einem Punkt.
+Sofern von Autor*innen nur Gedanken übernommen werden oder man sich an ihre Ausfüh-
+rungen anlehnt, wird indirekt mit einem vorangestellten „Vgl.“ (= Vergleiche) zitiert. Auch
+bei einem solchen indirekten Zitat muss der Umfang des Zitats erkennbar sein (Seiten- bzw.
+Spaltenangabe), und die zitierten Autor*innen und ihre Werke in der Fußnote eindeutig an-
+gegeben werden.
+Um bei schriftlichen Arbeiten die Fußnoten von umfangreichen bibliographischen Angaben
+freizuhalten, empfiehlt es sich nach der vollständigen Erstnennung, die Literatur mit Kurzti-
+teln anzuführen (Beispiel: Wilckens, Offenbarungsverständnis, S. 75), die dann im Literatur-
+verzeichnis am Ende der Arbeit zugeordnet werden können (evtl. zur besseren Übersicht-
+lichkeit kursiv gedruckt).
+7.1.2. Literaturverzeichnis
+Im Literaturverzeichnis am Ende der Arbeit werden die Autoren*innen in alphabetischer
+Reihenfolge aufgeführt. Werden von einem*r Autor*in mehrere Veröffentlichungen er-
+wähnt, sind sie chronologisch zu ordnen. Üblicherweise beginnt man dabei mit den älteren
+Werken. Bei wiederholter Nennung kann der Name durch „ders.“ (=derselbe) bzw. „dies.“
+(=dieselbe) ersetzt werden. Um es angemessen zu gendern, sofern dies bei der Person be-
+kannt ist, kann „xiers.“ gesetzt werden.
+Schließlich kann in größeren wissenschaftlichen Arbeiten in der Literaturliste folgende Eintei-
+lung vorgenommen werden: 1. Quellen (Bibeln, historische Texte etc.), 2. Hilfsmittel (Wör-
+terbücher, Konkordanzen etc.) und 3. Sekundärliteratur (alle anderen Publikationen) üblich.
+
+Hinweise zum wissenschaftlichen Arbeiten 9/16
+Die für einen korrekten Literaturhinweis notwendigen Angaben findet man in der Regel auf
+dem Haupt-Titelblatt (3. Innenseite der Titelei), der Rückseite des Haupt-Titelblattes (Im-
+pressum) oder bei älteren Werken auf der letzten Seite eines Buches.
+Die Angaben werden in den theologischen Studiengängen üblicherweise in folgender Rei-
+henfolge zusammengestellt. Das kann im Einzelnen leicht variieren. Sie können sich hierfür
+gerne auf einen Zitationsstil aus dem Bereich der Theologie oder Geisteswissenschaften be-
+ziehen, der z.B. bei einer Literaturverwaltungssoftware wie Citavi hinterlegt ist. Der nachfol-
+gende Stil orientiert sich an der Evangelischen Verlagsanstalt (EVA).
+1) Verfasser*in (Familienname, Vorname(n); ausgeschriebene Vornamen sind zur ge-
+nauen Identifizierung hilfreich).
+2) Titel der Publikation.
+3) Untertitel (wenn vorhanden; er wird durch einen Punkt [„.“]2 vom Titel getrennt)
+4) Serientitel (wenn vorhanden) mit Heft oder Bandangabe (werden in der Regel abge-
+kürzt) ohne (!) Angabe der Herausgeber*innen.
+5) Erscheinungsort(e) (bei mehreren Erscheinungsorten Trennung der Orte durch einen
+Schrägstrich („/“).
+6) Auflagenzahl (abgekürzt: Aufl.) oder der Hinweis, ob es ein Nachdruck einer früheren
+Ausgabe ist (die Angabe der Auflage erfolgt ab der 2. Aufl.) und kann auch
+durch eine hochgestellte Zahl bei der Jahresangabe erfolgen, z.B. 11988).
+7) Erscheinungsjahr (bei mehrbändigen Werken: Erscheinungsjahre)
+Die einzelnen Daten werden, durch ein Komma getrennt, aneinandergereiht (nach der Ver-
+fasserangabe kann auch ein Doppelpunkt stehen; Erscheinungsort und -jahr werden nicht
+durch Komma getrennt).
+Beispiel: Peters, Albrecht: Realpräsenz. Luthers Zeugnis von Christi Gegenwart im
+Abendmahl (AGTL 5), Berlin/Hamburg 21966.
+Herausgeber*innen von Büchern können hinter dem Titel oder wie Autoren vor dem Titel
+stehen. Hat ein Werk mehr bis zu drei Herausgeber*innen oder Autor*innen, werden diese
+(mit einem Schrägstrich „/“ oder Semikolon „;“ getrennt) einzeln aufgezählt. Bei mehr als
+drei Herausgeber*innen wird nach dem ersten Namen ein „u. a.“ (= und andere) oder „et
+al.“ (= et alii) gesetzt.
+Beispiel: Klaus-Michael Kodalle (Hrsg.): Gegenwart des Absoluten. Philosophisch-
+theologische Diskurse zur Christologie, Gütersloh 1984.
+Oder: Gegenwart des Absoluten. Philosophisch-theologische Diskurse zur Christologie,
+hrsg. von Klaus-Michael Kodalle, Gütersloh 1984.
+Bei Aufsätzen aus Zeitschriften oder Artikeln aus Lexika sieht die Reihenfolge ähnlich aus:
+1) Verfasser*in (Familienname, Vorname(n) ausgeschrieben).
+2) Titel (bei Artikeln aus Nachschlagewerken wird vor den Titel häufig der Zusatz „Art.“
+gesetzt).
+3) Untertitel (falls vorhanden).
+4) in: Titel der Zeitschrift oder des Nachschlagewerks (oft abgekürzt nach IATG3 von
+Schwertner [vgl. 3.]; bei Nachschlagewerken mit mehreren Auflagen ist die betref-
+fende Auflage anzugeben).
+2 Werden Klammern innerhalb von Klammern gebildet, sind diese eckig zu setzen.
+
+Hinweise zum wissenschaftlichen Arbeiten 10/16
+5) Bandzahl (bei Lexika oder Handbüchern).
+6) Jahrgang und Erscheinungsjahr (bei Zeitschriften; das Erscheinungsjahr steht oft in
+Klammern).
+7) Heftnummer. Bei manchen Heften gibt es zu einem Jahrgang relativ viele Einzelaus-
+gaben. Manchmal wird dann zusätzlich zum Jahrgang noch eine Heftnummer ange-
+geben. Diese findet sich häufig als schlichte römische Zahl hinter der Klammer der
+Jahreszahl.
+8) Seiten- oder Spaltenangabe (bitte genau angeben)
+Beispiele: Bultmann, Rudolf: Art. Offenbarung, IV. Im NT, in: RGG2, Bd. 4, Sp. 661–664.
+Handke, Emilia: Heimat – ein zeitweiliges Schattendasein. Zum Wandel der Be-
+stattungssemantik, in: PrTh 53 (2018) 4, 217–222.
+Aufsätze aus Sammelwerken werden ähnlich wie Artikel angegeben:
+Beispiel: Wilckens, Ulrich: Das Offenbarungsverständnis in der Geschichte des Urchristen-
+tums, in: Wolfhart Pannenberg (Hrsg.), Offenbarung als Geschichte (KuD.B 1),
+Göttingen 21963, S. 42–90.
+Eine Besonderheiten bilden Werke aus Gesamtausgaben:
+Beispiel: Bonhoeffer, Dietrich: Vorlesung „Christologie“ (Nachschrift), in: Dietrich Bonho-
+effer Werke, Bd. 12: Berlin 1932-1933, hrsg. von Carsten Nicolaisen und Ernst-
+Albert Scharffenorth, Gütersloh 1997, S. 279-348
+Beim Hinweis auf Internetseiten sind der Autor, der Titel des Beitrags und der genaue Fund-
+ort (URL) mit der Angabe des Tags des letzten Zugriffs auf die Internetseite anzugeben.
+Beispiel: Finger, Evelyn: Die Zeremonienmeister, in: Die Zeit (2014) 24. URL:
+https://www.zeit.de/2014/24/zeremonien-ohne-kirche/komplettansicht (Stand:
+02.03.2023).
+7.2. Zitieren und Erstellen des Literaturverzeichnisses in der Sozialen Arbeit
+Im Studiengang „Soziale Arbeit und Diakonie“ wird in der Regel die APA-Zitierweise einge-
+setzt. APA ist die Abkürzung von „American Psychological Association“.
+7.2.1. Im Text der wissenschaftlichen Arbeit
+Verweise im Text sollen belegen, woher eine Aussage stammt. Dabei werden Nachname(n)
+und Erscheinungsjahr der Publikation genannt. Im Gegensatz zur Theologie wird im Text der
+Arbeit nicht mit Fußnoten, sondern mit Klammerbemerkungen gearbeitet.
+Beispiele: Eine Untersuchung ergab, dass Kinder in Einrichtungen sicherer sind… (Hüsson,
+2007).
+Oder: Hüsson (2007) legt dar, dass…
+Oder: Im Jahr 2007 führte Hüsson eine Studie durch, die darauf hindeutet, dass …
+Ein Sekundärzitat erfolgt im Fließtext folgendermaßen:
+Beispiel: (Schmidt, 2002, zitiert nach Wehmeier, 2012, S. 75)
+7.2.2. Literaturverzeichnis
+Die genauen Angaben zu den eingesetzten Quellen werden im Literaturverzeichnis aufgelis-
+tet. Es werden nur die Werke aufgeführt, die tatsächlich in der Hausarbeit zitiert wurden.
+Dabei werden die einzelnen Daten folgendermaßen aneinandergereiht: Nachname, Initiale
+(Erscheinungsjahr): Titel. Untertitel (ggf. Auflage). Verlagsort: Verlag. Der Titel wird kursiv
+dargestellt.
+
+Hinweise zum wissenschaftlichen Arbeiten 11/16
+Beispiel für eine Monografie: Ende, M. (1973). Momo. München: Piper.
+Mehrere Autor*innen werden jeweils durch ein Komma und zuletzt durch ein „&“ darge-
+stellt.
+Beispiele: Beyer, J. & Gammeltoft, L. (2002). Autismus und Spielen. Kompensatorische Spie-
+le für Kinder mit Autismus. Weinheim/Basel: Beltz
+Kanfer, F.H., Reinecker, H. & Schmelzer, D. (2006). Selbstmanagement-Therapie:
+Ein Lehrbuch für die klinische Praxis (4. Aufl.). Heidelberg: Springer.
+Wird ein Werk mehrfach direkt hintereinander zitiert, können die Angaben zu Autor*in, Ti-
+tel, Ort etc. durch „ebd.“ (= ebenda) eingefügt werden.
+Sammelbände werden folgendermaßen angegeben: Nachname, Initiale(n) (Erscheinungs-
+jahr). Titel. Untertitel. In: Herausgeber*in (Hrsg.), Titel des Sammelbandes (Seitenzahlen).
+Verlagsort: Verlag.
+Beispiel: Rust, H. (2009). Zeichnen mit Jugendlichen und drüber reden. Selbstkonzept und
+Lebensplanung in personzentrierten Entwicklungsgesprächen mit lern- und geis-
+tig behinderten jungen Menschen. In M. Behr, D. Hölldampf & D. Hüsson (Hrsg.),
+Psychotherapie mit Kindern und Jugendlichen – Personzentrierte Methoden und
+interaktionelle Behandlungskonzepte (S. 151-174). Göttingen: Hogrefe.
+Bei Aufsätzen aus Zeitschriften oder Artikeln aus Lexika sieht die Reihenfolge der Angaben
+folgendermaßen aus:
+1) Verfasser*in (Familienname, Vorname abkürzen).
+2) Erscheinungsjahr (in Klammern) und Doppelpunkt
+3) Titel und Untertitel (falls vorhanden) des Beitrags.
+4) Titel der Zeitschrift (kursiv)
+5) Bandzahl (in Klammern).
+6) Seitenangabe (genau angeben)
+Beispiel: Krumm, V. (1988). Wie offen ist die „öffentliche“ Schule? Über die Zusammenar-
+beit der Lehrer mit den Eltern. Zeitschrift für Pädagogik, (4), 71-74.
+Internetquellen werden folgendermaßen angegeben: Nachname, Initiale (Erscheinungsjahr).
+Titel, (verfügbar unter: https://...). Angabe des Zugriffsdatums.
+Beispiel: Wittorf, S. (1999). Die Abschlussphase von Psychotherapien: Untersuchung zur
+Gestaltung der Beendigung psychotherapeutischer Behandlungen.
+Unveröffentlichte Dissertation, Universität Osnabrück. (Verfügbar unter:
+https://repositorium.uni-osnabrueck.de/bitstream/urn:nbn:de:gbv…/E-
+Diss38_thesis.pdf.) 17.02.17
+7.3. Nutzung von Literaturverwaltungssoftware – Citavi, Endnote u.a. Lösungen
+Wissenschaftliches Arbeiten bedarf der Literatur- und Wissensverwaltung. Sie haben mit
+vielen Büchern, Aufsätzen, Zitaten und Gedanken zu tun. Das Computational Offloading, das
+Auslagern von Aufgaben an eine Software, erlaubt es ihnen, sich hierbei Hilfe durch Software
+zu holen. Diese Software gestattet es, die gelesene Literatur zu dokumentieren, systematisch
+zu ordnen, Zitate zu speichern, zu verschlagworten und Ihre Ideen zu organisieren. Manche
+erlauben sogar die Koppelung mit Word und eine Automatisierung der Erstellung von Ver-
+weisen in Fußnoten und des Literaturverzeichnisses. Diese Software nimmt Ihnen das wis-
+senschaftliche Arbeiten und korrekte Zitieren nicht ab (!), aber es erleichtert Ihnen das wis-
+
+Hinweise zum wissenschaftlichen Arbeiten 12/16
+senschaftliche Schreiben von Hausarbeiten und Papers.
+Ein Autor*innenteam der sächsischen Landesbibliothek hat eine hilfreiche Übersicht erstellt,
+die Ihnen die wichtigsten Infos zu den unterschiedlichen Softwarelösungen bietet und dar-
+über hinaus Vor- und Nachteile aufzählt (Michaele Adam et al., Literaturverwaltungspro-
+gramme im Überblick, URL: https://nbn-resolving.org/urn:nbn:de:bsz:14-qucosa2-762961
+(zuletzt geprüft am 21.02.2024). Zwei Programme wollen wir Ihnen aber gesondert kurz vor-
+stellen: Citavi als bezahlpflichtiges Angebot, das sich besonders für Geisteswissenschaft-
+ler:innen eignet, und Zotero, das als open source Programm kostenlos zur Verfügung steht.
+1) Citavi: Citavi dürfte eines, wenn nicht sogar die am weitesten verbreitete Literatur-
+verwaltungssoftware unter Geisteswissenschaftler*innen sein. Fünf Stärken und be-
+sondere Funktionen seien hier benannt. Erstens kommt Citavi mit einem Picker für
+den Browser. Bibliographische Informationen (Autor, Titel, Jahr usw.) können direkt
+über den Browser anhand einer ISBN/DOI3 abgegriffen und importiert werden. Das
+kann fehlerhaft sein, muss also immer überprüft werden. Dennoch entlastet es, dies
+nicht manuell tippen zu müssen. Zweitens gestattet Citavi Ihnen das einpflegen von
+PDFs, die Sie direkt in Citavi exzerpieren können und Zitate direkt als Zitate ablegen
+und verschlagworten können. Drittens kommt Citavi mit einer umfassenden Funktion
+zur Wissensorganisation. D.h. Sie können in der Auseinandersetzung mit Literatur
+und dem Verfassen von Exzerpten, die Sie Titelbezogen ablegen können, nicht nur Ih-
+re Literatur, sondern auch Ihre Ideen und Einfälle organisieren. Das ist insbesondere
+für Abschlussarbeiten hilfreich, die einen größeren Umfang haben. Viertens kommt
+Citavi mit einer Cloud-Lösung. Wenn Sie gemeinsam Projekte erarbeiten, können Sie
+mit Kommiliton*innen gemeinsam an einem Citavi-Projekt arbeiten und haben so die
+gleiche Grundlage. Schließlich erlaubt Citavi eine Koppelung mit Word. Es entsteht
+ein zusätzlicher Reiter in Word, der es erlaubt, Titel direkt als Fußnote zu zitieren. Ci-
+tavi erstellt sodann automatisch Kurztitel bei zweiter Nennung oder verweist auf die
+Anm. der Erstnennung zurück. Sollten Sie den Zitationsstil ändern wollen, ist auch das
+automatisiert mit wenigen Klicks getan. Je nach Zitationsstil wird außerdem jeder Ti-
+tel in das Literaturverzeichnis übernommen. Der Nachteil von Citavi ist, dass es nur
+für Windows verfügbar ist und dass es inzwischen keine Freilizenzen für Studierende
+mehr gibt. Es ist also kostenpflichtig, eine 30-Tage-Testlizenz gibt es aber.
+2) Zotero: Diese kostenfreie Open-Source-Lösung bietet im Grunde alle die genannten
+Elemente von Citavi, samt einer Koppelung mit MS Word. Sollten Sie also nach einer
+kostengünstigen Alternative suchen, empfehlen wir Ihnen, einmal Zotero auszupro-
+bieren und den Picker für Ihren Browser zu installieren. Infos dazu gibt es über
+www.zotero.org
+8. Nutzung von generativen KI-Systemen wie ChatGPT
+oder Google Gemini
+Generative KI-Systeme wie ChaptGPT, GoogleGemini u.a. prägen immer mehr unsere Wirk-
+lichkeit. Sie sind inzwischen so leistungsfähig, dass es naheliegt, diese auch bei der Verfas-
+sung von wissenschaftlichen Arbeiten einzusetzen. Sie können in kreativen Suchprozessen, in
+der Recherche nach Literatur oder in der Verfassung von Texten eingesetzt werden. In der
+Hochschuldidaktik hat sich grundlegend die Einsicht durchgesetzt, dass diese Hilfsmittel
+3 Digital Objekt Identifier: Erlaubt das abgreifen genauer bibliographischer Infos bei Zeitschriften und Sammel-
+bandbeiträgen.
+
+Hinweise zum wissenschaftlichen Arbeiten 13/16
+nicht einfach auszuschließen sind, sondern vielmehr ein reflektierter Umgang mit generati-
+ver KI erlernt werden muss. Deshalb ist auch an der THR eine Nutzung nicht grundlegend
+ausgeschlossen. Es müssen dafür jedoch drei Bedingungen gegeben sein und beachtet wer-
+den.
+1) Wissen um Funktion und Grenzen generativer KI: Large Language Models (LLMs)
+wie ChatGPT funktionieren nach dem Grundprinzip mathematischer Wahrscheinlich-
+keit. Sie sind auf den Dialog mit Menschen hin trainiert und greifen dafür auf ein be-
+stimmtes Datenkorpus zurück, mit dem sie „gefüttert“ wurden. Aus diesem heraus
+entwickeln sie auf eine Anfrage hin eine wahrscheinliche, möglichst menschenähnli-
+che und nach dem Zufallsprinzip ausgewählte Kombination von Wörtern, um eine
+Antwort zu formen. Die KI unterscheidet dabei aber nicht zwischen wahr und falsch.
+Sie hat schlicht keinen Wahrheitssinn. Mithin erfindet sie nach dem Prinzip statisti-
+scher Wahrscheinlichkeit in einer Recherche Literatur oder erfindet falsche Fakten,
+die sie aber als Wahrheiten mit Überzeugung kommuniziert. Antworten einer KI kön-
+nen also nicht als Belege angeführt und müssen stets überprüft werden.4
+2) Eine generative KI ist keine Autorin: Die berühmte Zeitschrift Springer Nature hat
+schon früh festgelegt, dass eine generative KI keine Autorin sein kann, denn „Large
+Language Models (LLMs), such as ChatGPT, do not currently satisfy our authorship
+criteria. Notably an attribution of authorship carries with it accountability for the
+work, which cannot be effectively applied to LLMs.“5 Das, was die KI produziert, kann
+nicht re-produziert werden, und für das, was eine KI produziert, kann sie nicht im
+Sinne der wissenschaftlichen Redlichkeit zur Verantwortung gezogen werden. Die
+Verantwortlichkeit ist also nicht gegeben. Folglich dürfen KIs nicht in gleicher Weise
+zitiert werden wie wissenschaftliche Literatur. Gleichzeitig darf mit der KI kein für
+wissenschaftliche Arbeiten verwendeter Text geschrieben werden, weil der Text
+dann nicht eigenständig von dem*der Autor*in erarbeitet wurde. Wissenschaftliches
+Schreiben ist die Dokumentation eines Denkprozesses, den ihnen die KI nicht ab-
+nehmen kann. Schreiben ist eine Kompetenz, die sie selbst erwerben müssen, um ein
+wissenschaftliches Studium abschließen zu können.
+3) Deshalb ist KI lediglich ein Hilfsmittel, ein Tool bzw. eine Methode. Wo und wie
+dieses Tool genutzt wurde, muss (wie bei allen anderen Hilfsmitteln) nach allen
+wissenschaftlichen Regeln transparent gemacht werden: Der Rückgriff auf die KI ist
+eine spezifische Methode wissenschaftlichen Arbeitens. Im Zuge der Nutzung kommt
+es zur „verteilten Kognition“, wie es schon bei der Nutzung eines Notizbuches ge-
+schieht. Die generative Arbeit der KI ist eine besondere Form des Computational Off-
+loading. Ein wissensproduktiver Prozess wird an die KI ausgelagert. Wird Hilfe der KI
+in Anspruch genommen, muss dies für die Lesenden nachvollziehbar sein! Wurde
+bspw. von der KI ein Textentwurf erbeten oder wurde von ChatGPT z.B. eine Gliede-
+rung entworfen, dann muss transparent gemacht werden, wo und wie dies Ihre wis-
+senschaftliche Arbeit beeinflusst hat (siehe Punkt 11). Hat ein längerer Prozess mit
+dem Einbezug von KI stattgefunden, muss dieser Austausch dokumentiert werden.
+4 Grundlegend zur Funktion von KI und einigen Tools informiert Prof. Dr. Christian Spannagel in seinem Vortrag
+ChatGPT, Bard & Co: Einsatz von KI-Systemen beim wissenschaftlichen Schreiben, URL:
+https://www.youtube.com/watch?v=2P9cBSrX0tA (zuletzt aufgerufen am 20.02.2024).
+5 Springer Nature, Artificial Intelligence (AI), URL: https://www.nature.com/nature-portfolio/editorial-
+policies/ai (zuletzt aufgerufen am 20.02.2024).
+
+Hinweise zum wissenschaftlichen Arbeiten 14/16
+Welche KI-Programme sie für Hausarbeiten nutzen dürfen und wie sie sie nutzen dür-
+fen, müssen Sie mit der begutachtenden Person absprechen.
+Geeignete Tools für die wissenschaftliche Arbeit gibt es inzwischen viele.
+• Für die erste Recherche können
+o perplexity.ai, elicit.com oder consensus.app ausprobiert werden. Diese Tools
+suchen Aufsätze zu einer Forschungsfrage und fassen diese zusammen, teil-
+weise nehmen sie sogar eine Wertung vor. Vorsicht ist allerdings angemahnt:
+Die Auswahl erfolgt willkürlich. Hier ist immer eine Gegenprobe notwendig.
+o connectedpapers.com stellt als Tool Ähnlichkeiten zwischen Artikeln gra-
+phisch dar.
+o researchrabbit.ai zeigt ähnlich wie googlescholar auf, welche Artikel von wem
+zitiert werden.
+• Fürs Textverstehen: ChatPDF oder explainpaper können Schlüsselergebnisse aus Auf-
+sätzen rekonstruieren.
+• Für die Textproduktion:
+o Empfehlenswert für Übersetzungen ist DeepL (www.deepl.com) und DeepL-
+Write (https://www.deepl.com/write/write-mobile).
+o ChatGPT, GoogleBard oder jenni.ai können mit Prompts nach Inspirationen
+für Formulierungen und Kapitelstrukturierungen befragt werden. Achtung:
+Diese Textvorschläge müssen geprüft werden und dürfen niemals (!) einfach
+übernommen werden. Dies wäre eine Urheberrechtsverletzung und damit ein
+Plagiat.
+Zur Erinnerung: All diese Werkzeuge sind fehleranfällig. Sie können indes als Hilfsmittel hin-
+zugezogen werden. Dort, wo dies geschieht, ist dies immer nachweispflichtig. Es muss also
+transparent und nachvollziehbar sein, wo und wie diese KI-Systeme genutzt wurden.
+9. Plagiate
+Das unrechtmäßige Veröffentlichen eines künstlerischen oder wissenschaftlichen Werks wird
+als geistiger Diebstahl (= Plagiat) fremden Eigentums gewertet. Wer Formulierungen anderer
+Autor*innen aus der Literatur wie auch aus dem Internet übernimmt, ohne diese deutlich zu
+kennzeichnen, begeht kein Kavaliersdelikt, sondern eine Verletzung des Urheberrechtes (ge-
+setzlich geregelt im UrhR = Urheber- und Verlagsrecht), die strafbar ist. Im Rahmen von
+Lehrveranstaltungen und Prüfungsleistungen wird das als Täuschungsversuch entsprechend
+mit „ungenügend“ bewertet. Jede wörtliche oder sinngemäße Wiedergabe muss durch den
+korrekten Quellennachweis kenntlich gemacht werden.
+
+Hinweise zum wissenschaftlichen Arbeiten 15/16
+10. Zur Selbstkontrolle eigener wissenschaftlicher Arbeiten
+Zur abschließenden Überprüfung der Arbeit bieten sich z.B. folgende Testfragen an:
+• Entspricht die Arbeit genau dem gestellten Thema?
+• Sind alle für das Thema wichtigen Punkte enthalten?
+• Wirkt die Arbeit stringent oder treten Widersprüche und gedankliche Brüche auf?
+• Sind Passagen zu ausführlich, doppelt oder für das Thema gar nicht nötig?
+• Ist die Arbeit stilistisch und sprachlich angenehm zu lesen?
+• Ist das Literaturverzeichnis vollständig?
+• Stimmen Rechtschreibung und Interpunktion?
+• Ist der Umfang der Arbeit im vorgegebenen Rahmen?
+11. Erklärung des:r Verfassers:in
+An das Ende einer schriftlichen Arbeit, die als Prüfung gilt, ist eine Erklärung zu formulieren,
+die folgenden Wortlaut hat:
+„Hiermit erkläre ich, dass ich die vorliegende Arbeit selbständig und ohne Benutzung ande-
+rer als der angegebenen Hilfsmittel angefertigt habe. Alle Stellen, die wörtlich oder sinnge-
+mäß aus veröffentlichten und nicht veröffentlichten Schriften entnommen wurden, sind als
+solche kenntlich gemacht. Die Arbeit ist in gleicher oder ähnlicher Form oder auszugsweise
+im Rahmen einer anderen Prüfung noch nicht vorgelegt worden.“
+Zusätzlich Angaben bei Verwendung generativer KI als elektronische Hilfsmittel:
+Der Gebrauch generativer KI als elektronische Hilfsmittel inklusive Art, Ziel und Umfang des
+Gebrauchs wurde mit dem*r betreffenden Prüfer*in ______________________ abgespro-
+chen. Eine Bestätigung ist beigefügt.
+Zur Dokumentation der Nutzung generativer KI habe ich meiner Arbeit einen besonderen
+Anhang hinzugefügt, der eine Liste und Beschreibung verwendeten KI-basierten Hilfsmittel
+enthält. Der besondere Anhang zur Dokumentation der verwendeten Hilfsmittel erfüllt fol-
+gende Kriterien:
+1. Auflistung der Arbeitsschritte, in denen KI-basierte Hilfsmittel in der vorliegenden
+Arbeit eingesetzt wurden sowie Ziel und Zweck der Verwendung (z.B. sprachliche
+Korrektur, Gedanken- oder Formulierungsanstöße);
+2. Dokumentation der Verwendungsweise dieser Hilfsmittel zur Gewährleistung der
+Nachvollziehbarkeit (z.B. Auflistung von Prompts und Antworten);
+3. Nennung der Kapitel und Abschnitte der vorliegenden Arbeit, in denen diese
+Hilfsmittel eingesetzt wurden.
+Mir ist bewusst, dass die nicht dokumentierte Nutzung von generativer KI als Hilfsmittel oder
+die direkte Übernahme von KI-generierten Texten als Täuschungsversuch entsprechend der
+Prüfungsordnung zu werten ist.6
+Die Erklärung ist mit Orts- sowie Datumsangabe zu versehen und eigenhändig zu unter-
+zeichnen.
+6 Teils wörtlich übernommen aus dem Fachbereich der Romanistik der Universität Heidelberg (online unter:
+https://www.uni-heidelberg.de/md/rose/studium/eigenstandigkeitserklarung_rs_2023.pdf [zuletzt geprüft am
+21.02.2024]).
+
+Hinweise zum wissenschaftlichen Arbeiten 16/16
+12. Drucken und Binden der Arbeit
+Neben der ausgedruckten Version von Papers und schriftlichen Hausarbeiten ist auch eine
+digitale einzureichen (als PDF-Dokument). Die Form der Abgabe wird in Absprache mit der
+Fachdozentin/dem Fachdozenten geklärt. Bachelor- und Masterarbeiten werden in zweifa-
+cher Ausfertigung ausgedruckt und gebunden abgegeben. Zusätzlich ist eine digitale Version
+einzureichen (s.o.). Aufwändige Bindetechniken sind nicht nötig. Bitte auf Plastik komplett
+verzichten. Zwischen Deckblatt und Text wird ein leeres Blatt eingelegt.
+13. Weiterführende Literatur (Auswahl)
+Die Literatur ist hier sowohl nach theologischen als auch sozialwissenschaftlichen Konven-
+tionen angegeben, um noch einmal exemplarisch auf die Unterschiede der verschiedenen
+Modelle hinzuweisen. In der Praxis werden diese Grenzen allerdings immer durchlässiger.
+Oberste Regel bleibt, dass konsequent ein Zitationsstil benutzt wird:
+Frank, Andrea: Schlüsselkompetenzen:
+Schreiben in Studium und Beruf, Heidel-
+berg 22013.
+Kornmeier, Martin: Wissenschaftlich
+schreiben leicht gemacht für Bachelor,
+Master und Dissertation, Stuttgart 82018.
+Kruse, Otto: Lesen und Schreiben, Stutt-
+gart 32018.
+Rost, Friedrich: Lern- und Arbeitstechni-
+ken für das Studium, Heidelberg 82017.
+Frank, A. (2013). Schlüsselkompetenzen:
+Schreiben in Studium und Beruf (2. Aufl.).
+Heidelberg: Springer.
+Kornmeier, M. (2018). Wissenschaftlich
+schreiben leicht gemacht für Bachelor,
+Master und Dissertation (8. Aufl.). Stutt-
+gart: utb.
+Kruse, O. (2018). Lesen und Schreiben (3.
+Aufl.). Stuttgart: utb.
+Rost, Fr. (2017). Lern- und Arbeitstechni-
+ken für das Studium (8. Aufl.). Heidelberg:
+Springer.

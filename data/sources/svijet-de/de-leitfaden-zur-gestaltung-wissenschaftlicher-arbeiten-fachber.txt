@@ -1,0 +1,685 @@
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+im Fachbereich Gesundheit
+Version 2.0
+Stand:15.09.2026
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Inhaltsverzeichnis
+Seite 2 von 19
+Inhaltsverzeichnis
+1. Formale Gestaltung ........................................................... 3
+2. Formatierung .................................................................... 3
+3. Umfang.............................................................................. 4
+4. Gliederung einer wissenschaftlichen Arbeit....................... 5
+5. Abbildungen und Tabellen ................................................. 6
+6. Zitationsstil ....................................................................... 8
+7. Nutzung von generativen Sprachmodellen .......................15
+8. Erklärung .........................................................................17
+9. Geschlechtergerechte Sprache .........................................19
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Formale Gestaltung
+Seite 3 von 19
+1. Formale Gestaltung
+Angaben auf dem Deckblatt
+ Name der Hochschule
+ Name des Fachbereichs (Gesundheit)
+ Studiengang
+ Modulname und Modulnummer (ggf. Lehrveranstaltungsname und -num-
+mer)
+ Art der vorgelegten Arbeit (Hausarbeit, Bachelor-Thesis, Portfolio-Prüfung)
+ Thema (wortwörtlich, wie vom Prüfungsausschuss zugelassen)
+ Vorname und Nachname der*des Studierenden
+ Matrikelnummer
+ Studentische E-Mailadresse
+ Name der*des Erstgutachtenden (Titel, Vor- und Zuname)
+ Ggf. Name der*des Zweitgutachtenden (Titel, Vor- und Zuname)
+Bitte fügen Sie nicht das Logo der HAW Kiel auf dem Deckblatt ein.
+2. Formatierung
+Schrift
+Schriftart: Verdana, 11 Pt.
+Größe: 12 Pt./fett Überschrift 1. Ebene
+(z.B. 2 Theoretischer Hintergrund)
+11 Pt./fett Überschrift 2. Ebene (z.B. 2.1, 2.2, 2.3 etc.)
+11 Pt., Überschrift 3. Ebene (z.B. 2.1.1, 2.1.2, 2.1.3 etc.)
+Mindestens zwei Unterebenen bilden, sonst ist Untergliederung nicht notwendig
+(Bsp.: wenn 6.1 dann auch 6.2).
+Es wird empfohlen nicht mehr als drei Gliederungsebenen zu nutzen. Zu jedem
+Kapitel bzw. Unterkapitel sollte ein substanzieller Textteil folgen, ansonsten ist
+diese Gliederungsebene überflüssig. Es können ggf. Unterüberschriften im Text
+ohne Nummerierung genutzt werden.
+Schriftbild: Blocksatz, Zeilenabstand 1,5 Zeilen, (einfacher Zeilenabstand in Ab-
+bildungen und Tabellen, ggf. linksbündig)
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Umfang
+Seite 4 von 19
+Seitenränder
+ 2,5 cm links, 2,5 cm rechts
+ 2,5 cm oben, 2,5 cm unten
+Seitennummerierung
+ Seitenzahl: unten rechts in der Fußzeile
+ Arabische Seitenzahlen fortlaufend ab Kapitel 1
+ Römische Seitenzahlen vor Kapitel 1 (Abstract/Zusammenfassung, In-
+halts-, Abkürzungs-, Abbildungs- und Tabellenverzeichnis)
+ Keine Seitennummer auf dem Deckblatt
+3. Umfang
+In schriftichen Arbeiten wie Bachelor- und Hausarbeiten wird der Textteil ab Kapitel
+1 „Einleitung“ bis inkl. des Kapitels „Schlussfolgerung(en)“ gezählt.
+ Bachelorthesis Gesamtzeichenanzahl (Textteil): 95.000-110.000 Zeichen
+inkl. Leerzeichen (Abbildungen und Tabellen sind hierbei inkludiert)
+Seitenumfang ca. 40 Seiten (Textteil)
+ Hausarbeiten Gesamtzeichenanzahl (Textteil): 32.000-42.000 inkl. Leer-
+zeichen
+Seitenumfang 12-15 Seiten (Textteil)
+ Deckblatt, Zusammenfassung/Abstract, Inhalts,- Abkürzungs-, Tabellen-,
+Abbildungs- und Literaturverzeichnis sowie die Erklärung und der Anhang
+gehören nicht zum Textteil und werden nicht mitgezählt.
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Gliederung einer wissenschaftlichen Arbeit
+Seite 5 von 19
+4. Gliederung einer wissenschaftlichen Arbeit
+Der formale Aufbau von wissenschaftlichen Arbeiten folgt stets einer systemati-
+schen Struktur.
+Vorschlag für die Gliederung einer wissenschaftlichen Arbeit:
+ Deckblatt
+ Zusammenfassung/Abstract
+ Inhaltsverzeichnis
+ Tabellenverzeichnis /Abbildungsverzeichnis
+ Abkürzungsverzeichnis
+ Einleitung
+ Theoretischer Hintergrund
+ Ziel und Fragestellung/ggf. Hypothesen
+ Methodik
+ Ergebnisse
+ Diskussion
+ Schlussfolgerung
+ Literaturverzeichnis
+ Erklärung
+ Anhang
+Eine Verwendung von synonymen Begriffen für die Kapitel ist möglich. Anpassun-
+gen der Gliederung sind je nach wissenschaftlichem Thema und Art der schriftli-
+chen Arbeit in Absprache mit der*dem prüfenden Dozierenden möglich.
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Abbildungen und Tabellen
+Seite 6 von 19
+Abbildungen und Tabellen
+ Die Darstellung von Abbildungen und Tabellen sollte nach dem APA-Zitierstil
+(7. Ed.) erfolgen.
+ Abbildungen und Tabellen in der Arbeit sollten sich auf zentrale, wichtige In-
+halte beziehen, die sich grafisch bzw. tabellarisch gut darstellen lassen und
+den Inhalt kompakt veranschaulichen.
+ Zu jeder Abbildung und Tabelle gehören eine Beschriftung/ein Titel sowie eine
+arabische Nummer oberhalb der Abbildung/Tabelle. Die Nummerierung erfolgt
+chronologisch separat für Tabellen und Abbildungen in der Reihenfolge des Er-
+scheinens in der Arbeit.
+ Die Nummerierung und der Titel der Abbildung/Tabelle müssen identisch im
+Abbildungs- und Tabellenverzeichnis aufgeführt werden.
+ Ergänzende Erläuterungen und Abkürzungen in der Abbildung/Tabelle sollten
+unterhalb dieser als „Anmerkung“ aufgeschrieben werden. Die Schriftgröße
+kann an dieser Stelle kleiner bei 8-9 Pt. gewählt werden.
+ Übernommene Abbildungen und Tabellen aus einer Quelle müssen mit voll-
+ständiger bibliografischer Angabe wie im Quellenverzeichnis und Seitenzahl,
+wo genau diese Abbildung/Tabelle aus der Quelle entnommen wurde, versehen
+werden (siehe Kapitel 6 und Beispiele nächste Seite).
+ Wurde die Abbildung modifiziert bzw. verändert, erhält sie vor der Quellenan-
+gabe den Zusatz „adaptiert aus …“. Darauf folgt die vollständige Quellenan-
+gabe.
+ Tabellen und Abbildungen, die selbst erstellt wurden, benötigen keine Quellen-
+angabe.
+ Tabellen sollten möglichst nicht über mehrere Seiten gehen. Falls es sich nicht
+vermeiden lässt, muss die Kopfzeile auf jeder Seite wiederholt werden.
+ Der Zeilenabstand in Tabellen und Abbildungen kann einfach gewählt werden
+und der Textinhalt kann linksbündig angelegt werden.
+ Im Text muss auf die Abbildung/Tabelle verwiesen werden. Die Abbildung/Ta-
+belle sollte dann nach dem Absatz spätestens auf der nächsten Seite eingefügt
+werden.
+Textbeispiele
+ In Tabelle 1 sind die Charakteristika der Stichprobe dargestellt.
+ Der Prozess der Literaturrecherche und -auswahl ist im Prisma-Flowchart
+(Abbildung 3) dargestellt.
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Abbildungen und Tabellen
+Seite 7 von 19
+Beispiel Abbildung aus einer fremden Quelle
+Abbildung 1
+Die sechs Schritte der Evidence-Based-Nursing Methode
+Anmerkung: Abbildung aus Behrens, J. & Langer, G. (2022). Evidence-based Nursing and Caring. Me-
+thoden und Ethik der Pflegepraxis und Versorgungsforschung (5. Auflage). Hogrefe, S. 40.
+Beispiel adaptierte Abbildung aus fremder Quelle
+Abbildung 2
+Integration externer Evidenz im Prozess der Evidence-Based-Nursing Me-
+thode
+Anmerkung: Schattierungen kennzeichnen die vier Schritte, die in der Bachelorarbeit zur Anwendung
+kamen. Schritt 3 und 4 beinhalten die Recherche und kritische Beurteilung der externen Evidenz der
+eingeschlossenen Primärstudien. Abbildung adaptiert aus Behrens, J. & Langer, G. (2022). Evidence-
+based Nursing and Caring. Methoden und Ethik der Pflegepraxis und Versorgungsforschung (5. Auf-
+lage). Hogrefe, S. 40.
+Beispiel einer selbsterstellten Tabelle (fiktives Beispiel)
+Tabelle 1
+Stichprobenbeschreibung Studierende Pflege
+Charakteristika n %
+Geschlecht
+weiblich 120 60,0
+männlich 70 35,0
+divers 10 5,0
+Hochschulzugangsberechtigung
+Allgemeine Hochschulreife 80 40,0
+Fachgebundene Hochschulreife 100 50,0
+Abgeschlossene Berufsausbil-
+dung
+20 10,0
+Anmerkung: N= 200, Studierende waren im Durchschnitt
+23,4 Jahre alt (Standardabweichung (SD)= 3,1)
+Externe
+Evidenz
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Seite 8 von 19
+5. Zitationsstil
+Im Fachbereich Gesundheit ist der Zitationsstil der American Psychological
+Association (APA) in der siebten Auflage für alle wissenschaftlichen Arbeiten zu
+verwenden. Die nachfolgenden Ausführungen basieren auf folgender Publikation:
+American Psychological Association. (2020). Publication manual of the American
+Psychological Association (7. Auflage). https://doi.org/10.1037/0000165-000
+Ergänzende Hilfestellung in deutscher Sprache finden Sie in nachfolgen-
+der Publikation unter folgendem Link:
+Bachmann, H. & Theel, M. (Hrsg.) (2021). Die deutschen APA-Regeln: Basierend
+auf der 7. Auflage (2019) des offiziellen APA-Publication-Manuals. Scribbr.
+https://www.scribbr.de/wp-content/uploads/2023/10/Die-deutschen-APA-
+Richtlinien-7-Auflage_Scribbr.pdf
+Nachfolgend werden die häufigsten Formen der Zitation wiedergegeben, die in wis-
+senschaftlichen Arbeiten im Textteil als parenthetische und narrative Zitation
+und im Literaturverzeichnis angegeben werden.
+Parenthetische Zitation
+Die parenthetische Zitation ist die Literaturangabe in Klammern am Ende eines
+Satzes oder Absatzes, der zuvor paraphrasiert oder wörtlich zitiert wurde. Bei
+wortwörtlichen Zitaten ist die Seitenzahl der zitierten Stelle mit aufzuführen. Diese
+Zitate sind in Anführungsstriche zu setzen.
+Beispiel: „Evidence-based Nursing ist die Nutzung der derzeit besten wissen-
+schaftlich belegten Erfahrungen Dritter im individuellen Arbeitsbündnis zwischen
+einzigartigen Pflegebedürftigen oder einizigartigem Pflegesystem und professionell
+Pflegenden.“ (Behrens & Langer, 2022, S. 27)
+Bei paraphrasierten Inhalten ist die Angabe der Seite in der Regel nicht erforder-
+lich.
+Narrative Zitation
+Bei der narrative Zitation werden die Nachnamen der Autor*innen direkt in den
+Text eingebunden.
+Beispiel: Behrens und Langer (2022) bezeichnen evidenzbasierte Pflege als Ethos
+pflegerischen Handelns.
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Zitationsstil
+Seite 9 von 19
+Literaturverzeichnis
+Das Literaturverzeichnis befindet sich am Ende des Textteils einer Arbeit, nach
+dem Kapitel Schlussfolgerung(en). Hier werden ausschließlich Quellen aufgeführt,
+die zuvor im Textteil parenthetisch und narrativ zitiert wurden. Im Literaturver-
+zeichnis ist, unabhängig von der Art der Quelle, auf eine alphabetische Reihenfolge
+sowie eine einheitliche Zeichensetzung nach den APA Richtlinien (7. Ed.) zu ach-
+ten.
+Nachfolgend werden die häufigsten Quellenangaben von Monografien (Büchern),
+Buchkapiteln, Fachzeitschriften, Gesetzen und dem Internet exemplarisch
+dargestellt.
+Monografien
+Aufbau im Literaturverzeichnis
+Autor*innen oder
+Herausgeber*in-
+nen
+Jahr Titel Herausge-
+ber*in-
+nen/Verlag
+DOI oder
+URL*
+(falls vorhan-
+den)
+Autor, A.A.
+Autor, A.A., & Au-
+tor, B.B.
+Herausgeberin, H.
+(Hrsg.).
+Name der Organi-
+sation.
+(Jahr). Titel des Buches.
+Titel des Buches
+(X. Auflage).
+Titel des Buches
+(N. Name des
+Übersetzenden).
+Name des
+Verlags.
+https://doi.org/
+xxxx
+https://xxxx
+* Die Angabe der URL oder DOI als Hyperlink ist nur bei im Internet frei verfügbaren Büchern relevant.
+Beispiele
+Literaturverzeichnis
+Behrens, J., & Langer, G. (2022). Evidence-based Nursing and Caring. Methoden
+und Ethik der Pflegepraxis und Versorgungsforschung (5., vollständig überar-
+beitetet und erweiterte Auflage). hogrefe.
+Riese, D., & Thies, P. (2023). Evidenzbasiertes Arbeiten in der Physiotherapie.
+Thieme.
+Parenthetische Zitation:
+(Behrens & Langer, 2022; Riese & Thies, 2023)
+Narrative Zitation:
+Behrens und Langer (2022), Riese und Thies (2023)
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Zitationsstil
+Seite 10 von 19
+ Die Angabe eines Verlagsortes ist nicht erforderlich.
+ Bitte bei mehreren Quellen im Literaturverzeichnis und in der parenthetischen
+Zitation alphabethisch sortieren. Die Reihenfolge der Autor*innen innerhalb
+einer Referenz darf nicht verändert werden. Sie wird, wie in der Publikation
+aufgeführt, übernommen (siehe Beispiele auf den nachfolgenden Seiten).
+ In der amerikanischen Schreibweise erfolgt im Literaturverzeichnis vor dem &-
+Zeichen ein Komma.
+ Namen der Organisationen können im Text abgekürzt werden. Im Text erfolgt
+dies beispielsweise so (Bundesministerium für Gesundheit [BMG], 2022).
+Buchkapitel/Beiträge in Sammelwerken
+Aufbau im Literaturverzeichnis
+Autor*innen
+des Kapitels
+Jahr Titel Herausge-
+ber*innen/
+Buchinforma-
+tionen
+DOI oder URL*
+(falls vorhanden)
+Autor, A.A.
+Autor A.A., &
+Autor, B.B.
+(Jahr). Titel des
+Buchkapitels.
+In H.H. Heraus-
+geber (Hrsg.),
+Titel des Bu-
+ches
+(x. Auflage,
+S. XX-XX).
+Verlag.
+https://doi.org/x
+xxx
+https://xxxx
+* Die Angabe der URL oder DOI als Hyperlink ist nur bei im Internet frei verfügba-
+ren Büchern relevant.
+Beispiele
+Literaturverzeichnis
+Baumann, M.C., & Nänny, M. (2022). Gute Manieren I: Bibliografieren und zitieren.
+In E.M. Panfil (Hrsg.), Wissenschaftliches Arbeiten in der Pflege. Lehr- und Ar-
+beitsbuch für Pflegende (4., vollständig überarbeitete und erweiterte Auflage,
+S. 235-246). Hogrefe. https://doi.org/10.1024/86170-000
+Ritschl, V., Baciu, L., & Stamm, T. (2023). Aufbau einer wissenschaftlichen Arbeit.
+In V. Ritschl, R. Weigel, & T. Stamm (Hrsg.), Wissenschaftliches Arbeiten und
+Schreiben. Verstehen, Anwenden, Nutzen für die Praxis (2. Auflage, S. 309-
+319). Springer. https://doi.org/10.1007/978-3-662-49908-5
+Parenthetische Zitation:
+(Baumann & Nänny, 2022; Ritschl et al., 2023)
+Narrative Zitation:
+Baumann und Nänny (2022), Ritschl et al. (2023)
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Zitationsstil
+Seite 11 von 19
+Artikel aus wissenschaftlichen Fachzeitschriften (Journals)
+Aufbau im Literaturverzeichnis
+Autor*innen Jahr Titel Zeitschrift DOI oder URL
+(falls vorhan-
+den)
+Autor, A.A.
+Autor, A.A., &
+Autor, B.B.
+(Jahr). Titel des
+Artikels.
+Name/Titel der
+Zeitschrift,
+Ausgabe/Jahrgang
+(Heft/Band), Sei-
+ten XX-XX
+https://doi.org/
+xxxx
+https://xxxx
+ Bei mehr als 20 Autor*innen, die ersten 19 auflisten, Auslasspunkte (…) einfü-
+gen und Letztautor*in auflisten (siehe Beispiel Page et al., 2021)
+ Open Access Artikel haben nicht immer eine fortlaufende Nummerierung der
+Seiten innerhalb eines Heftes/Bandes (siehe Beispiele Corner et al., 2019 und
+Page et al., 2021), hier wird meist nur die Nummer der elektronischen Res-
+source angegeben.
+ Die Abkürzung et al. wird verwendet, wenn eine Quelle mehr als zwei Autor*in-
+nen hat. Der*die Erstautor*in wird benannt und die anderen Namen werden mit
+‚et al.‘ abgekürzt. Et al. steht für ‚et alia‘ und bedeutet ‚und andere‘.
+ In der parenthetischen als auch narrativen Zitation wird direkt mit erster Nen-
+nung nur der*die Erstautor*in gefolgt von et al. geschrieben. Es müssen nicht
+mehr alle Autor*innen oder eine Anzahl von sechs bei der ersten Nennung aus-
+geschrieben werden!
+Beispiele
+Literaturverzeichnis
+Björklund, K., & Silén, C. (2021). Occupational therapy and physiotherapy stu-
+dents' communicative and collaborative learning in an interprofessional virtual
+setting. Scandinavian journal of occupational therapy, 28(4), 264–273.
+https://doi.org/10.1080/11038128.2020.1761448
+Corner, E. J., Murray, E. J., & Brett, S. J. (2019). Qualitative, grounded theory
+exploration of patients' experience of early mobilisation, rehabilitation and re-
+covery after critical illness. BMJ open, 9(2), e026348.
+https://doi.org/10.1136/bmjopen-2018-026348
+Klompstra, L., Jaarsma, T., Mårtensson, J., & Strömberg, A. (2017). Exergaming
+through the eyes of patients with heart failure: A Qualitative Content Analysis
+Study. Games for Health Journal, 6(3), 152-158.
+https://doi.org/10.1089/g4h.2016.0087
+Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow,
+C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., Chou, R., Glan-
+ville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W.,
+Mayo-Wilson, E., McDonald, S., McGuinness, L. A., … Moher, D. (2021). The
+PRISMA 2020 statement: an updated guideline for reporting systematic reviews.
+BMJ (Clinical research ed.), 372, n71. https://doi.org/10.1136/bmj.n71
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Zitationsstil
+Seite 12 von 19
+Parenthetische Zitation:
+(Björklund & Silén, 2021; Corner et al., 2019; Huber et al., 2020; Page et al.,
+2021)
+Narrative Zitation:
+Björklund und Silén (2021), Corner et al. (2019), Kompstra et al. (2017), Page et
+al. (2021)
+Internetseiten
+Aufbau im Literaturverzeichnis
+Autor*innen Jahr/
+Datum
+Name der Inter-
+netseite
+DOI oder URL
+Autor, A.A.
+Autor, A.A., & Autor, B.
+Name der Organisation.
+(Jahr).
+(Jahr,
+Datum).
+(o.D.).
+Titel der Quelle. https://doi.org/xxxx
+Abgerufen am Tag.
+Monat.Jahr, von
+https://xxxx
+ Onlineartikel mit bestimmten Veröffentlichungsdatum werden in Klammern an-
+gegeben.
+Beispiel parenthetische Zitation: (Physio Deutschland, 2024).
+ Wenn kein Datum bekannt ist, wird die Abkürzung ‚o.D.‘ in Klammern anstelle
+des Jahres eingetragen.
+Beispiel parenthetische Zitation: (Scribbr, o.D.).
+ Bitte das Abrufdatum nur einfügen, wenn sich der Inhalt der Internetseite im
+Laufe der Zeit ändern sollte und die Seite nicht archiviert wird. Dies betrifft
+z.B. Social-Media-Profile, Statistiken und Online-Wörterbücher.
+Beispiel parenthetische Zitation: (Dudenredaktion, o.D.).
+ Falls eine DOI Nummer vorhanden ist oder die Quelle im Internet abrufbar ist,
+sollte dies am Ende eingefügt werden. Ältere Quellen haben möglicherweise
+keine DOI-Angabe. Bitte keinen Punkt hinter dem DOI oder der URL einfügen.
+ Die ausschließliche Angabe eines Links zu einer Datenbank ist nicht korrekt.
+Bitte für frei verfügbare digitale Monografien, Buchkapitel und Zeitschriftenar-
+tikel im Internet daher immer die Angaben, wie zuvor beschrieben, angeben
+und am Ende die URL zur PDF-Datei. Das Abrufdatum muss in diesem Fall nicht
+aufgeführt werden.
+Beispiel parenthetische Zitation: (Leitlinienprogramm Onkologie, 2020)
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Zitationsstil
+Seite 13 von 19
+Beispiele
+Literaturverzeichnis
+Dudenredaktion. (o.D.). Duden online. Abgerufen am 27.07.2026, von
+https://www.duden.de/woerterbuch
+Leitlinienprogramm Onkologie (Deutsche Krebsgesellschaft, Deutsche Krebshilfe,
+AWMF). (2020). Palliativmedizin für Patienten mit einer nicht-heilbaren Krebs-
+erkrankung, Langversion 2.2, AWMF-Registernummer: 128/001OL.
+https://www.leitlinienprogramm-onkologie.de/fileadmin/user_upload/Down-
+loads/Leitlinien/Palliativmedizin/Version_2/LL_Palliativmedizin_Langver-
+sion_2.2.pdf
+Physio Deutschland. (2024, 16. Februar). Bundesverband Reform des Berufsge-
+setzes – erster Vorabentwurf im Umlauf. https://www.physio-deutsch-
+land.de/fachkreise/news-bundesweit/einzelansicht/artikel/reform-des-berufs-
+gesetzes-erster-vorabentwurf-im-umlauf.html
+Scribbr. (o.D.). Lektorat Bachelorarbeit. Verbessere deine Note durch hervorra-
+gende Sprache. https://www.scribbr.de/lektorat-korrekturlesen/bachelorar-
+beit/
+Parenthetische Zitation:
+(Dudenredaktion, o.D.; Leitlinienprogramm Onkologie, 2020; Physio Deutsch-
+land, 2024; Scribbr, o.D.)
+Narrative Zitation:
+Bitte die Zitation sinnvoll in den Satz einbinden, siehe nachfolgende Textbei-
+spiele:
+ Der Bundesverband Physio Deutschland (2024) berichtete über den Vorabent-
+wurf des neuen Berufsgesetzes der Physiotherapie.
+ Hinweise zur Nutzung eines Lektorates für Bachelorarbeiten bietet Scribbr
+(o.D.).
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Zitationsstil
+Seite 14 von 19
+Gesetze
+Aufbau im Literaturverzeichnis
+Autor*innen Jahr/
+Datum
+DOI oder URL
+Name des Gesetzes
+(Abkürzung)
+(Jahr). https://doi.org/xxxx
+ Einige Gesetze und Verordnungen haben Abkürzungen, die in der Zitation im
+Textteil genutzt werden können.
+ Das „S.“ steht für Satz im Absatz (Abs.) des jeweiligen Paragrafen (§).
+Beispiele
+Literaturverzeichnis:
+PflAPrV (2018). Pflegeberufe-Ausbildungs- und -Prüfungsverordnung vom 2. Ok-
+tober 2018 (BGBl. I S. 1572), die zuletzt durch Artikel 9 des Gesetzes vom 22.
+Dezember 2025 (BGBl. 2025 I Nr. 371) geändert worden ist. Stand: Zuletzt
+geändert durch Art. 4 G v. 28.10.2025 I Nr. 259. https://www.gesetze-im-in-
+ternet.de/pflaprv/BJNR157200018.html
+MPhG (1994). Masseur- und Physiotherapeutengesetz vom 26. Mai 1994 (BGBl. I
+S. 1084), das zuletzt durch Artikel 8z3 des Gesetzes vom 12. Dezember 2023
+(BGBl. 2023 I Nr. 359) geändert worden ist. Stand: Zuletzt geändert durch Art.
+8z3 G v. 12.12.2023 I Nr. 359. https://www.gesetze-im-inter-
+net.de/mphg/BJNR108400994.html
+Parenthetische Zitation:
+(§ 2 Abs. 2 PflAPrV; § 2 Abs. 1 S. 3 MPhG)
+Narrative Zitation:
+Bitte die Zitation sinnvoll in den Satz einbinden, siehe nachfolgende Textbei-
+spiele:
+ In § 2 Abs. 1 der Ausbildungs- und Prüfungsverordnung für Pflegeberufe
+(PflAPrV) wird als Grundlage für das fachliche Wissen und Können der allge-
+mein anerkannte Stand pflegewissenschaftlicher, medizinischer und anderer
+bezugswissenschaftlicher Erkenntnisse benannt.
+ Die gesundheitliche Eignung zur Erteilung der Erlaubnis zum Führen der Be-
+rufsbezeichnung ist gesetzlich in § 2 Abs. 2 MPhG verankert.
+In der narrativen Zitation kann eine Abkürzung des Gesetztestextes genutzt wer-
+den, sofern diese zuvor einmal ausgeschrieben wurde.
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Nutzung von generativen Sprachmodellen
+Seite 15 von 19
+6. Nutzung von generativen Sprachmodellen
+An der HAW Kiel werden auf Künstlicher Intelligenz (KI) basierende Sprachmodelle
+wie z.B. ChatGPT, Perplexity, Claude und weitere als Hilfsmittel gewertet. Die Leh-
+renden entscheiden über die Zulässigkeit des Einsatzes. Je nach Aufgabenstellung
+sind Studierende daher verpflichtet anzugeben, wo und in welcher Art und Weise
+sie das generative Sprachmodell genutzt haben. Gemäß der Prüfungverfahrens-
+ordnung (PVO) der HAW Kiel fällt eine unerlaubte Nutzung solcher Hilfsmittel im
+Rahmen von Prüfungen wie Bachelorarbeiten unter Täuschung (§ 12 PVO).
+Da die Urheberschaft bei KI-generierten Textprodukten komplex ist und Autor*in-
+nen nicht bekannt sind, ist die Zitation als Internetquelle nicht zulässig. Die Ver-
+wendung von KI-basierten Sprachmodellen muss somit mit der prüfenden Lehr-
+person abgesprochen werden.
+Hinweise zur Verwendung von (generativen) KI-Tools als Hilfsmittel in
+schriftlichen Prüfungen
+ Die Verwendung von KI-Tools muss rechtzeitig mit der prüfenden Lehrperson
+abgesprochen werden.
+ Die Arbeit wird selbstständig verfasst und es werden keine anderen als die an-
+gegebenen Quellen und Hilfsmittel genutzt.
+ Die schriftliche Arbeit ist die Eigenleistung der Studierenden. Die Studierenden
+tragen die Verantwortung für die Auswahl aller Inhalte und die Qualität des
+Textes.
+ Die Studierenden stellen sicher, dass Informationen und Argumente mit geeig-
+neten wissenschaftlichen Quellen belegt bzw. gestützt werden. Die aus fremder
+Quelle direkt oder indirekt übernommenen Texte, Gedanken, Konzepte, Grafi-
+ken usw. werden in den eigenen Ausführungen als solche eindeutig gekenn-
+zeichnet und mit vollständigen Verweisen auf die jeweilige Quelle versehen.
+Alle weiteren Inhalte dieser Arbeit (Textteile, Abbildungen, Tabellen etc.) ohne
+entsprechende Verweise stammen von den Studierenden.
+ Jegliche verwendeten KI-Tools werden mit ihrem Produktnamen und einer
+Übersicht der im Rahmen der Arbeit genutzten Funktionen vollständig aufge-
+führt (s. Beispiele „Angabe der verwendeten KI-Tools“).
+ Die Übernahme jeglicher maschinell generierten Inhalte wird von den Studie-
+renden vollumfänglich selbst verantwortet.
+ Die Studierenden stellen sicher, dass durch die Verwendung generativer Mo-
+delle kein fremdes geistiges Eigentum verletzt wird und kein wissenschaftliches
+Fehlverhalten, etwa in Form von Plagiaten entsteht.
+ Urheberrechtlich geschützte Texte und personenbezogene Daten dürfen nicht
+in ein KI-Tool eingegeben werden.
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Nutzung von generativen Sprachmodellen
+Seite 16 von 19
+ Bei der Übernahme KI-generierter Texte stehen die Studierenden dafür ein,
+dass es sich dabei nicht um ein Plagiat handelt. Von einem Plagiat wird einer-
+seits gesprochen, wenn ein urheberrechtlich geschützter Text wörtlich über-
+nommen und nicht als Zitat gekennzeichnet wird; andererseits liegt ein Plagiat
+auch dann vor, wenn ein urheberrechtlich geschützter Text paraphrasiert wird,
+ohne dass die Quelle genannt wird.
+Beispiele zur Angabe der verwendeten KI-Tools
+Nutzungshinweis für Studierende: Die Vorlage zur Offenlegung der verwendeten
+KI-Tools ist hier in zwei alternativen Umsetzungsvarianten beispielhaft dargestellt.
+Es ist eine Umsetzungsvariante je nach Bedarf (in Absprache mit der*des Dozie-
+renden) auszuwählen und entsprechend der eigenen Nutzung anzupassen. Andere
+Umsetzungsvarianten sind vorab mit der*dem Dozierenden abzusprechen.
+Im Vorfeld ist mit der*dem prüfenden Dozierenden zu klären, ob die eingegebenen
+Aufforderungen (Prompts) mit aufgelistet werden sollen, z.B. im Rahmen der Lite-
+ratursuche.
+Umsetzungsvariante 1
+Name und Version des Modells bzw. der Anwendung Nr. 1:
+________________________________________
+Art der Verwendung:
+Struktur (Ideen/Aufbau der Arbeit)
+Redaktionelle Überarbeitung
+Recherche (Literatur, Inhalte)
+Visualisierung
+Übersetzung
+Sonstiges und zwar: ___________________________________
+Name und Version des Modells bzw. der Anwendung Nr. 2:
+________________________________________
+Art der Verwendung:
+Struktur (Ideen/Aufbau der Arbeit)
+Redaktionelle Überarbeitung
+Recherche (Literatur, Inhalte)
+Visualisierung
+Übersetzung
+Sonstiges und zwar: ___________________________________
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Erklärung
+Seite 17 von 19
+Umsetzungsvariante 2
+Name und
+Version des
+Modells bzw.
+der Anwen-
+dung Nr. 1
+Name und
+Version des
+Modells bzw.
+der Anwen-
+dung Nr. 2
+Name und
+Version des
+Modells bzw.
+der Anwen-
+dung Nr. 3
+Struktur (Ideen/Aufbau)
+Redaktionelle Überarbeitung
+Recherche (Literatur, Inhalte)
+Visualisierung
+Übersetzung
+Sonstiges, und zwar:
+7. Erklärung
+Am Ende der Bachelorthesis ist eine handschriftlich unterschriebene Erklärung,
+mindestens nach Anlage D der Prüfungsverfahrensordnung (§28 PVO) abzugeben.
+Dieser Text kann auch für Hausarbeiten oder Portfolio-Prüfungen genutzt werden,
+muss jedoch entsprechend sprachlich dafür angepasst werden. In den vorzulegen-
+den Printversionen ist die Erklärung jeweils original handschriftlich zu unterschrei-
+ben. Digitale Versionen sind mit einer digitalen Unterschrift zu versehen. Sofern
+KI-Werkzeuge als Hilfsmittel verwendet wurden, wird eine umfangreichere Erklä-
+rung empfohlen (siehe Kapitel 8 Nutzung von generativen Sprachmodellen).
+Erklärung ohne KI-Hilfsmittel
+Text aus der Anlage D der PVO §28:
+Ich versichere, dass ich die Bachelorthesis „YXZ" selbständig und ohne unzulässige
+fremde Hilfe angefertigt habe und dass ich alle von anderen Autor*innen wörtlich
+übernommenen Stellen wie auch die sich an die Gedankengänge anderer Autor*in-
+nen eng anlehnenden Ausführungen meiner Arbeit besonders gekennzeichnet und
+die entsprechenden Quellen angegeben habe.
+Diese Arbeit hat noch keiner Prüfungsbehörde vorgelegen.
+Ort, Datum Unterschrift
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Erklärung
+Seite 18 von 19
+Erklärung mit KI Hilfsmittel/n
+Hiermit versichere ich, dass ich die vorliegende Arbeit „XYZ“ (bei Gruppenarbeiten:
+meinen entsprechend gekennzeichneten Anteil an der vorliegenden Arbeit „XYZ“)
+selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfs-
+mittel benutzt habe. Die Arbeit hat in gleicher oder ähnlicher Form noch keiner
+anderen Prüfungsbehörde vorgelegen und wurde auch von keiner anderen Prü-
+fungsbehörde bereits als Teil einer Prüfung angenommen.
+Die vorliegende Arbeit ist meine Eigenleistung und ich trage die Verantwortung für
+die Auswahl aller Inhalte und die Qualität des Textes. Ich habe sichergestellt, dass
+Informationen und Argumente mit geeigneten wissenschaftlichen Quellen belegt
+sind bzw. gestützt werden. Die aus fremder Quelle direkt oder indirekt übernom-
+menen Texte, Gedanken, Konzepte, Grafiken usw. in meinen Ausführungen habe
+ich als solche eindeutig gekennzeichnet und mit vollständigen Verweisen auf die
+jeweilige Quelle versehen. Alle weiteren Inhalte dieser Arbeit (Textteile, Abbildun-
+gen, Tabellen etc.) ohne entsprechende Verweise stammen von mir.
+Ich habe jegliche von mir verwendeten KI-Werkzeuge als Hilfsmittel angegeben
+und mit ihrem Produktnamen und einer Übersicht der im Rahmen dieser Prüfungs-
+arbeit genutzten Funktionen vollständig aufgeführt. Ich verantworte die Über-
+nahme jeglicher von mir verwendeter maschinell generierter Inhalte vollumfäng-
+lich selbst. Ich habe sichergestellt, dass durch die Verwendung generativer KI-
+Modelle kein fremdes geistiges Eigentum verletzt wird und kein wissenschaftliches
+Fehlverhalten, etwa in Form von Plagiaten, entsteht.
+Ort, Datum Unterschrift
+
+Leitfaden zur Gestaltung
+von wissenschaftlichen Arbeiten
+Geschlechtergerechte Sprache
+Seite 19 von 19
+8. Geschlechtergerechte Sprache
+In jeder wissenschaftlichen Arbeit ist eine geschlechtergerechte, diskrimininie-
+rungsfreie Sprache zu verwenden, um die Vielfalt und Verschiedenheit eines jeden
+Menschen wertzuschätzen. Eine geschlechtergerechte Sprache zielt darauf ab, alle
+Menschen gleichermaßen zu repräsentieren und zu adressieren. Die Umsetzung
+einer geschlechtergerechten Sprache wird vom Fachbereich Gesundheit der HAW
+Kiel ausdrücklich unterstützt. Um alle Geschlechter anzusprechen, sollte bevorzugt
+der Genderstern (Asterisk) verwendet (z.B. Patient*innen, Klient*innen etc.) oder,
+wenn möglich, eine geschlechterneutrale Formulierung gewählt werden (z.B. er-
+krankte Personen, Teilnehmende, Menschen mit einem Pflegebedarf etc.). Die ge-
+schlechtergerechte Sprache ist durchgängig in der gesamten Arbeit einheitlich an-
+zuwenden. Ein genereller Hinweis am Anfang der schriftlichen Arbeit zur aus-
+schließlichen Nutzung des generischen Maskulinums ist nicht erwünscht.
+Weitere Informationen finden Sie auf der Internetseite der HAW Kiel:
+https://www.haw-kiel.de/wir/organisation/verwaltung/beauftragte/gleichstel-
+lung/geschlechtergerechte-sprache-1/

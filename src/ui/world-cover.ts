@@ -13,7 +13,7 @@ import type { DetectedContext } from './profile-detect';
 
 /** Koliko redaka od pocetka jos moze biti naslovnica. */
 const COVER_LINES = 40;
-const COVER_END = /^(sadrzaj|sodrzina|kazalo|sazetak|povzetek|uvod|voved|abstract|summary|rezime|apstrakt|kljucne rijeci|kljucne besede|literatura|popis|resumo|sumario|indice|contents|table of contents|introduction|acknowledge?ments?|declaration|certificate)\b|^(目次|要旨|要約|概要|はじめに|序論|謝辞)/;
+const COVER_END = /^(sadrzaj|sodrzina|kazalo|sazetak|povzetek|uvod|voved|abstract|summary|rezime|apstrakt|kljucne rijeci|kljucne besede|literatura|popis|inhalt|inhaltsverzeichnis|zusammenfassung|kurzfassung|vorwort|einleitung|eidesstattliche erklarung|abkurzungsverzeichnis|resume|sommaire|table des matieres|remerciements|indice|sommario|riassunto|resumo|sumario|contents|table of contents|introduction|acknowledge?ments?|declaration|certificate)\b|^(目次|要旨|要約|概要|はじめに|序論|謝辞)/;
 const NOT_AFFILIATION = /\b(mentor|komisij|povjerenstv|clan(ovi)?\b|predsjedni)/;
 const CROATIAN = /\b(sveucilist|veleucilist)\w* (u |sjever)?(zagreb|split|rijec|osijek|zadr|zadar|pul|dubrovni|slavonsk|sjever|varazdin|karlov|sibenik|pozeg)/;
 
@@ -21,9 +21,9 @@ const CROATIAN = /\b(sveucilist|veleucilist)\w* (u |sjever)?(zagreb|split|rijec|
 const words = (line: string): string[] => line.normalize('NFKC').split(/([\u3040-\u30ff\u3400-\u9fff])/)
   .flatMap((t, i) => (i % 2 ? [t] : detectWords(t)));
 
-/** Rijeci retka; sveuciliste, univerzitet, univerza i university su ista rijec, a prijedlog ne razlikuje ime. */
+/** Rijeci retka; sveuciliste, univerzitet, univerza, university, Universitat i universite su ista rijec, a prijedlog ne razlikuje ime. */
 const normal = (line: string): string[] => words(toLatin(line))
-  .map((w) => (/^(sveucilist|univerz|university)/.test(w) ? 'univerzitet' : w))
+  .map((w) => (/^(sveucilist|univerz|universit)/.test(w) ? 'univerzitet' : w))
   .filter((w) => w !== 'u' && w !== 'of');
 
 interface Hit<T> { value: T; end: number }
@@ -86,9 +86,9 @@ function longestAt<T>(words: string[], at: number, names: ReadonlyArray<{ value:
 
 /** Vrsta rada na engleskoj, japanskoj i portugalskoj naslovnici. Stupanj kao uvjet ("for the degree of") jednako vrijedi. */
 const FOREIGN_TYPES: ReadonlyArray<[string, RegExp]> = [
-  ['doctoral', /\b(doctor of philosophy|doctor(al|ate) (thesis|dissertation)|ph ?d (thesis|dissertation)|tese de doutoramento|grau de doutor)\b|博士(学位)?論文/],
-  ['graduate', /\b(master s? ?(thesis|dissertation)|masters (thesis|dissertation)|degree of master|master of (science|arts|technology|philosophy|engineering|business)|m ?(tech|phil|sc) (\w+ )?(thesis|dissertation|project|report)|dissertacao de mestrado|grau de mestre)\b|修士(学位)?論文/],
-  ['final', /\b(bachelor s? ?thesis|bachelors thesis|degree of bachelor|bachelor of (science|arts|technology|engineering|business)|b ?(tech|sc|e) (\w+ )?(thesis|dissertation|project|report)|trabalho (final|de fim) de curso|projeto final de licenciatura)\b|卒業(論文|研究)/],
+  ['doctoral', /\b(doctor of philosophy|doctor(al|ate) (thesis|dissertation)|ph ?d (thesis|dissertation)|tese de doutoramento|grau de doutor|inaugural ?dissertation|dissertation zur erlangung|doktorarbeit|these de doctorat|tesi di dottorato)\b|博士(学位)?論文/],
+  ['graduate', /\b(master s? ?(thesis|dissertation)|masters (thesis|dissertation)|degree of master|master of (science|arts|technology|philosophy|engineering|business)|m ?(tech|phil|sc) (\w+ )?(thesis|dissertation|project|report)|dissertacao de mestrado|grau de mestre|master ?(arbeit|these|thesis)|diplomarbeit|travail de master|memoire de (master|maitrise)|lavoro di master)\b|修士(学位)?論文/],
+  ['final', /\b(bachelor s? ?thesis|bachelors thesis|degree of bachelor|bachelor of (science|arts|technology|engineering|business)|b ?(tech|sc|e) (\w+ )?(thesis|dissertation|project|report)|bachelor ?(arbeit|these|thesis)|travail de bachelor|memoire de bachelor|lavoro di bachelor|trabalho (final|de fim) de curso|projeto final de licenciatura)\b|卒業(論文|研究)/],
 ];
 
 function worldWorkType(latin: string, marker: string | null): string | null {

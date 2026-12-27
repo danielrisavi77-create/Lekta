@@ -1,0 +1,859 @@
+Arbeitsbereich Sozialpädagogik
+an der Fakultät für Erziehungswissenschaft
+Leitfaden zur Erstellung wissenschaftlicher Arbeiten
+(Hausarbeiten und Abschlussarbeiten)
+1 Die Lehrenden des Arbeitsbereiches Sozialpädagogik, Fakultät für Erziehungswissen-
+schaft der UHH der Universität Hamburg:
+Mia-Charlott Bohnet
+Moritz Frietzsche
+Mathias Gintzel
+Stefan Köngeter
+Florian Muhl
+Moritz Schwerthelm
+Inga Selent
+Stand: April 2026
+Im Folgenden geben wir unseren Studierenden einige Hinweise zur Anfertigung von wis-
+senschaftlichen Arbeiten. Diese Hinweise lassen sich auch auf Abschlussarbeiten (Bachelor-
+oder Masterarbeit) übertragen und dienen als grundsätzliche Orientierungen, die aber von
+einzelnen Lehrenden abgewandelt werden oder in begründeten Fällen durch die Studie-
+renden selbst variiert werden können. Im Zweifelsfalle fragen Sie bei Ihren Lehrenden noch
+einmal nach.
+
+2
+Inhalt
+1. Schreibprozess ................................................................................................................................................ 3
+2. Inhalt ............................................................................................................................................................... 3
+2.1 Gliederung .................................................................................................................................................. 4
+2.2 Einleitung .................................................................................................................................................... 4
+2.3 Argumentation ........................................................................................................................................... 4
+2.4 Verwendung wissenschaftlicher Literatur .................................................................................................. 6
+2.5 Fazit ............................................................................................................................................................ 7
+3. Sprache ........................................................................................................................................................... 7
+3.1 Klare Sprache .................................................................................................................................................... 7
+3.2 Geschlechtergerechte Schreibweise ................................................................................................................ 8
+4. Form................................................................................................................................................................ 8
+4.1 Zitate ........................................................................................................................................................... 9
+4.1.1 Funktionen von Zitaten .......................................................................................................................... 9
+4.1.2 Verwendbare Quellen .......................................................................................................................... 10
+4.1.3 Verwendung von Hilfsmitteln, insb. generativer Künstlicher Intelligenz (gKI) ..................................... 10
+4.1.3 Zitierweise und Quellenangaben: Harvard-Methode .......................................................................... 10
+4.2 Umfang ..................................................................................................................................................... 11
+4.3 Layout ....................................................................................................................................................... 11
+4.4 Deckblatt................................................................................................................................................... 11
+4.5 Eigenständigkeitserklärung ...................................................................................................................... 11
+4.6 Form der Abgabe ...................................................................................................................................... 12
+5 Zusammenfassende Bewertungskriterien für die Notengebung ...................................................................... 12
+Quellen/Literatur .................................................................................................................................................. 13
+Anhang 1: Vorlage Deckblatt
+Anhang 2: Das Prüfungsverfahren für eine Modulprüfung mit Hausarbeit im Schwerpunkt Sozialpä-
+dagogik
+Anhang 3: Paraphrasierungen (und die Quellenverweise darin)
+Anhang 4: Quellenangaben im Fließtext und im Quellen- bzw. Literaturverzeichnis mit der Harvard-
+Methode
+
+3
+1. Schreibprozess
+Die folgende Grafik gibt einen Überblick über die Schritte, die für das Schreiben einer wis-
+senschaftlichen Arbeit notwendig sind und kann als Orientierung für Ihr Zeitmanagement
+dienen. Beachtenswert ist dabei vor allem, dass Sie sich ein hinreichendes Zeitfenster für
+die Schreibphase einräumen, die auf die erste Fassung, den Rohtext Ihrer wissenschaftli-
+chen Arbeit folgt.
+Planen Sie Zeit ein, um die Arbeit inhaltlich und sprachlich überarbeiten zu können. Um-
+fangreichere Wissenschaftliche Arbeiten oder Abschlussarbeiten) sollten von einer außen-
+stehenden Person korrekturgelesen werden.
+Quelle: Kruse 2004: 188
+2. Inhalt
+„Eine Hausarbeit ist die schriftliche Ausarbeitung eines vorgegebenen Themas, das im Rah-
+men des betreffenden Moduls behandelt wurde“ (Fakultät für Erziehungswissenschaft der
+UHH 2016: 7).
+Grundsätzlich sollen Studierende durch diese Form der Modulabschlussprüfung den Nach-
+weis erbringen, dass sie in der Lage sind, schriftlich und selbständig ein erziehungswissen-
+schaftliches Thema entsprechend der geltenden wissenschaftlichen Standards zu bearbei-
+ten.
+In der Regel vertieft die Fragestellung der Wissenschaftlichen Arbeit einen im Seminar be-
+handelten Themenschwerpunkt. Details zur Fragestellung stimmen Sie bitte rechtzeitig mit
+
+4
+der prüfenden Person ab. Das Thema, d.h. den verbindlichen Titel der Arbeit, gibt die prü-
+fende Person aus.
+2.1 Gliederung
+Die Gliederung sollte sich konsequent an Ihrem Thema orientieren. D. h. die Gliederung muss
+so strukturiert sein, dass schon durch die Überschriften und „Sinnschritte“ die Argumenta-
+tion erkennbar wird. Die einzelnen Teile der Arbeit müssen also bereits hier als sinnvoll auf-
+einander aufbauend oder verbunden beschrieben werden. Die Überschriften, also die ein-
+zelnen Gliederungspunkte, sollten grundsätzlich eine gleiche sprachliche Struktur haben.
+Es sollten möglichst nicht mehr als drei Ordnungsziffern für die Unterscheidung von Unter-
+kapiteln verwendet werden (also zum Beispiel 2.1, dann 2.1.1). Wenn Sie einem Unterkapitel
+eine Überschrift mit Ordnungsnummer geben, sollte diese nicht wesentlich weniger als eine
+Seite umfassen. Kürzere Untergliederungselemente können Spiegelstriche erhalten, die in
+der Regel nicht in das Inhaltsverzeichnis übernommen werden.
+2.2 Einleitung
+In der Einleitung entwickeln und begründen Sie a) Ihre Fragestellung, und erläutern das wis-
+senschaftliche Erkenntnisinteresse Ihrer Arbeit und stellen b) Ihre Ziele und das daran gekop-
+pelte Vorgehen der Arbeit dar.
+a) Eine Fragestellung kann sich auf ein gesellschaftliches, soziales Phänomen beziehen oder
+ein fachliches Problem verhandeln. Das Erkenntnisinteresse an Ihrem Gegenstand ist über die
+erziehungswissenschaftliche Relevanz Ihrer Fragestellung zu begründen. An diesem Punkt
+bitte keine autobiografischen Schilderungen, die den persönlichen Zugang zu dem Thema dar-
+legen. Es ist eine fachliche Begründung der Themenwahl gefordert, die beispielsweise aus ge-
+sellschaftspolitischen Zusammenhängen, einem sozialpädagogischen Handlungsbedarf oder
+einer theorieorientierten Auseinandersetzung abgeleitet wird. Die Fragestellung sollte eng ge-
+fasst sein und sich auf ein Thema fokussieren, ohne dabei Seitenstränge des Themas mitbear-
+beiten zu wollen. Achten Sie darauf, dass Begriffe, die im Titel der Arbeit vorkommen, auch in
+der Fragestellung aufgegriffen und im Laufe der weiteren Arbeit definiert und verwendet wer-
+den.
+b) Beschreiben Sie das Ziel Ihrer Arbeit. Dies kann beispielsweise heißen, dass Sie Theorien
+miteinander vergleichen und entsprechend Argumente gegeneinander abwägen, dass Sie den
+Forschungsstand eines Themenfeldes systematisieren, oder dass Sie ein Phänomen analysie-
+ren wollen. Haben Sie das Ziel formuliert, begründen Sie das Vorgehen und beschreiben den
+Aufbau Ihrer Arbeit. Stellen Sie dabei den kompletten Spannungsbogen dar, ohne die Sorge,
+eine Pointe vorweg zu nehmen.
+2.3 Argumentation
+„Wenn wir argumentieren, versuchen wir, eine Aussage zu stützen, indem wir andere Aus-
+sagen als Gründe anführen“ (Bayer 2007: 11).
+Die Wissenschaftliche Arbeit muss eine Argumentation entwickeln, mit deren Hilfe die Fra-
+gestellung bearbeitet bzw. die Frage beantwortet wird. Dabei geht es um Folgendes: Wel-
+ches Wissen muss man wie aufarbeiten und in die Argumentation einarbeiten, um es für die
+
+5
+Beantwortung der Fragestellung zu nutzen?
+Aufarbeiten und einarbeiten bedeutet: 1. zu klären, warum welches Wissen hier verwendet
+werden soll, 2. ausgewähltes Wissen darzustellen, 3. es kritisch einzuschätzen/zu diskutieren
+und 4. in Bezug zu der eigenen Argumentation und der Fragestellung zu setzen.
+Die Aufforderung zu argumentieren bedeutet, dass Paraphrasen von fremden wissenschaft-
+lichen Aussagen oder Texten durch eigenständige Erläuterungen zu einer Argumentation
+verbunden werden. Es muss also eine logische Binnengliederung der einzelnen Kapitel oder
+Absätze geben. Um den Argumentationsverlauf nachvollziehbar zu gestalten, sind Überlei-
+tungen zwischen allen Kapiteln notwendig.
+Gütekriterien eines Argumentes und der Argumentation:
+• Konsistenz: Ein Argument sollte in sich widerspruchsfrei sein und die Argumentation
+sollte eine logische Abfolge haben.
+• Stoßen Sie in der Literatur auf Widersprüche, stellen Sie diese explizit vergleichend
+gegenüber und benennen Gründe, mit denen Sie die jeweiligen Positionen gegenei-
+nander abwägen.
+• Vermeiden Sie persönliche Meinungen. Wissenschaftliches Argumentieren versucht,
+begründbare und deshalb gültige Aussagen zu entwickeln, und nicht subjektive Mei-
+nungen zu vermitteln.
+• Ihre Arbeit sollte keine unbegründeten Aussagen enthalten. Jede Behauptung sollte
+hinreichend mit Verweis auf wissenschaftliche Literatur belegt sein, entweder über
+vorhandene Argumentationen in der Fachliteratur, über empirische Daten (in der Re-
+gel aus der Literatur), in Form von logischen Schlussfolgerungen und/oder in Form
+von ethischen Grundlegungen.
+• Fachbegriffe und Konzepte werden bei erstem Gebrauch erläutert. Das bedeutet,
+dass Begriffsdefinitionen nicht am Anfang der Arbeit abgearbeitet werden, sondern
+stets in Verbindung mit der Argumentation in den einzelnen Kapiteln ausgeführt wer-
+den müssen.
+• Die verschiedenen Argumentationsstränge sind durch Erläuterungen der Übergänge
+gekennzeichnet (bspw. auch durch Zusammenfassungen und Überleitungen am
+Ende von Kapiteln). So wird den Prüfenden konsequent angezeigt, was als Nächstes
+zu erwarten ist (das nennt man „Leser:innenführung“). Im Prinzip wird zusammen-
+gefasst, was die Inhalte und Argumente eines Kapitels erbracht haben, und welcher
+nächste Schritt daraus folgt, der dann im nächsten Kapitel erarbeitet wird.
+• Sinnabschnitte sind durch Absätze gekennzeichnet. Ein Absatz sollte dabei mindes-
+tens aus drei Sätzen bestehen.
+• Paraphrasierungen, also die zusammenfassende Darstellung fremder wissenschaftli-
+cher Aussagen, erfolgen immer in indirekter Rede, in der Regel im Konjunktiv. Nur
+das sichert, dass Ihre eigenen Aussagen von der Darstellung fremder Aussagen klar
+erkennbar getrennt werden können und die geistige Urheberschaft anderer Au-
+tor*innen gewahrt bleibt (vgl. auch Anhang 3).
+• Argumente verwenden häufig die sprachliche Form der Kausalkonjunktionen. Diese
+machen deutlich, dass eine Aussage durch das Heranziehen anderer Gründe gestützt
+oder begründet (oder dass ihr widersprochen) wird (siehe das Zitat Bayer 2007
+
+6
+oben). Kausalkonjunktionen sind zum Beispiel: weil, da, deshalb, sodass, wenn, falls,
+damit, obwohl. Kausale Nebensatzkonjunktionen bezeichnen Gründe, Gegengründe,
+Bedingungen, Folgen, Mittel, Zwecke und Absichten in Bezug auf den Hauptsatzin-
+halt. Daraus folgt, dass die im Hauptsatz aufgestellte Aussage oder Behauptung lo-
+gisch mit der Aussage im Nebensatz verbunden werden muss. Die mit der Kausalkon-
+junktion eingeleitete Aussage muss sich also logisch auf den vorangegangenen Satz
+beziehen lassen.
+• Normative Aussagen wie „müssen, sollen, dürfen“ müssen auf einem Argument be-
+ruhen, denn wissenschaftlich darf nur als geltend behauptet oder gefordert werden,
+was mit prüfbaren und unter Umständen widerlegbaren Argumenten begründet
+werden kann. Argumentieren und schreiben Sie insgesamt relativierend und abwä-
+gend, und nicht apodiktisch i.S.v. keinen Widerspruch duldend.
+• Zur Argumentation gehört auch die Distanz zu den verwendeten Quellen und Positi-
+onen. Das bedeutet, die aus der Literatur entnommenen Positionen und Argumente
+kritisch zu vergleichen und zu prüfen. Das tut man auch immer im Blick auf die schon
+in der wissenschaftlichen Literatur vorhandene, fast immer kontroverse Debatte zu
+einer Position. Es geschieht abwägend und muss nicht zu eindeutigen Bewertungen
+führen, sondern kann auch Pro- und Contra-Argumente aufeinander beziehen.
+Ebenso versucht man, eine eigene Position zu begründen, und auch eigene Argu-
+mente bzw. Gegenargumente zu entwickeln.
+2.4 Verwendung wissenschaftlicher Literatur
+Eine wissenschaftliche Arbeit muss sich auf vorhandene wissenschaftliche Literatur zum
+Thema beziehen. Dafür ist eine ausreichend weitreichende und eigenständige Literatur-
+recherche nötig. Die Recherche muss ausgewertet und bewertet werden: Was passt warum
+zur Fragestellung bzw. zu welchem Aspekt? Die ausgewählte Literatur muss inhaltlich pas-
+send, hinreichend und einschlägig sein. Im Prinzip sucht man nach den aktuellsten Publika-
+tionen zu einem Thema und versucht herauszufinden, welche Autorinnen und Autoren bzw.
+welche Positionen im wissenschaftlichen Diskurs zu einem Thema zentral sind. Ebenfalls ver-
+sucht man zu beurteilen, ob die Autorinnen und Autoren renommiert sind, also fachlich be-
+kannt und anerkannt.
+Neben der Aufforderung zur Aktualität ist aber auch ein Bezug auf klassische Werke und
+ältere Literatur angemessen, wenn diese für die Fragestellung relevant sind. Die Literatur-
+auswahl sollte unterschiedliche Positionen aufgreifen und auch kritische Debatten zur Fra-
+gestellung beinhalten.
+Des Weiteren geht es darum, die aufgegriffenen Quellen richtig zu verstehen sowie sie prä-
+zise und verständlich zusammenzufassen. Kernaussagen der Quellen müssen erkannt, die
+innere Argumentationsstruktur verstanden und korrekt wiedergegeben werden. Die Aussa-
+gen der Quellen müssen in die eigene Argumentation eingebaut werden, und dabei kann es
+auch immer wieder darum gehen, sich von der Sprache der verwendeten Quellen zu lösen
+und sie in die eigene Sprache und Argumentation zu übersetzen.
+2.5. Verwendung von Hilfsmitteln, insbes. Generative Künstliche Intelligenz (gKI)
+Diese gKI-Programme können zu folgenden Zwecken möglicherweise sinnvoll eingesetzt
+
+7
+werden:
+• Sprachliche Korrektur und Verbesserung von Texten (z.B. Ausdruck, Rechtschreibung
+und Grammatik, Textstruktur)
+• Recherche in einem Forschungsgebiet (z.B. um sich einen Überblick zu verschaffen oder
+längere Texte zusammenfassen zu lassen): nur von entsprechenden, darauf spezialisier-
+ter gKI, die Quellen ausweisen (z.B. Perplexity, Consensus). Die von der gKI verwendeten
+Quellen sind kritisch zu prüfen.
+Nicht sinnvoll eingesetzt werden können gKI-Programme für folgende Aufgaben:
+• gKI ist nicht in der Lage zu argumentieren, i.e. sich kritisch-analytisch auf einen Gegen-
+stand zu beziehen, dessen Gehalt zu beurteilen und eine fundierte Stellungnahme dazu
+vorzunehmen.
+• gKI sind so programmiert, dass sie auf jeden Fall eine Antwort geben, auch wenn sie keine
+in den ihnen zu Verfügung stehenden Quellen finden. Dies führt dazu, dass sie „halluzi-
+nieren“ und Quellen, Positionen, Theorieströmungen etc. erfinden. Aus diesem Grund
+muss auch die oben angesprochene Verwendung als Textzusammenfassungstool stets
+kritisch auf der Basis des Originaltexts überprüft werden.
+Es ist nicht erlaubt, Textteile durch die gKI-Programme generieren zu lassen und diese im
+Text als eigene auszugeben. Damit wird fälschlicherweise eine Urheberschaft für sich in An-
+spruch genommen und gilt damit als Täuschungsversuch. Alle gKI generierten Texte, die
+nicht substanziell durch die Autor:innen selbst verfasst und nur durch die gKI korrigiert oder
+sprachlich verbessert wurden, sind somit zu zitieren (vgl. Anhang 4)
+2.5 Fazit
+Sie fassen im abschließenden Kapitel Ihrer Wissenschaftlichen Arbeit die Ergebnisse Ihrer
+Argumentation zusammen und nennen die Punkte, die offengeblieben sind. In diesem ab-
+schließenden Kapitel sollten Sie keine neuen Argumente anführen, die bislang in Ihrer Arbeit
+noch nicht behandelt wurden. Es sollte zusammengefasst werden, wie Sie die Fragestellung
+beantwortet haben. Dem Fazit kann ein ‚Ausblick‘ folgen, in dem es darum geht, weitere
+Folgerungen aus den Ergebnissen zu ziehen. Dieser Ausblick kann zum Beispiel weitere For-
+schungsfragen oder Folgerungen für die pädagogische Praxis beinhalten. Für den ‚Ausblick‘
+bedarf es nicht unbedingt eines eigenen Kapitels.
+3. Sprache
+Der wissenschaftliche Sprachstil sollte gleichzeitig klar und fachlich angemessen elaboriert
+sein. Alltagssprachliche Ausdrücke sind zu vermeiden. Aber auch ein allzu verschraubter,
+hochtönender Stil ist zu vermeiden. Ziel ist es nicht zu „‚vergeheimnissen‘“, sondern die Ar-
+gumente möglichst vielen Menschen klar zu vermitteln.
+3.1 Klare Sprache
+1. Vermeiden Sie alltagssprachliche oder abwertende Zuschreibungen, wie z. B. „sozial schwach“
+
+8
+oder „bildungsfern“.
+2. Vermeiden Sie allzu emphatische Aussagen wie: „Das Ausmaß der Kinderarmut
+ist wirklich erschreckend“ usw.
+3. Bauen Sie übersichtliche Sätze, und vermeiden Sie Schachtelsätze.
+4. Versuchen Sie möglichst Füllwörter ohne Funktion wie „doch“, „natürlich“, „immer
+wieder“ oder „eigentlich“ zu vermeiden. Diese haben nur einen geringen Aussage-
+wert und verwässern unter Umständen eher die Aussage, als dass sie diese konkreti-
+sieren.
+5. Führen Sie am Ende des Schreibprozesses eine Kontrolle auf korrekte Orthographie,
+Zeichensetzung und Grammatik durch.
+6. Es ist umstritten, ob wissenschaftlich in der Ich-Form („Ich werde im Folgenden dar-
+legen…“) oder in einer abstrahierenden (man-)Form („Man kann konstatieren…“) ge-
+schrieben werden soll. Ebenfalls ist weiter die Wir-Form in Gebrauch („Wir kommen
+nun zu folgender Frage…“). Sprechen Sie sich bei Unsicherheiten mit der prüfenden
+Person ab.
+3.2 Geschlechtergerechte Schreibweise
+„Männer werden fast immer richtig eingeordnet, Frauen fast nie, denn in unserer Sprache
+gilt die Regel: 99 Sängerinnen und ein Sänger sind 100 Sänger“ (Pusch 1990: 85).
+• Um alle Geschlechter gleichermaßen sichtbar zu machen empfiehlt die Universität
+Hamburg eine gendergerechte Sprache (vgl. Universität Hamburg 2021).
+• Wir selbst verwenden in unseren Texten allerdings auch Varianten wie Erzieher:in-
+nen, Erzieher_innen, Erzieher*innen (um die Berücksichtigung aller Geschlechter
+nicht auf eine Zweigeschlechtlichkeit zu beschränken) und akzeptieren diese Formen
+auch in Wissenschaftlichen Arbeiten. Bitte verwenden Sie keine Klammern, wie zum
+Beispiel: „Mitarbeiter(innen)“.
+• Versuchen Sie, (Rollen-)Klischees und Stereotype, wie „Mutter-Kind-Raum“, zu ver-
+meiden (vgl. Leitfaden zur Anwendung einer gendergerechten Sprache, Uni Pots-
+dam). Erörtern Sie ggf. diese Begriffe und weshalb diese u.U. problematisch sein kön-
+nen. Möglicherweise sind Ihnen sogar andere Begrifflichkeiten bekannt, die das Kri-
+terium Gendersensibilität erfüllen (so bspw. „Eltern-Kind-Raum“ anstelle des oben
+genannten „Mutter-Kind-Raums“).
+• Die gewählte Darstellungsform muss pro Text einheitlich sein.
+• Es müssen die Geschlechter bezeichnet werden, die tatsächlich gemeint sind, was
+freilich auch in der Form einer klärenden Definition vorab möglich ist.
+• Zu gendern hebt die Anforderungen an eine korrekte Grammatik nicht auf.
+• Falls nachträglich in wörtlichen Zitaten gegendert wird, muss dies mindestens ebenso
+gekennzeichnet werden wie ein übernommener Grammatikfehler oder eigene Einfü-
+gungen etc.
+4. Form
+
+9
+Neben inhaltlichen Aspekten muss eine Wissenschaftlichen Arbeit auch bestimmte formale
+Anforderungen erfüllen. Diese sind neben Orthographie und Grammatik insbesondere Zita-
+tion, Umfang und Layout.
+4.1 Zitate
+Die Übernahme fremden Gedankengutes in den eigenen Text nennt sich grundsätzlich ‚zitie-
+ren‘, unabhängig davon, ob die Gedanken wörtlich (‚wörtliches Zitat‘) oder sinngemäß (‚pa-
+raphrasierend‘) übernommen werden. Was zitiert wird, muss in einem Text kenntlich ge-
+macht werden und mithilfe des Quellen- bzw. Literaturverzeichnisses (am Ende der Arbeit)
+für Leser:innen unmittelbar auffindbar sein. Deshalb werden alle Zitate nicht nur mit ihrer
+Quelle, sondern auch mit der Seitenzahl angegeben, auf der sich die zitierte Passage befin-
+det.
+In wissenschaftlichen Texten werden zitierte Textpassagen kenntlich gemacht und mit Quel-
+len verbunden, um Transparenz über die Quellen der Aussagen herzustellen, sie damit über-
+prüfbar zu machen und das geistige Eigentum an diesen Aussagen zu wahren: bei wörtlichen
+Zitaten mit Anführungszeichen, bei Paraphrasierungen durch die Verwendung indirekter
+Rede (vgl. dazu insgesamt auch die → die Anhänge 3 und 4).
+Wir weisen darauf hin, dass Plagiate ein schweres wissenschaftliches Fehlverhalten darstel-
+len. Paragraph 42 (3), Punkt 5 des Hamburger Hochschulgesetzes sieht dafür die Möglichkeit
+der Exmatrikulation vor. Auch bei der unbelegten, wörtlichen oder umformulierten Über-
+nahme von Texten, Textteilen von Webseiten oder von sprachgenerierenden IT-Program-
+men (gKI; vgl. Abschn. 4.1.3) handelt es sich um Plagiate.
+4.1.1 Funktionen von Zitaten
+Die Eigenständigkeit Ihrer wissenschaftlichen Arbeit hängt davon ab, dass Sie zitiertes Ge-
+dankengut Anderer in Ihren eigenen Gedanken- und Argumentationsfluss integrieren:
+„Jedes Zitat sollte in einem unmittelbaren Zusammenhang zum eigenen Text stehen. Daher
+ist es sinnvoll, im Text zusammenfassend oder interpretatorisch auf den Inhalt des Zitats
+einzugehen sowie den Zusammenhang zu den eigenen Ausführungen herzustellen“
+(Bahr/Frackmann 2011: 6).
+Während Bahr/Frackmann sich auf vollständig und wörtlich zitierte Gedanken bzw. Sätze
+beziehen (s. u. unter a) oder c)), können illustrierende oder nur auf bestimmte Termini be-
+zogene Hinweise etc., je nach Textfluss, auch in die eigenen Sätze eingegliedert werden, so-
+weit die Grammatik des eigenen Satzes korrekt bleibt.
+Wenn Sie zitieren, vergegenwärtigen Sie sich, welche Funktion das Zitat hat:
+a) Präsentierendes Zitat: Eine Aussage wird zitiert, die darauffolgend diskutiert wird.
+b) Belegendes Zitat: Eine Aussage wird durch wissenschaftliche oder populäre Quel-
+len belegt.
+c) Referierendes Zitat: Eine Quelle wird angegeben, um die Herkunft einer Aussage
+kenntlich zu machen.
+d) Autoritatives Zitat: Anerkannte Arbeiten werden zur argumentativen Entlastung
+herangezogen (sparsam verwenden).
+
+10
+e) Exponierendes Zitat: Eine Textpassage wird (insbesondere dann) wörtlich zitiert,
+wenn es auf den genauen Wortlaut ankommt.
+Insbesondere längere, i. d. R. links und rechts einen Zentimeter eingerückte und in kleinerer
+Schrift gesetzte Zitate, sollten stets eingeleitet und im Folgenden wieder aufgenommen wer-
+den. Sie stellen keinen einfachen Fortgang der eigenen Gedanken dar.
+4.1.2 Verwendbare Quellen
+In wissenschaftlichen Arbeiten werden – im Rahmen einer Argumentation – wissenschaftli-
+che Quellen zitiert. Ob es sich um einen wissenschaftlichen Text handelt, können Sie bspw.
+hinterfragen, indem Sie überprüfen, ob dort korrekt zitiert wird und die Quellen in einem
+Literaturverzeichnis angegeben sind und/oder ob die Quelle in einem wissenschaftlichen
+Verlag veröffentlicht wurde.
+Publikumsquellen werden nur als Diskursmaterial zitiert, das zum Gegenstand der Analyse
+erhoben wird oder, in Ausnahmefällen, wenn die Aussage eines Wissenschaftlers/einer Wis-
+senschaftlerin ansonsten unveröffentlicht ist. Beispiele dafür sind Zeitungsartikel, die für die
+Einführung ins Thema genutzt werden können, etwa um deutlich zu machen, dass das
+Thema auch medial relevant ist, oder die Nutzung von mehreren Zeitungsartikeln für eine
+Diskursanalyse.
+4.1.3 Verwendung von Hilfsmitteln,
+insb. generativer Künstlicher Intelligenz (gKI)
+Es ist möglich, einzelne gKI-Programme und -Anwendungen bei der Erstellung wissenschaft-
+licher Arbeiten als Hilfsmittel zu verwenden (s.o. 2.5. zu Zwecken der Recherche, Korrektur
+etc.). GKI generierte Text erkennen wir nicht als wissenschaftlich verlässliche Quellen an.
+Daher ist es nicht sinnvoll, von gKI generierte Texte in der schriftlichen Arbeit wörtlich zu
+übernehmen. Wenn solche Texte doch wörtlich übernommen werden, müssen diese in den
+jeweiligen Passagen des Textes wie Quellen behandelt werden, also mit einem Kurz-Verweis
+im Text kenntlich gemacht. Die Verweise haben dann folgendes Format:
+„(NAME DES KI-TOOLS, Jahr [plus Kleinbuchstaben, wenn Werkzeug und Jahr mehrfach vor-
+kommen]. NAME DES KI-TOOLS, Datum)“
+Die verwendeten Hilfsmittel werden am Schluss der Arbeit unter dem Literatur-/Quellenver-
+zeichnis in einem eigenen ‚Verzeichnis der verwendeten Hilfsmittel‘ in alphabetischer Rei-
+henfolge aufgelistet (vgl. → Anhang 4) und im Anhang der Wissenschaftlichen Arbeit voll-
+ständig (Anfragen und Antworten) dokumentiert.
+4.1.4 Zitierweise und Quellenangaben: Harvard-Methode
+Es wurde oben schon auf die Differenz zwischen ‚wörtlichen‘ und ‚paraphrasierenden‘ Zita-
+ten hingewiesen. Insbesondere das paraphrasierende Zitieren, das die ‚indirekte Rede‘ (Kon-
+junktiv) erfordert, erlaubt es, Texte flüssig und inhaltlich zusammenhängend zu lesen und
+zugleich die Quellen des dargestellten Gedankenguts zu identifizieren. Im → Anhang 3 fin-
+den Sie dazu eine kleine Hilfestellung, die auch den Einbau der Quellenverweise themati-
+siert.
+Unter den zahlreich bestehenden Zitationssystemen wird in der Erziehungswissenschaft,
+
+11
+und auch vom Arbeitsbereich Sozialpädagogik, die Harvard-Methode favorisiert. Sie beruht
+darauf, unmittelbar im Fließtext sehr kurz auf die Quellen zu verweisen, die sich dann mittels
+des Quellen- bzw. Literaturverzeichnisses und ggf. des Hilfsmittel-Verzeichnisses konkreti-
+sieren lassen. Es werden dazu keine Fußnoten eingefügt. Das allgemeine Format im Fließtext
+ist: ‚Name(n) Jahr: Seite‘, bei Hilfsmitteln haben. Eine bekannte Form der Harvard-Zitierwei-
+sen ist der APA-Stil. Dieser ist standardisiert und kann vielfach im Internet heruntergeladen
+werden. – Ob Sie unserer Empfehlung folgen, oder ein anderes Zitationssystem verwenden:
+In jedem Fall muss es für einen Text einheitlich verwendet werden.
+Einen Überblick zu den am häufigsten benötigten Angaben im Fließtext und vor allem zum
+Quellen- bzw. Literaturverzeichnis sowie Hilfsmittel-Verzeichnis nach der Harvard-Methode
+finden Sie in → Anhang 4.
+4.2 Umfang
+Der Umfang einer Wissenschaftlichen Arbeit liegt im B.A. Erziehungs- und Bildungswissen-
+schaft bei ca. 10 Seiten für 2 Leistungspunkte (25.000–30.000 Zeichen, incl. Leerzeichen), bei
+15-20 Seiten für 3 Leistungspunkte (37.500–45.000 Zeichen; inkl. Leerzeichen); Deckblatt,
+Inhalts- und Literaturverzeichnis sowie Eigenständigkeitserklärung nicht eingeschlossen. Klä-
+ren Sie Näheres ggf. mit den Prüfer:innen zu Beginn ab.
+4.3 Layout
+Auch das Layout einer Wissenschaftlichen Arbeit ist wichtig. Achten Sie bitte darauf, dass
+es in der gesamten Arbeit einheitlich ist. Dies gilt insbesondere für Absätze, Schriftart und
+-größe, Texthervorhebungen (kursiv, fett, etc.) und Seitenränder. An der Fakultät EW sind
+die drei Schriftarten „Calibri“, „Times New Roman“ und „Arial“ gängig. Sollte es keine
+weiteren Absprachen mit den Prüfer:innen geben, so ist der Standard eine 12-Punkt
+Schriftgröße bei 1,5-fachem Zeilenabstand. (Fakultät für Erziehungswissenschaft der UHH
+[o.J]: 1).
+4.4 Deckblatt
+Auf dem Deckblatt müssen sämtliche relevanten Informationen zu Ihrem Studiengang, der
+Veranstaltung, dem Modul und Ihrer Person angegeben werden (vgl. auch Anhang 1).
+4.5 Eigenständigkeitserklärung
+Die Wissenschaftlichen Arbeit muss auf der letzten Seite eine datierte und hän-
+disch unterschriebene Eigenständigkeitserklärung beinhalten. Folgende (oder
+eine inhaltsgleiche) Formulierung ist für häuslich erstellte Prüfungsarbeiten in
+Anlehnung an die Empfehlungen der Fakultät für Erziehungswissenschaft –
+Büro für digitale Lehre (2023) im Arbeitsbereich Sozialpädagogik zu verwen-
+den:
+„Ich versichere durch meine eigene Unterschrift, dass ich die vorstehende Arbeit selbständig verfasst
+und keine anderen als die angegebenen Hilfsmittel – insbesondere keine im Quellen- bzw. Literatur-
+
+12
+verzeichnis nicht benannten Internetquellen – benutzt, die Arbeit vorher nicht in einem anderen Prü-
+fungsverfahren eingereicht habe und die eingereichte schriftliche Fassung der auf dem digitalen Spei-
+chermedium entspricht.
+Ich erkläre hiermit außerdem, dass ich beim Einsatz von KI-gestützten Schreibwerkzeugen diese Werk-
+zeuge in der Rubrik „Verzeichnis der verwendeten Hilfsmittel“ mit ihrem Produktnamen, dem Namen
+des Hilfswerkzeugs sowie dem Datum vollständig aufgeführt und im Anhang der Arbeit vollständig
+dokumentiert habe.“
+4.6 Form der Abgabe
+Sprechen Sie die Form der Abgabe mit ihren Prüfer:innen ab. Meistens genügt es, in Abspra-
+che mit den jeweiligen Prüfer:innen, eine elektronische Fassung als Word- oder pdf-Datei zu
+schicken. Wichtig ist, dass Sie nur eine alles beinhaltende Datei anfertigen. Der Dateiname
+sollte Ihren Namen ebenso beinhalten wie die Seminarnummer und die Prüfungsform (Bsp.
+„Nowak, Kim – 42-XXX Hausarbeit.pdf“). In die Betreffzeile der E-Mail schreiben Sie den Na-
+men der Veranstaltung oder des Moduls sowie die Seminar- oder Modulnummer.
+5 Zusammenfassende Bewertungskriterien für die Notengebung
+• Das Erkenntnisinteresse wird plausibel auf der Basis des gegenwärtigen Forschungsstan-
+des begründet.
+• Die Arbeit weist eine konsistente und eigenständige Argumentation auf.
+• Die Struktur des Textes folgt einem logischen Aufbau und ist für Leser:innen nachvollzieh-
+bar gestaltet (Untergliederung der Kapitel, Übergänge, Absätze, klare und präzise Spra-
+che).
+• Die wissenschaftlichen Formalia werden durchgehend eingehalten.
+• Ein verständiger Umgang mit Quellen wird in deren eigener Verarbeitung deutlich.
+• Analytische Fähigkeiten werden durch das rationale Abwägen von Argumenten und/oder
+durch die Formulierung begründeter Kritik (etwa an empirischen Ergebnissen, Argumen-
+tationen oder gesellschaftspolitischen Zuständen usw.) sichtbar.
+
+13
+Quellen/Literatur:
+Bahr, Jonas/Frackmann, Malte (2011): Richtig zitieren nach der Harvard-Methode. Eine Arbeitshilfe
+für das Verfassen wissenschaftlicher Arbeiten, hrsg. v. Institut für Praxisforschung. Solothurn [online]
+https://www.die-bachelorarbeit.de/media/Harvard-Zitierweise richtig.pdf [ 30.03.2023].
+Bayer, Klaus (2007): Argument und Argumentation. Logische Grundlagen der Argumentationsanalyse.
+Göttingen.
+Fakultät für Erziehungswissenschaft – Büro für digitale Lehre (2023): Empfehlungen zum Umgang mit
+generativer KI an der EW, Stand: 13.09.2023. [online] https://mms.uni-hamburg.de/empfehlun-
+gen-zum-umgang-mit-generativer-ki/ [09.11.2024].
+Fakultät für Erziehungswissenschaft der UHH (2022): Fachspezifische Bestimmungen für den Ba-
+chelorstudiengang Erziehungs- und Bildungswissenschaft der Fakultät für Erziehungswissenschaft.
+Vom 9. Dezember 2015 und 9. März 2016 [online]
+https://www.uni-hamburg.de/campuscenter/studienorganisation/ordnungen-satzungen/prue-
+fungs-studienordnungen/erziehungswissenschaft/20151209-fsb-ew-ba-erzbildwiss-34.pdf
+[22.04.2023].
+Fakultät für Germanistik der UHH (2016): Leitfaden zur Gestaltung von Hausarbeiten. [online]
+https://www.slm.uni-hamburg.de/germanistik/studium/downloads/merkblatt-hausarbeiten.pdf
+[22.04.2023].
+Kruse, Otto (2004): Keine Angst vor dem leeren Blatt. Ohne Schreibblockaden durchs Studium. Frank-
+furt am Main und New York.
+Pusch, Luise (1990): Alle Menschen werden Schwestern. Frankfurt am Main.
+Universität Hamburg (2021): Geschlechtergerechte Sprache an der Universität Hamburg [online]
+https://www.uni-hamburg.de/gleichstellung/download/empfehlung-geschlechtergerechte-spra-
+che-2021.pdf [22.04.2023].
+2 Weiterführende bzw. vertiefende Literatur (Auszug):
+Bohl, Thorsten (2006): Wissenschaftliches Arbeiten im Studium der Pädagogik. 2. Auflage. Weinheim
+und Basel [unter anderem online abrufbar über den Campus-Katalog].
+Berger-Grabner, Doris (2022): Wissenschaftliches Arbeiten in den Wirtschafts- und Sozialwissenschaf-
+ten. Hilfreiche Tipps und praktische Beispiele. Wiesbaden [unter anderem online abrufbar über
+den Campus-Katalog].
+Voss, Rüdiger (2022): Wissenschaftliches Arbeiten ... leicht verständlich. Konstanz [unter anderem
+online abrufbar über den Campus-Katalog].
+3 Weiterführende Leitfäden und Unterstützungsangebote für Studierende:
+Universität Hamburg (2020): Empfehlungen Geschlechtergerechte Sprache an der Universität Ham-
+burg [online]
+https://www.uni-hamburg.de/gleichstellung/download/empfehlung-geschlechtergerechte-spra-
+che-2021.pdf [22.04.2023].
+Schreibcoaching in der Zentralen Studienberatung bzw. Schreib- und Lernwerkstatt der Universität
+Hamburg [online]
+https://www.uni-hamburg.de/campuscenter/beratung/beratungsangebote/workshop-
+coaching/schreibcoaching.html [22.04.2023].
+
+14
+Anhang 1: Vorlage Deckblatt
+Universität Hamburg Fakultät für Erziehungswissenschaft
+Arbeitsbereich Sozialpädagogik/außerschulische Kinder- und Jugendbildung
+Titel Vorname Name der Lehrkraft
+Name der Lehrveranstaltung
+Semester
+Typ der Arbeit Titel der Arbeit
+Vorgelegt von:
+Vorname Nachname
+Matrikel-Nr. 1234567
+Xtes Fachsemester
+4 Abgabedatum
+Straße Hausnummer
+PLZ Stadt
+Telefon: Vorwahl Nummer
+Mobil: Vorwahl Nummer
+E-Mail: Name@Hostname.Top-Level-Domain
+
+12
+Anlage 2: Das Prüfungsverfahren für eine Modulprüfung mit Hausarbeit im Schwerpunkt Sozialpädagogik
+0.
+Belegung der
+vorgesehenen
+LVen im ent-
+sprechenden
+Modul
+1.
+Anmeldung
+der Prüfung in
+Stine inner-
+halb der dafür
+vorgesehenen
+Zeiträume
+(15.04. bis
+15.06.)
+bzw.
+(01.11. bis
+15.01..)
+2.
+Email für
+weitere Ab-
+sprachen
+an die Prü-
+fenden
+(je nach Ab-
+sprache mit
+Exposé und/
+oder Gliede-
+rung etc.)
+3.
+Ausgabe des
+Themas durch
+die Prüfenden
+4.
+Schreib-
+prozess
+(siehe Leitfa-
+den zum
+Schreiben ei-
+ner Hausar-
+beit).
+Während-
+dessen ggf.
+Rückspra-
+chen mit Prü-
+fenden.
+5.
+Erstellen der
+finalen Prü-
+fungsleistung
+entspre-
+chend der
+Vorgaben
+(siehe Leitfa-
+den zum
+Schreiben ei-
+ner Hausar-
+beit)
+6.
+Abgabe der
+Prüfungsleis-
+tung nach ei-
+ner Bearbei-
+tungszeit von
+6 Wochen
+(als pdf-Datei
+per Email an
+die entspre-
+chende Lehr-
+person)
+
+13
+Anhang 3: Paraphrasierungen (und die Quellenverweise darin)
+Dringend zu empfehlen ist es, bei längeren Paraphrasen zu Anfang die Autor*innen als das jeweils
+‚sprechende‘ Subjekt einzuführen (zumeist im Indikativ):
+Der Sozialphilosoph Jürgen Hubermann geht von eckigen Eiern aus, die er für eine Folge der
+Moderne hält (vgl. Hubermann 2020: 12).
+Fortsetzen kann man dann relativ länger in indirekter Rede, soweit sich das Dargestellte auf einen
+zusammenhängenden Textabschnitt in der Quelle bezieht:
+Diese, wie er selbst einräumt, etwas ungewöhnliche Vorannahme begründe sich aus der
+ebenfalls quadratischen Form von immer mehr Legehennen. Beides – Eier wie Hennen – seien
+zwar biologisch nicht zu erklären, wohl aber sprachphilosophisch, denn, so führt er aus, letzt-
+lich sei auch das Runde lediglich ein Eckiges. .... usw.
+Es sollten die Autor*innen, wenn die Paraphrase länger ist, zwischendrin immer wieder einmal
+als 'redende Subjekte' erkennbar sein, also namentlich auftauchen oder (wenn der Bezug klar ist)
+mit „er/sie meint“ o. ä. aktiv gehalten werden. Wenn die Darstellung unmittelbar zusammenhän-
+gender Gedanken/einer Argumentation aus der Quelle abgeschlossen ist, erfolgt am Ende der
+Paraphrasierung dann:
+(vgl. Hubermann 2020: 14 f.).
+Wird aus mehr als zwei Seiten der Quelle paraphrasiert, sind sie am Ende mit 'ff.' anzugeben. Das
+gilt auch für ganze Kapitel etc., auf die zu Beginn oder am Ende der Paraphrase hingewiesen wird:
+In seinem Entwurf der Moderne (a.a.O.: 55 ff.) bezieht sich Hubermann auf ...
+Quellenverweise
+Es kann vorkommen, dass z.B. ein Begriff in verschiedenen Bedeutungen über einen Text verteilt
+auftritt. Dann sind die Fundstellen immer unmittelbar nach ihrer Nennung im eigenen Text anzu-
+geben:
+Wenn ein Ei nun aber einmal als "Hühnerprodukt" (a.a.O.: 12), dann aber als "Rekonstruk-
+tion" (a.a.O.: 44) und schließlich als „Sprachrelation“ bezeichnet wird (ebd.), fragt sich aller-
+dings, was die Henne dazu sagen würde.
+Kleinschrittige Verweise mit ‚vgl.‘ (oft fälschlich nach fast jedem Satz eingefügt) sind auch ange-
+zeigt, wenn eine Quelle z.B. in Bezug auf spezifische Definitionen 'neu zusammengesetzt' wird,
+weil etwa eine Bedeutungsvariante vom "Eckigen" sich im ersten Kapitel findet, dessen Erweite-
+rung aber erst zum Ende des nächsten Kapitels der Quelle erfolgt:
+Die definitorische Setzung von Hubermann, dass das Runde ein Eckiges sei (vgl. Hubermann
+2020: 12), erschließt sich tatsächlich erst im Zusammenhang seiner sprachphilosophischen
+Ausdeutung der Relativitätstheorie, nach der das Runde eben nur eckig gedacht werden
+könne, also kognitiv relativ gleich erscheine (vgl. a.a.O.: 35).
+Zu erinnern ist wohl sicherheitshalber noch daran, dass sich „ebd.“ immer nur auf die im eigenen
+Text zuletzt explizit namentlich genannte Quelle und dort auf dieselbe Seitenangabe bezieht.
+Wenn also bei der Hubermann-Paraphrasierung kurz einmal zwischendrin auf die Differenz zu
+anderen Autor*innen verwiesen wird:
+auch wenn das zuweilen angezweifelt wird (vgl. Lumas 2021),
+ist die Fortsetzung der Paraphrase der ersten Quelle erst wieder mit ‚(a.a.O.: 44)‘ zu beginnen,
+sofern sie namentlich wieder genannt wurde und bevor zum ‚ebd.‘ zurückgekehrt werden kann.
+
+14
+Anhang 4: Quellen- und Hilfsmittelangaben im Fließtext und im Quellen- bzw. Literaturverzeichnis und im Verzeichnis der verwendeten Hilfs-
+mittel mit der Harvard-Methode
+Die hier angeführten Quellen-/Literatur-Arten decken nicht alle Möglichkeiten ab – es bleibt immer die Aufforderung zur Ergründung.
+A Quellenangaben im Fließtext
+Art der Quelle Zitat-Art Beispiel Anmerkungen
+Monographie/Aufsatz in Zeit-
+schrift od. Sammelband
+1 Autor*in
+wörtlich Ein Problem sieht Hubermann selbst darin nicht: „Rund denken,
+eckig schreiben – auf mehr kommt es nicht an“ (Hubermann
+2020: 14). Das wirft die Frage auf …
+oder:
+Ein Problem sieht Hubermann selbst (2003: 18) darin nicht:
+„Rund denken, eckig schreiben – auf mehr kommt es nicht an!“
+Das wirft die Frage auf…
+Steht der Quellenverweis am Ende, wer-
+den Satzzeichen nicht in das wörtliche Zi-
+tat aufgenommen, sondern ggf. hinter
+den Quellenverweis gesetzt. Schlie-
+ßende Ausrufe- und Fragezeichen in der
+Quelle bleiben aber erhalten.
+Paraphrase Hubermann meint hingegen, es käme nur darauf an, rund zu den-
+ken und eckig zu schreiben (vgl. Hubermann 2020: 14). Das wirft
+die Frage auf …
+2 Autor*innen analog zu
+oben zu vari-
+ieren
+Ein Problem sehen Hubermann/Vogt selbst darin nicht: „Rund
+denken, eckig schreiben – auf mehr kommt es nicht an“ (Huber-
+mann/Vogt 2020: 14). Das wirft …
+3 und mehr Autor*innen analog zu
+oben zu vari-
+ieren
+Ein Problem sehen Hubermann, Bedorn und Kugel selbst darin
+nicht: „Rund denken, eckig schreiben – auf mehr kommt es nicht
+an“ (Hubermann et al. 2022: 14). Das wirft …
+Bei der ersten Nennung im Text werden
+zuweilen die drei Autor*innen genannt,
+danach (auch im Fließtext) nicht mehr.
+Veröffentlichungen von Insti-
+tutionen o. Ä. ohne klare Au-
+tor*innen-Angaben
+analog zu
+oben zu vari-
+ieren
+Es bleibt nicht bei der Frage der Eierform: „Die Kontroverse zwi-
+schen Hubermann und Lumas beherrscht die deutsche Diskus-
+sion auch im Bereich der Wassersportfreunde“ (DSF 1999: 28),
+was dafür spricht, dass …
+Die Institution wird als Kürzel angegeben
+– ihr voller Name wird bei erster Nen-
+nung im Fließtext (Kürzel in Klammern)
+und dann im Quellen-/Literaturverzeich-
+nis unter dem Kürzel aufgeführt (s. u.).
+Gesetzestexte analog zu
+oben zu vari-
+ieren
+Das verweist auf Art. 1 Abs. 1 GG: „Die Würde des Menschen ist
+unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller
+staatlichen Gewalt“, denn dieser stellt klar, dass …
+Allgemein bekannte deutsche Gesetze
+(insb. GG, BGB, SGB, StGB) brauchen
+nicht ausgeschrieben oder im Quellen-
+
+15
+/Literaturverzeichnis aufgeführt zu wer-
+den.
+Auch weitere, insbesondere internatio-
+nale Rechte oder Konventionen (etwa A-
+EMR, KRK oder BRK) sollten als Abkür-
+zungen bei Erstnennung in Klammern
+benannt, dann wie oben gehandhabt
+werden.
+‚Indirekte‘ Zitate wörtlich Als Verbandspräsident Willy Lotter schrieb: „Die Kontroverse
+zwischen Hubermann und Lumas beherrscht die deutsche Dis-
+kussion auch im Bereich der Wassersportfreunde“ (Lotter 1982:
+24; zitiert nach DSF 1999: 28), sah man sich in den folgenden Jah-
+ren veranlasst …
+In das Quellen-/Literaturverzeichnis ge-
+hört hier ‚DSF 1999‘ – wenn aber ‚Lotter‘
+anderswo im Text eigenständig aus dem
+Original zitiert wurde, heißt es: (Lotter
+1982: 28; hier zitiert nach DSF 1999: 24).
+Paraphrase Der von Willy Lotter schon 1982 akzentuierte Verweis auf die Be-
+deutung der Kontroverse für die Wassersportfreunde (vgl. DSF
+1999: 28), ist insofern bedeutsam, als …
+Lotter 1982 wird nicht in das Quellen-/Li-
+teraturverzeichnis aufgenommen.
+Internet alle Arten Generell werden alle dem Internet entnommenen Quellen im Fließtext genauso wie Monographien, Auf-
+sätze etc. zitiert und angegeben (s.o.). Gedruckte Quellen sind immer vorzuziehen, da Internet-Seiten oft
+geändert oder ggf. auch ganz gelöscht werden. – Für wiss. Prüfungsarbeiten müssen die zitierten Internet-
+Texte als Dateien (nötigenfalls als Bildschirmphoto – ‚Screenshot‘) oder Ausdrucke spätestens für Nachfra-
+gen vorgehalten werden.
+Unterschiede:
+a) Sofern kein Download (PDF ö. Ä.) bzw. eine Druckversion angeboten werden – was, so vorhanden,
+unbedingt genutzt werden sollte! –, fehlt es zumeist an einer Paginierung. Die Seitenangaben ent-
+fallen dann bei den Verweisen (und im Literaturverzeichnis).
+b) In wissenschaftlichen Arbeiten sowieso höchst sparsam zu verwendende Homepages etc. werden,
+wenn ansonsten keine Herausgeber:innen- oder Autor:innenschaft erkennbar sind, unter dem Na-
+men der Personen/Institutionen des Impressums angegeben oder unter dem ersten Hauptwort des
+Titels.
+Quellentext über den Seiten-
+umbruch der Quelle hinweg zi-
+tieren
+wörtlich,
+aber i. d. R.
+paraphrasie-
+rend
+Zitat im Original auf 2 Seiten verteilt:
+Hubermann meint hingegen (2020: 14 f.), es käme nur darauf an,
+rund zu denken und eckig zu schreiben. Das wirft …
+Möglich ist bei mehr als auf zwei Seiten
+bezogenen Paraphrasierungen auch eine
+Quellenangabe wie: (Hubermann 2020:
+14-17).
+
+16
+Zitat im Original auf mehr als 2 Seiten verteilt:
+„Hubermann meint hingegen (2020: 14 ff.), es käme nur darauf
+an, rund zu denken und eckig zu schreiben. Das wirft …“
+Besser ist aber ein Hinweis im Fließtext,
+wenn z.B. ein ganzes Kapitel zusammen-
+gefasst wird – dann reicht wieder: (Hub-
+ermann 2020: 14 ff.).
+Indirekte Zitate wörtlich Hubermann kritisiert das Verdikt von Lumas scharf: „Wenn der
+Satz ‚Das Eckige muss in das Runde!‘, wie es in dem Pamphlet
+heißt, zuträfe, hieße das, das Huhn zum Ei zu machen“ (Huber-
+mann 2013: 87; Hervorh. im Orig. // Hervorh. d. Verf.).
+Anführungsstrich in wörtlichen Zitaten
+werden als einfache Anführungszeichen
+wiedergegeben, Hervorhebungen zuge-
+ordnet: ‚im Orig.‘ oder ‚d. Verf.‘.
+Auslassungen wörtlich Hubermann kritisiert das Verdikt von Lumas scharf: „Wenn der
+Satz ‚Das Eckige muss in das Runde‘ […] zuträfe, …“ (Hubermann
+2013: 87), dann sei Hopfen und Malz verloren.
+Auslassungen sollen – kenntlich gemacht
+durch […] – auf das wesentliche Argu-
+ment im intendierten Zusammenhang
+reduzieren. Hier aber auf die Wertung
+‚Pamphlet‘ im Original (vorheriges Bei-
+spiel) zu verzichten, verschleiert den Te-
+nor des Zitats.
+Einbau in eigene Sätze wörtlich Hubermann kritisiert das Verdikt von Lamas scharf, denn:
+„[w]enn der Satz ‚Das Eckige muss in das Runde!‘, wie es in dem
+Pamphelet heißt, zuträfe“ (Hubermann 2013: 87; Hervorh. im O-
+rig.), so meint der Autor, sei Hopfen und Malz verloren.
+Unbedingt müssen Grammatik, Recht-
+schreibung etc. des eigenen Satzes kor-
+rekt bleiben – nötigenfalls mit durch [ ]
+gekennzeichneten kleinen Anpassungen.
+gKI
+B Aufnahme in das Quellen-/Literaturverzeichnis
+Vorbemerkende Hinweise:
+• Da es unterschiedliche Zitationssysteme gibt und innerhalb der Systeme oft auch verschiedene Varianten, da zudem die Buch- und Zeitschriften-Verlage ihren
+Autor:innen manchmal bestimmte Formen vorgeben (tlw. einschließlich einzelner System-Abweichungen …) oder gar nicht vereinheitlichen, ist die Orientie-
+rung an Literaturverzeichnissen in öffentlichen Werken für ein eigenes, einheitliches Literaturverzeichnis nicht sonderlich verlässlich. Besser ist es (zumindest
+für Studien- bzw. Prüfungsarbeiten), zunächst eine Zitations-Methode systematisch zu kennen und pro Text konsequent einheitlich anzuwenden. Im Folgen-
+den wird nur eine (v. a. auf Kürze bedachte) Variante der Harvard-Methode angewendet.
+• Zu beachten ist, dass auch die Zeichensetzung in den Quellen-/Literaturangaben vorgegeben ist und einheitlich erfolgen muss.
+
+17
+• Es wird inzwischen auch in entsprechenden Methoden-Darstellungen darauf verwiesen, dass die jeweiligen Titel von Monographien, Sammelbänden bzw.
+Zeitschriften kursiv gesetzt werden (pro Literaturangabe nur der der allgemeinsten Quelle) und auch die Verlagsorte anzugeben sind. Wegen des erhöhten
+Aufwandes ohne erkennbaren Informationsgewinn wird hier darauf verzichtet.
+• Die Sortierreihenfolge erfolgt stets 1. Alphabetisch, 2. nach Erscheinungsjahr (auf- oder absteigend) und 3. nach im Fließtext und im Verzeichnis an die
+Jahreszahl unmittelbar anzuhängende Kleinbuchstaben (1977a, 1977b …). – Die nachfolgende Übersicht erfolgt freilich zunächst nach der Häufigkeit verwen-
+deter Quellenarten (und beansprucht keine Vollständigkeit).
+Art der Quellen Aufnahme in das Quellen-/Literaturverzeichnis (Beispiele) Anmerkungen
+Monographien Hubermann, Jürgen (2013): Das Ei des Kolumbus in der Moderne. Eine Erwide-
+rung. 6. Aufl., Frankfurt a.M.
+Die Interpunktion des Originals wir bei
+mehrteiligem Titel übernommen.
+Artikel/Beiträge in Zeitschrif-
+ten
+Hubermann, Jürgen (2020): Nochmals: Zum Verhältnis von Huhn zu Ei, in: Philo-
+sophie jetzt!, 14. Jg., H. 2: 439-444.
+Beiträge in Sammelbänden Hubermann, Jürgen/Bedorn, Theodor/Kugel, Frank H. (2022): Einleitung, in: Dies.
+(Hrsg.): Der Eiersalat – eine historische Bagatelle? Weinheim u. a.: 14-23.
+Sind im Einzelfall Herausgeber*innen
+und Autor*innen identisch, reicht bei
+der Angabe zum Sammelband ‚Ders.‘
+(Derselbe) bzw. ‚Dies.‘ (Dieselbe/n).
+Sonstige Periodika Hubermann, Jürgen/Vogt, Winfried (2020): Ist das Ei futterabhängig? Erkenntnis-
+theoretische Aspekte des Landlebens, in: Der Hühnerhof (Schriftenreihe des Ge-
+flügelverbandes Sachsen-Nord), Bd. 114. Bad Düben.
+Institutionsveröffentlichun-
+gen
+DSF – Deutsche Schwimmfreunde (1999): Der Bahnenschwimmer. Festschrift
+zum 80. Geburtstag von Willy Lotter. Vorstand des DSF, unter Mitarbeit von Fritz
+Floss. Wasserburg.
+Sammelbände Lumas, Nikolaus (2004) (Hrsg.): Eierform revisited: Die unvollendete Debatte aus
+aktueller Sicht. Opladen u.a.
+Sammelbände erhalten keinen eigenen
+Eintrag im Verzeichnis. Es ist aber mög-
+lich sie aufzunehmen,
+a) wenn auf sie im Fließtext hingewiesen
+wird (z. B. als ‚aktuellster Diskussions-
+stand‘);
+b) wenn sich daraus mehrere Beiträge im
+Verzeichnis befinden, um deren Her-
+kunftsangabe jeweils durch internen
+
+18
+Verweis abzukürzen: XY… ‚In: Lumas
+(2004): 412-422.‘
+Texte aus Gesamtausgaben Lotter, Willy (2002/1982): Bis zum Anschlag: Leistungsschwimmen in der Hüh-
+nerbrühe?, in: Ders. (2002), Willy Lotter Gesamtausgabe. Werke in acht Bänden,
+hrsg. v. d. Deutschen Schwimmfreunden, Wasserburg. Bd. 2 GA: 77-90.
+Sofern das inhaltlich von Bedeutung
+scheint, kann bei der Jahr-Angabe mit ei-
+nem Querstrich auf die Erstveröffentli-
+chung hingewiesen werden.
+Texte aus dem Internet Lumas, Nikolaus (2012): Immer schön sachlich bleiben, Herr Hubermann! [on-
+line]
+https://nl-archiv.de/bestand/aktuelles_NB-CH_57-4e7b4-1a_V.html
+[08.05.2022].
+Texte aus gKI
+Literaturverzeichnis (alphabetisch und mit Layout)
+DSF – Deutsche Schwimmfreunde (1999): Der Bahnenschwimmer. Festschrift zum 80. Geburtstag von Willy
+Lotter. Vorstand des DSF, unter Mitarbeit von Fritz Floss. Wasserburg.
+Hubermann, Jürgen (2013): Das Ei des Kolumbus in der Moderne. Eine Erwiderung. 6. Aufl., Frankfurt a. M.
+Hubermann, Jürgen (2020): Nochmals: Zum Verhältnis von Huhn zu Ei, in: Philosophie jetzt!, 14. Jg., H. 2:
+439-444.
+Hubermann, Jürgen/Bedorn, Theodor/Kugel, Frank H. (2022): Einleitung, in: Dies. (Hrsg.): Der Eiersalat –
+eine historische Bagatelle? Weinheim u. a.: 14-23.
+Hubermann, Jürgen/Vogt, Winfried (2020): Ist das Ei futterabhängig? Erkenntnistheoretische Aspekte des
+Landlebens. In: Der Hühnerhof (Schriftenreihe des Geflügelverbandes Sachsen-Nord), Bd. 114. Bad
+Düben.
+Lotter, Willy (2002/1982): Bis zum Anschlag: Leistungsschwimmen in der Hühnerbrühe?, in: Ders. (2002),
+Willy Lotter Gesamtausgabe. Werke in acht Bänden, hrsg. von den Deutschen Schwimmfreunden,
+Wasserburg. Bd. 2 GA: 77-90.
+Lumas, Nikolaus (2004) (Hrsg.): Eierform revisited: Die unvollendete Debatte aus aktueller Sicht. Opladen
+u. a.
+
+19
+Lumas, Nikolaus (2012): Immer schön sachlich bleiben, Herr Hubermann! [online]
+https://nl-archiv.de/bestand/aktuelles_NB-CH_57-4e7b4-1a_V.html [08.05.2022].
+C Hilfsmittelangaben im Fließtext mit der Harvard-Methode
+(OPENAI CHATGPT, 2024a. ChatGPT-Antwort an N. N, 14.02.)
+D Aufnahme in das Verzeichnis der verwendeten Hilfsmittel mit der Harvard-Methode
+OPENAI CHATGPT, 2024a. ChatGPT-Antwort an N. N. auf „Wie wird der Valentinstag in den verschiedenen Ländern der Welt gefeiert?“ (persönliche Mitteilung,
+14. Februar). Wortlaut: Anhang I.

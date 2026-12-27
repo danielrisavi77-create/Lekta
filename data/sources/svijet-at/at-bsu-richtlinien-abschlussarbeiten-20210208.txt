@@ -1,0 +1,734 @@
+Ablage: Studienbetrieb Lehre Allgemein - Dokumentenbibliothek\11_Abschlussarbeiten\Richtlinien
+Freigabe Rektorat: 05.02.2021, Freigabe Senat: 08.02.2021
+Genehmigt durch: alle Studiengangprogrammleitungen BSU
+Richtlinien zur Erstellung
+von wissenschaftlichen
+Abschlussarbeiten
+an der Bertha von Suttner Privatuniversität
+Version 21. März 2025
+
+2
+Inhaltsverzeichnis
+Inhaltsverzeichnis ........................................................................................................... 2
+1 Die wissenschaftliche Abschlussarbeit .................................................................. 4
+1.1 Ziele nach Art der Abschlussarbeit ................................................................................... 4
+1.2 Voraussetzung für das Verfassen der Abschlussarbeit ................................................... 7
+1.3 Potentielle Betreuer*innen und Betreuungsvereinbarung ................................................ 7
+1.4 Themenfindung und Exposé............................................................................................. 8
+1.5 Gestaltung ...................................................................................................................... 11
+1.5.1 Gruppenarbeit/Einzelarbeit ................................................................................. 12
+1.5.2 Themenwechsel ................................................................................................. 12
+1.5.3 Möglicher Aufbau und Struktur der Abschlussarbeit .......................................... 12
+1.6 Abgabe der Abschlussarbeit........................................................................................... 13
+1.7 Umgang mit Plagiaten .................................................................................................... 14
+1.7.1 Verwendung von Plagiatssoftware ..................................................................... 15
+1.7.2 Bewertung eines Plagiates ................................................................................. 15
+1.8 Beurteilung der Abschlussarbeiten ................................................................................. 16
+1.8.1 Beurteilung Bachelorarbeiten ............................................................................. 18
+1.8.2 Beurteilung Masterarbeiten ................................................................................ 18
+1.9 Masterprüfung (Abschlussprüfung) ................................................................................ 18
+1.10 Wiederholung der Arbeit ................................................................................................. 19
+1.11 Aufgaben Betreuer*in ..................................................................................................... 19
+1.12 Aufgaben Studierende .................................................................................................... 20
+2 Formaler Aufbau der Arbeit ................................................................................... 21
+2.1 Deckblatt ......................................................................................................................... 21
+2.2 Anleitung zur Erstellung von Abstract und Executive Summary .................................... 21
+2.3 Inhaltsverzeichnis ........................................................................................................... 21
+2.4 Verzeichnis der Abbildungen, Tabellen und Abkürzungen ............................................ 22
+2.5 Literaturverzeichnis ........................................................................................................ 22
+2.6 Formatvorlage und Layout.............................................................................................. 23
+2.7 Sprache .......................................................................................................................... 23
+2.8 Geschlechterneutrale Sprache ....................................................................................... 23
+3 Anhang .................................................................................................................... 24
+3.1 Vorlage Betreuungsvereinbarung und Festlegung des Titels ........................................ 24
+3.2 Formatvorlage Abschlussarbeit inkl. Deckblatt und Eidesstattliche Erklärung .............. 24
+3.3 Vorlage Deckblatt inkl. Eidesstattliche Erklärung ........................................................... 24
+3.4 Vorlage Sperrvermerk .................................................................................................... 24
+
+3
+Vorbemerkung
+Die positive Beurteilung der wissenschaftlichen Abschlussarbeit ist die Voraussetzung für den
+Abschluss des BA- bzw. des MA-Programms an der Bertha von Suttner Privatuniversität.
+Diese Richtlinie zum Schreiben einer wissenschaftlichen Abschlussarbeit besteht aus 2 Teilen
+und einem Anhang. Im ersten Teil finden sich Hinweise zum Inhalt und dem Ablauf einer wis-
+senschaftlichen Arbeit (z.B. Wahl des Themas, Ablauf und Fristen etc.). Im zweiten Teil wer-
+den die formalen Kriterien für die Erstellung einer Abschlussarbeit behandelt. Im Anhang fin-
+den Sie eine Formatvorlage und weitere Vorlagen und Formulare, die Sie für Ihre Abschluss-
+arbeit benötigen.
+
+4
+1 Die wissenschaftliche Abschlussarbeit
+1.1 Ziele nach Art der Abschlussarbeit
+Bachelor- und Masterstudiengänge stellen seit der europaweiten Einführung des sogenannten
+Bologna Prozesses seit 2010 einen konsekutiven (d.h. aufbauenden) Studienpfad dar, der nur
+in einer bestimmten Reihenfolge abgeschlossen werden kann. So stellt ein Bachelorabschluss
+eine Voraussetzung für ein fachlich anschließendes Masterstudium dar. Während Bachelor-
+studiengänge grundlegenden und zum Teil berufsbefähigenden Charakter haben, zählen Mas-
+terstudiengänge zu den weiterführenden und spezialisierenden sogenannten postgraduellen
+Studiengängen. Ein Masterabschluss ist wiederum Voraussetzung für ein PhD- bzw. Dokto-
+ratsstudium. Sowohl Bachelor- als auch Masterstudiengänge schließen mit einer Abschluss-
+arbeit – die hier als Bachelor- bzw. Masterarbeit bezeichnet werden – ab. Der aufbauende
+Charakter der Studienabschlüsse spiegelt sich auch in den unterschiedlichen Anforderungen
+wieder, welche an die jeweiligen Abschlussarbeiten gestellt werden.
+So wird bei einer Bachelorarbeit im Wesentlichen erwartet, dass die Studierenden unter Be-
+weis stellen können, dass die Grundsätze und Grundlagen wissenschaftlichen Arbeitens er-
+lernt und verinnerlicht haben und Sie diese an einem studiengangsrelevanten Beispiel und
+einem klar eingegrenzten Thema unter kritischer Einbeziehung von Forschungsliteratur an-
+wenden können.
+Vor dem Hintergrund der im Rahmen eines Masterstudiums erfolgten Spezialisierung, wird
+demgegenüber bei einer Masterarbeit erwartet, dass die Studierenden ihre Befähigung nach-
+weisen, wissenschaftliche Themen selbständig sowie inhaltlich und methodisch nach aktuellen
+wissenschaftlichen Standards zu bearbeiten. Während Bachelorarbeiten also primär die kor-
+rekte Anwendung der Grundlagen wissenschaftlichen Arbeitens in einem Fachbereich umfas-
+sen sollen, stellen Masterarbeiten bereits einen ersten aktiven Beitrag zur fachwissenschaftli-
+chen Forschung dar.
+Dieser grundsätzliche Unterschied ist bei der Wahl der Fragestellung und der Konzeption der
+Arbeit zu berücksichtigen und drückt sich auch im Umfang und der vorgesehenen Bearbei-
+tungszeit aus. Bachelorarbeiten werden dabei innerhalb von Begleitseminaren verfasst, be-
+treut und beurteilt. Der anzustrebende Seitenumfang liegt bei etwa 30 bis 40 Seiten. Für die
+Bearbeitung ist ein Zeitraum von 6-8 Wochen vorgesehen. Auch wenn die Studierenden an
+der BSU in der Erstellung ihrer Masterarbeiten im Rahmen von begleitenden Seminaren (z.B.
+Forschungswerkstatt bzw. Begleitseminar) unterstützt werden, setzt die Masterarbeit eine in-
+dividuelle Betreuungsvereinbarung voraus (siehe Kapitel 1.3.). Der erwartete Umfang einer
+Masterarbeit liegt zwischen 60 und 100 Seiten. Das Thema der Masterarbeit ist dabei so zu
+
+5
+wählen, dass die Bearbeitung innerhalb von einem Zeitraum von max. 6 Monaten möglich und
+zumutbar ist.
+Diese Unterschiede zwischen BA- und MA-Arbeiten gilt es bei der inhaltlichen Planung des
+jeweiligen Schreibprojekts zu berücksichtigen. Für Bachelorarbeiten bietet sich in diesem
+Sinne eine der nachstehenden drei konzeptionellen Varianten an:
+a) Planung und Vorbereitung einer empirischen Studie
+Gegenstand dieser Art von BA-Arbeit ist die Konzeption und Planung (nicht Durchführung!)
+einer empirischen Studie. Der Fokus ist dazu auf die Ausarbeitung folgender Punkte zu legen:
+• Thema/Problemstellung,
+• Stand der Forschung,
+• Fragestellung/Erkenntnisinteresse/Ziel der Arbeit,
+• Wahl der Methode und Argumentation des methodischen Designs,
+• fiktiver aber realistischer Zeitplan
+• ggfs. erste erkundende Vorarbeiten (Deskription des Forschungsfeldes, erste teilneh-
+mende Beobachtungen, erste Kontaktaufnahmen zu Interviewpartner*innen, Pro-
+band*innen oder anderen Personen, welche die Gewinnung von Daten ermöglichen,
+erste Erhebungen wie bspw. eine probeweise Anwendung eines Tests oder Fragebo-
+gens, das Führen von Probeinterviews oder ersten Gruppendiskussionen etc. sowie
+erste versuchsweise Auswertungen. Der Fokus liegt dabei auf der Frage, ob die me-
+thodischen Erwägungen tragfähig sind respektive nachgeschärft werden müssen).
+Eine umfassende Erhebung, Auswertung und Diskussion von Daten ist hingegen nicht vorge-
+sehen, da dies den Anspruch und den Rahmen einer BA-Arbeit überschreiten würde.
+b) Exemplarische Anwendung einer empirischen Forschungsmethode
+Im Fokus dieser Art von BA-Arbeit steht die exemplarische Anwendung einer empirischen Me-
+thode, im Hinblick auf Erhebung und Auswertung. Ziel ist es, die Methode bzw. das Vorgehen
+in der Datenerhebung und -auswertung darzustellen sowie ggfs. erforderliche Adaptionen für
+das jeweilige Forschungsfeld zu beschreiben. Ausgehend davon gilt es die betreffende For-
+schungsmethode an einem Fall bzw. an einem kleineren Datensatz exemplarisch zu illustrie-
+ren, indem alle Phasen und Aspekte des Forschungsprozesses einbezogen werden. Konkret
+könnte das bedeuten, dass bspw. 1.) Interviews oder Gruppendiskussionen geführt, audio-
+/videographiert werden, diese dann 2.) transkribiert und 3.) mit einem qualitativ‐rekonstrukti-
+ven Verfahren ausgewertet werden. Im Anschluss daran wären 4.) die Ergebnisse darzustellen
+und diese 5.) auf die eingangs formulierte, fachrelevante Fragestellung rückzubeziehen. Ab-
+schließend wäre 6.) zumindest ein Stück weit zu diskutieren, inwiefern die Fragestellung und
+das methodische Vorgehen mit Blick auf die Ergebnisse für mögliche Anschlussuntersuchun-
+gen verändert bzw. differenziert werden müssten.
+
+6
+c) Diskussion einer praxisrelevanten Frage, vor dem Hintergrund des Stands der Wissenschaft
+(Theorie und Forschung)
+Ausgangspunkt für diese Art von BA-Arbeit ist ein konkreter Ausschnitt aus der fachlich rele-
+vanten Praxis (dem Berufs- und Handlungsfeld). Das kann z.B. ein konkreter Fall aus der ei-
+genen psychotherapeutischen, sozialarbeiterischen oder inklusionspädagogischen Arbeit
+sein, den man zum Ausgangspunkt für die weitere Planung bzw. wiss. Auseinandersetzung
+nimmt.
+In einem ersten Schritt gilt es also, die eigenen Erfahrungen/Beobachtungen aus der Praxis
+nach wissenschaftlichen Gesichtspunkten zu dokumentieren und so aufzubereiten, dass diese
+im fachlichen Austausch kommuniziert und einer empirischen Auseinandersetzung zugänglich
+gemacht werden können. In einem zweiten Schritt ist davon ausgehend eine Fragestellung zu
+formulieren und deren fachliche Relevanz zu begründen. In einem dritten Schritt gilt es, einen
+theoretischen Bezugsrahmen (Begriff, Ansatz, Konzept etc.) zu wählen, vor dessen Hinter-
+grund diese Frage weiter untersucht werden soll. Dabei ist zu diskutieren und schlüssig zu
+argumentieren, inwiefern sich der gewählte Bezugsrahmen zur Bearbeitung der Frage eignet
+und anbietet.
+Ziel der BA-Arbeit ist es, den Stand der gewählten wissenschaftlichen Theoriebildung (inkl. der
+ihr zugrunde liegenden empirischen Forschung) darzustellen und zu zeigen, inwiefern das ge-
+wählte praktische Problem vor dem Hintergrund der referierten theoretischen Inhalte besser
+verstanden/eingeordnet werden kann. Ziel/Ergebnis der Arbeit könnte somit sein, dass in ei-
+nem abschließenden Kapitel diskutiert wird, inwiefern sich – ausgehend von der Arbeit – An-
+sätze für die Gestaltung der praktischen Arbeit ableiten, und/oder neue bzw. spezifischere
+Forschungslücken bzw. Erkenntnisinteressen beschreiben lassen.
+Diese drei verschiedenen konzeptionellen Ansätze für BA-Arbeiten können natürlich auch in
+MA-Arbeiten einfließen. Im Unterschied zu BA-Arbeiten, müssen MA-Arbeiten aber darüber
+hinausgehen, indem sie
+a) eingehender (systematisch) auf den einschlägigen Forschungsstand Bezug nehmen,
+b) ein relevantes Desiderat/eine Forschungslücke ausweisen,
+c) eine Fragestellung bzw. ein Design wählen, das in einer gewissen Art und Weise neue
+bzw. differenzierende Erkenntnisse verspricht und
+d) die erzielten Ergebnisse hinsichtlich ihrer Reichweite und Relevanz auf den For-
+schungsstand rückbezieht.
+Die Masterarbeit dient dem Nachweis der fach- und sachgerechten Durchführung einer wis-
+senschaftlichen Untersuchung vor dem Stand der jeweils disziplinspezifischen Forschung und
+Theoriebildung.
+
+7
+1.2 Voraussetzung für das Verfassen der Abschlussarbeit
+BA-Studierende besuchen vor und während des Verfassens der Abschlussarbeit die soge-
+nannte „Schreibwerkstatt“ bzw. das „Begleitseminar“, MA-Studierende die sogenannte „For-
+schungswerkstatt“ bzw. das „Begleitseminar“. Welche Module bzw. wie viele ECTS ggf. vor
+dem Beginn der Abschlussarbeit absolviert werden müssen, ist dem jeweiligen Curriculum zu
+entnehmen.
+Ziel der begleitenden Module ist es, die Studierenden bei der Konzeption der Abschlussarbeit
+zu unterstützen. Zudem geht es darum, diesen einen Rahmen zu geben, um Textbausteine
+aus der Abschlussarbeit vorzustellen und Feedback einzuholen.
+1.3 Potentielle Betreuer*innen und Betreuungsvereinbarung
+Zur Betreuung und Beurteilung von Bachelorarbeiten sind Personen des wissenschaftlichen
+Universitätspersonals berechtigt, wenn diese zumindest ein Masterstudium absolviert haben.
+In der Regel wird die BA-Arbeit von der/dem Leiter*in des begleitenden Moduls betreut (Aus-
+nahmen müssen bei der Studienprogrammleitung beantragt werden). Die Betreuung erfolgt
+innerhalb des Begleitseminars.
+Betreuer*innen von Masterarbeiten müssen dem wissenschaftlichem Universitätspersonal
+der BSU angehören. Betreuungen und Beurteilungen durch externe Lektor*innen bzw. andere
+Personen bedürfen der Genehmigung der Studienprogrammleitung. Der/die Betreuer*in der
+Masterarbeit ist Erstbegutachter/in. Von der Studienprogrammleitung wird eine Person als
+Zweitbegutachter*in bestellt. Zumindest eine/r der beiden Gutachter*innen muss über ein Dok-
+torat verfügen.
+In einzelnen Studien-/Universitätslehrgängen kann es in Abhängigkeit des gewählten Themas
+sinnvoll und/oder vorgeschrieben sein, dass Sie – in Ergänzung zur Hauptbetreuung – eine
+entsprechend qualifizierte Person wählen, welche die Abschlussarbeit unter fachspezifischer
+Perspektive mitbetreut.
+Die Festlegung des Themas erfolgt nach Absprache mit dem/der Betreuer*in (und ggf. Mit-
+Betreuer*in). Auf der Grundlage des im Begleitmodul angenommenen Exposés, ist – sowohl
+bei BA- als auch MA-Arbeiten – eine Betreuungsvereinbarung abzuschließen, die von den
+Studierenden, von den (Mit-)Betreuer*innen und der jeweiligen Studienprogrammleitung zu
+unterzeichnen ist (Formular am eCampus).
+Es ist empfehlenswert, die einzelnen Besprechungstermine mit Datum, Feedback, Vereinba-
+rungen mit dem/der (Mit-)Betreuer*in und die daraus resultierenden Aufgaben und weiteren
+Schritte zu dokumentieren.
+
+8
+1.4 Themenfindung und Exposé
+Ausgangspunkt allen wissenschaftlichen Arbeitens ist die Themenfindung und damit eng ver-
+bunden die Literaturrecherche. Das Thema gibt die Richtung der Untersuchung vor und be-
+einflusst die Ausgestaltung der nachfolgenden Schritte.
+Die Literaturrecherche dient zum einen der theoretischen Fundierung des Themas und sollte
+deshalb alle relevanten Themenbereiche beinhalten. Sie bildet die Grundlage für die eigene
+Arbeit und gibt einen Überblick über gängige Modelle und Theorien sowie den aktuellen For-
+schungsstand. Zum anderen ist sie Ausgangspunkt für die Formulierung der Fragestellung
+sowie die Einordnung und Diskussion der eigenen Ergebnisse.
+Bei der Themenfindung könnten Ihnen mitunter folgende Fragen hilfreich sein:
+• Thema/Art der Arbeit finden
+o Welches Thema/Feld interessiert mich überhaupt?
+o Worin bin ich motiviert, mein Wissen zu vertiefen?
+o Gibt es evtl. Problemfelder in der praktischen Arbeit, die ich empirisch unter-
+suchen möchte?
+o Welche Art der Arbeit wähle ich aus? Eine empirische Arbeit, Literaturarbeit
+oder etwas Anderes?
+• Thema analysieren
+o Was weiß ich bereits über das Thema?
+o Inwiefern ist das Thema relevant?
+o Welche Fragen, Probleme sehe ich, die ich mit dieser Arbeit klären möchte?
+• Erste Literaturrecherche
+o Was ist die wichtigste Kernliteratur zu dem Thema/der Fragestellung (Über-
+blick verschaffen im Sinne von „Breite statt Tiefe“!)
+• Thema eingrenzen und versuchen, eine mögliche Forschungsfragen zu erstel-
+len
+o Worin könnte ein Forschungslücke bestehen? (Was ist bislang noch nicht
+bzw. zu wenig im Diskurs ausgeleuchtet worden?)
+o Welche Fragestellung ist geeignet, um die identifizierte Forschungslücke be-
+arbeiten und ggf. etwas verringern zu können?)
+Nach der Festlegung des Themas erfolgt in der Regel die Erstellung eines detaillierten Kon-
+zeptes/Exposés (inkl. einer ausführlichen Literaturrecherche). Dieses bildet die Grundlage und
+Voraussetzung für das Zustandekommen einer Betreuungsvereinbarung. Unterstützung und
+Rückmeldung in diesem Arbeitsschritt erhalten Sie im Rahmen von Schreib- bzw. Forschungs-
+werkstatt/Begleitseminar.
+
+9
+Das zu erarbeitende Exposé sollte für BA-Arbeiten 4.000 bis 8.000 Zeichen und eine MA-
+Arbeit 15.000 bis 20.000 Zeichen umfassen. Nachstehend finden Sie Guidelines für das Ver-
+fassen eines Exposés, orientiert an Standards guter wissenschaftlicher Praxis:
+I. Titel
+Der Titel benennt die inhaltliche Ausrichtung der geplanten Arbeit in einer möglichst knappen,
+präzisen, aussagekräftigen Form. Dabei handelt es sich um einen Arbeitstitel, d.h. im Zuge
+der Arbeit werden Titel/Thema ggf. noch angepasst, je nachdem, was die intensive Auseinan-
+dersetzung auf den Ebenen von Theorie und Empirie an Erkenntnissen bringt. Eine Änderung
+des Titels und damit auch des Themas müssen mit der Betreuung abgestimmt werden.
+II. Thema/Problemstellung
+Ziel ist es, fachfremden Personen sowie der wissenschaftlichen Community eine klare Infor-
+mation zu den Phänomenen und Gegenstandsbereichen zu geben, die in der Arbeit behandelt
+werden. Es wird deutlich, warum diese interessant und relevant sind. Man stellt also z.B. dar,
+welches praktische, soziale, theoretische oder berufspolitische Problem behandelt werden
+soll, und begründet auf dieser Basis die Relevanz der Arbeit.
+Sie sollten sich dabei auf bestehende Wissensbestände beziehen und ausgewählte Quellen
+(Literatur) aufgreifen. Gibt es z.B. eine Problemstellung in der professionellen Praxis, zu der
+man neues Wissen erarbeiten möchte?
+III. Stand der Forschung
+Der Stand der Forschung zum Thema der Arbeit wird mit Bezug auf entsprechende Quellen
+zusammengefasst. Die Diskussion des Forschungsstands läuft auf die Formulierung einer Fra-
+gestellung hinaus.
+IV. Identifikation eines Desiderats [relevant für MA-Arbeiten]
+Ausweis/Charakterisierung einer „Forschungslücke“, indem unter Bezugnahme auf den dar-
+gestellten Forschungsstand verdeutlicht wird, welche (Teil-)Aspekte noch nicht bzw. noch zu
+wenig differenziert beforscht/in der einschlägigen Fachliteratur behandelt wurden.
+V. Fragestellung / Erkenntnisinteresse / Ziel der Arbeit
+Formulierung einer präzisen Fragestellung/eines konkreten Erkenntnisinteresses im Hinblick
+auf Thema, Stand der Forschung und Desiderat. Leser*innen und Betreuer*innen des Expo-
+sés sollten also erfahren, welche Frage mit der Arbeit beantwortet werden soll. Zudem wird
+ausgearbeitet, was mit der Arbeit erreicht, welches Wissen generiert werden soll, und inwie-
+weit es zur Bearbeitung der aufgeworfenen Problemstellung beiträgt.
+VI. Theoriebezug (und Hypothesen)
+Im Falle einer quantitativ
+‐empirischen Arbeit sind die gegenstandsbezogenen Theorien (Be-
+griffe, Konzepte) zu erläutern und ggf. die Hypothesen zu formulieren. Die damit einhergehen-
+den (Vor-)Entscheidungen für die eingesetzten forschungsmethodischen Instrumente (Ana-
+lyse-, Test- bzw. Messverfahren etc.) sind dabei auszuweisen und zu argumentieren. Bei einer
+qualitativ-empirischen Arbeit hat an dieser Stelle die methodisch-methodologische Positionie-
+rung zu erfolgen (Möchte man etwa eher kollektive oder individuelle Sinnstrukturen untersu-
+chen?).
+
+10
+VII. Wahl der Methode und methodisches Design
+Zu beschreiben ist, aus welchem Grund welche Methode gewählt wurde. Zudem ist das kon-
+krete Vorgehen in der Umsetzung der gewählten Methode darzustellen.
+Bei empirischen Arbeiten wird erläutert, welche Daten in welchem Feld wie erfasst, und wie
+die Daten ausgewertet werden sollen. Wichtig sind Überlegungen zur Erschließung des For-
+schungsfeldes und zum Sampling ebenso wie zur Passung von Erhebung und Auswertung.
+Bei einer rein theoretischen Arbeit kann dieser Punkt mit dem nachstehenden zusammenfal-
+len.
+VIII. Literatur
+Hier ist zu erläutern, welche Literatur wie mit welchem Zweck bearbeitet werden soll. Was wird
+noch recherchiert und aufgearbeitet? Inwieweit wird die Literatursuche eingegrenzt und wa-
+rum?
+IX. (Forschungs-)Ethik
+Insbesondere im Fall von empirischen Untersuchungen sind jedenfalls forschungsethische
+Gesichtspunkte zu erwägen und zu diskutieren. Unter Forschungsethik wird ein Orientierungs-
+rahmen Reflexion Forschungspraxis verstanden. Dies schließt nicht nur Fragen der guten wis-
+senschaftlichen Praxis und der Berücksichtigung rechtlicher Rahmenbedingungen ein (zur
+Frage von Plagiaten siehe Punkt 1.7), sondern fragt auch nach zugrunde gelegten Prinzipien
+und Werte, welche das Forschungshandeln leiten und macht diese transparent. Empirische
+sozialwissenschaftliche Untersuchungen erfolgen häufig an und mit Menschen. Forschungs-
+ethik fragt nach den möglichen Auswirkungen von wissenschaftlicher Forschung, auf einzelne
+Teilnehmende, auf soziale Gruppen, bis zu gesamtgesellschaftlichen Implikationen. Von ver-
+schiedenen Seiten wurden in Form von forschungsethischen Kodizes Mindestanforderungen
+formuliert. Für die Studiengänge an der Bertha von Suttner Privatuniversität sind u.a. folgende
+Kodizes relevant:
+• Bundesministerium für Bildung, Wissenschaft und Forschung (2020): Praxisleitfaden
+für Integrität und Ethik in der Wissenschaft (https://www.suttneruni.at/sites/default/fi-
+les/2021-02/Praxisleitfaden%20Integrit%C3%A4t_und_Ethik_in_der_Wissen-
+schaft_dt.pdf)
+• Deutsche Gesellschaft für Soziale Arbeit: Eckpunktepapier „Forschungsethik in der
+Sozialen Arbeit“ (https://www.suttneruni.at/sites/default/files/2021-02/Eckpunktepa-
+pier_Forschungsethik_final_27_04_2018.pdf)
+X. Vorläufige Gliederung
+Das Exposé muss ein provisorisches Inhaltsverzeichnis der Arbeit beinhalten, das die ge-
+plante Kapitelstruktur (Teile, Abschnitte, Kapitel, Unterkapitel, Zwischenüberschriften etc.) dar-
+stellt, anhand dessen die Schlüssigkeit des Aufbaus überprüft werden kann.
+XI. Zeitplan
+Darüber hinaus ist darzustellen, bis wann welcher Arbeitsschritt erfolgen soll. In welcher Ab-
+folge werden die Arbeitsschritte bearbeitet? Wie viel Zeit ist für diese jeweils vorgesehen?
+
+11
+Welche Schritte sollen/müssen evtl. parallel erfolgen? Bis wann soll welches (Etappen-)Ziel
+erreicht werden.
+XII. Eigene Vorarbeiten (optional)
+Sollte man ggf. bereits vor dem eigentlichen Beginn der Abschlussarbeit etwas zur Bearbei-
+tung des Themas unternommen haben, kann/sollte das im Exposé dargestellt werden. Das
+kann etwa eine Literaturrecherche-/arbeit sein, die in die vorangegangenen Punkte noch nicht
+eingeflossen ist. Vielleicht hat man aber auch schon erste Erkundungen im Forschungsfeld
+unternommen oder bestimmte (soziodemographische oder andere deskriptive) Daten im Be-
+reich des Forschungsthemas zusammengetragen.
+XIII. Literaturverzeichnis
+Am Ende des Exposés sollte sich ein Literaturverzeichnis finden, d.s. die Langbelege der Li-
+teratur, die Sie im Exposé verwendet und im Fließtext mit Kurzbelegen vermerkt haben.
+Das Exposé sollte Ihnen sowie der (mit-)betreuenden Person die Sicherheit gebende Ein-
+schätzung ermöglichen, ob Ihr Arbeitsvorhaben
+• in der gegebenen Zeit realisierbar ist (Aufwand, Verfügbarkeit von Quellen, Erreich-
+barkeit der Teilnehmer*innen),
+• sachlichen und methodischen Ansprüchen genügt,
+• eine gewisse wissenschaftliche Relevanz/Tragweite besitzt sowie
+• ethischen Kriterien gerecht wird.
+1.5 Gestaltung
+Bei der Erstellung der Abschlussarbeit ist die Einhaltung des Urheberrechtsgesetzes zu be-
+achten. Die ordnungsgemäße und ansprechende Gestaltung ist wesentlicher Bestandteil einer
+wissenschaftlichen Arbeit.
+Die formalen Vorgaben, die sie im zweiten Teil der Richtlinien finden (siehe Kapitel 2), sollen
+Ihnen dabei helfen, die Bachelor‐/Masterarbeit nach wissenschaftlichen Standards zu konzi-
+pieren und durchzuführen.
+Neben den inhaltlichen Merkmalen, werden auch Aspekte der formalen Gestaltung zur Bewer-
+tung der Arbeit herangezogen. Die Bachelor‐/Masterarbeit soll
+• klar gegliedert,
+• präzise formuliert und
+• verständlich sein.
+Insofern ist es ein häufiger Fehlschluss, dass wissenschaftliche Texte in komplizierter, unver-
+ständlicher und wenig ansprechender Ausdrucksweise zu verfassen sind. Abschweifungen
+vom Thema, Wiederholungen (Redundanzen), „Schachtelsätze“ sowie eine „geschraubte“
+Ausdrucksweise sind daher zu vermeiden. Zudem soll eine Bachelor‐/Masterarbeit nicht eine
+
+12
+simple chronologische Abfolge und Beschreibung der durchgeführten Experimente und Mes-
+sungen sein. Vorrangig ist der sich durch die Bachelor‐/Masterarbeit durchziehende „rote Fa-
+den“, dem absoluter Vorrang gegenüber dem Wunsch der lückenlosen ausführlichen Doku-
+mentation der durchgeführten Arbeiten oder wissenschaftlich nicht erfolgreicher Experimente
+zu geben ist. Die „Leser*innen-Führung“ stellt insofern ein zentrales Qualitätskriterium wissen-
+schaftlicher Texte dar.
+1.5.1 Gruppenarbeit/Einzelarbeit
+Die Abschlussarbeit kann – nach Maßgabe der Themenstellung und methodischen Anlage –
+ggf. auch gemeinsam mit weiteren Studierenden geschrieben werden, wenn die Leistungen
+der Studierenden gesondert beurteilbar bleiben. Dies ist allerdings von dem/den Betreuer*in-
+nen und der Studiengangsleitung ausdrücklich zu genehmigen und in der Betreuungsverein-
+barung festzuhalten. In der Arbeit ist klar auszuweisen, wer welche Teile der Arbeit verfasst
+hat.
+1.5.2 Themenwechsel
+Ein Themenwechsel sollte nach Möglichkeit vermieden werden. Falls ein Themenwechsel
+dennoch notwendig sein sollte, muss dies begründet und in einer neuen Betreuungsvereinba-
+rung festgehalten werden.
+1.5.3 Möglicher Aufbau und Struktur der Abschlussarbeit
+Deckblatt
+Eidesstattliche Erklärung (Affidavit)
+Abstract Deutsch und Englisch
+Executive Summary
+Inhaltsverzeichnis
+Abbildungsverzeichnis (verpflichtend, wenn mehr als 3 Abbildungen)
+Tabellenverzeichnis (verpflichtend, wenn mehr als 3 Tabellen)
+Abkürzungsverzeichnis
+1 Einleitung
+Fragestellung
+Ziel(e) der Arbeit
+Übersicht Aufbau der Arbeit
+(Formulierung der Hypothesen)
+2 Theoretischer Teil bzw. Diskussion der relevanten Literatur
+3 Empirischer Teil: Begründung und Darstellung der Untersuchungsmethode
+4 Ergebnisse
+
+13
+5 Zusammenfassung: Interpretation, Aussicht, Prognose
+Literaturverzeichnis
+Anhang
+Instrumente der Datenerhebung
+Auswertungsunterlagen
+etc.
+1.6 Abgabe der Abschlussarbeit
+Bachelor Arbeiten
+Bachelor Arbeiten sind in elektronischer Form über den eCampus (im Kurs des jeweiligen Be-
+gleitmoduls) einzureichen. Die Abgabe der Abschlussarbeiten kann jederzeit erfolgen, falls im
+jeweiligen Bachelorbegleitseminar keine expliziten Abgabetermine vorgegeben sind. Für die,
+Begutachtung einer BA-Arbeit sind 3 Wochen, für die Noteneingabe ist eine Woche zu veran-
+schlagen. Die Abschlussdokumente werden innerhalb von 6 Wochen ausgestellt (vorausge-
+setzt alle Prüfungen wurden positiv absolviert).
+Um sicherzustellen, dass kein zusätzliches Semester benötigt wird, hat die Abgabe der BA-
+Arbeit spätestens vier Wochen vor dem Ende der Nachfrist des jeweiligen Semesters zu erfol-
+gen. Die Nachfrist für das Wintersemester ist der 15. April, für das Sommersemester der 15.
+November. Die letzte Abgabemöglichkeit für Bachelorarbeiten innerhalb eines Semesters ist
+demnach jeweils am 15. März. bzw. am 15. Oktober.
+Um an der Sponsionsfeier teilnehmen zu können, kann die Abgabefrist davon abweichen –
+diese wird entsprechend am eCampus bekannt gegeben.
+Beim Hochladen wird das Dokument automatisch einer Plagiatsprüfung und einer formalen
+Prüfung unterzogen. BA Arbeiten müssen nicht gebunden zur Verfügung gestellt werden, falls
+dies allerdings für private Zwecke gewünscht ist, sollte dies erst nach der Freigabe durch
+den/die Betreuer*In erfolgen.
+Master Arbeiten
+Master Arbeiten sind in elektronischer Form über den eCampus einzureichen. Die Abgabe der
+Abschlussarbeiten kann jederzeit erfolgen, falls im jeweiligen Masterbegleitseminar keine ex-
+pliziten Abgabetermine vorgegeben sind. Für die Begutachtung einer MA-Arbeit sind fünf Wo-
+chen, für die Abhaltung der kommissionellen Abschlussprüfung ist eine Woche und für die
+Noteneingabe ebenfalls eine Woche zu veranschlagen. Die Abschlussdokumente werden in-
+nerhalb von sechs Wochen ausgestellt (vorausgesetzt alle Prüfungen wurden positiv absol-
+viert und ein gebundenes Exemplar der Master Arbeit wurde übermittelt).
+
+14
+Beim Hochladen wird das Dokument automatisch einer Plagiatsprüfung und einer formalen
+Prüfung unterzogen.
+Um sicherzustellen, dass kein zusätzliches Semester benötigt wird, hat die Abgabe der MA-
+Arbeit spätestens sieben Wochen vor dem Ende der Nachfrist des jeweiligen Semesters zu
+erfolgen. Die Nachfrist für das Wintersemester ist der 15. April, für das Sommersemester der
+15. November. Die letzte Abgabemöglichkeit für Masterarbeiten innerhalb eines Semesters ist
+demnach jeweils am 15. Februar. bzw. am 15. September.
+Um an der Sponsionsfeier teilnehmen zu können, kann die Abgabefrist davon abweichen –
+diese wird entsprechend am eCampus bekannt gegeben.
+Zusätzlich ist nach der Freigabe des/der Betreuers/Betreuerin ein gebundenes Exemplar der
+MA Arbeit der Privatuniversität zur Verfügung zu stellen. Die Abgabe der gebundenen Exemp-
+lare erfolgt im Büro der Studienservices persönlich oder postalisch.
+Bei der Bindung ist auf die Festigkeit des Bucheinbandes zu achten (Hardcover). Für die Be-
+schriftung des Buchrückens gibt es keine Vorgaben. Schriftgröße, -art und -farbe können also
+frei gewählt werden, sollten aber dezent und lesbar gehalten sein. Im Falle einer Beschriftung
+ist darauf zu achten, dass im unteren Teil des Buchrückens genügend Platz für die Signatur-
+etikette der Bibliothek frei bleibt.
+1.7 Umgang mit Plagiaten
+Für sämtliche Zitate und Quellenangaben sind die Zitationsrichtlinien für wissenschaftliche
+(Abschluss-)Arbeiten an der Bertha von Suttner Privatuniversitäten anzuwenden. Die Richtli-
+nien der guten wissenschaftlichen Praxis sind einzuhalten. Eine bewusste und unrechtmäßige
+Übernahme von fremden geistigen Eigentum ohne Angabe von Quellen ist ein Plagiat.
+Dazu zählen insbesondere folgende Fälle:
+• Vollplagiat: der/die Studierende gibt eine fremde Arbeit ohne Einverständnis des tat-
+sächlichen Urhebers bzw. der tatsächlichen Urheberin als seine eigene aus
+• Zitate ohne Belege: der/die Studierende übernimmt Teile eines fremden Werkes ohne
+entsprechende Quellenangabe
+• Übersetzungsplagiate: der/die Studierende übersetzt fremdsprachige Arbeiten (bzw.
+Teile davon) und übernimmt sie ohne entsprechende Quellenangabe
+• Selbstplagiat: der/die Studierende verwendet bestehende eigene Texte in wissen-
+schaftlichen Arbeiten, ohne dies auszuweisen
+• Ghostwriting: der/die Studierende gibt eine fremde Arbeit mit Einverständnis des tat-
+sächlichen Urhebers bzw. der tatsächlichen Urheberin als seine eigene aus
+
+15
+Eine Textgleichheit bedeutet nicht zwangsläufig, dass ein Plagiat vorliegt. Bei einem korrekt
+ausgewiesenen Zitat ist die Textstelle ebenfalls gleich allerdings mit einem Quellenbeleg ver-
+sehen und damit ein korrektes und zulässiges Zitat.
+1.7.1 Verwendung von Plagiatssoftware
+Im Sinne der Qualitätssicherung werden alle wissenschaftlichen Abschlussarbeiten auf mög-
+liche Plagiate mittels Plagiatssoftware geprüft. Die Entscheidung über die Freigaben einer Ar-
+beit zur Beurteilung liegt bei den Betreuer*innen. Im Verdachtsfall wird die Studienprogramm-
+leitung Maßnahmen einleiten.
+Bei der Abgabe der Arbeit müssen Sie eine datierte und unterschriebene eidesstattlichen Er-
+klärung miteinreichen, in der Sie bescheinigen, dass die Arbeit selbstständig verfasst wurde
+(siehe Anhang).
+1.7.2 Bewertung eines Plagiates
+Die abschließende Beurteilung, ob ein Plagiat vorliegt oder ob die Textgleichheiten aufgrund
+korrekter Zitierweise zustande gekommen sind, kann also nicht ausschließlich aufgrund einer
+elektronischen Überprüfung auf Textgleichheiten getroffen werden, sondern verlangt die Ex-
+pertise von fachkundigen Personen.
+Schließlich ist bei einem Plagiat auch zu prüfen, ob Vorsatz vorliegt, ob also Studierende das
+Plagiat mit dem Ziel verfasst haben, sich eine Leistung zu erschleichen.
+Die abgegebenen Arbeiten werden nach folgendem Schema bewertet:
+• Freigabe der Arbeit: Alle in Docoloc markierten Passagen wurden überprüft und sind
+frei von Plagiaten.
+• Zurückweisung der Arbeit: Es wurden Mängel in der Zitierweise oder fehlende Quel-
+lenangaben festgestellt- Die Arbeit muss entsprechend nachgebessert werden.
+• Plagiat: das Ausmaß nicht zitierter Textpassagen lässt ein Verbessern der Arbeit nicht
+zu. Die Arbeit wird damit nicht angenommen.
+Wird das Plagiat entdeckt, bevor die Arbeit beurteilt wurde:
+Wird in schwerwiegender Weise gegen die Regeln der guten wissenschaftlichen Praxis ver-
+stoßen, trifft der Studiengangsleiter und die/der Betreuer*in die notwendigen Verfügungen, um
+sicherzustellen, dass der/die Studierende in Hinkunft die Regeln einhält. Insbesondere kann
+eine Änderung des Themas angeordnet werden.
+
+16
+Bei schwerem Verstoß kann die Privatuniversität das Vertragsverhältnis mit sofortiger Wir-
+kung ohne Einhaltung einer Frist auflösen, insbesondere wenn nachweislich gegen die gute
+wissenschaftliche Praxis verstoßen wurde.
+Wird das Plagiat entdeckt, nachdem die Arbeit beurteilt wurde: Wird das Plagiat erst nach
+der Beurteilung entdeckt, ist ein Verfahren zur Nichtigerklärung der Beurteilung einzuleiten.
+Die betreffende wissenschaftliche Arbeit wird mit Bescheid für nichtig erklärt und kann damit
+nicht mehr für das Studium verwendet werden. Auch ein bereits verliehener akademische
+Grad sowie die bereits verliehene akademische Bezeichnung kann im Nachhinein entzogen
+werden.
+Plagiate können erhebliche Konsequenzen nach sich ziehen und verjähren nicht!
+1.8 Beurteilung der Abschlussarbeiten
+Die Erstellung von Gutachten für Abschlussarbeiten (Bachelor und Master Arbeiten) erfolgen
+nach den Richtlinien der guten wissenschaftlichen Praxis.
+Die Benotung der Abschlussarbeit orientiert sich an der Notenskala der BSU.
+Punktesumme Note
+91-100 sehr gut
+81-90 gut
+71-80 befriedigend
+60-70 genügend
+0-59 nicht genügend
+Die Bewertung der Abschlussarbeiten erfolgt nach folgenden Kriterien:
+• Format der Arbeit (10 %): Stil, Rechtschreibung, Zeichensetzung, Zitierweise, Form
+der Arbeit, Ausstattung mit Abbildungen, Tabellen, Anhängen
+• Struktur und Organisation der Arbeit (25 %): Logischer Aufbau und Struktur der Ar-
+beit (Einleitung, Ziele, Problemstellung, Zusammenfassung
+• Inhalt der Arbeit (50 %): Wahl des Themas, wissenschaftliche Fundierung, (pas-
+sende) Verwendung von Forschungsmethoden, Argumentation, kritische Auseinander-
+setzung mit der Literatur, den Ergebnissen und der Zielerreichung, Schwierigkeitsgrad
+der Arbeit, Verwendung von Fachterminologie
+
+17
+• Grad der Eigenständigkeit (15 %): Fähigkeit, eigenständig und nicht nur unter Anlei-
+tung des/der Betreuers/in zu arbeiten, Entwicklung neuer Ideen, eigenständiger Argu-
+mentationslinien und Ansätze.
+Es empfiehlt sich, den eigenen Schreibprozess laufend anhand folgender Fragen zu evaluie-
+ren:
+I. Desiderat, Problem- und Fragestellung
+Wird zu Beginn der Arbeit auf den aktuellen Forschungsstand Bezug genommen? Wird davon
+ausgehend eine klare Problemstellung formuliert, die – im Rahmen der verfügbaren Möglich-
+keiten – bearbeitet werden kann?
+II. Aufbau und Gliederung
+Wird zur Problem- und Fragestellung hingeführt? Wird eine klare, sinnvolle Gliederung durch-
+gehalten? Sind zwischen den einzelnen (Sub-)Kapiteln Überleitungen vorhanden, die den Le-
+ser durch den Text führen? Ist der so genannte „rote Faden“ durchgängig vorhanden?
+Wird am Ende der Arbeit wieder auf die Problem- und Fragestellung Bezug genommen? Wird
+deutlich gemacht, zu welchem Erkenntnisfortschritt die Arbeit geführt hat, inwiefern die Ergeb-
+nisse von disziplinärer Relevanz sind und welche Fragen offengeblieben sind (Ausblick)?
+III. Methodisches Vorgehen
+Wird die Wahl des methodischen Vorgehens ausreichend argumentiert und deutlich gemacht,
+welche Vorentscheidungen mit der Auswahl der Methode verbunden sind? Werden die einzel-
+nen Schritte/Aspekte des methodischen Vorgehens verständlich und nachvollziehbar erläutert
+und in der Arbeit transparent umgesetzt? Werden insbesondere bei quantitativ-empirischen
+Arbeiten die Hypothesen an den Forschungsstand rückgebunden und die Entscheidungen be-
+züglich der Wahl der Stichprobe, der Erhebungsinstrumente/-methoden und der verwendeten
+statistischen Verfahren schlüssig argumentiert und transparent gemacht?
+Wurde im Fall der Verwendung personenbezogener Daten die Anonymisierung/Pseudonymi-
+sierung hinreichend gewährleistet und ggf. das Einverständnis der untersuchten Personen
+(„informed consent“) eingeholt? Wurden ethische Aspekte sorgsam behandelt und getroffene
+Entscheidungen unter forschungsethischen Maßstäben begründet?
+IV. Argumentation
+Wird unterschieden zwischen Ausgangspunkten eigenständiger Überlegungen, eigenständi-
+gen Vermutungen/Behauptungen und deren Begründung? Sind die Begründungen nachvoll-
+ziehbar?
+V. Bezug zur Literatur
+Wird auf bereits publizierte (aktuelle) Veröffentlichungen Bezug genommen? Werden die Po-
+sitionen anderer Autorinnen und Autoren nachvollziehbar und korrekt referiert? Passt die aus-
+gewählte Literatur zur Problem- und Fragestellung der Arbeit?
+Wird deutlich, inwiefern an bereits Publiziertes angeknüpft wird respektive über bereits Veröf-
+fentlichtes hinausgegangen wird? Wird also deutlich zwischen eigenen und fremden Gedan-
+ken/Beiträgen unterschieden?
+
+18
+VI. Sprachlicher Ausdruck und Rechtschreibung
+Sind die Formulierungen schlicht, korrekt und einer wissenschaftlichen Arbeit in ihrer Präzision
+angemessen? Ist der Text gut lesbar und verständlich? Sind Rechtschreibung und Grammatik
+(inkl. Beistrichsetzung) korrekt?
+VII. Äußere Gestaltung
+Entsprechen Zitation und Bibliographie den Richtlinien? Sind das Layout und die Formatierung
+übersichtlich gestaltet und einheitlich durchgehalten?
+VIII. Betreuungsaufwand
+Wie selbstständig wurde die Arbeit erstellt bzw. wie hoch war der Betreuungsaufwand für den
+Dozenten bzw. die Dozentin?
+1.8.1 Beurteilung Bachelorarbeiten
+Bachelorarbeiten werden als Teilnote des jeweiligen Begleitmoduls (siehe Modulbeschreibung
+des jeweiligen Studiengangs „Schreibwerkstatt“ oder „Begleitseminar“) benotet.
+1.8.2 Beurteilung Masterarbeiten
+Zur Beurteilung von Masterarbeiten werden ein Erstgutachten und ein Zweitgutachten erstellt.
+Die Beurteilung der Masterarbeit durch die Begutachter*innen hat binnen 5 Wochen zu erfol-
+gen. Können sich die beiden Begutachter*innen nicht auf eine Beurteilung einigen, bestimmt
+die Studienprogrammleitung eine dritte Begutachterin bzw. einen Begutachter, der/die binnen
+einer Woche eine Entscheidung im Rahmen der bereits vorliegenden Beurteilungen trifft.
+1.9 Masterprüfung (Abschlussprüfung)
+Auf der Grundlage der Bewertung und Begutachtungsergebnisse der Masterarbeit ist eine
+mündliche kommissionelle Prüfung angesetzt. Die kommissionelle Masterprüfung setzt sich
+zusammen aus der Präsentation der Masterarbeit, einem Prüfungsgespräch, das auf die Quer-
+verbindungen des Themas der Masterarbeit zu Inhalten des Studienplanes eingeht, sowie aus
+der Präsentation und Diskussion eines weiteren von der Kandidatin bzw. dem Kandidaten ge-
+wählten Themas. Die Studienprogrammleitung kann genauere Bestimmungen zu diesem
+zweiten Teil erlassen.
+
+19
+Der Prüfungssenat wird von der Studienprogrammleitung für jede Kandidatin bzw. jeden Kan-
+didaten aus dem Kreis der Prüfungskommission festgelegt; er besteht aus einem/einer Vorsit-
+zenden und zwei Fachprüfer*Innen. Erstprüfer*in ist in der Regel der/die Betreuer*in der Mas-
+terarbeit. Studierende, die gemeinsam eine Masterthese abgegeben haben, legen an einem
+Prüfungstermin die Prüfung vor dem gleichen Senat ab.
+Bitte melden Sie die Prüfung spätestens 3 Wochen vor dem mit den Prüfer*innen und
+der/dem Vorsitzenden vereinbarten Prüfungstermin an der Studienservicestelle an.
+Um zur Masterprüfung antreten zu können, muss die Masterarbeit positiv beurteilt sein.
+Die Note der Masterprüfung setzt sich aus der Note der Masterarbeit und der Note der kom-
+missionellen Prüfung zusammen.
+Die Masterprüfung ist wie folgt zu beurteilen:
+1. „Mit ausgezeichnetem Erfolg bestanden“, wenn die Noten sowohl der Masterarbeit
+als auch der kommissionellen mündlichen Prüfung sehr gut sind,
+2. „Mit gutem Erfolg bestanden“, wenn keine der beiden Noten schlechter als „gut“ ist,
+3. „Bestanden“, wenn keiner der beiden Prüfungsteile schlechter als „genügend“ be-
+urteilt wurde.
+1.10 Wiederholung der Arbeit
+Bei einer negativen Beurteilung der Abschlussarbeit oder beim Vorliegen eines Verstoßes ge-
+gen das Urheberrechtsgesetz (Plagiat) kann die Abschlussarbeit erneut geschrieben werden.
+Hierfür ist eine neue Betreuungsvereinbarung zu unterzeichnen. Allfällige Kosten für erhöhten
+Betreuungs- und Verwaltungsaufwand sind mit den jeweiligen Studienprogrammleitungen ab-
+zuklären.
+1.11 Aufgaben Betreuer*in
+• Beratung im Hinblick auf Konzeption und Anlage der Arbeit im Rahmen des vereinbar-
+ten Umfangs
+• Geben von orientierendem Feedback im Schreibprozess
+• Beurteilung/Begutachtung der Abschlussarbeit
+• Bei MA-Arbeiten: Mitwirkung bei der Abschlussprüfung
+
+20
+1.12 Aufgaben Studierende
+Als Autor*in der Abschlussarbeit sind Sie für die Erstellung der Abschlussarbeit verantwortlich.
+Die Hauptaufgaben dabei sind:
+• Die Suche nach einem geeigneten Thema
+• Initiative bei der Suche nach einem/r Betreuer*in, Themenvorschlägen, proaktives Ter-
+minmanagement
+• Kreative Literaturrecherche
+• Entwicklung des Forschungsdesigns
+• eigenständiges Verfassen der Abschlussarbeit unter Einhaltung der wissenschaftli-
+chen Standards, wie sie in den entsprechenden Modulen unterrichtet wurden
+• Durchführen von Feedbackschleifen in den begleitenden Modulen und mit dem/der Be-
+treuer*in sowie Einarbeiten des jeweiligen Feedbacks
+
+21
+2 Formaler Aufbau der Arbeit
+2.1 Deckblatt
+2.2 Anleitung zur Erstellung von Abstract und Executive Summary
+Beim Abstract handelt es sich um einen einzigen Absatz: Worum geht es bei in Ihrer Arbeit?
+Was haben sie gemacht? Was sind Ihre Ergebnisse? Welche Relevanz haben diese Ergeb-
+nisse? Dieser Absatz gibt anderen Forscher*innen die Gelegenheit Ihre Arbeit einzuordnen
+und erste Hinweise dafür, ob man sich näher mit ihr beschäftigen soll.
+Im Unterschied zum Abstract ist das Executive Summary etwas ausführlicher zu gestalten.
+Es sollte ca. 2.500 Zeichen haben und folgende Aspekte beinhalten:
+• Thema, Problemstellung und konkrete Fragestellung
+• Relevanz der Forschung
+• Theoretischer Rahmen
+• Methodische Vorgehensweise
+• Ergebnisse
+Quellenangaben sind nicht notwendig. Es sollten keine Akronyme und Abkürzungen verwen-
+det werden. Fachbegriffe sollten sehr gezielt eingesetzt werden. Der Text richtet sich an alle
+Interessierten nicht nur an Expert*innen, der (Forschungs-)Richtung, die Sie gewählt haben.
+Das Executive Summary wird zwischen Vorwort und Inhaltsverzeichnis in die Arbeit eingefügt.
+2.3 Inhaltsverzeichnis
+Das Inhaltsverzeichnis gibt die inhaltliche Gliederung der Arbeit wieder. Dabei werden neben
+allen Kapitelüberschriften des Textteils der Arbeit auch das Abbildungs-, Abkürzungsverzeich-
+nis und das Literaturverzeichnis sowie der Anhang aufgeführt. Verzeichnisse sind immer mit
+den jeweiligen Seitennummern zu versehen.
+
+22
+2.4 Verzeichnis der Abbildungen, Tabellen und Abkürzungen
+Hier werden alle im Text und im Anhang verwendeten Abbildungen und Tabellen mit ihrer
+laufenden Nummer, ihrer Bezeichnung und der entsprechenden Seitenzahl (aber ohne Quel-
+lenangabe) aufgelistet.
+Beispiel:
+Abbildung 1: Der logistische Elementarprozess.............................................................. S. 5
+Abbildung 2: Interdependenz zwischen Lager- und Transportkosten ............................ S. 12
+Abbildung 3: Funktionen von Beständen......................................................................... S. 18
+Auch im Text selbst und im Anhang werden die verwendeten Abbildungen und Tabellen mit
+der fortlaufenden arabischen Nummerierung und ihrer Bezeichnung versehen. Die Abbildun-
+gen sind in die textlichen Ausführungen einzubinden. Im Sinne der Leser*innenorientierung ist
+es generell erforderlich, die Abbildungen dort in den Text einzubinden, wo sie für das Ver-
+ständnis des Gesamtzusammenhangs nötig sind. In diesem Zusammenhang ist allerdings si-
+cherzustellen, dass die Erwähnung im Text erfolgt, bevor die Graphik im Text erscheint.
+Werden in der Arbeit Abkürzungen verwendet, so sind diese im Text vor der erstmaligen An-
+wendung zu erläutern und in einem besonderen alphabetisch geordneten Verzeichnis zusam-
+menzufassen. Allgemeine sprachliche Abkürzungen (z. B., u. a., u. ä., etc., usw.), die im Du-
+den enthalten sind, werden nicht in das Abkürzungsverzeichnis aufgenommen.
+2.5 Literaturverzeichnis
+Im Literaturverzeichnis befinden sich die ausführlichen Quellenangaben zu den Kurzzitaten.
+Um eine eindeutige Zuordnung der Kurzzitate sicherzustellen, muss deshalb das Kurzzitat der
+entsprechenden ausführlichen Quellenangabe zugeordnet werden. Empfehlenswert ist eine
+fettgedruckte Voranstellung. Jedes in der Arbeit zitierte Werk ist aufzunehmen. Um das Wie-
+derfinden der Quellen im Literaturverzeichnis zu erleichtern, sollte keine Aufspaltung des Lite-
+raturverzeichnisses in verschiedene Kategorien, wie bspw. Monographien, Zeitschriften und
+Internetquellen o. ä. erfolgen. Einzige Ausnahme bilden Fachgespräche. Die Werke sind al-
+phabetisch nach ihren Verfassern zu ordnen, mehrere Werke eines Verfassers chronologisch
+nach ihrem Erscheinungsjahr bzw. – innerhalb desselben Jahres – nach den Buchstaben a,
+b, c, etc. Ist ein Werk an mehreren Orten erschienen, werden diese durch „/“ getrennt. Sind
+dies mehr als 3 Orte kann analog zu mehreren Verfassern die Abkürzung „et al.“ Verwendet
+werden. Grundsätzlich ist die Verwendung eines Literaturverwaltungsprogramms zu empfeh-
+len.
+
+23
+2.6 Formatvorlage und Layout
+Folgende formale Kriterien sollen für Abschlussarbeiten an der BSU verwendet werden (siehe
+Formatvorlage im Anhang):
+Schriftart: Arial 11pt oder Times New Roman 12pt, A4 Hochformat
+Zeilenabstand: 1,5-zeilig
+Ausrichtung: Blocksatz
+Seitenränder: innerer Rand 3 cm, oben, unten und äußerer Rand je 2,5 cm
+Seiten: durchlaufend nummerieren, mittig
+Fußnoten: möglichst vermeiden oder Anmerkungen in den Fließtext integrieren; bis zu 2pt
+kleinere Schriftart
+Hervorhebungen: Hervorhebungen im Text sind kursiv zu setzen.
+Überschriften: Alle Überschriften sind arabisch zu nummerieren. Unter einem übergeordne-
+ten Abschnitt muss es immer mindestens zwei Unterabschnitte geben.
+Ausdruck: Die Seiten sind doppelseitig auszudrucken
+Schreibweise: es gilt die neue deutsche Rechtschreibung
+2.7 Sprache
+Die Abschlussarbeiten an der BSU sind auf Deutsch zu verfassen. Das Schreiben der These
+in Englisch bedarf der Genehmigung der Studienprogrammleitung.
+2.8 Geschlechterneutrale Sprache
+Die Bertha von Suttner Privatuniversität legt großen Wert auf eine nicht-diskriminierende,
+geschlechtersensible Sprache. Entsprechende Hinweise und Leitfäden dazu finden Sie im
+Einführungskurs für Studierende auf eCampus.
+
+24
+3 Anhang
+3.1 Vorlage Betreuungsvereinbarung und Festlegung des Titels
+3.2 Formatvorlage Abschlussarbeit inkl. Deckblatt und Eidesstattliche Erklärung
+3.3 Vorlage Deckblatt inkl. Eidesstattliche Erklärung
+3.4 Vorlage Sperrvermerk

@@ -12,6 +12,8 @@ describe('potvrdena pravila drugih zemalja', () => {
     expect(greskeOblika([dobar, dobar], jedinice)[0]).toContain('ponavlja');
     expect(greskeOblika([{ ...dobar, id: 'xx-b' }], jedinice)[0]).toContain('nije u popisu');
     expect(greskeOblika([{ ...dobar, pravila: { velicina: { vrijednost: 120, citat: 'x' } } }], jedinice)[0]).toContain('izvan raspona');
+    expect(greskeOblika([{ ...dobar, pravila: { velicina: { vrijednost: [12, 11], citat: 'x' } } }], jedinice)).toEqual([]);
+    expect(greskeOblika([{ ...dobar, pravila: { velicina: { vrijednost: [12, 110], citat: 'x' } } }], jedinice)[0]).toContain('izvan raspona');
     expect(greskeOblika([{ ...dobar, pravila: { velicina: { vrijednost: 12 } } }], jedinice)[0]).toContain('nema citata');
     expect(greskeOblika([{ ...dobar, vrste: ['clanak'] }], jedinice)[0]).toContain('vrsta');
   });

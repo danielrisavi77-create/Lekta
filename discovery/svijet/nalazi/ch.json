@@ -1,0 +1,1503 @@
+{
+ "zemlja": "CH",
+ "pregledano": "2026-12-27",
+ "nalazi": [
+  {
+   "id": "ch-la-manufacture-haute-ecole-des-arts-de-la-scene-sve",
+   "naziv": "La Manufacture - Haute école des arts de la scène",
+   "web": "https://www.manufacture.ch/",
+   "stranica": 34,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-www-g2w-eu-sve",
+   "naziv": "G2W",
+   "web": "https://www.g2w.eu/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-genf-sve",
+   "naziv": "Fachhochschule Westschweiz - Genf",
+   "web": "https://www.hesge.ch/",
+   "stranica": 566,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-genf-heds",
+   "naziv": "Haute école de santé de Genève",
+   "web": "https://heds.hesge.ch/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-genf-hem",
+   "naziv": "Haute école de musique de Genève - Neuchâtel",
+   "web": "https://hem.hesge.ch/",
+   "stranica": 104,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-genf-hepia",
+   "naziv": "Haute école du paysage, d'ingénierie et d'architecture de Genève",
+   "web": "https://hepia.hesge.ch/",
+   "stranica": 129,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-genf-hets",
+   "naziv": "Haute école de travail social de Genève",
+   "web": "https://hets.hesge.ch/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschulinstitut-fur-internationale-studien-und-entwicklung-sve",
+   "naziv": "Hochschulinstitut für internationale Studien und Entwicklung",
+   "web": "https://www.graduateinstitute.ch/",
+   "stranica": 277,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-les-roches-international-school-of-hotel-management-sve",
+   "naziv": "Les Roches International School of Hotel Management",
+   "web": "https://lesroches.edu/",
+   "stranica": 127,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-luzern-sve",
+   "naziv": "Universität Luzern",
+   "web": "https://www.unilu.ch/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-haute-ecole-d-ingenierie-et-d-architecture-de-fribourg-sve",
+   "naziv": "Haute École d'ingénierie et d'architecture de Fribourg",
+   "web": "https://www.heia-fr.ch/",
+   "stranica": 149,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-schwyz-sve",
+   "naziv": "Pädagogische Hochschule Schwyz",
+   "web": "https://www.phsz.ch/",
+   "stranica": 192,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-robert-kennedy-college-sve",
+   "naziv": "Robert Kennedy College",
+   "web": "https://college.ch/",
+   "stranica": 228,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-neuenburg-sve",
+   "naziv": "Universität Neuenburg",
+   "web": "https://unine.ch/",
+   "stranica": 216,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.unine.ch/socio/wp-content/uploads/sites/101/Consignes-et-demarches-pour-memoire-et-soutenance-26-27.pdf",
+     "naslov": "Conseils et consignes pour réaliser un mémoire de Master en sociologie",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "4f7f73f88957c18327170a39ca4840ab88f692eacf1655d5fc743f6a6a1fbe0d"
+    },
+    {
+     "url": "https://www.unine.ch/ilf/wp-content/uploads/sites/91/Consignes-pour-le-memoire-de-Master3-1.pdf",
+     "naslov": "Consignes pour le mémoire de maîtrise",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "3f196785696e60025d85269ad74f10fafb24e150a1a09b0e8b3f6b2bece84bc4"
+    },
+    {
+     "url": "https://www.unine.ch/ilcf/wp-content/uploads/sites/90/consignes_redac_memoire_master_web.pdf",
+     "naslov": "Consignes pour la rédaction du Mémoire de Master",
+     "format": "pdf",
+     "oblik": [
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f643b4fcf3f7ac9bfa2acd7757d34a0a8956200cb6c992d9383bc732f75b60b0"
+    },
+    {
+     "url": "https://www.unine.ch/ia/wp-content/uploads/sites/88/Seminaires_Memoires-Consignes-redactionnelles-AMA-2025.pdf",
+     "naslov": "Règlement pour la rédaction de dossiers de séminaire et mémoires de BA",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "d6f117c4285ffd668defe96b017ec4a9d9111669d48027c496e04700343792cf"
+    },
+    {
+     "url": "https://www.unine.ch/ethno/wp-content/uploads/sites/85/Reglement-du-doctorat-sciences-humaines-UniNE.pdf",
+     "naslov": "règlement du doctorat ès lettres ou ès sciences humaines",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "07a769c64b99a9299145845067e3dc251415f2e6a692e652108732b937df523b",
+     "sken": true
+    },
+    {
+     "url": "https://www.unine.ch/ia/wp-content/uploads/sites/88/Consignes-de-redaction-dun-rapport-de-stage.pdf",
+     "naslov": "Consignes pour la rédaction d’un rapport de stage",
+     "format": "pdf",
+     "oblik": [],
+     "godine": [],
+     "sha256": "27726982412375ce3d3cd3e2daf35159692c8941840248ed3d0bcd6cc7c04054",
+     "sken": true
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-interkantonale-hochschule-fur-heilpadagogik-sve",
+   "naziv": "Interkantonale Hochschule für Heilpädagogik",
+   "web": "https://www.hfh.ch/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.hfh.ch/en/media/2485/download?attachment",
+     "naslov": "Download Projet de recherche \" Entre reconnaissance et déconsidération \"",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "f0b4a55b5cfe9019c14fb8325a71b1008c844833aab6b484f70465d28f05497c"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-eidgenossische-hochschule-fur-berufsbildung-ehb-sve",
+   "naziv": "Eidgenössische Hochschule für Berufsbildung EHB",
+   "web": "https://www.sfuvet.swiss/",
+   "stranica": 122,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-bejune-sve",
+   "naziv": "Haute École Pédagogique BEJUNE",
+   "web": "https://www.hep-bejune.ch/",
+   "stranica": 316,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-formation-continue-unil-epfl-sve",
+   "naziv": "Formation Continue UNIL-EPFL",
+   "web": "https://www.formation-continue-unil-epfl.ch/",
+   "stranica": 40,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-lausanne-sve",
+   "naziv": "Universität Lausanne",
+   "web": "https://www.unil.ch/",
+   "stranica": 145,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.unil.ch/files/live/sites/fgse/files/01-faculte/reglements/1415/reglement-doctorat-2015.pdf",
+     "naslov": "Règlement Règlement pour l'obtention du grade de doctorat au sein de la Faculté des géosciences et de l'environnement",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "1fbf50591fd40bf60fc44db5c9ade1072e772ce63d2c37d04426afb2a04e9b69"
+    },
+    {
+     "url": "https://www.unil.ch/files/live/sites/fgse/files/01-faculte/reglements/1415/reglement-doctorat-2014.pdf",
+     "naslov": "Règlement Règlement pour l'obtention du grade de doctorat au sein de la Faculté des géosciences et de l'environnement",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9bba473c3909cc03e6723c5ddc94fae1fdd86afc454fea10b3d5b458ff342070"
+    },
+    {
+     "url": "https://www.unil.ch/files/live/sites/fbm/files/faculte/organisation/ecoles/iufrs/reglements/Guide%20du%20Me%cc%81moire_08.09.2021-1.pdf",
+     "naslov": "Guide du mémoire Guide du Mémoire_08.09.2021-1.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "278a2edc31d12aecb5885cc1631763ee8bc827f0fa902a5c106bcf9e069a7393"
+    },
+    {
+     "url": "https://www.unil.ch/files/live/sites/fbm/files/faculte/organisation/ecoles/iufrs/reglements/Guide%20M%c3%a9moire%20MScSI_Dec2025_v1.3.pdf",
+     "naslov": "Guide du mémoire Guide Mémoire MScSI_Dec2025_v1.3.pdf",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "584075667f9a1bdce1570fec1a845007f3b2b8184f9a638fb64bb6194f4615fc"
+    },
+    {
+     "url": "https://www.unil.ch/files/live/sites/fbm/files/02-formation/04-sciences-infirmieres/MScSI/guide-memoire-mscsi_jul2026_v1.4.pdf",
+     "naslov": "Guide du mémoire guide-memoire-mscsi_jul2026_v1.4.pdf (Guide Mémoire MScSI_Jul2026_v1.4.pdf)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "864cdbfb2a24a8c51a5768ceaa0ea7c1e2f8292bb15b65b5c1fc0dec611b4654"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-universitat-lausanne-applicationspub",
+   "naziv": "Faculté de théologie et de sciences des religions",
+   "web": "https://applicationspub.unil.ch/",
+   "stranica": 2,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-universitat-lausanne-chuv",
+   "naziv": "École de formation postgraduée médicale",
+   "web": "https://www.chuv.ch/",
+   "stranica": 83,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-lausanne-esc-app",
+   "naziv": "Ecole des sciences criminelles",
+   "web": "https://esc-app.unil.ch/",
+   "stranica": 1,
+   "zapreka": "robots.txt ne dopusta",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-universitat-lausanne-execed",
+   "naziv": "Faculté des hautes études commerciales",
+   "web": "https://execed.unil.ch/",
+   "stranica": 110,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-lausanne-wwwfbm",
+   "naziv": "Faculté de biologie et de médecine",
+   "web": "https://wwwfbm.unil.ch/",
+   "stranica": 199,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-zurich-sve",
+   "naziv": "Pädagogische Hochschule Zürich",
+   "web": "https://phzh.ch/",
+   "stranica": 530,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-du-canton-de-vaud-sve",
+   "naziv": "Haute École Pédagogique du Canton de Vaud",
+   "web": "https://www.hepl.ch/",
+   "stranica": 124,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-scuola-cantonale-di-commercio-bellinzona-sve",
+   "naziv": "Scuola Cantonale di Commercio Bellinzona",
+   "web": "https://www.sccbellinzona.ch/",
+   "stranica": 37,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-scuola-cantonale-di-commercio-bellinzona-ti",
+   "naziv": "Dipartimento dell'educazione, della cultura e dello sport",
+   "web": "https://www.ti.ch/",
+   "stranica": 358,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-monarch-business-school-sve",
+   "naziv": "Monarch Business School",
+   "web": "https://umonarch.ch/",
+   "stranica": 232,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-swiss-school-of-public-health-sve",
+   "naziv": "Swiss School of Public Health",
+   "web": "https://ssphplus.ch/",
+   "stranica": 119,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschulinstitut-schaffhausen-sve",
+   "naziv": "Hochschulinstitut Schaffhausen",
+   "web": "https://www.hochschule-schaffhausen.ch/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-preparation-aux-examens-prealables-sve",
+   "naziv": "Préparation aux Examens Préalables",
+   "web": "https://www.prep.ch/",
+   "stranica": 47,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-staatsunabhangige-theologische-hochschule-basel-sve",
+   "naziv": "Staatsunabhängige Theologische Hochschule Basel",
+   "web": "https://www.sthbasel.ch/",
+   "stranica": 197,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-james-lind-institute-sve",
+   "naziv": "James Lind Institute",
+   "web": "https://jliedu.ch/",
+   "stranica": 86,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschule-fur-wirtschaft-freibourg-sve",
+   "naziv": "Hochschule Für Wirtschaft Freibourg",
+   "web": "https://www.heg-fr.ch/",
+   "stranica": 176,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universite-de-geneve-sve",
+   "naziv": "Université de Genève",
+   "web": "https://www.unige.ch/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-fernfachhochschule-schweiz-sve",
+   "naziv": "Fernfachhochschule Schweiz",
+   "web": "https://www.ffhs.ch/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-sve",
+   "naziv": "Fachhochschule Westschweiz",
+   "web": "https://www.hes-so.ch/",
+   "stranica": 23,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-master",
+   "naziv": "Haute école d’art et de design - Genève (HEAD – Genève)",
+   "web": "https://master.hes-so.ch/",
+   "stranica": 24,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-franklin-university-switzerland-sve",
+   "naziv": "Franklin University Switzerland",
+   "web": "https://www.fus.edu/",
+   "stranica": 215,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-freiburg-sve",
+   "naziv": "Universität Freiburg",
+   "web": "https://www.unifr.ch/",
+   "stranica": 997,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-freiburg-moodle",
+   "naziv": "Faculté de droit",
+   "web": "https://moodle.unifr.ch/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-freiburg-sso",
+   "naziv": "Faculté des sciences économiques et sociales et du management",
+   "web": "https://sso.unifr.ch/",
+   "stranica": 1,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-universitat-freiburg-www3",
+   "naziv": "Fribourg Graduate School of Life Sciences and Medicine",
+   "web": "https://www3.unifr.ch/",
+   "stranica": 0,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-luzern-sve",
+   "naziv": "Pädagogische Hochschule Luzern",
+   "web": "https://www.phlu.ch/",
+   "stranica": 116,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hes-so-hochschule-fur-soziale-arbeit-lausanne-sve",
+   "naziv": "HES-SO Hochschule für Soziale Arbeit Lausanne",
+   "web": "https://www.hetsl.ch/",
+   "stranica": 197,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-institut-universitaire-kurt-bosch-sve",
+   "naziv": "Institut Universitaire Kurt Bösch",
+   "web": "https://www.iukb.ch/",
+   "stranica": 21,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hes-so-hemu-hochschule-fur-musik-sve",
+   "naziv": "HES-SO HEMU - Hochschule für Musik",
+   "web": "https://www.hemu.ch/",
+   "stranica": 101,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-berner-fachhochschule-sve",
+   "naziv": "Berner Fachhochschule",
+   "web": "https://www.bfh.ch/",
+   "stranica": 10,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-berner-fachhochschule-arbor",
+   "naziv": "Publications from the School of Engineering and Computer Science",
+   "web": "https://arbor.bfh.ch/",
+   "stranica": 141,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-berner-fachhochschule-hkb",
+   "naziv": "Hochschule der Künste Bern",
+   "web": "https://www.hkb.bfh.ch/",
+   "stranica": 93,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-swiss-finance-institute-sve",
+   "naziv": "Swiss Finance Institute",
+   "web": "https://www.sfi.ch/",
+   "stranica": 98,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-zurich-sve",
+   "naziv": "Universität Zürich",
+   "web": "https://uzh.ch/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-universitat-zurich-medizinische-fakultat",
+   "naziv": "Medizinische Fakultät",
+   "web": "https://uzh.ch/",
+   "stranica": 0,
+   "zapreka": "nije obidjeno",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-hochschule-fur-wirtschaft-zurich-sve",
+   "naziv": "Hochschule für Wirtschaft Zürich",
+   "web": "https://fh-hwz.ch/",
+   "stranica": 119,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-constructor-institute-sve",
+   "naziv": "Constructor Institute",
+   "web": "https://institute.constructor.org/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-graubunden-sve",
+   "naziv": "Pädagogische Hochschule Graubünden",
+   "web": "https://www.phgr.ch/",
+   "stranica": 139,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschule-fur-ingenieurwesen-hes-so-sve",
+   "naziv": "Hochschule für Ingenieurwesen, HES-SO",
+   "web": "https://www.he-arc.ch/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-swiss-data-science-center-sve",
+   "naziv": "Swiss Data Science Center",
+   "web": "https://datascience.ch/",
+   "stranica": 118,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-facolta-di-teologia-di-lugano-sve",
+   "naziv": "Facoltà di Teologia di Lugano",
+   "web": "https://www.teologialugano.ch/",
+   "stranica": 5,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-universitat-bern-sve",
+   "naziv": "Universität Bern",
+   "web": "https://www.unibe.ch/",
+   "stranica": 1057,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-freiburg-sve",
+   "naziv": "Fachhochschule Westschweiz Freiburg",
+   "web": "https://www.hefr.ch/",
+   "stranica": 247,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-freiburg-heds-fr",
+   "naziv": "Haute école de santé",
+   "web": "https://www.heds-fr.ch/",
+   "stranica": 119,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-freiburg-hets-fr",
+   "naziv": "Haute école de travail social",
+   "web": "https://www.hets-fr.ch/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-ehl-hospitality-business-school-sve",
+   "naziv": "EHL Hospitality Business School",
+   "web": "https://www.ehl.edu/",
+   "stranica": 340,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-liceo-cantonale-sve",
+   "naziv": "Liceo Cantonale",
+   "web": "https://www.liceolocarno.ch/",
+   "stranica": 67,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschule-fur-ingenieurwesen-und-management-waadt-heig-vd-h-sve",
+   "naziv": "Hochschule für Ingenieurwesen und Management Waadt - HEIG-VD, HES-SO",
+   "web": "https://heig-vd.ch/",
+   "stranica": 132,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-lausanne-sve",
+   "naziv": "ETH Lausanne",
+   "web": "https://www.epfl.ch/",
+   "stranica": 99,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-lausanne-cib",
+   "naziv": "Faculté des sciences de base",
+   "web": "https://cib.epfl.ch/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-eth-lausanne-emba",
+   "naziv": "College of Management of Technology CDM",
+   "web": "https://emba.epfl.ch/",
+   "stranica": 20,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-lausanne-inside",
+   "naziv": "School of Architecture, Civil & Environmental Engineering ENAC",
+   "web": "https://inside.epfl.ch/",
+   "stranica": 316,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-lausanne-news",
+   "naziv": "School of Computer & Communication Sciences IC",
+   "web": "https://news.epfl.ch/",
+   "stranica": 2,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-lausanne-schools-virtualtour",
+   "naziv": "School of Life Sciences SV",
+   "web": "https://schools-virtualtour.epfl.ch/",
+   "stranica": 7,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-eth-lausanne-sph",
+   "naziv": "School of Basic Sciences SB",
+   "web": "https://sph.epfl.ch/",
+   "stranica": 421,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-lausanne-sti",
+   "naziv": "School of Engineering STI",
+   "web": "https://sti.epfl.ch/",
+   "stranica": 103,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://sti.epfl.ch/wp-content/uploads/2023/02/Project_Report_Template-SMT.docx",
+     "naslov": "Extensive Semester/Master thesis report template",
+     "format": "word",
+     "oblik": [
+      "velicina",
+      "margine",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "9290fb574402eebfcf9765a64b032d2f347d24dcef55b528d61443db27c469e2"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-universitat-basel-sve",
+   "naziv": "Universität Basel",
+   "web": "https://www.unibas.ch/",
+   "stranica": 246,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-basel-isbasel",
+   "naziv": "International School of Basel (BL)",
+   "web": "http://www.isbasel.ch/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-institut-otalpin-ftan-sve",
+   "naziv": "Institut Otalpin Ftan",
+   "web": "https://www.hif.ch/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hes-so-institut-et-haute-ecole-de-la-sante-la-source-sve",
+   "naziv": "HES-SO Institut et Haute Ecole de la Santé La Source",
+   "web": "https://www.ecolelasource.ch/",
+   "stranica": 132,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-theologische-hochschule-chur-sve",
+   "naziv": "Theologische Hochschule Chur",
+   "web": "https://www.thchur.ch/",
+   "stranica": 117,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-swiss-umef-sve",
+   "naziv": "Swiss UMEF",
+   "web": "https://www.swiss-umef.ch/",
+   "stranica": 90,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-graubunden-sve",
+   "naziv": "Fachhochschule Graubünden",
+   "web": "https://www.fhgr.ch/",
+   "stranica": 41,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-ost-ostschweizer-fachhochschule-sve",
+   "naziv": "OST - Ostschweizer Fachhochschule",
+   "web": "https://www.ost.ch/",
+   "stranica": 283,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-academia-engiadina-sve",
+   "naziv": "Academia Engiadina",
+   "web": "https://www.academia-engiadina.ch/",
+   "stranica": 3,
+   "zapreka": "trazi preglednik",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-musik-akademie-basel-sve",
+   "naziv": "Musik Akademie Basel",
+   "web": "https://www.musik-akademie.ch/",
+   "stranica": 1,
+   "zapreka": "HTTP 502",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-universite-de-la-suisse-italienne-sve",
+   "naziv": "Université de la Suisse italienne",
+   "web": "https://www.usi.ch/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-wyss-academy-for-nature-sve",
+   "naziv": "Wyss Academy for Nature",
+   "web": "https://www.wyssacademy.org/",
+   "stranica": 113,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fernuni-schweiz-sve",
+   "naziv": "FernUni Schweiz",
+   "web": "https://unidistance.ch/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-geneva-college-of-longevity-science-sve",
+   "naziv": "Geneva College of Longevity Science",
+   "web": "https://www.gcls.study/",
+   "stranica": 39,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-schaffhausen-sve",
+   "naziv": "Pädagogische Hochschule Schaffhausen",
+   "web": "https://www.phsh.ch/",
+   "stranica": 208,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-university-centre-of-legal-medicine-sve",
+   "naziv": "University Centre of Legal Medicine",
+   "web": "https://www.curml.ch/",
+   "stranica": 123,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-ecal-ecole-cantonale-d-art-de-lausanne-sve",
+   "naziv": "ECAL/Ecole cantonale d'art de Lausanne",
+   "web": "https://ecal.ch/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-changins-haute-ecole-de-viticulture-et-nologie-sve",
+   "naziv": "CHANGINS - Haute école de viticulture et œnologie",
+   "web": "https://www.changins.ch/",
+   "stranica": 107,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-institut-fur-rechtsmedizin-der-universitat-basel-sve",
+   "naziv": "Institut für Rechtsmedizin der Universität Basel",
+   "web": "https://www.bs.ch/",
+   "stranica": 97,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-cesar-ritz-colleges-sve",
+   "naziv": "César Ritz Colleges",
+   "web": "https://www.cesarritzcolleges.edu/",
+   "stranica": 84,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-westschweiz-wallis-sve",
+   "naziv": "Fachhochschule Westschweiz - Wallis",
+   "web": "https://www.hevs.ch/",
+   "stranica": 37,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-business-school-lausanne-sve",
+   "naziv": "Business School Lausanne",
+   "web": "https://www.bsl-lausanne.ch/",
+   "stranica": 43,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-business-and-hotel-management-school-sve",
+   "naziv": "Business and Hotel Management School",
+   "web": "https://www.bhms.ch/",
+   "stranica": 72,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-victoria-school-of-management-sve",
+   "naziv": "Victoria School of Management",
+   "web": "https://www.vubs.ch/",
+   "stranica": 65,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-wallis-sve",
+   "naziv": "Pädagogische Hochschule Wallis",
+   "web": "https://www.hepvs.ch/",
+   "stranica": 2,
+   "zapreka": "Connection reset by peer (os error 104)",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-libera-universita-degli-studi-di-scienze-umane-e-tecnologich-sve",
+   "naziv": "Libera Universita degli Studi di Scienze Umane e Tecnologiche di Lugano",
+   "web": "https://www.uniludes.ch/",
+   "stranica": 33,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-haute-ecole-pedagogique-fribourg-sve",
+   "naziv": "Haute École Pédagogique Fribourg",
+   "web": "https://www.hepfr.ch/",
+   "stranica": 5,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-kalaidos-fachhochschule-sve",
+   "naziv": "Kalaidos Fachhochschule",
+   "web": "https://www.kalaidos-fh.ch/",
+   "stranica": 115,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-thurgau-sve",
+   "naziv": "Pädagogische Hochschule Thurgau",
+   "web": "https://www.phtg.ch/",
+   "stranica": 181,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-foundation-milena-carvajal-pro-kartagener-sve",
+   "naziv": "Foundation Milena Carvajal - Pro-Kartagener",
+   "web": "https://www.pro-kartagener.ch/",
+   "stranica": 42,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eu-business-school-geneva-sve",
+   "naziv": "EU Business School, Geneva",
+   "web": "https://www.euruni.edu/",
+   "stranica": 184,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-fachhochschule-nordwestschweiz-fhnw-sve",
+   "naziv": "Fachhochschule Nordwestschweiz FHNW",
+   "web": "https://www.fhnw.ch/",
+   "stranica": 106,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://www.fhnw.ch/++api++/de/die-fhnw/bibliothek-fhnw/lernen-und-arbeiten/wissenschaftliches-arbeiten/media/leitfaden-wiss-arbeiten_hsa_fhnw.pdf/@@inline-file/file",
+     "naslov": "Leitfaden zur Gestaltung wissenschaftlicher Arbeiten an der Hochschule für Soziale Arbeit FHNW (PDF, 887 KB)",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored"
+     ],
+     "godine": [],
+     "sha256": "8662477a9a2b7e94726b47c4d98af84a82758668ca8178d2eedc85f273b21d94"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-fachhochschule-nordwestschweiz-fhnw-nextgeneration",
+   "naziv": "Hochschule für Gestaltung und Kunst Basel",
+   "web": "https://nextgeneration.hgk.fhnw.ch/",
+   "stranica": 132,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-european-graduate-school-sve",
+   "naziv": "European Graduate School",
+   "web": "https://www.egs.edu/",
+   "stranica": 3,
+   "zapreka": "HTTP 403",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-haute-ecole-de-sante-vaud-sve",
+   "naziv": "Haute École de Santé Vaud",
+   "web": "https://hesav.ch/",
+   "stranica": 187,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-haute-ecole-de-sante-vaud-international",
+   "naziv": "HESAV / School of Health Sciences - Vaud",
+   "web": "https://international.hesav.ch/",
+   "stranica": 0,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-international-institute-for-management-development-sve",
+   "naziv": "International Institute for Management Development",
+   "web": "https://www.imd.org/",
+   "stranica": 40,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschule-luzern-sve",
+   "naziv": "Hochschule Luzern",
+   "web": "https://www.hslu.ch/",
+   "stranica": 1,
+   "zapreka": "HTTP 503",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-swiss-school-of-business-research-sve",
+   "naziv": "Swiss School of Business Research",
+   "web": "https://www.ssbr-edu.ch/",
+   "stranica": 40,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-international-baccalaureate-sve",
+   "naziv": "International Baccalaureate",
+   "web": "https://www.ibo.org/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-neue-madchenschule-sve",
+   "naziv": "Neue Mädchenschule",
+   "web": "https://www.nmsbern.ch/",
+   "stranica": 116,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-ph-nms-bern-sve",
+   "naziv": "PH NMS Bern",
+   "web": "https://www.phnmsbern.ch/",
+   "stranica": 112,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-swiss-international-university-sve",
+   "naziv": "Swiss International University",
+   "web": "https://www.swissuniversity.com/",
+   "stranica": 213,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-thim-van-der-laan-university-college-physiotherapy-sve",
+   "naziv": "THIM van der Laan University College Physiotherapy",
+   "web": "https://www.physioschule.ch/",
+   "stranica": 56,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-sbs-swiss-business-school-sve",
+   "naziv": "SBS Swiss Business School",
+   "web": "https://www.sbs.edu/",
+   "stranica": 169,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-hochschule-fur-logopadie-ostschweiz-sve",
+   "naziv": "Hochschule für Logopädie Ostschweiz",
+   "web": "https://www.hlo.ch/",
+   "stranica": 91,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-webster-university-geneva-sve",
+   "naziv": "Webster University Geneva",
+   "web": "https://www.webster.ch/",
+   "stranica": 105,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-st-gallen-sve",
+   "naziv": "Universität St.Gallen",
+   "web": "https://www.unisg.ch/",
+   "stranica": 985,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://pscm.unisg.ch/fileadmin/user_upload/form_csv/PSCM/Supply_Chain_Management/Fuer_Studenten/PSCM-HSG_Leitfaden_fuer_studentische_Abschlussarbeiten_im_Bereich_SCM_Stand_August_2026_2.pdf",
+     "naslov": "PSCM-HSG Leitfaden für studentische Abschlussarbeiten im Bereich SCM ― PDF, 199 KB save_alt",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "prored",
+      "margine",
+      "citiranje"
+     ],
+     "godine": [],
+     "sha256": "99cf76f42021b2760547abffa6f1d96b662985bc34bcd0b76db34540b2928fb1"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-universitat-st-gallen-aca",
+   "naziv": "School of Finance",
+   "web": "https://aca.unisg.ch/",
+   "stranica": 100,
+   "zapreka": null,
+   "dokumenti": [
+    {
+     "url": "https://aca.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_ACA/Moeller/2026_CPM_Guideline_for_writing_a_thesis_EN.pdf",
+     "naslov": "Thesis guide east read more",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "margine",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "097caeac8f7bcea782a5c7cbe717269ca1a69de69e455c6f92f082159f7b0d0b"
+    },
+    {
+     "url": "https://aca.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_ACA/Moeller/2026_CPM_Leitfaden_fuer_Abschlussarbeiten_DE.pdf",
+     "naslov": "Leitfaden Abschlussarbeiten east mehr lesen",
+     "format": "pdf",
+     "oblik": [
+      "font",
+      "velicina",
+      "prored",
+      "citiranje",
+      "opseg"
+     ],
+     "godine": [],
+     "sha256": "fa99d9c63656e5d36cabfd4490d9acb1831341aa0e234074731dee122e9df460"
+    }
+   ],
+   "stanje": "pravila"
+  },
+  {
+   "id": "ch-universitat-st-gallen-ics",
+   "naziv": "School of Computer Science",
+   "web": "https://ics.unisg.ch/",
+   "stranica": 64,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-universitat-st-gallen-med",
+   "naziv": "School of Medicine",
+   "web": "https://med.unisg.ch/",
+   "stranica": 88,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-institut-de-hautes-etudes-de-glion-sve",
+   "naziv": "Institut de hautes études de glion",
+   "web": "https://www.glion.edu/",
+   "stranica": 130,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-swiss-hotel-management-school-sve",
+   "naziv": "Swiss Hotel Management School",
+   "web": "https://www.shms.com/",
+   "stranica": 92,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-ecole-superieure-d-ambulancier-et-soins-d-urgence-romande-sve",
+   "naziv": "Ecole Supérieure d'Ambulancier et Soins d'Urgence Romande",
+   "web": "https://es-asur.ch/",
+   "stranica": 32,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-eth-zurich-sve",
+   "naziv": "ETH Zürich",
+   "web": "https://ethz.ch/",
+   "stranica": 1120,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-leman-university-sve",
+   "naziv": "Leman University",
+   "web": "https://www.lugeneva.ch/",
+   "stranica": 5,
+   "zapreka": "certifikat",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-center-for-business-studies-sve",
+   "naziv": "Center for Business Studies",
+   "web": "https://www.cf-studies.ch/",
+   "stranica": 38,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-international-university-in-geneva-sve",
+   "naziv": "International University in Geneva",
+   "web": "https://www.iun.ch/",
+   "stranica": 46,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-schweizerisches-universitares-institut-fur-traditionelle-chi-sve",
+   "naziv": "Schweizerisches Universitäres Institut für Traditionelle Chinesische Medizin",
+   "web": "https://www.tcmuni.ch/",
+   "stranica": 120,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-university-of-business-and-international-studies-sve",
+   "naziv": "University of Business and International Studies",
+   "web": "https://www.ubis-geneva.ch/",
+   "stranica": 3,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-scuola-universitaria-professionale-della-svizzera-italiana-sve",
+   "naziv": "Scuola Universitaria Professionale della Svizzera Italiana",
+   "web": "https://www.supsi.ch/",
+   "stranica": 516,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-padagogische-hochschule-bern-sve",
+   "naziv": "Pädagogische Hochschule Bern",
+   "web": "https://www.phbern.ch/",
+   "stranica": 2,
+   "zapreka": "zastita od robota",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-academie-de-droit-international-humanitaire-et-de-droits-hum-sve",
+   "naziv": "Académie de droit international humanitaire et de droits humains",
+   "web": "https://geneva-academy.ch/",
+   "stranica": 117,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-zhaw-zurcher-hochschule-fur-angewandte-wissenschaften-sve",
+   "naziv": "ZHAW Zürcher Hochschule für Angewandte Wissenschaften",
+   "web": "https://www.zhaw.ch/",
+   "stranica": 120,
+   "zapreka": null,
+   "dokumenti": [],
+   "stanje": "ništa"
+  },
+  {
+   "id": "ch-zhaw-zurcher-hochschule-fur-angewandte-wissenschaften-intra",
+   "naziv": "Department School of Management and Law",
+   "web": "https://intra.zhaw.ch/",
+   "stranica": 3,
+   "zapreka": "nedostupno",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  },
+  {
+   "id": "ch-zurcher-hochschule-der-kunste-sve",
+   "naziv": "Zürcher Hochschule der Künste",
+   "web": "https://www.zhdk.ch/",
+   "stranica": 2,
+   "zapreka": "tunnel error: unsuccessful",
+   "dokumenti": [],
+   "stanje": "nedostupno"
+  }
+ ]
+}

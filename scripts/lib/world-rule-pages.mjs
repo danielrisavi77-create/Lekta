@@ -10,6 +10,9 @@ export const COUNTRY_SLUGS = {
   IN: 'indija',
   JP: 'japan',
   PT: 'portugal',
+  DE: 'njemacka',
+  AT: 'austrija',
+  CH: 'svicarska',
 };
 
 const worldUnitPath = (country, unitId) => `/fakulteti/${COUNTRY_SLUGS[country]}/${unitId}/`;

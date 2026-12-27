@@ -1,0 +1,445 @@
+Medizinische Fakultät
+Graduiertenzentrum Medizin
+Leitfaden zur Erstellung von Dissertationen in Form von
+publikationsbasierten bzw. kumulativen Dissertationsschriften
+an der Medizinischen Fakultät der HHU Düsseldorf
+Zu den Promotionsordnungen (PO) der Medizinischen Fakultät der HHU Düsseldorf
+Medizin / Zahnmedizin / Public Health / PhD in Medical Sciences
+Stand: März 2024
+Einführende Bemerkung
+Für Dissertationen in Form von klassischen Dissertationsschriften (siehe separater Leitfaden) und
+für Dissertationen in Form von publikationsbasierten Dissertationsschriften (siehe § 8 (4) der
+PO), gelten unterschiedliche Formatvorgaben. Die verbindliche Formatvorlage können Sie in der
+PO im Anhang 2 einsehen. Sie ist abrufbar unter:
+https://www.graduiertenzentrum-medizin.hhu.de/downloads
+Grundsätzlich muss eine Dissertation nach den allgemeingültigen Kriterien für die Erstellung
+einer wissenschaftlichen Arbeit angefertigt sein. Die folgenden Ausführungen sollen Ihnen dabei
+als Hilfestellung dienen.
+Bitte beachten Sie, dass Ihre Dissertation auf Grundlage der Fassung, die Sie mit dem
+Zulassungsantrag einreichen, bewertet wird. Nach dem Einreichen der Dissertationsschrift
+können keine Korrekturen mehr durchgeführt werden. Inhaltliche und formale Mängel werden
+für die Notengebung angerechnet.
+Inhalt
+1 Allgemeines………………………………………………………………………………………………………………………….3
+1.1 Voraussetzungen ................................................................................................................................ 3
+1.2 Format, Umfang, Schrift und Satz.................................................................................................. 3
+1.3 Allgemeine Gliederung ...................................................................................................................... 4
+1.4 Seitennummerierung ......................................................................................................................... 4
+1.5 Abbildungen und Tabellen ............................................................................................................... 5
+1.6 Fußnoten .............................................................................................................................................. 6
+1.7 Quellenangaben und Zitate .............................................................................................................. 6
+1.8 Exemplare zur Begutachtung ........................................................................................................... 6
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 2 von 11
+1.9 Veröffentlichung der Dissertation (PO 2017 §14)...................................................................... 6
+1.10 Plagiate ............................................................................................................................................... 7
+2 Aufbau und Inhalte der publikationsbasierten
+Dissertationsschrift…………………………………………………………………………………………………………….……8
+2.1 Titelseite ............................................................................................................................................... 8
+2.2 Seite 2 ................................................................................................................................................... 8
+2.3 Seite 3 ................................................................................................................................................... 8
+2.4 Seite 4 ................................................................................................................................................... 8
+2.5 Zusammenfassung (deutsch und englisch) .................................................................................. 8
+2.6 Abkürzungsverzeichnis ..................................................................................................................... 9
+2.7 Inhaltsverzeichnis ............................................................................................................................... 9
+2.8 Einleitung .......................................................................................................................................... 10
+2.9 Material und Methoden; Ergebnisse ........................................................................................... 11
+2.10 Publizierte Originalarbeiten........................................................................................................ 11
+2.11 Diskussion und Schlussfolgerungen ......................................................................................... 11
+2.12 Literatur- und Quellenverzeichnis ............................................................................................. 11
+2.13 Anhang ............................................................................................................................................ 11
+2.14 Danksagung .................................................................................................................................... 11
+2.15 Eidesstattliche Versicherung ...................................................................................................... 11
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 3 von 11
+1 Allgemeines
+1.1 Voraussetzungen
+Eine Dissertation auf der Grundlage von Publikationen liegt vor, wenn die Dissertation nicht in
+Form einer durchgängigen Schrift (Dissertationsschrift), sondern in Form bereits veröffentlichter
+Ergebnisse eingereicht wird. Dabei müssen folgende Voraussetzungen erfüllt sein (§ 8 (4)):
+Medizin / Zahnmedizin / Public Health: mindestens eine ungeteilte Erstautorenschaft einer
+veröffentlichten oder zur Veröffentlichung angenommenen Originalarbeit in einem international
+anerkannten, bei PubMed oder ISI Web of Knowledge gelisteten Journal, das über ein
+Gutachterverfahren verfügt. Bei nur einer Publikation mit einer geteilten Erstautorenschaft ist
+eine publikationsbasierte Promotion nicht möglich.
+PhD in Medical Sciences: mindestens drei Publikationen mit mindestens zwei ungeteilten
+Erstautorenschaften von veröffentlichten oder zur Veröffentlichung angenommenen
+Originalarbeiten in einem international anerkannten, bei PubMed oder ISI Web of Knowledge
+gelisteten Journal, das über ein Gutachterverfahren verfügt.
+Bei einer publikationsbasierten Dissertation muss der/die Doktorand/in selbständig sicherstellen,
+dass alle Autoren über die Verwendung des Manuskripts als publikationsbasierte Dissertation
+informiert sind und dass durch die Verwendung des Manuskriptes/der Manuskripte kein Verstoß
+gegen das Urheberrecht erfolgt.
+Der/Die Doktorand/in (Erstautor/in) hat die Publikation(en) selber verfasst. Dies ist in der
+„Erklärung über Art und Umfang der Beiträge zu Publikationen“ anzugeben (Download des
+Dokuments möglich unter: https://www.graduiertenzentrum-medizin.hhu.de/abgabe ).
+Für Dissertationen auf der Grundlage von Publikationen gilt das normale Begutachtungs- und
+Benotungsverfahren entsprechend der Promotionsordnung. Im Folgenden wird von den
+Originalarbeiten im Plural gesprochen, auch wenn nur eine Publikation vorliegt.
+1.2 Format, Umfang, Schrift und Satz
+Eine publikationsbasierte Dissertation umfasst die Kapitel Einleitung (einschließlich eines
+Unterkapitels Ziele der Arbeit), Diskussion und Zusammenfassung. Die Teile Material und
+Methoden sowie Ergebnisse werden durch die Publikation(en) ersetzt. Zusätzliche, in der
+Publikation nicht erwähnte Methoden, Ergebnisse oder Details können in der
+publikationsbasierten Dissertation mit aufgeführt werden. Die Dissertationsschrift wird im
+DIN A4 Format angefertigt und ist einseitig beschrieben. Alle Teile der Originalpublikationen
+müssen unabhängig vom Druckformat auf das Format DIN A4 kopiert und in die
+Gutachterexemplare eingebunden werden.
+Der linke Rand sollte wegen der späteren Bindung 3 bis 3,5 cm und der rechte Rand, obere und
+untere Rand 2 bis 2,5 cm breit sein. Als Schriftarten eignen sich gängige Schriftarten (z.B. Times
+New Roman, Arial, Helvetica). Sie können auch eine Kombination verwenden: z.B. für den
+Fließtext ein gut lesbare Serifen-Schrift (z.B. Times New Roman) und für die Überschriften und
+Abbildungen eine serifenlose Schriftart (z.B. Arial). Verwenden Sie keine Schmuckschriften.
+Die Schriftgröße des Fließtextes liegt bei 11 bis 12 Punkt mit max. 1,5 -fachen Zeilenabstand.
+Für Überschriften können auch größere Schriften bis 20 Punkt verwendet werden. Der Fließtext
+kann entweder als Blocksatz oder linksbündig mit rechtsseitigem Flattersatz gesetzt werden. Die
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 4 von 11
+Legenden der Abbildungen und Tabellen sind etwas kleiner als der Fließtext und haben eine
+Schriftgröße von 10 Punkt. Die erste Zeile eines jeden Absatzes kann eingerückt werden.
+Fremdsprachige Begriffe müssen nicht zwangsläufig ins Deutsche übersetzt werden. Sie müssen
+aber durch Kursivstellung gekennzeichnet sein (.z.B. in vitro, housekeeping-Gen).
+1.3 Allgemeine Gliederung
+Die Arbeit ist wie folgt gegliedert:
+• Titelseite
+• Seite 2 (Angabe der Gutachter/innen) - Der genaue Text der Seite 2 wird Ihnen nach der
+Disputation mit der Druckgenehmigung mitgeteilt.
+• Seite 3 (ggf. Widmung)
+• Zusammenfassung (deutsch)
+• Zusammenfassung (englisch)
+• Abkürzungsverzeichnis
+• Inhaltsverzeichnis
+• Einleitung (einschließlich eines Unterkapitels Ziele der Arbeit)
+• Publizierte Originalarbeiten
+• Diskussion (einschließlich Schlussfolgerungen)
+• Literatur- und Quellenverzeichnis
+• Anhang
+• Danksagung
+1.4 Seitennummerierung
+Folgende Seiten bekommen keine Nummerierung:
+• Titelseite
+• Seite 2 (Angabe der Gutachter/innen)
+• Seite 3 (ggf. Widmung)
+Die nächsten Abschnitte werden mit römischen Ziffern (I, II, II, IV, usw.) nummeriert:
+• Zusammenfassung (deutsch)
+• Zusammenfassung (englisch)
+• Abkürzungsverzeichnis
+• Inhaltsverzeichnis
+Danach beginnt die erste Seite der Einleitung mit der Seitenzahl 1. Alle weiteren Seiten werden
+mit arabischen Zahlen laufend durchnummeriert. Die Publikationen zählen, unabhängig von
+ihrem Umfang, nur eine Seite:
+• Einleitung (einschließlich eines Unterkapitels Ziele der Arbeit)
+• Publizierte Originalarbeiten
+• Diskussion (einschließlich Schlussfolgerungen)
+• Literatur- und Quellenverzeichnis
+• Anhang
+Folgende Seiten werden nicht mehr nummeriert:
+• Danksagung
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 5 von 11
+1.5 Abbildungen und Tabellen
+Grundsätzlich sollen in der Dissertationsschrift keine Abbildungen und Tabellen aus den
+Publikationen in die Abschnitte Zusammenfassung, Einleitung eingefügt werden. In der
+Diskussion und den Schlussfolgerungen kann eine erläuternde Abbildung eingefügt werden. Es
+dürfen aber keine Abbildungen mit Daten aus der Publikation wiederholt eingefügt werden.
+Abbildungen und Tabellen werden fortlaufend durchnummeriert und im Text an die
+entsprechende Stelle und nicht im Anhang oder auf Abbildungsseiten ohne Textbezug eingefügt.
+Alle Abbildungen werden im Text (z.B. Abb.1) erwähnt und erläutert sowie mit einem Titel und
+einer Legende bzw. Bildunterschrift versehen. Der Titel wird fett gedruckt. Abbildungen und
+Tabellen müssen in Verbindung mit der Legende selbsterklärend sein.
+Die Legende steht unterhalb der Abbildung und beginnt mit: „Abb. x:…“ (das Wort Abbildung
+wird abgekürzt). Danach folgen der Titel der Abbildung und weitere Informationen. Alle
+verwendeten Maßeinheiten (cm, kg etc.) und Abkürzungen müssen in der Legende aufgeführt
+bzw. erläutert sein.
+Tabellen dienen der übersichtlichen Darstellung von umfangreichem Datenmaterial. Die
+Bedeutung der einzelnen Zeilen und Spalten muss den Leser/innen deutlich werden. Tabellen
+werden, wie die Abbildungen, laufend wie folgt nummeriert: „Tabelle 1:...“. Das Wort Tabelle
+wird in diesem Fall nicht abgekürzt. Danach folgt die Bezeichnung der Tabelle
+(Tabellenüberschrift, fett gedruckt) und Informationen, die zu deren Verständnis erforderlich
+sind. Die Legende der Tabelle steht wie bei Abbildungen unterhalb der Tabelle. Tabellen werden,
+wie Abbildungen, an die entsprechenden Stellen im Text eingefügt.
+Alle nicht selbsterklärenden Zeichen oder Abkürzungen müssen in einer Legende erklärt werden.
+Wichtig ist die einheitliche Handhabe innerhalb des gesamten Dokuments. Tabellenüberschrift
+und Legende sind in der Regel in kleinerer Schrift (10 – 11 Punkt) als der Fließtext formatiert.
+Bei (elektronen-)mikroskopischen Aufnahmen muss der Maßstab und die Vergrößerung angeben
+werden.
+Hinweise zum Urheberrecht: Bei allen zusätzlichen Abbildungen und Tabellen in den Kapiteln
+Zusammenfassung, Einleitung, Ziele der Arbeit und Diskussion, die Sie nicht selbst erstellt,
+sondern aus anderen Quellen übernommen oder modifiziert haben, ist zwingend ein
+Quellennachweis, analog zur Zitation von Textquellen, in der Bildunterschrift anzugeben. Die
+Quellenangabe muss ins Literaturverzeichnis aufgenommen werden.
+Beachten Sie bitte insbesondere im Hinblick darauf, dass Ihre Dissertationsschrift online
+publiziert wird, dass die Wiedergabe fremder Abbildungen und Tabellen dem Urheberrecht
+unterliegt. Um keine Abmahnung wegen unerlaubter Verwendung von Bildern, Grafiken oder
+Fotografien zu riskieren sollten Sie stets den zuständigen Verlag um Erlaubnis bitten. Dies gilt
+auch für Abbildungen aus weiteren Publikationen, bei denen Sie selbst als Autor gelistet sind, da
+die Vervielfältigungsrechte in der Regel an den Verlag übertragen werden. Die meisten Verlage
+erlauben aber eine Nachnutzung von Teilen Ihrer eigenen Publikationen. Bei Zeitschriften ist dies
+in der Regel vertraglich festgehalten. Bitte informieren Sie sich daher auf den Internetseiten der
+jeweiligen Verlage über Autorenrechte und Lizenzen. Die Gewährung einer Lizenz durch einen
+Verlag kann außerdem mit Gebühren verbunden sein.
+Im Zweifelsfall sollten Sie urheberrechtlich geschützte Abbildungen aus Ihrer
+Dissertationsschrift entfernen oder durch solche ersetzen, deren Rechtsstatus geklärt ist.
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 6 von 11
+1.6 Fußnoten
+Fußnoten sind (außer in medizinhistorischen Arbeiten) zu vermeiden.
+1.7 Quellenangaben und Zitate
+Alle im Text verwendeten Quellen müssen im Literatur- bzw. Quellenverzeichnis genannt
+werden. Hierzu zählen auch eigene Publikationen, die im Zusammenhang mit der vorliegenden
+Dissertation stehen, sowie sämtliche Quellen, aus denen Abbildungen und Tabellen direkt oder
+modifiziert übernommen wurden. (Noch nicht akzeptierte / in Revision befindliche Manuskripte
+werden in der Arbeit nicht zitiert, sondern im Zulassungsantrag angegeben.)
+Umgekehrt soll die Literaturliste nur Quellen enthalten, die im Text genannt sind. Es muss
+gewährleistet sein, das der/die Leser/in anhand der Angaben im Literaturverzeichnis in der Lage
+ist, die Originalpublikation zu finden. Benutzen Sie zur Erstellung der Bibliographie auf jeden Fall
+ein Zitationsprogramm (z.B. Zotero, Endnote, etc.).
+Die Zitierweise muss innerhalb des Dokuments einheitlich, logisch nachvollziehbar und
+konsequent sein. Zitieren Sie entweder nach dem Namen-Jahr-System (Harvard-System) oder
+nach dem Numerischen System. Beim Numerischen System werden die Quellennachweise als
+Referenz im Text mit Zahlen in Klammern angegeben: (1, 2, 3) oder (1). Die erste verwendete
+Quelle bekommt die Nummer 1, die zweite die Nummer 2, usw. Wird eine Quelle zweimal
+zitiert, behält sie die ursprüngliche Nummer. In der Literaturliste werden die Quellen dann in der
+Reihenfolge des Erscheinens aufgelistet. Beim Harvard System mit Angabe der Autorennamen
+werden die Quellennachweise im Text mit dem Nachnamen des Autors/der Autorin und dem
+Erscheinungsjahr in Klammern angegeben: (Messmer, 1990), (Otto und Herfarth, 1991), bei
+mehr als zwei Autor/innen (Otto et al., 1992). In der Literaturliste werden die Quellen in
+alphabetischer Reihenfolge aufgelistet.
+Wörtliche Zitate müssen stets in Anführungszeichen stehen.
+Es sollte nur Literatur zitiert werden, die gesichert wiederauffindbar ist. Dies umfasst
+Publikationen aus gelisteten Journals (Pubmed, ISI Web of Knowledge), verlegte Bücher,
+Dissertationen sowie in gelisteten Journals publizierte Abstracts. Nicht zitierbar sind:
+unpublizierte Abstracts/Poster, E-Mails, mündliche Mitteilungen etc.
+Bitte vermeiden Sie es Internetseiten zu zitieren. Wenn sich dies nicht vermeiden lässt, nennen
+Sie im Quellenverzeichnis neben der vollständigen URL unbedingt das genaue Zugriffsdatum
+und dokumentieren Sie die Internetseite für Ihre Unterlagen.
+1.8 Exemplare zur Begutachtung
+Wenn Sie den Antrag auf Zulassung zur Promotion stellen, laden Sie Ihre Dissertationsschrift
+elektronisch als pdf-File über das online-Zulassungsformular hoch. Falls eine Gutachterin/ein
+Gutachter eine gedruckte Fassung vorgelegt bekommen möchte, reichen Sie diese nach.
+1.9 Veröffentlichung der Dissertation (PO §14)
+Die Veröffentlichung der Dissertation muss innerhalb eines Jahres nach Bestehen der
+mündlichen Doktorprüfung erfolgen (§ 14 (4) der PO). Der/die Betreuer/in teilt dem
+Promotionsbüro sein/ihr Einverständnis mit dem Druck der Dissertation auf dem Revisionsschein
+(Anhang 3 der PO) mit. Für die Veröffentlichung der Dissertation bei der Universitäts- und
+Landesbibliothek (ULB) gibt es zwei verschiedene Möglichkeiten (§ 14 (5) und (6) der PO):
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 7 von 11
+Regulär werden bei der ULB neben einer elektronischen Version zwei gedruckte Exemplare
+abgegeben. Diese sollen auf alterungsbeständigem holz- und säurefreiem Papier ausgedruckt und
+dauerhaft haltbar gebunden sein.
+In Ausnahmefällen kann der/die Dekan/in nach schriftlicher Erläuterung eine Veröffentlichung
+ohne elektronische Version gestatten. In diesem Fall kontaktieren Sie die ULB und erkundigen
+sich nach den spezifischen Anforderungen.
+In den Dokumentenserver eingestellte Dokumente dürfen nicht gegen das geltende deutsche
+Urheberrecht verstoßen und können auch nachträglich nicht mehr verändert werden. Das
+bedeutet, dass Sie als Autor entweder selbst alle Rechte der Veröffentlichung, Nutzung,
+Verbreitung, Vervielfältigung und der öffentlichen Wiedergabe haben oder aber, dass die
+Nutzungsrechte beim Urheber eingeholt werden müssen. Andernfalls können hohe und
+langfristige Lizenzgebühren auf Sie zukommen. (Den Gesetzestext können Sie unter:
+http://www.gesetze-im-internet.de/urhg/index.html einsehen).
+Aus urheberrechtlichen Gründen werden bei publikationsbasierten Dissertationen die
+publizierten Originalarbeiten aus den Exemplaren für die ULB herausgenommen und durch eine
+einzelne Seite ersetzt, auf der die Publikation mit den bibliographischen Daten angegeben ist.
+1.10 Plagiate
+Ein Plagiat liegt vor, wenn „[…] Texte Dritter ganz oder teilweise, wörtlich oder nahezu wörtlich
+übernommen und als eigene wissenschaftliche Leistung ausgegeben werden. Ein solches
+Vorgehen widerspricht nicht nur guter wissenschaftlicher Praxis, es ist auch eine Form geistigen
+Diebstahls und damit eine Verletzung des Urheberrechts.“ (Grundaussagen des DHV zur Sicherung guter
+wissenschaftlicher Praxis in der Gemeinschaft von Lehrenden und Lernenden, Resolution des Deutschen
+Hochschulverbandes vom 17. Juli 2002;
+https://www.hochschulverband.de/fileadmin/redaktion/download/pdf/resolutionen/plagiate.pdf)
+Plagiate liegen auch vor, wenn Inhalte ohne Kennzeichnung aus Büchern, Zeitschriften,
+Internetseiten oder Radiobeiträgen übernommen wurden. Dabei spielt es keine Rolle, wie
+umfangreich die Plagiate sind oder ob die entsprechenden Passagen wörtlich übernommen oder
+paraphrasiert wurden oder aus einer anderen Sprache übersetzt wurden. Übernahmen aus
+eigenen Veröffentlichungen müssen gekennzeichnet werden. Bei wortwörtlichen Übernahmen
+aus eigenen Veröffentlichungen muss auch dies gekennzeichnet werden, eine alleinige Angabe
+der Ursprungsquelle ist nicht ausreichend.
+Dies ist auch in § 4 der Ordnung über die Grundsätze zur Sicherung guter wissenschaftlicher
+Praxis an der HHU (GWP-Ordnung; 19.02.2014) festgehalten.
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 8 von 11
+2 Aufbau und Inhalte der publikationsbasierten Dissertationsschrift
+2.1 Titelseite
+Bitte gestalten Sie die Titelseite gemäß Anhang 2 zur PO. Die PO kann unter
+https://www.graduiertenzentrum-medizin.hhu.de/downloads abgerufen werden. Sie können die
+Schriftart und Schriftgröße wählen, inhaltlich muss sie den Vorgaben der Promotionsordnung
+entsprechen.
+2.2 Seite 2
+Die Seite 2, auf der die Gutachter/innen Ihrer Dissertation aufgeführt werden, wird nicht in die
+Prüfungsexemplare, sondern erst nach dem Begutachtungsverfahren und der mündlichen
+Prüfung in die Exemplare für die Veröffentlichung eingefügt. Bitte gestalten Sie die Seite 2
+gemäß Anhang 2 zur PO Die PO kann unter https://www.graduiertenzentrum-
+medizin.hhu.de/downloads abgerufen werden.
+2.3 Seite 3
+Auf dieser Seite kann eine Widmung oder ein wörtliches Zitat in deutscher oder englischer
+Sprache eingefügt werden.
+2.4 Seite 4
+Hier wird/werden die eigene(n) Publikation(en) aufgeführt, die Grundlage der
+publikationsbasierten Dissertation ist/sind. Sind in die Dissertation noch Daten aus weiteren
+eigenen Publikationen eingegangen (z.B. im umliegenden Text) werden auch diese auf S. 4
+aufgelistet. In Revision befindliche bzw. eingereichte Manuskripte werden nicht mit aufgeführt.
+Diese geben Sie im Zulassungsantrag an.
+Bitte gestalten Sie die Seite 4 gemäß Anhang 2 zur PO. Die PO kann unter
+https://www.graduiertenzentrum-medizin.hhu.de/downloads abgerufen werden.
+Bitte beachten Sie, dass Sie bei allen Angaben, die Sie aus eigenen Veröffentlichungen
+übernehmen, einen Quellennachweis hinzufügen müssen. Die auf Seite 4 genannten
+Publikationen sind also auch im Literaturverzeichnis aufzuführen (siehe hierzu auch Abschnitt
+1.7 Quellenangaben und Zitate). Wörtliche Übernahmen sind durch Anführungszeichen
+kenntlich zu machen.
+2.5 Zusammenfassung (deutsch und englisch)
+Die deutsche und englische Zusammenfassung soll jeweils genau eine Seite betragen und
+folgende Inhalte verkürzt enthalten: den wissenschaftlichen Hintergrund und aktuellen
+Forschungsstand, Fragestellung und Ziele, Methodik, Ergebnisse, Diskussion und
+Schlussfolgerungen. Die Zusammenfassung stellt einen zusammenhängenden Text dar, die
+einzelnen Textabschnitte werden nicht mit Unterüberschriften versehen.
+Die Zusammenfassungen brauchen Sie 2-mal:
+a) Als festen Bestandteil Ihrer Dissertation.
+b) Als ein pdf-Dokument, welches zusätzlich zur Dissertation mit dem Zulassungsantrag
+eingereicht wird.
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 9 von 11
+2.6 Abkürzungsverzeichnis
+Das Abkürzungsverzeichnis enthält und erklärt alle in der Dissertation vorkommenden
+Abkürzungen (ausgenommen sind im Duden definierte sprachliche Abkürzungen). Bei
+physikalischen oder chemischen Größen ist auch die Angabe der Einheit notwendig. Eine
+alphabetische Ordnung ist sinnvoll, eine Unterteilung (z. B. SI-Einheiten, eigene Abkürzungen) ist
+möglich. Sie können z.B. die Seite zweispaltig, die Abkürzungen fett und die dazugehörigen
+Erläuterungen nicht fett formatieren.
+Beispiel:
+Abkürzungen
+AA
+AID
+BAPTA
+BHQ
+BSA
+CaM
+DIF
+dNTP
+DTT
+EDTA
+EGTA
+Arachidonsäure
+autoinhibitorische Domäne
+1,2-bis(2-aminophenoxy) ethan
+N,N,N´,N´-tetraacetat
+2,5-di-(t-butyl)-1,4-
+hydrochinon
+Rinderserumalbumin
+Calmodulin
+differentiation inducing factor
+Desoxyribonukleotide
+Dithiothreitol
+Ethylendinitrilotetraessigsäure
+Ethylendioxybis(ethylennitrilo)
+-tetraessigsäure
+GFP
+InsP3
+IPTG
+kb
+kDa
+LPC
+ODx
+SDS
+TBS
+Tm
+U
+U/min
+green fluorescent protein
+Inositol-1,4,5-trisphosphat
+Isopropyl-ß-
+Dthiogalactopyranosid
+Kilobasen
+Kilodalton
+Lysophosphatidylcholin
+optische Dichte bei der
+Wellenlänge x nm
+Natriumdodecylsulfat
+Tris buffered saline
+Schmelztemperatur
+Units
+Umdrehungen pro min
+2.7 Inhaltsverzeichnis
+Die Seitenangaben des Inhaltsverzeichnisses beziehen sich auf die fortlaufende Nummerierung
+der Dissertation. Publikationen werden wie Kapitel mit einer Seitenangabe nur für die Titelseite
+(nur diese erhält eine fortlaufende Seitennummer der Dissertation) aufgeführt. Die
+Publikationsteile (Zusammenfassung, Einleitung, Methodik, Ergebnisse, Diskussion,
+Literaturverzeichnis) werden im Inhaltsverzeichnis nicht gesondert aufgeführt. Die publizierten
+Originalarbeiten werden im Inhaltsverzeichnis als vollständige Literaturangabe aufgeführt.
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 10 von 11
+Im Inhaltsverzeichnis werden die Überschriften der Kapitel mit den entsprechenden Seiten
+aufgeführt. Wird ein Kapitel untergliedert, dann muss dieses Kapitel mindestens zwei
+Unterkapitel enthalten. Ein Kapitel mit nur einem Unterkapitel ist nicht zulässig.
+Eine übliche Gestaltungsform ist die Dezimalschreibweise mit Gliederungspunkten bis zu drei
+Stellen (z.B. 1.3.6). Dabei wird hinter der letzten Ziffer kein Punkt gesetzt. Die Seitenzahlen
+werden nur mit entsprechenden Nummern, ohne Zusatz, angegeben. Also nicht: S.1 oder S.1-3.
+(siehe Beispiel unten). Die erste eigentliche Textseite (Einleitung) wird als „Seite 1“ gezählt. Das
+gesamte Inhaltsverzeichnis sollte nach Möglichkeit nicht länger als 2 Seiten sein. Abweichend
+von der für das Literatur- und Quellenverzeichnis empfohlenen Form erfolgt die Nennung der
+eigenen Publikation in folgender Reihenfolge: Titel, Autoren, Zeitschrift, Band, Nummer, Seiten,
+Jahr. Weiteres, bisher nicht veröffentlichtes Material kann in gesonderten Kapiteln dargestellt
+werden.
+Beispiel:
+Inhaltsverzeichnis
+1 Einleitung
+1.1 Überschrift……………………………………………………………….……………..............................
+1.2 Überschrift……………………………………………………………….…………………………..…..…...
+1.3 Überschrift…………………………………………………………………………………………..…………
+1.3 Ethikvotum und Tierversuchsgenehmigung…………………………………………..……….
+1.4 Ziele der Arbeit……………………………………………………………………………………………….
+1
+2
+5
+7
+8
+2 Titel der Arbeit, Mustermann, M., Meier, R., Schulze, A., Schmidt, R.,
+Zeitschrift, Volume: Seitenzahl-Seitenzahl, (2010) …………………………………………….…..…. 10
+3 Titel der Arbeit, Mustermann, M., Meier, R., Schulze, A., Schmidt, R.,
+Zeitschrift, Volume: Seitenzahl-Seitenzahl, (2011) …………………………………………..……….. 11
+4 Diskussion………………………………………………………………………………………………………..…..……. 12
+5 Literatur- und Quellenverzeichnis………………………………………………………………..……………... 25
+6 Anhang……………………………………………………………………………………………………………………….. 27
+2.8 Einleitung
+Die Einleitung ist für die Begutachtung einer Dissertation auf der Grundlage von Publikationen
+von großer Bedeutung. Sie muss deutlich machen, in welche übergeordnete wissenschaftliche
+Fragestellung die Publikationen eingebettet sind, z. B. in welcher Weise sich die Arbeiten in die
+Forschungsprojekte der Arbeitsgruppe des Betreuers/der Betreuerin einbetten. Bei mehreren
+Publikationen muss herausgearbeitet werden, welche inhaltlichen Zusammenhänge zwischen
+diesen bestehen.
+Die Einleitung beginnt mit einer Hinführung zum Thema. Danach folgen die weiteren
+einleitenden Ausführungen, welche möglichst präzise den wissenschaftlichen Hintergrund der
+Arbeit beschreiben. Zitieren Sie die wesentlichen Publikationen und vermeiden Sie ausgedehnte
+
+Leitfaden zur Erstellung von Dissertationen in Form von publ.-basierten Dissertationsschriften; 03/2024 Seite 11 von 11
+Literaturübersichten. Fügen Sie zum Schluss ein Unterkapitel Ziele der Arbeit ein, in welchem Sie
+die Fragestellung und die Ziele Ihrer Arbeit auf maximal zwei Seiten beschreiben.
+Geben Sie in der Einleitung auch das Aktenzeichen des Ethikvotums und der
+Tierversuchsgenehmigung an.
+2.9 Material und Methoden; Ergebnisse
+Das Kapitel „Material und Methoden“ sowie das Kapitel „Ergebnisse“ werden durch die
+Originalpublikation(en) ersetzt (§ 8 (4) PO).
+2.10 Publizierte Originalarbeiten
+Die publizierten Originalarbeiten werden unabhängig vom Druckformat der Zeitschrift auf das
+Format DIN A4 kopiert und eingebunden.
+2.11 Diskussion und Schlussfolgerungen
+In der Diskussion erfolgt eine kritische Bewertung der eigenen Ergebnisse vor dem Hintergrund
+der Literatur. Insbesondere soll hier dargestellt werden, wie die Publikationen und ggf. die
+zusätzlichen Ergebnisse in ihrer Gesamtheit zur Beantwortung der formulierten Fragestellung
+beitragen.
+2.12 Literatur- und Quellenverzeichnis
+Im Gesamtliteraturverzeichnis werden die zitierten Publikationen der Einleitung, der zusätzlichen
+Kapitel und der Gesamtdiskussion aufgeführt. Siehe dazu auch Abschnitt 1.7 Quellenangaben
+und Zitate.
+2.13 Anhang
+Im Anhang ist Platz für:
+• evtl. vorhandene Erhebungsmaterialien, z.B. Fragebögen
+• ausführliche Formeln und Ableitungen
+Bitte fügen Sie grundsätzlich keine unterschriebenen Dokumente (z.B. das Votum der
+Ethikkommission) ein.
+2.14 Danksagung
+Auf dieser Seite kann eine Danksagung eingefügt werden.
+2.15 Eidesstattliche Versicherung
+Die eidesstattliche Versicherung wird im Zulassungsantrag handschriftlich unterschrieben. Nach
+PO wird die eidesstattliche Versicherung nicht mehr in die Dissertation selbst eingefügt.
