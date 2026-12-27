@@ -78,6 +78,9 @@ pub enum Presuda { Upute, Mozda, Ne, Sken, Necitljivo, Vanjsko }
 impl Default for Rjecnik { fn default() -> Self { Self::novi() } }
 
 impl Rjecnik {
+    /// Otisak popisa rijeci: kad se promijeni, zapamcene stranice treba procitati iznova.
+    pub fn otisak() -> String { crate::citaj::sazmi(include_bytes!("../rjecnik.json")) }
+
     pub fn novi() -> Self {
         let j: BTreeMap<String, Jezik> = serde_json::from_str(include_str!("../rjecnik.json")).expect("rjecnik.json");
         let o: BTreeMap<String, Vec<String>> = serde_json::from_str(include_str!("../oblik.json")).expect("oblik.json");
@@ -250,6 +253,15 @@ mod tests {
             assert_eq!((r.za(j).stranica(n, ""), r.za(j).dokument(n, "", false)), (0, 0), "{n}");
         }
         for (j, n) in [("cnr", "uputstvo-za-izradu-zavrsnog-ispita"), ("cnr", "smjernice-za-pisanje-master-rada"), ("hr", "Predložak završnog rada")] { assert_eq!(r.za(j).stranica(n, ""), 10, "{n}") }
+    }
+    /// Izvjestaj o necijem doktoratu nije uputa, a u nazivu nosi ime doktoranda.
+    #[test]
+    fn izvjestaj_o_doktoratu_nije_nalaz() {
+        let (r, u) = (Rjecnik::novi(), Url::parse("https://f.xx/dok/Obrazac-6-Ime-Prezime.pdf").unwrap());
+        for (j, n) in [("sr", "Извештај о оцени урађене докторске дисертације"), ("sr", "Извјештај о урађеној докторској дисертацији – Име Презиме"), ("sr", "Izveštaj o oceni doktorske disertacije"), ("bs,hr", "Izvještaj o ocjeni urađene doktorske disertacije"), ("sl", "Poročilo o oceni doktorske disertacije"), ("hu", "Opponensi vélemény doktori értekezés"), ("mk", "Извештај за оцена на докторска дисертација")] {
+            for p in [Presuda::Upute, Presuda::Mozda, Presuda::Sken] { assert_eq!(r.za(j).nalaz(p, true, n, &u), None, "{n}") }
+        }
+        for (j, n) in [("sr", "Упутство за израду докторске дисертације"), ("sl", "Navodila za izdelavo doktorske disertacije"), ("hu", "Doktori értekezés formai követelmények")] { assert_eq!(r.za(j).nalaz(Presuda::Upute, true, n, &u), Some(Presuda::Upute), "{n}") }
     }
     #[test]
     fn srodni_jezici() {

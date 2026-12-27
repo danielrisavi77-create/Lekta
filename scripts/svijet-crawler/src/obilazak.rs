@@ -43,8 +43,15 @@ pub struct Zapis {
 }
 impl Zapis {
     pub fn na_redu(&self, krug: u32) -> bool { matches!(self.vrsta, Vrsta::Pocetna | Vrsta::Mapa) || krug.saturating_sub(self.krug) >= 1 << self.mirno.min(3) }
+    /// Rjecnik se promijenio: zapis cuva samo poveznice koje je stari priznao, pa se stranica cita iznova i na svom mjestu u redu.
+    /// Dokument nema poveznica i ostaje kakav jest.
+    pub fn zastari(&mut self, krug: u32) {
+        if self.vrsta != Vrsta::Dokument { (self.etag, self.izmjena, self.mirno, self.krug) = (None, None, 0, self.krug.min(krug.saturating_sub(4))) }
+    }
 }
 
+/// Web s vise fakulteta ne smije zadrzati cijeli krug.
+const NAJDULJE: Duration = Duration::from_secs(1800);
 pub const PREKINUT: &str = "obilazak prekinut";
 
 #[derive(Serialize, Default, Debug, Clone)]
@@ -78,7 +85,7 @@ pub struct Okolina { pub mreza: Mreza, pub rjecnik: Rjecnik, pub citaca: Semapho
 pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     // Web koji dijeli vise fakulteta ima i vise stranica: dobiva razmjerno vise vremena i zahtjeva, ali isti ritam.
     let puta = (1 + u.jos.len()).min(4);
-    let p = &Postavke { zahtjeva: o.postavke.zahtjeva * puta, po_hostu: o.postavke.po_hostu * puta, rok: o.postavke.rok * puta as u32, ..o.postavke.clone() };
+    let p = &Postavke { zahtjeva: o.postavke.zahtjeva * puta, po_hostu: o.postavke.po_hostu * puta, rok: (o.postavke.rok * puta as u32).min(NAJDULJE.max(o.postavke.rok)), ..o.postavke.clone() };
     let pocetak = Instant::now();
     let mut ishod = Ishod { id: u.id.clone(), drzava: u.drzava.clone(), stanje: "nedostupno".into(), ..Default::default() };
     let Ok(mut polazna) = Url::parse(&u.url) else { ishod.stanje = "losa adresa".into(); return ishod };

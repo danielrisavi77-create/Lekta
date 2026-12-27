@@ -22,8 +22,22 @@ import { expect, type Locator, type Page } from '@playwright/test';
  * polje `behavior: 'instant'` (izricito gazi `scroll-behavior`), pricekamo miran pravokutnik i
  * stvarni hit-target kroz dva kadra, pa koristimo misji klik koji ne pokrece dodatno automatsko
  * skrolanje.
+ *
+ * KLIK SE BROJI TEK KAD GA META PRIMI. Izmedju mjerenja i klika raspored se moze pomaknuti: na `/rad/`
+ * gumb postane aktivan cim je profil procitan, a kartica profila iznad njega nacrta se koji trenutak
+ * poslije i gurne ga nize. IZMJERENO 2026-12-27 (`mobile-chromium`, usporena mreza): klik je pogodio
+ * `DIV.ap-ustanova` 204 ms nakon ukljucenja gumba, analiza nije krenula, a spec je 180 s cekao
+ * `#resultView`. Promasaj se zato mjeri ponovno i klik ponavlja, kao sto radi i `locator.click()`.
  */
 export async function klikniBezSkrolUtrke(page: Page, meta: Locator): Promise<void> {
+  for (let pokusaj = 1; pokusaj <= 3; pokusaj += 1) {
+    if (await klikniJednom(page, meta)) return;
+  }
+  throw new Error('Meta klika se tri puta pomaknula izmedju mjerenja i klika.');
+}
+
+/** Vraca je li klik stigao do mete. Slusac je na dokumentu, pa ga ni uklonjena meta ne izgubi. */
+async function klikniJednom(page: Page, meta: Locator): Promise<boolean> {
   await expect(meta).toBeVisible();
   await expect(meta).toBeEnabled();
   await meta.evaluate((el) => {
@@ -57,7 +71,14 @@ export async function klikniBezSkrolUtrke(page: Page, meta: Locator): Promise<vo
     }
     throw new Error('Meta klika nije ostala mirna i dostupna za stvarni misji klik.');
   });
+  const primljen = await meta.evaluateHandle((el) => {
+    const stanje = { da: false };
+    document.addEventListener('click', (e) => { stanje.da = e.composedPath().includes(el); }, { capture: true, once: true });
+    return stanje;
+  });
   await page.mouse.click(tocka.x, tocka.y);
+  // Klik koji je odveo na drugu stranicu unistio je i slusac; ondje se vise nema sto ponoviti.
+  return primljen.evaluate((stanje) => stanje.da).catch(() => true);
 }
 
 /**

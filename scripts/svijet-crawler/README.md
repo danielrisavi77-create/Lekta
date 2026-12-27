@@ -24,7 +24,7 @@ Uz `sve` se za Hrvatsku i Bosnu i Hercegovinu uzimaju i nasi popisi fakulteta (`
 
 Na GitHubu: Actions, `svijet-crawler`, Run workflow, oznake drzava. Pokrece ga samo vlasnik, rucno, besplatno na javnom
 repozitoriju. Svaka drzava obilazi se u svom poslu: rezultat je artefakt `svijet-krug-<drzava>` (30 dana;
-`pregledano.jsonl` popisuje sve procitane adrese), a stanje za iduci krug cuva se u kesu po drzavi. Zato svaki krug
+`pregledano.jsonl` popisuje sve procitano, a odbijene stranice samo kao otisak adrese jer znaju nositi ime studenta), a stanje za iduci krug cuva se u kesu po drzavi. Zato svaki krug
 nastavlja gdje je prosli stao, bez obzira na to koje se drzave pokrecu zajedno; prvi krug drzave uvijek nadje manje.
 
 Izlaz: `upute.jsonl` (kandidati), `webovi.jsonl` (stanje svake ustanove i `propusteno`: vrijedne adrese koje se nisu dale
@@ -72,6 +72,9 @@ Fakulteti na istom hostu (`ucg.ac.me/ff`, `ucg.ac.me/ef`; `src/jedinice.rs`) cit
 zahtjeva. Uputa pripada fakultetu pod cijom putanjom stoji ili s cijih stranica poveznica vodi, a zajednicka ostaje
 sveucilistu. Poddomenu koja ima svoj redak u sjemenu sveuciliste ne cita ponovno. Kad ustanova u sjemenu promijeni
 oznaku, pamcenje prelazi onome na cijem je webu.
+
+Zapamcena stranica cuva samo poveznice koje je tadasnji rjecnik priznao. Kad se `rjecnik.json` promijeni (`rjecnik` u
+`sazetak.json`), prvi iduci krug cita stranice iznova, pa nova rijec vrijedi i na webu koji se nije mijenjao.
 
 Raspored (`src/raspored.rs`, `odmor.jsonl`): web procitan do kraja opet je na redu za 6 dana, a onaj koji robota odbije
 (403, 429, provjera posjetitelja) nakon 3, pa 6, 12 i 24 dana. Dok odmara ne dobiva nijedan zahtjev, a prijasnji nalazi

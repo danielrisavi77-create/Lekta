@@ -3,6 +3,7 @@
  *   node discovery/svijet-provjera/usporedi.mjs <mapa-kruga> <sjeme.jsonl> [--propusti]
  * Mapa kruga: upute.jsonl, webovi.jsonl (izlaz scripts/svijet-crawler); stranice.jsonl je neobvezan.
  */
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -28,6 +29,9 @@ function kljuc(url) {
   } catch { return url; }
 }
 
+/** Odbijena stranica zna u adresi nositi ime studenta, pa se umjesto adrese cuva samo otisak za usporedbu. */
+export const otisak = (url) => createHash('sha256').update(kljuc(url)).digest('hex').slice(0, 16);
+
 /** Isti dokument na istom webu zna biti na vise adresa; kratko ime (`1.pdf`, `Upute.docx`) nije dokaz da je isti. */
 function imenjak(url) {
   const ime = kljuc(url).split('?')[0].split('/').pop();
@@ -42,7 +46,7 @@ function indeks({ upute, webovi, stranice, sjeme, pregledano = [] }) {
   const vidjeno = new Set(stranice.flatMap((z) => (z.veze ?? []).map((v) => kljuc(v.url))));
   const propusteno = new Set(webovi.flatMap((w) => (w.propusteno ?? []).map(([url]) => kljuc(url))));
   const stanje = new Map(webovi.map((w) => [w.id, w.stanje]));
-  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0, pregled: new Map(pregledano.map((z) => [kljuc(z.url), z])) };
+  return { nalazi, procitano, vidjeno, propusteno, stanje, sjeme, saStranicama: stranice.length > 0, pregled: new Map(pregledano.map((z) => [z.otisak ?? otisak(z.url), z])) };
 }
 
 /** Ishod jedne poznate upute. `sha` hvata isti dokument na drugoj adresi. */
@@ -52,7 +56,7 @@ function presudi(uputa, fakultet, i) {
   if (i.nalazi.has(k) || i.nalazi.has(imenjak(uputa.url)) || (s && i.nalazi.has(s))) return 'nadjeno';
   if (i.procitano.has(k) || (s && i.procitano.has(s))) return 'krivo presudjeno';
   // pregledano.jsonl: sto je crawler procitao i kako je presudio.
-  const z = i.pregled.get(k);
+  const z = i.pregled.get(otisak(uputa.url));
   if (z) return { upute: 'nadjeno', mozda: 'nadjeno', ne: 'krivo presudjeno', sken: 'sken, nije ocitan', necitljivo: 'necitljivo' }[z.presuda] ?? 'vidjeno, nije procitano';
   if (i.vidjeno.has(k) || i.propusteno.has(k)) return 'vidjeno, nije procitano';
   // Fakultet je obidjen ako ga sjeme ima izravno ili preko zajednicke domene sveucilista.

@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'vitest';
 import { signali } from './dohvat.mjs';
+import { zapis } from './pregledano.mjs';
 import { uzorak } from './uzorak.mjs';
 import { domena, usporedi } from './usporedi.mjs';
 
@@ -52,6 +53,14 @@ test('pregledano.jsonl razlikuje krivu presudu, sken i neprocitano', () => {
   const z = (url, presuda) => ({ url: `https://fa.uni.hr/${url}`, presuda });
   const [r] = usporedi(mjerilo, { ...podaci, stranice: [], pregledano: [z('2.pdf', 'ne'), z('3.pdf', 'sken')] });
   assert.deepEqual(r.redovi.slice(1, 4).map((x) => x.razlog), ['krivo presudjeno', 'sken, nije ocitan', 'nije procitano']);
+});
+
+test('odbijena stranica ostaje bez adrese, a propust se i dalje prepozna', () => {
+  const pregledano = [['2.pdf', 'ne'], ['3.pdf', 'sken']].map(([ime, presuda]) => zapis({ ustanova: 'r1', url: `https://www.fa.uni.hr/${ime}`, vrsta: 'dokument', presuda, naziv: 'Ime Prezime' }));
+  assert.ok(!JSON.stringify(pregledano[0]).includes('2.pdf') && !JSON.stringify(pregledano).includes('Prezime'));
+  assert.equal(pregledano[1].url, 'https://www.fa.uni.hr/3.pdf');
+  const [r] = usporedi(mjerilo, { ...podaci, stranice: [], pregledano });
+  assert.deepEqual(r.redovi.slice(1, 3).map((x) => x.razlog), ['krivo presudjeno', 'sken, nije ocitan']);
 });
 
 test('isti dokument na drugoj adresi istog weba je nadjen, a kratko ime ili drugi web nije dokaz', () => {
