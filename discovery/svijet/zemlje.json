@@ -106,5 +106,43 @@
    "latinica"
   ],
   "ustanove": null
+ },
+ {
+  "kod": "DE",
+  "naziv": "Njemačka",
+  "jezici": [
+   "de",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "AT",
+  "naziv": "Austrija",
+  "jezici": [
+   "de",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "CH",
+  "naziv": "Švicarska",
+  "jezici": [
+   "de",
+   "fr",
+   "it",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
  }
 ]

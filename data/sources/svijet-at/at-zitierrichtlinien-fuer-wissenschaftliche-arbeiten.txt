@@ -1,0 +1,1823 @@
+Leitlinien für wissenschaftliche Arbeiten
+Stand: November 2026
+Redaktion
+Elias Haslwanter
+Institut für Historische Theologie
+Fachbereich Liturgiewissenschaft und Sakramententheologie
+
+Inhalt
+A Allgemeine Hinweise 5
+B Literaturrecherche 6
+C Zitieren 7
+D Form und Stil 12
+E Fussnoten und Bibliographie 17
+Selbstständige Publikationen 21
+Monographie von einem Autor 21
+Monographie von mehreren Autoren 22
+Herausgegebene Sammelwerke 22
+Monographie / Sammelwerk innerhalb einer Reihe / Serie 23
+Werkausgabe / Gesammelte Schriften 23
+Luther-Werke 24
+Nachdruck 24
+Festschrift (FS) / Gedenkschrift (GS) 25
+Übersetzungen 25
+Hochschulschriften 25
+Unselbstständige Publikationen 26
+Beitrag in einem Sammelwerk 26
+Artikel in einer Zeitschrift 27
+Rezension 28
+Artikel in einem Lexikon 28
+Artikel in einer Zeitung 29
+Spezialfälle 30
+Internetquelle 30
+CDs und Filme 31
+Interviews und persönliche Korrespondenz 32
+Vortrag 32
+Archivgut 32
+Kanonistische und lehramtliche Quellen 33
+CIC und CCEO 33
+Lehramtliche Dokumente 35
+Sonstige Veröffentlichungen 35
+Kirchliche Gerichtsurteile 35
+Münsterischer Kommentar 36
+Kirchliche Dokumente für die Liturgie 36
+Unveröffentlichte Schreiben 37
+Liturgische Quellen 37
+Editionen von Liturgica 38
+Gotteslob 39
+
+Handschriften 39
+Antike und mittelalterliche Texte 40
+Editionsreihen 41
+Einzeleditionen 42
+F Transkription und Transliteration 43
+G Umfänge von Prüfungsarbeiten 43
+H Einsatz von künstlicher Intelligenz (KI) 43
+I hilfsmittelverzeichnis 45
+
+
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien5Notizen
+A Allgemeine Hinweise
+1. Die folgenden Hinweise verstehen sich als Empfehlungen für schriftliche
+Arbeiten unter besonderer Berücksichtigung des wissenschaftlichen Zitie-
+rens. Für alle Abweichungen von diesen Richtlinien gilt: Eine bestimmte
+Zitierweise oder Formatierung sollte sinnvoll begründet und in sich schlüs-
+sig sein und einheitlich in der ganzen Arbeit durchgeführt werden.
+2. Die folgenden Zitierrichtlinien entsprechen dem Citavi-Zitationsstil „Ös-
+terreichische Studien zur Liturgiewissenschaft und Sakramententheo-
+logie (German; with bibliography)“. Im Folgenden wird auch immer ein
+Hinweis zur korrekten Aufnahme der Literatur in die Zitationssoftware Ci-
+tavi gegeben.
+3. Benutzen Sie so wenige Abkürzungen wie möglich.
+In den Fußnoten sind folgende Abkürzungen üblich: Vgl. / vgl. für „verglei-
+che“, ebd. für „ebenda“, Hg. / Hgg. für „Herausgeber“ (Sg.) / „Herausgeber“
+(Pl.), f. für „und die folgende Seite / Spalte“, wobei z. B. „vgl. 8 f.“ „Seite 8
+bis Seite 9“ meint. Unbedingt zu vermeiden sind die ungenauen Angaben
+„ff.“ oder „a. a. O.“!
+Bei Abkürzungen wie „z. B.“ oder „u. a.“ wird ein geschütztes Leerzeichen1
+zwischen den Buchstaben gesetzt. Biblische Bücher werden der Konven-
+tion nach ohne Abkürzungspunkt und nach den „Loccumer Richtlinien“2
+abgekürzt. Alle nicht im Duden aufgeführten Abkürzungen müssen erklärt
+werden. Dabei kann auch auf Abkürzungsverzeichnisse verwiesen werden,
+beispielsweise die dritte Auflage des „Schwertner“3. Alle anderen in einer
+Arbeit verwendeten Abkürzungen müssen in einem eigenen Abkürzungs-
+verzeichnis angeführt werden. Bei Zeitschriften und Reihen können die
+entsprechenden Sigel (z. B. nach Schwertner) benutzt werden.
+4. Wenn die Arbeit in einer anderen Sprache (Englisch, Französisch, …) ver-
+fasst wird, sollen statt Hg. / Hgg. / hg. v. / vgl. / ebd. natürlich entsprechend
+den etablierten Konventionen der jeweiligen Sprache (z. B. für engl. ed. /
+eds. / ed. / cf. / ibid.) benutzt werden. Das gilt auch für Anführungszeichen,
+1 Ein geschütztes Leerzeichen wird in Word für Windows mit der Tastenkombination
+<strg>+<Shift>+Leerzeichen erstellt: x°y; in Word für Mac: <alt/option>+Leerzeichen.
+2 Vgl. Universität Helmstedt. URL: http://uni-helmstedt.hab.de/docs/abkbibel.pdf
+[Abruf: 07. November 2019].
+3 Siegfried Schwertner, IATG3 – Internationales Abkürzungsverzeichnis für Theo-
+logie und Grenzgebiete, Berlin – Boston 32014. An der Universität Wien steht das
+Verzeichnis auch online zur Verfügung: https://www-degruyter-com.uaccess.uni-
+vie.ac.at/document/doi/10.1515/9783110407273/html. Außerdem kann es hilf-
+reich sein, folgendes Abkürzungsverzeichnis zu konsultieren: Abkürzungen Theo-
+logie und Religionswissenschaften nach RGG4, hg. v. der Redaktion der RGG4
+(UTB 2868), Tübingen 2007. URL: https://elibrary-utb-de.uaccess.univie.ac.at/doi/
+book/10.36198/9783838528687.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät6Notizen
+die ebenfalls in der jeweils üblichen Form verwendet werden sollen (z. B.
+engl. “ ” und ‘ ’; franz. « », ‹ ›).
+Wird die Arbeit in deutscher Sprache verfasst, so werden die Anführungs-
+zeichen (einleitende unten und schließende oben: „ “ / ‚ ‘) und Abkürzun-
+gen auch bei anderssprachigen Quellen in der deutschen Form verwendet:
+„Indeed, while some seem to welcome secularism as the best fruit of Christiani-
+ty in history, some others find in it […].“3
+3 John F. Baldovin, The Liturgical Movement and Its Consequences, in:
+Charles Hefling – Cynthia Shattuck (Hgg.), The Oxford Guide to The Book
+of Common Prayer. A Worldwide Survey, Oxford 2006, 249–260, hier: 257.
+5. Städtenamen werden, sofern es eine verbreitete deutsche Form gibt, in
+dieser angegeben, ansonsten wird die fremdsprachige Version beibehal-
+ten.4 Für die in der Theologie häufig anzutreffenden Orte Frankfurt am
+Main und Freiburg im Breisgau ist folgende Form zu wählen: Frankfurt a.
+M., Freiburg i. B. Beispiele für deutsche Formen nichtdeutscher Städte:
+Addis Abeba, Athen, Bagdad, Belgrad, Breslau, Brünn, Brüssel, Danzig, Istanbul,
+Jerusalem, Kairo, Kiew, Kopenhagen, Krakau, Löwen, Mailand, Moskau, Neapel,
+Peking, Prag, Rom, St. Petersburg, Straßburg, Vatikanstadt (anstelle von Città
+del Vaticano), Venedig, Warschau, …
+B Literaturrecherche
+6. Bei der Literaturrecherche bietet sich das sog. „Schneeballsystem“ an. Da-
+bei startet man mit der Auswertung eines Artikels in einem Fachlexikon (z.
+B. LThK3, TRE, RGG4, LACL2, KLCO, …), in einer Fachzeitschrift oder einem
+Sammelband oder mit einer Monographie und sucht hierin Hinweise zu
+weiterer Literatur. Auch die Suche in Handbüchern und Standardwerken
+der jeweiligen theologischen Disziplin empfiehlt sich. Dies ist nicht zuletzt
+hilfreich in der qualitativen Sondierung des gefundenen Materials.
+7. Hilfreich bei der Recherche nach Literatur können die Suchmaschine der
+Universitätsbibliothek Wien u:search5, der Katalog der Universität Tübin-
+gen6, Online-Verbundkataloge7, allgemeine Bibliographien (z. B. Deutsche
+4 Eine Ausnahme bildet etwa die Schweizer Stadt Fribourg, bei der die französische
+Form der weniger verbreiteten deutschen (Freiburg im Üechtland) vorgezogen wird.
+5 Universitätsbibliothek der Universität Wien. URL: https://bibliothek.univie.ac.at
+[Abruf: 4. November 2026].
+6 Universitätsbibliothek der Universität Tübingen. URL: https://www.ub.uni-tue-
+bingen.de [Abruf: 4. November 2026].
+7 Karlsruher Virtueller Katalog. URL: https://kvk.bibliothek.kit.edu [Abruf: 4. No-
+vember 2026]; Bibliotheksverbund Bayern. URL: https://www.bib-bvb.de [Abruf:
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien7Notizen
+Nationalbiographie8, Österreichische Nationalbibliothek9) und Fachbiblio-
+graphien sein.
+8. Für die Arbeit in der Katholischen Theologie ist die Datenbank Index Theo-
+logicus10 hervorzuheben. Hier ist bibliographisch unselbstständige Lite-
+ratur aus den Fachgebieten Theologie und Religionswissenschaft weitge-
+hend dokumentiert.
+9. In den Bibliothekskatalogen sucht man nach Schlagworten und Titelstich-
+worten. Der Bestand jeder Bibliothek ist begrenzt, dies sollte man bei der
+Literaturrecherche bedenken. Um relevante Literatur, über die die UB Wien
+nicht verfügt, nicht zu übersehen, nutzen Sie auch die Kataloge anderer
+Bibliotheken.
+10. Bücher, die in Wien nicht vorhanden sind, können gegen Gebühr per Fern-
+leihe bestellt werden.
+C Zitieren
+11. Alle Zitate müssen eindeutig gekennzeichnet sein und durch einen genau-
+en Quellennachweis in den Fußnoten belegt werden.
+12. Wörtliche (direkte) Zitate, besonders längere, sollten sparsam und nur
+dann eingesetzt werden, wenn nicht nur der Inhalt der Aussage, sondern
+auch deren Formulierung von Bedeutung ist. Wörtlich zitieren sollte man
+nur wichtige Stellen wie Definitionen, Fachtermini oder zu diskutierende
+Thesen. Ansonsten ist eine sinngemäße Wiedergabe in Form eines indirek-
+ten Zitats vorzuziehen.
+13. Wörtliche Zitate werden sinnvoll eingeleitet, stehen in doppelten Anfüh-
+rungszeichen („ “) und werden wörtlich, ohne jede formale und inhaltli-
+che Änderung aus dem Original übernommen, d. h. mit etwaigen Hervor-
+hebungen, Rechtschreibfehlern, alter Rechtschreibung und eigenwilligen
+Zeichensetzungen. Auf Fehler kann durch eine Anmerkung in eckigen
+Klammern [!] oder [sic!] darauf aufmerksam gemacht werden. Z. B.:
+Abermals bekräftigte diese Versammlung ihr Vorhaben und verkündete im sel-
+ben Wortlaut wie auch 1943 schon einmal: „Für viele in der Kirche ist die Zeit
+4. November 2026]; Österreichischer Bibliothekenverbund. URL: https://www.
+obvsg.at/kataloge/verbundkataloge [Abruf: 4. November 2026].
+8 Deutsche Nationalbibliothek. URL: https://www.dnb.de [Abruf: 4. November
+2026].
+9 Österreichische Nationalbibliothek. URL: https://www.onb.ac.at [Abruf: 4. No-
+vember 2026].
+10 Index Theologicus. URL: www.ixtheo.de [Abruf: 4. November 2026]. Die Datenbank
+umfasst ca. 200.000 Aufsätze aus ca. 600 regelmäßig ausgewerteten theologischen
+Fachzeitschriften sowie Aufsätze aus verschiedenen Fest- und Kongressschriften.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät8Notizen
+reif für eine Revision der Liturgie und viele, Geistliche und Leien [sic!], forderten,
+daß man sie den gegenwärtigen Bedingungen anpasse.“125
+14. In folgenden zwei Ausnahmefällen darf im direkten Zitat etwas geändert
+werden: Zum einen werden Zitate innerhalb eines wörtlichen Zitats in ein-
+fache Anführungszeichen (‚ ‘) gesetzt. Zum anderen dürfen Hervorhebun-
+gen, die sich im Original befinden, einheitlich kursiv gesetzt werden.
+„Eine legitime ortskirchliche Anpassung der römischen Liturgiebücher kann es
+‚unter Wahrung der substantiellen Einheit des römischen Ritus‘ geben. Allen
+‚rechtlich anerkannten Riten‘ in der katholischen Kirche wird ‚gleiches Recht
+und gleiche Ehre‘ zuerkannt. Damit bekräftigt das 2. Vatikanische Konzil die
+vom Trienter Konzil ausgesprochene Anerkennung der alten Riten.“17
+17 Quelle [Hervorhebungen N. N.] oder [eigene Hervorhebung].
+15. Eine dritte Ausnahme: Damit für die eigene Arbeit sinnvolle Hervorhebun-
+gen von Wörtern oder Ausdrücken klar als solche erkennbar sind, können
+sie kursiv gesetzt werden. Zum Beispiel:
+„Infolgedessen ist jede liturgische Feier als Werk Christi, des Priesters, und sei-
+nes Leibes, der die Kirche ist, in vorzüglichem Sinn heilige Handlung, deren Wirk-
+samkeit kein anderes Tun der Kirche an Rang und Maß erreicht.“44
+44 EDIL/DEL 1, 7 [Hervorhebung N.N.] oder [eigene Hervorhebung].
+16. Bei kurzen Zitaten, also einem Wort oder einem Satzteil, ist darauf zu ach-
+ten, dass die zitierte Textstelle in sich sinnvoll ist oder durch den Satzzu-
+sammenhang entsprechend ergänzt wird. Das Kurzzitat muss syntaktisch
+korrekt in die eigene Arbeit eingebaut werden:
+Adam begründet dies damit, dass „erst in ihr [der Menschwerdung] der Wille
+Gottes, uns zu erlösen, substantielle, existentielle Gestalt“47 angenommen hat.
+17. Für den Zusammenhang unwichtige Passagen (mehrere Worte oder ganze
+Teilsätze) können ausgelassen werden. Solche Auslassungen sind jedoch
+durch typographische Auslassungspunkte in eckigen Klammern zu kenn-
+zeichnen: Die Tastenkombination: <strg>+<alt>+. ergibt … . Dabei ist dar-
+auf zu achten, dass durch die Auslassungen der Sinn nicht entstellt wird.
+Eingeschobene Erläuterungen innerhalb von Zitaten werden ebenfalls in
+eckige Klammern geschrieben, eigene Hervorhebungen benötigen einen
+Hinweis in der Fußnote.
+„Noch im November/Dezember 1917 [nach dem Gregorianischen Kalender],
+unmittelbar nach dem bolschewistischen Umsturz, begann die Verfolgung der
+bürgerlichen Parteien und ihrer Presseorgane. Die sozialistischen Parteien […]
+waren weiterhin geduldet […]. Die Verschärfung der innenpolitischen Lage nah-
+men die Bolschewiki Mitte Juni 1918 zum Anlaß, um Menschewiki und rechte
+Sozialrevolutionäre aus dem ZK und den Lokalsowjets auszuschließen.“48
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien9Notizen
+48 Helmut Altrichter, Kleine Geschichte der Sowjetunion 1917–1991, Mün-
+chen 42013, 46 [Hervorhebung des Verf.].
+18. Wenn Sie Artikel aus einem Lexikon zitieren, die oft viele Abkürzungen ent-
+halten, ergänzen Sie die fehlenden Wortteile wie im folgenden Beispiel in
+eckigen Klammern:
+„Der moderne F[ilm], selbst triviales Erzählkino, ist vielfach tiefgründiger, letzt-
+lich religiöser, als oberflächl[iche] Analysen u[nd] Interpretationen erkennen
+lassen.“56
+56 Josef Müller, Film. III. Religiöse Themen, Aspekte u. Implikationen, in:
+LThK3 3, Sp. 1283.
+19. Übersetzt man ein Zitat von der Originalsprache ins Deutsche, muss dies
+ausdrücklich vermerkt werden, zum Beispiel in der Fußnote durch den
+nachgestellten Zusatz mit den eigenen Initialen „[Übers. N. N. ]“ oder „[e.
+Ü.]“ für „eigene Übersetzung“, oder, falls alle Übersetzungen vom Autor
+selbst stammen, durch eine explizite Angabe z. B. im Vorwort. Dabei sollte
+zusätzlich in der Fußnote das Originalzitat in der ursprünglichen Sprache
+aufgeführt werden. Zum Beispiel:
+Zitat im Text:
+„Es werden, je nach Bedarf, allmählich und maßvoll verschiedene Änderungen
+durchgeführt werden, die die weitere Berücksichtigung der Muttersprache in
+der Liturgie sowie die Korrektur etlicher Riten betreffen, sodass ihnen die frü-
+here, alte Form zurückgegeben wird oder dass sie einen verständlicheren Klang
+bekommen.“56
+Fußnote mit dem Originalzitat:
+56 „Będą wprowadzone w miarę potrzeby, stopniowo i z umiarem różne zmia-
+ny, dotyczące szerszego uwzględnienia języka ojczystego w liturgii, jak
+również korektury niektórych obrzędów przez przywrócenie im dawnej, sta-
+rej formy, lub nadanie im nowego, bardziej zrozumiałego brzmienia.“ Bisku-
+pi polscy do duchowieństwa w związku z wejściem w życie Konstytucji so-
+borowej o Świętej Liturgii, in: Listy Pasterskie Episkopatu Polski 1945–1974,
+Paris 1975, 346 [e. Ü.].
+20. Am Ende jedes wörtlichen Zitats steht immer eine hochgestellte Zahl, die
+auf eine Fußnote mit derselben Zahl verweist, in der sich die entsprechen-
+de Quellenangabe befindet. Nur bei indirekten Zitaten wird dabei in der
+Fußnote der Hinweis „Vgl.“ oder „Cf.“ vorangestellt. Beispielsweise:
+„Als wörtliches (direktes) Zitat wird die unmittelbare und genaue Übernahme
+einer fremden Aussage bezeichnet.“56
+56 Disterer, Zitierweisen, 112.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät10Notizen
+Indirekte Zitate geben fremde Aussagen sinngemäß wieder (vgl. Nr. 25).57
+57 Vgl. Disterer, Wissenschaftliches Arbeiten, 12.
+21. Bei Bibelstellen folgt die Quellenangabe direkt im Haupttext in runden
+Klammern (nicht in Fußnoten). Es sind dabei die Loccumer Richtlinien (sie-
+he dazu auch A.3) zu beachten (so z. B. „Mt 3,12“, nicht aber „Mt. 3:12“).
+Zum Beispiel:
+„Im Anfang schuf Gott Himmel und Erde; die Erde aber war wüst und wirr, Fins-
+ternis lag über der Urflut und Gottes Geist schwebte über dem Wasser.“ (Gen
+1,1–2)
+„Gott, richte uns wieder auf! Lass dein Angesicht leuchten, dann ist uns gehol-
+fen. […] Gott der Heerscharen, richte uns wieder auf! Lass dein Angesicht leuch-
+ten, dann ist uns geholfen. […] Herr, Gott der Heerscharen, richte uns wieder
+auf! Lass dein Angesicht leuchten, dann ist uns geholfen.“ (Ps 80,4.8.20)
+22. Beim Neuen Testament empfiehlt es sich, mit „par.“ auf synoptische Paral-
+lelstellen und mit „parr.“ auf synoptische Parallelperikopen zu verweisen,
+also z. B. Mt 6,9 par. Lk 11,2 oder Mt 6,9–13 parr. Lk 11,1–4.
+23. Beim Alten Testament sollte deutlich gemacht werden, wenn aus einer
+nicht-masoretischen Version zitiert wird. Z. B. für Num 23,3 aus der Sep-
+tuaginta: Num 23,3 [LXX].
+24. Originalquellen sollten zumindest in Dissertationen nicht aus Sekundärli-
+teratur zitiert werden. Wird aus zweiter Hand zitiert, so ist in der Fußnote
+zuerst die Originalquelle zu nennen mit dem Vermerk „… zit. nach: …“.
+Zum Beispiel:
+5 Louis Zukofsky, Sincerity and Objectification, in: Poetry 37 (1931) 269, zit.
+nach: Bonnie Costello, Imaginary Possessions, Cambridge 1981, 78.
+25. Ein indirektes Zitat ist die sinngemäße Übernahme von Gedanken aus ei-
+ner Quelle. Auch diese sinngemäße Wiedergabe ist durch genaue Quellen-
+angabe kenntlich zu machen. Indirekte Zitate, die sich nur an den Wortlaut
+der Quelle anlehnen, also eine zusammenfassende Umschreibung bzw. Pa-
+raphrasen darstellen, erfordern keine Anführungszeichen, stehen jedoch
+regulär in indirekter Rede und damit im Konjunktiv I, wenn dieser nicht mit
+dem Indikativ identisch ist, andernfalls im Konjunktiv II. Vermeiden Sie den
+falschen Konjunktiv mit „würde“.11
+11 So wird zum Beispiel aus Platons Feststellung „Der Mensch ist ein soziales Wesen“ in
+der indirekten Rede: Platon sagte, der Mensch sei ein soziales Wesen (= Konjunktiv I).
+Falsch ist jedoch: Platon sagte, der Mensch wäre ein soziales Wesen (= Konjunktiv II).
+Wenn jedoch der Konjunktiv I vom Indikativ nicht unterschieden werden kann
+(meistens in der 3. Person Plural), dann ersetzt der Konjunktiv II den Konjunktiv I.
+Aus der direkten Rede „Wir haben hart gearbeitet. Jetzt sind wir hungrig und freuen
+uns auf das Essen“ wird dann in der indirekten Rede: Sie sagten, sie hätten hart ge-
+arbeitet (= Konjunktiv II, weil Konjunktiv I dem Indikativ entspricht [sie haben hart
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien11Notizen
+26. Am Ende jedes indirekten Zitats steht ebenfalls eine hochgestellte Zahl, die
+auf eine Fußnote mit derselben Zahl verweist, in der sich die entsprechen-
+de Quellenangabe mit dem Hinweis „Vgl.“ befindet. Beispiel:
+In ähnlicher Weise sehen Georg Braulik und Norbert Lohfink einen Vorrang des
+Pentateuch innerhalb der alttestamentlichen Schriften.99
+99 Vgl. Georg Braulik – Norbert Lohfink, Liturgie und Bibel. Gesammelte Auf-
+sätze (Österreichische Biblische Studien 28), Frankfurt a. M. 2005, 125–166.
+27. Sinngemäße Wiedergaben eines Textes erstrecken sich oft über längere
+Passagen. In diesem Fall genügt es, am Ende des jeweiligen Absatzes oder
+Sinnabschnitts eine Fußnote mit der Quellenangabe zu setzen.
+28. Zur Position der Anmerkungsziffer:
+Bezieht sich die Anmerkung auf einen ganzen Satz bzw. Textabschnitt, so
+steht die Hinweisziffer nach dem schließenden Satzzeichen, bei direkten
+Zitaten immer nach dem Anführungszeichen:
+xxxx.12
+xxxx.“12
+Bezieht sich die Anmerkung auf ein Wort oder auf einen Teil des Satzes,
+dann steht sie vor einer etwa vorhandenen Interpunktion, bei direkten Zi-
+taten dann zwischen Anführungszeichen und Interpunktion:
+xxxx12,
+xxxx“12.
+29. Zwei oder mehrere unmittelbar aufeinander folgende Fußnotenziffern
+(z. B. 45 46) sind unbedingt zu vermeiden. Stattdessen sind die Quellen, die
+für eine bestimmte Erkenntnis/Aussage herangezogen wurden, in einer
+einzigen Fußnote aufzuführen.
+30. Manchmal kann es notwendig sein, Danksagungen oder besondere Geneh-
+migungen für das zitierte Material anzugeben. Beispielsweise:
+45 The English Missal, 78 [wiedergegeben mit der Genehmigung von …].
+gearbeitet]). Jetzt seien sie hungrig (= Konjunktiv I) und freuten sich auf das Essen
+(= Konjunktiv II; Konjunktiv I = Indikativ [sie freuen sich]).
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät12Notizen
+D Form und Stil
+31. Die gängigen Textverarbeitungsprogramme bieten die Möglichkeit, wis-
+senschaftliche Arbeiten zu setzen. Um zeitaufwendige formale Nachbes-
+serungen zu vermeiden, sollten die nachfolgenden Empfehlungen von
+Beginn an beachtet werden. Wieder gilt: Für alle Abweichungen von den
+hier angeführten Richtlinien ist die Regel der Einheitlichkeit zu beachten!
+32. Für Abschlussarbeiten beachten Sie unbedingt die formalen Vorgaben des
+SSC (seit März 2024 ist kein eigenes Titelblatt mehr zu erstellen!). Achten
+Sie darauf, in u:space Ihre persönlichen Daten zu kontrollieren.12 Für Semi-
+nararbeiten kontaktieren Sie bitte den/die LV-Leiter:in.
+33. Der Haupttext sollte in Times New Roman oder einem ähnlichen Serifen-
+font mit Schriftgröße 12 pt in Blocksatz und einem Zeilenabstand von 1,5
+Zeilen gesetzt werden. Die Seitenränder („Seite einrichten“) sollten folgen-
+dermaßen gewählt werden: oben 2,5 cm, unten 2,5 cm. Für zu druckende
+Arbeiten empfiehlt es sich, innen einen zusätzlichen Bundsteg mit 0,5 cm
+zu definieren damit die Bindung keinen Text verdeckt. Achten Sie dabei auf
+die Einstellung „Gegenüberliegende Seiten“.
+34. Die gewählte Schriftart soll überall ident sein: im Haupttext, in den Über-
+schriften, in den Fußnoten und in den Zitaten sowie selbstverständlich im
+Inhaltsverzeichnis und der Bibliographie.
+35. Haupttext und Fußnoten setzen Sie immer in Blocksatz und aktivieren die
+automatische Silbentrennung, um unschöne Wortabstände in den Zeilen
+zu vermeiden, wobei zusätzlich eine nachträgliche manuelle Kontrolle der
+Silbentrennung notwendig ist.
+36. Längere wörtliche Zitate (ab der dritten Zeile) im Haupttext links und
+rechts 0,5 cm einrücken; Schriftgröße 11 pt und einfacher Zeilenabstand.
+Der Zeilenabstand vor dem Zitat sollte keinesfalls größer sein als der Ab-
+stand danach. Anführungszeichen können bei längeren wörtlichen Zitaten
+entfallen. Beispiel:
+Dies klingt auch schon in der ersten Veröffentlichung, der Liturgiekonstitution,
+gleich am Beginn an, wo es heißt:
+Das Heilige Konzil hat sich zum Ziel gesetzt, […] zu fördern, was im-
+mer zur Einheit aller, die an Christus glauben, beitragen kann, und zu
+stärken, was immer helfen kann, alle in den Schoß der Kirche zu rufen.
+Darum hält es das Konzil auch in besonderer Weise für seine Aufgabe,
+sich um Erneuerung und Pflege der Liturgie zu sorgen. (SC 1)
+Wenn das Konzil nun auf den Zusammenhang von Liturgie und Ökumene …
+12 Vgl. für Diplom- und Masterarbeiten: StudienServiceCenter Katholische Theolo-
+gie. URL: https://ssc-ktf.univie.ac.at/master/die-abschlussphase-des-diplom-/mas-
+terstudiums/diplom-/masterarbeit [Abruf: 4. November 2026] und für Dissertatio-
+nen: https://ssc-ktf.univie.ac.at/doktorat/phd/die-abschlussphase-des-doktorats/
+phds/dissertation [Abruf: 4. November 2026].
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien13Notizen
+37. Für die Fußnoten: Schriftgröße 10 pt, Blocksatz, einfacher Zeilenabstand.
+38. Fußnoten können zur besseren Lesbarkeit einen Abstand von 3–6 pt von
+der vorangehenden Fußnote haben.
+39. Um besonders bei drei- bzw. vierstelligen Fußnotenzahlen ein schönes
+Schriftbild zu gewährleisten, können Sie die Tabstopps des Fußnotentex-
+tes größer setzen, gleichzeitig soll die Einstellung „Absatz/Sondereinzug:
+hängend“ entsprechend angepasst werden. Sie setzen also den Tabstopp
+nach der Fußnotenziffer auf 0,6 und „Absatz/Sondereinzug hängend“ auch
+auf 0,6; somit folgt die Folgezeile desselben Fußnotentextes denselben
+Einstellungen.
+40. Vermeiden Sie unbedingt unschöne einzelne Zeilen eines Absatzes am Sei-
+tenende („Waise“) und am Seitenanfang („Witwe“).
+41. Verwenden Sie geschützte Leerzeichen (Tastenkombination
+<strg>+<shift>+Leertaste bzw. <option> + Leertaste bei Mac), wenn Sie ver-
+hindern wollen, dass Satz- bzw. Wortteile, die zusammengehören, durch
+einen Zeilenumbruch getrennt werden. Wenn Sie Absatzmarken (¶) akti-
+vieren, wird das geschützte Leerzeichen als „°“ angezeigt. Dies ist z. B. sinn-
+voll bei Abkürzungen wie „z.°B.“ und bei „Benedikt°XVI.“ oder „75°n.°Chr.“
+oder „†°1978“.
+42. Denken Sie an die Seitenzahlen entweder unten oder oben am Blatt.
+43. Verwenden Sie typographische Halbgeviertstriche („Gedankenstriche“: –)
+anstelle von Viertelgeviertstrichen („Trennstriche“: -) bei Seitenangaben
+(14–18) oder Jahreszahlen (1994–1998). Die Tastenkombination dafür lau-
+tet: <alt>+0150 bzw. <option> + - (Mac).
+44. Wenn Sie allerdings bei einer „von–bis“-Angabe statt Zahlen auch Text ver-
+wenden, schreiben Sie „bis“ aus, z. B. „vom 3. September bis zum 10. Ok-
+tober“.
+45. Überschriften werden mit größerem Abstand zum vorangehenden Text
+und etwas weniger Abstand zum folgenden Text platziert. Dies gelingt in
+Word einfach über die Formatvorlagen. Empfehlenswert ist, für die erste
+Gliederungsebene Schriftgröße 16 pt fett zu wählen, für die zweite Ebene
+14 pt fett, für die dritte Ebene 12 pt fett und für die vierte Ebene 12 pt kur-
+siv. Eine Überschrift darf nie ohne nachfolgenden Text am Ende einer Seite
+stehen.
+46. Für die Gliederung gibt es zwei Normsysteme: mit Zahlen (1 1.1 1.1.1)
+oder mit Großbuchstaben, römischen und arabischen Zahlen sowie Klein-
+buchstaben, allerdings nur in dieser Reihenfolge (A. I. 1. a). Eine Glie-
+derungsebene muss aus mindestens zwei Unterpunkten bestehen. Zum
+Beispiel: Auf 1.2.1 darf nicht 1.3 folgen, sondern es muss auch 1.2.2 geben.
+47. Am Ende von Gliederungszahlen kann, muss aber kein Punkt stehen:
+1 1.1 1.1.1 oder 1. 1.1. 1.1.1.
+48. Untergliedern Sie Ihre Arbeit nicht zu stark und vergeben Sie maximal vier
+Ebenen.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät14Notizen
+49. Im Inhaltsverzeichnis, das Sie nach korrekter Formatierung der Überschrif-
+ten durch Word automatisiert erstellen lassen, sollten die Hauptkapitel ers-
+ter Ebene optisch hervorgehoben erscheinen, beispielsweise durch Fett-
+schrift und zusätzlichen Zeilenabstand.
+50. Geben Sie eine Übersicht am Anfang und eine Zusammenfassung am Ende
+eines jeden Kapitels.
+51. Im alphabetisch sortierten Literaturverzeichnis sollte der Nachname des
+Autors bzw. der Autorin am Beginn einer jeden Angabe hervorgehoben
+sein. Der Nachname ist in Kapitälchen (<strg>+<shift>+Q) gesetzt und ggf.
+durch zusätzliche Einrückung der folgenden Zeilen (Absatz-Format: Hän-
+gend 0,5 cm) hervorgehoben.
+52. Fehlen bei Veröffentlichungen Autor:in oder Herausgeber:in, ziehen Sie
+den Titel heran. Zum Beispiel:
+Aus Gottes Frieden leben – für gerechten Frieden sorgen. Eine Denkschrift, Gü-
+tersloh 2007.
+53. Wenn Sie mehrere Abbildungen haben, nummerieren Sie diese und ver-
+sehen Sie sie mit Unterschriften. Bei einer größeren Zahl von Abbildungen
+muss ein Abbildungsverzeichnis erstellt werden. Natürlich muss auch bei
+Abbildungen die Quelle vollständig angegeben werden.
+54. Die Selbstständigkeitserklärung am Ende von wissenschaftlichen Ab-
+schlussarbeiten und der unterschriebene (tabellarische) Lebenslauf sind
+keine Bestandteile der Arbeit. Sie sollten daher nicht im Inhaltsverzeichnis
+erscheinen und erhalten auch keine Seitenzahl.
+55. Monatsnamen werden immer ausgeschrieben. Bei mehr als drei-ziffrigen
+Zahlenangaben ist es dratsam, in Dreierschritten (von rechts weg gezählt)
+ein Leerzeichen oder einen Punkt als Lesehilfe einzufügen, z. B. 1.000 oder
+1 000.
+56. Das Wort „Jahrhundert“ ist im Haupttext auszuschreiben, z. B. im vierten
+Jahrhundert.
+57. Die Zahlen von 1 bis 12 sind in der Regel auszuschreiben, d. h. eins bis zwölf.
+Ab der Zahl 13 ist dann im Zahlenformat zu schreiben. Ausnahmen bilden
+die Angabe eines Kapitels, eines Artikels oder einer Aufzählungsnummer, z.
+B. erstes Jahrhundert (statt 1. Jahrhundert), aber Sacrosanctum Concilium,
+Artikel 7 (nicht: sieben). Bei Kalenderangaben wird nur der Monat ausge-
+schrieben: 14. November 2019.
+58. Grundsätzlich sollte jede Arbeit folgenden Kriterien entsprechen: keine
+Rechtschreib-, Grammatik- und Zeichensetzungsfehler; keine unnötigen
+Fremdwörter; ganze Sätze; in der Regel nicht mehr als ein Faktum pro
+Satz, gegebenenfalls erweitert in einem Nebensatz; kein Text in Klammern;
+keine Meinungs- oder Gefühlsäußerungen, außer im Vor- bzw. Nachwort;
+keine Ausdrücke in übertragener Bedeutung, also in Anführungszeichen
+gesprochen, stattdessen gemeinte Bedeutung erläutern; ausgewogene Ab-
+satzlängen.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien15Notizen
+59. Verwenden Sie ausschließlich die neue deutsche Rechtschreibung. Aus-
+nahmen bilden natürlich wörtliche Zitate, bei denen Sie die ggf. alte Recht-
+schreibung übernehmen müssen.
+60. Setzen Sie nur direkte Zitate in Anführungszeichen. Wörter oder Ausdrü-
+cke, die hervorgehoben werden sollen, können Sie kursiv oder fett setzen.
+Damit sollte jedoch sehr sparsam umgegangen werden.
+61. Verwenden Sie Kursivschreibung für:
+— fremdsprachliche Begriffe, z. B. ex opere operato; accomodatio;
+— Titel lehramtlicher Schreiben: z. B. Sacrosanctum Concilium; Dei Ver-
+bum; Liturgiam Authenticam;
+— Werke und liturgische Bücher: z. B. … in seinem Werk Ein säkulares
+Zeitalter …; des Autors Monographie Das Wesen des Katholizismus; das
+Missale Romanum;
+— Betonungen: z. B. … in einer kleineren liturgievergleichenden Studie
+…; … auch eine ökumenisch ausgerichtete Liturgiewissenschaft …
+62. Für nicht-lateinische Schriften sind Unicode-Fonts zu verwenden (also z. B.
+kein Bibleworks-Griechisch oder -Hebräisch). Für Griechisch und Hebrä-
+isch bietet es sich an, die frei zu verwendenden Fonts der Society of Biblical
+Literature zu verwenden.13
+63. Zur besseren Übersicht arbeiten Sie – wo es sich anbietet – auch mit Ta-
+bellen und gliedern Sie dabei in sinnvolle durchnummerierte (Unter-)Ein-
+heiten. Benutzen Sie (links- bzw. rechtsbündigen) Flattersatz und bei einer
+Schriftgröße von 11 pt auf beiden Seiten einen Zeilenabstand von exakt 13
+pt (Absatz: Zeilenabstand „Genau 13 pt“), um unschöne Verschiebungen
+zu vermeiden. Achten Sie auf die gleichen Ebenen der Einheiten und be-
+nutzen Sie, wo es aus optischen Gründen sinnvoll ist, auch „Sondereinzug
+– Hängend 0,5 cm“. Die Tabellenrahmen entfernen Sie anschließend. Zum
+Beispiel:
+مكانه يقف المذبح غربيًالً  او
+.الى ووجهه المذبح غربيًالً  او الشرق
+[1] And when the priest has completed the
+aforementioned circuit, he stands in his
+original place west of the altar and his
+face to the east.
+القربانة اي الحمل ويضع [2] And he places the lamb, that is, the obla-
+tion bread, on his left hand,
+رأسه ويطامن اليسرى يده على [3] and bows his head to his brethren the
+priests, and says „bless“,
+… وفى المفرد [4] and in the …
+13 Vgl. Society of Biblical Literature, Biblical Fonts. URL: https://www.sbl-site.org/
+educational/biblicalfonts.aspx [Abruf: 4. November 2026]
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät16Notizen
+[1] Sic omnes primae et omnes
+apostolicae, dum una omnes.
+So sind alle Urgemeinden und so sind alle
+apostolisch, wenn alle nur eine Kirche sind.
+[2] Probant unitatem commu-
+nicatio pacis et appellatio
+fraternitatis et contesseratio
+hospitalitatis.
+Die Einheit erweist sich dadurch, dass man
+einander den „Frieden“ gewährt, sich Bruder
+nennt und durch das Band der Gastfreund-
+schaft verbunden ist.
+[3] Quae iura non alia ratio regit
+quam eiusdem sacramenti una
+traditio.25
+Diese Rechte werden durch keinen anderen
+Grund bestimmt als durch die eine Überliefe-
+rung desselben Sakraments.26
+Die Nummerierung der Absätze wird in eckigen Klammern [ ] angegeben,
+da sie vom Verfasser hinzugefügte Nummern sind und nicht in der Edition
+selbst stehen. Die Nummern dienen der späteren Bezugnahme auf diese
+exakte Stelle(n).
+Die Quelle kann zusätzlich in der Tabelle in Kurzform angegeben werden:
+Euchologion Barberini gr. 336, fol. 23r
+Κύριε ὁ θεὸς ἡ μῶν , [1] Herr, unser Gott, ὁ
+προθεὶς ἑ αυτὸν ἀ μνὸν ἄ μωμον ὑ πὲρ τῆς
+τοῦ κόσμου ζωῆς ,
+[2] der du dich selbst geopfert hast als makel-
+loses Lamm für das Leben der Welt, ἔ
+φιδε ἐ φʼἡμᾶς καὶ ἐ πὶ τὸν ἄ ρτον τοῦτον
+καὶ ἐ πὶ τὸ ποτήριον τοῦτο ,
+[3] schau auf uns und auf dieses Brot und auf
+diesen Kelch,
+καὶ ποίησον ἀ υτὸ ἄ χραντόν σου σῶμα καὶ
+τίμιόν σου ἅ ιμα
+[4] und mache es zu deinem reinen Leib und
+deinem kostbaren Blut
+εἰς μετάληψιν ψυχῶν καὶ σωμάτων . [5] für die Kommunion der Seelen und Leiber.Ὅ
+τι ἡ γίασται καὶ δεδόξασται τὸ πάντιμον
+καὶ μεγαλοπρεπές ὄ νομά σου .45
+[6] Damit geheiligt und verherrlicht wird dein
+allverehrter und hoheitsvoller Name.46
+45 Euchologion, Vatikanstadt, Biblioteca Apostolica Vaticana: MS. Cod. Barberini
+Gr. 336 [8. Jh.], fol. 23r [Parenti – Velkovska, L’Eucologio Barberini gr. 336, 71
+(griech.), 272 (ital.)].
+46 Eigene Übersetzung.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien17Notizen
+E Fußnoten und Bibliographie
+64. Die erste Referenz einer Quelle ist in den Fußnoten vollständig wie in der
+Bibliographie und mit dem zusätzlichen Verweis auf die entsprechende
+Seite sowie bei unselbstständigen bibliographischen Einheiten inklusive
+der Seitenzahlen des gesamten Beitrages zu zitieren. Für jede weitere Er-
+wähnung derselben Referenz genügt eine Kurzzitation in der Form Nach-
+name, Kurztitel, Seiten. Der Kurztitel sollte kürzer als der volle Titel, gram-
+matikalisch richtig und eindeutig zuordenbar sein. Beispiele:
+Bei der ersten Nennung:
+5 Thaddaeus A. Schnitker, The Church’s Worship. The 1979 American Book of
+Common Prayer in a Historical Perspective (EHS.T 351), Frankfurt a. M. 1989,
+150.
+dann kurz:
+37 Vgl. Schnitker, Church’s Worship, 102.
+2 Vgl. Hans-Josef Klauck, Zur rhetorischen Analyse der Johannesbriefe, in:
+ZNW 81 (1990) 205–224, hier: 212 f.
+dann kurz: 17 Vgl. Klauck, Analyse, 212 f.
+oder: 17 Vgl. Klauck, Zur rhetorischen Analyse, 212 f.
+nicht jedoch: 17 Vgl. Klauck, Rhetorischen Analyse, 212 f. [da grammati-
+kalisch falsch]
+65. Fußnoten, die Angaben von Primärquellen (wie Editionen antiker bzw. mit-
+telalterlicher Texte) enthalten, sollen kurz gehalten werden; zusammen
+mit dem Literaturverzeichnis muss sich die Quelle jedoch eindeutig identi-
+fizieren lassen (s. unten).
+66. In den Fußnoten stehen die Vornamen vor den Nachnamen (Vorname
+Nachname, …). Die Nachnamen werden immer in Kapitälchen (Tasten-
+kombination Windows <strg>+<shift>+Q, Mac: <command>+<shift>+k), nie
+jedoch in Großbuchstaben geschrieben (Kapitälchen ≠ GROSSBUCHSTA-
+BEN). Wenn es sich um eine Institution als Herausgeber handelt, wird diese
+komplett in Kapitälchen gesetzt.
+67. Im Gegensatz dazu stehen in der Bibliographie die Nachnamen vor dem
+Vornamen, getrennt durch ein Komma (Nachname, Vorname, …), weil dort
+nach den Nachnamen alphabetisch sortiert wird. Dies ist auch der einzige
+Unterschied zwischen Fußnoten und Bibliographie in der Zitation.
+68. Die Bibliographie (= das Literaturverzeichnis) steht am Schluss einer Ar-
+beit. Die Belege werden in der Bibliographie alphabetisch aufgelistet bzw.
+nach Titeln, wenn keine Namen vorhanden sind. Vgl. dazu Nr. 51–52.
+69. Der erste Vorname des Autors / der Autorin bzw. des Herausgebers / der
+Herausgeberin wird ausgeschrieben. Gibt es einen zweiten Vornamen, wird
+dieser abgekürzt (üblicherweise durch den ersten Buchstaben, gefolgt von
+einem Punkt). Abgekürzte Autorennamen lassen sich in der Regel leicht re-
+cherchieren.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät18Notizen
+70. Der Verlagsname wird nicht angegeben.
+71. Hat ein Werk zusätzlich zum Autor einen Herausgeber, wird er vor dem Ver-
+lagsort angegeben (Citavi: „Schriften eines Autors“).
+Whitaker, Edward Ch., Documents of the Baptismal Liturgy, hg. v. Maxwell E.
+Johnson, Collegeville/MN 32003.
+72. Gibt es bei einem Werk mehr als zwei Autoren, Herausgeber oder Verlags-
+orte, wird nur der erste genannt und mit „u. a.“ auf die weiteren hingewie-
+sen. Beispiel:
+Anstelle von
+Wahle, Stephan – Hoping, Helmut – Haunerland, Winfried (Hgg.), Römische
+Messe und Liturgie in der Moderne, Freiburg i. B. – Basel – Wien 2013.
+wird der Band so angegeben:
+Wahle, Stephan u. a. (Hgg.), Römische Messe und Liturgie in der Moderne, Frei-
+burg i. B. u. a. 2013.
+73. Falls der Autor im Werk nicht angegeben, jedoch bekannt ist bzw. recher-
+chiert werden konnte, wird er in eckigen Klammern ergänzt:
+[Doe, Jane], The Burden of Anonymity, Oxford 1948.
+74. Titel und Untertitel werden mit einem Punkt und folgendem Leerzeichen
+voneinander abgesetzt, falls der Titel nicht selbst ein Zeichen (? !) ent-
+hält. In diesem Fall ersetzt das spezielle Satzzeichen den Punkt zwischen
+Titel und Untertitel, nicht jedoch das Komma nach dem Untertitel. Zum
+Beispiel:
+Backhaus, Kurt, Alter Bund in neuem Licht! Hat Jesus vom Gottesbund gespro-
+chen?, in: BiWi 86 (1996) 342–355.
+75. Die Auflagenzahl wird nur ab der zweiten Auflage angegeben und steht
+dann als hochgestellte Ziffer vor dem Erscheinungsjahr: Leipzig 31978,
+Wien 991999, nicht jedoch Rom 12016. Wenn die Auflagenzahl nicht ein-
+deutig angegeben ist, sollte deutlich werden, welche Ausgabe verwendet
+wurde.
+76. Wenn ein Beitrag nicht nach der Erstpublikation zitiert wird, ist es manch-
+mal sinnvoll, das Jahr der Erstauflage in eckigen Klammern zu ergänzen.
+Zum Beispiel:
+Barth, Karl, Das Wort Gottes als Aufgabe der Theologie [1922], in: Jürgen Molt-
+mann (Hg.), Anfänge der dialektischen Theologie, Teil 1: Karl Barth – Heinrich
+Barth – Emil Brunner (Theologische Bücherei 17/1), München 1966, 197–218.
+77. Grundsätzlich genügt die Angabe der Seitenzahlen in Ziffern, der Hinweis
+„Seite“ oder „S.“ ist nicht erforderlich. Ausnahmen bilden unnumerierte
+PDF-Dateien aus dem Internet und Archivgut (s. unter Spezialfälle). Wird
+eine Quelle nicht in Seiten, sondern etwa in Blättern, Spalten o. Ä. gezählt,
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien19Notizen
+ist die Angabe dieser Einheit in abgekürzter Form hingegen sinnvoll (Bl. für
+Blatt, Sp. für Spalte, Art. für Artikel, fol. für Folio).
+78. Nur bei Einzelartikeln in Sammelbänden, bei denen nicht jeder Artikel eine
+eigene Bibliographie hat, ist bei jeder Referenz in der Kurzform ein Verweis
+auf die Anmerkung mit der ersten vollständigen Angabe nötig. Z. B.: „(s.
+Anm. 56)“. Dabei ist die Querverweis-Funktion von Word nützlich.
+Bei der ersten Nennung:
+5 Thaddaeus A. Schnitker, The Church’s Worship. The 1979 American Book of
+Common Prayer in a Historical Perspective (EHS.T 351), Frankfurt a. M. 1989,
+150.
+dann kurz:
+37 Vgl. Schnitker, Church’s Worship (s. Anm. 5), 102.
+79. Mehrere aufeinander folgende bibliographische Angaben werden durch
+Semikolon mit folgendem Leerzeichen voneinander abgesetzt. Beispiel:
+78 Vgl. Gnilka, Paulus, 123; Klauck, Analyse, 212.
+80. Für Verweise auf Anmerkungen wird das Kürzel „Anm.“ verwendet und
+steht nach einem Komma nach der Seitenzahl.
+34 Vgl. Dohmen, Vom Umgang, 43, Anm. 67.
+81. Fußnoten gelten als elliptische Sätze. Sie beginnen daher mit einem Groß-
+buchstaben und enden mit einem Punkt. Zum Beispiel:
+direktes Zitat: 1 Dohmen, Vom Umgang, 43.
+indirektes Zitat: 2 Vgl. Dohmen, Vom Umgang, 63–73.
+82. Verzichten Sie in den Fußnoten immer (!) auf den Hinweis „a. a. O.“ (= am
+angegebenen Ort). Stehen gleiche Referenzen in den Fußnoten unmittel-
+bar hintereinander, wird nur die erste Referenz vollständig oder mit Kurz-
+titel aufgeführt, alle weiteren sollten mit „Vgl. ebd.“ oder „Ebd.“ (= ebenda)
+bezeichnet werden. Beispiele:
+Statt:
+15 Vgl. Michels, Bischofsweihetag,
+123–125.
+16 Vgl. Michels, Bischofsweihetag,
+123–125.
+17 Michels, Bischofsweihetag, 128.
+18 Vgl. Michels, Domkanzel,
+136–138.
+Besser:
+15 Vgl. Michels, Bischofsweihe-
+tag, 123–125.
+16 Vgl. ebd.
+17 Ebd., 128.
+18 Vgl. Ders., Domkanzel,
+136–138.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät20Notizen
+Handelt es sich bei den Seitenangaben um nur zwei aufeinanderfolgende
+Seiten, soll der ersten Seite „f.“ angefügt werden. Verzichten Sie bei mehre-
+ren Seiten unbedingt auf das äußerst unbestimmte „ff.“ . Die Seitenziffern
+sind immer auszuschreiben. Zum Beispiel:
+„23 f.“ für 23–24; „122−128“, nicht jedoch: 122−28 oder 122 ff.
+83. Bei Sammelband-, Lexikon- und Zeitschriftenartikeln ist die betreffende
+Stelle zusätzlich zur Angabe der Gesamtseiten des Artikels mit „hier:“ an-
+zugeben:
+Buchinger, Harald, Zur Hermeneutik liturgischer Psalmenverwendung. Metho-
+dologische Überlegungen im Schnittpunkt von Bibelwissenschaft, Patristik und
+Liturgiewissenschaft, in: Heiliger Dienst 54 (2000) 193–222, hier: 202.
+84. Wenn kein Verlagsort bzw. Erscheinungsjahr vorhanden ist, ist dies mit
+(o. O.) bzw. (o. J.) anzugeben. Können diese Angaben jedoch ermittelt wer-
+den, so werden sie in eckigen Klammern an der entsprechenden Stelle bei-
+gefügt. Beispiele:
+…, o. O. 1926.
+…, München o. J.
+…, o. O. o. J.
+…, [München] [1926].
+85. Wenn ein Buch oder Artikel noch nicht gedruckt vorliegt, kann dies mit [in
+Vorbereitung] oder [im Druck] gekennzeichnet werden.
+Mitchell, Viola, The Historian as Prophet, Chicago/IL 2022 [im Druck].
+22 Melvin Otonski, Lepra, Pest und Corona. Herausforderungen für die Zukunft
+[in Vorbereitung].
+86. In der Bibliographie wird prinzipiell zwischen Quellen (z. B. antike oder mit-
+telalterliche Autoren; Schriften eines Theologen/einer Theologin, denen
+der eigene Beitrag gewidmet ist; die Bibel, der Codex Iuris Canonici) und
+Sekundärliteratur unterschieden. Des Weiteren sollten Interviews, persön-
+liche Korrespondenzen, Archivgut, offizielle Schreiben von Bischofskon-
+ferenzen oder römischen Kongregationen und Handschriften werden als
+eigene (Sub-)Kategorie(n) in der Bibliographie aufgeführt.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien21Notizen
+Selbstständige Publikationen
+Monographie von einem Autor
+Citavi: Als „Buch (Monographie)“ aufnehmen. Bei „Autor“ zuerst Nachname, dann
+Vorname eingeben, getrennt durch Komma: Ott, Ludwig. Mehrere Autoren grund-
+sätzlich durch Semikolon ; trennen. Citavi gibt die Namen je nach Zitationsstil auto-
+matisch richtig aus.
+Bibliographie
+Nachname [Kapitälchen, nicht GROSSBUCHSTABEN], Vorname(n) [den ersten
+ausgeschrieben], Titel. Untertitel [nicht kursiv], Ort [kein Komma] AuflageErschei-
+nungsjahr.
+Nachname, Vorname(n), Titel. Untertitel, Bd. Nummer [immer arabisch]: Bandtitel,
+Ort AuflageErscheinungsjahr.
+Ratzinger, Joseph, Einführung in das Christentum. Vorlesungen über das Apostoli-
+sche Glaubensbekenntnis, München 1985.
+Lumma, Liborius O., Die Komplet. Eine Auslegung des römisch-katholischen Nacht-
+gebets, Regensburg 2017.
+von Rad, Gerhard, Theologie des Alten Testaments, Bd. 1: Die Theologie der ge-
+schichtlichen Überlieferungen Israels, München 91987.
+von Rad, Gerhard, Theologie des Alten Testaments, 2 Bde., München 1957–1960.
+Ott, Ludwig, Grundriß der katholischen Dogmatik, Freiburg i. B. u. a. 101981.
+Fußnote
+Vorname(n) [kein Komma] Nachname, Titel. Untertitel, Ort AuflageJahr, Seite von–bis.
+Vorname(n) Nachname, Titel. Untertitel, Bd. Nummer [immer arabisch]: Bandtitel,
+Verlagsort AuflageErscheinungsjahr, Seite von–bis.
+Joseph Ratzinger, Einführung in das Christentum. Vorlesungen über das Apostoli-
+sche Glaubensbekenntnis, München 1985, 8–10.
+Bei einem Publikationsort in den USA kann zusätzlich nach dem Publikationsort
+noch der entsprechende Bundesstaat angegeben werden (mit der entsprechenden
+postalischen Abkürzung: CA, MN, NY …), jedoch nur wenn es sonst unklar wäre.
+Metzger, Marcel, History of the Liturgy. The Major Stages, Collegeville/MN 1997.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät22Notizen
+Monographie von mehreren Autoren
+Citavi: Als „Buch (Monographie)“ aufnehmen. Mehrere Autoren durch ein Semikolon
+trennen: Gerhards, Albert; Kranemann, Benedikt.
+Bibliographie
+Nachname 1, Vorname 1 – Nachname 2, Vorname 2, Titel. Untertitel, Verlagsort Auf-
+lageJahr.
+Gerhards, Albert – Kranemann, Benedikt, Einführung in die Liturgiewissenschaft,
+Darmstadt 22008.
+Bei mehr als zwei Namen:
+Foley, Edward u. a., A Commentary on the Order of Mass of „The Roman Missal“. A
+New English Translation. Developed under the Auspices of the Catholic Academy of
+Liturgy, Collegeville/MN 2011.
+anstelle von:
+Foley, Edward – Baldovin, John F. – Collins, Mary, A Commentary on the Order of
+Mass of „The Roman Missal“. …
+Herausgegebene Sammelwerke
+Citavi: als „Buch (Sammelwerk)“ aufnehmen.
+Für die Zitation einzelner Beiträge in Sammelbänden vgl. unter „Unselbständige Pu-
+blikationen“.
+Nachname, Vorname (Hg.), Titel. Untertitel, Verlagsort AuflageJahr.
+Nachname 1, Vorname 1 – Nachname 2, Vorname 2 (Hgg.), Titel. Untertitel, Verlags-
+ort AuflageJahr.
+Bei mehr als zwei Namen:
+Nachname 1, Vorname 1 u. a. (Hgg.), Titel. Untertitel, Verlagsort AuflageJahr.
+Rahner, Karl – Vorgrimler, Herbert (Hgg.), Kleines Konzilskompendium. Sämtliche
+Texte des Zweiten Vatikanischen Konzils, Freiburg i. B. 352002.
+Meurer, Wolfgang (Hg.), Volk Gottes auf dem Weg. Bewegungselemente im Gottes-
+dienst, Mainz 1989.
+Feulner, Hans-Jürgen u. a. (Hgg.), Erbe und Erneuerung. Die Liturgiekonstitution
+des Zweiten Vatikanischen Konzils und ihre Folgen (ÖSLS 7), Wien 2015.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien23Notizen
+Monographie / Sammelwerk innerhalb einer Reihe / Serie
+Citavi: Den vollen Reihentitel eintragen. Um eine Abkürzung des Reihentitels einzufü-
+gen, Rechtsklick auf den Reihentitel. Die Abkürzung unter „Abkürzung 3“ eintragen.
+Nachname, Vorname, Titel. Untertitel (Reihenname Nummer), Verlagsort Jahr.
+Nachname, Vorname, Titel. Untertitel, Bd. Nummer: Bandtitel (Reihenname Num-
+mer), Verlagsort Jahr.
+Hossfeld, Frank-Lothar – Zenger, Erich (Hgg.), Die Psalmen. Psalm 1 – 50 (NEB.AT
+29), Würzburg 1993.
+Feulner, Hans-Jürgen, Das „Anglikanische Ordinale“. Eine liturgiegeschichtliche
+und liturgietheologische Studie, Bd. 1: Von den altenglischen Pontifikalien zum Or-
+dinale von 1550/1552, Neuried 1997.
+Feulner, Hans-Jürgen u. a. (Hgg.), Erbe und Erneuerung. Die Liturgiekonstitution
+des Zweiten Vatikanischen Konzils und ihre Folgen (ÖSLS 7), Wien 2015.
+Becker, Hansjakob u. a. (Hgg.), Liturgie im Angesicht des Todes. Reformatorische
+und katholische Traditionen der Neuzeit, Bd. 1 (Pietas Liturgica 13), Tübingen 2004.
+Gerhards, Albert u. a. (Hgg.), Identität durch Gebet. Zur gemeinschaftsbildenden
+Funktion institutionalisierten Betens in Judentum und Christentum (Studien zu Ju-
+dentum und Christentum), Paderborn 2003.
+Andrieu, Michel (Hg.), Les Ordines Romani du haut Moyen Age, Bd. 2 (Spicilegium
+Sacrum Lovaniense 23), Löwen 1960.
+Werkausgabe / Gesammelte Schriften
+Citavi: Als „Schriften eines Autors“ aufnehmen. In das Feld „Autor“ wie gewöhnlich
+den Namen des Autors eintragen, den/die Herausgeber in das entsprechende Feld
+eintragen. Einzelne Aufsätze darin wie in „Beitrag in einem Sammelwerk“ anlegen.
+Bibliographie
+Herder, Johann G., Sämtliche Werke, 33 Bde., hg. v. Bernd Suphan, Berlin
+1877–1913 [Nachdruck: Hildesheim 1967/68].
+Lessing, Gotthold E., Sämtliche Schriften, 23 Bde., hg. v. Karl Lachmann – Franz
+Muncker, Stuttgart – Leipzig 31886–1924 [Nachdruck: Berlin 1968].
+Pieper, Josef, Sakralität und „Entsakralisierung“, in: Ders., Werke in acht Bän-
+den, Bd. 7: Religionsphilosophische Schriften, hg. v. Berthold Wald, Hamburg
+2000, 394–419.
+Fußnoten
+Johann G. Herder, Sämtliche Werke, 33 Bde., hg. v. Bernd Suphan, Berlin 1877–
+1913 [Nachdruck: Hildesheim 1967/68].
+Josef Pieper, Sakralität und „Entsakralisierung“, in: Ders., Werke in acht Bän-
+den, Bd. 7: Religionsphilosophische Schriften, hg. v. Berthold Wald, Hamburg
+2000, 394–419.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät24Notizen
+Luther-Werke
+Die Schriften Luthers werden üblicherweise nach der „Weimarer Ausgabe“ (WA)
+angegeben.14 Zusätzlich zu den Seiten können auch die Zeilen (Z.) angegeben wer-
+den.
+Bibliographie
+Luther, Martin, Titel (Erscheinungsjahr), in: WA.Abteilungskürzel Bandnummer,
+(ggf. Seite des Beginns der Einleitung des Hg.) Seiten von–bis.
+Luther, Martin, Von der Freiheit eines Christenmenschen (1520), in: WA 7, (12)
+20–38.
+Luther, Martin, Formula Missae et communionis (1523), in: LDStA 3, 649–679.
+Fußnoten
+Abteilungskürzel Bandnummer, Seite, Z. Zeilen von–bis.
+WA 7, 21, Z. 1–4. [= Weimarer Ausgabe. Schriften, Bd. 7, Seite 21, Zeilen 1 bis 4].
+LDStA 3, 650, Z. 17 f. [= Lateinisch-Deutsche Studienausgabe, Bd. 3, Seite 650,
+Zeilen 17+18].
+Nachdruck
+Citavi: Als normales „Buch (Monographie)“ aufnehmen. In das Feld „Jahr“ das Pu-
+blikationsjahr eintragen, sowie anschließend den Nachdruck manuell mit eckigen
+Klammern eintragen: „1899 [Nachdruck: Aalen 1964]“.
+von Riezler, Sigmund, Geschichte Bayerns, Bd. 4, Gotha 1899 [Nachdruck:
+Aalen 1964].
+von Cherbury, Edward L. H., De religione gentilium errorumque apud eos cau-
+sis, Amsterdam 1663 [Nachdruck mit einer Einleitung v. Günther Gawlick, Stutt-
+gart – Bad Cannstatt 1967].
+Dieterich, Albrecht (Hg.), Eine Mithrasliturgie, Leipzig – Berlin 1923 [Nachdruck:
+Darmstadt 1966].
+14 Luthers Schriften werden in folgende Abteilungen der „Weimarer Ausgabe“ geglie-
+dert: Schriften (WA), Briefwechsel (WA.Br), Tischreden (WA.TR), Deutsche Bibel (WA.
+DB). Lateinische Schriften sind in der dreibändigen Lateinisch-Deutschen Studien-
+ausgabe (LDStA) übersetzt.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien25Notizen
+Festschrift (FS) / Gedenkschrift (GS)
+Citavi: In „Titelzusätze“ das Kürzel „FS“ (für Festschrift) und in das Feld „Hrsg.-Mit-
+arbeiter“ den Namen des Geehrten eintragen. Die Ausgabe erfolgt automatisch.
+Bornkamm, Günther – Rahner, Karl (Hgg.), Die Zeit Jesu [FS Heinrich Schlier],
+Freiburg i. B. 1970.
+Dienberg, Thomas – Plattig, Michael (Hgg.), „Leben in Fülle“. Skizzen zur
+christlichen Spiritualität [FS Josef Weismayer] (Theologie der Spiritualität 5),
+Münster 2001.
+Klöckener, Martin – Glade, Winfried (Hgg.), Die Feier der Sakramente in der Ge-
+meinde [FS Heinrich Rennings], Kevelaer 1986.
+Birdsall, J. Neville – Thomson, Robert W. (Hgg.), Biblical and Patristic Studies
+[GS Robert P. Casey], Freiburg i. B. u. a. 1963.
+Übersetzungen
+Ist ein Werk original fremdsprachig erschienen, muss der Übersetzer nur dann an-
+gegeben werden, wenn die Übersetzung für die Arbeit von Bedeutung ist.
+Citavi: Name des Übersetzers in das Feld „Übersetzer“ unter „weitere Felder“ eintra-
+gen. Die Ausgabe erfolgt automatisch. Weitere Angaben wie „dt. Original“ etc. kön-
+nen unter „Titel in and. Sprachen“ bei „weitere Felder“ eingetragen werden.
+Radford-Ruether, Rosemary, Frauen für eine neue Gesellschaft. Frauenbewe-
+gung und menschliche Befreiung [übers. v. Angelika Hildebrandt-Essig], Mün-
+chen 1979.
+Ratzinger, Joseph, The Spirit of the Liturgy [dt. Original: Der Geist der Liturgie;
+übers. v. John Saward], San Francisco 2000.
+Jungmann, Josef A., The Mass of the Roman Rite. Its Origins and Development,
+Bd. 1–2 [dt. Original: Missarum sollemnia. Eine genetische Erklärung der rö-
+mischen Messe, Bd. 1–2, Wien 21949; übers. v. Francis A. Brunner, überarb. v.
+Charles K. Riepe], Westminster/MD 1959.
+Hochschulschriften
+Nachname, Vorname, Titel. Untertitel [unveröff. Art der Schrift Hochschule, Ort],
+Jahr.
+Citavi: Als „Hochschulschrift“ aufnehmen. In „Art der Schrift“ „Dissertation“, „Mas-
+terarbeit“ u.s.w. eintragen. „Name der Hochschule“ und „Hochschulort“ eintragen.
+„Hochschulort“ nicht eintragen, wenn im Namen der Hochschule bereits der Ort ent-
+halten ist.
+Rosemann, Martin, Erstellung und Integration von Prozeßmodellen – Metho-
+denspezifische Gestaltungsempfehlungen für die Informationsmodellierung
+[unveröff. Dissertation Ludwig-Maximilians-Universität, München], 1995.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät26Notizen
+Chiclana, José M., La Constitución Apostólica Anglicanorum Coetibus. Los or-
+dinariatos personales para fieles provenientes del anglicanismo [unveröff. Dis-
+sertation Universidad de Navarra, Pamplona], 2013.
+Wenn der Name des Ortes bereits im Titel der Hochschule enthalten ist, wird er
+nicht noch einmal angeführt, z. B. bei [… Universität Wien, Wien] entfällt das zwei-
+te „Wien“:
+Smbatyan, Hayk, Christologische Dimensionen der armenischen Liturgie-
+tradition – unter besonderer Berücksichtigung der Eucharistiefeier (Սուրբ
+Պատարագ) [unveröff. Dissertation Universität Wien], 2019.
+Unselbstständige Publikationen
+Beitrag in einem Sammelwerk
+Citavi: Zuerst das Sammelwerk (s. oben) aufnehmen. Im Sammelwerk „Beitrag hin-
+zufügen“, Autor, Titel, ggf. Bandnummer und Seitenzahlen des Beitrags einfügen.
+Bibliographie
+Nachname, Vorname, Titel des Beitrages. Untertitel, in: Vorname Nachname (Hg.),
+Titel des Sammelwerkes. Untertitel, Verlagsort Jahr, Seiten von–bis.
+Häussling, Angelus A., Die Psalmen des Alten Testaments in der Liturgie des
+Neuen Bundes, in: Klemens Richter – Benedikt Kranemann (Hgg.), Christologie
+der Liturgie. Der Gottesdienst der Kirche – Christusbekenntnis und Sinaibund
+(QD 159), Freiburg i. B. 1955, 87–102.
+Messner, Reinhard, Grundlinien der Entwicklung des eucharistischen Gebets
+in der Frühen Kirche, in: Albert Gerhards u. a. (Hgg.), Prex Eucharistica, Bd. 3:
+Studia. Pars prima: Ecclesia antiqua et occidentalis (SpicFri 42), Fribourg 2005,
+3–41.
+Jeggle-Merz, Birgit, Der Lektorat – Ein „Dienst am Glauben des Gottesvolkes“.
+Überlegungen zu einer wenig beachteten Problematik, in: Winfried Haunerland
+u. a. (Hgg.), Manifestatio Ecclesiae. Studien zu Pontifikale und bischöflicher Li-
+turgie [FS Reiner Kaczynski] (StPaLi 17), Regensburg 2004, 273–295.
+Fußnote
+Vorname Nachname, Titel des Beitrages. Untertitel, in: Vorname Nachname (Hg.),
+Titel des Sammelwerkes. Untertitel, Verlagsort Jahr, Seiten von–bis, hier: Seite.
+Josef E. Lengeling, Liturgie als Grundvollzug christlichen Lebens, in: Balthasar
+Fischer u. a. (Hgg.), Kult in der säkularisierten Welt, Regensburg 1974, 63–91,
+hier: 65.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien27Notizen
+Bryan D. Spinks, Evaluating Liturgies of the Reformation. The Limitations of
+the Comparative Methods of Baumstark, in: Robert F. Taft – Gabriele Winkler
+(Hgg.), Acts of the International Congress „Comparative Liturgy Fifty Years After
+Anton Baumstark (1872–1948)“, Rome, 25–29 September 1998 (OCA 265), Rom
+2001, 283–303, hier: 299.
+Artikel in einer Zeitschrift
+Die Abkürzungen der Fachzeitschriften sind entsprechenden Abkürzungsverzeich-
+nissen15 zu entnehmen. Die Heftnummer (Englisch: issue) wird nur angegeben,
+wenn die Seitenzählung in jeder Ausgabe der Zeitschrift neu beginnt, d.h. nicht der
+ganze Jahrgang (Englisch: volume) durchnummeriert wird.
+Wenn eine elektronische Ausgabe eines Zeitschriftenartikels verwendet wird, dem
+ein „DOI“ (Digital Object Identifier) zugeordnet ist, diesen nur in der Bibliographie
+in eckigen Klammern angeben.
+Citavi: Als „Zeitschriftenaufsatz“ aufnehmen. Den Titel der Zeitschrift vollständig ein-
+tragen. Um eine Abkürzung festzulegen, Rechtsklick auf den Titel und als „Abkürzung
+1“ eintragen. Die entsprechende Paginierung der Zeitschrift eintragen, dadurch wird
+die Heftnummer richtig ausgegeben. Auch ein DOI kann in das entsprechende Feld
+eingetragen werden.
+Bibliographie
+Nachname, Vorname(n), Titel des Beitrages. Untertitel, in: Name der Zeitschrift
+Jahrgang (Jahr) Seiten von–bis [DOI].
+Nachname, Vorname(n), Titel des Beitrages. Untertitel, in: Name der Zeitschrift
+Jahrgang/Heftnummer (Jahr) Seiten von–bis [DOI].
+Buchinger, Harald, Zur Hermeneutik liturgischer Psalmenverwendung. Metho-
+dologische Überlegungen im Schnittpunkt von Bibelwissenschaft, Patristik und
+Liturgiewissenschaft, in: HlD 54 (2000) 193–222.
+Podertschnig, Daniel, Liebe bis zum Kreuz, in: miteinander 86/3 (2014) 7.
+Moga, Ioan, Zwischen Vätern und Moderne. Hans Urs von Balthasar und sein
+„ressourcement“, in: IkaZ 47 (2019) 373–386 [DOI: 10.14623/com.2019.4.373–
+386].
+Fußnote
+Vorname Nachname, Titel des Beitrages. Untertitel, in: Name der Zeitschrift Jahr-
+gang (Jahr) Seiten von–bis, hier: Seite.
+Alexander Deeg, Gottesdienst in Israels Gegenwart – Liturgie als intertextuelles
+Phänomen, in: LJ 54 (2004) 34–52, hier: 37.
+15 Schwertner, IATG3 (s. Anm. 3).
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät28Notizen
+Bruno Kleinheyer, Lektoren und Akolythen für die Liturgie in den Gemeinden.
+Überlegungen zur Praxis aus pastoralliturgischer Sicht, in: LJ 35 (1985) 168–177,
+hier: 170.
+Rezension
+Citavi: Als „Zeitschriftenaufsatz“ aufnehmen. Ab „Rez. zu …“ in den Titel aufnehmen.
+Die Kapitälchen im Titelfeld müssen später manuell eingestellt werden.
+Bibliographie
+Nachname, Vorname [des Rezensenten], Rez. zu: Vorname Nachname, Titel. Unter-
+titel, Verlagsort Jahr [des rezensierten Werkes], in: Name der Zeitschrift Jahrgang
+(Jahr) Seiten von–bis.
+Pannenberg, Wolfhart, Rez. zu: Hans Waldenfels, Offenbarung. Das Zweite Va-
+tikanische Konzil auf dem Hintergrund der neueren Theologie, München 1969,
+in: ThLZ 101 (1976) 50–55.
+Fußnote
+Vorname Nachname [des Rezensenten], Rez. zu: Vorname Nachname, Titel. Unter-
+titel, Verlagsort Jahr [des rezensierten Werkes], in: Name der Zeitschrift Jahrgang
+(Jahr) Seiten von–bis.
+Daniel Seper, Rez. zu: Hans-Jürgen Feulner (Hg.), Liturgies in East and West.
+Ecumenical Relevance of Early Liturgical Development (ÖSLS 6), Münster 2013,
+in: HlD 67 (2013) 285 f.
+Artikel in einem Lexikon
+Wenn möglich, verwenden Sie eine Abkürzung des Lexikons (z. B.: „LThK“ für „Le-
+xikon für Theologie und Kirche“). Bei Lexika, die in mehreren Auflagen erschienen
+sind, muss die Auflage nach dem (abgekürzten) Titel als hochgestellte Zahl mit an-
+gegeben werden. Achten Sie darauf, ob nach Seiten oder Spalten gezählt wird.
+Citavi: Nehmen Sie das Lexikon mit allen Angaben (Herausgeber, Ort, Jahr[e], An-
+zahl der Bände usw.) als „Sammelwerk“ auf. In Freitext 1 tragen Sie „Lexikon“ ein.
+Als „Kurzbeleg“ definieren Sie die Abkürzung des Lexikons. Den Artikel erstellen Sie
+als „Beitrag in“ und tragen hier die Bandnummer und die Seiten bzw. Spalten ein.
+Ändern Sie wenn nötig die Grundeinstellung „Seiten von–bis“ zu „Spalten von–bis“
+und achten Sie auf das richtige Zahlenformat.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien29Notizen
+Bibliographie
+Nachname, Vorname, Titel des Artikels, in: Vorname Nachname (Hg.), Titel des Le-
+xikons, Ort Jahr, Seiten / Spalten von–bis.
+Nachname, Vorname, Titel des Artikels, in: AbkürzungAuflage Bandnummer, Seiten /
+Spalten von–bis.
+Kneff, Hildegard, Gesang, in: Christian Neff – Christian Hege (Hgg.), Mennoniti-
+sches Lexikon 2, Frankfurt a. M. – Weierhof 1913, 133.
+Dohmen, Christoph, Hermeneutik. II. Altes Testament, in: RGG4 3, 1649–1651.
+Feulner, Hans-Jürgen, Liturgien, in: LThK3 6, Sp. 972–980.
+Fußnote
+Vorname Nachname, Titel des Artikels, in: AbkürzungAuflage Bandzählung, Seiten/
+Spalten von–bis, hier: Seite.
+Sandy-Walpurga Marquart, Religiöse Sozialisation. IV. Mittelalter, in: TRE 18,
+22–78, hier: 51 f.
+Georg Kretschmar u. a., Abendmahlsfeier I–IV, in: TRE 1, 229–328.
+Artikel in einer Zeitung
+Citavi: als „Zeitungsartikel“ aufnehmen.
+Bibliographie
+Nachname, Vorname, Titel, in: Zeitungsname Nr. (Tag Monat Jahr) Seiten von–bis /
+URL: http://… [Abruf: Tag Monat Jahr].
+Mauersberg, Wolfgang, Ist Deutschland noch regierbar?, in: Göttinger Tages-
+blatt Nr. 189 (14. August 2004) 4.
+Harpprecht, Klaus, Wer glaubt schon an Auferstehung?, in: Die Zeit Nr. 15 (4.
+April 2012). URL: http://www.zeit.de/2012/15/Auferstehung-Christen-Bibel [Ab-
+ruf: 27. Juni 2016].
+Fußnote
+Vorname Nachname, Titel, in: Zeitungsname Nr. (Tag Monat Jahr) Seiten von–bis,
+hier: Seite.
+Johann Meyer, Neue Kirchenstruktur für frühere Anglikaner im ökumenischen
+Einvernehmen, in: L’Osservatore Romano Nr. 34 (23. Oktober 2009) 1–3, hier: 2.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät30Notizen
+Spezialfälle
+Internetquelle
+Das Abrufdatum gibt den Zeitpunkt des letzten Zugriffs auf die zitierte Web-Seite
+wieder und ist wichtig, da Veröffentlichungen, die an einem Tag auf einer Home-
+page stehen, am nächsten Tag schon wieder verschwunden sein können. Bei on-
+line gestellten pdf-Dateien sind die entsprechenden Seitenzahlen mit anzugeben
+(„S.“). Lange Internet-Adressen können auch mit einem senkrechten Strich | ge-
+trennt oder durch Tools wie bitly.com verkürzt werden – jedoch nur in der Fuß-
+note; in der Bibliographie ist auf jeden Fall der vollständige Originallink aufzufüh-
+ren. Fehlen Verfasser und/oder Titel kann, ersatzweise der Name der Homepage in
+eckigen Klammern angegeben werden.
+Weist eine Internetquelle einen Permalink bzw. einen Persistent Document Identi-
+fier auf, ist dieser der URL zu bevorzugen!
+Citavi: als „Internetdokument“ aufnehmen und auf die Einfügung der URL und des
+Abrufdatums achten.
+Bibliographie
+Nachname, Vorname, Titel der Seite (Datum). URL: http://… [Abruf: Tag Monat
+Jahr].
+[Zenit]. Die Einheit mit den anglikanischen Christen (20. Oktober 2009). URL:
+https://de.zenit.org/articles/die-einheit-mit-den-anglikanischen-christen [Ab-
+ruf: 27. Juni 2016].
+Kargermann, Heinz, Accounting as a Management Tool. URL: http://www.sap.
+com/events/event4.htm [Abruf: 12. Februar 1996].
+Presseamt des Heiligen Stuhls, Erezione di Ordinariato Personale di Our
+Lady of the Southern Cross e nomina del primo Ordinario, in: Tägliches Bul-
+letin vom 1. Juni 2012. URL: http://press.catholica.va/news_services/bulle|
+tin/18437691.php?9348z59zfd##EREZIONE [Abruf: 12. Oktober 2012].
+van Inwagen, Peter, Metaphysics (10. September 2007), in: Edward N. Zalta
+(Hg.), The Stanford Encyclopedia of Philosophy (Winter 2012 Edition). URL:
+http://plato.stanford.edu/archives/win2012/entries/metaphysics [Abruf: 26.
+Juni 2016].
+Fußnote
+Vorname Nachname, Titel der Seite (Datum), S. Seite von–bis. URL: http://… [Ab-
+ruf: Tag Monat Jahr].
+Liturgiereferat der Erzdiözese Wien, Umfrage Gottesdienst. Eine exemp-
+larische Momentaufnahme des liturgischen Lebens und der „Sonntagskul-
+tur“ in der Erzdiözese Wien, S. 18. URL: http://www.erzdioezese-wien.at/dl/
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien31Notizen
+omlLJKJllnnnJqx4KJK/Umfrage_Gottesdienstbroschuere_2015_web.pdf [Ab-
+ruf: 22. September 2015].
+CDs und Filme
+CD
+Interpret, Titel. Untertitel, Institution [Art des Mediums], Erscheinungsort Er-
+scheinungsjahr.
+Madonna, Hard Candy, Warner Bros Records [CD], New York 2008.
+Cappella Romana, Good Friday in Jerusalem. Medieval Byzantine Chant from
+the Church of the Holy Sepulchre [CD], o. O. 2015.
+Bolen, Todd [Fotograf], Pictorial Library of Bible Lands. Revised and Expanded,
+Bd. 3: Jerusalem [CD-ROM], o. O. 2012.
+Film
+Bibliographie
+Filmtitel. Untertitel [OV: Originaltitel], Regie: Regisseur [Vorname Nachname]; In-
+stitution [Art des Mediums], Kürzel des Produktionslandes nach ISO-Konvention
+Produktionsjahr.
+OV steht für „Original Version“ bzw. „Originalversion“.
+Die Versuchung des Padre Amaro [OV: El crimen del Padre Amaro], Regie: Carlos
+Carrera; Columbia Tristar [DVD], MEX 2002.
+Der Exorzist. Die neue Fassung [OV: The Exorcist], Regie: William Friedkin; War-
+ner Brothers [DVD], USA 2000.
+The King’s Speech. Die Rede des Königs [OV: The King’s Speech], Regie: Tom
+Hooper; Senator [DVD], GB/USA/AUS 2011.
+Fußnote
+Filmtitel [OV: Originaltitel]. Untertitel, Regie: Regisseur [Vorname Nachname]; Ins-
+titution [Art des Mediums], Kürzel des Produktionslandes Produktionsjahr, Stun-
+de:Minute:Sekunde.
+Der Kardinal [OV: The Cardinal], Regie: Otto Preminger; Warner Brothers
+[DVD], USA 1963, 01:05:13.
+Nach der ersten Vollzitation kann eine Kurzitation verwendet werden: Titel, Zeit.
+Der Kardinal, 01:05:13.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät32Notizen
+Interviews und persönliche Korrespondenz
+Vor der Veröffentlichung ist die Zustimmung des Befragten bzw. Absenders einzu-
+holen!
+Für empirische Untersuchungen beachten Sie die jeweils geltenden Bestimmun-
+gen.
+Bibliographie
+Nachname, Vorname, Titel, Art der Mitteilung Datum, Ort.
+Fischer, Heinz, Theologie an der Universität, Brief an den Verf. vom 24. Novem-
+ber 2013, Wien.
+Wolf, Manfred, Interview 1 mit dem Verf. vom 24. März 2008, Wien.
+Bergoglio, Jorge, Telefongespräch mit dem Verf. vom 2. Februar 1979, Buenos
+Aires – Wien.
+Vortrag
+Bibliographie
+Nachname, Vorname, Titel. Untertitel (Vortrag), Veranstalter: Veranstaltung, Da-
+tum, Ort.
+Koch, Kurt, Ökumene im Wandel. Das Zukunftspotential des Ökumenismusde-
+krets Unitatis Redintegratio (Vortrag), Universität Wien: Ökumene-Symposium
+– Erinnerung an die Zukunft, 23. April 2012, Wien.
+Kelly, Columba, On the Creation of the Saint Meinrad Entrance and Communion
+Antiphons (29. September 2017). URL: https://www.youtube.com/watch?v=-
+u9yClpSYuA [Abruf: 26. November 2021].
+Archivgut
+Bibliographie
+Nachname, Vorname, Titel / erste Zeile / Kurzbetreff, Ursprungsort Datierung [Ar-
+chiv; Signatur].
+Reiff, Jonathan D., Brief an Chilton Powell, o.O. 27. Jänner 1975 [The Archives of
+the Episcopal Church, Austin/TX; RG-122-6-8].
+Parker, James, Brief an Bernard Law, Brighton/MA 26. April 1988 [ACUA; Collec-
+tion Parker – Box 2].
+Kongregation für den Gottesdienst, Brief an James W. Malone (Prot. N. CD
+1038/83), Rom 20. September 1984 [APPO, Garden Grove/CA; Collection Parker
+– Box 2 – Folder Liturgy].
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien33Notizen
+Fußnote
+Vorname Nachname, Titel / erste Zeile / Kurzbetreff, Ursprungsort Datierung, S. /
+Bl. von–bis [Archiv; Signatur].
+National Catholic Welfare Conference, Minutes of the Bishops’ Meeting on
+the Liturgy, o. O. 2. April 1964, Bl. 1–21 [ACUA/NCWC/OGS; Box 20 – Folder 12].
+Kanonistische und lehramtliche Quellen
+Für fachspezifische Zitationsweisen und ausführliche Beispiele vgl. die Angaben
+auf der Webseite des Instituts für Kirchenrecht.16
+Kirchenrechtsspezifische häufige Abkürzungen finden sich in:
+Haering, Stephan u. a. (Hgg.), Handbuch des katholischen Kirchenrechts
+[HdbKathKR3], Regensburg 32015, XXV f.
+CIC und CCEO
+1. Für die Zitation aus dem CIC (= Codex Iuris Canonici) muss unterschieden
+werden zwischen dem CIC von 1917 und dem CIC von 1983. Ersterer wird mit
+CIC/1917 angegeben, beim derzeit geltenden CIC reicht die Angabe „CIC“.
+2. Die verwendete Ausgabe des CIC ist in der Bibliographie anzuführen.
+3. Das Gesetzbuch für die Katholischen Ostkirchen (Codex Canonum Ecclesia-
+rum Orientalium) wird mit „CCEO“ abgekürzt.
+4. Ein einzelner Canon wird mit „c.“ bzw. „cc.“ abgekürzt, mehrere Canones mit
+„cc.“ bzw. „cann.“.
+5. Canones sind untergliedert in Paragraphen („§“ bzw. „§§“), manchmal in
+Nummern („Nr.“ bzw. „Nrn.“). Die Zitation kann sich an Sätze („S.“) und
+Halbsätze („HS.“) anlehnen.
+6. Kanonistische bzw. lehramtliche Quellen wie die Acta Sanctae Sedis (ASS)
+oder Acta Apostolicae Sedis (AAS) werden im Grunde wie Zeitschriftenartikel
+behandelt, sind aber in der Bibliographie gesondert anzuführen. Wenn aus
+den lateinischen (in jüngerer Zeit auch italienischen) Originalverlautbarun-
+gen zitiert wird, kann sowohl der Name als auch der Titel im lateinischen
+(bzw. italienischen) Original wiedergegeben werden. Deutsche Übersetzun-
+gen finden sich bspw. im Archiv für katholisches Kirchenrecht oder in den Ver-
+lautbarungen des Apostolischen Stuhls (s. unten).
+16 Vgl. Institut für Kirchenrecht und Religionsrecht, Wiener Kirchenrechtszitation
+22024. URL: https://kr-ktf.univie.ac.at/fileadmin/user_upload/kr-ktf/PDFs_Home-
+page/WienerKirchenrechtszitation.pdf [Abruf: 4. November 2026]
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät34Notizen
+Spezialfall: Überarbeitete Canones des CIC 1983
+• Dabei handelt es sich um eine nicht mehr in Kraft stehende Norm des aktuel-
+len Gesetzbuches.
+• Der CIC bleibt ohne Jahreszahl.
+• Am Ende wird die Klammer „in der Fassung vom Jahr“ (i. d. F.) eingefügt. Es
+ist keine Angabe zu machen, wie lange der Canon in dieser Form wirksam ge-
+wesen ist.
+can. [Ziffern] § [Ziffern] n. [Ziffern] [Ordinalziffern] S. CIC (i. d. F. [Jahreszahl der
+Promulgation]).
+Beispiel:
+can. 1086 § 1 CIC (i. d. F. 1983).
+Bibliographie
+Codex Iuris Canonici, Pii X. Pontificis Maximi iussu digestus Benedicti Papae XV.
+auctoritate promulgatus. Praefatione fontium annotatione et indice analyti-
+co-alphabetico ab Petro Gasparri auctus, Rom 1919.
+Codex Iuris Canonici. Codex des kanonischen Rechts. Lateinisch-Deutsche Aus-
+gabe mit Sachverzeichnis, i. A. der Deutschen Bischofskonferenz, der Österrei-
+chischen Bischofskonferenz, der Schweizer Bischofskonferenz, der Erzbischöfe
+von Luxemburg und von Straßburg sowie der Bischöfe von Bozen-Brixen, von
+Lüttich und von Metz, Kevelaer [21984].
+Codex Canonum Ecclesiarum Orientalum. Kodex der Kanones der orientali-
+schen Kirchen. Lateinisch-deutsche Ausgabe [übers. v. Ludger Müller unter
+Mitarbeit v. Martin Krutzler], Paderborn 2020.
+Benedictus XVI., Adhortatio apostolica postsynodalis Sacramentum caritatis.
+Ad Episcopos Sacerdotes Consecratos Consecratasque necnon Christifideles
+laicos de Eucharistia viatae missionisque Ecclesiae fonte et culmine, in: AAS 99
+(2007) 105–180.
+Benedikt XVI., Apostolische Konstitution Anglicanorum Coetibus (9. November
+2009), in: AfkKR 178 (2009) 550–555.
+Fußnote
+Beispiele:
+44 Vgl. c. 1008 CIC. [= Canon 1008 CIC von 1983]
+45 Vgl. c. 1008 CIC (i. d. F. 2009). [= Canon 1008 CIC von 1983 in der Fassung von
+2009]
+90 C. 838 § 2 CIC.
+12 Vgl. can. 208 CIC/1917. [= Canon 208 CIC von 1917]
+13 Can. 276 § 2 Nr. 1 CIC/1917. [= Canon 276, Paragraph 2, Nummer 1 CIC von
+1917]
+15 Vgl. cann. 1086–1088 CIC/1917. [= Canones 1086 bis 1088 CIC von 1917]
+16 Vgl. c. 1091 §§ 1–3 CCEO. [= Canon 1091, Paragraphen 1–3 CCEO]
+25 C. 276 § 2 Nr. 1 CCEO.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien35Notizen
+Lehramtliche Dokumente
+• Die Acta Sanctae Sedis (ASS) und die Acta Apostolicae Sedis (AAS) werden
+wie Zeitschriften behandelt.
+In Gesetzessammlungen
+Name des Papstes, Dokumenttyp Titel (Erscheinungsdatum), in: Name der Reihe
+Jahrgangsnummer (Jahr) Seiten von–bis.
+Benedikt XVI., Motu proprio Omnium in mentem (26. Oktober 2009), in: AAS 102
+(2010) 8–10.
+Franziskus, Motu proprio Mitis Iudex Dominus Iesus (11. September 2015), in:
+AAS 107 (2015) 958–970.
+Pius XII., Enzyklika Divino afflante Spiritu (30. September 1943), in: AAS 35 (1943)
+290–345.
+Sonstige Veröffentlichungen
+Autor, Dokumenttyp Titel (Datum), in: Reihe Jahrgangsnummer (Erscheinungs-
+jahr) Seiten von–bis.
+Franziskus, Rescriptum ex Audientia SS.mi (1. Februar 2020), in: L’Osservatore
+Romano Nr. 39 (17. Februar 2020) 8.
+Franziskus, Motu proprio Nel corso dei secoli (2. Dezember 2019), in: Comm 51
+(2019) 362–363.
+Kirchliche Gerichtsurteile
+Gericht, Dokumententyp (Erscheinungsdatum) coram [gegebenenfalls Nachname
+des Richters], in: Fundort, Bandnummer (Jahreszahl) Seitenangabe, Nummernan-
+gabe.
+Das Wort „coram“ entfällt, wenn der Name des Richters nicht genannt wird.
+Rota Romana, Urteil (11. Dezember 1964) coram Sabbatani, in: Decisiones Sa-
+crae Rotae Romanae 56 (1964) 925–936 (Nr. 7).
+ab der zweiten Nennung Kurzform: RRDec 56 (1964).
+weitere Beispiele:
+Hl. Offizium, Responsum (28. März 1962), in: Xaverius Ochoa, Leges Ecclesiae
+post Codicem Iuris Canonici editae, Bd. 3: Leges anni 1959–1968 editae (1972)
+4265 (Nr. 3052).
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät36Notizen
+Apostolische Signatur, Decisio (7. Juli 1971), in: Xaverius Ochoa, Leges Ec-
+clesiae post Codicem Iuris Canonici editae, Bd. 4: Leges anni 1969–1972 editae
+(1974) 6135 f. (Nr. 3990).
+Münsterischer Kommentar
+Nachname, in: MKCIC c. [Ziffern], Rn. [Ziffern].
+Lüdicke, in: MKCIC c. 1345, Rn. 2.
+Das Kurzzitat unterscheidet sich in der Kanonistik nicht vom Langzitat.
+Der Münsterische Kommentar soll allerdings einmal (in der Bibliographie oder im
+Abkürzungsverzeichnis) mit allen bibliographischen Daten angeführt werden:
+Münsterischer Kommentar zum Codex Iuris Canonici unter besonderer Berück-
+sichtigung der Rechtslage in Deutschland, Österreich und der Schweiz, hg. v.
+Klaus Lüdicke, Essen [AuflageJahr] (Loseblattsammlung).
+Kirchliche Dokumente für die Liturgie
+Kirchliche Dokumente, die für die Liturgie relevant sind, sind auf Deutsch in den
+„Dokumenten zur Erneuerung der Liturgie“17 zu finden und werden ausschließlich
+danach zitiert. Nach der ersten Nennung wird abgekürzt mit DEL. Das Pendant mit
+den lateinischen Texten bildet das „Enchiridion Documentorum Instaurationis Li-
+turgicae“18 (EDIL). Vorkonziliare Dokumente sind gesammelt in „Documenta ad In-
+staurationem Liturgicam Spectantia“ (DILS).19 Nach dem (abgekürzten) Titel folgt
+die Bandnummer, danach ein Komma und ein Leerzeichen und dann die Artikel-
+nummer. Bei Abkürzungen ist auf die übliche Form zurückzugreifen.20
+So werden z. B. die ersten fünf Artikel der Liturgiekonstitution so zitiert: SC 1–5
+(EDIL/DEL 1, 1–5). Wenn nur der deutsche Text zitiert wird, entfällt die Angabe
+EDIL, da sich diese auf den lateinischen Text bezieht.
+Neuere, noch nicht in DEL/EDIL aufgenommene Dokumente werden entsprechend
+ihrer jeweiligen Publikationsform zitiert.
+17 Dokumente zur Erneuerung der Liturgie, 3 Bde., hg. v. Heinrich Rennings – Martin
+Klöckener, Kevelaer 1983–2001.
+18 Enchiridion Documentorum Instaurationis Liturgicae, 3 Bde., hg. v. Reiner Kaczyns-
+ki, Turin – Rom 1976–1997.
+19 Documenta ad Instarautionem Liturgicam Spectantia 1903–1963, hg. v. Carlo Braga
+– Annibale Bugnini, Rom 2000.
+20 Für liturgische Bücher und deren Abkürzungen vgl. Vorläufiges Abkürzungsverzeich-
+nis (GdK), hg. v. Hans B. Meyer u. a., Regensburg 1992.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien37Notizen
+Vollzitation – Bibliographie
+Instruktion Musicam Sacram – Die Kirchenmusik vom 5. März 1967, Nr. 6. Llat.
+Ausgabe: Enchiridion Documentorum Instaurationis Liturgicae, Bd. 1, hg. v.
+Reiner Kaczynski, Turin 1976, 277 (Texteinheit Nr. 6); dt. Ausgabe: Dokumente
+zur Erneuerung der Liturgie, Bd. 1: Dokumente des Apostolischen Stuhls 1963–
+1973, hg. v. Heinrich Rennings unter Mitarb. von Martin Klöckener, Kevelaer
+1983, 406 (Texteinheit Nr. 6).
+Kurzzitation nach (!) der ersten Fußnote
+Musicam Sacram, Nr. 6 (lat.: EDIL 1, 738; dt.: DEL 1, 738).
+oder: Musicam Sacram, Nr. 6 (EDIL/DEL 1, 738).
+Institution, Titel (Datum) (Reihe Nummer), Ort Jahr.
+Kongregation für die Glaubenslehre, Lehrmäßige Note zu einigen Aspekten
+der Evangelisierung (3. Dezember 2007) (VApS 180), Bonn 22011.
+Kongregation für den Gottesdienst und die Sakramentenordnung, Der Ge-
+brauch der Volkssprache bei der Herausgabe der Bücher der römischen Liturgie
+Liturgiam authenticam (28. März 2001) (VApS 154), Bonn 2001.
+Unveröffentlichte Schreiben der Römischen Kurie oder Bischofs-
+konferenzen
+Institution, unveröff. Dekret vom Datum (Prot. N. Nummer).
+Kongregation für den Gottesdienst und die Sakramentenordnung, unver-
+öff. Dekret vom 22. Juni 2012 für England und Wales (Prot. N. 168/12/L).
+Liturgische Quellen
+Liturgische Quellentexte, auch neuere Bücher, die eine Einteilung in Bücher, Ka-
+pitel und / oder kleinere Textabschnitte (z. B. Formulare, Einzeltexte, Artikel etc.)
+aufweisen, werden im Text und in den Anmerkungen in der Regel mit den betref-
+fenden Nummern der kleinsten durchgehend gezählten Texteinheit und ggf. zu-
+sätzlich mit Seitenzahlen belegt.
+Citavi: Nehmen Sie das liturgische Buch am besten als „Schriften eines Autors“ auf;
+der Autor bleibt in den meisten Fällen leer.
+Im Word-Addin fügen Sie für die Fußnote das liturgische Buch mit „Option 2“ ein und
+tragen in „Seiten von–bis“ alle zu zitierenden Informationen ein.
+Für liturgische Quellen, die in einer Edition erschienen sind, verfahren Sie gleich wie
+bei den Editionen antiker und mittelalterlicher Texte (s. unten).
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät38Notizen
+Bibliographie
+Die Beauftragung der Lektoren und der Akolythen. Die Aufnahme unter die Kan-
+didaten für das Weihesakrament. Pontifikale 3: Handausgabe mit pastorallitur-
+gischen Hinweisen, Freiburg i. B. u. a. 1994.
+Missale Ambrosianum iuxta ritum Sanctae Ecclesiae Mediolanensis. Editio quin-
+ta post typicam, Mailand 1946.
+Missale Romanum. Editio typica tertia 2002. Grundordnung des Römischen
+Messbuchs. Vorabpublikation zum Deutschen Messbuch (3. Auflage), hg. v. Se-
+kretariat der Deutschen Bischofskonferenz (Arbeitshilfen 215), Bonn 2007.
+Ordo Exsequiarum Romani Pontificis (Rituale Romanum), hg. v. Officium de Li-
+turgicis Celebrationibus Summi Pontificis, Vatikanstadt 2000, 126–130.
+Pontificale Romanum ex decreto Sacrosancti Oecumenici Concilii Vaticani II
+instauratum auctoritate Pauli PP. VI promulgatum. De institutione lectorum et
+acolythorum. De admissione inter candidatos ad diaconatum et presbyteratum.
+De sacro caelibatu amplectendo. Editio typica, Vatikanstadt 1972.
+Worship the Lord. The Liturgy of the Reformed Church in America, hg. v. Refor-
+med Church in the United States, New York 2015.
+Editionen von Liturgica
+Fußnote
+Abgekürzter Titel Erscheinungsjahr, Seiten/Texteinheit (Ausgabe Reihennr., Seite;
+Nachname des Herausgebers).
+BrevRom 1568, 3110 (MLCT 3, 483; Sodi – Triacca).
+= Breviarum Romanum 1568, Texteinheit Nr. 3110.
+zitierte Ausgabe: Breviarium Romanum. Editio Princeps (1568), hg. v. Man-
+lio Sodi – Achille M. Triacca (Monumenta Liturgica Concilii Tridentini 3),
+Vatikanstadt 1999, 483.
+MRom 1962, 3286 (BEL.SLS 2, 616; Johnson – Ward).
+= Missale Romanum 1962, Texteinheit Nr. 3286.
+zitierte Ausgabe: Missale Romanum. Anno 1962 promulgatum, hg. v. Cuth-
+bert Johnson – Anthony Ward (Bibliotheca „Ephemerides Liturgicae“. Sub-
+sidia. Instrumenta Liturgica Quarreriensia. Supplementa 2), Rom 1994, 616.
+OR 36,16 (SSL, 28, 195 f.; Andrieu)
+= Ordo Romanus 36, Texteinheit Nr. 16.
+zitierte Ausgabe: Michel Andrieu (Hg.), Les Ordines Romani du Haut Moyen-
+Âge, Bd. 4 (SSL 28), Löwen 1953, 195 f.
+PRG 63, 28 (StT 226, 215; Vogel – Elze)
+= Pontificale Romano-Germanicum, Buch LXIII, Texteinheit Nr. 28.
+zitierte Ausgabe: Cyrille Vogel – Reinhard Elze (Hgg.), Le Pontifical Roma-
+no-Germanique du Dixième Siècle, Bd. 1 (Studi e Testi 226), Rom 1963, 215.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien39Notizen
+Ve 733 (RED.F 1, 93; Mohlberg)
+= Sacramentarium Veronense, Texteinheit Nr. 733.
+zitierte Ausgabe: Sacramentarium Veronense (Cod. Bibl. Capit. Veron.
+LXXXV [80]) (RED.F 1), hg. v. Leo C. Mohlberg in Verbindung mit Leo Eizen-
+höfer u. Petrus Siffrin, Rom 31978 [Nachdruck: 1994], 93.
+Gotteslob
+Gotteslob alt: GL
+Gotteslob. Katholisches Gebet- und Gesangbuch. Erzdiözese Wien, hg. v. den
+Bischöfen Deutschlands und Österreichs und der Bistümer Bozen-Brixen,
+Lüttich und Luxemburg, Stuttgart u. a. 1975.
+Gotteslob neu: GL2
+Gotteslob. Katholisches Gebet- und Gesangbuch. Ausgabe für die (Erz-)Diözesen
+Österreichs, hg. v. den (Erz)Bischöfen Deutschlands und Österreichs und
+dem Bischof von Bozen-Brixen, Stuttgart – Wien 2013.
+Fußnote
+„Fest soll mein Taufbund immer stehn, ich will dem Herrn gehören“ (GL2 924,
+1–3).
+= „Fest soll mein Taufbund immer stehn, ich will dem Herrn gehören“ (Lied),
+in: Gotteslob. Katholisches Gebet- und Gesangbuch. Ausgabe für die (Erz-)
+Diözesen Österreichs, hg. v. den (Erz-)Bischöfen Deutschlands und Ös-
+terreichs und dem Bischof von Bozen-Brixen, Stuttgart – Wien 2013, 1164
+[Nr. 924, 1.–3. Strophe].
+Handschriften
+Bezeichnung, Ort, Institution: MS. Cod. Nummer [Datierung], fol. von–bis.
+London, Lambeth Palace Library: MS. 1108 [14. Jh. ?], fol. 71r–73v.
+Jerewan, Matenadaran: MS. Cod. 10141 (olim: Tiflis, MS. Cod. 548) [17. Jh.], fol.
+2r–3v.
+Pontifikale von Langres, Dijon, Bibliothèque Municipale: MS. 122, fol. 40v [Lero-
+quais, Les Pontificaux manuscript 1, 145].21
+Pontifikale von Cahors, Paris, Bibliothèque Nationale: MS. Lat. 1217, fol. 62v–67v.
+Fußnote
+In den Fußnoten können Siglen für Handschriften vergeben werden. Diese sind in
+einem gesonderten Verzeichnis aufzuschlüsseln und müssen klar zuzuordnen sein.
+PontLang, fol. 40r.
+21 Editionen der Texte oder Incipits können in eckigen Klammern angefügt werden.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät40Notizen
+Wenn es sich nur um einen Teil einer Sammelhandschrift handelt:
+Verfasser und / oder Titel, in: Bezeichnung, Ort, Institution: MS. Cod.-Nummer [Da-
+tierung], fol. von–bis.
+Thomas Cranmer, De Sacramentis, in: London, British Museum: Cotton MS. Cle-
+opatra E. v. [1540], fol. 56r–59v.
+Antike und mittelalterliche Texte
+• Antike und mittelalterliche Texte werden anders als Sekundärliteratur zitiert.
+Werden in einer Arbeit Quellentexte verwendet, ist ein eigenes Quellenver-
+zeichnis anzulegen. Die Editionen bzw. Übersetzungen werden alphabetisch
+nach Autorennamen bzw. Titeln sortiert und wie Sekundärliteratur bibliogra-
+phiert.
+• Ist eine Edition bzw. Übersetzung in einer Reihe erschienen, ist diese abge-
+kürzt mit der Bandzahl und Seite anzugeben, andernfalls genügt es, die Seite
+und den Namen des Herausgebers bzw. Übersetzers anzuführen. In der Bib-
+liographie ist aber in jedem Fall die Vollzitation durchzuführen, d. h. es sind
+alle Angaben ohne Abkürzungen zu nennen.
+• Wenn Texte dieser Gattung oft in Ihrer Arbeit verwendet werden, empfiehlt es
+sich, standardisierte Abkürzungen dafür zu verwenden. Grundsätzlich sollen
+keine Autoren- oder Werkabkürzungen neu erfunden, sondern auf etablierte
+Abkürzungen wie im LACL zurückgegriffen werden.22
+• Bei den Stellenangaben für antike und mittelalterliche Texte, die stets der in-
+neren Zitierweise folgen, sollen nur arabische Ziffern gebraucht werden, auf
+Abkürzungen wie „cap.“ wird verzichtet. Bei bestimmten Autoren wie Platon
+oder Aristoteles sind eigene Zählungen üblich, die beibehalten werden.
+• Zusätzlich zu den Seitenzahlen können auch der Beginn des Vorwortes des
+Herausgebers (siehe Beispiel Traditio Apostolica) und in den Fußnoten auch
+die Zeilen (Z.) angegeben werden.
+• Citavi: Nehmen Sie das Werk als „Schriften eines Autors“ auf. In „Freitext 1“ ge-
+ben Sie „Edition“ ein. In der Fußnote müssen Sie den Autor und abgekürzten Ti-
+tel inkl. den zit. Abschnitt manuell zitieren, anschließend fügen Sie mit Citavi die
+Edition ein. In „Seiten von–bis“ geben Sie die Seite aus der verwendeten Edition
+ein. Alternativ können Sie Autor, Kurztitel, Stellenangabe im Word-Addin auch
+als „Präfix“ einfügen.
+22 Die Autoren- und Werkbezeichnungen sind nach folgenden Lexika abzukürzen: Sieg-
+mar Döpp – Wilhelm Geerlings (Hgg.), Lexikon der antiken christlichen Literatur,
+Freiburg i. B. u. a. 32002; oder: Henry G. Liddell – Robert Scott – Henry St. Jones,
+A Greek-English Lexicon, Oxford 91996; Geoffrey W. H. Lampe, A Patristic Greek Lexi-
+con, Oxford 162001; Thesaurus Linguae Latinae. Index librorum, scriptorum, inscrip-
+tionum, ex quibus exempla adferuntur, Leipzig 51990; Albert Blaise – Henri Chirat,
+Dictionnaire latin-français des auteurs chrétiens, Turnhout ³1993; Mittellateinisches
+Wörterbuch. Abkürzungs- und Quellenverzeichnisse, München ²1996.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien41Notizen
+Editionsreihen
+Bibliographie
+Autor, Titel des Werkes, hg. v. Vorname Nachname des Herausgebers (Abgekürzter
+Titel der kritischen Ausgabe Bandzahl), Ort Jahr.
+Cyprian, De ecclesiae catholicae unitate, hg. v. Maurice Bévenot (CChr.SL 3/1),
+Turnhout 1972, 243–268.
+[= Cyprian, De ecclesiae catholicae unitate, in: Sancti Cypriani Episcopi
+Opera, hg. v. Maurie Bévenot (Corpus Christianorum. Series Latina 3/1),
+Turnhout 1972, 243–268].
+Egeria, Itinerarium – Reisebericht, übers. u. eingel. v. Georg Röwekamp (FC 20),
+Freiburg i. B. 22000.
+Augustinus, Confessiones, hg. v. Luc Verheijen (CChr.SL 27), Turnhout 1981.
+Origène, Homélies sur le Lévitique, 2 Bde., hg. v. Marcel Borret (SC 286–287),
+Paris 1981.
+Eusebius von Caesarea, Die Kirchengeschichte mit der lateinischen Überset-
+zung des Rufinus, 2 Bde., hg. v. Eduard Schwartz – Theodor Mommsen (GCS
+9/1–2, Eusebius 2/1–2), Leipzig 1903–1908.
+Constitutiones Apostolorum
+Le constitutions apostoliques, 3 Bde., hg. u. übers. v. Marcel Metzger (SC 320.
+329. 336), Paris 1985–1987.
+oder
+Διαταγαὶ τῶν ἁγίων ἀποστόλων διὰ Κλήμεντος: Didascalia et Constitutiones
+Apostolorum, Bd. 1, hg. v. Franz Xaver Funk, Paderborn 1905, 2–595.
+Traditio Apostolica, übers. u. eingel. v. Wilhelm Geerlings (FC 1), Freiburg i. B.
+u. a. 32000, (143) 211–313.
+Tertullian, Ad uxorem, hg. v. Emil Kroymann (CChr.SL 1), Turnhout 1954, 371–
+394.
+Ignatius von Antiochien, Epistula ad Magnesios, hg. u. übers. v. Joseph A. Fi-
+scher (SUC 1), Darmstadt 91986, 162–171.
+Theodor von Mopsuestia, Homiliae catecheticae
+Les homélies catéchetiques de Théodore de Mopsueste, hg. u. übers. v. Ray-
+mond Tonneau – Robert Devreesse (StT 145), Rom 1949 [Nachdruck: 1961].
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät42Notizen
+Fußnote
+Autor, abgekürzter Titel des Werkes Buch, Kapitel, Abschnitt (Abgekürzter Titel
+der Reihe Bandzahl, Seite, ggf. Zeilen; Nachname des Herausgebers).
+Cyprian, unit. eccl. 4 f. (CCSL 3/1, 136, Z. 19; Bévenot).
+Did 7, 1–4 (FC 1, 118/119, Z. 1–10; Schöllgen).23
+Augustinus, conf. 8, 7, 17 (CCSL 27, 124; Verheijen).
+Origines, hom. in Lev. 5, 5 (SC 286, 228; Borret).
+Eusebius von Caesarea, h. e. 2, 23, 24–25 (GCS 9/1, 174; Schwartz – Mommsen)
+oder 1, 42, 5 (SC 31, 115; Bardy – Périchon).
+Const. apost. 1, 8, 5 (SC 320, 45/46; Metzger) oder 1, 8, 5 (Funk 37).
+Trad. apost. [oder: TradAp] 4 (FC 1, 220–227; Geerlings).
+Tertullian, uxor. 2, 5, 2 f. (CChr.SL 1, 389 f.; Kroymann).
+Ignatius, Magn. 6, 1 (SUC 1, 164; Fischer).
+Theodor von Mopsuestia, hom. cat.14, 8 (StT 145, 419; Tonneau –Devreesse).
+Theodor von Mopsuestia, comm. Mt. fr. 106 (TU 61, 133; Reuss).
+Johannes Chrysostomus, hom. 11 in 1 Tim 1 (PG 62, 553).
+Ephräm der Syrer, comm. diat. 15, 20 (FC 54, 453; Lange).
+Thomas von Aquin, S. Th. II, q. 46, a. 2, c.24
+[= Summa theologiae, Secunda, quaestio 46, articulus 2, sed contra].
+Einzeleditionen
+Einzeleditionen werden mit der vollständigen bibliographischen Angabe zitiert. In
+den Fußnoten genügt die Nennung des Herausgebers vor der Seitenzahl.
+Autor, Titel des Werkes, hg. v. Vorname Nachname, Verlagsort Jahr.
+Autor, Titel des Werkes, Kapitel, Abschnitt (Nachname des Herausgebers Seite).
+Bibliographie
+Didascalia apostolorum syriace, hg. v. Paul de Lagarde, Leipzig 1854, 61 f.
+Testamentum Domini nostri Jesu Christi, hg. v. Ignatius Ephraem Rahmani,
+Mainz 1899 [Nachdruck: Hildesheim 1968].
+Fußnote
+Justin der Märtyrer, 1 apol. 64, 1–4 (Marcovich 188).
+23 In diesem Beispiel bezeichnet die Seite 118 den griechischen Text und 119 die deut-
+sche Übersetzung.
+24 Thomas von Aquin wird immer nach der Editio Leonina zitiert, deswegen genügt hier
+die innere Zitierweise: Editio Leonina: Sancti Thomae Aquinatis doctoris angelici
+Opera omnia iussu Leonis XIII. P.M. edita, cura et studio fratrum praedicatorum, Rom
+1882–1896.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien43Notizen
+F Transkription und
+Transliteration
+Zur Umschrift (Transliteration) nichtlateinischer Alphabete orientiert man sich
+an einschlägigen wissenschaftlichen Tabellen und führt diese auch am Beginn
+der Arbeit ausdrücklich an. Dafür stehen Ihnen unter http://lit-ktf.univie.ac.at/
+forschung/transkription-und-transliteration Vorlagen für Altkirchenslawisch, Ara-
+bisch, Armenisch, Georgisch, Griechisch, Koptisch, Syrisch sowie Äthiopisch zur
+Verfügung.
+G Umfänge von Prüfungsarbeiten
+Seminararbeiten: ca. 25.000 Zeichen (mit Leerzeichen).
+Bachelorarbeiten: ca. 50.000 Zeichen (mit Leerzeichen).
+Diplomarbeiten/Masterarbeiten: ca. 200.000 Zeichen (mit Leerzeichen).
+Dissertationen: ca. 750.000–1.000.000 Zeichen (mit Leerzeichen).
+H Einsatz von künstlicher
+Intelligenz (KI)
+Allgemeine Informationen
+• Der Einsatz von KI-gestützten Text- oder Bildtools (z. B. u:ai, DeepL, ChatGPT,
+DALL-E, Gemini, Midjourney) muss transparent gemacht werden, wenn Inhal-
+te aus diesen Systemen übernommen oder zur Erstellung von Texten oder
+Bildern (auch Schaubildern/Diagrammen) verwendet werden (siehe I Hilfs-
+mittelverzeichnis).
+• KI-Systeme gelten nicht als traditionelle wissenschaftliche Quellen, da sie kei-
+ne überprüfbare Urheberschaft haben, ihre Aussagen nicht dauerhaft repro-
+duzierbar sind und die Inhalte nicht notwendigerweise auf validen Quellen
+basieren. Sie dürfen daher nur mit Zustimmung des Betreuers/der Betreuerin
+oder im Rahmen klar definierter Aufgaben verwendet werden (siehe I Hilfs-
+mittelverzeichnis).
+• KI darf nicht als Quelle für empirische oder historische Fakten verwendet wer-
+den. Literaturverweise oder Zitate aus KI-Systemen müssen immer unabhän-
+gig überprüft und belegt werden. Plagiate durch wörtliche oder sinngemäße
+Übernahme ohne Kennzeichnung gelten als regelwidrige Verletzung des ord-
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät44Notizen
+nungsgemäßen wissenschaftlichen Arbeitens oder als Täuschungsversuch
+(vgl. Code of Good Practice for Doctoral Schools).
+• Wenn Inhalte aus einer KI übernommen oder paraphrasiert wurden, muss
+dies angegeben werden, ggf. (zusätzlich auch) im Hilfsmittelverzeichnis.
+• Die Richtlinien der Katholisch-Theologischen Fakultät bezüglich KI müssen
+stets strikt eingehalten werden: https://ssc-ktf.univie.ac.at/weitere-services/
+ki-im-studium [Abruf: 4. November 2026].
+Hilfsmittelverzeichnis
+Verwendetes
+Tool
+Art der Verwendung Betroffene Kapitel
+oder Teile
+Dokumentation
+Gemini Wurde verwendet, um
+einen Vorschlag für
+die Erstellung der Glie-
+derung von Kapiteln zu
+erhalten.
+Anm.: Die Vorschläge
+wurden in Folge über-
+arbeitet.
+Kapitel 3 und 7 https://gemini.goo-
+gle.com
+Fußnote
+Name des Tools [Abruf: Tag. Monat Jahr; Anmerkung(en)]. {Prompt: …}25
+„Pontifikalschuhe waren liturgische Schuhe, die Bischöfe bei feierli-
+chen Gottesdiensten trugen. Sie waren oft seiden- oder samtenbezo-
+gen, farblich an die liturgische Zeit angepasst und reich verziert.”35
+35 OpenAI ChatGPT 4o [Abruf: 29. August 2025; Resultat unmodifiziert].
+Prompt: „Was waren Pontifikalschuhe? Gib eine Erklärung in maximal 30
+Wörtern.“
+„Der liturgische Braga-Usus ist heutzutage in seiner eigenen Erzdiözese
+aus verschiedenen Gründen vollständig unterdrückt.“12
+12 Joaquim Félix Carvalho, A liturgia em Braga, in: Didaskalia 37 (2007) 167–
+185, hier: 182. Übersetzung des portugiesischen Originaltexts mittels DeepL
+Translator [Abruf: 28. August 2025; mit eigenen Korrekturen].26
+25 Trotz Ausweis der Prompts ist nicht gewährleistet, dass bei erneuter Anwendung
+genau dieselben Texte oder Bilder reproduziert würden. Falls erwünscht, können
+Prompts auch in einem eigenen Anhang ausführlich dokumentiert werden.
+26 Der Originaltext, wenn er nicht zu lang ist, kann eventuell mitangeführt werden:
+„Portugiesischer Originaltext: ,O uso litúrgico de Braga está hoje completamente
+suprimido na sua própria arquidiocese por várias razões.‘“
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien45Notizen
+Abb. 3: Bild wurde erstellt mit ChatGPT 4o [Abruf: 31.
+August 2025; ohne Änderung übernommen]. Benutz-
+ter Prompt Nr. 227 siehe im Anhang B.
+Abb. 3: Rehkitz im Wald (KI)
+I Hilfsmittelverzeichnis
+Allgemeine Hinweise28
+Es kann nicht nur sinnvoll, sondern auch notwendig sein, benutzte Hilfsmittel /
+Tools in einem eigenen Hilfsmittelverzeichnis am Ende der Studie gesammelt
+aufzuführen. Ein Hilfsmittelverzeichnis dient dazu, auf einen Blick zu erkennen,
+welche Hilfsmittel im Zuge der Erstellung der Arbeit eingesetzt wurden, wo und
+wie diese Verwendung fanden und in welchem Ausmaß. Ein Hilfsmittelverzeichnis
+ersetzt keinen Zitationsstandard, kein Literaturverzeichnis, Quellenverzeichnis
+und keine Beschreibung von Methoden und eingesetzten Tools in der Arbeit, son-
+dern ergänzt diese lediglich.
+Jedenfalls in einem Hilfsmittelverzeichnis festgehalten werden sollten:
+• das konkrete Hilfsmittel, das zur Anwendung kam
+• der Anwendungszweck
+• Angaben, für welche Teile der Arbeit dies zutrifft
+27 Hier benutzter Prompt: „Kreiere ein farbiges Bild mit einem goldenen polierten Ba-
+rockrahmen. Im Bild sieht man ein junges Reh im Wald stehend. Es frisst einen Stein-
+pilz. Im Hintergrund erkennt man eine kleine Holzhütte mit einem kaputten Dach.
+Die Sonne scheint und wirft Schatten im Wald.
+28 Angelehnt an: www.wu.ac.at, www.uni-due.de und dslw.philhist.unibas.ch [Abruf: 4.
+November 2026].
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät46Notizen
+• {eine Dokumentation (bspw. URL) zu einem shared Link eines Prompting-Ver-
+laufs mit einem LLM wie ChatGPT oder Gemini, wenn vorhanden}
+Analoge Hilfsmittel
+Auch analoge Hilfsmittel können pauschal angeführt werden. Zu solchen zählen z.
+B. die in der Studie verwendeten Bibelübersetzungen.
+Beispiele analoger Hilfsmittel
+Falls im Abkürzungsverzeichnis nicht anders angeführt, folgen alle in der Studie
+vorkommenden Abkürzungen:
+Siegfried M. Schwertner, Internationales Abkürzungsverzeichnis für
+Theologie und Grenzgebiete (IATG3), Berlin – Boston 32014.
+Soweit nicht anders vermerkt, sind alle deutschen Bibelzitate der Einheitsüber-
+setzung entnommen:
+Die Bibel. Einheitsübersetzung der Heiligen Schrift. Im Auftrag der
+Deutschen Bischofskonferenz, der Österreichischen Bischofskonfer-
+enz, der Schweizer Bischofskonferenz, des Erzbischofs von Luxem-
+burg, des Erzbischofs von Vaduz, des Erzbischofs von Straßburg, des
+Bischofs von Bozen – Brixen, des Bischofs von Lüttich, Stuttgart 32017.
+[Die Angabe der Psalmen erfolgt gemäß der hebräischen Zählung. Innerhalb der
+liturgischen Texte lateinischer Sprache, denen die Nummerierung der LXX / Vul-
+gata zugrunde liegt, werden beide Zählungen angegeben.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien47Notizen
+Ausgewählte Beispiele für KI-basierte Hilfsmittel / Tools:
+Verwendetes
+Tool
+Art der Verwendung Betroffene Kapitel
+oder Teile
+Dokumentation(z.B.
+shared Link, Prompt1)
+ChatGPT Wurde verwendet, um
+einzelne Passagen im
+Sinne eines sprachlichen
+Lektorats zu überar-
+beiten.
+Kapitel: „Stand der
+Literatur“
+[shared Link hier an-
+führen]2
+ChatGPT Wurde verwendet, um
+Antworten auf offene
+Fragen im Sinne einer
+qualitativen Inhaltsana-
+lyse vorzustrukturieren.
+Kapitel:„Methode“
+– Beschreibung der
+Analyse
+https://chatgpt.com
+Elicit Wurde verwendet, um
+zur Forschungsfrage
+„xyz“ relevante Literatur
+zu finden und zusam-
+menzufassen. Über-
+nommene Textpassagen
+wurden belegt.
+Kapitel: „Stand
+der Forschung“
+(S. 15–28)
+https://elicit.
+com/?workflow=
+table-of-papers
+DeepL Translator Wurde verwendet, um
+Zeitungsartikel aus der
+jeweiligen Original-
+sprache zu übersetzen
+(insbesondere Chine-
+sisch und Portugiesisch).
+Anm.: Übersetzungen
+wurden ggf. manuell
+nachgebessert.
+Kapitel:
+„Meinungsbild [...]“
+Anm.: Die origi-
+nalen sowie die
+übersetzten Artikel
+befinden sich im
+Anhang. Die Ver-
+wendung wurde
+entsprechend
+belegt.
+www.deepl.com/de/
+translator
+DeepL Translator Verwendet zur Über-
+setzung aller zitierten
+fremdsprachigen Text-
+passagen. Anm.: Die
+Qualität der Übersetzun-
+gen wurde eigenständig
+überprüft.
+In der ganzen Arbeit www.deepl.com/de/
+translator
+1 Ein Prompt enthält eines oder mehrere der folgenden Elemente: (a) eine spezifische
+Aufgabe oder Anweisung; (b) externe Informationen oder zusätzlicher Kontext;
+(c) Eingabedaten oder Frage, für die man eine Antwort finden möchte; (d) Ausga-
+beindikator, d. h. die Art oder das Format der Ausgabe. S. auch: https://youtu.be/
+kgBZhJnh-vk.
+Prompt z. B. für ein Bild: „Kreiere ein farbiges Bild mit einem goldenen Barockrah-
+men. Im Bild sieht man ein junges Reh im Wald stehend. Es frisst einen Pilz. Im Hin-
+tergrund erkennt man eine kleine Holzhütte mit einem kaputten Dach. Die Sonne
+scheint und wirft Schatten im Wald …“.
+2 Information dazu: help.openai.com/en/articles/7925741-chatgpt-shared-links-faq.
+
+Leitlinien für wissenschaftliche Arbeiten
+Katholisch-Theologische Faktultät48Notizen
+Verwendetes
+Tool
+Art der Verwendung Betroffene Kapitel
+oder Teile
+Dokumentation (z.B.
+shared Link, Prompt)
+DeepL Write Verwendet zur Verbesse-
+rung des sprachlichen
+Stils.
+Schlusswort (S. 98) www.deepl.com/de/
+write
+Gemini Wurde verwendet, um
+einen Vorschlag für
+die Erstellung der Glie-
+derung von Kapiteln zu
+erhalten.
+Anm.: Die Vorschläge
+wurden in Folge überar-
+beitet.
+Kapitel 3 und 7 https://gemini.google.
+com
+Stable Diffusion Wurde verwendet, um
+Bilder zu illustrativen
+Zwecken zu erstellen.
+Stable Diffusion wurde
+als Quelle unter den
+betroffenen Bildern
+ausgewiesen.
+Abbildungen 1, 7
+und 13
+https://stablediffusi-
+onweb.com/de
+Canva Wurde genutzt zur
+Erstellung von Kreisdia-
+grammen.
+Kapitel: „Auswer-
+tung der Umfrage“
+(S. 60–75)
+www.canva.com/
+de_de/diagramme/
+kreisdiagramme
+Jedes Tool sollte nur einmal in der linken Spalte Erwähnung finden. Ist das Tool
+allerdings für mehrere Zwecke geeignet, müssen diese als einzelne Zeilen in der
+zweiten und dritten Spalte differenziert werden.
+
+Leitlinien für wissenschaftliche Arbeiten
+Universität Wien49Notizen
+
+

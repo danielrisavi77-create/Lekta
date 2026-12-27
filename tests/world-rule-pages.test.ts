@@ -23,6 +23,9 @@ describe('javne stranice s pravilima izvan Hrvatske', () => {
 
   it('svaki profil je na stranici svog fakulteta: sva bodovana pravila i poveznica na izvorni dokument', () => {
     let profila = 0;
+    // Obican includes: toContain za svaku od tisuca provjera ispisuje cijelu stranicu i traje predugo.
+    const nedostaje: string[] = [];
+    const trazi = (html: string | undefined, id: string, dio: string): void => { if (!html?.includes(dio)) nedostaje.push(`${id}: ${dio}`); };
     for (const x of units) {
       const profiles = profilesOf(x.unit.id);
       const html: string | undefined = page(x)?.html;
@@ -32,10 +35,11 @@ describe('javne stranice s pravilima izvan Hrvatske', () => {
         const rows = worldRuleRows(p, (advisory as Record<string, string[]>)[p.id] ?? [], FIELD_SPECS);
         const defined = (['font', 'size', 'spacing', 'margins'] as const).filter((k) => (p.rules as Record<string, unknown>)[k] != null);
         expect(rows.length, p.id).toBe(defined.length);
-        for (const r of rows) expect(html, p.id).toContain(`<td>${escapeHtml(r.value)}</td><td>${r.advisory ? 'Preporuka' : 'Obvezno'}</td>`);
-        for (const s of p.sources) expect(html, p.id).toContain(`href="${escapeHtml(publicSourceUrl(s.url))}"`);
+        for (const r of rows) trazi(html, p.id, `<td>${escapeHtml(r.value)}</td><td>${r.advisory ? 'Preporuka' : 'Obvezno'}</td>`);
+        for (const s of p.sources) trazi(html, p.id, `href="${escapeHtml(publicSourceUrl(s.url))}"`);
       }
     }
+    expect(nedostaje).toEqual([]);
     expect(profila).toBeGreaterThan(700);
   });
 

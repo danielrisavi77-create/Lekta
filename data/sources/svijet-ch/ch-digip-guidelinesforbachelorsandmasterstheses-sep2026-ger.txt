@@ -1,0 +1,484 @@
+Guidelines for Bachelors and Masters theses
+in the Department of Psychology of Digitalisation
+Version: September 2026
+This document provides guidelines for students being supervised by members of the
+Department of Psychology of Digitalisation to communicate requirements and to help
+structure and manage expectations and responsibilities. It outlines what is required for
+theses, as well as what we ask of students, what they can expect from us, etc. when writing
+a Bachelors or Masters project with us.
+Table of contents
+Aim
+Institute guidelines
+Topics
+Meta-science
+Forensic meta-science and trustworthiness assessment
+Human-centered privacy and security
+Technology/Media effects
+Human-AI Interaction
+The use of AI in research settings
+Verification reports
+Replication studies
+Methods
+Experiments and Surveys
+Meta-science literature reviews
+Meta-Method studies
+Item-Content analyses
+Simulation studies
+Large language model studies
+Psychometric analysis
+Systematic Reviews and Meta-Analyses
+Prerequisite skills
+1
+
+R
+Open Science & transparency
+English (depending on supervisor)
+Registration of the thesis topic
+What we expect from you
+Planning and time management
+Initiative and independence
+Scheduling meetings / communication
+Open Science practices
+AI-support
+What you can expect from us
+Guidance and support
+Expertise
+Novelty and atypical research
+Rigor and critical skills
+Academic growth and development
+One-to-one meetings
+Feedback on drafts
+Practical and organisational matters
+Meeting summaries
+Slack
+Colloquium
+Thesis structure, formatting, and length
+Long Form vs. Article Form thesis structure
+Long form
+Article form
+Formatting
+Supporting Materials
+Data ownership & archival responsibilities
+Deadline, extensions and paperwork
+Thesis submission
+Draft feedback
+Declaration of independence and use of AI
+Electronic submission
+Assessment
+Co-authorship of manuscripts
+2
+
+Aim
+The aim of the Bachelor’s and Master's thesis is for students to demonstrate that they can
+develop, conduct, and write up a research study independently (with supervision) and in a
+technically correct manner.
+The Master's thesis is typically written in the student’s main area but can in principle be
+written at any department.
+Institute guidelines
+Note that these guidelines for theses written at the Department of Psychology of
+Digitalisation supplements the guidelines for all theses written at the Institute of Psychology.
+See “Richtlinien fuer das Verfassen der Masterarbeiten am Institut fuer Psychologie.pdf” and
+and “1. Bachelor Richtlinien_2024.pdf”.
+The institute’s guidelines suggest for a Bachelor Thesis to start between July 1st and
+September 1st. However, you are free to start your thesis at a different time if your
+supervisor agrees.
+Topics
+At an initial meeting with the supervisor, the topic is assigned and a working title is
+determined.
+In consultation with the supervisor, it can in principle be conducted jointly by several students
+(e.g., on different elements of a larger project), but the thesis document is written
+independently.
+Aside from the topics listed on Ilias, here are general topics of interest to our lab members
+that you can approach them about projects within.
+You may also wish to consult team members’ personal websites where they may list current
+research interests and themes (e.g., Ian’s: https://mmmdata.io/research, Sandra’s:
+www.sandragrinschgl.com).
+Meta-science
+- Of measurement (e.g., Hussey et al. 2025; Baumeister et al. 2007)
+- Of study design and research practices (e.g., sample size and statistical power:
+Hussey 2023)
+- Of researcher behaviors (e.g., data sharing: Hussey 2023)
+3
+
+Forensic meta-science and trustworthiness assessment
+- Developing tools to detect inconsistencies within articles (e.g.,
+https://errors.shinyapps.io/TIDES)
+- Developing tools to quantify consistency between scientific documents (e.g., between
+article and prereg, such as RegCheck)
+Human-centered privacy and security
+- Analyzing data valuation of general users (e.g., Borgert et al., 2025)
+- Improving collaboration processes between privacy experts (e.g., Jansen et al.,
+2024)
+- Assessing the quality of research methods in human-centered privacy and security
+(e.g., Borgert et al., 2024)
+- Investigating data protection behaviors of researchers (e.g., Martius et al., in press)
+Technology/Media effects
+- Effects of cognitive offloading on learning, memory, and multitasking (e.g., Grinschgl
+et al., 2023; Grinschgl et al., 2021)
+- Individual differences in cognitive offloading (e.g., Meyerhoff, Grinschgl et al., 2021)
+Human-AI Interaction
+- Trust in and perception of artificial agents such as virtual AI and robots (see research
+areas S. Grinschgl)
+The use of AI in research settings
+- The use of AI to predict human behaviour in experiments by creating synthetic data
+(e.g., Hewitt et al., 2025)
+- The use of AI in assisting systematic reviews and other parts of the research process
+Verification reports
+- I.e., taking the data from a published article and attempting to verify the results
+reported in the article (e.g., Chalkia et al., 2020; Hussey, 2025)
+Replication studies
+- E.g., Moran, Hughes, Hussey et al. (2020)
+4
+
+Methods
+Sometimes people come up with good projects by thinking first of the general method that
+interests them and then coming up with a domain. Here are some methods that we’re
+particularly interested in and experienced with.
+It is important to note that we do not supervise narrative literature reviews at Bachelors
+or Masters level. ChatGPT has made these basically redundant and scientifically useless.
+Thus, we only supervise empirical projects, which could be experiments, surveys,
+meta-analyses, content analyses, simulation studies, systematic reviews, large language
+model studies, verification reports, and psychometric analyses.
+Experiments and Surveys
+Within the topics listed above.
+Mostly running via PsychoPy (see for instance Grinschgl et al., 2021), labJS and Qualtrics.
+Meta-science literature reviews
+For the purpose of meta-science questions, e.g., to review sample sizes, data sharing, or
+measurement practices within a given subfield.
+- E.g., Hussey (2023a), Hussey (2023b)
+Meta-Method studies
+- e.g., Elson, 2019, Borgert et al., 2024
+Item-Content analyses
+- e.g., Fried, 2017
+Simulation studies
+- Monte Carlo (e.g., Stefan & Schonbrodt, 2023) or possibly Agent-Based Models
+Large language model studies
+- e.g., Wulff & Mata, 2025
+Psychometric analysis
+- e.g., Cummins, 2023; Hussey & Hughes, 2020; Cummins & Hussey, 2024
+5
+
+Systematic Reviews and Meta-Analyses
+- e.g., Borgert et al. (2024)
+Prerequisite skills
+R
+- All research projects are technical, and many of ours are particularly so. Before
+signing up for supervision by members of our department, please ensure that you
+have taken one of the several courses available on R skills (e.g., offered by Sandra
+and Ian). Waiting until you already have your masters data to think about learning R
+is a generally bad idea. Research is a holistic process requiring you to think about
+your analysis at the design stage.
+Open Science & transparency
+- See the sections on the requirements to supply Supporting Materials and on Data
+ownership & archival responsibilities.
+English (depending on supervisor)
+- Because a) we are an international research group and b) English is the language of
+science, our research group conducts its meetings in English. Depending on which of
+us you work with, you can expect to conduct your supervision meetings in English
+and write your thesis in English (e.g., Ian, Jamie, Beth).
+Registration of the thesis topic
+Only after the topic has been assigned does the student register with the Dean's Office
+using the Master's thesis registration form. See
+http://www.philhum.unibe.ch/studium/masterarbeit
+The form must be signed by the reviewer and the student. The application must be
+submitted to the Dean's Office. A copy must be sent to the supervisor.
+For bachelor thesis, the form needs to be submitted to the secretary of the Psychology of
+Digitalisation lab (corinna.herrmann@unibe.ch).
+6
+
+What we expect from you
+Planning and time management
+The frequency with which you meet your supervisor will depend on the project, the
+supervisor, and you. Your supervisor can make suggestions for how you should focus your
+attention and activities and pace your work. We recommend that you work on your project
+early and constantly to avoid any panicked sprint near the end, especially given that
+supervisors’ commitments elsewhere may mean that they are not equally available and
+reachable throughout the year. This is something you should plan for.
+For Bachelors: 10 ECTS = 300 hrs, i.e., 12 hours a week
+- “Steady Marathon” spread across 21 weeks -> ~14 hrs/week of work
+- “Sprint” is 8 hrs/week for weeks 1-7, 12 hrs/week for weeks 8-14, 23 hrs/week for
+weeks 15-21
+- “Panicked Sprint” is 3 hrs/week for weeks 1-10, 8 hrs/week for weeks 11-17, 40
+hrs/week for weeks 17-20, 60 hrs in week 21
+For Masters: 30 ECTS = 900 hrs, i.e., 20 hours a week
+Please keep your own timeline in mind and let your supervisor know if any large deviations
+might occur. This also applies if we set deadlines for certain tasks – we expect you to keep
+these deadlines or to let us know if you cannot make it. You are responsible for ensuring that
+your project is finished in a timely manner.
+Initiative and independence
+Your Bachelors/Masters project is an independent research project and your ability to take
+initiative and behave independently is part of what is being trained and assessed. These
+skills are incredibly useful whatever career you pursue, and they must be practiced.
+Your supervisor’s role is to try to keep your project on track in terms of its scope, feasibility,
+methods, adherence to rigour and Open Science practices, etc. If at any time you feel that
+you are waiting for your supervisor’s input or instructions, remember that it is your
+responsibility to move your project forwards. Try to generate solutions to your issue yourself
+and/or ask yourself whether there is some other aspect of your project that you could move
+forward. For example, writing analysis code, drafting sections of your thesis, etc.
+Scheduling meetings / communication
+Short questions can be discussed via Slack/email, more complex topics should be discussed
+in in-person meetings. Please try to collect smaller questions to include them in one
+message instead of sending multiple messages.
+7
+
+You are responsible for asking for meetings and preparing content that needs to be
+discussed. If a meeting was scheduled, make sure to send out an Outlook “Termineinladung”
+to your supervisor (if its not on the calendar, it doesn’t happen ;-)).
+When you send us feedback requests via email, please make sure to shortly describe your
+problem/question and to attach potentially relevant material. Also, if necessary, please send
+material via email before in-person meetings so that we can go through it. Please do this in a
+timely manner, thus at least 48 hours before our meeting.
+If you need to cancel a meeting, please let your supervisor know as soon as possible.
+Meetings can take place in-person and via Zoom. Meetings will usually take 30-60 minutes.
+Open Science practices
+- Data collection can only start once the preregistration is approved by your supervisor,
+if applicable.
+- Strong emphasis on project continuity. You will be expected to make your materials,
+code and data available to your supervisor and/or publicly on Open Science
+Framework, GitHub or other platforms for project continuity. See the heading on
+“Data ownership & archival responsibilities”.
+Introduction literature to the replication crises, Open Science and preregistration:
+● Pennington, C. R. (2023). A student’s guide to open science: Using the replication
+crisis to reform psychology. McGraw Hill. → book can be borrowed in the library or
+from Sandra
+● Naro, M. (2016). Why can’t anyone replicate the scientific studies from those
+eye-grabbing headlines?
+https://thenib.com/repeat-after-me/?utm_campaign=web-share-links&utm_medium=s
+ocial&utm_source=link
+● Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The
+preregistration revolution. Proceedings of the National Academy of Sciences,
+115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114
+Preregistrations in psychology are often published via OSF. Make sure to create an account:
+www.osf.io
+Different preregistration templates exist on OSF - discuss with your supervisor which one to
+use:
+https://help.osf.io/article/229-select-a-registration-template
+Further resources on preregistrations: https://www.cos.io/initiatives/prereg
+AI-support
+For certain tasks, AI tools might be a helpful resource. Make sure to keep track of what tasks
+you are using (which) AI, as you have to declare this in your thesis. See the heading on
+Declaration of independence and use of AI.
+8
+
+What you can expect from us
+Guidance and support
+On the research question, study design, method, analytic strategy, and structuring your
+thesis.
+Expertise
+In our respective field, whether substantive and/or technical.
+Novelty and atypical research
+Potentially for novel research and atypical topics or methods, e.g., exploratory research and
+R package development.
+Rigor and critical skills
+We will serve a critical discussion partner trying to encourage and guide you in the research
+process accompanied by a thesis.
+Academic growth and development
+Our aim is not only to support you in completing a thesis but to help you develop as an
+independent researcher. This means encouraging you to think critically about evidence,
+make informed methodological decisions, appropriately weigh evidence and results to make
+conclusions, and clearly communicate your work.
+One-to-one meetings
+The Institute of Psychology budgets 4 hours of research supervision meetings for Bachelors
+projects. In our research group, you will typically meet your supervisor more than this.
+Regardless, this helps emphasise the required independence of the project. Differences
+exist between projects and supervisors, but it is plausible that you will meet your supervisor
+only 5-8 times during a one year masters project. Time and progress must therefore be
+budgeted carefully.
+Feedback on drafts
+As a general rule, your supervisor will not read your entire thesis before you submit it.
+Consequently, it is your responsibility to tell your supervisor what he/she should read and
+why; the more detailed instructions you give, the better feedback you will receive in
+exchange. At most, your supervisor can provide feedback on one chapter/section of the
+thesis (either methods or results), before handing in the final version.
+9
+
+Without them having read it, your supervisor can still give you feedback on your general
+structure. You should ask your supervisor about the general structure of each of the sections
+(intro, methods, results, discussion) to check for clear omissions or unnecessary inclusions
+that could lower your grade.
+As a general rule, the common pitfalls that you should try to avoid are as follows: 1) an
+introduction that is too long or broad, rather than only what is necessary to introduce the
+research actually reported. 2) a discussion that is too short, without sufficiently summarising
+the key results, linking them to the broader literature, pointing out potential future directions,
+and acknowledging the limitations of the work.
+Practical and organisational matters
+Meeting summaries
+For record keeping purposes, please email your supervisor a very brief summary after each
+supervision meeting, e.g., what you will work on next. This can be very brief and you should
+not expect your supervisor to review them, they merely create a written record of your
+progress.
+Slack
+Most of our lab’s communication happens via Slack, where we can be reached more rapidly
+and informally than email.
+Colloquium
+All bachelor’s and master’s thesis students are required to enroll in the lab colloquium via
+KSL and to attend regularly. The colloquium takes place on Thursdays from 08:15–10:00,
+approximately every three weeks. We will send out a colloquium syllabus with the exact
+dates at the beginning of every semester via email.
+The format the colloquium takes is to allow students and members of the lab to raise broad
+questions on which they want feedback from the group. They are often related to research,
+but can be broader topics related to teaching or other academic activities. The colloquium is
+designed to not be used to simply present research plans or findings, but rather to provide a
+discussion context. Some colloquium sessions are dedicated to specific topics such as
+preregistration, reproducible code, and academic writing.
+Each thesis student has the possibility to raise one question-topic at the colloquium during
+their project. Importantly, this should not be a straightforward presentation of research plans
+or findings. Instead, students should present a question-topic for the group to discuss. Bring
+a problem to be solved or a decision to be made—not just results to be reported. The
+10
+
+question should also not be easily answerable via Google or Large Language Models (such
+as ChatGPT), or more suited to discussion in a 1:1 meeting with your supervisor. You can
+use slides or print outs to present background information to the group when posing your
+topic.
+Beforehand, discuss with your supervisor which question you will pose and in which week.
+Suitable topics include planning decisions, methodological challenges, or open questions
+regarding data analysis. Ideally, students should present their problem early in the thesis
+process, when key issues are still to be worked out.
+During the colloquium, each question/problem should be introduced in a short presentation
+or printed handout (approx. 5-10 minutes), followed by discussion (approx. 20 minutes). In
+agreement with your supervisor, more or less time can be spent on your question/problem.
+However, it really is important to keep the presentation short, so that there is enough time to
+discuss your open question. Depending on the week, we may discuss the question of one
+student or lab member or several.
+In addition to thesis students, other lab members may also present questions/problems.
+Active participation in discussions is expected from all thesis students. This is meant as a
+responsibility but also a right - we very much welcome questions and requests for
+clarifications during presentations and discussion if these are not being had at a level that
+benefits your learning.
+Thesis structure, formatting, and length
+Long Form vs. Article Form thesis structure
+The empirical Master's thesis can be written in one of the following forms: Long Form or
+Article Form. Most theses are submitted in long form. The short form is often more difficult to
+write. You should agree with your supervisor which format you will use.
+Long form
+The long form expects an extensive presentation of the topic and detailed theoretical
+explanations.
+- The long form is ideally divided into a theoretical part and an empirical part.
+Care should be taken to ensure that the theory is sufficiently linked to the empirical part.
+- The long form requires a summary, a table of contents, chapters and subchapters.
+Figures and tables must be integrated into the text.
+- Length guidelines are only indicative and depend heavily on the nature of the project.
+Discuss length expectations with your supervisor.
+- Long format Masters theses are often 40-80 pages (excluding bibliography
+and appendix).
+- Long format Bachelors theses are limited to 40 pages by the institute’s
+guidelines.
+11
+
+Article form
+The article form requires a precise and concise presentation of the research. The
+work should be complete and clearly understandable and correspond in form to a scientific
+article that can be submitted. The Article Form theses must be written in English, given that
+the goal is often to publish in an English-language journal.
+- Essential figures and tables should be integrated into the text. Additional figures and
+tables belong in the appendices ("Supplemental Material") which are presented after
+the references section.
+- Length guidelines are only indicative and depend heavily on the nature of the project.
+Discuss length expectations with your supervisor. Long format theses are often 20-40
+pages (excluding bibliography and appendix).
+Formatting
+Irrespective of the form of the Master's thesis, the following design guidelines apply:
+- Font size: 12 pt for serif fonts such as Times New Roman, 11 pt for sans
+serif fonts such as Arial. Line spacing: 1.5 pt
+- Margins (top/bottom/left/right): 2.5 cm or 1 inch.
+- Structure and citation according to current APA guidelines, with some exceptions:
+- Tables and figures must be integrated into the body text.
+- Title page only needs to include the title, name, matriculation number,
+reviewer, supervisor, and date. No running header needs to be included.
+- The purpose of APA formatting is to make the presentation orderly and
+readable; we do not consider adherence to the minute details of APA
+formatting to be an end in itself.
+Supporting Materials
+Our research group prioritises Open Science practices, and therefore we expect that the
+results of your thesis be reproducible. Your results and materials may be checked for
+availability, reproducibility, transparency, and orderliness, and this may influence your thesis
+grade.
+Along with the thesis manuscript itself, you must submit all supporting materials in an orderly
+fashion to allow your work to be easily verified and reproduced. Please consult our checklist
+“Checklist for submitting Bachelor or Master thesis at the Psychology of Digitalisation lab” in
+detailed information on what to submit as a digital attachment alongside your thesis.
+For guidance on how to anonymize your data, to write codebooks, where to store the
+materials etc., consult your supervisor.
+Data ownership & archival responsibilities
+Data ownership is legally complex, but as a general principle the university typically has a
+strong claim to ownership of the data and materials that research projects produce. Your
+supervisor typically has a strong claim to data stewardship, given their supervisory role.
+12
+
+Separately, the norms of academia are such that supervisors may wish to publish or make
+publicly available the materials, code, data, results or other elements of thesis projects they
+have supervised. See separate heading on co-authorship.
+Collectively, both students and supervisors therefore have a responsibility to data
+stewardship and archival. See the heading on Supporting Materials.
+Deadline, extensions and paperwork
+- Submission within 6 months (bachelors thesis) or 12 months (masters) of signing the
+registration form.
+- The deadlines for the submission of the Master's thesis and the application for the
+award of the Master's diploma refer to participation in the relevant graduation
+ceremony. If the Master's thesis is submitted later, the issue of the Master's diploma
+will be postponed to the next graduation ceremony.
+- A possible extension (approx. 1 month, max 3 months) of the submission deadline is
+only possible after consultation with the supervisor and the assessor and must be
+submitted in writing to the Dean's Office (with the signature of the assessor).
+Extensions are granted for reasons such as illness, employment, pregnancy, family
+care obligations, study-related internships outside the curriculum, study abroad,
+language courses for foreign speakers, military service, civilian service and voluntary
+work within the university.
+- If the thesis is not submitted on time, it is deemed to have been failed.
+- Students should note the deadlines and forms relating to the submission of the
+Master's thesis and the application for the Master's diploma at
+http://www.philhum.unibe.ch/studium/masterabschluss
+Please note the relationship between the thesis submission and your graduation date is
+determined by the Dean’s office, not the Department of Psychology of Digitalisation. Please
+consult the submission deadlines on the Dean's Office website
+(https://www.philhum.unibe.ch/studium/masterabschluss/index_ger.html) and coordinate the
+submission date with your supervisor.
+Thesis submission
+Draft feedback
+Before submission, recall the feedback you should seek on your thesis draft.
+Declaration of independence and use of AI
+The following document must be included in the Master's thesis:
+http://www.philhum.unibe.ch/studium/masterarbeit
+13
+
+Electronic submission
+The thesis must be submitted in electronic form file as follows:
+- 1 copy in electronic form (.pdf file by email) to the Dean's Office (only Master thesis!)
+- 1 copy in electronic form (.pdf file and .docx or LaTeX file) directly to the reviewer or
+to the
+Supervisor.
+- 1 copy in electronic form (.pdf file by email) to the department’s secretariat (Ms.
+Corinna Herrmann,
+corinna.herrmann@unibe.ch).
+- The PDF file must bear the student's name and the date of submission
+(YYYYMMDD), e.g. 'Masterarbeit_Nachname_Vorname_20251120.pdf'.
+- The .pdf must either include a URL link to the Supporting Materials (e.g., on OSF or
+GitHub) or a .zip file of these materials must be provided to the supervisor at the time
+of submission. See the section on Supporting Materials for more details.
+- Follow the institute’s requirements for plagiarism scanning.
+Assessment
+The Master's thesis is assessed by an authorized member of the Department of Psychology
+(Professor or Privatdozent). (Co-)supervision by others is possible.
+The supervisor makes a grade proposal. The final assessment is carried out by the
+Assessor. The assessment is based on the criteria of the Institute of Psychology, see:
+https://www.philhum.unibe.ch/studium/studienprogramme/master_psychologie/masterarbeit/i
+ndex_ger.html
+Co-authorship of manuscripts
+We are strong proponents of fair recognition of student’s work on projects. In some cases,
+such as where a) you have a strong self-contained project or b) where your work fits into a
+larger project, you may be invited to contribute to a manuscript for publication subsequent to
+submitting your thesis.
+If you are interested in co-author, please indicate this to your supervisor. Some students care
+a lot about publications (e.g., if they may be interested in a career in academia, or aspire to
+having published something before moving on with their career) and others don’t care at all.
+Clear communication of your own interests helps smooth this process.
+Invitations to co-authorship necessarily involve additional labour and responsibilities beyond
+the thesis itself, and may extend well beyond the submission of your thesis. This is because
+the norms and standards for authorship include a) all authors taking personal responsibility
+for all aspects of the research, and b) all authors having made sustained intellectual
+contribution to the work, including giving comments on the final manuscript. We mention this
+here so that students are forewarned that invitations to co-authorship does not guarantee
+eventual co-authorship, which is necessarily contingent on meeting the demands of a
+coauthor (i.e., your role as a student differs from your role as a co-author).
+14

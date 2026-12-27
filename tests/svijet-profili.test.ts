@@ -226,4 +226,11 @@ describe('zemlje s drugim pismom i drugim znacenjem iste rijeci', () => {
     expect(pokrivaVrstu('završni', 'https://x.test/a.pdf', ['卒業論文の書き方'], 'jp')).toBe(true);
     expect(pokrivaVrstu('doktorski', 'https://x.test/a.pdf', ['卒業論文の書き方'], 'jp')).toBe(false);
   });
+  it('Abschlussarbeit je prvostupnicki i magistarski rad, a ne doktorat ni seminar', () => {
+    const vrste = ['seminarski', 'završni', 'magistarski', 'doktorski'];
+    const pokriva = (ime: string, zemlja: string) => vrste.map((v) => pokrivaVrstu(v, `https://x.test/${ime}.pdf`, [], zemlja));
+    expect(pokriva('leitfaden-abschlussarbeit', 'de')).toEqual([false, true, true, false]);
+    expect(pokriva('wissenschaftliche-arbeiten', 'at')).toEqual([true, true, true, false]);
+    expect(pokriva('guide-memoire-de-master', 'ch')).toEqual([false, false, true, false]);
+  });
 });

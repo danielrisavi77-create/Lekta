@@ -1,0 +1,431 @@
+1
+Die wissenschaftliche Hausarbeit
+Handreichung des Instituts für Germanistische und Allgemeine
+Literaturwissenschaft für die Fachgebiete NdL und ÄdL
+1. Bestandteile und Aufbau
+Eine wissenschaftliche Hausarbeit besteht aus folgenden Teilen:
+- Titelblatt
+- Inhaltsverzeichnis mit Seitenangaben
+- Einleitung
+- Hauptteil
+- Schlussbemerkung
+- Literaturverzeichnis
+- Urhebererklärung/eidesstattliche Versicherung
+Das Titelblatt der Arbeit enthält neben Angaben zur Verfasserin bzw. zum Verfasser und zum
+akademischen Kontext (Seminartitel, Semesterangabe etc.) den Titel der Arbeit. Der Titel der
+Arbeit sollte möglichst prägnant und aussagekräftig sein. Titel literaturwissenschaftlicher
+Arbeiten enthalten in der Regel u.a. die Titel der behandelten Werke und die Namen der
+behandelten Autoren bzw. Autorinnen.
+Die Einleitung führt in das Thema der Arbeit ein und enthält Angaben zur Vorgehensweise: Sie
+verortet das Thema im literaturwissenschaftlichen Kontext, formuliert die wissenschaftliche
+Fragestellung sowie die zentralen Thesen der Arbeit, reflektiert das methodische Vorgehen und
+benennt die wichtigsten Argumentationsschritte.
+Der Hauptteil entfaltet die wissenschaftliche Argumentation im Detail und entlang gliedernder
+Unterabschnitte. Dabei ist auf den argumentativen Gesamtzusammenhang (‚roter Faden‘) sowie
+die sinnvolle Einbettung in einen Forschungskontext zu achten.
+Die Schlussbemerkung fasst die Ergebnisse des Hauptteils noch einmal kurz zusammen, liefert
+eine pointierte Auswertung der gewonnenen Einsichten und bewertet diese hinsichtlich der
+eingangs formulierten Fragestellungen und Thesen.
+Das Literaturverzeichnis führt sämtliche verwendete Literatur bibliographisch korrekt auf.
+Dabei wird zwischen Primärliteratur und Sekundär- bzw. Forschungsliteratur unterschieden
+(vgl. die Hinweise zur Form bibliographischer Angaben im Literaturverzeichnis unter 5.).
+Die Urheberrechtserklärung/eidesstattliche Versicherung muss der Hausarbeit unterschrieben
+und datiert beigefügt werden.
+Über dieses Grobgerüst hinaus gibt es keine allgemeingültigen Regeln dazu, wie eine
+Hausarbeit konzipiert und gegliedert sein muss. Beim Verfassen einer Hausarbeit gehört das
+Entwickeln eines individuellen Konzepts und einer Gliederung vielmehr zu den zentralen
+Arbeitsschritten. Die Dozierenden stehen Ihnen dabei beratend zur Seite.
+
+2
+2. Äußere Form und Textgestaltung
+- DIN A4, einseitige Beschriftung, Blätter geheftet im Schnell- oder Klemmhefter;
+zusätzlich oder ersatzweise (nach Maßgabe der Seminarleitung) als PDF-Dokument
+- durchgängige Seitennummerierung; Titelblatt und Inhaltsverzeichnis bleiben ohne
+Ziffer, werden aber mitgezählt
+- Seitenränder: oben, unten, links je 2,5 cm, rechts 3,5 cm als Korrekturrand
+- Fließtext: 12 pt (Times New Roman oder Garamond) bzw. 11 pt (Arial),
+Zeilenabstand anderthalbzeilig, Blocksatz
+- Fußnoten: 10 pt, einfacher Zeilenabstand, Blocksatz
+- längere Zitate (ab ca. drei Zeilen): 1 cm eingerückt, Zeilenabstand einzeilig
+Titelblatt (Muster)
+Institut für Germanistische und Allgemeine
+Literaturwissenschaft der RWTH Aachen
+Titel des Seminars
+Seminarleiter/in
+Modul
+Semester (z.B. WS 2025/26)
+Titel der Arbeit
+(ggf. Untertitel)
+Verfasser*in
+Matrikelnummer
+Studiengang
+Fachsemester
+Mail-Adresse
+Ort, Datum
+
+3
+3. Hinweise zum korrekten Zitieren
+Sämtliche Zitate sowie sämtliche aus anderen Texten übernommenen Informationen,
+Erkenntnisse, Aussagen und Formulierungen müssen gekennzeichnet und bibliographisch
+nachgewiesen werden – egal, ob sie aus Primärtexten, Forschungsliteratur, Lexikonartikeln,
+Internetseiten oder anderen Quellen stammen. Dies gilt für wörtliche Zitate ebenso wie für
+Referate und Paraphrasen. Unter einem Zitat versteht man die wörtliche Übernahme eines
+fremden Textes bzw. Textauszugs. Eine Paraphrase oder ein Referat liegt vor, wenn ein fremder
+Text bzw. Textauszug in eigenen Worten wiedergegeben wird.
+Wörtliche Zitate müssen exakt originalgetreu wiedergegeben werden. Auslassungen,
+Wortumstellungen oder grammatikalische Anpassungen sind in begrenztem Umfang möglich,
+sofern diese Änderungen des Originaltextes deutlich gekennzeichnet werden. Hier ist
+unbedingte Genauigkeit erforderlich! Die Änderungen dürfen den Sinn des Zitats nicht
+entstellen. Änderungen in Zitaten werden durch eckige Klammern gekennzeichnet,
+Auslassungen durch drei Punkte in eckigen Klammern (Auslassungspunkte): […].
+Wenn (kurze) Zitate in die eigenen Sätze integriert werden, müssen sie syntaktisch angepasst
+werden. Auch die Interpunktion innerhalb der Zitate sollte nicht mit der Interpunktion des
+eigenen Satzes in Konflikt treten. Wird ein Zitat in einen eigenen Satz eingebettet, kann es
+deshalb nötig sein, das Satzschlusszeichen am Ende des zitierten Satzes wegzulassen oder im
+Anschluss an das Zitat ein Komma zu ergänzen. Am Anfang und Ende von Kurzzitaten können
+die Auslassungspunkte entfallen.
+Beispiele:
+Originaltext: „Zitate dürfen, wenn es sich als sinnvoll oder unumgänglich erweist, durchaus
+geändert werden, jedoch nur bei entsprechender Kennzeichnung.“
+Auslassung im Zitat: „Zitate dürfen […] geändert werden, jedoch nur bei entsprechender
+Kennzeichnung.“
+Wortumstellung: Es ist zu beachten, dass Zitate, „wenn es sich als sinnvoll oder
+unumgänglich erweist, durchaus geändert werden [dürfen], jedoch nur bei entsprechender
+Kennzeichnung.“
+Interpunktion: Zitate dürfen „bei entsprechender Kennzeichnung“, aber auch dann niemals
+sinnentstellend geändert werden.
+Auch bei „grammatikalische[n] Anpassung[en] eines Zitats“ sind eckige Klammern zu setzen.
+Einzelne Worte oder Passagen können „durch Kursivdruck hervorgehoben“ werden. Auch
+solche Hervorhebungen müssen als Änderungen gekennzeichnet werden; dazu kann der
+Vermerk „Herv. von X. Y.“ (Ihre Initialen) angefügt werden. Sie können diesen Vermerk
+entweder im direkten Anschluss an die Hervorhebung in eckige Klammern stellen oder im
+Anschluss an die Quellenangabe in der entsprechenden Fußnote unterbringen (s.u.).
+Kennzeichnung von Zitaten in der NdL
+Wörtliche Zitate im Fließtext werden durch doppelte Anführungszeichen („“) kenntlich
+gemacht. Längere Zitate (ab ca. drei Zeilen) werden zur Kennzeichnung eingerückt, d.h. durch
+einen Einzug links (und evtl. zusätzlich rechts) markiert sowie einzeilig formatiert. Bei
+eingerückten Zitaten (Blockzitaten) kann auf die doppelten Anführungs- und Schlusszeichen
+
+4
+verzichtet werden. Zusätzlich kann bei Blockzitaten die Schriftgröße reduziert werden (z.B. 11
+Pt. statt 12 Pt.).
+Beispiel für ein Blockzitat:
+Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu
+einem ungeheuren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah,
+wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen
+geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum
+noch erhalten konnte.
+Steht innerhalb des zitierten Textes selbst Text in doppelten Anführungszeichen (z.B. bei
+direkter Figurenrede in einer Erzählung), so werden die doppelten Anführungszeichen im Zitat
+durch einfache Anführungszeichen (‚‘) ersetzt. Diese Regelung gilt nur für Kurzzitate im
+Fließtext, da bei Blockzitaten die Anführungszeichen zur Kennzeichnung des Zitats entfallen.
+Beispiel für ein Kurzzitat im Fließtext mit direkter Rede:
+Obwohl Gregor Samsa sich die Verwandlung seines Körpers nicht erklären kann, besteht
+kein Zweifel daran, dass er sich im Wachzustand befindet: „Seine vielen […] dünnen Beine
+flimmerten ihm hilflos vor den Augen. ‚Was ist mit mir geschehen?‘ dachte er. Es war kein
+Traum.“
+Beispiel für ein Blockzitat mit direkter Rede:
+Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglichen dünnen Beine flimmerten ihm
+hilflos vor den Augen.
+„Was ist mit mir geschehen?“ dachte er. Es war kein Traum. Sein Zimmer, ein richtiges, nur etwas
+zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden.
+Kennzeichnung von Zitaten in der ÄdL
+In der ÄdL werden Zitate aus der Forschungsliteratur und Zitate von Primärtexten
+unterschiedlich behandelt. Zitate aus der Forschungsliteratur werden genauso gekennzeichnet
+wie in der NdL. Zitate aus älteren Sprachstufen oder aus lateinischen Quellen sind kursiv zu
+setzen.
+Beispiel für ein Blockzitat:
+sone hân wir ouch der muoze niht,
+daz wir die glôse suochen
+in den swarzen buochen. (Trist., 4688–4690)
+Beispiel für Kurzzitate im Fließtext:
+Die Schelte des anonym bleibenden Dichterkollegen kulminiert in der lakonischen Aussage,
+uns fehle die muoze (4688), nach glôse[n] (4689) zu suchen und hierbei swarze[ ] buoch[ ]
+(4690) zu konsultieren.
+Quellennachweise in Fußnoten und im Fließtext (NdL und ÄdL)
+Die gesamte Literatur, die Sie in Ihrer Seminararbeit zitieren, paraphrasieren oder referieren,
+aus der Sie Informationen, Sichtweisen oder einzelne Formulierungen übernehmen, muss
+präzise bibliographisch nachgewiesen werden. Dabei gelten je nach Fach und Fachgebiet
+unterschiedliche formale Konventionen. In der Literaturwissenschaft werden
+
+5
+Literaturnachweise in der Regel in Fußnoten angebracht. Zusätzlich werden am Ende der Arbeit
+alle in den Fußnoten genannten Titel in einem Literaturverzeichnis alphabetisch aufgelistet.
+Bei der jeweils ersten Nennung werden die verwendeten Quellen in den Fußnoten vollständig
+bibliographisch nachgewiesen. Bei allen späteren Nennungen werden die bibliographischen
+Angaben abgekürzt. Die Form der vollständigen Nachweise in den Fußnoten entspricht der
+Form der Nachweise im Literaturverzeichnis (vgl. dazu die detaillierten Angaben unten in
+Abschnitt 6). Anders als im Literaturverzeichnis wird in den Fußnoten jedoch der Vorname des
+Autors bzw. der Autorin dem Nachnamen vorangestellt. Am Ende des Literaturnachweises wird
+die Seite angegeben, auf der sich die zitierte bzw. paraphrasierte Textstelle befindet. Die
+Kurznachweise (ab der zweiten Nennung) bestehen üblicherweise aus dem Autor-Nachnamen,
+einem aussagekräftigen Kurztitel und der Seitenangabe. Fußnoten werden wie Sätze behandelt,
+d.h. sie beginnen stets mit einem Großbuchstaben und enden mit einem Punkt.
+Beispiel für einen Literaturnachweis (Blockzitat und vollständiger Nachweis in einer Fußnote):
+Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu
+einem ungeheuren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah,
+wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen
+geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum
+noch erhalten konnte.1
+–––––––––––––
+1 Franz Kafka: Die Verwandlung. In: ders.: Gesammelte Werke in zwölf Bänden. Nach der Kritischen Ausgabe
+hg. v. Hans-Gerd Koch. Bd. 1: Ein Landarzt und andere Drucke zu Lebzeiten. Frankfurt a.M.: Fischer
+Taschenbuch, S. 91-158, hier S. 91.
+Beispiel für einen Kurznachweis in einer späteren Fußnote:
+3 Kafka: Die Verwandlung, S. 93.
+Erstreckt sich die zitierte Textpassage im Original über mehrere Seiten, werden diese
+entsprechend angegeben: S. x-y. Erstreckt sie sich über zwei Seiten, wird die Abkürzung f.
+(= ‚folgende‘) verwendet: S. xf. Die Verwendung ff. (‚fortfolgende‘) ist zu meiden und durch
+genaue Seitenangaben zu ersetzen.
+Folgende Abkürzungen sind in Fußnoten geläufig:
+Ebd./ebd. = Ebenda/ebenda: Mit dieser Abkürzung wird in einer Fußnote darauf verwiesen, dass
+die Quelle mit der vorausgegangenen Quelle identisch ist. Ändert sich dabei die Seitenzahl, auf
+die verwiesen werden soll, wird diese zusätzlich angegeben: Ebd. oder ebd., S. x.
+Vgl./vgl. = Vergleiche/vergleiche (mit anschließender Literaturangabe): Diese Abkürzung wird
+verwendet, wenn eine Quelle nicht wörtlich zitiert, sondern paraphrasiert oder referiert wird,
+wenn ihr einzelne Informationen entnommen wurden oder wenn auf einen Titel lediglich
+hingewiesen wird (vgl. hierzu auch …).
+S./s. = sieh(e): Auch diese Abkürzung wird für weiterführende Hinweise verwendet sowie für
+Querverweise innerhalb der Hausarbeit (s.o. = siehe oben, s.u. = siehe unten), am besten mit
+Seiten- oder Kapitel-Angabe: s.o. S. 3; s.u. Kap. 5.
+Die Abkürzungen lassen sich auch kombinieren: Vgl. ebd. (= Vergleiche ebenda); s. ebd. (=
+siehe ebenda). Achten Sie dabei auf korrekte Wortabstände sowie auf die Groß- und
+Kleinschreibung.
+
+6
+In den Fußnoten können auch Anmerkungen und Verweise auf Forschungsliteratur
+untergebracht werden, die nicht als Quelle herangezogen wird, aber als themenrelevant
+eingeschätzt und/oder für eine weitere Beschäftigung mit bestimmten Aspekten des Themas
+empfohlen wird. Hierzu eignen sich Formeln wie: Vgl. hierzu …; s. zu dieser Frage auch …
+Sekundärzitate (= Zitate aus zweiter Hand) sind zu vermeiden. Wenn es doch einmal
+unumgänglich sein sollte – etwa weil eine Quelle schwer zugänglich ist oder nur unter
+unverhältnismäßigem Zeiteinsatz einzusehen wäre –, zitiert man zuerst die Primärquelle und
+verweist im Anschluss daran mit dem Hinweis „zitiert nach“ (abgekürzt „zit. nach“) auf die
+Sekundärquelle, der das Zitat entnommen wurde.
+In der ÄdL werden Zitate aus den Quellentexten üblicherweise direkt im Fließtext mit der
+Seiten- bzw. Verszahl in Klammern nachgewiesen, ggf. auch unter Verwendung einer
+Werksigle. In der NdL ist dieses Vorgehen vor allem dann empfehlenswert, wenn häufig aus
+demselben Primärtext zitiert wird. Bei der Erstnennung des Titels oder nach dem ersten Zitat
+wird dann üblicherweise eine Fußnote angebracht, in der die zitierte Ausgabe angegeben und
+die künftige Zitierweise kurz erläutert wird.
+Beispiel:
+In Konrads von Würzburg Trojanerkrieg1 geht es um den Trojanischen Krieg.
+____________
+1 Konrad von Würzburg: ‚Trojanerkrieg‘ und die anonym überlieferte Fortsetzung. Hg. v.
+Heinz Thoelen u. Bianca Häberlein. Wiesbaden: Reichert, 2015 (= Wissensliteratur im
+Mittelalter 51). Im Folgenden werden die Trojanerkrieg-Belege direkt im Haupttext unter
+der Sigle Troj. mit Versangabe angeführt.
+4. Zitierfähige Ausgaben und Literatur-Recherche
+Literarische Texte sollten möglichst nach maßgeblichen kritischen Editionen oder
+Studienausgaben (sogenannten zitierfähigen Ausgaben) zitiert werden. Leseausgaben sind nur
+dann zu verwenden, wenn keine Studienausgabe und/oder historisch-kritische Ausgabe existiert
+oder anderslautende Vorgaben durch die Seminarleitung gemacht wurden.
+Für die Recherche literaturwissenschaftlicher Forschungsliteratur werden Fachbibliographien
+und entsprechende digitale Datenbanken herangezogen (nicht ausschließlich
+Bibliothekskataloge oder Google, niemals ChatGPT u.ä.). Hier die wichtigsten:
+- Bibliographie der deutschen Sprach und Literaturwissenschaft
+(„Eppelsheimer/Köttelwesch“), BDSL Online
+- Bibliographie der Modern Language Association (MLA International Bibliography)
+- Internationale Bibliographie der geistes- und sozialwissenschaftlichen
+Zeitschriftenliteratur, IBZ-online
+- Germanistik. Internationales Referatenorgan mit bibliographischen Hinweisen
+- Regesta Imperii/RI-OPAC
+Über das Hochschulnetz der RWTH Aachen kann direkt auf die aktuellen Versionen der BDSL
+Online, IBZ, IMB und MLA zugegriffen werden. Um von zu Hause aus mit diesen Datenbanken
+
+7
+arbeiten zu können, benötigen Sie einen VPN-Kanal. Eine Übersicht relevanter Datenbanken
+(sortiert nach Fachgebieten) und die entsprechenden Links zur Recherche finden sich auf der
+Homepage der Universitätsbibliothek. Sobald Sie auf eine vielversprechende jüngere
+Publikation zu Ihrem Hausarbeitsthema gestoßen sind, können Sie nach dem
+‚Schneeballsystem‘ auch die dort angegebene Literatur durchmustern. Zu zahlreichen Texten
+und Autoren liegen überdies Spezialbibliographien oder Auswahlbibliographien vor.
+5. Verwendung und Nachweis von KI
+In der Urheberrechtserklärung/eidesstattlichen Versicherung, die Sie verbindlich
+unterschreiben und Ihrer Arbeit beifügen müssen, werden unter den anzuführenden Quellen
+und Hilfsmitteln auch Software und Dienste zur Sprach-, Text- und Medienproduktion genannt.
+Für die Verwendung von Large Language Models (LLMs) wie ChatGPT, aber auch DeepL
+oder Google Translate bedeutet dies: Es ist nicht verboten, diese Hilfsmittel zu benutzen. Sie
+müssen sie aber im Literaturverzeichnis gesondert ausweisen und erläutern, wofür genau Sie
+diese Hilfsmittel hinzugezogen haben. Wir empfehlen, LLMs wie ChatGPT niemals als Ersatz
+für eigenes Lesen, Denken und Formulieren, zur Recherche oder als Informationsquelle zu
+verwenden und die ggf. damit erzielten Resultate immer kritisch zu prüfen. Exakte
+Informationen können von derartigen Programmen, die ausschließlich mit sprachlichen
+Wahrscheinlichkeiten rechnen, nicht erwartet werden.
+6. Die Form bibliographischer Angaben im Literaturverzeichnis
+Die meisten der folgenden Beispiele stammen aus Claudius Sittig: Arbeitstechniken
+Germanistik. Stuttgart: Klett, 2008, S. 88-97; die Zitierformate wurden zum Teil leicht
+angepasst. Bei Recherche-Übungen und in Ihren Seminararbeiten können Sie sich an den
+Vorgaben bei Sittig oder an dieser Übersicht orientieren, in Absprache mit den Dozierenden
+können Sie aber auch ein anderes gängiges Zitierformat verwenden. Wichtig ist, dass die
+Literaturangaben einheitlich nach einem allgemein üblichen Schema gemacht werden und
+bibliographisch vollständig sind. Verschiedene Zitierformate sollten nicht gemischt werden.
+Quellennachweise dienen der eindeutigen Identifizierung geistigen Eigentums, der
+Wiederauffindbarkeit von Textstellen bzw. Informationsquellen und der Überprüfbarkeit von
+Aussagen. In diesem Sinne sind das Literaturverzeichnis und die Nachweise in den Fußnoten
+der Ort, an dem Sie wissenschaftliche Redlichkeit und Präzision einüben. Hier geht es um
+Details! Achten Sie auf Punkte, Doppelpunkte, Kommata und Leerzeichen. Wenn Sie
+bibliographische Angaben aus Datenbanken übernehmen (z.B. aus der BDSL), müssen Sie sie
+formal entsprechend anpassen und am Original überprüfen.
+Gliedern Sie Ihr Literaturverzeichnis in Primär- und Sekundärliteratur oder finden Sie ggf.
+eine andere angemessene Unterteilung (z.B. Primärtexte – Forschungsliteratur – weitere
+Hilfsmittel; Literarische Texte – Hörspiele und Interviews – Forschungsliteratur o.ä.).
+Sortieren Sie die aufgelisteten Titel alphabetisch nach den Nachnamen der Autor*innen.
+
+8
+A) Gedruckte Bücher und Zeitschriften
+Werkausgaben:
+Name, Vorname: Titel. Untertitel. Anzahl der Bände. Hg. v. Herausgeber der Ausgabe. Ort:
+Verlag, Jahr (= Reihe Bd.).
+Das Nibelungenlied und die Klage. Nach der Handschrift 857 der Stiftsbibliothek St. Gallen.
+Hg., übers. u. kommentiert v. Joachim Heinzle. Berlin: Deutscher Klassiker Verlag, 2015
+(= DKV im Taschenbuch 51).
+Goethe, Johann Wolfgang: Sämtliche Werke, Briefe, Tagebücher und Gespräche. 40 Bde. in 2
+Abt. Hg. v. Friedmar Apel u.a. Frankfurt a.M.: Deutscher Klassiker Verlag, 1987ff.
+Bei umfangreichen Werkausgaben zieht sich das Erscheinen der einzelnen Bände oft über viele
+Jahre hin; in solchen Fällen ist nicht immer ohne Weiteres ersichtlich, in welchem Jahr der
+letzte Band erschienen ist bzw. erscheinen wird. In diesem Fall wurde das Erscheinungsjahr des
+ersten Bandes mit dem Zusatz ‚ff.‘ angegeben. Bei bereits vollständig vorliegenden Ausgaben
+sollten die Erscheinungsjahre des ersten und des letzten Bandes genannt werden.
+Einzelner Text aus einer Werkausgabe:
+Goethe, Johann Wolfgang: Die Wahlverwandtschaften. In: ders.: Sämtliche Werke nach
+Epochen seines Schaffens (Münchner Ausgabe). Hg. v. Karl Richter in Zusammenarbeit
+m. Herbert G. Göpfert u.a. Bd. 9: Epoche der Wahlverwandtschaften 1807-1814. Hg. v.
+Christoph Siegrist u.a. München: dtv, 2006, S. 283-529.
+Monographien:
+Name, Vorname: Titel. Untertitel. Auflage. Ort: Verlag, Jahr (= Reihe Bd.).
+Kiesel, Helmuth: „Bei Hof, bei Höll“. Untersuchungen zur literarischen Hofkritik von Sebastian
+Brant bis Friedrich Schiller. Tübingen: Niemeyer, 1979 (= Studien zur deutschen
+Literatur 60).
+Müller, Jan-Dirk: Das Nibelungenlied. 4., neu bearb. u. erw. Aufl. Berlin: Erich Schmidt, 2015
+(= Klassiker Lektüren 5).
+Flecken-Büttner, Susanne: Wiederholung und Variation als poetisches Prinzip. Exemplarität,
+Identität und Exzeptionalität in Gottfrieds Tristan. Berlin, New York: De Gruyter, 2011.
+Barner, Wilfried: Barockrhetorik. Untersuchungen zu ihren geschichtlichen Grundlagen. 2.
+Aufl. Tübingen: Niemeyer, 2002.
+Die Auflage muss nur angegeben werden, sofern nicht die Erstauflage zitiert wird. Alternativ
+zur angeführten Form kann die Auflagenzahl, so es sich um eine unveränderte Neuauflage
+handelt, auch als hochgestellte Ziffer vor dem Erscheinungsjahr angegeben werden: 22002.
+Sammelbände:
+Name, Vorname (Hg.): Titel. Untertitel. Ort: Verlag, Jahr (= Reihe Bd.).
+Bosse, Heinrich/Renner, Ursula (Hg.): Literaturwissenschaft. Einführung in ein
+Sprachspiel. Freiburg i. Br.: Rombach, 32021 (= Rombach Grundkurs 3).
+
+9
+Aufsätze in Sammelbänden:
+Name, Vorname: Aufsatztitel. Aufsatzuntertitel. In: Bandtitel. Hg. v. Vorname Name. Ort:
+Verlag, Jahr (= Reihe Bd.), S. x-y.
+Teller, Katalin: „Nicht nur die Sprache denkt uns vor“. Remotivierung und Visualisierung des
+sprachlichen Zeichens in Rilkes Aufzeichnungen des Malte Laurids Brigge. In:
+Verflechtungsfiguren. Intertextualität und Intermedialität in der Kultur Österreich-
+Ungarns. Hg. v. Endre Hárs u.a. Frankfurt a. M.: Lang, 2003 (= Budapester Studien zur
+Literaturwissenschaft 3), S. 69–78.
+Bei drei und mehr Autor*innen bzw. Herausgeber*innen wird nur der erste Name genannt; auf
+die übrigen wird mit „u.a.“ verwiesen. Bei drei und mehr Verlagsorten wird ebenso verfahren;
+zwei Verlagsorte werden mit Schrägstrich voneinander abgetrennt.
+Lexikonartikel:
+Name, Vorname: Art. Lemma. In: Lexikontitel. Lexikonuntertitel. Hg. v. Vorname Name. Bd.
+Nr. Ort: Verlag, Jahr, S./Sp. x-y.
+Albertini, Tamara: Art. Elegantia. In: Historisches Wörterbuch der Rhetorik. Hg. v. Gert
+Ueding. Bd. 2. Tübingen: Niemeyer, 1994, Sp. 991-1004.
+Curschmann, Michael: Art. Nibelungenlied und Klage. In: ²VL 6 (1987), Sp. 926-969.
+Schulze, Ursula: Art. Geistliches Spiel. In: RLW 1 (1997), S. 683-688.
+In Lexika werden zum Teil nicht die Seiten, sondern die Spalten (Sp.) nummeriert. Gängige
+Lexika unseres Fachs können mit den gebräuchlichen Abkürzungen zitiert werden.
+Aufsätze in Zeitschriften oder Jahrbüchern:
+Name, Vorname: Aufsatztitel. Aufsatzuntertitel. In: Zeitschriftentitel. Zeitschriftenuntertitel
+Jg.-Nr./ggf. Heft (Jahr), S. x-y.
+Krummacher, Hans-Henrik: Das barocke Epicedium. Rhetorische Tradition und deutsche
+Gelegenheitsdichtung im 17. Jahrhundert. In: Jahrbuch der deutschen Schillergesellschaft
+18 (1974), S. 89-147.
+Verweyen, Theodor: Barockes Herrscherlob. Rhetorische Tradition, sozialgeschichtliche
+Aspekte, Gattungsprobleme. In: Der Deutschunterricht 28/2 (1976), S. 25-45.
+Kartschoke, Dieter: Die Ente auf dem Bodensee. Zu Wolframs Willehalm 377,4ff. In:
+Zeitschrift für deutsche Philologie 121 (2002), S. 424-432.
+Die Angabe der Heftnummer ist nur bei Zeitschriften erforderlich, bei denen die
+Seitennummerierung in jedem Heft neu beginnt, d.h. bei denen die Jahrgangsbände nicht von
+vorne bis hinten durchnummeriert sind.
+Auch bei der Angabe von Zeitschriften können Sie auf die im Fach gängigen Abkürzungen
+(z.B. DVjs, ZfdPh) zurückgreifen.
+
+10
+Rezensionen:
+Name, Vorname: Rez. zu [s. Muster ‚Werkausgaben‘, ‚Monographien‘, ‚Sammelbände‘].
+In: Zeitschriftentitel. Zeitschriftenuntertitel Jg.-Nr./ggf. Heft (Jahr), S. x-y.
+Baisch, Martin: Rez. zu Katharina Mertens Fleury: Zeigen und Bezeichnen. Zugänge zu
+allegorischem Erzählen im Mittelalter. Würzburg: Königshausen & Neumann, 2014
+(= Philologie der Kultur 9). In: Arbitrium 36 (2018), S. 295-299.
+Am Anfang einer Literaturangabe steht immer die Verfasserin bzw. der Verfasser des zitierten
+Texts, nicht die Herausgeberin bzw. der Herausgeber des Werks, in dem dieser Text enthalten
+ist. So beginnen Nachweise von Gesamtausgaben ebenso wie von einzelnen Texten aus
+Gesamtausgaben immer mit dem Namen des Autors bzw. der Autorin. Wird ein Beitrag aus
+einem Sammelband, einem Handbuch oder einem Lexikon zitiert, dessen Verfasser*in im
+Werk genannt ist, wird der Beitrag unter dem Namen der Verfasserin/des Verfassers gelistet.
+Wenn Sie etwa Holger Runows Beitrag „Metrik und Formanalyse“ aus dem Handbuch
+Minnesang (hg. v. Beate Kellner, Susanne Reichlin und Alexander Rudolph. Berlin/New York
+2021) zitieren, weisen Sie dies mit „Runow: Metrik und Formanalyse“ und nicht etwa mit
+„Kellner/Reichlin/Rudolph: Handbuch Minnesang“ nach.
+B) Texte aus dem Internet
+Nach Möglichkeit sollten bei Literatur aus Online-Quellen dieselben bibliographischen
+Informationen angegeben werden wie bei gedruckten Texten (mindestens Autor, Titel,
+Erscheinungsjahr). Zusätzlich wird bei exklusiv im Internet publizierter Literatur die URN bzw.
+DOI oder, sofern keine URN oder DOI vorhanden ist, die URL mit Zugriffsdatum verzeichnet
+(da es sich bei URN und DOI um permanente Links handelt, erübrigt sich in diesen Fällen das
+Zugriffsdatum). E-Books und Internet-Versionen von gedruckter Literatur (Digitalisate) werden
+wie gedruckte Beiträge zitiert. Auf Internetseiten mit wissenschaftlichen Beiträgen wie z.B. dem
+Goethezeitportal finden Sie häufig Empfehlungen zur Zitierweise.
+Digitale Ausgaben:
+B Bligg 1. Hg. v. Florian Kragl. In: Lyrik des deutschen Mittelalters. Online hg. v. Manuel
+Braun, Sonja Glauch u. Florian Kragl. URL: <https://www.ldm-
+digital.de/show.php?lid=2591&mode=0x600>; veröffentlicht seit 9.2.2022 (Zugriff am
+14.2.2023).
+Digitale Zeitschriften:
+Glauch, Sonja: Welche Lebenserwartung haben digitale Editionen? In: Elisabeth Lienert
+u.a. (Hg.): Digitale Mediävistik. Perspektiven der Digital Humanities für die
+Altgermanistik, Oldenburg 2022 (Beiträge zur mittelalterlichen Erzählforschung.
+Themenheft 12), S. 65-75. DOI: https://doi.org/10.25619/BmE20223195.
+Wörterbücher:
+Lemma „lësen, stv. I, 1.“ In: Matthias Lexer: Mittelhochdeutsches Handwörterbuch. Zugleich
+als Supplement und alphabetischer Index zum Mittelhochdeutschen Wörterbuche von
+Benecke/Müller/Zarncke. 3 Bde. Leipzig: S. Hirzel, 1872-1878. URL:
+<www.woerterbuchnetz.de/Lexer/lësen> (Zugriff am 13.01.2025).
+
+11
+7. Allgemeine Hinweise
+- Kennzeichnen Sie Werktitel im Text immer durch Anführungszeichen oder Kursiva. Beispiel:
+Das Motiv des Blicks in Goethes Wahlverwandtschaften
+- Verwenden Sie typographisch korrekte deutsche Anführungszeichen: „so“ (und nicht »so«,
+«so», ’so‘ oder “so”).
+- Nach Abkürzungen wie S., Sp., Bd. folgt immer ein Leerzeichen: S. 6, Bd. 18.
+- Vermeiden Sie doppelte Leerzeichen.
+- Schließen Sie jeden Eintrag im Literaturverzeichnis und jede Fußnote mit einem Punkt.
+Besonderheiten der ÄdL
+- Für Arbeiten in der ÄdL gilt generell: Angaben zum Verlag können Sie fortlassen. Sie
+zitieren dann z.B.:
+Name, Vorname: Titel. Untertitel. Hg. v. Herausgeber der Ausgabe. Ort Jahr (Reihe Bd.).
+Das Nibelungenlied und die Klage. Nach der Handschrift 857 der Stiftsbibliothek St. Gallen.
+Hg., übers. u. kommentiert v. Joachim Heinzle. Berlin 2015 (DKV im Taschenbuch 51).
+Müller, Jan-Dirk: Das Nibelungenlied. 4., neu bearb. u. erw. Aufl. Berlin 2015 (Klassiker
+Lektüren 5).
+- Achten Sie auf die Deklination mittelalterlicher Namen. Sehr selten handelt es sich um
+regelrechte Familiennamen, die sich erst im 15. Jahrhundert durchsetzen (Sebastian Brant),
+sondern zumeist um Herkunftsbezeichnungen. In wissenschaftlichen Arbeiten gilt: Die Lieder
+Walthers von der Vogelweide. Walthers von der Vogelweide Lieder. Und nicht: Wolfram von
+Eschenbachs Parzival. Entsprechend steht im Quellenverzeichnis etwa Heinrich von Morungen
+nicht unter ,M‘, sondern unter ‚H‘.
+- Sie arbeiten am alt-, mittel- bzw. frühneuhochdeutschen Text. Auch wenn Sie Übersetzungen
+benutzen, argumentieren Sie in Ihrer Hausarbeit am Original in der edierten Form. Zitieren Sie
+nur dann aus einer Übersetzung oder verweisen auf eine Übersetzung, wenn Sie gezielt mit der
+Übersetzung argumentieren wollen.
+- Zitate aus digitalisierten Handschriften und Alten Drucken (Inkunabeln und Frühdrucken)
+werden wie direkte Zitate aus der Handschrift oder dem Druck nachgewiesen. Da diese
+Textträger in der Regel nicht paginiert, sondern foliiert sind oder Lagensignaturen tragen, wird
+nach Blattzahl bzw. Lagensignatur mit Angabe der Vorder- oder Rückseite zitiert
+(hochgestelltes „r“ oder „v“ für recto- und verso-Seite). Zusätzlich wird die Webseite des
+Digitalisats angegeben.
+Beispiele:
+Lochamer-Liederbuch, Berlin, SBPK, Ms. mus. 40613 (https://digital.staatsbibliothek-
+berlin.de/werkansicht?PPN=PPN645230707&PHYSID=PHYS_0013&DMDID=),
+Bl. 9r.
+Cronica van der hilliger Statt Coellen. Köln: Johann Koelhoff d.J., 1499 (GW M16401;
+https://sammlungen.ulb.uni-muenster.de/hd/content/pageview/7159814), A ijr.

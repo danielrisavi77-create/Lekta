@@ -1,0 +1,2259 @@
+LEITFADENEmpfehlungen für das wissenschaftliche Arbeiten
+Version 3.5 | Juli 2026
+
+7. Zitierregeln . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+7.1 Grundlegende Hinweise 20
+7.2 Direktes und indirektes
+Zitieren, Fußnoten 20
+7.3 Literaturangaben 21
+8. "Künstliche Intelligenz" (KI) im Studium
+Kunst- und Bildgeschichte . . . . . . . . . . . . . . 24
+9. Kriterien für die Bewertung
+von Leistungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+10. Einführungsliteratur . . . . . . . . . . . . . . . . . . . . . . . . 26
+11. Ratschläge zum Verfassen
+einer BA-Arbeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+11.1 Die BA-Arbeit 27
+11.2 Wie finde ich ein Thema? 27
+11.3 Planung 28
+11.4 Anmeldung 28
+11.5 Wissenschaftlichkeit und
+Kreativität 29
+11.6 Klarheit 29
+11.7 Umgang mit Literatur
+und Quellen 30
+11.8 Layout und Abgabe 29
+10.9 Nach der Abgabe 31
+11. Selbstverpf lichtung der Dozierenden
+und Studierenden des IKB . . . . . . . . . . . . . . . 32
+1. Was bedeutet wissenschaftliches
+Arbeiten? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2. Entwickeln einer Fragestellung . . . . . . . . . 2
+3. Literaturrecherche . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3.1 Kritischer Umgang
+mit der Literatur 3
+3.2 Literatur recherchieren 3
+3.3 Literaturbeschaffung 7
+3.4 Rat und Hilfestellung 8
+4. Bildrecherche . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+5. Referat und Handout . . . . . . . . . . . . . . . . . . . . . . . . 12
+5.1 Ziel des Referates 12
+5.2 Vortragsform 12
+5.3 Thesenpapier/Handout 12
+5.4 Bildpräsentation 12
+6. Wissenschaftliche Hausarbeit . . . . . . . . . . 12
+6.1 Gestaltung 13
+6.2 Titelblatt 13
+6.3 Gliederung 14
+6.4 Einleitung 14
+6.5 Hauptteil 15
+6.6 Schlussbetrachtung 15
+6.7 Literaturverzeichnis 15
+6.8 Abbildungsteil mit
+Abbildungsnachweis 18
+6.9 Orthographie/Grammatik/
+Sprache 18
+6.10 Sinnvolle Abkürzungen 19
+Vorwort
+Dieser Leitfaden möchte eine Hilfe für das
+Studium der Kunst- und Bildgeschichte an
+der HU Berlin sein und Empfehlungen für das
+wissenschaftliche Arbeiten geben. Natürlich
+kann er dabei keinerlei Anspruch auf Vollstän-
+digkeit erheben: So ist beispielsweise die hier
+vorgestellte Zitierweise nur eine von mehreren
+Möglichkeiten – an der Sie sich aber gerne
+orientieren können. Sprechen Sie im Zweifels-
+fall stets mit Ihren Dozierenden. Das direkte
+Gespräch kann dieser Leitfaden nicht ersetzen.
+Sie sollten es unbedingt suchen und nutzen.
+Das Wichtigste ist, dass Sie sich während
+Ihres Studiums beständig eigenverantwortlich
+informieren und engagieren. Daher möchten
+wir Ihnen empfehlen:
+• Tragen Sie sich auf der Lernplattform Moodle
+in den Emailverteiler «Allgemeines Nachrich-
+tenforum für alle Studierenden der Kunst-
+geschichte» ein. So erhalten Sie institutsrele-
+vante Emails und können Ihrerseits relevante
+Informationen in Umlauf bringen
+• Machen Sie sich mit der für Sie gültigen
+Studien- und Prüfungsordnung (BA / MA)
+vertraut
+• Besuchen Sie Ihre Tutorien gewissenhaft
+• Machen Sie eine Schulung in der Universitäts-
+bibliothek; Sie werden viel lernen
+• Tauschen Sie sich mit Kommiliton*innen aus
+• Nutzen Sie Sprechstunden!
+Viel Spaß beim Studieren wünscht Ihnen Ihr
+IKB – Institut für Kunst- und Bildgeschichte
+der Humboldt-Universität zu Berlin
+
+2 3
+1. Was bedeutet wissenschaftliches Arbeiten?
+«Wissenschaftlich arbeiten heißt: Fragen, Fragen,
+Fragen [...]. Hören Sie nie auf zu fragen: was
+meint der oder die mit diesem Begriff; was be-
+greift man mit dessen Hilfe; was kann man mit
+Methode x oder y herausbringen (und, wohlge-
+merkt, was nicht).»
+Wolf-Dieter Narr: «Was ist Wissenschaft? [...]», in: Norbert
+Franck und Joachim Stary (Hgs.): Die Technik wissenschaftli-
+chen Arbeitens, Paderborn u.a. 2003 (11. völlig überarb.Aufl.),
+S. 14–32, hier S. 22.
+Wissenschaftliches Arbeiten bedeutet folglich:
+• kritische Analyse eines Objektes, Textes oder
+Sachverhaltes anhand einer konkreten Frage-
+stellung
+• Auswertung bereits bestehender Forschungs-
+literatur
+• nachvollziehbare Darstellung der Ergebnisse
+• sachliche und präzise Ausdrucksweise unter
+Nutzung der Fachterminologie
+• korrekte äußere Form u Punkt 6
+2. Entwickeln einer Fragestellung
+• Machen Sie sich zunächst mit Ihrem Thema
+vertraut. Handelt es sich um ein Objekt,
+sehen Sie sich wenn möglich das Original
+an; suchen Sie ansonsten gute und geeignete
+Abbildungen. u Bildrecherche, Punkt 4
+Handelt es sich um einen Text, nutzen Sie
+eine geeignete, zitierfähige Ausgabe (bspw.
+eine anerkannte Übersetzung, eine so
+genannte «kritische Gesamtausgabe» etc.).
+u Literaturrecherche, Punkt 3
+• Machen Sie zunächst eine ausführliche
+Beschreibung des Objektes bzw. setzen Sie
+sich eingehend mit der Fragestellung, der
+Struktur und der Argumentation des Textes
+auseinander.
+• Formulieren Sie Fragen, die Ihnen im Zu-
+sammenhang mit Objekt oder Text einfallen.
+Beziehen Sie diese auch auf das übergeord-
+nete Seminarthema. Notieren Sie sich Ideen,
+die Ihnen während der ersten Sichtung in
+den Sinn kommen.
+• Finden Sie eine klare Fragestellung. Über-
+legen Sie, worin die Problematik des Themas
+besteht und an welche Aspekte Sie sinnvoll
+anknüpfen können.
+• Werten Sie die Forschungsliteratur in Bezug
+auf Ihre Fragestellung aus.
+u Literaturrecherche, Punkt 3
+• Sprechen Sie sich mit den Dozierenden ab.
+Nutzen Sie dafür am besten die Sprechstun-
+den und bereiten Sie diese Termine gut vor.
+3. Literaturrecherche
+Die genaue Kenntnis der einschlägigen Litera-
+tur, die sich mit dem Gegenstand Ihres Refe-
+rates oder Ihrer Hausarbeit beschäftigt, ist
+eine Grundlage Ihrer Arbeit. Eine sorgfältige
+Literaturrecherche ist dementsprechend
+unumgänglich. Bei dieser geht es nicht darum
+zu schauen, «welche Texte kann ich schnell
+greifen», sondern darum, sich einen soliden
+Überblick über den Forschungsstand zum
+Thema zu verschaffen.
+(Derlei quellenkritische Herangehensweisen
+gelten auch für audiovisuelle Medien.)
+3.1 Kritischer Umgang mit der Literatur
+Für die Auseinandersetzung mit Ihrem Thema
+und die Erarbeitung einer eigenen Argumenta-
+tion werden Sie mit Texten unterschiedlichen
+Formats arbeiten. Beachten Sie: Text ist nicht
+gleich Text! Ordnen Sie den Text zunächst ein:
+• Um was für ein Textformat handelt es sich?
+Prüfen Sie, welche Ansprüche dem Text zu
+Grunde liegen. Ist es eine wissenschaftliche
+Monographie, ein wissenschaftlicher Beitrag
+in einem Sammelwerk oder einer Zeitschrift,
+ein Lexikoneintrag, ein Essay, eine populär-
+wissenschaftliche Darstellung usw.?
+• Fragen Sie sich: Wer hat den Text verfasst
+(Das kann auch eine Körperschaft, bspw.
+ein Verein sein.)? Was ist der berufliche und
+fachliche Hintergrund der Autor*innen?
+• Wo ist der Text erschienen; in welchem
+Verlag; in einer Fach- oder populärwissen-
+schaftlichen Zeitschrift/Internetplattform
+usw.? Wer gibt die Zeitschrift heraus, wer ist
+der Betreiber der Plattform usw.?
+• Wer soll mit dem Text angesprochen werden?
+• Aus welchem Jahr und welchem Kontext
+stammt der Text? Gibt es bereits neuere
+Forschung zum Thema? Inwieweit ist er
+trotzdem relevant?
+Um entscheiden zu können, ob und wie Sie
+die Informationen, Argumente und Thesen des
+jeweiligen Textes für Ihre eigene Darstellung
+und Argumentation nutzen können, prüfen
+Sie, ob der Text wissenschaftlichen Standards
+genügt:
+• Sind Informationen und Quellen nachprüf-
+bar? Das heißt: gibt es einen wissenschaftli-
+chen Apparat (Fuß- oder Endnoten, Literatur-
+verweise usw.)?
+• Ist die Argumentation auf nachvollziehbare
+Daten gestützt und schlüssig?
+• Wird der Gegenstand sachlich und sprach-
+lich sorgfältig dargestellt?
+• Ist der Text praktisch zugänglich und damit
+wieder auffindbar (gedruckt oder digital)?
+3.2 Literatur recherchieren
+Sie haben mehrere Möglichkeiten, Ihre Litera-
+turliste zusammenzustellen. Diese Möglich-
+keiten sind nicht alternativ, sondern ergänzen
+einander.
+Im Web
+Für die Onlinerecherche stehen Ihnen soge-
+nannte Metakataloge zur Verfügung. Meta-
+kataloge führen die Onlinekataloge mehrerer
+Bibliotheken zusammen. Wenn Sie gezielt
+eine Publikation suchen, können Sie auf diese
+Weise leicht prüfen, in welcher Bibliothek
+diese Publikation zugänglich ist.
+Sie können diese Kataloge aber auch dazu
+nutzen, um eine erste Literaturliste zu Ihrem
+Thema/Gegenstand zusammenzustellen. Fol-
+gende Punkte sind dabei zu berücksichtigen:
+
+* Der vielleicht wichtigste Ort für Ihr Studium.
+Bitte nutzen Sie auch die
+Informationsmöglichkeiten im
+Grimm-Zentrum:
+Allgemeine Auskunft
++49 30 2093-99370 / -99371
+Mo - Fr 09:00 - 19:00 Uhr
+Sa 10:00 - 18:00 Uhr
+info@ub.hu-berlin.de
+Fragen Sie die Fachreferentin
+Andrea Kullik
++49 30 2093-99310
+andrea.kullik@ub.hu-berlin.de
+• Für die Schließfächer im
+Erd- und Untergeschoss
+benötigen Sie in jedem
+Fall ein Vorhängeschloss,
+mit dem Sie die Schränke
+verschließen können.
+• Kaufen Sie das Schloss
+nicht zu klein! Es muss
+einen Bügeldurchmesser
+von 4 –7 mm haben, sonst
+schließt der Schrank nicht
+richtig.
+• Zum Ausleihen von Büchern
+und Medien benötigen Sie Ihre
+CampusCard und eine vierstel-
+lige PIN-Nummer. Diese PIN
+vergeben Sie sich selbst in Ihrem
+Bibliothekskonto.
+• Im Bibliothekskonto melden Sie
+sich mit dem HU-Account (wie
+bei Agnes und Moodle) an. Das
+Login erfolgt über die UB-Start-
+seite.
+• Mit der CampusCard können Sie
+ggf. anfallende Gebühren in der
+UB bezahlen.
+• Zum Transport Ihrer persönlichen Gegenstände benutzen Sie bitte eine transparente Tasche (z.B.
+die sog. Bib-Tasche, erhältlich im HU-Store).
+Was Sie benötigen:
+Universitätsbibliothek
+Jacob-und-Wilhelm-Grimm-Zentrum | Geschwister-Scholl-Straße 1 /3 | 10117 Berlin
+Öffnungszeiten (Stand September 2023): Mo – Fr 9 – 24 Uhr | Sa, So und an Feiertagen 10 – 22 Uhr
+Servicezeiten: Mo – Fr 9 – 19 Uhr | Sa 10 – 18 Uhr
+Aktuelle Öffnungszeiten sowie Ausleihmodalitäten unter ub.hu-berlin.de
+• Überlegen Sie sich eine Recherchestrategie.
+Fragen Sie sich, welche Themenbereiche
+berührt mein Gegenstand und mit welchen
+Schlagwörtern kann ich demzufolge suchen.
+• Tipp: Notieren Sie sich die Schritte Ihrer
+Recherche, so sehen Sie, welche Kataloge Sie
+schon geprüft haben, welche noch nicht und
+mit welchen Schlagwörtern Sie recherchiert
+haben. Sie können so Ihre Recherche effizient
+erweitern oder spezifizieren.
+• Die Recherche in einem Metakatalog allein
+reicht nicht aus. Kombinieren Sie die Recher-
+che in übergeordneten wissenschaftlichen
+Katalogen und Fachkatalogen.
+Fachdatenbanken
+Die Universitätsbibliothek hat eine Liste von
+relevanten und in digitaler Form zugänglichen
+Datenbanken für das Fach Kunstgeschichte
+zusammengestellt. Das Zugangsportal zu
+den Datenbanken heißt DBIS (Datenbank-
+Infosystem).
+Kubikat und Art Discovery Group Catalogue
+Der sogenannte Kubikat ist der gemeinsame
+Online-Bibliothekskatalog der deutschen
+universitätsunabhängigen kunsthistorischen
+Forschungsinstitute. Im Kubikat werden nicht
+nur Monografien verzeichnet, sondern auch
+Beiträge in gedruckten und digitalen Zeitschrif-
+ten und Sammelwerken. Er ist daher eines
+Ihrer wichtigsten Recherchemittel.
+Mit Art Discovery Group Catalogue ist
+innerhalb des WorldCat eine weltweite Suche
+nach kunsthistorischen Informationsquellen
+möglich, darunter in mehr als 50 bedeutenden
+kunsthistorischen Bibliotheken weltweit.
+Weitere wichtige Fachdatenbanken finden
+Sie in DBIS unter den TOP-Datenbanken der
+jeweiligen Fächer.
+Fachportale
+Die Universitätsbibliotheken von Heidelberg
+und Dresden haben ausgewiesene Samm-
+lungsschwerpunkte in der Kunst und Kunstge-
+schichte und betreuen das Fachportal arthis-
+toricum.net Kunst-Fotografie-Design. Neben
+der Literaturrecherche werden dort weitere
+Fachinformationen (u.a. Themenschwerpunk-
+te, Bildsammlungen und wissenschaftsunter-
+stützende Services) angeboten.
+HU-Account
+Was ist das? Wozu brauche ich das?
+• Mit dem HU-Account erhalten Sie auto-
+matisch eine eigene HU-Emailadresse.
+• Mit der Immatrikulationsbescheinigung
+werden Ihnen unter anderem eine PIN
+und nebenstehender Link amor.cms.
+hu-berlin.de zugesandt. Über diesen Link
+richten Sie Ihren HU-Account ein.
+• Sie benötigen den HU-Account für die
+Anmeldung an öffentlichen PCs in der
+HU wie auch in der UB.
+• Die Anmeldung ist Voraussetzung für den
+Zugriff auf Online-Ressourcen der UB,
+wie die HU-Box, die es erlaubt, Dateien
+datenschutzgerecht zu teilen, sowie
+Sicherungskopien der eigenen Arbeiten
+abzulegen.
+• Außerdem können Sie auf die Online-
+Ressourcen auch mit Ihrem eigenen
+Laptop über WLAN oder von zu Hause
+via VPN-Verbindung zugreifen. Beides
+lassen Sie am besten vom Computer-
+und Medienservice (CMS) im 1. OG des
+Grimm-Zentrums einrichten.
+Mehr Infos auf cms.hu-berlin.de
+
+6 7
+Suchportal Primus
+Primus ist das wichtigste Instrument für die
+Recherche im Bestand der Universitätsbiblio-
+thek. Hier erhalten Sie:
+• Nachweise zu gedruckten Medien wie
+z.B. Bücher, Zeitschriften, einzelne Artikel
+aus Zeitschriften und Sammelwerke,
+Rezensionen u.v.m.
+• Online angebotene Medien, z.B. E-Books
+und E-Artikel mit direktem Zugriff zum
+Text
+Die Voraussetztung für den Zugriff auf Online-
+Ressourcen ist die Anmeldung im HU-Netz via
+HU-Account bzw. via VPN
+u HU-Account, Seite 4
+Unterstützung für die Recherche im Primus-
+Suchportal vermitteln wir Ihnen im Rahmen
+des Tutoriums. Zusätzlich können Sie die
+Video-Tutorials zu Primus nutzen.
+Zeitschriftendatenbanken
+Eine der wichtigsten und aktuellsten Formen
+wissenschaftlicher Publikation ist die Veröf-
+fentlichung von Forschungsergebnissen und
+-diskussionen in Zeitschriften. Zeitschriften
+können in unterschiedlicher Form zugänglich
+sein: gedruckt, als Digitalisat und/oder online.
+In der Zeitschriftendatenbank (ZDB) können
+Sie über die Zeitschriftentitel ermitteln, welche
+Bibliothek in Deutschland welche Jahrgänge
+der gesuchten Zeitschrift besitzt. Das schließt
+digitale Zeitschriften mit ein.
+Die Elektronsiche Zeitschriftenbibliothek (EZB)
+verzeichnet online zugängliche Zeitschriften.
+Hier sieht man –auch nach Fächern sortiert- zu
+welchen Zeitschriften die UB Zugang bietet
+und ob sie frei oder nur über das Universitäts-
+netz zugänglich sind.
+Kataloge von Bibliotheksverbünden
+Öffentliche und wissenschaftliche Bibliotheken
+in Berlin und Brandenburg haben ihre Katalo-
+ge im Kooperativen Bibliotheksverbund Berlin-
+Brandenburg (KOBV) zusammengefasst.
+Dieser Katalog ist immer dann hilfreich, wenn
+die Recherche im Primus-Suchportal erfolglos
+war und sie prüfen wollen, in welcher Biblio-
+thek außerhalb der HU der gesuchte Titel zu
+bekommen ist. Auch um eine Fernleihbestel-
+lung aufzugeben nutzen Sie bitte den KOBV.
+Der zentrale Katalog, der Bibliotheksverbünde
+in Deutschland und weltweit zusammenführt,
+ist der Karlsruher Virtuelle Katalog (KVK).
+Dieser Katalog ist insbesondere hilfreich, wenn
+Sie gezielt nach einer Publikation suchen oder
+Sie Ihre Recherche auf Bibliotheken außerhalb
+von Deutschland ausweiten wollen.
+In der Literatur selbst
+Haben Sie sich eine erste Literaturliste zusam-
+mengestellt, nehmen Sie die Bücher und Bei-
+träge zur Hand oder lesen Sie diese im Netz.
+Sie werden bei dieser Lektüre weitere wertvolle
+Hinweise auf weiterführende Literatur erhal-
+ten. Werten Sie die Angaben in den Fußnoten
+und die Literaturlisten dieser Beiträge aus.
+Ein Weg ins Grimm-Zentrum ist immer ratsam.
+Die meisten Bücher sind dort frei zugänglich
+und nach Themen sortiert aufgestellt. Schauen
+Sie links und rechts der Bücher, die Sie bereits
+recherchiert haben, und erschließen Sie sich
+so weitere Literatur.
+Nutzen Sie die Semesterapparate, die Sie
+im Grimm-Zentrum im 3. OG gegenüber der
+Information finden. Semesterapparate sind
+spezifische Literatursammlungen für Seminare
+des laufenden Semesters. Diese Bücher sind
+nicht ausleihbar.
+Weitere Tipps zur Literaturrecherche
+Webseiten
+• arthist.net Netzwerk für Kunstgeschichte.
+Umfasst Rezensionen, Konferenzankündi-
+gungen, Calls for Papers, Stellenanzeigen
+etc. – mit Mailingliste.
+• arthistoricum.net Kunst – Fotografie –
+Design. Wichtiges Fachportal für Literatur-
+recherche, Veranstaltungen, Netzwerke rund
+um die Kunstgeschichte.
+Tutorials
+In kurzen Videos bekommen Sie schnell
+Einblick in die Bibliotheksbenutzung, die Li-
+teraturrecherche und zu den Funktionalitäten
+des Primus-Suchportals.
+u UB-Startseite > Recherchieren Lernen >
+Tutorials
+3.3 Literaturbeschaffung
+Für die Beschaffung der Literatur haben Sie in
+Berlin die besten Voraussetzungen. Beschrän-
+ken Sie sich nicht nur auf das Grimm-Zentrum!
+Machen Sie sich mit den anderen Bibliotheken
+der Stadt vertraut. Nutzen Sie die Angebote
+der Staatsbibliothek, der Kunstbibliothek, der
+anderen Universitätsbibliotheken sowie der
+Zentral- und Landesbibliothek Berlin (ZLB).
+Am besten recherchieren kann man die
+Bestände dieser Bibliotheken über das KOBV-
+Portal (Kooperativer Bibliotheksverbund
+Berlin-Brandenburg). Das ist der gemeinsame
+Katalog von Bibliotheken in Berlin und Bran-
+denburg – das heißt: eine Sucheingabe führt
+eine parallele Suche in mehreren Bibliotheken
+gleichzeitig aus.
+Stetig wächst die Zahl der online verfügbaren
+Texte. Viele Publikationsorgane sind der Open-
+Access-Bewegung verpflichtet und stellen ihre
+Inhalte frei im Netz zur Verfügung. Andere
+werden von der Bibliothek lizenziert und damit
+den Angehörigen der HU über das Suchportal
+Primus und die Elektronische Zeitschriftenbib-
+liothek zur Verfügung gestellt. Für den Zugriff
+benötigen Sie Ihren HU-Account
+u HU-Account, S.4
+
+8 9
+Desgleichen finden Sie frei zugängliche
+Digitalisate im Netz. Das sind in der Regel
+urheberrechtsfreie, ältere Publikationen, von
+denen Scans ins Internet gestellt wurden.
+Eine Auswahl von Portalen mit Digitalisaten,
+die auch für die Kunst- und Bildgeschichte
+relevant sind:
+• Göttinger Digitalisierungszentrumg GDZ
+• Münchner Digitalisierungszentrum MDZ
+• Gallica (Bibliothèque nationale de France)
+• Europeana
+Sollten Sie eine für Ihre Arbeit relevante Publi-
+kation weder in einer der Berliner Bibliotheken
+noch im Internet finden, bestellen Sie diese
+über die Fernleihe. Das ist ganz einfach und
+geht online.
+Zur Einführung in die Fernleihe gibt es kurze
+Video-Tutorials.
+Wenn ein Ihrer Meinung nach relevanter Titel
+nicht in der UB vorhanden ist, können Sie
+diesen zur Anschaffung vorschlagen.
+3.4 Rat und Hilfestellung
+UB-Führungen und Schulungen
+Zur besseren Orientierung im Grimm-Zentrum
+und in den Recherchetools finden regelmäßig
+Führungen und Schulungen statt, etwa zur Re-
+cherche in Primus, in Fachdatenbanken und zu
+den wichtigsten Sucheinstiegen sowie zu Lite-
+raturverwaltungsprogrammen. Damit können
+Sie sich Ihren Einstieg in das wissenschaftliche
+Arbeiten erleichtern. Aktuelle Termine finden
+Sie auf der Webseite der UB. Hier können Sie
+auch ein individuelles Recherche-Coaching
+buchen.
+Persönlich
+Bei weiteren Fragen zu Literatur und Literatur-
+suche können Sie sich an Ihre Dozierenden
+und gerne auch direkt an die Fachreferentin
+der UB, Andrea Kullik, wenden:
+andrea.kullik@ub.hu-berlin.de
+4. Bildrecherche
+Abbildungen sind ein grundlegendes Werkzeug
+für das Studium der Kunst- und Bildgeschich-
+te. So Sie nicht die Möglichkeit haben, mit den
+Originalen zu arbeiten, dienen Ihnen Abbil-
+dungen als Grundlage für Ihre Objektanalyse;
+im Referat sind sie Teil Ihrer Argumentation.
+Ein reflektierter Umgang mit Abbildungen und
+eine ausreichende Qualität derselben sind
+daher unerlässlich.
+Zur Zusammenstellung des Bildmaterials für
+die Präsentation bei Referaten beachten Sie
+bitte die Hinweise unter
+u Bildpräsentation, Punkt 5.4
+Auswahlkriterien für Bilder
+Wenn Sie Abbildungen Ihres Gegenstands und
+in Vorbereitung Ihres Referates zusammen-
+stellen, achten Sie bitte auf folgende Kriterien:
+• Ist die Abbildungsqualität ausreichend? Ist
+das Bild scharf und bei digitalen Formaten:
+liegt das Bild in einer ausreichenden
+Auflösung vor, ist also nicht «verpixelt»?
+• Prüfen Sie den Bildausschnitt und die
+Farbwiedergabe. Nehmen Sie hierzu einen
+Vergleich mit anderen Abbildungen Ihres
+Objektes vor. Am besten ist es, wenn Sie
+die Abbildung mit dem Original vergleichen
+können. Das ist freilich oft nicht möglich.
+• Können Sie Ihrer Quelle, d. h. dem Buch oder
+dem Internet, zuverlässig die nötigen Meta-
+daten entnehmen: Bezeichnung des Objek-
+tes, Datierung, Inhaber der Bildrechte etc.?
+• Sie sollten nicht nur zum dargestellten
+Objekt, sondern auch zur Abbildung die
+wesentlichen Daten kennen, etwa Quelle und
+Aufnahmedatum. Dies ist wichtig, wenn es
+etwa um den Zustand vor oder nach einer
+Restaurierung oder um eine Instrumentali-
+sierung des Bildes in einem anderen als dem
+ursprünglichen Zusammenhang geht.
+Für die Suche nach digitalen Abbildungen
+Ihres Objektes stehen Ihnen professionelle
+Bilddatenbanken zur Verfügung. Vor deren
+Nutzung müssen Sie sich nicht scheuen, sie
+ist ganz einfach.
+Bilddatenbank Prometheus
+Nutzen Sie am besten die Bilddatenbank
+Prometheus und die hauseigene Mediathek.
+Prometheus verfügt über eine große Anzahl
+hochwertiger Abbildungen aus zahlreichen
+kunsthistorischen Institutionen. Wenn Sie über
+die Mediathek neue Bilder in das Bildarchiv
+einspeisen lassen, sind diese auch für andere
+zugänglich. Nutzen Sie dieses System!
+Der Zugang zu Prometheus kann auf zweierlei
+Art erfolgen:
+• Zugang ohne Passwort über die öffentlichen
+Rechner der Universität, HU-Account erfor-
+derlich. u HU-Account, Seite 4
+Bei diesem Zugang können keine personali-
+sierten Arbeitsmappen etc. angelegt werden.
+• Zugang mit persönlichem Account. Als
+Studierende der Kunst- und Bildgeschichte
+erhalten Sie eine persönliche Benutzer-
+kennung mit Passwort. Zusätzlich zur
+Registrierung auf Prometheus ist eine
+Freischaltung durch die Mitarbeitenden
+der Mediathek notwendig. Bitte senden Sie
+hierfür eine Email mit Ihrer aktuellen Imma-
+trikulationsbescheinigung an die Mediathek:
+mediathek.kunstgeschichte@hu-berlin.de.
+Die Benutzerkennung kann während der
+Studiendauer jährlich verlängert werden.
+Je nach Thema kommen weitere Quellen in
+Frage. Eine aktuell gehaltene Übersicht wich-
+tiger Datenbanken finden Sie auf der Home-
+page des IKB. u IKB-Startseite > Links
+Suche im Bildbestand der Mediathek:
+Die Mediathek des Instituts für Kunst- und
+Bildgeschichte ist neben der Anfertigung
+von Digitalisaten mit der Archivierung und
+Erschließung einer vielfältigen Bildsammlung
+betraut. Die Digitalisate der Sammlung kön-
+nen online im Medien-Repositorium der HU
+recherchiert werden.
+Sollten Sie hier nicht fündig werden, können
+Sie sich bei der Suche stets von den Mitarbei-
+tenden der Mediathek beraten lassen.
+u Mediathek, Seite 12
+Bestellung von Digitalbildern
+Wenn Sie keine Abbildung Ihres Objektes in
+ausreichender Qualität in den genannten Bild-
+datenbanken finden, suchen Sie geeignete
+Vorlagen (Bücher, Zeitschriften, Originale) und
+geben Sie diese der Mediathek zum Scannen.
+Durch diesen Service der Mediathek wächst
+der für alle verfügbare Bildbestand. Wir bitten
+Sie auch aus diesem Grund, dieses Angebot
+wahrzunehmen.
+
+10 11
+5. Referat und Handout
+5.1 Ziel des Referates
+• Mit dem Referat erörtern Sie ein Problem,
+welches – mit Rückbezug auf das überge-
+ordnete Seminarthema – der von Ihnen
+gewählten Fragestellung folgt. Sie stellen die
+benötigten Materialien und Inhalte vor und
+entwickeln eine eigenständige Argumentati-
+on, die als Grundlage für die weitere Diskus-
+sion im Seminar bzw. in der Übung dient.
+• Sie sind die «Expert*innen» für Ihr Thema,
+vermitteln Sie es Ihren Kommiliton*innen
+und Ihren Dozierenden sachlich, anspre-
+chend und verständlich.
+5.2 Vortragsform
+• Frei sprechen oder ablesen? Meist ist das
+Ihnen überlassen, aber einige Dozent*innen
+haben Präferenzen. Beides hat Vor- und
+Nachteile. Beim Ablesen fühlen Sie sich evtl.
+sicherer, man kann Ihnen aber unter Um-
+ständen schlechter folgen. Beachten Sie un-
+bedingt, dass es einen großen Unterschied
+macht, ob man einen Text liest oder nur hört
+– ein Vortrag ist eine eigene Textgattung.
+• In jedem Fall sollten Sie den Vortrag vor
+Kommiliton*innen oder anderem geeigneten
+Publikum üben.
+• Achten Sie auf angemessenes Redetempo,
+betonen und wiederholen Sie ggf. wichtige
+Stellen. Namen und Jahreszahlen sollten
+Sie langsamer, deutlicher und gegebenenfalls
+zweimal sagen.
+• Sprechen Sie zum Publikum und nicht zur
+begleitenden Bildprojektion.
+• In mündlicher Rede bitte – genauso wie im
+Schriftlichen – Zitate kenntlich machen
+(bspw. durch «Ich zitiere: [...], Zitatende»
+• Achten Sie auf die Relation zwischen Gesag-
+tem und Gezeigtem: Welches Bild erscheint
+zu welchem Referatsabschnitt?
+5.3 Thesenpapier/Handout
+• Das Handout soll Ihren Vortrag unterstützen
+und die wichtigsten Daten, Fakten, Thesen
+beinhalten.
+• Es soll nicht zum Mitlesen animieren, son-
+dern helfen, das Wichtigste auf einen Blick zu
+erfassen: bspw. Kerndaten, die Definition der
+wichtigsten Fachtermini, die zentrale These
+und weiterführende Diskussionspunkte. In
+jedem Fall sollte es die wichtigsten Literatur-
+angaben zum Thema auflisten.
+• Das Handout überdauert Ihren mündlichen
+Beitrag – überlegen Sie sich gut, was darauf
+nötig ist und was nicht.
+• Bestenfalls schicken Sie es zur Kontrolle ein
+paar Tage vor dem Referat an die Dozieren-
+den.
+5.4 Bildpräsentation
+Ein elementarer Bestandteil von Vorträgen/Re-
+feraten in der Kunst- und Bildgeschichte ist die
+begleitende Bildpräsentation. Mit der Hilfe von
+Abbildungen wird der Gegenstand anschaulich
+gemacht; sie sind Teil der Argumentation.
+Diesbezüglich sind einige Punkte zu beachten:
+Verwenden Sie Sorgfalt darauf, die beste ver-
+fügbare Abbildung als Vorlage zu finden. Als
+hochwertige Quelle für Abbildungen dienen
+oft Bildbände und Kataloge. Die zur Digitali-
+sierung bestimmten Vorlagen sollten:
+• nicht kleiner als 10 ∞ 15 cm sein (Postkarten-
+größe)
+• kein bzw. ein sehr kleines Druckraster haben
+• keinen Farbstich aufweisen
+• vollständig und zuverlässig beschriftet sein
+• möglichst vollständige Ansichten des Werkes
+zeigen (Ausschnitte können Sie aus der
+digitalisierten Gesamtansicht selbst wählen.)
+• nicht über den Buchfalz gedruckt sein
+Vorlagen, die diesen Kriterien nicht entspre-
+chen, können abgelehnt werden.
+Die Bearbeitungszeit beträgt bei bis zu 25
+Bildern maximal eine Woche bis zur Bereit-
+stellung; ab 26 Bildern halten Sie bitte mit den
+Mitarbeitenden der Mediathek Rücksprache.
+Die Bestellung von Digitalbildern erfolgt über
+ein Formular in der Mediathek (wichtige
+Angaben: E-Mail-Adresse und das betreffende
+Seminar). Bestellablauf:
+• Bücher der UB, anderer Bibliotheken oder
+private Bücher in die Mediathek bringen (UB-
+Bücher werden in der Mediathek verbucht)
+• Bestellformular ausfüllen
+• nach Fertigstellung werden die Bilder über
+die HU-Box geteilt
+• Die Bilder werden mit Daten in regelmäßigen
+Abständen in Prometheus eingespeist.
+Gestaltung
+• Eine Bildpräsentation in einem kunsthistori-
+schen Referat soll sich auf das Wesentliche,
+auf die Wiedergabe der Werke, konzentrieren.
+Gehen Sie daher mit Text und Gestaltungs-
+elementen (Animationen, Pfeilen, Markierun-
+gen) zurückhaltend um.
+• Setzen Sie Bildvergleiche ein und nutzen
+Sie das volle Folienformat. Aber platzieren
+Sie nicht zu viele Bilder auf einer Folie.
+Technik
+Die Seminarräume des IKB sind in der Regel
+mit Rechner und Beamer ausgestattet, so dass
+Sie Ihre Präsentation einfach auf einem USB-
+Stick mitbringen können. Leitfäden für die
+Bedienung der Technik in den Seminarräumen
+sollten am Medienpult bereit liegen. Kommen
+Sie ein wenig früher, damit die Technik
+vor Seminarbeginn eingerichtet werden kann.
+PowerPoint
+Für Ihre Bildpräsentation können Sie das Pro-
+gramm PowerPoint (.ppt /.pptx) oder ent-
+sprechende Programme in OpenOffice oder
+LibreOffice nutzen. Zum Einsatz von Power-
+Point bietet die Mediathek Einführungen an.
+Auf folgende Punkte sollten Sie achten:
+• Wählen Sie «Folienlayout leer».
+• Wählen Sie einen einfarbig dunklen Hinter-
+grund ohne Farbverlauf.
+• Um Bilder einzufügen, wählen Sie die Schritte
+«Einfügen» > «Graphik aus Datei». (Nicht
+einfach «copy and paste», da das Probleme
+beim Speichern verursachen kann).
+
+12 13
+Zusammenstellung des Bildmaterials
+Suchen Sie in geeigneten Bilddatenbanken
+(die Suche in Prometheus ist obligatorisch)
+und speichern Sie die Bilddateien in einem
+Ordner. u Bildrecherche, Punkt 4
+• Sammeln Sie ausreichend Bildmaterial.
+• Denken Sie daran, in Ihrer Präsentation auch
+Details zu zeigen. Suchen Sie daher nach
+ausreichend hoch aufgelösten Bildern in
+guter Qualität.
+• Entscheidend ist die absolute Zahl der Pixel,
+nicht die Auflösung in dpi, sie spielt bei der
+Bildschirmpräsentation keine Rolle.
+• Die Beamer der Seminarräume besitzen der-
+zeit i. d. R. eine maximale Bildauflösung von
+1024 ∞ 768 Pixel, d. h. eine höhere Pixelzahl
+wird nicht wirksam.
+• Ggf. müssen Bilder wegen Mängeln wie z. B.
+Moiree oder Rasterung bearbeitet werden.
+• Tipp: Die Mediathek bietet Schulungen zu
+Prometheus, MS PowerPoint und zur Bildbe-
+arbeitung an. Diese Schulungen sollten Sie
+unbedingt nutzen.
+PDF
+Die Präsentation kann mit einem beliebigen
+Programm, z. B. Word, PowerPoint, Indesign,
+OpenOffice-Programmen etc., erstellt und
+anschließend als Pdf gespeichert werden. Der
+Vorteil des Formates ist, dass die Datei vom
+Betriebssystem und Programm unabhängig
+immer gleich aussieht. Bilder und Text können
+nicht mehr verrutschen oder verschwinden,
+Schriften werden nicht durch Systemschriften
+ersetzt. Der Nachteil ist, dass man ein PDF im
+Nachhinein nicht mehr direkt bearbeiten kann.
+Online-Präsentationen
+Technisch etwas anspruchsvoller, aber vielsei-
+tiger sind Online-Präsentationen über
+Prometheus-Projektor, Meta-Image oder Prezi.
+Dafür muss der Rechner an das Internet an-
+geschlossen sein, was im Seminarraum i. d. R.
+der Fall ist. Die Bildpräsentation wird bspw.
+in Prometheus zusammengestellt und dann
+über den Browser aufgerufen. Das Programm
+Meta-Image bietet zusätzlich die Möglichkeit,
+dynamisch Bildvergleiche zu präsentieren.
+Mediathek
+Die Mediathek steht Ihnen bei allen weiteren
+Fragen rund um den Einsatz von Bildern
+zur Verfügung. Sie gehört zum IKB und be-
+findet sich im 7. OG des Grimm-Zentrums.
+Ansprechpartner*innen sind die Leitung
+und das Team der Mediathek.
+Auch befinden sich hier einige Arbeits-
+plätze, an denen Sie während der
+Öffnungszeiten der Mediathek arbeiten
+können.
+Mediathek des Instituts für Kunst- und Bildgeschichte
+Jacob-und-Wilhelm-Grimm-Zentrum , 7. Etage
+Geschwister-Scholl-Straße 1 / 3
+10117 Berlin
+Telefon: 030 - 2093 - 99 397
+Öffnungszeiten in der Vorlesungszeit:
+Mo , Mi, Fr 9 – 17 Uhr, Di 9–20 Uhr, Do 9–14 Uhr,
+Sa 10 – 15 Uhr
+So und an Feiertagen geschlossen
+Öffnungszeiten in der vorlesungsfreien Zeit:
+Mo , Mi, Fr 9 – 14 Uhr, Di & Do 12–17 Uhr
+Sa, So und an Feiertagen geschlossen
+Kurzfristige Änderungen und monatliche Schließtage:
+kunstgeschichte.hu-berlin.de/institut/mediathek
+6. Wissenschaftliche Hausarbeit
+Wissenschaftliche Hausarbeiten sind schriftli-
+che Arbeiten, die Sie als Modulabschlussprü-
+fungen studienbegleitend abfassen, aber auch
+Bachelor- und Masterarbeiten, mit denen
+das Studium abgeschlossen wird. Die grund-
+legenden Regeln gelten für alle diese Arbeiten
+gleichermaßen. Ziel einer wissenschaftlichen
+Hausarbeit ist die sachliche, kritische und
+nachvollziehbare Darstellung Ihrer Recherche-
+ergebnisse. Sie zeigen darin, dass Sie sich den
+Forschungsstand anhand einer spezifischen
+Fragestellung erarbeitet haben. Eine Hausar-
+beit dient insofern auch der Überprüfung Ihrer
+Fähigkeiten, wissenschaftlich zu arbeiten.
+Grundlage ist meist Ihr Referatsthema. Auch
+abweichende Themen sind möglich, sprechen
+Sie diese jedoch unbedingt rechtzeitig mit den
+Dozent*innen ab.
+Eine Hausarbeit in der Kunst- und Bild-
+geschichte beinhaltet in der Regel: Titelblatt,
+Inhaltsverzeichnis, Einleitung, Hauptteil,
+Schluss, Literaturverzeichnis, Abbildungsteil,
+Abbildungsnachweise sowie die Eigenständig-
+keitserklärung.
+u siehe auch Punkt 10.5 und 10.6
+6.1 Gestaltung
+• Den geforderten Umfang der Hausarbeit ent-
+nehmen Sie bitte der Beschreibung des
+jeweiligen Moduls in Ihrer Studienordnung.
+Deckblatt, Inhaltsverzeichnis und Anhänge
+werden nicht mit Seitenzahlen versehen.
+• Schriftgrößen: Textkörper 12 pt (Arial, Times
+New Roman, Cambria oder vergleichbar
+schlichte Unicodeschriften), Fußnoten hin-
+gegen 10 pt
+• Zeilenabstand 1,5-fach
+• ausreichend Korrekturrand auf einer Seite
+(mind. 3 cm)
+• Hervorhebungen sollten Sie durchgehend
+einheitlich gestalten, bspw. alle Titel und
+Eigennamen kursiv, Lebensdaten zentraler
+Personen immer hinter der Erstnennung des
+Namens in Klammern, etc.
+• Zitate mit einer Länge von mehr als drei
+Zeilen werden einheitlich eingerückt, um sie
+stärker vom Fließtext abzugrenzen.
+6.2 Titelblatt
+• Das Titelblatt enthält vor allem administra-
+tive Informationen: Institut, Seminar,
+DozentIn, Modul, Semester, Abgabedatum
+sowie den Titel der Arbeit, Name der/des
+Verfasserin/s, Matrikelnummer, Fachsemes-
+ter (ggf. Nebenfächer) und Emailadresse.
+• Der Titel bringt den inhaltlichen Kern Ihrer
+Analyse zum Ausdruck. Um einen pointierten
+Titel zu finden, fragen Sie sich: Wie kann
+ich das Ergebnis/die These meiner Studie
+zuspitzen? Die Fragestellung erscheint nicht
+wörtlich im Titel.
+• Im Titel können Sie ein prägnantes Stich-
+wort oder ein Kurzzitat einem informativen
+Untertitel voranstellen. Mit einer solchen
+Auflockerung erzeugen Sie Aufmerksamkeit
+und/oder können pointiert eine Idee oder
+einen Leitgedanken Ihrer Arbeit vermitteln,
+während Sie mit dem Untertitel den Gegen-
+stand Ihrer Arbeit präzisieren.
+
+14 15
+6.3 Gliederung
+• Unterteilen Sie Ihre Arbeit in einzelne Infor-
+mations- und Argumentationsschritte,
+die sinnvoll aufeinander aufbauen. Im Mittel-
+punkt der Arbeit steht der Gegenstand, den
+Sie für Ihre Arbeit gewählt haben. Auf seiner
+Beschreibung und Analyse bauen Sie Ihre
+Argumentation auf. Welchen analytischen
+Zugang Sie zu Ihrem Gegenstand wählen,
+steht in einem engen Bezug zu Ihrer Frage-
+stellung.
+• Eine Werkbeschreibung ist sinnvoll und
+notwendig. Beachten Sie jedoch, dass die
+intensive Betrachtung die Voraussetzung für
+die Entwicklung Ihrer Fragestellung ist und
+nicht losgelöst davon in der Arbeit erscheint.
+In der Regel entwickeln Sie ihre Fragen und
+Antworten anhand und im Vollzug einer
+genauen Werkuntersuchung. Gefragt ist eine
+integrierte, sinnstiftende Werkbeschreibung,
+nicht eine isolierte Aneinanderreihung von
+Beobachtungen.
+• Viele Studienanfänger*innen beginnen ihre
+Hausarbeit mit einer umfassenden Darstel-
+lung der Biografie oder des historischen
+Kontexts, doch ist dies oft nicht zielführend.
+Fragen Sie sich stattdessen auch hier:
+Welche Informationen sind für die Beantwor-
+tung der Fragestellung nötig und wie fügen
+sich diese in den Argumentationsverlauf der
+Kapitel ein?
+• Die Gliederung wird auf einen Blick im
+Inhaltsverzeichnis sichtbar. Vermeiden Sie zu
+viele Gliederungsebenen. Seitenzahlangaben
+im Inhaltsverzeichnis machen die Arbeit
+übersichtlich.
+• Nutzen Sie für Ihre Kapitel spezifische Titel,
+die bereits eine Vorstellung vom Inhalt des
+jeweiligen Abschnitts geben. Nur „Einleitung“
+und „Fazit/ Schluss“ werden als allgemeine
+Titel üblicherweise genutzt. (Vermeiden Sie
+z.B. „Werkbeschreibung“, „Hauptteil“ oder
+„Interpretation“ als Kapitelüberschriften, da
+hier bereits inhaltlich auf die Argumentation
+verwiesen werden sollte.)
+• Für Fortgeschrittene: Versuchen Sie sich an
+einer «symmetrischen» bzw. gleichmäßigen
+Gliederung, also bspw. drei Hauptkapitel mit
+der gleichen Anzahl an Unterkapiteln. Das
+vermittelt gleich den Eindruck, dass Sie Ihre
+Arbeit gut durchdacht haben. Natürlich nur,
+wenn dies inhaltlich Sinn ergibt!
+6.4 Einleitung
+• Stellen Sie in der Einleitung knapp den
+Gegenstand Ihrer Untersuchung vor. Leiten
+Sie so zum Thema hin, dass Sie Interesse
+an der Arbeit wecken, bleiben Sie dabei aber
+sachlich.
+• Skizzieren Sie die Frage, die Sie an Ihren
+Gegenstand richten, und die Ausgangsthese,
+die Sie in Bezug auf die Fragestellung Ihrer
+Untersuchung voranstellen.
+• Stellen Sie zudem die Vorgehensweise Ihrer
+Arbeit vor und begründen Sie sie kurz.
+• Fragestellung: Bitte beachten Sie, dass eine
+Beobachtung oder ein guter Einfall lediglich
+der Ausgangspunkt für eine Fragestellung
+ist. Ihre Konkretisierung entwickeln Sie im
+Dialog mit der von Ihnen gesichteten und
+entsprechend in der Arbeit kommentierten
+Forschungsliteratur.
+• Forschungsstand: Umreißen Sie knapp und
+problemorientiert den Forschungsstand und
+nennen Sie die für Ihre Arbeit wichtigsten
+Publikationen. Der Forschungsstand ist keine
+Auflistung, sondern eine Kommentierung
+der relevanten Literatur im Hinblick auf die
+Fragestellung.
+• Prüfen Sie den Veröffentlichungskontext
+insbesondere von Internetquellen kritisch.
+(Selbstveröffentlichte Hausarbeiten oder
+BA-/MA-Arbeiten genügen bspw. noch nicht
+den wissenschaftlichen Kriterien einer Fach-
+publikation und eignen sich daher nicht als
+Forschungsliteratur.)
+6.5 Hauptteil
+• Im Hauptteil der Hausarbeit führen Sie aus,
+was Sie in der Einleitung angekündigt haben.
+Entscheidend für die Entwicklung der Arbeit
+ist ein roter Faden, der sich erkenntnisorien-
+tiert durch die Arbeit zieht und in der Schluss-
+betrachtung noch einmal nachvollzogen und
+zusammengefasst wird.
+• Überlegen Sie sich eine sinnvolle metho-
+dische Herangehensweise. Ausgangspunkt
+für eine interessante Argumentation können
+bspw. sein: eine Objektbeschreibung,
+eine Gegenüberstellung unterschiedlicher
+Forschungsmeinungen, ein Vergleich mit
+weiteren Objekten etc. Was ist für Ihr Thema
+oder Ihre Fragestellung angebracht? Vermei-
+den Sie jedoch listenförmige Werkanalysen
+im Text.
+• Gehen Sie mit den Texten, die Sie für Ihre
+Arbeit lesen und nutzen, kritisch um. Prüfen
+Sie, in welchem Bezug sie zu Ihrem Thema/
+Gegenstand stehen: Handelt es sich um ein
+(in Bezug auf Ihren Gegenstand) zeitgenös-
+sisches Dokument, um eine kunstkritische
+Reflexion oder um eine wissenschaftliche
+Abhandlung usw.? Welches Erkenntnis- und/
+oder Argumentationsinteresse wurde mit
+dem Text verfolgt? Fragen Sie sich hiervon
+ausgehend, ob und wie Sie den Text in Ihre
+eigene Überlegung und Ihre Argumentation
+einbinden können.
+• Machen Sie durch korrekte Zitierweise stets
+kenntlich, ob es sich um Fakten (dokumen-
+tierte, nachvollziehbare Tatsachen) oder
+Vermutungen, um die Autorenmeinung oder
+Ihren eigenen Standpunkt handelt.
+u Zitierregeln, Punkt 7
+• Ein zusammenfassender Satz oder Absatz
+am Ende jedes Unterkapitels, der knapp auf
+den Punkt bringt, was in dem vorangegan-
+genen Abschnitt gezeigt werden konnte, gibt
+den Leser*innen Orientierung (ohne repetitiv
+zu sein) und leitet in den nächsten Argumen-
+tationsschritt über.
+• Achten Sie auf die Leseführung im Text,
+indem Sie dynamische Übergänge, sinnvolle
+Verknüpfungen und Rückbezüge zwischen
+den einzelnen Absätzen, Abschnitten und
+Kapiteln einfügen.
+6.6 Schlussbetrachtung
+• In der Schlussbetrachtung nehmen Sie die
+Frage, die Sie in der Einleitung formuliert
+und die Sie so Ihrer Untersuchung vorange-
+stellt haben, auf und prüfen, welche Antwort
+Sie im Ergebnis Ihrer Analyse und Argumen-
+tation darauf gefunden haben und wie diese
+Antwort sich zur Ausgangsthese verhält.
+Erzählen Sie hier aber nicht einfach nur nach,
+sondern fassen Sie noch einmal mit anderen
+Worten zusammen, was Sie im Hauptteil
+geleistet haben.
+• Hier kann auch ein Ausblick gegeben werden:
+Welche Probleme könnten weiterführend
+behandelt werden, warum wird das Thema in
+Zukunft evtl. noch von Bedeutung sein, etc.
+6.7 Literaturverzeichnis
+• Das Literaturverzeichnis ist die Auflistung
+aller verwendeten Literatur und Quellen.
+Es dient dem Überblick über Ihre Materia-
+lien und soll es den Leser*innen vor allem
+ermöglichen, sämtliche von Ihnen verwende-
+ten schriftlichen Ressourcen wiederzufinden.
+• Sortiert wird alphabetisch nach Nachnamen.
+
+17
+Universitätsbibliothek (UB)
+Grimm-Zentrum
+IKB
+GEO 47
+Humboldt-Universität
+Hauptgebäude UL 6
+Vorlesungssäle
+DOR 26
+Bahnhof
+Friedrichstraße
+Unter den Linden Unter den Linden
+Georgenstraße
+Dorotheenstraße
+Geschwister-Scholl-Straße Universitätsstraße
+Hinter dem Gießhaus
+CharlottenstraßePlanckstraße
+Museumsinsel
+Spree
+FriedrichstraßeFriedrichstraße
+Am Weidendamm
+Planckstraße
+Georgenstraße
+Dorotheenstraße
+Mittelstraße
+Reichstagufer
+Spree
+Staatsbibliothek
+zu Berlin
+Am Kupfergraben
+Brauhofstraße
+
+18
+6.10 Sinnvolle Abkürzungen
+Abb. Abbildung
+Anm. d. Verf. Anmerkung der Verfasserin / des Verfassers, kann in eckigen Klammern in ein
+Zitat eingeschoben werden, wenn dort Klärungsbedarf besteht
+Aufl. Auflage, wird meist nur angegeben, wenn es sich um eine bearbeitete, also
+veränderte Auflage handelt
+Bd. / Bde. Band / Bände
+ders. / dies. derselbe /dieselbe, verwendet in Literaturangabe, wenn AutorIn / Hg. derselbe /
+dieselbe ist wie in der unmittelbar vorausgegangenen Fußnote oder Angabe
+d. h. das heißt
+et al. Kürzel für Literaturangaben bei mehr als zwei oder drei Autoren / Hg.
+u Beispiel Sammelband, Punkt 7.3
+f. folgende Seite, folgt unmittelbar auf eine Seitenzahl, wenn auch auf die Folgeseite
+verwiesen wird
+ff. folgende Seiten, präziser ist jedoch die konkrete Seitenangabe
+Hrsg. / Hg. HerausgeberIn (Plural wird manchmal mit Hrsgg. / Hgg. ausgewiesen)
+i. e. «id est», lat. für «das heißt»
+Nr. Nummer
+o. J. ohne Jahresangabe
+o. O. ohne Ort
+o. V. ohne Verlag
+s. siehe, Abkürzung für Verweis in Fußnote
+S. Seite
+sic / sic! lat. für «so», kennzeichnet im Zitat, dass etwas originalgetreu übernommen wurde,
+bspw. um auf inhaltliche / grammatikalische Fehler im Original hinzuweisen.
+Sp. Spalte, kann bei Lexikonartikeln notwendig werden
+s. v. «sub verbo» oder «sub voce», lat. für «unter dem Wort», für Literaturangaben
+von Lexikonartikeln zu verwenden u Beispiel Lexikonartikel, Punkt 7.3
+vgl. vergleiche, Abkürzung, um in Fußnoten auf eine weitere ähnliche Quelle zu verweisen
+z.B. zum Beispiel
+• Alle Texte, auf die Sie sich in Ihrer Darlegung
+stützen und die Sie in den Fußnoten genannt
+haben, sind im Literaturverzeichnis anzu-
+geben. Publikationen, die Sie nur überflogen,
+aber nicht verwendet haben, gehören nicht
+dazu.
+• ausführlichere Angaben zu den Formalia des
+Literaturverzeichnisses u Punkt 7.3
+6.8 Abbildungsteil mit Abbildungsnachweis
+• Alle Abbildungen, die für Ihre Argumentation
+zentral sind, zeigen Sie (in ausreichend guter
+Qualität) im Abbildungsteil am Ende der
+Arbeit. Haben Sie viele Abbildungen, etwa
+in einer Abschlussarbeit, kann ein separater
+Abbildungsband von Vorteil sein.
+• Versehen Sie die Abbildungen mit Nummern,
+auf die Sie im Fließtext in Klammern verwei-
+sen (bspw. «(Abb. 1)»). Achten Sie auf die
+Übereinstimmung der Nummern.
+• Zu jeder Abbildung gehört eine Bildunter-
+schrift mit den wichtigsten Daten in einheit-
+licher Reihenfolge; je nach Thema bspw.
+Künstler, Titel, Datierung, Maße, Materialien,
+Standort oder bei Architektur: Gebäudename,
+Standort, Architektenname, Baudaten etc.
+• Nur nebenbei erwähnte Objekte müssen Sie
+nicht abbilden, Sie können jedoch in Fußno-
+ten auf gute Abbildungen verweisen.
+• Um auch Abbildungen wieder auffindbar zu
+machen, gibt es hinter dem Abbildungsteil
+den Abbildungsnachweis, in dem Sie die Bild-
+herkunft detailliert nennen. Listen Sie hier
+nicht Datenbanken wie Prometheus auf,
+son-dern die dort verzeichneten Bildquellen
+oder -autoren. Sollten Sie Abbildungen nicht
+aus Datenbanken oder Publikationen, sondern
+etwa direkt von Museen oder Künstler*innen
+haben, nennen Sie die Rechteinhaber*innen,
+Fotograf*innen und/oder sonstige für die
+Herkunft relevante Informationen.
+u Bildrecherche, Punkt 4
+6.9 Orthographie/Grammatik/Sprache
+• Reichen Sie einen fehlerfreien Text ein, der
+von Anderen sowohl bezüglich der Argumen-
+tation als auch bezüglich der Form Korrektur
+gelesen wurde.
+• Setzen Sie Absätze inhaltlich sinnvoll, indem
+Sie damit neue Gedankenabschnitte kenn-
+zeichnen. Ein einzelner Satz kann kein Absatz
+sein, Sie sollten ihn argumentativ einbetten.
+Verbinden Sie Ihre Sätze inhaltlich zu einer
+fließenden Argumentationskette durch
+Brückenwörter wie «jedoch», «anstatt», «so-
+wohl /als auch», «trotz» etc. Achten Sie auch
+auf Abwechslung im Satzrhythmus.
+• Allzu persönliche und anekdotische Formu-
+lierungen und Floskeln sollten Sie vermei-
+den. Formulieren Sie möglichst nicht in der
+ersten Person und vermeiden Sie auch die
+allzu häufige Verwendung des unbestimmten
+Pronomens «man». Zu persönlichen Formu-
+lierungen siehe:
+Norbert Franck: «Lust statt Last. Wissen-
+schaftliche Texte schreiben», in: ders./
+Joachim Stary: Die Technik wissenschaftlichen
+Arbeitens. Eine praktische Anleitung, 11. über-
+arbeitete Auflage, Paderborn 2003, S. 117–178,
+hier S. 136 ff.
+• Orientieren Sie sich an wissenschaftlichen
+Texten, die Sie als gut lesbar empfunden
+haben, um nach und nach Ihren eigenen
+Schreibstil zu finden.
+• Nutzen Sie die Fachterminologie – nicht
+jedoch, ohne ihre Bedeutung verstanden zu
+haben. Vermeiden Sie Floskeln! Hinterfragen
+Sie gängige Ausdrücke lieber einmal mehr.
+
+20 21
+7. Zitierregeln
+7.1 Grundlegende Hinweise
+Alle Gedanken, die Sie aus der Literatur ent-
+nehmen, müssen Sie durch Anmerkungen
+und einen Verweis auf die Herkunft kenntlich
+machen. Davon ausgenommen ist Allgemein-
+wissen.
+Wenn Sie diese Regel missachten und Teile
+der Literatur ohne Nachweis übernehmen, ver-
+letzen Sie damit nicht nur die auf Transparenz
+und Fairness beruhende Idee wissenschaft-
+lichen Arbeitens. Sie machen sich auch des
+Plagiats schuldig.
+Definition eines Plagiates
+«Ein Plagiat ist eine Arbeit, die die Ideen und
+Worte anderer als eigene ausgibt. Es ist dabei un-
+erheblich, ob die Übernahme nur wenige Worte
+oder ganze Seiten umfasst oder aus einem Buch,
+einer Zeitschrift, Zeitung, dem Internet oder an-
+deren Veröffentlichungen stammt. Entscheidend
+ist lediglich, ob die Quelle angegeben ist oder
+nicht. Wenn sie nicht angegeben ist, dann spricht
+man von einem Plagiat.Plagiate sind Täu-
+schungsversuche und können nicht als Leistung
+anerkannt werden.»
+Internetseiten des Instituts für Kunst- und Bildgeschichte der
+HU Berlin, Stichwort Plagiat, http://www.kunstgeschichte.
+hu-berlin.de/studium/plagiate/ (letzter Zugriff am 16.11.2015)
+Um sicher zu stellen, dass Sie wissen, was ein
+Plagiat ist, wurde die Eigenständigkeitserklä-
+rung eingeführt, die Sie unterschrieben an Ihre
+Arbeit anhängen.
+7.2 Direktes und indirektes Zitieren, Fußnoten
+• Direkte, wörtliche Zitate werden durch An-
+führungszeichen kenntlich gemacht. Dahin-
+ter verweist eine hochstehende Ziffer auf
+die Fußnote, in welcher der entsprechende
+Literaturnachweis erbracht wird. Eigene
+Eingriffe in das Zitat sowie Auslassungen
+werden durch eckige Klammern […] kenntlich
+gemacht. Direkte Zitate mit mehr als drei
+Zeilen werden durch Einrücken vom Fließtext
+abgehoben.
+• Verwenden Sie direkte Zitate mit Bedacht
+und nicht als dekoratives Element. Indirektes
+Zitieren ist vorzuziehen, weil es den im
+Zitat enthaltenen Gedanken besser in Ihre
+Argumentation einbindet.
+• Indirekte Zitate (Paraphrasen) fassen fremde
+Aussagen im Konjunktiv zusammen. An das
+Ende der Paraphrase ist, wie auch beim Zitat,
+ein Fußnotenzeichen zu setzen und in der
+Fußnote der Literaturnachweis zu erbringen.
+• Es muss an jeder Stelle Ihrer wissenschaftli-
+chen Hausarbeit stets klar sein, ‹wer spricht›.
+Das Kenntlichmachen fremder Forschungs-
+meinungen wird es Ihnen ermöglichen, einen
+eigenen Standpunkt zu formulieren.
+• Ergänzungen, Hervorhebungen und Überset-
+zungen, die Sie selbst vornehmen, machen
+Sie ebenfalls in eckigen Klammern kenntlich.
+• Vermeiden Sie Zitate aus zweiter Hand.
+Damit übernehmen Sie eventuelle Fehler.
+Prüfen Sie die Originalquelle. Sollte sich eine
+Zitatübernahme nicht vermeiden lassen,
+kennzeichnen Sie die Herkunft in der Fußno-
+te durch «zit. n.».
+• Ein Zitat im Zitat wird in einfache Anfüh-
+rungszeichen gesetzt.
+• Die Stellung der Fußnotenziffer gibt an, ob
+sie sich auf den ganzen Satz oder Absatz
+bezieht (in diesem Fall steht sie hinter dem
+Satzzeichen) oder auf einzelne Wörter oder
+Wortkombinationen (in diesem Fall steht
+sie direkt hinter diesen durch Anführungszei-
+chen markierten Wörtern).
+• Oft werden Sie sich in Ihrer Arbeit mehrmals
+auf denselben Text beziehen. Es ist daher
+ratsam, für jeden Literaturtitel ein Kürzel zu
+vergeben, das Sie in den Fußnoten für den
+Nachweis nutzen, bspw.: Nachname(n) Jahr,
+Seitenangabe. Beispiel: Belting 1990, S. 206.
+In der Literaturliste nennen Sie zuerst das
+Kürzel und dann die vollständigen bibliogra-
+fischen Angaben zum Text.
+• Fußnoten werden behandelt wie ganze Sätze:
+Sie beginnen mit einem Großbuchstaben
+und enden mit einem Punkt. Bei den Litera-
+turangaben in den Fußnoten wird entspre-
+chend der Vorname vor dem Nachnamen
+genannt.
+• Bei Literaturnachweisen in den Fußnoten ist
+die Unterscheidung von direkten und indirek-
+ten Zitaten mittlerweile unüblich geworden.
+"Vgl." kann in diesen Fällen entfallen, da die
+Überprüfbarkeit durch die Angabe der Quelle
+hinreichend gegeben ist. "Vgl." bietet sich
+nur dann an, wenn auf eine weitere ähnlich
+lautende Quelle verwiesen wird.
+• Im Zeitalter der digitalen Textverarbeitung
+und ihrer "Cut-and-Paste"-Funktion sind
+Angaben wie "ebd." oder "idem" besser zu
+vermeiden, da sich durch Änderungen häufig
+Fehler einschleichen. Es empfiehlt sich statt-
+dessen, eine Kurzform wie "Mustermann
+2022, S. 5" zu wiederholen, die schnell im
+Literaturverzeichnis gefunden werden kann.
+Auch "op cit" gilt mittlerweile als veraltet.
+7.3 Literaturangaben
+• Sämtliche von Ihnen in der Arbeit verwende-
+te Texte und sämtliche Quellen müssen im
+Literaturverzeichnis wiederzufinden sein.
+• Zur besseren Unterscheidung werden Auf-
+satztitel in Anführungszeichen angegeben,
+Titel von Monographien aber kursiv.
+• Das Literaturverzeichnis ist eine alphabe-
+tisch geordnete Auflistung aller Quellen (zur
+Reihenfolge: Nachname vor Vorname). Ggf.
+empfiehlt sich eine Unterteilung in Quellen
+und Sekundärliteratur.
+• Tipp: Wenn Sie sich über einzelne bibliogra-
+fische Angaben unsicher sind, sehen Sie im
+Bibliothekskatalog nach. Passen Sie die dort
+gefundenen Angaben Ihrer Zitierweise an.
+Im Folgenden finden Sie eine Möglichkeit für
+wissenschaftliche Literaturangaben. Fragen Sie
+ggf. Ihre Dozent*innen nach der erwünschten
+Form. Wichtig ist vor allem, dass Sie die ge-
+wählte Form in der gesamten Arbeit einheitlich
+anwenden.
+Monographien
+Nachname, Vorname: Titel der Monographie.
+Ggf. Untertitel, Erscheinungsort Jahr (ggf. Jahr
+der Erstveröffentlichung).
+Beispiel für den Verweis in der Fußnote:
+2 Umberto Eco: Wie man eine wissenschaftliche
+Abschlussarbeit schreibt, Stuttgart 2005 (1977),
+S. 206.
+
+22 23
+Beispiel für die Auflistung im Literaturver-
+zeichnis:
+Eco, Umberto: Wie man eine wissenschaftliche
+Abschlussarbeit schreibt, Stuttgart 2005, 11. un-
+veränd. Aufl. der dt. Ausg. (Erstveröffentlichung
+unter dem ital. Titel: Come si fa una tesi di
+laurea, 1977).
+Sammelbände
+Nachname Herausgeber, Vorname (Hrsg.):
+Titel. Ggf. Untertitel, Erscheinungsort Jahr (ggf.
+Jahr der Erstveröffentlichung).
+Beispiel Sammelband:
+Franck, Norbert /Stary, Joachim (Hrsg.): Die
+Technik wissenschaftlichen Arbeitens.
+Eine praktische Anleitung, Paderborn 2003.
+Beiträge in Sammelbänden
+Nachname Autor, Vorname: «Titel des Beitra-
+ges», in: Nachname Herausgeber, Vorname
+(Hrsg.): Titel. Ggf. Untertitel, Erscheinungsort
+Jahr, vollständige Seitenangabe.
+Beispiel Beitrag in Sammelbänden:
+Boehm, Gottfried: «Jenseits der Sprache?
+Anmerkung zur Logik der Bilder», in: Maar,
+Christa/Burda, Hubert (Hrsg.): Iconic Turn.
+Die neue Macht der Bilder, Köln 2004, S. 28–43.
+Ausstellungskataloge
+Nachname Herausgeber, Vorname (Hrsg.):
+Titel. Ggf. Untertitel, Ausst.-Kat., Ausstellungs-
+ort, Ausstellungsinstitution, Ausstellungsda-
+tum, Erscheinungsort Jahr.
+Beispiel Ausstellungskatalog:
+Elderfield, John (Hrsg.): Das MoMA in Berlin.
+Meisterwerke aus dem Museum of Modern Art,
+New York, Ausst.-Kat., Berlin, Neue Natio-
+nalgalerie, 20. Februar –19. September 2004,
+Ostfildern-Ruit 2004.
+Zeitschriftenartikel
+Nachname Autor, Vorname: «Titel des Arti-
+kels», in: Name der Zeitschrift, Bandangabe,
+ggf. Ausgabennummer, Erscheinungsdatum
+(-jahr), Seitenangaben für gesamten Artikel/
+Aufsatz.
+Beispiel Artikel in Zeitschrift:
+Ribbat, Christoph: «Smoke Gets in Your Eyes
+oder: Wie ich lernte, über Fotografie zu sch-
+reiben, ohne Roland Barthes zu zitieren», in:
+Kunstforum International, Bd. 172, September/
+Oktober 2004, S. 39–42.
+Lexikonartikel
+Nachname Autor, Vorname: s.v. «Titel des
+Artikels», in: Herausgebername (Hrsg.): Titel
+des Lexikons, ggf. Bandnummer, Erscheinungs-
+ort Erscheinungsjahr, Seiten- bzw. Spalten-
+zahlen.
+Beispiel Lexikonartikel:
+Zimmermann, Anja: s.v. «Gender-Studien»,
+in: Pfisterer, Ulrich (Hrsg.): Metzler Lexikon
+Kunstwissenschaft. Ideen, Methoden, Begriffe,
+Stuttgart 2003, S. 113–117.
+Rezensionen
+Nachname Autor, Vorname, Rezension von:
+Langtitel der rezensierten Publikation, in:
+Langtitel der Publikation, in der die Rezension
+erschienen ist, Seitenangaben der Rezension.
+Beispiel Rezension:
+Munro, Majella: «Art as a Portrait of the
+Modern State. The Development of Art
+History in Japan», Rezension von: Doshin
+Sato: Modern Japanese Art and the Meiji
+State. The Politics of Beauty, Los Angeles 2011,
+in: Art History. Journal of the Association of Art
+Historians, Jg. 35, Bd. 3, Juni 2012,
+S. 662 – 664.
+Internet-Publikationen
+• Digitalisierte Texte zitieren Sie wie die Print-
+version, die dem Digitalisat zu Grunde liegt.
+• Bei originären Internetpublikationen, wie
+etwa E-Journals, sind die Grunddaten um
+die Gesamtseitenzahl (bei Pdfs), die URL
+und das letzte Zugriffsdatum zu ergänzen.
+Standardisierte Werke
+Bei standardisierten Werken, wie bspw. der
+Einheitsübersetzung der Bibel, muss der
+Nachweis nicht an eine bestimmte Ausgabe
+gebunden werden. Bei Verweisen auf bekannte
+Passagen reicht daher die Angabe der Stelle:
+Johannes 1, 1–14. Wenn Sie jedoch direkt zitie-
+ren, sollten Sie die Bibelausgabe nennen.
+Johannes 1 (Luther 1912), 1–14.
+Beispiel Internet-Publikation:
+Hubel, Achim: «Überlegungen zum Verhältnis
+von Theorie und Praxis der Denkmalpflege
+im 20. Jahrhundert – Das Beispiel Split», in:
+kunsttexte.de, Nr. 2, 2012 (25 S.), http://edoc.
+hu-berlin.de/kunsttexte/2012-2/hubel-achim-1/
+PDF/hubel.pdf (letzter Zugriff am 12.09.2013).
+Filme, Videos, Tonträger und andere Medien
+Verfasser- und Sachtitelangaben, Ausgabebe-
+zeichnung, Erscheinungsvermerke, ergän-
+zende Angaben (wie Begleitmaterialien). Bei
+Tonträgern statt des Ortes das Label und das
+Land nennen. Ggf. können auch Seriennum-
+mern genannt werden.
+Beispiel Film:
+Frei, Christian (Regie): War Photographer,
+Dokumentarfilm, Warner Home Video 2003
+(Christian Frei Filmproductions, Schweiz
+2001), 1 DVD PAL, Ländercode 2, 100 Min,
+Farbe, Deutsch/Englisch, Dolby digital mit
+Zusatzmaterial.
+Beispiel Tonträger:
+Kraftwerk: Trans Europa Express, LP Album,
+Kling Klang, Deutschland 1977.
+
+24 25
+KI-basiertes
+Werkzeug mit
+Version
+Zugang (URL, auf
+eigenem Rech-
+ner installiert, ...)
+Datum Einsatz Betroffener Teil
+der Arbeit
+Bearbeitung und Reflek-
+tion der KI erzeugten
+Inhalte
+Sonar https://www.
+perplexity.ai/
+15.02.2026 Literaturrecher-
+che
+Recherche, Im
+besonderen
+Kapitel 1
+Titel mit regulärem
+Bibliothekskatalog
+abgeglichen.
+Qwen3-30B-
+A3B-Instruct-
+2507-FP8
+https://ki-tools.
+hu-berlin.de/
+doc/
+16.02.2026 Literaturzusam-
+menfassung
+Recherche,
+Kapitel 1, S. 5
+Zusammenfassung
+mit dem Originaltext
+vergleichend gelesen.
+Qwen3-30B-
+A3B-Instruct-
+2507-FP8
+https://ki-tools.
+hu-berlin.de/
+translate/
+16.02.2026 Übersetzung von
+Textpassagen
+Ganze Arbeit Übersetzung auf Schlüs-
+sigkeit geprüft.
+GLM-4.5-Air-
+AWQ-4bit
+https://ki-tools.
+hu-berlin.de/
+chat/
+23.02.2026 Rechtschreib-
+korrektur und
+Überarbeitung
+von Formulie-
+rungen
+Ganze Arbeit Jede vorgeschlagene
+Änderung vor Übernah-
+me geprüft.
+Open AI: gpt-oss
+20B
+Installation in
+LM Studio 0.3.25
+auf eigenem
+Rechner
+20.02.2026
+–
+23.02.2026
+Erstellung von
+Textvorschlägen
+Befragen der
+LLM-Instanz zur
+Schlüssigkeit der
+eigenen Argu-
+mentation
+Kapitel 1, S. 3,
+Abschnitt 2
+Kapitel 4, S.
+14-16
+Eigene Texte in Hinblick
+auf die Textvorschläge
+überarbeitet.
+Anpassungen am
+eigenen Text, die selbst
+verfasst worden sind,
+Recherchen zu den
+aufgezeigten Argumen-
+tationslücken.
+8. „Künstliche Intelligenz“ (KI) im Studium der
+Kunst- und Bildgeschichte
+„Künstliche Intelligenz“ (KI) und ihre Werk-
+zeuge transformieren seit ihrer schlagartigen
+Verbreitung Arbeitsprozesse in signifikantem
+Ausmaß. Dies gilt vor allem für Anwendun-
+gen, die auf Large Language Models (LLMs)
+und Visual Language Models (VLMs) basie-
+ren. Im Bereich der wissenschaftlichen Arbeit
+betrifft dies nicht nur das Schreiben von
+Texten, sondern auch die Literaturrecherche
+und -rezeption, Übersetzungen und die For-
+mulierung von Forschungsfragen. Kommer-
+zielle (kostenlose wie kostenpflichtige) sowie
+open-source-basierte Anwendungen verspre-
+chen dabei große Arbeitserleichterung.
+In der Nutzung dieser Werkzeuge für Ihr
+Studium ist die Vereinbarkeit mit der guten
+wissenschaftlichen Praxis unerlässlich. Denn
+auch wenn KI in manchen Arbeitsschrit-
+ten Erleichterung verschafft, muss mit den
+Daten, die sie generiert, im Prinzip genauso
+verfahren werden, wie mit allen anderen
+„klassischen“ Hilfsmitteln des wissenschaftli-
+chen Arbeitens auch. Implizite Gefahren sind
+Urheber-rechtsverletzungen, Halluzinationen
+der KI über nicht vorhandene Quellen, Fehler
+in der recherchierten Faktenlage, Oberfläch-
+lichkeiten im Schreibstil und Biases auf der
+technischen Ebene der Modelle. Zudem
+besteht die Gefahr, dass fundamentale Qua-
+lifikationen des Studiums, insbesondere das
+Erarbeiten und Darstellen von Forschungsfra-
+gen und -zusammenhängen, durch die Nut-
+zung von KI-Werkzeugen nicht ausreichend
+eingeübt werden. Kurz: Bringen Sie sich selbst
+nicht um die zentralen Lerninhalte und den
+Erkenntnisgewinn. Und vertrauen Sie auf sich
+als Autor*in. Ein KI-generierter Text wird nicht
+innovativer und origineller sein als Ihrer!
+Die Chancen und Risiken in Betracht ziehend,
+plädieren wir am Institut für Kunst- und
+Bildgeschichte für einen verantwortungsvollen
+und reflektierten Umgang mit KI-Werkzeugen,
+welcher die Funktionsmechanismen versteht
+und Auswirkungen für die eigene Wissen-
+schaftspraxis kritisch einordnet. Seien Sie
+sich dabei indes bewusst, dass Sie stets für
+alle KI-generierten Inhalte verantwortlich sind
+und diese daher in geeigneter Form über-
+prüfen müssen. Den Rahmen für eine solche
+bewusste Nutzung stellt die allgemeine
+KI-Policy der HU dar (https://ki.cms.hu-berlin.
+de/de/ki-policy-an-der-hu). Der CMS bietet
+Ihnen für eine solche Verwendung eine Reihe
+von kostenlosen und open-source-basierten
+KI-Werkzeugen an, bei denen Ihre Nutzung
+nicht kommerziell ausgewertet sowie Persön-
+lichkeits- und Urheberrechte gewahrt werden
+(https://ki.cms.hu-berlin.de/de).
+Sollten Sie KI-Anwendungen für Ihre Haus-,
+Bachelor- oder Masterarbeit als Hilfsmit-
+tel genutzt haben, ist es notwendig, diese
+angemessen zu belegen. Dies fordert auch
+die Eigenständigkeitserklärung des Insti-
+tuts für Kunst- und Bildgeschichte, die Sie
+Ihren Haus- und Abschlussarbeiten beifügen
+müssen. Weisen Sie bitte jede Nutzung –
+ähnlich wie alle anderen genutzten Hilfsmittel
+(Literatur, Nachschla-gewerke etc.) – in den
+Fußnoten und in einem korrespondierenden
+Verzeichnis im Anhang nach. Ihren bewussten
+Umgang mit KI-Anwendungen, der die Ent-
+wicklung einer spezifischen Methodenkompe-
+tenz sichtbar werden lassen sollte, müssen
+Sie ebenfalls nachweisen. Als dafür geeignete
+Form schlagen wir den Beleg über eine Tabelle
+(https://www.kunstgeschichte.hu-berlin.de/
+studium/formulare/eigenstaendigkeitserkla-
+erung-tabellen-genutzter-ki-werkzeuge/) vor,
+mit der Sie jedes verwendete Werkzeug Beispiel: Tabelle genutzter KI-Werkzeuge (https://www.kunstgeschichte.hu-berlin.de/studium/
+formulare/eigenstaendigkeitserklaerung-tabellen-genutzter-ki-werkzeuge/)
+in seiner Version, Arbeitsumgebung sowie die
+Art und den Umfang der Nutzung erfassen
+und stichpunktartig darlegen, wie Sie Ihre
+Ergebnisse überprüft und reflektiert haben.
+Anpassungen sowohl von Ihrer Seite als auch
+von Seite der Lehrenden sind möglich und
+jeweils abzusprechen. Bei der Integration
+von KI in Forschung und Lehre handelt es
+sich um einen hochdynamischen Prozess.
+Für Sie bedeutet das aktuell, dass der genaue
+Nachweis, die Reflexion der Nutzung sowie
+die individuelle Absprache mit den Lehrenden
+grundlegend ist.
+Gerade in der Erweiterung der Kunstgeschich-
+te zur Bildgeschichte eröffnet sich abseits des
+Einflusses von KI auf die wissenschaftliche
+Praxis auch ein neues Forschungsfeld. Als an-
+gehende Kunst- und Bildhistoriker*innen sind
+Sie in besonderer Weise dafür prädestiniert
+zu analysieren, wie KI-generierte Bilder die
+Semantiken des allgemeinen Bildgebrauchs
+evident werden lassen und die Praktiken der
+Bilderzeugung, der Bildrechte und der Kom-
+munikation mit Bildern neu ordnen.
+
+26 27
+10. Einführungsliteratur
+Wissenschaftliches Arbeiten
+Boeglin, Martha: Wissenschaftlich arbeiten
+Schritt für Schritt. Gelassen und effektiv
+studieren, 2. Auflage, Stuttgart 2012.
+Karasch, Angela: Erfolgreich recherchieren
+– Kunstgeschichte, Berlin 2013.
+u Die Autorin erläutert anschaulich alle
+Schritte und Möglichkeiten der Literatur-
+recherche und der Weiterverarbeitung der
+gefundenen Informationen. Unterteilt in
+«Basics» und «Advanced».
+Kornmeier, Martin: Wissenschaftlich
+schreiben leicht gemacht für Bachelor, Master
+und Dissertation, 5. Auflage, Stuttgart 2012.
+Krajewski, Markus: Lesen Schreiben Den-
+ken. Zur wissenschaftlichen Abschlussarbeit
+in 7 Schritten, Stuttgart 2013.Einführung in die
+Kunstgeschichte
+Belting, Hans/ Dilly, Heinrich/ Kemp, Wolf-
+gang/ Sauerländer, Willibald/ Warnke, Martin
+(Hrsg.): Kunstgeschichte. Eine Einführung,
+7. Auflage, Berlin 2008 (1985).
+u Standardwerk zur Einführung in das Fach.
+Hensel, Thomas / Köstler, Andreas (Hrsg.):
+Einführung in die Kunstwissenschaft, Berlin
+2005.
+u Eine exemplarische Einführung in die Gegen-
+stände und Methoden der Kunst- und Bild-
+geschichte am Beispiel der Berliner Museums-
+insel.
+Marek, Kristin/Schulz, Martin (Hrsg.):
+Kanon Kunstgeschichte. Einführung in Werke,
+Methoden und Epochen, 4 Bde., Paderborn
+2013.
+u Eine Einführungsreihe in vier Bänden
+(I. Mittelalter, II. Neuzeit, III. Moderne,
+IV. Gegenwart). Anhand herausragender Werke
+aus der gesamten Kunstgeschichte geben
+Expert*innen einen Überblick über aktuelle
+Zugänge zur Kunstgeschichte.
+11.2 Wie finde ich ein Thema?
+• Spüren Sie Ihren Interessen nach und über-
+legen Sie sich, mit welchem Themenbereich
+Sie sich identifizieren können.
+• Rekapitulieren Sie, welche Themen Sie im
+Studium bereits bearbeitet haben und was
+Sie hier besonders interessiert hat.
+• Notieren Sie sich frühzeitig Ideen oder
+Literaturhinweise, die Sie für eine BA-Arbeit
+aufgreifen können. In Seminaren oder eige-
+nen Hausarbeiten finden sich oft Verweise
+auf Themen, deren Ausarbeitung sich lohnen
+würde.
+• Überlegen Sie sich, welche kunstwissen-
+schaftlichen Fragestellungen Sie besonders
+interessieren. Können Sie Ihre Interessensge-
+biete geographisch oder zeitlich eingrenzen?
+• Überlegen Sie sich, ob Sie lieber nahe an ei-
+nem Gegenstand arbeiten möchten, d. h. von
+einem konkreten Werk, bzw. einer Werkgrup-
+pe ausgehen möchten, das/die Sie interes-
+siert, oder ob Sie von einer theoretischen Fra-
+gestellung (sozialgeschichtlich, ästhetisch,
+ikonologisch …) ausgehen und diese anhand
+beispielhafter Werke oder in Auseinanderset-
+zung mit wichtigen theoretischen Positionen
+bearbeiten möchten.
+• Entwickeln Sie (gemeinsam mit den
+Betreuer*innen und Gutachter*innen bzw.
+im Rahmen des BA-Kolloquiums) ein kom-
+paktes und gut umgrenztes Thema, das aber
+dennoch über ca. 45 Seiten trägt. Es sollte
+bereits einen angemessenen Forschungs-
+stand aufweisen,
+jedoch genug Freiraum für eine eigene Ausar-
+beitung lassen. Eigene Beobachtungen sind
+ausdrücklich erwünscht. u Wissenschaftlich-
+keit und Kreativität, Punkt 11.5
+Aber auch eine gut durchdachte, kritische
+11. Ratschläge zum Verfassen einer BA-Arbeit
+11.1 Die BA-Arbeit
+In der Bachelorarbeit weisen Studierende nach,
+dass sie ein Thema aus ihrem Fachgebiet selb-
+ständig wissenschaftlich bearbeiten können.
+Die BA-Arbeit ist die Abschlussarbeit Ihres BA-
+Studiums. Ihre Benotung geht abhängig von
+Ihrer Studienordnung mit 12 Punkten für ca. 45
+Seiten (SPO 2014) bzw. mit 8 Punkten für ca.
+30 Seiten (SPO 2025) in Ihre Abschlussnote
+ein. Verfassen Sie diese Arbeit mit der entspre-
+chenden Sorgfalt, aber auch mit dem notwen-
+digenSelbstbewusstsein, denn hier zeigen Sie,
+was Sie im Studium gelernt und bereits durch
+Hausarbeiten unter Beweis gestellt haben: die
+Fähigkeit zur wissenschaftlichen Erarbeitung
+eines Themas der Kunst- bzw. Bildgeschichte.
+Ihre beste Hausarbeit kann also durchaus als
+erste Richtschnur für Ihre BA-Arbeit dienen.
+Suchen Sie sich ein spannendes, handhabbares
+Thema. Je mehr Sie Ihr Thema interessiert, des-
+to leichter wird Ihnen die Arbeit daran fallen.
+Entsprechend der Prüfungsordnung wird
+den Studierenden die Gelegenheit gegeben,
+eigene Themenvorschläge zu machen. Hiervon
+machen so gut wie alle Studierenden des IKB
+Gebrauch: Suchen Sie sich selbst ein Thema,
+an dem Sie Interesse haben und schlagen
+Sie es potentiellen Betreuer*innen und
+Gutachter*innen vor. Diese werden Ihnen bei
+der Schärfung und Eingrenzung helfen. Stellen
+Sie diesen Themenvorschlag im BA-Kolloqui-
+um zur Diskussion.
+9. Kriterien für die Bewertung von Leistungen
+Fordern Sie eine Bewertung Ihrer Leistung
+ein, wenn diese nicht ohnehin gegeben wird.
+Lassen Sie sich Ihre Note begründen.
+Bewertungskriterien können sein:
+• Herleitung, Formulierung und Eingrenzung
+der Fragestellung
+• korrekte Anwendung der Arbeitsweisen und
+Methoden
+• kritischer Umgang mit Forschungsliteratur
+• Klarheit der Argumentation
+• Übersichtlichkeit der Struktur
+• korrekte Verwendung der Fachbegriffe
+• Sprachliche Qualität (Ausdruck, Stil,
+Grammatik, Orthografie)
+• Präsentationsstil
+• Auswahl und Qualität der Abbildungen
+• angemessener Umfang der Leistung
+• angemessener Einsatz medialer Hilfsmittel
+(z.B. PowerPoint, Video etc.)
+• Qualität des Handouts
+• Insbesondere bei Abschlussarbeiten ist eine
+von den eigenen Beobachtungen abgeleitete
+Fragestellung und ein eigenständiger Zugang
+zum Gegenstand gewünscht.
+
+28 29
+bis VI nachgewiesen sein. Aus dem fachlichen
+Wahlpflichtbereich, dem überfachlichen
+Wahlpflichtbereich und dem Zweitfach dür-
+fen nicht mehr als 50 LP offen sein.
+• Auf dem Anmeldeformular der Abschluss-
+arbeit geben Sie das Thema Ihrer Arbeit in
+deutscher und englischer Sprache an. Das
+dort genannte Thema wird als Haupttitel ins
+Zeugnis übernommen und muss auf dem
+Deckblatt der eingereichten Arbeit genauso
+genannt werden. Eine Ergänzung um einen
+Untertitel ist dabei möglich. Wenn Sie die
+Arbeit auf Englisch verfassen, muss das The-
+ma zweimal auf Englisch angegeben werden.
+Grundsätzlich haben Sie ein 14-tägiges Rück-
+trittsrecht vom Thema ab dem Zeitpunkt der
+Anmeldung.
+• Füllen Sie das Formular zur Anmeldung
+eines Themas aus und lassen Sie die
+Gutachter*innen unterschreiben. Geben Sie
+das Formular (am besten persönlich) im
+Prüfungsbüro ab.
+• Sie bekommen dann nach einigen Tagen
+eine schriftliche Bestätigung des Themas zu-
+gesandt. Ab diesem Termin läuft die Zeit.
+11.5 Wissenschaftlichkeit und Kreativität
+Wissenschaftlich korrektes Arbeiten heißt
+nicht, dass Sie sich auf das Nacherzählen
+bestehender Forschungen beschränken soll-
+ten. Lassen Sie Ihre eigene Stimme hören!
+Entwickeln Sie neue Ideen und Argumente aus
+eigenen Beobachtungen, betrachten Sie den
+Forschungsstand kritisch.
+• Analyse und Interpretation beginnen da, wo
+bloße Beschreibung endet. Referieren Sie
+also die Sachverhalte so kurz und klar wie
+möglich. Beschreiben Sie Artefakte so aus-
+führlich wie nötig, aber immer in Hinblick
+auf Ihre Fragestellung. Oft kann es sinnvoll
+Zusammenfassung und Diskussion be-
+stehender Forschungen ist eine selbständige
+wissenschaftliche Leistung.
+• Suchen Sie sich ein Vorbild: Verschaffen Sie
+sich Einsicht in gelungene BA-Arbeiten von
+Absolvent*innen, schauen Sie sich wissen-
+schaftliche Aufsätze in Fachzeitschriften an.
+Ein Blick auf bereits Bestehendes kann die
+gedankliche Entwicklung Ihrer eigenen Arbeit
+fördern.
+11.3 Planung
+Beginnen Sie rechtzeitig und planen Sie alle
+Schritte sorgfältig. Setzen Sie sich nicht unnö-
+tigem Stress aus.
+• Machen Sie sich schon in den Semestern vor
+Ihrem Abschlusssemester Gedanken über
+Thema und mögliche Gutachter*innen Ihrer
+Arbeit.
+• Beginnen Sie möglichst am Ende des 4. Se-
+mesters, mit einem Dozenten oder einer Do-
+zentin Ihrer Wahl (sofern prüfungsberechtigt,
+siehe Liste auf der Webseite des IKB) über
+ein mögliches Thema zu sprechen. Weisen
+Sie an dieser Stelle auch auf die Länge Ihrer
+Abschlussarbeit hin, die durch die Prüfungs-
+ordnung vorgegeben ist.
+• Nutzen Sie die vorlesungsfreie Zeit, um zum
+Thema zu lesen und das zu bearbeitende
+Feld einzuschränken. Bleiben Sie im folgen-
+den Semester weiterhin kontinuierlich mit Ih-
+ren betreuenden Dozierenden im Gespräch.
+Gehen Sie in das BA-Kolloquium und stellen
+Sie dort Ihre Argumentation zur Diskussion.
+• Suchen Sie sich Gutachter*innen, die Ihr
+Thema gut betreuen können. Die jeweils
+aktualisierte Liste der Prüfungsberechtigten
+ist auf der Webseite des Instituts zu finden:
+u IKB-Startseite > Studium > Prüfungsange-
+legenheiten
+• Unter Umständen kann es sinnvoll
+sein, externe Zweitgutachter*innen an-
+zufragen, bspw. wenn es sich um ein
+spezielles Gebiet handelt, das von den
+Institutsmitarbeiter*innen nicht abgedeckt
+wird.
+• Sobald Sie die erforderlichen MAPs zusam-
+men haben, ein Thema gewählt und sich
+einen Überblick über den Forschungsstand
+zum Thema verschafft haben, sollten Sie
+soweit sein, Ihre Arbeit anmelden zu können.
+• Planen Sie am Ende Ihrer Schreibzeit genü-
+gend Zeit für die Korrekturen, die Erstellung
+des Abbildungsteils und das Layout ein.
+Beachten Sie, dass Ihre Korrektor*innen (im
+Idealfall Kommiliton*innen, mit denen Sie
+sich auch über Inhaltliches austauschen kön-
+nen) Zeit benötigen, um die Arbeit zu lesen,
+und Sie dann noch Spielraum haben sollten,
+um Änderungen vorzunehmen.
+11.4 Anmeldung
+• Informieren Sie sich rechtzeitig in Ihrer
+Studien- und Prüfungsordnung über die
+formalen und zeitlichen Vorgaben.
+• Besuchen Sie potentielle Gutachter*innen in
+der Sprechstunde, um über deren Bereit-
+schaft zur Prüfung und Ihr Thema zu spre-
+chen. Sprechen Sie mit dem/der Gutachter/
+in auch über mögliche Zweitgutachter.
+• Stellen Sie sicher, dass alle notwendigen
+Modulabschlussbescheinigungen vorliegen.
+Wenn Sie sich unsicher sind, ob die vor-
+liegenden Modulabschlussbescheinigungen
+ausreichen, sprechen Sie vorab mit dem
+Prüfungsbüro.
+• SPO 2014 und 2025: Für die Anmeldung der
+BA-Arbeit muss der Abschluss der Module I
+sein, für sich selbst eine ausführlichere
+Beschreibung zu verfassen, diese dann aber
+für den abzugebenden Text auf die Aspekte
+zu konzentrieren, die für Ihre Argumentation
+zentral sind.
+• Auch Zitate und Zusammenfassungen der
+Sekundärliteratur folgen keinem Selbstzweck.
+Beschränken Sie sie auf das erforderliche
+Maß, um daran eigene Gedanken anzuknüp-
+fen. Machen Sie deutlich, dass Sie komplexe
+Gedanken, auf die Sie sich beziehen, auch
+wirklich verstanden haben.
+• Wechseln Sie die Perspektive, um Interessan-
+tes aufzuspüren und Zusammenhänge zu
+entdecken. Wagen Sie den Blick über den Tel-
+lerrand (Philosophie, Theologie, Geschichte,
+Naturwissenschaften …).
+• Erfinden Sie nicht das Rad neu und halten Sie
+sich nicht mit Banalitäten auf. Dies zu
+beurteilen, erfordert die Kenntnis der Fach-
+literatur.
+• Vertrauen Sie Ihrem Gespür. Wenn etwas
+Sie spontan fasziniert oder abstößt, sind Sie
+meistens auf einer interessanten Spur.
+• Reden Sie den Dozierenden und der Fachlite-
+ratur nicht nach dem Munde – bewahren Sie
+sich einen kritischen Blick.
+11.6 Klarheit
+Strukturieren Sie Ihre Arbeit übersichtlich. Ach-
+ten Sie auf deutlichen Ausdruck und flüssigen
+Stil.
+• Arbeiten Sie eine sinnvolle Gliederung aus.
+Sie sollte so aufgebaut sein, dass Wieder-
+holungen vermieden werden können. Doch
+kann sie noch mehr leisten: Sprechende,
+treffende Überschriften, ein klarer, nachvoll-
+ziehbarer Aufbau und eine gerechtfertigte
+Verteilung der Schwerpunkte signalisieren
+
+30 31
+• Beachten Sie, dass die Abgabe Ihrer Arbeit
+Ihre letzte Handlung im BA-Studium dar-
+stellt. Anschließend werden Sie automatisch
+exmatrikuliert. Ihren Studierendenausweis
+behalten Sie jedoch bis zum Ende des jewei-
+ligen Semesters.
+• Sollten Sie alle Leistungen erbracht und Ihre
+Arbeit gegen Ende des Semesters ange-
+meldet haben, müssen Sie sich nicht noch
+einmal zurückmelden. Sie können Ihre Arbeit
+auch abgeben, wenn Sie bereits exmatriku-
+liert sind. Dies kann dann wichtig sein, wenn
+Ihre Fachsemesteranzahl eine Rolle spielt,
+bspw. bei der Bewerbung um bestimmte
+Stipendien etc.
+11.9 Nach der Abgabe
+• Seien Sie stolz und feiern Sie!
+• Überlegen Sie, ob Sie ihr Thema weiter ver-
+folgen können und möchten und ob Sie
+einen Aufsatz, eine Ausstellung oder ähn-
+liches daraus machen können. Die geleistete
+Arbeit muss kein Selbstzweck sein!
+• Die Gutachten sollten spätestens 8 Wochen
+nach Abgabe vorliegen. Sie sehen in AGNES,
+wann dies der Fall ist. Anschließend erstellt
+das Prüfungsbüro das Zeugnis und infor-
+miert Sie per Mail, wenn das Zeugnis abge-
+holt werden kann.
+dem Leser oder der Leserin sofort, dass es
+sich um eine gut durchdachte Arbeit handelt.
+• Die Einleitung legt die Basis für das Haupt-
+thema – nutzen Sie sie, um einen griffigen
+Einstieg zu finden, Begriffe zu klären, die für
+den Fortgang wichtig sind, und den For-
+schungsstand übersichtlich zu erläutern und
+zu kritisieren. Hier sollte deutlich werden,
+warum Ihre Themenbehandlung sinnvoll und
+notwendig ist.
+• Der Hauptteil sollte die in der Einleitung
+erläuterte Themenstellung entlang eines
+erkennbaren roten Fadens ausführen. Prüfen
+Sie, ob die von Ihnen dargestellten Sachver-
+halte und erörterten Aspekte Ihrer Argumen-
+tation ersichtlich voranbringen, setzen Sie
+Werkbeschreibungen, Hintergrund- und
+Kontextinformationen in Beziehung zu Ihrer
+Themenstellung.
+• Konzentrieren Sie sich auf Ihr Thema. Ver-
+suchen Sie nicht, alle Nebenaspekte zu
+behandeln, die ansatzweise in Betracht kom-
+men könnten. Es ist in der Regel besser,
+Gedanken, die über das Thema hinausfüh-
+ren, am Ende vorzutragen, falls sie es wert
+sind. Kürzere Digressionen gehören in die
+Fußnoten, längere in den Papierkorb. Jeder
+Satz sollte Ihrem Argumentationsaufbau
+dienen. Vermeiden Sie Wiederholungen oder
+Einschübe, die lediglich «Seitenfüller» sind.
+• Scheuen Sie sich dennoch nicht, das Thema
+im Fortgang des Textes zu präzisieren oder
+Ihre Fragestellung neu auszurichten. Es kann
+sogar besonders lehrreich sein, mit Gemein-
+plätzen oder Irrtümern zu beginnen.
+• Fassen Sie im Schlussteil die wichtigsten
+Aspekte Ihrer Argumentation noch einmal
+zusammen und erweitern Sie sie ggf.: Hier
+können Zusammenhänge verdeutlicht oder
+Ausblicke gegeben werden, die Gegen-
+stand einer weiteren Untersuchung werden
+könnten. Unumgänglich ist es, hier Ihre The-
+se noch einmal aufzugreifen und abschlie-
+ßend zu behandeln.
+• Verfertigen Sie Ihre Gedanken beim Reden.
+Mit Mitmenschen auch außerhalb des
+Kolloquiums über das Thema zu sprechen,
+trägt ungemein zur eigenen Gedankenstruk-
+turierung bei.
+Heinrich von Kleist: «Über die allmäh-
+liche Verfertigung der Gedanken beim Re-
+den», in: Nord und Süd, 1878, Bd. 4, S. 3–7.
+Online unter: http://www.kleist.org/texte/Ueberdieall
+maehlicheVerfertigungderGedankenbeimRedenL.pdf
+11.7 Umgang mit Literatur und Quellen
+• Halten Sie sich an die gängigen Zitierregeln.
+Plagiieren Sie auf keinen Fall, Sie riskieren
+sonst Ihren Abschluss.
+u Definition eines Plagiats, Punkt 7.1
+• In einer Abschlussarbeit hantieren Sie mit
+mehr Literatur und Quellen als in einer
+Hausarbeit. Schaffen Sie sich von Anfang
+an ein Ordnungssystem. Dazu gehört eine
+Übersicht über die bereits gelesene und die
+zulesende Literatur. Notieren Sie in Exzerp-
+ten immer gleich auch die Seitenzahl – nichts
+ist ärgerlicher, als wenn man ein wichtiges
+Zitat nicht wiederfindet und es daher aus-
+schließen muss. Verschaffen Sie sich einen
+Überblick über Literaturverwaltungssysteme
+wie Citavi, Endnote, LitLink und nutzen Sie
+die kostenlosen Schulungen der UB.
+ub.hu-berlin.de/de/recherche-lernen/fueh-
+rungen_und_schulungen
+• In Abschlussarbeiten empfiehlt es sich, im
+Anhang ein Glossar für Abkürzungen anzule-
+gen. Dieses kann etwa so aussehen:
+u Sinnvolle Abkürzungen, Punkt 6.9
+11.8 Layout und Abgabe
+• Geben Sie Ihrer Arbeit eine gute Form.
+• Achten Sie bei der Gestaltung Ihrer Arbeit auf
+Klarheit, Einheitlichkeit und Lesbarkeit. Die
+HU gibt keine Formatvorlagen vor. Beachten
+Sie aber eine ungefähre Vergleichbarkeit mit
+anderen Arbeiten. u Hausarbeiten, Punkt 6
+• Empfohlen wird, auf dem Deckblatt der
+Abschlussarbeit folgende Informationen
+aufzuführen:
+Humboldt-Universität zu Berlin
+Kultur-, Sozial- und Bildungswissenschaft-
+liche Fakultät
+Institut für Kunst- und Bildgeschichte
+(Aktuelles Semester)
+Erstgutachten:
+Zweitgutachten:
+Bachelorarbeit zur Erlangung des akademi-
+schen Gardes Bachelor of Arts (B.A.)
+Titel der Arbeit (wie angemeldet und ggf
+um einen Untertitel in einer weiteren Zeile
+ergänzt)
+Vorgelegt von/ Eingereicht von: (Vor- und
+Nachname)
+Matrikelnr.:
+Studiengang mit Hinweis auf Erst- und
+Zweitfach:
+Fachsemester:
+HU-Mailadresse:
+Datum der Einreichung:
+• Nutzen Sie die Rechtschreibkorrektur Ihres
+Textverarbeitungsprogramms und lassen
+Sie die Arbeit vor der Abgabe (z. B. durch
+Kommiliton*innen) Korrektur lesen.
+• Vergessen Sie nicht, Ihre Eigenständigkeits-
+erklärung unterschrieben an die gedruckten
+Exemplare Ihrer Arbeit anzufügen.
+u IKB-Startseite > Studium > Plagiate
+
+32 33
+12. Selbstverpf lichtungen der
+Dozierenden und Studierenden des IKB
+Allgemeines
+(I) Es wird erwartet, dass Studierende und
+Lehrende gleichermaßen umfassende Kennt-
+nis von den geltenden Studien- und Prüfungs-
+ordnungen haben. Hierzu gehört auch,
+etwaige Änderungen zur Kenntnis zu nehmen;
+Studierende müssen dafür Sorge tragen, dass
+sie relevante Informationen erhalten. Hier-
+für ist es unumgänglich, sich mit den Medien
+auseinanderzusetzen, die der Lehre, den
+Prüfungsmodalitäten oder der allgemeinen
+Kommunikation dienen: Dies sind vor allem
+Moodle (Nachrichtenverteiler, kursinterne
+Verteiler), AGNES (Prüfungsanmeldungen,
+Vorlesungsverzeichnisse), die Homepage des
+IKB, aber auch die konventionellen «Schwarzen
+Bretter», Flyer, Aushänge oder Ansagen in den
+Lehrveranstaltungen etc.
+(II) Kursspezifische Leistungsanforderungen,
+Grundlagenliteratur und organisatorische
+Besonderheiten (Blockveranstaltungen/Ex-
+kursionstage/Sprachkenntnisse etc.) werden
+regulär in der Kursbeschreibung bekanntgege-
+ben. Die Lehrenden tragen dafür Sorge, dass
+die Leistungsanforderungen mit der jeweiligen
+Studienordnung vereinbar sind. Das Institut
+trägt dafür Sorge, dass unständige/neue Lehr-
+kräfte diesbezüglich informiert werden.
+(III) Referate inklusive Thesenpapier und Bild-
+material sollten circa zwei Wochen vor
+dem Termin mit den Lehrenden besprochen
+werden. Die Studierenden haben Anspruch
+darauf, dass die Bewertung von mündlichen
+oder schriftlichen Leistungen begründet und
+die Bewertungskriterien offengelegt werden.
+Modulabschlussleistungen müssen frist-
+gerecht von den Studierenden erbracht und
+fristgerecht von den Lehrenden korrigiert und
+benotet /bestätigt werden. Es empfiehlt sich
+seitens der Studierenden die Dozierenden
+auf etwaige individuelle Fristen (etwa BAföG-
+Anträge, anstehende Auslandsaufenthalte,
+Studiengangswechsel) gesondert und rechtzei-
+tig hinzuweisen.
+Lehrveranstaltungen und Leistungen
+(IV) Für Lehrveranstaltungen, in denen Stu-
+dienpunkte erworben werden sollen, besteht
+eine Präsenzpflicht der Studierenden (siehe
+hierzu die Fächerübergreifende Satzung
+zur Regelung von Zulassung, Studium und
+Prüfung der Humboldt- Universität zu Berlin
+ZSP-HU, § 93); eine Veranstaltung gilt bei
+mindestens 75 % Anwesenheit als regelmä-
+ßig besucht. Anwesenheitskontrollen gibt es
+an der HU nicht. Wir sind der Ansicht, dass
+die Studierenden sich aus freien Stücken für
+ihr Studium entschieden haben und gehen
+davon aus, dass ihre Kurswahl ein fachspe-
+zifisches Interesse sowie eine regelmäßige
+und aktive Beteiligung beinhaltet. Sollten
+Studierende erkranken oder aus gravierenden
+Gründen verhindert sein (z.B. durch eine
+außerordentliche terminbedingte Überschnei-
+dung mit Prüfungs-terminen/Blocksemina-
+ren/Exkursionen) und an einer Veranstaltung
+nicht teilnehmen können, gebietet es die
+Höflichkeit, dies den Dozierenden /TutorIn-
+nen rechtzeitig vor der nächsten Lehrveran-
+staltung mitzuteilen.
+(V) Seminare, Übungen und Vorlesungen be-
+ginnen und enden pünktlich. Veranstaltungen
+sind so zu wählen, dass etwaige Entfernun-
+gen in der zur Verfügung stehenden Zeit zu
+be-wältigen sind. Die Lehrveranstaltungen
+beginnen entweder «c.t.» (cum tempore),
+d. h. ein akademisches Viertel nach der
+angegebenen Zeit, oder «s.t.» (sine tempo-
+re), d. h. punkt-genau zur angegebenen Zeit.
+Unvorhersehbare Widrigkeiten (z.B. kurzfris-
+tige Raumänderungen, Störungen des ÖPNV)
+sollten immer mit eingeplant werden.
+(VI) Seminare und Übungen werden von der
+aktiven Teilnahme der Studierenden getragen.
+Haben Sie ein Referat oder eine andere Auf-
+gabe für die Lehrveranstaltung übernommen,
+bereiten Sie diese mit Sorgfalt und Verant-
+wortung vor, da Sie damit wesentlich zum
+Gelingen der Lehrveranstaltung beitragen. Das
+kurzfristige Absagen oder gar das Nichter-
+scheinen zum eigenen Referat schadet dem
+gesamten Kurs; für nicht erbrachte Leistungen
+werden keine Studienpunkte für die Veranstal-
+tung vergeben.
+(VII) Plagiate sind Täuschungsversuche. Ar-
+beiten, die Plagiate enthalten, werden nicht als
+Leistungen anerkannt. Bindender Beleg der
+Verantwortung für die eigene Leistung und Ar-
+beitsweise ist eine Eigenständigkeitserklärung,
+die von den Studierenden für jede schriftliche
+Modulabschlussprüfung (MAP) eingefordert
+wird. u IKB-Startseite > Studium > Plagiate
+(VIII) Neben einer Kennzeichnung der genutz-
+ten Text- und Bildquellen ist auf deren wissen-
+schaftliche Zitierfähigkeit zu achten, sowohl
+bei analogen als auch bei digitalen Formaten.
+So ist beispielweise ein an einer Hochschule
+basiertes Forschungsprojekt zitierfähig, Wiki-
+pedia hingegen ist es nicht. Bei Abbildungen
+ist zusätzlich auf die Qualität (Auflösung, aber
+auch Aussagefähigkeit) zu achten. Bildvorträge
+müssen auf Vortrag /Referat abgestimmt wer-
+den. Ferner ist darauf zu achten, dass die Pro-
+jektion dem besprochenen Objekt vorbehalten
+ist. Datierungen, Künstler etc. werden verbal
+oder auf dem Thesenpapier vermittelt, nicht
+aber in die Bildpräsentation eingearbeitet.
+
+34
+leitfaden. Empfehlungen für das wissenschaftliche Arbeiten
+Zusammengestellt von Stefanie Gerke unter der Mitarbeit von Katja Bernhardt, Anna-Katharina
+Huth, Kerstin Flasche, Georg Schelbert und weiteren Mitgliedern der Arbeitsgruppen
+«Wissenschaftliches Arbeiten» und «Forum Lehre«, denen hiermit vielmals gedankt sei.
+Redaktion und Gestaltung: Maria Kleinschmidt, Eva Kretschmer, Robert Schlücker, Kat Ripea,
+Camilla Daab
+Herausgegeben vom Institut für Kunst- und Bildgeschichte der Humboldt-Universität zu Berlin.
+Version 3.5
+Bitte überprüfen Sie die Homepage des IKB auf eine aktualisierte Version.
+Stand: Juli 2026
+(IX) Studierende sollten im Vorfeld ihrer
+Vorträge/Referate darauf achten, dass die von
+ihnen genutzten Programme mit der Haus-
+technik kompatibel sind und ein geeignetes
+Demonstrationswerkzeug (Laserpointer, Zei-
+gestock) zur Verfügung steht. Wenn vor dem
+Original referiert wird (Museum /Stadtraum)
+sollte man sich rechtzeitig vergewissern, ob
+das Objekt auch sichtbar/zugänglich ist.
+Mitunter werden museale Objekte verliehen
+oder aus restauratorischen Gründen entfernt;
+Baustellen können ein Referat beeinträchtigen;
+gewohnte Öffnungszeiten können sich ändern.
+(X) Es ist darauf zu achten, dass digitale
+Reproduktionen für Vorträge oder Referate –
+sofern sie nicht bereits in der Bilddatenbank
+Prometheus vorliegen – rechtzeitig bei der
+Mediathek in Auftrag gegeben werden, in der
+Regel mindestens eine Woche vor dem ent-
+sprechenden Termin. Die aktive Nutzung von
+Prometheus ist von allgemeinem Nutzen,
+da nur so die Digitalisate allen Nutzern online
+zu Verfügung gestellt werden können.
+u IKB-Startseite > Institut > Mediathek
+(XI) Im Dienste einer konzentrierten Arbeits-
+atmosphäre ist das Essen und Trinken in den
+Veranstaltungen unerwünscht; medizinisch
+oder auch klimatisch bedingte Ausnahmen
+sind natürlich gestattet. Elektronische Kom-
+munikationsgeräte stören mitunter empfind-
+lich und sind daher vor Veranstaltungs-
+beginn abzuschalten.
+Kommunikation
+(XII) In allen Veranstaltungen ist auf eine dem
+Gegenstand angemessene Sprache – insbe-
+sondere die Verwendung kunsthistorischer Ter-
+minologie – und einen respektvollen Umgang
+miteinander zu achten.
+(XIII) Für die Klärung individueller Fragen stel-
+len die Lehrenden in der Regel feste Sprechzei-
+ten zur Verfügung; in Ausnahmefällen müssen
+Termine vereinbart werden. Die entsprechen-
+den Informationen finden sich auf der Home-
+page des Institutes.
+u IKB-Startseite > Personen
+(XIV) Studierende sollten darauf achten, dass
+sie für ihr Anliegen stets die entsprechenden
+Gesprächspartner*innen kontaktieren. Viele
+Fragen lassen sich erfahrungsgemäß durch die
+Studien- und Prüfungsordnung klären.
+Prüfungsangelegenheiten werden über das
+Prüfungsbüro geregelt.
+u IKB-Startseite > Studium > Prüfungs-
+angelegenheiten
+Anerkennungen und Einstufungen werden
+von bestimmten Studienfachberater*innen
+vorgenommen. Generell ist eine Kontaktauf-
+nahme über E-Mail oder in den Sprechzeiten
+erwünscht.
+u IKB-Startseite > Studium > Studienberatung
+(XV) Ein breites studentisches Beratungsan-
+gebot bietet ebenfalls der Fachschaftsrat des
+IKB. u IKB-Startseite > Fachschaft

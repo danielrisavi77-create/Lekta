@@ -1,0 +1,330 @@
+Richtlinien für das Verfassen der Masterarbeiten am Institut für
+Psychologie (November 2023)
+Dieses Dokument fasst die aktuellen Richtlinien für die Abgabe von Masterarbeiten am Institut für
+Psychologie zusammen. Da diese sich verändern können ist dieses Dokument nicht rechtlich bindend.
+Dieses Dokument enthält auch Empfehlungen für die Gestaltung und Gliederung der Masterarbeit.
+Inhaltsverzeichnis
+1. Bereich Masterarbeit....................................................................................................................... 1
+2. Vorausgesetzte 'Skills' ..................................................................................................................... 1
+3. Anforderungen an die Masterarbeit ............................................................................................... 2
+4. Umfang ............................................................................................................................................ 2
+5. Abgabe ............................................................................................................................................. 3
+6. Betreuung ........................................................................................................................................ 3
+7. Fristen und Zeitplan......................................................................................................................... 3
+8. Sprache ............................................................................................................................................ 4
+9. Daten ............................................................................................................................................... 4
+10. Formales Vorgehen ..................................................................................................................... 4
+11. Gliederung der Masterarbeit....................................................................................................... 5
+12. Gestaltung der Masterarbeit ....................................................................................................... 7
+13. Selbstständigkeitserklärung ........................................................................................................ 7
+14. Verwendung von KI gestützten Hilfsmitteln ............................................................................... 7
+15. Plagiat .......................................................................................................................................... 7
+16. Bewertungskriterien .................................................................................................................... 8
+17. Masterarbeit Publikation............................................................................................................. 8
+
+1
+1. Bereich Masterarbeit
+Die Masterarbeit wird in der Regel in einem gewählten Hauptbereich (bzw. dem Haupt-
+/Ergänzungsbereich) geschrieben.
+Wenn Sie Ihre Masterarbeit bei einer Person schreiben möchten, die nicht am Institut für Psychologie
+der Universität Bern arbeitet, benötigen Sie das Einverständnis eines Professors/einer Professorin
+Ihres Hauptbereichs. Diese/r wird dann auch die Arbeit bewerten, wobei Beurteilungen durch die
+Betreuungsperson berücksichtigt werden können.
+2. Vorausgesetzte 'Skills'
+Zu Beginn der Masterarbeit werden die nachfolgenden, im Bachelor- und Masterstudium erworbenen
+'Skills' vorausgesetzt:
+Eigenständige Literatursuche
+Kenntnis einschlägiger Fachzeitschriften, Unterscheidungen und Bewertungen von Reviews, Meta-
+Analysen, empirischen Studien, Überblicks- und Handbuchkapiteln und Büchern in deutscher und
+englischer Sprache, Online-Literatursuche mit Hilfe gängiger Literaturdatenbanken (z.B. PsycInfo,
+Psyndex, aber auch Medline, Sociological Abstract, Scopus, Google Scholar etc.) und dem Verzeichnis
+elektronischer Fachzeitschriften, Beschaffung von Literatur über die schweizerischen Bibliotheken (z.B.
+Bestellung von Artikeln, Fernleihe von Büchern etc.).
+Eigenständige Aufarbeitung von englisch- und deutschsprachiger Literatur
+Ziehen von Schlussfolgerungen zum Stand der Forschung: Theorie und Empirie, kritische Reflexion der
+angewandten Methoden und offenen Fragen im Forschungsfeld etc.
+Eigenständiges Formulieren von Forschungsfragen und Hypothesen
+Formulieren konkreter und operationalisierbarer Forschungsfragen und Hypothesen durch die
+Integration der vorhandenen empirischen und/oder theoretischen Literatur und das Herausarbeiten
+der Forschungslücke(n).
+Anwendung der Methoden der Versuchsplanung
+Erarbeiten einer angemessenen Vorgehensweise und Auswahl geeigneter quantitativer und/oder
+qualitativer Auswertungsverfahren für die eigenen Fragestellungen und Hypothesen.
+Eigenständige Datenerhebung und -analyse mit statistischen Verfahren
+Sammeln von Daten oder Einarbeitung in bestehende Datensätze, Aufbau von Datenmasken,
+Dateneingabe, Qualitätscheck der Dateneingaben, Verfassen von Syntaxen in Statistikprogrammen
+(z.B. Recodieren von Items, Skalenbildung, Berechnung deskriptiver Statistiken einschliesslich
+Reliabilitäten, Korrelationen, Faktorenanalysen, multiple lineare Regressionen, moderierte
+Regression, Varianz- und Kovarianzanalysen etc.).
+Dokumentation und Transparenz
+Beschreibung der eingesetzten Methoden und Verfahren, Aufbereitung der Daten, Dokumentation
+von Code, etc., die die Arbeitsschritte nachvollziehbar machen und eine unabhängige Replizierbarkeit
+der Studie bzw. Reproduzierbarkeit der Ergebnisse durch Dritte ermöglichen.
+
+2
+3. Anforderungen an die Masterarbeit
+Das Masterstudium an der Philosophisch-humanwissenschaftlichen Fakultät der Universität Bern
+beinhaltet das Abfassen einer Masterarbeit im Umfang von 30 ECTS-Punkten (Art. 53; Reglement über
+das Studium und die Leistungskontrollen an der Philosophisch-humanwissenschaftlichen Fakultät).
+Die Masterarbeit ist eine eigenständige wissenschaftliche Arbeit, die dem Nachweis dient, dass der
+oder die Studierende eine psychologische Fragestellung selbständig und wissenschaftlich begründet
+zu behandeln vermag. In der Regel beinhaltet sie die Planung und Durchführung einer empirischen
+Untersuchung. Wesentlich für die Bewertung ist hierbei die gedankliche Durchdringung des Stoffs, die
+theoretische Fundierung der Arbeit, die Konzeption des Untersuchungsdesigns und der Instrumente,
+die Durchführung der Erhebung, die Auswertung und Interpretation der Daten und Ergebnisse, die
+Angemessenheit der sprachlichen Darstellung und das Einhalten formaler Regeln. Bitte machen Sie
+sich bewusst, dass eine Masterarbeit ein hohes Mass an Eigeninitiative und Eigenverantwortung
+erfordert. Es wird vorausgesetzt, dass die Studierenden die Anwendung gängiger statistischer
+Verfahren kennen und den Umgang mit Statistikprogrammen beherrschen.
+Die Masterarbeit wird in der Regel allein verfasst, sie kann aber in Absprache mit der
+Betreuungsperson auch von mehreren Studierenden gemeinsam verfasst werden. Bei einem
+gemeinsamen Verfassen einer Masterarbeiten müssen die individuellen Anteile ausgewiesen werden,
+sodass eine getrennte Bewertung möglich ist. Dabei sollte jede(r) Beteiligte zeigen, dass er/sie das
+ganze Spektrum an Fähigkeiten zum wissenschaftlichen Arbeiten beherrscht. Es sollte also z.B. nicht
+eine Person ganz für das Erarbeiten der Konzepte und eine andere für die statistische Auswertung
+zuständig sein. Am besten geht das, wenn unterscheidbare Fragestellungen verfolgt werden.
+4. Umfang
+Eine Masterarbeit kann entweder als Langversion oder in Artikelform abgegeben werden. Die
+Entscheidung, in welcher Form die Arbeit abgegeben wird, sollte mit der Betreuungsperson
+gemeinsam gefällt werden.
+Der Umfang der Langversion sollte zwischen 40 und 80 Seiten (Einleitung bis Diskussion, ohne
+Inhaltsverzeichnis, Literaturliste und Anhang), bei einem Zeilenabstand von 1.5 und einer Schriftgrösse
+von 12 Pt. liegen. Dies ist nur ein Richtwert, Abweichungen sind möglich, wenn es inhaltlich Sinn macht.
+Zu beachten ist, dass Prägnanz und die Fähigkeit, Wichtiges von Unwichtigem zu trennen, eine positiv
+bewertete Eigenschaft ist. Die Arbeit ist gemäss aktuellem APA-Stil zu gestalten, allerdings sind
+Tabellen und Abbildungen in den Text zu integrieren.
+Masterarbeiten in Artikelform sollten ca. 20-30 Seiten umfassen (Einleitung bis Diskussion, ohne
+Literaturliste und Anhang). Auch hierbei handelt es sich um einen ungefähren Richtwert. Die Arbeit ist
+gemäss aktuellem APA-Stil zu gestalten.
+
+3
+5. Abgabe
+Die Masterarbeit muss in elektronischer Form abgegeben werden. Dabei soll die Arbeit (inkl.
+Selbstständigkeitserklärung und Anhänge) als einzelne PDF-Datei der betreuenden Person, der
+Gutachterin bzw. des Gutachters, sowie dem Dekanatssekretariat per E-Mail geschickt werden. Die
+betreuende Person und die Gutachterin bzw. der Gutachter können nach Wunsch zusätzlich eine
+gebundene Papierversion verlangen.
+Das PDF-File muss den Namen der Autorin/des Autors der Masterarbeit sowie das Datum der aktuellen
+Version tragen, also z.B. Masterarbeit_Nachname_Vorname_20.5.2023.pdf. Zusätzlich zur Arbeit
+müssen an die Gutachterin/den Gutachter und die Betreuungsperson die Daten und das finale Skript
+bzw. die Syntax aus dem benutzten Statistikprogramm elektronisch zugestellt werden.
+Informationen (z.B. Termine und Fristen für die Abgabe, Promotionsfeier) und Formulare, die Sie für
+die Abgabe der Masterarbeit und/oder den Abschluss des Masterstudiums benötigen, finden Sie hier:
+https://www.philhum.unibe.ch/studium/masterabschluss/index_ger.html
+Wenn Sie die Masterarbeit im Sommer abgeben und im Herbst das Diplom erhalten wollen, beachten
+Sie bitte die Abgabetermine auf der Dekanatsseite und sprechen Sie das Abgabedatum mit der
+betreuenden Person ab, damit gewährleistet ist, dass das Gutachten rechtzeitig im Dekanat
+eingereicht werden kann.
+6. Betreuung
+Die Masterarbeit wird von einem prüfungsberechtigten Mitglied des Instituts für Psychologie
+begutachtet (Prof. oder PD). Eine Betreuung durch Assistierende ist möglich. Die Masterarbeit muss
+auf dem Dekanat im Voraus angemeldet werden; dabei ist die Unterschrift der Gutachterin bzw. des
+Gutachters einzuholen.
+Das Formular ist zu finden unter:
+https://www.philhum.unibe.ch/studium/masterarbeit/index_ger.html
+7. Fristen und Zeitplan
+Die Masterarbeit ist nach Abgabe des Formulars bzw. nach der Zuteilung des Themas innerhalb von 12
+Monaten einzureichen. Kann die Masterarbeit aus wichtigen Gründen (Art. 35 UniV1) nicht fristgerecht
+fertiggestellt werden, so kann die Dauer von der Dekanin oder dem Dekan verlängert werden.
+Wird die Arbeit nicht fristgerecht eingereicht, gilt sie als nicht bestanden (Note 1). Bei einer
+ungenügenden Leistung wird ein neues Thema vereinbart.
+Die Studierenden erstellen am Anfang ihrer Arbeit einen Zeitplan. Dieser wird gemeinsam mit der
+Betreuungsperson besprochen. Die Einhaltung des Zeitplans liegt in der Verantwortung der
+Studierenden.
+1 Verordnung über die Universität (UniV): https://www.belex.sites.be.ch/app/de/texts_of_law/436.111.1
+
+4
+8. Sprache
+Masterarbeiten werden nach Absprache mit der Betreuungsperson in deutscher oder englischer
+Sprache verfasst. Ausnahmen können nur auf Antrag bewilligt werden.
+9. Daten
+Die erhobenen Daten gehören dem Institut für Psychologie. Jegliche Vorhaben zur Veröffentlichung
+der Masterarbeit (Kongressbeiträge, etc.) müssen zwingend vorgängig mit der Gutachterin/dem
+Gutachter und/oder Betreuungsperson abgesprochen werden. Siehe auch Kapitel 17, Masterarbeit
+Publikation.
+10. Formales Vorgehen
+Auswahl eines Themas
+Verfügbare Themen werden im ILIAS-Kurs «Masterarbeiten» angeboten oder werden direkt durch die
+Betreuungspersonen vergeben
+Eigene Themen sind grundsätzlich auch möglich. Dazu sollte ein Konzept erarbeitet werden und
+anschliessend Kontakt zu einer potenziellen Betreuungsperson aufgenommen werden.
+Anmeldung der Masterarbeit
+Nachdem Sie ein Thema und eine Betreuungsperson bzw. eine/n Gutachterin/Gutachter gefunden
+haben, sollten Sie das Formular zur Anmeldung der Masterarbeit beim Dekanat einreichen. Das
+Formular muss vom Gutachter/von der Gutachterin unterschrieben werden und findet sich auf der
+Webseite der Philosophisch-humanwissenschaftlichen Fakultät:
+https://www.philhum.unibe.ch/studium/masterarbeit/index_ger.html
+Erarbeiten eines Konzeptes, Forschungsplan bzw. Exposés
+Die Masterarbeit beginnt mit der Erarbeitung eines Konzeptes. Auf der Basis einer Literatursuche
+werden dabei thematische Schwerpunkte gesetzt und Fragestellungen herausgearbeitet. Das Konzept
+kann in Form eines Exposés mit Zeitplan schriftlich gefasst und mit der Betreuungsperson besprochen
+werden. Das Erstellen eines Exposés, welches 5-7 Seiten umfasst, ist gut investierte Zeit, weil Sie dabei
+einiges für sich selber klären, Voraussetzungen schaffen, um allfällige Schwierigkeiten und
+Verzögerungen zu bemerken, und sich auch gegen Unklarheiten hinsichtlich der Forderungen an Sie
+und Ihre Arbeit zu schützen. Ob Sie aber ein schriftliches Exposé erstellen und dieses der
+Betreuungsperson abgeben, ist individuell verschieden und sollte im Einzelfall mit der
+Betreuungsperson geklärt werden.
+Ein Konzept oder Exposé kann stichwortartig geschrieben sein und sollte die folgenden Teile
+beinhalten:
+• Hintergrund und Theorien, auf die sich die Arbeit bezieht; inkl. der Herleitung der
+Forschungslücke(n)
+• Fragestellung(en) sowie Hypothesen
+• Design der Untersuchung, Operationalisierung der Hypothesen
+• Zu erhebende Masse und Messmittel
+• Geplante Rekrutierungsstrategie und Stichprobenumfang (z.B. Power-Analyse)
+• Geplante Auswertungsstrategien und statistische Analysen
+• Wissenschaftliche und praktische Relevanz der Untersuchung
+• (Grober) Zeitplan
+
+5
+Wenn das Konzept mit der Betreuungsperson diskutiert und akzeptiert wurde, kann mit der
+Durchführung der Untersuchung bzw. dem Schreiben der Arbeit begonnen werden. Wie diese
+Durchführungsphase genau abläuft, unterscheidet sich je nach Thema und Fragestellung. Oft kann
+nach einer vertieften Literaturrecherche parallel zur Datenerhebung und Durchführung auch schon mit
+dem Schreiben der theoretischen Einleitung begonnen werden. Im Rahmen einer Mitarbeit in einem
+unserer Forschungsprojekte geht die Durchführungsphase der Schreibphase oft zeitlich etwas voraus.
+Forschungskolloquium/Diskussionsforum
+Während der Masterarbeit ist der Besuch des Forschungskolloquiums oder Diskussionsforums der
+Abteilung, in der die Masterarbeit verfasst wird, für alle Studierenden obligatorisch und wird als Teil
+der Masterarbeit angesehen. Im Forschungskolloquium oder Diskussionsforum werden
+Masterarbeiten bzw. ihr aktueller Stand kurz und prägnant vorgestellt, diskutiert sowie Anregungen
+für den weiteren Verlauf der Arbeit eingebracht.
+Nähere Bestimmungen zu den jeweiligen Abteilungskolloquien/ Forschungskolloquien finden Sie in
+den Masterprogrammen der einzelnen Abteilungen.
+Ablauf der Masterarbeit
+Der inhaltliche und zeitliche Ablauf sollte mit der Betreuungsperson abgesprochen werden
+11. Gliederung der Masterarbeit
+Masterarbeiten bestehen aus verschiedenen Teilen, die im Folgenden beschrieben werden.
+Titelblatt
+Bei der Wahl des Titels ist darauf zu achten, dass er klar verständlich ist und den Inhalt der Arbeit
+zutreffend widerspiegelt. Das Titelblatt soll die Arbeit als Abschlussarbeit kennzeichnen und folgende
+Informationen beinhalten:
+• Titel der Arbeit
+• Name der Autorin/des Autors
+• Matrikel-Nummer
+• Angaben zur Betreuungsperson und/oder zum/zur Gutachter/Gutachterin
+• Datum (Monat und Jahr) der Abgabe
+• Angaben, wo die Arbeit geschrieben wurde (Universität Bern, Institut für Psychologie, Abteilung)
+Es darf kein Logo der Universität Bern auf dem Titelblatt platziert werden, da die Arbeit nicht im
+Rahmen eines Anstellungsverhältnisses oder im Auftrag der Universität Bern erstellt wurde.
+Zusammenfassung/Abstract
+Sowohl bei einer Langversion einer Masterarbeit als auch bei Masterarbeiten in Artikelform folgt als
+nächstes eine kurze Zusammenfassung der Arbeit, im englischen Abstract genannt. Sinn und Zweck
+einer Zusammenfassung ist es, den/die Lesende/n kurz und prägnant über den Inhalt der
+nachfolgenden Arbeit zu informieren. Nach einer kurzen theoretischen Einleitung beinhaltet die
+Zusammenfassung die Fragestellung, angewandte Methoden, Angaben zur untersuchten Stichprobe,
+die Hauptresultate und wenige Sätze zur Einordnung und Relevanz der Resultate (kurze Diskussion).
+Die Zusammenfassung soll in einer Langversion einer Masterarbeit nicht länger als eine Seite sein. Bei
+Masterarbeiten in Artikelform sollte die Zusammenfassung nicht länger als eine halbe Seite sein.
+Zusätzlich sollten in der Artikelform unter der Zusammenfassung ca. 5-7 Schlüsselwörter (Keywords)
+angegeben werden.
+
+6
+Inhaltsverzeichnis
+Ein Inhaltsverzeichnis wird nur bei Masterarbeiten in Langform erstellt. Bei Masterarbeiten in
+Artikelform entfällt dieser Punkt. Das Inhaltsverzeichnis dient als Strukturierungshilfe. Alle Kapitel
+müssen hier mit der entsprechenden Kapitelnummerierung und der Seitenzahl aufgeführt werden. Das
+Inhaltsverzeichnis soll vollständig und logisch aufgebaut sein.
+Einleitung und theoretischer Hintergrund der Arbeit
+Bezüglich Einleitung und dem theoretischen Teil der Arbeit unterscheiden sich die Langform und die
+Artikelform einer Masterarbeit. Dieser Theorieteil besteht aus der Darstellung, Integration und
+Diskussion von Theorien und Befunden zum gewählten Thema. Wichtig ist, dass sich der Aufbau des
+theoretischen Hintergrunds und die Gewichtung der einzelnen Teile an der spezifischen Fragestellung
+orientieren. Dabei sollten die Theorien und Befunde nicht einfach aneinandergereiht werden, sondern
+Zusammenhänge hergestellt, Lücken aufgezeigt und daraus abschliessend die Fragestellung entwickelt
+und hergeleitet werden. Am Schluss der Einleitung werden sowohl die Fragestellung wie auch die
+Hypothese(n) berichtet.
+Bei Masterarbeiten in Artikelform wird der Theorieteil in die Einleitung integriert und ein
+Literaturüberblick gegeben. Er muss die gleichen inhaltlichen Aussagen aufweisen, ist jedoch deutlich
+kürzer und muss somit sehr prägnant formuliert werden.
+Methode
+Im Methodenteil wird auf das Design der Studie, die Stichprobe, das Vorgehen, die Messinstrumente,
+die Interventionen (falls vorhanden) und die statistischen Verfahren eingegangen. Der Methodenteil
+soll so geschrieben werden, dass es später einer anderen Person möglich wäre, die durchgeführte
+Studie unabhängig genauso zu replizieren.
+Ergebnisse
+Im Ergebnisteil werden die Ergebnisse der Untersuchungen anhand der Fragestellungen und der
+durchgeführten statistischen Verfahren berichtet (nicht bewertet). Es ist darauf zu achten, dass die
+Ergebnisse möglichst klar und nachvollziehbar sind. Meistens empfiehlt es sich, den Ergebnisteil in die
+Darstellung von deskriptiven Statistiken zu Beginn und Inferenzstatistiken im Anschluss zu unterteilen.
+Tabellen und Abbildungen können nützliche Hilfsmittel sein. Wichtig ist, zwischen der Darstellung der
+Methoden und dem Berichten der Ergebnisse klar zu trennen und deutliche Redundanzen zwischen
+Text und Abbildungen/Tabellen zu vermeiden.
+Diskussion
+In der Diskussion werden die Ergebnisse zusammengefasst und Schlussfolgerungen gezogen, um so
+den durch die Masterarbeit erzielten Erkenntnisfortschritt deutlich zu machen. Die Ergebnisse der
+Arbeit und die Schlussfolgerungen müssen in den Forschungszusammenhang eingebettet werden und
+den Bezug zur Theorie herstellen. Hier bietet sich die Gelegenheit, die Ergebnisse mit bisherigen
+Befunden zu vergleichen und Anschlussfragen aufzuzeigen. Wann immer möglich sollten die
+Ergebnisse zusammengezogen und nicht auf Einzelbefunden fokussiert werden, so dass eine Synthese
+der Ergebnisse erfolgt. Weiter sollte auf Stärken und Schwächen der eigenen Untersuchung
+eingegangen und ein Ausblick auf zukünftige Forschungsbemühungen gegeben werden.
+Literaturverzeichnis
+Sämtliche Literatur, die in einer Arbeit erwähnt oder zitiert wird, ist am Ende der Arbeit im
+Literaturverzeichnis aufzuführen. Der Zweck des Literaturverzeichnisses ist es, Lesenden die
+Überprüfung aller Angaben zu ermöglichen. Für das Literaturverzeichnis gelten die aktuellen
+Richtlinien der APA. Diese sind dem Publication Manual der APA zu entnehmen (Siehe
+https://apastyle.apa.org/).
+
+7
+12. Gestaltung der Masterarbeit
+Einhalten der APA-Richtlinien
+Der formale Rahmen einer Arbeit ist wichtig. Er zeigt, dass die Studierenden das Handwerk des
+wissenschaftlichen Schreibens inklusive der in Fachverbänden üblichen Art und Weise
+wissenschaftlicher Dokumentation beherrschen und damit sachgemäss umgehen können.
+Masterarbeiten müssen sich nach den aktuellen APA-Richtlinien zur Manuskriptgestaltung
+(‘professional-paper’ Format) richten. Eine Ausnahme von den APA-Richtlinien ist der Zeilenabstand
+von 1.5 (die APA-Richtlinien verlangen einen Zeilenabstand von 2) und allenfalls die Länge des
+Abstracts. Ausserdem dürfen Tabellen und Abbildungen bei Masterarbeiten, in den Text integriert
+werden (bei Manuskripten, die den APA-Standards folgen, werden Tabellen und Abbildungen dem
+Manuskript angehängt und sind nicht in den Text integriert).
+Sprachgebrauch
+Die Sprache ist so einzusetzen, dass der wissenschaftliche Gehalt des Textes erhalten bleibt, aber auch
+für Wissenschaftlerinnen und Wissenschaftler ohne spezifische Fachkenntnisse nachvollziehbar ist.
+Werden neue Begriffe eingeführt, so sind diese bei ihrer ersten Verwendung zu definieren oder zu
+erklären. Sind die Begriffe eingeführt, müssen sie auch bei einer Wiederholung und im gesamten Text
+immer in der gleichen Weise gebraucht werden. Werden Abkürzungen verwendet, müssen diese beim
+ersten Gebrauch eingeführt werden. Abkürzungen erschweren den Lesefluss und sollten deshalb
+sparsam eingesetzt werden. Generell sollten beim Schreiben und Vorstellen der Masterarbeit die
+Richtlinien der Universität Bern für eine geschlechtergerechte Sprache beachtet werden:
+https://www.unibe.ch/unibe/portal/content/e809/e810/e812/e824/e826/e17401/e554561/e55456
+2/2017GendergerechteSprache_Auflage2_f.Web_ger.pdf
+13. Selbstständigkeitserklärung
+Masterarbeiten müssen am Schluss die datierte und eigenhändig unterschriebene Erklärung enthalten.
+Die aktuelle Vorlage zur Selbstständigkeitserklärung finden Sie hier:
+https://www.philhum.unibe.ch/studium/masterarbeit/index_ger.html
+14. Verwendung von KI gestützten Hilfsmitteln
+Siehe Richtlinien der Universität Bern:
+https://www.unibe.ch/universitaet/organisation/leitung_und_zentralbereich/vizerektorat_lehre/star
+tseite_vizerektorat_lehre/faq_zur_verwendung_von_ki_gestuetzten_hilfsmitteln_in_der_lehre__vize
+rektorat_lehre_universitaet_bern/index_ger.html
+15. Plagiat
+Ein Plagiat ist eine Übernahme von urheberrechtlich geschützten Werken oder Werkteilen ohne
+Quellenangabe (Textstellen, Tabellen, Abbildungen) – auch Paraphrasierungen. Bei allen Arbeiten
+erfolgt eine Plagiatsprüfung via Internet. Plagiate verletzen das Urheberrecht und werden von der
+Unileitung geahndet. Information der Universität Bern zu Plagiaten:
+https://www.unibe.ch/universitaet/organisation/rechtliches/rechtssammlung/reglemente_richtlinie
+n_weisungen_der_universitaetsleitung/wissenschaftliche_integritaet/index_ger.html
+
+8
+16. Bewertungskriterien
+Die Bewertung von Masterarbeiten erfolgt in Anlehnung an das Kriterienraster, das für die
+Beurteilung von Bachelorarbeiten auf Institutsebene entwickelt wurde (siehe Anhang). Zu
+beachten ist, dass für die Berechnung der Schlussnote zwar alle aufgeführten Kriterien
+herangezogen werden, dass diese aber nicht alle gleich stark gewichtet werden.
+Siehe die Bewertungskriterien der Philosophisch-humanwissenschaftlichen Fakultät unter
+«Mastergutachten»:
+https://www.philhum.unibe.ch/studium/studienprogramme/master_psychologie/masterarbeit/inde
+x_ger.html
+17. Masterarbeit Publikation
+Eine allfällige Publikation der Masterarbeit soll in Absprache mit der GutachterIn erfolgen, da vor der
+Publikation gegebenenfalls urheberrechtliche Fragen abzuklären sind. Es ist insbesondere zu
+berücksichtigen, dass im Fall der Verwendung von unveröffentlichten Daten und Materialien, welche
+der Universität Bern oder Dritten (z.B. andere Universität, Unternehmen) gehören, vorgängig die
+Zustimmung der Universität Bern und/oder des Dritten einzuholen ist. Betreffend Autorenschaft und
+deren Regelung ist das Dokument «Autorenschaft bei wissenschaftlichen Publikationen»
+hinzuzuziehen:
+https://www.unibe.ch/unibe/portal/content/e1133/e2828/e38316/e38338/e552225/Akademien_A
+utorschaft_ger.pdf
+Studierende, die an einer Ko-Autorenschaft interessiert sind, sollten sicherstellen, dass sie nach ihrem
+Studium kontaktiert werden können.

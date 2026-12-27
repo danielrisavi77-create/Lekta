@@ -1,0 +1,939 @@
+Hinweise zur Anfertigung von
+wissenschaftlichen Arbeiten
+Duale Hochschule Sachsen
+Staatliche Studienakademie Glauchau
+Version 5.1.4.3
+
+Inhaltsverzeichnis
+Version 5.1.4.3 Seite II
+Inhaltsverzeichnis
+Inhaltsverzeichnis ............................................................................................ II
+Abbildungsverzeichnis ................................................................................... IV
+Tabellenverzeichnis ......................................................................................... V
+Formelverzeichnis ........................................................................................... VI
+Abkürzungsverzeichnis ................................................................................. VII
+Beispielverzeichnis ....................................................................................... VIII
+Begleitwort der Direktorin................................................................................ 1
+1 Zielsetzung ....................................................................................... 2
+1.1 Bemerkungen .................................................................................... 2
+1.2 Projektarbeit....................................................................................... 2
+1.3 Bachelor-/Diplom-Thesis ................................................................... 2
+2 Themensuche, Themenvergabe ..................................................... 4
+2.1 Themensuche .................................................................................... 4
+2.2 Themenvergabe................................................................................. 4
+3 Formale Gestaltung ......................................................................... 5
+3.1 Hinweise zur Anwendung dieser Richtlinie ........................................ 5
+3.2 Anzahl, Umfang, äußere Gestalt, Veröffentlichung ............................ 5
+3.3 Gestaltung der Arbeit ......................................................................... 6
+3.3.1 Seitenangaben................................................................................... 6
+3.3.2 Aufbau der Arbeit ............................................................................... 6
+3.3.2.1 Prinzipieller formaler Aufbau .............................................................. 6
+3.3.2.2 Deckblatt ............................................................................................ 6
+3.3.2.3 Themenblatt ....................................................................................... 6
+3.3.2.4 Inhaltsverzeichnis .............................................................................. 7
+3.3.2.5 Abbildungs- und Tabellenverzeichnis ................................................ 7
+3.3.2.6 Abkürzungsverzeichnis ...................................................................... 7
+3.3.2.7 Formelverzeichnis.............................................................................. 7
+3.3.3 Textteil ............................................................................................... 8
+3.3.3.1 Prinzipieller inhaltlicher Aufbau .......................................................... 8
+3.3.3.2 Gliederung ......................................................................................... 8
+3.3.3.3 Layout ................................................................................................ 9
+3.3.3.4 Fußnoten ........................................................................................... 9
+
+Inhaltsverzeichnis
+Version 5.1.4.3 Seite III
+3.3.3.5 Zitierhinweise ................................................................................... 10
+3.3.3.6 Abbildungen und Tabellen im laufenden Text .................................. 14
+3.3.3.7 Formeln im laufenden Text .............................................................. 15
+3.3.3.8 Sprachliche Anforderungen ............................................................. 16
+3.3.3.9 Verfahren der „Künstlichen Intelligenz“ (KI-Tools) ........................... 17
+3.3.4 Quellenverzeichnis .......................................................................... 17
+3.3.4.1 Formaler Aufbau und Inhalt ............................................................. 17
+3.3.4.2 Formaler Aufbau einer Quellenangabe ............................................ 17
+3.3.4.3 Anhänge zum Thema der Arbeit ...................................................... 20
+3.3.4.4 Eidesstattliche Erklärung ................................................................. 21
+4 Weiterführende Bearbeitungshinweise ....................................... 22
+4.1 Hinweise zur inhaltlichen Bearbeitung ............................................. 22
+4.2 Hinweise zum Gebrauch dieser Anleitung ....................................... 23
+Quellenverzeichnis ......................................................................................... 24
+Anhangsverzeichnis ....................................................................................... 25
+
+Abbildungsverzeichnis
+Version 5.1.4.3 Seite IV
+Abbildungsverzeichnis
+Abbildung 1 Übersicht der wissenschaftlichen Arbeiten im Studienverlauf.... 3
+Abbildung 2 Gliederungsebene ..................................................................... 8
+Abbildung 3 Schema 1 zur Überführung der Aufwendungen in Kosten ....... 15
+Abbildung 4 Schema 2 zur Überführung der Aufwendungen in Kosten ....... 15
+
+Tabellenverzeichnis
+Version 5.1.4.3 Seite V
+Tabellenverzeichnis
+Tabelle 1 Inhaltliche Struktur der Arbeit .................................................... 8
+Tabelle 2 Layoutvorgaben ......................................................................... 9
+Tabelle 3 Wörtliches Zitieren ................................................................... 10
+Tabelle 4 Sinngemäßes Zitieren ............................................................. 11
+Tabelle 5 Sekundärzitate......................................................................... 11
+Tabelle 6 Zitieren mit gleichem Erscheinungsjahr ................................... 12
+Tabelle 7 Zitieren ohne Verfasser ........................................................... 12
+Tabelle 8 Zitieren aus Internetquellen ..................................................... 13
+Tabelle 9 Zitieren aus unveröffentlichten Quellen ................................... 13
+Tabelle 10 Zitieren aus Gesetzen ............................................................. 14
+Tabelle 11 Zitieren aus mehrbändigen und fortlaufenden Sammelwerken 14
+
+Formelverzeichnis
+Version 5.1.4.3 Seite VI
+Formelverzeichnis
+Formel 1 Druckverlust…………………………………………………………………….16
+
+Abkürzungsverzeichnis
+Version 5.1.4.3 Seite VII
+Abkürzungsverzeichnis
+BA Berufsakademie
+CD (auch CD-ROM) Compact Disc
+PDF Portable Document Format
+URL Uniform Resource Locator
+
+Beispielverzeichnis
+Version 5.1.4.3 Seite VIII
+Beispielverzeichnis
+Beispiel 1 Quellenangabe Autoren ........................................................... 17
+Beispiel 2 Quellenangabe bis zu drei Autoren ......................................... 17
+Beispiel 3 Quellenangabe mehr als drei Autoren ..................................... 18
+Beispiel 4 Quellenangabe unbekannter Autor .......................................... 18
+Beispiel 5 Quellenangabe Dissertationen, Diplomarbeiten, Bachelor-
+Thesen .................................................................................... 18
+Beispiel 6 Quellenangabe mehrbändige Werke ....................................... 18
+Beispiel 7 Quellenangabe Sammelwerk................................................... 19
+Beispiel 8 Quellenangabe Artikel ............................................................. 19
+Beispiel 9 Quellenangabe Auflage ........................................................... 19
+Beispiel 10 Quellenangabe Normen .......................................................... 20
+Beispiel 11 Quellenangabe Internetquellen................................................ 20
+
+Begleitwort der Direktorin
+Version 5.1 Seite 1
+Begleitwort der Direktorin
+Das Prinzip der Berufsakademie, Studierende dual an den beiden Lehr- und Lernorten
+– Staatliche Studienakademie und Praxispartner – auszubilden, bewährt sich seit der
+Etablierung der Berufsakademie (BA) im tertiären Bildungssektor. Wissenschaftliche
+Erkenntnisse und Methoden, die an beiden Orten zur Anwendung gelangen sowie Lö-
+sungsstrategien mit hohem praktischem Bezug, charakterisieren dieses duale Stu-
+dium. Studienbegleitend ist eine Vielzahl von Dokumentationen (Projektarbeiten, Pra-
+xisarbeiten, Belege, Bachelor-Thesis, Diplom-Thesis1 usw.) zu erstellen.
+Die nachfolgende Anleitung soll Wegweiser und Hilfestellung sein, diese Ausarbeitun-
+gen nach aktuellen wissenschaftlichen Erkenntnissen und Methoden, sprachlich kor-
+rekt, formal exakt und innovativ zu verfassen.
+1 Oft wird auch allgemein von der Diplomarbeit gesprochen, selbst wenn i. e. S die Diplom-Thesis, also
+die schriftliche Ausarbeitung gemeint ist.
+
+Zielsetzung
+Version 5.1.4.3 Seite 2
+1 Zielsetzung
+1.1 Bemerkungen
+Eines der zu bewältigenden Probleme bei der Anfertigung von wissenschaftlichen Ar-
+beiten hat seine Ursache in der herrschenden Datenflut. Vom Verfasser wird eine sys-
+tematische und akribische Vorgehensweise bei der Sichtung und Auswahl der Quellen
+verlangt. Die wissenschaftlichen Bibliotheken bieten diverse Datenbanken, Kataloge
+und andere elektronische Medien zur Unterstützung dieses Arbeitsprozesses an. Für
+die Aufbereitung und Verwaltung der Quellen können Literaturverwaltungsprogramme
+genutzt werden.
+Verwendet man das Internet als Quelle, sollte genau hinterfragt werden, ob es sich
+nicht um eine Fälschung oder ein Plagiat handelt. Dem Verfasser bleibt es selbst über-
+lassen, welche Qualitätsansprüche er an seine Arbeit stellt. Eine Arbeit, die nur aus
+Internetquellen besteht, wird nie wissenschaftlichen Ansprüchen genügen.
+Zur Überprüfung von wissenschaftlichen Arbeiten kann von der DHSN Software ver-
+wendet werden, die Plagiate erkennt.
+1.2 Projektarbeit
+In der Projektarbeit2 werden komplexe oder/und interdisziplinäre Probleme erfasst, Lö-
+sungsansätze gefunden und Umsetzungskonzepte entwickelt.
+Sie wird schriftlich verfasst. Die Bearbeitungszeit, der Umfang der Arbeit und sonstige
+Modalitäten sind in der Prüfungsordnung des jeweiligen Studienganges bzw. in der
+Prüfungsordnung für die Diplomstudiengänge ersichtlich.
+1.3 Bachelor-/Diplom-Thesis
+Die Bachelor-Thesis bzw. Diplom-Thesis zeigt die Kompetenz, in befristeter Zeit eine
+praxisbezogene Problemstellung nach wissenschaftlichen Methoden selbständig be-
+arbeiten zu können. Die Bearbeitungszeit, der Umfang der Arbeit und sonstige Moda-
+litäten sind in der Prüfungsordnung des jeweiligen Studienganges ersichtlich.
+2 Projektarbeit wird als Synonym für Praxistransferbeleg, Praxisarbeit (Diplomstudiengänge), Studien-
+arbeit etc. verwendet.
+
+Zielsetzung
+Version 5.1.4.3 Seite 3
+Abbildung 1 beinhaltet die in den Punkten 1.2 und 1.3 aufgeführten wissenschaftlichen
+Arbeiten und deren Einordnung im Studienverlauf an einem Beispiel.
+Abbildung 1 Übersicht der wissenschaftlichen Arbeiten im Studienverlauf
+Die Arten, die Bearbeitungszeiten sowie die Wertungsmaßstäbe der wissenschaftli-
+chen Arbeiten sind vom Studiengang abhängig. Diesbezügliche Konkretisierungen
+sind in den Studiendokumenten der jeweiligen Studiengänge hinterlegt.
+
+Themensuche, Themenvergabe
+Version 5.1.4.3 Seite 4
+2 Themensuche, Themenvergabe
+2.1 Themensuche
+Die Idee zum Thema der jeweiligen wissenschaftlichen Arbeit kann aus der persönli-
+chen Beobachtung, der Fachpresse und Fachliteratur, aus der Möglichkeit eines Ver-
+gleichs oder aus der Spezialisierung der Praxisunternehmen abgeleitet sein. Für ein
+erfolgreiches Ergebnis sind das persönliche Interesse und der Bezug zum Thema
+wichtig.
+Das Thema kann theoretischer oder praktischer Art bzw. eine Kombination dieser
+Möglichkeiten sein. Ein wissenschaftlicher Neuheitsgrad ist anzustreben.
+Für die Projektarbeiten werden begrenzte Problemstellungen in einem Teilbereich des
+Studiengebietes ausgewählt. Sie beziehen sich auf praktische Tätigkeiten des aktuel-
+len Theoriesemesters. Eine Steigerung in der Komplexität und Wissenschaftlichkeit
+jeder weiteren Projektarbeit ist zu erwarten.
+Für die Bachelor-Thesis/Diplom-Thesis werden durch den Studenten in Abstimmung
+mit dem Praxispartner dem Studiengang praxisrelevante Themenvorschläge unter
+Verwendung der zur Verfügung stehenden Formblätter unterbreitet.
+Der Themenvorschlag muss auf dem Formblatt (siehe Anhang 2) vom Praxisunterneh-
+men bestätigt werden.
+Spezielle Kriterien der Themensuche sind von den Spezifika der einzelnen Studien-
+gänge abhängig und werden gesondert bekannt gegeben.
+2.2 Themenvergabe
+Über die Themenvergabe entscheidet der Leiter des Studienganges bzw. der Prü-
+fungsausschuss. Über den Leiter des Studienganges erfolgt entsprechend dem zeitli-
+chen Ablauf die Ausgabe des Themas durch Aushändigung des Themenblattes
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 5
+3 Formale Gestaltung
+3.1 Hinweise zur Anwendung dieser Richtlinie
+Im Folgenden wird dargestellt, wie wissenschaftliche Arbeiten, die schriftliche Prü-
+fungsleistungen im Sinne des Curriculums sind, angefertigt werden und welche forma-
+len Grundsätze dabei Beachtung finden müssen. Das betrifft insbesondere Projektar-
+beiten und die Bachelor-Thesis/Diplom-Thesis.
+Die Richtlinie wurde nach den dargestellten Methoden verfasst und kann als Beispiel
+für den Aufbau von wissenschaftlichen Arbeiten angesehen werden.
+Für Themen, die in dieser Arbeit nicht erwähnt wurden, findet der Anwender unter
+Punkt 4.2 ein Verzeichnis von Medien mit weiterführenden Hinweisen.
+3.2 Anzahl, Umfang, äußere Gestalt, Veröffentlichung
+Projektarbeiten werden in schriftlicher, ungebundener Ausführung (Hefter, Ringbin-
+dung usw.) und zusätzlich in elektronischer Form zum entsprechenden Termin im Sek-
+retariat des Studiengangs abgegeben. Der Umfang richtet sich nach der Studien-
+gangspezifik und wird schriftlich oder mündlich bekannt gegeben.
+Die Bachelor-Thesis/Diplom-Thesis wird in einer gebundenen Ausgabe (Ring- oder
+Klebebindung) im Sekretariat des Studienganges und in zwei gebundenen Ausgaben,
+beschriftet mit „Bachelor-Thesis“ bzw. „Diplom-Thesis“ und Name des Autors an die
+Gutachter übergeben. Außerdem wird die Arbeit elektronisch in einem Portable
+Document Format- (PDF-) Dokument zuzüglich der vollständigen Inhalte der Internet-
+u. Unveröffentlicht-Quellen in ein Netzwerkverzeichnis hochgeladen, z. B. in OPAL,
+oder nach Maßgabe der Studiengänge anderweitig elektronisch den Prüfern zur Ver-
+fügung gestellt.
+Der Umfang richtet sich ebenfalls nach der Studiengangspezifik. Das Einhalten der
+Seitenvorgabe ist damit Teil der Aufgabenstellung. Seitenüber- oder Unterschreitun-
+gen werden mit Abzügen bei der Benotung bewertet.
+Die Bachelor- oder Diplom-Thesis kann auf Wunsch über die Bibliothek veröffentlicht
+werden – oder die Veröffentlichung wird abgelehnt. In beiden Fällen muss eine Einwil-
+ligungserklärung ausgefüllt und vom Praxispartner unterschrieben werden (siehe An-
+hang 4). Diese Einwilligungserklärung gehört nicht in die Thesis selbst, sondern wird
+der Bibliothek separat übergeben. Nach der Verteidigung und Benotung werden – ab-
+hängig von der Entscheidung – die Metadaten der Arbeit im Dokumentenserver der
+Bibliothek erfasst. Wenn die Veröffentlichung des Volltextes erlaubt wurde, wird zu-
+sätzlich das PDF-Dokument der gesamten Thesis hochgeladen und öffentlich zugäng-
+lich gemacht.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 6
+3.3 Gestaltung der Arbeit
+3.3.1 Seitenangaben
+Alle Seiten vor dem eigentlichen Text werden römisch beziffert. („I, II, …, X, …“). Das
+Titelblatt (Deckblatt) wird mitgezählt, erhält aber selbst keine Seitennummer. Mit Be-
+ginn des Textes fängt die arabische Zählweise an („1, 2, …, 10, …“). Sie setzt sich bis
+zur letzten Seite der Arbeit fort (inkl. Quellen- und Anhangsverzeichnis).
+3.3.2 Aufbau der Arbeit
+3.3.2.1 Prinzipieller formaler Aufbau
+Die Arbeiten bestehen grundsätzlich3 aus folgenden Teilen:
+− Deckblatt
+− Themenblatt
+− Inhaltsverzeichnis
+− Abbildungsverzeichnis
+− Tabellenverzeichnis
+− Formelverzeichnis
+− Abkürzungsverzeichnis
+− Textteil (eigentliche Arbeit)
+− Quellenverzeichnis
+− Anhangsverzeichnis und Anhänge (Anhänge jeweils neu seitennummeriert)
+− Eidesstattliche Erklärung (kein Teil des Anhangs, keine Seitenzahl)
+Jeder dieser Teile beginnt auf einer neuen Seite, ebenso jedes Hauptkapitel der ei-
+gentlichen Arbeit.
+3.3.2.2 Deckblatt
+Das Deckblatt wird wie im Anhang 1 angegeben gestaltet.
+3.3.2.3 Themenblatt
+Das Themenblatt beinhaltet das Original des durch den Prüfungsausschuss bestätig-
+ten Themas der Projektarbeit/Bachelor-Thesis/Diplom-Thesis. Es wird Ihnen nach der
+Genehmigung des Themas vom Studiengang ausgehändigt.
+3 falls die jeweiligen Teile erforderlich sind
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 7
+3.3.2.4 Inhaltsverzeichnis
+Das Inhaltsverzeichnis liefert einen Überblick über die bearbeiteten Sachverhalte und
+dient dem Leser zum schnellen Auffinden der wesentlichen Teile der Arbeit. Für jeden
+Eintrag im Inhaltsverzeichnis ist die entsprechende Startseite anzugeben.
+Für den Textteil gilt die numerische Gliederung nach DIN 5008 (Beispiel: das Inhalts-
+verzeichnis dieser Richtlinie)4. Es sollten drei bis vier Gliederungsebenen verwendet
+werden. Eintragungen im Inhaltsverzeichnis müssen mit den Kapitelüberschriften im
+laufenden Text übereinstimmen. Hinweise zur Gliederung sind im Punkt 3.3.3.2 zu fin-
+den.
+3.3.2.5 Abbildungs- und Tabellenverzeichnis
+Im Abbildungs- und Tabellenverzeichnis sind die Abbildungen und Tabellen mit ihren
+Titeln und der Seitenangabe fortlaufend numerisch oder kapitelweise sortiert anzufüh-
+ren. Abbildungs- und Tabellenverzeichnis können bei Bedarf getrennt werden. Der for-
+male Aufbau erfolgt analog zum Inhaltsverzeichnis.
+3.3.2.6 Abkürzungsverzeichnis
+Es sind alle im laufenden Text vorkommenden Abkürzungen alphabetisch geordnet,
+ohne Angabe von Seitenzahlen aufzuführen und deren Bedeutung anzugeben. Die im
+Duden verzeichneten Abkürzungen werden nicht in das Abkürzungsverzeichnis auf-
+genommen.
+Der formale Aufbau erfolgt analog zum Inhaltsverzeichnis. Abkürzungen dienen der
+besseren Lesbarkeit des Textes und nicht dem Autor zur Einsparung von Schreibar-
+beit, sie müssen im Fachgebiet üblich und eindeutig sein.
+3.3.2.7 Formelverzeichnis
+Sind Formeln vorhanden, muss ein Verzeichnis angelegt werden. Es wird fortlaufend
+numerisch oder kapitelweise mit den zugewiesenen Nummern der Formel und den
+entsprechenden Seitenangaben aufgeführt.
+4 DIN Deutsches Institut für Normung, 2011
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 8
+3.3.3 Textteil
+3.3.3.1 Prinzipieller inhaltlicher Aufbau
+Der Inhalt sollte grundsätzlich aus drei Komplexen bestehen:
+Inhaltlicher Aufbau
+Einleitungsteil: Problemstellung – theoretische, praktische, methodische Vor-
+gehensweise, Zielstellung – Abgrenzung der Aufgabenstellung
+Hauptteil: Untersuchungen, Analysen, Ergebnisse, Schlussfolgerungen
+Schlussteil: Überblick über die Erreichung der Zielstellung, wichtige Ergeb-
+nisse, offene Fragen, Weiterführung der Arbeit (Forschungs-
+ausblick)
+Tabelle 1 Inhaltliche Struktur der Arbeit
+3.3.3.2 Gliederung
+Ein Beispiel für den formalen Aufbau der Arbeit bietet die vorliegende Richtlinie.
+Durch die Gliederung in Kapitel soll das Thema vollständig untersetzt werden. Es ist
+darauf zu achten, dass der "rote Faden" erkennbar ist. Die Kapitel können weiter un-
+tergliedert werden. Wird ein Haupt- oder Unterpunkt (weiter) untergliedert, müssen
+mindestens zwei Unterpunkte gebildet werden. Zwischen den jeweiligen Gliederungs-
+ebenen steht kein Text (siehe Abbildung 2 bzw. die Gliederung dieser Arbeit). Die je-
+weilige Kapitelüberschrift muss kurz und aussagekräftig sein.
+3 Formale Gestaltung
+3.1 Hinweise zur Anwendung dieser Richtlinie
+Text beginnt...
+Abbildung 2 Gliederungsebene
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 9
+3.3.3.3 Layout
+Die Tabelle 2 führt die Vorgaben zur Seitengestaltung und Anordnung aller Seitenele-
+mente auf.
+Papier: DIN A4, Hochformat, weiß, einseitig beschrieben, Blocksatz
+Schriftart: Arial
+Schriftgröße: Text: 12 Pkt.; Kapitelüberschriften: 12 - 16 Pkt. (siehe diese Richtlinie)
+Zeilenabstand: 1,3-zeilig
+Ränder: oben: 2,0 cm unten: 2,0 cm
+links: 2,5 cm rechts: 2,5 cm
+Seitennummerierung: - Inhalts-, Abbildungs-, Tabellen- und Abkürzungsverzeichnis mit römi-
+schen Zahlen (siehe Punkt 3.3.1)
+- Textteil mit arabischen Zahlen, beginnend mit 1; Position: unten rechts
+- einzelne Anhänge mit mehreren Seiten werden in sich arabisch num-
+meriert
+Hauptkapitel: - jedes Hauptkapitel (1. Gliederungsebene) beginnt mit einer neuen
+Seite
+Absätze: - jeder Absatz muss eine inhaltliche Einheit bilden (Gedankengang)
+- kein Erstzeileneinzug
+Hervorhebungen: - müssen einheitlich (fett, kursiv und/oder g e s p e r r t ) geschrieben
+werden
+- Unterstreichungen vermeiden
+Verweis auf Fußnoten: - Im laufenden Text hochgestellt und mit kleinerer Schriftart (vgl.
+3.3.3.4), Fußnotentext 1-zeilig
+Sonstige Hinweise: - Nachnamen von Autoren bzw. Namen von Institutionen im laufenden
+Text, in Fußnoten und im Quellenverzeichnis in Großbuchstaben
+- Abkürzungen beim ersten Auftreten erläutern (siehe 3.3.2.6); in das
+Abkürzungsverzeichnis aufnehmen
+Quellenangaben nach
+Tabellen, Abbildungen:
+- 10 Punkt Schriftgröße, 1-zeilig, beginnt unter der Tabellen- bzw. Abbil-
+dungsbezeichnung im Tabellen- bzw. Abbildungstitel
+Formeln: - mit Formeleditor
+Legende zur Formel: - 10 Punkt Schriftgröße, beginnt linksbündig unter der Formel
+Tabelle 2 Layoutvorgaben
+3.3.3.4 Fußnoten
+Eine Fußnote dient zur Auslagerung von Quellenangaben, Anmerkungen, Legenden,
+Fachbegriffen, Bemerkungen oder für Erklärungen zum Text oder zur Grafik, um den
+Textfluss nicht zu beeinträchtigen. Hinter das betreffende Wort, den Satzteil oder den
+Satz, dem man eine Anmerkung geben will, wird eine hochgestellte Zahl („Fußnoten-
+ziffer“) angefügt. Diese Zahl verweist auf eine mit derselben Zahl eingeleitete Stelle im
+unteren Teil der Seite (Fußnotenteil). Fußnoten sind fortlaufend arabisch nummeriert
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 10
+am Ende jeder Seite anzuführen. Sie sind vom laufenden Text durch einen mehrere
+Zentimeter langen Strich zu trennen, sie sind einzeilig mit kleinerer Schrift (10 Punkt)
+zu schreiben.5
+Fußnoten, die sich auf eine Tabelle beziehen, können auch unmittelbar nach dieser
+Tabelle angeführt werden. Gliederungsüberschriften erhalten keine Fußnoten.
+3.3.3.5 Zitierhinweise
+Man unterscheidet das wörtliche vom sinngemäßen Zitieren. Beim wörtlichen Zitieren
+werden Anführungszeichen gesetzt. Der Wortlaut einer Passage wird originalgetreu
+übernommen. Beim sinngemäßen Zitieren, dem es auf den Gedankengang ankommt,
+wird eine Aussage eines Autors mit eigenen Worten wiedergegeben. Durchgehendes
+Zitieren ganzer Passagen und zu häufiges wörtliches Zitieren sind zu vermeiden.
+Wörtliche Zitate sind zu kennzeichnen und sparsam zu verwenden. Weiterhin sollen
+sie nur bei besonders prägnanten Formulierungen verwendet werden und sind im lau-
+fenden Text in Anführungszeichen zu setzen. Auslassungen sind durch eckige Klam-
+mern [...] und eigene Ergänzungen durch [Text] im Zitat zu kennzeichnen (siehe Ta-
+belle 3).
+Wörtliches Zitieren
+Darstellung im Text In der aktuellen kommunikationspsychologischen Arbeit von
+Swetlana PHILIPP werden Erstkontakte definiert als "Beschrei-
+bung der erstmaligen Begegnung zwischen zwei [oder mehre-
+ren] Menschen, die miteinander in Interaktion treten."6
+Darstellung in der
+Fußnote 6 PHILIPP, 2003, S. 39
+Darstellung im Quel-
+lenverzeichnis
+PHILIPP, Swetlana: Kommunikationsstörungen in interkulturellen
+Erst-Kontakt-Situationen: Dissertation Universität Jena. Jena,
+2003
+Tabelle 3 Wörtliches Zitieren
+Sinngemäße Zitate müssen erkennbar sein. Das heißt, nicht selbst entwickelte Ge-
+danken, die im laufenden Text dargelegt werden, sind mit einem entsprechenden
+Quellen-verweis zu versehen. Bezieht sich das sinngemäße Zitieren auf den Satz,
+setzt man die Fußnote vor dem Punkt. Für den ganzen Absatz steht die Fußnote nach
+dem Punkt. Vor der Originalquelle in der Fußnote wird für das sinngemäße Zitieren
+„vgl.“ gesetzt (siehe Tabelle 4). Mehrere Quellen einer Fußnote (mehrere Belege eines
+Gedankens), werden durch Semikolon getrennt.
+5 Die üblichen Standardtextverarbeitungssysteme realisieren diese Funktion automatisch.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 11
+Sinngemäßes Zitieren
+Darstellung im Text Interkulturen sind Synergiepotenziale des Zusammentreffens
+von Angehörigen verschiedener Kulturen, welche sich in ge-
+meinsamen kommunikativen Handlungsstrukturen äußert, die
+den Interagierenden eine gemeinsame Basis für die Kommuni-
+kation schafft und diese vorantreibt. Interkulturen verdeutlichen
+somit auch die Dynamik von Kultur.7
+Darstellung in Fuß-
+note 7.vgl. BOLTEN, 2001, S. 70 - 71
+Darstellung im
+Quellenverzeichnis
+BOLTEN, Jürgen: Interkulturelle Kompetenz. Erfurt, 2001
+Tabelle 4 Sinngemäßes Zitieren
+Sekundärzitate sind Zitate, die nicht aus der Originalquelle, sondern aus zweiter Quelle
+(Sekundärquelle) stammen. Grundsätzlich ist aus der Originalquelle zu zitieren, da nur
+so Verfälschungen oder Fehlinterpretationen auszuschließen sind. Falls die Original-
+quelle nicht glaubwürdig, nicht auffindbar oder nur verhältnismäßig schwer zugänglich
+ist, sind ausnahmsweise Sekundärzitate zulässig.
+Ein Sekundärzitat ist in der Quellenangabe mit dem Zusatz „zit. nach“ zu kennzeich-
+nen. Im Quellenverzeichnis sind die bibliographischen Angaben von beiden Autoren
+anzugeben (siehe Tabelle 5).
+Sekundärzitate
+Darstellung im Text „Ein weiterer Unterschied zwischen Kaizen und Innovation ist
+darin zu sehen, das Kaizen einer kontinuierlichen Anstrengung
+und Verpflichtung bei gegebener Technik bedarf, jedoch keiner
+großen Investition bei der Umsetzung.“8
+Darstellung in Fuß-
+note 8 IMAI, 1992, S. 48 - 49 zit. nach HARDT, 1998, S. 126
+Darstellung im Quel-
+lenverzeichnis
+IMAI, Masaaki: Kaizen – Der Schlüssel zum Erfolg der Japa-
+ner im Wettbewerb. München, 1992
+HARDT, Rosemarie: Kostenmanagement – Methoden und In-
+strumente. München, 1998
+Tabelle 5 Sekundärzitate
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 12
+Zitiert man mehrere Veröffentlichungen eines Autors aus demselben Jahr, werden die-
+se durch an die Jahreszahl angehängten Kleinbuchstaben unterschieden (siehe Ta-
+belle 6).
+Zitieren bei gleichem Verfasser und Erscheinungsjahr
+Darstellung im Text „So ist beispielsweise sowohl die Möglichkeit der Anprobe
+beim
+Fabrikverkauf von Kleidungsstücken als auch die Vermittlung
+von Ehepartnern als Dienstleistung aufzufassen.“9
+Darstellung in Fuß-
+note 9 BRUHN, 2006a, S. 19
+Darstellung im Quel-
+lenverzeichnis
+BRUHN, Manfred: Qualitätsmanagement für Dienstleistungen.
+6., überarb. Aufl. Berlin, 2006a
+BRUHN, Manfred: Integrierte Kommunikation in deutschspra-
+chigen Ländern. 4., überarb. Aufl. Berlin, 2006b
+Tabelle 6 Zitieren mit gleichem Erscheinungsjahr
+Bei Quellen ohne Verfasser, Herausgeber usw. wird der Hauptsachtitel als Ordnungs-
+wort verwendet (siehe Tabelle 7).
+Quellen ohne Verfasser
+Darstellung im Text „Dehnschrauben benutzt man bei dynamischer Beanspru-
+chung und großen Schaltlängen.“10
+Darstellung in Fuß-
+note 10 Lektor Montagetechnik, 2003, Dehnschraube
+Darstellung im Quel-
+lenverzeichnis
+Lektor Montagetechnik: CD-ROM. Berlin, 2003
+Tabelle 7 Zitieren ohne Verfasser
+Zitate von Internet-Quellen sollten sich weitgehend an das Zitieren von Printmedien
+halten. Zunächst werden die Autoren aufgeführt (falls vorhanden), anschließend der
+Titel des Beitrages, dann die URL. Das Datum des Zugriffes ist in der jeweiligen Fuß-
+note auszuweisen. Sind keine näher bezeichnenden Titel, Überschriften, Seitenzahlen
+usw. vorhanden, werden die Top-URL und die anzuklickenden Links aufgeführt. Au-
+ßerdem wird eine Kopie des Textinhalts mit Zugriffsdatum elektronisch gespeichert
+und zusammen mit der digitalen (PDF-) Version Ihrer Arbeit abgegeben, damit diese
+Quelle auch noch verfolgbar ist, wenn sie im Internet nicht mehr verfügbar sein sollte
+(siehe Tabelle 8).
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 13
+Internetquellen
+Darstellung im Text „Die Rechenzentren der Hochschulen bieten im Regelfall je-
+dem Studierenden einen kostenfreien Zugang zum Internet an,
+zumindest auf dem Campus oder in der Bibliothek.“11
+„Medien, die sich nicht im Bestand unserer Bibliothek befinden,
+können über Leihverkehr bestellt werden. Benutzen Sie dazu
+bitte dieses Bestellsystem und […].“12
+Darstellung in Fuß-
+note 11 online: BECKER, 2007, S. 9 (14.02.2012)
+12 online: STAATLICHE STUDIENAKADEMIE GLAUCHAU, 2017
+(21.02.2017)
+Darstellung im
+Quellenverzeichnis
+BECKER, Fred G.: Zitat und Manuskript. Stuttgart, 2007, In:
+https://www.schaeffer-poeschel.de/download/zitat/zitat_und_
+manuskript.pdf (14.02.2012)
+STAATLICHE STUDIENAKADEMIE GLAUCHAU: Fernleihe.
+In: http://www.ba-glauchau.de/cms/akademie/zentrale-einrich-
+tungen-bibliothek-service.html; Fernleihe (21.02.2017)
+Tabelle 8 Zitieren aus Internetquellen
+Bei Zitaten aus unveröffentlichten Quellen, z. B. unternehmensinternen Dokumenten,
+Skripten u. ä., hat eine entsprechende Kennzeichnung in Fußnote und Quellenver-
+zeichnis zu erfolgen (siehe Tabelle 9).
+Unveröffentlichte Quellen
+Darstellung im Text In diesen Prozess sind die Bereiche Produktion und Vertrieb
+einzubinden.13
+Darstellung in Fuß-
+note 13 vgl. unveröffentlicht: EVAGIS AG, 2017, S. 28
+Darstellung im
+Quellenverzeichnis
+EVAGIS AG: Arbeitsanweisung Neuprodukteinführungspro-
+zess. Altenburg, 2017 (unveröffentlicht)
+Tabelle 9 Zitieren aus unveröffentlichten Quellen
+Bei nicht öffentlich zugänglichen Quellen kann bei einmaliger Verwendung die voll-
+ständige Quellenangabe auch in der Fußnote erfolgen. Die Belegung des Inhalts er-
+folgt unabhängig davon wie bei Internetquellen immer in Dateiform.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 14
+Bei Zitierung von Gesetzestexten sind die Vorgaben gemäß Tabelle 10 zu beachten.
+Gesetzestextquellen
+Darstellung im Text „Kaufmann im Sinne dieses Gesetzbuches ist, wer ein Han-
+delsgewerbe betreibt.“13
+Darstellung in Fuß-
+note 13 Handelsgesetzbuch (HGB) i. d. F. des Gesetzes vom 25.05.2009, §1 (1)
+Darstellung im
+Quellenverzeichnis
+Handelsgesetzbuch (HGB) i. d. F. des Gesetzes vom
+25.05.2009. In: Wichtige Gesetze des Wirtschaftsprivatrechts,
+11. Aufl. Herne, 2010, S. 23 - 48
+Tabelle 10 Zitieren aus Gesetzen
+Bei der Zitierung aus Sammelwerken sind die erweiterten Angaben im Quellenver-
+zeichnis zu beachten (siehe Tabelle 11).
+Sammelwerke
+Darstellung im Text „Die Einzelgebäude sind meist beliebig auswechselbar.“14
+Darstellung in Fuß-
+note 14 ANGERER; HADLER, 2005, S. 19
+Darstellung im
+Quellenverzeichnis
+ANGERER, Fred; HADLER, Gerald: Integration der Verkehrs-
+in die Stadtplanung. In: STEIERWALD, Gerd; KÜNNE, Hans
+Dieter; VOGT, Walter [Hrsg.]: Stadtverkehrsplanung. 2., neu
+bearb. u. erw. Aufl. Berlin, 2005, S. 18 - 28
+Tabelle 11 Zitieren aus mehrbändigen und fortlaufenden Sammelwerken
+Wird aus fremdsprachigen Quellen zitiert, dann erfolgt bei Verwendung einer eigenen
+bzw. inoffiziellen Übersetzung die Kennzeichnung als sinngemäßes Zitat. Nur wenn
+der Text wie in der Quelle angegeben oder aus einer offiziellen/vom Autor der fremd-
+sprachigen Quelle autorisierten Übersetzung übernommen wird, hat die Kennzeich-
+nung als wörtliches Zitat zu erfolgen.
+3.3.3.6 Abbildungen und Tabellen im laufenden Text
+Tabellen und Abbildungen sind deutlich vom Text zu trennen. Jede Abbildung und Ta-
+belle erhält eine Bezeichnungs-Unterschrift, die folgendermaßen aufgebaut ist: "Abbil-
+dung" bzw. "Tabelle", eine fortlaufende Nummer, Titel der Abbildung bzw. Tabelle. Die
+Bezeichnungs-Unterschrift bekommt keinen Punkt.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 15
+Die Ausrichtung der Abbildung od. Tabelle erfolgt zentriert, die der Unterschrift links-
+bündig.
+Wird eine Abbildung oder Tabelle einer Publikation unverändert entnommen, dann
+wird nach dem Titel die Quelle angegeben (siehe Abbildung 3).
+Aufwand
+Neutraler Aufwand Zweckaufwand
+Sachziel-
+fremder Auf-
+wand
+Perioden-
+fremder Auf-
+wand
+Außeror-
+dentlicher
+Aufwand
+Bewertungs-
+bedingter
+neutraler
+Aufwand
+Grundkosten Anderskosten Zusatzkosten
+Kalkulatorische Kosten
+Kosten
+Abbildung 3 Schema 1 zur Überführung der Aufwendungen in Kosten
+(SCHWEITZER; KÜPPER, 2003, S. 18)
+Wird eine Abbildung oder Tabelle einer Publikation verändert, dann wird nach dem
+Titel die Quelle entsprechend Abbildung 4 angegeben.
+Aufwendungen in der Finanzbuchhaltung
+neutrale Aufwendungen
+Zweckaufwandbetriebs-
+fremd
+außer-or-
+dentlich
+perioden-
+fremd
+Grund-kos-
+ten
+Anderskosten Zusatz-
+kosten
+Kosten in der Kosten- und Leistungs-
+rechnung
+Abbildung 4 Schema 2 zur Überführung der Aufwendungen in Kosten
+(eigene Darstellung in Anlehnung an SCHWEITZER; KÜPPER, 2003, S. 18)
+Abkürzungen, die nur in einer Abbildung oder Tabelle vorkommen, werden in einer
+Legende erläutert. Sie erscheinen nicht im Abkürzungsverzeichnis. Auf jede Abbil-
+dung, Tabelle, Formel muss im Text wenigstens einmal verwiesen werden.
+3.3.3.7 Formeln im laufenden Text
+Formeln bekommen eine zugewiesene Nummer. Die Formel steht linksbündig. Die
+Bezeichnung der Formel wird rechtsbündig angeordnet. Die einzelnen Formelterme
+sollten direkt unter der Gleichung in einer Legende erläutert werden, wobei immer die
+Grundeinheit mit anzugeben ist. Auf Fachwerte wird direkt verwiesen.
+Die Berechnung des Druckverlustes für einen Wasserzähler berechnet sich nach For-
+mel 1.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 16
+•
+•
+⋅∆=∆
+2
+2
+G
+S
+WZ
+V
+V
+pp Formel 1 Druckverlust
+•
+SV = Spitzendurchfluss [m³/h]
+•
+GV = 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 maximaler Durchfluss im Wasserzähler [m³/h]
+=∆p Druckverlust für den Zähler bei 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 [bar]
+3.3.3.8 Sprachliche Anforderungen
+Die Qualität wissenschaftlicher Ausarbeitungen wird nicht nur durch deren Inhalt be-
+stimmt, sondern auch durch Form und Sprache. Die Beherrschung der vorgeschriebe-
+nen Hochsprache6 wird vorausgesetzt. Der Schreibstil und die Darstellungsformen von
+Text und Bild müssen dem fachkundigen Leser das zweifelsfreie Verstehen ermögli-
+chen.
+Dazu tragen bei:
+− eine kritische Wortwahl, eingeschlossen die Vermeidung nicht zwingend not-
+wendiger Fremdwörter (insbesondere von Anglizismen) sowie die Verwendung
+eindeutiger Fachbegriffe (kein Fachjargon)
+− die Prüfung aller Aussagen auf ihren Wahrheitsgehalt, eingeschlossen die Un-
+terlassung ungerechtfertigter kausaler Adverbien (deshalb, daher) und nicht
+nachgewiesener Superlative und Komparative, auch in umschriebener Form wie
+„das einzig richtige …“
+− strenge Sachlichkeit, die sich u. a. zeigt in der Vermeidung rhetorischer Füll-
+worte und Floskeln (natürlich, selbstverständlich, also), unkonkreter Angaben
+(eventuell, früher, heutzutage, in rauen Mengen) und von Konjunktiven in der
+Ergebnisdarstellung (statt „man sollte...“ „es wird empfohlen…“)
+− ein einfacher Satzbau, eingeschlossen die Vermeidung von Nebensätzen (v. a.
+geschachtelte), unvollständiger verbaler Aufzählungen und Klammern (erstens,
+einerseits, zum einen) sowie von Auslassungssätzen (Ellipsen).
+Rechtschreib- und Grammatikfehler können zur Verfälschung einer Aussage führen.
+Rechtschreib- und Grammatikfehler zeigen an, wieweit der Schreiber die vorgeschrie-
+bene Hochsprache beherrscht.
+Die wissenschaftliche Arbeit wird nicht in der Ich- oder Wir-Form geschrieben, sondern
+unpersönlich.
+6 An der Staatlichen Studienakademie Glauchau werden auch Arbeiten in Englischer Sprache gefordert.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 17
+3.3.3.9 Verfahren der „Künstlichen Intelligenz“ (KI-Tools)
+Werden Verfahren der „Künstlichen Intelligenz“ (KI-Tools) wie beispielsweise „Chat-
+GPT“ verwendet, ist eine konkrete Kennzeichnung der entsprechenden Textpassage
+im Fließtext notwendig (zum Beispiel in Bezug auf die gesamte Arbeit, ein konkretes
+Kapitel oder einen spezifischen Absatz). Je nach Umfang ist diese Angabe entweder
+in einer Fußnote oder als gesonderte Anlage im Anlagenverzeichnis mit folgenden An-
+gaben aufzuführen:
+− KI-Tool mit entsprechender Versionsangabe
+− Prompt (Befehl)
+− Datum der Nutzung
+Die Ergebnisse der KI-Nutzung stellen keine Quelle im Sinne dieser Richtlinie des Wis-
+senschaftlichen Arbeitens dar, daher erfolgt keine Angabe im Literaturverzeichnis.
+3.3.4 Quellenverzeichnis
+3.3.4.1 Formaler Aufbau und Inhalt
+Das Quellenverzeichnis beginnt auf einer neuen Seite und ist alphabetisch zu ordnen:
+- nach Autoren/Herausgebern
+- nach Sachtitel bei Schriften, die keinen Autor/Herausgeber benennen
+- bei mehreren Schriften eines Autors/Herausgebers, nach dem Sachtitel, da-
+nach in zeitlicher Abfolge des Erscheinens
+Es erfolgt keine Trennung nach Monographien, Aufsätzen, Beiträgen, Sammelwerken,
+Bachelor-, Diplom-Thesen, Dissertationen usw. Es sind genau die Werke anzuführen,
+die auch im laufenden Text zitiert worden sind.
+3.3.4.2 Formaler Aufbau einer Quellenangabe
+Die Angabe von Autoren im Quellenverzeichnis wird anhand der Beispiele 1 bis 3
+dargestellt.
+HOFMANN, Dietrich: Qualitätsmanagement. 3. Aufl. Berlin, 2007
+Beispiel 1 Quellenangabe Autoren
+Bei bis zu drei Autoren pro Quelle werden diese angegeben.
+HOFMANN, Dietrich; SCHILL, Nikolas; FIEDLER, Rudolf: Elektrotechnik. Berlin, 2005
+Beispiel 2 Quellenangabe bis zu drei Autoren
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 18
+Bei mehr als drei Autoren soll der wichtigste Autor (i. d. R. der erstgenannte oder der-
+jenige, der auch Herausgeber ist) genannt werden. Für alle weiteren Autoren steht
+u. a.
+ELSNER, Thomas; u. a.: Bauverträge gestalten. 2., neu bearb. u. erw. Aufl. Bonn,
+2003
+Beispiel 3 Quellenangabe mehr als drei Autoren
+Ist der Autor nicht bekannt, wird der Hauptsachtitel verwendet (siehe Beispiel 4).
+Raumkunst. 3., erw. Aufl. Berlin, 2001
+Beispiel 4 Quellenangabe unbekannter Autor
+Die Hauptsachtitel sind ungekürzt anzugeben. Nach dem Titel steht ein Punkt. Falls
+für die Kennzeichnung des Werkes ein Zusatz (Bachelor-Thesis, Diplomarbeit, Disser-
+tation usw.) erforderlich ist, steht nach dem Titel und vor dem Zusatz ein Doppelpunkt
+mit Leerzeichen (Beispiel 5).
+Folgende Sonderfälle sind zu beachten:
+Dissertationen und Diplomarbeiten sind als solche als Zusatz zum Sachtitel zu kenn-
+zeichnen. Die Einrichtung, an der sie eingereicht wurden, ist anzugeben (siehe Bei-
+spiel 5).
+SEEHAUS, Steffen: Konzeptentwurf und Ausführungsplanung der wärmetechnischen
+Versorgung eines Großkomplexes: Diplomarbeit Studienakademie Glauchau.
+Glauchau, 2002
+Beispiel 5 Quellenangabe Dissertationen, Diplomarbeiten, Bachelor-Thesen
+Bei mehrbändigen Werken, die nicht fortlaufend seitennummeriert sind und einen ei-
+genen Titel haben, wird die Bandangabe erforderlich (siehe Beispiel 6).
+BOCHMANN, Fritz: Statik im Bauwesen. Bd. 1: Statisch bestimmte Systeme. 21., be-
+arb. Aufl. Berlin, 2003
+Beispiel 6 Quellenangabe mehrbändige Werke
+Bei unselbständig erschienenen Schriften wird zur Kennzeichnung "In:" verwendet.
+Bei Sammelwerken wird der Autor, Kurztitel angegeben. Nach „In“: führt man das Sam-
+melwerk auf, in dem das zitierte Werk (der Aufsatz) enthalten ist und die Seitenanga-
+ben (Anfangsseite - Endseite) des zitierten Werks auf (siehe Beispiel 7).
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 19
+ABEL, Paul: Das Insolvenzverfahren. In: CRONE, Andreas [Hrsg.]: Modernes Sanie-
+rungsmanagement. 2., überarb. Aufl. München, 2010, S. 273 - 308
+Beispiel 7 Quellenangabe Sammelwerk
+Nicht jede Publikation, für die ein Herausgeber genannt wird, ist als Sammelwerk an-
+zusehen und so zu zitieren.
+Zuweilen treten Institutionen (bspw. die Deutsche Bundesbank oder Ministerien oder
+Verbände und Kammern usw.) als Herausgeber auf, ohne dass in der Publikation wei-
+tere Autoren einzelner Teile od. Abschnitte genannt werden. In solchen Fällen ist auf
+die Kennzeichnung als Herausgeber zu verzichten, da die Institution als Autor auftritt.
+In anderen Fällen ist neben der Kennzeichnung einer Person, Personengruppe oder
+Institution als Herausgeber der konkrete Autor des gesamten Werkes eindeutig er-
+sichtlich. In beiden Fällen folgt die Zitierweise denen „normaler Publikationen“ gemäß
+der Beispiele 1 - 3.7
+Ein Artikel aus einer Zeitschrift oder Zeitung wird in folgender Form angegeben:
+Verfasser: Titel (des Artikels). In: Titel der Zeitschrift, Jahrgang, Jahr, Heft oder Nr.,
+Seitenangaben der Quelle (siehe Beispiel 8).
+BRUNEY, Chuck: High-Performance Marketing. In: ABA Bank Marketing, Jg. 42, 2010,
+H. 7, S. 28 - 34
+Beispiel 8 Quellenangabe Artikel
+Die Auflage des Werkes ist anzuführen, sofern es sich nicht um die 1. Auflage handelt.
+Die Bezeichnungen können abgekürzt werden. Nach der Auflage steht ein Punkt
+(siehe Beispiel 9).
+GALBRAITH, John Kenneth: Der große Crash 1929. 4., völlig überarb. Aufl. München,
+2009
+Beispiel 9 Quellenangabe Auflage
+Durch Komma voneinander getrennt werden Verlagsort und Erscheinungsjahr (Jahr
+der Auflage), sofern dies nicht durch einen der aufgeführten Sonderfälle unnötig ist.
+Nur der erste Ort wird angegeben. Am Ende der Quellenangabe steht kein Punkt, au-
+ßer nach f. und ff.
+7 Anstelle eines Autors können auch mehrere genannt sein. Entscheidend ist dann, dass alle Autoren
+den gesamten Inhalt des Werkes gemeinschaftlich verantworten und nicht, wie beim Sammelwerk üb-
+lich, nur ausgewählte Teile/Abschnitte.
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 20
+Abweichend vom Vorgenannten werden Normendokumente aufgeführt. Es gilt der
+Grundsatz: Jeder Buchstabe zählt! Eine Kurzangabe soll mindestens alle Großbuch-
+staben, die Dokumentennummer, den Teil (das Blatt, Beiblatt, Supplement, Ergän-
+zung, Änderung o. ä.) und (nach dem Doppelpunkt) das Jahr der Ausgabe enthalten
+(siehe Beispiel 10).
+DIN EN ISO 8503-1:1995
+Vorbereitung von Stahloberflächen vor dem Auftragen von Beschichtungsstoffen –
+Rauheitskenngrößen von gestrahlten Stahloberflächen – Teil 1: Anforderungen und
+Begriffe für ISO-Rauheitsvergleichsmuster zur Beurteilung gestrahlter Oberflächen
+(ISO 8503-1:1988); Deutsche Fassung EN ISO 8503-1:1995
+Beispiel 10 Quellenangabe Normen
+Bei Internetquellen werden zusätzlich zu den vorhandenen bibliographischen Angaben
+(Autor/Titel) bzw. Angaben, die die Seite bestmöglich bezeichnen, stets der konkrete
+Adressname des Dokuments angegeben. Der vollständige Inhalt der Internetquellen
+wird elektronisch gespeichert, vgl. Punkt 3.2 (siehe Beispiel 11).
+BECKER, Fred G.: Zitat und Manuskript. Stuttgart, 2007, In: https://www.schaeffer-
+poeschel.de/download/zitat/zitat_und_manuskript.pdf (14.02.2012)
+Beispiel 11 Quellenangabe Internetquellen
+Die Zitierweise aller anderer Quellen, die hier nicht einzeln aufgeführt sind (z. B. ei-
+gene Forschungs-/Belegarbeiten, unternehmensbezogenen/-interne Dokumente, Er-
+gebnisse von Befragungen/Experimenten u. v. a. m.) erfolgt so weit wie möglich an die
+konkret beschriebenen Fälle angelehnt. Sofern diese Quellen nicht öffentlich zugäng-
+lich sind, sind sie der Arbeit wie Internetquellen beizufügen (auch auszugsweise, in
+sinn- und zusammenhangwahrender Form) und im Quellenverzeichnis als solche zu
+kennzeichnen (z. B. durch Nachstellung „(internes Dokument)“, „(unveröffentlichtes
+Dokument)“, o. s. ä.).
+3.3.4.3 Anhänge zum Thema der Arbeit
+Die Anhänge zum Thema der Arbeit dienen der Vollständigkeit und Dokumentation. In
+diesen Anhängen werden die Aufgabenstellung betreffende Informationen unterge-
+bracht, die, wenn sie im Hauptteil vollständig enthalten wären, den Rahmen der Arbeit
+sprengen würden.
+Beispielsweise sind im Anhang unterzubringen:
+− Quelltexte von Programmen
+− Benutzerdokumentationen
+
+Formale Gestaltung
+Version 5.1.4.3 Seite 21
+− Beschreibungen von Formularen
+− Dokumentationen durchgeführter Erhebungen, Analysen und Berechnungen
+(z. B. Fragebögen, Auswertungsbogen)
+− Zeichnungen, Schaltbilder oder ähnliches
+− Auszüge aus zitierten Quellen (wenn diese nicht allgemein zugänglich oder ver-
+änderbar sind)
+Im Schriftfeld einer Zeichnung wird keine Anhangnummer aufgeführt. Die Anhang-
+kennzeichnung erfolgt durch ein vorgelegtes Blatt.
+Auf Anhänge ist mindestens einmal aus dem Text heraus zu verweisen. Sie werden in
+der Reihenfolge ihrer Benennung im Text aufgeführt.
+3.3.4.4 Eidesstattliche Erklärung
+Durch die Eidesstattliche Erklärung versichert der Studierende schriftlich, dass er
+seine Arbeit selbständig verfasst und keine anderen als die angegebenen Quellen und
+Hilfsmittel benutzt hat (siehe Anhang 3).
+.
+
+Weiterführende Bearbeitungshinweise
+Version 5.1.4.3 Seite 22
+4 Weiterführende Bearbeitungshinweise
+4.1 Hinweise zur inhaltlichen Bearbeitung
+1. Schritt
+− Durchdenken des Themas
+− Problemstellung definieren
+− Ziel und Teilziele eindeutig definieren und Bearbeitungsgrenzen festlegen
+− erste Klärung von Begriffen, Zusammenhängen
+− Vorgehensweise im Sinne einer Grobgliederung entwickeln
+− Abstand gewinnen und nochmals überdenken
+2. Schritt
+− Sammlung und Erarbeitung des Materials
+− Sichtung und Zusammenfassung aller in Frage kommenden Quellen
+− Studium und Bearbeitung der Quellen anhand der Grobgliederung
+− Vergleich von Lösungsvarianten und Erarbeitung der Lösung
+− Verfeinerung der Grobgliederung und Konsultation
+3. Schritt
+− Textentwurf
+− endgültige Feingliederung entwerfen
+− Problemlösung nach definierten Arbeitspaketen (Kapitel)
+− Auswahl von Abbildungen und Tabellen
+− Erstellen der Verzeichnisse
+4. Schritt
+− Niederschrift und Feinkorrektur
+− Schreiben der Arbeit „als Ganzes“
+− Feinkorrektur in sachlicher und formaler Hinsicht
+− Korrektur durch Dritte und Endredaktion
+− Ausdruck, Vervielfältigung und Binden
+
+Weiterführende Bearbeitungshinweise
+Version 5.1.4.3 Seite 23
+4.2 Hinweise zum Gebrauch dieser Anleitung
+Diese Richtlinie ist bei der Anfertigung wissenschaftlicher Arbeiten an der Staatlichen
+Studienakademie anzuwenden. Sollten Aspekte unberücksichtigt geblieben sein, so
+sind weitere Medien zu empfehlen:
+− BECKER, Fred G.: Zitat und Manuskript. Stuttgart, 2007, In: https://www.schaef-
+fer-poeschel.de/download/zitat/zitat_und_manuskript.pdf (14.02.2012)
+− BRINK, Alfred: Anfertigung wissenschaftlicher Arbeiten. 4., korr. und aktual. Aufl.
+Wiesbaden, 2013
+− DECKOW, Frauke: Managementtechniken I, Vorlesungsskript – Wissenschaftli-
+ches Arbeiten. Glauchau, 2010 (unveröffentlichtes Dokument)
+− HEESEN, Bernd: Wissenschaftliches Arbeiten. 3., durchgesehene und ergänzte
+Aufl. Berlin, 2014
+− KORNMEIER, Martin: Wissenschaftlich schreiben leicht gemacht. Bern, 2008
+Außerdem sind die über den Inhalt dieser Richtlinie hinausgehenden studiengangspe-
+zifischen Regelungen zu beachten.
+Für Fragen, Anmerkungen oder Hinweise zu dieser Anleitung wenden Sie sich bitte an
+Ihren Studiengang oder an die Bibliothek.
+
+Quellenverzeichnis
+Version 5.1.4.3 Seite 24
+Quellenverzeichnis
+BRINK, Alfred: Anfertigung wissenschaftlicher Arbeiten. 4., korr. und aktual. Aufl.
+Wiesbaden, 2013
+DIN Deutsches Institut für Normung [Hrsg.]: Schreib- und Gestaltungsregeln für die
+Textverarbeitung: Sonderdruck DIN 5008:2011. 5. Aufl. Berlin, 2011
+Prüfungsordnung für die Diplomstudiengänge der Berufsakademie Sachsen, Staatli-
+che Studienakademie Glauchau vom 01.03.2011
+SCHWEITZER, Marcell; KÜPPER, Hans-Ulrich: Systeme der Kosten- und Erlösrech-
+nung. 8., überarb. u. erw. Aufl. München, 2003
+
+Anhangsverzeichnis
+Version 5.1.4.3 Seite 25
+Anhangsverzeichnis
+Anhang 1 Deckblatt für wissenschaftliche Arbeiten
+Anhang 2 Themenvorschlag für die Bachelor-Thesis/Diplom-Thesis
+Anhang 3 Eidesstattliche Erklärung
+Anhang 4 Einwilligungserklärung zur Veröffentlichung
+
+Deckblatt für wissenschaftliche Arbeiten Anhang 1
+Projektarbeit oder Praxisarbeit oder Stu-
+dienarbeit oder Bachelor-Thesis bzw.
+Diplom-Thesis
+<THEMA DER THESIS>
+Eingereicht am: <Datum>
+Von: <Vorname Name>
+<Straße Nr.>
+<PLZ Ort>
+Studiengang: <Studiengang>
+Seminargruppe: <Seminargruppe>
+Matrikelnummer: <Matrikelnummer>
+Praxispartner: <Firmenname>
+<Strasse Nr.>
+<PLZ Ort>
+Gutachter: <Titel Vorname Name (Firmenname)>
+<Titel Vorname Name (Staatliche Studienakademie Glauchau)>
+
+Themenvorschlag für die Bachelor-Thesis/Diplom-Thesis Anhang 2
+Themenvorschlag für die Bachelor-Thesis/Diplom-Thesis
+Siehe auch „Zentrale Dokumente“ in OPAL: https://bildungsportal.sach-
+sen.de/opal/auth/RepositoryEntry/48569942019
+Formular:
+https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/48569942019/Cours-
+eNode/1740541062245223008/Thesis_Themenvorschlag.pdf
+
+Eidesstaatliche Erklärung Anhang 3
+Eidesstattliche Erklärung
+Ich erkläre an Eides statt,
+dass ich die vorliegende Arbeit selbständig und nur unter Verwendung der angegebe-
+nen Quellen und Hilfsmittel angefertigt habe.
+Die aus fremden Quellen direkt oder indirekt übernommenen Stellen sind als solche
+kenntlich gemacht.
+Bestandteile der Arbeit, die mittels Künstlicher Intelligenz entstanden sind, wurden
+ausdrücklich gekennzeichnet.
+Die Zustimmung des/der beteiligten Unternehmen/s zur Verwendung betrieblicher Un-
+terlagen habe ich eingeholt.
+Die Arbeit wurde bisher in gleicher oder ähnlicher Form weder veröffentlicht noch einer
+anderen Prüfungsbehörde/-stelle vorgelegt.
+Name, Vorname Verfassender
+Ort, Datum Abgabetermin Unterschrift Verfassender
+
+Einwilligungserklärung zur Veröffentlichung Anhang 4
+Einwilligungserklärung zur Veröffentlichung
+Siehe auch „Zentrale Dokumente“ in OPAL: https://bildungsportal.sach-
+sen.de/opal/auth/RepositoryEntry/48569942019
+Formular:
+https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/48569942019/Cours-
+eNode/1740541062245223008/Thesis_Einwilligung_Veroeffentlichung.pdf
+Die Einwilligungserklärung ist kein Bestandteil der Bachelor-/Diplom-Thesis, sondern
+muss der Bibliothek separat übergeben werden. Üblicherweise erfolgt dies gesammelt
+über den zuständigen Studiengang.

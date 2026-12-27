@@ -164,3 +164,26 @@ describe('naslovnice iz Indije, Japana i Portugala', () => {
     expect(read('京都大学の歴史に関する研究', '卒業論文').ctx?.unitId ?? null).toBeNull();
   });
 });
+
+describe('naslovnice na njemackom i francuskom', () => {
+  const ustanova = (id: string, country: string, name: string, unit?: string) => ({
+    id, country, countryName: country, name, units: [{ id: `${id}-sve`, name: 'Cijela ustanova' }, ...(unit ? [{ id: `${id}-f`, name: unit }] : [])],
+  }) as unknown as WorldInstitution;
+  const popis = [
+    ustanova('u-wien', 'AT', 'Universität Wien', 'Fakultät für Informatik'),
+    ustanova('h-hagen', 'DE', 'Hochschule Hagen'),
+    ustanova('u-geneve', 'CH', 'Université de Genève', 'Faculté de droit'),
+  ];
+
+  it.each([
+    ['Universität Wien\nFakultät für Informatik\nMasterarbeit\nEin Beispiel', 'u-wien', 'u-wien-f', 'graduate'],
+    ['Bachelorarbeit\nEin Beispiel\nHochschule Hagen', 'h-hagen', 'h-hagen-sve', 'final'],
+    ['Inaugural-Dissertation\nzur Erlangung des Doktorgrades\nHochschule Hagen', 'h-hagen', 'h-hagen-sve', 'doctoral'],
+    ['Université de Genève\nFaculté de droit\nMémoire de master', 'u-geneve', 'u-geneve-f', 'graduate'],
+  ])('%j', (tekst, institutionId, unitId, workType) => {
+    const nadeno = detectWorldCover(popis, tekst, () => null);
+    expect(nadeno?.institutionId).toBe(institutionId);
+    expect(nadeno?.workType).toBe(workType);
+    expect(nadeno?.unitId).toBe(unitId);
+  });
+});

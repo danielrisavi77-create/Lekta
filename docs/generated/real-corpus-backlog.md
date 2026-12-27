@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **1563/1568**.
+Ukupno profila bez uzorka: **1723/1728**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -885,6 +885,60 @@ Ukupno profila bez uzorka: **1563/1568**.
 
 - **agromed-zavrsni** — 0 ponudjenih opcija
 
+## at-anton-bruckner-privatuniversitat-sve (at-anton-bruckner-privatuniversitat-sve)
+
+- **at-anton-bruckner-privatuniversitat-sve-diplomski** — 0 ponudjenih opcija
+- **at-anton-bruckner-privatuniversitat-sve-zavrsni** — 0 ponudjenih opcija
+
+## at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve (at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve)
+
+- **at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-diplomski** — 0 ponudjenih opcija
+- **at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve-zavrsni** — 0 ponudjenih opcija
+
+## at-medizinische-universitat-innsbruck-skalpell (at-medizinische-universitat-innsbruck-skalpell)
+
+- **at-medizinische-universitat-innsbruck-skalpell-diplomski** — 0 ponudjenih opcija
+- **at-medizinische-universitat-innsbruck-skalpell-doktorski** — 0 ponudjenih opcija
+
+## at-medizinische-universitat-innsbruck-sve (at-medizinische-universitat-innsbruck-sve)
+
+- **at-medizinische-universitat-innsbruck-sve-diplomski** — 0 ponudjenih opcija
+- **at-medizinische-universitat-innsbruck-sve-doktorski** — 0 ponudjenih opcija
+
+## at-padagogische-hochschule-tirol-sve (at-padagogische-hochschule-tirol-sve)
+
+- **at-padagogische-hochschule-tirol-sve-diplomski** — 0 ponudjenih opcija
+- **at-padagogische-hochschule-tirol-sve-zavrsni** — 0 ponudjenih opcija
+
+## at-padagogische-hochschule-wien-sve (at-padagogische-hochschule-wien-sve)
+
+- **at-padagogische-hochschule-wien-sve-zavrsni** — 0 ponudjenih opcija
+
+## at-paris-lodron-universitat-salzburg-fachbereich-2d1f81 (at-paris-lodron-universitat-salzburg-fachbereich-2d1f81)
+
+- **at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-diplomski** — 0 ponudjenih opcija
+- **at-paris-lodron-universitat-salzburg-fachbereich-2d1f81-zavrsni** — 0 ponudjenih opcija
+
+## at-paris-lodron-universitat-salzburg-fachbereich-6dc01e (at-paris-lodron-universitat-salzburg-fachbereich-6dc01e)
+
+- **at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-diplomski** — 0 ponudjenih opcija
+- **at-paris-lodron-universitat-salzburg-fachbereich-6dc01e-zavrsni** — 0 ponudjenih opcija
+
+## at-paris-lodron-universitat-salzburg-rechts-und (at-paris-lodron-universitat-salzburg-rechts-und)
+
+- **at-paris-lodron-universitat-salzburg-rechts-und-diplomski** — 0 ponudjenih opcija
+- **at-paris-lodron-universitat-salzburg-rechts-und-zavrsni** — 0 ponudjenih opcija
+
+## at-paris-lodron-universitat-salzburg-sve (at-paris-lodron-universitat-salzburg-sve)
+
+- **at-paris-lodron-universitat-salzburg-sve-diplomski** — 0 ponudjenih opcija
+- **at-paris-lodron-universitat-salzburg-sve-zavrsni** — 0 ponudjenih opcija
+
+## at-private-padagogische-hochschule-der-diozese-linz-sve (at-private-padagogische-hochschule-der-diozese-linz-sve)
+
+- **at-private-padagogische-hochschule-der-diozese-linz-sve-seminarski** — 0 ponudjenih opcija
+- **at-private-padagogische-hochschule-der-diozese-linz-sve-zavrsni** — 0 ponudjenih opcija
+
 ## ba-banja-luka-college-sve (ba-banja-luka-college-sve)
 
 - **ba-banja-luka-college-sve-diplomski** — 0 ponudjenih opcija
@@ -1440,6 +1494,364 @@ Ukupno profila bez uzorka: **1563/1568**.
 ## ba-vstim-sve (ba-vstim-sve)
 
 - **ba-vstim-sve-zavrsni** — 0 ponudjenih opcija
+
+## ch-eth-lausanne-sti (ch-eth-lausanne-sti)
+
+- **ch-eth-lausanne-sti-diplomski** — 0 ponudjenih opcija
+
+## ch-haute-ecole-pedagogique-du-canton-de-vaud-sve (ch-haute-ecole-pedagogique-du-canton-de-vaud-sve)
+
+- **ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-diplomski** — 0 ponudjenih opcija
+- **ch-haute-ecole-pedagogique-du-canton-de-vaud-sve-zavrsni** — 0 ponudjenih opcija
+
+## ch-hes-so-hemu-hochschule-fur-musik-sve (ch-hes-so-hemu-hochschule-fur-musik-sve)
+
+- **ch-hes-so-hemu-hochschule-fur-musik-sve-diplomski** — 0 ponudjenih opcija
+
+## ch-universitat-bern-rechtswissenschaftliche-fakultat (ch-universitat-bern-rechtswissenschaftliche-fakultat)
+
+- **ch-universitat-bern-rechtswissenschaftliche-fakultat-diplomski** — 0 ponudjenih opcija
+- **ch-universitat-bern-rechtswissenschaftliche-fakultat-zavrsni** — 0 ponudjenih opcija
+
+## ch-universitat-lausanne-faculte-des-geosciences-et-de-l (ch-universitat-lausanne-faculte-des-geosciences-et-de-l)
+
+- **ch-universitat-lausanne-faculte-des-geosciences-et-de-l-doktorski** — 0 ponudjenih opcija
+
+## ch-universitat-luzern-wirtschaftswissenschaftliche (ch-universitat-luzern-wirtschaftswissenschaftliche)
+
+- **ch-universitat-luzern-wirtschaftswissenschaftliche-diplomski** — 0 ponudjenih opcija
+- **ch-universitat-luzern-wirtschaftswissenschaftliche-zavrsni** — 0 ponudjenih opcija
+
+## de-albert-ludwigs-universitat-freiburg-theologische (de-albert-ludwigs-universitat-freiburg-theologische)
+
+- **de-albert-ludwigs-universitat-freiburg-theologische-diplomski** — 0 ponudjenih opcija
+- **de-albert-ludwigs-universitat-freiburg-theologische-seminarski** — 0 ponudjenih opcija
+- **de-albert-ludwigs-universitat-freiburg-theologische-zavrsni** — 0 ponudjenih opcija
+
+## de-deutsche-hochschule-der-polizei-sve (de-deutsche-hochschule-der-polizei-sve)
+
+- **de-deutsche-hochschule-der-polizei-sve-diplomski** — 0 ponudjenih opcija
+
+## de-eberhard-karls-universitat-tubingen-medizin (de-eberhard-karls-universitat-tubingen-medizin)
+
+- **de-eberhard-karls-universitat-tubingen-medizin-doktorski** — 0 ponudjenih opcija
+
+## de-europa-universitat-viadrina-frankfurt-juristische (de-europa-universitat-viadrina-frankfurt-juristische)
+
+- **de-europa-universitat-viadrina-frankfurt-juristische-seminarski** — 0 ponudjenih opcija
+
+## de-evangelische-hochschule-rheinland-westfalen-lippe-sve (de-evangelische-hochschule-rheinland-westfalen-lippe-sve)
+
+- **de-evangelische-hochschule-rheinland-westfalen-lippe-sve-diplomski** — 0 ponudjenih opcija
+- **de-evangelische-hochschule-rheinland-westfalen-lippe-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-fachhochschule-fur-verwaltung-und-dienstleistung (de-fachhochschule-fur-verwaltung-und-dienstleistung)
+
+- **de-fachhochschule-fur-verwaltung-und-dienstleistung-seminarski** — 0 ponudjenih opcija
+- **de-fachhochschule-fur-verwaltung-und-dienstleistung-zavrsni** — 0 ponudjenih opcija
+
+## de-folkwang-universitat-der-kunste-fachbereich-1 (de-folkwang-universitat-der-kunste-fachbereich-1)
+
+- **de-folkwang-universitat-der-kunste-fachbereich-1-diplomski** — 0 ponudjenih opcija
+- **de-folkwang-universitat-der-kunste-fachbereich-1-zavrsni** — 0 ponudjenih opcija
+
+## de-freie-hochschule-stuttgart-sve (de-freie-hochschule-stuttgart-sve)
+
+- **de-freie-hochschule-stuttgart-sve-diplomski** — 0 ponudjenih opcija
+- **de-freie-hochschule-stuttgart-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-friedrich-schiller-universitat-jena-physikalisch (de-friedrich-schiller-universitat-jena-physikalisch)
+
+- **de-friedrich-schiller-universitat-jena-physikalisch-doktorski** — 0 ponudjenih opcija
+
+## de-georg-august-universitat-gottingen-juristische-fakultat (de-georg-august-universitat-gottingen-juristische-fakultat)
+
+- **de-georg-august-universitat-gottingen-juristische-fakultat-seminarski** — 0 ponudjenih opcija
+
+## de-heinrich-heine-universitat-dusseldorf-medizinische (de-heinrich-heine-universitat-dusseldorf-medizinische)
+
+- **de-heinrich-heine-universitat-dusseldorf-medizinische-doktorski** — 0 ponudjenih opcija
+
+## de-hessische-lehrkrafteakademie-sve (de-hessische-lehrkrafteakademie-sve)
+
+- **de-hessische-lehrkrafteakademie-sve-diplomski** — 0 ponudjenih opcija
+
+## de-hochschule-darmstadt-fachbereich-soziale-arbeit (de-hochschule-darmstadt-fachbereich-soziale-arbeit)
+
+- **de-hochschule-darmstadt-fachbereich-soziale-arbeit-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-darmstadt-fachbereich-soziale-arbeit-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-darmstadt-fachbereich-soziale-arbeit-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-dusseldorf-fachbereich (de-hochschule-dusseldorf-fachbereich)
+
+- **de-hochschule-dusseldorf-fachbereich-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-dusseldorf-fachbereich-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-dusseldorf-fachbereich-sozial-und (de-hochschule-dusseldorf-fachbereich-sozial-und)
+
+- **de-hochschule-dusseldorf-fachbereich-sozial-und-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-dusseldorf-fachbereich-sozial-und-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-angewandte-wissenschaften-kiel (de-hochschule-fur-angewandte-wissenschaften-kiel)
+
+- **de-hochschule-fur-angewandte-wissenschaften-kiel-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-fur-angewandte-wissenschaften-kiel-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-angewandte-wissenschaften-landshu-551070 (de-hochschule-fur-angewandte-wissenschaften-landshu-551070)
+
+- **de-hochschule-fur-angewandte-wissenschaften-landshu-551070-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-fur-angewandte-wissenschaften-landshu-551070-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a (de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a)
+
+- **de-hochschule-fur-angewandte-wissenschaften-landshu-58c18a-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-gestaltung-offenbach-fachbereich (de-hochschule-fur-gestaltung-offenbach-fachbereich)
+
+- **de-hochschule-fur-gestaltung-offenbach-fachbereich-seminarski** — 0 ponudjenih opcija
+
+## de-hochschule-fur-judische-studien-sve (de-hochschule-fur-judische-studien-sve)
+
+- **de-hochschule-fur-judische-studien-sve-seminarski** — 0 ponudjenih opcija
+
+## de-hochschule-fur-musik-freiburg-fachbereich (de-hochschule-fur-musik-freiburg-fachbereich)
+
+- **de-hochschule-fur-musik-freiburg-fachbereich-seminarski** — 0 ponudjenih opcija
+
+## de-hochschule-fur-soziale-arbeit-und-padagogik-sve (de-hochschule-fur-soziale-arbeit-und-padagogik-sve)
+
+- **de-hochschule-fur-soziale-arbeit-und-padagogik-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-technik-und-wirtschaft-berlin-f1 (de-hochschule-fur-technik-und-wirtschaft-berlin-f1)
+
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f1-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f1-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f1-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-technik-und-wirtschaft-berlin-f2 (de-hochschule-fur-technik-und-wirtschaft-berlin-f2)
+
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f2-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-fur-technik-und-wirtschaft-berlin-f2-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29 (de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29)
+
+- **de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-fur-wirtschaft-und-gesellschaft-ludwi-7dba29-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-harz-fachbereich-verwaltungswissenschaften (de-hochschule-harz-fachbereich-verwaltungswissenschaften)
+
+- **de-hochschule-harz-fachbereich-verwaltungswissenschaften-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-mainz-fachbereich-wirtschaft (de-hochschule-mainz-fachbereich-wirtschaft)
+
+- **de-hochschule-mainz-fachbereich-wirtschaft-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-mainz-fachbereich-wirtschaft-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-mainz-fachbereich-wirtschaft-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-mei-en-fh-und-fortbildungszentrum (de-hochschule-mei-en-fh-und-fortbildungszentrum)
+
+- **de-hochschule-mei-en-fh-und-fortbildungszentrum-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-mei-en-fh-und-fortbildungszentrum-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-niederrhein-fachbereich-oecotrophologie (de-hochschule-niederrhein-fachbereich-oecotrophologie)
+
+- **de-hochschule-niederrhein-fachbereich-oecotrophologie-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-niederrhein-fachbereich-oecotrophologie-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-niederrhein-fachbereich-oecotrophologie-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-niederrhein-fachbereich-textil-und (de-hochschule-niederrhein-fachbereich-textil-und)
+
+- **de-hochschule-niederrhein-fachbereich-textil-und-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-niederrhein-fachbereich-textil-und-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-niederrhein-fachbereich-textil-und-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-pforzheim-businesspf (de-hochschule-pforzheim-businesspf)
+
+- **de-hochschule-pforzheim-businesspf-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-pforzheim-businesspf-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-pforzheim-businesspf-zavrsni** — 0 ponudjenih opcija
+
+## de-hochschule-schmalkalden-fakultat (de-hochschule-schmalkalden-fakultat)
+
+- **de-hochschule-schmalkalden-fakultat-diplomski** — 0 ponudjenih opcija
+- **de-hochschule-schmalkalden-fakultat-seminarski** — 0 ponudjenih opcija
+- **de-hochschule-schmalkalden-fakultat-zavrsni** — 0 ponudjenih opcija
+
+## de-htw-dresden-fakultat-informatik-mathematik (de-htw-dresden-fakultat-informatik-mathematik)
+
+- **de-htw-dresden-fakultat-informatik-mathematik-diplomski** — 0 ponudjenih opcija
+- **de-htw-dresden-fakultat-informatik-mathematik-zavrsni** — 0 ponudjenih opcija
+
+## de-julius-maximilians-universitat-wurzburg-chemie (de-julius-maximilians-universitat-wurzburg-chemie)
+
+- **de-julius-maximilians-universitat-wurzburg-chemie-zavrsni** — 0 ponudjenih opcija
+
+## de-julius-maximilians-universitat-wurzburg-med (de-julius-maximilians-universitat-wurzburg-med)
+
+- **de-julius-maximilians-universitat-wurzburg-med-doktorski** — 0 ponudjenih opcija
+
+## de-julius-maximilians-universitat-wurzburg-theologie (de-julius-maximilians-universitat-wurzburg-theologie)
+
+- **de-julius-maximilians-universitat-wurzburg-theologie-diplomski** — 0 ponudjenih opcija
+- **de-julius-maximilians-universitat-wurzburg-theologie-zavrsni** — 0 ponudjenih opcija
+
+## de-katholische-hochschule-mainz-fachbereich-gesundheit-und (de-katholische-hochschule-mainz-fachbereich-gesundheit-und)
+
+- **de-katholische-hochschule-mainz-fachbereich-gesundheit-und-diplomski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-gesundheit-und-seminarski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-gesundheit-und-zavrsni** — 0 ponudjenih opcija
+
+## de-katholische-hochschule-mainz-fachbereich-praktische (de-katholische-hochschule-mainz-fachbereich-praktische)
+
+- **de-katholische-hochschule-mainz-fachbereich-praktische-seminarski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-praktische-zavrsni** — 0 ponudjenih opcija
+
+## de-katholische-hochschule-mainz-fachbereich-soziale-arbeit (de-katholische-hochschule-mainz-fachbereich-soziale-arbeit)
+
+- **de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-diplomski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-seminarski** — 0 ponudjenih opcija
+- **de-katholische-hochschule-mainz-fachbereich-soziale-arbeit-zavrsni** — 0 ponudjenih opcija
+
+## de-kunstakademie-munster-sve (de-kunstakademie-munster-sve)
+
+- **de-kunstakademie-munster-sve-seminarski** — 0 ponudjenih opcija
+
+## de-nbs-northern-business-school-hochschule-fur-management (de-nbs-northern-business-school-hochschule-fur-management)
+
+- **de-nbs-northern-business-school-hochschule-fur-management-diplomski** — 0 ponudjenih opcija
+- **de-nbs-northern-business-school-hochschule-fur-management-seminarski** — 0 ponudjenih opcija
+- **de-nbs-northern-business-school-hochschule-fur-management-zavrsni** — 0 ponudjenih opcija
+
+## de-ostfalia-hochschule-fur-angewandte-wissenschaften (de-ostfalia-hochschule-fur-angewandte-wissenschaften)
+
+- **de-ostfalia-hochschule-fur-angewandte-wissenschaften-diplomski** — 0 ponudjenih opcija
+- **de-ostfalia-hochschule-fur-angewandte-wissenschaften-seminarski** — 0 ponudjenih opcija
+- **de-ostfalia-hochschule-fur-angewandte-wissenschaften-zavrsni** — 0 ponudjenih opcija
+
+## de-rheinisch-westfalische-technische-hochschule-aac-28190a (de-rheinisch-westfalische-technische-hochschule-aac-28190a)
+
+- **de-rheinisch-westfalische-technische-hochschule-aac-28190a-diplomski** — 0 ponudjenih opcija
+- **de-rheinisch-westfalische-technische-hochschule-aac-28190a-seminarski** — 0 ponudjenih opcija
+- **de-rheinisch-westfalische-technische-hochschule-aac-28190a-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-brandenburg-informatik (de-technische-hochschule-brandenburg-informatik)
+
+- **de-technische-hochschule-brandenburg-informatik-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-brandenburg-informatik-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-brandenburg-wirtschaft (de-technische-hochschule-brandenburg-wirtschaft)
+
+- **de-technische-hochschule-brandenburg-wirtschaft-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-brandenburg-wirtschaft-seminarski** — 0 ponudjenih opcija
+- **de-technische-hochschule-brandenburg-wirtschaft-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-deggendorf-fakultat-angewandte (de-technische-hochschule-deggendorf-fakultat-angewandte)
+
+- **de-technische-hochschule-deggendorf-fakultat-angewandte-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-deggendorf-fakultat-angewandte-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-deggendorf-sve (de-technische-hochschule-deggendorf-sve)
+
+- **de-technische-hochschule-deggendorf-sve-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-deggendorf-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-mannheim-et (de-technische-hochschule-mannheim-et)
+
+- **de-technische-hochschule-mannheim-et-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-mannheim-et-zavrsni** — 0 ponudjenih opcija
+
+## de-technische-hochschule-wildau-sve (de-technische-hochschule-wildau-sve)
+
+- **de-technische-hochschule-wildau-sve-diplomski** — 0 ponudjenih opcija
+- **de-technische-hochschule-wildau-sve-seminarski** — 0 ponudjenih opcija
+- **de-technische-hochschule-wildau-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-th-koln-fakultat-fur-informatik-und-ingenieurwis (de-th-koln-fakultat-fur-informatik-und-ingenieurwis)
+
+- **de-th-koln-fakultat-fur-informatik-und-ingenieurwis-diplomski** — 0 ponudjenih opcija
+- **de-th-koln-fakultat-fur-informatik-und-ingenieurwis-zavrsni** — 0 ponudjenih opcija
+
+## de-theologische-hochschule-friedensau-sve (de-theologische-hochschule-friedensau-sve)
+
+- **de-theologische-hochschule-friedensau-sve-diplomski** — 0 ponudjenih opcija
+- **de-theologische-hochschule-friedensau-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-theologische-hochschule-reutlingen-sve (de-theologische-hochschule-reutlingen-sve)
+
+- **de-theologische-hochschule-reutlingen-sve-diplomski** — 0 ponudjenih opcija
+- **de-theologische-hochschule-reutlingen-sve-seminarski** — 0 ponudjenih opcija
+- **de-theologische-hochschule-reutlingen-sve-zavrsni** — 0 ponudjenih opcija
+
+## de-tu-bergakademie-freiberg-chemie (de-tu-bergakademie-freiberg-chemie)
+
+- **de-tu-bergakademie-freiberg-chemie-diplomski** — 0 ponudjenih opcija
+- **de-tu-bergakademie-freiberg-chemie-seminarski** — 0 ponudjenih opcija
+
+## de-tu-bergakademie-freiberg-sve (de-tu-bergakademie-freiberg-sve)
+
+- **de-tu-bergakademie-freiberg-sve-diplomski** — 0 ponudjenih opcija
+- **de-tu-bergakademie-freiberg-sve-seminarski** — 0 ponudjenih opcija
+
+## de-universitat-hamburg-uke (de-universitat-hamburg-uke)
+
+- **de-universitat-hamburg-uke-doktorski** — 0 ponudjenih opcija
+
+## de-universitat-leipzig-theologische-fakultat (de-universitat-leipzig-theologische-fakultat)
+
+- **de-universitat-leipzig-theologische-fakultat-seminarski** — 0 ponudjenih opcija
+
+## de-universitat-mannheim-bwl (de-universitat-mannheim-bwl)
+
+- **de-universitat-mannheim-bwl-zavrsni** — 0 ponudjenih opcija
+
+## de-universitat-regensburg-fakultat-fur-katholische (de-universitat-regensburg-fakultat-fur-katholische)
+
+- **de-universitat-regensburg-fakultat-fur-katholische-diplomski** — 0 ponudjenih opcija
+- **de-universitat-regensburg-fakultat-fur-katholische-seminarski** — 0 ponudjenih opcija
+- **de-universitat-regensburg-fakultat-fur-katholische-zavrsni** — 0 ponudjenih opcija
+
+## de-universitat-rostock-wsf (de-universitat-rostock-wsf)
+
+- **de-universitat-rostock-wsf-diplomski** — 0 ponudjenih opcija
+- **de-universitat-rostock-wsf-seminarski** — 0 ponudjenih opcija
+- **de-universitat-rostock-wsf-zavrsni** — 0 ponudjenih opcija
+
+## de-universitat-stuttgart-fakultat-2-bau-und (de-universitat-stuttgart-fakultat-2-bau-und)
+
+- **de-universitat-stuttgart-fakultat-2-bau-und-diplomski** — 0 ponudjenih opcija
+- **de-universitat-stuttgart-fakultat-2-bau-und-doktorski** — 0 ponudjenih opcija
+- **de-universitat-stuttgart-fakultat-2-bau-und-zavrsni** — 0 ponudjenih opcija
+
+## de-universitat-stuttgart-fakultat-6-luft-und (de-universitat-stuttgart-fakultat-6-luft-und)
+
+- **de-universitat-stuttgart-fakultat-6-luft-und-doktorski** — 0 ponudjenih opcija
+
+## de-universitat-stuttgart-gsame (de-universitat-stuttgart-gsame)
+
+- **de-universitat-stuttgart-gsame-doktorski** — 0 ponudjenih opcija
+
+## de-universitat-stuttgart-informatik (de-universitat-stuttgart-informatik)
+
+- **de-universitat-stuttgart-informatik-doktorski** — 0 ponudjenih opcija
+
+## de-universitat-stuttgart-sve (de-universitat-stuttgart-sve)
+
+- **de-universitat-stuttgart-sve-doktorski** — 0 ponudjenih opcija
+
+## de-universitat-trier-theologie-trier (de-universitat-trier-theologie-trier)
+
+- **de-universitat-trier-theologie-trier-seminarski** — 0 ponudjenih opcija
+
+## de-westsachsische-hochschule-zwickau-fakultat-automobil (de-westsachsische-hochschule-zwickau-fakultat-automobil)
+
+- **de-westsachsische-hochschule-zwickau-fakultat-automobil-diplomski** — 0 ponudjenih opcija
+- **de-westsachsische-hochschule-zwickau-fakultat-automobil-seminarski** — 0 ponudjenih opcija
+- **de-westsachsische-hochschule-zwickau-fakultat-automobil-zavrsni** — 0 ponudjenih opcija
+
+## de-westsachsische-hochschule-zwickau-fakultat (de-westsachsische-hochschule-zwickau-fakultat)
+
+- **de-westsachsische-hochschule-zwickau-fakultat-diplomski** — 0 ponudjenih opcija
 
 ## Europska poslovna škola Zagreb (ebus)
 

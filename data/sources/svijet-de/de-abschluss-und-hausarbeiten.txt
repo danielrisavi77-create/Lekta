@@ -1,0 +1,419 @@
+Zum Hauptinhalt springenZum Hauptmenü springenZur Suche springen
+
+DE
+
+EN
+
+Leichte Sprache
+
+DGS
+
+Barrierefreiheit
+
+Intern
+
+Sitemap
+
+Suche
+
+Suchbegriff
+
+Platzhalter: Sternchen (*)
+
+Volltext
+
+Personen/Einrichtungen
+
+Volltext + Personen/Einrichtungen
+
+Fachbereich Wirtschaftswissenschaft: Professur für Volkswirtschaftslehre, insbes. Innovations- und Strukturökonomik
+
+MENÜ
+
+INFOS FÜR
+
+DIREKT ZU
+
+Home
+
+Team
+
+Forschung
+
+Drittmittel
+
+Transfer
+
+Lehre
+
+Neuigkeiten
+
+Home
+
+Team
+
+Zur Übersichtsseite Team
+
+Team
+
+Prof. Dr. Jutta Günther
+
+Prof. Björn Jindra, PhD
+
+Dr. Jessica Birkholz
+
+Susanna Bolz
+
+Dr. Ann Hipp
+
+Semih Karaorman
+
+Dr. Philip Kerner
+
+Alex M. Kimani
+
+Marcel Lange
+
+Wiebke Siebert
+
+Ehemalige Mitarbeiter:innen
+
+Forschung
+
+Zur Übersichtsseite Forschung
+
+Themenbereiche
+
+Publikationen
+
+Verbundprojekt: Mod-Block-DDR
+
+Abgeschlossene Habilitationen
+
+Abgeschlossene Dissertationen
+
+Drittmittel
+
+Zur Übersichtsseite Drittmittel
+
+Laufende Drittmittelprojekte
+
+Abgeschlossene Drittmittelprojekte
+
+Transfer
+
+Zur Übersichtsseite Transfer
+
+Vorträge, Anhörungen, Podiumsdiskussionen und Ausstellungen
+
+Medien
+
+Publikationen und Handreichungen
+
+Veranstaltungen
+
+Enquete Kommission "Klimaschutzstrategie für das Land Bremen"
+
+Deutsch-koreanisches Konsultationsgremium
+
+Netzwerk Ökonomische Bildung und Beratung e.V.
+
+Lehre
+
+Zur Übersichtsseite Lehre
+
+Bachelor
+
+Master
+
+Abschluss- und Hausarbeiten
+
+Themenankündigung für Masterarbeiten
+
+Wissenschaftliches Arbeiten
+
+Neuigkeiten
+
+Zur Übersichtsseite Neuigkeiten
+
+Archiv
+
+Pressemitteilungen
+
+Suche
+
+Suchbegriff
+
+Platzhalter: Sternchen (*)
+
+Volltext
+
+Personen/Einrichtungen
+
+Volltext + Personen/Einrichtungen
+
+Sie sind hier:
+
+Professur für Volkswirtschaftslehre, insbes. Innovations- und Strukturökonomik
+
+Lehre
+
+Abschluss- und Hausarbeiten
+
+Abschluss- und Hausarbeiten
+
+Formatierung
+
+Ränder: oben / unten jeweils 2 cm, links / rechts jeweils 2.5 cm.
+
+Font und Schriftgröße des Haupttextes: Times New Roman 12 point (Fußnoten 10 points).
+
+Zeilenabstand: 1 ½ facher im Haupttext (bei Fußnoten einfachen Zeilenabstand);.
+
+Abbildungen: nummeriert mit arabischen Nummern. Benennen Sie Ihre Zahlen immer genau. Versuchen Sie, dieses Schema zu befolgen: Was? Woher? In welchen Jahren? In welcher Einheit? Z.B. „Direktinvestitionen in den mittel- und osteuropäischen Ländern 1994 bis 2014 in Mio. €. EUR"
+
+Tabellen: nummeriert mit arabischen Nummern.
+
+Fußnote: auf jeder Seite, nur für zusätzliche Informationen und nicht für Zitierungen verwenden.
+
+Umfang: Sofern in der jeweiligen Lehrveranstaltung nicht anders angegeben (oder individuell mit einem:r Betreuer:in vereinbart), sind maximal 10 Seiten für eine Seminararbeit (Semesterarbeit), 35 bis 40 Seiten für eine Bachelorarbeit und 55 bis 60 Seiten für eine Masterarbeit vorgesehen. Dies beinhaltet nicht Deckblatt, Inhaltsverzeichnis, Verweise und Anhang. Eine Abweichung von diesen Richtlinien wirkt sich negativ auf die Bewertung von Semesterarbeiten bzw. Abschlussarbeiten aus.
+
+Wenn möglich LaTex benutzen
+
+Latex
+
+Wir empfehlen die Bearbeitung mit Overleaf (kostenlos, im Browser):
+
+Kostenlosen Account anlegen: overleaf.com
+
+Unser Vorlagenpaket herunterladen: [Vorlagendatei (.zip)]
+
+In Overleaf ein neues Projekt anlegen → Upload Project → .zip hochladen
+
+Das Projekt kompiliert automatisch zu PDF
+
+Zur Orientierung: Hier ist die fertige Beispiel-PDF unserer Vorlage: [PDF-Vorschau]
+
+Alternativ können die Studierenden mit einer lokalen LaTeX-Installation arbeiten:
+
+Abhängig vom Betriebssystem das LaTeX-Distributionspaket installieren:
+
+Windows: https://miktex.org/ (bei der Installation „Install missing packages on-the-fly: Yes“ aktivieren)
+
+macOS: https://www.tug.org/mactex/ (nach der Installation einmal TeX Live Utility öffnen und Updates einspielen)
+
+https://www.xm1math.net/texmaker/ für Windows/macOS installieren
+
+Unser Vorlagenpaket (.zip) lokal entpacken.
+
+In Texmaker: File → Open und main.tex aus dem entpackten Ordner öffnen
+
+(bitte nicht aus einem anderen Ordner heraus arbeiten, damit Bild-/Bib-Pfade korrekt sind)
+
+Vorlage Abschlussarbeiten PDF
+
+Anleitung LaTeX PDF
+
+Vorlagen als .zip
+
+Verwendung von KI
+
+Die Nutzung KI-basierter Anwendungen ist gemäß den Vorgaben der Universität Bremen transparent zu dokumentieren. Studierende werden gebeten, die offiziellen Richtlinien sowie die vom Zentralen Prüfungsamt bereitgestellten Vorlagen zur Eigenständigkeitserklärung und KI-Dokumentation zu beachten.
+
+Struktur der Arbeit
+
+1. Titelseite
+
+Titel der Veranstaltung, ausrichtender Lehrstuhl, Titel der Hausarbeit, persönliche Angaben des:r Autors:in.
+
+2. Inhaltsverzeichnis
+
+Verzeichnis der Kapitel, Abschnitte und Unterabschnitte der Arbeit mit arabischen Nummern versehen (1, 1.1, 1.1.1 usw.).
+
+3. Abkürzungsverzeichnis (optional)
+
+Nur die im Text verwendeten Abkürzungen auflisten, z. "UB - Universität Bremen"; häufig verwendete Abkürzungen wie „etc.“ „et. al.” Sollte nicht aufgeführt werden.
+
+4. Tabellen und Abbildungen (optional)
+
+Listen Sie Abbildungen und Tabellen mit Seitennummern auf.
+
+5. Kurzfassung (inhaltlich) der Arbeit
+
+Kurzfassung aus 150-180 Wörtern plus 3 Schlüsselwörtern und den entsprechenden JEL-Codes Link: www.aeaweb.org/econlit/jelCodes.php
+
+6. Struktur des Inhaltes
+
+I. Einleitung:
+
+Motivation (Warum schreibe ich zu diesem Thema?)
+
+Betreff (Was ist mein Betreff? Falls erforderlich: Definition mit Literaturhinweis)
+
+Absicht, Aufgabe, Forschungsfrage (Was ist der besondere Aspekt des Themas mit dem ich mich beschäftigen werde? Wie lautet die Frage die ich beantworten möchte?)
+
+Methode (Wie wird das Subjekt behandelt?) - Sie beginnen mit einer kurzen Literaturrecherche zum Thema XXX, fahren mit der Analyse der von XXX veröffentlichten Berichte, staatlichen Dokumenten des Landes XXX fort, analysieren die Daten für XXX für die Jahre XXX aus der Datenbank XXX usw.
+
+→ Kurze und klare Beschreibung warum, was und wie!
+
+II. Theoretische Betrachtung
+
+Definieren Sie alle wichtigen Begriffe, die Sie im Text verwenden werden, z.B. Transformation, multinationales Unternehmen, Innovation, Institutionen usw. basierend auf wissenschaftlicher Literatur (Fachartikel zum Thema, Grundlagenbücher).
+
+Schreiben Sie was zu Ihrem Thema und erörtern Sie vorangegangene Forschungen oder (sofern vorhanden) was wir bereits aus der Theorie darüber wissen, basierend auf Ihrer Literaturrecherche.
+
+III. Empirischer Teil (falls zutreffend)
+
+Präsentieren Sie eine kurze einführende Beschreibung der Daten (z. B. Länder, Unternehmen usw.), die Sie analysieren
+
+Analysieren Sie Ihre Forschungsfrage anhand Ihrer theoretischen Einführung
+
+Analysieren Sie Ihre Forschungsfrage anhand der verfügbaren Daten
+
+→ Alles worüber Sie schreiben (Daten die Sie präsentieren) sollte Sie und den:die Leser:in näher an die Beantwortung Ihrer Forschungsfrage bringen
+
+IV. Zusammenfassung und Fazit
+
+Kurze Zusammenfassung des obigen Textes (Was haben wir aus der Arbeit gelernt?)
+
+Klare Antwort auf Ihre Forschungsfrage
+
+Reflexion von Stärken / Schwächen; Einschränkungen usw.
+
+Ausblick für weitere Forschung (abgeleitet vom vorherigen Punkt)
+
+7. Anhang
+
+Bei Bedarf enhält der Anhang zusätzliches Material (Grafiken etc.) auf das Sie im Haupttext verweisen können.
+
+8. Literaturverzeichnis
+
+In der Literaturliste alphabetisch alle Quellen, die im Haupttext verwendet wurden. Werke von dem:r selben Autor:in sollten chronologisch angeordnet sein. Mehrere Titel von dem:r gleichen Autor:in in einem Jahr sollten durch Kleinbuchstaben unterschieden werden.
+
+→ Siehe unten Informationen zum Umgang mit Quellen!
+
+9. Eidesstattliche Erklärung
+
+Für die Eidesstattliche Erklärung nutzen Sie bitte die Vorlage die vom ZPA zur Verfügung gestelt wird.
+
+www.uni-bremen.de/fileadmin/user_upload/sites/zpa/pdf/allgemein/zweisprachig/Eigenstaendigkeitserklaerungen_BA_MA_deu_engl.pdf
+
+Quellen
+
+Zitiermethode
+
+Unser Lehrstuhl verwendet die Harvard Citation-Methode, ein Referenzsystem mit Namen und Datum, das in den Sozialwissenschaften sehr verbreitet ist.
+
+Im Folgenden finden Sie Beispiele für die in Hausarbeiten am häufigsten anzutreffenden Quellen. Für andere (z. B. E-Books, Kapitel in einem überarbeiteten Buch, Konferenzpapiere, Interviews, Zeitungen, Rechtsdokumente usw.) finden Sie eine Vielzahl von Harvard-Referenzhandbüchern im Internet. Hier ein Beispiele dafür:  https://www.citethisforme.com/harvard-referencing.
+
+1. Bücher
+
+Zitationen im Text
+
+(Greene, 2000) and Greene (2000, p. 50) im Fall einer direkten Zitation
+
+Im Literaturverzeichnis
+
+Greene, W.H. (2000) Econometric Analysis. 4th Edition, New Jersey: Prentice Hall.
+
+2. Zeitschriftenartikel
+
+Qualitativ hochwertige Zeitschriftenartikel sind ein qualitatives Merkmal, mit dem auch die Hausarbeit bewertet wird. Vermeiden Sie die Verwendung von Zeitschriften mit geringer Qualität! (siehe Listen: https://scholarlyoa.com/2015/01/02/bealls-list-of-predatory-publishers-2015/).
+
+Es ist sicherer, Zeitschriften aus Online-Bibliothekskatalogen wie z. B.
+
+http://www.jstor.org/
+
+http://www.sciencedirect.com/
+
+http://apps.webofknowledge.com/
+
+zu verwenden.
+
+In-text citation
+
+(Temple, 1999) and Temple (1999, 116-120) when referring to a range of pages
+
+Bibliography
+
+Temple, J. (1999). The New Growth Evidence. Journal of Economic Literature, 37, pp. 112-156.
+
+3. Internet sources
+
+Online database can be very helpful for your empirical part. These include among others:
+
+http://data.worldbank.org/
+
+http://ec.europa.eu/eurostat/data/database
+
+http://stats.oecd.org/
+
+Use internet sources sparingly! And list separately at the end of the bibliography.
+
+Don’t use Wikipedia!
+
+In-text citaion
+
+(OECD, 2009)
+
+Bibliography
+
+OECD, (2009). OECD Reviews of Innovation Policy: Mexico 2009. Available at: http://www.oecd-ilibrary.org/science-and-technology/oecd-reviews-of-innovation-policy-mexico-2009_9789264075993-en [Access 06.04.2016]
+
+Veröffentlichung
+
+Veröffentlichung der Arbeit
+
+Eine Veröffentlichung Ihrer Arbeit (z. B. über www.hausarbeiten.de usw.) ist vom Lehrstuhl nicht gestattet.
+
+Aktualisiert von: homepage guenther
+
+RSS
+
+Seite drucken
+
+Footer
+
+Kontakt
+
+Universität Bremen
+
+Fachbereich Wirtschaftswissenschaft
+
+Prof. Dr. Johannes Paha
+
+Postfach 330 440
+
+28359 Bremen
+
+Telefon: +49 421 218-66631
+
+E-Mail: office-paha(at)uni-bremen.de
+
+Ansprechpersonen
+
+Allgemeines
+
+Impressum
+
+Datenschutz
+
+Notfall
+
+Leichte Sprache
+
+DGS
+
+Social Media
+
+Youtube
+
+Instagram
+
+LinkedIn
+
+Mastodon
+
+© Universität Bremen 2026
+
+Zum Seitenende springenZum Seitenanfang springen

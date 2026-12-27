@@ -1,0 +1,1664 @@
+{
+ "zemlja": "AT",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "at-padagogische-hochschule-tirol",
+   "naziv": "Pädagogische Hochschule Tirol",
+   "ror": "https://ror.org/000fpja48",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-tirol-sve",
+     "naziv": "Pädagogische Hochschule Tirol",
+     "web": "https://ph-tirol.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-fur-musik-und-darstellende-kunst-wien",
+   "naziv": "Universität für Musik und darstellende Kunst Wien",
+   "ror": "https://ror.org/000ymgt65",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-fur-musik-und-darstellende-kunst-wien-sve",
+     "naziv": "Universität für Musik und darstellende Kunst Wien",
+     "web": "https://www.mdw.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fhwien-der-wkw",
+   "naziv": "FHWien der WKW",
+   "ror": "https://ror.org/001gcc176",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fhwien-der-wkw-sve",
+     "naziv": "FHWien der WKW",
+     "web": "https://www.fh-wien.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-hochschule-campus-wien",
+   "naziv": "Hochschule Campus Wien",
+   "ror": "https://ror.org/003f4pg83",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-hochschule-campus-wien-sve",
+     "naziv": "Hochschule Campus Wien",
+     "web": "https://www.hcw.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fachhochschule-salzburg",
+   "naziv": "Fachhochschule Salzburg",
+   "ror": "https://ror.org/0072dxg89",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fachhochschule-salzburg-sve",
+     "naziv": "Fachhochschule Salzburg",
+     "web": "https://www.fh-salzburg.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-technische-universitat-graz",
+   "naziv": "Technische Universität Graz",
+   "ror": "https://ror.org/00d7xrm67",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-technische-universitat-graz-sve",
+     "naziv": "Technische Universität Graz",
+     "web": "https://www.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-bau",
+     "naziv": "Fakultät für Bauingenieurwissenschaften",
+     "web": "https://www.bau.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-e-i",
+     "naziv": "Fakultät für Elektrotechnik und Informationstechnik",
+     "web": "https://e-i.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-htu",
+     "naziv": "Hochschülerinnen- und Hochschülerschaft der TU Graz",
+     "web": "https://htu.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-infbio",
+     "naziv": "Fakultät für Informatik und Biomedizinische Technik",
+     "web": "https://www.infbio.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-jobs",
+     "naziv": "Fakultät für Architektur",
+     "web": "https://jobs.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-maschinenbau",
+     "naziv": "Fakultät für Maschinenbau und Wirtschaftswissenschaften",
+     "web": "https://www.maschinenbau.tugraz.at/"
+    },
+    {
+     "id": "at-technische-universitat-graz-tcvb",
+     "naziv": "Fakultät für Technische Chemie, Verfahrenstechnik und Biotechnologie",
+     "web": "https://www.tcvb.tugraz.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-imc-fachhochschule-krems",
+   "naziv": "IMC Fachhochschule Krems",
+   "ror": "https://ror.org/00eaycp31",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-imc-fachhochschule-krems-sve",
+     "naziv": "IMC Fachhochschule Krems",
+     "web": "https://www.fh-krems.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-oberosterreich",
+   "naziv": "Pädagogische Hochschule Oberösterreich",
+   "ror": "https://ror.org/00jsec129",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-oberosterreich-sve",
+     "naziv": "Pädagogische Hochschule Oberösterreich",
+     "web": "https://ph-ooe.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-katholische-privat-universitat-linz",
+   "naziv": "Katholische Privat-Universität Linz",
+   "ror": "https://ror.org/00mepd532",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-katholische-privat-universitat-linz-sve",
+     "naziv": "Katholische Privat-Universität Linz",
+     "web": "https://ku-linz.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-meteoceanics-institute-for-complex-system-science",
+   "naziv": "Meteoceanics Institute for Complex System Science",
+   "ror": "https://ror.org/00rmqcb06",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-meteoceanics-institute-for-complex-system-science-sve",
+     "naziv": "Meteoceanics Institute for Complex System Science",
+     "web": "https://www.meteoceanics.pt/"
+    }
+   ]
+  },
+  {
+   "id": "at-hochschule-fur-angewandte-wissenschaften-burgenland",
+   "naziv": "Hochschule für Angewandte Wissenschaften Burgenland",
+   "ror": "https://ror.org/00t6gnv18",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-hochschule-fur-angewandte-wissenschaften-burgenland-sve",
+     "naziv": "Hochschule für Angewandte Wissenschaften Burgenland",
+     "web": "https://hochschule-burgenland.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-mozarteum-salzburg",
+   "naziv": "Universität Mozarteum Salzburg",
+   "ror": "https://ror.org/00tfmqe91",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-mozarteum-salzburg-sve",
+     "naziv": "Universität Mozarteum Salzburg",
+     "web": "https://www.moz.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh",
+   "naziv": "Bertha von Suttner Privatuniversität St. Pölten GmbH",
+   "ror": "https://ror.org/00v6d2h12",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-bertha-von-suttner-privatuniversitat-st-polten-gmbh-sve",
+     "naziv": "Bertha von Suttner Privatuniversität St. Pölten GmbH",
+     "web": "https://suttneruni.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-private-padagogische-hochschule-der-diozese-linz",
+   "naziv": "Private Pädagogische Hochschule der Diözese Linz",
+   "ror": "https://ror.org/00wb8n271",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-private-padagogische-hochschule-der-diozese-linz-sve",
+     "naziv": "Private Pädagogische Hochschule der Diözese Linz",
+     "web": "https://www.phdl.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-wien",
+   "naziv": "Pädagogische Hochschule Wien",
+   "ror": "https://ror.org/0105rz203",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-wien-sve",
+     "naziv": "Pädagogische Hochschule Wien",
+     "web": "https://phwien.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-vienna-center-for-quantum-science-and-technology",
+   "naziv": "Vienna Center for Quantum Science and Technology",
+   "ror": "https://ror.org/014cpn338",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-vienna-center-for-quantum-science-and-technology-sve",
+     "naziv": "Vienna Center for Quantum Science and Technology",
+     "web": "https://vcq.quantum.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-steiermark",
+   "naziv": "Pädagogische Hochschule Steiermark",
+   "ror": "https://ror.org/014xc4822",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-steiermark-sve",
+     "naziv": "Pädagogische Hochschule Steiermark",
+     "web": "https://www.phst.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-hochschule-fur-agrar-und-umweltpadagogik",
+   "naziv": "Hochschule für Agrar- und Umweltpädagogik",
+   "ror": "https://ror.org/01eajxh73",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-hochschule-fur-agrar-und-umweltpadagogik-sve",
+     "naziv": "Hochschule für Agrar- und Umweltpädagogik",
+     "web": "https://www.agrarumweltpaedagogik.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-karl-franzens-universitat-graz",
+   "naziv": "Karl-Franzens-Universität Graz",
+   "ror": "https://ror.org/01faaaf77",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-karl-franzens-universitat-graz-sve",
+     "naziv": "Karl-Franzens-Universität Graz",
+     "web": "https://www.uni-graz.at/"
+    },
+    {
+     "id": "at-karl-franzens-universitat-graz-rechtswissenschaftliche-fakultat",
+     "naziv": "Rechtswissenschaftliche Fakultät",
+     "web": "https://www.uni-graz.at/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "at-charlotte-fresenius-privatuniversitat",
+   "naziv": "Charlotte Fresenius Privatuniversität",
+   "ror": "https://ror.org/01h8xh496",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-charlotte-fresenius-privatuniversitat-sve",
+     "naziv": "Charlotte Fresenius Privatuniversität",
+     "web": "https://www.uni-sustainability.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fh-gesundheitsberufe-oo",
+   "naziv": "FH Gesundheitsberufe OÖ",
+   "ror": "https://ror.org/01jwm2188",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fh-gesundheitsberufe-oo-sve",
+     "naziv": "FH Gesundheitsberufe OÖ",
+     "web": "https://www.fh-gesundheitsberufe.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-jam-music-lab-privatuniversitat-fur-jazz-und-popularmusik-wi",
+   "naziv": "Jam Music Lab – Privatuniversität für Jazz und Popularmusik Wien",
+   "ror": "https://ror.org/01mef8r43",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-jam-music-lab-privatuniversitat-fur-jazz-und-popularmusik-wi-sve",
+     "naziv": "Jam Music Lab – Privatuniversität für Jazz und Popularmusik Wien",
+     "web": "https://www.jammusiclab.com/"
+    }
+   ]
+  },
+  {
+   "id": "at-nawi-graz",
+   "naziv": "Nawi Graz",
+   "ror": "https://ror.org/01mm16571",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-nawi-graz-sve",
+     "naziv": "Nawi Graz",
+     "web": "https://www.nawigraz.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-privatuniversitat-schloss-seeburg",
+   "naziv": "Privatuniversität Schloss Seeburg",
+   "ror": "https://ror.org/01pmm8272",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-privatuniversitat-schloss-seeburg-sve",
+     "naziv": "Privatuniversität Schloss Seeburg",
+     "web": "https://www.uni-seeburg.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-diplomatische-akademie-wien",
+   "naziv": "Diplomatische Akademie Wien",
+   "ror": "https://ror.org/01s3pkg06",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-diplomatische-akademie-wien-sve",
+     "naziv": "Diplomatische Akademie Wien",
+     "web": "https://www.da-vienna.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fachhochschule-fur-angewandte-militarwissenschaften",
+   "naziv": "Fachhochschule für angewandte Militärwissenschaften",
+   "ror": "https://ror.org/01spxbf87",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fachhochschule-fur-angewandte-militarwissenschaften-sve",
+     "naziv": "Fachhochschule für angewandte Militärwissenschaften",
+     "web": "https://www.militaerwissenschaften.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-veterinarmedizinische-universitat-wien",
+   "naziv": "Veterinärmedizinische Universität Wien",
+   "ror": "https://ror.org/01w6qp003",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-veterinarmedizinische-universitat-wien-sve",
+     "naziv": "Veterinärmedizinische Universität Wien",
+     "web": "https://www.vetmeduni.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-hochschule-fur-wirtschaft-gesellschaft-des-bfi-wien",
+   "naziv": "Hochschule für Wirtschaft & Gesellschaft des BFI Wien",
+   "ror": "https://ror.org/01x98fq76",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-hochschule-fur-wirtschaft-gesellschaft-des-bfi-wien-sve",
+     "naziv": "Hochschule für Wirtschaft & Gesellschaft des BFI Wien",
+     "web": "https://www.fh-vie.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-european-peace-university",
+   "naziv": "European Peace University",
+   "ror": "https://ror.org/021m4bd11",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-european-peace-university-sve",
+     "naziv": "European Peace University",
+     "web": "https://www.epu.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-new-design-university",
+   "naziv": "New Design University",
+   "ror": "https://ror.org/022jmgp84",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-new-design-university-sve",
+     "naziv": "New Design University",
+     "web": "https://www.ndu.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-wiener-forum-fur-demokratie-und-menschenrechte",
+   "naziv": "Wiener Forum für Demokratie und Menschenrechte",
+   "ror": "https://ror.org/024mb6n55",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-wiener-forum-fur-demokratie-und-menschenrechte-sve",
+     "naziv": "Wiener Forum für Demokratie und Menschenrechte",
+     "web": "https://www.humanrights.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-akademie-der-bildenden-kunste-wien",
+   "naziv": "Akademie der bildenden Künste Wien",
+   "ror": "https://ror.org/029djt864",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-akademie-der-bildenden-kunste-wien-sve",
+     "naziv": "Akademie der bildenden Künste Wien",
+     "web": "https://www.akbild.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-fur-kunstlerische-und-industrielle-gestaltung-li",
+   "naziv": "Universität für künstlerische und industrielle Gestaltung Linz",
+   "ror": "https://ror.org/02as55378",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-fur-kunstlerische-und-industrielle-gestaltung-li-sve",
+     "naziv": "Universität für künstlerische und industrielle Gestaltung Linz",
+     "web": "https://www.kunstuni-linz.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-campus-02-fachhochschule-der-wirtschaft",
+   "naziv": "CAMPUS 02 Fachhochschule der Wirtschaft",
+   "ror": "https://ror.org/02cms1514",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-campus-02-fachhochschule-der-wirtschaft-sve",
+     "naziv": "CAMPUS 02 Fachhochschule der Wirtschaft",
+     "web": "https://www.campus02.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u",
+   "naziv": "UMIT TIROL - Privatuniversität für Gesundheitswissenschaften und -technologie",
+   "ror": "https://ror.org/02d0kps43",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-umit-tirol-privatuniversitat-fur-gesundheitswissenschaften-u-sve",
+     "naziv": "UMIT TIROL - Privatuniversität für Gesundheitswissenschaften und -technologie",
+     "web": "https://www.umit-tirol.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-burgenland",
+   "naziv": "Pädagogische Hochschule Burgenland",
+   "ror": "https://ror.org/02d290x88",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-burgenland-sve",
+     "naziv": "Pädagogische Hochschule Burgenland",
+     "web": "https://www.ph-burgenland.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-wirtschaftsforderungsinstitut",
+   "naziv": "Wirtschaftsförderungsinstitut",
+   "ror": "https://ror.org/02dx4w725",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-wirtschaftsforderungsinstitut-sve",
+     "naziv": "Wirtschaftsförderungsinstitut",
+     "web": "https://www.wifiwien.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-montanuniversitat-leoben",
+   "naziv": "Montanuniversität Leoben",
+   "ror": "https://ror.org/02fhfw393",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-montanuniversitat-leoben-sve",
+     "naziv": "Montanuniversität Leoben",
+     "web": "https://www.unileoben.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-sigmund-freud-privatuniversitat-standort-linz",
+   "naziv": "Sigmund Freud Privatuniversität - Standort Linz",
+   "ror": "https://ror.org/02frbs640",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-sigmund-freud-privatuniversitat-standort-linz-sve",
+     "naziv": "Sigmund Freud Privatuniversität - Standort Linz",
+     "web": "https://www.sfu-linz.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-europaisches-institut-fur-weltraumpolitik",
+   "naziv": "Europäisches Institut für Weltraumpolitik",
+   "ror": "https://ror.org/02g7va395",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-europaisches-institut-fur-weltraumpolitik-sve",
+     "naziv": "Europäisches Institut für Weltraumpolitik",
+     "web": "https://www.espi.or.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-medizinische-universitat-graz",
+   "naziv": "Medizinische Universität Graz",
+   "ror": "https://ror.org/02n0bts35",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-medizinische-universitat-graz-sve",
+     "naziv": "Medizinische Universität Graz",
+     "web": "https://www.medunigraz.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-private-padagogische-hochschule-augustinum",
+   "naziv": "Private Pädagogische Hochschule Augustinum",
+   "ror": "https://ror.org/02nhe4p66",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-private-padagogische-hochschule-augustinum-sve",
+     "naziv": "Private Pädagogische Hochschule Augustinum",
+     "web": "https://pph-augustinum.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-akademie-der-steuerberater-innen-und-wirtschaftsprufer-innen",
+   "naziv": "Akademie der Steuerberater:innen und Wirtschaftsprüfer:innen",
+   "ror": "https://ror.org/02nj1t859",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-akademie-der-steuerberater-innen-und-wirtschaftsprufer-innen-sve",
+     "naziv": "Akademie der Steuerberater:innen und Wirtschaftsprüfer:innen",
+     "web": "https://www.akademie-sw.at/"
+    },
+    {
+     "id": "at-akademie-der-steuerberater-innen-und-wirtschaftsprufer-innen-facultas",
+     "naziv": "Literaturempfehlungen (facultas)",
+     "web": "https://www.facultas.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-stella-vorarlberg-privathochschule-fur-musik",
+   "naziv": "Stella Vorarlberg Privathochschule für Musik",
+   "ror": "https://ror.org/02wmjy128",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-stella-vorarlberg-privathochschule-fur-musik-sve",
+     "naziv": "Stella Vorarlberg Privathochschule für Musik",
+     "web": "https://stella-musikhochschule.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-zentraleuropaische-universitat",
+   "naziv": "Zentraleuropäische Universität",
+   "ror": "https://ror.org/02zx40v98",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-zentraleuropaische-universitat-sve",
+     "naziv": "Zentraleuropäische Universität",
+     "web": "https://www.ceu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "at-kirchliche-padagogische-hochschule-wien-niederosterreich",
+   "naziv": "Kirchliche Pädagogische Hochschule Wien/Niederösterreich",
+   "ror": "https://ror.org/030px0y08",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-kirchliche-padagogische-hochschule-wien-niederosterreich-sve",
+     "naziv": "Kirchliche Pädagogische Hochschule Wien/Niederösterreich",
+     "web": "https://kphvie.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fachhochschule-vorarlberg",
+   "naziv": "Fachhochschule Vorarlberg",
+   "ror": "https://ror.org/031wyx077",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fachhochschule-vorarlberg-sve",
+     "naziv": "Fachhochschule Vorarlberg",
+     "web": "https://www.fhv.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-theresianische-militarakademie",
+   "naziv": "Theresianische Militärakademie",
+   "ror": "https://ror.org/03314b546",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-theresianische-militarakademie-sve",
+     "naziv": "Theresianische Militärakademie",
+     "web": "https://www.milak.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fh-karnten",
+   "naziv": "FH Kärnten",
+   "ror": "https://ror.org/036w00e23",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fh-karnten-sve",
+     "naziv": "FH Kärnten",
+     "web": "https://www.fh-kaernten.at/"
+    },
+    {
+     "id": "at-fh-karnten-blog",
+     "naziv": "FAKULTÄT ENGINEERING & IT",
+     "web": "https://blog.fh-kaernten.at/"
+    },
+    {
+     "id": "at-fh-karnten-forschung",
+     "naziv": "FAKULTÄT BAU, ARCHITEKTUR & IMMOBILIEN",
+     "web": "https://forschung.fh-kaernten.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-hochschule-fur-angewandte-wissenschaft-st-polten",
+   "naziv": "Hochschule für angewandte Wissenschaft St. Pölten",
+   "ror": "https://ror.org/039a2re55",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-hochschule-fur-angewandte-wissenschaft-st-polten-sve",
+     "naziv": "Hochschule für angewandte Wissenschaft St. Pölten",
+     "web": "https://www.ustp.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-viktor-frankl-hochschule",
+   "naziv": "Pädagogische Hochschule Viktor Frankl Hochschule",
+   "ror": "https://ror.org/03cmq3458",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-viktor-frankl-hochschule-sve",
+     "naziv": "Pädagogische Hochschule Viktor Frankl Hochschule",
+     "web": "https://www.ph-kaernten.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-fur-weiterbildung-krems",
+   "naziv": "Universität für Weiterbildung Krems",
+   "ror": "https://ror.org/03ef4a036",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-fur-weiterbildung-krems-sve",
+     "naziv": "Universität für Weiterbildung Krems",
+     "web": "https://www.donau-uni.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-institute-of-science-and-technology-austria",
+   "naziv": "Institute of Science and Technology Austria",
+   "ror": "https://ror.org/03gnh5541",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-institute-of-science-and-technology-austria-sve",
+     "naziv": "Institute of Science and Technology Austria",
+     "web": "https://ista.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fachhochschule-oberosterreich",
+   "naziv": "Fachhochschule Oberösterreich",
+   "ror": "https://ror.org/03jqp6d56",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-fachhochschule-oberosterreich-sve",
+     "naziv": "Fachhochschule Oberösterreich",
+     "web": "https://fh-ooe.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-interdisciplinary-transformation-university-austria",
+   "naziv": "Interdisciplinary Transformation University Austria",
+   "ror": "https://ror.org/03jzk4720",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-interdisciplinary-transformation-university-austria-sve",
+     "naziv": "Interdisciplinary Transformation University Austria",
+     "web": "https://www.it-u.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-hochschule-wiener-neustadt",
+   "naziv": "Hochschule Wiener Neustadt",
+   "ror": "https://ror.org/03k7r0z51",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-hochschule-wiener-neustadt-sve",
+     "naziv": "Hochschule Wiener Neustadt",
+     "web": "https://www.hwn.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fh-joanneum",
+   "naziv": "FH Joanneum",
+   "ror": "https://ror.org/03kkbqm48",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fh-joanneum-sve",
+     "naziv": "FH Joanneum",
+     "web": "https://fh-joanneum.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-webster-vienna-private-university",
+   "naziv": "Webster Vienna Private University",
+   "ror": "https://ror.org/03nhjjj32",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-webster-vienna-private-university-sve",
+     "naziv": "Webster Vienna Private University",
+     "web": "https://webster.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-wien",
+   "naziv": "Universität Wien",
+   "ror": "https://ror.org/03prydq77",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-wien-sve",
+     "naziv": "Universität Wien",
+     "web": "https://www.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-chemie",
+     "naziv": "Fakultät für Chemie",
+     "web": "https://chemie.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-etf",
+     "naziv": "Evangelisch-Theologische Fakultät",
+     "web": "https://etf.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-fgga",
+     "naziv": "Fakultät für Geowissenschaften, Geographie und Astronomie",
+     "web": "https://fgga.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-hist-kult",
+     "naziv": "Historisch-Kulturwissenschaftliche Fakultät",
+     "web": "https://hist-kult.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-informatik",
+     "naziv": "Fakultät für Informatik",
+     "web": "https://informatik.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-juridicum",
+     "naziv": "Rechtswissenschaftliche Fakultät",
+     "web": "https://juridicum.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-ktf",
+     "naziv": "Katholisch-Theologische Fakultät",
+     "web": "https://ktf.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-lifesciences",
+     "naziv": "Fakultät für Lebenswissenschaften",
+     "web": "https://lifesciences.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-mathematik",
+     "naziv": "Fakultät für Mathematik",
+     "web": "https://mathematik.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-oeh",
+     "naziv": "Hochschüler*innenschaft an der Universität Wien",
+     "web": "https://oeh.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-philbild",
+     "naziv": "Fakultät für Philosophie und Bildungswissenschaft",
+     "web": "https://philbild.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-philkult",
+     "naziv": "Philologisch-Kulturwissenschaftliche Fakultät",
+     "web": "https://philkult.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-physik",
+     "naziv": "Fakultät für Physik",
+     "web": "https://physik.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-psychologie",
+     "naziv": "Fakultät für Psychologie",
+     "web": "https://psychologie.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-sowi",
+     "naziv": "Fakultät für Sozialwissenschaften",
+     "web": "https://sowi.univie.ac.at/"
+    },
+    {
+     "id": "at-universitat-wien-wirtschaftswissenschaften",
+     "naziv": "Fakultät für Wirtschaftswissenschaften",
+     "web": "https://wirtschaftswissenschaften.univie.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-medizinische-universitat-innsbruck",
+   "naziv": "Medizinische Universität Innsbruck",
+   "ror": "https://ror.org/03pt86f80",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-medizinische-universitat-innsbruck-sve",
+     "naziv": "Medizinische Universität Innsbruck",
+     "web": "https://www.i-med.ac.at/"
+    },
+    {
+     "id": "at-medizinische-universitat-innsbruck-skalpell",
+     "naziv": "Österreichische Hochschüler:innenschaft an der Med. Univ. & Studienvertretung Human- und Zahnmedizin, PhD",
+     "web": "https://skalpell.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-anton-bruckner-privatuniversitat",
+   "naziv": "Anton Bruckner Privatuniversität",
+   "ror": "https://ror.org/03rh9qr65",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-anton-bruckner-privatuniversitat-sve",
+     "naziv": "Anton Bruckner Privatuniversität",
+     "web": "https://www.bruckneruni.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-gustav-mahler-privatuniversitat",
+   "naziv": "Gustav Mahler Privatuniversität",
+   "ror": "https://ror.org/03wtkyy12",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-gustav-mahler-privatuniversitat-sve",
+     "naziv": "Gustav Mahler Privatuniversität",
+     "web": "https://www.gmpu.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-musik-und-kunst-privatuniversitat-der-stadt-wien",
+   "naziv": "Musik und Kunst Privatuniversität der Stadt Wien",
+   "ror": "https://ror.org/03y1x4f32",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-musik-und-kunst-privatuniversitat-der-stadt-wien-sve",
+     "naziv": "Musik und Kunst Privatuniversität der Stadt Wien",
+     "web": "https://www.muk.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-wirtschaftsuniversitat-wien",
+   "naziv": "Wirtschaftsuniversität Wien",
+   "ror": "https://ror.org/03yn8s215",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-wirtschaftsuniversitat-wien-sve",
+     "naziv": "Wirtschaftsuniversität Wien",
+     "web": "https://www.wu.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-paracelsus-medizinische-privatuniversitat",
+   "naziv": "Paracelsus Medizinische Privatuniversität",
+   "ror": "https://ror.org/03z3mg085",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-paracelsus-medizinische-privatuniversitat-sve",
+     "naziv": "Paracelsus Medizinische Privatuniversität",
+     "web": "https://www.pmu.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-wolfgang-pauli-institute",
+   "naziv": "Wolfgang Pauli Institute",
+   "ror": "https://ror.org/048qkq105",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-wolfgang-pauli-institute-sve",
+     "naziv": "Wolfgang Pauli Institute",
+     "web": "https://www.wpi.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-tu-wien",
+   "naziv": "TU Wien",
+   "ror": "https://ror.org/04d836q62",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-tu-wien-sve",
+     "naziv": "TU Wien",
+     "web": "https://www.tuwien.at/"
+    },
+    {
+     "id": "at-tu-wien-ar",
+     "naziv": "Fakultät für Architektur und Raumplanung",
+     "web": "https://ar.tuwien.ac.at/"
+    },
+    {
+     "id": "at-tu-wien-informatics",
+     "naziv": "Fakultät für Informatik",
+     "web": "https://informatics.tuwien.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-open-acting-academy",
+   "naziv": "Open Acting Academy",
+   "ror": "https://ror.org/04e7x9x31",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-open-acting-academy-sve",
+     "naziv": "Open Acting Academy",
+     "web": "https://www.schauspielschule.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-sigmund-freud-privatuniversitat-wien",
+   "naziv": "Sigmund Freud Privatuniversität Wien",
+   "ror": "https://ror.org/04hwbg047",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-sigmund-freud-privatuniversitat-wien-sve",
+     "naziv": "Sigmund Freud Privatuniversität Wien",
+     "web": "https://www.sfu.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fachhochschule-technikum-wien",
+   "naziv": "Fachhochschule Technikum Wien",
+   "ror": "https://ror.org/04jsx0x49",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fachhochschule-technikum-wien-sve",
+     "naziv": "Fachhochschule Technikum Wien",
+     "web": "https://www.technikum-wien.at/"
+    },
+    {
+     "id": "at-fachhochschule-technikum-wien-academy",
+     "naziv": "Fakultät Computer Science & Applied Mathematics",
+     "web": "https://academy.technikum-wien.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-kirchliche-padagogische-hochschule-edith-stein",
+   "naziv": "Kirchliche Pädagogische Hochschule Edith Stein",
+   "ror": "https://ror.org/04kne2879",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-kirchliche-padagogische-hochschule-edith-stein-sve",
+     "naziv": "Kirchliche Pädagogische Hochschule Edith Stein",
+     "web": "https://www.kph-es.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-fh-kufstein",
+   "naziv": "FH Kufstein",
+   "ror": "https://ror.org/04r1x2k35",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-fh-kufstein-sve",
+     "naziv": "FH Kufstein",
+     "web": "https://www.fh-kufstein.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-karl-landsteiner-privatuniversitat",
+   "naziv": "Karl Landsteiner Privatuniversität",
+   "ror": "https://ror.org/04t79ze18",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-karl-landsteiner-privatuniversitat-sve",
+     "naziv": "Karl Landsteiner Privatuniversität",
+     "web": "https://www.kl.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-modul-university-vienna",
+   "naziv": "MODUL University Vienna",
+   "ror": "https://ror.org/04v2brz27",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-modul-university-vienna-sve",
+     "naziv": "MODUL University Vienna",
+     "web": "https://www.modul.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-ferdinand-porsche-fernfh",
+   "naziv": "Ferdinand Porsche FERNFH",
+   "ror": "https://ror.org/04w0zef94",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-ferdinand-porsche-fernfh-sve",
+     "naziv": "Ferdinand Porsche FERNFH",
+     "web": "https://www.fernfh.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-johannes-kepler-universitat-linz",
+   "naziv": "Johannes Kepler Universität Linz",
+   "ror": "https://ror.org/052r2xn60",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-johannes-kepler-universitat-linz-sve",
+     "naziv": "Johannes Kepler Universität Linz",
+     "web": "https://www.jku.at/"
+    },
+    {
+     "id": "at-johannes-kepler-universitat-linz-epub",
+     "naziv": "Linz School of Education (SoE)",
+     "web": "https://epub.jku.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-fur-musik-und-darstellende-kunst-graz",
+   "naziv": "Universität für Musik und darstellende Kunst Graz",
+   "ror": "https://ror.org/0541v4g57",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-fur-musik-und-darstellende-kunst-graz-sve",
+     "naziv": "Universität für Musik und darstellende Kunst Graz",
+     "web": "https://www.kug.ac.at/"
+    },
+    {
+     "id": "at-universitat-fur-musik-und-darstellende-kunst-graz-oehkug",
+     "naziv": "Hochschüler*innenschaft",
+     "web": "https://www.oehkug.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-danube-private-university",
+   "naziv": "Danube Private University",
+   "ror": "https://ror.org/054ebrh70",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-danube-private-university-sve",
+     "naziv": "Danube Private University",
+     "web": "https://www.danube-private-university.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-innsbruck",
+   "naziv": "Universität Innsbruck",
+   "ror": "https://ror.org/054pv6659",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-innsbruck-sve",
+     "naziv": "Universität Innsbruck",
+     "web": "https://www.uibk.ac.at/"
+    },
+    {
+     "id": "at-universitat-innsbruck-lists",
+     "naziv": "Faculty of Economics and Statistics",
+     "web": "https://lists.uibk.ac.at/"
+    },
+    {
+     "id": "at-universitat-innsbruck-orawww",
+     "naziv": "Faculty of Teacher Education",
+     "web": "https://orawww.uibk.ac.at/"
+    },
+    {
+     "id": "at-universitat-innsbruck-webconference",
+     "naziv": "Fakultät",
+     "web": "https://webconference.uibk.ac.at/"
+    },
+    {
+     "id": "at-universitat-innsbruck-fakultat-fur-lehrerinnenbildung",
+     "naziv": "Fakultät für LehrerInnenbildung",
+     "web": "https://www.uibk.ac.at/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-fur-bodenkultur-wien",
+   "naziv": "Universität für Bodenkultur Wien",
+   "ror": "https://ror.org/057ff4y42",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-fur-bodenkultur-wien-sve",
+     "naziv": "Universität für Bodenkultur Wien",
+     "web": "https://boku.ac.at/"
+    },
+    {
+     "id": "at-universitat-fur-bodenkultur-wien-oehboku",
+     "naziv": "Österreichische Hochschülerschaft (ÖH)",
+     "web": "http://www.oehboku.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-pflanzensoziologische-institut",
+   "naziv": "Pflanzensoziologische Institut",
+   "ror": "https://ror.org/058bh7p93",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-pflanzensoziologische-institut-sve",
+     "naziv": "Pflanzensoziologische Institut",
+     "web": "https://wurzelforschung.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-vorarlberg",
+   "naziv": "Pädagogische Hochschule Vorarlberg",
+   "ror": "https://ror.org/05brv9741",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-vorarlberg-sve",
+     "naziv": "Pädagogische Hochschule Vorarlberg",
+     "web": "https://www.ph-vorarlberg.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-paris-lodron-universitat-salzburg",
+   "naziv": "Paris-Lodron-Universität Salzburg",
+   "ror": "https://ror.org/05gs8cd61",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-paris-lodron-universitat-salzburg-sve",
+     "naziv": "Paris-Lodron-Universität Salzburg",
+     "web": "https://www.plus.ac.at/"
+    },
+    {
+     "id": "at-paris-lodron-universitat-salzburg-rechts-und-wirtschaftswissenschaftliche",
+     "naziv": "Rechts- und Wirtschaftswissenschaftliche Fakultät",
+     "web": "https://www.plus.ac.at/",
+     "izDokumenta": true
+    },
+    {
+     "id": "at-paris-lodron-universitat-salzburg-fachbereich-offentliches-recht",
+     "naziv": "Fachbereich Öffentliches Recht",
+     "web": "https://www.plus.ac.at/",
+     "izDokumenta": true
+    },
+    {
+     "id": "at-paris-lodron-universitat-salzburg-fachbereich-germanistik",
+     "naziv": "Fachbereich Germanistik",
+     "web": "https://www.plus.ac.at/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "at-medizinische-universitat-wien",
+   "naziv": "Medizinische Universität Wien",
+   "ror": "https://ror.org/05n3x4p02",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-medizinische-universitat-wien-sve",
+     "naziv": "Medizinische Universität Wien",
+     "web": "https://www.meduniwien.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-salzburg",
+   "naziv": "Pädagogische Hochschule Salzburg",
+   "ror": "https://ror.org/05q3g7p38",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-salzburg-sve",
+     "naziv": "Pädagogische Hochschule Salzburg",
+     "web": "https://phsalzburg.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-pef-privatuniversitat-fur-management",
+   "naziv": "PEF Privatuniversität für Management",
+   "ror": "https://ror.org/05q8wsh46",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "at-pef-privatuniversitat-fur-management-sve",
+     "naziv": "PEF Privatuniversität für Management",
+     "web": "https://www.pef.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-klagenfurt",
+   "naziv": "Universität Klagenfurt",
+   "ror": "https://ror.org/05q9m0937",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-klagenfurt-sve",
+     "naziv": "Universität Klagenfurt",
+     "web": "https://www.aau.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-lauder-business-school",
+   "naziv": "Lauder Business School",
+   "ror": "https://ror.org/05v1baa28",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-lauder-business-school-sve",
+     "naziv": "Lauder Business School",
+     "web": "https://lbs.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-padagogische-hochschule-niederosterreich",
+   "naziv": "Pädagogische Hochschule Niederösterreich",
+   "ror": "https://ror.org/05vg58c56",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-padagogische-hochschule-niederosterreich-sve",
+     "naziv": "Pädagogische Hochschule Niederösterreich",
+     "web": "https://www.ph-noe.ac.at/"
+    }
+   ]
+  },
+  {
+   "id": "at-universitat-fur-angewandte-kunst-wien",
+   "naziv": "Universität für angewandte Kunst Wien",
+   "ror": "https://ror.org/05yjy4360",
+   "jezici": [
+    "de",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "at-universitat-fur-angewandte-kunst-wien-sve",
+     "naziv": "Universität für angewandte Kunst Wien",
+     "web": "https://www.dieangewandte.at/"
+    }
+   ]
+  }
+ ]
+}
