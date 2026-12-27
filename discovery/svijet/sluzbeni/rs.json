@@ -1,0 +1,1507 @@
+{
+ "zemlja": "RS",
+ "izvor": "https://www.nat.rs/wp-content/uploads/2026/12/Vodi%C4%8D-za-studente-22.12.2026..pdf",
+ "procitano": "2026-12-27",
+ "zapisi": [
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Универзитет у Београду - студије при универзитету",
+   "web": "https://www.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет безбедности",
+   "web": "https://www.fb.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет ветеринарске медицине",
+   "web": "https://www.vet.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Економски факултет",
+   "web": "https://www.ekof.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Стоматолошки факултет",
+   "web": "https://www.stomf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Рударско - геолошки факултет",
+   "web": "https://www.rgf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Филолошки факултет",
+   "web": "https://www.fil.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет за физичку хемију",
+   "web": "https://www.ffh.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Географски факултет",
+   "web": "https://www.gef.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Технички факултет у Бору",
+   "web": "https://www.tfbor.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Технолошко - металуршки факултет",
+   "web": "https://www.tmf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет спорта и физичког васпитања",
+   "web": "https://www.dif.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет за специјалну едукацију и рехабилитацију",
+   "web": "https://www.fasper.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Шумарски факултет",
+   "web": "https://www.sfb.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Математички факултет",
+   "web": "https://www.matf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Биолошки факултет",
+   "web": "https://www.bio.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Филозофски факултет",
+   "web": "https://www.f.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Грађевински факултет",
+   "web": "https://www.grf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Архитектонски факултет",
+   "web": "https://www.arh.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Православни богословски факултет",
+   "web": "https://www.bfspc.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Медицински факултет",
+   "web": "https://www.med.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет политичких наука",
+   "web": "https://www.fpn.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет организационих наука",
+   "web": "https://www.fon.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Фармацеутски факултет",
+   "web": "https://www.pharmacy.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Електротехнички факултет",
+   "web": "https://www.etf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Правни факултет",
+   "web": "https://www.ius.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Факултет за образовање учитеља и васпитача",
+   "web": "https://www.uf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Машински факултет",
+   "web": "https://www.mas.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Пољопривредни факултет",
+   "web": "https://www.agrif.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Саобраћајни факултет",
+   "web": "https://www.sf.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Хемијски факултет",
+   "web": "https://www.chem.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У БЕОГРАДУ",
+   "naziv": "Физички факултет",
+   "web": "https://www.ff.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ УМЕТНОСТИ У БЕОГРАДУ",
+   "naziv": "Универзитет уметности у Београду - студије при универзитету",
+   "web": "https://www.arts.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ УМЕТНОСТИ У БЕОГРАДУ",
+   "naziv": "Факултет драмских уметности",
+   "web": "https://www.fdubg.com/sr/",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ УМЕТНОСТИ У БЕОГРАДУ",
+   "naziv": "Факултет музичке уметности",
+   "web": "https://www.fmu.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ УМЕТНОСТИ У БЕОГРАДУ",
+   "naziv": "Факултет ликовних уметности",
+   "web": "https://www.flu.bg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ УМЕТНОСТИ У БЕОГРАДУ",
+   "naziv": "Факултет примењених уметности",
+   "web": "https://www.fpu.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Универзитет у Новом Саду - студије при универзитету",
+   "web": "https://www.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Медицински факултет",
+   "web": "https://www.mf.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Факултет техничких наука",
+   "web": "https://www.ftn.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Економски факултет",
+   "web": "https://www.ef.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Технолошки факултет",
+   "web": "https://www.tf.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Природно - математички факултет",
+   "web": "https://www.pmf.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Учитељски факултет на мађарском наставном језику у Суботици",
+   "web": "https://www.magister.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Факултет спорта и физичког васпитања",
+   "web": "https://www.fsfvns.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Пољопривредни факултет",
+   "web": "https://www.polj.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Технички факултет „Михајло Пупин“",
+   "web": "https://www.tfzr.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Филозофски факултет",
+   "web": "https://www.ff.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Педагошки факултет",
+   "web": "https://www.pef.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Академија уметности",
+   "web": "https://www.akademija.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Правни факултет",
+   "web": "https://www.pf.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ САДУ",
+   "naziv": "Грађевински факултет",
+   "web": "https://www.gf.uns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Универзитет у Крагујевцу - студије при универзитету",
+   "web": "https://www.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Факултет за хотелијерство и туризам у Врњачкој Бањи",
+   "web": "https://www.hit-vb.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Педагошки факултет",
+   "web": "https://www.pfu.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Факултет техничких наука у Чачку",
+   "web": "https://www.ftn.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Агрономски факултет",
+   "web": "https://www.afc.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Економски факултет",
+   "web": "https://www.ekfak.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Факултет за машинство и грађевинарство",
+   "web": "https://www.mfkv.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Факултет педагошких наука",
+   "web": "https://www.pefja.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Факултет медицинских наука",
+   "web": "https://www.medf.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Природно - математички факултет",
+   "web": "https://www.pmf.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Филолошко - уметнички факултет",
+   "web": "https://www.filum.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Факултет инжењерских наука",
+   "web": "https://www.fin.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У КРАГУЈЕВЦУ",
+   "naziv": "Правни факултет",
+   "web": "https://www.jura.kg.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Универзитет у Нишу - студије при универзитету",
+   "web": "https://www.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Електронски факултет",
+   "web": "https://www.elfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Грађевинско - архитектонски факултет",
+   "web": "https://www.gaf.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Природно - математички факултет",
+   "web": "https://www.pmf.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Филозофски факултет",
+   "web": "https://www.filfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Пољопривредни факултет",
+   "web": "https://www.poljfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Факултет спорта и физичког васпитања",
+   "web": "https://www.fsfv.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Економски факултет",
+   "web": "https://www.eknfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Педагошки факултет",
+   "web": "https://www.ucfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Факултет заштите на раду",
+   "web": "https://www.znrfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Факултет уметности Акт упозорења - 28.10.2011.",
+   "web": "https://www.artf.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Технолошки факултет",
+   "web": "https://www.tf.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Машински факултет",
+   "web": "https://www.masfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Правни факултет",
+   "web": "https://www.prafak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НИШУ",
+   "naziv": "Медицински факултет",
+   "web": "https://www.medfak.ni.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Универзитет у Приштини",
+   "web": "https://www.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Факултет уметности",
+   "web": "https://www.art.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Медицински факултет",
+   "web": "https://www.med.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Факултет техничких наука",
+   "web": "https://www.ftn.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Учитељски факултет у Призрену",
+   "web": "https://www.uf.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Природно - математички факултет",
+   "web": "https://www.pmf.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Правни факултет",
+   "web": "https://www.pra.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Економски факултет",
+   "web": "https://www.ekonomski.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Филозофски факултет",
+   "web": "https://www.fifa.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Факултет за спорт и физичко васпитање",
+   "web": "https://www.fsfv-pr.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У ПРИШТИНИ",
+   "naziv": "Пољопривредни факултет",
+   "web": "https://www.agr.pr.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ДРЖАВНИ УНИВЕРЗИТЕТ У НОВОМ ПАЗАРУ",
+   "naziv": "Државни универзитет у Новом Пазару - студије при универзитету",
+   "web": "https://www.np.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ОДБРАНЕ",
+   "naziv": "Универзитет одбране",
+   "web": "https://www.uo.mod.gov.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ОДБРАНЕ",
+   "naziv": "Војномедицинска академија - Медицински факултет",
+   "web": "https://www.vma.mod.gov.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ОДБРАНЕ",
+   "naziv": "Војна академија",
+   "web": "https://www.va.mod.gov.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "КРИМИНАЛИСТИЧКО - ПОЛИЦИЈСКИ УНИВЕРЗИТЕТ",
+   "naziv": "Криминалистичко - полицијски универзитет - студије при универзитету",
+   "web": "https://www.kpa.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ СИНГИДУНУМ",
+   "naziv": "Универзитет Сингидунум - студије при универзитету",
+   "web": "https://www.singidunum.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ СИНГИДУНУМ",
+   "naziv": "Факултет за медије и комуникације (ФМК)",
+   "web": "https://www.fmk.singidunum.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ СИНГИДУНУМ",
+   "naziv": "Факултет „Деспот Стефан Лазаревић“",
+   "web": "https://www.fdsl.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ СИНГИДУНУМ",
+   "naziv": "Факултет за физичку културу и менаџмент у спорту",
+   "web": "https://www.ffkms.singidunum.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Универзитет Мегатренд - студије при универзитету",
+   "web": "https://www.megatrend.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Факултет за компјутерске науке без својства правног лица",
+   "web": "https://www.megatrend.edu.rs/sr/fakultet-za-kompjuterske-nauke",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Факултет за пословне студије",
+   "web": "https://www.megatrend.edu.rs/sr/fakultet-za-poslovne-studije",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Правни факултет",
+   "web": "https://www.megatrend.edu.rs/sr/pravni-fakultet",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Факултет за међународну економију",
+   "web": "https://www.megatrend.edu.rs/sr/geoekonomski-fakultet",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Факултет за уметност и дизајн",
+   "web": "https://www.megatrend.edu.rs/sr/fakultet-za-umetnost-i-dizajn",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Факултет за културу и медије",
+   "web": "https://www.megatrend.edu.rs/sr/fakultet-za-kulturu-i-medije",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ МЕГАТРЕНД",
+   "naziv": "Факултет за цивилно ваздухопловство",
+   "web": "https://www.megatrend.edu.rs/sr/fakultet-za-civilno-vazduhoplovstvo",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Универзитет Привредна академија у Новом Саду",
+   "web": "https://www.privrednaakademija.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет за примењени менаџмент, економију и финансије - МЕФ",
+   "web": "https://www.mef.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Фармацеутски факултет",
+   "web": "https://www.faculty-pharmacy.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Стоматолошки факултет",
+   "web": "https://www.stomatoloskifakultet.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет примењених наука",
+   "web": "https://www.fpn.co.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет савремених уметности",
+   "web": "https://www.fsu.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Правни факултет за привреду и правосуђе",
+   "web": "https://www.pravni-fakultet.info",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет за европске правно - политичке студије (ФЕППС)",
+   "web": "https://www.fepps.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет за економију и инжењерски менаџмент",
+   "web": "https://www.fimek.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Европски факултет „Kallos“",
+   "web": "https://www.eukallos.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет друштвених наука",
+   "web": "https://www.fdn.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ПРИВРЕДНА АКАДЕМИЈА У НОВОМ САДУ",
+   "naziv": "Факултет организационих студија „Едука“",
+   "web": "https://www.foseduka.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ЕДУКОНС",
+   "naziv": "Универзитет Едуконс - студије при универзитету",
+   "web": "https://www.educons.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ЕДУКОНС",
+   "naziv": "Факултет за пројектни и иновациони менаџмент",
+   "web": "https://www.pmc.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ЕДУКОНС",
+   "naziv": "Факултет за спорт и психологију ТИМС",
+   "web": "https://www.tims.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ЕДУКОНС",
+   "naziv": "Фармацеутски факултет",
+   "web": "https://www.ffbg.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ ЕДУКОНС",
+   "naziv": "Факултет за услужни бизнис (ФАБУС)",
+   "web": "https://www.fabus.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "МЕТРОПОЛИТАН УНИВЕРЗИТЕТ",
+   "naziv": "Метрополитан универзитет - студије при универзитету",
+   "web": "https://www.metropolitan.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "МЕТРОПОЛИТАН УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за примењену екологију „Футура“",
+   "web": "https://www.futura.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "МЕТРОПОЛИТАН УНИВЕРЗИТЕТ",
+   "naziv": "ФЕФА",
+   "web": "https://www.fefa.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН“",
+   "naziv": "Универзитет „Унион“",
+   "web": "https://www.union.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН“",
+   "naziv": "Факултет за правне и пословне студије „др Лазар Вркатић“",
+   "web": "https://www.flv.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН“",
+   "naziv": "Београдска банкарска академија - Факултет за банкарство, осигурање и финансије",
+   "web": "https://www.bba.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН“",
+   "naziv": "Правни факултет",
+   "web": "https://www.pravnifakultet.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН“",
+   "naziv": "Рачунарски факултет",
+   "web": "https://www.raf.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Универзитет „Унион - Никола Тесла“ - студије при универзитету",
+   "web": "https://www.unionnikolatesla.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за градитељски менаџмент без својства правног лица",
+   "web": "https://www.unionnikolatesla.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за екологију и заштиту животне средине без својства правног лица",
+   "web": "https://www.unionnikolatesla.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за предузетнички бизнис без својства правног лица",
+   "web": "https://www.unionnikolatesla.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за менаџмент некретнина без својства правног лица",
+   "web": "https://www.unionnikolatesla.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за пословне студије и право",
+   "web": "https://www.fpsp.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за дипломатију и безбедност",
+   "web": "https://www.diplomatija.fdb.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за спорт",
+   "web": "https://www.fzs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за право, безбедност и менаџмент „Константин Велики“",
+   "web": "https://www.konstantinveliki.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за информационе технологије и инжењерство",
+   "web": "https://www.fiti.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за инжењерски менаџмент",
+   "web": "https://www.fim.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „УНИОН - НИКОЛА ТЕСЛА“",
+   "naziv": "Факултет за менаџмент",
+   "web": "https://www.famns.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Алфа БК универзитет - студије при универзитету",
+   "web": "https://www.alfa.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за менаџмент у спорту без својства правног лица",
+   "web": "https://www.alfa.edu.rs/fakultet-za-menadzment-u-sportu-naslovna",
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Факултет информационих технологија без својства правног лица",
+   "web": "https://www.alfa.edu.rs/fakultet-informacionih-tehnologija-naslovna",
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за стране језике без својства правног лица",
+   "web": "https://www.alfa.edu.rs/fakultet-za-strane-jezike-naslovna",
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за финансије, банкарство и ревизију без својства правног лица",
+   "web": "https://www.alfa.edu.rs/fakultet-za-finansije-bankarstvo-i-reviziju-naslovna",
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за економију и политичке науке без својства правног лица",
+   "web": null,
+   "dozvola": true
+  },
+  {
+   "ustanova": "АЛФА БК УНИВЕРЗИТЕТ",
+   "naziv": "Академија уметности",
+   "web": "https://www.akademijaumetnosti.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „МБ“",
+   "naziv": "Универзитет „МБ“",
+   "web": "https://www.mbuniverzitet.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „МБ“",
+   "naziv": "Академија класичног сликарства",
+   "web": "https://aks.mbuniverzitet.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ „МБ“",
+   "naziv": "Пословни и правни факултет",
+   "web": "https://www.ppf.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ЕВРОПСКИ УНИВЕРЗИТЕТ",
+   "naziv": "Европски универзитет",
+   "web": "https://www.eu.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ЕВРОПСКИ УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за инжењерски интернационални менаџмент",
+   "web": "https://www.eu.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ЕВРОПСКИ УНИВЕРЗИТЕТ",
+   "naziv": "Факултет за европски бизнис и маркетинг",
+   "web": "https://www.febm.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "ЕВРОПСКИ УНИВЕРЗИТЕТ",
+   "naziv": "Нова академија уметности",
+   "web": "https://www.nova.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "УНИВЕРЗИТЕТ У НОВОМ ПАЗАРУ",
+   "naziv": "Универзитет у Новом Пазару - студије при универзитету Решење о одбијању - 28.10.2011.",
+   "web": "https://www.uninp.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Београдска академија пословних и уметничких струковних студија",
+   "naziv": "Београдска академија пословних и уметничких струковних студија",
+   "web": "https://www.bpa.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Београдска академија пословних и уметничких струковних студија",
+   "naziv": "Одсек пословних и информатичких студија Београд",
+   "web": "https://www.bbs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Београдска академија пословних и уметничких струковних студија",
+   "naziv": "Одсек за уметност и дизајн Београд",
+   "web": "https://www.vslpu.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија васпитачко - медицинских струковних студија",
+   "naziv": "Академија васпитачко - медицинских струковних студија",
+   "web": "https://www.avmss.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија васпитачко - медицинских струковних студија",
+   "naziv": "Одсек васпитачких студија Крушевац",
+   "web": "https://www.vaspks.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија васпитачко - медицинских струковних студија",
+   "naziv": "Одсек медицинских студија Ћуприја",
+   "web": "https://www.vmscuprija.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија васпитачко - медицинских струковних студија",
+   "naziv": "Одсек васпитачких студија Алексинац",
+   "web": "https://www.vsvaspitacka.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Београд",
+   "naziv": "Академија струковних студија Београд",
+   "web": "https://www.assb.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Београд",
+   "naziv": "Одсек Висока здравствена школа Београд",
+   "web": "https://www.vzsbeograd.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Београд",
+   "naziv": "Одсек Висока туристичка школа Београд",
+   "web": "https://www.visokaturisticka.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Београд",
+   "naziv": "Одсек Висока хотелијерска школа Београд",
+   "web": "https://www.vhs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - васпитачких струковних студија",
+   "naziv": "Академија техничко - васпитачких струковних студија",
+   "web": "https://www.akademijanis.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - васпитачких струковних студија",
+   "naziv": "Одсек Ниш",
+   "web": "https://www.vtsnis.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - васпитачких струковних студија",
+   "naziv": "Одсек Пирот",
+   "web": "https://www.pakadem.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - васпитачких струковних студија",
+   "naziv": "Одсек Врање",
+   "web": "https://www.visokaskola.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Јужна Србија",
+   "naziv": "Академија струковних студија Јужна Србија",
+   "web": "https://www.akademijajs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Јужна Србија",
+   "naziv": "Одсек за технолошко уметничке студије Лесковац",
+   "web": "https://www.vsstle.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Јужна Србија",
+   "naziv": "Одсек Висока пословна школа Лесковац",
+   "web": "https://www.vpsle.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Јужна Србија",
+   "naziv": "Одсек Висока школа за васпитаче Бујановац",
+   "web": "https://www.vsov-gbr.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шабац",
+   "naziv": "Академија струковних студија Шабац",
+   "web": "https://www.akademijasabac.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шабац",
+   "naziv": "Одсек за пољопривредно - пословне студије и туризам Шабац",
+   "web": "https://www.vpssa.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шабац",
+   "naziv": "Одсек за медицинске и пословно - технолошке студије Шабац",
+   "web": "https://www.vtssa.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шабац",
+   "naziv": "Одсек студија за васпитаче и медицинске сестре васпитаче Шабац",
+   "web": "https://www.vivasabac.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Политехника",
+   "naziv": "Академија струковних студија Политехника",
+   "web": "https://www.atssb.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Политехника",
+   "naziv": "Одсек Примењене инжењерске науке Пожаревац",
+   "web": "https://www.vts-pozarevac.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Политехника",
+   "naziv": "Одсек Београдска политехника Београд",
+   "web": "https://www.politehnika.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Политехника",
+   "naziv": "Одсек за саобраћај, машинство и инжењерство заштите Београд",
+   "web": "https://www.tehnikum.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Политехника",
+   "naziv": "Одсек Компјутерско - машинско инжењерство Београд",
+   "web": "https://www.visokatehnicka.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - уметничких струковних студија",
+   "naziv": "Академија техничко - уметничких струковних студија",
+   "web": "https://www.atuss.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - уметничких струковних студија",
+   "naziv": "Одсек Висока школа за информационе и комуникационе технологије Београд",
+   "web": "https://www.ict.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - уметничких струковних студија",
+   "naziv": "Одсек Висока грађевинско - геодетска школа Београд",
+   "web": "https://www.vggs.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - уметничких струковних студија",
+   "naziv": "Одсек Висока железничка школа Београд",
+   "web": "https://www.vzs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - уметничких струковних студија",
+   "naziv": "Одсек Висока текстилна школа за дизајн, технологију и менаџмент Београд",
+   "web": "https://www.vtts.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија техничко - уметничких струковних студија",
+   "naziv": "Одсек Висока школа електротехнике и рачунарства Београд",
+   "web": "https://www.viser.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шумадија",
+   "naziv": "Академија струковних студија Шумадија",
+   "web": "https://www.asss.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шумадија",
+   "naziv": "Одсек Крагујевац",
+   "web": "https://www.vts.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шумадија",
+   "naziv": "Одсек Аранђеловац",
+   "web": "https://www.ar.asss.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Шумадија",
+   "naziv": "Одсек Трстеник",
+   "web": "https://www.vtmsts.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија косовско метохијска",
+   "naziv": "Академија струковних студија косовско метохијска",
+   "web": "https://www.akademijakm.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија косовско метохијска",
+   "naziv": "Одсек Звечан",
+   "web": "https://www.vts-zvecan.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија косовско метохијска",
+   "naziv": "Одсек Урошевац - Лепосавић",
+   "web": "https://www.vtsurosevac.com",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија косовско метохијска",
+   "naziv": "Одсек Пећ - Лепосавић",
+   "web": "https://www.ves-pec.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Западна Србија",
+   "naziv": "Академија струковних студија Западна Србија",
+   "web": "https://www.akademijazs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Западна Србија",
+   "naziv": "Одсек Ужице",
+   "web": "https://www.vpts.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Западна Србија",
+   "naziv": "Одсек Ваљево",
+   "web": "https://www.vipos.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Топличка академија струковних студија",
+   "naziv": "Топличка академија струковних студија",
+   "web": "https://www.toplicka.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Топличка академија струковних студија",
+   "naziv": "Одсек за пољопривредно - прехрамбене студије Прокупље",
+   "web": "https://www.vpps.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Топличка академија струковних студија",
+   "naziv": "Одсек за медицинске студије Прокупље",
+   "web": "https://www.toplicka.edu.rs/odsek-za-medicinske-studije-prokuplje",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Топличка академија струковних студија",
+   "naziv": "Одсек за пословне студије Блаце",
+   "web": "https://www.vpsblace.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија струковних студија Сирмијум",
+   "naziv": "Академија струковних студија Сирмијум",
+   "web": "https://www.sm-vaspitac.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока техничка школа струковних студија",
+   "naziv": "Висока техничка школа струковних студија",
+   "web": "https://www.vts.su.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока техничка школа струковних студија",
+   "naziv": "Висока техничка школа струковних студија",
+   "web": "https://www.vts-zr.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија Ваздухопловна академија",
+   "naziv": "Висока школа струковних студија Ваздухопловна академија",
+   "web": "https://www.vakademija.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока техничка школа струковних студија у Новом Саду",
+   "naziv": "Висока техничка школа струковних студија у Новом Саду",
+   "web": "https://www.vtsns.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока здравствена школа струковних студија „Медика“",
+   "naziv": "Висока здравствена школа струковних студија „Медика“",
+   "web": "https://www.medika.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија бизниса „Бизнис“",
+   "naziv": "Висока школа струковних студија бизниса „Бизнис“",
+   "web": "https://www.skolabiznisa.in.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока струковна школа - Интернационални центар за професионалне студије (ИЦЕПС)",
+   "naziv": "Висока струковна школа - Интернационални центар за професионалне студије (ИЦЕПС)",
+   "web": "https://www.iceps.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока спортска и здравствена школа струковних студија",
+   "naziv": "Висока спортска и здравствена школа струковних студија",
+   "web": "https://www.vss.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока пословна школа струковних студија „Проф. др Радомир Бојковић“",
+   "naziv": "Висока пословна школа струковних студија „Проф. др Радомир Бојковић“",
+   "web": "https://www.visokaposlovnaskola.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока медицинска школа струковних студија „Свети Василије Острошки“",
+   "naziv": "Висока медицинска школа струковних студија „Свети Василије Острошки“",
+   "web": "https://www.vmsssvasilijeostroski.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за информационе технологије",
+   "naziv": "Висока школа струковних студија за информационе технологије",
+   "web": "https://www.its.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија „Спортска академија“",
+   "naziv": "Висока школа струковних студија „Спортска академија“",
+   "web": "https://www.spak.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока здравствено - санитарна школа струковних студија „Висан“",
+   "naziv": "Висока здравствено - санитарна школа струковних студија „Висан“",
+   "web": "https://www.vzsvisan.com",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за образовање васпитача и тренера",
+   "naziv": "Висока школа струковних студија за образовање васпитача и тренера",
+   "web": "https://www.vsovsu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за образовање васпитача",
+   "naziv": "Висока школа струковних студија за образовање васпитача",
+   "web": "https://www.vaspitacns.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за економију и управу",
+   "naziv": "Висока школа струковних студија за економију и управу",
+   "web": "https://www.rafin.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за криминалистику и безбедност",
+   "naziv": "Висока школа струковних студија за криминалистику и безбедност",
+   "web": "https://www.kib.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за образовање васпитача у Кикинди",
+   "naziv": "Висока школа струковних студија за образовање васпитача у Кикинди",
+   "web": "https://www.vaspitacka.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока медицинска школа струковних студија „Милутин Миланковић“",
+   "naziv": "Висока медицинска школа струковних студија „Милутин Миланковић“",
+   "web": "https://www.vmsmmilankovic.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока пословна школа струковних студија",
+   "naziv": "Висока пословна школа струковних студија",
+   "web": "https://www.vps.ns.ac.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа струковних студија за менаџмент и пословне комуникације",
+   "naziv": "Висока школа струковних студија за менаџмент и пословне комуникације",
+   "web": "https://www.mpk.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока струковна васпитачка и медицинска школа у Вршцу",
+   "naziv": "Висока струковна васпитачка и медицинска школа у Вршцу",
+   "web": "https://www.uskolavrsac.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока економска школа струковних студија",
+   "naziv": "Висока економска школа струковних студија",
+   "web": "https://www.visoka-ekonomska.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа „Мегатренд“ у Београду пословне струковне студије",
+   "naziv": "Висока школа „Мегатренд“ у Београду пословне струковне студије",
+   "web": "https://www.megatrend.edu.rs/vpsm/",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока пољопривредна школа струковних студија, Бачка Топола",
+   "naziv": "Висока пољопривредна школа струковних студија, Бачка Топола",
+   "web": null,
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа за кошарку „Борислав Станковић“",
+   "naziv": "Висока школа за кошарку „Борислав Станковић“",
+   "web": "https://www.megatrend.edu.rs/bam/",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа за пословну економију и предузетништво",
+   "naziv": "Висока школа за пословну економију и предузетништво",
+   "web": "https://www.vspep.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа модерног бизниса",
+   "naziv": "Висока школа модерног бизниса",
+   "web": "https://www.mbs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа академских студија „Доситеј“",
+   "naziv": "Висока школа академских студија „Доситеј“",
+   "web": "https://www.vsdositej.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа за менаџмент и економију",
+   "naziv": "Висока школа за менаџмент и економију",
+   "web": "https://www.vsem.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа академских студија „Melius Academy“",
+   "naziv": "Висока школа академских студија „Melius Academy“",
+   "web": "https://www.ape.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија за националну безбедност",
+   "naziv": "Академија за националну безбедност",
+   "web": "https://www.bia.gov.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока техничка школа академских студија",
+   "naziv": "Висока техничка школа академских студија",
+   "web": "https://www.vbs.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Академија за хумани развој",
+   "naziv": "Академија за хумани развој",
+   "web": "https://www.asp.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа за комуникације",
+   "naziv": "Висока школа за комуникације",
+   "web": "https://www.viskom.edu.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Висока школа Академија за хотелијерство, туризам и велнес",
+   "naziv": "Висока школа Академија за хотелијерство, туризам и велнес",
+   "web": "https://www.akademijahtw.rs",
+   "dozvola": true
+  },
+  {
+   "ustanova": "Универзитет Мегатренд - Факултет за менаџмент",
+   "naziv": "Универзитет Мегатренд - Факултет за менаџмент",
+   "web": "https://www.fmz.edu.rs/novi",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Универзитет Мегатренд - Факултет за менаџмент, Зајечар - Високошколска јединица ван седишта установе без својства правног лица, Пожаревац",
+   "naziv": "Универзитет Мегатренд - Факултет за менаџмент, Зајечар - Високошколска јединица ван седишта установе без својства правног лица, Пожаревац",
+   "web": null,
+   "dozvola": false
+  },
+  {
+   "ustanova": "Висока школа струковних студија - Академија фудбала Београд",
+   "naziv": "Висока школа струковних студија - Академија фудбала Београд",
+   "web": "https://www.akademijafudbala.com",
+   "dozvola": false
+  },
+  {
+   "ustanova": "Висока пословна школа струковних студија „Чачак“",
+   "naziv": "Висока пословна школа струковних студија „Чачак“",
+   "web": "https://www.vpscacak.edu.rs",
+   "dozvola": false
+  }
+ ]
+}

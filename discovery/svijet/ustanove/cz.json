@@ -42,12 +42,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "cz-stredoevropsky-technologicky-institut-masarykova-univerzita-sve",
      "naziv": "Středoevropský technologický institut – Masarykova univerzita",
-     "web": "http://muni.ceitec.cz/"
+     "web": "https://muni.ceitec.cz/"
     }
    ]
   },
@@ -59,12 +58,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-centrum-pro-studium-vysokeho-skolstvi-sve",
      "naziv": "Centrum pro studium vysokého školství",
-     "web": "http://www.csvs.cz/"
+     "web": "https://www.csvs.cz/"
     }
    ]
   },
@@ -76,12 +74,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-akademie-sting-sve",
      "naziv": "Akademie Sting",
-     "web": "http://www.sting.cz/"
+     "web": "https://www.sting.cz/"
     }
    ]
   },
@@ -93,12 +90,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-univerzita-jana-amose-komenskeho-praha-sve",
      "naziv": "Univerzita Jana Amose Komenského Praha",
-     "web": "http://www.ujak.cz/"
+     "web": "https://www.ujak.cz/"
     }
    ]
   },
@@ -115,6 +111,22 @@
      "id": "cz-evropska-vyzkumna-univerzita-sve",
      "naziv": "Evropská výzkumná univerzita",
      "web": "https://eruni.org/"
+    }
+   ]
+  },
+  {
+   "id": "cz-toulcuv-dvur",
+   "naziv": "Toulcův Dvůr",
+   "ror": "https://ror.org/00jcm9s26",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-toulcuv-dvur-sve",
+     "naziv": "Toulcův Dvůr",
+     "web": "https://www.toulcuvdvur.cz/"
     }
    ]
   },
@@ -197,6 +209,22 @@
    ]
   },
   {
+   "id": "cz-jazykova-skola-akcent-ih-prague",
+   "naziv": "Jazyková škola AKCENT IH Prague",
+   "ror": "https://ror.org/00qabtj63",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-jazykova-skola-akcent-ih-prague-sve",
+     "naziv": "Jazyková škola AKCENT IH Prague",
+     "web": "https://akcent.cz/"
+    }
+   ]
+  },
+  {
    "id": "cz-institut-postgradualniho-vzdelavani-ve-zdravotnictvi",
    "naziv": "Institut postgraduálního vzdělávání ve zdravotnictví",
    "ror": "https://ror.org/00rzeqe23",
@@ -209,6 +237,22 @@
      "id": "cz-institut-postgradualniho-vzdelavani-ve-zdravotnictvi-sve",
      "naziv": "Institut postgraduálního vzdělávání ve zdravotnictví",
      "web": "https://www.ipvz.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-zd-krasna-hora-nad-vltavou-czechia",
+   "naziv": "ZD Krásná Hora Nad Vltavou (Czechia)",
+   "ror": "https://ror.org/00t6k4c45",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-zd-krasna-hora-nad-vltavou-czechia-sve",
+     "naziv": "ZD Krásná Hora Nad Vltavou (Czechia)",
+     "web": "https://www.zdkh.cz/"
     }
    ]
   },
@@ -297,6 +341,22 @@
      "id": "cz-vysoka-skola-socialne-spravni-sve",
      "naziv": "Vysoká Škola Sociálně Správní",
      "web": "http://www.vsss.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-ceska-spolecnost-orientalisticka",
+   "naziv": "Česká společnost orientalistická",
+   "ror": "https://ror.org/01kghnd85",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-ceska-spolecnost-orientalisticka-sve",
+     "naziv": "Česká společnost orientalistická",
+     "web": "https://www.cski.cz/"
     }
    ]
   },
@@ -398,12 +458,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-stredni-prumyslova-skola-a-obchodni-akademie-uhersky-brod-sve",
      "naziv": "Střední Průmyslová škola a Obchodní Akademie Uherský Brod",
-     "web": "http://www.spsoa-ub.cz/"
+     "web": "https://www.spsoa-ub.cz/"
     }
    ]
   },
@@ -553,12 +612,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-architectural-institute-in-prague-sve",
      "naziv": "Architectural Institute in Prague",
-     "web": "http://www.archip.eu/"
+     "web": "https://www.archip.eu/"
     }
    ]
   },
@@ -626,12 +684,27 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "cz-vysoka-skola-telesne-vychovy-a-sportu-palestra-sve",
      "naziv": "Vysoká škola telesné výchovy a sportu Palestra",
-     "web": "http://vstvs.palestra.cz/"
+     "web": "https://vstvs.palestra.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-vyssi-odborna-skola-informacnich-sluzeb",
+   "naziv": "Vyšší Odborná Škola Informačních Služeb",
+   "ror": "https://ror.org/02bam3g77",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-vyssi-odborna-skola-informacnich-sluzeb-sve",
+     "naziv": "Vyšší Odborná Škola Informačních Služeb",
+     "web": "https://www.vosis.cz/"
     }
    ]
   },
@@ -668,6 +741,38 @@
    ]
   },
   {
+   "id": "cz-prague-film-school",
+   "naziv": "Prague Film School",
+   "ror": "https://ror.org/02gfwnc58",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-prague-film-school-sve",
+     "naziv": "Prague Film School",
+     "web": "https://www.filmstudies.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-czech-botanical-society",
+   "naziv": "ČBS",
+   "ror": "https://ror.org/02gndyy51",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-czech-botanical-society-sve",
+     "naziv": "ČBS",
+     "web": "https://botanospol.cz/"
+    }
+   ]
+  },
+  {
    "id": "cz-policejni-akademie-ceske-republiky",
    "naziv": "Policejní Akademie České Republiky",
    "ror": "https://ror.org/02h92td50",
@@ -675,12 +780,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-policejni-akademie-ceske-republiky-sve",
      "naziv": "Policejní Akademie České Republiky",
-     "web": "http://www.polac.cz/"
+     "web": "https://www.polac.cz/"
     }
    ]
   },
@@ -856,12 +960,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-vysoka-skola-logistiky-sve",
      "naziv": "Vysoká Skola Logistiky",
-     "web": "http://vslg.cz/"
+     "web": "https://vslg.cz/"
     }
    ]
   },
@@ -905,12 +1008,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-ceska-krestanska-akademie-sve",
      "naziv": "Česká Křesťanská Akademie",
-     "web": "http://www.krestanskaakademie.cz/"
+     "web": "https://www.krestanskaakademie.cz/"
     }
    ]
   },
@@ -1081,7 +1183,7 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-ustredni-vojenska-nemocnice-sve",
@@ -1119,6 +1221,23 @@
      "id": "cz-pvsps-sve",
      "naziv": "PVŠPS",
      "web": "https://www.pvsps.cz/"
+    }
+   ]
+  },
+  {
+   "id": "cz-narodni-ustav-pro-vzdelavani",
+   "naziv": "Národní Ústav pro Vzdělávání",
+   "ror": "https://ror.org/03enrvz51",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "cz-narodni-ustav-pro-vzdelavani-sve",
+     "naziv": "Národní Ústav pro Vzdělávání",
+     "web": "https://www.nuv.cz/"
     }
    ]
   },
@@ -1186,12 +1305,12 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-tiffin-university-prague-sve",
      "naziv": "Tiffin University Prague",
-     "web": "http://tiffinprague.cz/"
+     "web": "https://tiffinprague.cz/"
     }
    ]
   },
@@ -1203,12 +1322,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-brno-international-business-school-sve",
      "naziv": "Brno International Business School",
-     "web": "http://www.bibs.cz/"
+     "web": "https://www.bibs.cz/"
     }
    ]
   },
@@ -1220,12 +1338,12 @@
     "cs",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-westmoravian-college-trebic-sve",
      "naziv": "Westmoravian College Třebíč",
-     "web": "http://www.zmvs.cz/"
+     "web": "https://www.zmvs.cz/"
     }
    ]
   },
@@ -1253,7 +1371,7 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-neisse-university-sve",
@@ -1409,12 +1527,11 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-vysoka-skola-obchodni-a-hotelova-sve",
      "naziv": "Vysoká škola obchodní a hotelová",
-     "web": "http://www.hotskolabrno.cz/"
+     "web": "https://www.hotskolabrno.cz/"
     }
    ]
   },
@@ -1628,7 +1745,7 @@
     {
      "id": "cz-vysoka-skola-obchodni-v-praze-sve",
      "naziv": "Vysoká škola obchodní v Praze",
-     "web": "http://www.vso.cz/"
+     "web": "https://www.vso.cz/"
     }
    ]
   },
@@ -1640,7 +1757,7 @@
     "cs",
     "en"
    ],
-   "zapreka": "previše preusmjerenja",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-veterinarni-a-farmaceuticka-univerzita-brno-sve",
@@ -1706,6 +1823,22 @@
    ]
   },
   {
+   "id": "cz-laboratore-behavioralnich-studii",
+   "naziv": "Laboratoře Behaviorálních Studií",
+   "ror": "https://ror.org/04wveea53",
+   "jezici": [
+    "cs",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "cz-laboratore-behavioralnich-studii-sve",
+     "naziv": "Laboratoře Behaviorálních Studií",
+     "web": "https://labs.ujep.cz/"
+    }
+   ]
+  },
+  {
    "id": "cz-evropsky-polytechnicky-institut",
    "naziv": "Evropský Polytechnický Institut",
    "ror": "https://ror.org/053n55597",
@@ -1713,12 +1846,12 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: DEPTH_ZERO_SELF_SIGNED_CERT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-evropsky-polytechnicky-institut-sve",
      "naziv": "Evropský Polytechnický Institut",
-     "web": "http://www.edukomplex.cz/"
+     "web": "https://www.edukomplex.cz/"
     }
    ]
   },
@@ -1730,12 +1863,12 @@
     "cs",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "cz-karel-englis-college-sve",
      "naziv": "Karel Englis College",
-     "web": "http://www.vske.cz/"
+     "web": "https://www.vske.cz/"
     }
    ]
   },

@@ -19,9 +19,15 @@ export const cistiNaziv = (t) => t.replace(/&#(x?)([0-9a-f]+);/gi, (_, h, n) => 
  * Isti fakultet sveuciliste cesto poveze i s pomocnim adresama (imenik, raspored, repozitorij) pod istim nazivom.
  * Ostaje najkraca adresa: "fmk.utb.cz", a ne "diplomky.fmk.utb.cz". Samo sveuciliste (prva jedinica) ostaje uvijek.
  */
+/** Japanska poveznica nema razmaka ni velikog slova, pa "工学部" i vijest koja ga spominje pogadjaju isti uzorak. Naziv je kratak i zavrsava vrstom sastavnice. */
+const JAPANSKI = /[\u3040-\u30ff\u4e00-\u9fff]/;
+const JAPANSKA_SASTAVNICA = /^[^\d。、「」【】]{1,24}(?:学部|研究科|研究院|学府|学群|学域|学環|大学院|学科|専攻|コース)(?:[ (（][A-Za-z .,&)）-]*)?(?: ?arrow\w*)?$/;
+const jeNaziv = (n) => !JAPANSKI.test(n) || JAPANSKA_SASTAVNICA.test(n) && !/同窓会|附属|付属|紀要|寄附|入試|選抜/.test(n);
+
 export function jedanPoNazivu(ustanove) {
   return ustanove.map((u) => {
-    const [sve, ...ostale] = u.sastavnice.map((s) => ({ ...s, naziv: nazivBezOsobe(cistiNaziv(s.naziv)) }));
+    const [sve, ...druge] = u.sastavnice.map((s) => ({ ...s, naziv: nazivBezOsobe(cistiNaziv(s.naziv)).replace(/ ?arrow_\w+$/, '') }));
+    const ostale = druge.filter((s) => jeNaziv(s.naziv));
     const najbolja = new Map();
     for (const s of ostale) {
       const k = svedi(s.naziv); const dosad = najbolja.get(k);

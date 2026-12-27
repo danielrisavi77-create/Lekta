@@ -43,7 +43,7 @@ impl Popis {
 
 /// Bosanski i crnogorski nemaju svoj popis: pokrivaju ih hrvatske i srpske rijeci.
 fn srodni(jezik: &str) -> std::slice::Iter<'_, &str> { match jezik { "bs" | "cnr" => ["sr", "hr"].iter(), _ => SVI.iter().find(|x| **x == jezik).map_or([].iter(), |x| std::slice::from_ref(x).iter()) } }
-const SVI: [&str; 18] = ["en", "hr", "sl", "de", "fr", "es", "pt", "it", "pl", "cs", "tr", "uk", "id", "ja", "zh", "sr", "hu", "mk"];
+const SVI: [&str; 19] = ["en", "hr", "sl", "de", "fr", "es", "pt", "it", "pl", "cs", "tr", "uk", "id", "ja", "zh", "sr", "hu", "mk", "sq"];
 
 const UPUTA: u16 = 1;
 const RAD: u16 = 2;

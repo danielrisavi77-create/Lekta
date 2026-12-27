@@ -27,6 +27,7 @@ export const JEZICI = {
   sr: { rad: 'zavrs?n|diplomsk|master|magistarsk|doktorsk|disertacij|seminarsk|specijalistick|\\b(?:ma|ba|msc) rad|(?:pisanj|izrad)\\w* (?:\\w+ )?rada\\b', pravilo: 'pravilnik|uputstv|smernic|smjernic|obraz(?:ac|ci)|sablon|citiranj|procedur|tehnick\\w* odlik|forma i sad' },
   cnr: { rad: 'zavrs?n|diplomsk|master|magistarsk|doktorsk|disertacij|seminarsk|specijalistick|\\b(?:ma|ba|msc) rad|(?:pisanj|izrad)\\w* (?:\\w+ )?rada\\b', pravilo: 'pravilnik|pravila|uputstv|smjernic|obraz(?:ac|ci)|sablon|citiranj|tehnick\\w* odlik|forma i sad' },
   sl: { rad: 'zakljucn|diplomsk|magistrsk|doktorsk|disertacij|seminarsk', pravilo: 'pravilnik|navodil|smernic|predlog|obrazec|citiranj' },
+  sq: { rad: 'punim\\w* (?:i |te |e )?(?:diplom|master|doktor|seminar|shkencor)|tem\\w* (?:e |se )?(?:diplom|master)|diplomes|doktorat|disertacion', pravilo: 'rregullor|udhezu|udhezim|formular|manual|citim' },
   mk: { rad: 'zavrsn|diplomsk|magistersk|doktorsk|disertacij|seminarsk', pravilo: 'pravilnik|upatstv|nasok|obrazec|citiranj' },
   en: { rad: 'thesis|theses|dissertation|final paper|graduation project|term paper', pravilo: 'guideline|guide|rulebook|regulation|template|instruction|manual|handbook|formatting' },
 };
@@ -34,31 +35,37 @@ export const JEZICI = {
 /** Upiti za trazilicu na stranici ustanove. */
 export const UPITI = {
   hr: ['upute završni rad', 'pravilnik diplomski rad'], bs: ['uputstvo završni rad', 'pravilnik završni rad'], sr: ['uputstvo rad', 'упутство рад'], cnr: ['uputstvo rad', 'pravila master rad'],
-  sl: ['navodila zaključno delo', 'pravilnik magistrsko delo'], mk: ['упатство труд', 'правилник магистерски'], en: ['thesis guidelines'],
+  sl: ['navodila zaključno delo', 'pravilnik magistrsko delo'], mk: ['упатство труд', 'правилник магистерски'], sq: ['udhëzues punim diplome', 'rregullore punimi master'], en: ['thesis guidelines'],
 };
 
 /** Rijeci za pretragu WordPressove knjiznice datoteka; ona trazi po nazivu, pa je jedna rijec dovoljna. */
 export const KNJIZNICA = {
   hr: ['pravilnik', 'upute', 'rada'], bs: ['pravilnik', 'uputstv', 'rada'], sr: ['pravilnik', 'uputstv', 'rada'], cnr: ['pravil', 'uputstv', 'rada'],
-  sl: ['pravilnik', 'navodil', 'zaključn'], mk: ['правилник', 'упатство', 'pravilnik'], en: ['thesis', 'guidelines'],
+  sl: ['pravilnik', 'navodil', 'zaključn'], mk: ['правилник', 'упатство', 'pravilnik'], sq: ['rregullore', 'udhëzues', 'punim'], en: ['thesis', 'guidelines'],
 };
 
 const SUM = /natjecaj|konkurs|razpis|stipendij|izbor|imenovan|komisij|povjerenst|nabav|javna o[bd]?brana|raspored o[bd]?bran|obavijest o|obavjestenje o|spisak|lista tema|teme za|izvjestaj|izvestaj|zapisnik|odluk|rezultat|prijavljen/;
 
 /** Kako se sastavnica zove na stranici sveucilista. */
-export const SASTAVNICA = /(?:^|[^a-z])(?:fakultet|akademij|visok\w* (?:poslovn|medicinsk|tehnick|strukovn)?\w* ?skol|odjel za|fakultet[ai]\b|faculty of|school of|college of|facult[ae]|escuela|ecole|hochschule|wydzial|fakulta|fakultat|fachbereich|facolta|dipartimento|fakulte(?:si|ler)|enstitusu|yuksekokulu|konservatuvari|faculdade|escola (?:de|politecnica|superior)|instituto de|centro de (?:ciencias|tecnologia|educacao|letras|artes|humanidades|filosofia|estudos)|instytut|kolegium|filia )/;
+export const SASTAVNICA = /(?:^|[^a-z])(?:fakultet|akademij|visok\w* (?:poslovn|medicinsk|tehnick|strukovn)?\w* ?skol|odjel za|fakultet[ai]\b|faculty of|school of|college of|facult[ae]|escuela|ecole|hochschule|wydzial|fakulta|fakultat|fachbereich|facolta|dipartimento|fakulte(?:si|ler)|enstitusu|yuksekokulu|konservatuvari|faculdade|escola (?:de|politecnica|superior)|instituto de|centro de (?:ciencias|tecnologia|educacao|letras|artes|humanidades|filosofia|estudos)|instituto superior|ufr |unite de formation|scuola (?:di|superiore)|padagogische hochschule|instytut|kolegium|filia |(?:学部|研究科|研究院|学府|学群|学域|学環)(?![長生入案紹]))/;
 /** Stranica s popisom sastavnica. */
-export const POPIS = /fakultet|sastavnic|clanic|organizacijsk|organizaci|o univerzitet|o sveucilist|akademij|facult|schools|departments|institute|einrichtung|struktur|faculdade|facultad|wydzial|fakulte|enstitu|yuksekokul|akademik birim|unidades|centros|institutos|jednostki|soucasti/;
+export const POPIS = /fakultet|sastavnic|clanic|organizacijsk|organizaci|o univerzitet|o sveucilist|akademij|facult|schools|departments|institute|einrichtung|struktur|faculdade|facultad|wydzial|fakulte|enstitu|yuksekokul|akademik birim|unidades|centros|institutos|jednostki|soucasti|学部|研究科|大学院|教育組織/;
 
 /** Rijeci zajednickog rjecnika kao uzorak; razmak na kraju znaci cijelu rijec. */
 const uPravilo = (rijeci) => rijeci.map((r) => svedi(r).replace(/[.*?^$()[\]{}|\\]/g, '\\$&') + (r.endsWith(' ') ? '\\b' : ''));
-export const uzorakRijeci = (rijeci) => new RegExp(`\\b(?:${uPravilo(rijeci).join('|')})`);
+/** Kinesko i japansko pismo nema razmaka medu rijecima, pa se ondje ne trazi pocetak rijeci (isto kao u rjecnik.rs). */
+const BEZ_RAZMAKA = /^[\u2e80-\uffff]/;
+const odPocetka = (dijelovi) => {
+  const latinica = dijelovi.filter((d) => !BEZ_RAZMAKA.test(d)); const ostalo = dijelovi.filter((d) => BEZ_RAZMAKA.test(d));
+  return new RegExp([latinica.length && `\\b(?:${latinica.join('|')})`, ...ostalo].filter(Boolean).join('|'));
+};
+export const uzorakRijeci = (rijeci) => odPocetka(uPravilo(rijeci));
 const zajednicke = (jezik, kljuc) => uPravilo((SRODNI[jezik] ?? [jezik]).flatMap((j) => RJECNIK[j]?.[kljuc] ?? []));
 
 export function sastaviPojmove(jezici) {
   const nepoznat = jezici.find((j) => !JEZICI[j] && !RJECNIK[j]);
   if (nepoznat) throw new Error(`nema pojmova za jezik "${nepoznat}"`);
-  const spoji = (kljuc, zajednicki) => new RegExp(`\\b(?:${[...new Set(jezici.flatMap((j) => [...(JEZICI[j]?.[kljuc].split(/\|(?![^(]*\))/) ?? []), ...zajednicke(j, zajednicki)]))].join('|')})`);
+  const spoji = (kljuc, zajednicki) => odPocetka([...new Set(jezici.flatMap((j) => [...(JEZICI[j]?.[kljuc].split(/\|(?![^(]*\))/) ?? []), ...zajednicke(j, zajednicki)]))]);
   return { rad: spoji('rad', 'rad'), pravilo: spoji('pravilo', 'uputa') };
 }
 

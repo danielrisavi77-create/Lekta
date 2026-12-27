@@ -10,12 +10,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-medyczna-wyzsza-szkola-zawodowa-sve",
      "naziv": "Państwowa Medyczna Wyższa Szkoła Zawodowa",
-     "web": "http://www.wsm.opole.pl/"
+     "web": "https://www.wsm.opole.pl/"
     }
    ]
   },
@@ -27,12 +27,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-humanistyczna-im-aleksandra-gieysztora-w-pultusku-sve",
      "naziv": "Akademia Humanistyczna im. Aleksandra Gieysztora w Pułtusku",
-     "web": "http://www.wsh.edu.pl/"
+     "web": "https://www.wsh.edu.pl/"
     }
    ]
   },
@@ -60,12 +60,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-im-prof-stanislawa-tarnowsk-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa im. prof. Stanisława Tarnowskiego w Tarnobrzegu",
-     "web": "http://www.pwsz.tarnobrzeg.pl/"
+     "web": "https://www.pwsz.tarnobrzeg.pl/"
     }
    ]
   },
@@ -146,7 +146,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-ekonomii-prawa-i-nauk-medycznych-im-prof-edwar-sve",
@@ -275,12 +275,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-teatralna-im-ludwika-solskiego-w-kra-sve",
      "naziv": "Państwowa Wyższa Szkoła Teatralna im. Ludwika Solskiego w Krakowie",
-     "web": "http://www.pwst.krakow.pl/"
+     "web": "https://www.pwst.krakow.pl/"
     }
    ]
   },
@@ -589,7 +589,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-gdanska-akademia-medyczna-nauk-stosowanych-sve",
@@ -606,12 +606,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
      "id": "pl-kotarbinski-university-of-information-technology-and-managem-sve",
      "naziv": "Kotarbinski University of Information Technology and Management in Olsztyn",
-     "web": "http://www.owsiiz.edu.pl/"
+     "web": "https://www.owsiiz.edu.pl/"
     }
    ]
   },
@@ -623,12 +622,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-turystyki-i-ekologii-w-suchej-beskidzkiej-sve",
      "naziv": "Wyższa Szkoła Turystyki i Ekologii w Suchej Beskidzkiej",
-     "web": "http://www.stara.wste.edu.pl/"
+     "web": "https://www.stara.wste.edu.pl/"
     }
    ]
   },
@@ -640,12 +639,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-gnieznienska-szkola-wyzsza-milenium-sve",
      "naziv": "Gnieźnieńska Szkoła Wyższa Milenium",
-     "web": "http://milenium.edu.pl/"
+     "web": "https://milenium.edu.pl/"
     }
    ]
   },
@@ -847,12 +846,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-pwsz-w-sulechowie-sve",
      "naziv": "PWSZ w Sulechowie",
-     "web": "http://www.pwsz.sulechow.pl/"
+     "web": "https://www.pwsz.sulechow.pl/"
     }
    ]
   },
@@ -925,12 +924,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-studiow-miedzynarodowych-w-lodzi-sve",
      "naziv": "Wyższa Szkoła Studiów Międzynarodowych w Łodzi",
-     "web": "http://www.wssm.edu.pl/"
+     "web": "https://www.wssm.edu.pl/"
     }
    ]
   },
@@ -1016,12 +1015,16 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-kujawska-szkola-wyzsza-we-wloclawku-sve",
      "naziv": "Kujawska Szkoła Wyższa we Włocławku",
-     "web": "http://ksw.wloclawek.pl/"
+     "web": "https://ksw.wloclawek.pl/"
+    },
+    {
+     "id": "pl-kujawska-szkola-wyzsza-we-wloclawku-admin",
+     "naziv": "",
+     "web": "https://admin.nazwa.pl/"
     }
    ]
   },
@@ -1049,12 +1052,26 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-warsaw-chrzescijanska-akademia-teologiczna-w-warszawie-sve",
      "naziv": "Warsaw Chrześcijańska Akademia Teologiczna w Warszawie",
-     "web": "http://chat.edu.pl/"
+     "web": "https://chat.edu.pl/"
+    },
+    {
+     "id": "pl-warsaw-chrzescijanska-akademia-teologiczna-w-warszawie-biblioteka",
+     "naziv": "Faculty of Social Sciences",
+     "web": "https://biblioteka.chat.edu.pl/"
+    },
+    {
+     "id": "pl-warsaw-chrzescijanska-akademia-teologiczna-w-warszawie-bip",
+     "naziv": "Wydziałowy Zespół ds. Akredytacji.",
+     "web": "https://bip.chat.edu.pl/"
+    },
+    {
+     "id": "pl-warsaw-chrzescijanska-akademia-teologiczna-w-warszawie-teologia",
+     "naziv": "Rada Wydziału",
+     "web": "https://teologia.chat.edu.pl/"
     }
    ]
   },
@@ -1262,12 +1279,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-warszawska-szkola-zarzadzania-szkola-wyzsza-sve",
      "naziv": "Warszawska Szkoła Zarządzania - Szkoła Wyższa",
-     "web": "http://www.wsz-sw.edu.pl/"
+     "web": "https://www.wsz-sw.edu.pl/"
     }
    ]
   },
@@ -1527,7 +1543,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt vraća HTTP 503",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-wroclawski-sve",
@@ -1788,7 +1804,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-elblaska-uczelnia-humanistyczno-ekonomiczna-sve",
@@ -1979,7 +1995,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-ekonomiczny-we-wroclawiu-sve",
@@ -1996,12 +2012,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-zarzadzania-i-administracji-sve",
      "naziv": "Wyższa Szkoła Zarządzania i Administracji",
-     "web": "http://www.wszia.edu.pl/"
+     "web": "https://www.wszia.edu.pl/"
     }
    ]
   },
@@ -2013,7 +2029,6 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
    "sastavnice": [
     {
      "id": "pl-akademia-ateneum-w-gdansku-sve",
@@ -2030,7 +2045,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-marii-curie-sklodowskiej-sve",
@@ -2115,12 +2130,16 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wsz-edukacja-sve",
      "naziv": "WSZ Edukacja",
-     "web": "http://wszedukacja.pl/"
+     "web": "https://wszedukacja.pl/"
+    },
+    {
+     "id": "pl-wsz-edukacja-klodzko",
+     "naziv": "Filia w Kłodzku",
+     "web": "https://klodzko.wszedukacja.pl/"
     }
    ]
   },
@@ -2132,7 +2151,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt vraća HTTP 526",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uczelnia-collegium-intermarium-sve",
@@ -2337,7 +2356,7 @@
     {
      "id": "pl-wyzsza-szkola-zarzadzania-sve",
      "naziv": "Wyższa Szkoła Zarządzania",
-     "web": "http://www.wsz-pou.edu.pl/"
+     "web": "https://www.wsz-pou.edu.pl/"
     }
    ]
   },
@@ -2349,7 +2368,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-sztuk-pieknych-w-katowicach-sve",
@@ -2398,12 +2417,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-pwsz-in-krosno-sve",
      "naziv": "PWSZ in Krosno",
-     "web": "http://www.pwsz.krosno.pl/"
+     "web": "https://www.pwsz.krosno.pl/"
     }
    ]
   },
@@ -2415,7 +2434,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-bydgoska-szkola-wyzsza-sve",
@@ -2453,12 +2472,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-centrum-medyczne-ksztalcenia-podyplomowego-sve",
      "naziv": "Centrum Medyczne Kształcenia Podyplomowego",
-     "web": "http://www.cmkp.edu.pl/"
+     "web": "https://www.cmkp.edu.pl/"
     }
    ]
   },
@@ -2486,7 +2504,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 503",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-techniczno-humanistyczna-w-bielsku-bialej-sve",
@@ -2503,12 +2521,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-zawodowa-kosmetyki-sve",
      "naziv": "Wyższa Szkoła Zawodowa Kosmetyki",
-     "web": "http://www.wszkipz.pl/"
+     "web": "https://www.wszkipz.pl/"
     }
    ]
   },
@@ -2581,12 +2599,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-handlu-i-finansow-miedzynarodowych-im-fryderyk-sve",
      "naziv": "Wyższa Szkoła Handlu i Finansów Międzynarodowych im. Fryderyka Skarbka",
-     "web": "http://wshifm.edu.pl/"
+     "web": "https://wshifm.edu.pl/"
     }
    ]
   },
@@ -2598,12 +2615,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-elblagu-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa w Elblągu",
-     "web": "http://www.pwsz.elblag.pl/"
+     "web": "https://www.pwsz.elblag.pl/"
     }
    ]
   },
@@ -2657,12 +2674,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-sopocka-szkola-wyzsza-sve",
      "naziv": "Sopocka Szkoła Wyższa",
-     "web": "http://www.ssw.sopot.pl/"
+     "web": "https://www.ssw.sopot.pl/"
     }
    ]
   },
@@ -2674,12 +2691,16 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "pl-akademia-teatralna-im-aleksandra-zelwerowicza-w-warszawie-sve",
      "naziv": "Akademia Teatralna im. Aleksandra Zelwerowicza w Warszawie",
-     "web": "http://akademia.at.edu.pl/"
+     "web": "https://akademia.at.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-teatralna-im-aleksandra-zelwerowicza-w-warszawie-atb",
+     "naziv": "Filia w Białymstoku",
+     "web": "https://atb.edu.pl/"
     }
    ]
   },
@@ -2691,7 +2712,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 503",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-w-bialymstoku-sve",
@@ -2791,12 +2812,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-informatyki-i-zarzadzania-w-rzeszowie-sve",
      "naziv": "Wyższa Szkoła Informatyki i Zarządzania w Rzeszowie",
-     "web": "http://kandydaci.wsiz.rzeszow.pl/"
+     "web": "https://kandydaci.wsiz.rzeszow.pl/"
     }
    ]
   },
@@ -2808,12 +2829,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-pwsz-strona-glowna-sve",
      "naziv": "PWSZ Strona Główna",
-     "web": "http://www.uczelnia.pwsz-oswiecim.edu.pl/"
+     "web": "https://www.uczelnia.pwsz-oswiecim.edu.pl/"
     }
    ]
   },
@@ -2825,7 +2846,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-pomorski-uniwersytet-medyczny-sve",
@@ -2879,12 +2900,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-przedsiebiorczosci-i-marketingu-w-chrzanowie-sve",
      "naziv": "Wyższa Szkoła Przedsiębiorczości i Marketingu w Chrzanowie",
-     "web": "http://www.wspim.edu.pl/"
+     "web": "https://www.wspim.edu.pl/"
     }
    ]
   },
@@ -3028,12 +3049,16 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-sztuki-w-szczecinie-sve",
      "naziv": "Akademia Sztuki w Szczecinie",
-     "web": "http://www.akademiasztuki.eu/"
+     "web": "https://www.akademiasztuki.eu/"
+    },
+    {
+     "id": "pl-akademia-sztuki-w-szczecinie-mlodewilki",
+     "naziv": "Projekty wydziałowe Młode Wilki",
+     "web": "https://mlodewilki.akademiasztuki.eu/"
     }
    ]
   },
@@ -3144,12 +3169,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-policji-w-szczytnie-sve",
      "naziv": "Wyższa Szkoła Policji w Szczytnie",
-     "web": "http://www.wspol.edu.pl/"
+     "web": "https://www.wspol.edu.pl/"
     }
    ]
   },
@@ -3161,12 +3186,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-humanistyczna-towarzystwa-wiedzy-powszechnej-sve",
      "naziv": "Wyższa Szkoła Humanistyczna Towarzystwa Wiedzy Powszechnej",
-     "web": "http://wshtwp.pl/"
+     "web": "https://wshtwp.pl/"
     }
    ]
   },
@@ -3178,12 +3203,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-warszawska-wyzsza-szkola-informatyki-sve",
      "naziv": "Warszawska Wyższa Szkoła Informatyki",
-     "web": "http://wscs.eu/"
+     "web": "https://wscs.eu/"
     }
    ]
   },
@@ -3195,12 +3220,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-collegium-varsoviense-sve",
      "naziv": "Collegium Varsoviense",
-     "web": "http://www.futurus.org/"
+     "web": "https://www.futurus.org/"
     }
    ]
   },
@@ -3212,7 +3237,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-alcide-de-gasperi-university-of-euroregional-economy-w-jozef-sve",
@@ -3245,7 +3270,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 503",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-politechnika-lubelska-sve",
@@ -3262,12 +3287,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-biznesu-w-gorzowie-wielkopolskim-sve",
      "naziv": "Wyższa Szkoła Biznesu w Gorzowie Wielkopolskim",
-     "web": "http://www.wsb.gorzow.pl/"
+     "web": "https://www.wsb.gorzow.pl/"
     }
    ]
   },
@@ -3279,12 +3303,36 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-sve",
      "naziv": "Akademia im. Jakuba z Paradyża w Gorzowie Wielkopolskim",
-     "web": "http://ajp.edu.pl/"
+     "web": "https://ajp.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-we",
+     "naziv": "Strona Główna - Wydział Ekonomiczny",
+     "web": "https://we.ajp.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-wh",
+     "naziv": "Strona Główna - Wydział Humanistyczny",
+     "web": "https://wh.ajp.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-wnoz",
+     "naziv": "Strona Główna - Wydział Nauk o Zdrowiu",
+     "web": "https://wnoz.ajp.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-wpib",
+     "naziv": "Strona Główna - Wydział Prawa i Bezpieczeństwa",
+     "web": "https://wpib.ajp.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-im-jakuba-z-paradyza-w-gorzowie-wielkopolskim-wt",
+     "naziv": "Strona Główna - Wydział Techniczny",
+     "web": "https://wt.ajp.edu.pl/"
     }
    ]
   },
@@ -3349,7 +3397,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akadem-mazowiecka-w-plocku-sve",
@@ -3366,7 +3414,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-marynarki-wojennej-im-bohaterow-westerplatte-sve",
@@ -3415,12 +3463,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-krakowska-wyzsza-szkola-promocji-zdrowia-sve",
      "naziv": "Krakowska Wyższa Szkoła Promocji Zdrowia",
-     "web": "http://www.kwspz.pl/"
+     "web": "https://www.kwspz.pl/"
     }
    ]
   },
@@ -3432,12 +3479,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-nysie-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa w Nysie",
-     "web": "http://www.pwsz.nysa.pl/"
+     "web": "https://www.pwsz.nysa.pl/"
     }
    ]
   },
@@ -3465,12 +3512,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-im-jana-grodka-w-sanoku-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa im. Jana Grodka w Sanoku",
-     "web": "http://www.pwsz-sanok.edu.pl/"
+     "web": "https://www.pwsz-sanok.edu.pl/"
     }
    ]
   },
@@ -3482,12 +3529,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-informatyki-w-lodzi-sve",
      "naziv": "Wyższa Szkoła Informatyki w Łodzi",
-     "web": "http://wsinf.edu.pl/"
+     "web": "https://wsinf.edu.pl/"
     }
    ]
   },
@@ -3642,12 +3689,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-gdanska-szkola-wyzsza-sve",
      "naziv": "Gdańska Szkoła Wyższa",
-     "web": "http://www.gwsa.pl/"
+     "web": "https://www.gwsa.pl/"
     }
    ]
   },
@@ -3659,7 +3705,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wamt-sve",
@@ -3676,12 +3722,40 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-obrony-narodowej-sve",
      "naziv": "Akademia Obrony Narodowej",
-     "web": "http://www.aon.edu.pl/"
+     "web": "https://www.aon.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-obrony-narodowej-bib",
+     "naziv": "„Działalność naukowo-badawcza i dydaktyczna Wojskowego Instytutu Historycznego AON w latach 1997–2000”",
+     "web": "https://bib.gwsh.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-obrony-narodowej-wydzial-bezpieczenstwa-narodowego",
+     "naziv": "Wydział Bezpieczeństwa Narodowego",
+     "web": "https://www.aon.edu.pl/wydzial-bezpieczenstwa-narodowego/",
+     "podstranica": true
+    },
+    {
+     "id": "pl-akademia-obrony-narodowej-wydzial-strategiczno-obronny-aon",
+     "naziv": "Wydział Strategiczno-Obronny",
+     "web": "https://www.aon.edu.pl/wydzial-strategiczno-obronny-aon/",
+     "podstranica": true
+    },
+    {
+     "id": "pl-akademia-obrony-narodowej-wydzial-wojsk-ladowych-aon",
+     "naziv": "Wydział Wojsk Lądowych",
+     "web": "https://www.aon.edu.pl/wydzial-wojsk-ladowych-aon/",
+     "podstranica": true
+    },
+    {
+     "id": "pl-akademia-obrony-narodowej-wydzial-zarzadzania-i-dowodzenia",
+     "naziv": "Wydział Zarządzania i Dowodzenia",
+     "web": "https://www.aon.edu.pl/wydzial-zarzadzania-i-dowodzenia/",
+     "podstranica": true
     }
    ]
   },
@@ -3709,7 +3783,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-collegium-da-vinci-sve",
@@ -3742,12 +3816,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-malopolska-wyzsza-szkola-ekonomiczna-sve",
      "naziv": "Małopolska Wyższa Szkoła Ekonomiczna",
-     "web": "http://www.mwse.edu.pl/"
+     "web": "https://www.mwse.edu.pl/"
     }
    ]
   },
@@ -3775,12 +3849,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-handlowa-w-radomiu-sve",
      "naziv": "Wyższa Szkoła Handlowa w Radomiu",
-     "web": "http://wsh.pl/"
+     "web": "https://wsh.pl/"
     }
    ]
   },
@@ -3808,12 +3881,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-komunikowania-i-mediow-spolecznych-im-jerzego-sve",
      "naziv": "Wyższa Szkoła Komunikowania i Mediów Społecznych im. Jerzego Giedroycia",
-     "web": "http://www.wskims.edu.pl/"
+     "web": "https://www.wskims.edu.pl/"
     }
    ]
   },
@@ -4006,7 +4078,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-im-jana-amosa-komenskiego-w-sve",
@@ -4069,7 +4141,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wskioz-sve",
@@ -4086,12 +4158,21 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-pedagogiki-specjalnej-im-marii-grzegorzewskiej-sve",
      "naziv": "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej",
-     "web": "http://www.aps.edu.pl/"
+     "web": "https://www.aps.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-pedagogiki-specjalnej-im-marii-grzegorzewskiej-bip",
+     "naziv": "Regulamin instytutu - kliknij, aby otworzyć >>",
+     "web": "https://bip.aps.edu.pl/"
+    },
+    {
+     "id": "pl-akademia-pedagogiki-specjalnej-im-marii-grzegorzewskiej-rekrutacja",
+     "naziv": "Zapoznaj się z kierunkami i specjalnościami, które znajdują się w ofercie edukacyjnej Instytutu Pedagogiki APS >>",
+     "web": "https://rekrutacja.aps.edu.pl/"
     }
    ]
   },
@@ -4119,12 +4200,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-menedzerska-w-legnicy-sve",
      "naziv": "Wyższa Szkoła Menedżerska w Legnicy",
-     "web": "http://www.wsm.edu.pl/"
+     "web": "https://www.wsm.edu.pl/"
     }
    ]
   },
@@ -4136,12 +4217,22 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
      "id": "pl-collegium-mazovia-innowacyjna-szkola-wyzsza-sve",
      "naziv": "Collegium Mazovia Innowacyjna Szkoła Wyższa",
      "web": "https://www.mazovia.edu.pl/"
+    },
+    {
+     "id": "pl-collegium-mazovia-innowacyjna-szkola-wyzsza-e",
+     "naziv": "Filia w Ostrołęce",
+     "web": "https://e.mazovia.edu.pl/"
+    },
+    {
+     "id": "pl-collegium-mazovia-innowacyjna-szkola-wyzsza-wydzial-nauk-medycznych-filia-w-otwocku",
+     "naziv": "Wydział Nauk Medycznych – Filia w Otwocku",
+     "web": "https://www.mazovia.edu.pl/wydzial-nauk-medycznych-filia-w-otwocku/",
+     "podstranica": true
     }
    ]
   },
@@ -4169,12 +4260,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-szkola-wyzsza-im-pawla-wlodkowica-w-plocku-sve",
      "naziv": "Szkola Wyzsza im. Pawla Wlodkowica w Plocku",
-     "web": "http://www.wlodkowic.pl/"
+     "web": "https://www.wlodkowic.pl/"
     }
    ]
   },
@@ -4202,12 +4292,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-holy-cross-university-sve",
      "naziv": "Holy Cross University",
-     "web": "http://www.ws.edu.pl/"
+     "web": "https://www.ws.edu.pl/"
     }
    ]
   },
@@ -4434,12 +4524,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-zarzadzania-w-czestochowie-sve",
      "naziv": "Wyższa Szkoła Zarządzania w Częstochowie",
-     "web": "http://www.wsz.edu.pl/"
+     "web": "https://www.wsz.edu.pl/"
     }
    ]
   },
@@ -4509,12 +4598,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-zdrowia-urody-i-edukacji-sve",
      "naziv": "Wyższa Szkoła Zdrowia Urody i Edukacji",
-     "web": "http://wszuie.pl/"
+     "web": "https://wszuie.pl/"
     }
    ]
   },
@@ -4526,12 +4614,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-pedagogiczna-w-lodzi-sve",
      "naziv": "Wyższa Szkoła Pedagogiczna w Łodzi",
-     "web": "http://web.archive.org/"
+     "web": "https://web.archive.org/"
     }
    ]
   },
@@ -4628,7 +4716,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-lomzynska-sve",
@@ -4645,12 +4733,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-american-school-of-warsaw-sve",
      "naziv": "American School of Warsaw",
-     "web": "http://www.aswarsaw.org/"
+     "web": "https://www.aswarsaw.org/"
     }
    ]
   },
@@ -4662,12 +4750,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-informatyki-i-ekonomii-twp-w-olsztynie-sve",
      "naziv": "WYŻSZA SZKOŁA INFORMATYKI I EKONOMII TWP W OLSZTYNIE",
-     "web": "http://www.wsiie.olsztyn.pl/"
+     "web": "https://www.wsiie.olsztyn.pl/"
     }
    ]
   },
@@ -4705,12 +4793,36 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uczelnia-lazarskiego-sve",
      "naziv": "Uczelnia Łazarskiego",
-     "web": "http://www.lazarski.pl/"
+     "web": "https://www.lazarski.pl/"
+    },
+    {
+     "id": "pl-uczelnia-lazarskiego-cli",
+     "naziv": "Instytuty Wydziału Ekonomii i Zarządzania",
+     "web": "https://cli.lazarski.pl/"
+    },
+    {
+     "id": "pl-uczelnia-lazarskiego-forms",
+     "naziv": "7 GRU. III seminarium naukowe na Wydziale Ekonomii i Zarządzania 24.11.2026",
+     "web": "https://forms.lazarski.pl/"
+    },
+    {
+     "id": "pl-uczelnia-lazarskiego-ipk",
+     "naziv": "Instytuty",
+     "web": "https://ipk.lazarski.pl/"
+    },
+    {
+     "id": "pl-uczelnia-lazarskiego-lut",
+     "naziv": "Wydziały i jednostki",
+     "web": "https://lut.lazarski.pl/"
+    },
+    {
+     "id": "pl-uczelnia-lazarskiego-medicalpractice",
+     "naziv": "Wydział Medyczny",
+     "web": "https://medicalpractice.lazarski.pl/"
     }
    ]
   },
@@ -4772,12 +4884,161 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-warszawski-sve",
      "naziv": "Uniwersytet Warszawski",
-     "web": "http://www.uw.edu.pl/"
+     "web": "https://www.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-al",
+     "naziv": "Wydział „Artes Liberales”",
+     "web": "https://www.al.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-archeologia",
+     "naziv": "Wydział Archeologii",
+     "web": "https://www.archeologia.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-asc",
+     "naziv": "Instytut Ameryk i Europy",
+     "web": "https://www.asc.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-biol",
+     "naziv": "Wydział Biologii",
+     "web": "https://www.biol.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-chem",
+     "naziv": "Wydział Chemii",
+     "web": "https://chem.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-clas",
+     "naziv": "Kolegium Artes Liberales",
+     "web": "https://www.clas.al.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-filozofia",
+     "naziv": "Wydział Filozofii",
+     "web": "https://filozofia.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-fizykant",
+     "naziv": "Fizyka u podstaw nowych technologii – rozwój nowoczesnej infrastruktury badawczej na Wydziale Fizyki UW",
+     "web": "http://www.fizykant.fuw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-geo",
+     "naziv": "Wydział Geologii",
+     "web": "https://www.geo.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-historia",
+     "naziv": "Wydział Historii",
+     "web": "https://historia.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-ihs",
+     "naziv": "Wydział Nauk o Kulturze i Sztuce",
+     "web": "https://www.ihs.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-iss",
+     "naziv": "Instytut Studiów Społecznych im. Profesora Roberta Zajonca",
+     "web": "https://www.iss.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-medycyna",
+     "naziv": "Wydział Medyczny",
+     "web": "https://medycyna.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-mish",
+     "naziv": "Kolegium Międzydziedzinowych Indywidualnych Studiów Humanistycznych i Społecznych",
+     "web": "https://www.mish.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-mismap",
+     "naziv": "Kolegium Międzywydziałowych Indywidualnych Studiów Matematyczno-Przyrodniczych",
+     "web": "https://www.mismap.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-monitor",
+     "naziv": "z 29 czerwca 2022 roku w sprawie utworzenia Wydziału Medycznego",
+     "web": "https://monitor.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-neofilologia",
+     "naziv": "Wydział Neofilologii",
+     "web": "https://www.neofilologia.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-pedagog",
+     "naziv": "Wydział Pedagogiczny",
+     "web": "https://www.pedagog.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-polon",
+     "naziv": "Wydział Polonistyki",
+     "web": "https://www.polon.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-psych",
+     "naziv": "Wydział Psychologii",
+     "web": "https://psych.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wdib",
+     "naziv": "Wydział Dziennikarstwa, Informacji i Bibliologii",
+     "web": "https://wdib.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wgsr",
+     "naziv": "Wydział Geografii i Studiów Regionalnych",
+     "web": "https://www.wgsr.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wkaia",
+     "naziv": "Wydział Kultur Azji i Afryki",
+     "web": "https://www.wkaia.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wls",
+     "naziv": "Wydział Lingwistyki Stosowanej",
+     "web": "https://www.wls.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wne",
+     "naziv": "Wydział Nauk Ekonomicznych",
+     "web": "https://www.wne.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wnpism",
+     "naziv": "Wydział Nauk Politycznych i Studiów Międzynarodowych",
+     "web": "https://wnpism.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wpia",
+     "naziv": "Wydział Prawa i Administracji",
+     "web": "https://www.wpia.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-ws",
+     "naziv": "Wydział Socjologii",
+     "web": "https://www.ws.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wsnsir",
+     "naziv": "Wydział Stosowanych Nauk Społecznych i Resocjalizacji",
+     "web": "https://www.wsnsir.uw.edu.pl/"
+    },
+    {
+     "id": "pl-uniwersytet-warszawski-wz",
+     "naziv": "Wydział Zarządzania",
+     "web": "https://www.wz.uw.edu.pl/"
     }
    ]
   },
@@ -4805,7 +5066,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-jagiellonski-sve",
@@ -4822,12 +5083,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wielkopolska-wyzsza-szkola-spoleczno-ekonomiczna-sve",
      "naziv": "Wielkopolska Wyższa Szkoła Społeczno-Ekonomiczna",
-     "web": "http://www.wwsse.pl/"
+     "web": "https://www.wwsse.pl/"
     }
    ]
   },
@@ -4839,7 +5099,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-ansg-sve",
@@ -4890,7 +5150,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-warszawska-wyzsza-szkola-humanistyczna-im-boleslawa-prusa-sve",
@@ -4948,7 +5208,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-wychowania-fizycznego-imienia-polskich-olimpijczyko-sve",
@@ -5022,12 +5282,51 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
    "sastavnice": [
     {
      "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-sve",
      "naziv": "Krakowska Akademia im. Andrzeja Frycza Modrzewskiego",
      "web": "https://uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-aktorstwo",
+     "naziv": "Wydział Aktorski",
+     "web": "https://aktorstwo.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-podyplomowe",
+     "naziv": "Kolegium Kształcenia Podyplomowego",
+     "web": "https://podyplomowe.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-waisp",
+     "naziv": "Wydział Architektury i Sztuk Pięknych",
+     "web": "https://waisp.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-wlinoz",
+     "naziv": "Wydział Lekarski",
+     "web": "https://wlinoz.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-wnoz",
+     "naziv": "Wydział Nauk o Zdrowiu",
+     "web": "https://wnoz.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-wpaism",
+     "naziv": "Wydział Prawa",
+     "web": "https://wpaism.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-wppinh",
+     "naziv": "Wydział Nauk Społecznych i Filologii",
+     "web": "https://wppinh.uafm.edu.pl/"
+    },
+    {
+     "id": "pl-krakowska-akademia-im-andrzeja-frycza-modrzewskiego-wziks",
+     "naziv": "Wydział Zarządzania, Mediów i Technologii",
+     "web": "https://wziks.uafm.edu.pl/"
     }
    ]
   },
@@ -5142,7 +5441,7 @@
     {
      "id": "pl-wyzsza-szkola-ekonomii-i-administracji-w-bytomiu-sve",
      "naziv": "Wyższa Szkoła Ekonomii i Administracji w Bytomiu",
-     "web": "http://www.wsea.edu.pl/"
+     "web": "https://www.wsea.edu.pl/"
     }
    ]
   },
@@ -5154,12 +5453,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-wychowania-fizycznego-i-sportu-im-jedrzeja-sniadeck-sve",
      "naziv": "Akademia Wychowania Fizycznego i Sportu im. Jędrzeja Śniadeckiego w Gdańsku",
-     "web": "http://www.en.awf.gda.pl/"
+     "web": "https://www.en.awf.gda.pl/"
     }
    ]
   },
@@ -5224,7 +5523,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-pedagogiczna-znp-sve",
@@ -5287,12 +5586,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-technologii-informatycznych-w-warszawie-sve",
      "naziv": "Wyższa Szkoła Technologii Informatycznych w Warszawie",
-     "web": "http://vizja.net/"
+     "web": "https://vizja.net/"
     }
    ]
   },
@@ -5320,7 +5619,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-spoleczno-przyrodnicza-im-wincentego-pola-w-lu-sve",
@@ -5337,12 +5636,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-olsztynska-szkola-wyzsza-im-jozefa-rusieckiego-sve",
      "naziv": "Olsztyńska Szkoła Wyższa im. Józefa Rusieckiego",
-     "web": "http://www.osw.olsztyn.pl/"
+     "web": "https://www.osw.olsztyn.pl/"
     }
    ]
   },
@@ -5354,12 +5653,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-humanistyczna-sve",
      "naziv": "Wyższa Szkoła Humanistyczna",
-     "web": "http://www.wshleszno.pl/"
+     "web": "https://www.wshleszno.pl/"
     }
    ]
   },
@@ -5444,12 +5742,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-umiejetnosci-im-stanislawa-staszica-w-kielcach-sve",
      "naziv": "Wyższa Szkoła Umiejętności im. Stanisława Staszica w Kielcach",
-     "web": "http://www.wsu.kielce.pl/"
+     "web": "https://www.wsu.kielce.pl/"
     }
    ]
   },
@@ -5461,12 +5759,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-edukacji-zdrowotnej-i-nauk-spolecznych-w-lodzi-sve",
      "naziv": "Wyższa Szkoła Edukacji Zdrowotnej i Nauk Społecznych w Łodzi",
-     "web": "http://wsnp.edu.pl/"
+     "web": "https://wsnp.edu.pl/"
     }
    ]
   },
@@ -5510,7 +5807,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-wychowania-fizycznego-jozefa-pilsudskiego-w-warszaw-sve",
@@ -5569,12 +5866,16 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-civitas-university-sve",
      "naziv": "Civitas University",
-     "web": "http://civitas.edu.pl/"
+     "web": "https://civitas.edu.pl/"
+    },
+    {
+     "id": "pl-civitas-university-passion",
+     "naziv": "Instytut Socjologii im. Edmunda Wnuk-Lipińskiego",
+     "web": "https://passion.civitas.edu.pl/"
     }
    ]
   },
@@ -5586,12 +5887,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wszs-w-tucholi-sve",
      "naziv": "WSZŚ w Tucholi",
-     "web": "http://www.wszs.tuchola.pl/"
+     "web": "https://www.wszs.tuchola.pl/"
     }
    ]
   },
@@ -5742,7 +6042,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-muzyczna-im-grazyny-i-kiejstuta-bacewiczow-w-lodzi-sve",
@@ -5759,12 +6059,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-bankowosci-i-finansow-w-katowicach-sve",
      "naziv": "Wyższa Szkoła Bankowości i Finansów w Katowicach",
-     "web": "http://www.wsbif.pl/"
+     "web": "https://www.wsbif.pl/"
     }
    ]
   },
@@ -5776,12 +6076,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-im-prof-e-szczepanika-w-suw-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa im. prof. E. Szczepanika w Suwałkach",
-     "web": "http://pwsz.suwalki.pl/"
+     "web": "https://pwsz.suwalki.pl/"
     }
    ]
   },
@@ -5819,12 +6119,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-technik-komputerowych-i-telekomunikacji-w-kiel-sve",
      "naziv": "Wyższa Szkoła Technik Komputerowych i Telekomunikacji w Kielcach",
-     "web": "http://wstkt.pl/"
+     "web": "https://wstkt.pl/"
     }
    ]
   },
@@ -5836,7 +6135,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-kolegium-jagiellonskie-torunskiej-szkoly-wyzszej-sve",
@@ -5846,17 +6145,17 @@
    ]
   },
   {
-   "id": "pl-at",
+   "id": "pl-akademia-tarnowska",
    "naziv": "AT",
    "ror": "https://ror.org/0496n3z90",
    "jezici": [
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "pl-at-sve",
+     "id": "pl-akademia-tarnowska-sve",
      "naziv": "AT",
      "web": "https://atar.edu.pl/"
     }
@@ -5952,12 +6251,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-gliwicka-wyzsza-szkola-przedsiebiorczosci-sve",
      "naziv": "Gliwicka Wyższa Szkoła Przedsiębiorczości",
-     "web": "http://www.gwsp.eu/"
+     "web": "https://www.gwsp.eu/"
     }
    ]
   },
@@ -6016,7 +6315,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-agrobiznesu-w-lomzy-sve",
@@ -6033,12 +6332,16 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-muzyczna-im-karola-lipinskiego-we-wroclawiu-sve",
      "naziv": "Akademia Muzyczna im. Karola Lipińskiego we Wrocławiu",
-     "web": "http://amuz.wroc.pl/"
+     "web": "https://amuz.wroc.pl/"
+    },
+    {
+     "id": "pl-akademia-muzyczna-im-karola-lipinskiego-we-wroclawiu-test",
+     "naziv": "Wydział IV",
+     "web": "https://test.amuz.wroc.pl/"
     }
    ]
   },
@@ -6118,12 +6421,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-nowym-saczu-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa w Nowym Sączu",
-     "web": "http://www.pwsz-ns.edu.pl/"
+     "web": "https://www.pwsz-ns.edu.pl/"
     }
    ]
   },
@@ -6135,12 +6438,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "pl-szkola-wyzsza-im-bogdana-janskiego-sve",
      "naziv": "Szkoła Wyższa im. Bogdana Jańskiego",
-     "web": "http://warszawa.janski.edu.pl/"
+     "web": "https://warszawa.janski.edu.pl/"
     }
    ]
   },
@@ -6696,12 +6998,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-gospodarki-w-bydgoszczy-sve",
      "naziv": "Wyższa Szkoła Gospodarki w Bydgoszczy",
-     "web": "http://eurostudies.pl/"
+     "web": "https://eurostudies.pl/"
     }
    ]
   },
@@ -6753,12 +7054,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-staropolska-szkola-wyzsza-w-kielcach-sve",
      "naziv": "Staropolska Szkoła Wyższa w Kielcach",
-     "web": "http://www.etins.edu.pl/"
+     "web": "https://www.etins.edu.pl/"
     }
    ]
   },
@@ -6802,12 +7103,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-menedzerska-sve",
      "naziv": "Wyższa Szkoła Menedżerska",
-     "web": "http://wsm.warszawa.pl/"
+     "web": "https://wsm.warszawa.pl/"
     }
    ]
   },
@@ -6835,12 +7136,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-uczelnia-angelusa-silesiusa-sve",
      "naziv": "Państwowa Uczelnia Angelusa Silesiusa",
-     "web": "http://www.pwsz.com.pl/"
+     "web": "https://www.pwsz.com.pl/"
     }
    ]
   },
@@ -6852,7 +7153,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-handlowa-we-wroclawiu-sve",
@@ -6934,12 +7235,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
      "id": "pl-pwsz-gniezno-sve",
      "naziv": "PWSZ Gniezno",
-     "web": "http://www.pwsz-gniezno.edu.pl/"
+     "web": "https://www.pwsz-gniezno.edu.pl/"
     }
    ]
   },
@@ -6993,12 +7293,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-kultury-spolecznej-i-medialnej-w-toruniu-sve",
      "naziv": "Wyższa Szkoła Kultury Społecznej i Medialnej w Toruniu",
-     "web": "http://wsksim.edu.pl/"
+     "web": "https://wsksim.edu.pl/"
     }
    ]
   },
@@ -7010,12 +7310,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-w-glogowie-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa w Głogowie",
-     "web": "http://www.pwsz.glogow.pl/"
+     "web": "https://www.pwsz.glogow.pl/"
     }
    ]
   },
@@ -7027,12 +7327,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-muzyczna-im-feliksa-nowowiejskiego-w-bydgoszczy-sve",
      "naziv": "Akademia Muzyczna im. Feliksa Nowowiejskiego w Bydgoszczy",
-     "web": "http://www.amuz.bydgoszcz.pl/"
+     "web": "https://www.amuz.bydgoszcz.pl/"
     }
    ]
   },
@@ -7060,12 +7360,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-pwsz-in-zamosc-sve",
      "naziv": "PWSZ in Zamość",
-     "web": "http://pwszzamosc.pl/"
+     "web": "https://pwszzamosc.pl/"
     }
    ]
   },
@@ -7146,12 +7445,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akademia-sztuki-wojennej-sve",
      "naziv": "Akademia Sztuki Wojennej",
-     "web": "http://www.akademia.mil.pl/"
+     "web": "https://www.akademia.mil.pl/"
     }
    ]
   },
@@ -7195,7 +7494,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-pwsz-wloclawek-sve",
@@ -7244,12 +7543,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-malopolska-wyzsza-szkola-im-jozefa-dietla-sve",
      "naziv": "Małopolska Wyższa Szkoła im. Józefa Dietla",
-     "web": "http://dietl.edu.pl/"
+     "web": "https://dietl.edu.pl/"
     }
    ]
   },
@@ -7374,12 +7673,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-gospodarowania-nieruchomosciami-sve",
      "naziv": "Wyższa Szkoła Gospodarowania Nieruchomościami",
-     "web": "http://www.wsgn.pl/"
+     "web": "https://www.wsgn.pl/"
     }
    ]
   },
@@ -7728,7 +8027,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 503",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-uniwersytet-przyrodniczy-we-wroclawiu-sve",
@@ -7862,7 +8161,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-europejska-akademia-sztuk-w-warszawie-sve",
@@ -7905,12 +8204,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-panstwowa-wyzsza-szkola-zawodowa-im-stanislawa-staszica-w-pi-sve",
      "naziv": "Państwowa Wyższa Szkoła Zawodowa im. Stanisława Staszica w Pile",
-     "web": "http://www.pwsz.pila.pl/"
+     "web": "https://www.pwsz.pila.pl/"
     }
    ]
   },
@@ -7922,7 +8221,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wsnm-sve",
@@ -7992,7 +8291,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-siec-badawcza-lukasiewicz-przemyslowy-instytut-maszyn-rolnic-sve",
@@ -8125,12 +8424,12 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-wyzsza-szkola-oficerska-sil-powietrznych-sve",
      "naziv": "Wyższa Szkoła Oficerska Sił Powietrznych",
-     "web": "http://www.wsosp.pl/"
+     "web": "https://www.wsosp.pl/"
     }
    ]
   },
@@ -8430,7 +8729,7 @@
     {
      "id": "pl-pwsz-in-koszalin-sve",
      "naziv": "PWSZ in Koszalin",
-     "web": "http://www.pwsz-koszalin.pl/"
+     "web": "https://www.pwsz-koszalin.pl/"
     }
    ]
   },
@@ -8442,12 +8741,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-instytut-studiow-politycznych-sve",
      "naziv": "Instytut Studiów Politycznych",
-     "web": "http://isppan.waw.pl/"
+     "web": "https://isppan.waw.pl/"
     }
    ]
   },
@@ -8522,7 +8820,7 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-akf-w-krakowie-sve",
@@ -8539,12 +8837,11 @@
     "pl",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "pl-kaszubsko-pomorska-szkola-wyzsza-sve",
      "naziv": "Kaszubsko-Pomorska Szkoła Wyższa",
-     "web": "http://kpsw.pl/"
+     "web": "https://kpsw.pl/"
     }
    ]
   },

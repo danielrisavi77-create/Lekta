@@ -1,0 +1,290 @@
+PRAVILNIK O TEHNIČKIM KARAKTERISTIKAMA
+DIPLOMSKOG, MAGISTARSKOG I DOKTORSKOG RADA
+UNIVERZITETA U ZENICI
+Zenica, 2014.
+
+Na osnovu člana 53. stav (2) tačka b) Zakona o visokom obrazovanju (Službene novine
+Zeničko-dobojskog kantona, broj: 6/09, 9/13 i 13/13), člana 19.a stav (2) alineja (3) Zakona o
+JU Univerzitet u Zenici (Službene novine Zeničko-dobojskog kantona, broj: 6/05, 11/06,
+6/09, 10/11, 16/11, 15/12 i 13/13) i člana 63. stav (2) tačka c) Statuta Univerziteta u Zenici
+(prečišćeni tekst), Senat Univerziteta u Zenici, na svojoj 11. sjednici održanoj 24.12.2014.
+godine, donio je
+PRAVILNIK O TEHNIČKIM KARAKTERISTIKAMA
+DIPLOMSKOG, MAGISTARSKOG I DOKTORSKOG RADA
+UNIVERZITETA U ZENICI
+I OSNOVNE ODREDBE
+Član 1.
+(Predmet Pravilnika)
+(1) Ovim Pravilnikom uređuju se osnovni elementi tehničkih karakteristika
+diplomskog, magistarskog i doktorskog rada Univerziteta u Zenici (u daljem tekstu:
+Univerzitet).
+(2) Tehničke karakteristike diplomskog, magistarskog i doktorskog rada odnose se na:
+a) prijelom i tehničke karakteristike prijeloma rada; i
+b) tehničke elemente strukture rada.
+Član 2.
+(Završni radovi)
+(1) Diplomski rad je završni rad dodiplomskog studija, odnosno pisani rad studenta
+koji je izvršio sve obaveze utvrđene nastavnim planom i programom, Statutom Univerziteta i
+drugim općim aktima, nakon ovjerenog posljednjeg semestra studija i položenih svih ispita.
+(2) Magistarski rad je završni rad magistarskog studija, odnosno predstavlja
+samostalan naučnoistraživački i stručni rad kandidata, kojim on pokazuje da je ovladao
+određenom problematikom i da može samostalno postavljati i rješavati naučnoistraživačke i
+stručne probleme i zadatke.
+(3) Doktorski rad je završni rad doktorskog studija, odnosno predstavlja samostalan
+originalan naučnoistraživački rad kandidata u kojem on pokazuje da koristi naučne metode i
+istraživačke tehnike u užem području istraživanja, te da kreativno rješava kompleksne
+probleme iz prakse.
+Član 3.
+(Jezik rada)
+(1) Rad se piše na jednom od službenih jezika Bosne i Hercegovine ili na nekom od
+svjetskih jezika.
+(2) Naslov, sažetak i ključne riječi rada moraju biti, uz originalni jezik rada, napisani i
+na jednom od svjetskih jezika.
+(3) Ukoliko je rad napisan na jednom od svjetskih jezika, onda naslov, sažetak i
+ključne riječi rada moraju biti napisani na jednom od službenih jezika Bosne i Hercegovine.
+1
+
+(4) Rad je lektoriran u skladu s jezičkim standardom i normom jezika na kojem je
+pisan.
+Član 4.
+(Mjerne jedinice)
+U svim radovima obavezno se primjenjuje Međunarodni sistem (SI) mjernih jedinica
+(Système International d'Unités).
+II PRIJELOM I TEHNIČKE KARAKTERISTIKE PRIJELOMA RADA
+Član 5.
+(Format rada)
+(1) Rad se štampa na papiru, jednostrano, prelomljen kao kompjuterski ispis, u
+formatu A4 (210x297 mm).
+(2) Margine rada iznose po 25 mm s lijeve i desne strane (lijeva i desna margina), te
+po 25 mm prema gore i prema dolje (gornja i donja margina).
+Član 6.
+(Uvez rada)
+(1) Diplomski rad uvezuje se mehkim uvezom i ima mehke korice.
+(2) Magistarski rad i doktorski rad uvezuje se tvrdim uvezom i ima tvrde korice.
+Član 7.
+(Broj umnoženih primjeraka)
+(1) Diplomski rad umnožava se u najmanje 4 (četiri) primjerka, te se po jedan
+primjerak rada dodjeljuje članovima komisije za odbranu i biblioteci fakulteta.
+(2) Magistarski rad i doktorski rad umnožava se u najmanje 10 (deset) primjeraka, uz
+obavezu dostavljanja 2 (dva) štampana primjerka za biblioteku fakulteta na kojoj je rad
+odbranjen, 2 (dva) štampana primjerka za Univerzitetsku biblioteku Univerziteta i 2 (dva)
+štampana primjerka za Nacionalnu i univerzitetsku biblioteku Bosne i Hercegovine.
+Član 8.
+(Paginacija)
+(1) Sve stranice rada moraju biti paginirane, odnosno označene brojčanim oznakama.
+(2) Sve stranice rada označavaju se arapskim brojevima, a prilozi, ukoliko ih ima,
+rimskim brojevima.
+Član 9.
+(Font)
+(1) Rad se štampa fontom Times New Roman, veličina (Font size) 12, bez bolda,
+prored (Line spacing) 1,5 – s poravnanjem složenim u blok (poravnanje Justify). Istim
+parametrima se štampaju bibliografska kartica, sheme, tablice i svi tome slični elementi rada.
+2
+
+(2) Naslovi poglavlja štampaju se fontom Times New Roman, veličina (Font size) 14,
+boldirano, prored (Line spacing) 1,5 – s poravnanjem ulijevo (Align left).
+(3) Podnaslovi, odnosno naslovi koji su podređeni naslovima poglavljâ, štampaju se
+fontom Times New Roman, veličina (Font size) 12, boldirano, prored (Line spacing) 1,5 – s
+poravnanjem ulijevo (Align left).
+(4) Podaci na naslovnoj stranici rada štampaju se fontom Times New Roman, i to:
+a) naziv Univerziteta: velikim štampanim slovima, veličine fonta (Font size) 14,
+neboldirano, centrirano poravnanje (Center);
+b) naziv organizacione jedinice (fakulteta): malim štampanim slovima, veličine
+fonta (Font size) 14, neboldirano, centrirano poravnanje (Center);
+c) naziv odsjeka organizacione jedinice (fakulteta) – navodi se u diplomskim i
+magistarskim radovima: malim štampanim slovima, veličine fonta (Font size)
+12, neboldirano, centrirano poravnanje (Center);
+d) naziv predmeta iz kojeg je pisan rad – navodi se u diplomskim radovima –
+malim štampanim slovima, veličine fonta (Font size) 12, neboldirano,
+centrirano poravnanje (Center);
+e) ime i prezime autora: malim štampanim slovima, veličina fonta (Font size) 14,
+neboldirano, centrirano poravnanje (Center);
+f) puni naslov rada: velikim štampanim slovima, veličina fonta (Font size) 16,
+boldirano, centrirano poravnanje (Center);
+g) podnaslov rada u kojem je navedena vrsta rada (diplomski, magistarski ili
+doktorski rad): malim štampanim slovima, veličina fonta (Font size) 14,
+italikom, neboldirano, centrirano poravnanje (Center);
+h) ime i prezime mentora i komentora (ukoliko postoji): malim štampanim
+slovima, veličina fonta (Font size) 14, neboldirano, lijevo poravnanje (Align
+text left);
+i) mjesto i godina odbrane: malim štampanim slovima, veličina fonta (Center)
+14, neboldirano, centrirano poravnanje (Center) .
+(5) Podaci na prednjoj korici rada štampaju se identično kao i na naslovnoj stranici
+rada.
+(6) Na hrbatu doktorskog rada, ukoliko za to postoje tehnički uvjeti, navodi se ime i
+prezime doktoranda, puni naslov rada i u podnaslovu doktorska disertacija.
+(7) Sve vrste bilješki koje se navode u fusnoti (Footnote) štampaju se fontom Times
+New Roman, veličina (Font size) 10, bez bolda, prored (Line spacing) 1 – s poravnanjem
+složenim u blok (poravnanje Justify).
+(8) Sve oznake za paginaciju (broj stranica) štampaju se fontom Times New Roman,
+veličina (Font size) 12, bez bolda, – s centriranim poravnanjem (Center).
+III TEHNIČKI ELEMENTI STRUKTURE RADA
+Član 10.
+(Tehnički elementi strukture rada)
+(1) Diplomski rad mora uključivati sljedeće elemente:
+a) korična stranica (naslovna stranica na prednjoj korici rada);
+b) naslovna stranica (prva stranica rada);
+c) sadržaj rada;
+d) tekst rada;
+3
+
+e) prilozi rada (ukoliko za to postoji potreba);
+f) popis korištenih oznaka (ukoliko za to postoji potreba);
+g) popis ilustracija i tabela (ukoliko za to postoji potreba).
+(2) Magistarski rad i doktorski rad mora uključivati sljedeće tehničke elemente
+strukture:
+a) korična stranica (naslovna stranica na prednjoj korici rada);
+b) naslovna stranica (prva stranica rada);
+c) bibliografska kartica (druga stranica rada);
+d) sažetak rada na izvornom jeziku rada sadrži najviše 300 (tri stotine) riječi,
+te uključuje i ključne riječi (najviše pet riječi);
+e) sažetak rada na jednom svjetskom jeziku sadrži najviše 300 (tri stotine)
+riječi, te uključuje prijevod naslova rada i prijevod ključnih riječi (najviše
+pet riječi);
+f) sadržaj rada;
+g) tekst rada (uvod – opis problema, odnosno istraživanja – hipoteza rada –
+zaključak rada – bibliografija);
+h) prilozi rada (ukoliko za to postoji potreba);
+i) popis korištenih oznaka (ukoliko za to postoji potreba);
+j) popis ilustracija i tabela (ukoliko za to postoji potreba);
+k) kratka biografija autora (ukoliko za to postoji potreba).
+(3) Ukoliko postoji potreba, rad, nakon bibliografske kartice, može sadržavati i
+zahvalu autora osobama koje su mu pružile pomoć tokom izrade rada.
+(4) Tehnički elementi strukture rada prelomljeni su, odnosno navode se redoslijedom
+navedenim u ovom članu Pravilnika, stavovi (1) i (2).
+Član 11.
+(Bibliografska kartica)
+Bibliografska kartica rada sadrži sljedeće elemente:
+a) naučno područje rada;
+b) naučno polje rada;
+c) naučna grana rada;
+d) naziv ustanove u kojoj je rad izrađen;
+e) naziv odsjeka fakulteta (kod diplomskih i magistarskih radova);
+f) ime i prezime mentora rada;
+g) ime i prezime komentora rada (ukoliko postoji);
+h) datum odbrane rada;
+i) članovi komisije za odbranu rada.
+Član 12.
+(Sastavni dijelovi magistarskog rada i doktorskog rada)
+(1) Dio rada u kojem je prezentirana naučnoistraživačka i stručna komponenta
+magistarskog rada i doktorskog rada, te komponente rada koje se odnose na teorijski i
+praktični aspekt istraživanja, sastoji se od sljedećih elemenata koji trebaju biti elaborirani
+sljedećim redoslijedom:
+a. uvod, dio rada u kojem se definira problem istraživanja, te pravi osvrt na ranija
+i postojeća istraživanja teme rada;
+4
+
+b. opis problema, odnosno istraživanja, dio rada u kojem se raščlanjuje i
+problematizira tema istraživanja, raspravlja se o samom problemu, te u kojem
+je opisana metoda istraživanja, materijal i postupci istraživanja, s posebnim
+osvrtom na opis rezultata kojima se potvrđuje ili ne potvrđuje hipoteza rada;
+c. hipoteza rada, dio rada u kojem se navode i elaboriraju hipoteze istraživanja,
+odnosno sudovi za koje se pretpostavlja da su tačni, a čija će se istinitost
+dokazati ili osporiti u narednim dijelovima rada;
+d. zaključak rada, dio rada u kojem se eksplicitno i jasno ističu glavni rezultati
+istraživanja s posebnim akcentom na opis stručnog, kao i originalnog naučnog
+doprinosa istraživanja, s jasnim preporukama u kojim se smjerovima
+istraživanje može dalje nastaviti;
+e. bibliografija (dio rada u kojem je na standardiziran način navedena lista svih
+bibliografskih podataka o literaturi i drugim izvorima kojima se autor služio, a
+na temelju kojih čitatelj može provjeriti iskaze i tvrdnje autora).
+(2) Svako poglavlje i potpoglavlje označavaju se arapskim rednim brojevima tako da
+ilustriraju metodologiju istraživanja i hijerarhiju problema, naprimjer: 1.1. , 1.1.1, 1.1.2., 1.2.,
+1.2.1., itd.
+(3) Svako novo poglavlje počinje novom stranicom.
+Član 13.
+(Citiranje)
+(1) Autor sve citate navodi standardiziranim sistemom citiranja, odnosno u cijelom
+radu dosljedno se služi istim načinom navođenja bibliografskih bilješki.
+(2) Autor sve nebibliografske bilješke uz tekst navodi u fusnotama (Footnote).
+(3) Autor je dužan da bibliografiju rada navede u standardiziranoj formi, odnosno da je
+način navođenja bibliografije rada komplementaran sa sistemom citiranja.
+Član 14.
+(Prilozi rada)
+(1) Prilozi rada mogu biti tabele, grafički prikazi, sheme, tehnički crteži, formulari,
+fotografije, faksimili, odnosno sve vrste ilustracija, kao i svi potrebni popratni dokumenti
+kojima se dodatno potkrepljuju ili ilustriraju rezultati istraživanja, odnosno dokumenti koji su
+bili sastavni dio istraživanja (naprimjer, anketni listovi).
+(2) Prilozi rada mogu biti pohranjeni na CD-ROM-u koji je, kao takav, fizički povezan
+uz štampanu svesku rada kao njegov prilog. U takvom slučaju, na CD-ROM-u su navedeni
+ime i prezime autora, puni ili skraćeni naslov i puni podnaslov rada.
+(3) Prilozi rada ne moraju biti navedeni u posebnom prilogu, nego se mogu
+prezentirati u okviru teksta rada kao njegov sastavni dio. U takvom slučaju, svi prilozi moraju
+biti označeni brojčanim (arapskim) oznakama i naslovima priloga u kojima je objašnjeno što
+prilog prikazuje ili označava.
+Član 15.
+(Popis korištenih oznaka)
+Ukoliko postoji potreba, u radu se navodi popis korištenih oznaka, a posebno popis
+korištenih mjernih jedinica, kratica ili akronima, s njihovim punim nazivima.
+5
+
+Član 16.
+(Popis ilustracija i tabela)
+Ukoliko postoji potreba, u radu se navodi popis ilustracija i tabela navedenih u radu, s
+njihovim rednim brojevima.
+Član 17.
+(Biografija autora)
+(1) Ukoliko za to postoji potreba, u radu se navodi biografija autora.
+(2) Biografija autora rada može zauzimati najviše jednu stranicu rada u kojoj će biti
+navedeni osnovni biografski podaci o autoru, njegovom obrazovanju i karijeri, te objavljenim
+radovima.
+III PRIJELAZNE I ZAVRŠNE ODREDBE
+Član 18.
+(Aneks Pravilnika)
+Sastavni dio ovog Pravilnika čine aneksi, pod nazivom:
+a) Korična i naslovna strana doktorskog rada – format A4;
+b) Korična i naslovna strana magistarskog rada – format A4; i
+c) Bibliografska kartica.
+Član 19.
+(Provedba Pravilnika)
+(1) Ovaj Pravilnik primjenjuje se za sve postupke iz domena tehničke izrade i
+prijeloma teksta, te tehničkog koncepta i tehničkog sadržaja diplomskog, magistarskog i
+doktorskog rada Univerziteta.
+(2) Nadzor nad provedbom ovog Pravilnika vrše nadležni organi organizacionih
+jedinica, a tumačenje Pravilnika vrši Senat Univerziteta.
+Član 20.
+(Stupanje na snagu Pravilnika)
+Pravilnik o izdavačkoj djelatnosti stupa na snagu danom donošenja.
+UNIVERZITET U ZENICI
+Broj: 01-02-1-3875/14
+Datum: 24.12.2014. god.
+Predsjedavajući
+Senata Univerziteta
+Prof. dr. Enes Bikić
+6
+
+Aneks 1. Korična i naslovna strana doktorskog rada – format A4
+UNIVERZITET U ZENICI
+Pedagoški fakultet u Zenici
+Muris Bajramović
+METAPROZNI ASPEKTI U POSTMODERNISTIČKOM
+BOSANSKOHERCEGOVAČKOM ROMANU
+Doktorska disertacija
+Mentor:
+Zilhad Ključanin
+Zenica, 2008.
+7
+
+Aneks 2. Korična i naslovna strana magistarskog rada – format A4
+UNIVERZITET U ZENICI
+Pravni fakultet u Zenici
+Nezir Pivić
+PROCESNOPRAVNI POLOŽAJ OŠTEĆENOG
+U KRIVIČNOM POSTUPKU
+Magistarski rad
+Mentor:
+Tadija Bubalović
+Zenica, 2009.
+8
+
+Aneks 3. Bibliografska kartica
+BIBLIOGRAFSKA KARTICA RADA
+NAUČNO PODRUČJE:
+NAUČNO POLJE:
+NAUČNA GRANA:
+USTANOVA U KOJOJ JE RAD IZRAĐEN:
+MENTOR RADA:
+KOMENTOR RADA:
+DATUM ODBRANE RADA:
+ČLANOVI KOMISIJE ZA ODBRANU:
+9

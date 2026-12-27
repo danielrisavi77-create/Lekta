@@ -1,0 +1,259 @@
+ZAVRŠNI RAD
+
+TEHNIČKE UPUTE ZA OBLIKOVANJE ZAVRŠNOG RADA
+
+Završni rad treba se oblikovati prema sljedećim uputama:
+
+pisano djelo treba biti tiskano na papiru formata A4, sa označenim stranicama na donjem desnom rubu teksta
+
+numeriranje stranica kreće od poglavlja uvoda do poglavlja zaključka
+
+preporuka je da rad sadrži od 20.000 do 30.000 znakova (slovnih mjesta) bez praznina
+
+rad se piše stilom Times New Roman, veličine 12, prored 1,5 s obostranim poravnanjem
+
+margine rada trebaju iznositi 2,5 cm sa svih strana
+
+za označavanje poglavlja ili pod-poglavlja koristi se decimalno načelo:
+
+1. (poglavlje) – velikim slovima, podebljano, veličine 14, lijevo poravnanje
+
+1.1. (pod-poglavlje) – malim slovima, podebljano, veličine 14, lijevo poravnanje
+
+1.2.1. (pod-pod-poglavlje) – malim slovima, veličine 14, lijevo poravnanje
+
+svako novo poglavlje započinje na novoj stranici
+
+slike, grafikoni i tablice moraju biti pravilno brojčano označeni, pri čemu se naslov slika i grafikona stavlja ispod, a naslov tablice iznad, veličina slova 10, bez proreda, s navođenjem izvora
+
+tekst u tablici piše se veličinom 10
+
+citati se navode arapskim brojevima, brojčanim redom, u uglatoj zagradi nakon navoda koji se odnosi na citat
+
+kratice u tekstu se navode na prvi spomen kratice, pri čemu se za kratice stranih izraza navode ti izrazi na stranom i hrvatskom jeziku u punom nazivu
+
+rad se predaje u jednom uvezanom primjerku u pismohranu fakulteta, a u elektronskoj inačici svim članovima povjerenstva za obranu završnog rada
+
+kandidat prilaže konačni tekst rada u PDF obliku na mail diplomskirad@farf.sum.ba 
+
+DISPOZICIJA RADA
+
+Završni rad u pravilu ima sljedeću dispoziciju:
+
+KORICE
+
+NASLOVNA STRANICA
+
+SADRŽAJ
+
+SAŽETAK
+
+SAŽETAK NA ENGLESKOM JEZIKU (ABSTRACT)
+
+IZJAVA O AKADEMSKOJ ČESTITOSTI
+
+ZAHVALA (NIJE OBVEZAN DIO RADA)
+
+POPIS KRATICA (NIJE OBVEZAN DIO RADA)
+
+1. UVOD
+
+2. RAZRADA TEME
+
+3. ZAKLJUČAK
+
+LITERATURA
+
+POPIS SLIKA
+
+POPIS GRAFIKONA
+
+POPIS TABLICA
+
+ŽIVOTOPIS
+
+PRILOZI (UKOLIKO POSTOJE)
+
+Za navođenje referencija koristi se Vancouverski sustav. Više podataka o tom načinu citiranja može se pronaći na sljedećoj poveznici:
+
+https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/library/public/vancouver.pdf
+
+Ovdje su navedene osnove.
+
+Važno je točno poštivati formu u kojoj se pojedina referencija piše, dakle interpunkciju, razmake i sve podatke koje je potrebno navesti.
+
+Originalni rad u časopisu:
+
+Vrdoljak E, Milas L. Apoptosis: basic biology and relationship to cancer. Croat Med J 1996;37:141-51.
+
+Autorska knjiga:
+
+Zuckerman M. Psychobiology of personality. Cambridge: Cambridge University Press; 1991.
+
+Urednička knjiga:
+
+Norman IJ, Redfern SJ, urednici. Mental health care for elderly people. New York: Churchill Livingstone; 1996.
+
+Organizacija kao pisac i izdavač:
+
+Institute of Medicine (SAD). Looking at the future of the Medicaid program. Washington: The Institute; 1992.
+
+Doktorske disertacije, magistarski ili diplomski radovi:
+
+Kaplan SJ. Post-hospital home health care: the elderly's access and utilization (doktorska disertacija). St. Louis (MO): Washington Univ.; 1995.
+
+Navođenje Zakona, Pravilnika i sl.
+
+World Health Organisation. Fifth Report of the Expert Comitee on Primary Medical Care. Geneva, Švicarska; 1986.
+
+Zakon o zaštiti ionizirajućeg zračenja. Službeni list BiH, 18/1998.
+
+Internetske stranice
+
+Ukoliko je poznat autor članka, stranica se navodi na sljedeći način:
+
+Quill E (2022). How we got from Gregor Mendel’s pea plants to modern genetics (online). Dostupno na: https://www.sciencenews.org/article/genetics-history-mendel-dna-yafeng-shan. Datum pristupa: 9. 2. 2022. 
+
+Ukoliko nije poznat autor članka, stranica se navodi na način da se napiše naziv stranice:
+
+WebMD (2020). Mifepristone 200 Mg Tablet Abortifacients - Uses, Side Effects, and More (online). Dostupno na: https://www.webmd.com/drugs/2/drug-20222-325/mifepristone-oral/mifepristone-oral/details. Datum pristupa: 9. 1. 2022.
+
+Svaki student u svom radu treba imati izjavu o akademskoj čestitosti, koju treba potpisati elektronskim potpisom. Izjava je sljedeća:
+
+Ja, (ime i prezime studenta), pod punom kaznenom, materijalnom i moralnom odgovornošću izjavljujem i svojim potpisom jamčim da je ovaj završni rad rezultat isključivo mojega vlastitoga rada, da se temelji na mojim istraživanjima i da se oslanja na objavljenu literaturu na način na koji to pokazuju korišteni literaturni izvori. Izjavljujem da niti jedan dio ovog rada nije napisan na nedozvoljeni način, niti da je prepisan iz nekog vanjskog izvora ili necitiranog rada, da nijedan dio rada nije iskorišten za koji drugi rad pri bilo kojoj visokoškolskoj, znanstvenoj ili radnoj ustanovi te da niti jedan njegov dio ne krši bilo čija autorska prava.
+
+UPUTE ZA IZLAGANJE ZAVRŠNOG RADA PRED POVJERENSTVOM
+
+Za obranu završnog rada potrebno je pripremiti prezentaciju (primjerice prezentaciju u računalnom programu Microsoft PowerPoint) u trajanju od otprilike 15 minuta. Prilikom prezentiranja predstavlja se uvod i tema rada, cilj istraživanja, materijali i metode, rezultati i zaključci bez rasprave. Nakon predstavljanja rada slijede pitanja članova povjerenstva za obranu završnog rada. Po završetku izlaganja i odgovora na postavljena pitanja, članovi povjerenstva donose odluku o ishodu obrane završnog rada, a potom ispunjavaju i potpisuju zapisnik.
+
+TEHNIČKE UPUTE ZA OBLIKOVANJE DIPLOMSKOG RADA
+
+Diplomski rad treba se oblikovati prema sljedećim uputama:
+
+pisano djelo treba biti tiskano na papiru formata A4, sa označenim stranicama na donjem desnom rubu teksta
+
+numeriranje stranica kreće od poglavlja uvoda do poglavlja zaključka
+
+preporuka je da rad sadrži od 50.000 do 90.000 znakova (slovnih mjesta) bez praznina
+
+rad se piše stilom Times New Roman, veličine 12, prored 1,5 s obostranim poravnanjem
+
+margine rada trebaju iznositi 2,5 cm sa svih strana
+
+za označavanje poglavlja ili pod-poglavlja koristi se decimalno načelo:
+
+1. (poglavlje) – velikim slovima, podebljano, veličine 14, lijevo poravnanje
+
+1.1. (pod-poglavlje) – malim slovima, podebljano, veličine 14, lijevo poravnanje
+
+1.2.1. (pod-pod-poglavlje) – malim slovima, veličine 14, lijevo poravnanje
+
+svako novo poglavlje započinje na novoj stranici
+
+slike, grafikoni i tablice moraju biti pravilno brojčano označeni, pri čemu se naslov slika i grafikona stavlja ispod, a naslov tablice iznad, veličina slova 10, bez proreda, s navođenjem izvora
+
+tekst u tablici piše se veličinom 10
+
+citati se navode arapskim brojevima, brojčanim redom, u uglatoj zagradi nakon navoda koji se odnosi na citat
+
+kratice u tekstu se navode na prvi spomen kratice, pri čemu se za kratice stranih izraza navode ti izrazi na stranom i hrvatskom jeziku u punom nazivu
+
+rad se predaje u jednom uvezanom primjerku u pismohranu fakulteta, a u elektronskoj inačici svim članovima povjerenstva za obranu diplomskog rada
+
+kandidat prilaže i tekst rada na nosaču diska
+
+DISPOZICIJA RADA
+
+Diplomski rad u pravilu ima sljedeću dispoziciju:
+
+KORICE
+
+NASLOVNA STRANICA
+
+SADRŽAJ
+
+SAŽETAK
+
+SAŽETAK NA ENGLESKOM JEZIKU (ABSTRACT)
+
+IZJAVA O AKADEMSKOJ ČESTITOSTI
+
+ZAHVALA (NIJE OBVEZAN DIO RADA)
+
+POPIS KRATICA (NIJE OBVEZAN DIO RADA)
+
+1. UVOD
+
+2. RAZRADA TEME
+
+3. CILJ ISTRAŽIVANJA
+
+4. REZULTATI
+
+5. RASPRAVA
+
+6. ZAKLJUČAK
+
+LITERATURA
+
+POPIS SLIKA
+
+POPIS GRAFIKONA
+
+POPIS TABLICA
+
+ŽIVOTOPIS
+
+PRILOZI (UKOLIKO POSTOJE)
+
+Za navođenje referencija koristi se Vancouverski sustav. Više podataka o tom načinu citiranja može se pronaći na sljedećoj poveznici:
+
+https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/library/public/vancouver.pdf
+
+Ovdje su navedene osnove.
+
+Važno je točno poštivati formu u kojoj se pojedina referencija piše, dakle interpunkciju, razmake i sve podatke koje je potrebno navesti.
+
+Originalni rad u časopisu:
+
+Vrdoljak E, Milas L. Apoptosis: basic biology and relationship to cancer. Croat Med J 1996;37:141-51.
+
+Autorska knjiga:
+
+Zuckerman M. Psychobiology of personality. Cambridge: Cambridge University Press; 1991.
+
+Urednička knjiga:
+
+Norman IJ, Redfern SJ, urednici. Mental health care for elderly people. New York: Churchill Livingstone; 1996.
+
+Organizacija kao pisac i izdavač:
+
+Institute of Medicine (SAD). Looking at the future of the Medicaid program. Washington: The Institute; 1992.
+
+Doktorske disertacije, magistarski ili diplomski radovi:
+
+Kaplan SJ. Post-hospital home health care: the elderly's access and utilization (doktorska disertacija). St. Louis (MO): Washington Univ.; 1995.
+
+Navođenje Zakona, Pravilnika i sl.
+
+World Health Organisation. Fifth Report of the Expert Comitee on Primary Medical Care. Geneva, Švicarska; 1986.
+
+Zakon o zaštiti ionizirajućeg zračenja. Službeni list BiH, 18/1998.
+
+Internetske stranice
+
+Ukoliko je poznat autor članka, stranica se navodi na sljedeći način:
+
+Quill E (2022). How we got from Gregor Mendel’s pea plants to modern genetics (online). Dostupno na: https://www.sciencenews.org/article/genetics-history-mendel-dna-yafeng-shan. Datum pristupa: 9. 2. 2022. 
+
+Ukoliko nije poznat autor članka, stranica se navodi na način da se napiše naziv stranice:
+
+WebMD (2020). Mifepristone 200 Mg Tablet Abortifacients - Uses, Side Effects, and More (online). Dostupno na: https://www.webmd.com/drugs/2/drug-20222-325/mifepristone-oral/mifepristone-oral/details. Datum pristupa: 9. 1. 2022.
+
+Svaki student u svom radu treba imati izjavu o akademskoj čestitosti, koju treba potpisati elektronskim potpisom. Izjava je sljedeća:
+
+Ja, (ime i prezime studenta), pod punom kaznenom, materijalnom i moralnom odgovornošću izjavljujem i svojim potpisom jamčim da je ovaj diplomski rad rezultat isključivo mojega vlastitoga rada, da se temelji na mojim istraživanjima i da se oslanja na objavljenu literaturu na način na koji to pokazuju korišteni literaturni izvori. Izjavljujem da niti jedan dio ovog rada nije napisan na nedozvoljeni način, niti da je prepisan iz nekog vanjskog izvora ili necitiranog rada, da nijedan dio rada nije iskorišten za koji drugi rad pri bilo kojoj visokoškolskoj, znanstvenoj ili radnoj ustanovi te da niti jedan njegov dio ne krši bilo čija autorska prava.
+
+UPUTE ZA IZLAGANJE DIPLOMSKOG RADA PRED POVJERENSTVOM
+
+Za obranu diplomskog rada potrebno je pripremiti prezentaciju (primjerice prezentaciju u računalnom programu Microsoft PowerPoint) u trajanju od otprilike 15 minuta. Prilikom prezentiranja predstavlja se uvod i tema rada, cilj istraživanja, materijali i metode, rezultati i zaključci bez rasprave. Nakon predstavljanja rada slijede pitanja članova povjerenstva za obranu diplomskog rada. Po završetku izlaganja i odgovora na postavljena pitanja, članovi povjerenstva donose odluku o ishodu obrane diplomskog rada, a potom ispunjavaju i potpisuju zapisnik.

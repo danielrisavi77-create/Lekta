@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error alat je obican .mjs bez tipova
-import { mozeBitiVisoko } from '../scripts/svijet-crawler/registar.mjs';
+import { dopuni, mozeBitiVisoko } from '../scripts/svijet-crawler/registar.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
 import { bezPonavljanja, imaPravila, oblikovanje, pretraziSastavnicu } from '../discovery/svijet/pretrazi.mjs';
 // @ts-expect-error alat je obican .mjs bez tipova
@@ -90,6 +90,17 @@ describe('pretrazivac pravila za bilo koju zemlju', () => {
 
 describe('popis jedinica', () => {
   const s = (id: string, web: string, ostalo = {}) => ({ id, naziv: id, web, ...ostalo });
+  it('dopuna dodaje skolu koje nema u registru, a postojecu ne udvostrucuje', () => {
+    const ror = [{ id: 'https://ror.org/1', names: [], links: [{ type: 'website', value: 'http://www.a.ba/bs' }] }];
+    const d = dopuni('BA', ror, { BA: [{ naziv: 'A', web: 'https://a.ba/' }, { naziv: 'Visoka škola B', web: 'https://b.ba/' }], HR: [{ naziv: 'C', web: 'https://c.hr/' }] });
+    expect(d.map((x: { id: string }) => x.id)).toEqual(['https://ror.org/1', 'dopuna:b.ba']);
+    expect(mozeBitiVisoko(d[1])).toBe(true);
+  });
+  it('japanska vijest koja spominje fakultet nije sastavnica', () => {
+    const s = (naziv: string, i: number) => ({ id: `jp-a-${i}`, naziv, web: `https://f${i}.a.jp/` });
+    const [u] = jedanPoNazivu([{ id: 'jp-a', sastavnice: ['A大学', '工学部', '経済学部・経済学研究科', '医学部 Faculty of Medicine', '工学部への寄附', '理学部紀要', '01/18 公開セミナー 理学研究科 主催', '医学部医学科同窓会【広仁会】', 'Faculty of Law'].map(s) }]) as { sastavnice: { naziv: string }[] }[];
+    expect(u.sastavnice.map((x) => x.naziv)).toEqual(['A大学', '工学部', '経済学部・経済学研究科', '医学部 Faculty of Medicine', 'Faculty of Law']);
+  });
   it('isti fakultet na pomocnoj adresi broji se jednom, a naziv je bez HTML zapisa', () => {
     const [u] = jedanPoNazivu([{ id: 'xx-a', sastavnice: [
       { id: 'xx-a-sve', naziv: 'A', web: 'https://a.xx/' },

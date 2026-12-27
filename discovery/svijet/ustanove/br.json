@@ -26,12 +26,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-unigranrio-sve",
      "naziv": "Universidade Unigranrio",
-     "web": "http://www.unigranrio.br/"
+     "web": "https://www.unigranrio.br/"
     }
    ]
   },
@@ -57,19 +57,23 @@
    ]
   },
   {
-   "id": "br-flt",
+   "id": "br-faculdade-luterana-de-teologia",
    "naziv": "FLT",
    "ror": "https://ror.org/001qhzb21",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "br-flt-sve",
+     "id": "br-faculdade-luterana-de-teologia-sve",
      "naziv": "FLT",
-     "web": "http://flt.edu.br/"
+     "web": "https://flt.edu.br/"
+    },
+    {
+     "id": "br-faculdade-luterana-de-teologia-ead",
+     "naziv": "FLT - Ambiente EAD | Faculdade Luterana de Teologia",
+     "web": "https://ead.flt.edu.br/"
     }
    ]
   },
@@ -338,7 +342,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-avm-faculdade-integrada-sve",
@@ -387,12 +391,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-da-amazonia-sve",
      "naziv": "Universidade da Amazônia",
-     "web": "http://www.unama.br/"
+     "web": "https://www.unama.br/"
     }
    ]
   },
@@ -409,7 +412,7 @@
     {
      "id": "br-faculdade-frassinetti-do-recife-sve",
      "naziv": "Faculdade Frassinetti do Recife",
-     "web": "http://www.fafire.br/"
+     "web": "https://www.fafire.br/"
     }
    ]
   },
@@ -459,12 +462,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-sao-lucas-sve",
      "naziv": "Faculdade São Lucas",
-     "web": "http://www.saolucas.edu.br/"
+     "web": "https://www.saolucas.edu.br/"
     }
    ]
   },
@@ -476,12 +479,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-catolica-de-brasilia-sve",
      "naziv": "Universidade Católica de Brasília",
-     "web": "http://www.ucb.br/"
+     "web": "https://www.ucb.br/"
     }
    ]
   },
@@ -556,12 +559,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "prazan odgovor",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-federal-de-educacao-tecnologica-de-sao-paulo-sve",
      "naziv": "Centro Federal de Educação Tecnológica de São Paulo",
-     "web": "http://www.ifsp.edu.br/"
+     "web": "https://www.ifsp.edu.br/"
     }
    ]
   },
@@ -594,12 +597,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-presbiteriana-mackenzie-sve",
      "naziv": "Universidade Presbiteriana Mackenzie",
-     "web": "http://up.mackenzie.br/"
+     "web": "https://up.mackenzie.br/"
     }
    ]
   },
@@ -611,12 +613,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-do-sul-de-santa-catarina-sve",
      "naziv": "Universidade do Sul de Santa Catarina",
-     "web": "http://www.unisul.br/"
+     "web": "https://www.unisul.br/"
     }
    ]
   },
@@ -644,12 +645,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-redentor-sve",
      "naziv": "Faculdade Redentor",
-     "web": "http://www.redentor.inf.br/"
+     "web": "https://www.redentor.inf.br/"
     }
    ]
   },
@@ -661,12 +662,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-brasileiro-de-osteopatia-sve",
      "naziv": "Instituto Brasileiro de Osteopatia",
-     "web": "http://www.ibo-osteopatia.com.br/"
+     "web": "https://www.ibo-osteopatia.com.br/"
     }
    ]
   },
@@ -678,7 +678,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-salesiano-de-sao-paulo-sve",
@@ -695,12 +695,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-departamento-intersindical-de-estatistica-e-estudos-socioeco-sve",
      "naziv": "Departamento Intersindical de Estatística e Estudos Socioeconômicos",
-     "web": "http://www.dieese.org.br/"
+     "web": "https://www.dieese.org.br/"
     }
    ]
   },
@@ -744,7 +743,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-vassouras-sve",
@@ -1027,7 +1026,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-uninovafapi-sve",
@@ -1128,12 +1127,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-centro-universitario-lusiada-sve",
      "naziv": "Centro Universitário Lusíada",
-     "web": "http://www.unilus.edu.br/"
+     "web": "https://www.unilus.edu.br/"
     }
    ]
   },
@@ -1161,7 +1159,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-goias-sve",
@@ -1178,12 +1176,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondon-sve",
      "naziv": "Instituto Federal de Educação, Ciência e Tecnologia de Rondônia",
-     "web": "http://portal.ifro.edu.br/"
+     "web": "https://portal.ifro.edu.br/"
     }
    ]
   },
@@ -1195,12 +1192,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-anhembi-morumbi-sve",
      "naziv": "Universidade Anhembi Morumbi",
-     "web": "http://portal.anhembi.br/"
+     "web": "https://portal.anhembi.br/"
     }
    ]
   },
@@ -1212,12 +1208,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-administracao-ciencias-educacao-e-letras-sve",
      "naziv": "Faculdade de Administração Ciências Educação e Letras",
-     "web": "http://www.facel.com.br/"
+     "web": "https://www.facel.com.br/"
     }
    ]
   },
@@ -1229,12 +1225,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-unifavip-sve",
      "naziv": "UNIFAVIP",
-     "web": "http://www.devrybrasil.edu.br/"
+     "web": "https://www.devrybrasil.edu.br/"
     }
    ]
   },
@@ -1262,12 +1258,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-internacional-de-ciencias-sociais-sve",
      "naziv": "Instituto Internacional de Ciencias Sociais",
-     "web": "http://www.iics.edu.br/"
+     "web": "https://www.iics.edu.br/"
     }
    ]
   },
@@ -1279,12 +1275,21 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-infnet-sve",
      "naziv": "Instituto Infnet",
-     "web": "http://www.infnet.edu.br/"
+     "web": "https://www.infnet.edu.br/"
+    },
+    {
+     "id": "br-instituto-infnet-ead",
+     "naziv": "Graduações Live EAD | Faculdade Infnet",
+     "web": "https://ead.infnet.edu.br/"
+    },
+    {
+     "id": "br-instituto-infnet-posgraduacao",
+     "naziv": "MBAs ao vivo | Faculdade Infnet | Referência em Engenharias Tech",
+     "web": "https://posgraduacao.infnet.edu.br/"
     }
    ]
   },
@@ -1405,7 +1410,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-claretiano-sve",
@@ -1438,12 +1443,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-vale-do-sao-francisco-sve",
      "naziv": "Universidade Federal do Vale do São Francisco",
-     "web": "http://www.univasf.edu.br/"
+     "web": "https://www.univasf.edu.br/"
     }
    ]
   },
@@ -1618,7 +1623,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-de-campina-grande-sve",
@@ -1731,7 +1736,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-naval-sve",
@@ -1748,7 +1753,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-pernambuco-sve",
@@ -1765,12 +1770,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-euroamericano-sve",
      "naziv": "Centro Universitário Euroamericano",
-     "web": "http://www.unieuro.edu.br/"
+     "web": "https://www.unieuro.edu.br/"
     }
    ]
   },
@@ -1782,12 +1787,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-anhanguera-uniderp-sve",
      "naziv": "Universidade Anhanguera Uniderp",
-     "web": "http://www.uniderp.br/"
+     "web": "https://www.uniderp.br/"
     }
    ]
   },
@@ -1799,12 +1804,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-sant-anna-sve",
      "naziv": "Centro Universitário Sant’Anna",
-     "web": "http://www.unisantanna.br/"
+     "web": "https://www.unisantanna.br/"
     }
    ]
   },
@@ -1848,12 +1853,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-gama-filho-sve",
      "naziv": "Universidade Gama Filho",
-     "web": "http://www.ugf.br/"
+     "web": "https://www.ugf.br/"
     }
    ]
   },
@@ -1865,12 +1870,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-luterana-do-brasil-sve",
      "naziv": "Universidade Luterana do Brasil",
-     "web": "http://www.ulbra.br/"
+     "web": "https://www.ulbra.br/"
     }
    ]
   },
@@ -1882,7 +1886,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-icaqf-sve",
@@ -1899,7 +1903,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-piaui-sve",
@@ -1992,12 +1996,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-academia-da-forca-aerea-sve",
      "naziv": "Academia da Força Aérea",
-     "web": "http://www2.fab.mil.br/"
+     "web": "https://www2.fab.mil.br/"
     }
    ]
   },
@@ -2009,12 +2013,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-colegio-metodista-bennett-sve",
      "naziv": "Colégio Metodista Bennett",
-     "web": "http://bennett.edu.br/"
+     "web": "https://bennett.edu.br/"
     }
    ]
   },
@@ -2139,7 +2143,6 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-campus-ita-fz-sve",
@@ -2172,12 +2175,22 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdades-milton-campos-sve",
      "naziv": "Faculdades Milton Campos",
-     "web": "http://www.mcampos.br/"
+     "web": "https://www.mcampos.br/"
+    },
+    {
+     "id": "br-faculdades-milton-campos-optout",
+     "naziv": "Faculdade Milton Campos - Opt-out",
+     "web": "https://optout.mcampos.br/"
+    },
+    {
+     "id": "br-faculdades-milton-campos-sobre",
+     "naziv": "Veja mais sobre a Faculdade Milton Campos",
+     "web": "https://www.mcampos.br/sobre/",
+     "podstranica": true
     }
    ]
   },
@@ -2221,12 +2234,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-varzea-grande-sve",
      "naziv": "Centro Universitário de Várzea Grande",
-     "web": "http://www.univag.com.br/"
+     "web": "https://www.univag.com.br/"
     }
    ]
   },
@@ -2238,12 +2250,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-vale-do-rio-verde-sve",
      "naziv": "Universidade Vale do Rio Verde",
-     "web": "http://www.unincor.br/"
+     "web": "https://www.unincor.br/"
     }
    ]
   },
@@ -2307,12 +2318,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-metodista-de-piracicaba-sve",
      "naziv": "Universidade Metodista de Piracicaba",
-     "web": "http://unimep.edu.br/"
+     "web": "https://unimep.edu.br/"
     }
    ]
   },
@@ -2388,12 +2398,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-ruy-barbosa-sve",
      "naziv": "Faculdade Ruy Barbosa",
-     "web": "http://www.frb.br/"
+     "web": "https://www.frb.br/"
     }
    ]
   },
@@ -2405,12 +2415,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-catolica-de-santos-sve",
      "naziv": "Universidade Católica de Santos",
-     "web": "http://www.unisantos.br/"
+     "web": "https://www.unisantos.br/"
+    },
+    {
+     "id": "br-universidade-catolica-de-santos-publicacoes",
+     "naziv": "Guia da Faculdade Quero/Estadão",
+     "web": "https://publicacoes.estadao.com.br/"
     }
    ]
   },
@@ -2422,12 +2436,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
    "sastavnice": [
     {
      "id": "br-instituto-metodista-izabela-hendrix-sve",
      "naziv": "Instituto Metodista Izabela Hendrix",
-     "web": "http://izabelahendrix.edu.br/"
+     "web": "https://izabelahendrix.edu.br/"
     }
    ]
   },
@@ -2519,7 +2532,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-de-ciencias-da-saude-de-porto-alegre-sve",
@@ -2578,7 +2591,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-do-norte-fluminense-darcy-ribeiro-sve",
@@ -2595,12 +2608,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-rural-do-rio-de-janeiro-sve",
      "naziv": "Universidade Federal Rural do Rio de Janeiro",
-     "web": "http://www.ufrrj.br/"
+     "web": "https://www.ufrrj.br/"
     }
    ]
   },
@@ -2665,12 +2678,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-brasileiro-de-mercado-de-capitais-sve",
      "naziv": "Instituto Brasileiro de Mercado de Capitais",
-     "web": "http://www.ibmec.br/"
+     "web": "https://www.ibmec.br/"
     }
    ]
   },
@@ -2682,7 +2694,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-padre-anchieta-sve",
@@ -2731,12 +2743,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
    "sastavnice": [
     {
      "id": "br-fiocruz-noroeste-sve",
      "naziv": "Fiocruz Noroeste",
      "web": "https://fiocruz.br/"
+    },
+    {
+     "id": "br-fiocruz-noroeste-cee",
+     "naziv": "Centro de Estudos Estratégicos",
+     "web": "https://cee.fiocruz.br/"
     }
    ]
   },
@@ -2809,7 +2825,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-caratinga-sve",
@@ -2826,12 +2842,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "br-centro-universitario-do-para-sve",
      "naziv": "Centro Universitário do Pará",
-     "web": "http://www.cesupa.br/"
+     "web": "https://www.cesupa.br/"
     }
    ]
   },
@@ -2843,12 +2858,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-cidade-de-sao-paulo-sve",
      "naziv": "Universidade Cidade de São Paulo",
-     "web": "http://www.unicid.edu.br/"
+     "web": "https://www.unicid.edu.br/"
     }
    ]
   },
@@ -2923,12 +2937,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-newton-paiva-sve",
      "naziv": "Centro Universitário Newton Paiva",
-     "web": "http://www.newtonpaiva.br/"
+     "web": "https://www.newtonpaiva.br/"
     }
    ]
   },
@@ -2940,12 +2954,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-fundacao-de-apoio-a-escola-tecnica-sve",
      "naziv": "Fundação de Apoio à Escola Técnica",
-     "web": "http://www.faetec.rj.gov.br/"
+     "web": "https://www.faetec.rj.gov.br/"
     }
    ]
   },
@@ -2994,7 +3007,6 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "br-eseg-sve",
@@ -3011,12 +3023,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "br-universidade-fumec-sve",
      "naziv": "Universidade FUMEC",
-     "web": "http://www.fumec.br/"
+     "web": "https://www.fumec.br/"
     }
    ]
   },
@@ -3044,12 +3055,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
    "sastavnice": [
     {
      "id": "br-universidade-santa-ursula-sve",
      "naziv": "Universidade Santa Úrsula",
-     "web": "http://www.usu.br/"
+     "web": "https://www.usu.br/"
     }
    ]
   },
@@ -3077,7 +3087,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-delta-do-parnaiba-sve",
@@ -3094,12 +3104,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-de-educacao-profissional-em-tecnologia-da-informacao-sve",
      "naziv": "Centro de Educação Profissional em Tecnologia da Informação de Petrópolis",
-     "web": "http://www.cptipetropolis.net.br/"
+     "web": "https://www.cptipetropolis.net.br/"
     }
    ]
   },
@@ -3127,12 +3137,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "br-centro-universitario-amparense-sve",
      "naziv": "Centro Universitário Amparense",
-     "web": "http://portal.unisepe.com.br/"
+     "web": "https://portal.unisepe.com.br/"
     }
    ]
   },
@@ -3181,12 +3190,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-da-zona-oeste-sve",
      "naziv": "Universidade Estadual da Zona Oeste",
-     "web": "http://www.uezo.rj.gov.br/"
+     "web": "https://www.uezo.rj.gov.br/"
     }
    ]
   },
@@ -3277,7 +3286,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-cpqrr-sve",
@@ -3294,7 +3303,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-sul-e-sudeste-do-para-sve",
@@ -3695,12 +3704,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-historico-e-geografico-brasileiro-sve",
      "naziv": "Instituto Histórico e Geográfico Brasileiro",
-     "web": "http://www.ihgb.org.br/"
+     "web": "https://www.ihgb.org.br/"
+    },
+    {
+     "id": "br-instituto-historico-e-geografico-brasileiro-ipahb",
+     "naziv": "Instituto de Pesquisas e Análises Históricas e de Ciências Sociais da Baixada Fluminense – IPAHB",
+     "web": "http://www.ipahb.com.br/"
     }
    ]
   },
@@ -3712,7 +3725,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-ensino-superior-do-amazonas-sve",
@@ -3745,12 +3758,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-salvador-sve",
      "naziv": "Universidade Salvador",
-     "web": "http://www.unifacs.br/"
+     "web": "https://www.unifacs.br/"
     }
    ]
   },
@@ -3825,7 +3837,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-de-saude-publica-do-ceara-sve",
@@ -3842,7 +3854,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-virtual-do-estado-de-sao-paulo-sve",
@@ -3896,12 +3908,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-unida-de-suzano-sve",
      "naziv": "Faculdade Unida de Suzano",
-     "web": "http://www.unisuz.edu.br/"
+     "web": "https://www.unisuz.edu.br/"
     }
    ]
   },
@@ -3913,7 +3925,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-passo-fundo-sve",
@@ -3930,12 +3942,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-sociedade-educacional-de-santa-catarina-sve",
      "naziv": "Universidade Sociedade Educacional de Santa Catarina",
-     "web": "http://www.sociesc.org.br/"
+     "web": "https://www.sociesc.org.br/"
     }
    ]
   },
@@ -3947,7 +3959,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-fasbam-sve",
@@ -4078,7 +4090,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-la-salle-sve",
@@ -4095,12 +4107,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-do-estado-do-rio-grande-do-norte-sve",
      "naziv": "Universidade do Estado do Rio Grande do Norte",
-     "web": "http://portal.uern.br/"
+     "web": "https://portal.uern.br/"
     }
    ]
   },
@@ -4238,7 +4249,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-patos-de-minas-sve",
@@ -4255,12 +4266,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-taubate-sve",
      "naziv": "Universidade de Taubaté",
-     "web": "http://www.unitau.br/"
+     "web": "https://www.unitau.br/"
     }
    ]
   },
@@ -4272,12 +4283,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdades-integradas-de-cacoal-sve",
      "naziv": "Faculdades Integradas de Cacoal",
-     "web": "http://www.unescnet.br/"
+     "web": "https://www.unescnet.br/"
     }
    ]
   },
@@ -4454,12 +4465,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-bio-bras-sve",
      "naziv": "Bio-Bras",
-     "web": "http://www.biobras.org.br/"
+     "web": "https://www.biobras.org.br/"
     }
    ]
   },
@@ -4497,17 +4508,17 @@
    ]
   },
   {
-   "id": "br-asm",
+   "id": "br-santa-marcelina-educacao",
    "naziv": "ASM",
    "ror": "https://ror.org/01p3rp369",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "br-asm-sve",
+     "id": "br-santa-marcelina-educacao-sve",
      "naziv": "ASM",
      "web": "https://www.santamarcelina.edu.br/"
     }
@@ -4631,12 +4642,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-sedes-sapientiae-sve",
      "naziv": "Instituto Sedes Sapientiae",
-     "web": "http://sedes.org.br/"
+     "web": "https://sedes.org.br/"
     }
    ]
   },
@@ -4648,12 +4658,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-grupo-ibmec-educacional-sve",
      "naziv": "Grupo Ibmec Educacional",
-     "web": "http://www.grupoibmec.com.br/"
+     "web": "https://www.grupoibmec.com.br/"
     }
    ]
   },
@@ -4665,12 +4675,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-guarulhos-university-sve",
      "naziv": "Guarulhos University",
-     "web": "http://www.ung.br/"
+     "web": "https://www.ung.br/"
     }
    ]
   },
@@ -4762,12 +4771,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-ibirapuera-sve",
      "naziv": "Universidade Ibirapuera",
-     "web": "http://www.ibirapuera.br/"
+     "web": "https://www.ibirapuera.br/"
     }
    ]
   },
@@ -4779,12 +4787,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-volta-redonda-sve",
      "naziv": "Centro Universitário de Volta Redonda",
-     "web": "http://www.unifoa.edu.br/"
+     "web": "https://www.unifoa.edu.br/"
     }
    ]
   },
@@ -4812,12 +4819,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-capital-sve",
      "naziv": "Centro Universitário Capital",
-     "web": "http://www.unicapital.edu.br/"
+     "web": "https://www.unicapital.edu.br/"
     }
    ]
   },
@@ -4861,7 +4868,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-tecnologia-de-registro-sve",
@@ -4878,7 +4885,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-ifpb-sve",
@@ -4911,12 +4918,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-cuiaba-sve",
      "naziv": "Universidade de Cuiabá",
-     "web": "http://www.unic.br/"
+     "web": "https://www.unic.br/"
     }
    ]
   },
@@ -5023,7 +5030,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-para-sve",
@@ -5187,12 +5194,21 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdades-integradas-aparicio-carvalho-sve",
      "naziv": "Faculdades Integradas Aparício Carvalho",
-     "web": "http://www.fimca.com.br/"
+     "web": "https://www.fimca.com.br/"
+    },
+    {
+     "id": "br-faculdades-integradas-aparicio-carvalho-jaru",
+     "naziv": "FIMCA Jaru - Faculdades Integradas Aparício Carvalho",
+     "web": "https://jaru.fimca.com.br/"
+    },
+    {
+     "id": "br-faculdades-integradas-aparicio-carvalho-vilhena",
+     "naziv": "FIMCA Vilhena - Faculdades Integradas Aparício Carvalho",
+     "web": "https://vilhena.fimca.com.br/"
     }
    ]
   },
@@ -5220,7 +5236,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-de-catalao-sve",
@@ -5418,7 +5434,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-de-rondonia-sve",
@@ -5435,12 +5451,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-toledo-sve",
      "naziv": "Centro Universitario Toledo",
-     "web": "http://www.unitoledo.br/"
+     "web": "https://www.unitoledo.br/"
     }
    ]
   },
@@ -5573,12 +5588,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-fundacao-educacional-d-andre-arcoverde-sve",
      "naziv": "Fundação Educacional D. André Arcoverde",
-     "web": "http://faa.edu.br/"
+     "web": "https://faa.edu.br/"
+    },
+    {
+     "id": "br-fundacao-educacional-d-andre-arcoverde-hospital-escola",
+     "naziv": "Hospital Escola de Valença",
+     "web": "https://hospital-escola.unifaa.edu.br/"
     }
    ]
   },
@@ -5654,12 +5673,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-do-estado-de-mato-grosso-sve",
      "naziv": "Universidade do Estado de Mato Grosso",
-     "web": "http://portal.unemat.br/"
+     "web": "https://portal.unemat.br/"
     }
    ]
   },
@@ -5708,12 +5726,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-positivo-sve",
      "naziv": "Universidade Positivo",
-     "web": "http://www.up.edu.br/"
+     "web": "https://www.up.edu.br/"
     }
    ]
   },
@@ -5725,7 +5742,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-jales-sve",
@@ -5811,7 +5828,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-toledo-prudente-centro-universitario-sve",
@@ -5875,7 +5892,6 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-federal-da-integracao-latino-americana-sve",
@@ -5908,12 +5924,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "br-centro-universitario-jorge-amado-sve",
      "naziv": "Centro Universitário Jorge Amado",
-     "web": "http://www.unijorge.edu.br/"
+     "web": "https://www.unijorge.edu.br/"
     }
    ]
   },
@@ -5941,7 +5956,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-belas-artes-sve",
@@ -5995,7 +6010,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-rural-da-amazonia-sve",
@@ -6028,7 +6043,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-de-sao-paulo-sve",
@@ -6203,17 +6218,17 @@
    ]
   },
   {
-   "id": "br-fdf",
+   "id": "br-faculdade-de-direito-de-franca",
    "naziv": "FDF",
    "ror": "https://ror.org/02nsq4g28",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "br-fdf-sve",
+     "id": "br-faculdade-de-direito-de-franca-sve",
      "naziv": "FDF",
      "web": "https://direitofranca.br/"
     }
@@ -6289,12 +6304,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-paulista-de-ensino-e-pesquisa-sve",
      "naziv": "Instituto Paulista de Ensino e Pesquisa",
-     "web": "http://www.ipep.com.br/"
+     "web": "https://www.ipep.com.br/"
     }
    ]
   },
@@ -6655,12 +6670,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-sao-marcos-sve",
      "naziv": "Universidade São Marcos",
-     "web": "http://www.universidadesaomarcos.edu.br/"
+     "web": "https://www.universidadesaomarcos.edu.br/"
     }
    ]
   },
@@ -6720,7 +6735,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-uniprocessus-sve",
@@ -6737,12 +6752,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
    "sastavnice": [
     {
      "id": "br-fundacao-universitaria-jose-bonifacio-sve",
      "naziv": "Fundacao Universitaria Jose Bonifacio",
-     "web": "http://www.fujb.ufrj.br/"
+     "web": "https://www.fujb.ufrj.br/"
     }
    ]
   },
@@ -7015,12 +7029,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-medicina-de-petropolis-sve",
      "naziv": "Faculdade de Medicina de Petrópolis",
-     "web": "http://www.fmpfase.edu.br/"
+     "web": "https://www.fmpfase.edu.br/"
     }
    ]
   },
@@ -7048,7 +7062,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-seduc-sve",
@@ -7081,12 +7095,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-catavento-instituto-sve",
      "naziv": "Catavento Instituto",
-     "web": "http://cataventoinstituto.com.br/"
+     "web": "https://cataventoinstituto.com.br/"
     }
    ]
   },
@@ -7098,7 +7112,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "prazan odgovor",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana-sve",
@@ -7131,7 +7145,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-bahiana-de-medicina-e-saude-publica-sve",
@@ -7267,7 +7281,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-factum-sve",
@@ -7305,12 +7319,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-da-cidade-sve",
      "naziv": "Centro Universitário da Cidade",
-     "web": "http://www.univercidade.br/"
+     "web": "https://www.univercidade.br/"
     }
    ]
   },
@@ -7322,7 +7336,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-tecnica-estadual-adolfo-berezin-extensao-praia-grande-sve",
@@ -7339,7 +7353,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-federal-do-piaui-sve",
@@ -7772,12 +7786,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-vale-do-acarau-sve",
      "naziv": "Universidade Estadual Vale do Acaraú",
-     "web": "http://www.uvanet.br/"
+     "web": "https://www.uvanet.br/"
+    },
+    {
+     "id": "br-universidade-estadual-vale-do-acarau-eventos",
+     "naziv": "UVA - Universidade Estadual Vale do Acaraú || Centro de Ciências Humanas da UVA",
+     "web": "https://eventos.uvanet.br/"
     }
    ]
   },
@@ -7805,12 +7823,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-unirondon-sve",
      "naziv": "Centro Universitário Unirondon",
-     "web": "http://www.faculdadecr.com.br/"
+     "web": "https://www.faculdadecr.com.br/"
     }
    ]
   },
@@ -7902,7 +7920,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-da-fundacao-educacional-guaxupe-sve",
@@ -7951,12 +7969,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-do-centro-oeste-sve",
      "naziv": "Universidade Estadual do Centro-Oeste",
-     "web": "http://www2.unicentro.br/"
+     "web": "https://www2.unicentro.br/"
     }
    ]
   },
@@ -7968,12 +7985,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-de-alagoas-sve",
      "naziv": "Universidade Estadual de Alagoas",
-     "web": "http://uneal.edu.br/"
+     "web": "https://uneal.edu.br/"
     }
    ]
   },
@@ -8081,12 +8098,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-itaituba-sve",
      "naziv": "Faculdade de Itaituba",
-     "web": "http://www.faculdadedeitaituba.com.br/"
+     "web": "https://www.faculdadedeitaituba.com.br/"
     }
    ]
   },
@@ -8098,7 +8115,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-do-norte-paulista-sve",
@@ -8179,12 +8196,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
      "id": "br-pontificia-universidade-catolica-de-minas-gerais-sve",
      "naziv": "Pontifícia Universidade Católica de Minas Gerais",
-     "web": "http://www.pucminas.br/"
+     "web": "https://www.pucminas.br/"
     }
    ]
   },
@@ -8381,17 +8397,17 @@
    ]
   },
   {
-   "id": "br-coc",
+   "id": "br-casa-de-oswaldo-cruz",
    "naziv": "COC",
    "ror": "https://ror.org/03mg1jb55",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "br-coc-sve",
+     "id": "br-casa-de-oswaldo-cruz-sve",
      "naziv": "COC",
      "web": "https://www.coc.fiocruz.br/"
     }
@@ -8446,17 +8462,17 @@
    ]
   },
   {
-   "id": "br-ioc",
+   "id": "br-instituto-oswaldo-cruz",
    "naziv": "IOC",
    "ror": "https://ror.org/03pww0c55",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "br-ioc-sve",
+     "id": "br-instituto-oswaldo-cruz-sve",
      "naziv": "IOC",
      "web": "https://www.ioc.fiocruz.br/"
     }
@@ -8470,12 +8486,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-anhanguera-sve",
      "naziv": "Centro Universitário Anhanguera",
-     "web": "http://www.anhanguera.com/"
+     "web": "https://www.anhanguera.com/"
     }
    ]
   },
@@ -8556,12 +8571,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-plinio-leite-sve",
      "naziv": "Centro Universitário Plínio Leite",
-     "web": "http://www.unipli.com.br/"
+     "web": "https://www.unipli.com.br/"
     }
    ]
   },
@@ -8573,12 +8588,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-tecnologia-de-jahu-sve",
      "naziv": "Faculdade de Tecnologia de Jahu",
-     "web": "http://fatecjahu.edu.br/"
+     "web": "https://fatecjahu.edu.br/"
     }
    ]
   },
@@ -8622,7 +8636,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-do-sul-de-minas-sve",
@@ -8639,7 +8653,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escritorio-tecnico-da-fiocruz-no-ceara-sve",
@@ -8672,12 +8686,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-agreste-de-pernambuco-sve",
      "naziv": "Universidade Federal do Agreste de Pernambuco",
-     "web": "http://ufape.edu.br/"
+     "web": "https://ufape.edu.br/"
     }
    ]
   },
@@ -8818,12 +8831,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: CERT_HAS_EXPIRED",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-militar-de-engenharia-sve",
      "naziv": "Instituto Militar de Engenharia",
-     "web": "http://www.ime.eb.br/"
+     "web": "https://www.ime.eb.br/"
     }
    ]
   },
@@ -8851,12 +8864,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 405",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-norte-sve",
      "naziv": "Instituto Federal de Educação Ciência e Tecnologia do Norte de Minas Gerais",
-     "web": "http://www.ifnmg.edu.br/"
+     "web": "https://www.ifnmg.edu.br/"
     }
    ]
   },
@@ -8900,7 +8913,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "robots.txt vraća HTTP 530",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-monte-serrat-sve",
@@ -9071,12 +9084,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-superior-de-propaganda-e-marketing-sve",
      "naziv": "Escola Superior de Propaganda e Marketing",
-     "web": "http://www2.espm.br/"
+     "web": "https://www2.espm.br/"
     }
    ]
   },
@@ -9088,7 +9101,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-das-americas-sve",
@@ -9261,7 +9274,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-dec-iscp-sve",
@@ -9278,7 +9291,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-rio-grande-do-sul-sve",
@@ -9295,7 +9308,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-catolica-do-salvador-sve",
@@ -9328,7 +9341,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-do-estado-do-para-sve",
@@ -9345,7 +9358,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-epsjv-sve",
@@ -9394,12 +9407,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-acre-sve",
      "naziv": "Instituto Federal de Educação, Ciência e Tecnologia do Acre",
-     "web": "http://portal.ifac.edu.br/"
+     "web": "https://portal.ifac.edu.br/"
     }
    ]
   },
@@ -9427,12 +9440,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-instituto-de-psicologia-comportamental-de-sao-carlos-sve",
      "naziv": "Instituto de Psicologia Comportamental de São Carlos",
-     "web": "http://ipc.psico.net/"
+     "web": "https://ipc.psico.net/"
     }
    ]
   },
@@ -9454,17 +9466,17 @@
    ]
   },
   {
-   "id": "br-ufr",
+   "id": "br-universidade-federal-de-rondonopolis",
    "naziv": "UFR",
    "ror": "https://ror.org/044wn2t24",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "br-ufr-sve",
+     "id": "br-universidade-federal-de-rondonopolis-sve",
      "naziv": "UFR",
      "web": "https://ufr.edu.br/"
     }
@@ -9526,12 +9538,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
    "sastavnice": [
     {
      "id": "br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-amazon-sve",
      "naziv": "Instituto Federal de Educação, Ciência e Tecnologia do Amazonas",
-     "web": "http://www2.ifam.edu.br/"
+     "web": "https://www2.ifam.edu.br/"
     }
    ]
   },
@@ -9658,7 +9669,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-esao-sve",
@@ -9870,7 +9881,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-fatec-sve",
@@ -9887,7 +9898,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-fatecscs-sve",
@@ -9920,12 +9931,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-de-comando-e-estado-maior-do-exercito-sve",
      "naziv": "Escola de Comando e Estado-Maior do Exército",
-     "web": "http://www.eceme.ensino.eb.br/"
+     "web": "https://www.eceme.ensino.eb.br/"
     }
    ]
   },
@@ -9937,7 +9948,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-federal-de-educacao-tecnologica-de-minas-gerais-sve",
@@ -9990,6 +10001,11 @@
      "id": "br-fempar-www3",
      "naziv": "Faculdade Rio",
      "web": "https://www3.mackenzie.br/"
+    },
+    {
+     "id": "br-fempar-backend",
+     "naziv": "Faculdade Brasília",
+     "web": "https://backend.mackenzie.br/"
     }
    ]
   },
@@ -10017,12 +10033,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-odontologia-do-recife-sve",
      "naziv": "Faculdade de Odontologia do Recife",
-     "web": "http://www.for.edu.br/"
+     "web": "https://www.for.edu.br/"
+    },
+    {
+     "id": "br-faculdade-de-odontologia-do-recife-vestibular",
+     "naziv": "FOR - Faculdade de Odontologia do Recife",
+     "web": "https://vestibular.for.edu.br/"
     }
    ]
   },
@@ -10066,7 +10086,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ERR_TLS_CERT_ALTNAME_INVALID",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-municipal-de-sao-jose-sve",
@@ -10083,12 +10103,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "robots.txt ne dopušta",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-fluminense-sve",
      "naziv": "Centro Universitario Fluminense",
-     "web": "http://www.uniflu.edu.br/"
+     "web": "https://www.uniflu.edu.br/"
     }
    ]
   },
@@ -10148,12 +10168,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-paulistano-sve",
      "naziv": "Centro Universitário Paulistano",
-     "web": "http://www.unipaulistana.edu.br/"
+     "web": "https://www.unipaulistana.edu.br/"
     }
    ]
   },
@@ -10181,12 +10200,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-mogi-das-cruzes-sve",
      "naziv": "Universidade de Mogi das Cruzes",
-     "web": "http://www.umc.br/"
+     "web": "https://www.umc.br/"
     }
    ]
   },
@@ -10214,7 +10232,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-do-maranhao-sve",
@@ -10263,12 +10281,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-barra-mansa-sve",
      "naziv": "Centro Universitário de Barra Mansa",
-     "web": "http://web.ubm.br/"
+     "web": "https://web.ubm.br/"
     }
    ]
   },
@@ -10280,12 +10298,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-do-amapa-sve",
      "naziv": "Universidade Estadual do Amapá",
-     "web": "http://www.ueap.edu.br/"
+     "web": "https://www.ueap.edu.br/"
     }
    ]
   },
@@ -10297,12 +10315,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-de-belo-horizonte-sve",
      "naziv": "Centro Universitário de Belo Horizonte",
-     "web": "http://www.unibh.br/"
+     "web": "https://www.unibh.br/"
     }
    ]
   },
@@ -10314,12 +10331,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-senac-sve",
      "naziv": "Centro Universitário Senac",
-     "web": "http://www.sp.senac.br/"
+     "web": "https://www.sp.senac.br/"
     }
    ]
   },
@@ -10442,12 +10458,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-federal-do-norte-do-tocantins-sve",
      "naziv": "Universidade Federal do Norte do Tocantins",
-     "web": "http://ufnt.edu.br/"
+     "web": "https://ufnt.edu.br/"
     }
    ]
   },
@@ -10459,7 +10475,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-atitus-educacao-sve",
@@ -10772,12 +10788,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-casper-libero-sve",
      "naziv": "Faculdade Cásper Líbero",
-     "web": "http://casperlibero.edu.br/"
+     "web": "https://casperlibero.edu.br/"
+    },
+    {
+     "id": "br-faculdade-casper-libero-static",
+     "naziv": "A – Relatório que a empresa preenche e entrega à Faculdade",
+     "web": "https://static.casperlibero.edu.br/"
     }
    ]
   },
@@ -10911,7 +10931,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-undf-sve",
@@ -10928,7 +10948,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-estadual-de-feira-de-santana-sve",
@@ -11022,12 +11042,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdades-de-tecnologia-do-estado-de-sao-paulo-sve",
      "naziv": "Faculdades de Tecnologia do Estado de São Paulo",
-     "web": "http://www.centropaulasouza.sp.gov.br/"
+     "web": "https://www.centropaulasouza.sp.gov.br/"
     }
    ]
   },
@@ -11039,12 +11059,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-herminio-ometto-de-araras-sve",
      "naziv": "Centro Universitário Herminio Ometto de Araras",
-     "web": "http://www.uniararas.br/"
+     "web": "https://www.uniararas.br/"
     }
    ]
   },
@@ -11072,12 +11092,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-mococa-sve",
      "naziv": "Faculdade de Mococa",
-     "web": "http://www.fafem.com.br/"
+     "web": "https://www.fafem.com.br/"
     }
    ]
   },
@@ -11089,7 +11109,6 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
    "sastavnice": [
     {
      "id": "br-farmanguinhos-sve",
@@ -11106,12 +11125,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-unifran-sve",
      "naziv": "UNIFRAN",
-     "web": "http://www.unifran.edu.br/"
+     "web": "https://www.unifran.edu.br/"
     }
    ]
   },
@@ -11123,7 +11141,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-ftsa-sve",
@@ -11156,12 +11174,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-mauricio-de-nassau-sve",
      "naziv": "Centro Universitário Maurício de Nassau",
-     "web": "http://international.mauriciodenassau.edu.br/"
+     "web": "https://international.mauriciodenassau.edu.br/"
     }
    ]
   },
@@ -11237,7 +11255,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-afya-bahia-sve",
@@ -11296,12 +11314,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-catolica-de-quixada-sve",
      "naziv": "Centro Universitário Católica de Quixadá",
-     "web": "http://unicatolicaquixada.edu.br/"
+     "web": "https://unicatolicaquixada.edu.br/"
     }
    ]
   },
@@ -11322,17 +11340,16 @@
    ]
   },
   {
-   "id": "br-eca",
+   "id": "br-escola-de-comunicacoes-e-artes-da-universidade-de-sao-paulo",
    "naziv": "ECA",
    "ror": "https://ror.org/05417aj96",
    "jezici": [
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
-     "id": "br-eca-sve",
+     "id": "br-escola-de-comunicacoes-e-artes-da-universidade-de-sao-paulo-sve",
      "naziv": "ECA",
      "web": "https://www.eca.usp.br/"
     }
@@ -11436,12 +11453,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-central-paulista-sve",
      "naziv": "Centro Universitário Central Paulista",
-     "web": "http://www.unicep.edu.br/"
+     "web": "https://www.unicep.edu.br/"
     }
    ]
   },
@@ -11635,12 +11651,16 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-facene-sve",
      "naziv": "Facene",
-     "web": "http://www.facene.com.br/"
+     "web": "https://www.facene.com.br/"
+    },
+    {
+     "id": "br-facene-virtual",
+     "naziv": "Acesso ao site | Faculdades Nova Esperança",
+     "web": "https://virtual.facene.com.br/"
     }
    ]
   },
@@ -11684,12 +11704,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdades-integradas-de-sao-paulo-sve",
      "naziv": "Faculdades Integradas de São Paulo",
-     "web": "http://portal.fisp.br/"
+     "web": "https://portal.fisp.br/"
     }
    ]
   },
@@ -11701,7 +11721,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-do-estado-de-minas-gerais-sve",
@@ -11766,12 +11786,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-catolico-do-sudoeste-do-parana-sve",
      "naziv": "Centro Universitário Católico do Sudoeste do Paraná",
-     "web": "http://www.unics.edu.br/"
+     "web": "https://www.unics.edu.br/"
     }
    ]
   },
@@ -11978,12 +11998,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-cruzeiro-do-sul-sve",
      "naziv": "Universidade Cruzeiro do Sul",
-     "web": "http://www.cruzeirodosul.edu.br/"
+     "web": "https://www.cruzeirodosul.edu.br/"
     }
    ]
   },
@@ -12094,12 +12113,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-universidade-de-santo-amaro-sve",
      "naziv": "Universidade de Santo Amaro",
-     "web": "http://www.unisa.br/"
+     "web": "https://www.unisa.br/"
     }
    ]
   },
@@ -12152,22 +12170,6 @@
    ]
   },
   {
-   "id": "br-uninga",
-   "naziv": "UNINGÁ",
-   "ror": "https://ror.org/05pmky480",
-   "jezici": [
-    "pt",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "br-uninga-sve",
-     "naziv": "UNINGÁ",
-     "web": "https://uninga.br/"
-    }
-   ]
-  },
-  {
    "id": "br-cpqam",
    "naziv": "CPqAM",
    "ror": "https://ror.org/05pq9gb81",
@@ -12196,11 +12198,6 @@
      "id": "br-centro-universitario-ateneu-sve",
      "naziv": "Centro Universitário Ateneu",
      "web": "https://uniateneu.edu.br/"
-    },
-    {
-     "id": "br-centro-universitario-ateneu-publicacoes",
-     "naziv": "Guia da Faculdade 2026",
-     "web": "https://publicacoes.estadao.com.br/"
     }
    ]
   },
@@ -12244,12 +12241,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-federal-de-educacao-tecnologica-do-maranhao-sve",
      "naziv": "Federal de Educação Tecnológica do Maranhão",
-     "web": "http://portal.ifma.edu.br/"
+     "web": "https://portal.ifma.edu.br/"
     }
    ]
   },
@@ -12282,12 +12279,11 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-escola-superior-dom-helder-camara-sve",
      "naziv": "Escola Superior Dom Helder Câmara",
-     "web": "http://domhelder.edu.br/"
+     "web": "https://domhelder.edu.br/"
     }
    ]
   },
@@ -12462,12 +12458,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-faculdade-de-pato-branco-sve",
      "naziv": "Faculdade de Pato Branco",
-     "web": "http://www.fadep.br/"
+     "web": "https://www.fadep.br/"
     }
    ]
   },
@@ -12479,12 +12475,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-servico-nacional-de-aprendizagem-comercial-sve",
      "naziv": "Serviço Nacional de Aprendizagem Comercial",
-     "web": "http://www.senac.br/"
+     "web": "https://www.senac.br/"
     }
    ]
   },
@@ -12608,12 +12604,12 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-centro-universitario-geraldo-di-biase-sve",
      "naziv": "Centro Universitário Geraldo Di Biase",
-     "web": "http://www2.ugb.edu.br/"
+     "web": "https://www2.ugb.edu.br/"
     }
    ]
   },
@@ -12673,7 +12669,7 @@
     "pt",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "br-campus-da-puc-minas-sve",

@@ -8,16 +8,20 @@
  *   - boduje se samo citat koji je stvarno nadjen u registriranoj snimci; ostalo je `draft`;
  *   - fakultet bez ijednog potvrdjenog pravila za vrstu rada nema profil (ide na opcu provjeru).
  */
+import { toLatin } from '../../src/utils/cyrillic';
 import type { Izvor, Potvrda, Pravilo, Zapis } from './izvori.mts';
+import { sha256 } from './izvori.mts';
 
 interface Sastavnica { id: string; naziv: string; web?: string }
 export interface Ustanova { id: string; naziv: string; sastavnice: Sastavnica[]; bezStranice?: string[] }
-export interface Zemlja { kod: string; naziv: string }
+export interface Zemlja { kod: string; naziv: string; pisma?: string[] }
 export interface Dokaz { izvor: Izvor; mjesto: string }
 export interface Ulaz {
   zemlja: Zemlja;
   ustanove: Ustanova[];
   potvrda: Potvrda;
+  /** Ispravci imena koja sluzbeni registar vodi s greskom, odrezano ili bez mjesta. */
+  nazivi?: Record<string, string>;
   /** Dokaz za citat pravila u dokumentu koji ureduje tu vrstu rada, ili null kad ga nema. */
   dokaz: (z: Zapis, dimenzija: string, vrsta: string) => Dokaz | null;
 }
@@ -57,21 +61,26 @@ const RAZINE = [
   { workType: 'seminar', slug: 'seminarski', vrste: ['seminarski'] },
   { workType: 'final', slug: 'zavrsni', vrste: ['završni'] },
   { workType: 'graduate', slug: 'diplomski', vrste: ['diplomski', 'magistarski'] },
+  { workType: 'specialist', slug: 'specijalisticki', vrste: ['specijalistički'] },
   { workType: 'doctoral', slug: 'doktorski', vrste: ['doktorski'] },
 ] as const;
 const VRSTE: ReadonlySet<string> = new Set(RAZINE.flatMap((r) => [...r.vrste]));
 
-const slug = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
+const slug = (s: string): string => toLatin(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd')
   .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const zaCijelu = (id: string): boolean => id.endsWith('-sve');
 const kljuc = (z: Zapis): string => z.unos ?? z.id;
 
-/** Preglednik ustanove je s nekih stranica pokupio i tekst poveznice; ime fakulteta je ispred njega. */
-const imeJedinice = (naziv: string): string => naziv.replace(/\s*(saznaj više|opširnije|→).*$/i, '').replace(/\s+/g, ' ').trim();
+/**
+ * Preglednik ustanove je s nekih stranica pokupio i tekst poveznice; ime fakulteta je ispred njega.
+ * Registar uz ime vodi pravni status, a polusloženicu pise s razmacima oko crtice.
+ */
+const imeJedinice = (naziv: string): string => naziv.replace(/\s*(saznaj više|opširnije|→).*$/i, '')
+  .replace(/\s+(без својства правног лица|акт упозорења.*)$/i, '').replace(/(\p{Ll}о) - (?=\p{Ll})/gu, '$1-').replace(/\s+/g, ' ').trim();
 const nijeJedinica = (naziv: string): boolean => /prijava u sustav|e-nastava|moodle/i.test(naziv);
 
-/** Id profila (jedinica, vrsta rada, inacica) smije imati 80 znakova, inace ga analitika odbacuje. */
-const NAJDULJI_ID = 60;
+/** Id profila (jedinica, vrsta rada, inacica) smije imati 80 znakova (najdulji nastavak je -diplomski-magistarski), inace ga analitika odbacuje. */
+const NAJDULJI_ID = 58;
 const kratkiId = (id: string): string => (id.length <= NAJDULJI_ID ? id : id.slice(0, NAJDULJI_ID + 1).replace(/-[^-]*$/, ''));
 
 interface Jedinica { id: string; name: string; ids: string[] }
@@ -89,7 +98,10 @@ function jedinice(u: Ustanova, ime: string, sPravilima: ReadonlySet<string>): Je
   for (const s of u.sastavnice) dodaj(s.id, s.naziv);
   for (const naziv of u.bezStranice ?? []) dodaj(`${u.id}-${slug(naziv)}`, naziv);
   if (!out.size) dodaj(`${u.id}-sve`, ime);
-  const sve = [...out.values()].map((j) => ({ ...j, id: kratkiId(j.id) }));
+  const kratki = [...out.values()].map((j) => ({ ...j, id: kratkiId(j.id), puni: j.id }));
+  // Dugo ime ustanove pojede razliku medju odsjecima; tada id zavrsava otiskom punog id-a, jednakim u svakom prolazu.
+  const sve = kratki.map(({ puni, ...j }) => (puni === j.id || kratki.filter((k) => k.id === j.id).length === 1 ? j
+    : { ...j, id: `${j.id.slice(0, NAJDULJI_ID - 7).replace(/-+$/, '')}-${sha256(puni).slice(0, 6)}` }));
   if (new Set(sve.map((j) => j.id)).size !== sve.length) throw new Error(`${u.id}: dvije jedinice istog skracenog id-a`);
   return sve;
 }
@@ -98,7 +110,17 @@ interface Izbor { z: Zapis; dim: string; p: Pravilo; citat: string; dokaz: Dokaz
 type Pravila = Map<string, Izbor>;
 const boduje = (i: Izbor): boolean => !!i.dokaz && !i.p.preporuka;
 
-export function slozi({ zemlja, ustanove, potvrda, dokaz }: Ulaz): Izlaz {
+/** Zemlja koja pise i latinicom prikazuje se latinicom, kao i sucelje; sluzbeno cirilicno ime ostaje kao drugo ime. */
+const uLatinicu = (zemlja: Zemlja): ((s: string) => string) => (zemlja.pisma?.includes('latinica') ? toLatin : (s) => s);
+
+export function slozi({ zemlja, ustanove: izRegistra, potvrda, dokaz, nazivi = {} }: Ulaz): Izlaz {
+  const pravoIme = (n: string): string => nazivi[n] ?? n;
+  const ustanove = izRegistra.map((u) => ({
+    ...u, naziv: pravoIme(u.naziv), sastavnice: u.sastavnice.map((s) => ({ ...s, naziv: pravoIme(s.naziv) })), bezStranice: u.bezStranice?.map(pravoIme),
+  }));
+  // Na mjestu, jer se dokaz trazi po samom zapisu.
+  for (const z of potvrda.zapisi) { z.ustanova = pravoIme(z.ustanova); z.jedinica = pravoIme(z.jedinica); }
+  const prikaz = uLatinicu(zemlja);
   const napomene: string[] = [];
   const katalog: Obj[] = [];
   const profili: Obj[] = [];
@@ -195,12 +217,12 @@ export function slozi({ zemlja, ustanove, potvrda, dokaz }: Ulaz): Izlaz {
   for (const u of ustanove) {
     const suSve = new Set(u.sastavnice.filter((s) => zaCijelu(s.id)).map((s) => s.id));
     const zapisiU = potvrda.zapisi.filter((z) => u.sastavnice.some((s) => s.id === z.id));
-    const ime = zapisiU[0]?.ustanova ?? u.naziv;
+    const ime = prikaz(imeJedinice(zapisiU[0]?.ustanova ?? u.naziv));
     const drugaImena = [...new Set([u.naziv, ...u.sastavnice.filter((s) => zaCijelu(s.id)).map((s) => s.naziv)])].filter((n) => n !== ime);
     const opci = zapisiU.filter((z) => suSve.has(z.id) && !z.opseg);
     const units: Obj[] = [];
 
-    for (const j of jedinice(u, ime, sPravilima)) {
+    for (const j of jedinice(u, ime, sPravilima).map((x) => ({ ...x, name: prikaz(x.name) }))) {
       const svi = zapisiU.filter((z) => j.ids.includes(z.id));
       const vlastiti = svi.filter((z) => {
         if (zaCijelu(z.id) || z.opseg) return false;
@@ -267,10 +289,13 @@ export function slozi({ zemlja, ustanove, potvrda, dokaz }: Ulaz): Izlaz {
         iskoristeni.add(z);
         const o = z.opseg as { predmet?: string; odsjek?: string; oznake?: string[]; jezik?: string };
         const oznake = o.oznake ?? [];
-        const name = o.predmet ?? o.odsjek ?? (oznake.length ? `${oznake.length > 1 ? 'Predmeti' : 'Predmet'} ${oznake.join(' i ')}` : '');
+        const name = prikaz(o.predmet ?? o.odsjek ?? '') || (oznake.length ? `${oznake.length > 1 ? 'Predmeti' : 'Predmet'} ${oznake.join(' i ')}` : '');
         const izbori = Object.keys(DIMENZIJE).filter((d) => z.pravila[d]).map((dim): Izbor => ({ z, dim, p: z.pravila[dim], citat: z.pravila[dim].citatPoVrsti?.[z.vrste[0]] ?? z.pravila[dim].citat, dokaz: dokaz(z, dim, z.vrste[0]) }));
         if (!name || !izbori.some((i) => i.dokaz)) { napomene.push(`${kljuc(z)}: opseg bez imena ili bez potvrdenog citata; nije primijenjen`); continue; }
-        const id = `${j.id}-${slug(o.predmet ?? o.odsjek ?? oznake.join(' '))}`;
+        const razine = RAZINE.filter((r) => r.vrste.some((v) => z.vrste.includes(v)));
+        const osnova = `${j.id}-${slug(o.predmet ?? o.odsjek ?? oznake.join(' '))}`;
+        // Isti odsjek moze imati zaseban pravilnik za svaku vrstu rada.
+        const id = odjeli.some((d) => d.id === osnova) ? `${osnova}-${razine[0]?.slug}` : osnova;
         const obvezna = izbori.filter(boduje);
         nacrti[id] = izbori.map((i) => unos(id, i));
         odjeli.push({
@@ -279,7 +304,7 @@ export function slozi({ zemlja, ustanove, potvrda, dokaz }: Ulaz): Izlaz {
           name,
           status: 'partial',
           programs: [PROGRAM],
-          workTypes: RAZINE.filter((r) => r.vrste.some((v) => z.vrste.includes(v))).map((r) => r.workType),
+          workTypes: razine.map((r) => r.workType),
           ruleAuthority: 'official-sources-only',
           prepoznaj: oznake.length ? oznake : [name],
           rules: vrijednosti(obvezna),
@@ -300,9 +325,12 @@ export function slozi({ zemlja, ustanove, potvrda, dokaz }: Ulaz): Izlaz {
   return { katalog, profili, odjeli, nacrti, napomene: [...new Set(napomene)] };
 }
 
-/** Zapisi drugih zemalja i Hrvatske ostaju, zapisi ove zemlje se zamjenjuju. */
-export const zamijeni = <T,>(postojeci: T[], novi: T[], izZemlje: (x: T) => boolean): T[] =>
-  [...postojeci.filter((x) => !izZemlje(x)), ...novi];
+/** Zapisi drugih zemalja i Hrvatske ostaju, zapisi ove zemlje se zamjenjuju na svome mjestu, pa redoslijed zemalja miruje. */
+export const zamijeni = <T,>(postojeci: T[], novi: T[], izZemlje: (x: T) => boolean): T[] => {
+  const prvi = postojeci.findIndex(izZemlje);
+  const prije = (prvi < 0 ? postojeci : postojeci.slice(0, prvi));
+  return [...prije, ...novi, ...(prvi < 0 ? [] : postojeci.slice(prvi).filter((x) => !izZemlje(x)))];
+};
 
 /**
  * Dnevnik je append-only: dodaje se samo ono cega u njemu jos nema, a pravilo koje se vise ne

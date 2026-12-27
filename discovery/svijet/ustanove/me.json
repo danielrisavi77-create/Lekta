@@ -1,393 +1,408 @@
 {
  "zemlja": "ME",
- "izvor": "ROR (CC0) i stranice ustanova",
+ "provjereno": "2026-12-27",
+ "napomena": "Popis je slozen iz sluzbenog registra: https://akokvo.me/ustanove-visokog-obrazovanja/",
  "ustanove": [
   {
-   "id": "me-faculty-for-state-and-european-studies",
-   "naziv": "Faculty for State and European Studies",
-   "ror": "https://ror.org/01rbdtr54",
+   "id": "me-univerzitet-adriatik",
+   "naziv": "Универзитет Адриатик",
+   "vrsta": "univerzitet",
    "jezici": [
-    "cnr",
-    "en"
+    "sr",
+    "hr"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "me-faculty-for-state-and-european-studies-sve",
-     "naziv": "Faculty for State and European Studies",
-     "web": "http://www.fdes.me/"
+     "id": "me-adriatic-university-bar-sve",
+     "naziv": "Универзитет Адриатик",
+     "web": "https://www.univerzitetadriatik.com/"
+    },
+    {
+     "id": "me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva",
+     "naziv": "Факултет за бизнис и туризам Будва",
+     "web": "https://www.fbt-budva.com/index.php?lang=me"
+    },
+    {
+     "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+     "naziv": "Факултет за медитеранске пословне студије",
+     "web": "http://www.fms-tivat.me/"
+    },
+    {
+     "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+     "naziv": "Факултет за менаџмент Херцег Нови",
+     "web": "http://www.fm-hn.com/"
+    },
+    {
+     "id": "me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-pravo",
+     "naziv": "Факултет за пословну економију и право",
+     "web": "https://fpep.me/"
+    },
+    {
+     "id": "me-fakultet-za-mediteranske-poslovne-studije-pfbar",
+     "naziv": "Поморски факултет Бар",
+     "web": "https://pfbar.me/"
     }
+   ],
+   "bezStranice": [
+    "Факултет за саобраћај и комуникације"
    ]
   },
   {
-   "id": "me-university-of-donja-gorica",
-   "naziv": "University of Donja Gorica",
-   "ror": "https://ror.org/00pz8ca62",
+   "id": "me-univerzitet-mediteran",
+   "naziv": "Универзитет Медитеран",
+   "vrsta": "univerzitet",
    "jezici": [
-    "cnr",
-    "en"
+    "sr",
+    "hr"
    ],
-   "sastavnice": [
-    {
-     "id": "me-university-of-donja-gorica-sve",
-     "naziv": "University of Donja Gorica",
-     "web": "https://www.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fdm",
-     "naziv": "Fakultet za dizajn i multimediju",
-     "web": "https://fdm.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fist",
-     "naziv": "Fakultet za informacione sisteme i tehnologije",
-     "web": "https://fist.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fkt",
-     "naziv": "Fakultet za kulturu i turizam",
-     "web": "https://fkt.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fmefb",
-     "naziv": "Fakultet za međunarodnu ekonomiju, finansije i biznis",
-     "web": "https://fmefb.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fpn",
-     "naziv": "Fakultet pravnih nauka",
-     "web": "https://fpn.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fprn",
-     "naziv": "Fakultet primijenjene nauke",
-     "web": "https://fprn.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fptbhe",
-     "naziv": "Fakultet za prehrambenu tehnologiju, bezbjednost hrane i ekologiju",
-     "web": "https://fptbhe.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fsm",
-     "naziv": "Fakultet za sportski menadžment",
-     "web": "https://fsm.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-fu",
-     "naziv": "Fakultet umjetnosti",
-     "web": "https://fu.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-hs",
-     "naziv": "FakultetiFakulteti",
-     "web": "https://hs.udg.edu.me/"
-    },
-    {
-     "id": "me-university-of-donja-gorica-politehnika",
-     "naziv": "FakultetiFakulteti",
-     "web": "https://politehnika.udg.edu.me/"
-    }
-   ]
-  },
-  {
-   "id": "me-fakultet-za-poslovni-menadzment-u-baru",
-   "naziv": "Fakultet za Poslovni Menadžment u Baru",
-   "ror": "https://ror.org/059hjkt43",
-   "jezici": [
-    "cnr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
-     "naziv": "Fakultet za Poslovni Menadžment u Baru",
-     "web": "http://www.fpm.me/"
-    },
-    {
-     "id": "me-fakultet-za-poslovni-menadzment-u-baru-dl",
-     "naziv": "Fakultet za poslovni menadžment: Prijavite se na sajt",
-     "web": "https://dl.fpm.me/"
-    }
-   ]
-  },
-  {
-   "id": "me-university-of-montenegro",
-   "naziv": "University of Montenegro",
-   "ror": "https://ror.org/02drrjp49",
-   "jezici": [
-    "cnr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "me-university-of-montenegro-sve",
-     "naziv": "University of Montenegro",
-     "web": "https://www.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-af",
-     "naziv": "Arhitektonski fakultet",
-     "web": "https://www.ucg.ac.me/af",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-alumnipf",
-     "naziv": "Alumni akademija",
-     "web": "https://alumnipf.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-biocan",
-     "naziv": "Medicinski fakultet",
-     "web": "https://biocan.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-btf",
-     "naziv": "Biotehnički fakultet",
-     "web": "https://www.ucg.ac.me/btf",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-cabufal",
-     "naziv": "Capacity Building of the Faculty of Law",
-     "web": "http://cabufal.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-digitalniherbarijum",
-     "naziv": "Prirodno-matematički fakultet",
-     "web": "https://digitalniherbarijum.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-dl",
-     "naziv": "Pomorski fakultet Kotor",
-     "web": "https://dl.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-ef",
-     "naziv": "Ekonomski fakultet",
-     "web": "https://www.ucg.ac.me/ef",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-eindex",
-     "naziv": "Pomorski fakultet Kotor",
-     "web": "https://eindex.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-enemlos",
-     "naziv": "Pravni fakultet",
-     "web": "https://www.enemlos.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-fdu",
-     "naziv": "Fakultet dramskih umjetnosti",
-     "web": "https://www.ucg.ac.me/fdu",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-flu",
-     "naziv": "Fakultet likovnih umjetnosti",
-     "web": "https://www.ucg.ac.me/flu",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-folia",
-     "naziv": "Filološki fakultet",
-     "web": "https://www.folia.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-fpn",
-     "naziv": "Fakultet političkih nauka",
-     "web": "https://www.ucg.ac.me/fpn",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-fth",
-     "naziv": "Fakultet za turizam i hotelijerstvo",
-     "web": "https://www.ucg.ac.me/fth",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-gea",
-     "naziv": "Filozofski fakultet",
-     "web": "https://www.gea.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-gnp",
-     "naziv": "Građevinski fakultet",
-     "web": "https://www.gnp.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-jee",
-     "naziv": "Elektrotehnički fakultet",
-     "web": "https://jee.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-jms",
-     "naziv": "Časopis Pomorskog fakulteta Kotor",
-     "web": "https://www.jms.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-kimc",
-     "naziv": "Pomorski fakultet Kotor",
-     "web": "https://www.kimc.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-ll",
-     "naziv": "Filološki fakultet",
-     "web": "https://ll.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-mail",
-     "naziv": "Pomorski fakultet Kotor",
-     "web": "https://mail.edu.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-mf",
-     "naziv": "Mašinski fakultet",
-     "web": "https://www.ucg.ac.me/mf",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-mleuim",
-     "naziv": "Pravni fakultet",
-     "web": "https://www.mleuim.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-mtf",
-     "naziv": "Tehnološki fakultet",
-     "web": "https://www.ucg.ac.me/mtf",
-     "podstranica": true
-    },
-    {
-     "id": "me-university-of-montenegro-old",
-     "naziv": "Fakultet za sport i fizičko vaspitanje - stari sajt",
-     "web": "https://old.fsnk.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-rijec",
-     "naziv": "Filološki fakultet",
-     "web": "https://www.rijec.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-smartwb",
-     "naziv": "Građevinski fakultet",
-     "web": "https://www.smartwb.ucg.ac.me/"
-    },
-    {
-     "id": "me-university-of-montenegro-socioloskaluca",
-     "naziv": "Filozofski fakultet",
-     "web": "https://www.socioloskaluca.ucg.ac.me/"
-    }
-   ]
-  },
-  {
-   "id": "me-mediterranean-university",
-   "naziv": "Mediterranean University",
-   "ror": "https://ror.org/03tsjvt68",
-   "jezici": [
-    "cnr",
-    "en"
-   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "me-mediterranean-university-sve",
-     "naziv": "Mediterranean University",
+     "naziv": "Универзитет Медитеран",
      "web": "https://unimediteran.net/"
     },
     {
-     "id": "me-mediterranean-university-e-fit",
-     "naziv": "Fakultet za informacione tehnologije",
-     "web": "https://e-fit.unimediteran.net/"
-    },
-    {
-     "id": "me-mediterranean-university-fit",
-     "naziv": "Fakultet za informacione tehnologije",
-     "web": "https://fit.unimediteran.net/"
+     "id": "me-univerzitet-mediteran-fakultet-vizuelnih-umjetnosti",
+     "naziv": "Факултет визуелних умјетности",
+     "web": "https://fvu.unimediteran.net/index.php/mne/"
     },
     {
      "id": "me-mediterranean-university-fps",
-     "naziv": "Fakultet za ekonomiju i biznis",
+     "naziv": "Факултет за економију и бизнис",
      "web": "https://fps.unimediteran.net/"
     },
     {
+     "id": "me-mediterranean-university-e-fit",
+     "naziv": "Факултет за информационе технологије",
+     "web": "https://e-fit.unimediteran.net/"
+    },
+    {
      "id": "me-mediterranean-university-fsj",
-     "naziv": "Fakultet za strane jezike",
+     "naziv": "Факултет за стране језике",
      "web": "https://fsj.unimediteran.net/"
     },
     {
      "id": "me-mediterranean-university-ftht",
-     "naziv": "Fakultet za turizam",
+     "naziv": "Факултет за туризам",
      "web": "https://ftht.unimediteran.net/"
     },
     {
-     "id": "me-mediterranean-university-fvu",
-     "naziv": "Fakultet vizuelnih umjetnosti",
-     "web": "http://fvu.me/"
-    },
-    {
      "id": "me-mediterranean-university-pf",
-     "naziv": "Pravni fakultet",
+     "naziv": "Правни факултет",
      "web": "https://pf.unimediteran.net/"
     }
    ]
   },
   {
-   "id": "me-fakultet-za-menadzment-herceg-novi",
-   "naziv": "Fakultet za menadžment Herceg Novi",
-   "ror": "https://ror.org/01jq1mc68",
+   "id": "me-univerzitet-donja-gorica",
+   "naziv": "Универзитет Доња Горица",
+   "vrsta": "univerzitet",
    "jezici": [
-    "cnr",
-    "en"
+    "sr",
+    "hr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "me-fakultet-za-menadzment-herceg-novi-sve",
-     "naziv": "Fakultet za menadžment Herceg Novi",
-     "web": "http://www.fm-hn.com/"
+     "id": "me-university-of-donja-gorica-sve",
+     "naziv": "Универзитет Доња Горица",
+     "web": "https://www.udg.edu.me/"
     },
     {
-     "id": "me-fakultet-za-menadzment-herceg-novi-elearn",
-     "naziv": "elearn - Fakultet za menadžment Herceg Novi: Log in to the site",
-     "web": "https://elearn.fm-hn.com/"
+     "id": "me-university-of-donja-gorica-fpn",
+     "naziv": "Факултет правних наука",
+     "web": "https://fpn.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fprn",
+     "naziv": "Факултет примијењене науке",
+     "web": "https://fprn.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fu",
+     "naziv": "Факултет умјетности",
+     "web": "https://fu.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fdm",
+     "naziv": "Факултет за дизајн и мултимедију",
+     "web": "https://fdm.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fmefb",
+     "naziv": "Факултет за међународну економију, финансије и бизнис",
+     "web": "https://fmefb.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fkt",
+     "naziv": "Факултет за културу и туризам",
+     "web": "https://fkt.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fptbhe",
+     "naziv": "Факултет за прехрамбену технологију, безбиједност хране и екологију",
+     "web": "https://fptbhe.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fist",
+     "naziv": "Факултет за информационе системе и технологије",
+     "web": "https://fist.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-fsm",
+     "naziv": "Факултет за спортски менаџмент",
+     "web": "https://fsm.udg.edu.me/"
+    },
+    {
+     "id": "me-univerzitet-donja-gorica-filoloski-fakultet",
+     "naziv": "Филолошки факултет",
+     "web": "https://ff.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-hs",
+     "naziv": "Хуманистичке студије",
+     "web": "https://hs.udg.edu.me/"
+    },
+    {
+     "id": "me-university-of-donja-gorica-politehnika",
+     "naziv": "Политехника",
+     "web": "https://politehnika.udg.edu.me/"
     }
    ]
   },
   {
-   "id": "me-adriatic-university-bar",
-   "naziv": "Adriatic University Bar",
-   "ror": "https://ror.org/028ngf657",
+   "id": "me-univerzitet-crne-gore",
+   "naziv": "Универзитет Црне Горе",
+   "vrsta": "univerzitet",
    "jezici": [
-    "cnr",
-    "en"
+    "sr",
+    "hr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "me-adriatic-university-bar-sve",
-     "naziv": "Adriatic University Bar",
-     "web": "https://www.univerzitetadriatik.com/"
+     "id": "me-university-of-montenegro-sve",
+     "naziv": "Универзитет Црне Горе",
+     "web": "https://www.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-ef",
+     "naziv": "Економски факултет",
+     "web": "https://www.ucg.ac.me/ef"
+    },
+    {
+     "id": "me-university-of-montenegro-af",
+     "naziv": "Архитектонски факултет",
+     "web": "https://www.ucg.ac.me/af"
+    },
+    {
+     "id": "me-university-of-montenegro-btf",
+     "naziv": "Биотехнички факултет",
+     "web": "https://www.ucg.ac.me/btf"
+    },
+    {
+     "id": "me-university-of-montenegro-jee",
+     "naziv": "Електротехнички факултет",
+     "web": "https://jee.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-fdu",
+     "naziv": "Факултет драмских умјетности",
+     "web": "https://www.ucg.ac.me/fdu"
+    },
+    {
+     "id": "me-university-of-montenegro-flu",
+     "naziv": "Факултет ликовних умјетности",
+     "web": "https://www.ucg.ac.me/flu"
+    },
+    {
+     "id": "me-university-of-montenegro-fpn",
+     "naziv": "Факултет политичких наука",
+     "web": "https://www.ucg.ac.me/fpn"
+    },
+    {
+     "id": "me-university-of-montenegro-old",
+     "naziv": "Факултет за спорт и физичко васпитање",
+     "web": "https://old.fsnk.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-fth",
+     "naziv": "Факултет за туризам и хотелијерство",
+     "web": "https://www.ucg.ac.me/fth"
+    },
+    {
+     "id": "me-university-of-montenegro-folia",
+     "naziv": "Филолошки факултет",
+     "web": "https://www.folia.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-gea",
+     "naziv": "Филозофски факултет",
+     "web": "https://www.gea.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-gnp",
+     "naziv": "Грађевински факултет",
+     "web": "https://www.gnp.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-mf",
+     "naziv": "Машински факултет",
+     "web": "https://www.ucg.ac.me/mf"
+    },
+    {
+     "id": "me-university-of-montenegro-biocan",
+     "naziv": "Медицински факултет",
+     "web": "https://biocan.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-mtf",
+     "naziv": "Металуршко-технолошки факултет",
+     "web": "https://www.ucg.ac.me/mtf"
+    },
+    {
+     "id": "me-univerzitet-crne-gore-muzicka-akademija",
+     "naziv": "Музичка академија",
+     "web": "https://www.ucg.ac.me/mak"
+    },
+    {
+     "id": "me-university-of-montenegro-dl",
+     "naziv": "Поморски факултет Котор",
+     "web": "https://dl.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-enemlos",
+     "naziv": "Правни факултет",
+     "web": "https://www.enemlos.ucg.ac.me/"
+    },
+    {
+     "id": "me-university-of-montenegro-digitalniherbarijum",
+     "naziv": "Природно-математички факултет",
+     "web": "https://digitalniherbarijum.ucg.ac.me/"
+    },
+    {
+     "id": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-studije",
+     "naziv": "Центар за интердисциплинарне студије",
+     "web": "https://www.ucg.ac.me/cis"
     }
    ]
   },
   {
-   "id": "me-fakultet-za-mediteranske-poslovne-studije",
-   "naziv": "Fakultet za Mediteranske Poslovne Studije",
-   "ror": "https://ror.org/035ckv436",
+   "id": "me-fakultet-za-internacionalni-menadzment-u",
+   "naziv": "Факултет за интернационални менаџмент у туризму и хотелијерству – ХЕЦ",
+   "vrsta": "visoka skola",
    "jezici": [
-    "cnr",
-    "en"
+    "sr",
+    "hr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
-     "naziv": "Fakultet za Mediteranske Poslovne Studije",
-     "web": "http://www.fms-tivat.me/"
-    },
-    {
-     "id": "me-fakultet-za-mediteranske-poslovne-studije-pfbar",
-     "naziv": "FAKULTET ZA POMORSTVO I TURIZAM BAR",
-     "web": "https://pfbar.me/"
+     "id": "me-fakultet-za-internacionalni-menadzment-u",
+     "naziv": "Факултет за интернационални менаџмент у туризму и хотелијерству – ХЕЦ",
+     "web": "https://hecfakultet.com/me/"
     }
+   ]
+  },
+  {
+   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+   "naziv": "Факултет за црногорски језик и књижевност",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr",
+    "hr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+     "naziv": "Факултет за црногорски језик и књижевност",
+     "web": "https://fcjk.ac.me/"
+    }
+   ]
+  },
+  {
+   "id": "me-fakultet-za-drzavne-i-evropske-studije",
+   "naziv": "Факултет за државне и европске студије",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr",
+    "hr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "me-faculty-for-state-and-european-studies-sve",
+     "naziv": "Факултет за државне и европске студије",
+     "web": "https://www.fdes.me/"
+    }
+   ]
+  },
+  {
+   "id": "me-fakultet-za-poslovni-menadzment-bar",
+   "naziv": "Факултет за пословни менаџмент Бар",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr",
+    "hr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "me-fakultet-za-poslovni-menadzment-u-baru-sve",
+     "naziv": "Факултет за пословни менаџмент Бар",
+     "web": "http://www.fpm.me/"
+    }
+   ]
+  },
+  {
+   "id": "me-visoka-medicinska-skola-iceps",
+   "naziv": "Висока медицинска школа ИЦЕПС",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr",
+    "hr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "me-visoka-medicinska-skola-iceps",
+     "naziv": "Висока медицинска школа ИЦЕПС",
+     "web": "https://iceps.edu.me/"
+    }
+   ]
+  },
+  {
+   "id": "me-fakulteta-slobodnih-umjetnosti-i-nauka",
+   "naziv": "Факултета слободних умјетности и наука",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr",
+    "hr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "me-fakulteta-slobodnih-umjetnosti-i-nauka",
+     "naziv": "Факултета слободних умјетности и наука",
+     "web": "https://flas.university/"
+    }
+   ]
+  },
+  {
+   "id": "me-pedagoski-fakultet-bar",
+   "naziv": "Педагошки факултет Бар",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr",
+    "hr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [],
+   "bezStranice": [
+    "Педагошки факултет Бар"
    ]
   }
  ]

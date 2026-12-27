@@ -130,10 +130,13 @@ export function createFetcher(options = {}) {
   let requests = 0;
   const waiting = [];
 
+  // Red cekanja dijeli cijeli domacin, a kvar i robots.txt pripadaju adresi: ugasen http:// ne znaci da ne radi https://.
+  const lines = new Map();
   const hostOf = (url) => {
-    const { host } = new URL(url);
-    if (!hosts.has(host)) hosts.set(host, { chain: Promise.resolve(), failures: 0, robots: null, last: 0 });
-    return hosts.get(host);
+    const { host, origin } = new URL(url);
+    if (!lines.has(host)) lines.set(host, { chain: Promise.resolve(), last: 0 });
+    if (!hosts.has(origin)) hosts.set(origin, { line: lines.get(host), failures: 0, robots: null });
+    return hosts.get(origin);
   };
   const acquire = async () => {
     if (active >= cfg.globalLimit) await new Promise((resolve) => waiting.push(resolve));
@@ -162,7 +165,7 @@ export function createFetcher(options = {}) {
   /** Svi zahtjevi istom domacinu idu redom kroz njegov lanac; globalna granica vrijedi preko domacina. */
   function polite(url, headers) {
     const host = hostOf(url);
-    const run = host.chain.then(async () => {
+    const run = host.line.chain.then(async () => {
       if (host.failures >= cfg.hostFailLimit) return { failed: 'domaćin nedostupan' };
       if (Date.now() - startedAt > cfg.budgetMs) return { failed: 'isteklo ukupno vrijeme pregleda' };
       host.address ??= addressProblem(url);
@@ -172,7 +175,7 @@ export function createFetcher(options = {}) {
       await acquire();
       try {
         for (let attempt = 0; ; attempt += 1) {
-          const wait = host.last + gap - Date.now();
+          const wait = host.line.last + gap - Date.now();
           if (wait > 0) await sleep(wait);
           try {
             const result = await once(url, headers);
@@ -180,7 +183,7 @@ export function createFetcher(options = {}) {
               const asked = retryAfterMs(result.headers.get('retry-after'));
               // Dulja trazena pauza od nase granice znaci: ovaj krug ga vise ne diramo.
               if (asked !== null && asked > cfg.maxRetryAfterMs) { host.failures = cfg.hostFailLimit; return result; }
-              if (attempt === 0) { host.last = Date.now(); await sleep(Math.max(asked ?? 0, cfg.retryMs)); continue; }
+              if (attempt === 0) { host.line.last = Date.now(); await sleep(Math.max(asked ?? 0, cfg.retryMs)); continue; }
               if (result.status === 429 || result.status === 503) host.failures += 1;
               return result;
             }
@@ -188,14 +191,14 @@ export function createFetcher(options = {}) {
             return result;
           } catch (error) {
             const code = error?.cause?.code ?? error?.name ?? 'greška';
-            if (attempt === 0 && error?.name !== 'TimeoutError') { host.last = Date.now(); await sleep(cfg.retryMs); continue; }
+            if (attempt === 0 && error?.name !== 'TimeoutError') { host.line.last = Date.now(); await sleep(cfg.retryMs); continue; }
             host.failures += 1;
             return { failed: `mreža: ${String(code).slice(0, 60)}` };
-          } finally { host.last = Date.now(); }
+          } finally { host.line.last = Date.now(); }
         }
       } finally { release(); }
     });
-    host.chain = run.catch(() => {});
+    host.line.chain = run.catch(() => {});
     return run;
   }
 

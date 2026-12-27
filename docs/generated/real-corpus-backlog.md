@@ -2,7 +2,7 @@
 
 > Profili bez ijednog stvarnog DOCX uzorka za real-corpus testiranje, rangirani silazno po broju ponudjenih repair opcija (offeredOptionCount) - gdje bi sljedeci stvarni uzorak najvise vrijedio. Izvor: docs/generated/faculty-matrix.json (`npm run repair-faculty-matrix`).
 
-Ukupno profila bez uzorka: **719/724**.
+Ukupno profila bez uzorka: **1226/1231**.
 
 ## Akademija dramske umjetnosti (adu)
 
@@ -962,6 +962,11 @@ Ukupno profila bez uzorka: **719/724**.
 - **ba-ius-sve-diplomski** — 0 ponudjenih opcija
 - **ba-ius-sve-doktorski** — 0 ponudjenih opcija
 
+## ba-sinergija-sve (ba-sinergija-sve)
+
+- **ba-sinergija-sve-diplomski** — 0 ponudjenih opcija
+- **ba-sinergija-sve-zavrsni** — 0 ponudjenih opcija
+
 ## ba-slobomir-p-univerzitet-au (ba-slobomir-p-univerzitet-au)
 
 - **ba-slobomir-p-univerzitet-au-diplomski** — 0 ponudjenih opcija
@@ -1017,6 +1022,7 @@ Ukupno profila bez uzorka: **719/724**.
 ## ba-sum-ef (ba-sum-ef)
 
 - **ba-sum-ef-doktorski** — 0 ponudjenih opcija
+- **ba-sum-ef-zavrsni** — 0 ponudjenih opcija
 
 ## ba-sum-farf (ba-sum-farf)
 
@@ -1028,6 +1034,11 @@ Ukupno profila bez uzorka: **719/724**.
 - **ba-sum-ff-diplomski** — 0 ponudjenih opcija
 - **ba-sum-ff-doktorski** — 0 ponudjenih opcija
 - **ba-sum-ff-zavrsni** — 0 ponudjenih opcija
+
+## ba-sum-fpmoz (ba-sum-fpmoz)
+
+- **ba-sum-fpmoz-diplomski** — 0 ponudjenih opcija
+- **ba-sum-fpmoz-zavrsni** — 0 ponudjenih opcija
 
 ## ba-sum-fzs (ba-sum-fzs)
 
@@ -1192,26 +1203,36 @@ Ukupno profila bez uzorka: **719/724**.
 ## ba-univerzitet-finra-tuzla-biotehnicki-fakultet (ba-univerzitet-finra-tuzla-biotehnicki-fakultet)
 
 - **ba-univerzitet-finra-tuzla-biotehnicki-fakultet-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-biotehnicki-fakultet-doktorski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-biotehnicki-fakultet-seminarski** — 0 ponudjenih opcija
 - **ba-univerzitet-finra-tuzla-biotehnicki-fakultet-zavrsni** — 0 ponudjenih opcija
 
 ## ba-univerzitet-finra-tuzla-ekonomski-fakultet (ba-univerzitet-finra-tuzla-ekonomski-fakultet)
 
 - **ba-univerzitet-finra-tuzla-ekonomski-fakultet-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-ekonomski-fakultet-doktorski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-ekonomski-fakultet-seminarski** — 0 ponudjenih opcija
 - **ba-univerzitet-finra-tuzla-ekonomski-fakultet-zavrsni** — 0 ponudjenih opcija
 
 ## ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka (ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka)
 
 - **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-doktorski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-seminarski** — 0 ponudjenih opcija
 - **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni** — 0 ponudjenih opcija
 
-## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i)
+## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva)
 
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski** — 0 ponudjenih opcija
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni** — 0 ponudjenih opcija
 
 ## ba-univerzitet-finra-tuzla-sve (ba-univerzitet-finra-tuzla-sve)
 
 - **ba-univerzitet-finra-tuzla-sve-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-sve-doktorski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-sve-seminarski** — 0 ponudjenih opcija
 - **ba-univerzitet-finra-tuzla-sve-zavrsni** — 0 ponudjenih opcija
 
 ## ba-univerzitet-pim-fakultet-racunarskih-nauka (ba-univerzitet-pim-fakultet-racunarskih-nauka)
@@ -1273,6 +1294,10 @@ Ukupno profila bez uzorka: **719/724**.
 ## ba-unsa-gf (ba-unsa-gf)
 
 - **ba-unsa-gf-diplomski** — 0 ponudjenih opcija
+
+## ba-unsa-kbf (ba-unsa-kbf)
+
+- **ba-unsa-kbf-zavrsni** — 0 ponudjenih opcija
 
 ## ba-unsa-mf (ba-unsa-mf)
 
@@ -1401,6 +1426,7 @@ Ukupno profila bez uzorka: **719/724**.
 
 ## ba-visoka-poslovno-tehnicka-skola-doboj-sve (ba-visoka-poslovno-tehnicka-skola-doboj-sve)
 
+- **ba-visoka-poslovno-tehnicka-skola-doboj-sve-diplomski** — 0 ponudjenih opcija
 - **ba-visoka-poslovno-tehnicka-skola-doboj-sve-seminarski** — 0 ponudjenih opcija
 
 ## ba-visoka-skola-logos-centar-mostaru-sve (ba-visoka-skola-logos-centar-mostaru-sve)
@@ -1430,6 +1456,349 @@ Ukupno profila bez uzorka: **719/724**.
 
 - **hig-zavrsni** — 0 ponudjenih opcija
 
+## me-faculty-for-state-and-european-studies-sve (me-faculty-for-state-and-european-studies-sve)
+
+- **me-faculty-for-state-and-european-studies-sve-diplomski** — 0 ponudjenih opcija
+- **me-faculty-for-state-and-european-studies-sve-seminarski** — 0 ponudjenih opcija
+
+## me-fakultet-za-mediteranske-poslovne-studije-pfbar (me-fakultet-za-mediteranske-poslovne-studije-pfbar)
+
+- **me-fakultet-za-mediteranske-poslovne-studije-pfbar-diplomski** — 0 ponudjenih opcija
+- **me-fakultet-za-mediteranske-poslovne-studije-pfbar-specijalisticki** — 0 ponudjenih opcija
+- **me-fakultet-za-mediteranske-poslovne-studije-pfbar-zavrsni** — 0 ponudjenih opcija
+
+## me-fakultet-za-mediteranske-poslovne-studije-sve (me-fakultet-za-mediteranske-poslovne-studije-sve)
+
+- **me-fakultet-za-mediteranske-poslovne-studije-sve-diplomski** — 0 ponudjenih opcija
+- **me-fakultet-za-mediteranske-poslovne-studije-sve-specijalisticki** — 0 ponudjenih opcija
+- **me-fakultet-za-mediteranske-poslovne-studije-sve-zavrsni** — 0 ponudjenih opcija
+
+## me-fakultet-za-poslovni-menadzment-u-baru-sve (me-fakultet-za-poslovni-menadzment-u-baru-sve)
+
+- **me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-diplomski** — 0 ponudjenih opcija
+- **me-fakultet-za-poslovni-menadzment-u-baru-sve-diplomski-magistarski** — 0 ponudjenih opcija
+- **me-fakultet-za-poslovni-menadzment-u-baru-sve-seminarski** — 0 ponudjenih opcija
+- **me-fakultet-za-poslovni-menadzment-u-baru-sve-specijalisticki** — 0 ponudjenih opcija
+
+## me-university-of-montenegro-biocan (me-university-of-montenegro-biocan)
+
+- **me-university-of-montenegro-biocan-diplomski** — 0 ponudjenih opcija
+
+## me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva (me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva)
+
+- **me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-diplomski** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-specijalisticki** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-biznis-i-turizam-budva-zavrsni** — 0 ponudjenih opcija
+
+## me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i (me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i)
+
+- **me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-diplomski** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-specijalisticki** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni** — 0 ponudjenih opcija
+
+## me-univerzitet-adriatik-fakultet-za-saobracaj-i (me-univerzitet-adriatik-fakultet-za-saobracaj-i)
+
+- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni** — 0 ponudjenih opcija
+
+## me-univerzitet-crne-gore-centar-za-interdisciplinarne (me-univerzitet-crne-gore-centar-za-interdisciplinarne)
+
+- **me-univerzitet-crne-gore-centar-za-interdisciplinarne-seminarski** — 0 ponudjenih opcija
+
+## me-univerzitet-crne-gore-muzicka-akademija (me-univerzitet-crne-gore-muzicka-akademija)
+
+- **me-univerzitet-crne-gore-muzicka-akademija-seminarski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-fad-misija (mk-evropski-univerzitet-fad-misija)
+
+- **mk-evropski-univerzitet-fad-misija-diplomski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-fdk-misija (mk-evropski-univerzitet-fdk-misija)
+
+- **mk-evropski-univerzitet-fdk-misija-diplomski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-fen-misija (mk-evropski-univerzitet-fen-misija)
+
+- **mk-evropski-univerzitet-fen-misija-diplomski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-fi-misija (mk-evropski-univerzitet-fi-misija)
+
+- **mk-evropski-univerzitet-fi-misija-diplomski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-fpn-misija (mk-evropski-univerzitet-fpn-misija)
+
+- **mk-evropski-univerzitet-fpn-misija-diplomski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-fs-misija (mk-evropski-univerzitet-fs-misija)
+
+- **mk-evropski-univerzitet-fs-misija-diplomski** — 0 ponudjenih opcija
+
+## mk-evropski-univerzitet-sve (mk-evropski-univerzitet-sve)
+
+- **mk-evropski-univerzitet-sve-diplomski** — 0 ponudjenih opcija
+
+## mk-pvopubs-euro-koledz (mk-pvopubs-euro-koledz)
+
+- **mk-pvopubs-euro-koledz-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-ef (mk-univerzitet-goce-delcev-stip-ef)
+
+- **mk-univerzitet-goce-delcev-stip-ef-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ef-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ef-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-etf (mk-univerzitet-goce-delcev-stip-etf)
+
+- **mk-univerzitet-goce-delcev-stip-etf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-etf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-etf-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-fa (mk-univerzitet-goce-delcev-stip-fa)
+
+- **mk-univerzitet-goce-delcev-stip-fa-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fa-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fa-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-ff (mk-univerzitet-goce-delcev-stip-ff)
+
+- **mk-univerzitet-goce-delcev-stip-ff-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ff-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ff-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-fi (mk-univerzitet-goce-delcev-stip-fi)
+
+- **mk-univerzitet-goce-delcev-stip-fi-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fi-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fi-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-fmn (mk-univerzitet-goce-delcev-stip-fmn)
+
+- **mk-univerzitet-goce-delcev-stip-fmn-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fmn-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fmn-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-fon (mk-univerzitet-goce-delcev-stip-fon)
+
+- **mk-univerzitet-goce-delcev-stip-fon-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fon-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fon-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-fptn (mk-univerzitet-goce-delcev-stip-fptn)
+
+- **mk-univerzitet-goce-delcev-stip-fptn-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fptn-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-fptn-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-ftbl (mk-univerzitet-goce-delcev-stip-ftbl)
+
+- **mk-univerzitet-goce-delcev-stip-ftbl-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ftbl-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ftbl-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-la (mk-univerzitet-goce-delcev-stip-la)
+
+- **mk-univerzitet-goce-delcev-stip-la-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-la-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-la-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-ma (mk-univerzitet-goce-delcev-stip-ma)
+
+- **mk-univerzitet-goce-delcev-stip-ma-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ma-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ma-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-mf (mk-univerzitet-goce-delcev-stip-mf)
+
+- **mk-univerzitet-goce-delcev-stip-mf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-mf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-mf-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-pf (mk-univerzitet-goce-delcev-stip-pf)
+
+- **mk-univerzitet-goce-delcev-stip-pf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-pf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-pf-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-sve (mk-univerzitet-goce-delcev-stip-sve)
+
+- **mk-univerzitet-goce-delcev-stip-sve-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-sve-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-sve-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-ttf (mk-univerzitet-goce-delcev-stip-ttf)
+
+- **mk-univerzitet-goce-delcev-stip-ttf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ttf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-ttf-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-goce-delcev-stip-zf (mk-univerzitet-goce-delcev-stip-zf)
+
+- **mk-univerzitet-goce-delcev-stip-zf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-zf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-goce-delcev-stip-zf-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za (mk-univerzitet-na-jugoistocna-evropa-fakultet-za)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8 (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-praven-fakultet (mk-univerzitet-na-jugoistocna-evropa-praven-fakultet)
+
+- **mk-univerzitet-na-jugoistocna-evropa-praven-fakultet-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-na-jugoistocna-evropa-sve (mk-univerzitet-na-jugoistocna-evropa-sve)
+
+- **mk-univerzitet-na-jugoistocna-evropa-sve-diplomski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-arh (mk-univerzitet-sv-kiril-i-metodij-arh)
+
+- **mk-univerzitet-sv-kiril-i-metodij-arh-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-arh-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-eccf (mk-univerzitet-sv-kiril-i-metodij-eccf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-eccf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-eccf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-eccf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-fdtme (mk-univerzitet-sv-kiril-i-metodij-fdtme)
+
+- **mk-univerzitet-sv-kiril-i-metodij-fdtme-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fdtme-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-fdu (mk-univerzitet-sv-kiril-i-metodij-fdu)
+
+- **mk-univerzitet-sv-kiril-i-metodij-fdu-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fdu-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-feit (mk-univerzitet-sv-kiril-i-metodij-feit)
+
+- **mk-univerzitet-sv-kiril-i-metodij-feit-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-feit-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-ff (mk-univerzitet-sv-kiril-i-metodij-ff)
+
+- **mk-univerzitet-sv-kiril-i-metodij-ff-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-ff-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-ff-seminarski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-ff-specijalisticki** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-ffosz (mk-univerzitet-sv-kiril-i-metodij-ffosz)
+
+- **mk-univerzitet-sv-kiril-i-metodij-ffosz-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-ffosz-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-finki (mk-univerzitet-sv-kiril-i-metodij-finki)
+
+- **mk-univerzitet-sv-kiril-i-metodij-finki-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-finki-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-flf (mk-univerzitet-sv-kiril-i-metodij-flf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-flf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-flf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-flf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-flu (mk-univerzitet-sv-kiril-i-metodij-flu)
+
+- **mk-univerzitet-sv-kiril-i-metodij-flu-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-flu-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-flu-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-fmu (mk-univerzitet-sv-kiril-i-metodij-fmu)
+
+- **mk-univerzitet-sv-kiril-i-metodij-fmu-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fmu-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-fvm (mk-univerzitet-sv-kiril-i-metodij-fvm)
+
+- **mk-univerzitet-sv-kiril-i-metodij-fvm-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fvm-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-fzf (mk-univerzitet-sv-kiril-i-metodij-fzf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-fzf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fzf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-fznh (mk-univerzitet-sv-kiril-i-metodij-fznh)
+
+- **mk-univerzitet-sv-kiril-i-metodij-fznh-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fznh-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-fznh-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-gf (mk-univerzitet-sv-kiril-i-metodij-gf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-gf-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-gf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-gf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-medf (mk-univerzitet-sv-kiril-i-metodij-medf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-medf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-medf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-mf (mk-univerzitet-sv-kiril-i-metodij-mf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-mf-diplomski-magistarski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-mf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-mf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-pf (mk-univerzitet-sv-kiril-i-metodij-pf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-pf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-pf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-pfsko (mk-univerzitet-sv-kiril-i-metodij-pfsko)
+
+- **mk-univerzitet-sv-kiril-i-metodij-pfsko-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-pfsko-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-pmf (mk-univerzitet-sv-kiril-i-metodij-pmf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-pmf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-pmf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-sf (mk-univerzitet-sv-kiril-i-metodij-sf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-sf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-sf-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-stomfak (mk-univerzitet-sv-kiril-i-metodij-stomfak)
+
+- **mk-univerzitet-sv-kiril-i-metodij-stomfak-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-stomfak-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-sve (mk-univerzitet-sv-kiril-i-metodij-sve)
+
+- **mk-univerzitet-sv-kiril-i-metodij-sve-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-sve-seminarski** — 0 ponudjenih opcija
+
+## mk-univerzitet-sv-kiril-i-metodij-tmf (mk-univerzitet-sv-kiril-i-metodij-tmf)
+
+- **mk-univerzitet-sv-kiril-i-metodij-tmf-doktorski** — 0 ponudjenih opcija
+- **mk-univerzitet-sv-kiril-i-metodij-tmf-seminarski** — 0 ponudjenih opcija
+
 ## Veleučilište PAR (par)
 
 - **par-diplomski** — 0 ponudjenih opcija
@@ -1439,6 +1808,915 @@ Ukupno profila bez uzorka: **719/724**.
 
 - **pravst-diplomski** — 0 ponudjenih opcija
 - **pravst-zavrsni** — 0 ponudjenih opcija
+
+## rs-aass-sve (rs-aass-sve)
+
+- **rs-aass-sve-diplomski** — 0 ponudjenih opcija
+- **rs-aass-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-juzna-srbija-sve (rs-akademija-juzna-srbija-sve)
+
+- **rs-akademija-juzna-srbija-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-juzna-srbija-vpsle (rs-akademija-juzna-srbija-vpsle)
+
+- **rs-akademija-juzna-srbija-vpsle-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-juzna-srbija-vsov-gbr (rs-akademija-juzna-srbija-vsov-gbr)
+
+- **rs-akademija-juzna-srbija-vsov-gbr-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-juzna-srbij-odsek-za (rs-akademija-strukovnih-studija-juzna-srbij-odsek-za)
+
+- **rs-akademija-strukovnih-studija-juzna-srbij-odsek-za-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-kosovsko-me-odsek-pec (rs-akademija-strukovnih-studija-kosovsko-me-odsek-pec)
+
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-pec-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac (rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac)
+
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-specijalisticki** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan (rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan)
+
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan-specijalisticki** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sabac-odsek-studija-za (rs-akademija-strukovnih-studija-sabac-odsek-studija-za)
+
+- **rs-akademija-strukovnih-studija-sabac-odsek-studija-za-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sabac-odsek-studija-za-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sabac-odsek-za (rs-akademija-strukovnih-studija-sabac-odsek-za)
+
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-specijalisticki** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske (rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske)
+
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sirmijum (rs-akademija-strukovnih-studija-sirmijum)
+
+- **rs-akademija-strukovnih-studija-sirmijum-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sumadija (rs-akademija-strukovnih-studija-sumadija)
+
+- **rs-akademija-strukovnih-studija-sumadija-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sumadija-odsek (rs-akademija-strukovnih-studija-sumadija-odsek)
+
+- **rs-akademija-strukovnih-studija-sumadija-odsek-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac (rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac)
+
+- **rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-sumadija-odsek-trstenik (rs-akademija-strukovnih-studija-sumadija-odsek-trstenik)
+
+- **rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-zapadna-srbija-sve (rs-akademija-strukovnih-studija-zapadna-srbija-sve)
+
+- **rs-akademija-strukovnih-studija-zapadna-srbija-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-zapadna-srbija-va (rs-akademija-strukovnih-studija-zapadna-srbija-va)
+
+- **rs-akademija-strukovnih-studija-zapadna-srbija-va-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-strukovnih-studija-zapadna-srbija-vpts (rs-akademija-strukovnih-studija-zapadna-srbija-vpts)
+
+- **rs-akademija-strukovnih-studija-zapadna-srbija-vpts-seminarski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-zapadna-srbija-vpts-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-tehnicko-vaspitackih-strukovni (rs-akademija-tehnicko-vaspitackih-strukovni)
+
+- **rs-akademija-tehnicko-vaspitackih-strukovni-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-tehnicko-vaspitackih-strukovni-specijalisticki** — 0 ponudjenih opcija
+- **rs-akademija-tehnicko-vaspitackih-strukovni-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot (rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot)
+
+- **rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot-seminarski** — 0 ponudjenih opcija
+- **rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot-zavrsni** — 0 ponudjenih opcija
+
+## rs-akademija-vaspitacko-medicinskih-strukov-odsek-4e4ce1 (rs-akademija-vaspitacko-medicinskih-strukov-odsek-4e4ce1)
+
+- **rs-akademija-vaspitacko-medicinskih-strukov-odsek-4e4ce1-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-vaspitacko-medicinskih-strukov-odsek-4e4ce1-specijalisticki** — 0 ponudjenih opcija
+
+## rs-atuss-ict (rs-atuss-ict)
+
+- **rs-atuss-ict-diplomski** — 0 ponudjenih opcija
+- **rs-atuss-ict-zavrsni** — 0 ponudjenih opcija
+
+## rs-atuss-viser (rs-atuss-viser)
+
+- **rs-atuss-viser-diplomski** — 0 ponudjenih opcija
+- **rs-atuss-viser-specijalisticki** — 0 ponudjenih opcija
+- **rs-atuss-viser-zavrsni** — 0 ponudjenih opcija
+
+## rs-atuss-vzs (rs-atuss-vzs)
+
+- **rs-atuss-vzs-zavrsni** — 0 ponudjenih opcija
+
+## rs-beogradska-akademija-poslovnih-i-umetnic-odsek (rs-beogradska-akademija-poslovnih-i-umetnic-odsek)
+
+- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski** — 0 ponudjenih opcija
+- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni** — 0 ponudjenih opcija
+
+## rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za (rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za)
+
+- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-diplomski** — 0 ponudjenih opcija
+- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni** — 0 ponudjenih opcija
+
+## rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih (rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih)
+
+- **rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-diplomski** — 0 ponudjenih opcija
+- **rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-zavrsni** — 0 ponudjenih opcija
+
+## rs-drzavni-univerzitet-u-novom-pazaru-sve (rs-drzavni-univerzitet-u-novom-pazaru-sve)
+
+- **rs-drzavni-univerzitet-u-novom-pazaru-sve-diplomski** — 0 ponudjenih opcija
+
+## rs-educons-university-ffbg (rs-educons-university-ffbg)
+
+- **rs-educons-university-ffbg-diplomski** — 0 ponudjenih opcija
+- **rs-educons-university-ffbg-doktorski** — 0 ponudjenih opcija
+- **rs-educons-university-ffbg-seminarski** — 0 ponudjenih opcija
+- **rs-educons-university-ffbg-zavrsni** — 0 ponudjenih opcija
+
+## rs-educons-university-sve (rs-educons-university-sve)
+
+- **rs-educons-university-sve-diplomski** — 0 ponudjenih opcija
+- **rs-educons-university-sve-doktorski** — 0 ponudjenih opcija
+- **rs-educons-university-sve-seminarski** — 0 ponudjenih opcija
+- **rs-educons-university-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-educons-university-tims (rs-educons-university-tims)
+
+- **rs-educons-university-tims-diplomski-diplomski** — 0 ponudjenih opcija
+- **rs-educons-university-tims-diplomski-magistarski** — 0 ponudjenih opcija
+- **rs-educons-university-tims-doktorski** — 0 ponudjenih opcija
+- **rs-educons-university-tims-seminarski** — 0 ponudjenih opcija
+- **rs-educons-university-tims-zavrsni** — 0 ponudjenih opcija
+
+## rs-its-visoka-skola-strukovnih-studija-za-informacione (rs-its-visoka-skola-strukovnih-studija-za-informacione)
+
+- **rs-its-visoka-skola-strukovnih-studija-za-informacione-diplomski** — 0 ponudjenih opcija
+- **rs-its-visoka-skola-strukovnih-studija-za-informacione-zavrsni** — 0 ponudjenih opcija
+
+## rs-megatrend-univerzitet-sve (rs-megatrend-univerzitet-sve)
+
+- **rs-megatrend-univerzitet-sve-seminarski** — 0 ponudjenih opcija
+- **rs-megatrend-univerzitet-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-metropolitan-univerzitet-fakultet-za-primenjenu (rs-metropolitan-univerzitet-fakultet-za-primenjenu)
+
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni** — 0 ponudjenih opcija
+
+## rs-metropolitan-univerzitet-fefa (rs-metropolitan-univerzitet-fefa)
+
+- **rs-metropolitan-univerzitet-fefa-diplomski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fefa-doktorski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fefa-zavrsni** — 0 ponudjenih opcija
+
+## rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne (rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne)
+
+- **rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni (rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni)
+
+- **rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus (rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus)
+
+- **rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-fakultet-za-civilno (rs-univerzitet-megatrend-fakultet-za-civilno)
+
+- **rs-univerzitet-megatrend-fakultet-za-civilno-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke (rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke)
+
+- **rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije (rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije)
+
+- **rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-fakultet-za-medjunarodnu (rs-univerzitet-megatrend-fakultet-za-medjunarodnu)
+
+- **rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-fakultet-za-poslovne-studije (rs-univerzitet-megatrend-fakultet-za-poslovne-studije)
+
+- **rs-univerzitet-megatrend-fakultet-za-poslovne-studije-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-poslovne-studije-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn (rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn)
+
+- **rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-megatrend-pravni-fakultet (rs-univerzitet-megatrend-pravni-fakultet)
+
+- **rs-univerzitet-megatrend-pravni-fakultet-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-pravni-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-metropolitan-sve (rs-univerzitet-metropolitan-sve)
+
+- **rs-univerzitet-metropolitan-sve-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-metropolitan-sve-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-metropolitan-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-privredna-akademija-faculty-pharmacy (rs-univerzitet-privredna-akademija-faculty-pharmacy)
+
+- **rs-univerzitet-privredna-akademija-faculty-pharmacy-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-privredna-akademija-fimek (rs-univerzitet-privredna-akademija-fimek)
+
+- **rs-univerzitet-privredna-akademija-fimek-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-privredna-akademija-fimek-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-privredna-akademija-fimek-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-privredna-akademija-fsu (rs-univerzitet-privredna-akademija-fsu)
+
+- **rs-univerzitet-privredna-akademija-fsu-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-privredna-akademija-pravni-fakultet (rs-univerzitet-privredna-akademija-pravni-fakultet)
+
+- **rs-univerzitet-privredna-akademija-pravni-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-privredna-akademija-pravni-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-privredna-akademija-pravni-fakultet-seminarski** — 0 ponudjenih opcija
+
+## rs-univerzitet-singidunum-fdsl (rs-univerzitet-singidunum-fdsl)
+
+- **rs-univerzitet-singidunum-fdsl-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-singidunum-fdsl-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-arhitektonski-fakultet (rs-univerzitet-u-beogradu-arhitektonski-fakultet)
+
+- **rs-univerzitet-u-beogradu-arhitektonski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-bioloski-fakultet (rs-univerzitet-u-beogradu-bioloski-fakultet)
+
+- **rs-univerzitet-u-beogradu-bioloski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-ekonomski-fakultet (rs-univerzitet-u-beogradu-ekonomski-fakultet)
+
+- **rs-univerzitet-u-beogradu-ekonomski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-elektrotehnicki-fakultet (rs-univerzitet-u-beogradu-elektrotehnicki-fakultet)
+
+- **rs-univerzitet-u-beogradu-elektrotehnicki-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-bezbednosti (rs-univerzitet-u-beogradu-fakultet-bezbednosti)
+
+- **rs-univerzitet-u-beogradu-fakultet-bezbednosti-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka (rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka)
+
+- **rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-politickih-nauka (rs-univerzitet-u-beogradu-fakultet-politickih-nauka)
+
+- **rs-univerzitet-u-beogradu-fakultet-politickih-nauka-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-politickih-nauka-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-sporta-i-fizickog (rs-univerzitet-u-beogradu-fakultet-sporta-i-fizickog)
+
+- **rs-univerzitet-u-beogradu-fakultet-sporta-i-fizickog-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine (rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine)
+
+- **rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-za-fizicku-hemiju (rs-univerzitet-u-beogradu-fakultet-za-fizicku-hemiju)
+
+- **rs-univerzitet-u-beogradu-fakultet-za-fizicku-hemiju-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja (rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja)
+
+- **rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju (rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju)
+
+- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-farmaceutski-fakultet (rs-univerzitet-u-beogradu-farmaceutski-fakultet)
+
+- **rs-univerzitet-u-beogradu-farmaceutski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-farmaceutski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-farmaceutski-fakultet-specijalisticki** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-farmaceutski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-filoloski-fakultet (rs-univerzitet-u-beogradu-filoloski-fakultet)
+
+- **rs-univerzitet-u-beogradu-filoloski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-filozofski-fakultet (rs-univerzitet-u-beogradu-filozofski-fakultet)
+
+- **rs-univerzitet-u-beogradu-filozofski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-fizicki-fakultet (rs-univerzitet-u-beogradu-fizicki-fakultet)
+
+- **rs-univerzitet-u-beogradu-fizicki-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-geografski-fakultet (rs-univerzitet-u-beogradu-geografski-fakultet)
+
+- **rs-univerzitet-u-beogradu-geografski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-geografski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-gradjevinski-fakultet (rs-univerzitet-u-beogradu-gradjevinski-fakultet)
+
+- **rs-univerzitet-u-beogradu-gradjevinski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-hemijski-fakultet (rs-univerzitet-u-beogradu-hemijski-fakultet)
+
+- **rs-univerzitet-u-beogradu-hemijski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-hemijski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-masinski-fakultet (rs-univerzitet-u-beogradu-masinski-fakultet)
+
+- **rs-univerzitet-u-beogradu-masinski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-matematicki-fakultet (rs-univerzitet-u-beogradu-matematicki-fakultet)
+
+- **rs-univerzitet-u-beogradu-matematicki-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-medicinski-fakultet (rs-univerzitet-u-beogradu-medicinski-fakultet)
+
+- **rs-univerzitet-u-beogradu-medicinski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-medicinski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-poljoprivredni-fakultet (rs-univerzitet-u-beogradu-poljoprivredni-fakultet)
+
+- **rs-univerzitet-u-beogradu-poljoprivredni-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-poljoprivredni-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-poljoprivredni-fakultet-specijalisticki** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-pravni-fakultet (rs-univerzitet-u-beogradu-pravni-fakultet)
+
+- **rs-univerzitet-u-beogradu-pravni-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-pravni-fakultet-seminarski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-pravoslavni-bogoslovski-fakultet (rs-univerzitet-u-beogradu-pravoslavni-bogoslovski-fakultet)
+
+- **rs-univerzitet-u-beogradu-pravoslavni-bogoslovski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet (rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet)
+
+- **rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-saobracajni-fakultet (rs-univerzitet-u-beogradu-saobracajni-fakultet)
+
+- **rs-univerzitet-u-beogradu-saobracajni-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-saobracajni-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-stomatoloski-fakultet (rs-univerzitet-u-beogradu-stomatoloski-fakultet)
+
+- **rs-univerzitet-u-beogradu-stomatoloski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-stomatoloski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-sumarski-fakultet (rs-univerzitet-u-beogradu-sumarski-fakultet)
+
+- **rs-univerzitet-u-beogradu-sumarski-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-sve (rs-univerzitet-u-beogradu-sve)
+
+- **rs-univerzitet-u-beogradu-sve-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-tehnicki-fakultet-u-boru (rs-univerzitet-u-beogradu-tehnicki-fakultet-u-boru)
+
+- **rs-univerzitet-u-beogradu-tehnicki-fakultet-u-boru-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet (rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet)
+
+- **rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-agronomski-fakultet (rs-univerzitet-u-kragujevcu-agronomski-fakultet)
+
+- **rs-univerzitet-u-kragujevcu-agronomski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-agronomski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-agronomski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-ekonomski-fakultet (rs-univerzitet-u-kragujevcu-ekonomski-fakultet)
+
+- **rs-univerzitet-u-kragujevcu-ekonomski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-ekonomski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka (rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka)
+
+- **rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka (rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka)
+
+- **rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka (rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka)
+
+- **rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u (rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u)
+
+- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i (rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i)
+
+- **rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i (rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i)
+
+- **rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet (rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet)
+
+- **rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-pedagoski-fakultet (rs-univerzitet-u-kragujevcu-pedagoski-fakultet)
+
+- **rs-univerzitet-u-kragujevcu-pedagoski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-pedagoski-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-pedagoski-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-pravni-fakultet (rs-univerzitet-u-kragujevcu-pravni-fakultet)
+
+- **rs-univerzitet-u-kragujevcu-pravni-fakultet-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-pravni-fakultet-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-pravni-fakultet-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet (rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet)
+
+- **rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-kragujevcu-sve (rs-univerzitet-u-kragujevcu-sve)
+
+- **rs-univerzitet-u-kragujevcu-sve-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-artf (rs-univerzitet-u-nisu-artf)
+
+- **rs-univerzitet-u-nisu-artf-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-eknfak (rs-univerzitet-u-nisu-eknfak)
+
+- **rs-univerzitet-u-nisu-eknfak-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-nisu-eknfak-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-elfak (rs-univerzitet-u-nisu-elfak)
+
+- **rs-univerzitet-u-nisu-elfak-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-filfak (rs-univerzitet-u-nisu-filfak)
+
+- **rs-univerzitet-u-nisu-filfak-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-fsfv (rs-univerzitet-u-nisu-fsfv)
+
+- **rs-univerzitet-u-nisu-fsfv-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-gaf (rs-univerzitet-u-nisu-gaf)
+
+- **rs-univerzitet-u-nisu-gaf-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-masfak (rs-univerzitet-u-nisu-masfak)
+
+- **rs-univerzitet-u-nisu-masfak-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-medfak (rs-univerzitet-u-nisu-medfak)
+
+- **rs-univerzitet-u-nisu-medfak-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-pfvr (rs-univerzitet-u-nisu-pfvr)
+
+- **rs-univerzitet-u-nisu-pfvr-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-nisu-pfvr-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-pmf (rs-univerzitet-u-nisu-pmf)
+
+- **rs-univerzitet-u-nisu-pmf-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-poljfak (rs-univerzitet-u-nisu-poljfak)
+
+- **rs-univerzitet-u-nisu-poljfak-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-nisu-poljfak-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-nisu-poljfak-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-prafak (rs-univerzitet-u-nisu-prafak)
+
+- **rs-univerzitet-u-nisu-prafak-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-nisu-prafak-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-sve (rs-univerzitet-u-nisu-sve)
+
+- **rs-univerzitet-u-nisu-sve-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-tf (rs-univerzitet-u-nisu-tf)
+
+- **rs-univerzitet-u-nisu-tf-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-nisu-znrfak (rs-univerzitet-u-nisu-znrfak)
+
+- **rs-univerzitet-u-nisu-znrfak-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-pazaru-sve (rs-univerzitet-u-novom-pazaru-sve)
+
+- **rs-univerzitet-u-novom-pazaru-sve-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-novom-pazaru-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-akademija (rs-univerzitet-u-novom-sadu-akademija)
+
+- **rs-univerzitet-u-novom-sadu-akademija-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-novom-sadu-akademija-specijalisticki** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-ef (rs-univerzitet-u-novom-sadu-ef)
+
+- **rs-univerzitet-u-novom-sadu-ef-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog (rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog)
+
+- **rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-mf (rs-univerzitet-u-novom-sadu-mf)
+
+- **rs-univerzitet-u-novom-sadu-mf-diplomski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-pf (rs-univerzitet-u-novom-sadu-pf)
+
+- **rs-univerzitet-u-novom-sadu-pf-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-polj (rs-univerzitet-u-novom-sadu-polj)
+
+- **rs-univerzitet-u-novom-sadu-polj-diplomski** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-novom-sadu-tfzr (rs-univerzitet-u-novom-sadu-tfzr)
+
+- **rs-univerzitet-u-novom-sadu-tfzr-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-novom-sadu-tfzr-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-u-pristini-medicinski-fakultet (rs-univerzitet-u-pristini-medicinski-fakultet)
+
+- **rs-univerzitet-u-pristini-medicinski-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-pristini-medicinski-fakultet-seminarski** — 0 ponudjenih opcija
+
+## rs-univerzitet-umetnosti-u-beogradu-fakultet-likovnih (rs-univerzitet-umetnosti-u-beogradu-fakultet-likovnih)
+
+- **rs-univerzitet-umetnosti-u-beogradu-fakultet-likovnih-zavrsni** — 0 ponudjenih opcija
+
+## rs-univerzitet-umetnosti-u-beogradu-fakultet-muzicke (rs-univerzitet-umetnosti-u-beogradu-fakultet-muzicke)
+
+- **rs-univerzitet-umetnosti-u-beogradu-fakultet-muzicke-doktorski** — 0 ponudjenih opcija
+
+## rs-univerzitet-union-pravni-fakultet (rs-univerzitet-union-pravni-fakultet)
+
+- **rs-univerzitet-union-pravni-fakultet-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-union-pravni-fakultet-doktorski** — 0 ponudjenih opcija
+
+## rs-uunt-famns (rs-uunt-famns)
+
+- **rs-uunt-famns-diplomski** — 0 ponudjenih opcija
+
+## rs-uunt-fpsp (rs-uunt-fpsp)
+
+- **rs-uunt-fpsp-diplomski** — 0 ponudjenih opcija
+- **rs-uunt-fpsp-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-medicinska-skola-strukovnih-studi-2 (rs-visoka-medicinska-skola-strukovnih-studi-2)
+
+- **rs-visoka-medicinska-skola-strukovnih-studi-2-diplomski** — 0 ponudjenih opcija
+
+## rs-visoka-medicinska-skola-strukovnih-studi (rs-visoka-medicinska-skola-strukovnih-studi)
+
+- **rs-visoka-medicinska-skola-strukovnih-studi-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-medicinska-skola-strukovnih-studi-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-poslovna-skola-strukovnih-studija-2 (rs-visoka-poslovna-skola-strukovnih-studija-2)
+
+- **rs-visoka-poslovna-skola-strukovnih-studija-2-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-skola-akademija-za-hotelijerstvo (rs-visoka-skola-akademija-za-hotelijerstvo)
+
+- **rs-visoka-skola-akademija-za-hotelijerstvo-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-skola-akademija-za-hotelijerstvo-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-skola-modernog-biznisa-sve (rs-visoka-skola-modernog-biznisa-sve)
+
+- **rs-visoka-skola-modernog-biznisa-sve-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-skola-modernog-biznisa-sve-seminarski** — 0 ponudjenih opcija
+- **rs-visoka-skola-modernog-biznisa-sve-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-skola-strukovnih-studija-sportska (rs-visoka-skola-strukovnih-studija-sportska)
+
+- **rs-visoka-skola-strukovnih-studija-sportska-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-skola-strukovnih-studija-za-krimi (rs-visoka-skola-strukovnih-studija-za-krimi)
+
+- **rs-visoka-skola-strukovnih-studija-za-krimi-seminarski** — 0 ponudjenih opcija
+
+## rs-visoka-skola-strukovnih-studija-za-obraz-2 (rs-visoka-skola-strukovnih-studija-za-obraz-2)
+
+- **rs-visoka-skola-strukovnih-studija-za-obraz-2-diplomski** — 0 ponudjenih opcija
+
+## rs-visoka-skola-strukovnih-studija-za-obraz-3 (rs-visoka-skola-strukovnih-studija-za-obraz-3)
+
+- **rs-visoka-skola-strukovnih-studija-za-obraz-3-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-skola-strukovnih-studija-za-obraz-3-specijalisticki** — 0 ponudjenih opcija
+- **rs-visoka-skola-strukovnih-studija-za-obraz-3-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-sportska-i-zdravstvena-skola-stru (rs-visoka-sportska-i-zdravstvena-skola-stru)
+
+- **rs-visoka-sportska-i-zdravstvena-skola-stru-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-sportska-i-zdravstvena-skola-stru-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu (rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu)
+
+- **rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-seminarski** — 0 ponudjenih opcija
+- **rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-tehnicka-skola-strukovnih-studija (rs-visoka-tehnicka-skola-strukovnih-studija)
+
+- **rs-visoka-tehnicka-skola-strukovnih-studija-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-tehnicka-skola-strukovnih-studija-specijalisticki** — 0 ponudjenih opcija
+- **rs-visoka-tehnicka-skola-strukovnih-studija-zavrsni** — 0 ponudjenih opcija
+
+## rs-visoka-zdravstvena-skola-strukovnih-stud (rs-visoka-zdravstvena-skola-strukovnih-stud)
+
+- **rs-visoka-zdravstvena-skola-strukovnih-stud-diplomski** — 0 ponudjenih opcija
+- **rs-visoka-zdravstvena-skola-strukovnih-stud-seminarski** — 0 ponudjenih opcija
+- **rs-visoka-zdravstvena-skola-strukovnih-stud-zavrsni** — 0 ponudjenih opcija
+
+## si-biotehniski-center-naklo-sve (si-biotehniski-center-naklo-sve)
+
+- **si-biotehniski-center-naklo-sve-diplomski** — 0 ponudjenih opcija
+
+## si-doba-fakulteta-sve (si-doba-fakulteta-sve)
+
+- **si-doba-fakulteta-sve-diplomski** — 0 ponudjenih opcija
+- **si-doba-fakulteta-sve-doktorski** — 0 ponudjenih opcija
+- **si-doba-fakulteta-sve-zavrsni** — 0 ponudjenih opcija
+
+## si-ekonomska-sola-novo-mesto-sve (si-ekonomska-sola-novo-mesto-sve)
+
+- **si-ekonomska-sola-novo-mesto-sve-seminarski** — 0 ponudjenih opcija
+- **si-ekonomska-sola-novo-mesto-sve-zavrsni** — 0 ponudjenih opcija
+
+## si-evropska-pravna-fakulteta-sve (si-evropska-pravna-fakulteta-sve)
+
+- **si-evropska-pravna-fakulteta-sve-diplomski** — 0 ponudjenih opcija
+- **si-evropska-pravna-fakulteta-sve-zavrsni** — 0 ponudjenih opcija
+
+## si-fakulteta-za-dizajn-sve (si-fakulteta-za-dizajn-sve)
+
+- **si-fakulteta-za-dizajn-sve-diplomski** — 0 ponudjenih opcija
+- **si-fakulteta-za-dizajn-sve-seminarski** — 0 ponudjenih opcija
+- **si-fakulteta-za-dizajn-sve-zavrsni** — 0 ponudjenih opcija
+
+## si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici (si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici)
+
+- **si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski** — 0 ponudjenih opcija
+
+## si-fakulteta-za-varstvo-okolja (si-fakulteta-za-varstvo-okolja)
+
+- **si-fakulteta-za-varstvo-okolja-seminarski** — 0 ponudjenih opcija
+
+## si-fakultete-za-komercialne-in-poslovne-vede-sve (si-fakultete-za-komercialne-in-poslovne-vede-sve)
+
+- **si-fakultete-za-komercialne-in-poslovne-vede-sve-diplomski** — 0 ponudjenih opcija
+
+## si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu (si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu)
+
+- **si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu-diplomski** — 0 ponudjenih opcija
+- **si-nova-univerza-fakulteta-za-slovenske-in-mednarodne-stu-zavrsni** — 0 ponudjenih opcija
+
+## si-solski-center-nova-gorica-sve (si-solski-center-nova-gorica-sve)
+
+- **si-solski-center-nova-gorica-sve-diplomski** — 0 ponudjenih opcija
+- **si-solski-center-nova-gorica-sve-seminarski** — 0 ponudjenih opcija
+- **si-solski-center-nova-gorica-sve-zavrsni** — 0 ponudjenih opcija
+
+## si-solski-center-novo-mesto-sve (si-solski-center-novo-mesto-sve)
+
+- **si-solski-center-novo-mesto-sve-diplomski** — 0 ponudjenih opcija
+
+## si-solski-center-sentjur-sve (si-solski-center-sentjur-sve)
+
+- **si-solski-center-sentjur-sve-diplomski** — 0 ponudjenih opcija
+
+## si-solski-center-za-posto-ekonomijo-in-telekomunikacije (si-solski-center-za-posto-ekonomijo-in-telekomunikacije)
+
+- **si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski** — 0 ponudjenih opcija
+
+## si-univerza-na-primorskem-fvz (si-univerza-na-primorskem-fvz)
+
+- **si-univerza-na-primorskem-fvz-diplomski** — 0 ponudjenih opcija
+- **si-univerza-na-primorskem-fvz-doktorski** — 0 ponudjenih opcija
+- **si-univerza-na-primorskem-fvz-seminarski** — 0 ponudjenih opcija
+
+## si-univerza-na-primorskem-pef (si-univerza-na-primorskem-pef)
+
+- **si-univerza-na-primorskem-pef-diplomski** — 0 ponudjenih opcija
+- **si-univerza-na-primorskem-pef-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-ag (si-univerza-v-ljubljani-ag)
+
+- **si-univerza-v-ljubljani-ag-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-agrft (si-univerza-v-ljubljani-agrft)
+
+- **si-univerza-v-ljubljani-agrft-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-aluo (si-univerza-v-ljubljani-aluo)
+
+- **si-univerza-v-ljubljani-aluo-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-aluo-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-bf (si-univerza-v-ljubljani-bf)
+
+- **si-univerza-v-ljubljani-bf-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-bf-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-fa (si-univerza-v-ljubljani-fa)
+
+- **si-univerza-v-ljubljani-fa-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-fe (si-univerza-v-ljubljani-fe)
+
+- **si-univerza-v-ljubljani-fe-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-ffa (si-univerza-v-ljubljani-ffa)
+
+- **si-univerza-v-ljubljani-ffa-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-ffa-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-fgg (si-univerza-v-ljubljani-fgg)
+
+- **si-univerza-v-ljubljani-fgg-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-fgg-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-fpp (si-univerza-v-ljubljani-fpp)
+
+- **si-univerza-v-ljubljani-fpp-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-fpp-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-fs (si-univerza-v-ljubljani-fs)
+
+- **si-univerza-v-ljubljani-fs-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-fs-doktorski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-fs-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-fsd (si-univerza-v-ljubljani-fsd)
+
+- **si-univerza-v-ljubljani-fsd-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-pef (si-univerza-v-ljubljani-pef)
+
+- **si-univerza-v-ljubljani-pef-doktorski** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-teoloska-fakulteta (si-univerza-v-ljubljani-teoloska-fakulteta)
+
+- **si-univerza-v-ljubljani-teoloska-fakulteta-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-teoloska-fakulteta-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-ljubljani-veterinarska-fakulteta (si-univerza-v-ljubljani-veterinarska-fakulteta)
+
+- **si-univerza-v-ljubljani-veterinarska-fakulteta-doktorski** — 0 ponudjenih opcija
+- **si-univerza-v-ljubljani-veterinarska-fakulteta-specijalisticki** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-feri (si-univerza-v-mariboru-feri)
+
+- **si-univerza-v-mariboru-feri-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-feri-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-ff (si-univerza-v-mariboru-ff)
+
+- **si-univerza-v-mariboru-ff-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-ff-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-fgpa (si-univerza-v-mariboru-fgpa)
+
+- **si-univerza-v-mariboru-fgpa-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-fgpa-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-fkkt (si-univerza-v-mariboru-fkkt)
+
+- **si-univerza-v-mariboru-fkkt-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-fnm (si-univerza-v-mariboru-fnm)
+
+- **si-univerza-v-mariboru-fnm-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-fnm-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-fs (si-univerza-v-mariboru-fs)
+
+- **si-univerza-v-mariboru-fs-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-fs-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-ft (si-univerza-v-mariboru-ft)
+
+- **si-univerza-v-mariboru-ft-diplomski-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-ft-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-fvv (si-univerza-v-mariboru-fvv)
+
+- **si-univerza-v-mariboru-fvv-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-fvv-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-mariboru-pef (si-univerza-v-mariboru-pef)
+
+- **si-univerza-v-mariboru-pef-diplomski** — 0 ponudjenih opcija
+- **si-univerza-v-mariboru-pef-zavrsni** — 0 ponudjenih opcija
+
+## si-univerza-v-novem-mestu-javna-fakulteta-za-informacijske (si-univerza-v-novem-mestu-javna-fakulteta-za-informacijske)
+
+- **si-univerza-v-novem-mestu-javna-fakulteta-za-informacijske-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-novem-mestu-javna-visoka-sola-za-upravljanje (si-univerza-v-novem-mestu-javna-visoka-sola-za-upravljanje)
+
+- **si-univerza-v-novem-mestu-javna-visoka-sola-za-upravljanje-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-novi-gorici-fakulteta-za-humanistiko (si-univerza-v-novi-gorici-fakulteta-za-humanistiko)
+
+- **si-univerza-v-novi-gorici-fakulteta-za-humanistiko-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-novi-gorici-fakulteta-za-vinogradnistvo-in (si-univerza-v-novi-gorici-fakulteta-za-vinogradnistvo-in)
+
+- **si-univerza-v-novi-gorici-fakulteta-za-vinogradnistvo-in-diplomski** — 0 ponudjenih opcija
+
+## si-univerza-v-novi-gorici-fakulteta-za-znanosti-o-okolju (si-univerza-v-novi-gorici-fakulteta-za-znanosti-o-okolju)
+
+- **si-univerza-v-novi-gorici-fakulteta-za-znanosti-o-okolju-diplomski** — 0 ponudjenih opcija
+
+## si-unm-fei (si-unm-fei)
+
+- **si-unm-fei-diplomski** — 0 ponudjenih opcija
+- **si-unm-fei-seminarski** — 0 ponudjenih opcija
+- **si-unm-fei-zavrsni** — 0 ponudjenih opcija
+
+## si-unm-fs (si-unm-fs)
+
+- **si-unm-fs-diplomski** — 0 ponudjenih opcija
+- **si-unm-fs-doktorski** — 0 ponudjenih opcija
+
+## si-unm-fzv (si-unm-fzv)
+
+- **si-unm-fzv-diplomski** — 0 ponudjenih opcija
+- **si-unm-fzv-seminarski** — 0 ponudjenih opcija
+- **si-unm-fzv-zavrsni** — 0 ponudjenih opcija
+
+## si-visoka-sola-za-gradbeno-inzenirstvo-kran (si-visoka-sola-za-gradbeno-inzenirstvo-kran)
+
+- **si-visoka-sola-za-gradbeno-inzenirstvo-kran-diplomski** — 0 ponudjenih opcija
+
+## si-visoka-sola-za-management-bled (si-visoka-sola-za-management-bled)
+
+- **si-visoka-sola-za-management-bled-diplomski** — 0 ponudjenih opcija
+
+## si-visoka-sola-za-proizvodno-inzenirstvo-sve (si-visoka-sola-za-proizvodno-inzenirstvo-sve)
+
+- **si-visoka-sola-za-proizvodno-inzenirstvo-sve-diplomski** — 0 ponudjenih opcija
+- **si-visoka-sola-za-proizvodno-inzenirstvo-sve-seminarski** — 0 ponudjenih opcija
 
 ## Tehničko veleučilište u Zagrebu (tvz)
 

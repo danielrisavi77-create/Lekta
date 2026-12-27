@@ -54,7 +54,8 @@ for (const z of potvrda.zapisi) {
   }
 }
 
-const out = slozi({ zemlja: opis, ustanove, potvrda, dokaz: (z, dim, vrsta) => dokazi.get(kljuc(z, dim, vrsta)) ?? null });
+const nazivi = citaj<Record<string, string>>('discovery/svijet/sluzbeni/nazivi.json', {});
+const out = slozi({ zemlja: opis, ustanove, potvrda, nazivi, dokaz: (z, dim, vrsta) => dokazi.get(kljuc(z, dim, vrsta)) ?? null });
 const prefiks = `${zemlja}-`;
 const nase = (x: { id: string }): boolean => x.id.startsWith(prefiks);
 

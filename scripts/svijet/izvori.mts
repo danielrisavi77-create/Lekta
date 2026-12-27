@@ -11,6 +11,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DOMParser } from '@xmldom/xmldom';
 import { extractText, getDocumentProxy } from 'unpdf';
+import { htmlText } from '../../src/programs/upisnik-evidence-snapshots';
 import { readZip } from '../../src/repair/zip-codec';
 
 export interface Pravilo { vrijednost: unknown; citat: string; mjesto?: string; preporuka?: boolean; citatPoVrsti?: Record<string, string> }
@@ -19,16 +20,22 @@ export interface Zapis {
   opseg?: Record<string, unknown> | null;
   pravila: Record<string, Pravilo>;
   napomena?: string; dokumenti: string[];
+  /** Vrijednosti su procitane sa slike stranice. */
+  sken?: boolean;
 }
 export interface Potvrda { zemlja: string; provjereno: string; provjerio: string; zapisi: Zapis[] }
 export interface Izvor {
   id: string; kind: string; title: string; url: string; publisher: string; fetchedAt: string;
   snapshotPath: string; snapshotHash: string; validityClass: string; lastChecked: string; note?: string;
+  /** Otisak prijepisa skena koji su potvrdila dva neovisna citanja (`prijepis.mts`). */
+  ocrTranscript?: { textHash: string; verifiedBy: string; verifiedAt: string };
+  /** Sluzbeni dokument se ne cuva: ostaje na `url`, a ovdje su mu vrsta i sha256. `snapshotPath` je tada njegov tekst. */
+  original?: { type: Vrsta; hash: string };
 }
 
 export const sha256 = (bytes: Uint8Array | string): string => createHash('sha256').update(bytes).digest('hex');
 
-export type Vrsta = 'pdf' | 'docx' | 'doc';
+export type Vrsta = 'pdf' | 'docx' | 'doc' | 'html';
 
 /** Vrsta po prvim bajtovima: poslužitelji cesto salju krivi Content-Type ili stranicu greske. */
 export function vrstaDokumenta(b: Uint8Array): Vrsta | null {
@@ -36,6 +43,9 @@ export function vrstaDokumenta(b: Uint8Array): Vrsta | null {
   if (glava.includes('%PDF-')) return 'pdf';
   if (b[0] === 0x50 && b[1] === 0x4b) return 'docx';
   if (b[0] === 0xd0 && b[1] === 0xcf) return 'doc';
+  // Prolazna stranica zastite od robota nije dokument.
+  const html = Buffer.from(b.subarray(0, 4096)).toString('utf8');
+  if (/<html[\s>]/i.test(html) && !/<title>\s*(One moment|Just a moment|Loader)/i.test(html)) return 'html';
   return null;
 }
 
@@ -47,6 +57,7 @@ export async function cjeline(bytes: Uint8Array, vrsta: Vrsta): Promise<string[]
     const { text } = await extractText(await getDocumentProxy(new Uint8Array(bytes)), { mergePages: false });
     return text;
   }
+  if (vrsta === 'html') return htmlText(new TextDecoder().decode(bytes)).split(/\n+/).map((r) => r.trim()).filter(Boolean);
   if (vrsta === 'doc') {
     return (await new WordExtractor().extract(Buffer.from(bytes))).getBody().split(/\r?\n/).filter((r) => r.trim());
   }
@@ -79,17 +90,94 @@ export function nadiCitat(dijelovi: readonly string[], citat: string): number {
   return plast.findIndex((d) => (kraj += d.length) > at) + 1;
 }
 
+/** Podudarnost citata procitanog sa slike i strojnog OCR-a: najblizi odsjecak i udio razlicitih znakova. */
+function najblizi(tekst: string, citat: string): { od: number; do: number; razlika: number } | null {
+  // Usporeduju se znakovi bez razmaka, a polozaj se vraca u izvornom tekstu.
+  const slova: string[] = [];
+  const polozaj: number[] = [];
+  for (let i = 0; i < tekst.length; i += 1) for (const z of zaUsporedbu(tekst[i])) { slova.push(z); polozaj.push(i); }
+  const igla = [...zaUsporedbu(citat)];
+  if (igla.length < 8 || !slova.length) return null;
+  let cijena = slova.map(() => 0).concat(0);
+  let pocetak = [...slova.keys(), slova.length];
+  for (let r = 1; r <= igla.length; r += 1) {
+    const nova = [r];
+    const noviPocetak = [0];
+    for (let k = 1; k <= slova.length; k += 1) {
+      const zamjena = cijena[k - 1] + (igla[r - 1] === slova[k - 1] ? 0 : 1);
+      const najmanja = Math.min(zamjena, cijena[k] + 1, nova[k - 1] + 1);
+      nova.push(najmanja);
+      noviPocetak.push(najmanja === zamjena ? pocetak[k - 1] : najmanja === cijena[k] + 1 ? pocetak[k] : noviPocetak[k - 1]);
+    }
+    cijena = nova;
+    pocetak = noviPocetak;
+  }
+  let kraj = 1;
+  for (let k = 1; k <= slova.length; k += 1) if (cijena[k] < cijena[kraj]) kraj = k;
+  return { od: polozaj[Math.min(pocetak[kraj], slova.length - 1)], do: polozaj[kraj - 1] + 1, razlika: cijena[kraj] / igla.length };
+}
+
+/** OCR brojku cesto procita kao slicno slovo ("З0мм", "|,5"). Vrijedi samo kad znak stoji sam ili uz brojku i jedinicu. */
+const SLICNO: Record<string, string> = { З: '3', з: '3', О: '0', о: '0', O: '0', o: '0', '|': '1', l: '1', I: '1' };
+const BROJ_SA_SLICNIMA = /(?<!\p{L})[\dЗзОоOo|lI]+(?=\s?(?:[cсц][mм]|[mм]{2}|[eе][mм])(?!\p{L})|[^\p{L}]|$)/gu;
+const brojke = (s: string): string => (s.replace(BROJ_SA_SLICNIMA, (m) => [...m].map((z) => SLICNO[z] ?? z).join('')).match(/\d+/g) ?? []).join(' ');
+/** Koliko znakova smije biti razlicito; bez ijedne brojke u citatu trazi se veca podudarnost. */
+const RAZLIKA = { sBrojkom: 0.2, bezBrojke: 0.1 };
+
+/**
+ * Prijepis skena bez covjeka (nalog vlasnika 27. 12. 2026.): citat je procitao agent sa slike, a tekst
+ * neovisno OCR. Kad se slazu i brojke su iste, u prijepis ulazi agentovo citanje tog odsjecka. Inace `null`.
+ */
+export function uskladi(stranica: string, citat: string): string | null {
+  const n = najblizi(stranica, citat);
+  if (!n) return null;
+  const odsjecak = stranica.slice(n.od, n.do);
+  if (brojke(odsjecak) !== brojke(citat) || n.razlika > (brojke(citat) ? RAZLIKA.sBrojkom : RAZLIKA.bezBrojke)) return null;
+  return `${stranica.slice(0, n.od)}${citat}${stranica.slice(n.do)}`;
+}
+
+const STRANICA = /^===== PAGE \d+\/\d+ =====\n/gm;
+export const stranicePrijepisa = (tijelo: string): string[] => tijelo.split(STRANICA).slice(1);
+export const putPrijepisa = (snapshotPath: string): string => snapshotPath.replace(/\.pdf$/i, '.snapshot-ocr.txt');
+
+/** Tekst dokumenta umjesto datoteke: cjeline (stranice ili odlomci) dijeli znak za novu stranicu, pa mjesto citata ostaje isto. */
+export const jeTekst = (snapshotPath: string): boolean => snapshotPath.endsWith('.txt');
+const CJELINA = '\n\f\n';
+export const slozenTekst = (dijelovi: readonly string[]): string => `${dijelovi.map((d) => d.replace(/\r\n?/g, '\n').replace(/[\0\f]/g, ' ')).join(CJELINA)}\n`;
+export const cjelineTeksta = (tekst: string): string[] => tekst.replace(/\r\n/g, '\n').replace(/\n$/, '').split(CJELINA);
+
+/** Prijepis skena vrijedi samo uz otisak iste snimke i otisak vlastitog teksta iz registra. */
+function potvrdenPrijepis(root: string, izvor: Pick<Izvor, 'snapshotPath' | 'ocrTranscript'>, hash: string): string[] | null {
+  const put = join(root, putPrijepisa(izvor.snapshotPath));
+  if (!izvor.ocrTranscript || !existsSync(put)) return null;
+  const [prvi, drugi, ...ostalo] = readFileSync(put, 'utf8').replace(/\r\n/g, '\n').split('\n');
+  const tijelo = ostalo.join('\n');
+  const otisak = sha256(tijelo);
+  if (prvi !== `# snapshotHash: ${hash}` || drugi !== `# ocrTextHash: ${otisak}` || otisak !== izvor.ocrTranscript.textHash) throw new Error(`prijepis ne odgovara snimci ili registru: ${izvor.snapshotPath}`);
+  return stranicePrijepisa(tijelo);
+}
+
 export function mjesto(vrsta: Vrsta, broj: number): string {
   return vrsta === 'pdf' ? `str. ${broj}` : `odlomak ${broj}`;
 }
 
 const KORIJENI: Record<string, RegExp> = {
   'seminarski': /seminarsk|семинарск/g,
-  'završni': /zavr[šs]?n|завршн|bachelor|\bbsc\b|\bbs\b/g,
+  'završni': /zavr[šs]?n|завршн|завршен|zaklju[čc]n\w* (?:del|nalog)|bachelor|\bbsc\b|\bbs\b/g,
   'diplomski': /(?<!post)(?<!poslije)diplomsk|дипломск/g,
   'magistarski': /magist|master|магист|мастер|\bmsc\b|\bma\b|\bii ciklus/g,
+  'specijalistički': /speci?j?alisti[čc]k|strokovn\p{L}* izpopolnjevanj|специјалистичк/gu,
   'doktorski': /doktor|disert|доктор|дисерт|\bphd\b|dissert/g,
 };
+/** Kratice studija u imenu srpskih dokumenata: osnovne, master i specijalisticke studije. */
+const KRATICE: Record<string, RegExp> = { 'završni': /\boas\b/, 'magistarski': /\bmas\b/, 'specijalistički': /\bsas\b/ };
+/** Skupni slovenski nazivi u imenu dokumenta: vrijedi za svaku od tih vrsta koju tekst i spominje. */
+const SKUPNI: [RegExp, (v: string) => boolean][] = [
+  [/pisn\p{L}* (?:izdel|nalog|del)/u, () => true],
+  [/zaklju[čc]n\p{L}* (?:pisn\p{L}* )?(?:izdel|del|nalog)/u, (v) => v !== 'seminarski' && v !== 'doktorski'],
+];
+/** "Zavrsni rad na (osnovnim i) master studijama": dokument o zavrsnom radu ureduje i master. */
+const ZAVRSNI_NA_MASTERU = /(?:завршн|zavr[šs]n)\p{L}* (?:рад|rad)\p{L}* (?:на|na) (?:\p{L}+ (?:и|i) )?(?:мастер|master|магист|magist)/u;
 /** Toliko spomena u tekstu znaci da dokument vrstu rada ureduje, a ne da je samo spominje. */
 const UREDJUJE = 10;
 
@@ -100,8 +188,10 @@ const UREDJUJE = 10;
 export function pokrivaVrstu(vrsta: string, url: string, dijelovi: readonly string[]): boolean {
   const ime = decodeURIComponent(url).split('/').slice(-2).join(' ').toLowerCase().replace(/[^\p{L}\d]+/gu, ' ');
   const tekst = dijelovi.join(' ').toLowerCase();
-  const spomeni = Object.entries(KORIJENI).map(([v, re]) => ({ v, uImenu: (ime.match(re) ?? []).length > 0, n: (tekst.match(re) ?? []).length }));
-  const uredjuje = spomeni.filter((s) => s.uImenu || s.n >= UREDJUJE);
+  const spomeni = Object.entries(KORIJENI).map(([v, re]) => ({ v, uImenu: (ime.match(re) ?? []).length > 0 || Boolean(KRATICE[v]?.test(ime)), n: (tekst.match(re) ?? []).length }));
+  const skupno = (v: string): boolean => SKUPNI.some(([re, vrijedi]) => re.test(ime) && vrijedi(v));
+  const uredjuje = spomeni.filter((s) => s.uImenu || s.n >= UREDJUJE || (s.n > 0 && skupno(s.v))
+    || (s.v === 'magistarski' && ZAVRSNI_NA_MASTERU.test(tekst)));
   // Kratka uputa bez vrste u imenu odnosi se na onu koju jedinu ili najcesce spominje.
   const najvise = Math.max(...spomeni.map((s) => s.n));
   // Uputa koja ne imenuje nijednu vrstu ("Uputstvo za pisanje rada") vrijedi za sve radove.
@@ -140,14 +230,19 @@ export function ucitajPotvrdu(root: string, zemlja: string): { potvrda: Potvrda;
 const procitano = new Map<string, Promise<{ dijelovi: string[]; vrsta: Vrsta | null; hash: string }>>();
 
 /** Tekst registrirane snimke; `hash` je sha256 stvarne datoteke, ne prepisan iz registra. */
-export function snimka(root: string, izvor: Pick<Izvor, 'snapshotPath'>): Promise<{ dijelovi: string[]; vrsta: Vrsta | null; hash: string }> {
+export function snimka(root: string, izvor: Pick<Izvor, 'snapshotPath' | 'ocrTranscript' | 'original'>): Promise<{ dijelovi: string[]; vrsta: Vrsta | null; hash: string }> {
   const put = join(root, izvor.snapshotPath);
   let posao = procitano.get(put);
   if (!posao) {
     posao = (async () => {
       const bytes = new Uint8Array(readFileSync(put));
+      if (jeTekst(put)) {
+        const tekst = new TextDecoder().decode(bytes);
+        return { dijelovi: cjelineTeksta(tekst), vrsta: izvor.original?.type ?? null, hash: sha256(tekst.replace(/\r\n/g, '\n')) };
+      }
       const vrsta = vrstaDokumenta(bytes);
-      return { dijelovi: vrsta ? await cjeline(bytes, vrsta) : [], vrsta, hash: sha256(bytes) };
+      const hash = sha256(bytes);
+      return { dijelovi: potvrdenPrijepis(root, izvor, hash) ?? (vrsta ? await cjeline(bytes, vrsta) : []), vrsta, hash };
     })();
     procitano.set(put, posao);
   }

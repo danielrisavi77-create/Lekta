@@ -647,7 +647,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-yasar-universitesi-sve",
@@ -1043,7 +1043,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-koc-universitesi-sve",
@@ -1139,7 +1139,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-avrasya-universitesi-sve",
@@ -1156,7 +1156,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-anadolu-bil-sve",
@@ -1236,12 +1236,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-afyonkarahisar-saglik-bilimleri-universitesi-sve",
      "naziv": "Afyonkarahisar Saglik Bilimleri Universitesi",
-     "web": "http://afsu.edu.tr/"
+     "web": "https://afsu.edu.tr/"
     }
    ]
   },
@@ -1605,27 +1605,27 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-mevlana-universitesi-sve",
      "naziv": "Mevlana Üniversitesi",
-     "web": "http://www.mevlana.edu.tr/"
+     "web": "https://www.mevlana.edu.tr/"
     }
    ]
   },
   {
-   "id": "tr-msu",
+   "id": "tr-milli-savunma-universitesi",
    "naziv": "MSU",
    "ror": "https://ror.org/010t24d82",
    "jezici": [
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "tr-msu-sve",
+     "id": "tr-milli-savunma-universitesi-sve",
      "naziv": "MSU",
      "web": "https://www.msu.edu.tr/"
     }
@@ -1755,7 +1755,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-faruk-sarac-tasarim-meslek-yuksekokulu-sve",
@@ -1772,12 +1772,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-izmir-universitesi-sve",
      "naziv": "İzmir Üniversitesi",
-     "web": "http://www.izmir.edu.tr/"
+     "web": "https://www.izmir.edu.tr/"
     }
    ]
   },
@@ -2046,12 +2046,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-mef-international-school-sve",
      "naziv": "MEF International School",
-     "web": "http://mefizmir.ekspressweb.com/"
+     "web": "https://mefizmir.ekspressweb.com/"
     }
    ]
   },
@@ -2063,12 +2063,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-turk-alman-universitesi-sve",
      "naziv": "Türk-Alman Üniversitesi",
-     "web": "http://www.tau.edu.tr/"
+     "web": "https://www.tau.edu.tr/"
     }
    ]
   },
@@ -2373,12 +2373,166 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-namik-kemal-universitesi-sve",
      "naziv": "Namık Kemal Üniversitesi",
-     "web": "http://www.nku.edu.tr/"
+     "web": "https://www.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-cerkezkoymyo",
+     "naziv": "Çerkezköy Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://cerkezkoymyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-cmf",
+     "naziv": "Çorlu Mühendislik Fakültesi",
+     "web": "https://cmf.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-corlumyo",
+     "naziv": "Çorlu Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://corlumyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-denizcilikmyo",
+     "naziv": "Barbaros Denizcilik Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://denizcilikmyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-dis",
+     "naziv": "Diş Hekimliği Fakültesi",
+     "web": "https://dis.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-euniversite",
+     "naziv": "2026-2027 Tıp Fakültesi Akademik Takvim",
+     "web": "https://euniversite.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-fbe",
+     "naziv": "Fen Bilimleri Enstitüsü",
+     "web": "https://fbe.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-fened",
+     "naziv": "Fen Edebiyat Fakültesi",
+     "web": "https://fened.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-gsf",
+     "naziv": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+     "web": "https://gsf.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-hayrabolumyo",
+     "naziv": "Hayrabolu Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://hayrabolumyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-hukuk",
+     "naziv": "Hukuk Fakültesi",
+     "web": "https://hukuk.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-iibf",
+     "naziv": "İktisadi ve İdari Bilimler Fakültesi",
+     "web": "https://iibf.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-ilahiyat",
+     "naziv": "İlahiyat Fakültesi",
+     "web": "https://ilahiyat.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-jbst",
+     "naziv": "TNKÜ Fen Bilimleri Enstitüsü JBST Dergisi",
+     "web": "https://jbst.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-konservatuvar",
+     "naziv": "Türk Müziği Devlet Konservatuvarı",
+     "web": "https://konservatuvar.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-malkaramyo",
+     "naziv": "Malkara Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://malkaramyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-memyo",
+     "naziv": "Marmaraereğlisi Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://memyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-muratlimyo",
+     "naziv": "Muratlı Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://muratlimyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-saglikbf",
+     "naziv": "Sağlık Bilimleri Fakültesi",
+     "web": "https://saglikbf.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-saraymyo",
+     "naziv": "Saray Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://saraymyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-sarkoymyo",
+     "naziv": "Şarköy Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://sarkoymyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-sbe",
+     "naziv": "Sağlık Bilimleri Enstitüsü",
+     "web": "https://sbe.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-sbf",
+     "naziv": "Spor Bilimleri Fakültesi",
+     "web": "https://sbf.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-sbmyo",
+     "naziv": "Sosyal Bilimler Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://sbmyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-shmyo",
+     "naziv": "Sağlık Hizmetleri Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://shmyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-sosyalbe",
+     "naziv": "Sosyal Bilimler Enstitüsü",
+     "web": "https://sosyalbe.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-tbmyo",
+     "naziv": "Teknik Bilimler Meslek Yüksekokulu | Tekirdağ Namık Kemal Üniversitesi",
+     "web": "https://tbmyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-tip",
+     "naziv": "Tıp Fakültesi",
+     "web": "https://tip.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-veteriner",
+     "naziv": "Veteriner Fakültesi",
+     "web": "https://veteriner.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-ydyo",
+     "naziv": "Yabancı Diller Yüksekokulu",
+     "web": "https://ydyo.nku.edu.tr/"
+    },
+    {
+     "id": "tr-namik-kemal-universitesi-ziraat",
+     "naziv": "Ziraat Fakültesi",
+     "web": "https://ziraat.nku.edu.tr/"
     }
    ]
   },
@@ -2406,7 +2560,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-ankara-medipol-universitesi-sve",
@@ -2911,7 +3065,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "robots.txt vraća HTTP 500",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-istanbul-galata-universitesi-sve",
@@ -2928,12 +3082,181 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
    "sastavnice": [
     {
      "id": "tr-akdeniz-universitesi-sve",
      "naziv": "Akdeniz Üniversitesi",
-     "web": "https://akdeniz.edu.tr/"
+     "web": "https://www.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-akdenizarastirmalari",
+     "naziv": "Akdeniz Uygarlıkları Araşt. Enstitüsü",
+     "web": "https://akdenizarastirmalari.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-denizcilik",
+     "naziv": "Kemer Denizcilik Fakültesi",
+     "web": "https://denizcilik.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-dishekimlik",
+     "naziv": "Diş Hekimliği Fakültesi",
+     "web": "https://dishekimlik.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-edebiyat",
+     "naziv": "Edebiyat Fakültesi",
+     "web": "https://edebiyat.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-egitim",
+     "naziv": "Eğitim Fakültesi",
+     "web": "https://egitim.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-egitimbilim",
+     "naziv": "Eğitim Bilimleri Enstitüsü",
+     "web": "https://egitimbilim.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-fen",
+     "naziv": "Fen Fakültesi",
+     "web": "https://fen.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-fenbilim",
+     "naziv": "Fen Bilimleri Enstitüsü",
+     "web": "https://fenbilim.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-gsenstitu",
+     "naziv": "Güzel Sanatlar Enstitüsü",
+     "web": "https://gsenstitu.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-gsf",
+     "naziv": "Güzel Sanatlar Fakültesi",
+     "web": "https://gsf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-hemsirelik",
+     "naziv": "Hemşirelik Fakültesi",
+     "web": "https://hemsirelik.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-hukuk",
+     "naziv": "Hukuk Fakültesi",
+     "web": "https://hukuk.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-iibf",
+     "naziv": "İktisadi ve İdari Bilimler Fakültesi",
+     "web": "https://iibf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-ilahiyat",
+     "naziv": "İlahiyat Fakültesi",
+     "web": "https://ilahiyat.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-iletisim",
+     "naziv": "İletişim Fakültesi",
+     "web": "https://iletisim.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-konservatuvar",
+     "naziv": "Antalya Devlet Konservatuvarı",
+     "web": "https://konservatuvar.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-kumlucasbf",
+     "naziv": "Kumluca Sağlık Bilimleri Fakültesi",
+     "web": "https://kumlucasbf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-manavgatydf",
+     "naziv": "Manavgat Yabancı Diller Fakültesi",
+     "web": "https://manavgatydf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-mimarlik",
+     "naziv": "Mimarlık Fakültesi",
+     "web": "https://mimarlik.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-mtf",
+     "naziv": "Manavgat Turizm Fakültesi",
+     "web": "https://mtf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-muhendislik",
+     "naziv": "Mühendislik Fakültesi",
+     "web": "https://muhendislik.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-organnaklienst",
+     "naziv": "Prof.Dr.Tuncer Karpuzoğlu Organ Nakli ve İleri Sağlık Araştırmaları Enstitüsü",
+     "web": "https://organnaklienst.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-saglikb",
+     "naziv": "Sağlık Bilimleri Enstitüsü",
+     "web": "https://saglikb.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-sbf",
+     "naziv": "Sağlık Bilimleri Fakültesi",
+     "web": "https://sbf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-sif",
+     "naziv": "Serik İşletme Fakültesi",
+     "web": "https://sif.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-sobef",
+     "naziv": "Manavgat Sosyal ve Beşeri Bilimler Fakültesi",
+     "web": "https://sobef.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-sosyalbilim",
+     "naziv": "Sosyal Bilimler Enstitüsü",
+     "web": "https://sosyalbilim.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-sporbilimleri",
+     "naziv": "Spor Bilimleri Fakültesi",
+     "web": "https://sporbilimleri.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-sufak",
+     "naziv": "Su Ürünleri Fakültesi",
+     "web": "https://sufak.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-tip",
+     "naziv": "Tıp Fakültesi",
+     "web": "https://tip.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-turizm",
+     "naziv": "Turizm Fakültesi",
+     "web": "https://turizm.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-ubf",
+     "naziv": "Uygulamalı Bilimler Fakültesi",
+     "web": "https://ubf.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-ydy",
+     "naziv": "Yabancı Diller Yüksekokulu",
+     "web": "https://ydy.akdeniz.edu.tr/"
+    },
+    {
+     "id": "tr-akdeniz-universitesi-ziraat",
+     "naziv": "Ziraat Fakültesi",
+     "web": "https://ziraat.akdeniz.edu.tr/"
     }
    ]
   },
@@ -2945,12 +3268,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-ipek-university-sve",
      "naziv": "Ipek University",
-     "web": "http://ipek.edu.tr/"
+     "web": "https://ipek.edu.tr/"
     }
    ]
   },
@@ -3028,12 +3351,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-hava-harp-okulu-sve",
      "naziv": "Hava Harp Okulu",
-     "web": "http://www.hho.edu.tr/"
+     "web": "https://www.hho.edu.tr/"
     }
    ]
   },
@@ -4050,12 +4373,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-istanbul-sehir-universitesi-sve",
      "naziv": "İstanbul Şehir Üniversitesi",
-     "web": "http://www.sehir.edu.tr/"
+     "web": "https://www.sehir.edu.tr/"
     }
    ]
   },
@@ -4067,7 +4390,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-gaziantep-universitesi-sve",
@@ -4162,12 +4485,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-istanbul-bilim-universitesi-sve",
      "naziv": "Istanbul Bilim Üniversitesi",
-     "web": "http://www.istanbulbilim.edu.tr/"
+     "web": "https://www.istanbulbilim.edu.tr/"
     }
    ]
   },
@@ -4295,7 +4618,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-dicle-universitesi-sve",
@@ -4328,7 +4651,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-yeditepe-universitesi-sve",
@@ -4785,7 +5108,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-samsun-universitesi-sve",
@@ -5283,12 +5606,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-anka-teknoloji-universitesi-sve",
      "naziv": "Anka Teknoloji Universitesi",
-     "web": "http://www.anka.edu.tr/"
+     "web": "https://www.anka.edu.tr/"
     }
    ]
   },
@@ -5300,12 +5623,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-isik-universitesi-sve",
      "naziv": "Işık Üniversitesi",
-     "web": "http://www.isikun.edu.tr/"
+     "web": "https://www.isikun.edu.tr/"
     }
    ]
   },
@@ -6262,12 +6585,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-fatih-universitesi-sve",
      "naziv": "Fatih Üniversitesi",
-     "web": "http://www.fatih.edu.tr/"
+     "web": "https://www.fatih.edu.tr/"
     }
    ]
   },
@@ -6632,7 +6955,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-mardin-artuklu-universitesi-sve",
@@ -6649,12 +6972,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-tarsus-universitesi-sve",
      "naziv": "Tarsus Üniversitesi",
-     "web": "http://www.tarsus.edu.tr/"
+     "web": "https://www.tarsus.edu.tr/"
     }
    ]
   },
@@ -6666,7 +6989,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-afyon-kocatepe-universitesi-sve",
@@ -6777,12 +7100,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-sifa-universitesi-sve",
      "naziv": "Şifa Üniversitesi",
-     "web": "http://www.sifa.edu.tr/"
+     "web": "https://www.sifa.edu.tr/"
     }
    ]
   },
@@ -7002,7 +7325,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-bingol-universitesi-sve",
@@ -7324,12 +7647,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-zirve-universitesi-sve",
      "naziv": "Zirve Üniversitesi",
-     "web": "http://www.zirve.edu.tr/"
+     "web": "https://www.zirve.edu.tr/"
     }
    ]
   },
@@ -7341,12 +7664,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-polis-akademisi-sve",
      "naziv": "Polis Akademisi",
-     "web": "http://www.pa.edu.tr/"
+     "web": "https://www.pa.edu.tr/"
     }
    ]
   },
@@ -7379,12 +7702,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-turgut-ozal-universitesi-sve",
      "naziv": "Turgut Özal Üniversitesi",
-     "web": "http://www.turgutozal.edu.tr/"
+     "web": "https://www.turgutozal.edu.tr/"
     }
    ]
   },
@@ -8065,7 +8388,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-kocaeli-universitesi-sve",
@@ -8338,7 +8661,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-selcuk-universitesi-sve",
@@ -8355,7 +8678,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-recep-tayyip-erdogan-universitesi-sve",
@@ -8480,7 +8803,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-ostim-teknik-universitesi-sve",
@@ -8531,12 +8854,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-sanko-university-sve",
      "naziv": "Sanko University",
-     "web": "http://www.sanko.edu.tr/"
+     "web": "https://www.sanko.edu.tr/"
     }
    ]
   },
@@ -8666,12 +8989,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-ufuk-universitesi-sve",
      "naziv": "Ufuk Üniversitesi",
-     "web": "http://www2.ufuk.edu.tr/"
+     "web": "https://www2.ufuk.edu.tr/"
     }
    ]
   },
@@ -8709,7 +9032,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-cumhuriyet-universitesi-sve",
@@ -8726,7 +9049,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-yuksek-ihtisas-universitesi-sve",
@@ -9189,7 +9512,6 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: ECONNRESET",
    "sastavnice": [
     {
      "id": "tr-mersin-universitesi-sve",
@@ -9248,7 +9570,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-istanbul-bilgi-universitesi-sve",
@@ -9306,12 +9628,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: HPE_INVALID_HEADER_TOKEN",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-ordu-universitesi-sve",
      "naziv": "Ordu Üniversitesi",
-     "web": "http://www.odu.edu.tr/"
+     "web": "https://www.odu.edu.tr/"
     }
    ]
   },
@@ -9865,12 +10187,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-bursa-orhangazi-universitesi-sve",
      "naziv": "Bursa Orhangazi Üniversitesi",
-     "web": "http://www.bou.edu.tr/"
+     "web": "https://www.bou.edu.tr/"
     }
    ]
   },
@@ -9964,12 +10286,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-canik-basari-universitesi-sve",
      "naziv": "Canik Başarı Üniversitesi",
-     "web": "http://www.basari.edu.tr/"
+     "web": "https://www.basari.edu.tr/"
     }
    ]
   },
@@ -10067,12 +10389,31 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "tr-kto-karatay-universitesi-sve",
      "naziv": "KTO Karatay Üniversitesi",
      "web": "https://www.karatay.edu.tr/"
+    },
+    {
+     "id": "tr-kto-karatay-universitesi-kiads",
+     "naziv": "Güzel Sanatlar ve Tasarım Fakültesi",
+     "web": "https://kiads.karatay.edu.tr/"
+    },
+    {
+     "id": "tr-kto-karatay-universitesi-lisansustu",
+     "naziv": "Lisansüstü Eğitim Enstitüsü",
+     "web": "https://lisansustu.karatay.edu.tr/"
+    },
+    {
+     "id": "tr-kto-karatay-universitesi-pilotaj",
+     "naziv": "School of Applied Sciences",
+     "web": "https://pilotaj.karatay.edu.tr/"
+    },
+    {
+     "id": "tr-kto-karatay-universitesi-std",
+     "naziv": "Faculty of Fine Arts and Design",
+     "web": "https://std.karatay.edu.tr/"
     }
    ]
   },
@@ -10432,7 +10773,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-turk-hava-kurumu-universitesi-sve",
@@ -10521,12 +10862,11 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "tr-british-institute-at-ankara-sve",
      "naziv": "British Institute at Ankara",
-     "web": "http://biaa.ac.uk/"
+     "web": "https://biaa.ac.uk/"
     }
    ]
   },
@@ -10538,7 +10878,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-harran-universitesi-sve",
@@ -10555,12 +10895,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-kara-harp-okulu-sve",
      "naziv": "Kara Harp Okulu",
-     "web": "http://www.kho.edu.tr/"
+     "web": "https://www.kho.edu.tr/"
     }
    ]
   },
@@ -10891,7 +11231,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-izmir-kavram-myo-sve",
@@ -10908,12 +11248,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-suleyman-sah-universitesi-sve",
      "naziv": "Süleyman Şah Üniversitesi",
-     "web": "http://www.ssu.edu.tr/"
+     "web": "https://www.ssu.edu.tr/"
     }
    ]
   },
@@ -11117,12 +11457,66 @@
     "tr",
     "en"
    ],
-   "zapreka": "HTTP 403",
    "sastavnice": [
     {
      "id": "tr-istanbul-kultur-universitesi-sve",
      "naziv": "İstanbul Kültür Üniversitesi",
      "web": "https://www.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-ef",
+     "naziv": "Eğitim Fakültesi",
+     "web": "https://ef.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-enstitu",
+     "naziv": "Lisansüstü Eğitim Enstitüsü",
+     "web": "https://enstitu.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-fef",
+     "naziv": "Fen-Edebiyat Fakültesi",
+     "web": "https://fef.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-hf",
+     "naziv": "Hukuk Fakültesi",
+     "web": "https://hf.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-iibf",
+     "naziv": "İktisadi ve İdari Bilimler Fakültesi",
+     "web": "https://iibf.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-mimf",
+     "naziv": "Mimarlık Fakültesi",
+     "web": "https://mimf.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-muhf",
+     "naziv": "Mühendislik Fakültesi",
+     "web": "https://muhf.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-myo",
+     "naziv": "Meslek Yüksekokulu",
+     "web": "https://myo.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-sbf",
+     "naziv": "Sağlık Bilimleri Fakültesi",
+     "web": "https://sbf.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-stf",
+     "naziv": "Sanat ve Tasarım Fakültesi",
+     "web": "https://stf.iku.edu.tr/"
+    },
+    {
+     "id": "tr-istanbul-kultur-universitesi-ydb",
+     "naziv": "Yabancı Diller Yüksekokulu",
+     "web": "https://ydb.iku.edu.tr/"
     }
    ]
   },
@@ -11192,12 +11586,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: 0",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-gedik-universitesi-sve",
      "naziv": "Gedik Üniversitesi",
-     "web": "http://ww3.gedik.edu.tr/"
+     "web": "https://ww3.gedik.edu.tr/"
     }
    ]
   },
@@ -11524,17 +11918,17 @@
    ]
   },
   {
-   "id": "tr-siu",
+   "id": "tr-siirt-universitesi",
    "naziv": "SIU",
    "ror": "https://ror.org/05ptwtz25",
    "jezici": [
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
-     "id": "tr-siu-sve",
+     "id": "tr-siirt-universitesi-sve",
      "naziv": "SIU",
      "web": "https://www.siirt.edu.tr/"
     }
@@ -11548,7 +11942,7 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-ahi-evran-universitesi-sve",
@@ -12154,12 +12548,12 @@
     "tr",
     "en"
    ],
-   "zapreka": "mreža: TimeoutError",
+   "zapreka": "mreža: ENOTFOUND",
    "sastavnice": [
     {
      "id": "tr-meliksah-universitesi-sve",
      "naziv": "Melikşah Üniversitesi",
-     "web": "http://www.meliksah.edu.tr/"
+     "web": "https://www.meliksah.edu.tr/"
     }
    ]
   },

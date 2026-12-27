@@ -29,6 +29,24 @@ describe('naslovnice iz Bosne i Hercegovine', () => {
     expect(r.ctx?.program).toBeNull();
   });
 
+  it.each([
+    [['УНИВЕРЗИТЕТ У БЕОГРАДУ', 'ФИЛОЛОШКИ ФАКУЛТЕТ', 'Мастер рад'], 'Univerzitet u Beogradu', 'Filološki fakultet', 'graduate'],
+    [['Univerzitet u Novom Sadu', 'Ekonomski fakultet', 'Specijalistički rad'], 'Univerzitet u Novom Sadu', 'Ekonomski fakultet', 'specialist'],
+    [['Univerzitet Crne Gore', 'Mašinski fakultet', 'Diplomski rad'], 'Univerzitet Crne Gore', 'Mašinski fakultet', 'graduate'],
+    [['UNIVERZA V LJUBLJANI', 'FAKULTETA ZA ELEKTROTEHNIKO', 'Magistrsko delo'], 'Univerza v Ljubljani', 'Fakulteta za elektrotehniko', 'graduate'],
+    [['Univerza v Mariboru', 'Filozofska fakulteta', 'Zaključno delo'], 'Univerza v Mariboru', 'Filozofska fakulteta', 'final'],
+    [['УНИВЕРЗИТЕТ „СВ. КИРИЛ И МЕТОДИЈ“', 'ЕКОНОМСКИ ФАКУЛТЕТ', 'Магистерски труд'], 'Универзитет „Св. Кирил и Методиј“', 'Економски факултет', 'graduate'],
+  ])('ostale zemlje: %j', (lines, institution, unit, work) => {
+    const r = read(...lines);
+    expect([r.ctx?.institutionName, r.ctx?.unitName, r.work]).toEqual([institution, unit, work]);
+  });
+
+  it('ustanovu istog imena u vise zemalja odredi fakultet, a bez njega se ne odabire nista', () => {
+    expect(read('ЕВРОПСКИ УНИВЕРЗИТЕТ', 'ФАКУЛТЕТ ЗА СТОМАТОЛОГИЈА', 'Магистерски труд').ctx?.unitId).toMatch(/^mk-/);
+    expect(read('Evropski univerzitet', 'Nova akademija umetnosti', 'Završni rad').ctx?.unitId).toMatch(/^rs-/);
+    expect(read('Evropski univerzitet', 'Završni rad').ctx).toBeFalsy();
+  });
+
   it('svaka jedinica s imenom ustanove i fakulteta vodi na sebe ili ni na sto', () => {
     const krivo: string[] = [];
     let tocno = 0;
@@ -37,8 +55,9 @@ describe('naslovnice iz Bosne i Hercegovine', () => {
       if (got === u.id) tocno += 1; else if (got) krivo.push(`${u.id} -> ${got}`);
     }
     expect(krivo).toEqual([]);
-    // Ostatak su jedinice koje nose ime same ustanove: bez fakulteta se namjerno ne odabire nista.
-    expect(tocno / WORLD_CATALOG.flatMap((i) => i.units).length).toBeGreaterThan(0.9);
+    // Jedinica koja nosi ime ustanove ne broji se: bez fakulteta se namjerno ne odabire nista.
+    const imenovane = WORLD_CATALOG.flatMap((i) => i.units.filter((u) => i.units.length === 1 || u.name !== i.name));
+    expect(tocno / imenovane.length).toBeGreaterThan(0.98);
   });
 
   it('ustanova bez fakulteta, tema rada i mentor nisu dokaz', () => {
@@ -46,7 +65,7 @@ describe('naslovnice iz Bosne i Hercegovine', () => {
     expect(read('Studenti o Univerzitetu u Sarajevu', 'Uloga Pravnog fakulteta', 'Završni rad').ctx).toBeNull();
     expect(read('Mentor: prof. dr. X, Univerzitet u Sarajevu, Pravni fakultet').ctx).toBeNull();
     expect(read('Univerzitet u Sarajevu', 'Pravni fakultet', 'Univerzitet u Tuzli').ctx).toBeNull();
-    expect(read('Univerzitet u Beogradu', 'Pravni fakultet').ctx).toBeNull();
+    expect(read('Univerzitet u Sofiji', 'Pravni fakultet').ctx).toBeNull();
   });
 
   it('predmet ili odsjek se bira samo kad doslovno pise na naslovnici', () => {
@@ -57,6 +76,7 @@ describe('naslovnice iz Bosne i Hercegovine', () => {
   });
 
   it('cirilica se prepisuje, latinica ostaje', () => {
+    expect(toLatin('Ѓорче Петров, ќерка, ѕвезда')).toBe('Gjorče Petrov, kjerka, dzvezda');
     expect(toLatin('Универзитет у Бањој Луци, Љубиње, ЏЕП')).toBe('Univerzitet u Banjoj Luci, Ljubinje, DžEP');
     expect(toLatin('Sveučilište u Zagrebu')).toBe('Sveučilište u Zagrebu');
   });

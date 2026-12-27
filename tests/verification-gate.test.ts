@@ -1,4 +1,5 @@
 // @vitest-environment node
+import svijetDepartments from '../data/profiles/svijet-departments.json';
 import { describe, it, expect } from 'vitest';
 
 import rawSources from '../data/sources/source-registry.json';
@@ -246,7 +247,8 @@ describe('runVerificationGate', () => {
 describe('seedani pravni nacrti su ponasanje-neutralni', () => {
   const lawProfiles = [
     ...VERIFIED_PROFILES_WITH_DRAFTS.filter((p) => (p as { unitId?: string }).unitId === 'pravo'),
-    ...LEGAL_DEPARTMENTS_WITH_DRAFTS,
+    // Odsjeci stranih ustanova nisu ti nacrti; njihove preporuke i bodovanje mjeri svijet-profili.test.ts.
+    ...LEGAL_DEPARTMENTS_WITH_DRAFTS.filter((d) => !svijetDepartments.some((s) => s.id === d.id)),
   ] as unknown as ThesisProfile[];
 
   it('svaki pravni profil ima ruleEntries', () => {

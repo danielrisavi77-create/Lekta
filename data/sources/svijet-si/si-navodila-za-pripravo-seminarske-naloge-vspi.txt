@@ -1,0 +1,245 @@
+NAVODILA ZA PRIPRAVO SEMINARSKE NALOGE, PROJEKTNE NALOGE IN POROČILA O VAJAH
+
+Seminarska naloga, projektna naloga ali poročilo o vajah je pisni izdelek, v katerem študent strokovno poglobljeno obdela vprašanje, ki je določeno s temo. Delo mora biti napisano v slovenskem jeziku in mora biti jezikovno neoporečno. 
+
+Plagiatorstvo
+
+Plagiatorstvo preprosto pomeni, da je nekdo od drugega avtorja vzel del njegovega pisnega dela ter ga uporabil in si ga prilastil kot lastnega. Pri tem je seveda kršil avtorske pravice, saj gre za »ukradeno« avtorsko delo. Avtorske pravice v Sloveniji ureja Zakon o avtorskih in sorodnih pravicah (ZASP, Ur.l. RS, št. 16/2007-UPB3, čl. 1.).
+
+Na VŠPI se zavedamo problema plagiatorstva, zato širimo kolektivno zavest o neetičnosti plagiatorstva ter njegovih posledicah. Študenti morajo v svojih pisnih delih kritično uporabiti različno strokovno in znanstveno literaturo. Ob dobesedni ali nedobesedni uporabi različnih teorij, misli, idej, itd., ki niso del lastnih ugotovitev, je to potrebno ustrezno zabeležiti. 
+
+STRUKTURA 
+
+Naslov
+
+Naslov je pomemben del izdelka. V njem poskušamo čim bolj jedrnato izraziti bistvo vsebine. V naslovu ne uporabljamo kratic, formul ali drugih simbolov.
+
+Kazalo
+
+Kazalo omogoča, da hitro najdemo neko poglavje. Vsebuje naj največ tri ravni naslovov poglavij iz besedila. Vsi naslovi imajo na desni strani pripisano številko strani, na kateri se poglavje pričenja. Kazalo naslovimo s poimenovanjem »VSEBINA«. Prva raven kazala mora biti zapisana z velikimi črkami, medtem ko so druge ravni zapisane z majhnimi tiskanimi črkami. V kazalu ne uporabljamo krepke ali poševne pisave. Z decimalnimi števili označimo poglavja in podpoglavja v besedilu.
+
+Primer kazala:
+
+VSEBINA
+
+1 Naslov poglavja
+
+1.1 Naslov podpoglavja
+
+1.1.1 Naslov podpoglavja
+
+Za preglednice, slike (grafe, sheme, fotografije itd.) in druge dodatne elemente besedila (npr. priloge) uporabimo ločena kazala, poimenovana SLIKE, PREGLEDNICE, PRILOGE... V tovrstnih kazalih naj bodo vsebovane oznake, zaporedne številke teh elementov, njihovi naslovi in številka strani (priloge se ne številčijo, zato številke strani niso navedene). Nahajajo se za kazalom vsebine in s pričetkom na samostojni strani. 
+
+Primeri:
+
+SLIKE
+
+Slika 1: Linija za injekcijsko brizganje …….………………………………………………………..…… 	17
+
+Slika 2: Fotografija postrojenja ………………………………………………………….…………………. 	27
+
+Slika 3: Graf navora stroja ……….……………………………………………………….…………………. 	37
+
+PREGLEDNICE
+
+Preglednica 1: Orodna jekla za brizgalna orodja ………………………………………………………	47
+
+PRILOGE
+
+Priloga 1: Delavniška dokumentacija 
+
+Priloga 2: Izpis meritev 
+
+Izvleček
+
+V izvlečku kratko in jedrnato predstavimo vsebino seminarske naloge. Izvleček moramo pisati v tretji osebi ednine ali množine oziroma v trpnem načinu. Nikoli v prvi osebi ednine ali množine. V izvlečku ne pišemo podrobnosti in ničesar kar ni v seminarski nalogi.
+
+Ključne besede
+
+Napišemo jih v novem odstavku na koncu izvlečka. S tremi do šestimi ključnimi besedami natančneje opredelimo vsebino seminarske naloge. Te besede naj ne nastopajo v naslovu. Ključne besede so tiste, ki nosijo največ vsebine.
+
+Uvod
+
+V uvodu povzamemo izbrano temo, problematiko izhodiščne teze in cilje. 
+
+Osrednji del oz. jedro naloge 
+
+V osrednjem delu opišemo pojmovno-teoretična izhodišča, obravnavamo problematiko z uporabo ustrezne metodologije in uporabo ustreznih virov in literature ter zasnujemo predlagane ukrepe. Besedilo mora biti jasno napisano, slovnično pravilno in brez tipkarskih napak.
+
+Zaključek
+
+V zaključku na kratko opišemo najpomembnejše ugotovitve iz obravnavanega problem, tudi glede na namen in cilje, zastavljene v uvodu in povzamemo predloge za rešitev le-teh.
+
+Literatura in viri
+
+Navodila za navajanje literature so opisana v poglavju »Citiranje in povzemanje«.
+
+Priloge
+
+Priloge seminarske naloge so lahko velike preglednice, večji podrobni načrti ali obsežna dokumentacija in podobno.
+
+OBLIKOVANJE SEMINARSKE NALOGE
+
+Oblikovanje besedila
+
+Besedilo naj bo napisano na papirju formata A4. Levi rob mora biti širok 3 cm, ostali robovi pa 2,5 cm. Velikost črk naj bo 12 (naslov velikost 14). Uporabljena naj bo pisava Tahoma. Uporabljamo črne, male tiskane črke. Razmik med vrsticami je 1. Besedilo je obojestransko poravnano. Med naslovom in besedilom naj bo prazna ena vrstica, prav tako med odstavki. Med koncem poglavja in naslovom novega poglavja naj bosta prazni dve vrstici.
+
+V celoti se izogibamo podčrtavanju, odebeljevanju ali barvanju besedil. Pomembne besede, ki jih želimo še posebej poudariti, pišemo s poševnimi črkami, odebeljevanje pa naj bo rezervirano le za naslove. Vsekakor s poudarjanjem, torej z uporabo poševnega tiska ne velja pretiravati.
+
+Umika prve vrstice odstavka ni. Če se zaradi obojestranske poravnave pojavljajo preveliki razmiki med besedami v vrstici, uporabimo delitev besede. Odstavke oblikujemo tako, da je med dvema odstavkoma vedno ena prosta vrstica (to seveda ne velja za naštevanja med alinejami).
+
+Preglednice in slike (grafi, sheme, fotografije itd.) morajo biti označene in oštevilčene. Preglednice in slike morajo biti praviloma postavljene na mesta, kamor vsebinsko sodijo in sredinsko poravnane. V besedilu se obvezno sklicujemo na vsako sliko in preglednico (npr.: slika 2 prikazuje …; v preglednici 2 so navedeni…). Če je preglednica ali slika povzeta po literaturi, mora biti v oglatem oklepaju poleg naslova naveden vir. Preglednice imajo številko in naslov nad preglednico (leva poravnava), slike pa pod sliko (sredinska poravnava).
+
+Preglednica 1: Orodna jekla za brizgalna orodja [1]
+
+Slika 1: Linija za injekcijsko brizganje [2]
+
+Okrajšave
+
+Če smo v delu oziroma nalogi uporabili več posebnih, nepoznanih oznak in/ali okrajšav, jih zberemo in pojasnimo v seznamu. Seznam umestimo za kazalo slik in preglednic. Seznam okrajšav naslovimo z besedo OZNAKE IN OKRAJŠAVE. 
+
+Primer:
+
+OZNAKE IN OKRAJŠAVE
+
+KMD		Krivulja mejnih deformacij
+
+KPK		Kemijska potreba po kisiku
+
+Okrajšavo ob prvi omembi pojasnimo tudi v oklepajih. Velja omeniti, v kolikor je to možno, se okrajšavam izognemo.
+
+Primer:
+
+Sposobno preoblikovanja pločevine lahko ocenimo s pomočjo Krivulje mejnih deformacij (KMD). 
+
+Obseg seminarske naloge naj ne bi bil manjši od 6 tipkanih strani in ne večji od 15 strani. Vendar vrednost in kakovost seminarskega dela nista odvisna od obsega temveč od pravilne uporabe znanstveno raziskovalne metode in od podanih rešitev, ki jih seminarska naloga predstavlja.
+
+CITIRANJE IN POVZEMANJE
+
+Pri strokovnem pisanju izhajamo iz že obstoječih virov znanja. Podatke, znanje in misli lahko iz drugih del prevzemamo dobesedno ali nedobesedno. V primeru dobesednega prevzemanja prepišemo (citiramo) del besedila, v primeru nedobosednega prevzemanja izrazimo misli drugih avtorjev s svojimi besedami (parafraziramo) ali pa jih zgoščeno povzamemo. 
+
+V vsakem primeru mora biti razvidno, kateri deli besedil so naši in kateri deli so prevzeti. 
+
+V besedilu navajamo številko reference v oglatem oklepaju; npr. [1]. Če navajamo več citiranih del, jih ločimo z vejicami [1,3,7] ali zaporedna citirana dela zapišemo [2-5].
+
+Kadar navajamo avtorja v stavku, zapišemo za priimkom v oklepaju še referenco. Npr. Hudoklin [2] navaja, da je…
+
+Osnovne podatke o delu pišemo v jeziku, v katerem je delo napisano, torej tako kot je navedeno v izvirniku.
+
+V seznamu literature so po zaporedju citiranja navedena vsa v besedilu citirana dela (in samo ta!). Citiranje v besedilu in navajanje v seznamu na koncu članka, morata biti skladna. Če je citiranih več del istega avtorja, upoštevamo časovno zaporedje objav. Kadar je avtorjev več in smo v besedilu navedli le prvega ter et al., v seznamu literature navedemo do prvih šest avtorjev in dodamo et al.
+
+Pri člankih in revijah navajamo poleg letnice tudi volumen oziroma letnik in številko revije. Priporočamo izpis naslovov revij v celoti in ne z okrajšavami. V primeru krajšanja dosledno pri vseh revijah upoštevamo (mednarodne) standarde za krajšanje naslovov. 
+
+Pri navajanju obsega strani zapišemo prvo stran reference, pomišljaj in zadnjo stran reference; pri čemer zapišemo le tisti del oznake za zadnjo stranjo, kolikor se od prve razlikuje, npr. za strani od 181-193 zapišemo 181-93.
+
+Elementi, ki sestavljajo citat članka
+
+Avtor(-ji). Naslov članka. Uradni skrajšan naslov revije. Leto objave; Letnik (številka): prva-zadnja stran.
+
+Članek iz revije - en avtor
+
+[1] 	Hui Li. Optimum Design of a Hybrid-driven Mechanical Press Based on Inverse Kinematics. Strojniški vestnik. 2010; 56 (5): 1-6.
+
+Članek iz revije - več avtorjev
+
+[2]	Petkovšek G., Džebo E., Četina B., Žagar D. Application of Non-Discrete Boundaries with Friction to Smoothed Particle Hydrodynamics. Strojniški vestnik. 2010; 56 (5): 20-35.
+
+Anonimni članek
+
+[3] 	Poslovna logistika v spremenjenih tržnih razmerah. IRT 3000. 5/2009; 23:22-23.
+
+Elementi, ki sestavljajo citat knjige in drugih monografij
+
+Avtor (-ji). Naslov knjige. Kraj izdaje: založba; leto izdaje.
+
+Citiranj knjige
+
+[4]	Hudoklin A., Rozman V. Zanesljivost in razpoložljivost  sistemov človek - stroj. Kranj: Moderna organizacija; 2004.
+
+Poglavja iz knjige, ki jo je uredilo več avtorjev
+
+[5]	Samson C. Problems of information studies in history. In: Stone S. Humanities information research. Sheffield: CRUS; 1980: 44-68.
+
+Knjige, ki jo je uredilo več avtorjev
+
+[6]	Beer F., Johnston R. et al. Mechanics of Meterials. Boca Raton: McGraw-Hill Science; 2008.
+
+Prispevka iz zbornika referatov
+
+[7]	Preskar M. Projektni sistem v Trimu d.d. In: Cerovšek M., Florjančič A., Bolaca D., et al. Zbornik prispevkov 3. Posveta dolenjskih in belokranjskih informatikov, Otočec, 25. marec 2010. Novo mesto: Fakulteta za informacijske študije v Novem mestu; 2010.
+
+Citiranje diplomski, magistrskih del in doktorskih disertacij
+
+[8]	Tasič T. Integracija laserskega interferometra in  koordinate in koordinate merilne naprave v merilni sistem za merjenje dimenzij (doktorska disertacija) Maribor: Univerza v Mariboru; 2010.
+
+Citiranje zakonov
+
+[9]	Zakon o varstvu osebnih podatkov. Uradni list Republike Slovenije št. 8/1990 in 19/1991.
+
+Elementi, ki sestavljajo citat literature, povzete po internetu
+
+Avtor(-ji). Naslov članka. Uradni skrajšan naslov revije. Leto objave; Letnik (številka): prva-zadnja stran. Dostopno na: Elektronski naslov (datum dostopa).
+
+Elektronski naslov in datum, ko je bila informacija najdena na spletni strani sta obvezna podatka.
+
+Citiranje spletnih strani
+
+[10]	Yunjian Wu. An Improvement on Vizing's Conjecture. Department of Mathematics Southeast University. Nanjing. 2009. Dostopno na http://arxiv.org/abs/0909.3695 (ogled 20.09.2010).
+
+Primer:
+
+LITERATURA IN VIRI
+
+[1]	Beer F., Johnston R. et al. Mechanics of Meterials. Boca Raton: McGraw-Hill Science; 2008
+
+[2]	Hudoklin A., Rozman V. Zanesljivost in razpoložljivost  sistemov človek - stroj. Kranj: Moderna organizacija; 2004.
+
+[3]	Yunjian Wu. An Improvement on Vizing's Conjecture. Department of Mathematics Southeast University. Nanjing. 2009. Dostopno na http://arxiv.org/abs/0909.3695 (ogled 20.09.2010).
+
+OBVLADOVANJE ELASTIČNEGA IZRAVNAVANJA PRI PREOBLIKOVANJU VISOKO TRDNOSTNIH JEKEL
+
+SEMINARSKA NALOGA
+
+Predmet: SODOBNE IZDELOVALNE TEHNOLOGIJE
+
+Študent: JANEZ NOVAK
+
+Mentor: doc. dr. GAŠPER GANTAR
+
+Študijsko leto: 2023/2024
+
+Vpisna številka: 15010000
+
+Celje, 28. oktober 2023
+
+SODOBNE IZDELOVALNE TEHNOLOGIJE
+
+VAJE
+
+Predmet: SODOBNE IZDELOVALNE TEHNOLOGIJE
+
+Študent: JANEZ NOVAK
+
+Mentor: doc. dr. GAŠPER GANTAR
+
+Študijsko leto: 2023/2024
+
+Vpisna številka: 15010000
+
+Celje, 28. oktober 2023
+
+SODOBNE IZDELOVALNE TEHNOLOGIJE
+
+PROJEKTNA NALOGA
+
+Predmet: SODOBNE IZDELOVALNE TEHNOLOGIJE
+
+Študent: JANEZ NOVAK
+
+Mentor: doc. dr. GAŠPER GANTAR
+
+Študijsko leto: 2023/2024
+
+Vpisna številka: 15010000
+
+Celje, 28. oktober 2023

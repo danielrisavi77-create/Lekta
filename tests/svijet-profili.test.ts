@@ -1,7 +1,7 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { slozi, zamijeni, dopuniDnevnik, PROVJERIO } from '../scripts/svijet/profili-core.mts';
-import { cjeline, ispravi, nadiCitat, pokrivaVrstu, ucitajPotvrdu, type Izvor, type Potvrda, type Zapis } from '../scripts/svijet/izvori.mts';
+import { cjelineTeksta, ispravi, jeTekst, nadiCitat, pokrivaVrstu, slozenTekst, snimka, uskladi, vrstaDokumenta, ucitajPotvrdu, type Izvor, type Potvrda, type Zapis } from '../scripts/svijet/izvori.mts';
 import catalog from '../data/catalog/svijet-catalog.json';
 import departments from '../data/profiles/svijet-departments.json';
 import drafts from '../data/profiles/svijet-ba/drafts/svijet-ba.json';
@@ -33,6 +33,19 @@ describe('generator profila po zemljama', () => {
     const rules = (id: string) => out.profili.find((p) => p.id === id)?.rules;
     expect(rules('xx-uni-ef-zavrsni')).toMatchObject({ font: ['Arial'], spacing: 1.5 });
     expect(rules('xx-uni-pf-zavrsni')).toMatchObject({ font: ['Times New Roman', 'Calibri'], spacing: 1.5 });
+  });
+
+  it('cirilicna imena se razlikuju, prikazuju latinicom, a specijalisticki rad ima svoju vrstu', () => {
+    const imena = (pisma: string[]) => slozi({
+      zemlja: { kod: 'XX', naziv: 'Primjer', pisma }, nazivi: { 'Правни фак.': 'Правни факултет' },
+      ustanove: [{ id: 'xx-uni', naziv: 'Универзитет Пример', sastavnice: [{ id: 'xx-uni-pf', naziv: 'Правни фак.' }, { id: 'xx-uni-pmf', naziv: 'Природно - математички факултет без својства правног лица' }] }],
+      potvrda: { zemlja: 'XX', provjereno: '2026-12-27', provjerio: 'agent', zapisi: [zapis('xx-uni-pf', { font: pravilo(['Arial']) }, { ustanova: 'Универзитет Пример', jedinica: 'Правни фак.', vrste: ['specijalistički'] })] },
+      dokaz: () => ({ izvor, mjesto: 'str. 1' }),
+    });
+    const lat = imena(['ćirilica', 'latinica']);
+    expect(lat.katalog[0]).toMatchObject({ name: 'Univerzitet Primer', aliases: ['Универзитет Пример'], units: [{ name: 'Pravni fakultet' }, { name: 'Prirodno-matematički fakultet' }] });
+    expect(lat.profili).toMatchObject([{ id: 'xx-uni-pf-specijalisticki', workTypes: ['specialist'] }]);
+    expect(imena(['ćirilica']).katalog[0].units[0].name).toBe('Правни факултет');
   });
 
   it('nepotvrdjeno pravilo fakulteta ne boduje i ne zamjenjuje ga tiho vrijednost ustanove', () => {
@@ -114,7 +127,7 @@ describe('zapisani podaci za Bosnu i Hercegovinu', () => {
   it('nijedna preporuka ni nacrt nisu bodovani, a stroj ih demotira u analizi', () => {
     expect(unosi.filter((e) => e.scored && e.status !== 'verified')).toEqual([]);
     const map = advisoryMap as Record<string, string[]>;
-    const savjeti = unosi.filter((e) => e.status === 'advisory' && !(departments as Obj[]).some((d) => d.id === e.profil));
+    const savjeti = unosi.filter((e) => e.status === 'advisory');
     expect(savjeti.length).toBeGreaterThan(0);
     expect(savjeti.filter((e) => !map[e.profil]?.includes(e.checkId)).map((e) => `${e.profil}/${e.checkId}`)).toEqual([]);
   });
@@ -128,20 +141,73 @@ describe('zapisani podaci za Bosnu i Hercegovinu', () => {
     expect((departments as Obj[]).filter((d) => !ids.has(d.unitId))).toEqual([]);
   });
 
-  it('uzorak bodovanih citata doslovno stoji u registriranoj snimci', async () => {
+  it('svaki bodovani citat doslovno stoji u tekstu izvora, a sluzbena datoteka se ne cuva u repou', async () => {
     const registar = JSON.parse(readFileSync('data/sources/source-registry.json', 'utf8')) as Izvor[];
     const po = new Map(registar.map((s) => [s.id, s]));
-    const uzorak = [...new Map(unosi.filter((e) => e.scored).map((e) => [e.sourceId, e])).values()]
-      .filter((e) => po.get(e.sourceId)?.snapshotPath.endsWith('.docx'));
-    expect(uzorak.length).toBeGreaterThan(5);
-    for (const e of uzorak) {
-      const dijelovi = await cjeline(new Uint8Array(readFileSync(po.get(e.sourceId)!.snapshotPath)), 'docx');
-      expect(nadiCitat(dijelovi, e.quote), `${e.profil}/${e.checkId}`).toBeGreaterThan(0);
-    }
+    const strani = registar.filter((s) => s.snapshotPath?.startsWith('data/sources/svijet-'));
+    expect(strani.length).toBeGreaterThan(300);
+    expect(strani.filter((s) => !jeTekst(s.snapshotPath) || !/^[a-f0-9]{64}$/.test(s.original?.hash ?? '')).map((s) => s.id)).toEqual([]);
+    const mape = readdirSync('data/sources').filter((m) => m.startsWith('svijet-'));
+    const datoteke = mape.flatMap((m) => readdirSync(`data/sources/${m}`).map((d) => `data/sources/${m}/${d}`));
+    expect(datoteke.sort()).toEqual(strani.map((s) => s.snapshotPath).sort());
+    const krivo: string[] = [];
+    for (const s of strani) if ((await snimka('.', s)).hash !== s.snapshotHash) krivo.push(s.id);
+    for (const e of unosi.filter((x) => x.scored)) if (!nadiCitat((await snimka('.', po.get(e.sourceId)!)).dijelovi, e.quote)) krivo.push(`${e.profil}/${e.checkId}`);
+    expect(krivo).toEqual([]);
+  });
+
+  it('tekst dokumenta cuva cjeline, pa stranica citata ostaje ista', () => {
+    const stranice = ['Naslov\r\nUvod', '', 'Font: Arial, veličina 12\f'];
+    const natrag = cjelineTeksta(slozenTekst(stranice));
+    expect(natrag).toHaveLength(3);
+    expect(nadiCitat(natrag, 'Font: Arial, veličina 12')).toBe(3);
+    expect(nadiCitat(natrag, 'Font: Arial, veličina 11')).toBe(0);
   });
 
   it('nijedan ispravak nije zastario', () => {
     // Ulazna potvrda se u CI-ju nalazi u repou; bez nje se ispravci nemaju s cime usporediti.
     expect(ucitajPotvrdu('.', 'ba').zastarjeli).toEqual([]);
+  });
+});
+
+describe('prijepis skena bez covjeka', () => {
+  const ocr = 'Члан 5. Рад се пише фонтом Times Nev Roman, величина 12, прорел 1,5. Члан 6.';
+  const citat = 'фонтом Times New Roman, величина 12, проред 1,5';
+
+  it('sitna greska OCR-a prolazi i u prijepis ulazi procitani citat', () => {
+    const out = uskladi(ocr, citat);
+    expect(out).toBe('Члан 5. Рад се пише фонтом Times New Roman, величина 12, проред 1,5. Члан 6.');
+    expect(nadiCitat([out!], citat)).toBe(1);
+  });
+
+  it('brojka procitana kao slicno slovo nije druga brojka, a stvarno druga jest', () => {
+    const c = 'Маргине: горње 2,5цм, лево 3цм, десно 30мм';
+    expect(uskladi('Маргине: горње 2,5цм, лево Зцм, десно ЗОмм', c)).toBe(c);
+    expect(uskladi('Маргине: горње 2,5цм, лево 2цм, десно ЗОмм', c)).toBeNull();
+  });
+
+  it('druga brojka, drugi tekst i citat bez brojke s vise gresaka ne prolaze', () => {
+    expect(uskladi(ocr.replace('12', '11'), citat)).toBeNull();
+    expect(uskladi('Члан 5. Студент предаје рад служби у 12 примерака и 1,5 године чека.', citat)).toBeNull();
+    expect(uskladi('Рад се пuшe фoнmoм Tines Nev Ronan', 'фонтом Times New Roman')).toBeNull();
+  });
+});
+
+describe('slovenski skupni nazivi i web stranica kao izvor', () => {
+  const ime = (d: string) => `https://uni.example.si/${d}.pdf`;
+  it('"zakljucna dela" pokrivaju magisterij koji tekst spominje, ali ne i seminar', () => {
+    const tekst = ['Zaključno delo na 1. in 2. stopnji (diplomsko, magistrsko delo). Seminarska naloga ni predmet navodil.'];
+    expect(pokrivaVrstu('magistarski', ime('navodila-zakljucnih-del'), tekst)).toBe(true);
+    expect(pokrivaVrstu('seminarski', ime('navodila-zakljucnih-del'), tekst)).toBe(false);
+    expect(pokrivaVrstu('magistarski', ime('navodila-zakljucnih-del'), ['Zaključno delo študenta.'])).toBe(false);
+  });
+  it('zavrsni rad na master studijama pokriva master, a sam spomen mastera ne', () => {
+    expect(pokrivaVrstu('magistarski', ime('pravilnik-zavrsnog-rada'), ['Завршни рад на мастер академским студијама је самосталан.'])).toBe(true);
+    expect(pokrivaVrstu('magistarski', ime('pravilnik-zavrsnog-rada'), ['Завршни рад. Мастер студије уписују се посебно.'])).toBe(false);
+  });
+  it('stranica se cita kao dokument, a prolazna stranica zastite ne', () => {
+    const b = (s: string) => new TextEncoder().encode(s);
+    expect(vrstaDokumenta(b('<!doctype html><html lang="sl"><title>Navodila</title>'))).toBe('html');
+    expect(vrstaDokumenta(b('<html><title>One moment, please...</title>'))).toBeNull();
   });
 });

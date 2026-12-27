@@ -4,6 +4,7 @@
  *
  *   node discovery/svijet/pretrazi.mjs ba                    cijela zemlja
  *   node discovery/svijet/pretrazi.mjs ba --samo ba-unsa     jedna ustanova ili sastavnica (vise ih odvoji zarezom)
+ *   node discovery/svijet/pretrazi.mjs ba --siroko           drugi, siri krug samo za sastavnice bez pravila
  *
  * Nalaz je KANDIDAT: nista se ne boduje, ne upisuje u profile i ne objavljuje. Dokument se ne sprema, nego
  * njegova adresa, otisak i pravila oblikovanja koja se u njemu spominju. Dohvat (robots.txt, razmak, granice)
@@ -19,14 +20,17 @@ import { documentFormat } from '../../scripts/source-watch/read.mjs';
 import { createReader } from '../../scripts/source-watch/reader.mjs';
 import { fileMightNamePerson } from '../../scripts/source-watch/text.mjs';
 import { createPreglednik } from './preglednik.mjs';
+import './lanac.mjs';
 import { KNJIZNICA, UPITI, jePravilo, oRadu, sastaviPojmove, svedi, uzorakRijeci, vrijednost } from './pojmovi.mjs';
 
 const MAPA = dirname(fileURLToPath(import.meta.url));
-const STRANICA = 24;
+// `--siroko` je drugi krug za sastavnice u kojima prvi nije nasao pravila: vise stranica, dokumenata i vremena.
+const SIROKO = process.argv.includes('--siroko');
+const STRANICA = SIROKO ? 90 : 24;
 const KARATA = 10;
 // Jedna spora ustanova ne smije zaustaviti ostale.
-const VRIJEME_MS = 150_000;
-const DOKUMENATA = 12;
+const VRIJEME_MS = SIROKO ? 420_000 : 150_000;
+const DOKUMENATA = SIROKO ? 40 : 12;
 const DATOTEKA = /\.(?:pdf|docx?|odt|rtf)$/i;
 /** Obrasci i prijave ne propisuju izgled rada; citaju se tek kad ostane mjesta. */
 const OBRAZAC = /obra[sz]a?c|prijav|zahtjev|zahtev|molb|izjav|zapisnik|potvrd|form\b/;
@@ -205,16 +209,17 @@ async function main() {
   const [kod, ...rest] = process.argv.slice(2);
   const staza = (mapa) => join(MAPA, mapa, `${kod}.json`);
   if (!/^[a-z]{2}$/.test(kod ?? '') || !existsSync(staza('ustanove'))) throw new Error('navedi zemlju za koju postoji ustanove/<kod>.json, npr. ba');
-  const samo = rest[0] === '--samo' ? rest[1].split(',') : null;
+  const samo = rest.includes('--samo') ? rest[rest.indexOf('--samo') + 1].split(',') : null;
   const popis = JSON.parse(readFileSync(staza('ustanove'), 'utf8'));
-  const poslovi = popis.ustanove.flatMap((u) => u.sastavnice.map((s) => ({ s, u }))).filter(({ s, u }) => !samo || samo.includes(s.id) || samo.includes(u.id));
+  const izlaz = staza('nalazi');
+  const prije = existsSync(izlaz) ? JSON.parse(readFileSync(izlaz, 'utf8')).nalazi : [];
+  const poslovi = popis.ustanove.flatMap((u) => u.sastavnice.map((s) => ({ s, u }))).filter(({ s, u }) => !samo || samo.includes(s.id) || samo.includes(u.id))
+    .filter(({ s }) => !SIROKO || !['pravila', 'nedostupno'].includes(prije.find((n) => n.id === s.id)?.stanje));
   const proxy = process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY === '1';
   // Iza proxyja imena razrjesava proxy, pa lokalna provjera adrese nije moguca.
   const fetcher = createFetcher({ delayMs: 600, timeoutMs: 15_000, globalLimit: 24, budgetMs: 3 * 3_600_000, ...(proxy && { resolveHost: async () => [] }) });
   const nalazi = new Map();
   let i = 0;
-  const izlaz = staza('nalazi');
-  const prije = existsSync(izlaz) ? JSON.parse(readFileSync(izlaz, 'utf8')).nalazi : [];
   const spremi = () => {
   const spojeno = new Map([...prije.map((n) => [n.id, n]), ...nalazi]);
   const red = popis.ustanove.flatMap((u) => u.sastavnice.map((s) => s.id)).filter((id) => spojeno.has(id)).map((id) => spojeno.get(id));

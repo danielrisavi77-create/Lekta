@@ -1,0 +1,60 @@
+{
+ "BA": [
+  {
+   "naziv": "Banja Luka College",
+   "web": "https://blc.edu.ba/"
+  },
+  {
+   "naziv": "CEPS - Centar za poslovne studije",
+   "web": "https://www.ceps.edu.ba/"
+  },
+  {
+   "naziv": "Evropski univerzitet Kallos Tuzla",
+   "web": "https://eukallos.edu.ba/"
+  },
+  {
+   "naziv": "Internacionalni univerzitet u Goraždu",
+   "web": "https://iug.ba/"
+  },
+  {
+   "naziv": "Komunikološki koledž u Banjaluci",
+   "web": "https://kfbl.edu.ba/"
+  },
+  {
+   "naziv": "Victoria International University",
+   "web": "https://viu.ba/"
+  },
+  {
+   "naziv": "Visoka medicinska škola Prijedor",
+   "web": "https://vmspd.org/"
+  },
+  {
+   "naziv": "Visoka poslovno-tehnička škola Doboj",
+   "web": "https://www.vpts-doboj.info/"
+  },
+  {
+   "naziv": "Visoka škola računarstva i informatike eMPIRICOM",
+   "web": "https://empiricom.ba/"
+  },
+  {
+   "naziv": "Visoka škola za ekonomiju i informatiku Prijedor",
+   "web": "https://vseip.com/"
+  },
+  {
+   "naziv": "Univerzitet FINRA Tuzla",
+   "web": "https://finra.edu.ba/"
+  },
+  {
+   "naziv": "Visoka škola za primijenjene i pravne nauke Prometej",
+   "web": "https://prometejbl.edu.ba/"
+  },
+  {
+   "naziv": "Visoka škola za turizam i hotelijerstvo Trebinje",
+   "web": "https://thtrebinje.com/"
+  },
+  {
+   "naziv": "Visoka škola za uslužni biznis",
+   "web": "https://vub.edu.ba/"
+  }
+ ]
+}

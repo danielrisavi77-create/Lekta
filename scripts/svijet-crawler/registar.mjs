@@ -1,9 +1,13 @@
+import { readFileSync } from 'node:fs';
+
 /** Ustanove visokog obrazovanja jedne drzave iz registra ROR (https://ror.org, CC0, bez kljuca). */
 /** Registar pod "obrazovanje" vodi i vrtice, srednje skole i domove; ustanova visokog obrazovanja vidi se po nazivu. */
 export const VISOKO = /universi|univerz|uniwersy|sveučili|veleučili|visoka|visoko|vysok|hochschule|akadem|academ|politechni|polytechni|politecnic|politekni|politécnic|institut|sekolah tinggi|fakult|facult|főiskola|egyetem|teológi|višja|business school|college|école|escuela superior|faculdade|centro universit|üniversite|університет|інститут|академі|大学|学院|wyższ|uczelni|yüksekokul|enstitü|escola superior|seminári|higher education|graduate school/i;
 const NIZE = /high school|lisesi|liceum|gymn[aá]zi|mateřsk|základní|střední|\bMŠ |hospital|dětsk|diagnostický|szkoł[ay] podstawow|przedszkol|colégio|ensino médio|directorate|anadolu lisesi/i;
+/** Sigurno nije fakultet, kako god se jos zvala: skola koja se zavrsava prije studija ili istrazivacki centar. */
+const NIJE = /(?:高等学校|高校|中学校|小学校|幼稚園|(?:high|elementary|primary|secondary) school)$|^centro (?:interuniversit|de (?:investiga|geof|biotec|estudos (?!superiores)))|^unidade de |^cl[ií]nica /i;
 /** Ustanova upisana samo kraticom (SGH, FGV, CEFET-MG) ostaje: ispada tek ono sto se samo predstavlja kao niza skola. */
-export const mozeBitiVisoko = (o) => o.names.some((n) => VISOKO.test(n.value)) || !o.names.some((n) => NIZE.test(n.value));
+export const mozeBitiVisoko = (o) => !o.names.some((n) => NIJE.test(n.value)) && (o.names.some((n) => VISOKO.test(n.value)) || !o.names.some((n) => NIZE.test(n.value)));
 // Listanje ROR-a ponavlja i preskace zapise (HR: 54 od 61), pa se svaka drzava dijeli po pocetku oznake dok odgovor ne stane na jednu stranicu.
 const ZNAKOVI = [...'0123456789abcdefghjkmnpqrstvwxyz'];
 
@@ -16,6 +20,15 @@ async function upit(drzava, pocetak) {
     if (pokusaj === 9) throw new Error(`ROR ${drzava} ${pocetak}: ${r?.status ?? 'mreza'}`);
     await new Promise((ok) => setTimeout(ok, Math.min(60_000, 2000 * 2 ** pokusaj)));
   }
+}
+
+const domena = (web) => new URL(web).hostname.replace(/^www\./, '');
+/** ROR ne vodi sve male visoke skole, pa ih `dopuna.json` nadopunjuje; ustanova koju ROR vec ima ne ulazi dvaput. */
+export function dopuni(drzava, izRora, dopuna = JSON.parse(readFileSync(new URL('./dopuna.json', import.meta.url), 'utf8'))) {
+  const ima = new Set(izRora.flatMap((o) => (o.links ?? []).filter((l) => l.type === 'website').map((l) => domena(l.value))));
+  return [...izRora, ...(dopuna[drzava] ?? []).filter((u) => !ima.has(domena(u.web))).map((u) => ({
+    id: `dopuna:${domena(u.web)}`, names: [{ value: u.naziv, types: ['ror_display'], lang: null }], links: [{ type: 'website', value: u.web }],
+  }))];
 }
 
 export async function ustanove(drzava) {
@@ -31,7 +44,7 @@ export async function ustanove(drzava) {
     }));
   }
   if (nadjeno.size !== ukupno) throw new Error(`ROR ${drzava}: ${nadjeno.size} od ${ukupno} ustanova`);
-  return [...nadjeno.values()];
+  return dopuni(drzava, [...nadjeno.values()]);
 }
 
 export const host = (url) => new URL(url).hostname.replace(/^www\./, '');

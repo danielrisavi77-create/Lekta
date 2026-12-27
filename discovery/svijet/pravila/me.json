@@ -1,67 +1,209 @@
 {
  "zemlja": "ME",
- "inacica": 3,
+ "inacica": 4,
  "dokumenti": [
   {
-   "id": "me-university-of-montenegro-sve",
-   "naziv": "University of Montenegro",
-   "url": "https://ucg.ac.me/skladiste/blog_623259/objava_189600/fajlovi/Diplomski%20rad%20%C5%A1ablon.docx",
-   "naslov": "Diplomski rad šablon.docx Preuzmi",
-   "sha256": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03",
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "url": "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf",
+   "naslov": "OVDJE",
+   "sha256": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19",
    "pravila": {
     "font": {
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "tekst rada se piše upotrebom fonta Times New Roman",
-     "mjesto": "odlomak 59"
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman",
+     "mjesto": "stranica 9"
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12",
-     "mjesto": "odlomak 59"
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman 12",
+     "mjesto": "stranica 9"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1",
+     "mjesto": "stranica 9"
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2.5,
+      "dolje": 2.5,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm",
+     "mjesto": "stranica 9"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019.pdf",
+   "naslov": "3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019",
+   "sha256": "143b25c371bd8d1817e38fbe52b687466687e8539baccdb12519aa609c4ef064",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
+   "naziv": "Fakultet za Mediteranske Poslovne Studije",
+   "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.PRAVILA-STUDIRANJA-MASTER.pdf",
+   "naslov": "3.1.PRAVILA-STUDIRANJA-MASTER",
+   "sha256": "3a8736b081623bb8406af2fb3572feac87eeabe8da1bd7759e919fd3b204bedf",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2018/10/FMHN-Opšte-uputstvo-za-pisanje-seminarskog-rada.docx",
+   "naslov": "FMHN Opšte uputstvo za pisanje seminarskog rada",
+   "sha256": null,
+   "nestalo": true
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
+   "naslov": "UPUTSTVA ZA PISANJE ZAVRSNOG, SPECIJALISTICKOG I MAGISTARSKOG RADA",
+   "sha256": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "više, neobavezno) Na novoj strani 5 Rezime – Times New Roman font size 16, Tekst rezimea Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "više, neobavezno) Na novoj strani 5 Rezime – Times New Roman font size 16, Tekst rezimea Times New Roman 12",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "Prored je uvijek single",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": " Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf",
+   "naslov": "FMHN 38 &#8211; Pravila o organizovanju i izvodjenju master studijskog programa FMHN",
+   "sha256": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 10"
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma / Arial",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "(Times New Roman",
+      "mjesto": "stranica 11",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
+   "naziv": "Fakultet za menadžment Herceg Novi",
+   "url": "https://fm-hn.com/wp-content/uploads/2019/05/FMHN-29-Pravilnik-o-master-akademskim-studijama-2018.pdf",
+   "naslov": "FMHN 29 &#8211; Pravilnik o master akademskim studijama 2018",
+   "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
+   "sken": true,
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Диу (Times New Roman Воја 16) NAZIV PREDMETA | i >>MASTER RAD<< (Times New Roman 12) + (Times New Roman 12",
+     "mjesto": "stranica 6",
+     "nejasno": true
     },
     "prored": {
      "vrijednost": 1.5,
-     "citat": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12 pt sa proredom od 1,5",
-     "mjesto": "odlomak 59"
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "me-university-of-montenegro-jee",
-   "naziv": "Elektrotehnički fakultet",
-   "url": "https://jee.ucg.ac.me/index.php/files/libraryFiles/downloadPublic/1",
-   "naslov": "template",
-   "sha256": "f9e85b9802c29c2e0c7dd69a783b4216c76f7e3ce2cc3ad3556f82db539d94a1",
-   "pravila": {
-    "font": {
-     "vrijednost": [
-      "Times New Roman"
-     ],
-     "citat": "Please use a proportional serif typeface: Times New Roman",
-     "mjesto": "odlomak 31",
+     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
+     "mjesto": "stranica 5",
      "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 2,
+      "dolje": 2,
+      "lijevo": 3,
+      "desno": 2.5
+     },
+     "citat": "u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines ı Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
+     "mjesto": "stranica 5"
     }
    },
-   "sporno": {}
-  },
-  {
-   "id": "me-university-of-montenegro-mleuim",
-   "naziv": "Pravni fakultet",
-   "url": "https://mleuim.ucg.ac.me/wafx_res/Files/Osnovne%20smjernice%20za%20izradu%20seminarskog%20rada%20MLEUIM.pdf",
-   "naslov": "Osnovne smjernice za izradu seminarskog rada MLEUIM",
-   "sha256": "c701470b3ed74559abe6752666306f1e187f02befca5c307c8434105276c132b",
-   "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": " Veličina slova: 12",
-     "mjesto": "stranica 1",
-     "nejasno": true
-    }
-   },
-   "sporno": {}
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "1.5 lines ı Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma / Arial",
+      "mjesto": "stranica 5",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "(Times New Roman",
+      "mjesto": "stranica 6",
+      "nejasno": true
+     }
+    ]
+   }
   },
   {
    "id": "me-mediterranean-university-sve",
@@ -172,205 +314,373 @@
    "sporno": {}
   },
   {
-   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
-   "naziv": "Fakultet za menadžment Herceg Novi",
-   "url": "https://fm-hn.com/wp-content/uploads/2018/10/FMHN-Opšte-uputstvo-za-pisanje-seminarskog-rada.docx",
-   "naslov": "FMHN Opšte uputstvo za pisanje seminarskog rada",
-   "sha256": null,
-   "nestalo": true
-  },
-  {
-   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
-   "naziv": "Fakultet za menadžment Herceg Novi",
-   "url": "https://fm-hn.com/wp-content/uploads/2018/10/UPUTSTVA-ZA-PISANJE-ZAVRSNOG-SPECIJALISTICKOG-I-MAGISTARSKOG-RADA-1.pdf",
-   "naslov": "UPUTSTVA ZA PISANJE ZAVRSNOG, SPECIJALISTICKOG I MAGISTARSKOG RADA",
-   "sha256": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de",
+   "id": "me-university-of-montenegro-sve",
+   "naziv": "University of Montenegro",
+   "url": "https://ucg.ac.me/skladiste/blog_623259/objava_189600/fajlovi/Diplomski%20rad%20%C5%A1ablon.docx",
+   "naslov": "Diplomski rad šablon.docx Preuzmi",
+   "sha256": "050db40265922cceee44920345c92e95f96073941aa1a0c1da1b77745692cb03",
    "pravila": {
     "font": {
      "vrijednost": [
       "Times New Roman"
      ],
-     "citat": "6 Abstract – Times New Roman font size 16, Tekst abstract-a na engleskom jeziku, Times New Roman",
-     "mjesto": "stranica 4"
+     "citat": "tekst rada se piše upotrebom fonta Times New Roman",
+     "mjesto": "odlomak 59"
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "6 Abstract – Times New Roman font size 16, Tekst abstract-a na engleskom jeziku, Times New Roman 12",
-     "mjesto": "stranica 4"
-    },
-    "prored": {
-     "vrijednost": 1,
-     "citat": "Prored je uvijek single",
-     "mjesto": "stranica 10",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2.5
-     },
-     "citat": " Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
-     "mjesto": "stranica 2"
-    }
-   },
-   "sporno": {}
-  },
-  {
-   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
-   "naziv": "Fakultet za menadžment Herceg Novi",
-   "url": "https://fm-hn.com/wp-content/uploads/2023/09/FMHN-38-Pravila-o-organizovanju-i-izvodjenju-master-studijskog-programa-FMHN.pdf",
-   "naslov": "FMHN 38 &#8211; Pravila o organizovanju i izvodjenju master studijskog programa FMHN",
-   "sha256": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c",
-   "pravila": {
-    "prored": {
-     "vrijednost": 1.5,
-     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
-     "mjesto": "stranica 10",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2.5
-     },
-     "citat": "pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
-     "mjesto": "stranica 10"
-    }
-   },
-   "sporno": {
-    "font": [
-     {
-      "vrijednost": [
-       "Arial",
-       "Tahoma",
-       "Times New Roman"
-      ],
-      "citat": "1.5 lines Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma / Arial",
-      "mjesto": "stranica 10",
-      "nejasno": true
-     },
-     {
-      "vrijednost": [
-       "Times New Roman"
-      ],
-      "citat": "dr Marko Marković (Times New Roman",
-      "mjesto": "stranica 11",
-      "nejasno": true
-     }
-    ]
-   }
-  },
-  {
-   "id": "me-fakultet-za-menadzment-herceg-novi-sve",
-   "naziv": "Fakultet za menadžment Herceg Novi",
-   "url": "https://fm-hn.com/wp-content/uploads/2019/05/FMHN-29-Pravilnik-o-master-akademskim-studijama-2018.pdf",
-   "naslov": "FMHN 29 &#8211; Pravilnik o master akademskim studijama 2018",
-   "sha256": "867dcfe8992b467a43631cd0dc39bceb9a4c21e1b3d0de29beac6a442c2d8a3c",
-   "sken": true,
-   "pravila": {
-    "velicina": {
-     "vrijednost": 12,
-     "citat": "Диу (Times New Roman Воја 16) NAZIV PREDMETA | i >>MASTER RAD<< (Times New Roman 12) + (Times New Roman 12",
-     "mjesto": "stranica 6",
-     "nejasno": true
+     "citat": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12",
+     "mjesto": "odlomak 59"
     },
     "prored": {
      "vrijednost": 1.5,
-     "citat": "ili ćiriličnim pismom u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5",
-     "mjesto": "stranica 5",
-     "nejasno": true
-    },
-    "margine": {
-     "vrijednost": {
-      "gore": 2,
-      "dolje": 2,
-      "lijevo": 3,
-      "desno": 2.5
-     },
-     "citat": "u MS Word-u Format papira: A4 (210x297mm) Orientacija: Portrait Prored: 1.5 lines ı Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm",
-     "mjesto": "stranica 5"
+     "citat": "tekst rada se piše upotrebom fonta Times New Roman, veličine 12 pt sa proredom od 1,5",
+     "mjesto": "odlomak 59"
     }
    },
-   "sporno": {
+   "sporno": {},
+   "izPredloska": {
     "font": [
-     {
-      "vrijednost": [
-       "Arial",
-       "Tahoma",
-       "Times New Roman"
-      ],
-      "citat": "1.5 lines ı Margine: gornja i donja 2 cm, lijeva 3 cm i desna 2.5 cm, Gutter: 0 Font: Times New Roman / Tahoma / Arial",
-      "mjesto": "stranica 5",
-      "nejasno": true
-     },
-     {
-      "vrijednost": [
-       "Times New Roman"
-      ],
-      "citat": "dr Marko Marković (Times New Roman",
-      "mjesto": "stranica 6",
-      "nejasno": true
-     }
-    ]
+     "Times New Roman"
+    ],
+    "velicina": 12,
+    "prored": 1.5
    }
   },
   {
-   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
-   "naziv": "Fakultet za Mediteranske Poslovne Studije",
-   "url": "https://fms-tivat.me/download/Pravilnik_specijalisticki_rad.pdf",
-   "naslov": "OVDJE",
-   "sha256": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19",
+   "id": "me-university-of-montenegro-sve",
+   "naziv": "University of Montenegro",
+   "url": "https://www.ucg.ac.me/skladiste/blog_22373/objava_41120/fajlovi/Template%20za%20seminarski%20rad.doc",
+   "naslov": "Template za seminarski rad.doc Preuzmi",
+   "sha256": "7ff227600b413b1963491ee37f2473ad6de1e2964f508ea6fd6d755d19da0a44",
    "pravila": {
     "font": {
      "vrijednost": [
-      "Times New Roman"
+      "Cambria"
      ],
-     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman",
-     "mjesto": "stranica 9"
+     "citat": "Rad se piše fontom Cambria",
+     "mjesto": "odlomak 51"
     },
     "velicina": {
      "vrijednost": 12,
-     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1, font Times New Roman 12",
-     "mjesto": "stranica 9"
+     "citat": "tekst pisati fontom 12",
+     "mjesto": "odlomak 55"
     },
     "prored": {
      "vrijednost": 1,
-     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm, prored 1",
-     "mjesto": "stranica 9"
+     "citat": "pt, Justified, početak pasusa kucati od početka kolone, Spacing: Before=6 pt, After=0 pt, Line spacing=Single",
+     "mjesto": "odlomak 55"
     },
     "margine": {
      "vrijednost": {
       "gore": 2.5,
       "dolje": 2.5,
-      "lijevo": 2.5,
+      "lijevo": 3.5,
       "desno": 2.5
      },
-     "citat": "Format osnovnog teksta je A4 (210x297 mm), margine sve po 2,50 cm",
-     "mjesto": "stranica 9"
+     "citat": "Pri pisanju koristiti A4 format strane (210x297mm) i margine 3,5 cm leva i 2,5 cm gornja, donja i desna",
+     "mjesto": "odlomak 50"
     }
    },
    "sporno": {}
   },
   {
-   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
-   "naziv": "Fakultet za Mediteranske Poslovne Studije",
-   "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019.pdf",
-   "naslov": "3.1.UA-PRAVILA-DOKTORSKIH-STUDIJA-24-06-2019",
-   "sha256": "143b25c371bd8d1817e38fbe52b687466687e8539baccdb12519aa609c4ef064",
+   "id": "me-university-of-montenegro-jee",
+   "naziv": "Elektrotehnički fakultet",
+   "url": "https://jee.ucg.ac.me/index.php/files/libraryFiles/downloadPublic/1",
+   "naslov": "template",
+   "sha256": "f9e85b9802c29c2e0c7dd69a783b4216c76f7e3ce2cc3ad3556f82db539d94a1",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "Please use a proportional serif typeface: Times New Roman",
+     "mjesto": "odlomak 31",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-univerzitet-crne-gore-muzicka-akademija",
+   "naziv": "Музичка академија",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "10 strana kucanog teksta (uvod, razrada teme i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "2 Papir je veličine A4 3 Font – Times New Roman 12 ili Arial 11 za osnovni tekst 4 Prored - Single",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "10 strana kucanog teksta (uvod, razrada teme i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman 12",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "(uvod, razrada teme i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman 12 ili Arial 11",
+      "mjesto": "stranica 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "me-univerzitet-crne-gore-muzicka-akademija",
+   "naziv": "Музичка академија",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4",
    "pravila": {},
    "sporno": {}
   },
   {
-   "id": "me-fakultet-za-mediteranske-poslovne-studije-sve",
-   "naziv": "Fakultet za Mediteranske Poslovne Studije",
-   "url": "https://fms-tivat.me/wp-content/uploads/2025/04/3.1.PRAVILA-STUDIRANJA-MASTER.pdf",
-   "naslov": "3.1.PRAVILA-STUDIRANJA-MASTER",
-   "sha256": "3a8736b081623bb8406af2fb3572feac87eeabe8da1bd7759e919fd3b204bedf",
+   "id": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-studije",
+   "naziv": "Центар за интердисциплинарне студије",
+   "url": "https://www.ucg.ac.me/skladiste/blog_10769/objava_53550/fajlovi/Uputstvo%20za%20pisanje%20seminarskog%20rada.pdf",
+   "naslov": "Uputstvo za pisanje seminarskog rada.pdf Preuzmi",
+   "sha256": "e796afff3f4aa3c3957e51a73f2ae23e885cb969ddbcb6827feff2ffa58e3694",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "10 strana kucanog teksta (uvod, razrada teme i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman",
+     "mjesto": "stranica 2"
+    },
+    "prored": {
+     "vrijednost": 1,
+     "citat": "2 Papir je veličine A4 3 Font – Times New Roman 12 ili Arial 11 za osnovni tekst 4 Prored - Single",
+     "mjesto": "stranica 2"
+    }
+   },
+   "sporno": {
+    "velicina": [
+     {
+      "vrijednost": 12,
+      "citat": "10 strana kucanog teksta (uvod, razrada teme i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman 12",
+      "mjesto": "stranica 2"
+     },
+     {
+      "vrijednost": 11,
+      "citat": "(uvod, razrada teme i zaključak) 2 Papir je veličine A4 3 Font – Times New Roman 12 ili Arial 11",
+      "mjesto": "stranica 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "me-univerzitet-crne-gore-centar-za-interdisciplinarne-studije",
+   "naziv": "Центар за интердисциплинарне студије",
+   "url": "https://www.ucg.ac.me/skladiste/blog_12659/objava_27120/fajlovi/08_GR_OTG%20Ukupno%20osvojeni%20bodovi%20i%20predlog%20ocjene%20nakon%20zavrsnog%20ispita.pdf",
+   "naslov": "08_GR_OTG Ukupno osvojeni bodovi i predlog ocjene nakon zavrsnog ispita.pdf Preuzmi",
+   "sha256": "89a80c8e90dfe05f5442da36949bcefdb6648361742334117967f8661768e8a4",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-internacionalni-menadzment-u",
+   "naziv": "Факултет за интернационални менаџмент у туризму и хотелијерству – ХЕЦ",
+   "url": "https://hecfakultet.com/images/nova-dokumenta/pravila-studiranja-na-master-studijama.pdf",
+   "naslov": "Pravila studiranja na Master studijama",
+   "sha256": "9bf82ca0d2a3d3fd23464e112c542b0ca7da9e6f07e372f8529283d06b0701b7",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+   "naziv": "Факултет за црногорски језик и књижевност",
+   "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravilnik-o-radu-komsije-za-master-studije-FCJK.pdf",
+   "naslov": "Pravilnik o radu komsije za master studije FCJK",
+   "sha256": "ab119c799e6670a3388d015699d1916f2b0b1c0be8e06786ce19249636975f08",
    "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+   "naziv": "Факултет за црногорски језик и књижевност",
+   "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Pravila-studiranja-na-master-studijama-120-ECTS.pdf",
+   "naslov": "Pravila studiranja na master studijama FCJK 120 ECTS",
+   "sha256": "a39584b54337d8883e4ea3192a1dc58b591a20365655c61a6ff9cdd8aca8733e",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-fakultet-za-crnogorski-jezik-i-knjizevno",
+   "naziv": "Факултет за црногорски језик и књижевност",
+   "url": "https://fcjk.ac.me/wp-content/uploads/2024/03/Izmjene-i-dopune-Pravila-o-studiranju-na-master-studijama-FCJK-120-ECTS.pdf",
+   "naslov": "Izmjene i dopune Pravila o studiranju na master studijama FCJK 120 ECTS",
+   "sha256": "d06361b7470dd9f1bd57e0ccf879ee871df9d39e1f09f2c0aba962a6727af5c6",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu1.pdf",
+   "naslov": "Pravilnik o magistarskom radu",
+   "sha256": "82e57c39800bf2d7cbd85dcf91b6910e717bc3d1d049cf9949b667b6ca0061ff",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Master rad je napisan fontom Calibri ili Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "fontom Calibri ili Times New Roman, mora biti u obimu od minimum 60-100 stranica, uz prored 1.5",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu1.pdf",
+   "naslov": "Pravilnik o diplomskom radu",
+   "sha256": "8c6f3d8c8eb45efbcb82c672180bae5b957f6c434b36a68aeaf8edf99e10c707",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Diplomski rad je napisan u fontu Calibri ili Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "napisan u fontu Calibri ili Times New Roman, mora biti u obimu od minimum 30 stranica, uz prored 1.5",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu.pdf",
+   "naslov": "Pravilnik o magistarskom radu",
+   "sha256": "2d95edb227c1d9c0aefaf4bc25662eaf8feab7de5738fd2a4112ff618c45c011",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Magistarski rad je napisan fontom Calibri ili Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "napisan fontom Calibri ili Times New Roman, mora biti u obimu od minimum 120 stranica, uz prored 1.5",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu.pdf",
+   "naslov": "Pravilnik o diplomskom radu",
+   "sha256": "e5d2212aac7997fbaff6060e29c23fd4562b7726533165b9252191211f29082c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri",
+      "Times New Roman"
+     ],
+     "citat": "Diplomski rad je napisan u fontu Calibri ili Times New Roman",
+     "mjesto": "stranica 4"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "napisan u fontu Calibri ili Times New Roman, mora biti u obimu od minimum 40 stranica, uz prored 1.5",
+     "mjesto": "stranica 4"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Uputstvo-za-pisanje-seminarskih-radova.pdf",
+   "naslov": "Uputstvo za pisanje seminarskih radova",
+   "sha256": "bf50bd75aac9e40b6e59982c5ff6781e024e51cade72140c1ef5ae75caef3390",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Font i veličina: a) za tekst 12",
+     "mjesto": "stranica 7"
+    },
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Prored: multiple 1,5",
+     "mjesto": "stranica 7",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri",
+       "Times New Roman"
+      ],
+      "citat": "Najčešće korišćeni fontovi za osnovni tekst su Times New Roman, Calibri",
+      "mjesto": "stranica 6"
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Najčešće korišćeni fontovi za osnovni tekst su Times New Roman, Calibri i Arial",
+      "mjesto": "stranica 6"
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Font i veličina: a) za tekst 12 Times New Roman",
+      "mjesto": "stranica 7"
+     },
+     {
+      "vrijednost": [
+       "Calibri"
+      ],
+      "citat": "Font i veličina: a) za tekst 12 Times New Roman (Calibri",
+      "mjesto": "stranica 7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "me-faculty-for-state-and-european-studies-sve",
+   "naziv": "Факултет за државне и европске студије",
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-upisu-i-organizovanju-master-studija.pdf",
+   "naslov": "Pravilnik o upisu i organizovanju master studija",
+   "sha256": "34429d11f4cc2d152531a93257d2ab585196647e5befe67221f6a6c0e48baff9",
    "pravila": {},
    "sporno": {}
   }

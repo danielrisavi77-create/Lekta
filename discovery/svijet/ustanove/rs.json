@@ -1,572 +1,537 @@
 {
  "zemlja": "RS",
- "izvor": "ROR (CC0) i stranice ustanova",
+ "provjereno": "2026-12-27",
+ "napomena": "Popis je slozen iz sluzbenog registra: https://www.nat.rs/wp-content/uploads/2026/12/Vodi%C4%8D-za-studente-22.12.2026..pdf",
  "ustanove": [
-  {
-   "id": "rs-fis",
-   "naziv": "FIS",
-   "ror": "https://ror.org/03wmwyt85",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-fis-sve",
-     "naziv": "FIS",
-     "web": "https://www.fis.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-visoka-skola-za-komunikacije",
-   "naziv": "Visoka škola za komunikacije",
-   "ror": "https://ror.org/03pfcm449",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-visoka-skola-za-komunikacije-sve",
-     "naziv": "Visoka škola za komunikacije",
-     "web": "https://www.viskom.edu.rs/"
-    }
-   ]
-  },
   {
    "id": "rs-univerzitet-u-beogradu",
    "naziv": "Универзитет у Београду",
-   "ror": "https://ror.org/02qsmb048",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "rs-univerzitet-u-beogradu-sve",
      "naziv": "Универзитет у Београду",
-     "web": "http://www.bg.ac.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-megatrend-univerzitet",
-   "naziv": "Мегатренд универзитет",
-   "ror": "https://ror.org/02ffca462",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
+     "web": "https://www.bg.ac.rs"
+    },
     {
-     "id": "rs-megatrend-univerzitet-sve",
-     "naziv": "Мегатренд универзитет",
-     "web": "http://megatrend.edu.rs/"
+     "id": "rs-univerzitet-u-beogradu-fakultet-bezbednosti",
+     "naziv": "Факултет безбедности",
+     "web": "https://www.fb.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-veterinarske-medicine",
+     "naziv": "Факултет ветеринарске медицине",
+     "web": "https://www.vet.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-ekonomski-fakultet",
+     "naziv": "Економски факултет",
+     "web": "https://www.ekof.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-stomatoloski-fakultet",
+     "naziv": "Стоматолошки факултет",
+     "web": "https://www.stomf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-rudarsko-geoloski-fakultet",
+     "naziv": "Рударско - геолошки факултет",
+     "web": "https://www.rgf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-filoloski-fakultet",
+     "naziv": "Филолошки факултет",
+     "web": "https://www.fil.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-za-fizicku-hemiju",
+     "naziv": "Факултет за физичку хемију",
+     "web": "https://www.ffh.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-geografski-fakultet",
+     "naziv": "Географски факултет",
+     "web": "https://www.gef.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-tehnicki-fakultet-u-boru",
+     "naziv": "Технички факултет у Бору",
+     "web": "https://www.tfbor.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-tehnolosko-metalurski-fakultet",
+     "naziv": "Технолошко - металуршки факултет",
+     "web": "https://www.tmf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-sporta-i-fizickog-vaspitanja",
+     "naziv": "Факултет спорта и физичког васпитања",
+     "web": "https://www.dif.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-rehab",
+     "naziv": "Факултет за специјалну едукацију и рехабилитацију",
+     "web": "https://www.fasper.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-sumarski-fakultet",
+     "naziv": "Шумарски факултет",
+     "web": "https://www.sfb.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-matematicki-fakultet",
+     "naziv": "Математички факултет",
+     "web": "https://www.matf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-bioloski-fakultet",
+     "naziv": "Биолошки факултет",
+     "web": "https://www.bio.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-filozofski-fakultet",
+     "naziv": "Филозофски факултет",
+     "web": "https://www.f.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-gradjevinski-fakultet",
+     "naziv": "Грађевински факултет",
+     "web": "https://www.grf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-arhitektonski-fakultet",
+     "naziv": "Архитектонски факултет",
+     "web": "https://www.arh.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-pravoslavni-bogoslovski-fakultet",
+     "naziv": "Православни богословски факултет",
+     "web": "https://www.bfspc.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-medicinski-fakultet",
+     "naziv": "Медицински факултет",
+     "web": "https://www.med.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-politickih-nauka",
+     "naziv": "Факултет политичких наука",
+     "web": "https://www.fpn.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-organizacionih-nauka",
+     "naziv": "Факултет организационих наука",
+     "web": "https://www.fon.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-farmaceutski-fakultet",
+     "naziv": "Фармацеутски факултет",
+     "web": "https://www.pharmacy.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-elektrotehnicki-fakultet",
+     "naziv": "Електротехнички факултет",
+     "web": "https://www.etf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-pravni-fakultet",
+     "naziv": "Правни факултет",
+     "web": "https://www.ius.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-vaspi",
+     "naziv": "Факултет за образовање учитеља и васпитача",
+     "web": "https://www.uf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-masinski-fakultet",
+     "naziv": "Машински факултет",
+     "web": "https://www.mas.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-poljoprivredni-fakultet",
+     "naziv": "Пољопривредни факултет",
+     "web": "https://www.agrif.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-saobracajni-fakultet",
+     "naziv": "Саобраћајни факултет",
+     "web": "https://www.sf.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-hemijski-fakultet",
+     "naziv": "Хемијски факултет",
+     "web": "https://www.chem.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-beogradu-fizicki-fakultet",
+     "naziv": "Физички факултет",
+     "web": "https://www.ff.bg.ac.rs"
     }
    ]
   },
   {
    "id": "rs-univerzitet-umetnosti-u-beogradu",
-   "naziv": "Универзитет уметности у Београду",
-   "ror": "https://ror.org/03scay082",
+   "naziv": "Универзитет Уметности у Београду",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "rs-univerzitet-umetnosti-u-beogradu-sve",
      "naziv": "Универзитет уметности у Београду",
-     "web": "http://www.arts.bg.ac.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-univerzitet-u-novom-pazaru",
-   "naziv": "Универзитет у Новом Пазару",
-   "ror": "https://ror.org/01dv2a529",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-univerzitet-u-novom-pazaru-sve",
-     "naziv": "Универзитет у Новом Пазару",
-     "web": "http://www.uninp.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-novosadski-otvoreni-univerzitet",
-   "naziv": "Новосадски отворени универзитет",
-   "ror": "https://ror.org/02m0m4f58",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-novosadski-otvoreni-univerzitet-sve",
-     "naziv": "Новосадски отворени универзитет",
-     "web": "https://vojvodinaictcluster.org/"
-    }
-   ]
-  },
-  {
-   "id": "rs-technical-college-of-applied-sciences",
-   "naziv": "Technical College of Applied Sciences",
-   "ror": "https://ror.org/051dyvc17",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-technical-college-of-applied-sciences-sve",
-     "naziv": "Technical College of Applied Sciences",
-     "web": "http://www.vts-zr.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-sportska-akademija-beograd",
-   "naziv": "Sportska Akademija Beograd",
-   "ror": "https://ror.org/02et85x78",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-sportska-akademija-beograd-sve",
-     "naziv": "Sportska Akademija Beograd",
-     "web": "http://sportsacademy.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-beogradska-otvorena-skola",
-   "naziv": "Beogradska Otvorena Skola",
-   "ror": "https://ror.org/00qerf253",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-beogradska-otvorena-skola-sve",
-     "naziv": "Beogradska Otvorena Skola",
-     "web": "http://www.bos.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-evropski-univerzitet",
-   "naziv": "Evropski Univerzitet",
-   "ror": "https://ror.org/058k9k832",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
-    {
-     "id": "rs-evropski-univerzitet-sve",
-     "naziv": "Evropski Univerzitet",
-     "web": "http://www.eu.ac.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-univerzitet-metropolitan",
-   "naziv": "Univerzitet Metropolitan",
-   "ror": "https://ror.org/00ewfne71",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "zapreka": "mreža: UND_ERR_CONNECT_TIMEOUT",
-   "sastavnice": [
-    {
-     "id": "rs-univerzitet-metropolitan-sve",
-     "naziv": "Univerzitet Metropolitan",
-     "web": "http://www.metropolitan.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-institut-za-reumatologiju",
-   "naziv": "Institut za Reumatologiju",
-   "ror": "https://ror.org/046np1j53",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-institut-za-reumatologiju-sve",
-     "naziv": "Institut za Reumatologiju",
-     "web": "http://www.reumatologija.org.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-institut-za-noviju-istoriju",
-   "naziv": "Институт за новију историју",
-   "ror": "https://ror.org/01w4b7951",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-institut-za-noviju-istoriju-sve",
-     "naziv": "Институт за новију историју",
-     "web": "http://www.inisbgd.co.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-mathematical-institute-of-the-serbian-academy-of-sciences-an",
-   "naziv": "Mathematical Institute of the Serbian Academy of Sciences and Arts",
-   "ror": "https://ror.org/02jxk1021",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "zapreka": "mreža: 0",
-   "sastavnice": [
-    {
-     "id": "rs-mathematical-institute-of-the-serbian-academy-of-sciences-an-sve",
-     "naziv": "Mathematical Institute of the Serbian Academy of Sciences and Arts",
-     "web": "http://www.mi.sanu.ac.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-union-university",
-   "naziv": "Union University",
-   "ror": "https://ror.org/01p8d4t94",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "rs-union-university-sve",
-     "naziv": "Union University",
-     "web": "http://union.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-kpu",
-   "naziv": "KPU",
-   "ror": "https://ror.org/04m0h8e78",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-kpu-sve",
-     "naziv": "KPU",
-     "web": "https://www.kpu.edu.rs/"
+     "web": "https://www.arts.bg.ac.rs"
     },
     {
-     "id": "rs-kpu-fbn",
-     "naziv": "Факултет безбједносних наука",
-     "web": "https://fbn.unibl.org/"
+     "id": "rs-univerzitet-umetnosti-u-beogradu-fakultet-dramskih-umetnosti",
+     "naziv": "Факултет драмских уметности",
+     "web": "https://www.fdubg.com/sr/"
+    },
+    {
+     "id": "rs-univerzitet-umetnosti-u-beogradu-fakultet-muzicke-umetnosti",
+     "naziv": "Факултет музичке уметности",
+     "web": "https://www.fmu.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-umetnosti-u-beogradu-fakultet-likovnih-umetnosti",
+     "naziv": "Факултет ликовних уметности",
+     "web": "https://www.flu.bg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-umetnosti-u-beogradu-fakultet-primenjenih-umetnosti",
+     "naziv": "Факултет примењених уметности",
+     "web": "https://www.fpu.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-ibiss",
-   "naziv": "IBISS",
-   "ror": "https://ror.org/044qmqe70",
+   "id": "rs-univerzitet-u-novom-sadu",
+   "naziv": "Универзитет у Новом Саду",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-ibiss-sve",
-     "naziv": "IBISS",
-     "web": "https://www.ibiss.bg.ac.rs/"
+     "id": "rs-univerzitet-u-novom-sadu-sve",
+     "naziv": "Универзитет у Новом Саду",
+     "web": "https://www.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-mf",
+     "naziv": "Медицински факултет",
+     "web": "https://www.mf.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-ftn",
+     "naziv": "Факултет техничких наука",
+     "web": "https://www.ftn.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-ef",
+     "naziv": "Економски факултет",
+     "web": "https://www.ef.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-tf",
+     "naziv": "Технолошки факултет",
+     "web": "https://www.tf.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-pmf",
+     "naziv": "Природно - математички факултет",
+     "web": "https://www.pmf.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-magister",
+     "naziv": "Учитељски факултет на мађарском наставном језику у Суботици",
+     "web": "https://www.magister.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-fakultet-sporta-i-fizickog-vaspitanja",
+     "naziv": "Факултет спорта и физичког васпитања",
+     "web": "https://www.fsfvns.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-polj",
+     "naziv": "Пољопривредни факултет",
+     "web": "https://polj.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-tfzr",
+     "naziv": "Технички факултет „Михајло Пупин“",
+     "web": "https://www.tfzr.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-ff",
+     "naziv": "Филозофски факултет",
+     "web": "https://www.ff.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-pef",
+     "naziv": "Педагошки факултет",
+     "web": "https://www.pef.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-akademija",
+     "naziv": "Академија уметности",
+     "web": "https://www.akademija.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-pf",
+     "naziv": "Правни факултет",
+     "web": "https://www.pf.uns.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-novom-sadu-gf",
+     "naziv": "Грађевински факултет",
+     "web": "https://www.gf.uns.ac.rs/"
     }
    ]
   },
   {
-   "id": "rs-inep",
-   "naziv": "INEP",
-   "ror": "https://ror.org/01d1g0t67",
+   "id": "rs-univerzitet-u-kragujevcu",
+   "naziv": "Универзитет у Крагујевцу",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
-   "zapreka": "mreža: ENOTFOUND",
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-inep-sve",
-     "naziv": "INEP",
-     "web": "https://www.inep.co.rs/"
+     "id": "rs-univerzitet-u-kragujevcu-sve",
+     "naziv": "Универзитет у Крагујевцу",
+     "web": "https://www.kg.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i-turizam-u-vr",
+     "naziv": "Факултет за хотелијерство и туризам у Врњачкој Бањи",
+     "web": "https://www.hit-vb.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-pedagoski-fakultet",
+     "naziv": "Педагошки факултет",
+     "web": "https://www.pfu.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+     "naziv": "Факултет техничких наука у Чачку",
+     "web": "https://www.ftn.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-agronomski-fakultet",
+     "naziv": "Агрономски факултет",
+     "web": "https://www.afc.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-ekonomski-fakultet",
+     "naziv": "Економски факултет",
+     "web": "https://www.ekfak.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-fakultet-za-masinstvo-i-gradjevinarstvo",
+     "naziv": "Факултет за машинство и грађевинарство",
+     "web": "https://www.mfkv.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka",
+     "naziv": "Факултет педагошких наука",
+     "web": "https://www.pefja.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-fakultet-medicinskih-nauka",
+     "naziv": "Факултет медицинских наука",
+     "web": "https://www.medf.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-prirodno-matematicki-fakultet",
+     "naziv": "Природно - математички факултет",
+     "web": "https://www.pmf.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-filolosko-umetnicki-fakultet",
+     "naziv": "Филолошко - уметнички факултет",
+     "web": "https://www.filum.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-fakultet-inzenjerskih-nauka",
+     "naziv": "Факултет инжењерских наука",
+     "web": "https://www.fin.kg.ac.rs"
+    },
+    {
+     "id": "rs-univerzitet-u-kragujevcu-pravni-fakultet",
+     "naziv": "Правни факултет",
+     "web": "https://www.jura.kg.ac.rs"
     }
    ]
   },
   {
-   "id": "rs-imi",
-   "naziv": "IMI",
-   "ror": "https://ror.org/02vde2j43",
+   "id": "rs-univerzitet-u-nisu",
+   "naziv": "Универзитет у Нишу",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-imi-sve",
-     "naziv": "IMI",
-     "web": "https://imi.bg.ac.rs/"
+     "id": "rs-univerzitet-u-nisu-sve",
+     "naziv": "Универзитет у Нишу",
+     "web": "https://www.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-elfak",
+     "naziv": "Електронски факултет",
+     "web": "https://www.elfak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-gaf",
+     "naziv": "Грађевинско - архитектонски факултет",
+     "web": "https://www.gaf.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-pmf",
+     "naziv": "Природно - математички факултет",
+     "web": "https://www.pmf.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-filfak",
+     "naziv": "Филозофски факултет",
+     "web": "https://www.filfak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-poljfak",
+     "naziv": "Пољопривредни факултет",
+     "web": "https://poljfak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-fsfv",
+     "naziv": "Факултет спорта и физичког васпитања",
+     "web": "https://fsfv.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-eknfak",
+     "naziv": "Економски факултет",
+     "web": "https://www.eknfak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-pfvr",
+     "naziv": "Педагошки факултет",
+     "web": "https://www.pfvr.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-znrfak",
+     "naziv": "Факултет заштите на раду",
+     "web": "https://www.znrfak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-artf",
+     "naziv": "Факултет уметности Акт упозорења - 28.10.2011.",
+     "web": "https://www.artf.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-tf",
+     "naziv": "Технолошки факултет",
+     "web": "https://www.tf.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-masfak",
+     "naziv": "Машински факултет",
+     "web": "https://www.masfak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-prafak",
+     "naziv": "Правни факултет",
+     "web": "https://www.prafak.ni.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-u-nisu-medfak",
+     "naziv": "Медицински факултет",
+     "web": "https://www.medfak.ni.ac.rs/"
     }
    ]
   },
   {
-   "id": "rs-visoka-skola-modernog-biznisa",
-   "naziv": "Visoka škola modernog biznisa",
-   "ror": "https://ror.org/05he7vj96",
+   "id": "rs-univerzitet-u-pristini",
+   "naziv": "Универзитет у Приштини",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-visoka-skola-modernog-biznisa-sve",
-     "naziv": "Visoka škola modernog biznisa",
-     "web": "https://mbs.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-univerzitet-privredna-akademija",
-   "naziv": "Универзитет Привредна академија",
-   "ror": "https://ror.org/01vgyse67",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-univerzitet-privredna-akademija-sve",
-     "naziv": "Универзитет Привредна академија",
-     "web": "https://www.privrednaakademija.edu.rs/"
+     "id": "rs-univerzitet-u-pristini",
+     "naziv": "Универзитет у Приштини",
+     "web": "https://www.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-eukallos",
-     "naziv": "Evropski fakultet “Kallos”, Beograd",
-     "web": "https://eukallos.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-fakultet-umetnosti",
+     "naziv": "Факултет уметности",
+     "web": "https://www.art.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-faculty-pharmacy",
-     "naziv": "Početna - Farmaceutski fakultet Novi Sad",
-     "web": "https://faculty-pharmacy.com/"
+     "id": "rs-univerzitet-u-pristini-medicinski-fakultet",
+     "naziv": "Медицински факултет",
+     "web": "https://www.med.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-fdn",
-     "naziv": "Fakultet društvenih nauka u Beogradu",
-     "web": "https://www.fdn.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-fakultet-tehnickih-nauka",
+     "naziv": "Факултет техничких наука",
+     "web": "https://www.ftn.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-fepps",
-     "naziv": "Fakultet za evropske pravno-političke studije u Beogradu",
-     "web": "http://www.fepps.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-uciteljski-fakultet-u-prizrenu",
+     "naziv": "Учитељски факултет у Призрену",
+     "web": "https://www.uf.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-fimek",
-     "naziv": "Fakultet za ekonomiju i inženjerski menadžment u Novom Sadu",
-     "web": "https://www.fimek.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-prirodno-matematicki-fakultet",
+     "naziv": "Природно - математички факултет",
+     "web": "https://www.pmf.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-fpn",
-     "naziv": "Fakultet primenjenih nauka u Nišu",
-     "web": "https://fpn.co.rs/"
+     "id": "rs-univerzitet-u-pristini-pravni-fakultet",
+     "naziv": "Правни факултет",
+     "web": "https://www.pra.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-fsu",
-     "naziv": "Fakultet savremenih umetnosti u Beogradu",
-     "web": "https://www.fsu.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-ekonomski-fakultet",
+     "naziv": "Економски факултет",
+     "web": "https://www.ekonomski.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-mef",
-     "naziv": "Fakultet za primenjeni menadžment, ekonomiju i finansija u Beogradu",
-     "web": "https://mef.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-filozofski-fakultet",
+     "naziv": "Филозофски факултет",
+     "web": "https://www.fifa.pr.ac.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-pravni-fakultet",
-     "naziv": "www.pravni-fakultet.edu.rs",
-     "web": "https://www.pravni-fakultet.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-fakultet-za-sport-i-fizicko-vaspitanje",
+     "naziv": "Факултет за спорт и физичко васпитање",
+     "web": "https://www.fsfv-pr.rs"
     },
     {
-     "id": "rs-univerzitet-privredna-akademija-stomatoloskifakultet",
-     "naziv": "Stomatološki fakultet u Pančevu",
-     "web": "https://stomatoloskifakultet.rs/"
-    },
-    {
-     "id": "rs-univerzitet-privredna-akademija-vos",
-     "naziv": "Fakultet organizacionih studija „Eduka“ u Beogradu",
-     "web": "https://www.vos.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-educons-university",
-   "naziv": "Educons University",
-   "ror": "https://ror.org/037vhb936",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-educons-university-sve",
-     "naziv": "Educons University",
-     "web": "https://educons.edu.rs/"
-    },
-    {
-     "id": "rs-educons-university-ffbg",
-     "naziv": "Farmaceutski Fakultet u Beogradu | FFBG",
-     "web": "https://ffbg.edu.rs/"
-    },
-    {
-     "id": "rs-educons-university-tims",
-     "naziv": "Fakultet za sport i psihologiju TIMS",
-     "web": "http://www.tims.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-gulf-university",
-   "naziv": "Gulf University",
-   "ror": "https://ror.org/01dfpjy51",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-gulf-university-sve",
-     "naziv": "Gulf University",
-     "web": "https://www.gulfuniversity.edu.bh/"
-    }
-   ]
-  },
-  {
-   "id": "rs-akademija-strukovnih-studija-politehnika",
-   "naziv": "Akademija strukovnih studija Politehnika",
-   "ror": "https://ror.org/01d9ywx93",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-akademija-strukovnih-studija-politehnika-sve",
-     "naziv": "Akademija strukovnih studija Politehnika",
-     "web": "https://politehnika.edu.rs/"
-    },
-    {
-     "id": "rs-akademija-strukovnih-studija-politehnika-alumni",
-     "naziv": "ALUMNI | Akademija Politehnika",
-     "web": "https://alumni.politehnika.edu.rs/"
-    },
-    {
-     "id": "rs-akademija-strukovnih-studija-politehnika-obuke",
-     "naziv": "Обуке Академије – Обуке Академије струковних студија Политехника",
-     "web": "https://obuke.politehnika.edu.rs/"
-    },
-    {
-     "id": "rs-akademija-strukovnih-studija-politehnika-polihem",
-     "naziv": "HOME - POLIHEM LABORATORIJA | AKADEMIJA POLITEHNIKA",
-     "web": "https://polihem.politehnika.edu.rs/"
-    },
-    {
-     "id": "rs-akademija-strukovnih-studija-politehnika-privreda",
-     "naziv": "Home - AKADEMIJA POLITEHNIKA I PRIVREDA",
-     "web": "https://privreda.politehnika.edu.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-univerzitet-odbrane",
-   "naziv": "Универзитет одбране",
-   "ror": "https://ror.org/04mmq3h75",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "zapreka": "mreža: ENOTFOUND",
-   "sastavnice": [
-    {
-     "id": "rs-univerzitet-odbrane-sve",
-     "naziv": "Универзитет одбране",
-     "web": "http://www.uo.mod.gov.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu",
-   "naziv": "Visoka strukovna vaspitačka i medicinska škola u Vršcu",
-   "ror": "https://ror.org/04hwwj593",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-sve",
-     "naziv": "Visoka strukovna vaspitačka i medicinska škola u Vršcu",
-     "web": "https://www.uskolavrsac.edu.rs/"
-    },
-    {
-     "id": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-sao",
-     "naziv": "Srpska akademija obrazovanja",
-     "web": "http://www.sao.org.rs/"
-    }
-   ]
-  },
-  {
-   "id": "rs-univerzitet-beopolis",
-   "naziv": "Univerzitet Beopolis",
-   "ror": "https://ror.org/00kbtg228",
-   "jezici": [
-    "sr",
-    "en"
-   ],
-   "sastavnice": [
-    {
-     "id": "rs-univerzitet-beopolis-sve",
-     "naziv": "Univerzitet Beopolis",
-     "web": "https://www.beopolis.edu.rs/"
-    },
-    {
-     "id": "rs-univerzitet-beopolis-fim",
-     "naziv": "Факултет за инжењерски менаџмент",
-     "web": "https://fim.edu.rs/"
+     "id": "rs-univerzitet-u-pristini-poljoprivredni-fakultet",
+     "naziv": "Пољопривредни факултет",
+     "web": "https://www.agr.pr.ac.rs"
     }
    ]
   },
   {
    "id": "rs-drzavni-univerzitet-u-novom-pazaru",
-   "naziv": "Државни универзитет у Новом Пазару",
-   "ror": "https://ror.org/00ggq9r86",
+   "naziv": "Државни Универзитет у Новом Пазару",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "rs-drzavni-univerzitet-u-novom-pazaru-sve",
@@ -576,34 +541,623 @@
    ]
   },
   {
-   "id": "rs-toplicka-akademija-strukovnih-studija",
-   "naziv": "Toplička akademija strukovnih studija",
-   "ror": "https://ror.org/04841rb23",
+   "id": "rs-univerzitet-odbrane",
+   "naziv": "Универзитет Одбране",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-toplicka-akademija-strukovnih-studija-sve",
-     "naziv": "Toplička akademija strukovnih studija",
-     "web": "https://toplicka.edu.rs/"
+     "id": "rs-univerzitet-odbrane-sve",
+     "naziv": "Универзитет одбране",
+     "web": "https://www.uo.mod.gov.rs"
+    },
+    {
+     "id": "rs-univerzitet-odbrane-vojnomedicinska-akademija-medicinski-fak",
+     "naziv": "Војномедицинска академија - Медицински факултет",
+     "web": "https://www.vma.mod.gov.rs"
+    },
+    {
+     "id": "rs-univerzitet-odbrane-vojna-akademija",
+     "naziv": "Војна академија",
+     "web": "https://www.va.mod.gov.rs"
     }
    ]
   },
   {
-   "id": "rs-akademija-juzna-srbija",
-   "naziv": "Akademija Južna Srbija",
-   "ror": "https://ror.org/00nr90x53",
+   "id": "rs-kriminalisticko-policijski-univerzitet",
+   "naziv": "Криминалистичко - Полицијски Универзитет",
+   "vrsta": "univerzitet",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-kpu-sve",
+     "naziv": "Криминалистичко - полицијски универзитет",
+     "web": "https://www.kpu.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-singidunum",
+   "naziv": "Универзитет Сингидунум",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-singidunum-sve",
+     "naziv": "Универзитет Сингидунум",
+     "web": "https://www.singidunum.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-singidunum-fmk",
+     "naziv": "Факултет за медије и комуникације (ФМК)",
+     "web": "https://fmk.singidunum.ac.rs/"
+    },
+    {
+     "id": "rs-univerzitet-singidunum-fdsl",
+     "naziv": "Факултет „Деспот Стефан Лазаревић“",
+     "web": "https://fdsl.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-singidunum-ffkms",
+     "naziv": "Факултет за физичку културу и менаџмент у спорту",
+     "web": "https://ffkms.singidunum.ac.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-megatrend",
+   "naziv": "Универзитет Мегатренд",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-megatrend-univerzitet-sve",
+     "naziv": "Универзитет Мегатренд",
+     "web": "https://www.megatrend.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-svojs",
+     "naziv": "Факултет за компјутерске науке без својства правног лица",
+     "web": "https://www.megatrend.edu.rs/sr/fakultet-za-kompjuterske-nauke"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-fakultet-za-poslovne-studije",
+     "naziv": "Факултет за пословне студије",
+     "web": "https://www.megatrend.edu.rs/sr/fakultet-za-poslovne-studije"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-pravni-fakultet",
+     "naziv": "Правни факултет",
+     "web": "https://www.megatrend.edu.rs/sr/pravni-fakultet"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+     "naziv": "Факултет за међународну економију",
+     "web": "https://www.megatrend.edu.rs/sr/geoekonomski-fakultet"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-fakultet-za-umetnost-i-dizajn",
+     "naziv": "Факултет за уметност и дизајн",
+     "web": "https://www.megatrend.edu.rs/sr/fakultet-za-umetnost-i-dizajn"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije",
+     "naziv": "Факултет за културу и медије",
+     "web": "https://www.megatrend.edu.rs/sr/fakultet-za-kulturu-i-medije"
+    },
+    {
+     "id": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+     "naziv": "Факултет за цивилно ваздухопловство",
+     "web": "https://www.megatrend.edu.rs/sr/fakultet-za-civilno-vazduhoplovstvo"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-privredna-akademija-u-novom",
+   "naziv": "Универзитет Привредна Академија у Новом Саду",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-privredna-akademija-sve",
+     "naziv": "Универзитет Привредна академија у Новом Саду",
+     "web": "https://www.privrednaakademija.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-mef",
+     "naziv": "Факултет за примењени менаџмент, економију и финансије - МЕФ",
+     "web": "https://mef.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-faculty-pharmacy",
+     "naziv": "Фармацеутски факултет",
+     "web": "https://faculty-pharmacy.com/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-stomatoloskifakultet",
+     "naziv": "Стоматолошки факултет",
+     "web": "https://stomatoloskifakultet.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-fpn",
+     "naziv": "Факултет примењених наука",
+     "web": "https://fpn.co.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-fsu",
+     "naziv": "Факултет савремених уметности",
+     "web": "https://www.fsu.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-pravni-fakultet",
+     "naziv": "Правни факултет за привреду и правосуђе",
+     "web": "https://www.pravni-fakultet.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-fepps",
+     "naziv": "Факултет за европске правно - политичке студије (ФЕППС)",
+     "web": "http://www.fepps.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-fimek",
+     "naziv": "Факултет за економију и инжењерски менаџмент",
+     "web": "https://www.fimek.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-eukallos",
+     "naziv": "Европски факултет „Kallos“",
+     "web": "https://eukallos.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-fdn",
+     "naziv": "Факултет друштвених наука",
+     "web": "https://www.fdn.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-privredna-akademija-vos",
+     "naziv": "Факултет организационих студија „Едука“",
+     "web": "https://www.vos.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-edukons",
+   "naziv": "Универзитет Едуконс",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-educons-university-sve",
+     "naziv": "Универзитет Едуконс",
+     "web": "https://educons.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-edukons-fakultet-za-projektni-i-inovacioni-menad",
+     "naziv": "Факултет за пројектни и иновациони менаџмент",
+     "web": "https://www.pmc.edu.rs"
+    },
+    {
+     "id": "rs-educons-university-tims",
+     "naziv": "Факултет за спорт и психологију ТИМС",
+     "web": "http://www.tims.edu.rs/"
+    },
+    {
+     "id": "rs-educons-university-ffbg",
+     "naziv": "Фармацеутски факултет",
+     "web": "https://ffbg.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus",
+     "naziv": "Факултет за услужни бизнис (ФАБУС)",
+     "web": "https://www.fabus.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-metropolitan-univerzitet",
+   "naziv": "Метрополитан Универзитет",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-metropolitan-sve",
+     "naziv": "Метрополитан универзитет",
+     "web": "https://www.metropolitan.edu.rs"
+    },
+    {
+     "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-futura",
+     "naziv": "Факултет за примењену екологију „Футура“",
+     "web": "https://www.futura.edu.rs"
+    },
+    {
+     "id": "rs-metropolitan-univerzitet-fefa",
+     "naziv": "ФЕФА",
+     "web": "https://www.fefa.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-union",
+   "naziv": "Универзитет „Унион“",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-union-university-sve",
+     "naziv": "Универзитет „Унион“",
+     "web": "https://www.union.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-fakultet-za-pravne-i-poslovne-studije-dr",
+     "naziv": "Факултет за правне и пословне студије „др Лазар Вркатић“",
+     "web": "https://www.flv.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-beogradska-bankarska-akademija-fakultet",
+     "naziv": "Београдска банкарска академија - Факултет за банкарство, осигурање и финансије",
+     "web": "https://www.bba.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-pravni-fakultet",
+     "naziv": "Правни факултет",
+     "web": "https://www.pravnifakultet.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-racunarski-fakultet",
+     "naziv": "Рачунарски факултет",
+     "web": "https://www.raf.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-union-nikola-tesla",
+   "naziv": "Универзитет „Унион - Никола Тесла“",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-union-nikola-tesla",
+     "naziv": "Универзитет „Унион - Никола Тесла“",
+     "web": "https://www.unionnikolatesla.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-graditeljski-menadzment-bez",
+     "naziv": "Факултет за градитељски менаџмент без својства правног лица",
+     "web": "https://www.unionnikolatesla.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-ekologiju-i-zastitu-zivotne",
+     "naziv": "Факултет за екологију и заштиту животне средине без својства правног лица",
+     "web": "https://www.unionnikolatesla.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-preduzetnicki-biznis-bez-svo",
+     "naziv": "Факултет за предузетнички бизнис без својства правног лица",
+     "web": "https://www.unionnikolatesla.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-menadzment-nekretnina-bez-sv",
+     "naziv": "Факултет за менаџмент некретнина без својства правног лица",
+     "web": "https://www.unionnikolatesla.edu.rs"
+    },
+    {
+     "id": "rs-uunt-fpsp",
+     "naziv": "Факултет за пословне студије и право",
+     "web": "https://www.fpsp.edu.rs/"
+    },
+    {
+     "id": "rs-uunt-diplomatija",
+     "naziv": "Факултет за дипломатију и безбедност",
+     "web": "https://diplomatija.fdb.edu.rs/"
+    },
+    {
+     "id": "rs-uunt-fzs",
+     "naziv": "Факултет за спорт",
+     "web": "http://www.fzs.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-pravo-bezbednost-i-menadzmen",
+     "naziv": "Факултет за право, безбедност и менаџмент „Константин Велики“",
+     "web": "https://www.konstantinveliki.edu.rs"
+    },
+    {
+     "id": "rs-uunt-fiti",
+     "naziv": "Факултет за информационе технологије и инжењерство",
+     "web": "https://www.fiti.edu.rs/"
+    },
+    {
+     "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-inzenjerski-menadzment",
+     "naziv": "Факултет за инжењерски менаџмент",
+     "web": "https://www.fim.rs"
+    },
+    {
+     "id": "rs-uunt-famns",
+     "naziv": "Факултет за менаџмент",
+     "web": "https://famns.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-alfa-bk-univerzitet",
+   "naziv": "Алфа БК Универзитет",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-alfa-bk-univerzitet",
+     "naziv": "Алфа БК универзитет",
+     "web": "https://www.alfa.edu.rs"
+    },
+    {
+     "id": "rs-alfa-bk-univerzitet-fakultet-za-menadzment-u-sportu-bez-svoj",
+     "naziv": "Факултет за менаџмент у спорту без својства правног лица",
+     "web": "https://www.alfa.edu.rs/fakultet-za-menadzment-u-sportu-naslovna"
+    },
+    {
+     "id": "rs-alfa-bk-univerzitet-fakultet-informacionih-tehnologija-bez-s",
+     "naziv": "Факултет информационих технологија без својства правног лица",
+     "web": "https://www.alfa.edu.rs/fakultet-informacionih-tehnologija-naslovna"
+    },
+    {
+     "id": "rs-alfa-bk-univerzitet-fakultet-za-strane-jezike-bez-svojstva-p",
+     "naziv": "Факултет за стране језике без својства правног лица",
+     "web": "https://www.alfa.edu.rs/fakultet-za-strane-jezike-naslovna"
+    },
+    {
+     "id": "rs-alfa-bk-univerzitet-fakultet-za-finansije-bankarstvo-i-reviz",
+     "naziv": "Факултет за финансије, банкарство и ревизију без својства правног лица",
+     "web": "https://www.alfa.edu.rs/fakultet-za-finansije-bankarstvo-i-reviziju-naslovna"
+    },
+    {
+     "id": "rs-alfa-bk-univerzitet-akademija-umetnosti",
+     "naziv": "Академија уметности",
+     "web": "https://www.akademijaumetnosti.edu.rs"
+    }
+   ],
+   "bezStranice": [
+    "Факултет за економију и политичке науке без својства правног лица"
+   ]
+  },
+  {
+   "id": "rs-univerzitet-mb",
+   "naziv": "Универзитет „МБ“",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-mb",
+     "naziv": "Универзитет „МБ“",
+     "web": "https://www.mbuniverzitet.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-mb-akademija-klasicnog-slikarstva",
+     "naziv": "Академија класичног сликарства",
+     "web": "https://aks.mbuniverzitet.edu.rs"
+    },
+    {
+     "id": "rs-univerzitet-mb-poslovni-i-pravni-fakultet",
+     "naziv": "Пословни и правни факултет",
+     "web": "https://www.ppf.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-evropski-univerzitet",
+   "naziv": "Европски Универзитет",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-evropski-univerzitet-sve",
+     "naziv": "Европски универзитет",
+     "web": "https://www.eu.ac.rs"
+    },
+    {
+     "id": "rs-evropski-univerzitet-fakultet-za-inzenjerski-internacionalni",
+     "naziv": "Факултет за инжењерски интернационални менаџмент",
+     "web": "https://www.eu.ac.rs"
+    },
+    {
+     "id": "rs-evropski-univerzitet-fakultet-za-evropski-biznis-i-marketing",
+     "naziv": "Факултет за европски бизнис и маркетинг",
+     "web": "https://www.febm.rs"
+    },
+    {
+     "id": "rs-evropski-univerzitet-nova-akademija-umetnosti",
+     "naziv": "Нова академија уметности",
+     "web": "https://www.nova.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-u-novom-pazaru",
+   "naziv": "Универзитет у Новом Пазару",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-u-novom-pazaru-sve",
+     "naziv": "Универзитет у Новом Пазару",
+     "web": "http://www.uninp.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-beogradska-akademija-poslovnih-i-umetnic",
+   "naziv": "Београдска академија пословних и уметничких струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-studi-sve",
+     "naziv": "Београдска академија пословних и уметничких струковних студија",
+     "web": "https://www.bpa.edu.rs/"
+    },
+    {
+     "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-i-informatickih-studija",
+     "naziv": "Одсек пословних и информатичких студија Београд",
+     "web": "https://www.bbs.edu.rs"
+    },
+    {
+     "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-umetnost-i-dizajn-beograd",
+     "naziv": "Одсек за уметност и дизајн Београд",
+     "web": "https://www.vslpu.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-vaspitacko-medicinskih-strukov",
+   "naziv": "Академија васпитачко - медицинских струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-vaspitacko-medicinskih-strukov",
+     "naziv": "Академија васпитачко - медицинских струковних студија",
+     "web": "https://www.avmss.edu.rs"
+    },
+    {
+     "id": "rs-akademija-vaspitacko-medicinskih-strukov-odsek-vaspitackih-studija-krusevac",
+     "naziv": "Одсек васпитачких студија Крушевац",
+     "web": "https://www.vaspks.edu.rs"
+    },
+    {
+     "id": "rs-akademija-vaspitacko-medicinskih-strukov-odsek-medicinskih-studija-cuprija",
+     "naziv": "Одсек медицинских студија Ћуприја",
+     "web": "https://www.vmscuprija.edu.rs"
+    },
+    {
+     "id": "rs-akademija-vaspitacko-medicinskih-strukov-odsek-vaspitackih-studija-aleksinac",
+     "naziv": "Одсек васпитачких студија Алексинац",
+     "web": "https://www.vsvaspitacka.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-beograd",
+   "naziv": "Академија струковних студија Београд",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-assb-sve",
+     "naziv": "Академија струковних студија Београд",
+     "web": "https://assb.edu.rs/"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-beograd-odsek-visoka-zdravstvena-skola-beograd",
+     "naziv": "Одсек Висока здравствена школа Београд",
+     "web": "https://www.vzsbeograd.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-beograd-odsek-visoka-turisticka-skola-beograd",
+     "naziv": "Одсек Висока туристичка школа Београд",
+     "web": "https://www.visokaturisticka.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-beograd-odsek-visoka-hotelijerska-skola-beograd",
+     "naziv": "Одсек Висока хотелијерска школа Београд",
+     "web": "https://www.vhs.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-tehnicko-vaspitackih-strukovni",
+   "naziv": "Академија техничко - васпитачких струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-tehnicko-vaspitackih-strukovni",
+     "naziv": "Академија техничко - васпитачких струковних студија",
+     "web": "https://www.akademijanis.edu.rs"
+    },
+    {
+     "id": "rs-akademija-tehnicko-vaspitackih-strukovni-odsek-nis",
+     "naziv": "Одсек Ниш",
+     "web": "https://www.vtsnis.edu.rs"
+    },
+    {
+     "id": "rs-akademija-tehnicko-vaspitackih-strukovni-odsek-pirot",
+     "naziv": "Одсек Пирот",
+     "web": "https://www.pakadem.edu.rs"
+    },
+    {
+     "id": "rs-akademija-tehnicko-vaspitackih-strukovni-odsek-vranje",
+     "naziv": "Одсек Врање",
+     "web": "https://www.visokaskola.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-juzna-srbij",
+   "naziv": "Академија струковних студија Јужна Србија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "rs-akademija-juzna-srbija-sve",
-     "naziv": "Akademija Južna Srbija",
+     "naziv": "Академија струковних студија Јужна Србија",
      "web": "https://www.akademijajs.edu.rs/"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-juzna-srbij-odsek-za-tehnolosko-umetnicke-studije-le",
+     "naziv": "Одсек за технолошко уметничке студије Лесковац",
+     "web": "https://www.vsstle.edu.rs"
     },
     {
      "id": "rs-akademija-juzna-srbija-vpsle",
@@ -618,536 +1172,826 @@
    ]
   },
   {
-   "id": "rs-akademija-strukovnih-studija-zapadna-srbija",
-   "naziv": "Akademija strukovnih studija Zapadna Srbija",
-   "ror": "https://ror.org/04vke2c09",
+   "id": "rs-akademija-strukovnih-studija-sabac",
+   "naziv": "Академија струковних студија Шабац",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-sve",
-     "naziv": "Akademija strukovnih studija Zapadna Srbija",
-     "web": "https://akademijazs.edu.rs/"
+     "id": "rs-aass-sve",
+     "naziv": "Академија струковних студија Шабац",
+     "web": "https://www.akademijasabac.edu.rs/"
     },
     {
-     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-infopress",
-     "naziv": "Info press \"Dan Akademije strukovnih studija Zapadna Srbija\"",
-     "web": "https://www.infopress.rs/"
+     "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-poljoprivredno-poslovne-studije",
+     "naziv": "Одсек за пољопривредно - пословне студије и туризам Шабац",
+     "web": "https://www.vpssa.edu.rs"
     },
     {
-     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-ue",
-     "naziv": "Program Svečane akademije",
-     "web": "https://ue.akademijazs.edu.rs/"
+     "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-poslovno-tehnolosk",
+     "naziv": "Одсек за медицинске и пословно - технолошке студије Шабац",
+     "web": "https://www.vtssa.edu.rs"
     },
     {
-     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-uzice",
-     "naziv": "Grad Užice \"Akademija Zapadna Srbija obeležila pet godina postojanja\"",
-     "web": "https://uzice.rs/"
-    },
-    {
-     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-va",
-     "naziv": "Akademija strukovnih studija Zapadna Srbija - Odsek Valjevo",
-     "web": "https://va.akademijazs.edu.rs/"
-    },
-    {
-     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-vpts",
-     "naziv": "Foto galerija, Proslava Dana Akademije 2021",
-     "web": "http://vpts.edu.rs/"
+     "id": "rs-akademija-strukovnih-studija-sabac-odsek-studija-za-vaspitace-i-medicinske",
+     "naziv": "Одсек студија за васпитаче и медицинске сестре васпитаче Шабац",
+     "web": "https://www.vivasabac.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-its-visoka-skola-strukovnih-studija-za-informacione-tehnolog",
-   "naziv": "ITS - Visoka škola strukovnih studija za informacione tehnologije",
-   "ror": "https://ror.org/00yks7c94",
+   "id": "rs-akademija-strukovnih-studija-politehnika",
+   "naziv": "Академија струковних студија Политехника",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-strukovnih-studija-politehnika",
+     "naziv": "Академија струковних студија Политехника",
+     "web": "https://www.atssb.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-politehnika-odsek-primenjene-inzenjerske-nauke-pozar",
+     "naziv": "Одсек Примењене инжењерске науке Пожаревац",
+     "web": "https://www.vts-pozarevac.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-politehnika-sve",
+     "naziv": "Одсек Београдска политехника Београд",
+     "web": "https://politehnika.edu.rs/"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-politehnika-odsek-za-saobracaj-masinstvo-i-inzenjers",
+     "naziv": "Одсек за саобраћај, машинство и инжењерство заштите Београд",
+     "web": "https://www.tehnikum.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-politehnika-odsek-kompjutersko-masinsko-inzenjerstvo",
+     "naziv": "Одсек Компјутерско - машинско инжењерство Београд",
+     "web": "https://www.visokatehnicka.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-tehnicko-umetnickih-strukovnih",
+   "naziv": "Академија техничко - уметничких струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-atuss-sve",
+     "naziv": "Академија техничко - уметничких струковних студија",
+     "web": "https://www.atuss.edu.rs/"
+    },
+    {
+     "id": "rs-atuss-ict",
+     "naziv": "Одсек Висока школа за информационе и комуникационе технологије Београд",
+     "web": "https://www.ict.edu.rs/"
+    },
+    {
+     "id": "rs-akademija-tehnicko-umetnickih-strukovnih-odsek-visoka-gradjevinsko-geodetska-skol",
+     "naziv": "Одсек Висока грађевинско - геодетска школа Београд",
+     "web": "https://www.vggs.rs"
+    },
+    {
+     "id": "rs-atuss-vzs",
+     "naziv": "Одсек Висока железничка школа Београд",
+     "web": "http://www.vzs.edu.rs/"
+    },
+    {
+     "id": "rs-atuss-vtts",
+     "naziv": "Одсек Висока текстилна школа за дизајн, технологију и менаџмент Београд",
+     "web": "http://vtts.edu.rs/"
+    },
+    {
+     "id": "rs-atuss-viser",
+     "naziv": "Одсек Висока школа електротехнике и рачунарства Београд",
+     "web": "https://www.viser.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-sumadija",
+   "naziv": "Академија струковних студија Шумадија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-strukovnih-studija-sumadija",
+     "naziv": "Академија струковних студија Шумадија",
+     "web": "https://www.asss.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac",
+     "naziv": "Одсек Крагујевац",
+     "web": "https://www.vts.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+     "naziv": "Одсек Аранђеловац",
+     "web": "https://www.ar.asss.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
+     "naziv": "Одсек Трстеник",
+     "web": "https://www.vtmsts.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-kosovsko-me",
+   "naziv": "Академија струковних студија косовско метохијска",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-strukovnih-studija-kosovsko-me",
+     "naziv": "Академија струковних студија косовско метохијска",
+     "web": "https://www.akademijakm.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-zvecan",
+     "naziv": "Одсек Звечан",
+     "web": "https://www.vts-zvecan.edu.rs"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-urosevac-leposavic",
+     "naziv": "Одсек Урошевац - Лепосавић",
+     "web": "https://www.vtsurosevac.com"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-kosovsko-me-odsek-pec-leposavic",
+     "naziv": "Одсек Пећ - Лепосавић",
+     "web": "https://www.ves-pec.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-zapadna-srb",
+   "naziv": "Академија струковних студија Западна Србија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-sve",
+     "naziv": "Академија струковних студија Западна Србија",
+     "web": "https://akademijazs.edu.rs/"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-vpts",
+     "naziv": "Одсек Ужице",
+     "web": "http://vpts.edu.rs/"
+    },
+    {
+     "id": "rs-akademija-strukovnih-studija-zapadna-srbija-va",
+     "naziv": "Одсек Ваљево",
+     "web": "https://va.akademijazs.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-toplicka-akademija-strukovnih-studija",
+   "naziv": "Топличка академија струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-toplicka-akademija-strukovnih-studija-sve",
+     "naziv": "Топличка академија струковних студија",
+     "web": "https://toplicka.edu.rs/"
+    },
+    {
+     "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za-poljoprivredno-prehrambene-stud",
+     "naziv": "Одсек за пољопривредно - прехрамбене студије Прокупље",
+     "web": "https://www.vpps.edu.rs"
+    },
+    {
+     "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za-medicinske-studije-prokuplje",
+     "naziv": "Одсек за медицинске студије Прокупље",
+     "web": "https://www.toplicka.edu.rs/odsek-za-medicinske-studije-prokuplje"
+    },
+    {
+     "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za-poslovne-studije-blace",
+     "naziv": "Одсек за пословне студије Блаце",
+     "web": "https://www.vpsblace.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-strukovnih-studija-sirmijum",
+   "naziv": "Академија струковних студија Сирмијум",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-strukovnih-studija-sirmijum",
+     "naziv": "Академија струковних студија Сирмијум",
+     "web": "https://www.sm-vaspitac.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-tehnicka-skola-strukovnih-studija",
+   "naziv": "Висока техничка школа струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-technical-college-of-applied-sciences-sve",
+     "naziv": "Висока техничка школа струковних студија",
+     "web": "http://www.vts-zr.edu.rs/"
+    },
+    {
+     "id": "rs-technical-college-of-applied-sciences-sve-2",
+     "naziv": "Висока техничка школа струковних студија",
+     "web": "http://www.vts-zr.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-strukovnih-studija-vazduhop",
+   "naziv": "Висока школа струковних студија Ваздухопловна академија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-strukovnih-studija-vazduhop",
+     "naziv": "Висока школа струковних студија Ваздухопловна академија",
+     "web": "https://www.vakademija.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-tehnicka-skola-strukovnih-studija",
+   "naziv": "Висока техничка школа струковних студија у Новом Саду",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-tehnicka-skola-strukovnih-studija",
+     "naziv": "Висока техничка школа струковних студија у Новом Саду",
+     "web": "https://www.vtsns.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-zdravstvena-skola-strukovnih-stud",
+   "naziv": "Висока здравствена школа струковних студија „Медика“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-zdravstvena-skola-strukovnih-stud",
+     "naziv": "Висока здравствена школа струковних студија „Медика“",
+     "web": "https://www.medika.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-strukovnih-studija-biznisa",
+   "naziv": "Висока школа струковних студија бизниса „Бизнис“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-strukovnih-studija-biznisa",
+     "naziv": "Висока школа струковних студија бизниса „Бизнис“",
+     "web": "https://www.skolabiznisa.in.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-strukovna-skola-internacionalni-c",
+   "naziv": "Висока струковна школа - Интернационални центар за професионалне студије (ИЦЕПС)",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-strukovna-skola-internacionalni-c",
+     "naziv": "Висока струковна школа - Интернационални центар за професионалне студије (ИЦЕПС)",
+     "web": "https://www.iceps.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-sportska-i-zdravstvena-skola-stru",
+   "naziv": "Висока спортска и здравствена школа струковних студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-sportska-i-zdravstvena-skola-stru",
+     "naziv": "Висока спортска и здравствена школа струковних студија",
+     "web": "https://www.vss.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-poslovna-skola-strukovnih-studija",
+   "naziv": "Висока пословна школа струковних студија „Проф. др Радомир Бојковић“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-poslovna-skola-strukovnih-studija",
+     "naziv": "Висока пословна школа струковних студија „Проф. др Радомир Бојковић“",
+     "web": "https://www.visokaposlovnaskola.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-medicinska-skola-strukovnih-studi",
+   "naziv": "Висока медицинска школа струковних студија „Свети Василије Острошки“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-medicinska-skola-strukovnih-studi",
+     "naziv": "Висока медицинска школа струковних студија „Свети Василије Острошки“",
+     "web": "https://www.vmsssvasilijeostroski.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-strukovnih-studija-za-infor",
+   "naziv": "Висока школа струковних студија за информационе технологије",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
      "id": "rs-its-visoka-skola-strukovnih-studija-za-informacione-tehnolog-sve",
-     "naziv": "ITS - Visoka škola strukovnih studija za informacione tehnologije",
+     "naziv": "Висока школа струковних студија за информационе технологије",
      "web": "https://www.its.edu.rs/"
     }
    ]
   },
   {
-   "id": "rs-atuss",
-   "naziv": "АТУСС",
-   "ror": "https://ror.org/02c798j29",
+   "id": "rs-visoka-skola-strukovnih-studija-sportska",
+   "naziv": "Висока школа струковних студија „Спортска академија“",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-atuss-sve",
-     "naziv": "АТУСС",
-     "web": "https://www.atuss.edu.rs/"
-    },
-    {
-     "id": "rs-atuss-ict",
-     "naziv": "Висока школа за информационе и комуникационе технологије",
-     "web": "https://www.ict.edu.rs/"
-    },
-    {
-     "id": "rs-atuss-upis",
-     "naziv": "Висока школа за информационе и комуникационе технологије",
-     "web": "https://upis.ict.edu.rs/"
-    },
-    {
-     "id": "rs-atuss-viser",
-     "naziv": "Висока школа електротехнике и рачунарства",
-     "web": "https://www.viser.edu.rs/"
-    },
-    {
-     "id": "rs-atuss-vtts",
-     "naziv": "Висока текстилна школа за дизајн, технологију и менаџмент",
-     "web": "http://vtts.edu.rs/"
-    },
-    {
-     "id": "rs-atuss-vzs",
-     "naziv": "Висока железничка школа",
-     "web": "http://www.vzs.edu.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-sportska",
+     "naziv": "Висока школа струковних студија „Спортска академија“",
+     "web": "https://www.spak.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-assb",
-   "naziv": "ASSB",
-   "ror": "https://ror.org/02akqbn88",
+   "id": "rs-visoka-zdravstveno-sanitarna-skola-struk",
+   "naziv": "Висока здравствено - санитарна школа струковних студија „Висан“",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-assb-sve",
-     "naziv": "ASSB",
-     "web": "https://assb.edu.rs/"
-    },
-    {
-     "id": "rs-assb-vhs",
-     "naziv": "Одсек Висока хотелијерска школа",
-     "web": "https://vhs.assb.edu.rs/"
-    },
-    {
-     "id": "rs-assb-vzs",
-     "naziv": "Одсек Висока здравствена школа",
-     "web": "https://vzs.assb.edu.rs/"
+     "id": "rs-visoka-zdravstveno-sanitarna-skola-struk",
+     "naziv": "Висока здравствено - санитарна школа струковних студија „Висан“",
+     "web": "https://www.vzsvisan.com"
     }
    ]
   },
   {
-   "id": "rs-uunt",
-   "naziv": "UUNT",
-   "ror": "https://ror.org/02kgjn162",
+   "id": "rs-visoka-skola-strukovnih-studija-za-obraz",
+   "naziv": "Висока школа струковних студија за образовање васпитача и тренера",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-uunt-sve",
-     "naziv": "UUNT",
-     "web": "https://unt.edu.rs/"
-    },
-    {
-     "id": "rs-uunt-diplomatija",
-     "naziv": "Fakultet diplomatije i bezbednosti",
-     "web": "https://diplomatija.fdb.edu.rs/"
-    },
-    {
-     "id": "rs-uunt-famns",
-     "naziv": "Fakultet za menadžment",
-     "web": "https://famns.edu.rs/"
-    },
-    {
-     "id": "rs-uunt-fiti",
-     "naziv": "Fakultet informacionih tehnologija i inženjerstva",
-     "web": "https://www.fiti.edu.rs/"
-    },
-    {
-     "id": "rs-uunt-fpsp",
-     "naziv": "Fakultet za poslovne studije i pravo",
-     "web": "https://www.fpsp.edu.rs/"
-    },
-    {
-     "id": "rs-uunt-fzs",
-     "naziv": "Fakultet za sport",
-     "web": "http://www.fzs.edu.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-za-obraz",
+     "naziv": "Висока школа струковних студија за образовање васпитача и тренера",
+     "web": "https://www.vsovsu.rs"
     }
    ]
   },
   {
-   "id": "rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-studi",
-   "naziv": "Beogradska akademija poslovnih i umetničkih strukovnih studija",
-   "ror": "https://ror.org/012295r09",
+   "id": "rs-visoka-skola-strukovnih-studija-za-obraz",
+   "naziv": "Висока школа струковних студија за образовање васпитача",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-beogradska-akademija-poslovnih-i-umetnickih-strukovnih-studi-sve",
-     "naziv": "Beogradska akademija poslovnih i umetničkih strukovnih studija",
-     "web": "https://www.bpa.edu.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-za-obraz-2",
+     "naziv": "Висока школа струковних студија за образовање васпитача",
+     "web": "https://www.vaspitacns.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-aass",
-   "naziv": "AASŠ",
-   "ror": "https://ror.org/01emts431",
+   "id": "rs-visoka-skola-strukovnih-studija-za-ekono",
+   "naziv": "Висока школа струковних студија за економију и управу",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-aass-sve",
-     "naziv": "AASŠ",
-     "web": "https://www.akademijasabac.edu.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-za-ekono",
+     "naziv": "Висока школа струковних студија за економију и управу",
+     "web": "https://www.rafin.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-sumarski-institut",
-   "naziv": "Шумарски институт",
-   "ror": "https://ror.org/017vm7w59",
+   "id": "rs-visoka-skola-strukovnih-studija-za-krimi",
+   "naziv": "Висока школа струковних студија за криминалистику и безбедност",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-sumarski-institut-sve",
-     "naziv": "Шумарски институт",
-     "web": "https://forest.org.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-za-krimi",
+     "naziv": "Висока школа струковних студија за криминалистику и безбедност",
+     "web": "https://www.kib.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-institute-of-public-health-of-vojvodina",
-   "naziv": "Institute of Public Health of Vojvodina",
-   "ror": "https://ror.org/02p56s395",
+   "id": "rs-visoka-skola-strukovnih-studija-za-obraz",
+   "naziv": "Висока школа струковних студија за образовање васпитача у Кикинди",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-institute-of-public-health-of-vojvodina-sve",
-     "naziv": "Institute of Public Health of Vojvodina",
-     "web": "https://izjzv.org.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-za-obraz-3",
+     "naziv": "Висока школа струковних студија за образовање васпитача у Кикинди",
+     "web": "https://www.vaspitacka.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-univerzitet-singidunum",
-   "naziv": "Универзитет Сингидунум",
-   "ror": "https://ror.org/017v7rz39",
+   "id": "rs-visoka-medicinska-skola-strukovnih-studi",
+   "naziv": "Висока медицинска школа струковних студија „Милутин Миланковић“",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-univerzitet-singidunum-sve",
-     "naziv": "Универзитет Сингидунум",
-     "web": "https://www.singidunum.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-fdsl",
-     "naziv": "Fakultet \"Despot Stefan Lazarević\"",
-     "web": "https://fdsl.edu.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-ffkms",
-     "naziv": "Fakultet za fizičku kulturu i menadžment u sportu",
-     "web": "https://ffkms.singidunum.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-fir",
-     "naziv": "Fakultet za informatiku i računarstvo",
-     "web": "https://fir.singidunum.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-fmk",
-     "naziv": "Fakultet za medije i komunikacije",
-     "web": "https://fmk.singidunum.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-fthm",
-     "naziv": "Fakultet za turistički i hotelijerski menadžment",
-     "web": "https://fthm.singidunum.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-pfb",
-     "naziv": "Poslovni fakultet u Beogradu",
-     "web": "https://pfb.singidunum.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-singidunum-tf",
-     "naziv": "Tehnički fakultet",
-     "web": "https://tf.singidunum.ac.rs/"
+     "id": "rs-visoka-medicinska-skola-strukovnih-studi-2",
+     "naziv": "Висока медицинска школа струковних студија „Милутин Миланковић“",
+     "web": "https://www.vmsmmilankovic.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-naucni-institut-za-prehrambene-tehnologije",
-   "naziv": "Научни институт за прехрамбене технологије",
-   "ror": "https://ror.org/0514tw410",
+   "id": "rs-visoka-poslovna-skola-strukovnih-studija",
+   "naziv": "Висока пословна школа струковних студија",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-naucni-institut-za-prehrambene-tehnologije-sve",
-     "naziv": "Научни институт за прехрамбене технологије",
-     "web": "https://fins.uns.ac.rs/"
+     "id": "rs-visoka-poslovna-skola-strukovnih-studija-2",
+     "naziv": "Висока пословна школа струковних студија",
+     "web": "https://www.vps.ns.ac.rs"
     }
    ]
   },
   {
-   "id": "rs-univerzitet-u-nisu",
-   "naziv": "Univerzitet u Nišu",
-   "ror": "https://ror.org/00965bg92",
+   "id": "rs-visoka-skola-strukovnih-studija-za-menad",
+   "naziv": "Висока школа струковних студија за менаџмент и пословне комуникације",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-univerzitet-u-nisu-sve",
-     "naziv": "Univerzitet u Nišu",
-     "web": "https://www.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-artf",
-     "naziv": "Факултет уметности основан 2002",
-     "web": "https://www.artf.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-eknfak",
-     "naziv": "Економски факултет основан 1960",
-     "web": "https://www.eknfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-elfak",
-     "naziv": "Електронски факултет основан 1960",
-     "web": "https://www.elfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-filfak",
-     "naziv": "Филозофски факултет основан 1971",
-     "web": "https://www.filfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-fsfv",
-     "naziv": "Факултет спорта и физичког васпитања основан 1971",
-     "web": "https://fsfv.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-gaf",
-     "naziv": "Грађевинско-архитектонски факултет основан 1960",
-     "web": "https://www.gaf.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-izdanja",
-     "naziv": "Издања Филозофског факултета | Издавачки центар Филозофског факултета у Нишу",
-     "web": "https://izdanja.filfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-masfak",
-     "naziv": "Машински факултет основан 1960",
-     "web": "https://www.masfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-medfak",
-     "naziv": "Медицински факултет основан 1960",
-     "web": "https://www.medfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-pfvr",
-     "naziv": "Педагошки факултет основан 1993",
-     "web": "https://www.pfvr.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-pmf",
-     "naziv": "Природно-математички факултет основан 1999",
-     "web": "https://www.pmf.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-poljfak",
-     "naziv": "Пољопривредни факултет основан 2017",
-     "web": "https://poljfak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-prafak",
-     "naziv": "Правни факултет основан 1960",
-     "web": "https://www.prafak.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-tf",
-     "naziv": "Технолошки факултет основан 1979",
-     "web": "https://www.tf.ni.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-nisu-znrfak",
-     "naziv": "Факултет заштите на раду основан 1972",
-     "web": "https://www.znrfak.ni.ac.rs/"
+     "id": "rs-visoka-skola-strukovnih-studija-za-menad",
+     "naziv": "Висока школа струковних студија за менаџмент и пословне комуникације",
+     "web": "https://www.mpk.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-univerzitet-u-kragujevcu",
-   "naziv": "Univerzitet u Kragujevcu",
-   "ror": "https://ror.org/04f7vj627",
+   "id": "rs-visoka-strukovna-vaspitacka-i-medicinska",
+   "naziv": "Висока струковна васпитачка и медицинска школа у Вршцу",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-univerzitet-u-kragujevcu-sve",
-     "naziv": "Univerzitet u Kragujevcu",
-     "web": "https://www.kg.ac.rs/"
+     "id": "rs-visoka-strukovna-vaspitacka-i-medicinska-skola-u-vrscu-sve",
+     "naziv": "Висока струковна васпитачка и медицинска школа у Вршцу",
+     "web": "https://www.uskolavrsac.edu.rs/"
     }
    ]
   },
   {
-   "id": "rs-univerzitet-u-novom-sadu",
-   "naziv": "Универзитет у Новом Саду",
-   "ror": "https://ror.org/00xa57a59",
+   "id": "rs-visoka-ekonomska-skola-strukovnih-studij",
+   "naziv": "Висока економска школа струковних студија",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-univerzitet-u-novom-sadu-sve",
-     "naziv": "Универзитет у Новом Саду",
-     "web": "https://www.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-akademija",
-     "naziv": "http://www.akademija.uns.ac.rs",
-     "web": "https://www.akademija.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-ef",
-     "naziv": "Факултети",
-     "web": "https://www.ef.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-ff",
-     "naziv": "Факултети",
-     "web": "https://www.ff.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-ftn",
-     "naziv": "Факултети",
-     "web": "https://www.ftn.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-gf",
-     "naziv": "Факултети",
-     "web": "https://www.gf.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-magister",
-     "naziv": "Факултети",
-     "web": "https://www.magister.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-mf",
-     "naziv": "Факултети",
-     "web": "https://www.mf.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-pef",
-     "naziv": "Факултети",
-     "web": "https://www.pef.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-pf",
-     "naziv": "Факултети",
-     "web": "https://www.pf.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-pmf",
-     "naziv": "Факултети",
-     "web": "https://www.pmf.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-polj",
-     "naziv": "Факултети",
-     "web": "https://polj.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-tf",
-     "naziv": "Факултети",
-     "web": "https://www.tf.uns.ac.rs/"
-    },
-    {
-     "id": "rs-univerzitet-u-novom-sadu-tfzr",
-     "naziv": "Факултети",
-     "web": "https://www.tfzr.uns.ac.rs/"
+     "id": "rs-visoka-ekonomska-skola-strukovnih-studij",
+     "naziv": "Висока економска школа струковних студија",
+     "web": "https://www.visoka-ekonomska.edu.rs"
     }
    ]
   },
   {
-   "id": "rs-imsi",
-   "naziv": "IMSI",
-   "ror": "https://ror.org/045kr1469",
+   "id": "rs-visoka-skola-megatrend-u-beogradu-poslov",
+   "naziv": "Висока школа „Мегатренд“ у Београду пословне струковне студије",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-imsi-sve",
-     "naziv": "IMSI",
-     "web": "https://www.imsi.bg.ac.rs/"
+     "id": "rs-visoka-skola-megatrend-u-beogradu-poslov",
+     "naziv": "Висока школа „Мегатренд“ у Београду пословне струковне студије",
+     "web": "https://www.megatrend.edu.rs/vpsm/"
     }
    ]
   },
   {
-   "id": "rs-ifdt",
-   "naziv": "IFDT",
-   "ror": "https://ror.org/01qvhcs77",
+   "id": "rs-visoka-poljoprivredna-skola-strukovnih-s",
+   "naziv": "Висока пољопривредна школа струковних студија, Бачка Топола",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
+   "sastavnice": [],
+   "bezStranice": [
+    "Висока пољопривредна школа струковних студија, Бачка Топола"
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-za-kosarku-borislav-stankov",
+   "naziv": "Висока школа за кошарку „Борислав Станковић“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-ifdt-sve",
-     "naziv": "IFDT",
-     "web": "https://ifdt.bg.ac.rs/"
+     "id": "rs-visoka-skola-za-kosarku-borislav-stankov",
+     "naziv": "Висока школа за кошарку „Борислав Станковић“",
+     "web": "https://www.megatrend.edu.rs/bam/"
     }
    ]
   },
   {
-   "id": "rs-ihtm",
-   "naziv": "IHTM",
-   "ror": "https://ror.org/04hk36d32",
+   "id": "rs-visoka-skola-za-poslovnu-ekonomiju-i-pre",
+   "naziv": "Висока школа за пословну економију и предузетништво",
+   "vrsta": "visoka skola",
    "jezici": [
-    "sr",
-    "en"
+    "sr"
    ],
+   "popisIzvor": "registar",
    "sastavnice": [
     {
-     "id": "rs-ihtm-sve",
-     "naziv": "IHTM",
-     "web": "https://ihtm.bg.ac.rs/"
+     "id": "rs-visoka-skola-za-poslovnu-ekonomiju-i-pre",
+     "naziv": "Висока школа за пословну економију и предузетништво",
+     "web": "https://www.vspep.edu.rs"
     }
    ]
+  },
+  {
+   "id": "rs-visoka-skola-modernog-biznisa",
+   "naziv": "Висока школа модерног бизниса",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-modernog-biznisa-sve",
+     "naziv": "Висока школа модерног бизниса",
+     "web": "https://mbs.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-akademskih-studija-dositej",
+   "naziv": "Висока школа академских студија „Доситеј“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-akademskih-studija-dositej",
+     "naziv": "Висока школа академских студија „Доситеј“",
+     "web": "https://www.vsdositej.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-za-menadzment-i-ekonomiju",
+   "naziv": "Висока школа за менаџмент и економију",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-za-menadzment-i-ekonomiju",
+     "naziv": "Висока школа за менаџмент и економију",
+     "web": "https://www.vsem.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-akademskih-studija-melius-a",
+   "naziv": "Висока школа академских студија „Melius Academy“",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-akademskih-studija-melius-a",
+     "naziv": "Висока школа академских студија „Melius Academy“",
+     "web": "https://www.ape.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-za-nacionalnu-bezbednost",
+   "naziv": "Академија за националну безбедност",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-za-nacionalnu-bezbednost",
+     "naziv": "Академија за националну безбедност",
+     "web": "https://www.bia.gov.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-tehnicka-skola-akademskih-studija",
+   "naziv": "Висока техничка школа академских студија",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-tehnicka-skola-akademskih-studija",
+     "naziv": "Висока техничка школа академских студија",
+     "web": "https://www.vbs.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-akademija-za-humani-razvoj",
+   "naziv": "Академија за хумани развој",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-akademija-za-humani-razvoj",
+     "naziv": "Академија за хумани развој",
+     "web": "https://www.asp.edu.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-za-komunikacije",
+   "naziv": "Висока школа за комуникације",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-za-komunikacije-sve",
+     "naziv": "Висока школа за комуникације",
+     "web": "https://www.viskom.edu.rs/"
+    }
+   ]
+  },
+  {
+   "id": "rs-visoka-skola-akademija-za-hotelijerstvo",
+   "naziv": "Висока школа Академија за хотелијерство, туризам и велнес",
+   "vrsta": "visoka skola",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-visoka-skola-akademija-za-hotelijerstvo",
+     "naziv": "Висока школа Академија за хотелијерство, туризам и велнес",
+     "web": "https://www.akademijahtw.rs"
+    }
+   ]
+  },
+  {
+   "id": "rs-univerzitet-beopolis",
+   "naziv": "Univerzitet Beopolis",
+   "vrsta": "univerzitet",
+   "jezici": [
+    "sr"
+   ],
+   "popisIzvor": "registar",
+   "sastavnice": [
+    {
+     "id": "rs-univerzitet-beopolis-sve",
+     "naziv": "Univerzitet Beopolis",
+     "web": "https://www.beopolis.edu.rs/"
+    }
+   ],
+   "izvanRegistra": true
   }
  ]
 }

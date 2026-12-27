@@ -70,15 +70,27 @@ def main():
     doc = open_pdf(pdf)
     parts = []
     with tempfile.TemporaryDirectory() as td:
-        for idx in range(doc.page_count):
+        # pdfplumber u nekim skenovima (nepotpuno stablo stranica) ne vidi nijednu stranicu, a pdfium ih crta.
+        rezerva = None
+        if doc.page_count == 0:
+            import pypdfium2
+            rezerva = pypdfium2.PdfDocument(pdf)
+        ukupno = len(rezerva) if rezerva else doc.page_count
+        if ukupno == 0:
+            sys.stderr.write(f"Dokument nema nijednu citljivu stranicu: {pdf}\n")
+            sys.exit(3)
+        for idx in range(ukupno):
             png = os.path.join(td, f"p{idx+1}.png")
-            doc[idx].render_png(png, dpi)
+            if rezerva:
+                rezerva[idx].render(scale=dpi / 72).to_pil().save(png)
+            else:
+                doc[idx].render_png(png, dpi)
             r = subprocess.run(
                 [tess, png, "stdout", "-l", lang, "--psm", "3"],
                 capture_output=True, text=True, encoding="utf-8",
             )
-            parts.append(f"===== PAGE {idx+1}/{doc.page_count} =====\n" + (r.stdout or ""))
-            sys.stderr.write(f"  OCR str {idx+1}/{doc.page_count}\r")
+            parts.append(f"===== PAGE {idx+1}/{ukupno} =====\n" + (r.stdout or ""))
+            sys.stderr.write(f"  OCR str {idx+1}/{ukupno}\r")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write("\n".join(parts))
     sys.stderr.write(f"\nGotovo: {out} ({os.path.getsize(out)} B)\n")

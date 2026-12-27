@@ -13,16 +13,37 @@ import type { DetectedContext } from './profile-detect';
 
 /** Koliko redaka od pocetka jos moze biti naslovnica. */
 const COVER_LINES = 40;
-const COVER_END = /^(sadrzaj|sazetak|uvod|abstract|summary|rezime|apstrakt|kljucne rijeci|literatura|popis)\b/;
+const COVER_END = /^(sadrzaj|sodrzina|kazalo|sazetak|povzetek|uvod|voved|abstract|summary|rezime|apstrakt|kljucne rijeci|kljucne besede|literatura|popis)\b/;
 const NOT_AFFILIATION = /\b(mentor|komisij|povjerenstv|clan(ovi)?\b|predsjedni)/;
 const CROATIAN = /\b(sveucilist|veleucilist)\w* (u |sjever)?(zagreb|split|rijec|osijek|zadr|zadar|pul|dubrovni|slavonsk|sjever|varazdin|karlov|sibenik|pozeg)/;
 
-/** Rijeci retka; sveuciliste, univerzitet i university su ista rijec, a prijedlog ne razlikuje ime. */
-const normal = (line: string): string[] => detectWords(line)
-  .map((w) => (/^(sveucilist|univerzitet|university)/.test(w) ? 'univerzitet' : w))
+/** Rijeci retka; sveuciliste, univerzitet, univerza i university su ista rijec, a prijedlog ne razlikuje ime. */
+const normal = (line: string): string[] => detectWords(toLatin(line))
+  .map((w) => (/^(sveucilist|univerz|university)/.test(w) ? 'univerzitet' : w))
   .filter((w) => w !== 'u' && w !== 'of');
 
 interface Hit<T> { value: T; end: number }
+
+type Place = { value: WorldInstitution; words: string[] };
+/** Sve ustanove cije ime, najduze moguce, stoji na pocetku retka. */
+function institutionsAt(words: string[], places: Place[]): Hit<ReadonlySet<WorldInstitution>> | null {
+  const hits = places.filter((p) => phraseAt(words, p.words, 0));
+  if (!hits.length) return null;
+  const end = Math.max(...hits.map((h) => h.words.length));
+  return { value: new Set(hits.filter((h) => h.words.length === end).map((h) => h.value)), end };
+}
+
+/** Jedina jedinica ustanove koju naslovnica imenuje. */
+function unitOn(institution: WorldInstitution, rows: string[][], places: Place[]): WorldInstitution['units'][number] | null {
+  const names = institution.units.map((u) => ({ value: u, words: normal(u.name) }));
+  const units = new Set(rows.flatMap((r) => {
+    const own = institutionsAt(r, places);
+    return [longestAt(r, 0, names), own ? longestAt(r, own.end, names) : null].filter((h) => h !== null).map((h) => h.value);
+  }));
+  // Ustanova moze i sama biti jedinica ("Univerzitet u Sarajevu"); njezino ime ne kaze koji je fakultet.
+  if (institution.units.length > 1) for (const u of units) if (places.some((p) => p.words.join() === normal(u.name).join())) units.delete(u);
+  return units.size === 1 ? [...units][0] : units.size === 0 && institution.units.length === 1 ? institution.units[0] : null;
+}
 
 /** Najduze ime koje pocinje na `at`; dva razlicita jednako duga imena nisu odluka. */
 function longestAt<T>(words: string[], at: number, names: ReadonlyArray<{ value: T; words: string[] }>): Hit<T> | null {
@@ -40,7 +61,12 @@ function longestAt<T>(words: string[], at: number, names: ReadonlyArray<{ value:
 function worldWorkType(latin: string, marker: string | null): string | null {
   const t = detectWords(latin).join(' ');
   if (marker === 'doctoral' || marker === 'seminar') return marker;
-  if (/\b(magist(ar|er)sk\w*|master)( \w+)? (rad|teza)/.test(t)) return 'graduate';
+  if (/\b(magist(ar|er|r)sk\w*|master)( \w+)? (rad|teza|trud|del|nalog)/.test(t)) return 'graduate';
+  if (/\b(specijalisti|specialisti)ck\w* (rad|trud|del|nalog)/.test(t)) return 'specialist';
+  // Slovenski i makedonski nazivi koje hrvatski uzorci ne pokrivaju.
+  if (/\bdiplomsk\w* (trud|del|nalog)/.test(t)) return 'graduate';
+  if (/\bzakljucn\w* (del|nalog)/.test(t)) return 'final';
+  if (/\bseminarsk\w* (trud|nalog)/.test(t)) return 'seminar';
   // Zavrsni rad drugog ciklusa je magistarski, iako se zove isto kao zavrsni rad prvog.
   if (marker === 'final' && /\b(ii|drug\w+) ciklus/.test(t)) return 'graduate';
   return marker;
@@ -62,19 +88,13 @@ export function detectWorldCover(
   const rows = lines.map(normal);
 
   const places = institutions.flatMap((i) => [i.name, ...(i.aliases ?? [])].map((n) => ({ value: i, words: normal(n) })));
-  const found = rows.map((r) => longestAt(r, 0, places)).filter((h) => h !== null);
-  const institution = found[0]?.value;
-  if (!institution || found.some((h) => h.value !== institution)) return null;
-
-  const names = institution.units.map((u) => ({ value: u, words: normal(u.name) }));
-  const units = new Set(rows.flatMap((r) => {
-    const own = longestAt(r, 0, places);
-    return [longestAt(r, 0, names), own ? longestAt(r, own.end, names) : null].filter((h) => h !== null).map((h) => h.value);
-  }));
-  // Ustanova moze i sama biti jedinica ("Univerzitet u Sarajevu"); njezino ime ne kaze koji je fakultet.
-  if (institution.units.length > 1) for (const u of units) if (places.some((p) => p.words.join() === normal(u.name).join())) units.delete(u);
-  const unit = units.size === 1 ? [...units][0] : units.size === 0 && institution.units.length === 1 ? institution.units[0] : null;
-  if (!unit) return null;
+  // Isto ime nose ustanove u vise zemalja ("Evropski univerzitet"): odlucuje fakultet, a ako ga imaju obje, nista.
+  const found = rows.map((r) => institutionsAt(r, places)).filter((h) => h !== null);
+  if (!found.length) return null;
+  const sameName = [...found[0].value].filter((i) => found.every((h) => h.value.has(i)));
+  const matches = sameName.flatMap((i) => { const unit = unitOn(i, rows, places); return unit ? [{ institution: i, unit }] : []; });
+  if (matches.length !== 1) return null;
+  const { institution, unit } = matches[0];
 
   const cover = lines.join('\n');
   return {
@@ -86,7 +106,6 @@ export function detectWorldCover(
     workType: worldWorkType(cover, markerOf(cover)),
   };
 }
-
 /**
  * Odsjek ili predmet ciji naziv ili oznaka doslovno stoji na naslovnici. Dva razlicita pogotka ili
  * nijedan znace da se nista ne odabire: uze pravilo se nikad ne pogadja.
@@ -95,7 +114,7 @@ export function detectDepartment(departments: ReadonlyArray<{ id: string; prepoz
   const rows = toLatin(rawText).split('\n').slice(0, COVER_LINES).map(detectWords)
     .filter((r) => !NOT_AFFILIATION.test(r.join(' ')));
   const hits = departments.filter((d) => (d.prepoznaj ?? []).some((name) => {
-    const words = detectWords(name);
+    const words = detectWords(toLatin(name));
     return rows.some((r) => r.some((_, at) => phraseAt(r, words, at)));
   }));
   return hits.length === 1 ? hits[0].id : null;
