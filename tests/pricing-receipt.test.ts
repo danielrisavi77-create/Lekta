@@ -605,6 +605,7 @@ function nositeljiIznosa(citac: (f: string) => string): string[] {
   const nositelji: string[] = [];
   for (const podrucje of PODRUCJA) {
     for (const f of datoteke(podrucje)) {
+      if (f.startsWith('data/sources/')) continue; // tekst sluzbenog dokumenta fakulteta ne tvrdi nasu cijenu
       let sadrzaj: string;
       try { sadrzaj = citac(f); } catch { continue; }
       if (iznosi.some((i) => nosiGoliIznos(sadrzaj, i))) nositelji.push(f);

@@ -2,10 +2,10 @@
 
 Stil: **Brojčani stil citiranja (službene upute FERIT)** (token `ferit-brojcani`)
 Izvor: Službene upute za pisanje diplomskog rada (FERIT), t. 2.9 i 2.10 (`ferit-upute-diplomski`)
-Snapshot: `data/sources/ferit/ferit-upute-diplomski.pdf` (hash `d596eb1f8605...`)
+Snapshot: `data/sources/ferit/ferit-upute-diplomski.txt` (hash `a9ffb5bf7a7f...`)
 
 ## knjiga  [str. 3] (rule-text)
-Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.pdf#page=3`
+Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.txt#page=3`
 ```
 TEMPLATE: {authors}, {title}, {publisher}, {place}, {year}.
 QUOTE   : [3] Inicijali imena, prezime autora, naslov knjige, izdavač, mjesto, godina izdanja.   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Redak u izvoru je shematski (opisna polja s doslovnom interpunkcijom),
 ```
 
 ## poglavlje  [str. 3] (derived)
-Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.pdf#page=3`
+Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.txt#page=3`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, sv. {volume}]][[, str. {pages}]], {place}, {year}.
 QUOTE   : [2] Inicijali imena, prezime autora, naslov referata, naziv konferencije, sv. (broj   [grep: OK]
@@ -23,7 +23,7 @@ NAPOMENA: Izvor daje primjer samo za referat u zborniku konferencije: autor, nas
 ```
 
 ## clanak  [str. 3] (rule-text)
-Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.pdf#page=3`
+Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.txt#page=3`
 ```
 TEMPLATE: {authors}, {title}, {container}[[, br. {issue}]][[, sv. {volume}]], str. {pages}, {year}.
 QUOTE   : [1] Inicijali imena, prezime autora, naslov rada, naziv časopisa, broj časopisa   [grep: OK]
@@ -32,7 +32,7 @@ NAPOMENA: Nastavak retka u izvoru: '(br./No.), broj sveska (sv./Vol.), str. (pp.
 ```
 
 ## mrezni  [str. 3] (derived)
-Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.pdf#page=3`
+Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.txt#page=3`
 ```
 TEMPLATE: {authors}, {title}, {url}[[, pristupljeno {accessed}]].
 QUOTE   : 2.9. Literaturu treba svrstati redom kojim se pojavljuje u radu i napisati na slijedeći način:   [grep: OK]
@@ -41,7 +41,7 @@ NAPOMENA: Upute (t. 2.9) ne obraduju mrezne izvore. Predlozak je izveden iz opce
 ```
 
 ## zavrsni  [str. 3] (derived)
-Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.pdf#page=3`
+Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.txt#page=3`
 ```
 TEMPLATE: {authors}, {title}, {institution}, {place}, {year}.
 QUOTE   : [3] Inicijali imena, prezime autora, naslov knjige, izdavač, mjesto, godina izdanja.   [grep: OK]
@@ -50,7 +50,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih i diplomskih radova; predlozak je
 ```
 
 ## propis  [str. 3] (derived)
-Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.pdf#page=3`
+Otvori PDF: `data/sources/ferit/ferit-upute-diplomski.txt#page=3`
 ```
 TEMPLATE: {title}, {container} br. {issue} iz {year}.[[, str. {pages}.]]
 QUOTE   : zakonite (Zakon o mjernim jedinicama, NN br. 58 iz 1993., str. 1469).   [grep: OK]

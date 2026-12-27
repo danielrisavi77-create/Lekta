@@ -2,10 +2,10 @@
 
 Stil: **Harvard (Pravilnik o završnom radu PVZG)** (token `harvard`)
 Izvor: Pravilnik o završnom radu, Poslovno veleučilište Zagreb (2018) (`pvzg-pravilnik-zavrsni-2018`)
-Snapshot: `data/sources/pvzg/pvzg-pravilnik-zavrsni-2018.pdf` (hash `c91b7f287351...`)
+Snapshot: `data/sources/pvzg/pvzg-pravilnik-zavrsni-2018.txt` (hash `da944a9940bf...`)
 
 ## STYLE-PIN dokaz  [str. 8] (rule-text)
-Otvori PDF: `data/sources/pvzg/pvzg-pravilnik-zavrsni-2018.pdf#page=8`
+Otvori PDF: `data/sources/pvzg/pvzg-pravilnik-zavrsni-2018.txt#page=8`
 ```
 PIN     : izvor propisuje stil "harvard" -> format ostaje obiteljski motor
 QUOTE   : navoditi izvore prema harvardskome ili europskome citatnome stilu kako je navedeno u   [grep: OK]

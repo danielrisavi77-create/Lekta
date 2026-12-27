@@ -1,0 +1,395 @@
+„
+K AT O L I Č K I B O G O S L O V N I F A K U LT E T
+Sveučilište u Splitu
+Pravila citiranja
+i oblikovanja
+studentskih radova
+Seminarski, završni, diplomski, licencijatski i doktorski radovi
+Split · 2026.Pravila citiranja i oblikovanja studentskih radova
+Ove upute uređuju citiranje, bilješke, bibliografiju i oblikovanje teksta. Opseg rada, izgled
+naslovne stranice i postupak predaje propisani su pravilnicima fakulteta za pojedinu vrstu rada.
+1. OSNOVNA NAČELA
+– Svaki doslovno preuzet tekst stavlja se u navodnike i označava bilješkom. Svaka preuzeta
+ideja, podatak ili tumačenje označava se bilješkom, i onda kad nije doslovno citirano
+(bilješka tada počinje s „Usp.“). Neoznačeno preuzimanje tuđega teksta ili ideje jest
+plagijat.
+– Citira se po viđenju, tj. iz izvornika koji je student sam pregledao. Citiranje prema drugom
+djelu dopušteno je samo kad izvornik nije dostupan (v. 8.15).
+– Rad ima bilješke na dnu stranice i bibliografiju na kraju. Bilješka upućuje na točno mjesto
+u djelu, a bibliografija donosi popis svih djela navedenih u bilješkama.
+– Pravila se moraju dosljedno primjenjivati u cijelom radu.
+2. DIJELOVI RADA
+Rad u pravilu sadrži ove dijelove, ovim redom:
+– naslovnu stranicu (prema predlošku fakulteta);
+– sažetak i ključne riječi na hrvatskom i engleskom jeziku, kako propisuje pravilnik za
+pojedinu vrstu rada;
+– sadržaj;
+– popis kratica (ako se rabe kratice dokumenata, zbirki ili časopisa);
+– uvod, razradu u poglavljima i zaključak;
+– bibliografiju;
+– priloge (ako ih ima).
+3. OBLIKOVANJE TEKSTA
+Ako pravilnik za pojedinu vrstu rada ne propisuje drukčije, tekst se oblikuje ovako:
+Element Pravilo
+Vrsta slova Times New Roman; za grčke i hebrejske tekstove rabe se fontovi koji
+podržavaju Unicode
+Veličina slova 12 (osnovni tekst); 11 (sažetci, ključne riječi i izdvojeni citati); 10 (bilješke)
+Prored 1,5 (osnovni tekst); 1 (bilješke i izdvojeni citati)
+Poravnanje obostrano
+Bilješke na dnu stranice, numerirane arapskim brojkama od 1 neprekinuto kroz cijeli
+tekst
+Naslov rada verzal, podebljano
+1Pravila citiranja i oblikovanja studentskih radova
+Element Pravilo
+Podnaslov rada verzal, obična slova
+3.1. NASLOVI UNUTAR TEKSTA
+Naslovi stoje samostalno u retku, bez točke na kraju.
+Razina Oblik Primjer
+Sažetak, Ključne riječi kurziv, bez numeracije Sažetak
+Uvod, Zaključak podebljano, bez numeracije Uvod
+Glavni naslov arapska brojka s točkom; verzal,
+podebljano
+1. CRKVA I DRUŠTVO
+Podnaslov dvije brojke; verzal, kurziv, nije
+podebljano
+1.1. KONCILSKI POGLED
+Podnaslov treće razine tri brojke; obična slova 1.1.1. Pojam zajedništva
+4. CITATI U TEKSTU
+– Doslovni citati pišu se u hrvatskim navodnicima „…“, a citat unutar citata u
+polunavodnicima ‚…‘.
+– Citat dulji od tri retka izdvaja se u zaseban odlomak: uvučen s lijeve strane, veličina slova
+11, prored 1, bez navodnika.
+– Ispušteni dio citata označava se trotočjem u uglatim zagradama […]. Umetak autora rada
+u citat stavlja se u uglate zagrade.
+– Isticanje koje nije u izvorniku označava se kurzivom, a u bilješci se dodaje napomena
+(istaknuo autor).
+– Broj bilješke (u eksponentu) stavlja se iza zatvorenih navodnika i iza rečeničnoga znaka:
+…u svijetu.“7
+– Citat sa stranoga jezika donosi se u hrvatskom prijevodu. Ako postoji objavljeni prijevod,
+rabi se on i navodi u bilješci; ako je prijevod vlastiti, u bilješci se dodaje (vlastiti prijevod).
+Izvorni tekst može se donijeti u bilješci. Kad se tekst samo parafrazira, prevoditelj se ne
+navodi.
+5. NAVOĐENJE BIBLIJE
+Biblijska mjesta navode se u zagradama u tekstu, kraticama prema Jeruzalemskoj Bibliji
+(Kršćanska sadašnjost, Zagreb). Između kratice knjige i broja glave piše se razmak, a glava se
+od retka odvaja zarezom bez razmaka. Retci se odvajaju točkom, a glave i knjige točkom sa
+zarezom i razmakom. Raspon se piše crticom bez razmaka. Ako se rabi drugi prijevod Biblije, to
+se navodi u bilješci pri prvom citiranju.
+Primjer Značenje
+(Mk 4,5) Evanđelje po Marku, 4. glava, 5. redak
+2Pravila citiranja i oblikovanja studentskih radova
+Primjer Značenje
+(Mk 4,5–7) 4. glava, retci od 5. do 7.
+(Mk 4–6) glave od 4. do 6.
+(Mk 4,35–5,20) od 4. glave, 35. retka do 5. glave, 20. retka
+(1 Kor 3,4–6.8) Prva poslanica Korinćanima, 3. glava, retci od 4. do 6. i 8. redak
+(1 Kor 3,4–6; 5,6) 3. glava, retci od 4. do 6., i 5. glava, 6. redak
+(Mt 5,3; Lk 6,20) mjesta iz različitih knjiga
+(usp. Iv 3,16) upućivanje na mjesto bez doslovnoga citiranja
+6. BILJEŠKE: OPĆA PRAVILA
+– Ime i prezime autora pišu se u punom obliku (ne inicijalom) i običnim slovima. Iznimka
+su autori crkvenih dokumenata (koncili, pape, dikasteriji, biskupske konferencije), koji se
+pišu verzalom. Ukoliko puno ime autora nije moguće utvrditi, donosi se kako je zapisano
+u publikaciji.
+– Kurzivom se pišu naslovi samostalnih publikacija: knjiga, zbornika, časopisa, novina,
+rječnika, enciklopedija i crkvenih dokumenata. Naslovi članaka, poglavlja i natuknica
+pišu se običnim slovima, bez navodnika.
+– Naslov i podnaslov odvajaju se točkom. Naslovi na stranim jezicima prenose se onako
+kako su otisnuti u izvorniku.
+– Dijelovi bilješke odvajaju se zarezom, ovim redom: autor, naslov, izdavač, mjesto
+izdanja, godina izdanja, stranica.
+– Mjesto izdanja piše se u izvornom obliku (Roma, a ne Rim; Paris, a ne Pariz; Wien, a ne
+Beč). Navode se najviše tri mjesta izdanja.
+– Više autora, urednika, mjesta izdanja ili izdavača odvaja se crticom s razmacima ( – ).
+Ako djelo ima do tri autora, navode se svi; ako ih ima više, navodi se prvi i dodaje „i dr.“.
+– Iza godine izdanja stavlja se točka (2019.), i onda kad je godina u zagradi (2015.).
+– Izdanje od drugoga nadalje označava se brojkom u eksponentu ispred godine: 21980.
+– Stranice i stupci navode se bez kratice „str.“ ili „st.“. Raspon stranica piše se crticom bez
+razmaka (7–9), a raspon godina napisanih s točkom crticom s razmacima (2013. – 2026.).
+– Kod članaka i poglavlja navodi se cijeli opseg, a citirana stranica iza riječi „ovdje“: 245–
+274, ovdje 250. Kad se upućuje na cijelo djelo, stranica se ne navodi.
+– Kod djela u više svezaka navodi se samo broj sveska rimskom brojkom, bez oznake „sv.“,
+„vol.“, „Bd.“ ili „t.“. Cijelo djelo navodi se rasponom svezaka (I–III), a svezak označen
+dvama brojevima piše se ovako: VI/2.
+– Rabe se kratice: ur. (urednik, urednici), prir. (priređivač), prev. (prevoditelj), br. (broj), čl.
+(članak), kan. (kanon), usp. (usporedi), i dr. (i drugi), s. v. (sub voce, pod natuknicom).
+3Pravila citiranja i oblikovanja studentskih radova
+– DOI se navodi uvijek kad je radu dodijeljen, u obliku poveznice: https://doi.org/…
+– Datumi se pišu s imenom mjeseca: 5. ožujka 2006.
+– Kad se na djelo samo upućuje ili se ono parafrazira, bilješka počinje kraticom „Usp.“.
+– Svaka bilješka završava točkom.
+7. BIBLIOGRAFIJA: OPĆA PRAVILA
+– Bibliografija dolazi na kraju rada i sadrži sva djela navedena u bilješkama, i samo njih.
+– Bibliografska jedinica piše se jednako kao bilješka, uz tri razlike: kod djela koje ima više
+autora prezime prvoga autora piše se ispred imena i odvaja zarezom (ostali autori pišu se
+redom ime i prezime); citirana stranica se izostavlja; kod članaka i poglavlja navodi se
+samo cijeli opseg.
+– Bibliografija se dijeli na Izvore (Biblija, crkveni dokumenti, otački i drugi izvorni
+tekstovi, pravni propisi) i Literaturu. Unutar svake skupine jedinice se slažu abecedno
+prema prezimenu prvoga autora, a djela bez autora prema prvoj riječi naslova. Crkveni
+dokumenti istoga autora slažu se kronološki.
+– Više djela istoga autora slaže se kronološki, od najstarijega; ime autora ponavlja se u
+svakoj jedinici.
+– Natuknice iz rječnika i enciklopedija ne navode se zasebno, nego se navodi cijelo djelo.
+Novinski članci navode se samo kad su važni izvori za rad.
+– Svaka jedinica završava točkom i oblikuje se s visećom uvlakom.
+8. PRIMJERI: BILJEŠKA I BIBLIOGRAFIJA
+8.1. KNJIGA
+Shema: Ime Prezime, Naslov. Podnaslov, Izdavač, Mjesto, godina., stranica.
+BILJEŠKA
+Tomislav Ivančić, Dijagnoza duše i hagioterapija, Teovizija, Zagreb, 22004., 45.
+Milivoj Solar, Ideja i priča. Aspekti teorije proze, Znanje, Zagreb, 21980., 23.
+BIBLIOGRAFIJA
+Ivančić, Tomislav, Dijagnoza duše i hagioterapija, Teovizija, Zagreb, 22004.
+Solar, Milivoj, Ideja i priča. Aspekti teorije proze, Znanje, Zagreb, 21980.
+8.2. KNJIGA S VIŠE AUTORA ILI S UREDNIKOM
+Do tri autora navode se svi, odvojeni crticom s razmacima; s više od tri autora navodi se prvi i
+dodaje „i dr.“. Kad se upućuje na cijeli zbornik, na početku stoje urednici s oznakom (ur.),
+odnosno priređivači s oznakom (prir.). Više izdavača odvaja se također crticom s razmacima. U
+bibliografiji se prezime ispred imena piše samo kod prvoga autora.
+4Pravila citiranja i oblikovanja studentskih radova
+Shema: Ime Prezime – Ime Prezime (ur.), Naslov, Izdavač, Mjesto, godina., stranica.
+BILJEŠKA
+Richard W. Paul – Linda Elder, Critical Thinking: Tools for Taking Charge of Your Professional
+and Personal Life, Financial Times Prentice Hall, Upper Saddle River, 2002., 15.
+BIBLIOGRAFIJA
+Paul, Richard W. – Linda Elder, Critical Thinking: Tools for Taking Charge of Your Professional
+and Personal Life, Financial Times Prentice Hall, Upper Saddle River, 2002.
+8.3. POGLAVLJE U KNJIZI ILI ČLANAK U ZBORNIKU
+Ovako se navode i poglavlja u knjizi čija su poglavlja napisali različiti autori, kao i uvod,
+predgovor i pogovor.
+Shema: Ime Prezime, Naslov poglavlja, u: Ime Prezime (ur.), Naslov zbornika, Izdavač, Mjesto,
+godina., opseg, ovdje stranica.
+BILJEŠKA
+Špiro Marasović, Preduvjeti mira u socijalnim dokumentima Crkve, u: Bože Vuleta – Ante
+Vučković – Ivan Milanović Litre (ur.), Dijalogom do mira. Zbornik radova u čast dr. Željku
+Mardešiću, Franjevački institut za kulturu mira, Split, 2005., 410–424, ovdje 415.
+BIBLIOGRAFIJA
+Marasović, Špiro, Preduvjeti mira u socijalnim dokumentima Crkve, u: Bože Vuleta – Ante
+Vučković – Ivan Milanović Litre (ur.), Dijalogom do mira. Zbornik radova u čast dr. Željku
+Mardešiću, Franjevački institut za kulturu mira, Split, 2005., 410–424.
+8.4. ČLANAK U ČASOPISU
+Navodi se godište (volumen), godina izdanja u zagradi, broj unutar godišta, cijeli opseg članka,
+citirana stranica i, ako postoji, DOI.
+Shema: Ime Prezime, Naslov članka, Naslov časopisa, godište (godina.) broj, opseg, ovdje stranica,
+https://doi.org/…
+BILJEŠKA
+Vladimir Dugalić, Moralna prosudba kockanja, Crkva u svijetu, 61 (2026.) 3, 465–495, ovdje 470,
+https://doi.org/10.34075/cs.61.3.2.
+Pierpaolo Donati, La vita come relazione e il suo enigma: un possibile dialogo fra sociologia e
+teologia, Annales theologici, 29 (2015.) 2, 245–274, ovdje 250.
+BIBLIOGRAFIJA
+Dugalić, Vladimir, Moralna prosudba kockanja, Crkva u svijetu, 61 (2026.) 3, 465–495,
+https://doi.org/10.34075/cs.61.3.2.
+Donati, Pierpaolo, La vita come relazione e il suo enigma: un possibile dialogo fra sociologia e
+teologia, Annales theologici, 29 (2015.) 2, 245–274.
+8.5. ČLANAK DOSTUPAN NA MREŽI
+Ako članak nema DOI, a dostupan je na mreži, iza bibliografskih podataka navodi se trajna
+poveznica i, u zagradi, datum pristupa. Datum pristupa navodi se uvijek.
+5Pravila citiranja i oblikovanja studentskih radova
+Shema: Ime Prezime, Naslov članka, Naslov časopisa, godište (godina.) broj, opseg, ovdje stranica,
+poveznica (pristupljeno datum).
+BILJEŠKA
+Ivana Matas Ivanković, Kada su prvi put u hrvatskim rječnicima zabilježene imenice za ženska
+zanimanja?, Jezik, 53 (2006.) 1, 33–35, ovdje 34, https://hrcak.srce.hr/16631 (pristupljeno 17.
+studenoga 2026.).
+BIBLIOGRAFIJA
+Matas Ivanković, Ivana, Kada su prvi put u hrvatskim rječnicima zabilježene imenice za ženska
+zanimanja?, Jezik, 53 (2006.) 1, 33–35, https://hrcak.srce.hr/16631 (pristupljeno 17.
+studenoga 2026.).
+8.6. CRKVENI DOKUMENTI
+Autor se piše verzalom. Naslov dokumenta piše se kurzivom, a ako se navodi i vrsta dokumenta
+(enciklika, apostolska pobudnica i sl.), i ona ide u kurziv. Datum dokumenta stoji u zagradi.
+Slijede podatci o izdanju i broj (odlomak) dokumenta s kraticom „br.“. Pri prvom navođenju
+uvodi se kratica (dalje: …). Za službeni latinski tekst navodi se Acta Apostolicae Sedis (AAS).
+Dokumenti bez osobnoga autora (Katekizam, Zakonik) navode se pod naslovom. U bibliografiji
+se izostavlja broj odlomka; ako je dokument objavljen kao dio veće publikacije, navodi se
+njegov opseg ako je poznat.
+Shema: AUTOR, Naslov. Vrsta dokumenta (datum), Izdavač, Mjesto, godina., br. odlomka (dalje:
+kratica).
+BILJEŠKA
+DRUGI VATIKANSKI KONCIL, Lumen gentium. Dogmatska konstitucija o Crkvi (21. studenoga
+1964.), u: Drugi vatikanski koncil. Dokumenti, Kršćanska sadašnjost, Zagreb, 72008., br. 3 (dalje:
+LG).
+DRUGI VATIKANSKI KONCIL, Lumen gentium (21. studenoga 1964.), AAS 57 (1965.), 5–75,
+br. 8.
+IVAN PAVAO II., Christifideles laici – Vjernici laici. O pozivu i poslanju laika u Crkvi i svijetu
+(30. prosinca 1988.), Kršćanska sadašnjost, Zagreb, 1990., br. 29 (dalje: CL).
+IVAN PAVAO II., Christifideles laici (30. prosinca 1988.), AAS 81 (1989.), 393–521, br. 29.
+FRANJO, Laudato si’ (24. svibnja 2015.), br. 49,
+https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-
+francesco_20150524_enciclica-laudato-si.html (pristupljeno 17. studenoga 2026.).
+Katekizam Katoličke Crkve, Hrvatska biskupska konferencija, Zagreb, 1994., br. 30 (dalje: KKC).
+Heinrich Denzinger – Peter Hünermann, Zbirka sažetaka vjerovanja, definicija i izjava o vjeri i
+ćudoređu, Karitativni fond UPT, Đakovo, 2002., br. 3008 (dalje: DH).
+BIBLIOGRAFIJA
+DRUGI VATIKANSKI KONCIL, Lumen gentium. Dogmatska konstitucija o Crkvi (21. studenoga
+1964.), u: Drugi vatikanski koncil. Dokumenti, Kršćanska sadašnjost, Zagreb, 72008.
+DRUGI VATIKANSKI KONCIL, Lumen gentium (21. studenoga 1964.), AAS 57 (1965.), 5–75.
+IVAN PAVAO II., Christifideles laici – Vjernici laici. O pozivu i poslanju laika u Crkvi i svijetu
+(30. prosinca 1988.), Kršćanska sadašnjost, Zagreb, 1990.
+IVAN PAVAO II., Christifideles laici (30. prosinca 1988.), AAS 81 (1989.), 393–521.
+6Pravila citiranja i oblikovanja studentskih radova
+FRANJO, Laudato si’ (24. svibnja 2015.),
+https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-
+francesco_20150524_enciclica-laudato-si.html (pristupljeno 17. studenoga 2026.).
+Katekizam Katoličke Crkve, Hrvatska biskupska konferencija, Zagreb, 1994.
+Denzinger, Heinrich – Peter Hünermann, Zbirka sažetaka vjerovanja, definicija i izjava o vjeri i
+ćudoređu, Karitativni fond UPT, Đakovo, 2002.
+8.7. ZAKONIK KANONSKOGA PRAVA
+Zakonik se pri prvom navođenju navodi punim podatcima, a zatim kraticom ZKP (za latinski
+izvornik CIC) i oznakom kanona i paragrafa: ZKP, kan. 1055, § 1. Više kanona piše se s
+kraticom „kann.“: kann. 1055–1057.
+Shema: Naslov, Izdavač, Mjesto, godina., kan. broj, § broj (dalje: ZKP).
+BILJEŠKA
+Zakonik kanonskoga prava proglašen vlašću pape Ivana Pavla II., Glas Koncila, Zagreb, 1988.,
+kan. 1055, § 1 (dalje: ZKP).
+BIBLIOGRAFIJA
+Zakonik kanonskoga prava proglašen vlašću pape Ivana Pavla II., Glas Koncila, Zagreb, 1988.
+8.8. OTAČKA I SKOLASTIČKA DJELA
+Navode se ime pisca, naslov djela kurzivom (u pravilu latinskim ili grčkim naslovom) i
+unutarnja podjela djela (knjiga, poglavlje, odlomak; kod Tome Akvinskoga dio, pitanje i
+članak). U zagradi slijedi kritičko izdanje: kratica zbirke, svezak i stranica ili stupac. Kratice
+zbirki (PG, PL, SC, CCSL, CSEL, FC) donose se u popisu kratica. Ako se citira hrvatski
+prijevod, unutarnja podjela djela ostaje ista, a umjesto kritičkoga izdanja navode se prevoditelj,
+podatci o izdanju prijevoda i stranica. Naslov se tada navodi onako kako glasi u prijevodu. U
+bibliografiji se navodi izdanje koje je stvarno korišteno, s priređivačem i zbirkom.
+Shema: Ime pisca, Naslov djela knjiga, poglavlje, odlomak (ZBIRKA svezak, stranica).
+Shema: Ime pisca, Naslov prijevoda knjiga, poglavlje, odlomak, prev. Ime Prezime, Izdavač, Mjesto,
+godina., stranica.
+BILJEŠKA
+Augustin, Confessiones I, 1, 1 (CCSL 27, 1).
+Toma Akvinski, Summa theologiae I, q. 2, a. 3.
+Augustin, Ispovijesti I, 1, 1, prev. Stjepan Hosu, Kršćanska sadašnjost, Zagreb, 71997., 5.
+BIBLIOGRAFIJA
+Augustin, Confessionum libri XIII, prir. Lucas Verheijen (CCSL 27), Brepols, Turnhout, 1981.
+Augustin, Ispovijesti, prev. Stjepan Hosu, Kršćanska sadašnjost, Zagreb, 71997.
+U bibliografiji se navodi korišteno kritičko izdanje ili prijevod.
+8.9. RJEČNICI, LEKSIKONI I ENCIKLOPEDIJE
+Djelo kojemu je autor pojedinac navodi se pod autorovim imenom, a djelo nastalo kolektivnim
+radom pod naslovom. Iza podataka o izdanju dolazi kratica s. v. i naziv natuknice u
+7Pravila citiranja i oblikovanja studentskih radova
+navodnicima. Potpisana natuknica navodi se kao poglavlje u zborniku. Mrežna izdanja dobivaju
+poveznicu i datum pristupa. U bibliografiji se natuknica ne navodi, nego cijelo djelo.
+Shema: Ime Prezime, Naslov, Izdavač, Mjesto, godina., s. v. „natuknica“.
+BILJEŠKA
+Vladimir Anić, Veliki rječnik hrvatskoga jezika, Novi Liber, Zagreb, 42003., s. v. „desetoboj“.
+Hrvatska enciklopedija, mrežno izdanje, Leksikografski zavod Miroslav Krleža, Zagreb, 2013. –
+2026., s. v. „Biblija“, https://www.enciklopedija.hr/clanak/biblija (pristupljeno 17. studenoga
+2026.).
+BIBLIOGRAFIJA
+Anić, Vladimir, Veliki rječnik hrvatskoga jezika, Novi Liber, Zagreb, 42003.
+Hrvatska enciklopedija, mrežno izdanje, Leksikografski zavod Miroslav Krleža, Zagreb, 2013. –
+2026., https://www.enciklopedija.hr (pristupljeno 17. studenoga 2026.).
+8.10. NOVINE
+Navodi se datum broja i stranica. U bibliografiji se novinski članci navode samo kad su važni
+izvori za rad, i tada sa svim stranicama članka.
+Shema: Ime Prezime, Naslov članka, Naslov novina, datum, stranica.
+BILJEŠKA
+Vladimir Stanković, Kako se rodio Glas Koncila, Glas Koncila, 13. listopada 2013., 14.
+BIBLIOGRAFIJA
+Stanković, Vladimir, Kako se rodio Glas Koncila, Glas Koncila, 13. listopada 2013., 14.
+8.11. PSEUDONIM
+Uvriježeni pseudonim navodi se kao autorovo ime. Pravo ime može se dodati u uglatoj zagradi.
+BILJEŠKA
+Mark Twain [Samuel Langhorne Clemens], Doživljaji Huckleberryja Finna, prev. Ivo Zalar,
+Školska knjiga, Zagreb, 1982., 45.
+BIBLIOGRAFIJA
+Twain, Mark [Samuel Langhorne Clemens], Doživljaji Huckleberryja Finna, prev. Ivo Zalar,
+Školska knjiga, Zagreb, 1982.
+8.12. ELEKTRONIČKA KNJIGA
+Iza podataka o izdanju navodi se oblik (e-knjiga). Ako e-knjiga nema stalne brojeve stranica,
+navodi se poglavlje ili odlomak.
+BILJEŠKA
+Richard W. Paul – Linda Elder, Critical Thinking: Tools for Taking Charge of Your Professional
+and Personal Life, Financial Times Prentice Hall, Upper Saddle River, 2002., e-knjiga, pogl. 2.
+BIBLIOGRAFIJA
+Paul, Richard W. – Linda Elder, Critical Thinking: Tools for Taking Charge of Your Professional
+and Personal Life, Financial Times Prentice Hall, Upper Saddle River, 2002., e-knjiga.
+8Pravila citiranja i oblikovanja studentskih radova
+8.13. NEOBJAVLJENI RADOVI: MAGISTARSKI RADOVI I DISERTACIJE
+BILJEŠKA
+Zorica Jurčević, Tijelo u opusu Janka Polića Kamova, doktorski rad, Filozofski fakultet
+Sveučilišta u Zagrebu, Zagreb, 2024., 22, https://urn.nsk.hr/urn:nbn:hr:131:555729 (pristupljeno
+20. studenoga 2026.).
+BIBLIOGRAFIJA
+Jurčević, Zorica, Tijelo u opusu Janka Polića Kamova, doktorski rad, Filozofski fakultet
+Sveučilišta u Zagrebu, Zagreb, 2024., https://urn.nsk.hr/urn:nbn:hr:131:555729 (pristupljeno
+20. studenoga 2026.).
+8.14. ZAKONI I DRUGI PRAVNI PROPISI
+Navode se naziv propisa kurzivom, službeno glasilo s brojem i godinom te članak i stavak.
+BILJEŠKA
+Zakon o visokom obrazovanju i znanstvenoj djelatnosti, Narodne novine, br. 119/2022., čl. 2.
+BIBLIOGRAFIJA
+Zakon o visokom obrazovanju i znanstvenoj djelatnosti, Narodne novine, br. 119/2022.
+8.15. SEKUNDARNI CITAT
+Načelno je ispravno samo citiranje po viđenju, tj. iz izvornika koji je autor sam pregledao. Ako
+izvornik nije dostupan, može se citirati prema drugom djelu: u bilješci se tada najprije navodi
+izvornik, a zatim, iza riječi „citirano prema:“, djelo iz kojega je citat preuzet. U bibliografiju
+ulazi samo djelo koje je stvarno korišteno.
+BILJEŠKA
+Neda Pintarić, Pragmemi u komunikaciji, Zavod za lingvistiku Filozofskoga fakulteta Sveučilišta u
+Zagrebu, Zagreb, 2002., 12, citirano prema: Anastazija Vlastelić, Multikodna komunikacija,
+Fluminensia, 15 (2003.) 2, 105–110, ovdje 106, https://hrcak.srce.hr/13336 (pristupljeno 20.
+studenoga 2026.).
+BIBLIOGRAFIJA
+Vlastelić, Anastazija, Multikodna komunikacija, Fluminensia, 15 (2003.) 2, 105–110,
+https://hrcak.srce.hr/13336 (pristupljeno 20. studenoga 2026.).
+9. PONOVLJENO NAVOĐENJE
+– Skraćeni oblik – svako ponovno navođenje djela, i u neposredno sljedećoj bilješci i
+nakon drugih bilježaka: prezime autora, skraćeni naslov (prve riječi glavnoga naslova,
+bez podnaslova) i stranica. Kod članaka i poglavlja skraćeni naslov piše se običnim
+slovima.
+– Kratica – crkveni dokumenti i zbirke za koje je uvedena kratica navode se kraticom i
+brojem: LG 8; KKC 30; DH 3008; ZKP, kan. 1055, § 1.
+– Ne rabe se oznake „Isto“, „nav. dj.“, „op. cit.“, „ibid.“ ni „ondje“.
+Primjer niza bilježaka:
+1 Milivoj Solar, Ideja i priča. Aspekti teorije proze, Znanje, Zagreb, 21980., 23.
+2 Solar, Ideja i priča, 25.
+3 Solar, Ideja i priča, 25.
+9Pravila citiranja i oblikovanja studentskih radova
+4 Vladimir Dugalić, Moralna prosudba kockanja, Crkva u svijetu, 61 (2026.) 3, 465–495, ovdje
+470, https://doi.org/10.34075/cs.61.3.2.
+5 Solar, Ideja i priča, 41.
+6 Dugalić, Moralna prosudba kockanja, 472.
+7 Usp. LG 8.
+10. OGLEDNA BIBLIOGRAFIJA
+Ovako izgleda završni popis za rad u kojem su navedeni neki od gornjih primjera:
+Izvori
+DRUGI VATIKANSKI KONCIL, Lumen gentium. Dogmatska konstitucija o Crkvi (21. studenoga
+1964.), u: Drugi vatikanski koncil. Dokumenti, Kršćanska sadašnjost, Zagreb, 72008.
+IVAN PAVAO II., Christifideles laici – Vjernici laici. O pozivu i poslanju laika u Crkvi i svijetu
+(30. prosinca 1988.), Kršćanska sadašnjost, Zagreb, 1990.
+Katekizam Katoličke Crkve, Hrvatska biskupska konferencija, Zagreb, 1994.
+Zakonik kanonskoga prava proglašen vlašću pape Ivana Pavla II., Glas Koncila, Zagreb, 1988.
+Literatura
+Dugalić, Vladimir, Moralna prosudba kockanja, Crkva u svijetu, 61 (2026.) 3, 465–495,
+https://doi.org/10.34075/cs.61.3.2.
+Ivančić, Tomislav, Dijagnoza duše i hagioterapija, Teovizija, Zagreb, 22004.
+Marasović, Špiro, Preduvjeti mira u socijalnim dokumentima Crkve, u: Bože Vuleta – Ante
+Vučković – Ivan Milanović Litre (ur.), Dijalogom do mira. Zbornik radova u čast dr. Željku
+Mardešiću, Franjevački institut za kulturu mira, Split, 2005., 410–424.
+Solar, Milivoj, Ideja i priča. Aspekti teorije proze, Znanje, Zagreb, 21980.
+11. POPIS KRATICA
+Iza sadržaja donosi se popis kratica dokumenata, zbirki i časopisa koje se rabe u radu,
+abecednim redom. Kratice biblijskih knjiga ne popisuju se; dovoljno je navesti da se rabe prema
+Jeruzalemskoj Bibliji. Uobičajene kratice:
+Kratica Značenje
+AAS Acta Apostolicae Sedis
+CCSL Corpus Christianorum. Series Latina
+CIC Codex Iuris Canonici (latinski izvornik Zakonika kanonskoga prava)
+CSEL Corpus Scriptorum Ecclesiasticorum Latinorum
+DH Denzinger – Hünermann, Zbirka sažetaka vjerovanja, definicija i izjava o vjeri i
+ćudoređu
+FC Fontes Christiani
+KKC Katekizam Katoličke Crkve
+PG Patrologia Graeca
+PL Patrologia Latina
+10Pravila citiranja i oblikovanja studentskih radova
+Kratica Značenje
+SC Sources Chrétiennes
+ZKP Zakonik kanonskoga prava
+12. KORIŠTENJE UMJETNE INTELIGENCIJE
+Upotreba alata umjetne inteligencije u izradi studentskih radova uređena je posebnim pravilima
+fakulteta, kojih se student treba pridržavati.
+11

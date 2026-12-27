@@ -7,6 +7,7 @@ import { describe, it, expect } from 'vitest';
 
 import { validateCitationSpec, formatFromSpec, type CitationSpec } from '../src/citations/citation-spec';
 import type { CitationInput } from '../src/tools/citation';
+import { verifiedOnSnapshot, type SourceEntry } from '../src/profiles/profile-schema';
 
 const ROOT = path.resolve(__dirname, '..');
 const DRAFTS = path.join(ROOT, 'data/tools/citation-specs/drafts');
@@ -56,14 +57,14 @@ describe('citation-specs data gate', () => {
   it('verified/: sourceId postoji u registryju i verifiedHash == snapshotHash (freshness, fail-closed)', () => {
     const files = jsonFiles(VERIFIED);
     if (!files.length) return; // jos nista verificirano
-    const registry = JSON.parse(fs.readFileSync(REGISTRY, 'utf-8')) as Array<{ id: string; snapshotHash: string | null }>;
+    const registry = JSON.parse(fs.readFileSync(REGISTRY, 'utf-8')) as SourceEntry[];
     for (const f of files) {
       const s = load(VERIFIED, f);
       const src = registry.find((r) => r.id === s.sourceId);
       expect(src, `verified/${f}: orphan sourceId ${s.sourceId}`).toBeTruthy();
       expect(src?.snapshotHash, `verified/${f}: izvor bez snapshota`).toBeTruthy();
       expect(s.verifiedHash, `verified/${f}: hash drift (izvor promijenjen nakon verifikacije, reverificiraj)`)
-        .toBe(src?.snapshotHash);
+        .toSatisfy((h: string) => verifiedOnSnapshot(src!, h));
     }
   });
 

@@ -2,10 +2,10 @@
 
 Stil: **APA stil (službene upute Odsjeka za psihologiju FFZG)** (token `apa7`)
 Izvor: Upute za pisanje i oblikovanje diplomskog rada na Odsjeku za psihologiju Filozofskog fakulteta Sveučilišta u Zagrebu (`ffzg-psihologija-diplomski-2024`)
-Snapshot: `data/sources/ffzg/ffzg-psihologija-diplomski-2024.docx` (hash `ad885d20070f...`)
+Snapshot: `data/sources/ffzg/ffzg-psihologija-diplomski-2024.txt` (hash `af767e9853e5...`)
 
 ## STYLE-PIN dokaz  [str. 1] (rule-text)
-Otvori PDF: `data/sources/ffzg/ffzg-psihologija-diplomski-2024.docx#page=1`
+Otvori PDF: `data/sources/ffzg/ffzg-psihologija-diplomski-2024.txt#page=1`
 ```
 PIN     : izvor propisuje stil "apa7" -> format ostaje obiteljski motor
 QUOTE   : Uređenje teksta rada treba biti sukladno APA standardima (standardi za pisanje znanstvenih radova American Psychological Association).   [grep: OK]

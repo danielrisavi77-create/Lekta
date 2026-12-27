@@ -2,10 +2,10 @@
 
 Stil: **PTFOS autor-godina (službene upute za diplomski rad)** (token `ptfos-autor-godina`)
 Izvor: Upute za pisanje, ocjenu i obranu diplomskih radova (PTFOS) (`ptfos-upute-diplomski-2020`)
-Snapshot: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf` (hash `7f31be75164c...`)
+Snapshot: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt` (hash `1ac6df59880e...`)
 
 ## knjiga  [str. 10] (rule-text)
-Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf#page=10`
+Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt#page=10`
 ```
 TEMPLATE: {authors}: {title}. {publisher}[[, {place}]], {year}.
 QUOTE   : Prezime I: Naslov knjige ili skripte. Nakladnik, mjesto izdanja, godina izdanja.   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Shematski obrazac s doslovnom interpunkcijom (dvotocka iza autora, god
 ```
 
 ## poglavlje  [str. 11] (worked-example)
-Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf#page=11`
+Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt#page=11`
 ```
 TEMPLATE: {authors}: {title}. U {container}[[, str. {pages}]]. {publisher}[[, {place}]], {year}.
 QUOTE   : Piližota V: Prerada voća i povrća. U Hrvatska poljoprivreda na raskrižju, str. 156-160. Ministarstvo   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Puni primjer (prelomljen u ekstrakciji): 'Pilizota V: Prerada voa i po
 ```
 
 ## clanak  [str. 11] (worked-example)
-Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf#page=11`
+Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt#page=11`
 ```
 TEMPLATE: {authors}: {title}. {container} {volume}:{pages}, {year}.
 QUOTE   : Mandić ML, Kenjerić D, Perl Pirički A: Intake of some minerals in healthy adult volunteers from eastern   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Puni primjer (prelomljen u ekstrakciji): 'Mandi ML, Kenjeri D, Perl Pi
 ```
 
 ## mrezni  [str. 6] (derived)
-Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf#page=6`
+Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt#page=6`
 ```
 TEMPLATE: {authors}: {title}. {url}[[ ({accessed})]], {year}.
 QUOTE   : Pri upotrebi mrežnih izvora preporuča se pohraniti URL adresu ili čitavu stranicu s koje   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Ekstrakcija NE sadrzi obrazac za opce mrezne stranice u popisu literat
 ```
 
 ## zavrsni  [str. 11] (worked-example)
-Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf#page=11`
+Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt#page=11`
 ```
 TEMPLATE: {authors}: {title}. Diplomski rad. {institution}[[, {place}]], {year}.
 QUOTE   : Marić I: Utjecaj temperature na kinetiku halogenog sušenja tjestenine. Diplomski rad. Prehrambeno-   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Puni primjer (prelomljen u ekstrakciji na spojnici): 'Mari I: Utjecaj 
 ```
 
 ## propis  [str. 11] (derived)
-Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.pdf#page=11`
+Otvori PDF: `data/sources/ptfos/ptfos-upute-diplomski-2020.txt#page=11`
 ```
 TEMPLATE: {authors}: {title}. [[{container} {issue}, ]]{year}.
 QUOTE   : Djela u izdanju organizacija (zakoni, pravilnici, norme, priručnici, izvješća, i dr.)   [grep: OK]

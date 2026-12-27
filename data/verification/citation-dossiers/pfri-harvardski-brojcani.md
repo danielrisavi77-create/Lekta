@@ -2,10 +2,10 @@
 
 Stil: **Harvardski brojčani sustav (službene upute PFRI)** (token `harvardski-brojcani`)
 Izvor: Upute za izradu završnog rada (Sveučilište u Rijeci, Pomorski fakultet, ožujak 2025) (`pfri-upute-zavrsni-2025`)
-Snapshot: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf` (hash `2b6ab8d65a52...`)
+Snapshot: `data/sources/pfri/pfri-upute-zavrsni-2025.txt` (hash `8e4deff6f6dd...`)
 
 ## knjiga  [str. 21] (worked-example)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=21`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=21`
 ```
 TEMPLATE: {authors} {year}, {title}[[, {volume}]], {publisher}, {place}.
 QUOTE   : [4] Zelenika, R. 2000, Metodologija i tehnologija izrade znanstvenog i stručnog djela, 4.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Popis literature numerira se arapskim brojevima u uglatim zagradama pr
 ```
 
 ## clanak  [str. 22] (worked-example)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=22`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=22`
 ```
 TEMPLATE: {authors} {year}, '{title}', {container}[[, {publisher}]][[, vol. {volume}]][[, no. {issue}]][[, p. {pages}]][[, online: {url} ({accessed})]].
 QUOTE   : − Huffman, L. M. 1996, 'Processing whey protein for use as a food ingredient', Food   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Redoslijed elemenata po popisu na str. 22: prezime autora i inicijal i
 ```
 
 ## poglavlje  [str. 22] (worked-example)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=22`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=22`
 ```
 TEMPLATE: {authors} {year}, {title} in {container}, ed. {editor}, {publisher}, {place}.
 QUOTE   : − Bernstein, D. 1995, Transportation planning in The Civil Engineering Handbook, ed.   [grep: OK]
@@ -38,7 +38,7 @@ NAPOMENA: Jedini primjer poglavlja u knjizi (str. 22); veznik 'in' i oznaka 'ed.
 ```
 
 ## mrezni  [str. 23] (worked-example)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=23`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=23`
 ```
 TEMPLATE: [[{authors} ]]{title}, {year}, online: {url} ({accessed})
 QUOTE   : − Proizvodnja kemikalija, kemijskih proizvoda i proizvoda od gume, 2007, online:   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Worked example bez autora: naslov je prvi element citiranja kad autor 
 ```
 
 ## zavrsni  [str. 21] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=21`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=21`
 ```
 TEMPLATE: {authors} {year}, {title}, {institution}, {place}.
 QUOTE   : Prilikom korištenja važno je poštivati redoslijed unošenja podataka, paziti na velika i   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova; predlozak izve
 ```
 
 ## propis  [str. 20] (derived)
-Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.pdf#page=20`
+Otvori PDF: `data/sources/pfri/pfri-upute-zavrsni-2025.txt#page=20`
 ```
 TEMPLATE: {title}, {year}, {container}[[, {issue}]].
 QUOTE   : bibliografskih jedinica (knjiga, članaka, pravilnika, rječnika...).   [grep: OK]

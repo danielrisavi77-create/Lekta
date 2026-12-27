@@ -2,10 +2,10 @@
 
 Stil: **Harvardski stil autor-godina (službene upute EFOS)** (token `efos`)
 Izvor: Upute za izradu studentskih radova na Ekonomskom fakultetu u Osijeku (`efos-upute-studentski-2023`)
-Snapshot: `data/sources/efos/efos-upute-studentski-2023.docx` (hash `1f107aa41b7a...`)
+Snapshot: `data/sources/efos/efos-upute-studentski-2023.txt` (hash `b1ad2ba4c9c8...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.docx#page=1`
+Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Milas, G. (2009). Istraživačke metode u psihologiji. Zagreb: Naklada Slap.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Pravilo: Prezime, Prvo slovo imena. (godina). Naslov (ukosenim slovima
 ```
 
 ## poglavlje  [str. 1] (derived)
-Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.docx#page=1`
+Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}.[[ {editor} (ur.).]] {place}: {publisher}.[[ str. {pages}.]]
 QUOTE   : Naslov publikacije (zbornika) i broj (ako postoji). Prezime i prvo slovo imena urednika (ur.). Mjesto održavanja konferencije ili skupa. Vrijeme održavanja konferencije ili skupa. Mjesto izdavanja: Izdavač. str. od-do   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor pokriva samo rad u zborniku s konferencije (worked example Zekic
 ```
 
 ## clanak  [str. 1] (worked-example)
-Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.docx#page=1`
+Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}. {volume}[[({issue})]]. str. {pages}.[[ doi:{doi}.]][[ Raspoloživo na: {url}.]][[ [pristupljeno: {accessed}].]]
 QUOTE   : Ku, G. (2008). Learning to de-escalate: The effects of regret in escalation of commitment. Organizational Behavior and Human Decision Processes. 105(2). str. 221-232. doi:10.1016/j.obhdp.2007.08.002. [pristupljeno: 24. veljače 2014].   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Tiskani primjer (Pajunen) koristi '39(4), pp. 652-669.' (zarez i pp.),
 ```
 
 ## mrezni  [str. 1] (derived)
-Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.docx#page=1`
+Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. [Online] Raspoloživo na: {url}. [pristupljeno: {accessed}].
 QUOTE   : Wilson, J. (1995). Enter the Cyberpunk librarian: future directions in cyberspace. Library Review. [Online] Emerald Database 44 (8). str.63-72. Raspoloživo na: http://www.emeraldinsight.com. [pristupljeno: 30. siječnja 2012].   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Izvor nema primjer za samostalnu mreznu stranicu; obrazac '[Online] Ra
 ```
 
 ## zavrsni  [str. 1] (derived)
-Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.docx#page=1`
+Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. Diplomski rad. {place}: {institution}.
 QUOTE   : Prezime autora ili urednika, Prvo slovo imena autora ili urednika. (godinu izdavanja). Naslov djela (ukošenim slovima). Mjesto izdavanja: Naziv izdavača.   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova; predlozak izve
 ```
 
 ## propis  [str. 1] (derived)
-Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.docx#page=1`
+Otvori PDF: `data/sources/efos/efos-upute-studentski-2023.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}[[ {issue}]].
 QUOTE   : Prema Pravilniku o stegovnoj odgovornosti studenata (Senat Sveučilišta Josipa Jurja Strossmayera u Osijeku, 2010.) plagiranje tuđih radova predstavlja tešku povredu studentskih obveza   [grep: OK]

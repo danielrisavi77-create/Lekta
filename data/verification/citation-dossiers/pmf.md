@@ -2,10 +2,10 @@
 
 Stil: **Harvardski sustav (upute Geografskog odsjeka PMF)** (token `pmf`)
 Izvor: Upute za prijavu i izradu diplomskog rada, Geografski odsjek Prirodoslovno-matematičkog fakulteta u Zagrebu (`pmf-geog-upute-diplomski-2026`)
-Snapshot: `data/sources/pmf/pmf-geog-diplomski-2026.pdf` (hash `bef096b5167b...`)
+Snapshot: `data/sources/pmf/pmf-geog-diplomski-2026.txt` (hash `0214ae823004...`)
 
 ## knjiga  [str. 7] (worked-example)
-Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.pdf#page=7`
+Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.txt#page=7`
 ```
 TEMPLATE: {authors}, {year}: {title}, {publisher}, {place}.
 QUOTE   : Longman, 2013: Longman Dictionary of Contemporary English (New   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Jedini knjizni primjer u ekstrakciji je tiskani rjecnik s korporativni
 ```
 
 ## clanak  [str. 6] (worked-example)
-Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.pdf#page=6`
+Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.txt#page=6`
 ```
 TEMPLATE: {authors}, {year}: {title}, {container} {volume}[[ ({issue})]], {pages}[[, DOI: {doi}]].
 QUOTE   : Klarić, Z., 2016: Geographical aspects of the territorial organisation of   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Tab. 1: godina iza autora pa dvotocka, naslov, casopis, godiste (volum
 ```
 
 ## poglavlje  [str. 5] (derived)
-Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.pdf#page=5`
+Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.txt#page=5`
 ```
 TEMPLATE: {authors}, {year}: {title}, u: {editor} (ur.), {container}, {publisher}, {place}[[, {pages}]].
 QUOTE   : Kod uredničkih knjiga, ako je knjiga izvorno pisana na hrvatskom, u zagradi iza inicijala   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Ekstrakcija nema cijeli worked-example za poglavlje u urednickoj knjiz
 ```
 
 ## mrezni  [str. 7] (worked-example)
-Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.pdf#page=7`
+Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.txt#page=7`
 ```
 TEMPLATE: {authors}[[, {year}]]: {title}, {url} ({accessed})
 QUOTE   : Longman, 2018: Longman Dictionary of Contemporary English   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Red 'Referenca u rjecniku na internetu' u Tab. 1: 'Longman, 2018: Long
 ```
 
 ## zavrsni  [str. 4] (derived)
-Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.pdf#page=4`
+Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.txt#page=4`
 ```
 TEMPLATE: {authors}, {year}: {title}, {institution}, {place}.
 QUOTE   : Literatura se citira prema harvardskom sustavu.   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova kao izvora. Red
 ```
 
 ## propis  [str. 5] (derived)
-Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.pdf#page=5`
+Otvori PDF: `data/sources/pmf/pmf-geog-diplomski-2026.txt#page=5`
 ```
 TEMPLATE: {authors}, {year}: {title}, {container}[[ {issue}]][[, {url} ({accessed})]].
 QUOTE   : Prilikom citiranja dokumenata ili internetskih stranica pojedinih internetskih portala,   [grep: OK]

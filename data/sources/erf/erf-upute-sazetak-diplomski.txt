@@ -1,0 +1,9 @@
+Naslov rada
+Ime i prezime studenta/studentice
+Ime i prezime mentora/mentorice
+Program/modul na kojem se polaže diplomski ispit
+Sažetak rada
+(cilj, metodologija, rezultati, zaključak; do 2500 znakova s razmacima;
+font:12 pt, Times New Roman, prored: 1)
+Ključne riječi
+(najviše do 5 ključnih riječi)

@@ -2,10 +2,10 @@
 
 Stil: **PBF harvardski sustav (službene upute za diplomski rad)** (token `pbf`)
 Izvor: Upute za izradu diplomskog rada (Prehrambeno-biotehnološki fakultet Sveučilišta u Zagrebu) (`pbf-upute-diplomski-2018`)
-Snapshot: `data/sources/pbf/pbf-upute-diplomski-2018.pdf` (hash `86cfde9d825c...`)
+Snapshot: `data/sources/pbf/pbf-upute-diplomski-2018.txt` (hash `35004a1560f0...`)
 
 ## knjiga  [str. 7] (worked-example)
-Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.pdf#page=7`
+Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}) {title},[[ {volume}. izd.,]] {publisher}, {place}.
 QUOTE   : Timbrell, J. A. (1995) Introduction to toxicology, 2. izd., Taylor & Francis, London.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Primjer za knjigu (sekcija 5.7). Broj izdanja ide u polje volume (2 ->
 ```
 
 ## poglavlje  [str. 7] (derived)
-Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.pdf#page=7`
+Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}) {title}. U:[[ {editor} (ur.)]] {container},[[ {volume}. izd.,]] {publisher}, {place}[[, str. {pages}]].
 QUOTE   : Primjer za stranicu u knjizi:   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvor IMA primjer za stranicu u knjizi (najavljen na str. 7), ali je i
 ```
 
 ## clanak  [str. 7] (worked-example)
-Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.pdf#page=7`
+Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}) {title}. {container} {volume}, {pages}.[[ doi:{doi}]]
 QUOTE   : Renner, G., Pongratz, K., Braunegg, G. (1996) Production of poly(3-hydroxybutyrate-co-4-   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Primjer za rad u periodickom casopisu: 'Renner, G., Pongratz, K., Brau
 ```
 
 ## mrezni  [str. 8] (worked-example)
-Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.pdf#page=8`
+Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.txt#page=8`
 ```
 TEMPLATE: {authors} ({year}) {title}[[. {container}]], <{url}>. Pristupljeno {accessed}.
 QUOTE   : Anonymous (2002) Sirovine i sastojci energetskih pločica, <http://www.vitamini.hr>.   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Primjer web stranice nepoznatog autora; URL u siljastim zagradama, iza
 ```
 
 ## zavrsni  [str. 6] (derived)
-Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.pdf#page=6`
+Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.txt#page=6`
 ```
 TEMPLATE: {authors} ({year}) {title}, diplomski rad, {institution}[[, {place}]].
 QUOTE   : Literaturni navodi u poglavlju Literatura pišu se prema pravilu za pisanje referenci na kraju rada kao   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih/diplomskih radova kao bibliografs
 ```
 
 ## propis  [str. 7] (derived)
-Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.pdf#page=7`
+Otvori PDF: `data/sources/pbf/pbf-upute-diplomski-2018.txt#page=7`
 ```
 TEMPLATE: {title} ({year}) {container}[[ {issue}]].
 QUOTE   : npr. Pravilnika objavljenih u službenom glasilu u istoj godini (Pravilnik, 2004a; Pravilnik 2004b). Kod   [grep: OK]

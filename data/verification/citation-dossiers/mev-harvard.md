@@ -2,10 +2,10 @@
 
 Stil: **Harvard autor-godina (službene upute MEV)** (token `harvard`)
 Izvor: Upute za izradu završnog rada na Međimurskom veleučilištu u Čakovcu (`mev-upute-zavrsni`)
-Snapshot: `data/sources/mev/mev.pdf` (hash `422c25447635...`)
+Snapshot: `data/sources/mev/mev.txt` (hash `a2d413152cdc...`)
 
 ## knjiga  [str. 7] (worked-example)
-Otvori PDF: `data/sources/mev/mev.pdf#page=7`
+Otvori PDF: `data/sources/mev/mev.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}). {title}.[[ {volume}. izd.]] {place}, {publisher}.
 QUOTE   : Silobrčić, V. (2003). Kako sastaviti, objaviti i ocijeniti znanstveno djelo. 5. izd. Zagreb,   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Cijeli Primjer 1 (spojeni redci): Silobrci, V. (2003). Kako sastaviti,
 ```
 
 ## poglavlje  [str. 7] (derived)
-Otvori PDF: `data/sources/mev/mev.pdf#page=7`
+Otvori PDF: `data/sources/mev/mev.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}). {title}. U: {editor} (ur.), {container}. {place}, {publisher}.[[ {pages}.]]
 QUOTE   : Knjiga, odnosno monografija:   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Ekstrahirani dijelovi Dodatka 1.D pokrivaju knjigu, clanak u casopisu 
 ```
 
 ## clanak  [str. 8] (worked-example)
-Otvori PDF: `data/sources/mev/mev.pdf#page=8`
+Otvori PDF: `data/sources/mev/mev.txt#page=8`
 ```
 TEMPLATE: {authors} ({year}). "{title}", {container}, vol. {volume}[[({issue})]], {pages}.
 QUOTE   : Davies, E. (1997). „Learn by wire: managing network access to learning materials“, The   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Cijeli Primjer 4 (spojeni redci): Davies, E. (1997). ,,Learn by wire: 
 ```
 
 ## mrezni  [str. 8] (worked-example)
-Otvori PDF: `data/sources/mev/mev.pdf#page=8`
+Otvori PDF: `data/sources/mev/mev.txt#page=8`
 ```
 TEMPLATE: [[{authors} ]]{title}. {url} ({accessed})
 QUOTE   : Tokić, M.; Proklin, M. Značajke računovodstvenoga informacijskog sustava poduzetnika.   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Cijeli Primjer 5 (spojeni redci): Toki, M.; Proklin, M. Znacajke racun
 ```
 
 ## zavrsni  [str. 7] (derived)
-Otvori PDF: `data/sources/mev/mev.pdf#page=7`
+Otvori PDF: `data/sources/mev/mev.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}). {title}. Završni rad. {place}, {institution}.
 QUOTE   : Dodatak 1.D Navođenje popisa literature   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Upute ne obraduju citiranje zavrsnih ili diplomskih radova. Predlozak 
 ```
 
 ## propis  [str. 7] (derived)
-Otvori PDF: `data/sources/mev/mev.pdf#page=7`
+Otvori PDF: `data/sources/mev/mev.txt#page=7`
 ```
 TEMPLATE: {title} ({year}). {container}[[, {issue}]].
 QUOTE   : Dodatak 1.D Navođenje popisa literature   [grep: OK]

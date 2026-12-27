@@ -2,10 +2,10 @@
 
 Stil: **Numeričko navođenje u uglatim zagradama (službeni predložak GRAD)** (token `grad`)
 Izvor: Službeni predložak završnog/diplomskog rada Građevinskog fakulteta u Zagrebu (2024) (`grad-predlozak-2024`)
-Snapshot: `data/sources/grad/grad-predlozak-2024.docx` (hash `6a9db283e1b6...`)
+Snapshot: `data/sources/grad/grad-predlozak-2024.txt` (hash `35a9d979ee69...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/grad/grad-predlozak-2024.docx#page=1`
+Otvori PDF: `data/sources/grad/grad-predlozak-2024.txt#page=1`
 ```
 TEMPLATE: {authors}: {title}, {publisher}, {year}.
 QUOTE   : [1]Cerić, A., Ivić, I: Upute za pisanje i obranu studentskih radova, Sveučilište u Zagrebu, Građevinski fakultet, 2023.   [grep: OK]
@@ -17,7 +17,7 @@ NAPOMENA: Jedini knjizni primjer u predlosku je institucijska publikacija: izdav
 ```
 
 ## clanak  [str. 1] (worked-example)
-Otvori PDF: `data/sources/grad/grad-predlozak-2024.docx#page=1`
+Otvori PDF: `data/sources/grad/grad-predlozak-2024.txt#page=1`
 ```
 TEMPLATE: {authors}: {title}, {container}[[, {publisher}]], Vol. {volume}[[, {issue}]], {pages}, {year}.
 QUOTE   : [2]Hao, S.: I-35W Bridge Collapse, Journal of Bridge Engineering, ASCE, Vol. 15, 5, 608–614, 2010.   [grep: OK]
@@ -28,7 +28,7 @@ NAPOMENA: ASCE je izdavac casopisa i ulazi kao opcionalni publisher. Godiste s p
 ```
 
 ## poglavlje  [str. 1] (derived)
-Otvori PDF: `data/sources/grad/grad-predlozak-2024.docx#page=1`
+Otvori PDF: `data/sources/grad/grad-predlozak-2024.txt#page=1`
 ```
 TEMPLATE: {authors}: {title}, u: {editor} (ur.), {container}, {publisher}[[, {pages}]], {year}.
 QUOTE   : Popis literature treba izraditi u skladu s odabranim stilom navođenja prema [1].   [grep: OK]
@@ -37,7 +37,7 @@ NAPOMENA: Predlozak nema primjer poglavlja u zborniku. Red je izveden iz oblika 
 ```
 
 ## mrezni  [str. 1] (derived)
-Otvori PDF: `data/sources/grad/grad-predlozak-2024.docx#page=1`
+Otvori PDF: `data/sources/grad/grad-predlozak-2024.txt#page=1`
 ```
 TEMPLATE: {authors}: {title}[[, {container}]], {url}[[ (pristupljeno {accessed})]].
 QUOTE   : Popis literature treba izraditi u skladu s odabranim stilom navođenja prema [1].   [grep: OK]
@@ -46,7 +46,7 @@ NAPOMENA: Predlozak nema primjer mreznog izvora. Red je izveden iz opceg reda pr
 ```
 
 ## zavrsni  [str. 1] (derived)
-Otvori PDF: `data/sources/grad/grad-predlozak-2024.docx#page=1`
+Otvori PDF: `data/sources/grad/grad-predlozak-2024.txt#page=1`
 ```
 TEMPLATE: {authors}: {title}, {institution}, {year}.
 QUOTE   : Popis literature treba izraditi u skladu s odabranim stilom navođenja prema [1].   [grep: OK]
@@ -55,7 +55,7 @@ NAPOMENA: Predlozak ne obraduje citiranje zavrsnih/diplomskih radova. Red je izv
 ```
 
 ## propis  [str. 1] (derived)
-Otvori PDF: `data/sources/grad/grad-predlozak-2024.docx#page=1`
+Otvori PDF: `data/sources/grad/grad-predlozak-2024.txt#page=1`
 ```
 TEMPLATE: {title}, {container}[[, {issue}]].
 QUOTE   : Popis literature treba izraditi u skladu s odabranim stilom navođenja prema [1].   [grep: OK]

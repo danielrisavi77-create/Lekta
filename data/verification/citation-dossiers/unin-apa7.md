@@ -2,10 +2,10 @@
 
 Stil: **APA 7 autor-godina (službene upute UNIN, biomedicina)** (token `apa7`)
 Izvor: Upute za izradu završnih i diplomskih radova (Sveučilište Sjever) (`unin-upute-radovi-2026`)
-Snapshot: `data/sources/unin/unin-upute.docx` (hash `53d0ff0b8b18...`)
+Snapshot: `data/sources/unin/unin-upute.txt` (hash `b973e52c8ac9...`)
 
 ## knjiga  [str. 1] (worked-example)
-Otvori PDF: `data/sources/unin/unin-upute.docx#page=1`
+Otvori PDF: `data/sources/unin/unin-upute.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}, {publisher}.
 QUOTE   : Mirić, M. (2003). Naslov knjige. Mjesto izdavanja, Nakladnik.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Redoslijed: prezime, inicijal(i), (godina), naslov, mjesto izdavanja, 
 ```
 
 ## poglavlje  [str. 1] (worked-example)
-Otvori PDF: `data/sources/unin/unin-upute.docx#page=1`
+Otvori PDF: `data/sources/unin/unin-upute.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. V {editor} (ur.), {container}[[ (str. {pages})]]. {publisher}.
 QUOTE   : Filipčič, T. in Štemberger, V. (2017). Prilagoditve pri ocenjevanju učencev s posebnimi potrebami pri predmetu šport. V T. Devjak in I. Saksida (ur.), Kakovost in ocenjevanje znanja (str. 61-70). Univerza v Ljubljani, Pedagoška fakulteta.   [grep: OK]
@@ -28,7 +28,7 @@ NAPOMENA: Jedini worked-example za poglavlje je SLOVENSKI (veznik 'V' = hrvatski
 ```
 
 ## clanak  [str. 1] (worked-example)
-Otvori PDF: `data/sources/unin/unin-upute.docx#page=1`
+Otvori PDF: `data/sources/unin/unin-upute.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[({issue})]], {pages}.[[ doi: {doi}]]
 QUOTE   : Boyd, G., Heaton, P.A., Wilkinson, R., Prosad Paul, S. (2017). Nursing management of childhood chickenpox infection. Emergency Nurse, 25(8), 32-39.   [grep: OK]
@@ -39,7 +39,7 @@ NAPOMENA: Casopis, volumen(broj), raspon stranica. Vise autora odvaja se zarezom
 ```
 
 ## mrezni  [str. 1] (worked-example)
-Otvori PDF: `data/sources/unin/unin-upute.docx#page=1`
+Otvori PDF: `data/sources/unin/unin-upute.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title}. Dostupno: {url}[[ Pristupljeno: {accessed}.]]
 QUOTE   : World Health Organization (2019). Child maltreatment. Dostupno: https://www.who.int/multi-media/details/child-maltreatment-infographic   [grep: OK]
@@ -51,7 +51,7 @@ NAPOMENA: Predlozak izveden iz primjera organizacije (grupni/korporativni autor 
 ```
 
 ## zavrsni  [str. 1] (worked-example)
-Otvori PDF: `data/sources/unin/unin-upute.docx#page=1`
+Otvori PDF: `data/sources/unin/unin-upute.txt#page=1`
 ```
 TEMPLATE: {authors} ({year}). {title} [Diplomski rad, {institution}]
 QUOTE   : Marić, M. (2018). Naslov rada [Diplomski rad, Sveučilište u Zagrebu, Medicinski fakultet]   [grep: OK]
@@ -62,7 +62,7 @@ NAPOMENA: Vrsta rada i ustanova u uglatoj zagradi iza naslova: '[Diplomski rad, 
 ```
 
 ## propis  [str. 1] (worked-example)
-Otvori PDF: `data/sources/unin/unin-upute.docx#page=1`
+Otvori PDF: `data/sources/unin/unin-upute.txt#page=1`
 ```
 TEMPLATE: {title}. ({year}). {container} {issue}.[[ {url}]]
 QUOTE   : Kazneni zakon. (2024). NN 135/24. https://www.zakon.hr/z/98/Kazneni-zakon   [grep: OK]

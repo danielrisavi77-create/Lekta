@@ -2,10 +2,10 @@
 
 Stil: **Harvard (službene upute VHZK)** (token `vhzk-harvard`)
 Izvor: Pravilnik o završnom radu, Prilog 7: Upute za tehničko oblikovanje i citiranje literature (Veleučilište Hrvatsko zagorje Krapina) (`vhzk-pravilnik-zavrsni-2022`)
-Snapshot: `data/sources/vhzk/vhzk.pdf` (hash `2c3b183451b7...`)
+Snapshot: `data/sources/vhzk/vhzk.txt` (hash `e72478d28c6e...`)
 
 ## knjiga  [str. 18] (worked-example)
-Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=18`
+Otvori PDF: `data/sources/vhzk/vhzk.txt#page=18`
 ```
 TEMPLATE: {authors}, ({year}), {title}[[, {volume}]], {place}: {publisher}.
 QUOTE   : Balić, A., (2000), Istraživanja, Zagreb: Najbolja štamparija.   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Format iz izvora: 'Autor, Inicijal imena, (godina), Naslov knjige, Izd
 ```
 
 ## poglavlje  [str. 18] (derived)
-Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=18`
+Otvori PDF: `data/sources/vhzk/vhzk.txt#page=18`
 ```
 TEMPLATE: {authors}, ({year}), {title}, u: {editor} (ur.), {container}[[, {volume}]], {place}: {publisher}.
 QUOTE   : Žolić, M. i Rolić, N. urednici, (2011), Zbornik radova, Krapina: Izdavač d.o.o   [grep: OK]
@@ -25,7 +25,7 @@ NAPOMENA: Izvedeno iz oblika za knjigu. Ekstrakcija je odrezana na primjerima kn
 ```
 
 ## clanak  [str. 17] (derived)
-Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=17`
+Otvori PDF: `data/sources/vhzk/vhzk.txt#page=17`
 ```
 TEMPLATE: {authors}, ({year}), {title}, {container}, {volume}[[({issue})]][[, str. {pages}]].
 QUOTE   : Radove u završnom radu treba citirati i referencirati Harvardskim stilom (Panjkota, 2010). Osnovna je   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: Izvor izrijekom propisuje Harvardski stil, ali u odrezanoj ekstrakciji
 ```
 
 ## mrezni  [str. 17] (derived)
-Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=17`
+Otvori PDF: `data/sources/vhzk/vhzk.txt#page=17`
 ```
 TEMPLATE: {authors}, ({year}), {title}, dostupno na: {url} (pristupljeno: {accessed}).
 QUOTE   : mogu se naći na: http://lib.irb.hr/web/en/how-to-cite-literature.html (pristupljeno: 9. svibnja 2022.).   [grep: OK]
@@ -43,7 +43,7 @@ NAPOMENA: Format datuma pristupa '(pristupljeno: DATUM)' evidentiran je u ovoj r
 ```
 
 ## zavrsni  [str. 18] (derived)
-Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=18`
+Otvori PDF: `data/sources/vhzk/vhzk.txt#page=18`
 ```
 TEMPLATE: {authors}, ({year}), {title} (završni rad), {place}: {institution}.
 QUOTE   : Osnovna karakteristika da se abecednim redom navode svi izvori prema prezimenu prvog autora ili   [grep: OK]
@@ -52,7 +52,7 @@ NAPOMENA: Izvor ne obraduje citiranje zavrsnih/diplomskih radova kao izvora. Pre
 ```
 
 ## propis  [str. 17] (derived)
-Otvori PDF: `data/sources/vhzk/vhzk.pdf#page=17`
+Otvori PDF: `data/sources/vhzk/vhzk.txt#page=17`
 ```
 TEMPLATE: {title}, {container}[[, br. {issue}]].
 QUOTE   : Zakonom o autorskom pravu i srodnim pravima (2021) i Zakonom o znanstvenoj djelatnosti i visokom   [grep: OK]

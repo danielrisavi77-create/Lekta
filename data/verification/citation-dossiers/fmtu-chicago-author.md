@@ -2,10 +2,10 @@
 
 Stil: **Chicago autor-datum sustav (službene upute FMTU)** (token `chicago-author`)
 Izvor: Upute za prijavu, izradu, predaju i obranu završnog rada na sveučilišnom prijediplomskom studiju (FMTU Opatija) (`fmtu-upute-zavrsni-2025`)
-Snapshot: `data/sources/fmtu/fmtu-upute-zavrsni-2025.pdf` (hash `700b66c3100a...`)
+Snapshot: `data/sources/fmtu/fmtu-upute-zavrsni-2025.txt` (hash `3fd023e7bc10...`)
 
 ## STYLE-PIN dokaz  [str. 2] (rule-text)
-Otvori PDF: `data/sources/fmtu/fmtu-upute-zavrsni-2025.pdf#page=2`
+Otvori PDF: `data/sources/fmtu/fmtu-upute-zavrsni-2025.txt#page=2`
 ```
 PIN     : izvor propisuje stil "chicago-author" -> format ostaje obiteljski motor
 QUOTE   : 8.8.1. Chicago stil – Bibliografski sustav i Autor-datum sustav (primjeri)   [grep: OK]

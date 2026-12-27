@@ -2,10 +2,10 @@
 
 Stil: **Vancouver numerički (službene upute ZVU)** (token `vancouver`)
 Izvor: Pravilnik o završnim radovima na stručnim i specijalističkim diplomskim studijima, Prilog 3: Citiranje literature (Zdravstveno veleučilište, 2015) (`zvu-pravilnik-zavrsni-2015`)
-Snapshot: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf` (hash `4f171b8ed92a...`)
+Snapshot: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt` (hash `0650af3aaa7a...`)
 
 ## knjiga  [str. 15] (worked-example)
-Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=15`
+Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt#page=15`
 ```
 TEMPLATE: {authors}. {title}.[[ {volume}. izdanje.]] {place}: {publisher}; {year}.
 QUOTE   : Grozdek ovćČči G, aekMč Z. Neurofacilitacijska fizioterapija. Zagreb: Zdravstveno eištul;čv   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Recept (str. 15): 'Prezime autora Inicijal imena autora. Naslov knjige
 ```
 
 ## clanak  [str. 16] (worked-example)
-Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=16`
+Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt#page=16`
 ```
 TEMPLATE: {authors}. {title}. {container}. {year};{volume}[[({issue})]]:{pages}.
 QUOTE   : Halpern SD, Ubel PA, Caplan AL. Solid-organ transplantation in HIV-infected patients. N Engl   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Cijeli primjer (spojeni redci, str. 16): 'Halpern SD, Ubel PA, Caplan 
 ```
 
 ## poglavlje  [str. 16] (derived)
-Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=16`
+Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt#page=16`
 ```
 TEMPLATE: {authors}. {title}. U: {editor}, ur. {container}. {place}: {publisher}; {year}.[[ {pages}.]]
 QUOTE   : Prezime autora Inicijal imena autora. Naslov rada. U : Prezime urednika Inicijal urednika, ur.   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Izvor daje EKSPLICITAN recept za clanak u knjizi/zborniku radova konfe
 ```
 
 ## mrezni  [str. 15] (derived)
-Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=15`
+Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt#page=15`
 ```
 TEMPLATE: [[{authors}. ]]{title}. Dostupno na: {url}[[ ({accessed})]].
 QUOTE   : Literatura korištena prilikom izrade rada navodi se na   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Prilog 3 (Navodjenje popisa literature) prikazuje samo tri oblika natu
 ```
 
 ## zavrsni  [str. 2] (derived)
-Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=2`
+Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt#page=2`
 ```
 TEMPLATE: {authors}. {title} [završni rad].[[ {place}:]] {institution}; {year}.
 QUOTE   : Završni rad je samostalni pisani rad studenta u kojem student pod vodstvom mentora   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Prilog 3 ne prikazuje kako se zavrsni/diplomski rad NAVODI kao izvor u
 ```
 
 ## propis  [str. 4] (derived)
-Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.pdf#page=4`
+Otvori PDF: `data/sources/zvu/zvu-pravilnik-zavrsni-2015.txt#page=4`
 ```
 TEMPLATE: {title}. {container}[[, {issue}]].
 QUOTE   : U popisu literature redom koji su citirani navode se svi u radu korišteni izvori. Ne navode se   [grep: OK]

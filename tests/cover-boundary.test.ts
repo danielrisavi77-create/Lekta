@@ -265,7 +265,8 @@ describe('kartica za nesiguran naslov', () => {
 describe('istovjetnost granice u analizi i popravku', () => {
   it('za svaki .docx u repozitoriju', async () => {
     const files = execFileSync('git', ['ls-files', '*.docx'], { encoding: 'utf8' }).split('\n').filter(Boolean);
-    expect(files.length).toBeGreaterThan(100);
+    // Domaci dokumenti fakulteta su od 2026-12-27 u repou kao tekst; ostaje 91 .docx, usporedi se 90.
+    expect(files.length).toBeGreaterThan(80);
     const different: string[] = [];
     let compared = 0;
     for (const file of files) {
@@ -277,7 +278,7 @@ describe('istovjetnost granice u analizi i popravku', () => {
       if (JSON.stringify(xml) !== JSON.stringify([...coverParagraphIndices(result.preview.paragraphs)])) different.push(file);
     }
     expect(different).toEqual([]);
-    expect(compared).toBeGreaterThan(100);
+    expect(compared).toBeGreaterThan(80);
   }, 300000);
 
   it('w:numPr bez w:numId nije numeracija, a razina se ne nasljeduje kroz w:basedOn', async () => {

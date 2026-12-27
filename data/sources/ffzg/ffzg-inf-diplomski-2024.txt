@@ -1,0 +1,180 @@
+1
+Odsjek za informacijske i komunikacijske znanosti
+Filozofski fakultet
+Sveučilište u Zagrebu
+Upute i pravila za prijavu, pisanje i obranu rada
+na redovitom studiju
+Prema akreditiranom studijskom programu, preddiplomski studiji informacijskih i
+komunikacijskih znanosti završavaju obranom završnog rada, a diplomski studiji obranom
+diplomskog rada.
+1. Postupak prijave teme i predaje rada
+1.1. Prijava teme
+Student samostalno osmišljava i definira temu rada, u skladu sa svojim interesima i
+kompetencijama. Predložena tema završnog rada mora biti iz područja informacijskih i
+komunikacijskih znanosti, a tema diplomskog rada u skladu sa smjerom na kojem se piše.
+Student se, putem elektroničke pošte ili osobno, javlja potencijalnom mentoru s naslovom teme i
+opisom dužine od 100 do 200 riječi. Mentor u izradi završnog odnosno diplomskog rada član je
+odsjeka koji izvodi taj studijski program. Mentor može biti osoba na znanstveno-nastavnom ili
+nastavnom radnom mjestu, odnosno suradničkom radnom mjestu ako ima doktorat znanosti.
+Mentor ima pravo odbiti studenta ako smatra da svojim kompetencijama ne pokriva navedeno
+područje, ako predložena tema ne odgovara studiju na kojem se piše rad, ako bi prihvaćanjem
+rada bio mentor na nedozvoljenom broju radova i sl.
+U dogovoru s mentorom student zatim podrobnije definira temu i određuju se opseg, sadržaj,
+metodologija, tehnologije, itd., odnosno mentor i student zajedno definiraju konačan naslov teme
+i njezin opis. Naslov teme se definira i na engleskom jeziku. Nakon toga, student u roku od 32
+dana prijavljuje temu putem web aplikacije https://infoz.ffzg.hr/radovi/. U protivnom se smatra
+da je student odustao od teme.
+Ako procijeni, mentor na rad može predložiti i drugog mentora, koji ne mora biti s Odsjeka za
+informacijske i komunikacijske znanosti.
+Postupak definiranja i prijave tema odvija se jednom godišnje. Odsjek o datumima početka i
+kraja postupka odlučuje na sjednici Vijeća Odsjeka, za svaku akademsku godinu, te o tome
+obavještava studente putem web stranice. Studenti su u tom periodu dužni kontaktirati
+potencijalne mentore i na vrijeme završiti postupak prijave. Prijave nisu moguće izvan
+određenog termina. Ako student zakasni s prijavom, temu može prijaviti tek sljedeće akademske
+godine.
+1.2. Potvrda teme
+Tema se službeno potvrđuje na prvoj sjednici Vijeća Odsjeka nakon završenog postupka za
+prijavu tema. Odsjek obavještava studente o prihvaćenim i odbijenim temama.
+1.3. Predaja rada
+Student može mentoru predati rad tek kad u njemu obradi sve što je dogovoreno u opisu teme i
+kad rad bude u skladu s definiranim opsegom. Rad koji se predaje mora biti u skladu s uputama
+definiranima u ostatku ovog dokumenta jer u protivnom mentor bez čitanja rad vraća studentu na
+ispravljanje.
+Ako je rad u skladu s uputama, mentor u roku od 15 radnih dana od predaje rada studentu šalje
+svoje primjedbe. Student ih je dužan uvažiti i u roku od 10 dana ispravljeni rad ponovno poslati
+mentoru. Mentor nakon toga ponovno čita rad i u roku od 15 radnih dana studentu šalje
+primjedbe. Ovakvih iteracija uglavnom ima više, i o tome studenti moraju voditi računa kad
+planiraju termin obrane.3
+Studenti su prvu verziju dužni predati barem 45 radnih dana prije termina obrane. Predaja prve
+verzije na vrijeme ne garantira da će student rad moći braniti u željenom terminu jer to ovisi o
+potrebnom broju iteracija ispravaka, odnosno o tome kada će biti spremna konačna verzija rada.
+Konačna verzija je verzija odobrena od strane mentora, za koju više nema primjedbi ni
+ispravaka. Predaja konačne verzije je samo preduvjet za pristup obrani i njome se ne garantira
+ocjena.
+1.4. Povjerenstvo za obranu rada
+Povjerenstvo za obranu rada sastoji se od tri člana. Mentor je u pravilu i član Povjerenstva, a ako
+rad ima dva mentora, oni također mogu biti članovi povjerenstva. Povjerenstvo u roku od
+najmanje 5, a najviše 20 radnih dana od predaje konačne verzije rada donosi odluku o
+prihvaćanju ili neprihvaćanju rada.
+Povjerenstvo može i uvjetno prihvatiti rad, odnosno dati svoje primjedbe koje je student dužan
+uvažiti i napraviti potrebne ispravke. Konačnu verziju rada student je dužan poslati mentoru
+najmanje 5 radnih dana prije termina obrane.4
+2. Postupak obrane rada
+2.1. Rokovi za obrane radova
+Rokovi za obrane radova donose se na sjednici Vijeća Odsjeka za svaku akademsku godinu.
+Obrane izvan definiranih rokova nisu moguće.
+2.2. Uvjeti za pristup obrani rada
+Da bi pristupio obrani rada, student osim predaje konačne verzije rada na vrijeme, mora imati
+položene sve ispite na studiju na kojem brani rad, kao i zadovoljene sve ostale obaveze propisane
+izvedbenim planom studija. Sve ocjene moraju biti unesene u ISVU.
+Student je najmanje 7 dana prije obrane diplomskog rada dužan ispuniti obrazac za pristup
+obrani rada, dostupan na stranicama Studentske službe, i proslijediti ga u Tajništvo Odsjeka.
+Obrazac ne ispunjavaju studenti koji brane završni rad.
+Student mora u ISVU sustavu biti prijavljen na odabrani ispitni rok za obranu.
+2.3. Obrana rada
+Mentor najkasnije 3 dana prije obrane obavještava studenta o lokaciji i vremenu obrane.
+Obrana rada je javna, odnosno može joj prisustvovati i publika. U slučaju da student na obrani
+ima publiku, to je potrebno javiti mentoru 14 dana prije obrane, zbog rezervacije prostorije.
+Na obranu student donosi tri spiralno uvezana primjerka konačne verzije rada s potpisanom
+izjavom o akademskoj čestitosti. Preporuka je da na obranu student donese jedan primjerak rada
+za sebe, koji ne mora biti uvezan. Studenti na obranu dolaze primjereno obučeni.5
+2.4. Tijek obrane
+Na početku obrane predsjednik Povjerenstva za obranu rada kratko predstavlja kandidata i otvara
+obranu.
+Nakon otvaranja, student u trajanju od 10 do 15 minuta usmeno izlaže rad. Izlaganje mora biti
+sažeto, bez ulaženja u detalje, tehnologije, nabrajanja, definicije i sl. Potrebno je obrazložiti cilj
+rada, dati kratak uvod, izložiti najvažnije elemente rada i na kraju iznijeti zaključak. Prezentacija
+(npr. PowerPoint) je opcionalna i ovisi o dogovoru s mentorom.
+Nakon izlaganja, svaki član Povjerenstva kandidatu postavlja dva do tri pitanja. Podaci o
+studentu, radu, članovima Povjerenstva i pitanjima zapisuju se u Zapisnik o obrani rada.
+2.5. Ocjena rada
+Povjerenstvo donosi odluku o ocjeni obrane rada na temelju ocjene pismenog rada, ocjeni
+suradnje s mentorom, ocjene usmenog izlaganja i ocjene odgovaranja na pitanja. Ako je obrana
+uspješna, kandidatu se čestita i mentor mu u ISVU sustav upisuje ocjenu te daje potpisani
+Zapisnik. U slučaju da obrana nije uspješna, kandidatu se u ISVU sustav upisuje pad i kandidat
+brani rad na jednom od kasnijih termina.
+2.6. Završetak postupka obrane
+Najkasnije u roku od tjedan dana nakon obrane, student sam pohranjuje završnu verziju
+diplomskog rada u pdf/A formatu (uz koji je po potrebi moguće priložiti dodatne datoteke s
+popratnim materijalima) u Otvoreni digitalni repozitorij akademske zajednice FFZG-a –
+ODRAZ.
+Na mrežnim stranicama Knjižnice nalaze se Upute za postupak pohrane. U roku od 3 radna dana
+od pohrane, diplomski rad bit će objavljen u Repozitoriju, pa student može ispisati zapis o
+diplomskom radu kao dokaz o pohrani ili ga poslati elektroničkim putem odnosno pohraniti u
+PDF formatu. Informacije o ispisu zapisa nalaze se na stranicama Knjižnice.6
+3. Upute za pisanje rada
+3.1. Struktura rada
+Rad se sastoji od sljedećih cjelina: Naslovnica, Izjava o akademskoj čestitosti, Sadržaj, Uvod,
+Glavni dio, Zaključak, Literatura, te Sažetak i Summary s ključnim riječima. Cjeline se u radu
+moraju pisati prema navedenom redoslijedu. Ispred sadržaja može doći Zahvala. Iza Literature
+može doći Popis oznaka i kratica, Popis slika, Popis tablica i Popis grafikona. Iza popisa može
+doći poglavlje Prilozi. Na samom kraju rada stavlja se Sažetak i Summary.
+Izjava o akademskoj čestitosti opisana je u posebnom poglavlju u sklopu ovog dokumenta.
+Sadržaj se sastoji od naslova poglavlja i rednih brojeva njihovih početnih stranica. Uvod je
+poglavlje od kojeg počinje numeracija poglavlja i numeracija stranica. U uvodu se uglavnom
+opisuje tema, motivacija studenta za temu, daje se kratak pregled poglavlja i definiraju ciljevi
+rada. Glavni dio sastoji se od poglavlja i potpoglavlja koje čine logičku cjelinu. Naslov i
+podnaslov moraju biti razdvojeni s barem jednim odjeljkom teksta. Zaključak treba koncizno
+iznijeti najvažnije rezultate istraživanja, eventualna ograničenja i prijedloge za njihovo
+poboljšanje.
+Literatura sadrži popis bibliografskih jedinica korištenih u radu. Način citiranja objašnjen je u
+posebnom poglavlju. Prilozi se numeriraju i omogućuju prilaganje dijelova istraživanja koji su
+važni za rad, ali ne mogu biti dio glavnog dijela rada, poput dijelova programskog koda,
+detaljnijih tablica, podataka i grafova, dodatnih slika, anketnih upitnika i sl.
+U sažetku je potrebno u 150 do 200 riječi opisati sadržaj rada. U sklopu sažetka potrebno je
+navesti 3 do 5 ključnih riječi. Summary je prijevod sažetka i ključnih riječi na engleski jezik.
+3.2. Opseg rada
+Završni rad mora imati najmanje 25 kartica teksta (45.000 znakova s razmacima), a diplomski
+rad 45 kartica teksta (80.000 znakova s razmacima), pri čemu se u obzir uzima samo dio rada
+između poglavlja Uvod i Zaključak, uključivo.7
+3.3. Jezik pisanja
+Rad se piše na hrvatskom jeziku. U radu je potrebno koristiti isključivo hrvatske izraze, a prema
+potrebi, u zagradi se iza hrvatskog izraza, prilikom njegovog prvog navođenja, može staviti i
+izraz na stranom (npr. engleskom) jeziku. Pritom se izraz na stranom jeziku stavlja u kurziv. Na
+primjer, „…na poslužitelju (engl. server) nalaze se…”
+3.4. Stil pisanja
+Rad se piše u trećem licu jednine ili se koristi bezlični oblik. Prema tome, umjesto „U radu ćemo
+objasniti…“ potrebno je napisati „U radu će biti objašnjeno…“. Također, umjesto „Ukratko ću
+opisati…“ potrebno je napisati „Ukratko će biti opisan…“.
+Rečenice trebaju biti jasne, bez pjesničkih figura i žargonskih izraza koji nisu dio stručnog
+nazivlja. U radu treba izbjegavati referenciranje na ostala poglavlja, a može se eventualno
+nadovezati na prethodno poglavlje, ako je to potrebno radi povezivanja. Potrebno je izbjegavati
+pisanje vlastitog mišljenja ili zaključaka, osim ako oni ne proizlaze iz postojećeg istraživanja ili
+istraživanja provedenog u sklopu samog rada. Preporuča se da odjeljci ne budu kraći od 5
+redaka.
+3.5. Slike i tablice
+U radu koji uključuje slike, tablice i grafikone, tekst treba učinkovito integrirati i referencirati te
+elemente kako bi se poboljšalo ukupno razumijevanje sadržaja. Primjeri referenciranja uključuju:
+“Iz tablice 1 vidljivo je…” i “Kao što je naznačeno na slici 2…”. Svaka slika, tablica i grafikon
+trebaju biti opisani rednim brojem i kratkim naslovom koji sažima njihov sadržaj. Ovaj bi opis
+trebao biti dovoljno informativan da stoji samostalno, pružajući kontekst bez potrebe za
+vraćanjem na tekst. Na primjer, “Slika 1. Model baze podataka” ili “Tablica 4. Prosjek prema
+godini studiranja”. Redni broj i naslov stavljaju se iznad tablica, ali uvijek ispod slika i
+grafikona.8
+Potrebno je napisati kratak opis onoga što slika, tablica ili grafikon ilustrira, sažimajući ključne
+nalaze ili trendove prikazane na njima. Na primjer, “Slika 2 ilustrira raspodjelu odgovora među
+različitim demografskim skupinama.” Relevantnost slike, tablice ili grafikona za ukupnu
+argumentaciju ili nalaze rada treba dodatno objasniti u tekstu kako biste pomogli čitatelju da
+razumije zašto su ti elementi važni. Na primjer, “Ovi podaci podržavaju hipotezu da…”. Važno
+je ponuditi interpretaciju podataka sa slike, tablice i grafikona i raspraviti o bilo kakvim
+implikacijama ili zaključcima koji se mogu izvući iz njih. Na primjer, “Povećanje varijable C
+tijekom vremena, kao što se vidi na slici 3, sugerira potencijalnu uzročnu povezanost.”
+Važno je osigurati da su slike, tablice i grafikoni postavljeni blizu relevantnog teksta radi lakšeg
+referenciranja. To pomaže održavanju protoka informacija i omogućava čitateljima da lako
+povežu tekst s vizualnim podacima.
+3.6. Literatura
+Svi bibliografski izvori (knjiga, časopis, internetska stranica itd.) moraju abecednim redom biti
+navedeni u popisu literature. Svako korištenje navedenih izvora u radu mora biti naznačeno.
+Citat se naznačuje navodnicima, dok parafrazirane dijelove nije potrebno naznačiti navodnicima.
+Prijevod s drugog jezika također može biti citat. Svi bibliografski izvori moraju biti barem
+jednom referencirani u tekstu.
+U radu je potrebno koristiti Harvardski, APA ili neki drugi stil citiranja, a određuje ga mentor.
+3.7. Izjava o akademskoj čestitosti
+Student potpisuje Izjavu o akademskoj čestitosti kojom, između ostaloga, potvrđuje da rad nije
+plagijat, odnosno da su svi preuzeti dijelovi naznačeni u skladu s uputama o navođenju literature.
+Plagiranje je teška povreda akademske čestitosti te će biti prijavljena i sankcionirana od strane
+Etičkog povjerenstva.9
+3.8. Izgled i stilovi
+Studenti kao osnovu za pisanje rada koriste dokument „Predložak završnog i diplomskog rada“ u
+kojem su definirani struktura rada, margine, fontovi i stilovi potrebni za pisanje. Font može biti
+Arial ili Times New Roman, a predlošci su dostupni na web stranicama Odsjeka.

@@ -607,7 +607,7 @@ function loadVerifiedSpecs(engine) {
     if ((spec.sourceTypes ?? []).some((t) => t.recheck)) fail('sadrzi flagirane (needs-recheck) predloske');
     const src = registry.find((r) => r.id === spec.sourceId);
     if (!src || !src.snapshotHash) fail(`izvor ${spec.sourceId} nije snapshotiran u registryju`);
-    if (src.snapshotHash !== spec.verifiedHash) {
+    if (src.snapshotHash !== spec.verifiedHash && src.original?.hash !== spec.verifiedHash) {
       fail(`izvor ${spec.sourceId} promijenjen nakon verifikacije (hash drift); reverificiraj (approve-citation-spec)`);
     }
     const key = `${spec.facultyId}:${spec.styleToken}`;

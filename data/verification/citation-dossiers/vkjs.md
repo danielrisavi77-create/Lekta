@@ -2,10 +2,10 @@
 
 Stil: **APA autor-godina (službene upute VKJS)** (token `apa7`)
 Izvor: Upute za izradu završnog i diplomskog rada (Veleučilište kriminalistike i javne sigurnosti) (`vkjs-upute-zavrsni-diplomski-2024`)
-Snapshot: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf` (hash `630384c031cc...`)
+Snapshot: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt` (hash `a2cfbbce6354...`)
 
 ## knjiga  [str. 11] (derived)
-Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Kod korištenja knjiga kao izvora za završne i diplomske radove za knjigu je osim autora   [grep: OK]
@@ -14,7 +14,7 @@ NAPOMENA: Izvedeno iz opisnog pravila za knjige (str. 11): osim autora (ili ured
 ```
 
 ## poglavlje  [str. 9] (derived)
-Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=9`
+Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt#page=9`
 ```
 TEMPLATE: {authors} ({year}). {title}. U: {editor} (ur.), {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : navođenjem imena autora (ili urednika) i godinom publikacije.   [grep: OK]
@@ -23,7 +23,7 @@ NAPOMENA: Izvor spominje urednika kao nositelja natuknice (str. 9) ali NEMA work
 ```
 
 ## clanak  [str. 9] (worked-example)
-Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=9`
+Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt#page=9`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[({issue})]], {pages}.
 QUOTE   : Slanger, W. D., Berg, E. A., Fisk, P. S., & Hanson, M. G. (2015). A Longitudinal Cohort Study of   [grep: OK]
@@ -34,7 +34,7 @@ NAPOMENA: APA clanak: autori (Prezime, I. I.), (godina). Naslov clanka. Naziv ca
 ```
 
 ## mrezni  [str. 11] (worked-example)
-Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {authors}. ({year}). {title}. Preuzeto s {url}
 QUOTE   : Ministarstvo znanosti i obrazovanja [MZO]. (2017). Strategija obrazovanja, znanosti i   [grep: OK]
@@ -45,7 +45,7 @@ NAPOMENA: Mrezni/organizacijski izvor: Autor. (godina). Naslov. Preuzeto s URL (
 ```
 
 ## zavrsni  [str. 7] (derived)
-Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=7`
+Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}). {title} (završni rad). {place}: {institution}.
 QUOTE   : završnih/diplomskih radova na Veleučilištu kriminalistike i javne sigurnosti koristi se APA stil.   [grep: OK]
@@ -54,7 +54,7 @@ NAPOMENA: Izvor NE daje worked-example za citiranje zavrsnog/diplomskog rada. Ci
 ```
 
 ## propis  [str. 11] (worked-example)
-Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.pdf#page=11`
+Otvori PDF: `data/sources/vkjs/vkjs-upute-zavrsni-diplomski-2024.txt#page=11`
 ```
 TEMPLATE: {title}, {container} {issue}
 QUOTE   : Zakon o kaznenom postupku, NN 152/08, 76/09, 80/11, 121/11, 91/12, 143/12, 56/13, 145/13,   [grep: OK]

@@ -2,10 +2,10 @@
 
 Stil: **Fusnotni stil (službene upute za završni rad, Povijest Jadrana i Mediterana, unidu)** (token `unidu-povijest-fusnote`)
 Izvor: Upute za izradu završnog rada, preddiplomski studij Povijest Jadrana i Mediterana (Sveučilište u Dubrovniku) (`unidu-povijest-upute`)
-Snapshot: `data/sources/unidu/unidu-povijest-upute.pdf` (hash `be4bc778e16b...`)
+Snapshot: `data/sources/unidu/unidu-povijest-upute.txt` (hash `be14994e4b3b...`)
 
 ## knjiga  [str. 7] (worked-example)
-Otvori PDF: `data/sources/unidu/unidu-povijest-upute.pdf#page=7`
+Otvori PDF: `data/sources/unidu/unidu-povijest-upute.txt#page=7`
 ```
 TEMPLATE: {authors}. {title}. {place}: {publisher}, {year}.
 QUOTE   : Vekarić, Nenad. Stanovništvo poluotoka Pelješca. Svezak 1. Dubrovnik: Zavod za povijesne   [grep: OK]
@@ -16,7 +16,7 @@ NAPOMENA: Polja iz izvora (str. 6): prezime i ime autora/koautora, naslov knjige
 ```
 
 ## clanak  [str. 7] (worked-example)
-Otvori PDF: `data/sources/unidu/unidu-povijest-upute.pdf#page=7`
+Otvori PDF: `data/sources/unidu/unidu-povijest-upute.txt#page=7`
 ```
 TEMPLATE: {authors}. „{title}.“ {container} {volume} ({year}): {pages}.
 QUOTE   : Vekarić, Nenad. »Sud Janjinske kapetanije.« Anali Zavoda za povijesne znanosti HAZU u   [grep: OK]
@@ -27,7 +27,7 @@ NAPOMENA: Polja iz izvora (str. 7): prezime i ime, naslov rada (u navodnicima), 
 ```
 
 ## poglavlje  [str. 7] (derived)
-Otvori PDF: `data/sources/unidu/unidu-povijest-upute.pdf#page=7`
+Otvori PDF: `data/sources/unidu/unidu-povijest-upute.txt#page=7`
 ```
 TEMPLATE: {authors}. „{title}.“ u: {container}, ur. {editor}. {place}: {publisher}, {year}[[: {pages}]].
 QUOTE   : Žuljani iz XVI stoljeća.«, u: Beritićev zbornik, ur. Vjekoslav Cvitanović. Dubrovnik:   [grep: OK]
@@ -36,7 +36,7 @@ NAPOMENA: Izvor daje eksplicitan popis polja (str. 7): prezime i ime, naslov rad
 ```
 
 ## mrezni  [str. 8] (worked-example)
-Otvori PDF: `data/sources/unidu/unidu-povijest-upute.pdf#page=8`
+Otvori PDF: `data/sources/unidu/unidu-povijest-upute.txt#page=8`
 ```
 TEMPLATE: {authors}. „{title}.“ {container}[[ {year}]]. Dostupno na: {url} (pristup: {accessed}).
 QUOTE   : Alfani, Guido. »I padrini: patroni o parenti? Tendenzedifondo nella selezione dei parent   [grep: OK]
@@ -47,7 +47,7 @@ NAPOMENA: Za tekstove samo u elektronickom obliku izvor trazi bar ime autora, na
 ```
 
 ## zavrsni  [str. 6] (derived)
-Otvori PDF: `data/sources/unidu/unidu-povijest-upute.pdf#page=6`
+Otvori PDF: `data/sources/unidu/unidu-povijest-upute.txt#page=6`
 ```
 TEMPLATE: {authors}. {title}. {place}: {institution}, {year}.
 QUOTE   : Knjiga (bibliografska jedinica treba sadržavati):   [grep: OK]
@@ -56,7 +56,7 @@ NAPOMENA: Ove upute ne propisuju format citiranja zavrsnih/diplomskih radova ni 
 ```
 
 ## propis  [str. 3] (derived)
-Otvori PDF: `data/sources/unidu/unidu-povijest-upute.pdf#page=3`
+Otvori PDF: `data/sources/unidu/unidu-povijest-upute.txt#page=3`
 ```
 TEMPLATE: {title}, {container} br. {issue}.
 QUOTE   : Sukladno Zakonu o znanstvenoj djelatnosti i visokom obrazovanju (NN br. 94/2013), svi završni   [grep: OK]

@@ -2,10 +2,10 @@
 
 Stil: **Prilagođeni APA 7 autor-godina (službene upute FHS za diplomski rad)** (token `fhs-apa`)
 Izvor: Upute za izradu diplomskoga rada (Fakultet hrvatskih studija, 2026) (`fhs-upute-diplomski-2026`)
-Snapshot: `data/sources/fhs/fhs-upute-diplomski-2026.pdf` (hash `8807628d8863...`)
+Snapshot: `data/sources/fhs/fhs-upute-diplomski-2026.txt` (hash `60dd807ddb73...`)
 
 ## knjiga  [str. 19] (worked-example)
-Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.pdf#page=19`
+Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.txt#page=19`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {publisher}.
 QUOTE   : Tierney, R.J., Carter, M.A. i Desai, L.E. (1991). Portfolio assessment in reading-writing classrooms.   [grep: OK]
@@ -17,7 +17,7 @@ NAPOMENA: Nastavak prelomljenog retka: 'Norwood, MA: Christopher-Gordon.' Shema 
 ```
 
 ## poglavlje  [str. 19] (worked-example)
-Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.pdf#page=19`
+Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.txt#page=19`
 ```
 TEMPLATE: {authors} ({year}). {title}. U {editor} (ur.), {container}[[ (str. {pages})]]. {place}: {publisher}.
 QUOTE   : Delale, E. A., Branica, V. (2007). Ethnicity in the Curriculum and Research of the Croatian School   [grep: OK]
@@ -29,7 +29,7 @@ NAPOMENA: Nastavak prelomljenih redaka: 'of Social Work. U D. Zavirsek, J. Zorn,
 ```
 
 ## clanak  [str. 18] (worked-example)
-Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.pdf#page=18`
+Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.txt#page=18`
 ```
 TEMPLATE: {authors} ({year}). {title}. {container}, {volume}[[({issue})]], {pages}.
 QUOTE   : Martin, M. O. i Morgan, M. (1994). Reading literacy in Irish schools: A comparative analysis. Irish   [grep: OK]
@@ -40,7 +40,7 @@ NAPOMENA: Nastavak prelomljenog retka: 'Journal of Education, 26(1), 3-101.' She
 ```
 
 ## mrezni  [str. 7] (derived)
-Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.pdf#page=7`
+Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.txt#page=7`
 ```
 TEMPLATE: {authors} ({year}). {title}.[[ {container}.]] {url}
 QUOTE   : Općenito, sadržaj i uređenje teksta treba biti u skladu s APA standardima za pisanje   [grep: OK]
@@ -49,7 +49,7 @@ NAPOMENA: Ekstrahirani isjecci NE pokrivaju mrezne izvore (odjeljak o novinskim 
 ```
 
 ## zavrsni  [str. 19] (derived)
-Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.pdf#page=19`
+Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.txt#page=19`
 ```
 TEMPLATE: {authors} ({year}). {title}. {place}: {institution}.
 QUOTE   : (Prezime autora, inicijal imena. (godina obrane). Naslov rada. Mjesto i institucija obrane.)   [grep: OK]
@@ -58,7 +58,7 @@ NAPOMENA: Izvor daje samo shemu ('Doktorske disertacije, magisteriji, diplomski 
 ```
 
 ## propis  [str. 20] (worked-example)
-Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.pdf#page=20`
+Otvori PDF: `data/sources/fhs/fhs-upute-diplomski-2026.txt#page=20`
 ```
 TEMPLATE: {title}. {container}, br. {issue}.
 QUOTE   : Obiteljski zakon. Narodne novine, br. 116/2003, 25/2013.   [grep: OK]
