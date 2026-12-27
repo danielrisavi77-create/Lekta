@@ -3604,27 +3604,27 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
-      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
+      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
-      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
+      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
-      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
+      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
-      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
+      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "offeredOptionCount": 0
     },
     {
@@ -4348,21 +4348,21 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
-      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
+      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
-      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
+      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
-      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
+      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "offeredOptionCount": 0
     },
     {
@@ -4720,33 +4720,33 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
+      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski",
       "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici",
       "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
-      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
+      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
-      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
+      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
       "offeredOptionCount": 0
     },
     {
       "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski",
       "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki",
       "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
-      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
       "offeredOptionCount": 0
     },
     {
@@ -5236,15 +5236,15 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
-      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski",
+      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
-      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
+      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
       "offeredOptionCount": 0
     },
     {
@@ -5272,21 +5272,9 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek",
       "offeredOptionCount": 0
     },
     {
@@ -5302,6 +5290,12 @@
       "offeredOptionCount": 0
     },
     {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek",
+      "offeredOptionCount": 0
+    },
+    {
       "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski",
       "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
       "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
@@ -5311,6 +5305,12 @@
       "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni",
       "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
       "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek",
       "offeredOptionCount": 0
     },
     {
@@ -5428,15 +5428,9 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
-      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
-      "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
-      "offeredOptionCount": 0
-    },
-    {
-      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
-      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
-      "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski",
+      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
+      "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
       "offeredOptionCount": 0
     },
     {
@@ -5449,6 +5443,12 @@
       "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni",
       "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za",
       "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za",
+      "offeredOptionCount": 0
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
+      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
+      "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
       "offeredOptionCount": 0
     },
     {
@@ -5572,33 +5572,33 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
-      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
+      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
-      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
+      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
-      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
+      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
-      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
+      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
-      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
+      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "offeredOptionCount": 0
     },
     {
@@ -5674,27 +5674,27 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-civilno",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-civilno",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
       "offeredOptionCount": 0
     },
     {
@@ -5710,15 +5710,15 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
       "offeredOptionCount": 0
     },
     {
@@ -5920,27 +5920,27 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
-      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
+      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
-      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
+      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
-      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
+      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
-      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
+      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "offeredOptionCount": 0
     },
     {
@@ -6220,21 +6220,21 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
-      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
+      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
-      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
+      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "offeredOptionCount": 0
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
-      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
+      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "offeredOptionCount": 0
     },
     {
@@ -6772,9 +6772,9 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
-      "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
-      "facultyLabel": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
+      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski",
+      "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
+      "facultyLabel": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
       "offeredOptionCount": 0
     },
     {
@@ -6832,9 +6832,9 @@
       "offeredOptionCount": 0
     },
     {
-      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
-      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
-      "facultyLabel": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski",
+      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
+      "facultyLabel": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
       "offeredOptionCount": 0
     },
     {

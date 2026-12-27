@@ -127,7 +127,7 @@ describe('zapisani podaci za Bosnu i Hercegovinu', () => {
   it('nijedna preporuka ni nacrt nisu bodovani, a stroj ih demotira u analizi', () => {
     expect(unosi.filter((e) => e.scored && e.status !== 'verified')).toEqual([]);
     const map = advisoryMap as Record<string, string[]>;
-    const savjeti = unosi.filter((e) => e.status === 'advisory' && !(departments as Obj[]).some((d) => d.id === e.profil));
+    const savjeti = unosi.filter((e) => e.status === 'advisory');
     expect(savjeti.length).toBeGreaterThan(0);
     expect(savjeti.filter((e) => !map[e.profil]?.includes(e.checkId)).map((e) => `${e.profil}/${e.checkId}`)).toEqual([]);
   });

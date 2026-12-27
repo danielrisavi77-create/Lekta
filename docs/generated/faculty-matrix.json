@@ -11150,15 +11150,15 @@
       ]
     },
     {
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
-      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
+      "facultyLabel": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "catalogStatus": null,
       "profileCount": 4,
       "profileIds": [
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski"
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -11166,10 +11166,10 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
-        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski"
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
+        "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 4,
@@ -11200,7 +11200,7 @@
       ],
       "profiles": [
         {
-          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
+          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -11240,7 +11240,7 @@
           ]
         },
         {
-          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -11280,7 +11280,7 @@
           ]
         },
         {
-          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -11320,7 +11320,7 @@
           ]
         },
         {
-          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
+          "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -34908,14 +34908,14 @@
       ]
     },
     {
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
-      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
+      "facultyLabel": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "catalogStatus": null,
       "profileCount": 3,
       "profileIds": [
-        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
-        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
-        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki"
+        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
+        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
+        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -34923,9 +34923,9 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
-        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
-        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki"
+        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
+        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
+        "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 3,
@@ -34956,7 +34956,7 @@
       ],
       "profiles": [
         {
-          "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
+          "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -34996,7 +34996,7 @@
           ]
         },
         {
-          "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
+          "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -35036,7 +35036,7 @@
           ]
         },
         {
-          "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
+          "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -40091,6 +40091,92 @@
       ]
     },
     {
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
+      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
+      "catalogStatus": null,
+      "profileCount": 1,
+      "profileIds": [
+        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski"
+      ],
+      "offeredOptionCount": 0,
+      "mappedOptionCount": 0,
+      "ruleIds": [],
+      "fixerIds": [],
+      "realDocxSampleCount": 0,
+      "profilesWithoutRealDocx": [
+        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski"
+      ],
+      "automaticTestSummary": {
+        "profileCoveragePassCount": 1,
+        "profileCoverageFailCount": 0,
+        "realCorpusPassCount": 0,
+        "realCorpusReviewCount": 0,
+        "realCorpusNoOpCount": 0,
+        "realCorpusFailCount": 0,
+        "syntheticClosedLoopPassCount": 0,
+        "syntheticClosedLoopNotRunCount": 1
+      },
+      "cellSummary": {
+        "cellCount": 31,
+        "coveredCount": 0,
+        "uncoveredCount": 31,
+        "resolvedCount": 0,
+        "byReason": {
+          "profil-ne-propisuje-os": 18,
+          "univerzalna-higijena-bez-dokaza": 9,
+          "closed-loop-nije-rijesio": 0,
+          "nema-dokaza": 0,
+          "ceka-ljudski-odabir": 2,
+          "trazi-ulaz-izvan-dokumenta": 2
+        }
+      },
+      "manualReviewReasons": [
+        "nema-stvarnog-docx-uzorka"
+      ],
+      "profiles": [
+        {
+          "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski",
+          "programs": [
+            "Opći profil fakulteta"
+          ],
+          "workTypes": [
+            "graduate"
+          ],
+          "profileStatus": "partial",
+          "offeredOptionCount": 0,
+          "mappedOptionCount": 0,
+          "ruleIds": [],
+          "fixerIds": [],
+          "templateIds": [],
+          "realDocxSampleCount": 0,
+          "automaticTests": {
+            "profileCoverage": "pass",
+            "realCorpus": "not-run",
+            "syntheticClosedLoop": "not-run"
+          },
+          "closedLoopAxesRemaining": [],
+          "cellSummary": {
+            "cellCount": 31,
+            "coveredCount": 0,
+            "uncoveredCount": 31,
+            "resolvedCount": 0,
+            "byReason": {
+              "profil-ne-propisuje-os": 18,
+              "univerzalna-higijena-bez-dokaza": 9,
+              "closed-loop-nije-rijesio": 0,
+              "nema-dokaza": 0,
+              "ceka-ljudski-odabir": 2,
+              "trazi-ulaz-izvan-dokumenta": 2
+            }
+          },
+          "realCorpusOutcomes": {},
+          "manualReviewReasons": [
+            "nema-stvarnog-docx-uzorka"
+          ]
+        }
+      ]
+    },
+    {
       "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i",
       "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i",
       "catalogStatus": null,
@@ -40263,12 +40349,12 @@
       ]
     },
     {
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
-      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
+      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
       "catalogStatus": null,
       "profileCount": 1,
       "profileIds": [
-        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski"
+        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -40276,7 +40362,7 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski"
+        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 1,
@@ -40307,7 +40393,7 @@
       ],
       "profiles": [
         {
-          "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
+          "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -40349,12 +40435,12 @@
       ]
     },
     {
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
-      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
+      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
       "catalogStatus": null,
       "profileCount": 1,
       "profileIds": [
-        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski"
+        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -40362,7 +40448,7 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski"
+        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 1,
@@ -40393,7 +40479,7 @@
       ],
       "profiles": [
         {
-          "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
+          "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -40480,92 +40566,6 @@
       "profiles": [
         {
           "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski",
-          "programs": [
-            "Opći profil fakulteta"
-          ],
-          "workTypes": [
-            "graduate"
-          ],
-          "profileStatus": "partial",
-          "offeredOptionCount": 0,
-          "mappedOptionCount": 0,
-          "ruleIds": [],
-          "fixerIds": [],
-          "templateIds": [],
-          "realDocxSampleCount": 0,
-          "automaticTests": {
-            "profileCoverage": "pass",
-            "realCorpus": "not-run",
-            "syntheticClosedLoop": "not-run"
-          },
-          "closedLoopAxesRemaining": [],
-          "cellSummary": {
-            "cellCount": 31,
-            "coveredCount": 0,
-            "uncoveredCount": 31,
-            "resolvedCount": 0,
-            "byReason": {
-              "profil-ne-propisuje-os": 18,
-              "univerzalna-higijena-bez-dokaza": 9,
-              "closed-loop-nije-rijesio": 0,
-              "nema-dokaza": 0,
-              "ceka-ljudski-odabir": 2,
-              "trazi-ulaz-izvan-dokumenta": 2
-            }
-          },
-          "realCorpusOutcomes": {},
-          "manualReviewReasons": [
-            "nema-stvarnog-docx-uzorka"
-          ]
-        }
-      ]
-    },
-    {
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
-      "facultyLabel": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
-      "catalogStatus": null,
-      "profileCount": 1,
-      "profileIds": [
-        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski"
-      ],
-      "offeredOptionCount": 0,
-      "mappedOptionCount": 0,
-      "ruleIds": [],
-      "fixerIds": [],
-      "realDocxSampleCount": 0,
-      "profilesWithoutRealDocx": [
-        "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski"
-      ],
-      "automaticTestSummary": {
-        "profileCoveragePassCount": 1,
-        "profileCoverageFailCount": 0,
-        "realCorpusPassCount": 0,
-        "realCorpusReviewCount": 0,
-        "realCorpusNoOpCount": 0,
-        "realCorpusFailCount": 0,
-        "syntheticClosedLoopPassCount": 0,
-        "syntheticClosedLoopNotRunCount": 1
-      },
-      "cellSummary": {
-        "cellCount": 31,
-        "coveredCount": 0,
-        "uncoveredCount": 31,
-        "resolvedCount": 0,
-        "byReason": {
-          "profil-ne-propisuje-os": 18,
-          "univerzalna-higijena-bez-dokaza": 9,
-          "closed-loop-nije-rijesio": 0,
-          "nema-dokaza": 0,
-          "ceka-ljudski-odabir": 2,
-          "trazi-ulaz-izvan-dokumenta": 2
-        }
-      },
-      "manualReviewReasons": [
-        "nema-stvarnog-docx-uzorka"
-      ],
-      "profiles": [
-        {
-          "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -50816,13 +50816,13 @@
       ]
     },
     {
-      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
-        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski"
+        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
+        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -50830,8 +50830,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
-        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski"
+        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
+        "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -50862,7 +50862,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
+          "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -50902,7 +50902,7 @@
           ]
         },
         {
-          "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
+          "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -51158,14 +51158,14 @@
       ]
     },
     {
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
+      "facultyLabel": "rs-akademija-strukovnih-studija-sumadija-odsek",
       "catalogStatus": null,
       "profileCount": 3,
       "profileIds": [
-        "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
-        "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
-        "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki"
+        "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
+        "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
+        "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -51173,9 +51173,9 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
-        "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
-        "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki"
+        "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
+        "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
+        "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 3,
@@ -51206,7 +51206,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
+          "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -51246,7 +51246,7 @@
           ]
         },
         {
-          "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
+          "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -51286,7 +51286,7 @@
           ]
         },
         {
-          "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
+          "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -52736,13 +52736,13 @@
       ]
     },
     {
-      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
-      "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
+      "facultyLabel": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
-        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski"
+        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
+        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -52750,8 +52750,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
-        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski"
+        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
+        "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -52782,7 +52782,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
+          "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -52822,7 +52822,7 @@
           ]
         },
         {
-          "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
+          "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -54140,16 +54140,16 @@
       ]
     },
     {
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
-      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
+      "facultyLabel": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "catalogStatus": null,
       "profileCount": 5,
       "profileIds": [
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski"
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -54157,11 +54157,11 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
-        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski"
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
+        "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 5,
@@ -54192,7 +54192,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
+          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -54232,7 +54232,7 @@
           ]
         },
         {
-          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
+          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -54272,7 +54272,7 @@
           ]
         },
         {
-          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
+          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -54312,7 +54312,7 @@
           ]
         },
         {
-          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
+          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -54352,7 +54352,7 @@
           ]
         },
         {
-          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
+          "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -55074,13 +55074,13 @@
       ]
     },
     {
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-civilno",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
-        "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni"
+        "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
+        "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -55088,8 +55088,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
-        "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni"
+        "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
+        "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -55120,7 +55120,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
+          "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -55160,7 +55160,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
+          "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -55202,13 +55202,13 @@
       ]
     },
     {
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
-        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni"
+        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
+        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -55216,8 +55216,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
-        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni"
+        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
+        "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -55248,7 +55248,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
+          "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -55288,7 +55288,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
+          "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -55458,13 +55458,13 @@
       ]
     },
     {
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
-      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
+      "facultyLabel": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
       "catalogStatus": null,
       "profileCount": 2,
       "profileIds": [
-        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
-        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni"
+        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
+        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -55472,8 +55472,8 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
-        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni"
+        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
+        "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 2,
@@ -55504,7 +55504,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
+          "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -55544,7 +55544,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
+          "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -57808,12 +57808,12 @@
       ]
     },
     {
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
-      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
+      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
       "catalogStatus": null,
       "profileCount": 1,
       "profileIds": [
-        "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski"
+        "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -57821,7 +57821,7 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski"
+        "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 1,
@@ -57852,7 +57852,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
+          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -57894,14 +57894,14 @@
       ]
     },
     {
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
-      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
+      "facultyLabel": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "catalogStatus": null,
       "profileCount": 3,
       "profileIds": [
-        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
-        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
-        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski"
+        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
+        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
+        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -57909,9 +57909,9 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
-        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
-        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski"
+        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
+        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
+        "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 3,
@@ -57942,7 +57942,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
+          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -57982,7 +57982,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
+          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -58022,7 +58022,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
+          "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -61096,14 +61096,14 @@
       ]
     },
     {
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
-      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
+      "facultyLabel": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "catalogStatus": null,
       "profileCount": 3,
       "profileIds": [
-        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
-        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
-        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski"
+        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
+        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
+        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -61111,9 +61111,9 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
-        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
-        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski"
+        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
+        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
+        "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 3,
@@ -61144,7 +61144,7 @@
       ],
       "profiles": [
         {
-          "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
+          "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -61184,7 +61184,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
+          "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -61224,7 +61224,7 @@
           ]
         },
         {
-          "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
+          "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -67819,12 +67819,12 @@
       ]
     },
     {
-      "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
-      "facultyLabel": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
+      "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
+      "facultyLabel": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
       "catalogStatus": null,
       "profileCount": 1,
       "profileIds": [
-        "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski"
+        "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -67832,7 +67832,7 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski"
+        "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 1,
@@ -67863,7 +67863,7 @@
       ],
       "profiles": [
         {
-          "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
+          "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski",
           "programs": [
             "Opći profil fakulteta"
           ],
@@ -68547,12 +68547,12 @@
       ]
     },
     {
-      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
-      "facultyLabel": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
+      "facultyLabel": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
       "catalogStatus": null,
       "profileCount": 1,
       "profileIds": [
-        "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski"
+        "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski"
       ],
       "offeredOptionCount": 0,
       "mappedOptionCount": 0,
@@ -68560,7 +68560,7 @@
       "fixerIds": [],
       "realDocxSampleCount": 0,
       "profilesWithoutRealDocx": [
-        "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski"
+        "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski"
       ],
       "automaticTestSummary": {
         "profileCoveragePassCount": 1,
@@ -68591,7 +68591,7 @@
       ],
       "profiles": [
         {
-          "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
+          "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski",
           "programs": [
             "Opći profil fakulteta"
           ],

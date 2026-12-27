@@ -2081,9 +2081,9 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       }
     ],
-    "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski": [
+    "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski": [
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski--font",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -2109,7 +2109,7 @@
         "verifiedHash": "bbffaa64fef5c10d8417456afb5bd046057e23f58e57f89c8dba05ac1c9d20cb"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski--font-size",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -2135,7 +2135,7 @@
         "verifiedHash": "bbffaa64fef5c10d8417456afb5bd046057e23f58e57f89c8dba05ac1c9d20cb"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski--line-spacing",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -2159,7 +2159,7 @@
         "verifiedHash": "bbffaa64fef5c10d8417456afb5bd046057e23f58e57f89c8dba05ac1c9d20cb"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski--margins",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -2188,9 +2188,9 @@
         "verifiedHash": "bbffaa64fef5c10d8417456afb5bd046057e23f58e57f89c8dba05ac1c9d20cb"
       }
     ],
-    "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski": [
+    "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski": [
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski--font",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -2216,7 +2216,7 @@
         "verifiedHash": "d2653482355c8231260c521c581b9b662dd42a281162683f3760d1c3892de216"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski--font-size",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -2242,7 +2242,7 @@
         "verifiedHash": "d2653482355c8231260c521c581b9b662dd42a281162683f3760d1c3892de216"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski--line-spacing",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -2266,7 +2266,7 @@
         "verifiedHash": "d2653482355c8231260c521c581b9b662dd42a281162683f3760d1c3892de216"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski--margins",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -2295,9 +2295,9 @@
         "verifiedHash": "d2653482355c8231260c521c581b9b662dd42a281162683f3760d1c3892de216"
       }
     ],
-    "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski": [
+    "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski": [
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski--font",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman",
@@ -2329,7 +2329,7 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski--font-size",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -2355,7 +2355,7 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski--line-spacing",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -2379,7 +2379,7 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski--margins",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -4840,9 +4840,9 @@
         "verifiedHash": "3cc56156b862de0870a5b47975ba14f0b283391a0117a8efefeb76dcfc1e2516"
       }
     ],
-    "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski": [
+    "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski": [
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski--font",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman",
@@ -4874,7 +4874,7 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski--font-size",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -4900,7 +4900,7 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski--line-spacing",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -4924,7 +4924,7 @@
         "verifiedHash": "d4cd69280f8c00305a3674d0b67ae5c5bf55acb347b2dfa021220a17eadbb958"
       },
       {
-        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski--margins",
+        "ruleId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -7702,9 +7702,9 @@
         "verifiedHash": "27bad1d63f14783d7d6ee6151ed637c167cf733cfebbca64807f85569a5aa3ca"
       }
     ],
-    "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni": [
+    "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni": [
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni--font",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -7730,7 +7730,7 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni--font-size",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -7756,7 +7756,7 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni--line-spacing",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -7780,7 +7780,7 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni--margins",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -7809,9 +7809,9 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       }
     ],
-    "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski": [
+    "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski": [
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski--font",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -7837,7 +7837,7 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski--font-size",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -7863,7 +7863,7 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski--line-spacing",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -7887,7 +7887,7 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski--margins",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -7916,9 +7916,9 @@
         "verifiedHash": "5d0a5c822c78bb6c785e955f6a63517aa66510d73cd05ddf95e7fe1db8ffc097"
       }
     ],
-    "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski": [
+    "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski": [
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski--font",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman",
@@ -7950,7 +7950,7 @@
         "verifiedHash": "27bad1d63f14783d7d6ee6151ed637c167cf733cfebbca64807f85569a5aa3ca"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski--font-size",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -7976,7 +7976,7 @@
         "verifiedHash": "27bad1d63f14783d7d6ee6151ed637c167cf733cfebbca64807f85569a5aa3ca"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski--line-spacing",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -8000,7 +8000,7 @@
         "verifiedHash": "27bad1d63f14783d7d6ee6151ed637c167cf733cfebbca64807f85569a5aa3ca"
       },
       {
-        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski--margins",
+        "ruleId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -12188,9 +12188,9 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       }
     ],
-    "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski": [
+    "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski": [
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski--font",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -12216,7 +12216,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski--font-size",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -12242,7 +12242,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski--line-spacing",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -12266,7 +12266,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski--margins",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -12295,9 +12295,9 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       }
     ],
-    "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni": [
+    "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni": [
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni--font",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -12323,7 +12323,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni--font-size",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -12349,7 +12349,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni--line-spacing",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -12373,7 +12373,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni--margins",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -12830,9 +12830,9 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       }
     ],
-    "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski": [
+    "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski": [
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski--font",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -12858,7 +12858,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski--font-size",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -12884,7 +12884,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski--line-spacing",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -12908,7 +12908,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski--margins",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -12937,9 +12937,9 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       }
     ],
-    "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni": [
+    "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni": [
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni--font",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -12965,7 +12965,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni--font-size",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -12991,7 +12991,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni--line-spacing",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -13015,7 +13015,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni--margins",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -13472,9 +13472,9 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       }
     ],
-    "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski": [
+    "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski": [
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski--font",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -13500,7 +13500,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski--font-size",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -13526,7 +13526,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski--line-spacing",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -13550,7 +13550,7 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski--margins",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -13579,9 +13579,9 @@
         "verifiedHash": "562f910f3ab06c1c11c588465b21a60a80b76f66344ac3fe6ef323ba8aa29f90"
       }
     ],
-    "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni": [
+    "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni": [
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni--font",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -13607,7 +13607,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni--font-size",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -13633,7 +13633,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni--line-spacing",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -13657,7 +13657,7 @@
         "verifiedHash": "1c5edee9322de5f0e892f2f60ff7fe6bb0dea5049b95e643334a0491a0308db2"
       },
       {
-        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni--margins",
+        "ruleId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -16919,9 +16919,9 @@
         "verifiedHash": "3dcc63b8df306ea7c65fcacdb6cb67ecc935fdb5d8e96d268ebe6a1e49f171ac"
       }
     ],
-    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski": [
+    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski": [
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski--font",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -16947,7 +16947,7 @@
         "verifiedHash": "746909f87c1b31057ba5fce780199c31aeb69965de022936ef69725b73e93a6a"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski--font-size",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -16973,7 +16973,7 @@
         "verifiedHash": "746909f87c1b31057ba5fce780199c31aeb69965de022936ef69725b73e93a6a"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski--margins",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -17002,9 +17002,9 @@
         "verifiedHash": "746909f87c1b31057ba5fce780199c31aeb69965de022936ef69725b73e93a6a"
       }
     ],
-    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni": [
+    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni": [
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni--font",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni--font",
         "checkId": "font",
         "value": [
           "Arial"
@@ -17030,7 +17030,7 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni--font-size",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -17056,7 +17056,7 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni--line-spacing",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -17080,7 +17080,7 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni--margins",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -17109,9 +17109,9 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       }
     ],
-    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski": [
+    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski": [
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski--font",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -17137,7 +17137,7 @@
         "verifiedHash": "309e14f68f486457774e9ea297ef726701bb13bfaf8a377f3f8ffa56b8e1559e"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski--font-size",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -17163,7 +17163,7 @@
         "verifiedHash": "309e14f68f486457774e9ea297ef726701bb13bfaf8a377f3f8ffa56b8e1559e"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski--line-spacing",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -17187,7 +17187,7 @@
         "verifiedHash": "309e14f68f486457774e9ea297ef726701bb13bfaf8a377f3f8ffa56b8e1559e"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski--margins",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -17216,9 +17216,9 @@
         "verifiedHash": "309e14f68f486457774e9ea297ef726701bb13bfaf8a377f3f8ffa56b8e1559e"
       }
     ],
-    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski": [
+    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski": [
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski--font",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski--font",
         "checkId": "font",
         "value": [
           "Arial"
@@ -17244,7 +17244,7 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski--font-size",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -17270,7 +17270,7 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski--line-spacing",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -17294,7 +17294,7 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski--margins",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -17323,9 +17323,9 @@
         "verifiedHash": "99e6064b87c0118b44a4f8d343e25fa24b79034c2b5db6dbc7bc06d3aade35dc"
       }
     ],
-    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski": [
+    "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski": [
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski--font",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman",
@@ -17357,7 +17357,7 @@
         "verifiedHash": "3dcc63b8df306ea7c65fcacdb6cb67ecc935fdb5d8e96d268ebe6a1e49f171ac"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski--font-size",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -17383,7 +17383,7 @@
         "verifiedHash": "3dcc63b8df306ea7c65fcacdb6cb67ecc935fdb5d8e96d268ebe6a1e49f171ac"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski--line-spacing",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -17407,7 +17407,7 @@
         "verifiedHash": "3dcc63b8df306ea7c65fcacdb6cb67ecc935fdb5d8e96d268ebe6a1e49f171ac"
       },
       {
-        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski--margins",
+        "ruleId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 3,
@@ -18697,9 +18697,9 @@
         "verifiedHash": "80fb662247e35c88948b4d602412dfdb5312a99b951ce91723d3e1b61fcd6497"
       }
     ],
-    "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni": [
+    "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni": [
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni--font",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -18725,7 +18725,7 @@
         "verifiedHash": "37e2ab5b7de455e5fae06cd2d40b04f704519297666ef73b651ce6404cfbb5f9"
       },
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni--font-size",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -18751,7 +18751,7 @@
         "verifiedHash": "37e2ab5b7de455e5fae06cd2d40b04f704519297666ef73b651ce6404cfbb5f9"
       },
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni--line-spacing",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -18775,7 +18775,7 @@
         "verifiedHash": "37e2ab5b7de455e5fae06cd2d40b04f704519297666ef73b651ce6404cfbb5f9"
       },
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni--margins",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -18804,9 +18804,9 @@
         "verifiedHash": "37e2ab5b7de455e5fae06cd2d40b04f704519297666ef73b651ce6404cfbb5f9"
       }
     ],
-    "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski": [
+    "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski": [
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski--font",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -18832,7 +18832,7 @@
         "verifiedHash": "80fb662247e35c88948b4d602412dfdb5312a99b951ce91723d3e1b61fcd6497"
       },
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski--font-size",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -18858,7 +18858,7 @@
         "verifiedHash": "80fb662247e35c88948b4d602412dfdb5312a99b951ce91723d3e1b61fcd6497"
       },
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski--line-spacing",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -18882,7 +18882,7 @@
         "verifiedHash": "80fb662247e35c88948b4d602412dfdb5312a99b951ce91723d3e1b61fcd6497"
       },
       {
-        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski--margins",
+        "ruleId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -20938,9 +20938,9 @@
         "verifiedHash": "0c3d7042040cebfea9a22c1e4c827944a99fcd7a1a240f2c14f3499cf4bf33e3"
       }
     ],
-    "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni": [
+    "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni": [
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni--font",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -20966,7 +20966,7 @@
         "verifiedHash": "f201ec8347043db45ffc9246fccffb34d2a29845611c74d6e18d7bc8adf7e5b0"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni--font-size",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -20992,7 +20992,7 @@
         "verifiedHash": "f201ec8347043db45ffc9246fccffb34d2a29845611c74d6e18d7bc8adf7e5b0"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni--line-spacing",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21016,7 +21016,7 @@
         "verifiedHash": "f201ec8347043db45ffc9246fccffb34d2a29845611c74d6e18d7bc8adf7e5b0"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni--margins",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 3,
@@ -21045,9 +21045,9 @@
         "verifiedHash": "f201ec8347043db45ffc9246fccffb34d2a29845611c74d6e18d7bc8adf7e5b0"
       }
     ],
-    "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski": [
+    "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski": [
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski--font",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -21073,7 +21073,7 @@
         "verifiedHash": "59110c4cd0bb95340e6d31295228c7105d46241a52e4cb58aa8c336f741ece08"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski--font-size",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -21099,7 +21099,7 @@
         "verifiedHash": "59110c4cd0bb95340e6d31295228c7105d46241a52e4cb58aa8c336f741ece08"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski--line-spacing",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -21123,7 +21123,7 @@
         "verifiedHash": "59110c4cd0bb95340e6d31295228c7105d46241a52e4cb58aa8c336f741ece08"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski--margins",
+        "ruleId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 3,
@@ -22408,9 +22408,9 @@
         "verifiedHash": "5ca8be7c7631192929462da131a0d85d2cc836ae53b2fdad1ae2fa1b623c6434"
       }
     ],
-    "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni": [
+    "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni": [
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni--font",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -22436,7 +22436,7 @@
         "verifiedHash": "5287209d622ff95faf78d8e15f30531d87e1315349aeb87c9107dbc9d76c1a34"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni--font-size",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -22462,7 +22462,7 @@
         "verifiedHash": "5287209d622ff95faf78d8e15f30531d87e1315349aeb87c9107dbc9d76c1a34"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni--line-spacing",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -22486,7 +22486,7 @@
         "verifiedHash": "5287209d622ff95faf78d8e15f30531d87e1315349aeb87c9107dbc9d76c1a34"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni--margins",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.54,
@@ -22515,9 +22515,9 @@
         "verifiedHash": "5287209d622ff95faf78d8e15f30531d87e1315349aeb87c9107dbc9d76c1a34"
       }
     ],
-    "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski": [
+    "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski": [
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski--font",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman",
@@ -22549,7 +22549,7 @@
         "verifiedHash": "5ca8be7c7631192929462da131a0d85d2cc836ae53b2fdad1ae2fa1b623c6434"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski--font-size",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -22575,7 +22575,7 @@
         "verifiedHash": "5ca8be7c7631192929462da131a0d85d2cc836ae53b2fdad1ae2fa1b623c6434"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski--line-spacing",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -22599,7 +22599,7 @@
         "verifiedHash": "5ca8be7c7631192929462da131a0d85d2cc836ae53b2fdad1ae2fa1b623c6434"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski--margins",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.54,
@@ -22628,9 +22628,9 @@
         "verifiedHash": "5ca8be7c7631192929462da131a0d85d2cc836ae53b2fdad1ae2fa1b623c6434"
       }
     ],
-    "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki": [
+    "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki": [
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki--font",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -22656,7 +22656,7 @@
         "verifiedHash": "aad89d6f062ea9a64c3823ed5bdea60378b0ebb71cadea77dabc8508b74fd8c6"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki--font-size",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -22682,7 +22682,7 @@
         "verifiedHash": "aad89d6f062ea9a64c3823ed5bdea60378b0ebb71cadea77dabc8508b74fd8c6"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki--line-spacing",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -22706,7 +22706,7 @@
         "verifiedHash": "aad89d6f062ea9a64c3823ed5bdea60378b0ebb71cadea77dabc8508b74fd8c6"
       },
       {
-        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki--margins",
+        "ruleId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki--margins",
         "checkId": "margins",
         "value": {
           "top": 2.54,

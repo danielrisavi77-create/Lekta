@@ -1221,12 +1221,12 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-seminarski** — 0 ponudjenih opcija
 - **ba-univerzitet-finra-tuzla-fakultet-tehnickih-nauka-zavrsni** — 0 ponudjenih opcija
 
-## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i)
+## ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva (ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva)
 
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski** — 0 ponudjenih opcija
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski** — 0 ponudjenih opcija
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski** — 0 ponudjenih opcija
-- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski** — 0 ponudjenih opcija
+- **ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni** — 0 ponudjenih opcija
 
 ## ba-univerzitet-finra-tuzla-sve (ba-univerzitet-finra-tuzla-sve)
 
@@ -1496,11 +1496,11 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-specijalisticki** — 0 ponudjenih opcija
 - **me-univerzitet-adriatik-fakultet-za-poslovnu-ekonomiju-i-zavrsni** — 0 ponudjenih opcija
 
-## me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije (me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije)
+## me-univerzitet-adriatik-fakultet-za-saobracaj-i (me-univerzitet-adriatik-fakultet-za-saobracaj-i)
 
-- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski** — 0 ponudjenih opcija
-- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki** — 0 ponudjenih opcija
-- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki** — 0 ponudjenih opcija
+- **me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni** — 0 ponudjenih opcija
 
 ## me-univerzitet-crne-gore-centar-za-interdisciplinarne (me-univerzitet-crne-gore-centar-za-interdisciplinarne)
 
@@ -1642,25 +1642,25 @@ Ukupno profila bez uzorka: **1226/1231**.
 
 - **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-biznis-i-diplomski** — 0 ponudjenih opcija
 
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za (mk-univerzitet-na-jugoistocna-evropa-fakultet-za)
+
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski** — 0 ponudjenih opcija
+
 ## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici)
 
 - **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski** — 0 ponudjenih opcija
 
-## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d)
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d)
 
-- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski** — 0 ponudjenih opcija
 
-## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8 (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8)
+## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8 (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8)
 
-- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski** — 0 ponudjenih opcija
+- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski** — 0 ponudjenih opcija
 
 ## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki)
 
 - **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski** — 0 ponudjenih opcija
-
-## mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni (mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni)
-
-- **mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski** — 0 ponudjenih opcija
 
 ## mk-univerzitet-na-jugoistocna-evropa-praven-fakultet (mk-univerzitet-na-jugoistocna-evropa-praven-fakultet)
 
@@ -1857,10 +1857,10 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **rs-akademija-strukovnih-studija-sabac-odsek-za-specijalisticki** — 0 ponudjenih opcija
 - **rs-akademija-strukovnih-studija-sabac-odsek-za-zavrsni** — 0 ponudjenih opcija
 
-## rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i (rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i)
+## rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske (rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske)
 
-- **rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski** — 0 ponudjenih opcija
-- **rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni** — 0 ponudjenih opcija
 
 ## rs-akademija-strukovnih-studija-sirmijum (rs-akademija-strukovnih-studija-sirmijum)
 
@@ -1871,11 +1871,11 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **rs-akademija-strukovnih-studija-sumadija-diplomski** — 0 ponudjenih opcija
 - **rs-akademija-strukovnih-studija-sumadija-zavrsni** — 0 ponudjenih opcija
 
-## rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac (rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac)
+## rs-akademija-strukovnih-studija-sumadija-odsek (rs-akademija-strukovnih-studija-sumadija-odsek)
 
-- **rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski** — 0 ponudjenih opcija
-- **rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki** — 0 ponudjenih opcija
-- **rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-diplomski** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki** — 0 ponudjenih opcija
+- **rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni** — 0 ponudjenih opcija
 
 ## rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac (rs-akademija-strukovnih-studija-sumadija-odsek-kragujevac)
 
@@ -1932,10 +1932,10 @@ Ukupno profila bez uzorka: **1226/1231**.
 
 - **rs-atuss-vzs-zavrsni** — 0 ponudjenih opcija
 
-## rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih (rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih)
+## rs-beogradska-akademija-poslovnih-i-umetnic-odsek (rs-beogradska-akademija-poslovnih-i-umetnic-odsek)
 
-- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski** — 0 ponudjenih opcija
-- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni** — 0 ponudjenih opcija
+- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski** — 0 ponudjenih opcija
+- **rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni** — 0 ponudjenih opcija
 
 ## rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za (rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za)
 
@@ -1983,13 +1983,13 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **rs-megatrend-univerzitet-sve-seminarski** — 0 ponudjenih opcija
 - **rs-megatrend-univerzitet-sve-zavrsni** — 0 ponudjenih opcija
 
-## rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju (rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju)
+## rs-metropolitan-univerzitet-fakultet-za-primenjenu (rs-metropolitan-univerzitet-fakultet-za-primenjenu)
 
-- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski** — 0 ponudjenih opcija
-- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski** — 0 ponudjenih opcija
-- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski** — 0 ponudjenih opcija
-- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski** — 0 ponudjenih opcija
-- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski** — 0 ponudjenih opcija
+- **rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni** — 0 ponudjenih opcija
 
 ## rs-metropolitan-univerzitet-fefa (rs-metropolitan-univerzitet-fefa)
 
@@ -2015,25 +2015,25 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-seminarski** — 0 ponudjenih opcija
 - **rs-univerzitet-edukons-fakultet-za-usluzni-biznis-fabus-zavrsni** — 0 ponudjenih opcija
 
-## rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo (rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo)
+## rs-univerzitet-megatrend-fakultet-za-civilno (rs-univerzitet-megatrend-fakultet-za-civilno)
 
-- **rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski** — 0 ponudjenih opcija
-- **rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-civilno-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni** — 0 ponudjenih opcija
 
-## rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez (rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez)
+## rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke (rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke)
 
-- **rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski** — 0 ponudjenih opcija
-- **rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni** — 0 ponudjenih opcija
 
 ## rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije (rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije)
 
 - **rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-seminarski** — 0 ponudjenih opcija
 - **rs-univerzitet-megatrend-fakultet-za-kulturu-i-medije-zavrsni** — 0 ponudjenih opcija
 
-## rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju (rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju)
+## rs-univerzitet-megatrend-fakultet-za-medjunarodnu (rs-univerzitet-megatrend-fakultet-za-medjunarodnu)
 
-- **rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski** — 0 ponudjenih opcija
-- **rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni** — 0 ponudjenih opcija
 
 ## rs-univerzitet-megatrend-fakultet-za-poslovne-studije (rs-univerzitet-megatrend-fakultet-za-poslovne-studije)
 
@@ -2125,15 +2125,15 @@ Ukupno profila bez uzorka: **1226/1231**.
 
 - **rs-univerzitet-u-beogradu-fakultet-za-fizicku-hemiju-doktorski** — 0 ponudjenih opcija
 
-## rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i (rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i)
+## rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja (rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja)
 
-- **rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski** — 0 ponudjenih opcija
 
-## rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i (rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i)
+## rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju (rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju)
 
-- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski** — 0 ponudjenih opcija
-- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski** — 0 ponudjenih opcija
-- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski** — 0 ponudjenih opcija
 
 ## rs-univerzitet-u-beogradu-farmaceutski-fakultet (rs-univerzitet-u-beogradu-farmaceutski-fakultet)
 
@@ -2256,11 +2256,11 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-diplomski** — 0 ponudjenih opcija
 - **rs-univerzitet-u-kragujevcu-fakultet-pedagoskih-nauka-doktorski** — 0 ponudjenih opcija
 
-## rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku (rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku)
+## rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u (rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u)
 
-- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski** — 0 ponudjenih opcija
-- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski** — 0 ponudjenih opcija
-- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski** — 0 ponudjenih opcija
+- **rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni** — 0 ponudjenih opcija
 
 ## rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i (rs-univerzitet-u-kragujevcu-fakultet-za-hotelijerstvo-i)
 
@@ -2513,9 +2513,9 @@ Ukupno profila bez uzorka: **1226/1231**.
 - **si-fakulteta-za-dizajn-sve-seminarski** — 0 ponudjenih opcija
 - **si-fakulteta-za-dizajn-sve-zavrsni** — 0 ponudjenih opcija
 
-## si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve (si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve)
+## si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici (si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici)
 
-- **si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski** — 0 ponudjenih opcija
+- **si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski** — 0 ponudjenih opcija
 
 ## si-fakulteta-za-varstvo-okolja (si-fakulteta-za-varstvo-okolja)
 
@@ -2544,9 +2544,9 @@ Ukupno profila bez uzorka: **1226/1231**.
 
 - **si-solski-center-sentjur-sve-diplomski** — 0 ponudjenih opcija
 
-## si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve (si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve)
+## si-solski-center-za-posto-ekonomijo-in-telekomunikacije (si-solski-center-za-posto-ekonomijo-in-telekomunikacije)
 
-- **si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski** — 0 ponudjenih opcija
+- **si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski** — 0 ponudjenih opcija
 
 ## si-univerza-na-primorskem-fvz (si-univerza-na-primorskem-fvz)
 

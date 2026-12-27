@@ -12385,8 +12385,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12396,8 +12396,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12407,8 +12407,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12418,8 +12418,8 @@
     "status": "partial"
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12715,8 +12715,8 @@
     "status": "partial"
   },
   {
-    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
-    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
+    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12726,8 +12726,8 @@
     "status": "partial"
   },
   {
-    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
-    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
+    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -12737,8 +12737,8 @@
     "status": "partial"
   },
   {
-    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
-    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki",
+    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -14054,8 +14054,8 @@
     "status": "partial"
   },
   {
-    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
-    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
+    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski",
+    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -14065,8 +14065,8 @@
     "status": "partial"
   },
   {
-    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
-    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
+    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski",
+    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -14076,8 +14076,8 @@
     "status": "partial"
   },
   {
-    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
-    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
+    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski",
+    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -14947,8 +14947,8 @@
     "status": "partial"
   },
   {
-    "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
-    "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
+    "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski",
+    "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15046,8 +15046,8 @@
     "status": "partial"
   },
   {
-    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
-    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski",
+    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15321,8 +15321,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15332,8 +15332,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15343,8 +15343,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15585,8 +15585,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15882,8 +15882,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
-    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
+    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15893,8 +15893,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
-    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
+    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -15904,8 +15904,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
-    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
+    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16410,8 +16410,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16421,8 +16421,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16476,8 +16476,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16487,8 +16487,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16542,8 +16542,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16553,8 +16553,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16920,8 +16920,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16931,8 +16931,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16942,8 +16942,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16955,8 +16955,8 @@
     "variantLabel": "Diplomski rad"
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -16968,8 +16968,8 @@
     "variantLabel": "Magistarski rad"
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17111,8 +17111,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
-    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
+    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17122,8 +17122,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
-    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski",
+    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17342,8 +17342,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
-    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
+    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17353,8 +17353,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
-    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski",
+    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17496,8 +17496,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
-    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
+    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17507,8 +17507,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
-    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
+    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
     "programs": [
       "Opći profil fakulteta"
     ],
@@ -17518,8 +17518,8 @@
     "status": "partial"
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
-    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki",
+    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
     "programs": [
       "Opći profil fakulteta"
     ],

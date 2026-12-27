@@ -18,7 +18,7 @@ const rastavi = (pem) => pem.match(/-----BEGIN CERTIFICATE-----[\s\S]+?-----END 
 const poznati = () => (existsSync(DATOTEKA) ? rastavi(readFileSync(DATOTEKA, 'utf8')) : []);
 
 /** Vodi li certifikat, izravno ili preko drugih karika, do nekog od pouzdanih korijena. */
-export function vodiDoKorijena(pem, karike, korijeni, dubina = 0) {
+function vodiDoKorijena(pem, karike, korijeni, dubina = 0) {
   const c = new X509Certificate(pem);
   const izdao = (x) => { const r = new X509Certificate(x); return c.checkIssued(r) && c.verify(r.publicKey); };
   if (!c.ca || Date.parse(c.validTo) < Date.now()) return false;
@@ -26,7 +26,7 @@ export function vodiDoKorijena(pem, karike, korijeni, dubina = 0) {
   return dubina < 3 && karike.some((k) => k !== pem && izdao(k) && vodiDoKorijena(k, karike, korijeni, dubina + 1));
 }
 
-export function dodajKarike() {
+function dodajKarike() {
   const karike = poznati();
   if (karike.length && tls.setDefaultCACertificates) tls.setDefaultCACertificates([...tls.getCACertificates('default'), ...karike]);
   return karike.length;

@@ -1220,19 +1220,19 @@
     "toc",
     "page-numbers"
   ],
-  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski": [
+  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski": [
+  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski": [
+  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski": [
     "font",
     "font-size",
     "margins",
@@ -1241,7 +1241,7 @@
     "toc",
     "page-numbers"
   ],
-  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni": [
+  "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -3208,20 +3208,20 @@
     "toc",
     "page-numbers"
   ],
-  "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski": [
+  "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki": [
+  "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki": [
     "margins",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni": [
+  "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -3687,6 +3687,13 @@
     "toc",
     "page-numbers"
   ],
+  "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski": [
+    "margins",
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski": [
     "margins",
     "justify",
@@ -3694,14 +3701,14 @@
     "toc",
     "page-numbers"
   ],
-  "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski": [
+  "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski": [
     "margins",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski": [
+  "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski": [
     "margins",
     "justify",
     "paper-size",
@@ -3709,13 +3716,6 @@
     "page-numbers"
   ],
   "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski": [
-    "margins",
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski": [
     "margins",
     "justify",
     "paper-size",
@@ -4615,13 +4615,13 @@
     "toc",
     "page-numbers"
   ],
-  "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski": [
+  "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni": [
+  "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -4652,19 +4652,7 @@
     "toc",
     "page-numbers"
   ],
-  "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni": [
+  "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski": [
     "justify",
     "paper-size",
     "toc",
@@ -4682,6 +4670,12 @@
     "toc",
     "page-numbers"
   ],
+  "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
   "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski": [
     "justify",
     "paper-size",
@@ -4689,6 +4683,12 @@
     "page-numbers"
   ],
   "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -4825,13 +4825,7 @@
     "toc",
     "page-numbers"
   ],
-  "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski": [
-    "justify",
-    "paper-size",
-    "toc",
-    "page-numbers"
-  ],
-  "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni": [
+  "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski": [
     "justify",
     "paper-size",
     "toc",
@@ -4851,6 +4845,12 @@
     "page-numbers"
   ],
   "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni": [
+    "justify",
+    "paper-size",
+    "toc",
+    "page-numbers"
+  ],
+  "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -4981,13 +4981,13 @@
     "toc",
     "page-numbers"
   ],
-  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski": [
+  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski": [
+  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski": [
     "font",
     "font-size",
     "justify",
@@ -4995,20 +4995,20 @@
     "toc",
     "page-numbers"
   ],
-  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski": [
+  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski": [
+  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski": [
     "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni": [
+  "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni": [
     "font",
     "font-size",
     "justify",
@@ -5093,25 +5093,25 @@
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski": [
+  "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni": [
+  "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski": [
+  "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni": [
+  "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -5129,13 +5129,13 @@
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski": [
+  "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni": [
+  "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -5357,25 +5357,25 @@
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski": [
+  "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski": [
+  "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski": [
+  "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski": [
+  "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski": [
     "justify",
     "paper-size",
     "toc",
@@ -5683,19 +5683,19 @@
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski": [
+  "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski": [
+  "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski": [
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni": [
+  "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni": [
     "justify",
     "paper-size",
     "toc",
@@ -6323,7 +6323,7 @@
     "toc",
     "page-numbers"
   ],
-  "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski": [
+  "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski": [
     "margins",
     "justify",
     "paper-size",
@@ -6388,14 +6388,14 @@
     "toc",
     "page-numbers"
   ],
-  "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski": [
+  "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski": [
     "line-spacing",
     "justify",
     "paper-size",
     "toc",
     "page-numbers"
   ],
-  "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek": [
+  "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek": [
     "line-spacing",
     "justify",
     "paper-size",

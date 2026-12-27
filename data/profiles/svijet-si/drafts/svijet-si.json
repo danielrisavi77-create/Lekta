@@ -6788,9 +6788,9 @@
         "verifiedHash": "1b92afa39a5732519943c7268825bc1d4e788f15d85cf3ae988463700b2c8140"
       }
     ],
-    "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski": [
+    "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski": [
       {
-        "ruleId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski--font",
+        "ruleId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -6816,7 +6816,7 @@
         "verifiedHash": "b8bdbb30fbfc47190fea9d928877f37ac079713937b539bf0b407e3c54d9c1eb"
       },
       {
-        "ruleId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski--font-size",
+        "ruleId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -6842,7 +6842,7 @@
         "verifiedHash": "b8bdbb30fbfc47190fea9d928877f37ac079713937b539bf0b407e3c54d9c1eb"
       },
       {
-        "ruleId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski--line-spacing",
+        "ruleId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -7669,9 +7669,9 @@
         "verifiedHash": "9f13751733945fbbed15328e66bd5c709553eb33c072bf92d06a0b3f1d2ed9a4"
       }
     ],
-    "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski": [
+    "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski": [
       {
-        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski--font",
+        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski--font",
         "checkId": "font",
         "value": [
           "Arial",
@@ -7698,7 +7698,7 @@
         "verifiedHash": "d068720f07e67769ebf1aa9f13482e59605299993e7dc78756ca3b7092f3744c"
       },
       {
-        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski--font-size",
+        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -7724,7 +7724,7 @@
         "verifiedHash": "d068720f07e67769ebf1aa9f13482e59605299993e7dc78756ca3b7092f3744c"
       },
       {
-        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski--margins",
+        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski--margins",
         "checkId": "margins",
         "value": {
           "top": 3.5,
@@ -7753,9 +7753,9 @@
         "verifiedHash": "d068720f07e67769ebf1aa9f13482e59605299993e7dc78756ca3b7092f3744c"
       }
     ],
-    "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek": [
+    "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek": [
       {
-        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek--font",
+        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -7781,7 +7781,7 @@
         "verifiedHash": "4467085acb8f6f3069e94018d4f83102a411df53ae34795ee1fbbe761c59e496"
       },
       {
-        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek--font-size",
+        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -7807,7 +7807,7 @@
         "verifiedHash": "4467085acb8f6f3069e94018d4f83102a411df53ae34795ee1fbbe761c59e496"
       },
       {
-        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek--margins",
+        "ruleId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,

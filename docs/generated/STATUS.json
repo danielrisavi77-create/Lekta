@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "nazivnici": {
-    "registriranihProfila": 724,
-    "ledgerRedaka": 756,
-    "ledgerJedinstvenihProfila": 731,
+    "registriranihProfila": 1231,
+    "ledgerRedaka": 1280,
+    "ledgerJedinstvenihProfila": 1254,
     "objasnjenje": "Redaka je vise od profila jer profil s vise vrsta rada nosi po redak za svaku. Jedinstvenih profila u ledgeru je vise nego u registru jer ledger biljezi i retke koji nisu registrirani profili; oni su izdvojeni u `anomalije`."
   },
   "anomalije": {
@@ -30,15 +30,31 @@
     ],
     "uLedgeruNeURegistru": [
       "ba-sum-ff-studij-psihologije",
+      "ba-unmo-nf-doktorski-studij-iz-oblasti-kineziologije",
       "ba-unsa-ff-odsjek-za-komparativnu-knjizevnost-i-informacijske-nauke",
       "ba-unsa-pfsa-hpbih-hdbih",
       "ba-unze-ff-odsjek-za-njemacki-jezik-i-knjizevnost",
+      "me-university-of-montenegro-mf-osnove-bezbjednosti-saobracaja",
       "radno-socijalno-pravo",
+      "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-odsek-za-umetnost-i-dizajn",
+      "rs-univerzitet-u-beogradu-fakultet-bezbednosti-sociologija-politike",
+      "rs-univerzitet-u-beogradu-pravni-fakultet-krivicnopravna-uza-naucna-oblast",
+      "rs-univerzitet-u-beogradu-pravni-fakultet-osnovi-ekonomije",
+      "rs-univerzitet-u-novom-sadu-polj-veterinarska-medicina",
+      "rs-univerzitet-u-novom-sadu-polj-veterinarska-medicina-specijalisticki",
+      "rs-visoka-poslovna-skola-strukovnih-studija-2-medunarodna-trgovina",
+      "rs-visoka-poslovna-skola-strukovnih-studija-2-nacionalna-ekonomija",
+      "rs-visoka-poslovna-skola-strukovnih-studija-2-osnovi-ekonomije",
+      "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek",
+      "si-univerza-v-ljubljani-ntf-oddelek-za-geologijo",
+      "si-univerza-v-ljubljani-ntf-oddelek-za-materiale-in-metalurgijo",
+      "si-univerza-v-ljubljani-ntf-oddelek-za-tekstilstvo-grafiko-in-oblikovanje",
+      "si-univerza-v-ljubljani-pef-kognitivna-znanost",
       "sociologija",
       "trgovacko-pravo"
     ]
   },
-  "generatedAt": "2026-12-27T03:52:28.915Z",
-  "generatedFromCommit": "fcecab558ee5d7cad1a16d335921fa072765f3fc",
+  "generatedAt": "2026-12-27T05:34:19.558Z",
+  "generatedFromCommit": "8af5bdc27c3e887ea73c41a61ce52de5e2999979",
   "generator": "npm run status"
 }

@@ -488,9 +488,9 @@ def html_text(path: str) -> str:
 
 
 def ocr_sidecar(path: str) -> str:
-    """Tekst iz pratitelja uz izvor: `<ime>-ocr.txt` (OCR skenirane stranice) ili `<ime>-text.txt`
+    """Tekst iz pratitelja uz izvor: `<ime>-ocr.txt` ili `<ime>.snapshot-ocr.txt` (OCR skenirane stranice) ili `<ime>-text.txt`
     (izvuceno iz arhive, npr. `.cls` iz `.rar` predloska). Prazan string ako pratitelja nema."""
-    for suffix in ("-ocr.txt", "-text.txt"):
+    for suffix in ("-ocr.txt", ".snapshot-ocr.txt", "-text.txt"):
         candidate = os.path.splitext(path)[0] + suffix
         if os.path.exists(candidate):
             sidecar = candidate

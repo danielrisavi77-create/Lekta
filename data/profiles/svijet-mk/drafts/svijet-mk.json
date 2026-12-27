@@ -10211,9 +10211,9 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       }
     ],
-    "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski": [
+    "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski": [
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski--font",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski--font",
         "checkId": "font",
         "value": [
           "Calibri"
@@ -10239,7 +10239,7 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       },
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski--font-size",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -10265,7 +10265,7 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       },
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski--line-spacing",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -10289,9 +10289,9 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       }
     ],
-    "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski": [
+    "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski": [
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski--font",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski--font",
         "checkId": "font",
         "value": [
           "Calibri"
@@ -10317,7 +10317,7 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       },
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski--font-size",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -10343,7 +10343,7 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       },
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski--line-spacing",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -10367,9 +10367,9 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       }
     ],
-    "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski": [
+    "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski": [
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski--font",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski--font",
         "checkId": "font",
         "value": [
           "Calibri"
@@ -10395,7 +10395,7 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       },
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski--font-size",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -10421,7 +10421,7 @@
         "verifiedHash": "5b34b9a27fd60264b0053e72e1950f15e16aa431d453f57a209b0dc86c2b26a7"
       },
       {
-        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski--line-spacing",
+        "ruleId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",

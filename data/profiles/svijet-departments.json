@@ -85,7 +85,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Pravni fakultet, Univerzitet u Sarajevu: Upute za izradu seminarskog rada HPBiH",
+        "title": "Pravni fakultet, Univerzitet u Sarajevu: Upute za izradu seminarskog rada HPBi H",
         "url": "https://pfsa.unsa.ba/pf/wp-content/uploads/2023/02/Upute-za-izradu-seminarskog-rada-HPBiH.pdf"
       }
     ]
@@ -270,7 +270,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Машински факултет, Универзитет Црне Горе: Template za seminarski rad",
+        "title": "Mašinski fakultet, Univerzitet Crne Gore: Template za seminarski rad",
         "url": "https://www.ucg.ac.me/skladiste/blog_22373/objava_41120/fajlovi/Template%20za%20seminarski%20rad.doc"
       }
     ]
@@ -317,7 +317,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Navodila za izdelavo zakljucnega dela na 1 in 2 stopnji OG",
+        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Navodila za izdelavo zaključnega dela na 1 in 2 stopnji OG",
         "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/08/Navodila-za-izdelavo-zakljucnega-dela-na-1-in-2-stopnji-OG.docx"
       }
     ]
@@ -390,7 +390,7 @@
     ],
     "sources": [
       {
-        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Predloga zakljucnih del 2024",
+        "title": "Naravoslovnotehniška fakulteta, Univerza v Ljubljani: Predloga zaključnih del 2024",
         "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/11/Predloga_zakljucnih_del-2024.docx"
       }
     ]
@@ -438,8 +438,8 @@
     ]
   },
   {
-    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek",
-    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek",
+    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
     "name": "STŠŠ, program TEK",
     "status": "partial",
     "programs": [
@@ -479,7 +479,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Šolski Center za Pošto, Ekonomijo in Telekomunikacije: Navodila za izdelavo pisnih nalog SC PET STSS TEK",
+        "title": "Šolski center za pošto, ekonomijo in telekomunikacije: Navodila za izdelavo pisnih nalog SC PET STSS TEK",
         "url": "https://www.scpet.si/wp-content/uploads/2026/12/Navodila_za_izdelavo_pisnih_nalog_SC_PET_STSS-TEK.pdf"
       }
     ]
@@ -518,7 +518,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Факултет безбедности, Универзитет у Београду: Sociologija politike Uputstvo za pisanje seminarskog rada 2018",
+        "title": "Fakultet bezbednosti, Univerzitet u Beogradu: Sociologija politike Uputstvo za pisanje seminarskog rada 2018",
         "url": "https://fb.bg.ac.rs/wp-content/uploads/2018/07/Sociologija-politike-Uputstvo-za-pisanje-seminarskog-rada-2018.doc"
       }
     ]
@@ -567,7 +567,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Правни факултет, Универзитет у Београду: Uputstvo za pisanje seminarskog rada OE",
+        "title": "Pravni fakultet, Univerzitet u Beogradu: Uputstvo za pisanje seminarskog rada OE",
         "url": "https://ius.bg.ac.rs/wp-content/uploads/2022/09/Uputstvo-za-pisanje-seminarskog-rada-OE.pdf"
       }
     ]
@@ -608,7 +608,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Правни факултет, Универзитет у Београду: Uputstvo za izradu master radova Skulic Bajovic",
+        "title": "Pravni fakultet, Univerzitet u Beogradu: Uputstvo za izradu master radova Skulic Bajovic",
         "url": "https://ius.bg.ac.rs/wp-content/uploads/2021/10/uputstvo-za-izradu-master-radova-Skulic-Bajovic.pdf"
       }
     ]
@@ -649,7 +649,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Пољопривредни факултет, Универзитет у Новом Саду: Pravilnik o diplomskom radu na veterinarskoj medicini",
+        "title": "Poljoprivredni fakultet, Univerzitet u Novom Sadu: Pravilnik o diplomskom radu na veterinarskoj medicini",
         "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-diplomskom-radu-na-veterinarskoj-medicini.pdf"
       }
     ]
@@ -698,7 +698,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Пољопривредни факултет, Универзитет у Новом Саду: Pravilnik o specijalistickim studijama veterinarske medicine",
+        "title": "Poljoprivredni fakultet, Univerzitet u Novom Sadu: Pravilnik o specijalističkim studijama veterinarske medicine",
         "url": "https://polj.uns.ac.rs/wp-content/uploads/2026/09/Pravilnik-o-specijalistickim-studijama-veterinarske-medicine.pdf"
       }
     ]
@@ -742,7 +742,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Одсек за уметност и дизајн Београд, Београдска академија пословних и уметничких струковних студија: Uputstvo za pisanje master rada Odsek za umetnost i dizajn",
+        "title": "Odsek za umetnost i dizajn Beograd, Beogradska akademija poslovnih i umetničkih strukovnih studija: Uputstvo za pisanje master rada Odsek za umetnost i dizajn",
         "url": "https://vslpu.edu.rs/wp-content/uploads/2023/11/Uputstvo-za-pisanje-master-rada_Odsek-za-umetnost-i-dizajn.pdf"
       }
     ]
@@ -788,7 +788,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Висока пословна школа струковних студија, Висока пословна школа струковних студија: NE uputstvo za izradu seminarskog rada",
+        "title": "Visoka poslovna škola strukovnih studija u Novom Sadu: NE uputstvo za izradu seminarskog rada",
         "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2022/03/NE-uputstvo-za-izradu-seminarskog-rada.doc"
       }
     ]
@@ -834,7 +834,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Висока пословна школа струковних студија, Висока пословна школа струковних студија: MT uputstvo za pisanje seminarskog rada",
+        "title": "Visoka poslovna škola strukovnih studija u Novom Sadu: MT uputstvo za pisanje seminarskog rada",
         "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2021/03/MT-uputstvo-za-pisanje-seminarskog-rada.doc"
       }
     ]
@@ -880,7 +880,7 @@
     "manualChecks": [],
     "sources": [
       {
-        "title": "Висока пословна школа струковних студија, Висока пословна школа струковних студија: OE uputstvo za izradu seminarskog rada",
+        "title": "Visoka poslovna škola strukovnih studija u Novom Sadu: OE uputstvo za izradu seminarskog rada",
         "url": "https://www.vps.ns.ac.rs/wp-content/uploads/2022/03/OE-uputstvo-za-izradu-seminarskog-rada.doc"
       }
     ]

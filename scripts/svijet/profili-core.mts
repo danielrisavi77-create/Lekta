@@ -79,8 +79,8 @@ const imeJedinice = (naziv: string): string => naziv.replace(/\s*(saznaj više|o
   .replace(/\s+(без својства правног лица|акт упозорења.*)$/i, '').replace(/(\p{Ll}о) - (?=\p{Ll})/gu, '$1-').replace(/\s+/g, ' ').trim();
 const nijeJedinica = (naziv: string): boolean => /prijava u sustav|e-nastava|moodle/i.test(naziv);
 
-/** Id profila (jedinica, vrsta rada, inacica) smije imati 80 znakova, inace ga analitika odbacuje. */
-const NAJDULJI_ID = 60;
+/** Id profila (jedinica, vrsta rada, inacica) smije imati 80 znakova (najdulji nastavak je -diplomski-magistarski), inace ga analitika odbacuje. */
+const NAJDULJI_ID = 58;
 const kratkiId = (id: string): string => (id.length <= NAJDULJI_ID ? id : id.slice(0, NAJDULJI_ID + 1).replace(/-[^-]*$/, ''));
 
 interface Jedinica { id: string; name: string; ids: string[] }

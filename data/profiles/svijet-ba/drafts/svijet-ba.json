@@ -18367,9 +18367,9 @@
         "verifiedHash": "26a7fcf1348943392341386be0eee605dcd4fdb526b3d01e838e0949fb7f6669"
       }
     ],
-    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski": [
+    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski": [
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski--font",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -18395,7 +18395,7 @@
         "verifiedHash": "1e8f21bdbd22292167eb0803fb0be181560ceacf948a44f98ae471fa160c5b77"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski--font-size",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -18421,7 +18421,7 @@
         "verifiedHash": "1e8f21bdbd22292167eb0803fb0be181560ceacf948a44f98ae471fa160c5b77"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski--line-spacing",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -18445,9 +18445,9 @@
         "verifiedHash": "1e8f21bdbd22292167eb0803fb0be181560ceacf948a44f98ae471fa160c5b77"
       }
     ],
-    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni": [
+    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni": [
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--font",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -18473,7 +18473,7 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--font-size",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -18499,7 +18499,7 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--line-spacing",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -18523,7 +18523,7 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni--margins",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -18552,9 +18552,9 @@
         "verifiedHash": "a1eca1c730b23fac528e1521075cbf60162aaa21550567219fc18790c54780af"
       }
     ],
-    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski": [
+    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski": [
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--font",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -18580,7 +18580,7 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--font-size",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -18606,7 +18606,7 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--line-spacing",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -18630,7 +18630,7 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski--margins",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,
@@ -18659,9 +18659,9 @@
         "verifiedHash": "549006a49d8bc6c1570bd13ecf6bb8e368ea4c29a3f6b7be0005926a2b748dcb"
       }
     ],
-    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski": [
+    "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski": [
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski--font",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -18687,7 +18687,7 @@
         "verifiedHash": "26a7fcf1348943392341386be0eee605dcd4fdb526b3d01e838e0949fb7f6669"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski--font-size",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -18713,7 +18713,7 @@
         "verifiedHash": "26a7fcf1348943392341386be0eee605dcd4fdb526b3d01e838e0949fb7f6669"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski--line-spacing",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -18737,7 +18737,7 @@
         "verifiedHash": "26a7fcf1348943392341386be0eee605dcd4fdb526b3d01e838e0949fb7f6669"
       },
       {
-        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski--margins",
+        "ruleId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski--margins",
         "checkId": "margins",
         "value": {
           "top": 2.5,

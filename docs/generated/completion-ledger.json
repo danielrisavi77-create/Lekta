@@ -5788,8 +5788,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -5821,8 +5821,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -5854,8 +5854,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -5887,8 +5887,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
-      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
+      "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -17495,8 +17495,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -17528,8 +17528,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "workType": "specialist",
       "programIds": [],
       "program": "missing",
@@ -17561,8 +17561,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
-      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
+      "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -20167,6 +20167,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
+      "workType": "graduate",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 3,
+        "scoredTotal": 3,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski",
       "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici",
       "workType": "graduate",
@@ -20200,8 +20233,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -20233,8 +20266,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski",
+      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -20268,39 +20301,6 @@
     {
       "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski",
       "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki",
-      "workType": "graduate",
-      "programIds": [],
-      "program": "missing",
-      "rules": "verified",
-      "repair": "manual-only",
-      "proof": "not-run",
-      "proofSource": null,
-      "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
-      "assetDetail": {
-        "titlePage": "generic",
-        "citation": "generic",
-        "declaration": "generic"
-      },
-      "evidence": {
-        "scoredMachineCheckable": 3,
-        "scoredTotal": 3,
-        "bulkPending": 0,
-        "offeredRepairOptions": 0,
-        "facultySpecificRepairOptions": 0,
-        "realDocxSamples": 0
-      },
-      "blockedReasons": [
-        "nijedna repair opcija nije ponudjena za ovaj profil"
-      ],
-      "pdfProof": null,
-      "pdfClaim": null,
-      "pdfClaimLabel": null
-    },
-    {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
-      "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -25562,8 +25562,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
-      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski",
+      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -25595,8 +25595,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
-      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
+      "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -25760,75 +25760,9 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
       "workType": "graduate",
-      "programIds": [],
-      "program": "missing",
-      "rules": "verified",
-      "repair": "manual-only",
-      "proof": "not-run",
-      "proofSource": null,
-      "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
-      "assetDetail": {
-        "titlePage": "generic",
-        "citation": "generic",
-        "declaration": "generic"
-      },
-      "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
-        "bulkPending": 0,
-        "offeredRepairOptions": 0,
-        "facultySpecificRepairOptions": 0,
-        "realDocxSamples": 0
-      },
-      "blockedReasons": [
-        "nijedna repair opcija nije ponudjena za ovaj profil"
-      ],
-      "pdfProof": null,
-      "pdfClaim": null,
-      "pdfClaimLabel": null
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "workType": "specialist",
-      "programIds": [],
-      "program": "missing",
-      "rules": "verified",
-      "repair": "manual-only",
-      "proof": "not-run",
-      "proofSource": null,
-      "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
-      "assetDetail": {
-        "titlePage": "generic",
-        "citation": "generic",
-        "declaration": "generic"
-      },
-      "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
-        "bulkPending": 0,
-        "offeredRepairOptions": 0,
-        "facultySpecificRepairOptions": 0,
-        "realDocxSamples": 0
-      },
-      "blockedReasons": [
-        "nijedna repair opcija nije ponudjena za ovaj profil"
-      ],
-      "pdfProof": null,
-      "pdfClaim": null,
-      "pdfClaimLabel": null
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
-      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-      "workType": "final",
       "programIds": [],
       "program": "missing",
       "rules": "verified",
@@ -25925,6 +25859,39 @@
       "pdfClaimLabel": null
     },
     {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
+      "workType": "specialist",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
       "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski",
       "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
       "workType": "graduate",
@@ -25960,6 +25927,39 @@
     {
       "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni",
       "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
+      "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
+      "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -26620,42 +26620,9 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
-      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski",
+      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
       "workType": "graduate",
-      "programIds": [],
-      "program": "missing",
-      "rules": "verified",
-      "repair": "manual-only",
-      "proof": "not-run",
-      "proofSource": null,
-      "assets": "generic",
-      "claim": "D",
-      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
-      "assetDetail": {
-        "titlePage": "generic",
-        "citation": "generic",
-        "declaration": "generic"
-      },
-      "evidence": {
-        "scoredMachineCheckable": 4,
-        "scoredTotal": 4,
-        "bulkPending": 0,
-        "offeredRepairOptions": 0,
-        "facultySpecificRepairOptions": 0,
-        "realDocxSamples": 0
-      },
-      "blockedReasons": [
-        "nijedna repair opcija nije ponudjena za ovaj profil"
-      ],
-      "pdfProof": null,
-      "pdfClaim": null,
-      "pdfClaimLabel": null
-    },
-    {
-      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
-      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
-      "workType": "final",
       "programIds": [],
       "program": "missing",
       "rules": "verified",
@@ -26755,6 +26722,39 @@
     {
       "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni",
       "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za",
+      "workType": "final",
+      "programIds": [],
+      "program": "missing",
+      "rules": "verified",
+      "repair": "manual-only",
+      "proof": "not-run",
+      "proofSource": null,
+      "assets": "generic",
+      "claim": "D",
+      "claimLabel": "provjerava prema službenim uputama; automatski popravak pokriva samo opću higijenu dokumenta",
+      "assetDetail": {
+        "titlePage": "generic",
+        "citation": "generic",
+        "declaration": "generic"
+      },
+      "evidence": {
+        "scoredMachineCheckable": 4,
+        "scoredTotal": 4,
+        "bulkPending": 0,
+        "offeredRepairOptions": 0,
+        "facultySpecificRepairOptions": 0,
+        "realDocxSamples": 0
+      },
+      "blockedReasons": [
+        "nijedna repair opcija nije ponudjena za ovaj profil"
+      ],
+      "pdfProof": null,
+      "pdfClaim": null,
+      "pdfClaimLabel": null
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
+      "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -27446,8 +27446,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -27479,8 +27479,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -27512,8 +27512,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -27545,8 +27545,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -27578,8 +27578,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
-      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
+      "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -28007,8 +28007,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -28040,8 +28040,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -28073,8 +28073,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -28106,8 +28106,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -28205,8 +28205,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -28238,8 +28238,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
-      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni",
+      "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -29394,8 +29394,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -29427,8 +29427,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -29460,8 +29460,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -29493,8 +29493,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
-      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
+      "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -31113,8 +31113,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -31146,8 +31146,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "workType": "doctoral",
       "programIds": [],
       "program": "missing",
@@ -31179,8 +31179,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
-      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
+      "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -34418,8 +34418,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
-      "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
+      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski",
+      "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
       "workType": "graduate",
       "programIds": [],
       "program": "missing",
@@ -34748,8 +34748,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
-      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski",
+      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",
@@ -34781,8 +34781,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek",
-      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek",
+      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
       "workType": "final",
       "programIds": [],
       "program": "missing",
@@ -34815,8 +34815,8 @@
       "pdfClaimLabel": null
     },
     {
-      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek",
-      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek",
+      "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
       "workType": "seminar",
       "programIds": [],
       "program": "missing",

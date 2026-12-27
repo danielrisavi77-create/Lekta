@@ -1179,9 +1179,9 @@
         "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
       }
     ],
-    "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni": [
+    "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni": [
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni--font",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -1207,7 +1207,7 @@
         "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni--font-size",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -1233,7 +1233,7 @@
         "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni--line-spacing",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",
@@ -1257,7 +1257,7 @@
         "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni--margins",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -1286,9 +1286,9 @@
         "verifiedHash": "160ccc07edb9efde768a74aed65c1668e221dac4c80f5f6ee57354eba1ae83de"
       }
     ],
-    "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski": [
+    "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski": [
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski--font",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--font",
         "checkId": "font",
         "value": [
           "Times New Roman",
@@ -1316,7 +1316,7 @@
         "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski--font-size",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -1342,7 +1342,7 @@
         "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski--line-spacing",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--line-spacing",
         "checkId": "line-spacing",
         "value": 1.5,
         "category": "format",
@@ -1366,7 +1366,7 @@
         "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski--margins",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski--margins",
         "checkId": "margins",
         "value": {
           "top": 2,
@@ -1395,9 +1395,9 @@
         "verifiedHash": "73ce901c1428bcb242d74a20877e37446ffb434a08ca3cf1c14764a63d0f972c"
       }
     ],
-    "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki": [
+    "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki": [
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki--font",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki--font",
         "checkId": "font",
         "value": [
           "Times New Roman"
@@ -1423,7 +1423,7 @@
         "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki--font-size",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki--font-size",
         "checkId": "font-size",
         "value": [
           12
@@ -1449,7 +1449,7 @@
         "verifiedHash": "fd2cf4f43303e74962a682b83d1dde37394a21d1ddf76e0240f9d161491a7f19"
       },
       {
-        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki--line-spacing",
+        "ruleId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki--line-spacing",
         "checkId": "line-spacing",
         "value": 1,
         "category": "format",

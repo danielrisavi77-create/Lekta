@@ -1942,7 +1942,7 @@
         "status": "generic"
       },
       {
-        "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+        "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
         "name": "Fakultet turizma, ugostiteljstva i gastronomije",
         "family": "mixed",
         "programs": [
@@ -1993,7 +1993,7 @@
     "name": "Visoka škola za primijenjene i pravne nauke Prometej",
     "units": [
       {
-        "id": "ba-visoka-skola-za-primijenjene-i-pravne-nauke-prometej-sve",
+        "id": "ba-visoka-skola-za-primijenjene-i-pravne-nauke-prometej",
         "name": "Visoka škola za primijenjene i pravne nauke Prometej",
         "family": "mixed",
         "programs": [
@@ -2189,7 +2189,7 @@
         "status": "generic"
       },
       {
-        "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+        "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
         "name": "Fakultet za saobraćaj i komunikacije",
         "family": "mixed",
         "programs": [
@@ -2981,7 +2981,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-sv-kliment-ohridski-ekonomski-fakultet-prilep",
+        "id": "mk-univerzitet-sv-kliment-ohridski-ekonomski-fakultet",
         "name": "Економски факултет, Прилеп",
         "family": "mixed",
         "programs": [
@@ -2999,7 +2999,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-sv-kliment-ohridski-tehnicki-fakultet-bitola",
+        "id": "mk-univerzitet-sv-kliment-ohridski-tehnicki-fakultet",
         "name": "Технички факултет, Битола",
         "family": "mixed",
         "programs": [
@@ -3008,7 +3008,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-sv-kliment-ohridski-pedagoski-fakultet-bitola",
+        "id": "mk-univerzitet-sv-kliment-ohridski-pedagoski-fakultet",
         "name": "Педагошки факултет, Битола",
         "family": "mixed",
         "programs": [
@@ -3071,7 +3071,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-sv-kliment-ohridski-fakultet-za-informaticki",
+        "id": "mk-univerzitet-sv-kliment-ohridski-fakultet-za",
         "name": "Факултет за информатички и комуникациски технологии, Битола",
         "family": "mixed",
         "programs": [
@@ -3205,7 +3205,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-vo-tetovo-fakulteti-i-teknologjise-ushqimore",
+        "id": "mk-univerzitet-vo-tetovo-fakulteti-i-teknologjise",
         "name": "Fakulteti i Teknologjisë Ushqimore dhe të Ushqyerit",
         "family": "mixed",
         "programs": [
@@ -3374,7 +3374,7 @@
     "name": "Универзитет за информатички науки и технологии „Св. Апостол Павле“",
     "units": [
       {
-        "id": "mk-univerzitet-za-informaticki-nauki-i-tehnologii-sv-apostol",
+        "id": "mk-univerzitet-za-informaticki-nauki-i-tehnologii-sv",
         "name": "Универзитет за информатички науки и технологии „Св. Апостол Павле“",
         "family": "mixed",
         "programs": [
@@ -3383,7 +3383,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-o-011746",
+        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-011746",
         "name": "Faculty of Information Systems, Visualization, Multimedia and Animation",
         "family": "mixed",
         "programs": [
@@ -3392,7 +3392,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-o-422b71",
+        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-422b71",
         "name": "Faculty of Computer Science and Engineering",
         "family": "mixed",
         "programs": [
@@ -3401,7 +3401,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-o-77481a",
+        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-77481a",
         "name": "Faculty of Communication Networks and Security",
         "family": "mixed",
         "programs": [
@@ -3410,7 +3410,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-o-c8e808",
+        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-c8e808",
         "name": "Faculty of Information and Communication Sciences",
         "family": "mixed",
         "programs": [
@@ -3419,7 +3419,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-o-2f9fba",
+        "id": "mk-univerzitet-za-informaticki-nauki-i-tehn-faculty-2f9fba",
         "name": "Faculty of Applied IT, Machine Intelligence and Robotics",
         "family": "mixed",
         "programs": [
@@ -3578,7 +3578,7 @@
         "status": "generic"
       },
       {
-        "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
+        "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
         "name": "Факултет за современи општествени науки",
         "family": "mixed",
         "programs": [
@@ -3587,7 +3587,7 @@
         "status": "generic"
       },
       {
-        "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
+        "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
         "name": "Факултет за современи науки и технологии",
         "family": "mixed",
         "programs": [
@@ -3596,7 +3596,7 @@
         "status": "generic"
       },
       {
-        "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
+        "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
         "name": "Факултет за здравствени науки",
         "family": "mixed",
         "programs": [
@@ -3702,7 +3702,7 @@
         "status": "research"
       },
       {
-        "id": "mk-univerzitet-amerikan-koledz-school-of-business-economics",
+        "id": "mk-univerzitet-amerikan-koledz-school-of-business",
         "name": "School of Business Economics and Management",
         "family": "mixed",
         "programs": [
@@ -3764,7 +3764,7 @@
         "status": "research"
       },
       {
-        "id": "mk-megunaroden-univerzitet-vizion-faculty-of-engineering-and",
+        "id": "mk-megunaroden-univerzitet-vizion-faculty-of-engineering",
         "name": "Faculty of Engineering and Architecture",
         "family": "mixed",
         "programs": [
@@ -3773,7 +3773,7 @@
         "status": "research"
       },
       {
-        "id": "mk-megunaroden-univerzitet-vizion-faculty-of-social-sciences",
+        "id": "mk-megunaroden-univerzitet-vizion-faculty-of-social",
         "name": "Faculty of Social Sciences",
         "family": "mixed",
         "programs": [
@@ -3791,7 +3791,7 @@
         "status": "research"
       },
       {
-        "id": "mk-megunaroden-univerzitet-vizion-faculty-of-health-sciences",
+        "id": "mk-megunaroden-univerzitet-vizion-faculty-of-health",
         "name": "Faculty of Health Sciences",
         "family": "mixed",
         "programs": [
@@ -3930,7 +3930,7 @@
         "status": "research"
       },
       {
-        "id": "mk-megunaroden-univerzitet-vo-struga-fakulteti-i-shke-ecff91",
+        "id": "mk-megunaroden-univerzitet-vo-struga-fakulteti-i-sh-ecff91",
         "name": "Fakulteti i Shkencave Politike",
         "family": "mixed",
         "programs": [
@@ -3939,7 +3939,7 @@
         "status": "research"
       },
       {
-        "id": "mk-megunaroden-univerzitet-vo-struga-fakulteti-i-shke-dd7434",
+        "id": "mk-megunaroden-univerzitet-vo-struga-fakulteti-i-sh-dd7434",
         "name": "Fakulteti i Shkencave Ekonomike",
         "family": "mixed",
         "programs": [
@@ -3948,7 +3948,7 @@
         "status": "research"
       },
       {
-        "id": "mk-megunaroden-univerzitet-vo-struga-fakulteti-i-shke-a27af1",
+        "id": "mk-megunaroden-univerzitet-vo-struga-fakulteti-i-sh-a27af1",
         "name": "Fakulteti i Shkencave Juridike",
         "family": "mixed",
         "programs": [
@@ -4008,7 +4008,7 @@
     "name": "Факултет за бизнис економија",
     "units": [
       {
-        "id": "mk-fakultet-za-biznis-ekonomija-fakultet-za-biznis-ekonomija",
+        "id": "mk-fakultet-za-biznis-ekonomija-fakultet-za-biznis",
         "name": "Факултет за бизнис економија",
         "family": "mixed",
         "programs": [
@@ -4093,7 +4093,7 @@
     "name": "Училиште за мода со Фашион Десигн Институт",
     "units": [
       {
-        "id": "mk-uciliste-za-moda-so-fasion-design-instit-uciliste-za-moda",
+        "id": "mk-uciliste-za-moda-so-fasion-design-instit-uciliste-za",
         "name": "Училиште за мода со Фашион Десигн Институт",
         "family": "mixed",
         "programs": [
@@ -4161,7 +4161,7 @@
     "name": "Институт за општествени и хуманистички науки",
     "units": [
       {
-        "id": "mk-institutot-za-opstestveni-i-humanisticki-nauki-skopje-sve",
+        "id": "mk-institutot-za-opstestveni-i-humanisticki-nauki-skopje",
         "name": "Институт за општествени и хуманистички науки",
         "family": "mixed",
         "programs": [
@@ -4212,7 +4212,7 @@
     "name": "Научен институт „Академија за естетска стоматологија - Ендомак“",
     "units": [
       {
-        "id": "mk-naucen-institut-akademija-za-estetska-st-naucen-institut",
+        "id": "mk-naucen-institut-akademija-za-estetska-st-naucen",
         "name": "Научен институт „Академија за естетска стоматологија - Ендомак“",
         "family": "mixed",
         "programs": [
@@ -4645,7 +4645,7 @@
     "name": "Alma Mater Europaea - Akademija za ples",
     "units": [
       {
-        "id": "si-alma-mater-europaea-akademija-za-ples-alma-mater-europaea",
+        "id": "si-alma-mater-europaea-akademija-za-ples-alma-mater",
         "name": "Alma Mater Europaea - Akademija za ples",
         "family": "mixed",
         "programs": [
@@ -5012,7 +5012,7 @@
         "status": "generic"
       },
       {
-        "id": "si-univerza-v-novem-mestu-javna-fakulteta-za-organizacijske",
+        "id": "si-univerza-v-novem-mestu-javna-fakulteta-za",
         "name": "Fakulteta za organizacijske študije v Novem mestu",
         "family": "mixed",
         "programs": [
@@ -5173,7 +5173,7 @@
     "name": "Fakulteta za uporabne družbene študije v Novi Gorici",
     "units": [
       {
-        "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
+        "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
         "name": "Fakulteta za uporabne družbene študije v Novi Gorici",
         "family": "mixed",
         "programs": [
@@ -5309,7 +5309,7 @@
     "name": "Mednarodna fakulteta za družbene in poslovne študije Celje",
     "units": [
       {
-        "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije-sve",
+        "id": "si-mednarodna-fakulteta-za-druzbene-in-poslovne-studije",
         "name": "Mednarodna fakulteta za družbene in poslovne študije Celje",
         "family": "mixed",
         "programs": [
@@ -5403,7 +5403,7 @@
         "status": "research"
       },
       {
-        "id": "si-univerza-alma-mater-europaea-univerza-alma-mater-e-94a4a2",
+        "id": "si-univerza-alma-mater-europaea-univerza-alma-mater-94a4a2",
         "name": "Fakulteta ISH",
         "family": "mixed",
         "programs": [
@@ -5412,7 +5412,7 @@
         "status": "research"
       },
       {
-        "id": "si-univerza-alma-mater-europaea-univerza-alma-mater-e-fb9445",
+        "id": "si-univerza-alma-mater-europaea-univerza-alma-mater-fb9445",
         "name": "Fakulteta ECM",
         "family": "mixed",
         "programs": [
@@ -5701,7 +5701,7 @@
     "name": "Višja strokovna šola za gostinstvo in turizem Maribor",
     "units": [
       {
-        "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-maribor-sve",
+        "id": "si-visja-strokovna-sola-za-gostinstvo-in-turizem-maribor",
         "name": "Višja strokovna šola za gostinstvo in turizem Maribor",
         "family": "mixed",
         "programs": [
@@ -5735,7 +5735,7 @@
     "name": "Šolski center za pošto, ekonomijo in telekomunikacije",
     "units": [
       {
-        "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+        "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
         "name": "Šolski center za pošto, ekonomijo in telekomunikacije",
         "family": "mixed",
         "programs": [
@@ -6067,7 +6067,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+        "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
         "name": "Fakultet za specijalnu edukaciju i rehabilitaciju",
         "family": "mixed",
         "programs": [
@@ -6193,7 +6193,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
+        "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
         "name": "Fakultet za obrazovanje učitelja i vaspitača",
         "family": "mixed",
         "programs": [
@@ -6487,7 +6487,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+        "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
         "name": "Fakultet tehničkih nauka u Čačku",
         "family": "mixed",
         "programs": [
@@ -6873,7 +6873,7 @@
         "status": "research"
       },
       {
-        "id": "rs-univerzitet-odbrane-vojnomedicinska-akademija-medicinski",
+        "id": "rs-univerzitet-odbrane-vojnomedicinska-akademija",
         "name": "Vojnomedicinska akademija - Medicinski fakultet",
         "family": "mixed",
         "programs": [
@@ -6979,7 +6979,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+        "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
         "name": "Fakultet za kompjuterske nauke",
         "family": "mixed",
         "programs": [
@@ -7006,7 +7006,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+        "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
         "name": "Fakultet za međunarodnu ekonomiju",
         "family": "mixed",
         "programs": [
@@ -7033,7 +7033,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+        "id": "rs-univerzitet-megatrend-fakultet-za-civilno",
         "name": "Fakultet za civilno vazduhoplovstvo",
         "family": "mixed",
         "programs": [
@@ -7237,7 +7237,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+        "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
         "name": "Fakultet za primenjenu ekologiju „Futura“",
         "family": "mixed",
         "programs": [
@@ -7284,7 +7284,7 @@
         "status": "research"
       },
       {
-        "id": "rs-univerzitet-union-beogradska-bankarska-akademija-fakultet",
+        "id": "rs-univerzitet-union-beogradska-bankarska-akademija",
         "name": "Beogradska bankarska akademija - Fakultet za bankarstvo, osiguranje i finansije",
         "family": "mixed",
         "programs": [
@@ -7349,7 +7349,7 @@
         "status": "research"
       },
       {
-        "id": "rs-univerzitet-union-nikola-tesla-fakultet-za-preduzetnicki",
+        "id": "rs-univerzitet-union-nikola-tesla-fakultet-za",
         "name": "Fakultet za preduzetnički biznis",
         "family": "mixed",
         "programs": [
@@ -7629,7 +7629,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+        "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
         "name": "Odsek poslovnih i informatičkih studija Beograd",
         "family": "mixed",
         "programs": [
@@ -7714,7 +7714,7 @@
         "status": "research"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-beograd-odsek-visoka-ffa551",
+        "id": "rs-akademija-strukovnih-studija-beograd-odsek-visok-ffa551",
         "name": "Odsek Visoka zdravstvena škola Beograd",
         "family": "mixed",
         "programs": [
@@ -7723,7 +7723,7 @@
         "status": "research"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-beograd-odsek-visoka-3a5f7f",
+        "id": "rs-akademija-strukovnih-studija-beograd-odsek-visok-3a5f7f",
         "name": "Odsek Visoka turistička škola Beograd",
         "family": "mixed",
         "programs": [
@@ -7732,7 +7732,7 @@
         "status": "research"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-beograd-odsek-visoka-71e4cf",
+        "id": "rs-akademija-strukovnih-studija-beograd-odsek-visok-71e4cf",
         "name": "Odsek Visoka hotelijerska škola Beograd",
         "family": "mixed",
         "programs": [
@@ -7864,7 +7864,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+        "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
         "name": "Odsek za medicinske i poslovno-tehnološke studije Šabac",
         "family": "mixed",
         "programs": [
@@ -7903,7 +7903,7 @@
         "status": "research"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-politehnika-odsek-primenjene",
+        "id": "rs-akademija-strukovnih-studija-politehnika-odsek-23cfc3",
         "name": "Odsek Primenjene inženjerske nauke Požarevac",
         "family": "mixed",
         "programs": [
@@ -7921,7 +7921,7 @@
         "status": "research"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-politehnika-odsek",
+        "id": "rs-akademija-strukovnih-studija-politehnika-odsek-5d981d",
         "name": "Odsek Kompjutersko-mašinsko inženjerstvo Beograd",
         "family": "mixed",
         "programs": [
@@ -8024,7 +8024,7 @@
         "status": "generic"
       },
       {
-        "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+        "id": "rs-akademija-strukovnih-studija-sumadija-odsek",
         "name": "Odsek Aranđelovac",
         "family": "mixed",
         "programs": [
@@ -8147,7 +8147,7 @@
         "status": "research"
       },
       {
-        "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za",
+        "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za-ce1865",
         "name": "Odsek za poljoprivredno-prehrambene studije Prokuplje",
         "family": "mixed",
         "programs": [
@@ -8156,7 +8156,7 @@
         "status": "research"
       },
       {
-        "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za-medicinske",
+        "id": "rs-toplicka-akademija-strukovnih-studija-odsek-za-2886d3",
         "name": "Odsek za medicinske studije Prokuplje",
         "family": "mixed",
         "programs": [

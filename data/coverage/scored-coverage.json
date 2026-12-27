@@ -1751,7 +1751,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -1761,7 +1761,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -1771,7 +1771,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
       "scoredMachineCheckable": 1,
       "scoredTotal": 1,
       "machineCheckable": 3,
@@ -1781,7 +1781,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+      "profileId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -5191,7 +5191,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -5201,7 +5201,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -5211,7 +5211,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
+      "profileId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -6001,6 +6001,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski",
+      "scoredMachineCheckable": 3,
+      "scoredTotal": 3,
+      "machineCheckable": 3,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
@@ -6011,7 +6021,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -6021,7 +6031,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
+      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -6032,16 +6042,6 @@
     },
     {
       "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski",
-      "scoredMachineCheckable": 3,
-      "scoredTotal": 3,
-      "machineCheckable": 3,
-      "advisory": 0,
-      "ratio": 1,
-      "state": "scored",
-      "lastVerified": "2026-12-27"
-    },
-    {
-      "profileId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -7531,7 +7531,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -7541,7 +7541,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
+      "profileId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -7591,27 +7591,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
-      "scoredMachineCheckable": 4,
-      "scoredTotal": 4,
-      "machineCheckable": 4,
-      "advisory": 0,
-      "ratio": 1,
-      "state": "scored",
-      "lastVerified": "2026-12-27"
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
-      "scoredMachineCheckable": 4,
-      "scoredTotal": 4,
-      "machineCheckable": 4,
-      "advisory": 0,
-      "ratio": 1,
-      "state": "scored",
-      "lastVerified": "2026-12-27"
-    },
-    {
-      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -7641,6 +7621,16 @@
       "lastVerified": "2026-12-27"
     },
     {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
@@ -7652,6 +7642,16 @@
     },
     {
       "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -7851,17 +7851,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
-      "scoredMachineCheckable": 4,
-      "scoredTotal": 4,
-      "machineCheckable": 4,
-      "advisory": 0,
-      "ratio": 1,
-      "state": "scored",
-      "lastVerified": "2026-12-27"
-    },
-    {
-      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -7892,6 +7882,16 @@
     },
     {
       "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni",
+      "scoredMachineCheckable": 4,
+      "scoredTotal": 4,
+      "machineCheckable": 4,
+      "advisory": 0,
+      "ratio": 1,
+      "state": "scored",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "profileId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8101,7 +8101,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8111,7 +8111,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
       "machineCheckable": 4,
@@ -8121,7 +8121,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8131,7 +8131,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -8141,7 +8141,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
+      "profileId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
       "scoredMachineCheckable": 2,
       "scoredTotal": 2,
       "machineCheckable": 4,
@@ -8271,7 +8271,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8281,7 +8281,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8291,7 +8291,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8301,7 +8301,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8331,7 +8331,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8341,7 +8341,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
+      "profileId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8691,7 +8691,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8701,7 +8701,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8711,7 +8711,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -8721,7 +8721,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
+      "profileId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -9211,7 +9211,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -9221,7 +9221,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -9231,7 +9231,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
+      "profileId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
       "scoredMachineCheckable": 4,
       "scoredTotal": 4,
       "machineCheckable": 4,
@@ -10211,7 +10211,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
+      "profileId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -10311,7 +10311,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,
@@ -10321,7 +10321,7 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-stss-program-tek",
+      "profileId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-stss-program-tek",
       "scoredMachineCheckable": 3,
       "scoredTotal": 3,
       "machineCheckable": 3,

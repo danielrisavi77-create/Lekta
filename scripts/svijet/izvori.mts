@@ -89,7 +89,7 @@ export function nadiCitat(dijelovi: readonly string[], citat: string): number {
 }
 
 /** Podudarnost citata procitanog sa slike i strojnog OCR-a: najblizi odsjecak i udio razlicitih znakova. */
-export function najblizi(tekst: string, citat: string): { od: number; do: number; razlika: number } | null {
+function najblizi(tekst: string, citat: string): { od: number; do: number; razlika: number } | null {
   // Usporeduju se znakovi bez razmaka, a polozaj se vraca u izvornom tekstu.
   const slova: string[] = [];
   const polozaj: number[] = [];

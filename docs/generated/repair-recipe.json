@@ -7852,9 +7852,9 @@
     ]
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-diplomski",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-diplomski",
     "label": "Fakultet turizma, ugostiteljstva i gastronomije, Univerzitet FINRA Tuzla · magistarski rad",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -7884,9 +7884,9 @@
     ]
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-doktorski",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-doktorski",
     "label": "Fakultet turizma, ugostiteljstva i gastronomije, Univerzitet FINRA Tuzla · doktorski rad",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -7916,9 +7916,9 @@
     ]
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-seminarski",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-seminarski",
     "label": "Fakultet turizma, ugostiteljstva i gastronomije, Univerzitet FINRA Tuzla · seminarski rad",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "status": "partial",
     "workTypes": [
       "seminar"
@@ -7948,9 +7948,9 @@
     ]
   },
   {
-    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i-zavrsni",
+    "id": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-zavrsni",
     "label": "Fakultet turizma, ugostiteljstva i gastronomije, Univerzitet FINRA Tuzla · završni rad",
-    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva-i",
+    "unitId": "ba-univerzitet-finra-tuzla-fakultet-turizma-ugostiteljstva",
     "status": "partial",
     "workTypes": [
       "final"
@@ -38934,9 +38934,9 @@
     ]
   },
   {
-    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-diplomski",
+    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-diplomski",
     "label": "Fakultet za saobraćaj i komunikacije, Univerzitet Adriatik · magistarski rad",
-    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -38966,9 +38966,9 @@
     ]
   },
   {
-    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-specijalisticki",
+    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-specijalisticki",
     "label": "Fakultet za saobraćaj i komunikacije, Univerzitet Adriatik · specijalistički rad",
-    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
     "status": "partial",
     "workTypes": [
       "specialist"
@@ -38998,9 +38998,9 @@
     ]
   },
   {
-    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije-zavrsni",
+    "id": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-zavrsni",
     "label": "Fakultet za saobraćaj i komunikacije, Univerzitet Adriatik · završni rad",
-    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i-komunikacije",
+    "unitId": "me-univerzitet-adriatik-fakultet-za-saobracaj-i",
     "status": "partial",
     "workTypes": [
       "final"
@@ -43273,6 +43273,38 @@
     ]
   },
   {
+    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-diplomski",
+    "label": "Факултет за здравствени науки, Универзитет на Југоисточна Европа · magistarski rad",
+    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za",
+    "status": "partial",
+    "workTypes": [
+      "graduate"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici-diplomski",
     "label": "Факултет за јазици, култури и комуникација, Универзитет на Југоисточна Европа · magistarski rad",
     "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-jazici",
@@ -43305,9 +43337,9 @@
     ]
   },
   {
-    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d-diplomski",
+    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d-diplomski",
     "label": "Факултет за современи науки и технологии, Универзитет на Југоисточна Европа · magistarski rad",
-    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-06a88d",
+    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-06a88d",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -43337,9 +43369,9 @@
     ]
   },
   {
-    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8-diplomski",
+    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8-diplomski",
     "label": "Факултет за современи општествени науки, Универзитет на Југоисточна Европа · magistarski rad",
-    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-sovr-6584a8",
+    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-so-6584a8",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -43372,38 +43404,6 @@
     "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki-diplomski",
     "label": "Факултет за технички науки, Универзитет на Југоисточна Европа · magistarski rad",
     "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-tehnicki",
-    "status": "partial",
-    "workTypes": [
-      "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni-diplomski",
-    "label": "Факултет за здравствени науки, Универзитет на Југоисточна Европа · magistarski rad",
-    "unitId": "mk-univerzitet-na-jugoistocna-evropa-fakultet-za-zdravstveni",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -54866,9 +54866,9 @@
     ]
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-diplomski",
+    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-diplomski",
     "label": "Odsek za medicinske i poslovno-tehnološke studije Šabac, Akademija strukovnih studija Šabac · magistarski rad",
-    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -54898,9 +54898,9 @@
     ]
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i-zavrsni",
+    "id": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-zavrsni",
     "label": "Odsek za medicinske i poslovno-tehnološke studije Šabac, Akademija strukovnih studija Šabac · završni rad",
-    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske-i",
+    "unitId": "rs-akademija-strukovnih-studija-sabac-odsek-za-medicinske",
     "status": "partial",
     "workTypes": [
       "final"
@@ -55058,76 +55058,12 @@
     ]
   },
   {
-    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-diplomski",
+    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-diplomski",
     "label": "Odsek Aranđelovac, Akademija strukovnih studija Šumadija · magistarski rad",
-    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
+    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
     "status": "partial",
     "workTypes": [
       "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-specijalisticki",
-    "label": "Odsek Aranđelovac, Akademija strukovnih studija Šumadija · specijalistički rad",
-    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-    "status": "partial",
-    "workTypes": [
-      "specialist"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac-zavrsni",
-    "label": "Odsek Aranđelovac, Akademija strukovnih studija Šumadija · završni rad",
-    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-arandjelovac",
-    "status": "partial",
-    "workTypes": [
-      "final"
     ],
     "items": [
       {
@@ -55218,6 +55154,38 @@
     ]
   },
   {
+    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-specijalisticki",
+    "label": "Odsek Aranđelovac, Akademija strukovnih studija Šumadija · specijalistički rad",
+    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
+    "status": "partial",
+    "workTypes": [
+      "specialist"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
     "id": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-diplomski",
     "label": "Odsek Trstenik, Akademija strukovnih studija Šumadija · magistarski rad",
     "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
@@ -55253,6 +55221,38 @@
     "id": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik-zavrsni",
     "label": "Odsek Trstenik, Akademija strukovnih studija Šumadija · završni rad",
     "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek-trstenik",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "rs-akademija-strukovnih-studija-sumadija-odsek-zavrsni",
+    "label": "Odsek Aranđelovac, Akademija strukovnih studija Šumadija · završni rad",
+    "unitId": "rs-akademija-strukovnih-studija-sumadija-odsek",
     "status": "partial",
     "workTypes": [
       "final"
@@ -55890,44 +55890,12 @@
     ]
   },
   {
-    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-diplomski",
+    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-diplomski",
     "label": "Odsek poslovnih i informatičkih studija Beograd, Beogradska akademija poslovnih i umetničkih strukovnih studija · diplomski i magistarski rad",
-    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
+    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
     "status": "partial",
     "workTypes": [
       "graduate"
-    ],
-    "items": [
-      {
-        "ruleId": "cross-file-submission-consistency-assisted",
-        "fixerId": "submission-metadata-fixer",
-        "label": "Usklađivanje predajnog paketa",
-        "scope": "opce",
-        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
-        "params": {
-          "version": 1,
-          "fields": []
-        },
-        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
-      },
-      {
-        "ruleId": "empty-paragraphs-universal",
-        "fixerId": "empty-paragraph-fixer",
-        "label": "Prazni odlomci",
-        "scope": "opce",
-        "target": "uklanjanje viska praznih odlomaka",
-        "params": {},
-        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
-      }
-    ]
-  },
-  {
-    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih-zavrsni",
-    "label": "Odsek poslovnih i informatičkih studija Beograd, Beogradska akademija poslovnih i umetničkih strukovnih studija · završni rad",
-    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-poslovnih",
-    "status": "partial",
-    "workTypes": [
-      "final"
     ],
     "items": [
       {
@@ -55989,6 +55957,38 @@
     "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za-zavrsni",
     "label": "Odsek za umetnost i dizajn Beograd, Beogradska akademija poslovnih i umetničkih strukovnih studija · završni rad",
     "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-za",
+    "status": "partial",
+    "workTypes": [
+      "final"
+    ],
+    "items": [
+      {
+        "ruleId": "cross-file-submission-consistency-assisted",
+        "fixerId": "submission-metadata-fixer",
+        "label": "Usklađivanje predajnog paketa",
+        "scope": "opce",
+        "target": "potvrđene DOCX metapodatke između Worda, PDF-a i obrasca",
+        "params": {
+          "version": 1,
+          "fields": []
+        },
+        "condition": "Lokalno uspoređuje potvrđene podatke predajnog paketa. Originalne datoteke i PDF tekst ostaju nepromijenjeni."
+      },
+      {
+        "ruleId": "empty-paragraphs-universal",
+        "fixerId": "empty-paragraph-fixer",
+        "label": "Prazni odlomci",
+        "scope": "opce",
+        "target": "uklanjanje viska praznih odlomaka",
+        "params": {},
+        "condition": "Univerzalna higijena, ne ovisi o profilu; nudi se kad analiza nadje mnogo praznih odlomaka."
+      }
+    ]
+  },
+  {
+    "id": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek-zavrsni",
+    "label": "Odsek poslovnih i informatičkih studija Beograd, Beogradska akademija poslovnih i umetničkih strukovnih studija · završni rad",
+    "unitId": "rs-beogradska-akademija-poslovnih-i-umetnic-odsek",
     "status": "partial",
     "workTypes": [
       "final"
@@ -56658,9 +56658,9 @@
     ]
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-diplomski",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-diplomski",
     "label": "Fakultet za primenjenu ekologiju „Futura“, Metropolitan univerzitet · diplomski rad",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -56690,9 +56690,9 @@
     ]
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-diplomski-magistarski",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-diplomski-magistarski",
     "label": "Fakultet za primenjenu ekologiju „Futura“, Metropolitan univerzitet · magistarski rad",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -56722,9 +56722,9 @@
     ]
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-doktorski",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-doktorski",
     "label": "Fakultet za primenjenu ekologiju „Futura“, Metropolitan univerzitet · doktorski rad",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -56754,9 +56754,9 @@
     ]
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-seminarski",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-seminarski",
     "label": "Fakultet za primenjenu ekologiju „Futura“, Metropolitan univerzitet · seminarski rad",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "status": "partial",
     "workTypes": [
       "seminar"
@@ -56786,9 +56786,9 @@
     ]
   },
   {
-    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju-zavrsni",
+    "id": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-zavrsni",
     "label": "Fakultet za primenjenu ekologiju „Futura“, Metropolitan univerzitet · završni rad",
-    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu-ekologiju",
+    "unitId": "rs-metropolitan-univerzitet-fakultet-za-primenjenu",
     "status": "partial",
     "workTypes": [
       "final"
@@ -57202,9 +57202,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-seminarski",
+    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-seminarski",
     "label": "Fakultet za civilno vazduhoplovstvo, Univerzitet Megatrend · seminarski rad",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
     "status": "partial",
     "workTypes": [
       "seminar"
@@ -57234,9 +57234,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo-zavrsni",
+    "id": "rs-univerzitet-megatrend-fakultet-za-civilno-zavrsni",
     "label": "Fakultet za civilno vazduhoplovstvo, Univerzitet Megatrend · završni rad",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno-vazduhoplovstvo",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-civilno",
     "status": "partial",
     "workTypes": [
       "final"
@@ -57266,9 +57266,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-seminarski",
+    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-seminarski",
     "label": "Fakultet za kompjuterske nauke, Univerzitet Megatrend · seminarski rad",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
     "status": "partial",
     "workTypes": [
       "seminar"
@@ -57298,9 +57298,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez-zavrsni",
+    "id": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-zavrsni",
     "label": "Fakultet za kompjuterske nauke, Univerzitet Megatrend · završni rad",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke-bez",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-kompjuterske-nauke",
     "status": "partial",
     "workTypes": [
       "final"
@@ -57394,9 +57394,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-seminarski",
+    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-seminarski",
     "label": "Fakultet za međunarodnu ekonomiju, Univerzitet Megatrend · seminarski rad",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
     "status": "partial",
     "workTypes": [
       "seminar"
@@ -57426,9 +57426,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju-zavrsni",
+    "id": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-zavrsni",
     "label": "Fakultet za međunarodnu ekonomiju, Univerzitet Megatrend · završni rad",
-    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu-ekonomiju",
+    "unitId": "rs-univerzitet-megatrend-fakultet-za-medjunarodnu",
     "status": "partial",
     "workTypes": [
       "final"
@@ -58514,9 +58514,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i-doktorski",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-doktorski",
     "label": "Fakultet za obrazovanje učitelja i vaspitača, Univerzitet u Beogradu · doktorski rad",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja-i",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-obrazovanje-ucitelja",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -58546,9 +58546,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-diplomski",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-diplomski",
     "label": "Fakultet za specijalnu edukaciju i rehabilitaciju, Univerzitet u Beogradu · magistarski rad",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -58578,9 +58578,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-doktorski",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-doktorski",
     "label": "Fakultet za specijalnu edukaciju i rehabilitaciju, Univerzitet u Beogradu · doktorski rad",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -58610,9 +58610,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i-seminarski",
+    "id": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-seminarski",
     "label": "Fakultet za specijalnu edukaciju i rehabilitaciju, Univerzitet u Beogradu · seminarski rad",
-    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju-i",
+    "unitId": "rs-univerzitet-u-beogradu-fakultet-za-specijalnu-edukaciju",
     "status": "partial",
     "workTypes": [
       "seminar"
@@ -60114,9 +60114,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-diplomski",
+    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-diplomski",
     "label": "Fakultet tehničkih nauka u Čačku, Univerzitet u Kragujevcu · diplomski rad",
-    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -60146,9 +60146,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-doktorski",
+    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-doktorski",
     "label": "Fakultet tehničkih nauka u Čačku, Univerzitet u Kragujevcu · doktorski rad",
-    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
     "status": "partial",
     "workTypes": [
       "doctoral"
@@ -60178,9 +60178,9 @@
     ]
   },
   {
-    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku-zavrsni",
+    "id": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-zavrsni",
     "label": "Fakultet tehničkih nauka u Čačku, Univerzitet u Kragujevcu · završni rad",
-    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u-cacku",
+    "unitId": "rs-univerzitet-u-kragujevcu-fakultet-tehnickih-nauka-u",
     "status": "partial",
     "workTypes": [
       "final"
@@ -63408,9 +63408,9 @@
     ]
   },
   {
-    "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve-diplomski",
+    "id": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-diplomski",
     "label": "Fakulteta za uporabne družbene študije v Novi Gorici · diplomski i magistarski rad",
-    "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici-sve",
+    "unitId": "si-fakulteta-za-uporabne-druzbene-studije-v-novi-gorici",
     "status": "partial",
     "workTypes": [
       "graduate"
@@ -63728,9 +63728,9 @@
     ]
   },
   {
-    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve-seminarski",
+    "id": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-seminarski",
     "label": "Šolski center za pošto, ekonomijo in telekomunikacije · seminarski rad",
-    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije-sve",
+    "unitId": "si-solski-center-za-posto-ekonomijo-in-telekomunikacije",
     "status": "partial",
     "workTypes": [
       "seminar"
