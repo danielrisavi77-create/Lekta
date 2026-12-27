@@ -7,6 +7,9 @@ export const COUNTRY_SLUGS = {
   ME: 'crna-gora',
   SI: 'slovenija',
   MK: 'sjeverna-makedonija',
+  IN: 'indija',
+  JP: 'japan',
+  PT: 'portugal',
 };
 
 const worldUnitPath = (country, unitId) => `/fakulteti/${COUNTRY_SLUGS[country]}/${unitId}/`;
