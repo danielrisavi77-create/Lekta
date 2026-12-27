@@ -19,8 +19,9 @@ for (const route of ['/rad/', '/landing_benchmark.html']) {
 test('upload and remove buttons retain their native keyboard actions', async ({ page }) => {
   await page.goto('/rad/');
   await cekajApp(page);
-  await page.locator('#browseBtn').focus();
+  // Slusac prije fokusa: presretanje izbornika mora biti ukljuceno prije pritiska tipke.
   const chooser = page.waitForEvent('filechooser');
+  await page.locator('#browseBtn').focus();
   await page.keyboard.press('Enter');
   await (await chooser).setFiles('tests/fixtures/docx/lo-fpzg-zavrsni-uskladjen.docx');
   await expect(page.locator('#selectedName')).toContainText('lo-fpzg-zavrsni-uskladjen.docx');

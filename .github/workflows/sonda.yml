@@ -13,9 +13,7 @@ jobs:
       - uses: ./.github/actions/setup-deps
         with:
           node-version: 24
-      - run: npx playwright install --with-deps firefox
-      - run: npx playwright test -c sonda.config.ts | tee sonda.log | grep -a "SONDA .* PAD" || true
-      - run: |
-          grep -ao "SONDA [a-z-]* [A-Z]*" sonda.log | sort | uniq -c
-          grep -a "SONDA .* OK .*:" sonda.log
-          tail -5 sonda.log
+      - run: npx playwright install --with-deps firefox webkit
+      - env:
+          LEKTA_UX_ALL_BROWSERS: '1'
+        run: npx playwright test --project=firefox --project=webkit --trace off --retries 0 --repeat-each 40 --reporter line -g "Tab obilazi svaku kontrolu redom, s vidljivim|native keyboard actions" | grep -aE "passed|failed|Error:" 
