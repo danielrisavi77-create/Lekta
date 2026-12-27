@@ -70,7 +70,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
     let (mut hostovi, mut vidjeno, mut red) = (HashMap::<String, Host>::new(), HashSet::<String>::new(), BinaryHeap::new());
     let mut prvi_kvar = None;
     let mut odjeljci = HashMap::<String, u32>::new();
-    let mut bez_pretrage = HashSet::<String>::new();
+    let (mut bez_pretrage, mut spora_pretraga) = (HashSet::<String>::new(), HashSet::<String>::new());
     let (mut mapa, mut trazeno, mut http, mut u_letu) = (0, HashSet::<String>::new(), false, FuturesUnordered::new());
     vidjeno.insert(kljuc(&polazna));
     red.push(Zadatak { ocjena: 100, plitko: 9, veza: Veza { ocjena: 100, vrsta: Vrsta::Pocetna, url: polazna.to_string(), naziv: String::new() }, skokova: 0, ponovno: false });
@@ -162,6 +162,12 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             }
             (Obrada::Kvar(kod, pauza, razlog), Some(z)) => {
                 let h = hostovi.get_mut(&ime).expect("host");
+                // Spora pretraga nije kvar weba: nakon druge bez odgovora odustaje se samo od nje.
+                if z.veza.vrsta == Vrsta::Wordpress && matches!(kod, 0 | 500 | 502 | 504) {
+                    h.slobodan = Instant::now() + p.razmak * 5;
+                    if !spora_pretraga.insert(ime.clone()) { bez_pretrage.insert(ime.clone()); }
+                    continue;
+                }
                 if matches!(kod, 0 | 429 | 503) {
                     h.kvarova += 1;
                     h.slobodan = Instant::now() + pauza.unwrap_or(Duration::from_secs(5));

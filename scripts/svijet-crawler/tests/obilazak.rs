@@ -7,7 +7,7 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt};
 const UPUTA: &str = "The thesis must use Times New Roman 12, double spacing and margins of 2.5 cm. Every thesis has a title page, an abstract and a list of references. This applies to each thesis submitted to the faculty.";
 type Dnevnik = Arc<Mutex<Vec<(Instant, String, bool)>>>;
 
-async fn posluzitelj() -> (String, Dnevnik) {
+async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
     let l = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
     let (adresa, dnevnik) = (format!("http://{}/", l.local_addr().unwrap()), Dnevnik::default());
     let d = dnevnik.clone();
@@ -27,9 +27,10 @@ async fn posluzitelj() -> (String, Dnevnik) {
                     let put = z.split(' ').nth(1).unwrap_or("").to_string();
                     let uvjetno = z.contains("if-none-match: \"a\"");
                     let prvi_put = { let mut d = d.lock().unwrap(); d.push((Instant::now(), put.clone(), uvjetno)); d.iter().filter(|x| x.1 == put).count() == 1 };
+                    if put.starts_with("/wp-json") && !pretraga_radi { return }
                     let (kod, t) = match put.as_str() {
                         "/robots.txt" => ("200 OK", "User-agent: *\nDisallow: /tajno".to_string()),
-                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
+                        "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='/info'>Thesis</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
                         // Prvi dohvat upute pada: crawler je mora pokusati jos jednom.
                         "/thesis" if prvi_put => ("500 Internal Server Error", String::new()),
                         "/thesis" => ("200 OK", format!("<title>Thesis guidelines</title><p>{UPUTA}</p>")),
@@ -54,7 +55,7 @@ fn s_granicama(krug: u32, ukupno: usize, zahtjeva: usize) -> Arc<Okolina> {
 
 #[tokio::test]
 async fn pristojan_obilazak_i_drugi_krug() {
-    let (url, dnevnik) = posluzitelj().await;
+    let (url, dnevnik) = posluzitelj(true).await;
     let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
     let prvi = obidi(u.clone(), vec![], okolina(1)).await;
     assert_eq!((prvi.stanje.as_str(), prvi.upute), ("u redu", 1), "{prvi:?}");
@@ -82,10 +83,19 @@ async fn pristojan_obilazak_i_drugi_krug() {
 #[tokio::test]
 async fn granica_po_hostu_i_za_ustanovu() {
     for (ukupno, po_hostu, najvise) in [(20, 2, 3), (2, 20, 2)] {
-        let (url, dnevnik) = posluzitelj().await;
+        let (url, dnevnik) = posluzitelj(true).await;
         let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
         obidi(u, vec![], s_granicama(1, ukupno, po_hostu)).await;
         // `robots.txt` se broji ustanovi, ali ne hostu.
         assert_eq!(dnevnik.lock().unwrap().len(), najvise, "ukupno {ukupno}, po hostu {po_hostu}");
     }
+}
+
+#[tokio::test]
+async fn spora_pretraga_ne_odbacuje_web() {
+    let (url, dnevnik) = posluzitelj(false).await;
+    let u = Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url };
+    obidi(u, vec![], okolina(1)).await;
+    let d = dnevnik.lock().unwrap();
+    assert!(d.iter().any(|x| x.1 == "/info"), "obicne stranice citaju se i kad pretraga ne odgovara: {d:?}");
 }
