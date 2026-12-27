@@ -121,7 +121,7 @@ impl Citac<'_> {
         let z = self.oznake(naziv);
         if Self::odbij(z) { return 0 }
         let blizu = na_stranici_o_radu || self.o_radu(mjesto);
-        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, (true, ..) if z & STUDIJ != 0 => 4, _ => 0 }
+        match (z & UPUTA != 0, z & RAD != 0, blizu) { (true, true, _) => 10, (true, _, true) => 7, (_, true, true) => 4, (true, ..) if z & STUDIJ != 0 => 6, _ => 0 }
     }
 
     pub fn stranica(&self, naziv: &str, mjesto: &str) -> u32 {
@@ -235,9 +235,9 @@ mod tests {
             assert!(r.za(j).predlozak(n), "{n}");
             assert_eq!(r.za(j).dokument(n, "", false), 10, "{n}");
         }
-        // Pravila studija ne spominju rad u nazivu, a znaju propisati njegov oblik; opci akti i dalje ne vrijede zahtjeva.
+        // Pravila studija ne spominju rad u nazivu, a znaju propisati njegov oblik, pa ne cekaju iza stranica za studente (5); opci akti i dalje ne vrijede zahtjeva.
         for (j, n) in [("cnr", "Pravila doktorskih studija"), ("hr", "Pravilnik o doktorskom studiju"), ("sr", "Правилник о докторским студијама"), ("sl", "Pravilnik o podiplomskem študiju"), ("hu", "Doktori szabályzat"), ("mk", "Правилник за втор циклус студии"), ("en", "Doctoral studies regulations"), ("pl", "Regulamin studiów")] {
-            assert_eq!(r.za(j).dokument(n, "", false), 4, "{n}");
+            assert_eq!(r.za(j).dokument(n, "", false), 6, "{n}");
         }
         assert_eq!((r.za("cnr").dokument("Pravila kućnog reda", "", false), r.za("hr").dokument("Raspored doktorskog studija", "", false)), (0, 0));
         assert!(!r.za("hr").predlozak("Upute za završni rad") && !r.za("hr").predlozak("Predstavljanje studija"));
