@@ -30,6 +30,7 @@ async fn posluzitelj(pretraga_radi: bool) -> (String, Dnevnik) {
                     let prvi_put = { let mut d = d.lock().unwrap(); d.push((Instant::now(), put.clone(), uvjetno)); d.iter().filter(|x| x.1 == put).count() == 1 };
                     if put.starts_with("/wp-json") && !pretraga_radi { return }
                     let (kod, t) = match put.as_str() {
+                        "/robots.txt" if adresa.starts_with("localhost") => ("200 OK", "User-agent: *\nCrawl-delay: 43200".to_string()),
                         "/robots.txt" => ("200 OK", format!("User-agent: *\nDisallow: /tajno\nSitemap: http://{adresa}/mapa.xml")),
                         "/" => ("200 OK", "<a href='/thesis'>Thesis guidelines</a><a href='/tajno/thesis-guidelines'>Thesis guidelines</a><a href='http://tudje.example/thesis-guidelines'>Thesis guidelines</a><a href='/document'>Thesis guidelines template</a><a href='https://x.sharepoint.com/:b:/s/w/E1?e=a'>Thesis guidelines</a><a href='/info'>Thesis</a><a href='/news'>News</a><img src='/wp-content/x.png'>".to_string()),
                         "/mapa.xml" => ("200 OK", format!("<sitemapindex><sitemap><loc>http://{adresa}/mapa-pages.xml</loc></sitemap></sitemapindex>")),
@@ -69,7 +70,7 @@ fn okolina(krug: u32) -> Arc<Okolina> { s_granicama(krug, 20, 20) }
 
 fn s_granicama(krug: u32, ukupno: usize, zahtjeva: usize) -> Arc<Okolina> {
     let razmak = Duration::from_millis(60);
-    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { ukupno, zahtjeva, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), razmak, proba: true, krug }, preglednik: None })
+    Arc::new(Okolina { mreza: Mreza::nova(10, razmak, Duration::from_secs(5), true), rjecnik: Rjecnik::novi(), citaca: tokio::sync::Semaphore::new(2), postavke: Postavke { ukupno, zahtjeva, po_hostu: 20, hostova: 4, rok: Duration::from_secs(10), strpljenje: Duration::from_secs(10), razmak, proba: true, krug }, preglednik: None })
 }
 
 #[tokio::test]
@@ -246,6 +247,21 @@ async fn crawl_delay_ne_ceka_zahtjev_u_tijeku() {
     let t = Instant::now();
     m.dohvati(&url, "127.0.0.1", "", &znano, 1 << 20).await;
     assert!(t.elapsed() >= Duration::from_millis(290), "razmak iz robots.txt mora vrijediti vec za iduci zahtjev");
+}
+
+/// Ni stanka od dvanaest sati ni preglednik koji nikad ne odgovori ne smiju zadrzati krug.
+#[tokio::test]
+async fn zaglavljen_web_zavrsava_u_roku() {
+    let (url, dnevnik) = posluzitelj(true).await;
+    let u = |url: String| Ustanova { id: "u".into(), drzava: "HR".into(), jezik: "en".into(), url, ..Default::default() };
+    let i = tokio::time::timeout(Duration::from_secs(5), obidi(u(url.replace("127.0.0.1", "localhost")), vec![], okolina(1))).await.expect("stanka dulja od roka ne ceka se");
+    assert_eq!((i.dovrseno, dnevnik.lock().unwrap().len()), (false, 2), "{i:?}");
+    assert!(i.propusteno.iter().any(|x| x.1.contains("dulja je od roka")), "{i:?}");
+    let mut o = Arc::into_inner(okolina(1)).unwrap();
+    (o.postavke.rok, o.postavke.strpljenje) = (Duration::from_secs(1), Duration::from_secs(1));
+    o.preglednik = Some(Preglednik::pokreni("node", &["-e", "process.stdin.resume()"], 1).unwrap());
+    let i = tokio::time::timeout(Duration::from_secs(5), obidi(u(format!("{url}kostur/")), vec![], Arc::new(o))).await.expect("nijemi preglednik ne smije zadrzati web");
+    assert!(!i.dovrseno, "{i:?}");
 }
 
 #[tokio::test]

@@ -40,7 +40,8 @@ u `webovi.jsonl`, `uz` u sjemenu). `uputa` i `mozda` u sazetku broje razlicite d
 ## Pravila ponasanja
 
 - robots.txt po RFC 9309: najdulje pravilo pobjeduje, 4xx znaci bez ogranicenja, 5xx ili mrezni kvar potpunu zabranu.
-- Jedan zahtjev odjednom po domacinu, najmanje sekunda razmaka; `Crawl-delay` i `Retry-After` se postuju. Vrijedi za cijeli
+- Jedan zahtjev odjednom po domacinu, najmanje sekunda razmaka; `Crawl-delay` i `Retry-After` se postuju, a stanka
+  dulja od `--rok` znaci kraj obilaska toga weba (jedan blog trazi 12 sati), nikad cekanje. Vrijedi za cijeli
   crawler, i kad isti host cita vise ustanova (do 27. 12. 2026. vrijedilo je samo unutar jedne).
 - Prijava, zastita od robota i zabrana (401, 403) biljeze se i **ne zaobilaze**. Privatne adrese se odbijaju.
 - Predstavlja se kao `uputnik/0.1`. Prije stalnog rada treba mu javna stranica s kontaktom.
