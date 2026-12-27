@@ -1,0 +1,79 @@
+Informativa sulle norme regolamentari per le prove finali di Laurea,
+Laurea Magistrale e Specialistica, Laurea v.o.
+(rev. Dicembre 2025)
+A partire dalla sessione di Giugno 2019, sono entrate in vigore le nuove norme
+regolamentari della Scuola di Ingegneria per le prove finali di Laurea, di Laurea
+Magistrale e di Laurea con ordinamenti antecedenti il D.M. 509/99 (vecchio
+ordinamento, v.o.).
+Alla pagina https://diing.unibas.it/site/home/dipartimento/regolamenti/prova-finale.html
+del sito del Dipartimento di Ingegneria potranno essere consultate:
+- Norme regolamentari per la prova finale di Laurea (emanate con D.R. n. 104 del
+24.04.2018);
+- Norme regolamentari per la prova finale di Laurea Magistrale, Laurea
+Specialistica e Laurea a ciclo unico (emanate con D.R. n. 105 del 24.04.2018);
+- Norme regolamentari per la prova finale di Laurea Vecchio Ordinamento
+(emanate con D.R. n. 106 del 24.04.2018).
+In sintesi
+Per la prova finale di Laurea, il candidato dovrà sostenere davanti alla Commissione
+di Laurea una prova consistente nella presentazione e discussione di un breve
+elaborato tecnico-progettuale o di una tesina compilativa (indicativamente 10 pagine
+in formato articolo), in lingua italiana o inglese, svolto sotto la guida di uno o più
+relatori.
+Per la prova finale di Laurea Magistrale, Laurea Specialistica, anche a ciclo unico e
+Laurea Vecchio Ordinamento, il candidato dovrà sostenere davanti alla Commissione
+di Laurea una prova consistente nella presentazione e discussione di un elaborato
+scritto, in lingua italiana o inglese, svolto sotto la guida di uno o più relatori.
+Tempistica
+Almeno 12 giorni prima della data fissata per la sessione di Laurea deve essere
+effettuato l’upload della tesi in Esse3, seguendo le indicazioni contenute nella Guida
+all’upload della tesi. Non è dovuta la consegna di copie cartacee della tesi.
+Entro lo stesso termine, devono essere inviati via email all’Ufficio Didattica del
+Dipartimento di Ingegneria, all’indirizzo tutorato-ing@unibas.it oppure
+paolo.maio@unibas.it:
+- una copia dell’elaborato di tesi in formato non modificabile (pdf) identico al file
+caricato su Esse3;
+- un sunto della tesi (uno in italiano ed uno in inglese, 200-250 parole), in formato
+non modificabile (pdf).
+
+Si raccomanda di specificare, sia nel nome dei file sia nell’oggetto dell’email, il nome
+e cognome del laureando (Es: “tesi_Federica GRECO” oppure “sommario
+tesi_Federica GRECO”).
+Il Presidente della Commissione di Laurea invierà, via e-mail (circa una settimana
+prima della seduta), ai candidati le indicazioni per la trasmissione delle presentazioni
+e lo svolgimento della seduta di laurea.
+Alcune indicazioni per la formattazione degli elaborati di tesi (1)
+- Numero pagine: 30 – 40 pagine
+- Dimensione carattere: 12 pt; interlinea: 1,5 righe; margini: 2,5 cm.
+Per il frontespizio si utilizzi il modello riportato in Allegato.
+IMPORTANTE
+Agli studenti che avessero già provveduto alla redazione della tesi, non sarà
+richiesto di adeguare il lavoro di tesi ai criteri previsti dalle suddette norme
+regolamentari.
+Note
+(1) L’elaborato finale può essere redatto secondo le indicazioni fornite in questa nota o seguendo altri
+stili di impaginazione (ad esempio il formato di un articolo scientifico). A seconda del formato di
+impaginazione scelto, cambia il numero delle pagine complessive che, quindi, può andare dalle 30 –
+40 pagine alle 10 pagine in caso di articolo, possono cambiare la dimensione del carattere e le altre
+specifiche di impaginazione; la rilegatura tipografica potrebbe non essere necessaria.
+
+DENOMINAZIONE DIPARTIMENTO
+(indicare la denominazione del dipartimento del corso di laurea) (Garamond pt. 11, interlinea singola)
+CORSO DI LAUREA / CORSO DI LAUREA MAGISTRALE IN
+(indicare la denominazione del corso di laurea a cui si è iscritti così come è riportata nel Piano di Studi)
+(Garamond pt. 12, interlinea singola)
+Tesi di laurea in
+(indicare la denominazione dell’insegnamento così come è riportata nel Piano di Studi)
+(Garamond, pt. 11, interlinea singola)
+Titolo della Tesi
+(Garamond, pt. 15, interlinea singola)
+Relatore:
+Ch.mo/a Prof./Prof.ssa
+Nome e COGNOME
+Correlatore:
+Ch.mo/a Prof./Prof.ssa
+Nome e COGNOME
+Candidato/a:
+Nome e COGNOME
+matr. XXXXX
+ANNO ACCADEMICO 20___ / 20___
+(indicare l’anno accademico relativo alla sessione di laurea) (Garamond, pt. 13)

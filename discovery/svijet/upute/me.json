@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "drzava": "ME",
+ "potvrdeno": "2026-12-27",
+ "potvrdio": "agent i skripta",
+ "upute": [
+  {
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu.pdf",
+   "navod": "mora biti u obimu od minimum 40",
+   "sha256": "e5d2212aac7997fbaff6060e29c23fd4562b7726533165b9252191211f29082c"
+  },
+  {
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-diplomskom-radu1.pdf",
+   "navod": "mora biti u obimu od minimum 30 stranica, uz prored 1.5 pt",
+   "sha256": "8c6f3d8c8eb45efbcb82c672180bae5b957f6c434b36a68aeaf8edf99e10c707"
+  },
+  {
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu.pdf",
+   "navod": "mora biti u obimu od minimum 120 stranica, uz prored 1.5 pt",
+   "sha256": "2d95edb227c1d9c0aefaf4bc25662eaf8feab7de5738fd2a4112ff618c45c011"
+  },
+  {
+   "url": "https://www.fdes.me/wp-content/uploads/2014/06/Pravilnik-o-magistarskom-radu1.pdf",
+   "navod": "mora biti u obimu od minimum 60-100 stranica",
+   "sha256": "82e57c39800bf2d7cbd85dcf91b6910e717bc3d1d049cf9949b667b6ca0061ff"
+  },
+  {
+   "url": "https://www.ucg.ac.me/skladiste/blog_1016/objava_4/fajlovi/Pravila%20doktorskih%20studija_septembar%202026.pdf",
+   "navod": "Rad treba da bude štampan na papiru formata A4 (210x297mm) sa marginama od 30mm.",
+   "sha256": "37cfc330afdc72eda5f852fb1725d41d58757342f0ba4e825ad8ead91d1ec0eb"
+  },
+  {
+   "url": "https://www.ucg.ac.me/skladiste/blog_1016/objava_4/fajlovi/The%20Rules%20Of%20Doctoral%20Studies_September%202026.pdf",
+   "navod": "The thesis should be printed on A4 paper (210x297mm) with margins of 30 mm.",
+   "sha256": "40813507903c1547a9f440161b1fcf1be7a74cbd002d9608e442fae9cc6dcafa"
+  },
+  {
+   "url": "https://www.ucg.ac.me/skladiste/blog_12883/objava_54134/fajlovi/Seminarski%20rad_industrijska%20farmacija_2019.doc",
+   "navod": "Koristiti font Times New Roman 12 pt, poravnati pasuse",
+   "sha256": "329d16c1c8fcc49f6040264026f6da0a275e58e19ed4c718c0cf286e42f1f67f"
+  },
+  {
+   "url": "https://www.ucg.ac.me/skladiste/blog_6/objava_158387/fajlovi/03-0601%20Pravila%20doktorskih%20studija.pdf",
+   "navod": "Prored osnovnog teksta rada treba da bude podešen na 1,5 red.",
+   "sha256": "caa40d009fe7aab48b474d6b56423ace70200e6495e4df1ca4e8949cc8e4e7e0"
+  },
+  {
+   "url": "https://www.ucg.ac.me/skladiste/blog_7206/objava_21221/fajlovi/Seminarski%20rad,%20Spoljna%20i%20bezbjednosna%20politika%20EU.doc",
+   "navod": "Format: Times New Roman, font 12, prored 1.5",
+   "sha256": "32d0e365c7855a1fd4a6a8735e6ef4f16d0b7b2c90f8a036080f7f120ad6479a"
+  }
+ ]
+}

@@ -5,7 +5,7 @@
  *   node scripts/svijet-crawler/nejasno.mjs upisi <pregled.jsonl> <odgovori.txt> <prijedlozi.jsonl>
  *
  * `pregled.jsonl` nosi tudji tekst i ne smije u repo. Odgovori su redci `<broj> da|ne|nejasno`; u prijedloge idu samo
- * adresa i odgovor, bez teksta. Prijedlog nije pravilo: potvrdjuje ga covjek. Iza HTTPS_PROXY postavi NODE_USE_ENV_PROXY=1.
+ * adresa i odgovor, bez teksta. Prijedlog nije pravilo: pravilo trazi doslovan citat u izvoru. Iza HTTPS_PROXY postavi NODE_USE_ENV_PROXY=1.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';

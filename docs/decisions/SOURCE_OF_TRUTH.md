@@ -56,17 +56,16 @@ LF zavrsecima). Lokalni preduvjeti su tesseract 5.4, hrv/eng tessdata i pdfplumb
 `scripts/ocr-snapshot.mjs` poziva `scripts/ocr_pdf.py`. OCR se ne pokrece u CI-ju.
 
 Strojni OCR je pomocni tekst, ne dokaz: zaglavlje veze pratitelja uz PDF, ali ne
-dokazuje da je tijelo tocan prijepis. Citat iz skena vrijedi samo kad je covjek
-prijepis usporedio sa snimkom i u zapis registra upisao
+dokazuje da je tijelo tocan prijepis. Citat iz skena vrijedi samo kad se dva
+neovisna citanja sloze (agent sa slike i OCR) i kad je u zapis registra upisano
 `ocrTranscript: { textHash, verifiedBy, verifiedAt }` s istim hashem tijela. Bez
 toga je ishod nepoznat i odluka ne prolazi. Stari `-ocr.txt` i `.ocr.txt` nisu
 vezani uz snimku i nikad nisu dokaz.
 
-Granica povjerenja registra (odluka 2026-10-04): `ocrTranscript` upisuje samo vlasnik ili
-covjek kojeg vlasnik imenuje, nakon sto je prijepis usporedio sa snimkom. `verifiedBy` je ime
-te osobe, nikad ime modela ili sesije. Agenti `ocrTranscript` ne upisuju i ne mijenjaju; zapis
-ulazi samo kroz PR u kojem je vidljiv u diffu registra. Gard
-provjerava samo da potvrda postoji i da hash tijela odgovara; tko ju je dao, provjerava vlasnik pri spajanju.
+Granica povjerenja registra (odluka 2026-12-27, zamjenjuje onu od 2026-10-04): `ocrTranscript` smiju
+upisati skripta i agent kad se dva citanja sloze. `verifiedBy` istinito kaze tko je citao, nikad ime
+covjeka koji nije. Zapis ulazi samo kroz PR u kojem je vidljiv u diffu registra. Gard provjerava da
+potvrda postoji i da hash tijela odgovara.
 
 Neregistrirani URL-ovi ostaju u
 `data/programs/upisnik-evidence-snapshot-ratchet.json`; strop je 380 zapisa

@@ -1,0 +1,237 @@
+PORTADA DEL TFG 
+
+La portada del TFG es un elemento NORMALIZADO, y la no utilización de la portada normalizada puede suponer motivo de no aceptación de la solicitud de defensa.
+
+La portada normalizada es un pdf que está disponible en la web de la ETSII (http://www.etsii.upv.es/docencia/tfg/descargas-es.php), se sugiere que tras rellenarlo sea impreso en PDF y adjuntado al PDF de esta memoria.
+
+AGRADECIMIENTOS 
+
+En el caso de que se desee puede dedicarse una página para agradecimientos. El formato de agradecimientos es libre siempre que se mantenga el tipo de letra definido como base del formato. Por ello se admiten agradecimientos del estilo: 
+
+“Quiero aprovechar la ocasión para agradecer el apoyo de mis … y de mis.. Asimismo no puedo olvidar en este momento a mis compañeros …”
+
+Aunque también se admiten agradecimientos de la forma: 
+
+“A mi familia 
+
+A mi tutor 
+
+A mis compañeros 
+
+…”
+
+RESUMEN 
+
+El presente documento recoge las recomendaciones de redacción y estilo para el desarrollo del Trabajo Fin de Grado en la ETSII. Este resumen es que aparecerá en el repositorio de la UPV cuando cualquier persona acceda a consultar este documento. Por ello debe recoger de forma concisa y precisa el contenido, alcance y resultados obtenidos. Su extensión máxima será de 300 palabras. 
+
+Palabras Clave: Incluir las palabras clave del TFG
+
+RESUM 
+
+El present document arreplega les recomanacions de redacció i estil per al desenvolupament del Treball Fi de Grau a l'ETSEI. Aquest resum és el que apareixerà en el repositori de la UPV quan qualsevol persona accedisca a la consulta del treball. Per això ha d'arreplegar de forma concisa i precisa el contingut, abast i resultats obtinguts. La seua extensió màxima serà de 300 paraules. 
+
+Paraules clau: Incloure les paraules clau del TFG.
+
+ABSTRACT 
+
+This document provides writing and style recommendations to the TFG develop at the ETSII. This summary is to appear in the UPV repository when anyone access to consult this document. Therefore, the summary should be concise and precise, picking the content, scope and results. Its maximum length is 300 words. 
+
+Keywords:
+
+ÍNDICE 
+
+Es imprescindible incluir un índice con los diferentes documentos de los que consta el trabajo. Los documentos que puede contener son: 
+
+Memoria del Trabajo Fin de Grado (en adelante TFG). Este documento es el cuerpo principal sobre el que se realiza la evaluación del TFG. 
+
+Presupuesto. El alumno debe presentar como parte de su TFG un presupuesto o estudio económico de las actuaciones objeto del trabajo desarrollado. Cualquier TFG es susceptible de ser presupuestado, por lo que no cumplimentar esta parte puede redundar en una baja calificación. 
+
+Planos. Este documento es necesario cuando la representación gráfica de los contenidos del trabajo no puede reducirse únicamente a las figuras insertadas en el texto. Deben incluirse todos los planos necesarios para que la lectura del TFG, evitándose la introducción de planos innecesario o que no aporten información alguna relacionada con el desarrollo del trabajo realizado por el alumno. Una buena práctica sería que cada uno de los planos utilizados estuviese referenciado en algún momento a lo largo del texto de la memoria o de los anejos. Se sugiere adoptar un formato A3, el cajetín tanto para los formatos A3 como inferiores (A0, A1, A2) está disponible en la web de la ETSII en un fichero dwg.
+
+Pliego de condiciones. No se exige en modo alguno incluir este documento en el TFG. No obstante, en aquellas circunstancias en las que el desarrollo del TFG suponga la necesidad de una redacción específica de un pliego de condiciones, éste podrá ser incluido como parte del TFG. No obstante lo anterior, deberá incluirse en el TFG únicamente las partes del pliego específicamente relacionadas con el trabajo desarrollado por el alumno. 
+
+Anejos. En la medida de lo posible se intentará evitar el uso de Anejos, intentando condensar al máximo la totalidad de la información en la Memoria del TFG. No obstante, en aquellos casos que sea necesario podrán utilizarse cuantos anejos sean necesarios. Los anejos utilizados deberán estar adecuadamente referidos en el texto de la memoria. Asimismo, la lectura completa de la memoria debe permitir la comprensión completa del TFG desarrollado, quedando los anejos para detalles o cálculos poco significativos. 
+
+En este índice además de los diferentes documentos sería interesante incluir el índice de cada uno de estos documentos. La idea general es que la consulta del índice permita al lector localizar todos los contenidos del trabajo presentado, independientemente del documento en el que dichos contenidos se hayan desarrollado. 
+
+Ejemplo de índice 
+
+Documentos contenidos en el TFG 
+
+Memoria 
+
+Presupuesto 
+
+Planos 
+
+Índice DE la Memoria 
+
+1.Introducción 1 
+
+1.1.Objetivo del documento 1 
+
+1.2.Estructura del documento  1 
+
+2.Presentación del manuscrito2 
+
+Índice DEL PRESUPUESTO 
+
+1. Necesidad del presupuesto 1 
+
+2. Contenido del presupuesto 10
+
+3. Formato y presentación del presupuesto 
+
+PORTADA DE LA MEMORIA 
+
+Estas portadas parciales de los distintos documentos del TFG no están normalizadas, el alumno puede darle la forma que considere más oportuna.
+
+CAPÍTULO 1. INTRODUCCIÓN 
+
+1.1. Objetivo del documento 
+
+El objetivo de este documento es elaborar una guía para establecer un formato y unos estilos de redacción comunes para los diferentes Trabajos Fin de Grado (en adelante TFG) que se presenten en la Escuela Técnica Superior de Ingenieros Industriales de Valencia (en adelante ETSII) de la Universitat Politècnica de València (en adelante UPV). Para ello a lo largo de las páginas precedentes y de los siguientes capítulos se ilustra la forma de presentar este tipo de trabajos. 
+
+Los objetivos que se pretenden con este tipo de recomendaciones son los siguientes: 
+
+En primer lugar, evitar que los diferentes trabajos sean valorados por su aspecto meramente formal y no por su contenido. Por ello, manteniendo unas normas de presentación uniformes, el objetivo del documento debe centrarse en el contenido del documento. 
+
+En segundo lugar, evitar la introducción de material, información y contenidos superficiales que no aportan nada original al documento. El objetivo del mismo debe centrarse estrictamente en el trabajo realizado por el alumno, limitando al máximo las referencias a contenidos teóricos. Estos, si son indispensables, pueden exponerse de forma sumamente reducida utilizando referencias bibliográficas. 
+
+En tercer lugar, incidir en la idea de que la totalidad del material escrito por el alumno en el documento debe ser original: La falta de originalidad en el TFG podrá afectar definitivamente a la calificación. A este respecto, debe seguirse la “Guía de buenas prácticas en la elaboración de trabajos académicos” que se incluye en la Normativa de Honestidad Académica de la ETSII.
+
+En cuarto lugar, recordar que el TFG presentado es, junto a la exposición oral, los elementos en base a los cuales se evaluará el trabajo realizado por el alumno. Por ello, dicho documento debe reflejar de la forma más fiel posible el trabajo realizado. Un trabajo bien desarrollado, pero no adecuadamente recogido ni en el documento ni en la presentación no podrá obtener una buena calificación. 
+
+Finalmente, y en quinto lugar, el TFG debe exponer el trabajo realizado exclusivamente por el alumno. Todas aquellas partes que, aun siendo necesarias en el conjunto del trabajo, hayan sido realizadas por otras personas, podrán describirse muy brevemente y siempre insistiendo en que no forma parte del TFG del alumno.
+
+En definitiva, el objetivo es condensar de forma escrita en el espacio disponible toda aquella información que el alumno considere necesaria para que el tribunal pueda apreciar y valorar todo su trabajo. 
+
+1.2. Estructura del documento 
+
+Este documento se ha estructurado siguiendo en la medida de lo posible la estructura que debería tener un TFG de la ETSII. A lo largo de los próximos capítulos se irán abordando los detalles formales y de contenido que debe tener un TFG.
+
+CAPÍTULO 2. PRESENTACIÓN DEL MANUSCRITO 
+
+2.1. Extensión del TFG 
+
+La extensión máxima del TFG será de 80 páginas. En la misma, deberán estar contenidos todos los documentos del TFG.
+
+En la extensión máxima del TFG no se incluirán las páginas iniciales dedicadas a agradecimientos, resúmenes en diferentes idiomas, portadas, hojas en blanco e índice. En otras palabras, la extensión máxima hace referencia al número de páginas de contenido académico del TFG.
+
+2.2. Características básicas del documento 
+
+2.2.1. Tamaño del papel de trabajo 
+
+Todos los TFG se elaborarán con un papel de referencia tamaño A4 vertical. Las dimensiones de los diferentes márgenes a considerar en el documento se recogen en la Tabla 1. 
+
+Tabla 1. Márgenes del documento. 
+
+Margen
+
+Dimensión (cm)
+
+Derecho
+
+2.5 
+
+Izquierdo
+
+2.5 
+
+Superior
+
+3.0 
+
+Inferior
+
+3.0 
+
+Encabezado 
+
+1.25 
+
+Pie de página 
+
+1.25 
+
+2.2.2. Formato básico de escritura. 
+
+La escritura estándar del TFG se realizará con letra Calibri de 11 puntos. Caso de que el procesador de texto no pueda gestionar este tipo de letra se utilizará una lo más similar posible en cuanto a aspecto y tamaño. Las características básicas de los párrafos de escritura serán: 
+
+Tipo de alineación del texto: Justificada. 
+
+Interlineado: 1.15. 
+
+Espaciados: 
+
+Anterior: 6 puntos. 
+
+Posterior: 6 puntos. 
+
+2.3.3. Numeración de capítulos. 
+
+El alumno estructurará el documento memoria en una serie de capítulos siguiendo el orden que tanto él como su tutor consideren oportunos.
+
+2.3. Elementos específicos 
+
+2.3.1. Figuras. 
+
+Todas las figuras del texto deberán ser originales. En el caso de que alguna de las figuras no sea original del alumno deberán seguirse las recomendaciones indicadas en la “Guía de buenas prácticas en la elaboración de trabajos académicos” que se incluye en la Normativa de Honestidad Académica de la ETSII. 
+
+Una buena práctica de redacción contempla que todas las figuras del texto dispongan de un título. Asimismo en la medida de lo posible todas las figuras que se incluyan deberán de alguna forma estar referidas en el texto. 
+
+2.3.2. Ecuaciones. 
+
+Para la escritura de las ecuaciones podrá utilizarse el editor que se desee, siempre que sea compatible con la generación de la versión pdf final del documento. 
+
+Las ecuaciones deberán estar numeradas, preferentemente todas aquellas que son referidas posteriormente de forma directa en el texto. 
+
+Todas las ecuaciones presentarán un estilo uniforme que difiera lo menos posible del formato de presentación del documento.  
+
+2.3.3. Tablas. 
+
+El formato de las tablas deberá ser lo más parecido posible al formato definido para el texto. En cualquier caso, sea el estilo que sea éste se mantendrá a lo largo del texto. 
+
+Las tablas deberán tener un título de tabla que las describa y deberán estar referidas a lo largo del texto. 
+
+2.3.4. Citas. 
+
+Deberán seguirse las recomendaciones indicadas en la “Guía de buenas prácticas en la elaboración de trabajos académicos” que se incluye en la Normativa de Honestidad Académica de la ETSII.
+
+2.3.5. Referencias bibliográficas.
+
+Deberán seguirse las recomendaciones indicadas en la “Guía de buenas prácticas en la elaboración de trabajos académicos” que se incluye en la Normativa de Honestidad Académica de la ETSII.
+
+Capítulo 3. Contenido y estilo del documento  
+
+3.1. ESTILO DE ESCRITURA Y REDACCIÓN DEL TEXTO 
+
+Como norma de estilo se recomienda que la redacción de los títulos y de las oraciones sea directa y completa, los párrafos cortos y el estilo impersonal y objetivo (Por ejemplo: "han sido analizados” en lugar de: “analizamos”).
+
+PORTADA DEL PRESUPUESTO 
+
+PRESUPUESTO 
+
+1. Necesidad del presupuesto 
+
+Uno de los objetivos del TFG es valorar económicamente el trabajo realizado, por ello es necesario realizar un presupuesto del mismo.
+
+2. Contenido del presupuesto 
+
+El presupuesto a presentar debería contener al menos un listado de mediciones y presupuesto y un resumen del mismo por capítulos.
+
+3. Formato y presentación del presupuesto 
+
+Si se emplean programas específicos de realización de presupuestos, el formato de salida del mismo podrá no ser exactamente el mismo que el que se propone en el presente documento en cuanto a encabezados, pie y estilo de texto utilizado. Es aconsejable que sea lo más parecido posible, dentro de las limitaciones de éste.
+
+Portada de planos 
+
+PLANOS
+
+Si el tipo de TFG lo requiere deberán presentarse el número de planos que el alumno y el tutor consideren necesarios para la correcta definición del mismo. 
+
+Es aconsejable incluir un índice de planos tras la portada. Los planos deben tener un cajetín en el que se incluyan todos los elementos para su correcta comprensión y definición (el mismo se puede encontrar en la página web de la ETSII). El formato recomendado es el A3, aunque si es necesario se pueden utilizar otros formatos (A0, A1, A2).
+
+Si hay alguna parte de los planos que no ha sido grafiada por el autor del TFG, la misma debe ser referenciada, siguiendo lo establecido en la “Guía de buenas prácticas en la elaboración de trabajos académicos” que se incluye en la Normativa de Honestidad Académica de la ETSII.
+
+En el documento digital los planos deben estar incluidos en la misma posición que en el documento impreso.

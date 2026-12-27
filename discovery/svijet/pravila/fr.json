@@ -1,0 +1,904 @@
+{
+ "zemlja": "FR",
+ "inacica": 4,
+ "dokumenti": [
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne-sve",
+   "naziv": "Université Paris 1 Panthéon-Sorbonne",
+   "url": "https://ed-geographie.pantheonsorbonne.fr/sites/default/files/inline-files/guide_redaction_d_une_these-2.pdf",
+   "naslov": "Guide de la rédaction des thèses guide_redaction_d_une_these-2.pdf",
+   "sha256": "b1efdaa9571689922c5378d94695fdd4a921f24eaef28eeda90ef0fca08c01fe",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-paris-1-pantheon-sorbonne-sve",
+   "naziv": "Université Paris 1 Panthéon-Sorbonne",
+   "url": "https://ed-geographie.pantheonsorbonne.fr/sites/default/files/2022-09/guide_redaction_these_0.pdf",
+   "naslov": "guide_redaction_these.pdf Lien de téléchargement du fichier",
+   "sha256": "a61b219775505bf526b4535ace37847c3a87e4b7095f050cb8fc5ab7a436dee1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest-sve",
+   "naziv": "Université catholique de l'ouest",
+   "url": "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_doctorat_psychanalyse-2_0.docx",
+   "naslov": "Une thèse de doctorat (Psychanalyse)",
+   "sha256": "c2ffd677b3f06f0fb6723541d7336376aa5560465e200d25c80e6668c06163ff",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "La police : Times New Roman",
+     "mjesto": "odlomak 41",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "fr-universite-catholique-de-l-ouest-sve",
+   "naziv": "Université catholique de l'ouest",
+   "url": "https://angers-bu.uco.fr/sites/default/files/documents/feuille_de_style_doctorat_education_carrierologie_et_ethique.docx",
+   "naslov": "Une thèse de doctorat (Education, carriérologie et éthique)",
+   "sha256": "b4e8e9a9b3a20edc96f33f0d67db7ddabbefcdb1124603e31c46e2d24f900af0",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "La police : Times New Roman",
+     "mjesto": "odlomak 43",
+     "nejasno": true
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "fr-universite-de-strasbourg-sve",
+   "naziv": "Université de Strasbourg",
+   "url": "https://chirurgie-dentaire.unistra.fr/websites/dentaire/Documents/Theses/Guide_des_theses_2026-2027.pdf",
+   "naslov": "guide des thèses",
+   "sha256": "303d74105dba41fe0570e35e3c6d199e9e03ff2a1dbd97f796c7753b267b3733",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Police = Arial",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police = Arial • Taille = 12",
+     "mjesto": "stranica 19",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-paris-nanterre-sve",
+   "naziv": "Université Paris Nanterre",
+   "url": "https://bu.parisnanterre.fr/medias/fichier/20171214-guide-redaction-theses-upn_1561038082094-pdf?INLINE=FALSE",
+   "naslov": "Guide pour la rédaction et la présentation des thèses de doctorat à l'Université Paris Nanterre. Guide pour la rédaction et la présentation des thèses - 714 Ko,",
+   "sha256": "17b03c7a38af726d1ba8c173dc0ca8b75305f1dc20b77996c727776f1933f162",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial",
+       "Calibri",
+       "Verdana"
+      ],
+      "citat": "il est recommandé d’opter pour une police sans empatte- ment (sans serif)9, comme Calibri, Arial ou Verdana",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial Narrow"
+      ],
+      "citat": ": Arial Narrow",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Cambria",
+       "Times New Roman"
+      ],
+      "citat": "vous souhaitez imprimer votre thèse, utilisez plutôt des polices avec empattements comme Cambria, Times New Roman",
+      "mjesto": "stranica 4",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-universite-paris-sciences-et-lettres-sve",
+   "naziv": "Université Paris Sciences et Lettres",
+   "url": "https://www.psl.eu/app/uploads/sites/2/2026/11/charte-du-doctorat-psl-juillet-2026-1.pdf",
+   "naslov": "Charte du doctorat PSL",
+   "sha256": "2e0f300725d657a6c0799760277b70241f5ea7823272690a77fad6c90b872602",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-rennes-medecine",
+   "naziv": "Faculté de médecine et maïeutique",
+   "url": "https://medecine.univ-rennes.fr/sites/medecine.univ-rennes.fr/files/medias/files/Notice%20pre%CC%81sentation%20the%CC%80se%20MAJ%2005122023.pdf",
+   "naslov": "Notice de présentation Notice de présentation",
+   "sha256": "27f9886065bfb400ce607513c633294bfd1378568dab8d9c7c2fb8d9d95aed56",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "de bonne lisibilité d’une taille suffisante : jamais inférieur à 10 D’utiliser la police Garamond",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial",
+       "Times New Roman"
+      ],
+      "citat": "d’une taille suffisante : jamais inférieur à 10 D’utiliser la police Garamond, Colibri, Arial ou Times New Roman",
+      "mjesto": "stranica 2",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-universite-de-rennes-medecine",
+   "naziv": "Faculté de médecine et maïeutique",
+   "url": "https://medecine.univ-rennes.fr/sites/medecine.univ-rennes.fr/files/medias/files/Instructions%20the%CC%80se%202024.pdf",
+   "naslov": "instructions thèses 2024 instructions thèses 2024",
+   "sha256": "13e1708f7ac410f4c4381750c98b494435af049a83da317db6b04d46d46db1c8",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-conservatoire-national-des-arts-et-metiers-sve",
+   "naziv": "Conservatoire National des Arts et Métiers",
+   "url": "https://www.cnam.fr/medias/fichier/passeportdocteur-andes-2020_1789050120379?ID_FICHE=2405459&INLINE=FALSE",
+   "naslov": "Passeport docteur : le guide pratique pour l'après doctorat de l'Andès; l'Association nationale des docteur.e.s Passeport docteur : le guide pratique pour l'apr",
+   "sha256": "70ed5503490fe73b4716afa49008871960c57d51bbaf38c2d53ddf4a2eb6467e",
+   "zapreka": "dokument se ne može obraditi u zadanom vremenu ili memoriji"
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-sve",
+   "naziv": "Université Clermont Auvergne",
+   "url": "https://ed.uca.fr/medias/fichier/sp70-la-vulgarisation-preparation-de-ma-these-en-180-secondes-_1637936610599-pdf?ID_FICHE=1088814&INLINE=FALSE",
+   "naslov": "préparation de \"Ma thèse en 180 secondes\" préparation de",
+   "sha256": "84eebb20d3267d35f1bdb55753e2a2703f853d9767235be60086d35be78d378b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-lcc",
+   "naziv": "UFR Langues, Cultures et Communication",
+   "url": "https://lcc.uca.fr/medias/fichier/guide-du-memoire-de-recherche-m1-m2-information-communication_1756810904650-pdf?ID_FICHE=111867&INLINE=FALSE",
+   "naslov": "Master Info Com Master Info Com - 590 Ko, PDF",
+   "sha256": "6510206658d74b5250ca6bd37370d1094079b21a340a2a330b444e104227f5b9",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Police : Calibri",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 11,
+     "citat": "Police : Calibri corps 11",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-medecine",
+   "naziv": "UFR de Médecine, maïeutique et métiers de la santé",
+   "url": "https://medecine.uca.fr/medias/fichier/2022-guide-medecine-web_1666689967876-pdf",
+   "naslov": "Guide de présentation de thèse ( pdf , 903 Ko ) Guide de présentation de thèse",
+   "sha256": "54ac7a5f6097a50034261faf03523d4da31930ef3c70d3abeab1d3e0bf08d724",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Exemple : Times, Calibri",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-pharmacie",
+   "naziv": "UFR de Pharmacie",
+   "url": "https://pharmacie.uca.fr/medias/fichier/guide-these-pharmacie-2023_1701764076886-pdf",
+   "naslov": "Guide_these_pharmacie_2023.pdf ( pdf , 2 Mo ) Guide_these_pharmacie_2023.pdf",
+   "sha256": "99e043e3d3b8b3b0da5aecdef0d771fed3cc61d623a398744881225b52b8994f",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Exemple : Times, Calibri",
+     "mjesto": "stranica 6",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-pharmacie",
+   "naziv": "UFR de Pharmacie",
+   "url": "https://pharmacie.uca.fr/medias/fichier/1-guide-these-des-court_1795075123512?ID_FICHE=1126798&INLINE=FALSE",
+   "naslov": "Télécharger ( 1-guide-these-des-court_1795075123512?ID_FICHE=1126798&INLINE=FALSE )",
+   "sha256": "0e27b49f14ca574fe5904ac5c2f94fc0baf04139c09ea8a82bd6f3ab98fe7bba",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Exemple : Times, Calibri",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-clermont-auvergne-pharmacie",
+   "naziv": "UFR de Pharmacie",
+   "url": "https://pharmacie.uca.fr/medias/fichier/guide-these-avant-reforme-des_1795075095696?ID_FICHE=1126799&INLINE=FALSE",
+   "naslov": "Télécharger ( guide-these-avant-reforme-des_1795075095696?ID_FICHE=1126799&INLINE=FALSE )",
+   "sha256": "cf06ef4f5838163cfa1478f25c74c3c507983f98311f7b07c35fbb50d7704e4c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Calibri"
+     ],
+     "citat": "Exemple : Times, Calibri",
+     "mjesto": "stranica 5",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-toulouse-sve",
+   "naziv": "Université de Toulouse",
+   "url": "https://bibliotheques.utoulouse.fr/medias/fichier/guide-presentation-these-bu-sante_1715004060006-pdf",
+   "naslov": "Thèses exercice : guide de présentation",
+   "sha256": "2001ee14c4b454a861b5bd97801852ea117de5767a7f2d98bb9279339b2e3094",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-toulouse-sve",
+   "naziv": "Université de Toulouse",
+   "url": "https://www.utoulouse.fr/medias/fichier/cfvu-2025-05-20-87-approbation-de-la-co-accreditation-pour-la-delivrance-conjointe-du-diplome-national-de-doctorat-par-l-ut-et-des-modifications-du-reglement-des-etudes-doctorales-doc_1749728765425-pdf",
+   "naslov": "CFVU 2025_05_20_87_Approbation de la co-accréditation pour la délivrance conjointe du diplôme national de Doctorat par l’UT et des modifications du règlement de",
+   "sha256": "af76e3c4e59b83ad199d8c9d11a0a54938a4f9e46c5f487ff80b2b0d77ecddc2",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-toulouse-sante",
+   "naziv": "Faculté de santé",
+   "url": "https://sante.utoulouse.fr/medias/fichier/notice-soutenance-these-2026-2027_1791358172062?ID_FICHE=1134012&INLINE=FALSE",
+   "naslov": "Notice explicative Notice explicative - 775 Ko, PDF",
+   "sha256": "45ba096919eb6a7c19f20bc4fcdd367926699f76cbcfaf7d126bf65ad9a60d26",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-l-institut-agro-sve",
+   "naziv": "L'Institut Agro",
+   "url": "https://halieutique.institut-agro.fr/files/fichiers/memoires/242524.pdf",
+   "naslov": "2025 - Roffi Caroline - Evaluation de la transférabilité géographique de modeles de deep learning : cas de la détection de dugong sur des images aériennes",
+   "sha256": "598f3e2540a9fa951ea98f0c4f0aabb2373f21a28270b1154b1ef342505a188a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-pau-et-des-pays-de-l-adour-sve",
+   "naziv": "Université de Pau et des Pays de l'Adour",
+   "url": "https://ed-sea.univ-pau.fr/en/during-the-thesis/writing-your-thesis.html",
+   "naslov": "Writing your thesis - Doctoral School Exact Sciences and their Applications - ED 211 - Université de Pau et des Pays de l'Adour (UPPA)",
+   "sha256": "44779492df9387b82708c408e396d0c1916a37214eeff74b0afa977104480d53",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "choose a legible font size 12",
+     "mjesto": "odlomak 118",
+     "nejasno": true
+    },
+    "margine": {
+     "vrijednost": {
+      "gore": 1.5,
+      "dolje": 2,
+      "lijevo": 2.5,
+      "desno": 2.5
+     },
+     "citat": "leave a margin of 2.5 cm on the left and right, 1.5 cm at the top and 2 cm at the bottom",
+     "mjesto": "odlomak 120"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-picardie-jules-verne-pharmacie",
+   "naziv": "UFR de Pharmacie",
+   "url": "https://pharmacie.u-picardie.fr/sites/default/files/media/2024-06/guide-de-presentation-de-la-these-dexercice.pdf",
+   "naslov": "Guide de présentation de la thèse d'exercice Guide de présentation de la thèse d'exercice - pharmacie",
+   "sha256": "495f94a26eb8cc49c80097e2737c093225db98e05c2224f8b5f3826b643560b2",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri"
+     ],
+     "citat": " Le style de caractère, lisible (Times, Calibri, Arial",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-institut-national-des-sciences-appliquees-de-toulouse-sve",
+   "naziv": "Institut National des Sciences Appliquées de Toulouse",
+   "url": "https://inscription.insa-toulouse.fr/_attachment/soutenances-de-theses-article/GUIDE_REDACTION_THESE.pdf?download=true",
+   "naslov": "Guide pour la rédaction et la présentation des thèses",
+   "sha256": "36d6b5a9ffbf95fc82e9fc5645e18b98dbbd7048b3951b9544be1db80f71c106",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-normandie-universite-sve",
+   "naziv": "Normandie Université",
+   "url": "https://ed558-nh.normandie-univ.fr/wp-content/uploads/sites/84/2024/11/Guide-du-doctorat-Caen.pdf",
+   "naslov": "Guide du doctorant - Caen Télécharger : Guide du doctorant - Caen",
+   "sha256": "6fb55c927192eb4f770746d17988db7b5d95f01aadefbbb7cc63defd11249802",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-lyon-1-universite-sve",
+   "naziv": "Lyon 1 Université",
+   "url": "https://portaildoc.univ-lyon1.fr/medias/fichier/guide-bibliographique-normes-apa-7th-zotero-07-2026_1784901040593",
+   "naslov": "Guide_bibliographique_Normes_APA_7th_Zotero_07_2026.pdf (PDF, 617 Ko )",
+   "sha256": "9ef7b3a7ce3cf55d008d6cbc87b36327281fd124d6b4a346c5597949f87acd0a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-lille-ufr3s",
+   "naziv": "UFR des sciences de santé et du sport UFR3S",
+   "url": "https://ufr3s.univ-lille.fr/pharmacie/formation-initiale/etudes-pharmaceutiques/theses-et-memoires-dinternat/presentation-de-la-these",
+   "naslov": "Présentation de la Thèse - Département de Pharmacie",
+   "sha256": "1eb4ab4a22accbd6204307f1522067613814e7a16a1d33addf135fc4025ccb8d",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Le caractère choisi sera de bonne lisibilité (Arial",
+     "mjesto": "odlomak 98",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Le caractère choisi sera de bonne lisibilité (Arial de préférence) et d’une taille suffisante (12",
+     "mjesto": "odlomak 98",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-lille-ufr3s",
+   "naziv": "UFR des sciences de santé et du sport UFR3S",
+   "url": "https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/theses/2025-07-11-instructions-theses-exercice-de-medecine.pdf",
+   "naslov": "Instructions pour les thèses d'exercice de Médecine (pdf, 3.1 mo, 11/07/25) Nouvelle fenêtre",
+   "sha256": "d20c7fef1591584c1e8f99e7ad7a1aca460cdb2d50c33e1fbaa9239a73758bc2",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Police Utiliser de préférence la police Arial de taille 12",
+     "mjesto": "stranica 10",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "La police recommandée est Arial",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "La police recommandée est Arial pour des raisons de lisibilité, mais Times New Roman",
+      "mjesto": "stranica 13",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-universite-de-toulon-sve",
+   "naziv": "Université de Toulon",
+   "url": "https://bu.univ-tln.fr/IMG/pdf/guide_redaction_memoires_utln_2015.pdf",
+   "naslov": "PDF - 463.5 kio - Guide de rédaction d'un document universitaire des étudiants",
+   "sha256": "3d8ba363113015acbcf58b5f531eef27663346b1cf7f462988ee1efea458cb86",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-tours-sve",
+   "naziv": "Université de Tours",
+   "url": "https://lettres.univ-tours.fr/medias/fichier/livret-guide-stage-l3-et-m1-20182019_1546518868560-pdf?ID_FICHE=31273&INLINE=FALSE",
+   "naslov": "rapport de stage rapport de stage - 439 Ko, PDF",
+   "sha256": "fad0df5b552b73382f94b00a7ed53db9be6bd0672e07a95fc889862cc0ece508",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": ": 2,5 cm - marge de gauche : 3,5 cm - haut et bas de page : 25 mm - police classique (Times New Roman",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": ": 2,5 cm - marge de gauche : 3,5 cm - haut et bas de page : 25 mm - police classique (Times New Roman), taille 12",
+     "mjesto": "stranica 8",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-tours-sve",
+   "naziv": "Université de Tours",
+   "url": "https://lettres.univ-tours.fr/medias/fichier/guide-de-redaction-memoire-de-m2_1546518753042-pdf?ID_FICHE=31273&INLINE=FALSE",
+   "naslov": "mémoire de fin d'études mémoire de fin d'études - 801 Ko, PDF",
+   "sha256": "e84a2584e8fe74ac08603d494505a80f58ceaefb57aaf904ef8636c471220e9c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "21x29,7) paginé (entre 50 et 70 pages, annexes comprises), écrit au seul recto, police (Times New Roman",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "21x29,7) paginé (entre 50 et 70 pages, annexes comprises), écrit au seul recto, police (Times New Roman 12",
+     "mjesto": "stranica 4",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-tours-med",
+   "naziv": "Faculté de médecine - Bienvenue à la Faculté de Médecine",
+   "url": "https://med.univ-tours.fr/medias/fichier/guide-presentation-these_1654760248095-pdf?INLINE=FALSE",
+   "naslov": "guide-presentation-these_1654760248095-pdf",
+   "sha256": "701a4ce3d4e340d5ea67bad3c809ca469044ad41e6e1205b3ddcfcfaf90e7b60",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-tours-med",
+   "naziv": "Faculté de médecine - Bienvenue à la Faculté de Médecine",
+   "url": "https://med.univ-tours.fr/medias/fichier/guide-pour-la-redaction-et-la-presentation-des-theses-mesri-2007_1780315713100-pdf?ID_FICHE=603044&INLINE=FALSE",
+   "naslov": "Télécharger ici Télécharger ici - 500 Ko, PDF",
+   "sha256": "01951a33c46adf39c0c51696758b42c744fb87cdaece808fe653fcd1c608bbc5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-jean-monnet-sve",
+   "naziv": "Université Jean Monnet",
+   "url": "https://www.univ-st-etienne.fr/_attachment/les-inscriptions-en-doctorat-2015-2016/Charte%20du%20Doctorat%20UJM%20sign%C3%A9e%20pr%C3%A9sident.pdf?download=true",
+   "naslov": "Charte du Doctorat de l’Université de Saint-Etienne",
+   "sha256": "417010846d1412e8c4a3e763a38a71f029ffca44aece8d3eca635d5c885f554b",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-conservatoire-national-superieur-de-musique-et-de-danse-de-p-sve",
+   "naziv": "Conservatoire national supérieur de musique et de danse de Paris",
+   "url": "https://larevue.conservatoiredeparis.fr/index.php?id=2334",
+   "naslov": "Bossa Nova de Franck Bedrossian, l’électronique comme modèle",
+   "sha256": "41b1f749a99597a3d601a390fc1980b006d1c1ebf38726f2f529770d755a68a1",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-bretagne-occidentale-sve",
+   "naziv": "Université de Bretagne Occidentale",
+   "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-redaction-et-presentation-d-un-memoire-fr-fr.pdf?contentId=courseContent://d7a6d32c-e3fb-495d-839b-6b0d36995863",
+   "naslov": "course-redaction-et-presentation-d-un-memoire-fr-fr.pdf",
+   "sha256": "0db7d6a918036966a023b86e66fb342576198764ff142597b28364485f59172c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-bretagne-occidentale-sve",
+   "naziv": "Université de Bretagne Occidentale",
+   "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-presentation-d-un-memoire-fr-fr.pdf?contentId=courseContent://e38c00a9-c821-4451-9cd9-d2c8123b0e27",
+   "naslov": "course-presentation-d-un-memoire-fr-fr.pdf",
+   "sha256": "1b6028835edc0856e10f89a73ae28694432f51f61beb8702df7d4ab29f4cf29c",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-bretagne-occidentale-sve",
+   "naziv": "Université de Bretagne Occidentale",
+   "url": "https://formations.univ-brest.fr/plugins/childcoursepdf/odf/_content/generate-childpdf/course-presentation-d-un-memoire-2-fr-fr.pdf?contentId=courseContent://de0483e8-7191-4009-9953-cb762cb141e8",
+   "naslov": "course-presentation-d-un-memoire-2-fr-fr.pdf",
+   "sha256": "5a8b42fee148dfe370841d9013eac7029bb07c0c6a46140ebecb9761daf19258",
+   "sken": true,
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-nantes-universite-sve",
+   "naziv": "Nantes Université",
+   "url": "https://odontologie.univ-nantes.fr/medias/fichier/presentation-generale-de-la-these-2022_1661850934405-pdf?ID_FICHE=1557540&INLINE=FALSE",
+   "naslov": "1. Présentation générale de la thèse 1. Présentation générale de la thèse - 46 Ko, PDF",
+   "sha256": "c4ee56d1acea289ba20f1c65a3a65d0efae3751037317f21d9e6c6c0e499c229",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-nantes-universite-sve",
+   "naziv": "Nantes Université",
+   "url": "https://odontologie.univ-nantes.fr/medias/fichier/1-these-presentation-bibliographie-sept2022_1674208754122-pdf?ID_FICHE=1557540&INLINE=FALSE",
+   "naslov": "3. Rédaction de la bibliographie 3. Rédaction de la bibliographie - 220 Ko, PDF",
+   "sha256": "742eb1072c51cda6ac9345e712539c276a8437df028bf272c43d81ecf5493835",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "2 cm haut-bas, texte justifié - Interligne : en général 1,5 - Polices : sobres, type « Times New Roman",
+     "mjesto": "stranica 8"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "2 cm haut-bas, texte justifié - Interligne : en général 1,5 - Polices : sobres, type « Times New Roman » de taille 12",
+     "mjesto": "stranica 8"
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-nantes-universite-sve",
+   "naziv": "Nantes Université",
+   "url": "https://inspe.univ-nantes.fr/medias/fichier/feuille-de-style-memoire-2022_1642672398259-docx?ID_FICHE=1496777&INLINE=FALSE",
+   "naslov": "Télécharger une fiche de style de mémoire (.doc) Télécharger une fiche de style de mémoire (.doc) - 89 Ko, DOCX",
+   "sha256": "73dc82a00482c76eb55c95c93ab1134fba729fa4ec172e2d48ddb066d8b52b73",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial"
+     ],
+     "citat": "Texte en mode normal (arial",
+     "mjesto": "odlomak 2"
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "Texte en mode normal (arial 12",
+     "mjesto": "odlomak 2"
+    }
+   },
+   "sporno": {},
+   "izPredloska": null
+  },
+  {
+   "id": "fr-universite-de-versailles-saint-quentin-en-yvelines-sante",
+   "naziv": "UFR Simone Veil - santé",
+   "url": "https://www.sante.uvsq.fr/medias/fichier/guide-des-theses-ufr-simone-veil-sante-juillet-2026_1790158563462-pdf?ID_FICHE=288070&INLINE=FALSE",
+   "naslov": "Télécharger ( guide-des-theses-ufr-simone-veil-sante-juillet-2026_1790158563462-pdf?ID_FICHE=288070&INLINE=FALSE )",
+   "sha256": "3a1478f9573025786c40829c681c1f52e84ff5a115886dd7d2bad9b4d97633d5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "o Utiliser une police lisible sans empâtement (Arial ou Calibri",
+     "mjesto": "stranica 11",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-sve",
+   "naziv": "Université Lumière Lyon 2",
+   "url": "https://lesla.univ-lyon2.fr/medias/fichier/guide-me-thodologique-me-moire-master-scene-2023-2026_1761659625109-pdf",
+   "naslov": "Guide méthodologique mémoire Master SCENE 2023-2026.pdf Fichier PDF , 627 Ko",
+   "sha256": "db557d9b9e31703fc669c0cf938235bbed94ffe2b96fac95eeb4a3b5c28d4b1c",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "et présentation du mémoire Présentation générale Le mémoire sera présenté dans une police Times New Roman",
+     "mjesto": "stranica 22",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-lumiere-lyon-2-sve",
+   "naziv": "Université Lumière Lyon 2",
+   "url": "https://lesla.univ-lyon2.fr/medias/fichier/guide-du-memoire-de-recherche-en-master-cinema-et-audiovisuel-2022-2026_1779867950801-pdf",
+   "naslov": "Guide du mémoire de recherche en Master cinéma et audiovisuel. 2022-2026.pdf Fichier PDF , 393 Ko",
+   "sha256": "67c07de70bcad638502b3f642cd3f8fd1c18077aa192f969d6ff2061f5a47baa",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "ET PRÉSENTATION DU MÉMOIRE Le mémoire sera présenté dans une police standard (exemple Times New Roman",
+     "mjesto": "stranica 16",
+     "nejasno": true
+    },
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "(en Times new roman 12",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-ecole-normale-superieure-de-rennes-sve",
+   "naziv": "École Normale Supérieure de Rennes",
+   "url": "https://www.ens-rennes.fr/medias/fichier/2025-portfolio-cdsn-web_1787323622280-pdf?INLINE=FALSE",
+   "naslov": "2025-portfolio-cdsn-web_1787323622280-pdf",
+   "sha256": "9f2b1db3a29677a7e9fe1968b33ed1168cde90595295d0a3e408a33e370ac07a",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-gustave-eiffel-sve",
+   "naziv": "Université Gustave Eiffel",
+   "url": "https://www.univ-gustave-eiffel.fr/fileadmin/redaction/2_recherche-expertise/2.4_politique-doctorale/ED-VTT/SOUTENANCE/PROCEDURE/UGE_guide-redaction-these-1.pdf",
+   "naslov": "UGE - Guide de rédaction des thèses",
+   "sha256": "7f9ea71ced1f5dd1c6a9380506b70be7ee83df44e82e38240b8255a108152b1d",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-gustave-eiffel-sve",
+   "naziv": "Université Gustave Eiffel",
+   "url": "https://www.univ-gustave-eiffel.fr/fileadmin/redaction/2_recherche-expertise/2.4_politique-doctorale/ED-MSTIC/Charte_ontologie_doctorat.pdf",
+   "naslov": "Charte de déontologie",
+   "sha256": "b0a64d72bb796f9200af55bf0abbad068055cf32a8dff20d15a727842a6c0667",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-sorbonne-nouvelle-sve",
+   "naziv": "Université Sorbonne Nouvelle",
+   "url": "https://www.dbu.univ-paris3.fr/images/DBU/Depot_these/modele6.pdf",
+   "naslov": "modèle",
+   "sha256": "26fc179ce8816878b965ffb8d278eb46f7162bb0f5dc6d04c1d768cd08b8e7df",
+   "pravila": {
+    "velicina": {
+     "vrijednost": 12,
+     "citat": "tout le titre en majuscules Arial 13 Gras italique Arial 13 Gras italique Pied de page : Times New Roman 12",
+     "mjesto": "stranica 17",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "tout le titre en majuscules Arial 13 Gras italique Arial 13 Gras italique Pied de page : Times New Roman",
+      "mjesto": "stranica 17",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "Arial 13 Gras – ne pas mettre tout le titre en majuscules Arial 13 Gras italique Arial",
+      "mjesto": "stranica 17",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Garamond"
+      ],
+      "citat": "IInnddeexx :: [Générer ici l’index] Garamond",
+      "mjesto": "stranica 16",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-cy-cergy-paris-universite-sve",
+   "naziv": "CY Cergy Paris Université",
+   "url": "https://collegedoct.cyu.fr/medias/fichier/cy-re-guide-doctorat-26-27-bis-copie_1793292727000-pdf?ID_FICHE=488&INLINE=FALSE",
+   "naslov": "- 7 Mo, PDF",
+   "sha256": "980d4a1f39e09dbe12f15b1fa66244ba7e2c04ab007a529f7fad559be362d0a5",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-ecole-pratique-des-hautes-etudes-sve",
+   "naziv": "École Pratique des Hautes Études",
+   "url": "https://www.ephe.psl.eu/sites/default/files/inline-files/presentation_et_format_theses_ephe-psl%281%29.pdf",
+   "naslov": "Présentation et format des thèses EPHE – PSL presentation_et_format_theses_ephe-psl(1).pdf",
+   "sha256": "d8740090212fb05ec6ba7f4b10bd39d13a90fb06ed46d43bc18e9a2bd1b78ae8",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Times New Roman"
+     ],
+     "citat": "⇒ Les polices d’écriture doivent être dites sérif (police recommandée : Times New Roman",
+     "mjesto": "stranica 1",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-marie-et-louis-pasteur-sve",
+   "naziv": "Université Marie et Louis Pasteur",
+   "url": "https://bu.umlp.fr/wp-content/uploads/2023/12/Guide-de-redaction-des-memoires.pdf",
+   "naslov": "BU Santé – Guide de rédaction des mémoires",
+   "sha256": "c3268c4787e28cd5b5391f1da1009101ca8f9edf0527e179cc85b782c66b6bf5",
+   "pravila": {
+    "font": {
+     "vrijednost": [
+      "Arial",
+      "Calibri"
+     ],
+     "citat": "visibilité optimale, prioriser les polices avec empattements, ou avec serif (exemple : arial, calibri",
+     "mjesto": "stranica 2",
+     "nejasno": true
+    }
+   },
+   "sporno": {}
+  },
+  {
+   "id": "fr-ecole-superieure-des-sciences-commerciales-d-angers-sve",
+   "naziv": "École Supérieure des Sciences Commerciales d’Angers",
+   "url": "https://fr.library.essca.fr/rediger-un-travail?qt-guide=3",
+   "naslov": "Rédiger un travail | Médiathèque en ligne",
+   "sha256": "980b45ed7cd0beee78e5d215f9cd76df509fc207bd2c83c00d9d9dff5a87d501",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-montpellier-facmedecine",
+   "naziv": "Faculté de médecine",
+   "url": "https://facmedecine.umontpellier.fr/wp-content/uploads/2022/07/Guide_redacteur_theses_juin2020_relu-1-1.doc",
+   "naslov": "Le guide du rédacteur de thèse",
+   "sha256": "def7e19d74ce10423b9fccc2141623275b5083a151d7f7af9678660af56ae3ba",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-universite-de-caen-normandie-sve",
+   "naziv": "Université de Caen Normandie",
+   "url": "https://ufr-sante.unicaen.fr/wp-content/uploads/sites/29/2026/03/UNICAEN_UFRSante_Charte_these_pharmacie-MAJ-03-02-26-1.pdf",
+   "naslov": "Télécharger (pdf · 632 Ko)",
+   "sha256": "868033b42531df5dc65e413e9fec46dc5fb025f3b80dc017a58d9794e56f1ccb",
+   "pravila": {},
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Arial"
+      ],
+      "citat": "police : utiliser la même police pour l’ensemble du mémoire (polices les plus courantes : arial",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Calibri",
+       "Helvetica",
+       "Tahoma",
+       "Times New Roman"
+      ],
+      "citat": "la même police pour l’ensemble du mémoire (polices les plus courantes : arial, courier, times new roman, helvetica, tahoma, calibri",
+      "mjesto": "stranica 10",
+      "nejasno": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "fr-universite-jean-moulin-lyon-iii-sve",
+   "naziv": "Université Jean Moulin Lyon III",
+   "url": "https://facdeshumanites.univ-lyon3.fr/medias/fichier/2021-bbleue-lyon3_1647957820228-pdf?ID_FICHE=129608&INLINE=FALSE",
+   "naslov": "Littérature de colportage au XVIIIe siècle : les livres de la Bibliothèque bleue de l’imprimeur Pierre Chalopin à Caen Littérature de colportage au XVIIIe siècl",
+   "sha256": "040d57e7b52699e3d7e6ec195c06c6475e7b7ce6bfff8f2ac09bb25bed8d986e",
+   "pravila": {},
+   "sporno": {}
+  },
+  {
+   "id": "fr-american-university-of-paris-sve",
+   "naziv": "American University of Paris",
+   "url": "https://www.aup.edu/sites/default/files/download/Academics/academic-resources/graduate-requirements/Applied%20Capstone%20Project%20Guidelines%20Final%20Draft%20MSIM.pdf",
+   "naslov": "Applied Capstone Project Guidelines",
+   "sha256": "4250bdca4ef99b96840cf2417293064e176463edc1881f6d1d27566741673f02",
+   "pravila": {
+    "prored": {
+     "vrijednost": 1.5,
+     "citat": "Line spacing of 1.5",
+     "mjesto": "stranica 3",
+     "nejasno": true
+    }
+   },
+   "sporno": {
+    "font": [
+     {
+      "vrijednost": [
+       "Calibri",
+       "Helvetica"
+      ],
+      "citat": "Calibri, Helvetica",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     },
+     {
+      "vrijednost": [
+       "Times New Roman"
+      ],
+      "citat": "Calibri, Helvetica, or Times New Roman",
+      "mjesto": "stranica 3",
+      "nejasno": true
+     }
+    ]
+   }
+  }
+ ]
+}

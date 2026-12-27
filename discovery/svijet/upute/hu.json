@@ -1,0 +1,1008 @@
+{
+ "schemaVersion": 1,
+ "drzava": "HU",
+ "potvrdeno": "2026-12-27",
+ "potvrdio": "agent i skripta",
+ "upute": [
+  {
+   "url": "http://doktori.bme.hu/szabalyzatok/BME_DHSZ_2009_01_01.doc",
+   "navod": "az összefoglaló fejezetnek tartalmaznia kell a tézisfüzetben szereplő tézispontokat",
+   "sha256": "a6977421382dabe6e26440048efac4e098e43ad7ae00dd6db93b95b4b1cb9475"
+  },
+  {
+   "url": "http://geik.uni-miskolc.hu/intezetek/LOG/content/171/171_26.doc",
+   "navod": "Betűtípus: Times New Roman. Betűnagyságok: fejezetcímek 14 pont, szöveg 12 pont",
+   "sha256": "3719130f77a2e265d196b5ea970509649ddb7dda210fff4e08429546d3ae9fac"
+  },
+  {
+   "url": "http://www.inf.u-szeged.hu/hallgatoknak/diplomamunka-szakdolgozat/informatikatanar-szabalyzat",
+   "navod": "terjedelme a TKKSz előírásának megfelelően minimum 40, maximum 50 oldal",
+   "sha256": "689379896e778ca0f18ae20e863c0369e61fa88330f4b538db1e5377d0b7b744"
+  },
+  {
+   "url": "https://aai.htk.uni-pannon.hu/images/docman-files/files/insturctor_of_EFL_thesis_work.pdf",
+   "navod": "35-40 pages, (Times New Roman 12 pt, 1.5 spacing, 1 inch margins)",
+   "sha256": "ab3a262ca5294460f3c8924f4821f030dd589862ecf00f92de1b62471cc76a3e"
+  },
+  {
+   "url": "https://aai.htk.uni-pannon.hu/oktatas/25-szakdolgozat",
+   "navod": "margins: left 3.5 cm (to allow for binding), all other margins 2.5 cm.",
+   "sha256": "4a53be43500a9086379432aa4a6c43b5531304ae1dfc4700a33b0d2131cfa8d2"
+  },
+  {
+   "url": "https://aai.htk.uni-pannon.hu/oktatas/szakdolgozat",
+   "navod": "Font: Times New Roman; font size: 12;",
+   "sha256": "db1589a1f990706c624506414776b4667c75a650ede3c524ab1f38c12e88c151"
+  },
+  {
+   "url": "https://ahjk.sze.hu/wp-content/uploads/2026/11/AHJK-Szakdolgozat-es-Diplomamunka-ellenorzo-lista.pdf",
+   "navod": "Tahoma szövegstílus, 12 pt méretben, sorkizárt, 1,5 sorköz",
+   "sha256": "d30ca4739ea380215b43372e14e1a8716ae48492627509a3feb7385130684581"
+  },
+  {
+   "url": "https://aiamdi.uni-obuda.hu/disszertacio-es-tezisfuzet/",
+   "navod": "A tézisfüzet formai követelményei: A5-ös formátum, normál margók, 12 pt betűméret",
+   "sha256": "4f85cb91f0853f7ba4d9b278755808c7fca995dcea31b800207b1783fdd18c70"
+  },
+  {
+   "url": "https://ajk.kre.hu/images/doc2021/doktori/AJDI_Mukodesi_Szabalyzata_2021_06_28_2019_09_01.pdf",
+   "navod": "Irányadó formai paraméterek: Times New Roman betűtípus, 12 pontos betűméret, másfeles sorköz",
+   "sha256": "5ed409a6bff716f4780db9e6da891ea0e93258fce2c49bfa7391bfa172ed250d"
+  },
+  {
+   "url": "https://amk.uni-obuda.hu/wp-content/uploads/2024/09/Ellenorzo_lista_szakdolgozat_leadasa_elott_2024.docx",
+   "navod": "felül - 40 mm, alul és jobb oldalt - 25 mm",
+   "sha256": "93b37d089d1b03603b8a03597be268842353a66ed595a3dce7cea464aa9a06dc"
+  },
+  {
+   "url": "https://amk.uni-obuda.hu/wp-content/uploads/2025/03/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025.docx",
+   "navod": "felül - 40 mm, alul és jobb oldalt - 25 mm",
+   "sha256": "7b63ee4c95ffb4c232554577595b8a4e92b7049b24b923c8df9c95550172e44e"
+  },
+  {
+   "url": "https://amk.uni-obuda.hu/wp-content/uploads/2025/10/Ellenorzo_lista_szakdolgozat_leadasa_elott_2025_v2.docx",
+   "navod": "felül - 40 mm, alul és jobb oldalt - 25 mm, bal oldalt (kötés helye) - 35 mm",
+   "sha256": "b46473a42f7721a4623b35018f5a902b466534e88afd10d481b0d09ec78ed89e"
+  },
+  {
+   "url": "https://aok.pte.hu/static-files/250436/Utmutato_a_szakdolgozat_elkeszitesehez_Alapellatasi_Intezet.pdf",
+   "navod": "A felhasznált szakirodalmi hivatkozások felsorolása az említés sorrendjében.",
+   "sha256": "8ec6957f83911d989d405b3c02dc932356951bab5375f3cbac4c9d5268085ea9"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/download.php?docID=113725",
+   "navod": "Minimális terjedelem: 40 oldal, kb. 80.000 n.",
+   "sha256": "e5da321bc64f2c63be98bd63f01ea85f0122dc81690c5b80eac5e8d86980cbd1"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/download.php?docID=140405",
+   "navod": "Főszöveg: 50.000-80.000 karakter (szóközzel) Betűméret: 12-es Sortávolság: 1,5",
+   "sha256": "c27a8b9d819825b8e84df5fcd1afe2c38d785761610d5b3d2828b4a7793a8c93"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/download.php?docID=164850",
+   "navod": "Times New Roman betűtípus, fekete betűszín, 12-es betűméret, 1.5-es sorköz, a margók 2.5- esek.",
+   "sha256": "d18d443cfa82a104b67f99046d230621e2141b6cf5151503b7ba384348542728"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/download.php?docID=166373",
+   "navod": "Tudományos igényű tanulmányokban nem használunk szövegközi (zárójelbe tett) jegyzeteket, hanem sorszámozott lábjegyzeteket",
+   "sha256": "bb012835fa2e4b8e49d39d3685d92c2ba4a1ba282eb8c1b405ea1b10a8db4147"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/download.php?docID=183761",
+   "navod": "Times New Roman betűtípus 12 pontos betűméret 1,5-es sorköz sorkizárt margók: alsó és felső 2,5 cm",
+   "sha256": "88f986a6f83378fb462b66f2d2297e015df95f74cc548fd5fdaf3cef8ff830fb"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/gyakorlo-honlap/szakdolgozati/szakdolgozati",
+   "navod": "Margók: 30 mm (bal), 25 mm (jobb), 25 mm (felső), 30 mm (alsó)",
+   "sha256": "2365a99149a317f8a3f0c6a686e388164ff643e884a91656acff49b356451f98"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/olasztanszek/szakdolgozatok/szakdolgozat-tanari",
+   "navod": "Times New Roman betűtípus, fekete betűszín, 12-es betűméret, 1.5-es sorköz",
+   "sha256": "46b0593ac1edb09e00d74cdb808467a04b25f8e275ada9aa3845ab6477138b0f"
+  },
+  {
+   "url": "https://arts.u-szeged.hu/philo/szakdolgozat-zarovizsga/szabadbolcseszet-ba",
+   "navod": "A diplomamunka terjedelme legalább 20, de legfeljebb 35 oldal, 12-es pontméretben, 1,5-es sorközzel",
+   "sha256": "19b93aeb9da2a02ff5d54a863207da9d60e23466bf40048133807c71a94e9618"
+  },
+  {
+   "url": "https://barczi.elte.hu/dstore/document/209812/ELTE-BGGYK_szakdolgozati_utmutato_2021-12-02%201.docx",
+   "navod": "A BA képzésben alkotott szakdolgozat minimális terjedelme 60.000 nyomtatott karaktert tartalmazó szöveg",
+   "sha256": "5437e7462fb6a3f7b6a7cfe8f09fd09b1ee27194d3796193b31e8d9986d1ad76"
+  },
+  {
+   "url": "https://barczi.elte.hu/dstore/document/209851/Szakdolg_utmutato_MA_2017.doc",
+   "navod": "Az MA képzésben alkotott szakdolgozat minimális terjedelme 75000",
+   "sha256": "ded71fb0f65735dfa9f4234d89aac152ea5b6e4226cb11cf1462535872ca113f"
+  },
+  {
+   "url": "https://barczi.elte.hu/dstore/document/283258/SZAKDOLGOZATI%20%C3%9ATMUTAT%C3%93_Zeneterapeuta_2026.pdf",
+   "navod": "A szakdolgozat főszövegének terjedelme min. 30, max. 50 oldal + mellékletek",
+   "sha256": "74d92ca69cb9d84853894d049fa2d089b6608ee5dbdf6b2f36ddd9b15454e8c6"
+  },
+  {
+   "url": "https://bgk.uni-obuda.hu/wp-content/uploads/2026/06/V6_Szakdolgozat-Diplomamunka-formai-kovetelmeny.docx",
+   "navod": "Az általános folyószöveg típusa TNR, mérete 12 pont, 1,5-es sorköz, sorkizárt.",
+   "sha256": "76cf39d15caa673e434046d7b9f28a63b0123d436514bc573b7cf528cf68ccc6"
+  },
+  {
+   "url": "https://btk.kre.hu/images/pdi/Pszichol%C3%B3giai_Doktori_Iskola_Mukodesi_Szabalyzat%2020250619_FT.pdf",
+   "navod": "A disszertáció terjedelme 8-11 szerzői ív (320.000-440.000 leütés, szóközökkel együtt számolva).",
+   "sha256": "b71403413c7ffafebc42e117a23ff6ded1b7e0b66da638f3465135737603a3fd"
+  },
+  {
+   "url": "https://btk.ppke.hu/angol-ma-szakdolgozati-tajekoztato",
+   "navod": "The thesis paper must be between 13,000 and 17,000 words",
+   "sha256": "91be2b63071e91a900eb58c3a27fcb84374dd65cb1f66091e8fa7beae6a7e72e"
+  },
+  {
+   "url": "https://btk.ppke.hu/storage/tinymce/uploads/Amit-a--BA--s-szakdolgozatirashoz-idejekoran-tudni-kell.pdf?u=1d99iZ",
+   "navod": "minimum 30 oldal legyen, de ne haladja meg a 45 oldalt",
+   "sha256": "3c5af09365250bf345e1797bc4fa9c819eed9bc62bb17a498827cf2c387a28d1"
+  },
+  {
+   "url": "https://btk.ppke.hu/storage/tinymce/uploads/Hivatkozasi-segedlet-egyetemistaknak-1-.pdf?u=1bE8L1",
+   "navod": "készítésénél az APA rendszer használatát kérjük",
+   "sha256": "4e0088269ca0ecc1910a9459c2c8f4536f82ffabb02f300fc3c88b624f4f9795"
+  },
+  {
+   "url": "https://btk.ppke.hu/szakdolgozat-11",
+   "navod": "alapképzésben legalább 25 oldal, legfeljebb 50 oldal, mesterképzésben legalább 40 oldal, legfeljebb 80 oldal.",
+   "sha256": "b9f486e459298eda0d16c2966f0a63b1332a5fd9b3c5ff17fc41cc2d521ecea4"
+  },
+  {
+   "url": "https://btk.pte.hu/hu/nevtudphd/segedlet-a-szigorlat-disszertacios-reszenek-bemutatasahoz",
+   "navod": "A terjedelem: min. 20.000, max. 40.000 karakter",
+   "sha256": "6c9bfd810a6f7eea6b1e6a4d820cb2b8dd758dfe344aedaf0b5e8fe835fcd90d"
+  },
+  {
+   "url": "https://btk.pte.hu/hu/orosz/szakdolgozat",
+   "navod": "Margók: fenti, lenti, bal és jobb egyaránt 2,5 cm",
+   "sha256": "a59a5218ea6c9701eab749687f9ab1b53ce1b0b91718e7a884c7a6bfbd7797b3"
+  },
+  {
+   "url": "https://btk.pte.hu/hu/szociologia/master-in-sociology-student-information",
+   "navod": "Main text100,000–130,000 characters, spaces included TypefaceTimes New Roman, 12 pt Line spacing1.5 Margins2.5 cm on all sides",
+   "sha256": "2a8e3713a9bebfbe8b14918d9c1794218d7c740d66cb4749d725f551a7c347e8"
+  },
+  {
+   "url": "https://btk.pte.hu/hu/szociologia/tudomanyos-diakkori-konferencia",
+   "navod": "A pályamunka teljes terjedelme minimum 20, maximum 60 oldal.",
+   "sha256": "4db7a685a6c6177fd97f1c2ca59a70966a66814863b28be30e8b542b091ff82e"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/hallgatok/Kommunikacio-%20es%20mediatudomanyi%20tanszek_BA_szadolg_szabaly_2024.pdf",
+   "navod": "A diplomamunka/szakdolgozat terjedelme legalább 40.000 n szóközzel, (kb. 20 oldal)",
+   "sha256": "4dc2eaa84503280b34cd815a098453d726b51442e099b14d45f7c8e46982dc4f"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/hallgatok/Kommunikacio-%20es%20mediatudomanyi%20tanszek_MA_szakdolg_szabaly_2024.pdf",
+   "navod": "A/4; 1,5-es sorköz; margók: bal oldalon 3,5 cm, alul, felül, jobb oldalon egyaránt 2,5 cm.",
+   "sha256": "bdc46850bb9a6a77b48be0ef360f3316518dfa02d28214a30f8ed267633f4de8"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/hallgatok/hallgatoi_tajekoztato_zarovizsga_kozismereti_osztatlan_20170925.pdf",
+   "navod": "A szakdolgozat terjedelme 60-80000 karakter, amely nem foglalja magában a tartalomjegyzéket",
+   "sha256": "078fc1a1b07eb543c3c02c5f64f89e90c63eaf1eb1daa193404f9550022f1a6b"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/irodalom-es-kulturatudomanyi-doktori-iskola/Szab%C3%A1lyzatok/BTDT_IKDI_szabalyzat_20250912_alairt.pdf",
+   "navod": "Times New Roman betűtípus, 12 pontos betűméret, másfeles sorköz",
+   "sha256": "c735fc905429c123424f7e8c0217e8a6188c06b7d267be9e8c0b7de3c8d0e47d"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/kozossegi-es-szocialis-tanulmanyok-tanszek/T%C3%A1j%C3%A9koztat%C3%B3%20a%20szakdolgozati%20konzult%C3%A1ci%C3%B3r%C3%B3l.docx",
+   "navod": "a dolgozat főszövegének megkívánt terjedelme 40 000 leütés",
+   "sha256": "c59c5e5ed80b217e5d6eb7045ff20f97695856869db9405e8ac542e9f74bac9d"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/szociologia/ENGMA/01_MA_Thesis_Requirements_EN.pdf",
+   "navod": "Margins: 2.5 cm on all four sides. • Typeface: Times New Roman.",
+   "sha256": "9cf8974e2f22cc1a8a8fe21c99ee5ce0484bb4ee53e8396b2f81e4de3da0fbbc"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/vicelab/Anglisztika%20BA_szakdolgozati_k%C3%B6vetelm%C3%A9ny.docx",
+   "navod": "Előírt formátum: A/4; 1,5-es sorköz; margók: alul, felül, jobb és bal oldalon egyaránt 2,5 cm.",
+   "sha256": "8c8a7cfdb2ae37260d2e3c951c80b6e230e861b6b680c768c468c9d2df8f0d74"
+  },
+  {
+   "url": "https://btk.pte.hu/sites/btk.pte.hu/files/vicelab/MA%20Thesis%20Formal%20Requirements.docx",
+   "navod": "Length of main text: 100,000 characters, including spaces",
+   "sha256": "fecadb1b99777dfcb83f2fddf79542311123424cb5aa24dcde27d7c200699fbf"
+  },
+  {
+   "url": "https://chemistry.elte.hu/dstore/document/13494/Kemiatanari_szakdolgozat_kovetelmenyei2022_10_14.pdf",
+   "navod": "75.000 leütésnél kisebb és 150.000 leütésnél nagyobb terjedelmű szakdolgozat nem fogadható el.",
+   "sha256": "c34e01ba6c0ff8a7a7bc57c7236f1bfa4a1ed62c39d7fd687490ef56370327ec"
+  },
+  {
+   "url": "https://degszdi.unideb.hu/sites/default/files/upload_documents/di_template_phd_disszertacio.docx",
+   "navod": "DOKTORI (PhD) ÉRTEKEZÉS <<Szerző neve>> Debrecen 2018",
+   "sha256": "32180bc95caff98f63ef50ce24e2bd0fb1049bd5eab72853b55da9410eb662e1"
+  },
+  {
+   "url": "https://dental.unideb.hu/sites/default/files/upload_documents/2015-16_tok_dipl_c.pdf",
+   "navod": "The length should be a minimum of 20 typed pages",
+   "sha256": "d72854c24dcf28a472d33cff264aeb08e120502529c917c8fa62f55d765d20d0"
+  },
+  {
+   "url": "https://dfk.sze.hu/downloadmanager/download/nohtml/1/id/32499/m/4082",
+   "navod": "A szakdolgozat kötelező legkisebb terjedelme 40 oldal, az ajánlott leghosszabb terjedelem 100 oldal.",
+   "sha256": "de9a96e8a79b545fa2666d49df767f7a7dc27fdb3d866ca90448399265735886"
+  },
+  {
+   "url": "https://drhe.hu/cd2016/1_Altalanos_informaciok/02_Altalanos_tanulmanyi_tajekoztato/07_Szakdolgozati_utmutato_TVSZ_3_sz_melleklet.pdf",
+   "navod": "(c) A szakdolgozat minimális terjedelme felsőoktatási szakképzések esetében 20 oldal",
+   "sha256": "4d3a55685bcd1850e5d4bafbbc3f6bb1e69141a29eed78072a276cc2ff6d3cdf"
+  },
+  {
+   "url": "https://drhe.hu/cd2026/hatteranyag/1_Altalanos_informaciok/02/07.pdf",
+   "navod": "Times New Roman betűtípus, 12 pontos betűméret, legfeljebb 1,5-es sorköz használata.",
+   "sha256": "f4d81a2294b72d861af45febdb975264b1a97a833557b1e2d1fd8795f73bd3ba"
+  },
+  {
+   "url": "https://eco.u-szeged.hu/download.php?docID=178395",
+   "navod": "a szó szerinti idézés szabályait kell használni",
+   "sha256": "d6a29d39208053afcc4d3b23d5ad922aa884fe060ceb3fccaad466d23382aa33"
+  },
+  {
+   "url": "https://eco.u-szeged.hu/download.php?docID=62803",
+   "navod": "Az értekezés elvárt terjedelme: 120- 200 oldal word szövegszerkesztővel, betűméret (12-es), betűtípus (Times New Roman)",
+   "sha256": "886ef9c75b9aaf27406a05c0e9035301f6c827d528dc362edcae87abd2cb89ad"
+  },
+  {
+   "url": "https://econ.unideb.hu/sites/default/files/inline-files/Z%C3%A1r%C3%B3dolgozattal%20kapcsolatos%20k%C3%B6vetelm%C3%A9nyek_FOSZ.docx",
+   "navod": "A dolgozat terjedelme minimum 20 oldal.",
+   "sha256": "64967dea416c732e91a5bf3f339ee0e4b5e6d0c9ada3ef5f80fcdf5ea3cf52e0"
+  },
+  {
+   "url": "https://eduinfo.bme.hu/documents/135/download?lang=hu",
+   "navod": "A szakdolgozat terjedelme ábrákkal együtt 20-40 (jellemzően 30) oldal",
+   "sha256": "b790cba06166a8d7d5686b839954627d3ee91ceca464da6442d33f72490cf0a9"
+  },
+  {
+   "url": "https://eduinfo.bme.hu/documents/95/download?lang=hu",
+   "navod": "A szakdolgozat terjedelme ábrákkal együtt 20-40 (jellemzően 30) oldal",
+   "sha256": "c0b64bb391ed7ab33f3f0e9417cc4867ee397d8759815821270d7b477768e1f3"
+  },
+  {
+   "url": "https://eekk.sze.hu/downloadmanager/download/nohtml/1/id/24414/",
+   "navod": "Internetes hivatkozást csak kiegészítő jellegű forrásoknál",
+   "sha256": "4c35e3eb6eba94bfa9ecb1e3c650d3956a33bd98ae3b0460cf49ef61c330e70a"
+  },
+  {
+   "url": "https://eng.unideb.hu/sites/default/files/de-mk_thesis_formatting_requirements_0.docx",
+   "navod": "12-point font size, 1.5 line spacing, justified Margins: 3 cm on the left, 2.5 cm on the top, bottom, right",
+   "sha256": "55bedb377338d650c67fa39a037cb045969eeaf81d5f9139c3961c64e2d383df"
+  },
+  {
+   "url": "https://enveng.unideb.hu/sites/default/files/inline-files/Szakdolg_utmutato_EHS_25_26_2_0.pdf",
+   "navod": "S Z A K D O L G O Z A T (7 mm méretű aranyozott felirat)",
+   "sha256": "5edbcc3770bcf6cead870c7e3dbafee2743dd29ae7fedb0b16cde4db9db063a9"
+  },
+  {
+   "url": "https://enveng.unideb.hu/sites/default/files/inline-files/Szakdolg_utmutato_ZRV_25_26_2_.pdf",
+   "navod": "S Z A K D O L G O Z A T (7 mm méretű aranyozott felirat)",
+   "sha256": "730a7c0b29a582f46d227c31705904e259084d5f12ceb4147f2143b745d97130"
+  },
+  {
+   "url": "https://epitesz.bme.hu/files/doc/DU2024/Diplomaszaba%CC%81lyzat_De%CC%81ka%CC%81niKo%CC%88rleve%CC%81l_0424.pdf",
+   "navod": "Az építészeti program összefoglalója, és a tervezés bemenő adatai",
+   "sha256": "9658c69cee4d4b820438ed2cf8fb1b7af39571b48784ef288e3fcfe1fee0dc77"
+  },
+  {
+   "url": "https://epitesz.unideb.hu/sites/default/files/2023-10/msc-diploma-szabalyzat-de-2010.04.15-modositva-2012.02.06.pdf",
+   "navod": "Az írásos munkarészeket (műszaki leírásokat) A/4-es vagy A/3-as formátumban, gépelt szöveggel kell beadni.",
+   "sha256": "7214b8b50567ff36cc9dc7cbf1d65aef3e9473626886103c10a356acce7c7ff1"
+  },
+  {
+   "url": "https://ersekifoiskola.hu/wp-content/uploads/2025/09/szakdolgozat_utemezese_2025_szocmba.pdf",
+   "navod": "terjedelme minimum 30 oldal (mellékletek nélkül), maximum 50 oldal",
+   "sha256": "a9b3d2b27eef5654c01f3f71438281aac37711c24137c7187b620fc9824a578c"
+  },
+  {
+   "url": "https://ersekifoiskola.hu/wp-content/uploads/2025/10/szakdolgozat_utemezese_2025_szt.pdf",
+   "navod": "terjedelme minimum 30 oldal (mellékletek nélkül), maximum 50 oldal",
+   "sha256": "d7ebd2971340911b2426c204c78ac9cf31b1094a7411eb7173cbc6e5ac8d28bb"
+  },
+  {
+   "url": "https://etszk.u-szeged.hu/download.php?docID=151914",
+   "navod": "jobb, bal: 2,5 cm. Kötés esetén, a kötés: 0,5 cm.",
+   "sha256": "baf806a1a38f71afdffa9eb68ee95f4ca1511c70aecdd387b14d48bfce9686d7"
+  },
+  {
+   "url": "https://etszk.u-szeged.hu/download.php?docID=176923",
+   "navod": "szó szerinti idézet esetén a szövegben a szerző vezetékneve, a mű megjelenési éve és az oldalszám feltüntetése szükséges.",
+   "sha256": "1afd7e41e8d86a102e2084346778d1269e3270f55f165c117e767db58d5fe048"
+  },
+  {
+   "url": "https://film.elte.hu/ba-szabad-bolcseszet-filmelmelet-es-filmtortenet-szakirany-szakdolgozati-kovetelmenyek/",
+   "navod": "a minimális terjedelem 40 000 betű (szóközök nélkül számolva",
+   "sha256": "bd0fa5bb42ede6f04d978fd27776631dae56c06648d4502cbbc59c066d6e9c46"
+  },
+  {
+   "url": "https://film.elte.hu/mozgokepkultura-es-mediaismeret-szakiranyu-tovabbkepzesi-szak-szakdolgozati-kovetelmenyek/",
+   "navod": "a minimális terjedelem 45 000 leütés (szóközök nélkül, kb. 30 oldal)",
+   "sha256": "5ffee54a9ba1963cf24a98baf29b81f55700608faee4479b6d85a9b8c8607251"
+  },
+  {
+   "url": "https://filozofia.unideb.hu/sites/default/files/upload_documents/tajekoztato_szabad_bolcsesz_zarodolg_zarovizsga_2018.doc",
+   "navod": "12-es betűméret, Times New Roman 1.5 sortáv Margó: bal 2,5 cm, jobb 2,5 cm",
+   "sha256": "92828130decff8e5c6c586421a0ba0c9cac0db104ffee168ee7b00092800b295"
+  },
+  {
+   "url": "https://geo.unideb.hu/sites/default/files/upload_documents/diplomamunka_ertekeles.doc",
+   "navod": "Terjedelem: 50 000 n - 100 000 n",
+   "sha256": "7a659da56f34124621801698bbf6b4caf3d63868d983b3ba5024d5a9d5ee245e"
+  },
+  {
+   "url": "https://gsdi.gtk.uni-pannon.hu/en/complex-exam/",
+   "navod": "with 2.5 cm margins, line spacing at 1.5",
+   "sha256": "5172818bf4ea5b445906616af77a2faaa70a3eeb55ea20354f99491353cf32fc"
+  },
+  {
+   "url": "https://gsdi.gtk.uni-pannon.hu/en/research-riport/",
+   "navod": "at least 6, but no more than 10 pages",
+   "sha256": "02ce6dd6495d95fc4dfedafa3ad815ac3c6e3ea5f0cf3114bc7562ef465a1947"
+  },
+  {
+   "url": "https://gtk.elte.hu/dstore/document/179943/ELTE%20GTK_Szakirodalmi%20e%CC%81s%20hivatkozasi%20kovetelmenyek_2022.pdf",
+   "navod": "Az idézés és hivatkozás szükségessége",
+   "sha256": "fdc3a957c240612ce2a254398bf67c839931232801ef4b4838667a88564d27e9"
+  },
+  {
+   "url": "https://gtk.elte.hu/dstore/document/335567/BSc%20Projektfeladat%20%C3%A9s%20szakdolgozat%20%C3%BAtmutat%C3%B3%20%C3%A9s%20k%C3%B6vetelm%C3%A9nyek_final.pdf",
+   "navod": "A projektfeladat I. dolgozat terjedelme: 15-30 000 karakter",
+   "sha256": "c5e3bdfeb44861525df70899027cac5075c071bd7e0a08c1af156f1cfb21875d"
+  },
+  {
+   "url": "https://gtk.elte.hu/dstore/document/335582/BSc%20Guidelines%20and%20Requirements%20for%20PW%20and%20Thesis%202026.pdf",
+   "navod": "the length of the Background chapter(s) should be 2 or 10 pages",
+   "sha256": "742f442284e53f54fb36bba5a8c085bbf7a946dd5e7a7e1b1c882504fa231367"
+  },
+  {
+   "url": "https://gtk.elte.hu/dstore/document/335655/MSc%20Projektfeladat%20%C3%A9s%20szakdolgozat%20%C3%BAtmutat%C3%B3%20%C3%A9s%20k%C3%B6vetelm%C3%A9ny%202026_0.pdf",
+   "navod": "A szakdolgozat terjedelme 60-90 000 karakter szóközökkel együtt",
+   "sha256": "578864d99120371602dbca271663f7175ccbb25152db10f6fdbb000318f5cf04"
+  },
+  {
+   "url": "https://gtk.nje.hu/storage/content/3502/files/GTK_dekani%20utasitas_Szakdolgozat_keszitesi_tajekoztato_2025_MBA.pdf?r=78f9d67ba26d588457d35d0cb9973819",
+   "navod": "Ebben az esetben a belső és külső konzulens nevét is fel kell tüntetni a Szakdolgozat belső címlapján.",
+   "sha256": "be849934979dff97af9c5edc3e517220cb7cf6badddb7ceca7b0c67e717dd8b4"
+  },
+  {
+   "url": "https://gtk.nje.hu/storage/content/3503/files/FOSZK%20szakmai%20gyakorlati%20%C3%A9s%20z%C3%A1r%C3%B3vizsga%20t%C3%A1j%C3%A9lkoztat%C3%B3.pdf?r=45ffdeb6fa72bc433afb6db949ccb720",
+   "navod": "A szakmai gyakorlati beszámoló terjedelme összesen 20-25. oldal",
+   "sha256": "62dff5efdc9488b95992d68587fcd2103eeac1967445a7d35cccb1c7bb82a57b"
+  },
+  {
+   "url": "https://gtk.nje.hu/storage/content/4909/files/3.%20Z%C3%A1r%C3%B3dolgozat%20%C3%BAtmutat%C3%B3%20j.pdf?r=310ad91a21eb6688c863ece42fb4a320",
+   "navod": "A záródolgozat terjedelme összesen 20–25 oldal.",
+   "sha256": "0729031ed396e9e48b0d1926f72ee0b349269f063e2ae682952c7fdfccaccfa1"
+  },
+  {
+   "url": "https://ieas.unideb.hu/en/node/619",
+   "navod": "A tentative list of the divisions, phases, or chapters",
+   "sha256": "73e3dd9f9e738fc12b026132e7b5060688be9f6a5e042b3337ef32e21856c0a4"
+  },
+  {
+   "url": "https://ieas.unideb.hu/sites/default/files/upload_documents/thesis_guidelines.doc",
+   "navod": "The thesis should be computer printed on white A4 paper, single-sided, in Times New Roman 12pt. Double-spacing should be used",
+   "sha256": "a87ec8c0d3da82ab5a86a60f5511299e5aa6dbd7b34020b7e6b1b45d06116ceb"
+  },
+  {
+   "url": "https://ieas.unideb.hu/sites/default/files/upload_documents/thesis_guidelines_ma.doc",
+   "navod": "The length of the thesis should be no less than 12,000 words, plus Bibliography or Works Cited",
+   "sha256": "832140f94c69760cf71d8fca8ec7c9d9d7f5b83dfb60a4648b6dc8a44b288374"
+  },
+  {
+   "url": "https://jog.unideb.hu/en/thesis",
+   "navod": "Formal requirements include Times New Roman 12 font size",
+   "sha256": "be45e3ad478045a322882638fd11a43c4edf41202b6107ae6a450233f25cb729"
+  },
+  {
+   "url": "https://jogikar.uni-miskolc.hu/files/3473/Formal%20and%20content%20requirements%20of%20the%20doctoral%20dissertation.pdf",
+   "navod": "It shall include a summary (maximum 2 pages) in the language of the dissertation and in",
+   "sha256": "bb0ba33ddd66bf756946b1a181a1d332aff6572a47147df82fb0baa184619bea"
+  },
+  {
+   "url": "https://jogikar.uni-miskolc.hu/files/4621/REGULATIONS%20FOR%20PREPARING%20THE%20THESIS.pdf",
+   "navod": "using font Times New Roman, font size 12, line spacing 1.5, about 40 to 50 pages",
+   "sha256": "6bb1cf0063c4e839cea715a20101bf7ad499032f79dedd03d7c6c796c47046a5"
+  },
+  {
+   "url": "https://jotoki.elte.hu/en/thesis-requirements",
+   "navod": "The thesis must be an independent research essay of 40 pages approximately (80 000 typewritten characters).",
+   "sha256": "45609a9a93d125a5cadfa1e7d00a03cd16af8cd73748e0ac267a3ffd6538c65d"
+  },
+  {
+   "url": "https://kgk.sze.hu/wp-content/uploads/2025/09/szakdolgozat_minta-1.doc",
+   "navod": "A SZAKDOLGOZAT FEJEZETEINEK SZÁMÁT ÉS CÍMÉT MINDEN ESETBEN",
+   "sha256": "7813a2b70dbc87eed7b7f92289df0ed95736243457dbed426ee3dcdaa6e33129"
+  },
+  {
+   "url": "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozat_keszitesi_utmutato_kt_hatarozattal.pdf",
+   "navod": "A dolgozat főszövegének megkívánt terjedelme legalább 40 oldal",
+   "sha256": "e299fd19ea34dac06acfaccd78319a5f068710395f722bf75deac420493b3230"
+  },
+  {
+   "url": "https://kpvk.pte.hu/sites/kpvk.pte.hu/files/szakdolgozati_temajegyzek/szakdolgozati_utmutato_kt_hatarozattal.pdf",
+   "navod": "A dolgozat szövegének megkívánt terjedelme legalább 40 oldal",
+   "sha256": "313cbdae00b0e314c08196f45772ac28bc76911a5a332b3826361184e573fc0e"
+  },
+  {
+   "url": "https://ktk.pte.hu/sites/ktk.pte.hu/files/images/kepzes/phd/gphd_disszertacios_kovetelmenyek.pdf",
+   "navod": "Szöveg: A4-es papírra, 1,5-es sorközzel, 12 pontos Times New Roman fekete betűkkel.",
+   "sha256": "cff067e5b1986d0ee6635f031389e8bf5820645e52f0a4fb72d45dbc65dd1d1f"
+  },
+  {
+   "url": "https://ktk.pte.hu/sites/ktk.pte.hu/files/uploads/szakdolgozathoz/szakdolgozat-biralati-sablon-2026.pdf",
+   "navod": "the main text of the thesis is shorter than 37,500 characters",
+   "sha256": "c09fe209f8b3f135584c984d80a1fe3b2c44f94da9eff21d4aa482e2d424222e"
+  },
+  {
+   "url": "https://ktk.pte.hu/sites/ktk.pte.hu/files/uploads/to/szakdolgozat/2026/old-requirements-for-the-preparation-of-bachelors-thesis.pdf",
+   "navod": "the required minimum length of the thesis is 30 pages",
+   "sha256": "eca6f57fac5c73b02331eb7fc0f082f7fa96edd6d5e68c6bb14bdd0378ae6303"
+  },
+  {
+   "url": "https://ktkg.bme.hu/en/wp-content/uploads/sites/6/2022/02/DTTE_Thesis_template.docx",
+   "navod": "A4 size, all margins 25 mm, with 10 mm gutter",
+   "sha256": "13c91ec2ed6d5ae67d465a0465f3374ff3f0a471eecc16d665cef48f10fa6201"
+  },
+  {
+   "url": "https://ktkg.bme.hu/wp-content/uploads/2022/02/KTKG_szakd_diplt_szerkesztesi_utmutato.docx",
+   "navod": "A dolgozat oldalbeállítása a következő legyen: oldalmérete: A4, minden margó legyen 25 mm",
+   "sha256": "dc70b067a9d6be1e6d97672ae615dd9c2125fb7d9c5568bfd960f6f490779bac"
+  },
+  {
+   "url": "https://kvk.uni-obuda.hu/en/degree-thesis/",
+   "navod": "A4 format, page margins: 40 mm (top), 25 mm",
+   "sha256": "b717b44d575e30259b370e1bb0cecb4b56ea8193408eaf871485f6053d4d6c31"
+  },
+  {
+   "url": "https://kvk.uni-obuda.hu/szakdolgozat-diplomamunka/",
+   "navod": "Sorköz: 1,5 sor. Oldalszámozás: felül, középre igazítva, a lapszéltől 20 mm-re. A folyószöveg betűtípusa: Times New Roman.",
+   "sha256": "79ca3a117cc45d2b025b033ba1c27b8980879d2bebe1991c8a18b08f7da78183"
+  },
+  {
+   "url": "https://lakidi.unideb.hu/sites/default/files/upload_documents/initiating-the-phd-procedure_thesis-guidelines_0_0.doc",
+   "navod": "Bibliography consisting of two parts: List of references cited in the thesis;",
+   "sha256": "7d586ad31525e76dfcf1b830908ea8afdfccad9baf61a31338b5645247922624"
+  },
+  {
+   "url": "https://mad-hatter.it.unideb.hu/portal/displayDocument/id/3956335",
+   "navod": "A dolgozat terjedelme minimum 20 oldal.",
+   "sha256": "05f2d30563c7041d00a56a82fc56bde0a681d3724283c8a297b09e2212e01016"
+  },
+  {
+   "url": "https://mad-hatter.it.unideb.hu/portal/displayDocument/id/6995438",
+   "navod": "Alul, felül 2,5 cm-es, bal- és jobboldalon 3 cm-es margót kell hagyni.",
+   "sha256": "dad04cdef129befa46f1452406897018a1cde779d13b24b15389f0bcd9bbf4fc"
+  },
+  {
+   "url": "https://mai.kvk.uni-obuda.hu/static/2023/06/15/szakdolg_keszit_tajek.pdf",
+   "navod": "A készítendő írásos dolgozat terjedelme kb. 60 oldal",
+   "sha256": "56912446353d405daeb954bbab228a343fef4a77abb02148220127c2041acb0d"
+  },
+  {
+   "url": "https://manyi.htk.uni-pannon.hu/images/pdf/Szakdolgozat.pdf",
+   "navod": "A margótávolság felül, alul és jobb oldalon 2,5 cm, a bal oldali kötésmargó 3,5 cm.",
+   "sha256": "63994284f58f62c10c2592db571e5cb311bc6ac399201c06d68bf93f45317098"
+  },
+  {
+   "url": "https://mechatronics.unideb.hu/node/148",
+   "navod": "The literature review should follow the general formal requirements of the dissertation: Arial 12 pt, single line spacing.",
+   "sha256": "0bc3377d62b96b985cab301830497b8b8dd88985e731b6185e09338d0dfeb403"
+  },
+  {
+   "url": "https://mechatronics.unideb.hu/sites/default/files/upload_documents/diplomaterv_mintafajl.docx",
+   "navod": "A minimális terjedelem 35 oldal, a maximális 90 oldal.",
+   "sha256": "31e0d8688a05c99100aa3a7e7b2ba4a83b3f9d33d8ab503293bef6ba1f5f3497"
+  },
+  {
+   "url": "https://mechatronics.unideb.hu/sites/default/files/upload_documents/szakdolgozat_mintafajl_0.docx",
+   "navod": "A minimális terjedelem 40 oldal, a maximális 90 oldal.",
+   "sha256": "74cbfdeed85db9c69b91a73c3743f36ad8c67430e9face00b10b9670d956c8d5"
+  },
+  {
+   "url": "https://mecheng.unideb.hu/szakmernok-szakdolgozat",
+   "navod": "Az angol és magyar nyelvű összefoglaló maximum 1 db A/4 oldal terjedelmű lehet",
+   "sha256": "8e2dc903fff468d846bbb48caa383bc3aca5a65655ff4b4c8d4dfe91955a6d87"
+  },
+  {
+   "url": "https://media.elte.hu/hallgatoknak/szakdolgozati-kovetelmenyek-kredites-kepzesben-tanuloknak/",
+   "navod": "A dolgozat terjedelme minimum 70 000, maximum 100 000 n",
+   "sha256": "1f889f4a0526a4077e83a93378174503df01b8ffec9e8049aaf36b522746f2e0"
+  },
+  {
+   "url": "https://mgk.u-szeged.hu/download.php?docID=191553",
+   "navod": "1.5 line spacing, Times New Roman font, size 12, on one side of the paper.",
+   "sha256": "d6e2973b37f441517a133f65d29f2603752f77bf60a91b09998be36dac1811e4"
+  },
+  {
+   "url": "https://mk.uni-pannon.hu/images/Dokumentumok/jegyzetek/Szakdolgozat_%C3%ADr%C3%A1s_szab%C3%A1lyai_TNG.pdf",
+   "navod": "Általában 2,5 cm margó és 1,5 soros sorköz az ajánlott.",
+   "sha256": "92d75a6322abae71930fa8aee2acfe1678a072f8304babf913049392a33c7da0"
+  },
+  {
+   "url": "https://mk.uni-pannon.hu/images/Dokumentumok/phd/kkdi/eng/26/Thesis_submission_factsheet_DSCES.pdf",
+   "navod": "The doctoral thesis has to be submitted in 2 identical, bound copies",
+   "sha256": "5f02c5035c582e16acc7d7213c634987746d2770b5e923ea8688c8943dd6960b"
+  },
+  {
+   "url": "https://mk.uni-pannon.hu/images/Dokumentumok/phd/vmadi/eng/Thesis_defence_process/Thesis_submission_factsheet_CEMSDS_1.pdf",
+   "navod": "The doctoral thesis has to be submitted in 2 identical, bound copies",
+   "sha256": "574a6e4f1ae8292e53b67dfac8603bb16727f42d75bdebebe52b6947c3082815"
+  },
+  {
+   "url": "https://mnytud.arts.unideb.hu/szakdolgozat.htm",
+   "navod": "az alsó-felső margó 3 cm, a jobb-bal margó 3 cm",
+   "sha256": "1bf38774416190875dd66fad4be8a9bb206cca823fc6e6a1088ebc7faf7c6bda"
+  },
+  {
+   "url": "https://mte.eu/en/study-matters/",
+   "navod": "all margins: 2,5 cm, with the exception of the left-side",
+   "sha256": "aaef4c9cfe21de9cf77abf1e7e412faf5c2066f8b2662bbf9aa63e20bb278a2f"
+  },
+  {
+   "url": "https://ni.unideb.hu/sites/default/files/upload_documents/szakdolgozat_informaciok_es_biralati_lap.pdf",
+   "navod": "alapképzésben (BA) mellékletek nélkül minimum 40.000 leütés, szóközök nélkül",
+   "sha256": "6c330689d8a3045b33f7dc7c9ad45398aa43c83649d6a010c852a98b2806a017"
+  },
+  {
+   "url": "https://nti.htk.uni-pannon.hu/images/Hallgatoknak/Diplomadolgozati_szakdolgozati_biralati%20szempontok_HTK_Nevelestudomanyi%20Intezet.pdf",
+   "navod": "A hivatkozások, ábrák, táblázatok feleljenek meg az APA hivatkozási szabályrendszernek és legyenek egységesek.",
+   "sha256": "1f6b2c2b3b87bdbf8cc8419e81698e4e7badd97f220a6a0c792cc33836d1a00d"
+  },
+  {
+   "url": "https://oldahi.nye.hu/appi/sites/www.nyf.hu.appi/files/tanarkepzo_anyagok/pszichologia/SzakdolgozatiUtmutatoCsecsemo2014.pdf",
+   "navod": "3 cm-es felső, 3 cm-es alsó, baloldalon 3 cm-es, jobboldalon 2 cm-es margó.",
+   "sha256": "301d957bd92139b9d43e7804d9d4fc809cd4c60019663874d5f3219dc733bbd4"
+  },
+  {
+   "url": "https://oldfoldrajz.nye.hu/foldrajz/sites/www.nye.hu.foldrajz/files/szakd/szakdolgozat_tanari.doc",
+   "navod": "Ábrák és mellékletek nélkül 15-20 gépelt oldal (12-es betűnagyság, másfeles sorköz, 80-90 karakter/sor).",
+   "sha256": "dff4ed1b0bd071d1a1a2509176add0a2d4dc308cb7abaa8ddc0eee27e741d950"
+  },
+  {
+   "url": "https://or-zse.hu/wp-content/uploads/2024/05/Doktori-Szabalyzat.pdf",
+   "navod": "12 pontos betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal",
+   "sha256": "dd195b365c5ec3fcc7e60ab1571a730aeec0a5b1943d4627999bda7aad4d5a82"
+  },
+  {
+   "url": "https://or-zse.hu/wp-content/uploads/2024/05/Doktori-es-Habilitacios-Szabalyzat-2014.pdf",
+   "navod": "12 pontos betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal",
+   "sha256": "39cad2cbf57a37fd9406a925fbc13c12512393e8a7ac0ddb0d9b763c29d57234"
+  },
+  {
+   "url": "https://or-zse.hu/wp-content/uploads/2026/01/szakdolgozat_szabalyzat.pdf",
+   "navod": "legalább 60 000 leütés (szóközökkel együtt)",
+   "sha256": "ab53b3990a5215c030d650f0ee12f42613190e10c391c5508951be3fba7858a3"
+  },
+  {
+   "url": "https://or-zse.hu/wp-content/uploads/2026/11/DSZ_2026.pdf",
+   "navod": "12 pontos betűnagysággal, számozott oldalakkal, 1,5 sortávolsággal",
+   "sha256": "2687197fe8e657cdbb37d461e8d83cd8e4554692c5bb4a6ca977967ff32b73c6"
+  },
+  {
+   "url": "https://ovarikar.sze.hu/images/2024/2024_09_26/Diplomamunka_tartalmi_formai_kovetelmeny_2024_MSc_osztatlan.pdf",
+   "navod": "csak tudományos, esetleg tudományos ismeretterjesztő munkákra lehet hivatkozni",
+   "sha256": "169f6649599660b3e1a0958d726f667152b58ace44fc5b1722c8dfcf9abf3663"
+  },
+  {
+   "url": "https://ovarikar.sze.hu/images/2024/2024_09_26/Szakdolgozat_tartalmi_formai_kovetelmeny_2024_BSc.docx.pdf",
+   "navod": "csak tudományos, esetleg tudományos ismeretterjesztő munkákra lehet hivatkozni",
+   "sha256": "e589a731726af43f5e743d26cde313f00e02852cf6007b7266d10c49d55d6997"
+  },
+  {
+   "url": "https://ovarikar.sze.hu/images/2025/20251103_thesis/thesis_template_english.docx.pdf",
+   "navod": "LITERATURE REVIEW About 10-17 pages.",
+   "sha256": "5822becd17ddfb78e03f0bae7ef83d04886ebcd8eb1ba196a290d8a1608f69cf"
+  },
+  {
+   "url": "https://pen.uni-pannon.hu/wp-content/uploads/2023/06/Szakdolgozat-kovetelmenyrendszere-es-a-teljesites-feltetelei-a-Vizugyi-uzemeltetesi-mernok-alapszakon.doc",
+   "navod": "Terjedelem: 30-50 oldal, melléklet nélkül.",
+   "sha256": "db70db8f9b771ceacb4e1739893fc6746d14bd6b0517be6f58f5b1d16b76076a"
+  },
+  {
+   "url": "https://ppk.elte.hu/file/ped_kepzesek_20170927.pdf",
+   "navod": "12-es betűnagyság, 1,5-2-es sortávolság, 26-28 sor/oldal",
+   "sha256": "006805d2538a3909162b48635f97c8f81b37dd0db3ee7a1f22e7f5a86c3e29bc"
+  },
+  {
+   "url": "https://pszichologia.unideb.hu/sites/default/files/inline-files/Pszichol%C3%B3gia%20BA%20m%C5%B1helymunka%20kivezet%C3%A9sre%20ker%C3%BCl%C5%91%2C%20r%C3%A9gi%20k%C3%B6vetelm%C3%A9nyei.pdf",
+   "navod": "3 cm-es felső, 3 cm-es alsó, baloldalon 3 cm-es",
+   "sha256": "04a7e1cdeec0803346f45d3c98ba29a6721a1f8eb81b5a5793422b725e56619e"
+  },
+  {
+   "url": "https://sapientia.hu/sites/default/files/2026-10/AFMT_szakz%C3%A1r%C3%A1s_2026_v%C3%A9gleges.pdf",
+   "navod": "A dolgozat két fő részből áll: főszövegből és járulékos részekből.",
+   "sha256": "8e23d4a0921d8c0a55ccb865db290734ab838fad58f1a72131397e09c6ac77e2"
+  },
+  {
+   "url": "https://sapientia.hu/sites/default/files/2026-10/ASZMT_szakz%C3%A1r%C3%A1s_2026_v%C3%A9gleges.pdf",
+   "navod": "A felhasznált és hivatkozott szakirodalom felsorolása ABC sorrendben.",
+   "sha256": "1c09f554e18a4d9182715569d4182e70aa7e1ff4f6276c1c219b44e0c3dc3429"
+  },
+  {
+   "url": "https://sci.u-szeged.hu/download.php?docID=176720",
+   "navod": "minimum 75 oldal, és lehetőleg ne haladja meg a 100 oldalt",
+   "sha256": "02d192d43368a32f5b46910c7451e9d12d3bc5898d1c653030e8bcadbfa19b12"
+  },
+  {
+   "url": "https://sci.u-szeged.hu/download.php?docID=50365",
+   "navod": "Szöveg: Betűméret 12 pont, másfeles sorköz. Margók: bal 3 cm, jobb 2,5 cm, felső 2,5 cm, alsó 2,5 cm",
+   "sha256": "03f3db0a128ebe5bfcdb023906711157e4eb7a757156aa017b6d113e5901af15"
+  },
+  {
+   "url": "https://sci.u-szeged.hu/download.php?docID=50694",
+   "navod": "Terjedelme általában 40 és 120 oldal között lehet.",
+   "sha256": "b970804ddb90e009bbd00dfeff2e556c5f5234c07a1c9daf9f6f88ae47db4440"
+  },
+  {
+   "url": "https://semmelweis.hu/etk/files/2026/07/Guidelines_thesis_2023.pdf",
+   "navod": "The empirical part of the thesis, approximately 20-25 pages in length",
+   "sha256": "82de0e5b58eeeed572371f426dc0ca4b8dc5821bd55f377adb9237530e1bb424"
+  },
+  {
+   "url": "https://semmelweis.hu/farmakognozia/en/education/thesis/",
+   "navod": "The length of the thesis is 50,000-100,000 characters (approximately 30-70 pages), without spaces",
+   "sha256": "fd63414a688a946065faeebc95c6bd47d453231ec588c01ae4a83fdfc1d9d31d"
+  },
+  {
+   "url": "https://semmelweis.hu/farmakognozia/oktatas/diplomamunka/",
+   "navod": "Betűtípus: Times New Roman, 12-es betűméret Sortávolság: 1,5",
+   "sha256": "516da1e5cb1cdc119862ba2405bd5de933f02263240966c9564f01c20913d91c"
+  },
+  {
+   "url": "https://semmelweis.hu/magtud/oktatas/szakdolgozat-2/",
+   "navod": "Betűtípus: Times New Roman, 12, sorköz: 1,5.",
+   "sha256": "aa767664eb0dddf22b3ebeb9184abf1f0b06123bb98b6689a16740b2ef38afa1"
+  },
+  {
+   "url": "https://semmelweis.hu/mental/files/2019/09/mental_kisfuzet-2014_16-08-07.pdf",
+   "navod": "A főszöveg terjedelme 35.000 – 40.000 karakter.",
+   "sha256": "aa6c0425505b11b853b9e03df8d5a626e43fa00ee2054d786ed454ecd1a48b6f"
+  },
+  {
+   "url": "https://semmelweis.hu/oralbiologia/oktatas/szakdolgozat-temak/",
+   "navod": "Betűtípus: Times New Roman, 12, sorköz: 1,5.",
+   "sha256": "64974dc7c77894250cf270c9e0e087b770596aa04f31d7dddb2dc968048a91fc"
+  },
+  {
+   "url": "https://semmelweis.hu/phd/files/2022/03/ANG_KH_Uj-Doktori-Szabalyzat-Mellekletei-2021aprilisszenatusrahonlapra-1.docx",
+   "navod": "The length of the PhD thesis is 70-150 pages (including the bibliography and the acknowledgements)",
+   "sha256": "7953531b4cec1b9756d89c8dcfbfe83ef65185682b9ebf79525d20354fa1f1ae"
+  },
+  {
+   "url": "https://semmelweis.hu/phd/files/2023/09/ORGANIZATIONAL-AND-OPERATIONAL-RULES-after-1-september-2020.docx",
+   "navod": "Further formal requirements of the dissertation: A4 format 1.5 line spacing Times New Roman, font size 12",
+   "sha256": "4203af927e6f25517652de56160488950ed6a187bf21b6437d281c7203b0d45e"
+  },
+  {
+   "url": "https://semmelweis.hu/phd/hallgatoknak/a-doktori-ertekezes-benyujtasanak-hatarideje-formai-kovetelmenyei-es-benyujtasa/",
+   "navod": "az értekezés terjedelme: minimum 30, maximum 60 oldal",
+   "sha256": "c5b21a32ed0e59a6f4bf06509295de06cadf944ed235583caa597f379089e1f4"
+  },
+  {
+   "url": "https://semmelweis.hu/registrar/files/2025/10/thesis_requirements_MED.pdf",
+   "navod": "The required font is Times New Roman, size 12.",
+   "sha256": "e68c0398d96f49edf471d3f5aef1f2892d58e7f0a1c508e0ac63cd7a87e8796c"
+  },
+  {
+   "url": "https://szentistvancampus.uni-mate.hu/documents/d/szent-istv%C3%A1n-campus/utmutato-gyak-bsc_2024-pdf",
+   "navod": "Terjedelem 10-20 oldal (címlap, tartalomjegyzék és mellékletek nélkül)",
+   "sha256": "31c91be98c4584a727c39b2a196a14af3996c2fb4b0202a4da17881e7c77d079"
+  },
+  {
+   "url": "https://szfe.hu/wp-content/uploads/2022/10/DI_szabalyzat-2016_09-elott.pdf",
+   "navod": "Szöveg Times New Roman betűtípus, 12-es méret, másfeles sorköz.",
+   "sha256": "6b1f926ab52124ea2a8a80a1c7387715e670f2bee565a7afd587b792e9b6372e"
+  },
+  {
+   "url": "https://szfe.hu/wp-content/uploads/2023/10/SzFE-Szakdolgozat-fomai-kov.-rendszere-2023.04.05_.pdf",
+   "navod": "A/4-es oldal, másfeles sorköz, 12-es betűméret, Times New Roman betűtípus. A margók mérete minden oldalon egységesen 2,5 cm.",
+   "sha256": "4e613e7e9d16e9ac512b7e2bbb123c51bed518a3986de4aa61e92e63c32bfad2"
+  },
+  {
+   "url": "https://szociologia.unideb.hu/sites/default/files/inline-files/szociologia_ba_szak_szakdolgozati_kovetelmenyek.pdf",
+   "navod": "Terjedelem: irodalomjegyzék és mellékletek nélkül 60 ezer leütés, szóköz nélkül, kb. 30 oldal, 1,5 sortáv, Times New Roman betűtípus.",
+   "sha256": "2f91a1e6d5c6e5501237e2c61ab5f0f587f27064aeade0347a44a0a81fa47138"
+  },
+  {
+   "url": "https://tef.elte.hu/hu/tdk-2024-osz-tel/",
+   "navod": "12 pt Times New Roman betűtípus, 1,5-ös sortávolság; margók: 2,5 cm",
+   "sha256": "2f0f911d9fd4e78ad2aac8ddd3b70006b0e446e3f5052318ff68c3894b69c343"
+  },
+  {
+   "url": "https://tf.hu/files/docs/rekreacio-tanszek/Szakdolgozati_t%C3%A1j%C3%A9koztat%C3%B3_I._-_Tartalom.pdf",
+   "navod": "A témaválasztás indoklása – Mi a célja a dolgozattal?",
+   "sha256": "2f9d307a4e3aa42a537d133b9eade457919d97d833b39ac9d06c90c5252dc0a6"
+  },
+  {
+   "url": "https://tk.htk.uni-pannon.hu/images/docman-files/files/szakdolgozat/%C3%9AJ_-_Szakdolgozat_tartalmi_k%C3%B6vetelm%C3%A9nyei_pedag%C3%B3giai_pszichol%C3%B3giai_ter%C3%BCleten_-_osztatlan_tan%C3%A1rk%C3%A9pz%C3%A9s.pdf",
+   "navod": "a bibliográfia csak a hivatkozott tételeket tartalmazza",
+   "sha256": "5abd9edbbece02ffc69712f311490cb7b61146b8daa6705d22267c7f16b399e2"
+  },
+  {
+   "url": "https://tkk.elte.hu/dstore/document/338956/biralati_szempontok_magyartanar_szakdolgozat.pdf",
+   "navod": "Az irodalomjegyzék formája: Az Irodalom című részben csak azokat a tételeket lehet felsorolni",
+   "sha256": "d58e8278811de16a340656f939c9531a46cefa4126c779cf786b1a9770603654"
+  },
+  {
+   "url": "https://tkk.elte.hu/dstore/document/342321/OROSZ_osztatlan_tanarkepzes_szakdolgozat_2026_jav.pdf",
+   "navod": "75.000–150.000 leütés (hivatkozások és függelék/mellékletek nélkül)",
+   "sha256": "4b8955aea8eb167f0301575931ebaae732a1cfae99ea50c72257e9179d3adb89"
+  },
+  {
+   "url": "https://tndi.unideb.hu/doktori-ertekezes-formai-kovetelmenyei",
+   "navod": "12-es betűméret - 1,5 sortáv - könnyen olvasható betűtípus",
+   "sha256": "3625f2ea20c220dfb43778c774850a5a2b438d25265e482b2970c3a7367a7f07"
+  },
+  {
+   "url": "https://tndi.unideb.hu/en/content-and-format-requirements-thesis-booklet",
+   "navod": "approximately 20,000–25,000 characters (including spaces) in length",
+   "sha256": "5bcf94889ea0434cbe658952296213c2d2f60bb38fc1cbdf9088dc04dff7531e"
+  },
+  {
+   "url": "https://tortenelem.unideb.hu/iranytu-tortenelem-szakos-hallgatoknak",
+   "navod": "Általában egy 5–10 A4-es gépelt oldal terjedelmű dolgozat",
+   "sha256": "d9674f9ca8e436cabbc1929ff55f78f710c78171d6dca75e7a01bb619d109595"
+  },
+  {
+   "url": "https://tti.uni-miskolc.hu/files/34013/BTK_TTI_Szakdolgozat-keszi%CC%81tesi_szabalyzat.docx",
+   "navod": "főszöveg: TNR betűtípus, 12-es betűméret, 1,5-es sortávolság, sorkizárás",
+   "sha256": "5e36e4ac34779f55d31b6a4cbd3949f70c4c12c9e519388141fa745f99f77c91"
+  },
+  {
+   "url": "https://ttk.bme.hu/sites/default/files/dokumentumok/kepzes/alapkepzes/fizikus-mernok/BSc_thesis_submission_guidance_for_approval_20261208.docx",
+   "navod": "the length of the thesis must be 25-40 pages, printed double-sided, using 12 pt font and 1.5 line spacing",
+   "sha256": "ed7bc27515000a17f7dc1958a006aa4658c0ada62ffdbd0db8bcb86a4ae4e64d"
+  },
+  {
+   "url": "https://uni-bge.hu/hu/hallgatoknak/szakdolgozat/diplomamunka/zarodolgozat-tartalmi-es-formai-kovetelmenyek",
+   "navod": "Az alapszakos szakdolgozat 80-120 ezer karakter szóközzel",
+   "sha256": "2bdae10cbed051cb782c26426ec40b10a870a68cbf8229d62ad892dbaa74a786"
+  },
+  {
+   "url": "https://uni-bge.hu/hu/kkk-hok/diplomaprogram",
+   "navod": "Az összegzés terjedelme legalább 2-3 oldal",
+   "sha256": "a1ad29d22032f99563b8a2b365841d798d020c322c0cdb318de3cc7af0e37f42"
+  },
+  {
+   "url": "https://uni-bge.hu/hu/kvik-hok/diplomaprogram",
+   "navod": "Sortávolság: 1,5 Margók: felső: 2,5 cm, alsó: 2,5 cm",
+   "sha256": "be3a74b0e8813ddcae3be0b1620b489b0c5de647d6240db5d32950e9452ea5a3"
+  },
+  {
+   "url": "https://uni-eszterhazy.hu/api/media/file/dc8f6a45fa86d3e4e457e618e7ab6739da1e8434",
+   "navod": "terjedelme írásos munka esetén minimum 25 gépelt oldal",
+   "sha256": "6b6e9c7ddbd9b6fbe9fa956ad8b6f0795bb5e0b4750fa690808afa5df339944b"
+  },
+  {
+   "url": "https://uni-eszterhazy.hu/api/media/file/e9de5777bd0fe3d946b45695f376299c1dc68bf2",
+   "navod": "A dolgozat terjedelme minimum 25 gépelt oldal",
+   "sha256": "56c93b5c108d9af2de8eea6e3a173932a17c42e73becf19eaf3a79a0a6db4e7c"
+  },
+  {
+   "url": "https://uni-eszterhazy.hu/api/media/file/eb82f738a9b367202f80eedd39c5ed0442f0f786",
+   "navod": "Margó: baloldalon 3 cm-es margó, a többi 2,5 cm.",
+   "sha256": "87f42a0682266cf59cf8331706398464ba78485f42b819762d575d848206c7d8"
+  },
+  {
+   "url": "https://uni-eszterhazy.hu/api/media/file/fc2b88e9826f7cee16d5528b88308f7b9b490a7f",
+   "navod": "A tartalomjegyzéknek nincs oldalszáma.",
+   "sha256": "0d42ce23a63dc0babe1d84cd3a1b53518493f9ad60ff9382cca3aac555252ae8"
+  },
+  {
+   "url": "https://uni-mate.hu/documents/d/global/mate_hkr_iii-1-tvsz_1_mell_szakmai_gyakorlati_szabalyzat_eng-pdf",
+   "navod": "minimum of 10 typed pages (font size 12, single spacing)",
+   "sha256": "068cebbc9fa5f61c1ac108411e2767ce55d03bf92c534252b0517fec7438c1ee"
+  },
+  {
+   "url": "https://uni.lutheran.hu/doktori-tanulmanyok/",
+   "navod": "sorköz: 1,5; margók: 2,5 cm; betűméret: 12",
+   "sha256": "2b40d9e83728c448f44f16f9c33d5d322b8c2fea38652b99782cb5e9b2a9f951"
+  },
+  {
+   "url": "https://uni.lutheran.hu/wp-content/uploads/2026/09/Diplomamunka-hataridok-temabejelentes-2026-27.pdf",
+   "navod": "A margók minden (felső, alsó, jobb és bal) oldalon 3 cm-esek.",
+   "sha256": "63589ac18bdb7f3ea562bf784fce0127e70e98d67e735610ea0822f432187e31"
+  },
+  {
+   "url": "https://univet.hu/konyvtar/wp-content/uploads/sites/17/2025/07/Hivatkozasi_utmutato_2021-3-1-1.pdf",
+   "navod": "Robbins L (2011) Distillation Control, Optimization, and Tuning",
+   "sha256": "f708f166d7c0968becbe4a53cc7b6c41711466935f6e940e59ccb53042eaf212"
+  },
+  {
+   "url": "https://urb.bme.hu/wp-content/uploads/2022/01/DK-a-dipl-reszletes-tartalomrol-210826.pdf",
+   "navod": "Az Építészeti tanulmány kb. 15-30 oldal hosszúságú, A4 formátumú",
+   "sha256": "86b1546fe9db86596e419a6584344b853acc4b9a0faf01145e99b7bc683f502e"
+  },
+  {
+   "url": "https://vehicles.unideb.hu/hu/node/270",
+   "navod": "12 point font size, 1.5 times line spacing, justified",
+   "sha256": "c52ea99fd0dbb6b2896307d7836994806f85531ce2134bb0e6e4fd0613ffad8a"
+  },
+  {
+   "url": "https://vehicles.unideb.hu/node/246",
+   "navod": "Minimum 40 pages (A/4)",
+   "sha256": "725aeab0bbbb5dfee6f42733be8dfdffabf8537419cac7ec0104aecdf13b21ce"
+  },
+  {
+   "url": "https://vizkult.nye.hu/node/329",
+   "navod": "A dokumentáció maximálisan 20 oldal terjedelmű (+képanyag)",
+   "sha256": "94f8513e80d99a2d0f70e4d65b5ae5e041b92c90f19f0f761cd469706ea85229"
+  },
+  {
+   "url": "https://vizkult.nye.hu/sites/vizkult.nye.hu/files/2026-04/Kor%C3%A1bbi%20mell%C3%A9kletek%20a%20Szakdolgozat%20%C3%BAtmutat%C3%B3%20K%C3%A9pi%20%C3%A1br%C3%A1zol%C3%A1s%20BA-hoz.doc",
+   "navod": "DIPLOMAMUNKA/ SZAKDOLGOZAT a hallgató neve 2018",
+   "sha256": "ef47818ebd36188ca26399d47205d0c6072417e4c0e51afff50cededa9e57839"
+  },
+  {
+   "url": "https://web.uni-miskolc.hu/gepelemek/tantargyaink/068b_szakdolgozat/szakdolgozat_segedlet.docx",
+   "navod": "Legalább 5 értékelemzési szempont legyen!",
+   "sha256": "c3dbe8b56dec073d9ca30ff77997741db566d2b556a8f17ba6b948e737e58e6e"
+  },
+  {
+   "url": "https://webapi.uni-bge.hu/api/v1/files/display/documents/hallgatoi-dokumentumok/alapszakos-hallgatok-tanulmanyi-dokumentumai/nemzetkozi-gazdulkodas-kar/szakdolgozat/dolgozat-keszitesi-utmutato_ngk_202604.pdf?id=73852&withLogin=1",
+   "navod": "alapképzésen (BSc/BA): a szakdolgozat terjedelme 80-120 ezer karakter",
+   "sha256": "f221e3bd0d4e5d4f054d9b256351d1ae06a14ff2c39942f4f174c9648d7ec8d5"
+  },
+  {
+   "url": "https://webapi.uni-bge.hu/api/v1/files/display/documents/szakdolgozatdiplomamunkazarodolgozat/dolgozatsablon-bge2025.docx?id=73734&withLogin=1",
+   "navod": "az alapképzési szakdolgozat terjedelme 80-120 ezer karakter",
+   "sha256": "fe1dcc83acfcc0fd28d99a4542e1de6c35c1b98931bbce758678afa577b0945b"
+  },
+  {
+   "url": "https://www.bio.u-szeged.hu/download.php?docID=158130",
+   "navod": "The length of the thesis should be between 40 and 120 pages excluding appendices and whole page-sized figures.",
+   "sha256": "477310ca7171014e8f470165c8def9168cd7aca3f32ccf49466bbe536df3366b"
+  },
+  {
+   "url": "https://www.ch.bme.hu/document/2120/original/VBK_Szakdolgozat_Diplomamunka_Szabalyzat_20161215_KT.pdf",
+   "navod": "A szakdolgozat terjedelme ábrákkal együtt 20-40 (jellemzően 30) A4-es oldal (az irodalomjegyzék és függelék nélkül).",
+   "sha256": "d7212ea3b6f5085cdb1064d3726f1e565deac1c5e299ed81c12d9d5d454d2f10"
+  },
+  {
+   "url": "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2022csz.pdf",
+   "navod": "Irodalomjegyzék és hivatkozások nélkül a dolgozat nem adható be.",
+   "sha256": "697ce01ce0c74e4f81756f3b6fc62abb3373ba4e0476030a766871d2dae42cf8"
+  },
+  {
+   "url": "https://www.edutus.hu/wp-content/uploads/2023/11/ttmutatE-szakdolgozat-kasz%C2%B0tashez2023tavasz.pdf",
+   "navod": "alapképzésben és felsőoktatási szakképzésben 120 ezer, mesterképzésben 140 ezer karakter szóköz nélkül",
+   "sha256": "bc7dbe45526b3a33c48ae54e45a5047794351e330f895e2992e8289e4e2b4050"
+  },
+  {
+   "url": "https://www.epitesz.bme.hu/files/doc/tantargyi_adatlap_bsc_diploma_7_feleves_melleklet.pdf",
+   "navod": "Épületszerkezetek: Max. 15 A4-es oldal terjedelmű épületszerkezeti műszaki leírás",
+   "sha256": "cdff9c27dbfae5637460a00bb6259021545d5e329eae848eeb3f62b54436c4ea"
+  },
+  {
+   "url": "https://www.gtk.bme.hu/en/wp-content/uploads/sites/2/2021/05/Regulations-of-the-BME-GTK-on-the-preparation-of-bachelor-and-master-theses.pdf",
+   "navod": "with a font size of 12, line spacing of 1.5",
+   "sha256": "518dad5d6f381ee5a21cf3138fbb9d74ec46b2525bd958e7660fd35b7d445736"
+  },
+  {
+   "url": "https://www.juris.u-szeged.hu/download.php?docID=181330",
+   "navod": "A szakdolgozatot Times New Roman betűtípussal, 1,5-ös sorközzel kell írni.",
+   "sha256": "b671a34b0dfeecafb4e8a5c4eda8c596b2b74455193fdcda3e26779ed8937c4d"
+  },
+  {
+   "url": "https://www.med.u-szeged.hu/kutatas/palyamunka/tdk-palyamunka-260921",
+   "navod": "1,5-es sorköz; margók: bal oldalon 3 cm, alul, felül, jobb oldalon egyaránt 2,5 cm.",
+   "sha256": "270088e9e197df17fffe6b9c3afe08d16938b1186e4f12ed380c611c92a555d3"
+  },
+  {
+   "url": "https://www.music.u-szeged.hu/download.php?docID=177342",
+   "navod": "Times New Roman betűtípus, fekete betűszín, 12-es betűméret, 1.5-es sorköz, a bal margó 3- as",
+   "sha256": "91900dda24802388a49a4063ce4d4cfd5e5f18edad56909b085938c559fd6e47"
+  },
+  {
+   "url": "https://www.music.u-szeged.hu/download.php?docID=177343",
+   "navod": "Főszöveg: 40–50 oldal, de minimum 80.000 karakter (szóközzel) Betűméret: 12-es Sortávolság: 1,5",
+   "sha256": "ffa51848042b2d371598f7683339c3fad65f88407312b101483603218a7da6d2"
+  },
+  {
+   "url": "https://www.music.u-szeged.hu/download.php?docID=177345",
+   "navod": "50.000-80.000 karakter (szóközzel) Betűméret: 12-es Sortávolság: 1,5",
+   "sha256": "bc38770e8b9a1805a6131223f315ecadc646a4fdfc3216cffe0e82c588d73168"
+  },
+  {
+   "url": "https://www.stoma.u-szeged.hu/download.php?docID=158714",
+   "navod": "The thesis should be min. 50 000 characters, max.",
+   "sha256": "7484fca35a99d808edeb5750c4d3d98a86c1ff539c17f407a89befcbe0d3da82"
+  },
+  {
+   "url": "https://www.tkbf.hu/hallgatoknak/tanulmanyok/vegzes/szakdolgozat/",
+   "navod": "A belső címoldalon fel kell tüntetni a Főiskola nevét, a szakdolgozat teljes címét, a szak és a képzési szint megnevezését",
+   "sha256": "8740b055380b62c48e29d87e9028c1f640a76e42d19f8cc9801c7e851206e46c"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2022/11/SZD_utmutato_VAFE_mester_regi_szakdolgozatirast_2021_22_tanevben_kezdo_hallgatoknak.584.pdf",
+   "navod": "A diplomamunka betűtípusa és mérete Times New Roman 12.",
+   "sha256": "d86a0e239f2a54862821711391616adb7660ff08d99be630376e574e4e58278a"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2022/11/Szakdolgozati-kovetelmenyek-BA_2022.11.02.86c.pdf",
+   "navod": "szöveges része – 30-40 oldal (mellékletek nélkül)",
+   "sha256": "c64c800ac78079e11280e34188e971bdfd9e08809e25e9182ee7a0164991791c"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2022/11/Szakdolgozati-kovetelmenyek-MA_2022.11.02.c8a.pdf",
+   "navod": "szöveges része – 60-80 oldal (mellékletek nélkül)",
+   "sha256": "89e49906cff729a2ec2af4d4f369a6d28593c5f5936a7f4cd484de53ce2c7618"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2023/07/Thesis%20manual_economic%20analyst%20MSC_2022%20Fall_2.2a1.pdf",
+   "navod": "A good abstract is around 100-200",
+   "sha256": "4fa4e88b9d53ebd0d7d24d7e92f0b3975c96f77455b0df4caee820dae8bc0389"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2023/10/SZOC_BA_szakdolgozati_utmutato%202023-24%20(2).178.pdf",
+   "navod": "felső, alsó és jobboldali margó: 2,5 cm; baloldali margó: 3,5 cm",
+   "sha256": "dbd4ee2344b64b8d1457c0f1b2c51172134eeae1d6c6be361bdfdfe674bc9faa"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/contents/uploads/2024/04/Szakdolgozati%20ko%CC%88vetelme%CC%81nyek_Pol_mark_szakir_2023_2024%20tane%CC%81v_20231013-1.556.pdf",
+   "navod": "A szakdolgozatot talpas (“serif”), 12 pontos betűtípussal, 1,5 soros sorközzel",
+   "sha256": "bb703d287f8c6307547a98c87c49f653c66f0853315f9edace9782204bf7318b"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/4gkc.pge3pa/hallgatoi-utmutato-szakdolgozatirashoz-gm-2021-09-28-v.0e8.pdf",
+   "navod": "címoldal, jegyzékek és mellékeltek nélkül számított terjedelme 30-35 oldal",
+   "sha256": "9b8c3b2678388cb3704129e52e39d24dbbcf83e114212f4a8af5f41ff0ad9c4e"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/5vvu.1j1p9ya/reko-diplomamunka-es-szakszem-kovetelmenyek-2022-23.8f4.pdf",
+   "navod": "A diplomamunka elvárt, mellékletek nélkül számított terjedelme minimum 45, maximálisan 80 oldal",
+   "sha256": "aa2900ddcb24f363c286a2c912a49155695eb635420cc39977e79316a391911e"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/9hex.18g26m1/ir-ma-thesis-guidelines-202425.pdf",
+   "navod": "The main body of a MA-thesis may contain a minimum 135 00 and maximum 175 000 characters",
+   "sha256": "bd76ddb170e9b39f376053d5ab5221e9000743675f2d2ce75613718d4f5e514f"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/9hey.1sy196a/ir-ba-thesis-guidelines-202425.pdf",
+   "navod": "The main body of a BA-thesis may contain a minimum 60.000 and a maximum 80.000 characters",
+   "sha256": "ec77c1a4308127d823df0e0769cb1495ea87abf326597bddc4ef556d7e158f1e"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/bonu.rh6e8n/ir-ba-thesis-guidelines-2025-2026.pdf",
+   "navod": "The main body of a BA-thesis must contain between 60,000 and 80,000 characters",
+   "sha256": "65877f96f14d53bedcfd6b8d11bb53687bb11ec6ac32fcf634ead7e043eee5d3"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/dh8b.10doxfd/ir-ba-thesis-guidelines-2026-2027.pdf",
+   "navod": "The thesis shall be submitted in 12-point font with a decorative stroke (“serif”), using 1.5 line spacing",
+   "sha256": "5bca7f15221f4763441cb7a07c8b723a5d499dea7d95eb62216c04d40c525a69"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/dkyp.3k1q3k/ir-ma-thesis-guidelines-2026-2027-1.pdf",
+   "navod": "Regardless of the chosen system, you must maintain consistency and prioritize clarity for the reader",
+   "sha256": "48271f1aa89c7c0f2fc06f9d78d29c1961ce05d9bacc3faadb91ce150839797d"
+  },
+  {
+   "url": "https://www.uni-corvinus.hu/downloads/dnuo.k7rapn/thesis-preparation-ba-eng-2026-27.pdf",
+   "navod": "INDICATE PAGE NUMBER IN THE TEXT!",
+   "sha256": "5bff8aea45ea27eb3d8104de118d9f4881949d93259e99fab509347a52d94ee3"
+  },
+  {
+   "url": "https://www.uni-nke.hu/document/uni-nke-hu/Doktori-Szabalyzat-hataly-2019-II-01.pdf",
+   "navod": "társadalomtudományok tudományterületen legalább 200 oldal, legfeljebb 250 oldal",
+   "sha256": "4382a56ea5b56d19daf867b1cb840d3574d50317a4de6eae5497ba24e85c9b9a"
+  },
+  {
+   "url": "https://www2.sci.u-szeged.hu/phd_chem/KDIfiles/a_disszertaci_formai_kovetelmenyei_2026.pdf",
+   "navod": "Terjedelme általában 40 és 120 oldal között lehet.",
+   "sha256": "581297d9b3e8ba8faa8322a41997657630f3f2951235af808702e676bbbf8771"
+  }
+ ]
+}

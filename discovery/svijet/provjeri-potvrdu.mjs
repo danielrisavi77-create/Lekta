@@ -17,7 +17,9 @@ const MAPA = dirname(fileURLToPath(import.meta.url));
 const VRSTE = new Set(['završni', 'diplomski', 'specijalistički', 'magistarski', 'doktorski', 'seminarski']);
 const POLJA = new Set(['font', 'velicina', 'prored', 'margine']);
 /** Razmaci, navodnici i prijelomi razlikuju se izmedu citaca, a ne mijenjaju sto pise. */
-export const svediCitat = (s) => String(s).normalize('NFKC').replace(/[\s\u00ad\u200b]+/g, '').replace(/[“”„"″']/g, '"').toLowerCase();
+const ZNAK = { acute: '\u0301', grave: '\u0300', tilde: '\u0303', uml: '\u0308', circ: '\u0302', cedil: '\u0327' };
+/** Neki sustavi znakove kodiraju dvaput, pa u tekstu stranice ostane "&ntilde;". */
+export const svediCitat = (s) => String(s).replace(/&([a-z])(acute|grave|tilde|uml|circ|cedil);/gi, (_, slovo, z) => slovo + ZNAK[z.toLowerCase()]).normalize('NFKC').replace(/[\s\u00ad\u200b]+/g, '').replace(/[“”„"″']/g, '"').toLowerCase();
 
 /** Greske oblika koje se vide bez mreze. */
 export function greskeOblika(zapisi, jedinice) {

@@ -24,7 +24,8 @@ stanje, ne popunjavaj ga primjerima ili pretpostavkama.
 - `deadlineDate`: ISO datum (`YYYY-MM-DD`), STVARAN rok, nikad procjena ni raspon.
 - `source`: URL ili naziv sluzbenog dokumenta gdje je rok naveden.
 - `fetchedAt`: kad je unos zadnji put potvrden protiv izvora.
-- `confirmed`: `true` iskljucivo nakon ljudske potvrde protiv izvora. `false` unosi loader
+- `confirmed`: `true` iskljucivo nakon potvrde protiv izvora (datum doslovno stoji na sluzbenoj stranici).
+  Potvrduje agent ili osoba; potvrda covjeka nije uvjet (odluka vlasnika 2026-12-27). `false` unosi loader
   ignorira (isti tretman kao `draft` pravilo u VERIFICATION_PIPELINE, nikad se ne koristi
   za slanje podsjetnika).
 

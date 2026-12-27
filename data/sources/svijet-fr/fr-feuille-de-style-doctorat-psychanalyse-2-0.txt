@@ -1,0 +1,193 @@
+Logo Université partenaire *
+
+UNIVERSITE CATHOLIQUE DE L’OUEST (FRANCE)
+
+Autre université (si cotutelle)*
+
+ THÈSE DE DOCTORAT DE PSYCHANALYSE, ÉTHIQUE PSYCHANALYTIQUE ET CLINIQUE DU SUJET 
+
+Pour l’obtention du grade de Docteur 
+
+Présentée par
+
+NOM Prénom
+
+Titre de la thèse
+
+Doctorat sous la cotutelle internationale du Pr. Prénom NOM (Université Catholique de l’Ouest) et du Pr. Prénom NOM (si cotutelle) *
+
+*À supprimer si absence de cotutelle
+
+Soutenue à …, le …
+
+Devant le jury composé de : 
+
+Pr. Prénom NOM
+
+Président(e)
+
+Pr. Prénom NOM
+
+Co-directeur(trice) de Thèse
+
+Pr. Prénom NOM
+
+Co-directeur(trice) de Thèse
+
+Pr. ou Dr. Prénom NOM
+
+Autre membre de jury
+
+Pr. ou Dr. Prénom NOM
+
+Autre membre de jury
+
+Pr. ou Dr. Prénom NOM
+
+Autre membre de jury
+
+Remerciements
+
+Résumé en français
+
+Le résumé doit comporter au maximum 1700 caractères, espaces compris.
+
+Mots-clés en français
+
+Titre de la thèse en anglais
+
+Abstract
+
+Le résumé doit comporter au maximum 1700 caractères, espaces compris.
+
+Key-words
+
+Table des matières
+
+Etape 1 : Dans le corps du texte, appliquez les styles de titre prédéfinis 
+
+Lors de la saisie de votre thèse, vous devez appliquer un style à chacun de vos titres de chapitre …
+
+Comment faire ? : Saisissez votre texte, sélectionnez-le et choisissez dans l’onglet « Accueil », le style qui convient dans le menu déroulant des styles.
+
+Exemples :
+
+- Pour les pages préliminaires, l’introduction, la conclusion, la bibliographie, … sélectionnez le style "Titre ". 
+
+- Pour tous les titres de niveau 1 (chapitre 1, chapitre 2…), sélectionnez le style « Titre 1 »
+
+- Pour tous les titres de niveau 2 (sous-partie de chapitre), sélectionnez le style « Titre 2 »
+
+- Pour tous les titres de niveau (sous-sous-partie de chapitre), sélectionnez le style « Titre 3 »
+
+- Pour le corps du texte, sélectionnez le style « Normal »
+
+- Pour une citation, si celle-ci excède 40 mots, sélectionnez le style « Citation »
+
+Sont déjà paramétrés dans la feuille de style : 
+
+Les marges 2,5
+
+Le texte justifié
+
+La police : Times New Roman
+
+La taille 12 pour le corps du texte
+
+L’interligne 1,5
+
+---------------------------------
+
+Etape 2 : Générer une table des matières automatique
+
+depuis Word 2007-…
+
+Ouvrez le menu Références / Tables des matières / Table des matières personnalisée :
+
+- Format : le format « Depuis le modèle » proposé par défaut peut être conservé pour une présentation simple et claire. Si besoin, sélectionnez un autre format. 
+
+-Affichez les niveaux (de titres) :  4
+
+Pour faire une mise à jour, cliquez dans la table pour la sélectionner et appuyer sur la touche 
+
+« F9 »
+
+PENSER A EFFACER TOUS LES TEXTES D’EXPLICATION 
+
+Liste des tableaux
+
+Liste des figures
+
+Liste des abréviations, sigles et acronymes
+
+Introduction 
+
+PREMIER CHAPITRE. Tapez ensuite le titre
+
+Vous pouvez ici insérer un saut de page.
+
+Tapez le titre de niveau 2 (= sous-chapitre)
+
+1.1 Tapez le titre de niveau 3
+
+1.1.1 Tapez le titre de niveau 4
+
+Tapez le titre de niveau 2 (= sous-chapitre)
+
+2.1 Tapez le titre de niveau 3
+
+2.1.1 Tapez le titre de niveau 4
+
+Présentation pour le deuxième chapitre : 
+
+DEUXIEME CHAPITRE. Tapez ensuite le titre
+
+Vous pouvez ici insérer un saut de page.
+
+1. Tapez le titre de niveau 2 (= sous-chapitre)
+
+1.1 Tapez le titre de niveau 3
+
+1.1.1 Tapez le titre de niveau 4
+
+2. Tapez le titre de niveau 2 (= sous-chapitre)
+
+2.1 Tapez le titre de niveau 3
+
+2.1.1 Tapez le titre de niveau 4
+
+Ce principe de numérotation est le même pour les chapitres suivants.
+
+Recommandations : 
+
+Extrait d’entretien : Pour un extrait d’entretien dans le corps du texte, utilisez l’italique.
+
+Images : Dans le corps du texte, les images doivent mentionner le titre et la source en bas à gauche sous l’image.
+
+Comment faire ? Dans l’onglet Références, « Insérez une légende » associée à l’image
+
+Figure 1 (Etudiantes à la BU / Source : Portail documentaire UCO)
+
+Tableaux : Dans le corps du texte, les tableaux doivent mentionner le titre et la source en haut à gauche 
+
+Comment faire ? Dans l’onglet Références, « Insérer une légende » / Etiquettes / sélectionner Tableaux avec l’ascenseur
+
+Exemples de présentation de tableau : 
+
+Depuis une source personnelle : 
+
+Tableau 1 : Présentation des statistiques
+
+Depuis une source officielle : 
+
+Tableau 2 : Présentation des statistiques (Source INRA)
+
+Conclusion
+
+Bibliographie
+
+Pour le référencement dans le texte et dans la bibliographie, vous devez utiliser la norme AFNOR cf. https://bu.uco.fr/formation/rediger-bibliographie-selon-normes
+
+Annexes
+
+Annexe 1

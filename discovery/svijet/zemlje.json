@@ -146,6 +146,43 @@
   "ustanove": null
  },
  {
+  "kod": "FR",
+  "naziv": "Francuska",
+  "jezici": [
+   "fr",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "ES",
+  "naziv": "Španjolska",
+  "jezici": [
+   "es",
+   "ca",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
+  "kod": "IT",
+  "naziv": "Italija",
+  "jezici": [
+   "it",
+   "en"
+  ],
+  "pisma": [
+   "latinica"
+  ],
+  "ustanove": null
+ },
+ {
   "kod": "HU",
   "naziv": "Mađarska",
   "jezici": [

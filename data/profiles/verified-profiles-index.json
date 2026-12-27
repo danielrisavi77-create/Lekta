@@ -23458,6 +23458,4395 @@
     "status": "partial"
   },
   {
+    "id": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de-doktorski",
+    "unitId": "fr-universite-paris-1-pantheon-sorbonne-ecole-doctorale-de",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-zavrsni",
+    "unitId": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur-diplomski",
+    "unitId": "fr-sfu-paris-etablissement-prive-d-enseignement-superieur",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-catholique-de-l-ouest-sve-diplomski",
+    "unitId": "fr-universite-catholique-de-l-ouest-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-sve-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-candidatures-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-candidatures",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-ent-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-ent",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-mediacenter-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-mediacenter",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-ufr-de-pharmacie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-ufr-d-odontologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine-diplomski",
+    "unitId": "fr-universite-de-reims-champagne-ardenne-ufr-de-medecine",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-paris-nanterre-sve-doktorski",
+    "unitId": "fr-universite-paris-nanterre-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-cote-d-azur-ifmk-diplomski",
+    "unitId": "fr-universite-cote-d-azur-ifmk",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-catholique-de-lyon-faculte-de-theologie-doktorski",
+    "unitId": "fr-universite-catholique-de-lyon-faculte-de-theologie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-catholique-de-lyon-faculte-de-philosophie-doktorski",
+    "unitId": "fr-universite-catholique-de-lyon-faculte-de-philosophie",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-institut-national-des-sciences-appliquees-de-toulouse-doktorski",
+    "unitId": "fr-institut-national-des-sciences-appliquees-de-toulouse",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme-doktorski",
+    "unitId": "fr-universite-de-lille-ecole-doctorale-sciences-de-l-homme",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-toulon-sve-diplomski",
+    "unitId": "fr-universite-de-toulon-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-toulon-seatech-diplomski",
+    "unitId": "fr-universite-de-toulon-seatech",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-de-tours-med-doktorski",
+    "unitId": "fr-universite-de-tours-med",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-gustave-eiffel-sve-doktorski",
+    "unitId": "fr-universite-gustave-eiffel-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-sorbonne-nouvelle-sve-doktorski",
+    "unitId": "fr-universite-sorbonne-nouvelle-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-sorbonne-nouvelle-nation-doktorski",
+    "unitId": "fr-universite-sorbonne-nouvelle-nation",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-sorbonne-nouvelle-planning-doktorski",
+    "unitId": "fr-universite-sorbonne-nouvelle-planning",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-sve-doktorski",
+    "unitId": "fr-universite-d-artois-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-droit-doktorski",
+    "unitId": "fr-universite-d-artois-droit",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-egass-doktorski",
+    "unitId": "fr-universite-d-artois-egass",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-eia-doktorski",
+    "unitId": "fr-universite-d-artois-eia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-fsa-doktorski",
+    "unitId": "fr-universite-d-artois-fsa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-hgp-doktorski",
+    "unitId": "fr-universite-d-artois-hgp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-langues-doktorski",
+    "unitId": "fr-universite-d-artois-langues",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-lettres-doktorski",
+    "unitId": "fr-universite-d-artois-lettres",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-sciences-doktorski",
+    "unitId": "fr-universite-d-artois-sciences",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-universite-d-artois-staps-doktorski",
+    "unitId": "fr-universite-d-artois-staps",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "fr-american-university-of-paris-sve-diplomski",
+    "unitId": "fr-american-university-of-paris-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-conservatori-superior-de-musica-de-castello-sve-zavrsni",
+    "unitId": "es-conservatori-superior-de-musica-de-castello-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-conservatorio-superior-de-musica-de-cordoba-sve-zavrsni",
+    "unitId": "es-conservatorio-superior-de-musica-de-cordoba-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-jaen-facultad-de-ciencias-experimentales-zavrsni",
+    "unitId": "es-universidad-de-jaen-facultad-de-ciencias-experimentales",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-zavrsni",
+    "unitId": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias-zavrsni",
+    "unitId": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-zaragoza-fecem-zavrsni",
+    "unitId": "es-universidad-de-zaragoza-fecem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-zaragoza-magister-zavrsni",
+    "unitId": "es-universidad-de-zaragoza-magister",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-zaragoza-medicina-zavrsni",
+    "unitId": "es-universidad-de-zaragoza-medicina",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-valencia-ideas-zavrsni",
+    "unitId": "es-universidad-politecnica-de-valencia-ideas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-valencia-ideas-diplomski",
+    "unitId": "es-universidad-politecnica-de-valencia-ideas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-valladolid-facultad-de-comercio-y-zavrsni",
+    "unitId": "es-universidad-de-valladolid-facultad-de-comercio-y",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-salamanca-adventia-zavrsni",
+    "unitId": "es-universidad-de-salamanca-adventia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-salamanca-facultad-de-biologia-zavrsni",
+    "unitId": "es-universidad-de-salamanca-facultad-de-biologia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-salamanca-facultad-de-educacion-zavrsni",
+    "unitId": "es-universidad-de-salamanca-facultad-de-educacion",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-nacional-de-educacion-a-distancia-escuela-zavrsni",
+    "unitId": "es-universidad-nacional-de-educacion-a-distancia-escuela",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf-zavrsni",
+    "unitId": "es-universidad-europea-miguel-de-cervantes-facultad-f96dcf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-europea-miguel-de-cervantes-facultad-c04152-zavrsni",
+    "unitId": "es-universidad-europea-miguel-de-cervantes-facultad-c04152",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-europea-miguel-de-cervantes-facultad-c04152-diplomski",
+    "unitId": "es-universidad-europea-miguel-de-cervantes-facultad-c04152",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-leon-facultad-de-educacion-zavrsni",
+    "unitId": "es-universidad-de-leon-facultad-de-educacion",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-leon-facultad-de-ciencias-economicas-y-zavrsni",
+    "unitId": "es-universidad-de-leon-facultad-de-ciencias-economicas-y",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo-zavrsni",
+    "unitId": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-pablo-de-olavide-facultad-de-ciencias-zavrsni",
+    "unitId": "es-universidad-pablo-de-olavide-facultad-de-ciencias",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-internacional-menendez-pelayo-sve-doktorski",
+    "unitId": "es-universidad-internacional-menendez-pelayo-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-malaga-facultad-de-ciencias-zavrsni",
+    "unitId": "es-universidad-de-malaga-facultad-de-ciencias",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-malaga-facultad-de-estudios-sociales-y-zavrsni",
+    "unitId": "es-universidad-de-malaga-facultad-de-estudios-sociales-y",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-malaga-facultad-de-estudios-sociales-y-diplomski",
+    "unitId": "es-universidad-de-malaga-facultad-de-estudios-sociales-y",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3-doktorski",
+    "unitId": "es-universidad-catolica-de-valencia-san-vicente-mar-62f9a3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-sve-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-epseb-zavrsni",
+    "unitId": "es-universidad-politecnica-de-cataluna-epseb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-epseb-diplomski",
+    "unitId": "es-universidad-politecnica-de-cataluna-epseb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-epseb-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-epseb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-epsem-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-epsem",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-epsevg-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-epsevg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-eseiaat-zavrsni",
+    "unitId": "es-universidad-politecnica-de-cataluna-eseiaat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-eseiaat-diplomski",
+    "unitId": "es-universidad-politecnica-de-cataluna-eseiaat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-eseiaat-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-eseiaat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-fib-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-fib",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-fme-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-fme",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-fnb-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-fnb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-foot-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-foot",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-marq-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-marq",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-politecnica-de-cataluna-talent-doktorski",
+    "unitId": "es-universidad-politecnica-de-cataluna-talent",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-zavrsni",
+    "unitId": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-diplomski",
+    "unitId": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-bsm-universitat-pompeu-fabra-sve-diplomski",
+    "unitId": "es-bsm-universitat-pompeu-fabra-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-bsm-universitat-pompeu-fabra-alumni-diplomski",
+    "unitId": "es-bsm-universitat-pompeu-fabra-alumni",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-bsm-universitat-pompeu-fabra-esecretaria-diplomski",
+    "unitId": "es-bsm-universitat-pompeu-fabra-esecretaria",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-ccmaryambientales-zavrsni",
+    "unitId": "es-universidad-de-cadiz-ccmaryambientales",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-ccsociales-zavrsni",
+    "unitId": "es-universidad-de-cadiz-ccsociales",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-ccsociales-diplomski",
+    "unitId": "es-universidad-de-cadiz-ccsociales",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-derecho-zavrsni",
+    "unitId": "es-universidad-de-cadiz-derecho",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-economicas-zavrsni",
+    "unitId": "es-universidad-de-cadiz-economicas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-filosofia-diplomski",
+    "unitId": "es-universidad-de-cadiz-filosofia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-nauticas-zavrsni",
+    "unitId": "es-universidad-de-cadiz-nauticas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-cadiz-nauticas-diplomski",
+    "unitId": "es-universidad-de-cadiz-nauticas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-pompeu-fabra-sve-doktorski",
+    "unitId": "es-universidad-pompeu-fabra-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-pompeu-fabra-giving-doktorski",
+    "unitId": "es-universidad-pompeu-fabra-giving",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-granada-educacion-zavrsni",
+    "unitId": "es-universidad-de-granada-educacion",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-granada-faciso-zavrsni",
+    "unitId": "es-universidad-de-granada-faciso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-granada-faedumel-zavrsni",
+    "unitId": "es-universidad-de-granada-faedumel",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-granada-laborales-zavrsni",
+    "unitId": "es-universidad-de-granada-laborales",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-granada-trabajosocial-zavrsni",
+    "unitId": "es-universidad-de-granada-trabajosocial",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-granada-facultad-de-psicologia-zavrsni",
+    "unitId": "es-universidad-de-granada-facultad-de-psicologia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-alcala-ciencias-zavrsni",
+    "unitId": "es-universidad-de-alcala-ciencias",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-alcala-derecho-zavrsni",
+    "unitId": "es-universidad-de-alcala-derecho",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-alcala-educacion-zavrsni",
+    "unitId": "es-universidad-de-alcala-educacion",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-alcala-farmacia-zavrsni",
+    "unitId": "es-universidad-de-alcala-farmacia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-sve-doktorski",
+    "unitId": "es-universidad-autonoma-de-barcelona-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-cita-doktorski",
+    "unitId": "es-universidad-autonoma-de-barcelona-cita",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-contrasenya-doktorski",
+    "unitId": "es-universidad-autonoma-de-barcelona-contrasenya",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-serveis-doktorski",
+    "unitId": "es-universidad-autonoma-de-barcelona-serveis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-webs-doktorski",
+    "unitId": "es-universidad-autonoma-de-barcelona-webs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-faculty-of-economics-zavrsni",
+    "unitId": "es-universidad-autonoma-de-barcelona-faculty-of-economics",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-autonoma-de-barcelona-faculty-of-economics-doktorski",
+    "unitId": "es-universidad-autonoma-de-barcelona-faculty-of-economics",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-murcia-sve-zavrsni",
+    "unitId": "es-universidad-catolica-de-murcia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-murcia-sve-diplomski",
+    "unitId": "es-universidad-catolica-de-murcia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-murcia-escuelaidiomas-zavrsni",
+    "unitId": "es-universidad-catolica-de-murcia-escuelaidiomas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-murcia-escuelaidiomas-diplomski",
+    "unitId": "es-universidad-catolica-de-murcia-escuelaidiomas",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-murcia-iradio-zavrsni",
+    "unitId": "es-universidad-catolica-de-murcia-iradio",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-catolica-de-murcia-iradio-diplomski",
+    "unitId": "es-universidad-catolica-de-murcia-iradio",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-aero-zavrsni",
+    "unitId": "es-universidad-de-vigo-aero",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-aero-diplomski",
+    "unitId": "es-universidad-de-vigo-aero",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-bioloxia-zavrsni",
+    "unitId": "es-universidad-de-vigo-bioloxia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-fcced-zavrsni",
+    "unitId": "es-universidad-de-vigo-fcced",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-fccee-zavrsni",
+    "unitId": "es-universidad-de-vigo-fccee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-fccxxt-zavrsni",
+    "unitId": "es-universidad-de-vigo-fccxxt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-fcou-zavrsni",
+    "unitId": "es-universidad-de-vigo-fcou",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-fets-zavrsni",
+    "unitId": "es-universidad-de-vigo-fets",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-mar-zavrsni",
+    "unitId": "es-universidad-de-vigo-mar",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-vigo-teleco-zavrsni",
+    "unitId": "es-universidad-de-vigo-teleco",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "es-universidad-de-alicante-facultad-de-derecho-zavrsni",
+    "unitId": "es-universidad-de-alicante-facultad-de-derecho",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-macerata-spocri-zavrsni",
+    "unitId": "it-universita-degli-studi-di-macerata-spocri",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-macerata-spocri-diplomski",
+    "unitId": "it-universita-degli-studi-di-macerata-spocri",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-padova-biomed-zavrsni",
+    "unitId": "it-universita-degli-studi-di-padova-biomed",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-padova-geoscienze-diplomski",
+    "unitId": "it-universita-degli-studi-di-padova-geoscienze",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-a-vivaldi-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-a-vivaldi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-a-vivaldi-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-a-vivaldi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-a-vivaldi-didattica-zavrsni",
+    "unitId": "it-conservatorio-di-musica-a-vivaldi-didattica",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-a-vivaldi-didattica-diplomski",
+    "unitId": "it-conservatorio-di-musica-a-vivaldi-didattica",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-guglielmo-marconi-sve-zavrsni",
+    "unitId": "it-universita-degli-studi-guglielmo-marconi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-guglielmo-marconi-sve-diplomski",
+    "unitId": "it-universita-degli-studi-guglielmo-marconi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-guglielmo-marconi-sspl-zavrsni",
+    "unitId": "it-universita-degli-studi-guglielmo-marconi-sspl",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-guglielmo-marconi-sspl-diplomski",
+    "unitId": "it-universita-degli-studi-guglielmo-marconi-sspl",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-zavrsni",
+    "unitId": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa-diplomski",
+    "unitId": "it-conservatorio-di-musica-carlo-gesualdo-da-venosa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-milano-lin-zavrsni",
+    "unitId": "it-universita-degli-studi-di-milano-lin",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-milano-lin-diplomski",
+    "unitId": "it-universita-degli-studi-di-milano-lin",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-perugia-lettere-zavrsni",
+    "unitId": "it-universita-degli-studi-di-perugia-lettere",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-perugia-lettere-diplomski",
+    "unitId": "it-universita-degli-studi-di-perugia-lettere",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-g-f-ghedini-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-g-f-ghedini-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-nino-rota-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-nino-rota-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-nino-rota-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-nino-rota-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-sassari-ingegneria-zavrsni",
+    "unitId": "it-universita-degli-studi-di-sassari-ingegneria",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-sassari-ingegneria-diplomski",
+    "unitId": "it-universita-degli-studi-di-sassari-ingegneria",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-libera-universita-internazionale-degli-studi-sociali-zavrsni",
+    "unitId": "it-libera-universita-internazionale-degli-studi-sociali",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-libera-universita-internazionale-degli-studi-sociali-diplomski",
+    "unitId": "it-libera-universita-internazionale-degli-studi-sociali",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-siena-dispoc-zavrsni",
+    "unitId": "it-universita-degli-studi-di-siena-dispoc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-siena-dispoc-diplomski",
+    "unitId": "it-universita-degli-studi-di-siena-dispoc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-zavrsni",
+    "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-foggia-dipartimento-di-studi-diplomski",
+    "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di-studi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-foggia-dipartimento-di-zavrsni",
+    "unitId": "it-universita-degli-studi-di-foggia-dipartimento-di",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-accademia-di-belle-arti-di-sassari-sve-zavrsni",
+    "unitId": "it-accademia-di-belle-arti-di-sassari-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-accademia-di-belle-arti-di-sassari-sve-diplomski",
+    "unitId": "it-accademia-di-belle-arti-di-sassari-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sve-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sve-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sve-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-bessa-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-bessa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-bessa-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-bessa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-bessa-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-bessa",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-chimica-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-chimica",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-chimica-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-chimica",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-chimica-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-chimica",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-chirurgia-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-chirurgia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-chirurgia-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-chirurgia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-chirurgia-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-chirurgia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-coris-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-coris",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-coris-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-coris",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-coris-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-coris",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dba-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dba",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dba-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dba",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dba-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dba",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dcgs-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dcgs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dcgs-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dcgs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dcgs-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dcgs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dctf-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dctf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dctf-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dctf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dctf-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dctf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dei-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dei",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dei-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dei",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dei-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dei",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dff-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dff-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dff-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dff",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diaee-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-diaee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diaee-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-diaee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diaee-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-diaee",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diap-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-diap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diap-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-diap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diap-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-diap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dicea-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dicea",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dicea-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dicea",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dicea-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dicea",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dicma-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dicma",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dicma-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dicma",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dicma-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dicma",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diet-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-diet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diet-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-diet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-diet-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-diet",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dipantichita-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dipantichita",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dipantichita-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dipantichita",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dipantichita-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dipantichita",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dipfilosofia-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dipfilosofia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dipfilosofia-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dipfilosofia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dipfilosofia-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dipfilosofia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dippsi-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dippsi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dippsi-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dippsi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dippsi-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dippsi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disg-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-disg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disg-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-disg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disg-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-disg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disp-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-disp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disp-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-disp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disp-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-disp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disse-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-disse",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disse-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-disse",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-disse-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-disse",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmcm-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dmcm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmcm-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dmcm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmcm-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dmcm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmm-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dmm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmm-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dmm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmm-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dmm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmsp-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dmsp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmsp-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dmsp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmsp-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dmsp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmtp-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dmtp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmtp-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dmtp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dmtp-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dmtp",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dpdcs-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dpdcs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dpdcs-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dpdcs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dpdcs-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dpdcs",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dppss-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dppss",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dppss-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dppss",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dppss-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dppss",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-droap-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-droap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-droap-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-droap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-droap-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-droap",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsb-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dsb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsb-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dsb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsb-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dsb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsbmc-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dsbmc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsbmc-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dsbmc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsbmc-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dsbmc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsdra-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dsdra",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsdra-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dsdra",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsdra-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dsdra",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsg-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dsg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsg-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dsg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsg-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dsg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsge-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dsge",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsge-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dsge",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dsge-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dsge",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dspmi-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dspmi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dspmi-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dspmi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dspmi-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dspmi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dss-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dss",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dss-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dss",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dss-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dss",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dst-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-dst",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dst-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-dst",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-dst-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-dst",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-ecodir-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-ecodir",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-ecodir-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-ecodir",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-ecodir-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-ecodir",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-iso-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-iso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-iso-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-iso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-iso-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-iso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-lcm-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-lcm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-lcm-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-lcm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-lcm-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-lcm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-management-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-management",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-management-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-management",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-management-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-management",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-mat-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-mat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-mat-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-mat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-mat-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-mat",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-memotef-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-memotef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-memotef-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-memotef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-memotef-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-memotef",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-misu-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-misu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-misu-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-misu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-misu-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-misu",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-nesmos-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-nesmos",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-nesmos-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-nesmos",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-nesmos-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-nesmos",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-neuma-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-neuma",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-neuma-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-neuma",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-neuma-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-neuma",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-organidisenso-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-organidisenso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-organidisenso-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-organidisenso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-organidisenso-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-organidisenso",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-pdta-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-pdta",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-pdta-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-pdta",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-pdta-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-pdta",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-saimlal-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-saimlal",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-saimlal-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-saimlal",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-saimlal-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-saimlal",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-saras-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-saras",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-saras-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-saras",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-saras-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-saras",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sbai-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-sbai",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sbai-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-sbai",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sbai-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-sbai",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sciac-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-sciac",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sciac-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-sciac",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sciac-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-sciac",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-seai-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-seai",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-seai-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-seai",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-seai-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-seai",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sia-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-sia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sia-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-sia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-sia-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-sia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-smcmt-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-smcmt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-smcmt-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-smcmt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-smcmt-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-smcmt",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-somaf-zavrsni",
+    "unitId": "it-sapienza-universita-di-roma-somaf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-somaf-diplomski",
+    "unitId": "it-sapienza-universita-di-roma-somaf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-sapienza-universita-di-roma-somaf-doktorski",
+    "unitId": "it-sapienza-universita-di-roma-somaf",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-zavrsni",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi-diplomski",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dismi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-zavrsni",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg-diplomski",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dscg",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-zavrsni",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc-diplomski",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-dslc",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-zavrsni",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim-diplomski",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-fim",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-zavrsni",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd-diplomski",
+    "unitId": "it-universita-degli-studi-di-modena-e-reggio-emilia-a2a7cd",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-g-b-martini-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-g-b-martini-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-g-b-martini-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-g-b-martini-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-pontificia-universita-della-santa-croce-facolta-388ccb-diplomski",
+    "unitId": "it-pontificia-universita-della-santa-croce-facolta-388ccb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-pontificia-universita-della-santa-croce-facolta-388ccb-doktorski",
+    "unitId": "it-pontificia-universita-della-santa-croce-facolta-388ccb",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-pontificia-universita-della-santa-croce-facolta-80e336-diplomski",
+    "unitId": "it-pontificia-universita-della-santa-croce-facolta-80e336",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-parma-gspi-zavrsni",
+    "unitId": "it-universita-degli-studi-di-parma-gspi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-parma-gspi-diplomski",
+    "unitId": "it-universita-degli-studi-di-parma-gspi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-della-campania-luigi-vanv-d41562-diplomski",
+    "unitId": "it-universita-degli-studi-della-campania-luigi-vanv-d41562",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-sve-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-sve-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-sdm-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-sdm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-sdm-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-sdm",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-c1e7a3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-7ce403",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-599801",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-e5482d",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-zavrsni",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3-diplomski",
+    "unitId": "it-universita-degli-studi-di-bergamo-dipartimento-d-1571b3",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-girolamo-frescobaldi-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-girolamo-frescobaldi-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-girolamo-frescobaldi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-zavrsni",
+    "unitId": "it-universita-della-valle-d-aosta-dipartimento-di-scienze",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-della-valle-d-aosta-dipartimento-di-scienze-diplomski",
+    "unitId": "it-universita-della-valle-d-aosta-dipartimento-di-scienze",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-catania-dei-zavrsni",
+    "unitId": "it-universita-degli-studi-di-catania-dei",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-di-pisa-di-diplomski",
+    "unitId": "it-universita-di-pisa-di",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-di-pisa-jus-diplomski",
+    "unitId": "it-universita-di-pisa-jus",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-lucio-campiani-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-lucio-campiani-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-lucio-campiani-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-lucio-campiani-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-lecce-matfis-zavrsni",
+    "unitId": "it-universita-degli-studi-di-lecce-matfis",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-lecce-scienzegiuridiche-zavrsni",
+    "unitId": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-lecce-scienzegiuridiche-diplomski",
+    "unitId": "it-universita-degli-studi-di-lecce-scienzegiuridiche",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali-zavrsni",
+    "unitId": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-lecce-scienzeumanesociali-diplomski",
+    "unitId": "it-universita-degli-studi-di-lecce-scienzeumanesociali",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-seminario-arcivescovile-di-milano-teologiamilano-diplomski",
+    "unitId": "it-seminario-arcivescovile-di-milano-teologiamilano",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-lum-giuseppe-degennaro-dipartimento-di-zavrsni",
+    "unitId": "it-universita-lum-giuseppe-degennaro-dipartimento-di",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-lum-giuseppe-degennaro-dipartimento-di-diplomski",
+    "unitId": "it-universita-lum-giuseppe-degennaro-dipartimento-di",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-roma-foro-italico-sve-diplomski",
+    "unitId": "it-universita-degli-studi-di-roma-foro-italico-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-giuseppe-verdi-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-giuseppe-verdi-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-giuseppe-verdi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-della-tuscia-sve-doktorski",
+    "unitId": "it-universita-degli-studi-della-tuscia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-della-tuscia-dipartimento-27d392-doktorski",
+    "unitId": "it-universita-degli-studi-della-tuscia-dipartimento-27d392",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0-doktorski",
+    "unitId": "it-universita-degli-studi-della-tuscia-dipartimento-9086a0",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-della-basilicata-diing-zavrsni",
+    "unitId": "it-universita-degli-studi-della-basilicata-diing",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-della-basilicata-diing-diplomski",
+    "unitId": "it-universita-degli-studi-della-basilicata-diing",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-diplomski",
+    "unitId": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di-doktorski",
+    "unitId": "it-pontificia-universita-san-tommaso-d-aquino-facolta-di",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-b-maderna-g-lettimi-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-libera-universita-carlo-cattaneo-sve-zavrsni",
+    "unitId": "it-libera-universita-carlo-cattaneo-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-libera-universita-carlo-cattaneo-sve-diplomski",
+    "unitId": "it-libera-universita-carlo-cattaneo-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-telematica-unitelma-sapienza-sve-zavrsni",
+    "unitId": "it-universita-telematica-unitelma-sapienza-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-telematica-unitelma-sapienza-sve-diplomski",
+    "unitId": "it-universita-telematica-unitelma-sapienza-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-pontificia-facolta-teologica-di-sicilia-sve-diplomski",
+    "unitId": "it-pontificia-facolta-teologica-di-sicilia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-vecchi-tonelli-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-vecchi-tonelli-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-vecchi-tonelli-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-messina-scipog-zavrsni",
+    "unitId": "it-universita-degli-studi-di-messina-scipog",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-messina-scipog-diplomski",
+    "unitId": "it-universita-degli-studi-di-messina-scipog",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-zavrsni",
+    "unitId": "it-universita-per-stranieri-di-siena-dipartimento-di-studi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-per-stranieri-di-siena-dipartimento-di-studi-diplomski",
+    "unitId": "it-universita-per-stranieri-di-siena-dipartimento-di-studi",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-di-perugia-sve-zavrsni",
+    "unitId": "it-conservatorio-di-musica-di-perugia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-conservatorio-di-musica-di-perugia-sve-diplomski",
+    "unitId": "it-conservatorio-di-musica-di-perugia-sve",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-trento-sociologia-zavrsni",
+    "unitId": "it-universita-degli-studi-di-trento-sociologia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "final"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-di-trento-sociologia-diplomski",
+    "unitId": "it-universita-degli-studi-di-trento-sociologia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "graduate"
+    ],
+    "status": "partial"
+  },
+  {
+    "id": "it-universita-degli-studi-roma-tre-economia-doktorski",
+    "unitId": "it-universita-degli-studi-roma-tre-economia",
+    "programs": [
+      "Opći profil fakulteta"
+    ],
+    "workTypes": [
+      "doctoral"
+    ],
+    "status": "partial"
+  },
+  {
     "id": "hu-nke-sve-doktorski",
     "unitId": "hu-nke-sve",
     "programs": [

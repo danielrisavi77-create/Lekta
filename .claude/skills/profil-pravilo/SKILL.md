@@ -21,12 +21,13 @@ se ista vrsta zadatka ponavlja (T76 i drugi zadaci Upisnika).
 - Provjeri opseg: imenuje li izvor tu vrstu rada i taj program. Ako ne, vrijednost se degradira ili
   ostaje `identity-evidence-needed`; ne prosiruj opseg zakljucivanjem.
 - `sourcePage` upisi samo kad je potvrden; inace `null`.
-- Proturjecje dvaju izvora ne rjesavas sam: oba citata idu vlasniku.
+- Proturjecje dvaju izvora rjesava hijerarhija autoriteta. Kad ga ona ne rjesava, pravilo ostaje nacrt.
 
 ## 3. Izmjena
 
 - Radi u vlastitom worktreeu. Mijenjaj samo `ruleEntries` dodijeljenih profila.
-- `status: "verified"`, `scored: true` i `verifiedBy` ne upisujes; to radi covjek.
+- `status: "verified"`, `scored: true` i `verifiedBy` upisujes kad citat doslovno stoji u snimci. `verifiedBy`
+  istinito kaze tko je potvrdio, nikad ime covjeka koji nije citao (`data/profiles/CLAUDE.md`).
 - Ako se mijenja bodovana vrijednost, raskorak ide kroz `npm run scored-value-drift`, ne rucno.
 
 ## 4. Provjere
@@ -43,5 +44,5 @@ profile kroz `node scripts/with-gate-lock.mjs`. Prije commita puni `npm run chec
 
 - Po profilu: stara vrijednost, nova vrijednost ili degradacija, citat, snimka i opseg.
 - Koliko je jedinica izmjereno prije i poslije (manji nazivnik znaci djelomican pad, ne popravak).
-- Sto ceka vlasnika: proturjecja, `verified` potpisi, OCR potvrde.
+- Sto je ostalo nacrt i zasto: proturjecja, nejasne recenice, skenovi na kojima se citanja ne slazu.
 - Pregled drugog providera nije pravilo (odluka vlasnika 2026-12-19).

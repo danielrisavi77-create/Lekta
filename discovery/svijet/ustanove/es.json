@@ -1,0 +1,4626 @@
+{
+ "zemlja": "ES",
+ "izvor": "ROR (CC0) i stranice ustanova",
+ "ustanove": [
+  {
+   "id": "es-universidad-laboral-de-cordoba",
+   "naziv": "Universidad Laboral de Córdoba",
+   "ror": "https://ror.org/000f0z454",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-laboral-de-cordoba-sve",
+     "naziv": "Universidad Laboral de Córdoba",
+     "web": "https://www.laboraldecordoba.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-sur-escuela-de-artes-y-profesiones-artisticas",
+   "naziv": "SUR Escuela de Artes y Profesiones Artísticas",
+   "ror": "https://ror.org/000vz5322",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-sur-escuela-de-artes-y-profesiones-artisticas-sve",
+     "naziv": "SUR Escuela de Artes y Profesiones Artísticas",
+     "web": "https://surescuela.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-del-pais-vasco",
+   "naziv": "Universidad del País Vasco",
+   "ror": "https://ror.org/000xsnr85",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-del-pais-vasco-sve",
+     "naziv": "Universidad del País Vasco",
+     "web": "https://www.ehu.eus/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-almeria",
+   "naziv": "Universidad de Almería",
+   "ror": "https://ror.org/003d3xx08",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-almeria-sve",
+     "naziv": "Universidad de Almería",
+     "web": "https://www.ual.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-nacional-de-sanidad",
+   "naziv": "Escuela Nacional de Sanidad",
+   "ror": "https://ror.org/003xj6z62",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-escuela-nacional-de-sanidad-sve",
+     "naziv": "Escuela Nacional de Sanidad",
+     "web": "https://www.isciii.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-vasca-de-verano",
+   "naziv": "Universidad Vasca de Verano",
+   "ror": "https://ror.org/005k57c98",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-vasca-de-verano-sve",
+     "naziv": "Universidad Vasca de Verano",
+     "web": "https://www.ueu.eus/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-oviedo",
+   "naziv": "Universidad de Oviedo",
+   "ror": "https://ror.org/006gksa02",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-oviedo-sve",
+     "naziv": "Universidad de Oviedo",
+     "web": "https://www.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-biologia",
+     "naziv": "Facultad de Biología",
+     "web": "https://biologia.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://derecho.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-directo",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://directo.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-econo",
+     "naziv": "Facultad de Economía y Empresa",
+     "web": "https://econo.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-emoles",
+     "naziv": "IQOEM – Instituto de Química Organometálica Enrique Moles",
+     "web": "https://emoles.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-epigijon",
+     "naziv": "Escuela Politécnica de Ingeniería de Gijón",
+     "web": "https://epigijon.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-epm",
+     "naziv": "Escuela Politécnica de Mieres",
+     "web": "https://epm.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-fpe",
+     "naziv": "Facultad de Formación del Profesorado y Educación",
+     "web": "https://fpe.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-fyl",
+     "naziv": "Facultad de Filosofía y Letras",
+     "web": "https://fyl.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-geologia",
+     "naziv": "Facultad de Geología",
+     "web": "https://geologia.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-ictea",
+     "naziv": "Inicio - Instituto de Ciencias y Tecnologías Espaciales de Asturias - portalesweb.uniovi.es",
+     "web": "https://ictea.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-ifid",
+     "naziv": "Instituto de Formación e Innovación Docente (IFID​​​​​​​)",
+     "web": "https://ifid.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-indurot",
+     "naziv": "Instituto de Recursos Naturales y Ordenación del Territorio (INDUROT)",
+     "web": "https://www.indurot.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-ineuropa",
+     "naziv": "Inicio - Instituto de Neurociencias del Principado de Asturias - portalesweb.uniovi.es",
+     "web": "https://ineuropa.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-ingenieriainformatica",
+     "naziv": "Escuela de Ingeniería Informática",
+     "web": "https://ingenieriainformatica.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-jovellanos",
+     "naziv": "Facultad de Comercio, Turismo y Ciencias Sociales Jovellanos",
+     "web": "https://jovellanos.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-marina",
+     "naziv": "Escuela Superior de la Marina Civil",
+     "web": "https://marina.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-psicologia",
+     "naziv": "Facultad de Psicología",
+     "web": "https://psicologia.uniovi.es/"
+    },
+    {
+     "id": "es-universidad-de-oviedo-quimica",
+     "naziv": "Facultad de Química",
+     "web": "https://quimica.uniovi.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-editorial-de-la-universidad-de-cantabria",
+   "naziv": "Editorial de la Universidad de Cantabria",
+   "ror": "https://ror.org/006ha6n07",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-editorial-de-la-universidad-de-cantabria-sve",
+     "naziv": "Editorial de la Universidad de Cantabria",
+     "web": "https://www.editorial.unican.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-vic-universidad-central-de-catalunya",
+   "naziv": "Universidad de Vic - Universidad Central de Catalunya",
+   "ror": "https://ror.org/006zjws59",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-vic-universidad-central-de-catalunya-sve",
+     "naziv": "Universidad de Vic - Universidad Central de Catalunya",
+     "web": "https://uvic-ucc.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-loyola-andalucia",
+   "naziv": "Universidad Loyola Andalucía",
+   "ror": "https://ror.org/0075gfd51",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-loyola-andalucia-sve",
+     "naziv": "Universidad Loyola Andalucía",
+     "web": "https://www.uloyola.es/"
+    },
+    {
+     "id": "es-universidad-loyola-andalucia-archivoteologicogranadino",
+     "naziv": "Instituto de Ética Aplicada",
+     "web": "https://archivoteologicogranadino.uloyola.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-la-salle-centro-universitario",
+   "naziv": "La Salle Centro Universitario",
+   "ror": "https://ror.org/007nyr732",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-la-salle-centro-universitario-sve",
+     "naziv": "La Salle Centro Universitario",
+     "web": "https://www.lasallecentrouniversitario.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-consorcio-de-servicios-universitarios-de-cataluna",
+   "naziv": "Consorcio de Servicios Universitarios de Cataluña",
+   "ror": "https://ror.org/007rty190",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-consorcio-de-servicios-universitarios-de-cataluna-sve",
+     "naziv": "Consorcio de Servicios Universitarios de Cataluña",
+     "web": "https://www.csuc.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-universitaria-de-magisterio-begonako-andra-mari",
+   "naziv": "Escuela Universitaria de Magisterio Begoñako Andra Mari",
+   "ror": "https://ror.org/009xdmc59",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-escuela-universitaria-de-magisterio-begonako-andra-mari-sve",
+     "naziv": "Escuela Universitaria de Magisterio Begoñako Andra Mari",
+     "web": "https://www.bam.eus/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-fernando-pessoa-canarias",
+   "naziv": "Universidad Fernando Pessoa Canarias",
+   "ror": "https://ror.org/00bqe3914",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-fernando-pessoa-canarias-sve",
+     "naziv": "Universidad Fernando Pessoa Canarias",
+     "web": "https://www.ufpcanarias.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-conservatori-superior-de-musica-de-castello",
+   "naziv": "Conservatori Superior de Música de Castelló",
+   "ror": "https://ror.org/00cy6xh23",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-conservatori-superior-de-musica-de-castello-sve",
+     "naziv": "Conservatori Superior de Música de Castelló",
+     "web": "https://www.conservatorisuperiorcastello.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-barcelona-graduate-school-of-mathematics",
+   "naziv": "Barcelona Graduate School of Mathematics",
+   "ror": "https://ror.org/00d5dd272",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-barcelona-graduate-school-of-mathematics-sve",
+     "naziv": "Barcelona Graduate School of Mathematics",
+     "web": "https://bgsmath.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-fundacion-universidad-empresa-de-la-region-de-murcia",
+   "naziv": "Fundación Universidad Empresa de la Región de Murcia",
+   "ror": "https://ror.org/00dc8gj51",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-fundacion-universidad-empresa-de-la-region-de-murcia-sve",
+     "naziv": "Fundación Universidad Empresa de la Región de Murcia",
+     "web": "https://www.fuem.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-rovira-i-virgili",
+   "naziv": "Universidad Rovira i Virgili",
+   "ror": "https://ror.org/00g5sqv46",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-rovira-i-virgili-sve",
+     "naziv": "Universidad Rovira i Virgili",
+     "web": "https://www.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-doctor",
+     "naziv": "Escola de Doctorat",
+     "web": "https://www.doctor.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-etsa",
+     "naziv": "School of Architecture",
+     "web": "https://www.etsa.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-etse",
+     "naziv": "School of Engineering",
+     "web": "https://www.etse.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-etseq",
+     "naziv": "School of Chemical Engineering",
+     "web": "https://www.etseq.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fcep",
+     "naziv": "Faculty of Education Sciences and Psychology",
+     "web": "https://www.fcep.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fcj",
+     "naziv": "Faculty of Legal Sciences",
+     "web": "https://www.fcj.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fe",
+     "naziv": "Faculty of Oenology",
+     "web": "https://www.fe.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fee",
+     "naziv": "Faculty of Business and Economics",
+     "web": "https://www.fee.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fll",
+     "naziv": "Faculty of Arts",
+     "web": "https://www.fll.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fmcs",
+     "naziv": "Faculty of Medicine and Health Sciences",
+     "web": "https://www.fmcs.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-fq",
+     "naziv": "Faculty of Chemistry",
+     "web": "https://www.fq.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-ftg",
+     "naziv": "Faculty of Tourism and Geography",
+     "web": "https://www.ftg.urv.cat/"
+    },
+    {
+     "id": "es-universidad-rovira-i-virgili-infermeria",
+     "naziv": "Faculty of Nursing",
+     "web": "https://www.infermeria.urv.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-internacional-valenciana",
+   "naziv": "Universidad Internacional Valenciana",
+   "ror": "https://ror.org/00gjj5n39",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-internacional-valenciana-sve",
+     "naziv": "Universidad Internacional Valenciana",
+     "web": "https://www.universidadviu.com/"
+    },
+    {
+     "id": "es-universidad-internacional-valenciana-gestoreditorial",
+     "naziv": "Facultad de Artes, Humanidades y Comunicación",
+     "web": "https://gestoreditorial.universidadviu.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-universitario-de-integracion-en-la-comunidad",
+   "naziv": "Instituto Universitario de Integración en la Comunidad",
+   "ror": "https://ror.org/00gjnn020",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-instituto-universitario-de-integracion-en-la-comunidad-sve",
+     "naziv": "Instituto Universitario de Integración en la Comunidad",
+     "web": "https://inico.usal.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-deusto",
+   "naziv": "Universidad de Deusto",
+   "ror": "https://ror.org/00ne6sr39",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-deusto-sve",
+     "naziv": "Universidad de Deusto",
+     "web": "https://www.deusto.es/"
+    },
+    {
+     "id": "es-universidad-de-deusto-repositorio",
+     "naziv": "Escuela de Doctorado - DIRS",
+     "web": "https://repositorio.deusto.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-en-san-javier",
+   "naziv": "Centro Universitario de la Defensa en San Javier",
+   "ror": "https://ror.org/00nqz4988",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-de-la-defensa-en-san-javier-sve",
+     "naziv": "Centro Universitario de la Defensa en San Javier",
+     "web": "https://www.cud.upct.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-conservatorio-superior-de-musica-de-cordoba",
+   "naziv": "Conservatorio Superior de Música de Córdoba",
+   "ror": "https://ror.org/00nx8zq49",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-conservatorio-superior-de-musica-de-cordoba-sve",
+     "naziv": "Conservatorio Superior de Música de Córdoba",
+     "web": "https://csmcordoba.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-san-isidoro",
+   "naziv": "Centro Universitario San Isidoro",
+   "ror": "https://ror.org/00pbmyh42",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-san-isidoro-sve",
+     "naziv": "Centro Universitario San Isidoro",
+     "web": "https://www.centrosanisidoro.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-bircham-international-university",
+   "naziv": "Bircham International University",
+   "ror": "https://ror.org/00q15w993",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-bircham-international-university-sve",
+     "naziv": "Bircham International University",
+     "web": "https://www.bircham.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-conservatorio-superior-de-musica-de-malaga",
+   "naziv": "Conservatorio Superior de Música de Málaga",
+   "ror": "https://ror.org/00qfvpr47",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-conservatorio-superior-de-musica-de-malaga-sve",
+     "naziv": "Conservatorio Superior de Música de Málaga",
+     "web": "https://conservatoriosuperiormalaga.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-asociacion-universitaria-iberoamericana-de-postgrado",
+   "naziv": "Asociación Universitaria Iberoamericana de Postgrado",
+   "ror": "https://ror.org/00rzr9371",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-asociacion-universitaria-iberoamericana-de-postgrado-sve",
+     "naziv": "Asociación Universitaria Iberoamericana de Postgrado",
+     "web": "https://www.auip.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-zaragoza",
+   "naziv": "Centro Universitario de la Defensa Zaragoza",
+   "ror": "https://ror.org/00tr7gk42",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-de-la-defensa-zaragoza-sve",
+     "naziv": "Centro Universitario de la Defensa Zaragoza",
+     "web": "https://cud-agm.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-internacional-de-cataluna",
+   "naziv": "Universidad Internacional de Cataluña",
+   "ror": "https://ror.org/00tse2b39",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-internacional-de-cataluna-sve",
+     "naziv": "Universidad Internacional de Cataluña",
+     "web": "https://www.uic.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-fundacion-rego",
+   "naziv": "Fundación Rego",
+   "ror": "https://ror.org/00tt7hm51",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-fundacion-rego-sve",
+     "naziv": "Fundación Rego",
+     "web": "https://www.cesda.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-san-pablo-ceu",
+   "naziv": "Universidad San Pablo CEU",
+   "ror": "https://ror.org/00tvate34",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-san-pablo-ceu-sve",
+     "naziv": "Universidad San Pablo CEU",
+     "web": "https://www.uspceu.com/"
+    },
+    {
+     "id": "es-universidad-san-pablo-ceu-idee",
+     "naziv": "Real Instituto de Estudios Europeos",
+     "web": "https://www.idee.ceu.es/"
+    },
+    {
+     "id": "es-universidad-san-pablo-ceu-iea",
+     "naziv": "Instituto de Estudios de las Adicciones IEA-CEU",
+     "web": "https://iea.ceu.es/"
+    },
+    {
+     "id": "es-universidad-san-pablo-ceu-institutodemocracia",
+     "naziv": "Instituto de Estudio de la Democracia CEU",
+     "web": "https://institutodemocracia.ceu.es/"
+    },
+    {
+     "id": "es-universidad-san-pablo-ceu-institutofamilia",
+     "naziv": "Instituto de la Familia CEU",
+     "web": "https://institutofamilia.ceu.es/"
+    },
+    {
+     "id": "es-universidad-san-pablo-ceu-visitavirtual",
+     "naziv": "Facultad de Ciencias Económicas y Empresariales",
+     "web": "https://visitavirtual.uspceu.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-iese-business-school-universidad-de-navarra",
+   "naziv": "IESE Business School, Universidad de Navarra",
+   "ror": "https://ror.org/00v9d4z37",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-iese-business-school-universidad-de-navarra-sve",
+     "naziv": "IESE Business School, Universidad de Navarra",
+     "web": "https://www.iese.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-abat-oliba-ceu",
+   "naziv": "Universidad Abat Oliba CEU",
+   "ror": "https://ror.org/00vkhbp60",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-abat-oliba-ceu-sve",
+     "naziv": "Universidad Abat Oliba CEU",
+     "web": "https://www.uaoceu.es/"
+    },
+    {
+     "id": "es-universidad-abat-oliba-ceu-escuelavitae",
+     "naziv": "Vitae Escola de l'Esport i la Salut",
+     "web": "https://www.escuelavitae.com/"
+    },
+    {
+     "id": "es-universidad-abat-oliba-ceu-investigacion",
+     "naziv": "Facultad de Derecho y Empresa",
+     "web": "https://investigacion.uaoceu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-del-atlantico-medio",
+   "naziv": "Universidad del Atlántico Medio",
+   "ror": "https://ror.org/00vv27t93",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-del-atlantico-medio-sve",
+     "naziv": "Universidad del Atlántico Medio",
+     "web": "https://www.universidadatlanticomedio.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-mondragon",
+   "naziv": "Universidad de Mondragón",
+   "ror": "https://ror.org/00wvqgd19",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-mondragon-sve",
+     "naziv": "Universidad de Mondragón",
+     "web": "https://www.mondragon.edu/"
+    },
+    {
+     "id": "es-universidad-de-mondragon-lanki",
+     "naziv": "Humanitate eta Hezkuntza Zientzien Fakultatea",
+     "web": "https://lanki.mondragon.edu/"
+    },
+    {
+     "id": "es-universidad-de-mondragon-vr",
+     "naziv": "Escuela Politécnica Superior",
+     "web": "https://vr.mondragon.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-unie-universidad",
+   "naziv": "UNIE Universidad",
+   "ror": "https://ror.org/00xwjdy35",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-unie-universidad-sve",
+     "naziv": "UNIE Universidad",
+     "web": "https://www.universidadunie.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-jaen",
+   "naziv": "Universidad de Jaén",
+   "ror": "https://ror.org/0122p5f64",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-jaen-sve",
+     "naziv": "Universidad de Jaén",
+     "web": "https://www.ujaen.es/"
+    },
+    {
+     "id": "es-universidad-de-jaen-facultad-de-ciencias-experimentales",
+     "naziv": "Facultad de Ciencias Experimentales",
+     "web": "https://www.ujaen.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-jaen-facultad-de-ciencias-sociales-y-juridica",
+     "naziv": "Facultad de Ciencias Sociales y Jurídicas",
+     "web": "https://www.ujaen.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-jaen-facultad-de-humanidades-y-ciencias-de-la",
+     "naziv": "Facultad de Humanidades y Ciencias de la Educación",
+     "web": "https://www.ujaen.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-zaragoza",
+   "naziv": "Universidad de Zaragoza",
+   "ror": "https://ror.org/012a91z28",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-zaragoza-sve",
+     "naziv": "Universidad de Zaragoza",
+     "web": "https://www.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://ciencias.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://derecho.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-educacion",
+     "naziv": "Facultad de Educación",
+     "web": "https://educacion.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-eina",
+     "naziv": "Escuela de Ingeniería y Arquitectura",
+     "web": "https://eina.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-enfermeriahuesca",
+     "naziv": "Escuela Universitaria de Enfermería Hospital General San Jorge",
+     "web": "https://enfermeriahuesca.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-enfermeriateruel",
+     "naziv": "Escuela Universitaria de Enfermería Hospital General Obispo Polanco",
+     "web": "https://enfermeriateruel.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-eps",
+     "naziv": "Escuela Politécnica Superior",
+     "web": "https://eps.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-escueladoctorado",
+     "naziv": "Escuela de Doctorado",
+     "web": "https://escueladoctorado.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-estudios",
+     "naziv": "Estudios Escuela de Doctorado",
+     "web": "https://estudios.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-eupla",
+     "naziv": "Escuela Universitaria Politécnica de La Almunia",
+     "web": "https://eupla.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-eupt",
+     "naziv": "Escuela Universitaria Politécnica",
+     "web": "https://eupt.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-fccsyd",
+     "naziv": "Facultad de Ciencias de la Salud y del Deporte",
+     "web": "https://fccsyd.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-fcs",
+     "naziv": "Facultad de Ciencias de la Salud",
+     "web": "https://fcs.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-fcsh",
+     "naziv": "Facultad de Ciencias Sociales y Humanas",
+     "web": "https://fcsh.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-fecem",
+     "naziv": "Facultad de Economía y Empresa",
+     "web": "https://fecem.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-fegp",
+     "naziv": "Facultad de Empresa y Gestión Pública",
+     "web": "https://fegp.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-fyl",
+     "naziv": "Facultad de Filosofía y Letras",
+     "web": "https://fyl.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-magister",
+     "naziv": "Facultad de Ciencias Humanas y de la Educación",
+     "web": "https://magister.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-medicina",
+     "naziv": "Facultad de Medicina",
+     "web": "https://medicina.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-sociales",
+     "naziv": "Facultad de Ciencias Sociales y del Trabajo",
+     "web": "https://sociales.unizar.es/"
+    },
+    {
+     "id": "es-universidad-de-zaragoza-veterinaria",
+     "naziv": "Facultad de Veterinaria",
+     "web": "https://veterinaria.unizar.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-eu-business-school-barcelona",
+   "naziv": "EU Business School, Barcelona",
+   "ror": "https://ror.org/0145vcx24",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-eu-business-school-barcelona-sve",
+     "naziv": "EU Business School, Barcelona",
+     "web": "https://www.euruni.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-politecnica-de-valencia",
+   "naziv": "Universidad Politécnica de Valencia",
+   "ror": "https://ror.org/01460j859",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-politecnica-de-valencia-sve",
+     "naziv": "Universidad Politécnica de Valencia",
+     "web": "https://www.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-60etsa",
+     "naziv": "Escuela Técnica Superior de Arquitectura",
+     "web": "https://60etsa.blogs.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-culturabbaa",
+     "naziv": "Facultat de Belles Arts",
+     "web": "https://culturabbaa.webs.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-grem",
+     "naziv": "Instituto de Ciencias de la Educación - (ICE)",
+     "web": "https://grem.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-iccp",
+     "naziv": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+     "web": "https://www.iccp.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-ideas",
+     "naziv": "Escuela Politécnica Superior de Gandia",
+     "web": "https://www.ideas.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-mba",
+     "naziv": "Escuela Politécnica Superior de Alcoy",
+     "web": "https://mba.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-museo",
+     "naziv": "Escuela Técnica Superior de Ingeniería Informática",
+     "web": "https://museo.inf.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-piae",
+     "naziv": "Escuela Técnica Superior de Ingeniería Geodésica, Cartográfica y Topográfica",
+     "web": "https://piae.blogs.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-poliformat",
+     "naziv": "Escuela Técnica Superior de Ingeniería Agronómica y del Medio Natural",
+     "web": "https://poliformat.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-polilabs",
+     "naziv": "Escuela Técnica Superior de Ingeniería de Edificación",
+     "web": "https://polilabs.upv.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-facultad-de-administracion-y-direccion-d",
+     "naziv": "Facultad de Administración y Dirección de Empresas",
+     "web": "https://www.upv.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-politecnica-de-valencia-escuela-tecnica-superior-de-ingenieros-i",
+     "naziv": "Escuela Técnica Superior de Ingenieros Industriales",
+     "web": "https://www.upv.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-oficial-de-idiomas-de-granada",
+   "naziv": "Escuela Oficial de Idiomas de Granada",
+   "ror": "https://ror.org/0159z1911",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-oficial-de-idiomas-de-granada-sve",
+     "naziv": "Escuela Oficial de Idiomas de Granada",
+     "web": "https://www.eoidegranada.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-publica-de-navarra-upna",
+   "naziv": "Universidad Pública de Navarra (UPNA)",
+   "ror": "https://ror.org/02z0cah89",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-publica-de-navarra-upna-sve",
+     "naziv": "Universidad Pública de Navarra (UPNA)",
+     "web": "https://www.unavarra.es/"
+    },
+    {
+     "id": "es-universidad-publica-de-navarra-upna-miaulario",
+     "naziv": "Faculty of Economics and Business Administration",
+     "web": "https://miaulario.unavarra.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-extremadura",
+   "naziv": "Universidad de Extremadura",
+   "ror": "https://ror.org/0174shg90",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-extremadura-sve",
+     "naziv": "Universidad de Extremadura",
+     "web": "https://www.unex.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-pontificia-comillas",
+   "naziv": "Universidad Pontificia Comillas",
+   "ror": "https://ror.org/017mdc710",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-pontificia-comillas-sve",
+     "naziv": "Universidad Pontificia Comillas",
+     "web": "https://www.comillas.edu/"
+    },
+    {
+     "id": "es-universidad-pontificia-comillas-web",
+     "naziv": "ICAI Escuela Técnica Superior de Ingeniería Ver más",
+     "web": "https://web.comillas.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-escp-business-school",
+   "naziv": "ESCP Business School",
+   "ror": "https://ror.org/018d9zk51",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escp-business-school-sve",
+     "naziv": "ESCP Business School",
+     "web": "https://escp.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-miguel-hernandez-de-elche",
+   "naziv": "Universidad Miguel Hernández de Elche",
+   "ror": "https://ror.org/01azzms13",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-miguel-hernandez-de-elche-sve",
+     "naziv": "Universidad Miguel Hernández de Elche",
+     "web": "https://www.umh.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-autonoma-de-madrid",
+   "naziv": "Universidad Autónoma de Madrid",
+   "ror": "https://ror.org/01cby8j38",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-autonoma-de-madrid-sve",
+     "naziv": "Universidad Autónoma de Madrid",
+     "web": "https://www.uam.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-cial",
+     "naziv": "CIAL Instituto de Investigación en Ciencias de la Alimentación",
+     "web": "https://www.cial.uam-csic.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-fjd",
+     "naziv": "IIS-FJD Instituto de Investigación Sanitaria de la Fundación Jiménez Díaz",
+     "web": "https://www.fjd.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-iadchem",
+     "naziv": "IADCHEM Instituto de Investigación Avanzada en Ciencias Químicas",
+     "web": "https://iadchem.uam.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-icfs-uam",
+     "naziv": "ICFS Instituto de Ciencias Forenses y de la Seguridad",
+     "web": "https://www.icfs-uam.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-icmat",
+     "naziv": "ICMAT Instituto de Ciencias Matemáticas",
+     "web": "https://www.icmat.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-icmm",
+     "naziv": "ICMM Instituto de Ciencia de Materiales de Madrid",
+     "web": "https://www.icmm.csic.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-icp",
+     "naziv": "ICP Instituto de Catálisis y Petroleoquímica",
+     "web": "https://icp.csic.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-icv",
+     "naziv": "ICV Instituto de Cerámica y Vidrio",
+     "web": "https://www.icv.csic.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-idipaz",
+     "naziv": "IdiPAZ Instituto de Investigación Sanitaria del Hospital Universitario La Paz",
+     "web": "https://idipaz.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-ift",
+     "naziv": "IFT Instituto de Física Teórica",
+     "web": "https://www.ift.uam-csic.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-iib",
+     "naziv": "IIBM Instituto de Investigaciones Biomédicas Alberto Sols",
+     "web": "https://www.iib.uam.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-imas12",
+     "naziv": "i+12 Instituto de Investigación Sanitaria Hospital 12 de Octubre",
+     "web": "https://imas12.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-imn",
+     "naziv": "IMN Instituto de Micro y Nanotecnología",
+     "web": "http://www.imn.cnm.csic.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-iundia",
+     "naziv": "IUNDIA Instituto de Necesidades y Derechos de la Infancia y Adolescencia",
+     "web": "http://www.iundia.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-portal",
+     "naziv": "Escuela de Doctorado UAM",
+     "web": "https://portal.uam.es/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-madrid-facultad-de-psicologia",
+     "naziv": "Facultad de Psicología",
+     "web": "https://www.uam.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-de-estudios-superiores-esic-sacerdotes-del-sagrado-c",
+   "naziv": "Escuela de Estudios Superiores ESIC Sacerdotes del Sagrado Corazón de Jesús",
+   "ror": "https://ror.org/01db19a87",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-de-estudios-superiores-esic-sacerdotes-del-sagrado-c-sve",
+     "naziv": "Escuela de Estudios Superiores ESIC Sacerdotes del Sagrado Corazón de Jesús",
+     "web": "https://www.esic.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-abierta-de-cataluna",
+   "naziv": "Universidad Abierta de Cataluña",
+   "ror": "https://ror.org/01f5wp925",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-abierta-de-cataluna-sve",
+     "naziv": "Universidad Abierta de Cataluña",
+     "web": "https://www.uoc.edu/"
+    },
+    {
+     "id": "es-universidad-abierta-de-cataluna-blogs",
+     "naziv": "Faculty of Information and Communication Sciences",
+     "web": "https://blogs.uoc.edu/"
+    },
+    {
+     "id": "es-universidad-abierta-de-cataluna-idp",
+     "naziv": "Faculty of Law and Political Science",
+     "web": "https://idp.uoc.edu/"
+    },
+    {
+     "id": "es-universidad-abierta-de-cataluna-lletra",
+     "naziv": "Faculty of Arts and Humanities",
+     "web": "https://lletra.uoc.edu/"
+    },
+    {
+     "id": "es-universidad-abierta-de-cataluna-mosaic",
+     "naziv": "Faculty of Computer Science, Multimedia and Telecommunications",
+     "web": "https://mosaic.uoc.edu/"
+    },
+    {
+     "id": "es-universidad-abierta-de-cataluna-oikonomics",
+     "naziv": "Faculty of Economics and Business",
+     "web": "https://oikonomics.uoc.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-elisava-facultat-de-disseny-i-enginyeria-de-barcelona",
+   "naziv": "Elisava, Facultat de Disseny i Enginyeria de Barcelona",
+   "ror": "https://ror.org/01fq24p11",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-elisava-facultat-de-disseny-i-enginyeria-de-barcelona-sve",
+     "naziv": "Elisava, Facultat de Disseny i Enginyeria de Barcelona",
+     "web": "https://www.elisava.net/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-valladolid",
+   "naziv": "Universidad de Valladolid",
+   "ror": "https://ror.org/01fvbaw18",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-valladolid-sve",
+     "naziv": "Universidad de Valladolid",
+     "web": "https://www.uva.es/"
+    },
+    {
+     "id": "es-universidad-de-valladolid-facultad-de-comercio-y-relaciones-labora",
+     "naziv": "Facultad de Comercio y Relaciones Laborales",
+     "web": "https://www.uva.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-valladolid-facultad-de-medicina",
+     "naziv": "Facultad de Medicina",
+     "web": "https://www.uva.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-valladolid-facultad-de-cc-sociales",
+     "naziv": "Facultad de CC. Sociales",
+     "web": "https://www.uva.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-university-school-of-nursing-and-occupational-therapy-of-ter",
+   "naziv": "University School of Nursing and Occupational Therapy of Terrassa",
+   "ror": "https://ror.org/01gbec191",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-university-school-of-nursing-and-occupational-therapy-of-ter-sve",
+     "naziv": "University School of Nursing and Occupational Therapy of Terrassa",
+     "web": "https://euit.fdsll.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidade-da-coruna",
+   "naziv": "Universidade da Coruña",
+   "ror": "https://ror.org/01qckj285",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidade-da-coruna-sve",
+     "naziv": "Universidade da Coruña",
+     "web": "https://www.udc.gal/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-a-distancia-de-madrid",
+   "naziv": "Universidad a Distancia de Madrid",
+   "ror": "https://ror.org/01r9skd65",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-a-distancia-de-madrid-sve",
+     "naziv": "Universidad a Distancia de Madrid",
+     "web": "https://www.udima.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-la-laguna",
+   "naziv": "Universidad de La Laguna",
+   "ror": "https://ror.org/01r9z8p25",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-la-laguna-sve",
+     "naziv": "Universidad de La Laguna",
+     "web": "https://www.ull.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-de-negocios-ieside",
+   "naziv": "Escuela de Negocios IESIDE",
+   "ror": "https://ror.org/01rp06j36",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-escuela-de-negocios-ieside-sve",
+     "naziv": "Escuela de Negocios IESIDE",
+     "web": "https://www.afundacion.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-superior-de-diseno-de-aragon",
+   "naziv": "Escuela Superior de Diseño de Aragón",
+   "ror": "https://ror.org/01t1xyw79",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-superior-de-diseno-de-aragon-sve",
+     "naziv": "Escuela Superior de Diseño de Aragón",
+     "web": "https://www.esda.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-las-palmas-de-gran-canaria",
+   "naziv": "Universidad de Las Palmas de Gran Canaria",
+   "ror": "https://ror.org/01teme464",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-las-palmas-de-gran-canaria-sve",
+     "naziv": "Universidad de Las Palmas de Gran Canaria",
+     "web": "https://www.ulpgc.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-cardenal-herrera-ceu",
+   "naziv": "Universidad Cardenal Herrera CEU",
+   "ror": "https://ror.org/01tnh0829",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-cardenal-herrera-ceu-sve",
+     "naziv": "Universidad Cardenal Herrera CEU",
+     "web": "https://www.uchceu.es/"
+    },
+    {
+     "id": "es-universidad-cardenal-herrera-ceu-angelayala",
+     "naziv": "Instituto de Humanidades Ángel Ayala",
+     "web": "https://www.angelayala.ceu.es/"
+    },
+    {
+     "id": "es-universidad-cardenal-herrera-ceu-gestionacademicavirtual",
+     "naziv": "Director de Instituto de Diseño, Innovación y Tecnología",
+     "web": "https://gestionacademicavirtual.uchceu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-rey-juan-carlos",
+   "naziv": "Universidad Rey Juan Carlos",
+   "ror": "https://ror.org/01v5cv687",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-rey-juan-carlos-sve",
+     "naziv": "Universidad Rey Juan Carlos",
+     "web": "https://www.urjc.es/"
+    },
+    {
+     "id": "es-universidad-rey-juan-carlos-info",
+     "naziv": "Escuela Internacional de Doctorado",
+     "web": "https://info.urjc.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-ateneo-universitario-sant-pacia",
+   "naziv": "Ateneo Universitario Sant Pacià",
+   "ror": "https://ror.org/01vq6pg56",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-ateneo-universitario-sant-pacia-sve",
+     "naziv": "Ateneo Universitario Sant Pacià",
+     "web": "https://edusantpacia.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-san-jorge",
+   "naziv": "Universidad San Jorge",
+   "ror": "https://ror.org/01wbg2c90",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-san-jorge-sve",
+     "naziv": "Universidad San Jorge",
+     "web": "https://www.usj.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-gerona",
+   "naziv": "Universidad de Gerona",
+   "ror": "https://ror.org/01xdxns91",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-gerona-sve",
+     "naziv": "Universidad de Gerona",
+     "web": "https://www.udg.edu/"
+    },
+    {
+     "id": "es-universidad-de-gerona-eps",
+     "naziv": "Escola Politècnica Superior",
+     "web": "https://eps.udg.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-institut-de-biomedicina-de-la-ub",
+   "naziv": "Institut de Biomedicina de la UB",
+   "ror": "https://ror.org/01y43zx14",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-institut-de-biomedicina-de-la-ub-sve",
+     "naziv": "Institut de Biomedicina de la UB",
+     "web": "https://www.ub.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-barcelona",
+   "naziv": "Universidad de Barcelona",
+   "ror": "https://ror.org/021018s57",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-barcelona-sve",
+     "naziv": "Universidad de Barcelona",
+     "web": "https://web.ub.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-fundacion-privada-escuelas-universitarias-gimbernat",
+   "naziv": "Fundación Privada Escuelas Universitarias Gimbernat",
+   "ror": "https://ror.org/024a6y218",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-fundacion-privada-escuelas-universitarias-gimbernat-sve",
+     "naziv": "Fundación Privada Escuelas Universitarias Gimbernat",
+     "web": "https://www.eug.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-madrid-institute-for-advanced-studies",
+   "naziv": "Madrid Institute for Advanced Studies",
+   "ror": "https://ror.org/027pk6j83",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-madrid-institute-for-advanced-studies-sve",
+     "naziv": "Madrid Institute for Advanced Studies",
+     "web": "https://www.imdea.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-facultad-de-teologia-san-isidoro-de-sevilla",
+   "naziv": "Facultad de Teología San Isidoro de Sevilla",
+   "ror": "https://ror.org/028s4pj54",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-facultad-de-teologia-san-isidoro-de-sevilla-sve",
+     "naziv": "Facultad de Teología San Isidoro de Sevilla",
+     "web": "https://www.sanisidoro.net/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-internacional-de-la-rioja",
+   "naziv": "Universidad Internacional de La Rioja",
+   "ror": "https://ror.org/029gnnp81",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-internacional-de-la-rioja-sve",
+     "naziv": "Universidad Internacional de La Rioja",
+     "web": "https://www.unir.net/"
+    },
+    {
+     "id": "es-universidad-internacional-de-la-rioja-creas",
+     "naziv": "Facultad de Artes y Ciencias Sociales",
+     "web": "https://creas.unir.net/"
+    },
+    {
+     "id": "es-universidad-internacional-de-la-rioja-escueladehumanidades",
+     "naziv": "Escuela de Humanidades",
+     "web": "https://escueladehumanidades.unir.net/"
+    },
+    {
+     "id": "es-universidad-internacional-de-la-rioja-static",
+     "naziv": "Escuela de Doctorado",
+     "web": "https://static.unir.net/"
+    }
+   ]
+  },
+  {
+   "id": "es-consorcio-de-bibliotecas-universitarias-de-andalucia-cbua",
+   "naziv": "Consorcio de Bibliotecas Universitarias de Andalucía (CBUA)",
+   "ror": "https://ror.org/02bny8r02",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-consorcio-de-bibliotecas-universitarias-de-andalucia-cbua-sve",
+     "naziv": "Consorcio de Bibliotecas Universitarias de Andalucía (CBUA)",
+     "web": "https://www.cbua.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-superior-de-administracion-y-direccion-de-empresas",
+   "naziv": "Escuela Superior de Administración y Dirección de Empresas",
+   "ror": "https://ror.org/02d9gec76",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-superior-de-administracion-y-direccion-de-empresas-sve",
+     "naziv": "Escuela Superior de Administración y Dirección de Empresas",
+     "web": "https://www.esade.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-tecnologica-atlantico-mediterraneo-utamed",
+   "naziv": "Universidad Tecnológica Atlántico Mediterráneo – UTAMED",
+   "ror": "https://ror.org/02e2ab976",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-tecnologica-atlantico-mediterraneo-utamed-sve",
+     "naziv": "Universidad Tecnológica Atlántico Mediterráneo – UTAMED",
+     "web": "https://www.utamed.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-salamanca",
+   "naziv": "Universidad de Salamanca",
+   "ror": "https://ror.org/02f40zc51",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-salamanca-sve",
+     "naziv": "Universidad de Salamanca",
+     "web": "https://www.usal.es/"
+    },
+    {
+     "id": "es-universidad-de-salamanca-adventia",
+     "naziv": "E. Aeronáutica Adventia, European College of Aeronautics",
+     "web": "https://adventia.usal.es/"
+    },
+    {
+     "id": "es-universidad-de-salamanca-doctorado",
+     "naziv": "Escuela de Doctorado",
+     "web": "https://doctorado.usal.es/"
+    },
+    {
+     "id": "es-universidad-de-salamanca-escueladesalamanca",
+     "naziv": "Escuela de Salamanca",
+     "web": "https://escueladesalamanca.usal.es/"
+    },
+    {
+     "id": "es-universidad-de-salamanca-iemyrhd",
+     "naziv": "Instituto de Estudios Medievales y Renacentistas y de Humanidades Digitales (IEMYRhd)",
+     "web": "https://iemyrhd.usal.es/"
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-ciencias-quimicas",
+     "naziv": "Facultad de Ciencias Químicas",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-biologia",
+     "naziv": "Facultad de Biología",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-educacion",
+     "naziv": "Facultad de Educación",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-salamanca-facultad-de-economia-y-empresa",
+     "naziv": "Facultad de Economía y Empresa",
+     "web": "https://www.usal.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-villanueva",
+   "naziv": "Universidad Villanueva",
+   "ror": "https://ror.org/02fn69884",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-villanueva-sve",
+     "naziv": "Universidad Villanueva",
+     "web": "https://www.villanueva.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-diseno-innovacion-y-tecnologia",
+   "naziv": "Universidad de Diseño, Innovación y Tecnología",
+   "ror": "https://ror.org/02gtj3932",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-diseno-innovacion-y-tecnologia-sve",
+     "naziv": "Universidad de Diseño, Innovación y Tecnología",
+     "web": "https://www.udit.es/"
+    },
+    {
+     "id": "es-universidad-de-diseno-innovacion-y-tecnologia-sciencevalue",
+     "naziv": "Escuela de doctorado",
+     "web": "https://sciencevalue.udit.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-pontificia-de-salamanca",
+   "naziv": "Universidad Pontificia de Salamanca",
+   "ror": "https://ror.org/02jj93564",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-pontificia-de-salamanca-sve",
+     "naziv": "Universidad Pontificia de Salamanca",
+     "web": "https://www.upsa.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-ie-universidad",
+   "naziv": "IE Universidad",
+   "ror": "https://ror.org/02jjdwm75",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-ie-universidad-sve",
+     "naziv": "IE Universidad",
+     "web": "https://www.ie.edu/"
+    },
+    {
+     "id": "es-ie-universidad-docs",
+     "naziv": "IE School of Politics, Economics & Global Affairs",
+     "web": "https://docs.ie.edu/"
+    },
+    {
+     "id": "es-ie-universidad-ieulabs",
+     "naziv": "IE School of Architecture & Design",
+     "web": "https://ieulabs.ie.edu/"
+    },
+    {
+     "id": "es-ie-universidad-static",
+     "naziv": "IE School of Arts & Humanities",
+     "web": "https://static.ie.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-de-economia-de-barcelona",
+   "naziv": "Escuela de Economía de Barcelona",
+   "ror": "https://ror.org/02k09n368",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-de-economia-de-barcelona-sve",
+     "naziv": "Escuela de Economía de Barcelona",
+     "web": "https://bse.eu/"
+    },
+    {
+     "id": "es-escuela-de-economia-de-barcelona-events",
+     "naziv": "Barcelona School of Economics",
+     "web": "https://events.bse.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-politecnica-de-cartagena",
+   "naziv": "Universidad Politécnica de Cartagena",
+   "ror": "https://ror.org/02k5kx966",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-politecnica-de-cartagena-sve",
+     "naziv": "Universidad Politécnica de Cartagena",
+     "web": "https://www.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-agronomos",
+     "naziv": "Escuela Técnica Superior de Ingeniería Agronómica",
+     "web": "https://agronomos.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-doctorado",
+     "naziv": "Escuela Internacional de Doctorado",
+     "web": "https://doctorado.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-etsae",
+     "naziv": "Escuela Técnica Superior de Arquitectura y Edificación",
+     "web": "https://etsae.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-fce",
+     "naziv": "Facultad de Ciencias de la Empresa",
+     "web": "https://fce.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-formacioncontinua",
+     "naziv": "Escuela de Formación Continua",
+     "web": "https://formacioncontinua.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-navales",
+     "naziv": "Escuela Técnica Superior de Ingeniería Naval y Oceánica",
+     "web": "https://navales.upct.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cartagena-teleco",
+     "naziv": "Escuela Técnica Superior de Ingeniería de Telecomunicación",
+     "web": "https://teleco.upct.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-nacional-de-educacion-a-distancia",
+   "naziv": "Universidad Nacional de Educación a Distancia",
+   "ror": "https://ror.org/02msb5n36",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-sve",
+     "naziv": "Universidad Nacional de Educación a Distancia",
+     "web": "https://www.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-bici",
+     "naziv": "FACULTAD DE CIENCIAS POLÍTICAS Y SOCIOLOGÍA",
+     "web": "https://bici.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-ccar",
+     "naziv": "FACULTAD DE CIENCIAS",
+     "web": "https://ccar.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-linhd",
+     "naziv": "FACULTAD DE FILOLOGÍA",
+     "web": "https://linhd.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-multiweb",
+     "naziv": "FACULTAD DE PSICOLOGÍA",
+     "web": "https://multiweb.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-www2",
+     "naziv": "FACULTAD DE EDUCACIÓN",
+     "web": "https://www2.uned.es/"
+    },
+    {
+     "id": "es-universidad-nacional-de-educacion-a-distancia-escuela-tecnica-superior-de-ingenieria-i",
+     "naziv": "Escuela Técnica Superior de Ingeniería Informática",
+     "web": "https://www.uned.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-complutense-de-madrid",
+   "naziv": "Universidad Complutense de Madrid",
+   "ror": "https://ror.org/02p0gd045",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-complutense-de-madrid-sve",
+     "naziv": "Universidad Complutense de Madrid",
+     "web": "https://www.ucm.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-europea-miguel-de-cervantes",
+   "naziv": "Universidad Europea Miguel de Cervantes",
+   "ror": "https://ror.org/02p350r61",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-europea-miguel-de-cervantes-sve",
+     "naziv": "Universidad Europea Miguel de Cervantes",
+     "web": "https://www.uemc.es/"
+    },
+    {
+     "id": "es-universidad-europea-miguel-de-cervantes-facultad-de-ciencias-sociales",
+     "naziv": "Facultad de Ciencias Sociales",
+     "web": "https://www.uemc.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-europea-miguel-de-cervantes-facultad-de-ciencias-de-la-salud",
+     "naziv": "Facultad de Ciencias de la Salud",
+     "web": "https://www.uemc.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-liceu-conservatory-of-music",
+   "naziv": "Liceu Conservatory of Music",
+   "ror": "https://ror.org/02qvmvj21",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-liceu-conservatory-of-music-sve",
+     "naziv": "Liceu Conservatory of Music",
+     "web": "https://www.conservatoriliceu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-navarra",
+   "naziv": "Universidad de Navarra",
+   "ror": "https://ror.org/02rxc7m23",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-navarra-sve",
+     "naziv": "Universidad de Navarra",
+     "web": "https://www.unav.edu/"
+    },
+    {
+     "id": "es-universidad-de-navarra-portalcientifico",
+     "naziv": "Escuela Técnica Superior de Arquitectura",
+     "web": "https://portalcientifico.unav.edu/"
+    },
+    {
+     "id": "es-universidad-de-navarra-tecnun",
+     "naziv": "Tecnun. Escuela de Ingeniería",
+     "web": "https://tecnun.unav.edu/"
+    },
+    {
+     "id": "es-universidad-de-navarra-facultad-de-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://www.unav.edu/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-navarra-facultad-de-educacion-y-psicologia",
+     "naziv": "Facultad de Educación y Psicología",
+     "web": "https://www.unav.edu/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-school-of-advanced-education-research-and-accreditation",
+   "naziv": "School of Advanced Education, Research and Accreditation",
+   "ror": "https://ror.org/02ryd1f21",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-school-of-advanced-education-research-and-accreditation-sve",
+     "naziv": "School of Advanced Education, Research and Accreditation",
+     "web": "https://saera.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-leon",
+   "naziv": "Universidad de León",
+   "ror": "https://ror.org/02tzt0b78",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-leon-sve",
+     "naziv": "Universidad de León",
+     "web": "https://www.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-cursosdeveranoonline",
+     "naziv": "Escuela de Innovación Educativa",
+     "web": "https://cursosdeveranoonline.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-esdule",
+     "naziv": "Escuela de Doctorado",
+     "web": "https://esdule.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-institutos",
+     "naziv": "Instituto de Biología Molecular, Genómica y Proteómica (INBIOMIC) de la Universidad de León",
+     "web": "https://institutos.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-riasc",
+     "naziv": "Instituto de Ciencias Aplicadas a la Ciberseguridad (RIASC)",
+     "web": "https://riasc.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-servicios",
+     "naziv": "Escuela de Formación",
+     "web": "https://servicios.unileon.es/"
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-educacion",
+     "naziv": "Facultad de Educación",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-filosofia-y-letras",
+     "naziv": "Facultad de Filosofía y Letras",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-ciencias-economicas-y-empres",
+     "naziv": "Facultad de Ciencias Económicas y Empresariales",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-leon-facultad-de-ciencias-del-trabajo",
+     "naziv": "Facultad de Ciencias del Trabajo",
+     "web": "https://www.unileon.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-real-conservatorio-superior-de-musica-de-madrid",
+   "naziv": "Real Conservatorio Superior de Música de Madrid",
+   "ror": "https://ror.org/02w65pw28",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-real-conservatorio-superior-de-musica-de-madrid-sve",
+     "naziv": "Real Conservatorio Superior de Música de Madrid",
+     "web": "https://rcsmm.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-cunef-universidad",
+   "naziv": "CUNEF Universidad",
+   "ror": "https://ror.org/02web8j86",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-cunef-universidad-sve",
+     "naziv": "CUNEF Universidad",
+     "web": "https://www.cunef.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-jaime-i",
+   "naziv": "Universidad Jaime I",
+   "ror": "https://ror.org/02ws1xc11",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-jaime-i-sve",
+     "naziv": "Universidad Jaime I",
+     "web": "https://www.uji.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-ihcantabria-instituto-de-hidraulica-ambiental-de-la-universi",
+   "naziv": "IHCantabria - Instituto de Hidráulica Ambiental de la Universidad de Cantabria",
+   "ror": "https://ror.org/02y384f44",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-ihcantabria-instituto-de-hidraulica-ambiental-de-la-universi-sve",
+     "naziv": "IHCantabria - Instituto de Hidráulica Ambiental de la Universidad de Cantabria",
+     "web": "https://ihcantabria.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-pablo-de-olavide",
+   "naziv": "Universidad Pablo de Olavide",
+   "ror": "https://ror.org/02z749649",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-pablo-de-olavide-sve",
+     "naziv": "Universidad Pablo de Olavide",
+     "web": "https://www.upo.es/"
+    },
+    {
+     "id": "es-universidad-pablo-de-olavide-ciges",
+     "naziv": "Escuela de Doctorado",
+     "web": "https://ciges.upo.es/"
+    },
+    {
+     "id": "es-universidad-pablo-de-olavide-facultad-de-ciencias-empresariales",
+     "naziv": "Facultad de Ciencias Empresariales",
+     "web": "https://www.upo.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-internacional-menendez-pelayo",
+   "naziv": "Universidad Internacional Menéndez Pelayo",
+   "ror": "https://ror.org/02zngfv65",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-internacional-menendez-pelayo-sve",
+     "naziv": "Universidad Internacional Menéndez Pelayo",
+     "web": "https://uimp.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-euncet-business-school",
+   "naziv": "EUNCET Business School",
+   "ror": "https://ror.org/03068yz51",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-euncet-business-school-sve",
+     "naziv": "EUNCET Business School",
+     "web": "https://www.euncet.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidade-de-santiago-de-compostela",
+   "naziv": "Universidade de Santiago de Compostela",
+   "ror": "https://ror.org/030eybx10",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidade-de-santiago-de-compostela-sve",
+     "naziv": "Universidade de Santiago de Compostela",
+     "web": "https://www.usc.gal/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-eaem",
+     "naziv": "Escola de Altos Estudos Musicais de Galicia",
+     "web": "https://eaem.es/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-idega",
+     "naziv": "Instituto de Estudos e Desenvolvemento de Galicia",
+     "web": "https://idega.gal/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-imatus",
+     "naziv": "Instituto de Materiais (iMATUS)",
+     "web": "https://imatus.usc.es/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-investigacion",
+     "naziv": "Instituto de Dereito Industrial GI-1142",
+     "web": "https://investigacion.usc.gal/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-libros",
+     "naziv": "Instituto de Ciencias da Educación (ICE)",
+     "web": "https://libros.usc.gal/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-revistas",
+     "naziv": "Facultade de Ciencias Económicas e Empresariais",
+     "web": "https://revistas.usc.gal/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-usc",
+     "naziv": "Escola de Práctica Xurídica",
+     "web": "http://www.usc.es/"
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-facultade-de-relacions-laborais",
+     "naziv": "Facultade de Relacións Laborais",
+     "web": "https://www.usc.gal/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidade-de-santiago-de-compostela-facultade-de-medicina",
+     "naziv": "Facultade de Medicina",
+     "web": "https://www.usc.gal/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-universitario-general-gutierrez-mellado",
+   "naziv": "Instituto Universitario General Gutiérrez Mellado",
+   "ror": "https://ror.org/030me6k41",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-instituto-universitario-general-gutierrez-mellado-sve",
+     "naziv": "Instituto Universitario General Gutiérrez Mellado",
+     "web": "https://iugm.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escola-superior-de-comerc-internacional",
+   "naziv": "Escola Superior de Comerç Internacional",
+   "ror": "https://ror.org/033m8p353",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escola-superior-de-comerc-internacional-sve",
+     "naziv": "Escola Superior de Comerç Internacional",
+     "web": "https://www.esci.upf.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-de-alta-direccion-y-administracion",
+   "naziv": "Escuela de Alta Dirección y Administración",
+   "ror": "https://ror.org/033qfx261",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-de-alta-direccion-y-administracion-sve",
+     "naziv": "Escuela de Alta Dirección y Administración",
+     "web": "https://www.eada.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-universitario-de-matematicas-y-aplicaciones",
+   "naziv": "Instituto Universitario de Matemáticas y Aplicaciones",
+   "ror": "https://ror.org/033yaqx95",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-instituto-universitario-de-matematicas-y-aplicaciones-sve",
+     "naziv": "Instituto Universitario de Matemáticas y Aplicaciones",
+     "web": "https://iuma.unizar.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-eclesiastica-san-damaso",
+   "naziv": "Universidad Eclesiástica San Dámaso",
+   "ror": "https://ror.org/035epx642",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-eclesiastica-san-damaso-sve",
+     "naziv": "Universidad Eclesiástica San Dámaso",
+     "web": "https://www.sandamaso.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-sagrada-familia",
+   "naziv": "Centro Universitario Sagrada Familia",
+   "ror": "https://ror.org/035tsm698",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-sagrada-familia-sve",
+     "naziv": "Centro Universitario Sagrada Familia",
+     "web": "https://magisterio.safa.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-malaga",
+   "naziv": "Universidad de Málaga",
+   "ror": "https://ror.org/036b2ww28",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-malaga-sve",
+     "naziv": "Universidad de Málaga",
+     "web": "https://www.uma.es/"
+    },
+    {
+     "id": "es-universidad-de-malaga-u",
+     "naziv": "Escuela de Doctorado de la Universidad de Málaga",
+     "web": "https://u.uma.es/"
+    },
+    {
+     "id": "es-universidad-de-malaga-facultad-de-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://www.uma.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-de-malaga-facultad-de-estudios-sociales-y-del-trab",
+     "naziv": "Facultad de Estudios Sociales y del Trabajo",
+     "web": "https://www.uma.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-fundacion-blanquerna",
+   "naziv": "Fundación Blanquerna",
+   "ror": "https://ror.org/0378f3x42",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-fundacion-blanquerna-sve",
+     "naziv": "Fundación Blanquerna",
+     "web": "https://www.blanquerna.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-bist-dolors-aleu-graduate-centre",
+   "naziv": "BIST Dolors Aleu Graduate Centre",
+   "ror": "https://ror.org/037tawy03",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-bist-dolors-aleu-graduate-centre-sve",
+     "naziv": "BIST Dolors Aleu Graduate Centre",
+     "web": "https://mmres.bist.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-huelva",
+   "naziv": "Universidad de Huelva",
+   "ror": "https://ror.org/03a1kt624",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-huelva-sve",
+     "naziv": "Universidad de Huelva",
+     "web": "https://www.uhu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-naval-militar",
+   "naziv": "Escuela Naval Militar",
+   "ror": "https://ror.org/03aj15b39",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-naval-militar-sve",
+     "naziv": "Escuela Naval Militar",
+     "web": "https://armada.defensa.gob.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-basque-center-for-applied-mathematics",
+   "naziv": "Basque Center for Applied Mathematics",
+   "ror": "https://ror.org/03b21sh32",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-basque-center-for-applied-mathematics-sve",
+     "naziv": "Basque Center for Applied Mathematics",
+     "web": "https://www.bcamath.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-catolica-de-valencia-san-vicente-martir",
+   "naziv": "Universidad Católica de Valencia San Vicente Mártir",
+   "ror": "https://ror.org/03d7a9c68",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-catolica-de-valencia-san-vicente-martir-sve",
+     "naziv": "Universidad Católica de Valencia San Vicente Mártir",
+     "web": "https://www.ucv.es/"
+    },
+    {
+     "id": "es-universidad-catolica-de-valencia-san-vicente-martir-institutodelenguas",
+     "naziv": "Instituto de Lenguas",
+     "web": "https://institutodelenguas.es/"
+    },
+    {
+     "id": "es-universidad-catolica-de-valencia-san-vicente-martir-teologiavalencia",
+     "naziv": "Facultad de Teología",
+     "web": "https://www.teologiavalencia.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-las-illes-balears",
+   "naziv": "Universidad de las Illes Balears",
+   "ror": "https://ror.org/03e10x626",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-las-illes-balears-sve",
+     "naziv": "Universidad de las Illes Balears",
+     "web": "https://www.uib.cat/"
+    },
+    {
+     "id": "es-universidad-de-las-illes-balears-edoctorat",
+     "naziv": "Escola de Doctorat",
+     "web": "https://edoctorat.uib.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-cedeu-centro-de-estudios-universitarios",
+   "naziv": "CEDEU - Centro de Estudios Universitarios",
+   "ror": "https://ror.org/03eta3039",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-cedeu-centro-de-estudios-universitarios-sve",
+     "naziv": "CEDEU - Centro de Estudios Universitarios",
+     "web": "https://www.cedeu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-camilo-jose-cela",
+   "naziv": "Universidad Camilo José Cela",
+   "ror": "https://ror.org/03f6h9044",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-camilo-jose-cela-sve",
+     "naziv": "Universidad Camilo José Cela",
+     "web": "https://www.ucjc.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-saint-louis-university",
+   "naziv": "Saint Louis University",
+   "ror": "https://ror.org/03fkbz285",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-saint-louis-university-sve",
+     "naziv": "Saint Louis University",
+     "web": "https://www.slu.edu/"
+    },
+    {
+     "id": "es-saint-louis-university-gatewaytolaw",
+     "naziv": "School of Law",
+     "web": "https://gatewaytolaw.slu.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-basque-culinary-center",
+   "naziv": "Basque Culinary Center",
+   "ror": "https://ror.org/03ftn5w97",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-basque-culinary-center-sve",
+     "naziv": "Basque Culinary Center",
+     "web": "https://www.bculinary.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-suffolk-madrid",
+   "naziv": "Universidad Suffolk Madrid",
+   "ror": "https://ror.org/03gbd4842",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-suffolk-madrid-sve",
+     "naziv": "Universidad Suffolk Madrid",
+     "web": "https://www.suffolk.edu/"
+    },
+    {
+     "id": "es-universidad-suffolk-madrid-sites",
+     "naziv": "College of Arts & Sciences",
+     "web": "https://sites.suffolk.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-francisco-de-vitoria",
+   "naziv": "Universidad Francisco de Vitoria",
+   "ror": "https://ror.org/03ha64j07",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-francisco-de-vitoria-sve",
+     "naziv": "Universidad Francisco de Vitoria",
+     "web": "https://www.ufv.es/"
+    },
+    {
+     "id": "es-universidad-francisco-de-vitoria-aplfv",
+     "naziv": "Escuela Internacional de Doctorado",
+     "web": "https://aplfv.ufv.es/"
+    },
+    {
+     "id": "es-universidad-francisco-de-vitoria-cdn-omnicanal-prod",
+     "naziv": "Facultad de Medicina",
+     "web": "https://cdn-omnicanal-prod.ufv.es/"
+    },
+    {
+     "id": "es-universidad-francisco-de-vitoria-ddfv",
+     "naziv": "Instituto del Perdón",
+     "web": "https://ddfv.ufv.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-barcelona-de-ciencia-y-tecnologia",
+   "naziv": "Instituto Barcelona de Ciencia y Tecnología",
+   "ror": "https://ror.org/03kpps236",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-instituto-barcelona-de-ciencia-y-tecnologia-sve",
+     "naziv": "Instituto Barcelona de Ciencia y Tecnología",
+     "web": "https://bist.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-rmit-europe",
+   "naziv": "RMIT Europe",
+   "ror": "https://ror.org/03m3ca021",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-rmit-europe-sve",
+     "naziv": "RMIT Europe",
+     "web": "https://www.rmit.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-politecnica-de-cataluna",
+   "naziv": "Universidad Politécnica de Cataluña",
+   "ror": "https://ror.org/03mb6wj31",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-politecnica-de-cataluna-sve",
+     "naziv": "Universidad Politécnica de Cataluña",
+     "web": "https://www.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-epseb",
+     "naziv": "Escola Politècnica Superior d’Edificació de Barcelona. EPSEB",
+     "web": "https://epseb.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-epsem",
+     "naziv": "Escola Politècnica Superior d’Enginyeria de Manresa. EPSEM",
+     "web": "https://epsem.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-epsevg",
+     "naziv": "Escola Politècnica Superior d’Enginyeria de Vilanova i la Geltrú. EPSEVG",
+     "web": "https://epsevg.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-eseiaat",
+     "naziv": "Escola Superior d’Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa. ESEIAAT",
+     "web": "https://eseiaat.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-fib",
+     "naziv": "Facultat d’Informàtica de Barcelona. FIB",
+     "web": "https://www.fib.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-fme",
+     "naziv": "Facultat de Matemàtiques i Estadística. FME",
+     "web": "https://fme.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-fnb",
+     "naziv": "Facultat de Nàutica de Barcelona. FNB",
+     "web": "https://www.fnb.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-foot",
+     "naziv": "Facultat d’Òptica i Optometria de Terrassa. FOOT",
+     "web": "https://foot.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-marq",
+     "naziv": "ETSAV Escuela Técnica Superior de Arquitectura del Vallès",
+     "web": "https://marq.etsav.masters.upc.edu/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-cataluna-talent",
+     "naziv": "Màsters i postgraus. UPC School of Professional and Executive Development",
+     "web": "https://www.talent.upc.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-politecnica-de-madrid",
+   "naziv": "Universidad Politécnica de Madrid",
+   "ror": "https://ror.org/03n6nwv02",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-politecnica-de-madrid-sve",
+     "naziv": "Universidad Politécnica de Madrid",
+     "web": "https://www.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-aq",
+     "naziv": "Escuela Técnica Superior de Arquitectura",
+     "web": "https://www.aq.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-blogs",
+     "naziv": "Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural",
+     "web": "https://blogs.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-denim",
+     "naziv": "Instituto de Fusión Nuclear \"Guillermo Velarde\" (IFN-GV)",
+     "web": "https://www.denim.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-dia",
+     "naziv": "Escuela Técnica Superior de Ingeniería de Sistemas Informáticos",
+     "web": "https://www.dia.fi.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-diac",
+     "naziv": "Escuela Técnica Superior de Ingeniería y Sistemas de Telecomunicación",
+     "web": "https://www.diac.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-die",
+     "naziv": "Escuela Técnica Superior de Ingenieros de Telecomunicación",
+     "web": "https://www.die.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-digym",
+     "naziv": "Escuela Técnica Superior de Ingenieros de Minas y Energía",
+     "web": "https://www.digym.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-edificacion",
+     "naziv": "Escuela Técnica Superior de Edificación",
+     "web": "https://www.edificacion.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-epes",
+     "naziv": "Escuela Politécnica de Enseñanza Superior (EPES)",
+     "web": "https://www.epes.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-etsidi",
+     "naziv": "Escuela Técnica Superior de Ingeniería y Diseño Industrial",
+     "web": "https://www.etsidi.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-etsii",
+     "naziv": "Escuela Técnica Superior de Ingenieros Industriales",
+     "web": "https://www.etsii.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-etsiinf",
+     "naziv": "Escuela Técnica Superior de Ingenieros Informáticos",
+     "web": "https://www.etsiinf.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-etsin",
+     "naziv": "Escuela Técnica Superior de Ingenieros Navales",
+     "web": "https://www.etsin.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-geo",
+     "naziv": "Escuela Técnica Superior de Ingenieros en Topografía, Geodesia y Cartografía",
+     "web": "https://www.geo.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-ice",
+     "naziv": "Instituto de Ciencias de la Educación ICE",
+     "web": "https://www.ice.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-ies",
+     "naziv": "Instituto de Energía Solar (IES)",
+     "web": "https://www.ies.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-industriales",
+     "naziv": "Escuela Técnica Superior Ingenieros Industriales – Página web de la ETSII UPM",
+     "web": "https://www.industriales.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-inef",
+     "naziv": "Facultad de Ciencias de la Actividad Física y del Deporte (INEF)",
+     "web": "https://www.inef.upm.es/"
+    },
+    {
+     "id": "es-universidad-politecnica-de-madrid-mater",
+     "naziv": "Escuela Técnica Superior de Ingenieros de Caminos, Canales y Puertos",
+     "web": "https://www.mater.upm.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-murcia",
+   "naziv": "Universidad de Murcia",
+   "ror": "https://ror.org/03p3aeb86",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-murcia-sve",
+     "naziv": "Universidad de Murcia",
+     "web": "https://www.um.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-grupos-de-investigacion-para-america-y-africa-latinas",
+   "naziv": "Grupos de Investigación para América y África Latinas",
+   "ror": "https://ror.org/03p47p764",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-grupos-de-investigacion-para-america-y-africa-latinas-sve",
+     "naziv": "Grupos de Investigación para América y África Latinas",
+     "web": "https://graal.uab.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-marbella-design-academy",
+   "naziv": "Marbella Design Academy",
+   "ror": "https://ror.org/03p8rs557",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-marbella-design-academy-sve",
+     "naziv": "Marbella Design Academy",
+     "web": "https://www.designschool.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-de-tecnologia-y-arte-digital",
+   "naziv": "Centro Universitario de Tecnología y Arte Digital",
+   "ror": "https://ror.org/03pzf1r57",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-de-tecnologia-y-arte-digital-sve",
+     "naziv": "Centro Universitario de Tecnología y Arte Digital",
+     "web": "https://u-tad.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-de-administracion-de-empresas",
+   "naziv": "Escuela de Administración de Empresas",
+   "ror": "https://ror.org/03qzktr95",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-de-administracion-de-empresas-sve",
+     "naziv": "Escuela de Administración de Empresas",
+     "web": "https://www.eae.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-tecnologica-de-las-islas-canarias",
+   "naziv": "Universidad Tecnológica de las Islas Canarias",
+   "ror": "https://ror.org/03s7h9597",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-tecnologica-de-las-islas-canarias-sve",
+     "naziv": "Universidad Tecnológica de las Islas Canarias",
+     "web": "https://www.techtitute.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-carlos-iii-de-madrid",
+   "naziv": "Universidad Carlos III de Madrid",
+   "ror": "https://ror.org/03ths8210",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-carlos-iii-de-madrid-sve",
+     "naziv": "Universidad Carlos III de Madrid",
+     "web": "https://www.uc3m.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-nebrija",
+   "naziv": "Universidad Nebrija",
+   "ror": "https://ror.org/03tzyrt94",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-nebrija-sve",
+     "naziv": "Universidad Nebrija",
+     "web": "https://www.nebrija.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud",
+   "naziv": "La Universidad de Nuevas Tecnologías, Deporte y Salud",
+   "ror": "https://ror.org/03ytab147",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-la-universidad-de-nuevas-tecnologias-deporte-y-salud-sve",
+     "naziv": "La Universidad de Nuevas Tecnologías, Deporte y Salud",
+     "web": "https://www.euneiz.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-sevilla",
+   "naziv": "Universidad de Sevilla",
+   "ror": "https://ror.org/03yxnpp24",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-sevilla-sve",
+     "naziv": "Universidad de Sevilla",
+     "web": "https://www.us.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-ceu-fernando-iii",
+   "naziv": "Universidad CEU Fernando III",
+   "ror": "https://ror.org/03zg8ak49",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-ceu-fernando-iii-sve",
+     "naziv": "Universidad CEU Fernando III",
+     "web": "https://uf3ceu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-almunecar-international-school",
+   "naziv": "Almuñecar International School",
+   "ror": "https://ror.org/040sm9666",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-almunecar-international-school-sve",
+     "naziv": "Almuñecar International School",
+     "web": "https://www.almunecarinternationalschool.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-valencia",
+   "naziv": "Universidad de Valencia",
+   "ror": "https://ror.org/043nxc105",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-valencia-sve",
+     "naziv": "Universidad de Valencia",
+     "web": "https://www.uv.es/"
+    },
+    {
+     "id": "es-universidad-de-valencia-ir",
+     "naziv": "Fòrums Facultat d'Economia",
+     "web": "https://ir.uv.es/"
+    },
+    {
+     "id": "es-universidad-de-valencia-tiqueting",
+     "naziv": "ORI Facultat d'Economia",
+     "web": "https://tiqueting.uv.es/"
+    },
+    {
+     "id": "es-universidad-de-valencia-webific",
+     "naziv": "Instituto de Física Corpuscular",
+     "web": "https://webific.ific.uv.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-institute-of-cosmos-sciences",
+   "naziv": "Institute of Cosmos Sciences",
+   "ror": "https://ror.org/044fgj614",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-institute-of-cosmos-sciences-sve",
+     "naziv": "Institute of Cosmos Sciences",
+     "web": "https://icc.ub.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-cantabria",
+   "naziv": "Universidad de Cantabria",
+   "ror": "https://ror.org/046ffzj20",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-cantabria-sve",
+     "naziv": "Universidad de Cantabria",
+     "web": "https://web.unican.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-europea-del-atlantico",
+   "naziv": "Universidad Europea del Atlántico",
+   "ror": "https://ror.org/048tesw25",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-europea-del-atlantico-sve",
+     "naziv": "Universidad Europea del Atlántico",
+     "web": "https://www.uneatlantico.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-burgos",
+   "naziv": "Universidad de Burgos",
+   "ror": "https://ror.org/049da5t36",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-burgos-sve",
+     "naziv": "Universidad de Burgos",
+     "web": "https://www.ubu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-mer-consortium",
+   "naziv": "MER Consortium",
+   "ror": "https://ror.org/049mhj826",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-mer-consortium-sve",
+     "naziv": "MER Consortium",
+     "web": "https://merconsortium.eu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-europea-de-andalucia",
+   "naziv": "Universidad Europea de Andalucía",
+   "ror": "https://ror.org/04b5d6z38",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-europea-de-andalucia-sve",
+     "naziv": "Universidad Europea de Andalucía",
+     "web": "https://universidadeuropea.com/"
+    },
+    {
+     "id": "es-universidad-europea-de-andalucia-alumni",
+     "naziv": "Escuela Universitaria Real Madrid",
+     "web": "https://alumni.universidadeuropea.com/"
+    },
+    {
+     "id": "es-universidad-europea-de-andalucia-biblioteca",
+     "naziv": "Escuela de Sostenibilidad",
+     "web": "https://biblioteca.universidadeuropea.com/"
+    },
+    {
+     "id": "es-universidad-europea-de-andalucia-creativecampus",
+     "naziv": "Facultad de Diseño y Tecnologías Creativas",
+     "web": "https://creativecampus.universidadeuropea.com/"
+    },
+    {
+     "id": "es-universidad-europea-de-andalucia-portalcientifico",
+     "naziv": "Escuela de Doctorado e Investigación",
+     "web": "https://portalcientifico.universidadeuropea.com/"
+    },
+    {
+     "id": "es-universidad-europea-de-andalucia-web-uec",
+     "naziv": "Escuela de Arquitectura",
+     "web": "https://web-uec.bibliocrai.universidadeuropea.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-centre-for-omic-sciences",
+   "naziv": "Centre for Omic Sciences",
+   "ror": "https://ror.org/04bcdzr74",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centre-for-omic-sciences-sve",
+     "naziv": "Centre for Omic Sciences",
+     "web": "https://omicscentre.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-de-administracion-publica-de-cataluna",
+   "naziv": "Escuela de Administración Pública de Cataluña",
+   "ror": "https://ror.org/04gv4cm14",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-escuela-de-administracion-publica-de-cataluna-sve",
+     "naziv": "Escuela de Administración Pública de Cataluña",
+     "web": "https://eapc.gencat.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-esimar",
+   "naziv": "ESIMar",
+   "ror": "https://ror.org/04jp88086",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-esimar-sve",
+     "naziv": "ESIMar",
+     "web": "https://www.esimar.edu.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-superior-de-estudios-psicologicos",
+   "naziv": "Instituto Superior de Estudios Psicológicos",
+   "ror": "https://ror.org/04jtk0f19",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-instituto-superior-de-estudios-psicologicos-sve",
+     "naziv": "Instituto Superior de Estudios Psicológicos",
+     "web": "https://www.isep.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-bsm-universitat-pompeu-fabra",
+   "naziv": "BSM-Universitat Pompeu Fabra",
+   "ror": "https://ror.org/04m3cqq68",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-bsm-universitat-pompeu-fabra-sve",
+     "naziv": "BSM-Universitat Pompeu Fabra",
+     "web": "https://www.bsm.upf.edu/"
+    },
+    {
+     "id": "es-bsm-universitat-pompeu-fabra-alumni",
+     "naziv": "Alumni UPF Barcelona School of Management",
+     "web": "https://www.alumni.bsm.upf.edu/"
+    },
+    {
+     "id": "es-bsm-universitat-pompeu-fabra-esecretaria",
+     "naziv": "UPF Barcelona School Of Management",
+     "web": "https://esecretaria.bsm.upf.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-cadiz",
+   "naziv": "Universidad de Cádiz",
+   "ror": "https://ror.org/04mxxkb11",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-cadiz-sve",
+     "naziv": "Universidad de Cádiz",
+     "web": "https://www.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-ccmaryambientales",
+     "naziv": "Facultad de Ciencias del Mar y Ambientales",
+     "web": "https://ccmaryambientales.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-ccsociales",
+     "naziv": "Facultad de Ciencias Sociales y de la Comunicación",
+     "web": "https://ccsociales.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-cctrabajo",
+     "naziv": "Facultad de Ciencias del Trabajo",
+     "web": "https://cctrabajo.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://ciencias.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://derecho.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-economicas",
+     "naziv": "Facultad de Ciencias Económicas y Empresariales",
+     "web": "https://economicas.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-educacion",
+     "naziv": "Facultad de Ciencias de la Educación",
+     "web": "https://educacion.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-eidemar",
+     "naziv": "Escuela Internacional de Doctorado en Estudios del Mar",
+     "web": "https://eidemar.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-enfalgeciras",
+     "naziv": "Facultad de Enfermería",
+     "web": "https://enfalgeciras.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-enfermeriayfisioterapia",
+     "naziv": "Facultad de Enfermería y Fisioterapia",
+     "web": "https://enfermeriayfisioterapia.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-escueladoctoral",
+     "naziv": "Escuela de Doctorado de la Universidad de Cádiz",
+     "web": "https://escueladoctoral.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-esingenieria",
+     "naziv": "Escuela Superior de Ingeniería",
+     "web": "https://esingenieria.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-etsingenieria",
+     "naziv": "Escuela Técnica Superior de Ingeniería de Algeciras",
+     "web": "https://etsingenieria.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-filosofia",
+     "naziv": "Facultad de Filosofía y Letras",
+     "web": "https://filosofia.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-medicina",
+     "naziv": "Facultad de Medicina",
+     "web": "https://medicina.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-nauticas",
+     "naziv": "Escuela de Ingenierías Marina, Náutica y Radioelectrónica",
+     "web": "https://nauticas.uca.es/"
+    },
+    {
+     "id": "es-universidad-de-cadiz-navales",
+     "naziv": "Escuela de Ingeniería Naval y Oceánica",
+     "web": "https://navales.uca.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-pompeu-fabra",
+   "naziv": "Universidad Pompeu Fabra",
+   "ror": "https://ror.org/04n0g0b29",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-pompeu-fabra-sve",
+     "naziv": "Universidad Pompeu Fabra",
+     "web": "https://www.upf.edu/"
+    },
+    {
+     "id": "es-universidad-pompeu-fabra-giving",
+     "naziv": "Facultat de Traducció i Ciències del Llenguatge",
+     "web": "https://giving.upf.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-granada",
+   "naziv": "Universidad de Granada",
+   "ror": "https://ror.org/04njjy449",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-granada-sve",
+     "naziv": "Universidad de Granada",
+     "web": "https://www.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-bellasartes",
+     "naziv": "Facultad de Bellas Artes",
+     "web": "https://bellasartes.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-cienciasdelasalud",
+     "naziv": "Facultad de Ciencias de la Salud",
+     "web": "https://cienciasdelasalud.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-cienciassaludceuta",
+     "naziv": "Facultad de Ciencias de la Salud de Ceuta",
+     "web": "https://cienciassaludceuta.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-cienciassaludmelilla",
+     "naziv": "Facultad de Ciencias de la Salud de Melilla",
+     "web": "https://cienciassaludmelilla.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-deporte",
+     "naziv": "Facultad de Ciencias del Deporte",
+     "web": "https://deporte.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://derecho.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-educacion",
+     "naziv": "Facultad de Ciencias de la Educación",
+     "web": "https://educacion.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-escuelaposgrado",
+     "naziv": "Escuela Internacional de Posgrado",
+     "web": "https://escuelaposgrado.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-etsag",
+     "naziv": "School of Architecture",
+     "web": "https://etsag.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-etsiccp",
+     "naziv": "School of Civil Engineering",
+     "web": "https://etsiccp.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-etsie",
+     "naziv": "School of Building Engineering",
+     "web": "https://etsie.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-etsiit",
+     "naziv": "School of Computer and Telecommunication Engineering",
+     "web": "https://etsiit.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-faciso",
+     "naziv": "Facultad de Ciencias Sociales y Tecnologías Digitales de Melilla",
+     "web": "https://faciso.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-faedumel",
+     "naziv": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+     "web": "https://faedumel.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-farmacia",
+     "naziv": "Facultad de Farmacia",
+     "web": "https://farmacia.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-fccee",
+     "naziv": "Facultad de Ciencias Económicas y Empresariales",
+     "web": "https://fccee.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-fcd",
+     "naziv": "Facultad de Comunicación y Documentación",
+     "web": "https://fcd.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-fciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://fciencias.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-feetce",
+     "naziv": "Facultad de Educación, Economía y Tecnología de Ceuta",
+     "web": "https://feetce.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-filosofiayletras",
+     "naziv": "Facultad de Filosofía y Letras",
+     "web": "https://filosofiayletras.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-fti",
+     "naziv": "Facultad de Traducción e Interpretación",
+     "web": "https://fti.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-ibersures",
+     "naziv": "Instituto de Estudios Iberoamericanos y Culturas del Sur (IBERSURES)",
+     "web": "https://ibersures.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-idr",
+     "naziv": "Instituto Desarrollo Regional",
+     "web": "https://idr.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-ineurociencias",
+     "naziv": "Instituto de Neurociencias Federico Olóriz",
+     "web": "https://ineurociencias.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-insbiot",
+     "naziv": "Instituto de Biotecnología",
+     "web": "https://insbiot.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-inyta",
+     "naziv": "Instituto de Nutrición y Tecnología de los Alimentos “José Mataix Verdú”",
+     "web": "https://inyta.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-laborales",
+     "naziv": "Facultad de Relaciones Laborales y Recursos Humanos",
+     "web": "https://laborales.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-medicina",
+     "naziv": "Facultad de Medicina",
+     "web": "https://medicina.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-migraciones",
+     "naziv": "Instituto de Migraciones",
+     "web": "https://migraciones.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-odontologia",
+     "naziv": "Facultad de Odontología",
+     "web": "https://odontologia.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-trabajosocial",
+     "naziv": "Facultad de Trabajo Social",
+     "web": "https://trabajosocial.ugr.es/"
+    },
+    {
+     "id": "es-universidad-de-granada-facultad-de-psicologia",
+     "naziv": "Facultad de Psicología",
+     "web": "https://www.ugr.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-ramon-llull",
+   "naziv": "Universidad Ramon Llull",
+   "ror": "https://ror.org/04p9k2z50",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-ramon-llull-sve",
+     "naziv": "Universidad Ramon Llull",
+     "web": "https://www.url.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-alcala",
+   "naziv": "Universidad de Alcalá",
+   "ror": "https://ror.org/04pmn0e78",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-alcala-sve",
+     "naziv": "Universidad de Alcalá",
+     "web": "https://uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-antigua",
+     "naziv": "Escuela de Doctorado",
+     "web": "https://antigua.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-arquitectura",
+     "naziv": "Escuela de Arquitectura",
+     "web": "https://arquitectura.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-ciencias",
+     "naziv": "Facultad de Ciencias",
+     "web": "https://ciencias.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://derecho.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-economicasempresarialesyturismo",
+     "naziv": "Facultad de Ciencias Económicas, Empresariales y Turismo",
+     "web": "https://economicasempresarialesyturismo.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-educacion",
+     "naziv": "Facultad de Educación",
+     "web": "https://educacion.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-escuela-doctorado",
+     "naziv": "Escuela de Doctorado - UAH",
+     "web": "https://escuela-doctorado.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-escuelapolitecnica",
+     "naziv": "Escuela Politécnica Superior",
+     "web": "https://escuelapolitecnica.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-farmacia",
+     "naziv": "Facultad de Farmacia",
+     "web": "https://farmacia.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-posgrado",
+     "naziv": "Escuela de Posgrado - UAH",
+     "web": "https://posgrado.uah.es/"
+    },
+    {
+     "id": "es-universidad-de-alcala-tocms-01",
+     "naziv": "Escuela de Emprendimiento",
+     "web": "https://tocms-01.uah.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-fundacion-universidad-empresa-de-las-islas-baleares",
+   "naziv": "Fundación Universidad-Empresa de las Islas Baleares",
+   "ror": "https://ror.org/04r79j859",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-fundacion-universidad-empresa-de-las-islas-baleares-sve",
+     "naziv": "Fundación Universidad-Empresa de las Islas Baleares",
+     "web": "https://fueib.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-university-of-valencia-science-park",
+   "naziv": "University of Valencia Science Park",
+   "ror": "https://ror.org/04rb60x98",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-university-of-valencia-science-park-sve",
+     "naziv": "University of Valencia Science Park",
+     "web": "https://www.pcuv.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-de-educacion-escuni",
+   "naziv": "Centro Universitario de Educación ESCUNI",
+   "ror": "https://ror.org/04sgpf188",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-de-educacion-escuni-sve",
+     "naziv": "Centro Universitario de Educación ESCUNI",
+     "web": "https://www.escuni.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-universitaria-de-fisioterapia-de-la-once",
+   "naziv": "Escuela Universitaria de Fisioterapia de la ONCE",
+   "ror": "https://ror.org/04tc27d43",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-universitaria-de-fisioterapia-de-la-once-sve",
+     "naziv": "Escuela Universitaria de Fisioterapia de la ONCE",
+     "web": "https://euf.once.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-lea-artibai-ikastetxea",
+   "naziv": "LEA ARTIBAI Ikastetxea",
+   "ror": "https://ror.org/04w0rgq42",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-lea-artibai-ikastetxea-sve",
+     "naziv": "LEA ARTIBAI Ikastetxea",
+     "web": "https://www.leartik.eus/"
+    }
+   ]
+  },
+  {
+   "id": "es-institut-metropoli",
+   "naziv": "Institut Metròpoli",
+   "ror": "https://ror.org/04x0fa090",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-institut-metropoli-sve",
+     "naziv": "Institut Metròpoli",
+     "web": "https://www.institutmetropoli.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-nacional-de-educacion-fisica-de-cataluna",
+   "naziv": "Instituto Nacional de Educación Física de Cataluña",
+   "ror": "https://ror.org/04xrm3t06",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-instituto-nacional-de-educacion-fisica-de-cataluna-sve",
+     "naziv": "Instituto Nacional de Educación Física de Cataluña",
+     "web": "https://inefc.gencat.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-quimico-de-sarria",
+   "naziv": "Instituto Quimico de Sarrià",
+   "ror": "https://ror.org/04y3yya25",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-instituto-quimico-de-sarria-sve",
+     "naziv": "Instituto Quimico de Sarrià",
+     "web": "https://www.iqs.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-santander-financial-institute",
+   "naziv": "Santander Financial Institute",
+   "ror": "https://ror.org/04zc7kt86",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-santander-financial-institute-sve",
+     "naziv": "Santander Financial Institute",
+     "web": "https://sanfi.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-fundacion-privada-joan-bosch-escuela-universitaria-de-las-ar",
+   "naziv": "Fundación Privada Joan Bosch-Escuela Universitaria de las Artes ERAM",
+   "ror": "https://ror.org/04zjsmv14",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-fundacion-privada-joan-bosch-escuela-universitaria-de-las-ar-sve",
+     "naziv": "Fundación Privada Joan Bosch-Escuela Universitaria de las Artes ERAM",
+     "web": "https://www.eram.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-lerida",
+   "naziv": "Universidad de Lérida",
+   "ror": "https://ror.org/050c3cw24",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-lerida-sve",
+     "naziv": "Universidad de Lérida",
+     "web": "https://udl.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-red-de-fundaciones-universidad-empresa",
+   "naziv": "Red de Fundaciones Universidad Empresa",
+   "ror": "https://ror.org/050mgds09",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-red-de-fundaciones-universidad-empresa-sve",
+     "naziv": "Red de Fundaciones Universidad Empresa",
+     "web": "https://redfue.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-universitario-de-investigacion-ortega-maranon",
+   "naziv": "Instituto Universitario de Investigación Ortega-Marañón",
+   "ror": "https://ror.org/050r4z322",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-instituto-universitario-de-investigacion-ortega-maranon-sve",
+     "naziv": "Instituto Universitario de Investigación Ortega-Marañón",
+     "web": "https://ortegaygasset.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-tecnocampus",
+   "naziv": "TecnoCampus",
+   "ror": "https://ror.org/05193xx52",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-tecnocampus-sve",
+     "naziv": "TecnoCampus",
+     "web": "https://www.tecnocampus.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-autonoma-de-barcelona",
+   "naziv": "Universidad Autónoma de Barcelona",
+   "ror": "https://ror.org/052g8jq94",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-autonoma-de-barcelona-sve",
+     "naziv": "Universidad Autónoma de Barcelona",
+     "web": "https://www.uab.cat/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-barcelona-cita",
+     "naziv": "Facultat de Biociències",
+     "web": "https://cita.uab.cat/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-barcelona-contrasenya",
+     "naziv": "Facultat de Medicina",
+     "web": "https://contrasenya.uab.cat/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-barcelona-serveis",
+     "naziv": "Facultat de Psicologia i de Logopèdia",
+     "web": "https://serveis.uab.cat/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-barcelona-webs",
+     "naziv": "Facultat d'Economia i Empresa",
+     "web": "https://webs.uab.cat/"
+    },
+    {
+     "id": "es-universidad-autonoma-de-barcelona-faculty-of-economics-and-business",
+     "naziv": "Faculty of Economics and Business",
+     "web": "https://www.uab.cat/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-superior-de-musica-de-cataluna",
+   "naziv": "Escuela Superior de Música de Cataluña",
+   "ror": "https://ror.org/053d21744",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-superior-de-musica-de-cataluna-sve",
+     "naziv": "Escuela Superior de Música de Cataluña",
+     "web": "https://www.esmuc.cat/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-alfonso-x-el-sabio",
+   "naziv": "Universidad Alfonso X el Sabio",
+   "ror": "https://ror.org/054ewwr15",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-alfonso-x-el-sabio-sve",
+     "naziv": "Universidad Alfonso X el Sabio",
+     "web": "https://www.uax.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-basque-center-for-integrative-environmental-and-human-health",
+   "naziv": "Basque Center for Integrative Environmental and Human Health",
+   "ror": "https://ror.org/054phpp95",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-basque-center-for-integrative-environmental-and-human-health-sve",
+     "naziv": "Basque Center for Integrative Environmental and Human Health",
+     "web": "https://ehu-ibio.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-la-rioja",
+   "naziv": "Universidad de La Rioja",
+   "ror": "https://ror.org/0553yr311",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-la-rioja-sve",
+     "naziv": "Universidad de La Rioja",
+     "web": "https://www.unirioja.es/"
+    },
+    {
+     "id": "es-universidad-de-la-rioja-icvv",
+     "naziv": "Instituto de Ciencias de la Vid y el Vino (ICVV)",
+     "web": "https://www.icvv.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon",
+   "naziv": "Escuela Universitaria de Magisterio Fray Luis de León",
+   "ror": "https://ror.org/055j2zg87",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-escuela-universitaria-de-magisterio-fray-luis-de-leon-sve",
+     "naziv": "Escuela Universitaria de Magisterio Fray Luis de León",
+     "web": "https://frayluis.com/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-isabel-i",
+   "naziv": "Universidad Isabel I",
+   "ror": "https://ror.org/055sgt471",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-isabel-i-sve",
+     "naziv": "Universidad Isabel I",
+     "web": "https://www.ui1.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-internacional-de-andalucia",
+   "naziv": "Universidad Internacional de Andalucía",
+   "ror": "https://ror.org/058nh3n50",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-internacional-de-andalucia-sve",
+     "naziv": "Universidad Internacional de Andalucía",
+     "web": "https://www.unia.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-universitario-de-la-defensa-en-la-escuela-naval-milit",
+   "naziv": "Centro Universitario de la Defensa en la Escuela Naval Militar",
+   "ror": "https://ror.org/0596wkf93",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-centro-universitario-de-la-defensa-en-la-escuela-naval-milit-sve",
+     "naziv": "Centro Universitario de la Defensa en la Escuela Naval Militar",
+     "web": "https://cud.uvigo.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-superior-de-derecho-y-economia",
+   "naziv": "Instituto Superior de Derecho y Economía",
+   "ror": "https://ror.org/059p28256",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-instituto-superior-de-derecho-y-economia-sve",
+     "naziv": "Instituto Superior de Derecho y Economía",
+     "web": "https://isde.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-catolica-de-murcia",
+   "naziv": "Universidad Católica de Murcia",
+   "ror": "https://ror.org/05b1rsv17",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-catolica-de-murcia-sve",
+     "naziv": "Universidad Católica de Murcia",
+     "web": "https://www.ucam.edu/"
+    },
+    {
+     "id": "es-universidad-catolica-de-murcia-escuelaidiomas",
+     "naziv": "Escuela Superior de Idiomas",
+     "web": "https://escuelaidiomas.ucam.edu/"
+    },
+    {
+     "id": "es-universidad-catolica-de-murcia-iradio",
+     "naziv": "Facultad de CC Sociales y de la Comunicación",
+     "web": "https://iradio.ucam.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-intercontinental-de-la-empresa",
+   "naziv": "Universidad Intercontinental de la Empresa",
+   "ror": "https://ror.org/05dfhha71",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-intercontinental-de-la-empresa-sve",
+     "naziv": "Universidad Intercontinental de la Empresa",
+     "web": "https://www.uie.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-facultad-padre-osso",
+   "naziv": "Facultad Padre Ossó",
+   "ror": "https://ror.org/05hfc8g06",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-facultad-padre-osso-sve",
+     "naziv": "Facultad Padre Ossó",
+     "web": "https://www.facultadpadreosso.es/"
+    },
+    {
+     "id": "es-facultad-padre-osso-tienda",
+     "naziv": "Tienda Facultad Padre Ossó",
+     "web": "https://tienda.facultadpadreosso.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-schiller-international-university",
+   "naziv": "Schiller International University",
+   "ror": "https://ror.org/05mmkpa90",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-schiller-international-university-sve",
+     "naziv": "Schiller International University",
+     "web": "https://madrid.schiller.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-centro-de-ensenanza-superior-alberta-gimenez",
+   "naziv": "Centro de Enseñanza Superior Alberta Giménez",
+   "ror": "https://ror.org/05myayc53",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-centro-de-ensenanza-superior-alberta-gimenez-sve",
+     "naziv": "Centro de Enseñanza Superior Alberta Giménez",
+     "web": "https://www.cesag.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-les-roches-marbella-international-school-of-hotel-management",
+   "naziv": "Les Roches Marbella International School of Hotel Management",
+   "ror": "https://ror.org/05n2vpf20",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-les-roches-marbella-international-school-of-hotel-management-sve",
+     "naziv": "Les Roches Marbella International School of Hotel Management",
+     "web": "https://www.lesroches.edu/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-castilla-la-mancha",
+   "naziv": "Universidad de Castilla-La Mancha",
+   "ror": "https://ror.org/05r78ng12",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-castilla-la-mancha-sve",
+     "naziv": "Universidad de Castilla-La Mancha",
+     "web": "https://www.uclm.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-vigo",
+   "naziv": "Universidad de Vigo",
+   "ror": "https://ror.org/05rdf8595",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-vigo-sve",
+     "naziv": "Universidad de Vigo",
+     "web": "https://www.uvigo.gal/"
+    },
+    {
+     "id": "es-universidad-de-vigo-aero",
+     "naziv": "Escola de Enxeñaría Aeronáutica e do Espazo",
+     "web": "https://aero.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-belasartes",
+     "naziv": "Facultade de Belas Artes",
+     "web": "https://belasartes.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-bioloxia",
+     "naziv": "Facultade de Bioloxía",
+     "web": "https://bioloxia.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-dereito",
+     "naziv": "Facultade de Dereito",
+     "web": "https://dereito.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-deseno",
+     "naziv": "Facultade de Deseño",
+     "web": "https://deseno.uvigo.gal/"
+    },
+    {
+     "id": "es-universidad-de-vigo-eei",
+     "naziv": "Escola de Enxeñería Industrial",
+     "web": "https://eei.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-esei",
+     "naziv": "Escola Superior de Enxeñaría Informática",
+     "web": "https://esei.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fcced",
+     "naziv": "Facultade de Ciencias da Educación e do Deporte",
+     "web": "https://fcced.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fccee",
+     "naziv": "Facultade de Ciencias Económicas e Empresariais",
+     "web": "http://fccee.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fccxxt",
+     "naziv": "Facultade de Ciencias Xurídicas e do Traballo",
+     "web": "https://fccxxt.webs.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fcetou",
+     "naziv": "Facultade de Ciencias Empresariais e Turismo",
+     "web": "https://fcetou.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fcom",
+     "naziv": "Facultade de Comunicación",
+     "web": "https://fcom.uvigo.gal/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fcomercio",
+     "naziv": "Facultade de Comercio",
+     "web": "https://fcomercio.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fcou",
+     "naziv": "Facultade de Ciencias",
+     "web": "https://fcou.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fets",
+     "naziv": "Facultade de Educación e Traballo Social",
+     "web": "https://fets.uvigo.gal/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fft",
+     "naziv": "Facultade de Filoloxía e Tradución",
+     "web": "https://fft.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-fisioterapia",
+     "naziv": "Facultade de Fisioterapia",
+     "web": "https://fisioterapia.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-forestales",
+     "naziv": "Escola de Enxeñaría Forestal",
+     "web": "https://forestales.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-frrii",
+     "naziv": "Facultade de Relacións Internacionais",
+     "web": "https://frrii.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-historia",
+     "naziv": "Facultade de Historia",
+     "web": "https://historia.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-mar",
+     "naziv": "Facultade de Ciencias do Mar",
+     "web": "https://mar.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-minaseenerxia",
+     "naziv": "Escola de Enxeñaría de Minas e Enerxía",
+     "web": "https://minaseenerxia.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-quimica",
+     "naziv": "Facultade de Química",
+     "web": "https://quimica.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-teleco",
+     "naziv": "Escola de Enxeñaría de Telecomunicación",
+     "web": "https://teleco.uvigo.es/"
+    },
+    {
+     "id": "es-universidad-de-vigo-webfdxp",
+     "naziv": "Facultade de Dirección e Xestión Pública",
+     "web": "https://webfdxp.webs.uvigo.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-instituto-barcelona-de-estudios-internacionales",
+   "naziv": "Instituto Barcelona de Estudios Internacionales",
+   "ror": "https://ror.org/05rke5d69",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-instituto-barcelona-de-estudios-internacionales-sve",
+     "naziv": "Instituto Barcelona de Estudios Internacionales",
+     "web": "https://www.ibei.org/"
+    }
+   ]
+  },
+  {
+   "id": "es-editorial-universidad-de-sevilla",
+   "naziv": "Editorial Universidad de Sevilla",
+   "ror": "https://ror.org/05sv8jh98",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-editorial-universidad-de-sevilla-sve",
+     "naziv": "Editorial Universidad de Sevilla",
+     "web": "https://editorial.us.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-alicante",
+   "naziv": "Universidad de Alicante",
+   "ror": "https://ror.org/05t8bcz72",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-alicante-sve",
+     "naziv": "Universidad de Alicante",
+     "web": "https://www.ua.es/"
+    },
+    {
+     "id": "es-universidad-de-alicante-eidua",
+     "naziv": "Escuela Internacional de Doctorado (EiDUA)",
+     "web": "https://eidua.ua.es/"
+    },
+    {
+     "id": "es-universidad-de-alicante-facultad-de-derecho",
+     "naziv": "Facultad de Derecho",
+     "web": "https://www.ua.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-catolica-de-avila",
+   "naziv": "Universidad Católica de Ávila",
+   "ror": "https://ror.org/05wa62164",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-universidad-catolica-de-avila-sve",
+     "naziv": "Universidad Católica de Ávila",
+     "web": "https://www.ucavila.es/"
+    },
+    {
+     "id": "es-universidad-catolica-de-avila-facultad-de-ciencias-y-artes",
+     "naziv": "Facultad de Ciencias y Artes",
+     "web": "https://www.ucavila.es/",
+     "izDokumenta": true
+    },
+    {
+     "id": "es-universidad-catolica-de-avila-facultad-de-ciencias-de-la-salud",
+     "naziv": "Facultad de Ciencias de la Salud",
+     "web": "https://www.ucavila.es/",
+     "izDokumenta": true
+    }
+   ]
+  },
+  {
+   "id": "es-escuela-andaluza-de-salud-publica",
+   "naziv": "Escuela Andaluza de Salud Pública",
+   "ror": "https://ror.org/05wrpbp17",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-escuela-andaluza-de-salud-publica-sve",
+     "naziv": "Escuela Andaluza de Salud Pública",
+     "web": "https://www.easp.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-cmi-higher-education",
+   "naziv": "CMI Higher Education",
+   "ror": "https://ror.org/05xzynd88",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "sastavnice": [
+    {
+     "id": "es-cmi-higher-education-sve",
+     "naziv": "CMI Higher Education",
+     "web": "https://cmi.es/"
+    }
+   ]
+  },
+  {
+   "id": "es-universidad-de-cordoba",
+   "naziv": "Universidad de Córdoba",
+   "ror": "https://ror.org/05yc77b46",
+   "jezici": [
+    "es",
+    "en"
+   ],
+   "zapreka": "mreža: ENOTFOUND",
+   "sastavnice": [
+    {
+     "id": "es-universidad-de-cordoba-sve",
+     "naziv": "Universidad de Córdoba",
+     "web": "https://www.uco.es/"
+    }
+   ]
+  }
+ ]
+}
