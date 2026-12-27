@@ -16,8 +16,8 @@ vanjskom korpusu nikad nije dokaz da izvor ne postoji.
 - Studentski radovi sluze samo regresijskom testiranju parsera, nikad kao izvor pravila.
 - Nepotvrden `sourcePage` ostaje `null`; ne pogadaj stranicu.
 - `ruleEntry` nosi vrijednost, `modality`, `scope` i `modalitySource`.
-- Stroj smije predloziti modalitet, ali ne smije sam upisati ublazeni modalitet.
-  Svako tumacenje ublazavanja ide covjeku.
+- Ublazeni modalitet ne upisuje strojni uzorak (`mechanical`), nego onaj tko je citat procitao:
+  agent (`agent-read`) ili osoba (`human`). Potvrda covjeka nije uvjet (odluka vlasnika 2026-12-27).
 - Dopuseni modaliteti su `obligation`, `directive`, `prohibition`,
   `recommendation`, `permission` i `condition`.
 
@@ -58,4 +58,4 @@ npm run scored-value-drift
 npm run drift-dossiers
 ```
 
-Skripte koje predlazu ili generiraju nalaze ne donose presudu umjesto covjeka.
+Skripte koje predlazu ili generiraju nalaze ne donose presudu; donosi je agent koji je procitao izvor.

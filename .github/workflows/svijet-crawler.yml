@@ -104,7 +104,7 @@ jobs:
           # Za mjerenje propusta: sto je procitano, bez naziva i popisa poveznica.
           jq -c '{ustanova, url, vrsta, presuda}' "$RAD/izlaz/stranice.jsonl" > "$RAD/izlaz/pregledano.jsonl"
           { echo '```json'; jq 'del(.krivulja)' "$RAD/izlaz/sazetak.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      # Skenovi bez teksta: strojno procitana uputa ostaje prijedlog za ljudsku potvrdu.
+      # Skenovi bez teksta: strojno procitana uputa ostaje prijedlog dok je ne potvrdi drugo citanje.
       - name: Skenovi
         continue-on-error: true
         env:

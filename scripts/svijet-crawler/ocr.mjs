@@ -4,7 +4,7 @@
  *   node scripts/svijet-crawler/ocr.mjs <mapa izlaza> <sjeme.jsonl> [--zapamceno <ocr.jsonl>] [--rok <sekundi>]
  *
  * U `<mapa izlaza>/ocr.jsonl` idu samo adresa, otisak i presuda, nikad tekst dokumenta. Presuda `upute` procitana je
- * OCR-om i trazi ljudsku potvrdu. Dohvat (robots.txt, razmak, granice) isti je kao u scripts/source-watch.
+ * OCR-om i trazi drugo citanje. Dohvat (robots.txt, razmak, granice) isti je kao u scripts/source-watch.
  * Iza HTTPS_PROXY postavi NODE_USE_ENV_PROXY=1. Trazi `pdftoppm` i `tesseract` s jezicima ustanova.
  */
 import { execFile } from 'node:child_process';
@@ -151,7 +151,7 @@ export async function obradi({ upute, sjeme, pamcenje = [], fetcher, exec = run,
       const zasto = !isteklo ? 'OCR nije uspio' : Date.now() >= kraj ? 'isteklo vrijeme posla' : 'isteklo vrijeme za dokument';
       return nista(zasto, 'nedostupno', hash);
     }
-    const dio = [p.presuda === 'upute' && 'pročitano OCR-om, traži ljudsku potvrdu', procitano.cut && `pročitano prvih ${procitano.pages.length} stranica`, razlog];
+    const dio = [p.presuda === 'upute' && 'pročitano OCR-om, traži drugo čitanje', procitano.cut && `pročitano prvih ${procitano.pages.length} stranica`, razlog];
     return { sha256: hash, ...p, razlog: dio.filter(Boolean).join('; ') || null };
   }
 

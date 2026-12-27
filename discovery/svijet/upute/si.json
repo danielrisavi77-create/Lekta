@@ -1,0 +1,503 @@
+{
+ "schemaVersion": 1,
+ "drzava": "SI",
+ "potvrdeno": "2026-12-27",
+ "potvrdio": "agent i skripta",
+ "upute": [
+  {
+   "url": "https://arhiv.fs.uni-lj.si/studijska_dejavnost/studentski_referat/pravilniki__navodila_in_obrazci_iii%20_stopnja/navodila_za_izdelavo_in_opremo_doktorske_disertacije/",
+   "navod": "mora vsebovati naslednje prevode v slovenski jezik: uvod, obsežen povzetek",
+   "sha256": "bd0d9020570a39eae75903a0b0923543f91b883528c78b62f85e2f712636331b"
+  },
+  {
+   "url": "https://dance-academy.almamater.si/en/students/completion-of-studies/thesis-procedure-instructions/",
+   "navod": "bachelor's thesis normally consists of 35–50 pages of A4 text",
+   "sha256": "c1f9d25b35264bbe0d6cf5ed71dd4daec92e3e4404d7b946dde27142fa6c217a"
+  },
+  {
+   "url": "https://dance-academy.almamater.si/studenti/zakljucek-studija/navodila-za-postopek-diplomiranja/",
+   "navod": "Pisni del praviloma obsega od 35 do 50 strani formata A4",
+   "sha256": "e900efa308afb951c3f7cd16fecdf6027275de05192da3d198fb788d52cdab0c"
+  },
+  {
+   "url": "https://dance-academy.almamater.si/wp-content/uploads/2023/03/Pravilnik-o-magistrskem-delu-januar-2023_V2.pdf",
+   "navod": "v obsegu 65 do 80 strani A4 formata",
+   "sha256": "0e8df17ac73071690dcb0c514d72de49d513b58b408287ba4990b328cc2a27ff"
+  },
+  {
+   "url": "https://dance-academy.almamater.si/wp-content/uploads/2026/12/ap-pravilnik-o-diplomskem-delu-cistopis-2026-05-25.pdf",
+   "navod": "pisnega elaborata v obsegu najmanj 45–50 strani",
+   "sha256": "123ab7471cdbe49eb7374c4142c8c983c74b218e400899364ac38c768b778b3a"
+  },
+  {
+   "url": "https://epf.nova-uni.si/wp-content/uploads/2026/11/Regulations-on-Preparation-of-Final-Theses-in-a-Foreign-Language-ENG.pdf",
+   "navod": "comprising at least 180 and no more than 350 words.",
+   "sha256": "686e7025f801792d3c576bd3b4c513766b757b453d3d94187ca6d25f747ec217"
+  },
+  {
+   "url": "https://fds.nova-uni.si/wp-content/uploads/2026/10/Pravilnik-o-izdelavi-zakljucnih-del-v-tujem-jeziku-na-Novi-univerzi.pdf",
+   "navod": "krajši izvleček v tujem jeziku v obsegu od najmanj 180",
+   "sha256": "52092ae22dc0df92ca5366c25bcba8746566888620adf22431815108b031bec7"
+  },
+  {
+   "url": "https://fe.uni-lj.si/wp-content/uploads/2024/04/Navodila-za-doktorski-studij-UL-FE.pdf",
+   "navod": "Vsak članek je vključen kot svoje poglavje disertacije.",
+   "sha256": "86736ad3e95496b73ec1dc839714a8fd0358dc5e84d8be52f08fda0d50e64ef2"
+  },
+  {
+   "url": "https://fei.uni-nm.si/uploads/_custom/01_unmfei/Pravni_akti/UNM_FEI_Pravilnik_o_pripravi_in_zagovoru_diplomske_naloge_221223.pdf",
+   "navod": "Diplomska naloga praviloma obsega 2 do 3 avtorske pole (60.000–90.000 znakov s presledki)",
+   "sha256": "15199d7d0a02b009b6f5abcbbb4cb5b38040783e10ac743a97096af2eeca8730"
+  },
+  {
+   "url": "https://fei.uni-nm.si/uploads/_custom/01_unmfei/Pravni_akti/UNM_FEI_Pravilnik_o_pripravi_predstavitvi_in_zagovoru_magistrskega_dela.pdf",
+   "navod": "tri (3) do pet (5) avtorskih pol (90.000–150.000 znakov s presledki)",
+   "sha256": "8c4cb23a25a534118d470772655c4eaac6b916b3500642d59e37b2a7a0f88d96"
+  },
+  {
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studentski_referat/Pravilniki_studij/PRAVILNIK_O_RAZISKOVALNEM_IN_MAGISTRSKEM_DELU_NA_DRUGOSTOPENJSKIH_STUDIJSKIH_PROGRAMIH_UL_FKKT_sept_2024.pdf",
+   "navod": "Povzetek naj obsega največ po eno stran formata A4 v vsakem od obeh jezikov",
+   "sha256": "cdf59f626f38ff3fc106389962678c33ea54a3f29d6ece2418629aaaab426bb5"
+  },
+  {
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studentski_referat/Pravilniki_studij/Pravilnik_o_diplomskem_delu_1_stopnja_CISTOPIS_sept24.pdf",
+   "navod": "V tem primeru mora biti diplomskemu delu priložen razširjen povzetek v slovenskem jeziku, ki naj obsega 3 do 5 strani besedila.",
+   "sha256": "6e6fb6861b3202cb6d665110e480ee020ad4489c31a37d5d6cc0714980d2ab5b"
+  },
+  {
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/Studij/navodila_obrazci/pravilnik_dr._2024/Priloga_12-2024-disertacija-iz-clankov.docx",
+   "navod": "Doktorska disertacija iz izvirnih znanstvenih člankov mora v celoti slediti predpisani predlogi",
+   "sha256": "697709c047c1167fcb42237c484e18c7259e47b5830689dc1f1a27bcdb90e8a8"
+  },
+  {
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/habilitacije/PRAVILNIK_O_DIPLOMSKEM_DELU_PRVOSTOPENJSKIH_STUDIJSKIH_PROGRAMOV_FAKULTETE_ZA_KEMIJO_IN_KEMIJSKO_TEHNOLOGIJO_UNIVERZE_V_LJUBLJANI.pdf",
+   "navod": "Diplomsko delo je praviloma napisano v slovenskem jeziku.",
+   "sha256": "ae9b9dc1784e162ec49538b2fca418e72e948a792bea969d258eef8b2d2fd8cc"
+  },
+  {
+   "url": "https://fkkt.uni-lj.si/fileadmin/user_upload/habilitacije/PRAVILNIK_O_RAZISKOVALNEM_IN_MAGISTRSKEM_DELU_NA_DRUGOSTOPENJSKIH_STUDIJSKIH_PROGRAMIH_FAKULTETE_ZA_KEMIJO_IN_KEMIJSKO_TEHNOLOGIJO_UNIVERZE_V_LJUBLJ.pdf",
+   "navod": "Povzetek naj obsega največ po eno stran formata A4 v vsakem od obeh jezikov",
+   "sha256": "3881a7a90baa9403e3a4ae38f51c059be283ea5a05bd130acba265a795a18466"
+  },
+  {
+   "url": "https://fpuv.uni-nm.si/uploads/_custom/FPUV_pripone/Pravni%20akti/Pravilnik_o_pripravi_in_zagovoru_doktorske_disertacije_ANG_2019.pdf",
+   "navod": "covers: the upper part: University of Novo Mesto",
+   "sha256": "369109e94e5b9c93908f0467c3f8bb070edb0032916ec837200244ea4bfcf539"
+  },
+  {
+   "url": "https://fri.uni-lj.si/upload/Pravilniki,%20prosnje,%20ceniki%20(NEW)/Pravilniki/angleska/2016_may_Guidelines_for_the_prep.pdf",
+   "navod": "The font size should be 12 with 1.3-line spacing.",
+   "sha256": "26dfc17dbf4babe443d03ffaf2b9cda01b1e42be5deee08efb20aba2ae2296d0"
+  },
+  {
+   "url": "https://fs.uni-nm.si/uploads/_custom/04_unmfs/pravni_akti/2021/03_UNM_FS_Pravilnik_o_pripravi_in_zagovoru_doktorske_disertacije_istopis_marec_2021.pdf",
+   "navod": "8. LITERATURA (po abecedi)",
+   "sha256": "e1610546c052539e90a75eaa82f25af3ff2c011b7b0caf5eafb5c9e1d3b42522"
+  },
+  {
+   "url": "https://fsms.nova-uni.si/wp-content/uploads/2020/07/Pravilnik-o-%C5%A1tudiju-FSM%C5%A0-%C4%8Distopis-30.-07.-2020.pdf",
+   "navod": "Naslovna stran in kazalo diplomskega dela morata biti napisana v slovenskem",
+   "sha256": "0a209d5731af6ed235e023019e56ae33f9660c36ba290adbf06479bdaf87bb09"
+  },
+  {
+   "url": "https://fsms.nova-uni.si/wp-content/uploads/2021/02/Pravilnik-o-%C5%A1tudiju-FSM%C5%A0-januar-2021.pdf",
+   "navod": "Naslovna stran in kazalo diplomskega dela morata biti napisana v slovenskem",
+   "sha256": "10980065030c4cab1d6e82ef0f4fecd91059b1c2eec4506d3537a37f4534ac64"
+  },
+  {
+   "url": "https://fsms.nova-uni.si/wp-content/uploads/2021/03/Pravilnik-o-%C5%A1tudiju-FSM%C5%A0-marec-2021.pdf",
+   "navod": "Naslovna stran in kazalo diplomskega dela morata biti napisana v slovenskem",
+   "sha256": "310efe772b0efc496b99f1c17ff58c49ab27c74106039c4456e4e8e3beb5636d"
+  },
+  {
+   "url": "https://fsms.nova-uni.si/wp-content/uploads/2022/10/2.1-Pravilnik-o-izdelavi-zaklju%C4%8Dnih-del-v-tujem-jeziku-na-Novi-univerzi-%C4%8Distopis.pdf",
+   "navod": "besedila daljšega povzetka, ki mora obsegati od 9.000 do 18.000 znakov",
+   "sha256": "c04c312f94e052554013f26b983d2fec2d632fe55f4cd445c4ec9fabbf0735ce"
+  },
+  {
+   "url": "https://fsms.nova-uni.si/wp-content/uploads/2024/02/REGULATIONS-ON-THE-PREPARATION-OF-FINAL-THESIS-IN-A-FOREIGN-LANGUAGE-AT-THE-NEW-UNIVERSITY-1.pdf",
+   "navod": "the text of an extended summary, which must range from 9,000 to 18,000 characters with spaces.",
+   "sha256": "7f6982c394a78108f741215d7d8225a086e2bd4bdc38e449a510348c63b2d8ec"
+  },
+  {
+   "url": "https://fvo.si/wp-content/uploads/2026/11/Diplomski-red.pdf",
+   "navod": "Tip pisave je Arial, velikost črk je 11",
+   "sha256": "29808ba92830307b6a02a9fde34424cb35af79961a8c2bbdb578cbe819bd2acc"
+  },
+  {
+   "url": "https://fvz.upr.si/wp-content/uploads/2019/03/Rules-on-the-preparation-and-defence-of-the-doctoral-dissertation-at-the-University-of-Primorska.pdf",
+   "navod": "The dissertation must be written in A4 format and hard-bound. (2) The form of the dissertation, which should not exceed 400 pages",
+   "sha256": "09ee3629bc39ca898d757bf6ff1ac85d190dd5d38e5455e049e514c31a86aa2e"
+  },
+  {
+   "url": "https://fvz.upr.si/wp-content/uploads/2024/12/1__Rules_doctoral-dissert_NEURADNO-PRECISCENO-BESEDILO1.pdf",
+   "navod": "The form of the dissertation, which should not exceed 400 pages (excluding supplements), is prescribed as follows:",
+   "sha256": "7b08dcd2740960c2a80799f7dd0fd01687a6ccf015c944be701818e671718840"
+  },
+  {
+   "url": "https://fvz.upr.si/wp-content/uploads/2024/12/2_Rules_on-_the-preparaton_-dehfence_doctoral-dissertation_-2021.pdf",
+   "navod": "The dissertation must be written in A4 format and hard-bound.",
+   "sha256": "14c84e919e60a9f33c31bb0966c7e5c3cb0ba9ca9625b29cc3228fdc5dd9f230"
+  },
+  {
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/159-pravilnik_o_postopku_priprave_in_zagovora_diplomske_naloge_po_studijskih_programih_prve_stopnje_18122023_sl.pdf",
+   "navod": "je določen glede na število kreditnih točk, predvidenih za diplomsko nalogo pri posameznem študijskem programu (1 KT = 5 - 8 strani oz. 0,5 avtorske pole)",
+   "sha256": "ed0c3db8c56ce33d06dcf8d71d53ebd3391e5cc9d6301e4b1a59bcb01c789e88"
+  },
+  {
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/160-pravilnik_o_postopku_priprave_in_zagovora_magistrskega_dela_18122023_sl.pdf",
+   "navod": "štiri do pet avtorskih pol (120.000 do 150.000 znakov s presledki)",
+   "sha256": "d8cc502b0859d6e9b6479f780ec21f2edc371777e781e36cc51adda0014856a4"
+  },
+  {
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/197-pravilnik_o_izvedbi_diplomskega_izpita_in_diplomiranju_zn_19122025_sl.pdf",
+   "navod": "Obseg diplomske naloge (od uvoda do zaključka) je določen glede na število kreditnih točk",
+   "sha256": "3b87ba587153e71b6cd931ff3b5f1ce265c190a3a716127b0d7e1a5367d06c77"
+  },
+  {
+   "url": "https://fzv.uni-nm.si/uploads/fzv/public/document/198-pravilnik_o_izvedbi_diplomskega_izpita_in_diplomiranju_fth_19122025_sl.pdf",
+   "navod": "Obseg diplomske naloge (od uvoda do zaključka) je določen glede na število kreditnih točk",
+   "sha256": "c91545073c16fc0feb0bb1f2084f166942ae5d91b1368d7fb5d087826c8e539a"
+  },
+  {
+   "url": "https://mf.um.si/wp-content/uploads/2025/07/Pravilnik-o-zaklj.-delih-na-SP-1.-in-2.-st.-UM-UPB-1.pdf",
+   "navod": "Študent pripravi zaključno delo v slovenskem jeziku s povzetkom v tujem jeziku.",
+   "sha256": "203d49f7f90c44f1d6ef422ace72c8fc5dd8a94091253dea16263829fc779a88"
+  },
+  {
+   "url": "https://mfdps.si/wp-content/uploads/2025/10/PZakljucek-studija-I.stopnja_Pr-1-Zgradba-in-vsebina-dispozicije-diplomskega-dela-in-diplomskega-dela-1.docx",
+   "navod": "Diplomsko delo mora biti sestavljeno iz naslednjih sestavin",
+   "sha256": "b86774a67ed3026da1da29d6594a290d2290dff50bd279f74dfdcc43b66bf47d"
+  },
+  {
+   "url": "https://mfdps.si/wp-content/uploads/2025/12/27-2025_Pravilnik-o-doktorskem-studiju-v26.11.2025.pdf",
+   "navod": "disertacijo kot razširjen uvodni del (vsaj 30 strani besedila",
+   "sha256": "132ba8659ddeb6684e94a2e13f14c771f5452a2eb1c203a8c96be7249bf58cb9"
+  },
+  {
+   "url": "https://mfdps.si/wp-content/uploads/2026/11/34-2026_Pravilnik-o-doktorskem-studiju.pdf",
+   "navod": "pripravi disertacijo kot razširjen uvodni del (vsaj 30 strani besedila",
+   "sha256": "5fe167ff3c2468a671e45db0f149f3a0d6c449ba0bc24fc8e8e56e63af409233"
+  },
+  {
+   "url": "https://pef.um.si/wp-content/uploads/2026/03/NOVI-PRIROCNIK-O-IZDELAVI-DIPLOMSKEGA-DELA.pdf?x89843",
+   "navod": "V povzetku, ki obsega do 200 besed (tretjina strani velikosti A4), predstavimo:",
+   "sha256": "e70d386e938cb0704036bfa7109e63b41b8be8bfa87c3c8f29fdd9ae1e5545ce"
+  },
+  {
+   "url": "https://sets.scng.si/wp-content/uploads/sites/10/2017/04/Navodila_za_izdelavo_pisnih_nalog_popolna_prenovljena_V3.doc",
+   "navod": "Številčenje strani naj bo zaporedno z arabskimi številkami v spodnjem desnem kotu strani.",
+   "sha256": "1ef4a092cc0e911bd00773e9bf285ef7a0e8f2f5ea6269ef5570298227c776e7"
+  },
+  {
+   "url": "https://sets.scng.si/wp-content/uploads/sites/10/2018/05/Navodila-za-izdelavo-seminarskih_projektnih-nalog-2017.pdf",
+   "navod": "Naloga naj obsega od 12 do 15 oštevilčenih strani formata A-4.",
+   "sha256": "6ef3a33c218ad60dd0275db81befd31dc77a94d1ec68d87e4123cbc2a4ba5e69"
+  },
+  {
+   "url": "https://sets.scng.si/wp-content/uploads/sites/10/2020/09/ZI_Navodila_za_Zakljuno_delo_trgovec.docx",
+   "navod": "Poročilo naj obsega 10-12 strani golega besedila (brez slik).",
+   "sha256": "0316cced86cf4b6534b7f1dc9de66565cea21a3e56f7fcea963619466f190c31"
+  },
+  {
+   "url": "https://sets.scng.si/wp-content/uploads/sites/10/2022/05/Navodila-za-izdelavo-projektne-naloge-na-PM-SETS-maj-2022.docx",
+   "navod": "Velikost lista je A4 format, velikost pisave je 12 pik, tiskanje je enostransko.",
+   "sha256": "ce3b0dfdba14de63085b0aee68b324aaf5bad630054c2c53e6df9c6105a98e34"
+  },
+  {
+   "url": "https://ung.si/documents/2730/Diplomski_postopek_pojasnila_navodila_SLO_februar_2024.pdf",
+   "navod": "magistrskega študija pa med 50 000 in 100 000 znakov s presledki",
+   "sha256": "11117aac32ad4c1c73af2d0749fcafbe94deba1ce1d760e8d5bcb35f21a3e9e4"
+  },
+  {
+   "url": "https://ung.si/documents/2837/DIPLOMA_MASTERS_PROCEDURE_2024.pdf",
+   "navod": "the Chicago Manual of Style",
+   "sha256": "e937579558c8e40b76e11c52480602ead7bc9f92aa2d0a26b28f17ffde31abe5"
+  },
+  {
+   "url": "https://ung.si/documents/3603/FH_UNG_pravilnik_-_magistrska_dela_english_final.pdf",
+   "navod": "Line spacing should be 1.5, the text must be justified",
+   "sha256": "96aee40dc7d40fa960970bc31f3634aa141cd39878d335fd1766fdbab021d730"
+  },
+  {
+   "url": "https://ung.si/documents/43/Formalni_postopki_pri_prijavi_zagovoru_disertacije_2020.pdf",
+   "navod": "Disertacija je tiskana dvostransko na papirju formata A4 z robovi",
+   "sha256": "eddbb6842356c02bcb5bc57b52892556460b5515d144e1494e12bc2ae43340cd"
+  },
+  {
+   "url": "https://www.ag.uni-lj.si/e_files/content/PravilnikDRSprejetnaSenatuUL280519cistopis.pdf",
+   "navod": "izvleček v slovenskem in angleškem jeziku (največ 300 besed)",
+   "sha256": "5f95f9e78e2426065669d0e3133f524dbc63c795c99a81254e84d92687ccdf42"
+  },
+  {
+   "url": "https://www.ag.uni-lj.si/e_files/content/_cover_images/PRAVILNIK%20O%20DOKTORSKEM%20%C5%A0TUDIJU%20UNIVERZE%20V%20LJUBLJANI.pdf",
+   "navod": "izvleček v slovenskem in angleškem jeziku (največ 300 besed)",
+   "sha256": "e951d1cd90a4e51b45d409624f1940187a186a5671183aca609c5652fad7df41"
+  },
+  {
+   "url": "https://www.ag.uni-lj.si/e_files/vsebina/Pravilnik_o_organizaciji_in_izvajanju_HID_AG_od_2013_14_dalje.pdf",
+   "navod": "povzetka v slovenskem in angleškem jeziku, vsak v obsegu 2 do 4",
+   "sha256": "f42c505f5f6728d15b58a065a2a816a700a79381aee8ce6ea3cc23e73385914f"
+  },
+  {
+   "url": "https://www.agrft.uni-lj.si/wp-content/uploads/2022/02/Pravilnik_doktorskega_studijskega_programa.pdf",
+   "navod": "Doktorska disertacija praviloma ne sme biti daljša od 650.000 znakov",
+   "sha256": "07c688da8310bd6329fb19663d33c4e3839a70906518786ab388e361502d9a1b"
+  },
+  {
+   "url": "https://www.almamater.si/en/students-alumni/information/final-theses/instructions-for-the-graduation-and-master-s-degree-procedure?_preview=4d5b06ad91c583132fcd9e6fc0bf98d8",
+   "navod": "A bachelor's thesis generally comprises 35 to 50 A4 pages, excluding title and other introductory pages",
+   "sha256": "e273826122e7d43e66593ff3662bbd021ec7386d55852b47f1f859980bc4b844"
+  },
+  {
+   "url": "https://www.almamater.si/studenti-alumni/informacije/zakljucna-dela/navodila-za-postopek-diplomiranja-magistriranja?_preview=4d5b06ad91c583132fcd9e6fc0bf98d8",
+   "navod": "Študenti za navajanje virov uporabljajo slog Chicago (Chicago Manual of Style).",
+   "sha256": "43b18c727793c41dba11625ec2792ec72389c1d18b10c0d9d3367058a20c7801"
+  },
+  {
+   "url": "https://www.ef.uni-lj.si/assets/Seznam-zakonov-pravila/Pravila_o_doktorskem_stud_programu_Eko_in_pos_vede.pdf",
+   "navod": "Doktorska disertacija mora biti napisana v formatu A4, vezana pa v črno",
+   "sha256": "a3201107925ca7637b4bca6a38a9e930cd02d09a689a0f53e52c3383e70766d2"
+  },
+  {
+   "url": "https://www.erudio.si/images/vis/obrazci/evs_-_pravilnik_o_diplomskem_in_magistrskem_delu.pdf",
+   "navod": "Diplomsko delo visokošolskega izobraževanja mora obsegati približno dve avtorski poli",
+   "sha256": "78234cc65613bdde8b75d72edc28b75f18a57cfdb51a3dbdd9e6a100995daed0"
+  },
+  {
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/05_MSU_Magistrsko-delo_template.pdf",
+   "navod": "Prva notranja stran zaključnega dela je identična naslovnici na ovitku",
+   "sha256": "5400307f3199dd45f493e8d1c5ccbea71d9a219822b37f9cf2d028feb3098bc8"
+  },
+  {
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/05_URB_1_Diplomsko-delo_template.pdf",
+   "navod": "Prva notranja stran zaključnega dela je identična naslovnici na ovitku",
+   "sha256": "5bf1d1b4ff31af52713044a7e14631ad7ce48980dc4f989e2eed12c8f1d051fa"
+  },
+  {
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/05_USU_Diplomsko-delo_template.pdf",
+   "navod": "Prva notranja stran zaključnega dela je identična naslovnici na ovitku",
+   "sha256": "3020ce311f753288885e6bef35fbf7831986cc74795c2bbb77ba8c592abf32da"
+  },
+  {
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/2024/04/05_URB_1_Diplomsko-delo_template_dop_AF_2024.pdf",
+   "navod": "Prva notranja stran zaključnega dela je identična naslovnici na ovitku",
+   "sha256": "143ca94a5ab46a599bef0d5cdb03faaf536e3158a23308f8cf18dbb93b574423"
+  },
+  {
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/2025/11/05_URB_1_Diplomsko-delo_template_dop_2025.pdf",
+   "navod": "Prva notranja stran zaključnega dela je identična naslovnici na ovitku",
+   "sha256": "1b46138ae247b8c4134b16e0458b9030e49fe2d12fb871b6e4fa27fd3a79a064"
+  },
+  {
+   "url": "https://www.fa.uni-lj.si/wp-content/uploads/2025/11/05_URB_2_Magistrsko-delo_template_dop_2025.pdf",
+   "navod": "Prva notranja stran zaključnega dela je identična naslovnici na ovitku",
+   "sha256": "08957bec147f7446b9e5ad1e7182d73e98800967c73e129410296f14cb3cce5c"
+  },
+  {
+   "url": "https://www.fakulteta.doba.si/upload/akti_df/prirocnik_za_pisanje_magistrskih_nalog.pdf",
+   "navod": "Besedilo morate na koncu ustrezno opremiti z vsemi potrebnimi deli, kot so povzetek, ključne besede, seznam literature",
+   "sha256": "e9bbdce3c9abc0d53fc58c55a8f656dcb93599fc831b8025fe3c9b59a3f266d6"
+  },
+  {
+   "url": "https://www.fdv.uni-lj.si/docs/default-source/doktorski-studij-3-stopnje/doktorska-disertacija-iz-%c4%8dlankov_-navodila_final.pdf?sfvrsn=8",
+   "navod": "Kandidat mora poleg člankov dodatno napisati uvod in sklep disertacije v skupnem obsegu vsaj 80 strani",
+   "sha256": "8f543df6ec6063fda4301565186e761dc0f9e54aa645461108e10db20c695223"
+  },
+  {
+   "url": "https://www.fdv.uni-lj.si/docs/default-source/doktorski-studij-3-stopnje/hid_pravilnik_slo_potrjeno-na-senatu-3-9-2024_cistopis.pdf?sfvrsn=12",
+   "navod": "Doktorska disertacija mora biti napisana v formatu A4, vezana pa v črno platno ali podoben material.",
+   "sha256": "c8f5474dddb08a154ce40adcb4b734d2152cd0de7806f27d550f84714927abef"
+  },
+  {
+   "url": "https://www.ffa.uni-lj.si/docs/default-source/studij/doktorski/priloga-vi-senat-april-(5).pdf",
+   "navod": "Povzetek v slovenskem in angleškem jeziku (največ 300 besed)",
+   "sha256": "22cfe3ed23325dadb25e1899d97a2095eedb87d3a72c836782e2169190a98c47"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/documents/146/Pravilnik_o_zakljucnih_delih_1_stopnja_OM_dW2A6ON.pdf",
+   "navod": "besedilo, ki mora obsegati praviloma 20-30 strani v predpisanem formatu",
+   "sha256": "34387ea4e8d9364374c3e65fd379df83788356af3d2e8fb06983d324a94dbec6"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/documents/1497/Pravilnik_o_zakljucnih_delih_2_stopnja_OM_s_spremembami_april_2025_cistopis_za_tItTfWW.pdf",
+   "navod": "Zaključno delo mora biti natisnjeno na formatu A4 in vezano v trdi vezavi.",
+   "sha256": "43aeda7a64e2eba3c633addc8ae79482fa267d0af4aed428d17d10caa4bfaec8"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/documents/1611/Dis_slovenska_2024_Oj6XTNs.pdf",
+   "navod": "Velikost črk naj bo 12 pt., razmak med vrsticami pa enojen.",
+   "sha256": "8774373704d943e91df205fdf9ab23e67bd4787cf0e53f139a4e951d47c4982d"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/documents/1613/Dis_angleska_2024_34pB6V4.pdf",
+   "navod": "Velikost črk naj bo 12 pt., razmak med vrsticami pa enojen. Obvezna je vezava v trde platnice.",
+   "sha256": "72d49abdae3c7ec13a7cca87d8247d2de7cfa946b83a7c43d43221eaa2f8b7d9"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/documents/1850/Pravilnik_o_zakljucnih_delih_-_1-_stopnja_OM_-_sprememba_z_dne_16-_9-_2026_BkxPKG2.pdf",
+   "navod": "besedilo, ki mora obsegati praviloma 20-30 strani v predpisanem formatu",
+   "sha256": "ef9141ff086999378d97720c0dd63f0e9c3fb6d2de30c71ae4fc93e803071dcc"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/documents/1851/Pravilnik_o_zakljucnih_delih_-_2-_stopnja_OM_-_sprememba_z_dne_16-_9-_2026_kAQVYxJ.pdf",
+   "navod": "Zaključno delo mora biti natisnjeno na formatu A4 in vezano v trdi vezavi. Spiralna vezava ni dovoljena.",
+   "sha256": "0e304285c8a7a2b79c449fa0f45c41e8b614861e5035bf823d7722dd69d6b2d7"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/sl/knjiznica/matematicna-knjiznica/navodila-priprava-disertacije/",
+   "navod": "Seznam literature naj bo urejen po abecednem redu priimkov prvih avtorjev.",
+   "sha256": "fc169973b5398e33e71ce0cd70c90c52fc5a3e2b22e413973092cc2054baa3fa"
+  },
+  {
+   "url": "https://www.fmf.uni-lj.si/sl/knjiznica/matematicna-knjiznica/navodila-za-pripravo-magistrskega-dela/",
+   "navod": "Začetne strani dela (razen naslovne strani) do vključno povzetka naj bodo označene z rimskimi številkami",
+   "sha256": "8dc3a993348de13bc8c594ae4c2b678cfd1e5f1dd1c74f7d1a4de56a9e404e8f"
+  },
+  {
+   "url": "https://www.fnm.um.si/index.php/2021/01/07/navodilo-za-oddajo-doktorske-disertacije/",
+   "navod": "razširjen povzetek v slovenskem jeziku, ki mora obsegati najmanj 5 % celotnega dela",
+   "sha256": "9e9ad3c62b70761ca769bdeec289c089d946e2b80cf8fc351304a9b644e0955d"
+  },
+  {
+   "url": "https://www.fnm.um.si/wp-content/uploads/2017/11/NAVODILA-O-ZAKLJUCKU-STUDIJA-1-in-2-stopnja-2018.pdf",
+   "navod": "razširjen povzetek v slovenskem jeziku, ki mora obsegati najmanj 5 % celotnega dela",
+   "sha256": "df7a08d775f3465d79c65ae710e8dc669afa0bbd09f88275b048b4c9c8a4fe76"
+  },
+  {
+   "url": "https://www.fnm.um.si/wp-content/uploads/2022/06/Navodila-za-zakljucek-studija-FNM-_1-2-in-EMAG.docx",
+   "navod": "razširjen povzetek v slovenskem jeziku, ki mora obsegati najmanj 5 % celotnega dela",
+   "sha256": "fb847f72f9eadc2ecd4c8968e06715ae5933cb5588782a70912253a904763e01"
+  },
+  {
+   "url": "https://www.fnm.um.si/wp-content/uploads/2026/08/Navodila-interna-zakljucek-studija-2026.pdf",
+   "navod": "razširjen povzetek v slovenskem jeziku, ki mora obsegati najmanj 5 % celotnega dela",
+   "sha256": "61ec8b5c64f8aefd9bac27e0a6e4159e7d5c4556cbfc34a12b03a6d912719de9"
+  },
+  {
+   "url": "https://www.fri.uni-lj.si/upload/Pravilniki/Navodila_za_diplomsko_delo_Senat.pdf",
+   "navod": "povzetek (največ 1000 znakov) in ključne besede (največ 300 znakov).",
+   "sha256": "6400995044c5b9f54774fc6ddd71d52ef13611a0643916fcac8c8743be64441e"
+  },
+  {
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2023/05/Thesis-template-1.docx",
+   "navod": "The abstract should not exceed 200 words or 600 characters including spaces.",
+   "sha256": "4f600654f2bfafa2895220666f9f158ad54f80e4abad1d297bd83d0a0aca7e2e"
+  },
+  {
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2023/11/Navodila-za-izdelavo-in-oblikovni-izgled-doktorskih-del-na-FS_03_05_2018_eng_22_12_19.pdf",
+   "navod": "Write the A4 format thesis using Times New Roman, font size 12, single spacing with internal page",
+   "sha256": "1009dd1cb195f998c7941bb89d3303f797184b3aa0b570b056593f84e205513a"
+  },
+  {
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2024/03/Pravila-o-doktorskem-studiju-na-ULFS_eng-veljavna-od-1_10_2022_2024_3_21.pdf",
+   "navod": "Together with the references, the volume of these contents is from 30 to 50 pages.",
+   "sha256": "92cf6195f0f4d53b1232a62e4edab60ef68e242980fb093679dc074662d19e16"
+  },
+  {
+   "url": "https://www.fs.uni-lj.si/wp-content/uploads/2024/05/Guidelines-for-the-preparation-and-design-of-final-theses-v2.pdf",
+   "navod": "The thesis should be written in Times New Roman font, 12 pts., single spaced and on A4 size paper",
+   "sha256": "da164be27484126f4127a46fca130a3e1c902ceba9a0cdf818dd115193fb9c31"
+  },
+  {
+   "url": "https://www.fsd.uni-lj.si/mma/pravilnik_o_studiju_na_programih_druge_stopnjedoc/2026101516305554/",
+   "navod": "mora imeti na koncu povzetek v slovenskem jeziku v obsegu 10 % celotnega dela brez kazala in prilog.",
+   "sha256": "a558d20ca7d82b4a35197ec0491fc8dff08ac81b6bc7e095c176aea443e40d48"
+  },
+  {
+   "url": "https://www.ft.um.si/wp-content/uploads/Term-paper-template_ang-1.docx",
+   "navod": "TABLE OF CONTENTS 1 INTRODUCTION 1 2 CONTENT 2",
+   "sha256": "6960650d5d20ef040ca08776791a6c185b36f4039c2fef5627d87ee4766620d0"
+  },
+  {
+   "url": "https://www.ft.um.si/wp-content/uploads/ZD4_FINAL-THESIS-TEMPLATE-1.docx",
+   "navod": "vertical text, font size 12, justified",
+   "sha256": "05b67ce273faafa0903a213f82f5e9eb2828a89b58cb736abe4913c887e35125"
+  },
+  {
+   "url": "https://www.fu.uni-lj.si/wp-content/uploads/Referat/Pravilniki/2024-09-25-PravilnikODiplomskemInMagistrskemDelu.pdf",
+   "navod": "(1) Dispozicija in delo sta praviloma prijavljena in napisana v slovenskem jeziku.",
+   "sha256": "f1b820a4c71c7f1ea15d3c9f4e5b3c5b123b4fca7e7dbc694fbd753d6305a882"
+  },
+  {
+   "url": "https://www.fu.uni-lj.si/wp-content/uploads/ijz/Pravilnikiza%C5%A1tudijskezadeve/2022-09-28-Navodila_PripravaDispozicijSeminarskihDiplomskihMagistrskihDel_cistopis.pdf",
+   "navod": "Robovi: − zrcalni robovi, − zgoraj, spodaj, levo, desno: 2,5 cm.",
+   "sha256": "d76a0bf9b256e5e188e1d5972227a601ea1dc4a6a44910ab5d30868c73a08e99"
+  },
+  {
+   "url": "https://www.fzvce.si/wp-content/uploads/2023/06/Pravilnik-o-postopku-priprave-in-zagovora-diplomskega-dela-na-FZVCE.pdf",
+   "navod": "Obseg diplomskega dela je najmanj 12.000 besed, največ pa 20.000 besed od uvodnega",
+   "sha256": "edcb8d117c0a9619cb0603d89ac30c470f4fa1cd6bd1f69ee097ce522c5218e1"
+  },
+  {
+   "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-magistrsko-delo-2.-stopnja_26.11.24_final.pdf",
+   "navod": "Obseg magistrskega dela je najmanj 16.000 besed.",
+   "sha256": "9f6ee4bed344f9b5b4bcc45c456cc155114640d52e5042abcafddfffc0f6647a"
+  },
+  {
+   "url": "https://www.fzvce.si/wp-content/uploads/2024/12/Pravilnik-o-diplomiranju-FZVCE_26.11.24_final.pdf",
+   "navod": "Obseg diplomskega dela je najmanj 12.000 besed, največ pa 20.000 besed od uvodnega poglavja do vključno zaključka.",
+   "sha256": "d88a32a3cb7ecb51c9e0183530049d4578ee20a9ef3ed2a6ff7e57173a5fa113"
+  },
+  {
+   "url": "https://www.mf.uni-lj.si/application/files/9016/3523/8467/PravilaBMsprejeta300120_3.pdf",
+   "navod": "Na zunanji naslovni strani (platnici) doktorske disertacije je napisano",
+   "sha256": "00ff33f69ba05687bf6f70829d3bdea37b86228f215a74f252a2d06257ed5fc2"
+  },
+  {
+   "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_diplomskem_in_magistrskem_delu_Priloga_platnica_in_prve_notranje_strani.pdf",
+   "navod": "Pisava. Arial; velikost 24; slog: poudarjeno; poravnava: na sredino",
+   "sha256": "e278ca21462d5f7210ab1f07dd2aeba7002066588bb45bb67bec31fcd0ca8a5a"
+  },
+  {
+   "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2015/05/Pravilnik_o_doktorskem_studiju_3_stopnje_Grajeno_okolje.pdf",
+   "navod": "pisanja doktorske disertacije v tujem jeziku je aktivno sodelovanje z raziskovalno organizacijo v tujini",
+   "sha256": "874fea194347dfea6a307f7c8103ea18fb127d061cbead8566af498b51a0e22a"
+  },
+  {
+   "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2024/07/Pravilnik-o-doktorskem-studiju-UL_NTF_13-6-2024.pdf",
+   "navod": "izvleček v slovenskem in angleškem jeziku (največ 300 besed), ki se objavi v Repozitoriju UL",
+   "sha256": "27d1282ec05a551d3010b9485064a664dca8e272c2f54c0ffe137788ffd3b01b"
+  },
+  {
+   "url": "https://www.ntf.uni-lj.si/ntf/wp-content/uploads/sites/2/2025/10/Dopolnitve-Pravilnika-o-izvajanju-doktorskega-studija-na-Naravoslovnotehniski-fakulteti-velja-od-2.10.2025.pdf",
+   "navod": "izvleček v slovenskem in angleškem jeziku (največ 300 besed), ki se objavi v repozitoriju UL",
+   "sha256": "238814919c7f1312492a371acdfdc234fc9f6a913bf0c8ede2d940f2d6884fc8"
+  },
+  {
+   "url": "https://www.ntf.uni-lj.si/omm/wp-content/uploads/sites/2/2024/08/Navodila-za-izdelavo-zakljucnega-dela-na-1-in-2-stopnji-OG.docx",
+   "navod": "Pišemo s črno barvo velikosti 12 pik. Predlagani tipi pisave so: Times New Roman ali Garamond.",
+   "sha256": "9eaa67ce0a5b146d40fd2505025bbcf1e11207e1af11cd0d4afc3fe3f214bdfb"
+  },
+  {
+   "url": "https://www.pef.uni-lj.si/studij/kognitivna-znanost/magistrsko-delo/",
+   "navod": "Magistrsko delo praviloma obsega od 80000 do 200000 znakov brez presledkov, velikost črk Times New Roman ali Arial 12",
+   "sha256": "9eb8df18a9b37be8612201cdf3482c933dc58c80e77fce76f3f52b341c174b63"
+  },
+  {
+   "url": "https://www.pef.upr.si/mma/7_Pravilnik_DrDisertacije_NEURADNO_PRECISCENO_BESEDILO1__1_.pdf/2024040213464317/?m=1712058403",
+   "navod": "Oblika disertacije, ki naj obsega največ 400 strani (brez prilog), je predpisana na naslednji način:",
+   "sha256": "9eb1c55022470b90b5185eb15cc6ab94b2041bb802170e550da21a08f7095f44"
+  },
+  {
+   "url": "https://www.pef.upr.si/mma/Pravilnik_o_prip._in_zag._dokt.disertacije_2014_NEURADNO_PRECISCENO_BESEDILO__1_.pdf/2024040213490483/?m=1712058544",
+   "navod": "Oblika disertacije, ki naj obsega največ 400 strani (brez prilog), je predpisana na naslednji način:",
+   "sha256": "7069d29148b9a8290425e7c97f1f341e7161e6698921ebeb9864dd6d1b8a2926"
+  },
+  {
+   "url": "https://www.teof.uni-lj.si/uploads/File/Diplomsko%20in%20magistrsko%20delo/diplomski_red_2015.pdf",
+   "navod": "velikost črk v besedilu naj bo 12 pt, opombe 10 pt",
+   "sha256": "3d2dae6b4051adc067640980995dd2d0dd798089ad9e9b3446424183930e1da6"
+  },
+  {
+   "url": "https://www.uni-lj.si/assets/Sluzba-za-doktorski-studij/Biomedicina/PravilaBM_posodobitev_2526_cistopis.pdf",
+   "navod": "Dispozicija doktorske disertacije (3 do 7 strani besedila",
+   "sha256": "07353cda8baadd1c62d6909e6e374097bdd3032a9f9d2ac777b0bd5b6440d39a"
+  },
+  {
+   "url": "https://www.vgs-bled.si/wp-content/uploads/2019/09/Navodila_SN.doc",
+   "navod": "Seminarska naloga obsega vsaj 5 tipkanih strani (1000 - 1200 besed, razmak 1,5, font - velikost črk = 12pt)",
+   "sha256": "d25eb3624f4d0e58681e1a28fb6df0a795eb40f345c3364ca4d475b5457453bb"
+  }
+ ]
+}

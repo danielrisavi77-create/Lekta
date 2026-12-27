@@ -24,7 +24,7 @@ pokvari. Profili i pravila su najcesca vrsta zadatka u `docs/agents/tasks.json`.
 - Opseg: izvor za diplomske i zavrsne radove ne pokriva automatski specijalisticki ili doktorski rad
   (T76). Ako izvor ne imenuje vrstu rada, pravilo se degradira ili ostaje `identity-evidence-needed`.
 - Modalitet (`obligation`, `recommendation` i ostali) stroj smije predloziti, ali ublazeni modalitet
-  upisuje samo covjek (`src/citations/CLAUDE.md`).
+  upisuje onaj tko je citat procitao, agent ili osoba (`src/citations/CLAUDE.md`).
 - Potvrda covjeka nije uvjet (odluka vlasnika 2026-12-27): `status: "verified"`, `scored: true` i
   `ocrTranscript` smiju upisati skripta i agent kad je dokaz strojno provjerljiv, tj. citat doslovno
   stoji u registriranoj snimci. `verifiedBy` istinito kaze tko je potvrdio; ime covjeka se ne upisuje
