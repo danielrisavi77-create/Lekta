@@ -133,7 +133,7 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             let ime = url.host_str().unwrap_or("").to_string();
             if z.veza.ocjena < 10 && z.veza.vrsta != Vrsta::Pocetna && u.tudji.iter().any(|t| na_webu(svoj(&ime), t)) { continue }
             let h = hostovi.entry(ime.clone()).or_insert_with(|| Host { slobodan: sada, zauzet: false, robots: None, kvarova: 0, radio: false, broj: 0 });
-            if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < 7 && nasao.contains(&ime)) { skraceno |= h.radio; continue }
+            if h.odustao() || h.broj >= p.zahtjeva || (h.broj >= p.po_hostu && z.veza.ocjena < if z.veza.vrsta == Vrsta::Dokument { 6 } else { 7 } && nasao.contains(&ime)) { skraceno |= h.radio; continue }
             let (plodan, jalov) = (iskustvo.plodan(&url), iskustvo.jalov(&url));
             match &h.robots {
                 Some(Err(e)) => {
@@ -194,7 +194,8 @@ pub async fn obidi(u: Ustanova, staro: Vec<Zapis>, o: Arc<Okolina>) -> Ishod {
             match ceka {
                 // `Crawl-delay` smije biti i dvanaest sati: zahtjev koji do roka ne moze krenuti ne ceka se.
                 Some(t) if !kraj && t < istek => { tokio::time::sleep_until(t.into()).await; continue }
-                Some(_) if !kraj => { ishod.propusteno.push((u.url.clone(), "stanka koju web trazi dulja je od roka".into())); break }
+                Some(t) if !kraj && t > sada + p.rok / 2 => { ishod.propusteno.push((u.url.clone(), "stanka koju web trazi dulja je od roka".into())); break }
+                Some(_) => break,
                 _ if red.is_empty() || kraj => break,
                 _ => continue,
             }
@@ -403,7 +404,7 @@ async fn obradi(o: &Arc<Okolina>, z: &Zadatak, url: &Url, host: &str, u: &Ustano
                 // S pocetne se obilaze i poddomene bez poznate rijeci: ondje su fakulteti.
                 (Vrsta::Stranica, if b == 0 && o_radu { r.dokument(&c, &mjesto, true) } else if b == 0 && !r.odbijeno(&c) && (pocetna && url.path().len() <= 1 || url.host_str() == ovdje.as_deref()) { 1 } else if (3..8).contains(&b) && naslovnica(url) && url.host_str() != ovdje.as_deref() { 8 } else { b })
             };
-            let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) { ocjena.saturating_sub(4) } else if vrsta == Vrsta::Stranica && ocjena > 1 && ocjena < 10 && sporedna(url, &u.jezik) { ocjena.saturating_sub(4).max(1) } else { ocjena };
+            let ocjena = if vrsta == Vrsta::Stranica && ocjena < 10 && vijest(url) && !r.popis_akata(&naziv) { ocjena.saturating_sub(4) } else if vrsta == Vrsta::Stranica && ocjena > 1 && ocjena < 10 && sporedna(url, &u.jezik) { ocjena.saturating_sub(4).max(1) } else { ocjena };
             (ocjena > 0).then(|| Veza { ocjena, vrsta, url: url.to_string(), naziv: naziv.to_string() })
         };
         let mut wordpress = false;
